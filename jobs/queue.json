@@ -607073,13 +607073,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-21T20:00Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-21T18:50Z",
-      "result": "parked for Chief: J6541 narration usage ledger published after privacy read (2 append-only rows, no secrets/paths/emails; ids have main precedent). Exact SHA df45b7b72a pushed to codex/J6541-voice-ledger, PR #2177 for elected-Chief merge review (spend/receipt evidence, not records-merge eligible). WW2 evidence codex/J6541-yamato-vo 3ba4a1c2e4 untouched. No VO PASS or film advancement.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-21T18:50Z",
@@ -607105,10 +607105,15 @@
           "at": "2026-12-21T20:01Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J6541 narration usage ledger published after privacy read (2 append-only rows, no secrets/paths/emails; ids have main precedent). Exact SHA df45b7b72a pushed to codex/J6541-voice-ledger, PR #2177 for elected-Chief merge review (spend/receipt evidence, not records-merge eligible). WW2 evidence codex/J6541-yamato-vo 3ba4a1c2e4 untouched. No VO PASS or film advancement."
+        },
+        {
+          "at": "2026-12-21T21:12Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Delegated Chief (J4146 from codex) taking J6573 to record PASS and PR #2177 merge closure"
         }
       ],
       "remaining_action": "Park for Chief merge and report",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "assembly",
       "plain": "Publishes the Yamato narration usage record after checking it for private information",
       "progress": {
@@ -607125,7 +607130,14 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J6574",
