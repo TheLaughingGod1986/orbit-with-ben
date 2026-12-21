@@ -607855,9 +607855,14 @@
           "at": "2026-12-21T20:50Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Demonstrated native audio_input on ghost_army_vo_v01.mp3 (0-30s); starting independent listening review"
+        },
+        {
+          "at": "2026-12-21T20:51Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified exact SHA-256 parity on NAS WAV/MP3/TAKE vs NAS_HASHES_J6545.json, locked NARRATION_v03.txt parity, and original API call receipts"
         }
       ],
-      "remaining_action": "Verifying NAS hashes, locked v03 script, receipts, and Scribe mismatches",
+      "remaining_action": "Listening across the full 19:25 master (all 67 Scribe mismatches, names/numbers, and 3 joins)",
       "kind": "review",
       "required_capabilities": [
         "audio_input"
@@ -607872,9 +607877,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-21T20:50Z",
+        "at": "2026-12-21T20:51Z",
         "by": "gemini",
         "plan": [
           "Verify NAS hashes and receipts",
@@ -607883,7 +607888,7 @@
           "Write review report and open PR",
           "Report on thread and finish job"
         ],
-        "note": "Demonstrated native audio_input on ghost_army_vo_v01.mp3 (0-30s); starting independent listening review"
+        "note": "Verified exact SHA-256 parity on NAS WAV/MP3/TAKE vs NAS_HASHES_J6545.json, locked NARRATION_v03.txt parity, and origina"
       },
       "taskKeys": [
         "WW2:013"
