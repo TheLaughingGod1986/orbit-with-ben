@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6585 | mini | open | – | – | 013 vo · review · WW2 013 Ghost Army: independent listening and VO recommendation |  |
 | J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6589 | any | open | – | – | 021 picture · chief · WW2 021: accept Atlantic Wall maps v02 (J6588 KEEP 12/12) and merge PR 536 | J6588 |
-| J6590 | mini | open | – | – | review · Verify condition for J6555 |  |
+| J6590 | mini | claimed | claudecode | 2026-12-21T22:48Z | review · Verify condition for J6555 |  |
 
 Recently finished:
 
