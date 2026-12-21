@@ -607040,9 +607040,14 @@
           "at": "2026-12-21T21:24Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T21:24Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief: rule J4659 (close as superseded by J5249 or queue reviewed posted-charge reversal) after J5989 FIX, Claude acceptance and J5926 single-row proof",
+      "remaining_action": "Inspect J4659, J6527, J5926, HOS PRs and shared Flow ledger",
       "kind": "review",
       "recheck_of": "J4659",
       "mini_only": true,
@@ -607058,12 +607063,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-21T21:24Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4659 and J5989 decision",
+          "Check HOS PRs, J5926 and NAS copy proof",
+          "Check shared Flow ledger account.jsonl",
+          "Update J4659 wait or reopen and finish J6571"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J6572",
