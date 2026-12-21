@@ -607395,13 +607395,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-21T21:00Z",
-      "eta": "2026-12-21T21:25Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-21T19:05Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6577-worktree codex/J6577-archive",
       "history": [
         {
           "at": "2026-12-21T19:05Z",
@@ -607462,6 +607462,11 @@
           "at": "2026-12-21T21:05Z",
           "by": "codex",
           "what": "step 1 of 3 done: 11 staged images decoded and SHA256 checked: 8 active, 3 spare candidates. Six new images visually inspected; rights holds and SC 275830 resolution hold retained. Remaining downloads returned HTTP 429."
+        },
+        {
+          "at": "2026-12-21T21:06Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6577-worktree codex/J6577-archive"
         }
       ],
       "remaining_action": "Preserving the archive checkpoint while source downloads are rate-limited",
@@ -607483,7 +607488,12 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6577-worktree codex/J6577-archive",
+        "check_at": "2026-12-22T03:06:23+00:00"
+      }
     },
     {
       "id": "J6578",
