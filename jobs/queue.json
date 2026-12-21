@@ -605087,13 +605087,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-21T18:09Z",
-      "eta": "2026-12-21T20:09Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-21T18:01Z",
-      "result": "",
+      "result": "NOT MET (verified 2026-12-21T18:14Z). J5729 stays blocked; updated wait hold and remaining_action via jobs.py wait --recheck J6562 (commit 5f14230e91, next check 2026-12-22T18:15:00Z). Still missing an accepted corrected HOS 011 P4:09b Squire start (v02 031b7501 was FIX in HOS PR #1061 / J5742). Checked: zero queue jobs J6325-J6570 commission/generate/review a Squire start; HOS origin/main 6492b505 has no Squire/P4:09b commit since 54759901 (only 011 commit is 47fcf679 moving air to 11 Feb 2027 provisional); HOS PR #1056 remains OPEN draft (0 comments, 0 reviews); HOS desk #694 ruling #7824828187 (17 Dec 23:41Z) merged J5743 guide/driver PR #1060 (79aa3b39) and explicitly HELD live Flow P4:09b commission pending coverage-guard resolution (J6207/PR #1178 still OPEN draft, J6224 disabled v06 lacks coverage proof); no newer desk #694 or studio thread #2029 ruling; NAS 011 folder has no Squire/P4_09b file newer than 13 Dec 08:40. No code PR needed; £0, 0 credits, no generation or live change. Preserved J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch.",
       "history": [
         {
           "at": "2026-12-21T18:01Z",
@@ -605134,6 +605134,11 @@
           "at": "2026-12-21T18:14Z",
           "by": "macbook-2",
           "what": "step 4 of 4 done"
+        },
+        {
+          "at": "2026-12-21T18:14Z",
+          "by": "macbook-2",
+          "what": "done: NOT MET (verified 2026-12-21T18:14Z). J5729 stays blocked; updated wait hold and remaining_action via jobs.py wait --recheck J6562 (commit 5f14230e91, next check 2026-12-22T18:15:00Z). Still missing an accepted corrected HOS 011 P4:09b Squire start (v02 031b7501 was FIX in HOS PR #1061 / J5742). Checked: zero queue jobs J6325-J6570 commission/generate/review a Squire start; HOS origin/main 6492b505 has no Squire/P4:09b commit since 54759901 (only 011 commit is 47fcf679 moving air to 11 Feb 2027 provisional); HOS PR #1056 remains OPEN draft (0 comments, 0 reviews); HOS desk #694 ruling #7824828187 (17 Dec 23:41Z) merged J5743 guide/driver PR #1060 (79aa3b39) and explicitly HELD live Flow P4:09b commission pending coverage-guard resolution (J6207/PR #1178 still OPEN draft, J6224 disabled v06 lacks coverage proof); no newer desk #694 or studio thread #2029 ruling; NAS 011 folder has no Squire/P4_09b file newer than 13 Dec 08:40. No code PR needed; £0, 0 credits, no generation or live change. Preserved J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch."
         }
       ],
       "remaining_action": "Record J5729 wait hold (--recheck J6562), finish J6562, and post studio thread report",
