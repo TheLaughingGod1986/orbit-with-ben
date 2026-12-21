@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6557 | mini | open (after J6556) | – | – | 001 upload · studio · WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY) |  |
 | J6560 | mini | open | – | – | review · Verify condition for J5678 |  |
 | J6561 | mini | open | – | – | review · Verify condition for J5717 |  |
-| J6562 | mini | open | – | – | review · Verify condition for J5729 |  |
+| J6562 | mini | claimed | macbook-2 | 2026-12-21T20:09Z | review · Verify condition for J5729 |  |
 | J6563 | mini | open | – | – | review · Verify condition for J5926 |  |
 | J6564 | mini | open | – | – | review · Verify condition for J6044 |  |
 | J6565 | mini | open | – | – | review · Verify condition for J6232 |  |
