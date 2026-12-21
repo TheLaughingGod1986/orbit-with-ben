@@ -604457,20 +604457,33 @@
           "at": "2026-12-21T18:55Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:56Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: Inspected current provenance ledger: most candidates are UK IWM/TNA; HU 59574 and HU 59572 remain unverified. Job explicitly limits harvest to US federal PD. Full replacement harvest, diagrams and thumbnails exceeds this run window; no media changed."
         }
       ],
-      "remaining_action": "Gather and verify Ghost Army's rule-5 archive and build three thumbnail options; open a ww2 PR",
+      "remaining_action": "Replace the British archive candidates with verified US federal photographs for the Ghost Army film",
       "due": "2027-01-06T12:00:00Z",
       "kind": "assembly",
       "plain": "Gathers the archive photos for the Ghost Army film and makes three thumbnail options",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-21T18:55Z",
+        "of": 4,
+        "at": "2026-12-21T18:56Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify and harvest official archive",
+          "Draw maps and deception diagrams",
+          "Build three archive thumbnails",
+          "Review pool and open pull request"
+        ],
+        "note": "Inspected current provenance ledger: most candidates are UK IWM/TNA; HU 59574 and HU 59572 remain unverified. Job explic"
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J6545",
