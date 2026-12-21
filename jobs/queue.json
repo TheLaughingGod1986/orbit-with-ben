@@ -608541,13 +608541,25 @@
           "at": "2026-12-21T21:22Z",
           "by": "codex",
           "what": "reopened: Elected Chief review completed: PR 537 merged as partial records at 793c53d60b0ae26877716eb51f65ccddfc7d85a7; reopen solely to record and close this Chief decision. J6577 remains held with source-access recheck 2026-12-22T03:10Z."
+        },
+        {
+          "at": "2026-12-21T21:22Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication complete; elected Chief takes the merge-review closure, not a worker fallback. User explicitly assigned J6591 Chief review."
         }
       ],
       "remaining_action": "Privacy-review and publish J6577's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "ww2@e545fd089c",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6592",
