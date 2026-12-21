@@ -553069,6 +553069,11 @@
           "at": "2026-12-21T18:01Z",
           "by": "relay",
           "what": "condition verification queued: J6563"
+        },
+        {
+          "at": "2026-12-21T21:22Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T01:00:00Z"
         }
       ],
       "remaining_action": "Wait for fresh Claude Chief acceptance of HOS PR 1131 (7c7677d4) and PR 1221 (J6472), controller integration/review, and bounded 01:00-06:00Z single-row copy proof",
@@ -553090,12 +553095,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6470 recheck, 20 Dec 2026 01:15Z): Progress today - HOS PR 1132 (J5998 FIX A-D, 84ace13b) merged to HOS main 5599174d at 00:47Z, unified PR 1131 updated to 7c7677d4 at 01:02Z, and J6472 independent Gemini re-verification opened PR 1221 (28280a00, ACCEPT rec) at 01:10Z. Still unmet - HOS PR 1131 (7c7677d4) and PR 1221 (28280a00) remain OPEN (0 comments, 0 reviews), legacy PRs 1122/1127/1128/1129 remain OPEN, J5989 still blocked (in Chief duties for Claude), J5996 still open, OWB jobs/reviews/J5989 unchanged since c6e49de1c7. No fresh Claude Chief acceptance yet, no controller integration/review (supervisor, namespace wiring, lease, mount pinning, probes, 13-row audit, 4-removed-root disposition), and no separately authorised bounded 01:00-06:00Z single-row copy proof. NAS mounted but J5926 stays STOPPED and J4659 held; zero files moved or touched. Recheck at next NAS window 2026-12-21T01:00Z; never release from date alone.",
-        "check_at": "2026-12-21T19:01:07+00:00",
-        "last_recheck": "J6470",
-        "checked_at": "2026-12-20T01:15:57+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J6563"
+        "condition": "NOT MET (J6563 recheck, 21 Dec 2026 21:30Z). Progress since J6470: Chief claude ACCEPTED as PREPARATION ONLY HOS PR 1131 (merged 38b00200) + review PR 1221 (941c3978), closing J5989 (20 Dec 04:45Z); J5996 cancelled; archive controller J6476 -> review J6478 REQUEST CHANGES -> fixes J6496 -> re-check J6497 -> Chief J6498 ACCEPT preparation only, HOS PR 1222 (c798d69de1) + 1225 merged at 6492b505 (20 Dec 14:43Z). Still unmet: J6498 authorises no NAS write, move or deletion; a live run needs its own separately scoped job in the 01:00-06:00Z window with its own review, and no such job exists in the queue. No single-row copy proof yet. Legacy HOS PRs 1122/1127/1128/1129 and controller review PR 1223 still OPEN (Chief disposition). J4659 still held. NAS mounted; zero files moved or touched. Recheck at next NAS window 2026-12-22T01:00Z; never release from date alone.",
+        "check_at": "2026-12-22T01:00:00Z",
+        "last_recheck": "J6563",
+        "checked_at": "2026-12-21T21:22:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
