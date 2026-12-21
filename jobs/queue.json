@@ -605662,20 +605662,32 @@
           "at": "2026-12-21T20:43Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T20:43Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Arm a 3-way thumbnail Test & Compare on Mosquito (9YeKm3e2xto) with the live thumbnail and the two new options; read back and record it",
+      "remaining_action": "Check J6402 status, locate NAS thumbnails, and inspect Studio/CDP setup",
       "due": "2026-12-24T12:00:00Z",
       "kind": "studio",
       "plain": "Starts a three-thumbnail test on the Mosquito film in YouTube Studio",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-21T20:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J6402 and preview options",
+          "Inspect thumbnails at 168 px",
+          "Reload Studio and arm Test & Compare",
+          "Verify readback, ledger and records"
+        ]
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
     },
     {
       "id": "J6556",
