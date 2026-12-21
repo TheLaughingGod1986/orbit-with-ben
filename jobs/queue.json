@@ -607442,23 +607442,29 @@
           "at": "2026-12-21T21:01Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-21T21:03Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Recovered existing five-image checkpoint; archive image endpoint now returns a valid additional source after earlier rate limit."
         }
       ],
-      "remaining_action": "Checking the locked Atlantic Wall archive list",
+      "remaining_action": "Downloading and checking Atlantic Wall archive stills",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Downloads and checks the US archive photos for the Atlantic Wall film",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-21T21:01Z",
+        "at": "2026-12-21T21:03Z",
         "by": "codex",
         "plan": [
           "Check locked archive list",
           "Download and inspect stills",
           "Commit manifest and report"
-        ]
+        ],
+        "note": "Recovered existing five-image checkpoint; archive image endpoint now returns a valid additional source after earlier rat"
       },
       "taskKeys": [
         "WW2:021"
