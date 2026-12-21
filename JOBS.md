@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6570 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J6571 | mini | open | – | – | review · Verify condition for J4659 |  |
 | J6573 | mini | open | – | – | for claudecode · assembly · J6541 Yamato: publish narration usage ledger via Claude Code |  |
-| J6574 | mini | open | – | – | 022 vo · review · WW2 022 Yamato: independent listening review of narration v01 |  |
+| J6574 | mini | claimed | codex | 2026-12-21T21:50Z | 022 vo · review · WW2 022 Yamato: independent listening review of narration v01 |  |
 | J6576 | mini | blocked | codex | – | 021 picture · chart · WW2 021 Atlantic Wall: build code maps for the coast and Normandy beaches | J6548 |
 | J6577 | mini | open | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
 | J6578 | mini | open (after J6577) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify UK Crown IWM archive stills (batch 2 of 2) | J6548 |
