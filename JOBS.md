@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6561 | mini | open | – | – | review · Verify condition for J5717 |  |
 | J6562 | mini | claimed | macbook-2 | 2026-12-21T20:09Z | review · Verify condition for J5729 |  |
 | J6563 | mini | open | – | – | review · Verify condition for J5926 |  |
-| J6564 | mini | open | – | – | review · Verify condition for J6044 |  |
+| J6564 | mini | claimed | macbook | 2026-12-21T20:10Z | review · Verify condition for J6044 |  |
 | J6565 | mini | open | – | – | review · Verify condition for J6232 |  |
 | J6567 | mini | open | – | – | studio · First-day check at 48 h: "The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) |  |
 | J6568 | mini | open | – | – | studio · First-day check at 6 h: "Is Titan Just a Dry Desert?" (yDwDH-MV2wc) |  |
