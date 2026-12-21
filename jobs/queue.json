@@ -607187,18 +607187,23 @@
           "at": "2026-12-21T20:08Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Read PR #531 diff, CHIEF_LOCK_v06, SCRIPT.md v06, SOURCES.md; verified all 12 PNG, generator, font, and Natural Earth hashes match manifest; inspected maps 1-4 (found visual/placement issues on 01, 02E, 03D, 03E)"
+        },
+        {
+          "at": "2026-12-21T20:11Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified primary sources (SV-5, OB-2, OB-4, UB-3, CCA-8, AAF-6, Natural Earth terms) and measured exact dot-label collisions; verdict FIX (7 FIX, 5 KEEP)"
         }
       ],
-      "remaining_action": "Inspecting all 12 map PNGs at native 1920x1080 resolution",
+      "remaining_action": "Writing independent review PR in ww2 worktree and queuing bounded chart repair",
       "due": "2026-12-22T19:57:00Z",
       "for": "gemini",
       "kind": "review",
       "model": "gemini-argon",
       "plain": "Checks the Atlantic Wall maps for clear labels and accurate geography",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-21T20:08Z",
+        "at": "2026-12-21T20:11Z",
         "by": "gemini",
         "plan": [
           "Read PR 531 diff, locked script and sources",
@@ -607206,7 +607211,7 @@
           "Verify geography and historical claims against sources",
           "Open independent review PR and update queue"
         ],
-        "note": "Read PR #531 diff, CHIEF_LOCK_v06, SCRIPT.md v06, SOURCES.md; verified all 12 PNG, generator, font, and Natural Earth ha"
+        "note": "Verified primary sources (SV-5, OB-2, OB-4, UB-3, CCA-8, AAF-6, Natural Earth terms) and measured exact dot-label collis"
       },
       "taskKeys": [
         "WW2:021"
