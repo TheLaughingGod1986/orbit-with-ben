@@ -607525,15 +607525,20 @@
           "at": "2026-12-21T20:21Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Rendered v02 to $STUDIO_SCRATCH/ww2-021-code_maps_v02 and natively inspected all 12 PNGs at 1920x1080"
+        },
+        {
+          "at": "2026-12-21T20:23Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Opened WW2 PR #536 (CI green, head 6e2d59e0c21c08431ef204175d6d0e09a760cf64) with verified v02 hashes"
         }
       ],
-      "remaining_action": "Update manifest, checksums, review note, open WW2 PR, and park for independent review",
+      "remaining_action": "Parked for fresh independent non-producer review and Chief acceptance",
       "kind": "chart",
       "plain": "Fix 7 Atlantic Wall maps into v02 and park for fresh independent review",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-21T20:21Z",
+        "at": "2026-12-21T20:23Z",
         "by": "gemini",
         "plan": [
           "Review J6581 findings & generator",
@@ -607542,7 +607547,7 @@
           "Inspect all 12 v02 PNGs natively",
           "Open WW2 PR & park for review"
         ],
-        "note": "Rendered v02 to $STUDIO_SCRATCH/ww2-021-code_maps_v02 and natively inspected all 12 PNGs at 1920x1080"
+        "note": "Opened WW2 PR #536 (CI green, head 6e2d59e0c21c08431ef204175d6d0e09a760cf64) with verified v02 hashes"
       },
       "taskKeys": [
         "WW2:021"
