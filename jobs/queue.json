@@ -611087,23 +611087,28 @@
           "at": "2026-12-22T02:26Z",
           "by": "codex",
           "what": "step 1 of 3 done: Confirmed exact PR head and raw-board arithmetic; isolated worktree created on MiniWork."
+        },
+        {
+          "at": "2026-12-22T02:28Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Corrected 358; verifier checks 88 numeric cells including composites and totals; 16 real CLI tests pass."
         }
       ],
-      "remaining_action": "Correct the cost table and validate every scenario cell and total",
+      "remaining_action": "Run repository checks and submit the correction for independent review",
       "due": "2026-12-22T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes one remaining picture cost mismatch for Accidental Inventions",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-22T02:26Z",
+        "at": "2026-12-22T02:28Z",
         "by": "codex",
         "plan": [
           "Inspect pricing inputs",
           "Correct table and verifier",
           "Run checks and submit for review"
         ],
-        "note": "Confirmed exact PR head and raw-board arithmetic; isolated worktree created on MiniWork."
+        "note": "Corrected 358; verifier checks 88 numeric cells including composites and totals; 16 real CLI tests pass."
       },
       "taskKeys": [
         "HOS:137"
