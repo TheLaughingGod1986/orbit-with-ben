@@ -613179,10 +613179,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-22T05:37Z",
+      "eta": "2026-12-22T07:37Z",
       "created_by": "relay",
       "created_at": "2026-12-22T04:53Z",
       "result": "",
@@ -613191,11 +613191,24 @@
           "at": "2026-12-22T04:53Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-22T05:37Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief: resolve cancelled:J6611",
       "kind": "chief",
-      "dependency_resolution": "cancelled:J6611"
+      "dependency_resolution": "cancelled:J6611",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T05:37Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6631",
