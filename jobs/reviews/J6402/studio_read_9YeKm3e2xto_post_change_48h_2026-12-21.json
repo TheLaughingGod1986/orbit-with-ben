@@ -1,0 +1,115 @@
+{
+  "channelId": "UCu94mInMFosxu3W0H6jlI6Q",
+  "readAt": "2026-12-21T20:01:44Z",
+  "job": "J6402",
+  "windowKind": "context_only",
+  "note": "CONTEXT ONLY: 19\u201320 Dec straddles the packaging change; not a clean 48-hour Rule 8 assessment. Post-J6348 48-hour Pacific read (19-20 Dec 2026; 19 Dec includes 9m37s pre-change 00:00:00-00:09:37 PST before description v04 at 08:09:34Z and thumbnail A -> C NO GUNS at 08:09:37Z; 20 Dec is 100% post-change). Not imported via field-order-studio-import.ts because studioSchema only supports 48h/7d windows matching detail.json (which locks 48h to 2026-12-12..2026-12-13 and 7d to 2026-12-12..2026-12-18).",
+  "videos": {
+    "9YeKm3e2xto": {
+      "windows": {
+        "post_change_48h": {
+          "startDate": "2026-12-19",
+          "endDate": "2026-12-20",
+          "preChangeOverlapSeconds": 577,
+          "impressions": 212,
+          "ctr": 0.5,
+          "strangerCohort": {
+            "impressions": 211,
+            "approxImpressionClicks": 1,
+            "ctr": 0.47,
+            "views": 104,
+            "note": "Normal stranger-source cohort (Suggested 177 + Browse 19 + Search 15; Channel pages 1 excluded). Own-channel referring videos (FOH 007 Stuka YR4Hbvg5-iw and FOH 015 Higgins Boat FY9D-R2ORPo) do not prove owner/self-views, so Suggested stays in the stranger cohort."
+          },
+          "nonFohSourceDiagnostic": {
+            "impressions": 183,
+            "approxImpressionClicks": 0,
+            "ctr": 0.0,
+            "nonFohSuggestedImpressions": 149,
+            "nonFohSuggestedItemizedViews": 32,
+            "unitemizedSuggestedViews": 4,
+            "note": "Supplementary non-FOH-source diagnostic only (excludes 28 impressions / 1 click / 65 views from own-channel FOH 007 Stuka YR4Hbvg5-iw and 0 impressions / 1 view from FOH 015 Higgins Boat FY9D-R2ORPo); not a substitute for the 211-impression stranger cohort."
+          },
+          "views": 108,
+          "watchHours": 33.1,
+          "averageViewDurationSeconds": 1118,
+          "averagePercentageViewed": 78.8,
+          "newViewers": null,
+          "returningViewers": null,
+          "missing": {
+            "newViewers": "Studio Advanced mode Date breakdown (19-20 Dec 2026 Custom, read 2026-12-21T19:57:45Z) shows dashes for New viewers on Total and both day rows.",
+            "returningViewers": "Studio Advanced mode Date breakdown shows 19 on 19 Dec and Total, but a dash on 20 Dec (74 views, 68.5% of window; processing lag). Stored null rather than settled.",
+            "external": "No External row appears in the dated 19-20 Dec 2026 Pacific traffic-source table (read 2026-12-21T19:57:22Z); unavailable, not zero.",
+            "other": "Other YouTube features row shows 3 views (0.9 h, 17:10 AVD, 72.6%) and dashes for impressions/CTR; stored null, not zero. Channel pages (1 impr, 0% CTR) and Direct or unknown (dashes, 1 view) are not mapped to other.",
+            "testCompare": "Studio Details (read 2026-12-21T19:58:55Z) shows A/B testing setup link only with no active test, and Reach tab (19:59:12Z) has no A/B card; single Thumbnail C (NO GUNS) intact.",
+            "searchTerms": "Studio Advanced mode YouTube search drill-down (19-20 Dec 2026 Custom, read 2026-12-21T20:00:14Z) shows Total 1 view (0.0 h) with zero itemized search-term rows displayed; not proof that no query occurred and no terms inferred.",
+            "apiWindow": "API detail.json (takenAt 2026-12-21T06:40:38Z, through 2026-12-19) stores only 48h (12-13 Dec) and 7d (12-18 Dec) windows and does not cover 19-20 Dec."
+          },
+          "testCompare": {
+            "status": "unavailable",
+            "variants": []
+          },
+          "reachBySource": {
+            "suggested": {
+              "impressions": 177,
+              "ctr": 0.6
+            },
+            "browse": {
+              "impressions": 19,
+              "ctr": 0.0
+            },
+            "search": {
+              "impressions": 15,
+              "ctr": 0.0
+            },
+            "external": {
+              "impressions": null,
+              "ctr": null
+            },
+            "other": {
+              "impressions": null,
+              "ctr": null
+            }
+          },
+          "searchTerms": [],
+          "suggestedUnloggedImpressionViews": {
+            "totalSuggestedViews": 102,
+            "approxLoggedImpressionClicks": 1,
+            "unloggedImpressionViewsApprox": 101,
+            "mechanism": "unknown",
+            "note": "Approximately 101 of 102 Suggested views (including 64 of 65 on own-channel Stuka YR4Hbvg5-iw and all 32 itemized non-FOH views) occurred without a logged thumbnail-impression click (rows show 0% CTR or 0 impressions). Delivery mechanism is unknown; not claimed as autoplay or TV."
+          },
+          "byDay": [
+            {
+              "date": "2026-12-19",
+              "preChangeOverlapSeconds": 577,
+              "impressions": 94,
+              "ctr": 0.0,
+              "views": 34,
+              "watchHours": 11.3,
+              "avd": "19:45",
+              "avgPct": 83.6,
+              "returningViewers": 19,
+              "newViewers": null
+            },
+            {
+              "date": "2026-12-20",
+              "preChangeOverlapSeconds": 0,
+              "impressions": 118,
+              "ctr": 0.9,
+              "views": 74,
+              "watchHours": 21.8,
+              "avd": "18:07",
+              "avgPct": 76.6,
+              "returningViewers": null,
+              "newViewers": null
+            }
+          ],
+          "rule8Assessment": {
+            "belowBarAt48h": null,
+            "note": "Superseded by completed 20\u201321 Dec Pacific clean read; this straddling window is context only."
+          }
+        }
+      }
+    }
+  }
+}
