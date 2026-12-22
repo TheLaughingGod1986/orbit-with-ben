@@ -97,6 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6671 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6663 voice ledger after privacy review |  |
 | J6673 | mini | claimed | gemini | 2026-12-22T11:49Z | 021 picture · for gemini · review · WW2 021: independent Gemini review of corrected US archive batch | J6670 |
 | J6675 | mini | open | – | – | HOS:128 vo · for gemini · review · HOS 128 long narration: independent Gemini listening and repair scope | J3670 |
+| J6676 | mini | open | – | – | review · Verify condition for J3670 |  |
 
 Recently finished:
 
