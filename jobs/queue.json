@@ -611868,13 +611868,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T04:08Z",
-      "eta": "2026-12-22T06:08Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T04:00Z",
-      "result": "",
+      "result": "Elected-Chief ACCEPT of independent J6610 KEEP for HOS PR1227 exact 35d26c4d2cb4342a740934a786c1d3d127afa45b, evidence PR1231 259cceae. Fresh verifier, 16 CLI regressions and status-board check PASS; current head and CI verified. J6609 reopened with detailed ruling and action pointing to queued elected-Chief integration J6614. J6606/J6232 stay held and generation_authorized=false cap=0. Aggregate check_all remains FAIL on unrelated film011 schedule.past, no waiver. No merge, spend or live operation. Concrete next step J6614 is ready now; no external wait.",
       "history": [
         {
           "at": "2026-12-22T04:00Z",
@@ -611920,6 +611920,11 @@
           "at": "2026-12-22T04:08Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T04:09Z",
+          "by": "codex",
+          "what": "done: Elected-Chief ACCEPT of independent J6610 KEEP for HOS PR1227 exact 35d26c4d2cb4342a740934a786c1d3d127afa45b, evidence PR1231 259cceae. Fresh verifier, 16 CLI regressions and status-board check PASS; current head and CI verified. J6609 reopened with detailed ruling and action pointing to queued elected-Chief integration J6614. J6606/J6232 stay held and generation_authorized=false cap=0. Aggregate check_all remains FAIL on unrelated film011 schedule.past, no waiver. No merge, spend or live operation. Concrete next step J6614 is ready now; no external wait."
         }
       ],
       "remaining_action": "Elected Chief to accept the KEEP and reopen J6609",
@@ -611945,7 +611950,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1231"
     },
     {
       "id": "J6614",
