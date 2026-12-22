@@ -1,5 +1,5 @@
 {
-  "next_id": 6781,
+  "next_id": 6782,
   "jobs": [
     {
       "id": "J0886",
@@ -251569,6 +251569,36 @@
         "version": "v02",
         "handled": true
       }
+    },
+    {
+      "id": "J6781",
+      "title": "WW2 021: independent change-only review of J6777 fix (PR #594 da8309a)",
+      "needs": "gemini",
+      "repo": "ww2",
+      "body": "Independent change-only review of WW2 PR #594 head da8309a846df3bf9cc73bb899f13e487e22e3233. It is the J6777 fix for the Chief FIX on PR #593 head 5da2051. Review only the second commit: git diff 5da2051 da8309a. The author was claudecode, so a Claude-family reviewer must not take this job. Check these:\n(1) plan_v07.py build_pool admits only the 4 allowlisted cleared US statuses. A prefix match must not let STAGED_RIGHTS_HOLD in.\n(2) checks() fails below 66.7% archive.\n(3) checks() fails when the total code overlap in the first 60 s is over 8 s, counting only the part of a code beat that falls before 60 s.\n(4) test_plan_v07.py: the 10 fixtures are meaningful negatives, and python3 -I test_plan_v07.py passes.\n(5) All 119 beats keep the same start, end, type and asset as 5da2051, and the summary shows 0 failures.\n(6) The on-screen archive labels are short and truthful subject/place/date lines with no caveats, and each caveat is in the caveat field and ARCHIVE_PROVENANCE.md (WW2 Rule 1). Check B092 and B110 in particular.\n(7) The tightened labels match their sources: B021/B105/B092/B038/B110 against the IWM captions in J6578/IWM_BATCH2_MANIFEST.json, B094 against the 26-G-2398 Commons title, and B033/B108 against the IWM CL 1221 caption. Check that no label claims what the narration claims but the photo does not show.\n(8) Narration and evidence files are unchanged.\nRecord KEEP or FIX for each item in a review PR (WW2 repo, jobs/reviews/<this job>/REVIEW.md). No merge, no picture-stage PASS. GBP 0.\n",
+      "ref": "J6777",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-22T23:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T23:14Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "WW2 021: independent change-only review of J6777 fix (PR #594 da8309a)",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Second opinion on the corrected Atlantic Wall picture checks and screen labels"
     }
   ],
   "focus": [

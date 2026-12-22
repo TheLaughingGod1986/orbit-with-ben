@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6777 | mini | claimed | claudecode | 2026-12-23T01:08Z | 021 picture · assembly · WW2 021: correct J6579 picture-plan validator and production labels | J6579 |
 | J6779 | mini | blocked | codex | – | studio · First-day check at 6 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
 | J6780 | mini | open | – | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z |  |
+| J6781 | gemini | open | – | – | 021 picture · for gemini · review · WW2 021: independent change-only review of J6777 fix (PR #594 da8309a) | J6777 |
 
 Recently finished:
 
