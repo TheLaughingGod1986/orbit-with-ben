@@ -229632,6 +229632,11 @@
           "at": "2026-12-22T15:52Z",
           "by": "relay",
           "what": "condition verification queued: J6707"
+        },
+        {
+          "at": "2026-12-22T15:55Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T22:00:00Z"
         }
       ],
       "remaining_action": "Inspect existing Yamato pool and draft diagrams",
@@ -229654,9 +229659,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "External source wait: first sequential Commons original still HTTP 429 Retry-After 10 at 09:51 UTC; zero photos, no thumbnails. Checkpoint on macbook/J6540; twelve draft diagrams inherited from PR 549. Retry after source availability is confirmed.",
-        "check_at": "2026-12-22T16:52:49+00:00",
-        "recheck_task": "J6707"
+        "condition": "MET 15:55Z (J6707, Mini): the first 5 manifest originals on upload.wikimedia.org returned 206 to ranged GETs at 12 s spacing with a plain tool UA, and a full GET of 80-G-313714 returned 200 (12.46 MB, 5734x4508 JPEG). No 429. Chief to reopen. The 09:51 429 was on the macbook, so its IP may still be throttled: run the harvest from the Mini or keep 12-15 s pacing.",
+        "check_at": "2026-12-22T22:00:00Z",
+        "last_recheck": "J6707",
+        "checked_at": "2026-12-22T15:55:46+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
