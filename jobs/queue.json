@@ -341107,13 +341107,13 @@
       "stage": "vo",
       "after": "J5550",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T11:23Z",
-      "eta": "2026-12-22T13:23Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T04:25Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J3670-vo-evidence codex/J3670-vo-evidence",
       "history": [
         {
           "at": "2026-11-25T04:25Z",
@@ -341224,6 +341224,11 @@
           "at": "2026-12-22T11:30Z",
           "by": "codex",
           "what": "step 3 of 3 done: Evidence committed as HOS 9ec5534b on codex/J3670-vo-evidence; repository checks PASS, all six audio checks FAIL. Independent Gemini review J6675 queued. Push rejected by automatic approval review; using prescribed Claude Code publication handoff. No VO PASS."
+        },
+        {
+          "at": "2026-12-22T11:30Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J3670-vo-evidence codex/J3670-vo-evidence"
         }
       ],
       "remaining_action": "Publish the narration evidence through Claude Code, then resolve the failed checks after Gemini listening",
@@ -341245,6 +341250,11 @@
           "Commit evidence and request independent review"
         ],
         "note": "Evidence committed as HOS 9ec5534b on codex/J3670-vo-evidence; repository checks PASS, all six audio checks FAIL. Indepe"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J3670-vo-evidence codex/J3670-vo-evidence",
+        "check_at": "2026-12-22T17:30:43+00:00"
       }
     },
     {
