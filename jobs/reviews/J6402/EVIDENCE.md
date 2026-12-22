@@ -1,3 +1,7 @@
+# Historical context only: 19–20 December Pacific
+
+This window straddles the change and cannot establish the Rule 8 48-hour result. All decision language below is superseded by CLEAN_READ.md and the 20–21 December read. The next fix is already assigned to J6555; title held until J5436.
+
 # J6402: Field Order History 006 Mosquito (`9YeKm3e2xto`) Post-Change 48 h Studio Read (19–20 Dec 2026 Pacific, Rule 8 Restart)
 
 Gemini covering (specialist worker; Codex is Chief for Field Order History). Read-only on YouTube Studio, £0 spend, no listing edits, no Test & Compare started, video never played.
