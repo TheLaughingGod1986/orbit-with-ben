@@ -80,10 +80,12 @@ class AutoUpload(unittest.TestCase):
         with mock.patch.object(ks, "WATCH_LOCAL_REGISTER", self.reg), mock.patch.object(ks, "r2_ready", return_value=True), \
                 mock.patch.object(ks, "WATCH_AUTO_MAX", 5), mock.patch("watch_phone_copy.LOCK", self.tmp / "lock"), \
                 mock.patch("subprocess.Popen") as start, mock.patch("subprocess.run") as run:
-            self.assertFalse(ks.auto_upload("ww2-013-v02", self.film, "WW2 UAT/013/film.mp4"))
+            self.assertFalse(ks.auto_upload("owb-019-v06", self.film, "OWB UAT/019/old_film.mp4"))
+            start.assert_not_called()               # an old film nobody is waiting to watch is left alone
+            self.assertFalse(ks.auto_upload("ww2-013-v02", self.film, "WW2 UAT/013/film.mp4", big_ok=True))
             self.assertEqual(start.call_args[0][0][2:], ["ww2-013-v02", str(self.film), "WW2 UAT/013/film.mp4"])
             with mock.patch("watch_phone_copy.busy", return_value=True):
-                ks.auto_upload("ww2-013-v02", self.film, "WW2 UAT/013/film.mp4")
+                ks.auto_upload("ww2-013-v02", self.film, "WW2 UAT/013/film.mp4", big_ok=True)
         self.assertEqual(start.call_count, 1)   # one at a time
         run.assert_not_called()
 
@@ -92,7 +94,7 @@ class AutoUpload(unittest.TestCase):
         with mock.patch.object(ks, "WATCH_LOCAL_REGISTER", self.reg), mock.patch.object(ks, "r2_ready", return_value=True), \
                 mock.patch.object(ks, "WATCH_AUTO_MAX", 5), mock.patch("subprocess.Popen") as start:
             wpc.record("ww2-013-v02", "WW2 UAT/013/film.mp4", False)
-            self.assertFalse(ks.auto_upload("ww2-013-v02", self.film, "WW2 UAT/013/film.mp4"))
+            self.assertFalse(ks.auto_upload("ww2-013-v02", self.film, "WW2 UAT/013/film.mp4", big_ok=True))
             start.assert_not_called()
             wpc.record("ww2-013-v02", "WW2 UAT/013/film.mp4", True)
             self.assertEqual(ks.watch_register()["WW2 UAT/013/film.mp4"], "ww2-013-v02")
