@@ -423,7 +423,8 @@
     "busyPerDay": 0.4,
     "bigChannel": false,
     "topMarkets": "none",
-    "basis": "Score audit re-score 18 Dec: vidIQ 'hobart's funnies' under 750 searches a month, competition 54, top markets none ('percy hobart' and 'hobart's funnies tanks' also under 750). Breakout Test 2 film (people-led title); held to its plan, not to the topic score."
+    "basis": "Score audit re-score 18 Dec: vidIQ 'hobart's funnies' under 750 searches a month, competition 54, top markets none ('percy hobart' and 'hobart's funnies tanks' also under 750). Breakout Test 2 film (people-led title); held to its plan, not to the topic score.",
+    "belowFloor": true
    },
    "note": "3 Dec score decision (Chief, claude): held, no date. Every name under 750 searches a month ('hobarts funnies', 'd day tanks'), so the most it can reach is 4/6.",
    "score_previous": {
@@ -1579,7 +1580,18 @@
      "at": "2026-12-09",
      "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 11:xxZ): 9 of 10 beatable: Shorts or channels under 11k (The Envelope Files, 3 subs, posted the same angle on 3 Dec); the one strong result is Real Engineering's 2:46 clip (5.1M)."
     }
-   }
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-22",
+     "daysBefore": 7,
+     "busyPerDay": 10.5,
+     "busyRealPerDay": 2.0,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "7-day check (Chief claude, 22 Dec): vidIQ 'p-38 lightning', videos, newest first, US; the 50 results cover 20 Dec 17:24Z to 22 Dec 17:24Z. English longs over 4 min from 1k+ channels: Axis Testimony 1.6k (15.9k views), War Monger 6.7k, The Monochrome Archive 2.9k, Hidden H 5.9k = 4 in 2 days. Three are Yamamoto films, not the dive. No 100k+ channel in that window; days 3 to 7 were not read. A 3-subscriber channel posted a locked-controls film today."
+    }
+   ]
   },
   {
    "id": "WW2:idea-yamato",
@@ -2162,7 +2174,8 @@
     "searchMonthly": null,
     "competition": 42,
     "topMarkets": "none",
-    "basis": "Monday re-score 21 Dec (vidIQ 'darwin and wallace', US): under 750 a month, competition 42, no markets; unchanged from 7 Dec."
+    "basis": "Monday re-score 21 Dec (vidIQ 'darwin and wallace', US): under 750 a month, competition 42, no markets; unchanged from 7 Dec.",
+    "belowFloor": true
    },
    "laneChecks": [
     {

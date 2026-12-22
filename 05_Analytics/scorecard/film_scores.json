@@ -2,18 +2,53 @@
   "schemaVersion": 1,
   "updatedAt": "2026-12-22",
   "provisional": true,
-  "about": "Film score ledger (Ben, 22 Dec 2026). One row per cut, measured on its final captions and cut list. scripts/film_score.py turns the measurements into points. A row is written before launch and never changed after it; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did.",
-  "channels": ["ww2"],
+  "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow.",
+  "channels": [
+    "ww2",
+    "owb",
+    "hos"
+  ],
   "records": [
-    {"name": "Still watching at 1 minute", "mark": "91%", "film": "Higgins"},
-    {"name": "Still watching at 10 minutes", "mark": "68%", "film": "Higgins and Mosquito"},
-    {"name": "Clicks when shown", "mark": "2.3%", "film": "Higgins"},
-    {"name": "Views in 7 days", "mark": "443", "film": "Stuka"}
+    {
+      "name": "Still watching at 1 minute",
+      "mark": "91%",
+      "film": "Higgins"
+    },
+    {
+      "name": "Still watching at 10 minutes",
+      "mark": "68%",
+      "film": "Higgins and Mosquito"
+    },
+    {
+      "name": "Clicks when shown",
+      "mark": "2.3%",
+      "film": "Higgins"
+    },
+    {
+      "name": "Views in 7 days",
+      "mark": "443",
+      "film": "Stuka"
+    }
   ],
   "films": [
     {
-      "id": "WW2:019", "cut": "v01d", "seconds": 1296, "markedAt": "2026-12-22", "markedBy": "claude", "knewResult": false,
-      "measured": {"storyStarts": 29, "answerGivenAway": false, "questionAsked": true, "answeredAt": 966, "followed": "partly", "payoffs": ["Virden's death, 0:00 and 20:45"], "longestPicture": 12.0},
+      "id": "WW2:019",
+      "cut": "v01d",
+      "seconds": 1296,
+      "markedAt": "2026-12-22",
+      "markedBy": "claude",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 29,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 966,
+        "followed": "partly",
+        "payoffs": [
+          "Virden's death, 0:00 and 20:45"
+        ],
+        "longestPicture": 12.0
+      },
       "why": {
         "opening": "A pilot dies in the dive at 0:00 and the controls lock at 0:29",
         "question": "What lets pilots pull out is fully explained by 16:06, just under 75% of the way through",
@@ -24,11 +59,40 @@
       "fixes": [
         "Tighten the middle: cut the cockpit heating and spark plugs (9:25 to 10:51) and the engine-out flying (11:47 to 12:34), so the film gets back to the dive sooner.",
         "Cut the later upgrades (17:29 to 18:25) and the other versions (18:57 to 19:34), so it ends soon after its answer."
-      ]
+      ],
+      "packaging": {
+        "title": "P-38 Lightning: Why Its Controls Locked in a Dive",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": true,
+        "why": {
+          "title": "Names the plane and asks one clear question",
+          "thumbnail": "LOCKED DIVE: the same story as the title"
+        }
+      },
+      "packFixes": []
     },
     {
-      "id": "WW2:010", "cut": "v03", "seconds": 1425, "markedAt": "2026-12-22", "markedBy": "claude", "knewResult": false,
-      "measured": {"storyStarts": 51, "answerGivenAway": false, "questionAsked": true, "answeredAt": 1276, "followed": "partly", "payoffs": ["Dieppe, 0:00 and 21:16", "Blue clay under the sand, 6:45 and 18:30", "The lance corporal, 3:38 and 23:16"], "longestPicture": 11.6},
+      "id": "WW2:010",
+      "cut": "v03",
+      "seconds": 1425,
+      "markedAt": "2026-12-22",
+      "markedBy": "claude",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 51,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 1276,
+        "followed": "partly",
+        "payoffs": [
+          "Dieppe, 0:00 and 21:16",
+          "Blue clay under the sand, 6:45 and 18:30",
+          "The lance corporal, 3:38 and 23:16"
+        ],
+        "longestPicture": 11.6
+      },
       "why": {
         "opening": "The general in the title arrives at 0:51",
         "question": "Whether the machines work is settled at 21:16, 90% of the way through",
@@ -36,11 +100,161 @@
         "payoff": "Three: Dieppe, the blue clay and the lance corporal",
         "pictures": "Longest picture 11.6 seconds"
       },
-      "fixes": []
+      "fixes": [],
+      "packaging": {
+        "title": "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": false,
+        "why": {
+          "title": "A person, a wrong and a turn",
+          "thumbnail": "43 STEEL CHAINS on a mine-clearing tank: clear, but not the general in the title"
+        }
+      }
     },
     {
-      "id": "WW2:018", "cut": "v02", "seconds": 1455, "markedAt": "2026-12-22", "markedBy": "claude", "knewResult": true,
-      "measured": {"storyStarts": 32, "answerGivenAway": false, "questionAsked": true, "answeredAt": 960, "followed": "partly", "payoffs": [], "longestPicture": 12},
+      "id": "OWB:033",
+      "cut": "v05",
+      "seconds": 616,
+      "markedAt": "2026-12-22",
+      "markedBy": "claude",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 15,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 435,
+        "followed": "partly",
+        "payoffs": [
+          "The 21-year night, 0:08 and 6:00"
+        ],
+        "longestPicture": 6.5
+      },
+      "why": {
+        "opening": "The planet lying on its side is there by 0:15",
+        "question": "What knocked it over is answered at 3:55, and what the spacecraft found by about 7:15, 71% of the way through",
+        "people": "Voyager 2 carries the middle, but nobody is followed from the start",
+        "payoff": "One: the 21-year night comes back as the planet waking up",
+        "pictures": "Longest picture 6.5 seconds"
+      },
+      "fixes": [
+        "Move the collision answer from 3:30 to 3:55 to just before the closing line at 9:52, so the title's question stays open to the end. No new narration."
+      ],
+      "packaging": {
+        "title": "Uranus Facts: What Knocked This Planet Onto Its Side?",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": false,
+        "why": {
+          "title": "Names the planet and asks one clear question",
+          "thumbnail": "21-YEAR WINTER: clear, but the title is about the planet being knocked over"
+        }
+      },
+      "packFixes": [
+        "Use the finished thumbnail C, 97.77° SIDEWAYS: it tells the same story as the title."
+      ]
+    },
+    {
+      "id": "OWB:029",
+      "cut": "v03b",
+      "seconds": 519,
+      "markedAt": "2026-12-22",
+      "markedBy": "claude",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 3,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 393,
+        "followed": "all through",
+        "payoffs": [
+          "Seen in daylight, 0:17 and 4:41",
+          "The honest answer to when, 0:31 and 6:31"
+        ],
+        "longestPicture": 13.7
+      },
+      "why": {
+        "opening": "The star is dying by 0:03, and the question follows at once",
+        "question": "How long it has left is fully answered by about 6:33, 76% of the way through",
+        "people": "One dying star, from start to finish",
+        "payoff": "Two: the daytime star and the honest answer",
+        "pictures": "Longest picture 13.7 seconds"
+      },
+      "fixes": [],
+      "packaging": {
+        "title": "Betelgeuse Supernova: How Long Does It Have Left?",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": false,
+        "why": {
+          "title": "Names the star and asks one clear question",
+          "thumbnail": "BRIGHT AS MOON: clear, but the title is about how long the star has left"
+        }
+      },
+      "packFixes": [
+        "Try a thumbnail about time running out, to match the title."
+      ]
+    },
+    {
+      "id": "HOS:013",
+      "cut": "v03f",
+      "seconds": 515,
+      "markedAt": "2026-12-22",
+      "markedBy": "claude",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 11,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 415,
+        "followed": "all through",
+        "payoffs": [
+          "The letter, 0:11 and 5:05",
+          "The unlabelled birds, 0:08 and 2:01",
+          "The notebook tree, 0:38 and 2:38"
+        ],
+        "longestPicture": 7.0
+      },
+      "why": {
+        "opening": "The 20-year secret at 0:00 and the letter at 0:11",
+        "question": "How the letter forced him to publish is settled by about 6:55, 81% of the way through",
+        "people": "Darwin, from start to finish, with Wallace against him",
+        "payoff": "Three: the letter, the birds and the notebook",
+        "pictures": "Longest picture 7 seconds"
+      },
+      "fixes": [],
+      "packaging": {
+        "title": "Evolution: The Letter That Forced Darwin to Publish",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": null,
+        "thumbSameStory": null,
+        "why": {
+          "title": "Names the subject and tells one clear story",
+          "thumbnail": "Not marked yet: the final thumbnail is not in the record"
+        }
+      },
+      "packFixes": []
+    },
+    {
+      "id": "WW2:018",
+      "cut": "v02",
+      "seconds": 1455,
+      "markedAt": "2026-12-22",
+      "markedBy": "claude",
+      "knewResult": true,
+      "measured": {
+        "storyStarts": 32,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 960,
+        "followed": "partly",
+        "payoffs": [],
+        "longestPicture": 12
+      },
       "why": {
         "opening": "A test pilot dies at 0:00 and the title's question comes at 0:32",
         "question": "The title's question is answered by 7:00 and the second one by about 16:00, 66% of the way through",
@@ -48,11 +262,38 @@
         "payoff": "Nothing planted early comes back",
         "pictures": "Longest picture 12 seconds"
       },
-      "fixes": []
+      "fixes": [],
+      "packaging": {
+        "title": "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": true,
+        "why": {
+          "title": "One problem in plain words",
+          "thumbnail": "6-G DIVE with the pilot's seat marked: the same story"
+        }
+      }
     },
     {
-      "id": "WW2:015", "cut": "v02", "seconds": 1350, "markedAt": "2026-12-22", "markedBy": "claude", "knewResult": true,
-      "measured": {"storyStarts": 20, "answerGivenAway": false, "questionAsked": true, "answeredAt": 1080, "followed": "all through", "payoffs": ["The Lake Pontchartrain test, 0:00 and 7:30", "Eisenhower's words, 0:31 and 22:02"], "longestPicture": 14},
+      "id": "WW2:015",
+      "cut": "v02",
+      "seconds": 1350,
+      "markedAt": "2026-12-22",
+      "markedBy": "claude",
+      "knewResult": true,
+      "measured": {
+        "storyStarts": 20,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 1080,
+        "followed": "all through",
+        "payoffs": [
+          "The Lake Pontchartrain test, 0:00 and 7:30",
+          "Eisenhower's words, 0:31 and 22:02"
+        ],
+        "longestPicture": 14
+      },
       "why": {
         "opening": "The plywood boats and D-Day are there by 0:20",
         "question": "Where the boat failed is answered by 18:00, 80% of the way through",
@@ -60,11 +301,38 @@
         "payoff": "Two: the lake test and Eisenhower's words",
         "pictures": "Longest picture 14 seconds"
       },
-      "fixes": []
+      "fixes": [],
+      "packaging": {
+        "title": "Higgins Boat: How 23,000 Plywood Hulls Made D-Day",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": true,
+        "why": {
+          "title": "The boat, a number and D-Day",
+          "thumbnail": "WOODEN BOAT, head on: the same story"
+        }
+      }
     },
     {
-      "id": "WW2:006", "cut": "v03", "seconds": 1425, "markedAt": "2026-12-22", "markedBy": "claude", "knewResult": true,
-      "measured": {"storyStarts": 65, "answerGivenAway": false, "questionAsked": false, "answeredAt": null, "followed": "partly", "payoffs": ["Goering's Berlin broadcast, 0:00 and 15:35", "Freeman's Folly, 4:55 and 12:10"], "longestPicture": 19},
+      "id": "WW2:006",
+      "cut": "v03",
+      "seconds": 1425,
+      "markedAt": "2026-12-22",
+      "markedBy": "claude",
+      "knewResult": true,
+      "measured": {
+        "storyStarts": 65,
+        "answerGivenAway": false,
+        "questionAsked": false,
+        "answeredAt": null,
+        "followed": "partly",
+        "payoffs": [
+          "Goering's Berlin broadcast, 0:00 and 15:35",
+          "Freeman's Folly, 4:55 and 12:10"
+        ],
+        "longestPicture": 19
+      },
       "why": {
         "opening": "The wood in the title arrives at about 1:05",
         "question": "No question is asked",
@@ -72,7 +340,18 @@
         "payoff": "Two: Goering's broadcast and Freeman's Folly",
         "pictures": "Longest picture 19 seconds"
       },
-      "fixes": []
+      "fixes": [],
+      "packaging": {
+        "title": "De Havilland Mosquito: Why It Was Made of Wood",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": false,
+        "why": {
+          "title": "Names the plane and asks one clear question",
+          "thumbnail": "NO GUNS: clear, but the title is about wood"
+        }
+      }
     }
   ]
 }

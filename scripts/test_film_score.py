@@ -46,6 +46,21 @@ class FilmScore(unittest.TestCase):
                 self.assertIsNone(g["total"])
                 self.assertIsNone(g["ready"])
 
+    def test_title_and_thumbnail_are_two_points_each(self):
+        full = {"titlePlain": True, "titleHook": True, "thumbReads": True, "thumbSameStory": True}
+        self.assertEqual(film_score.packaging({"packaging": full})["total"], 4)
+        one_off = film_score.packaging({"packaging": {**full, "thumbSameStory": False}})
+        self.assertEqual((one_off["title"], one_off["thumbnail"], one_off["total"]), (2, 1, 3))
+        self.assertIsNone(film_score.packaging({"packaging": {**full, "thumbReads": None}})["total"])
+        self.assertIsNone(film_score.packaging({}))
+
+    def test_first_score_adds_the_topic_and_is_unknown_while_either_half_is(self):
+        pack = {"total": 3}
+        self.assertEqual(film_score.first_score(6, pack), {"total": 9, "outOf": 10})
+        self.assertIsNone(film_score.first_score(None, pack)["total"])
+        self.assertIsNone(film_score.first_score(6, {"total": None})["total"])
+        self.assertIsNone(film_score.first_score(6, None))
+
     def test_no_ledger_gives_an_empty_score(self):
         with tempfile.TemporaryDirectory() as d:
             self.assertEqual(film_score.build(pathlib.Path(d))["films"], {})
@@ -61,6 +76,7 @@ class FilmScore(unittest.TestCase):
                 self.assertTrue(f["markedAt"] and f["markedBy"])
                 self.assertIsInstance(f["knewResult"], bool)
                 self.assertTrue(all(c["why"] for c in g["checks"]))
+                self.assertTrue(all(c["why"] for c in g["packaging"]["checks"]))
 
 
 if __name__ == "__main__":

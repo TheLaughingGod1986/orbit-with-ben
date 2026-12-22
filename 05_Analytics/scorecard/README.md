@@ -40,11 +40,16 @@ panel shows how often the score was right.
 
 Rules: `ww2-channel` `00_Brand/PLAYBOOK.md` §7 step 5; HOS and Orbit `studio/RULES.md`.
 
-## Film score (Ben, 22 Dec 2026)
+## Two scores for every film, on every channel (Ben, 22 Dec 2026)
 
-Ben: *"once a film is built, we can then qualify the film is correct and improve the film before the film goes live based off the score system."* The topic score says whether a film is worth making; the film score says whether the finished cut is ready.
+Ben: *"once a film is built, we can then qualify the film is correct and improve the film before the film goes live"*, and *"scoring the packaging, the title and research, and scoring the video itself ... apply it to every single channel we got."* Field Order History, History of Science and Orbit all use it.
 
-- **`film_scores.json`** holds what was measured on each cut; **`scripts/film_score.py`** turns it into five checks of 2 points each: opening, question held, someone to follow, planted and paid off, pictures. Ready is 8/10 with no 0.
-- **When:** every finished Field Order History cut is marked by someone other than its builder, before it goes to Ben's watch. A cut below the mark goes back with the fixes on its row, and the new cut is marked again. A row is never changed after launch.
-- **Provisional until the 24 December review (`J5436`).** Until then the score advises and holds nothing. The five marks came from three films that took off and four that did not, so they are a theory under test: Stuka has the most views and scores 6/10, because its reach came from where YouTube placed it. Design and back-test: `ww2-channel` `05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md`.
+1. **Topic, title and thumbnail, out of 10:** the topic's 6 points (above), 2 for the title (says plainly what the film is about; carries a hook) and 2 for the thumbnail (reads at phone size; tells the same story as the title).
+2. **The film, out of 10:** opening, question held, someone or something to follow, planted and paid off, pictures. Ready is 8 with no 0.
+
+- **`film_scores.json`** holds what was measured on each cut and its live title and thumbnail; **`scripts/film_score.py`** turns it into points and explains each check.
+- **When:** every finished long is marked by someone other than its builder, before it goes to Ben's watch. Below the mark, it goes back with the fixes on its row: a better-matched thumbnail, whole-sentence cuts, a reordered passage or new pictures, never new narration without the voice rules. The new cut is marked again. A row is never changed after launch.
+- **Sleep films** (`format: calm`) are not marked: they are meant to be slow.
+- **Provisional until the 24 December review (`J5436`).** Until then the scores advise and hold nothing. The film checks came from three films that took off and four that did not, so they are a theory under test: Stuka has the most views and its film scores 6, because its reach came from where YouTube placed it. Design and back-test: `ww2-channel` `05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md`.
+- **Keep improving it:** every film's 7-day and 28-day result goes beside its scores. A mark changes only when films that were not used to set it agree.
 - Plain writing is not a check: on our own films it ranks the winners last. `ww2-channel` `scripts/script_score.py` counts it as something to aim for.

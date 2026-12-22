@@ -1,16 +1,23 @@
 #!/usr/bin/env python3
-"""Film score: how well a finished film is made, out of 10, before it goes live (Ben, 22 Dec 2026).
+"""Film score: how well a finished film is made, out of 10, before it goes live, on every channel (Ben, 22 Dec 2026).
 
 Ben: "once a film is built, we can then qualify the film is correct and improve the film before the film goes live
 based off the score system". The topic score (scorecard.py, out of 6) says whether a film is worth making; this one
-says whether the film we made is ready, and names what to fix.
+says whether the film we made is ready, and names what to fix. Ben, the same day: "scoring the packaging, the title and
+research, and scoring the video itself ... every single channel". So there are two scores out of 10:
+
+  1. Topic, title and thumbnail: the topic's 6 points, plus 2 for the title and 2 for the thumbnail (`packaging`).
+     title      says plainly what the film is about (1) and carries a hook: a question, number, person or turn (1)
+     thumbnail  reads at phone size (1) and tells the same story as the title (1)
+  2. The film: the five checks below.
 
 Five checks, 2 points each. The ledger holds what was measured on the cut (times in seconds); this module turns it
 into points, so nobody types a score by hand:
 
   opening   the title's story starts by 0:40 (2) or 1:10 (1), and its answer is not given away in the first minute
-  question  the last question asked in the first minute is fully answered at 75% of the film or later (2), 50% (1)
-  people    one person, or one idea nobody believed, is followed: all through (2), partly (1), not at all (0)
+  question  the main question (the title's, or the last asked in the first minute, whichever is settled later) is fully
+            answered at 75% of the film or later (2), 50% (1)
+  people    one person, mission, object or idea with something at stake is followed: all through (2), partly (1), no (0)
   payoff    details planted early that come back late: two or more (2), one (1), none (0)
   pictures  the longest any picture is held: 12 seconds or less (2), 19 (1), longer (0)
 
@@ -61,6 +68,28 @@ def points(film: dict, rules: dict = RULES) -> dict:
     return out
 
 
+def packaging(film: dict) -> dict | None:
+    """The title and thumbnail, 2 points each, or None when the row has no packaging. An unread half leaves it unknown."""
+    p = film.get("packaging")
+    if not isinstance(p, dict):
+        return None
+    pair = lambda a, b: None if not all(isinstance(p.get(k), bool) for k in (a, b)) else int(p[a]) + int(p[b])  # noqa: E731
+    title, thumb = pair("titlePlain", "titleHook"), pair("thumbReads", "thumbSameStory")
+    why = p.get("why") or {}
+    return {"title": title, "thumbnail": thumb, "total": None if None in (title, thumb) else title + thumb, "outOf": 4,
+            "checks": [{"key": "title", "label": "Title", "points": title, "why": why.get("title", "")},
+                       {"key": "thumbnail", "label": "Thumbnail", "points": thumb, "why": why.get("thumbnail", "")}],
+            "fixes": [f for f in film.get("packFixes") or [] if isinstance(f, str)]}
+
+
+def first_score(topic: int | None, pack: dict | None) -> dict | None:
+    """Score 1 out of 10: the topic's points (out of 6) plus the packaging's (out of 4). Unknown while either is."""
+    if pack is None:
+        return None
+    known = isinstance(topic, int) and pack["total"] is not None
+    return {"total": topic + pack["total"] if known else None, "outOf": 10}
+
+
 def grade(film: dict, rules: dict = RULES) -> dict:
     pts = points(film, rules)
     known = [v for v in pts.values() if v is not None]
@@ -70,6 +99,7 @@ def grade(film: dict, rules: dict = RULES) -> dict:
             "passMark": rules["passMark"], "checks": [{"key": k, "label": label, "points": pts[k],
                                                       "why": (film.get("why") or {}).get(k, "")} for k, label in CHECKS],
             "fixes": [f for f in film.get("fixes") or [] if isinstance(f, str)],
+            "packaging": packaging(film), "calm": film.get("format") == "calm",
             "markedAt": film.get("markedAt", ""), "markedBy": film.get("markedBy", ""),
             "knewResult": bool(film.get("knewResult"))}
 
