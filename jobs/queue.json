@@ -604421,10 +604421,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-22T03:16Z",
-      "eta": "2026-12-22T06:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
       "result": "",
@@ -605148,6 +605148,11 @@
           "at": "2026-12-22T03:18Z",
           "by": "codex",
           "what": "step 1 of 4 done: Restored existing four-step plan after startup reset. Clean checkpoint 72af432 and handoff v20 retained. tmux J6538-picture-v01 active; log parts ok 203, completion file absent. No duplicate started."
+        },
+        {
+          "at": "2026-12-22T03:18Z",
+          "by": "codex",
+          "what": "released: Existing detached render still active: tmux J6538-picture-v01; log /Users/benjaminoats/_desk/logs/J6538-picture-v01.log says parts ok 203; completion /Users/benjaminoats/_desk/logs/J6538-picture-v01.done absent. No duplicate started. Resume clean checkpoint 72af432 in /Volumes/MiniWork/scratch/J6538-wt branch codex/J6538-liberty-picture; handoff 07_Edit/J6538_HANDOFF_v20.md. After completion exit 0 verify EDIT_TIMELINE_v01.json and 26752 frames, then full gates, music, captions, loudness, NAS final master and QA. Progress 1/4. No PASS, spend or live action."
         }
       ],
       "remaining_action": "Wait for the running Liberty Ships picture assembly, then check the finished picture",
