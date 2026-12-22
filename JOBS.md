@@ -67,7 +67,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
-| J6540 | mini | claimed | macbook-2 | 2026-12-22T23:24Z | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
+| J6540 | mini | open | – | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
 | J6542 | mini | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6546 | mini | blocked | claudecode | – | studio · Field Order History channel audience read 2026-12-21 |  |
 | J6577 | mini | claimed | claudecode | 2026-12-22T21:17Z | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
