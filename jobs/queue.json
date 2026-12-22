@@ -610973,13 +610973,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T02:21Z",
-      "eta": "2026-12-22T04:21Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T02:19Z",
-      "result": "",
+      "result": "UNMET 02:25Z 22 Dec: HOS PR #1220 open at 280c1be3, contract FAILURE (run 50550621087, schedule.past); HOS main 157ef8bc 011 PACKAGE_MANIFEST still schedule 2026-12-17 (068e1d87). No PR/job fixes it. J6390 hold rechecked, next check 08:30Z. Needs Chief: authorize 011 manifest schedule update, rerun #1220 checks, merge.",
       "history": [
         {
           "at": "2026-12-22T02:19Z",
@@ -610995,6 +610995,11 @@
           "at": "2026-12-22T02:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T02:22Z",
+          "by": "claudecode",
+          "what": "done: UNMET 02:25Z 22 Dec: HOS PR #1220 open at 280c1be3, contract FAILURE (run 50550621087, schedule.past); HOS main 157ef8bc 011 PACKAGE_MANIFEST still schedule 2026-12-17 (068e1d87). No PR/job fixes it. J6390 hold rechecked, next check 08:30Z. Needs Chief: authorize 011 manifest schedule update, rerun #1220 checks, merge."
         }
       ],
       "remaining_action": "Verify readiness: Merge the approved Darwin thumbnail records once the repository package check is green",
