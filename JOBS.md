@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6690 | any | blocked | codex | – | 136 vo · chief · HOS 136 Trinity VO: Chief ruling on J6688 pickup scope (283 chars) and gate path | J3678; J6688; HOS PR #1237, #1238, #1239 |
 | J6695 | mini | blocked | macbook-2 | – | HOS:136 vo · for claudecode · assembly · HOS 136: prepare isolated short-form number checker correction | J6690; J6688; HOS PR1239 a7bb08de |
 | J6699 | any | open (after J6698) | – | – | chief · Chief: reconsider archive activation after MacBook verification | J6696 |
-| J6701 | any | claimed | macbook-2 | 2026-12-22T16:48Z | review · Verify condition for J6690 |  |
+| J6701 | any | open | – | – | review · Verify condition for J6690 |  |
 
 Recently finished:
 
