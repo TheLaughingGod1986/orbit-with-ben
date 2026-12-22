@@ -593667,20 +593667,33 @@
           "at": "2026-12-22T07:32Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T07:33Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6407; starting 22 Dec snapshot analysis for WW2:006 (9YeKm3e2xto)"
         }
       ],
-      "remaining_action": "Read Mosquito's retention from the 22 Dec snapshot and propose a trim only if the early cliff holds with 30+ viewers",
+      "remaining_action": "Read 22 Dec retention curve and lifetime/source analytics for 9YeKm3e2xto",
       "due": "2026-12-23T12:00:00Z",
       "kind": "review",
       "plain": "Checking where viewers leave the Mosquito film once there's enough data, to see if its slow start should be cut",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T07:32Z",
+        "of": 4,
+        "at": "2026-12-22T07:33Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read 22 Dec retention curve and viewer count",
+          "Check retention-trim rule against the curve",
+          "Map curve against captions and edit plan",
+          "Write report and complete or park J6407"
+        ],
+        "note": "Claimed J6407; starting 22 Dec snapshot analysis for WW2:006 (9YeKm3e2xto)"
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
     },
     {
       "id": "J6408",
