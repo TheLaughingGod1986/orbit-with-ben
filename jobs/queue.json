@@ -241415,13 +241415,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-22T18:59Z",
-      "eta": "2026-12-22T20:29Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T09:48Z",
-      "result": "",
+      "result": "parked for Chief: v07 render done (master 9f0b2fb3, 26,752 frames, uses/gaps/holds/disputed checks pass) but polish_gate and picture_qa both FAIL on exactly 2 rows: S091 and S138, fsa.8b08495, split panel vertical gutter at 0.043. The 18:50Z swap gave this photo a second use (S138, new float clip sha cc816d16..., same source crop c17_crop_v01 and push as the reviewed S091 clip 7b4a91a8...). The Codex seam ruling in SEAM_REVIEWED_OK_v01 is scoped to exact clip hashes and only kept when every use matches, so it now covers neither. Worker cannot grant a waiver. Choose: (A) extend the fsa.8b08495 ruling to S138 hash cc816d16 and re-run check_picture_master_v07.py + finish_cut_v04.py (no re-render, about 10 min), or (B) name another S138 photo (re-render shot 138, v08 script). Work: ww2 branch codex/J6665-liberty-v03 a135570, 07_Edit/J6665_HANDOFF_v04.md. NAS v04 not written. GBP 0.",
       "history": [
         {
           "at": "2026-12-22T09:48Z",
@@ -241592,6 +241592,11 @@
           "at": "2026-12-22T19:07Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: v07 master 9f0b2fb3 rendered and bound; polish + picture_qa fail only rows 91/138 fsa.8b08495 (seam ruling hash-scoped, new S138 clip cc816d16 unreviewed). Commit a135570 on ww2 codex/J6665-liberty-v03, handoff v04"
+        },
+        {
+          "at": "2026-12-22T19:08Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: v07 render done (master 9f0b2fb3, 26,752 frames, uses/gaps/holds/disputed checks pass) but polish_gate and picture_qa both FAIL on exactly 2 rows: S091 and S138, fsa.8b08495, split panel vertical gutter at 0.043. The 18:50Z swap gave this photo a second use (S138, new float clip sha cc816d16..., same source crop c17_crop_v01 and push as the reviewed S091 clip 7b4a91a8...). The Codex seam ruling in SEAM_REVIEWED_OK_v01 is scoped to exact clip hashes and only kept when every use matches, so it now covers neither. Worker cannot grant a waiver. Choose: (A) extend the fsa.8b08495 ruling to S138 hash cc816d16 and re-run check_picture_master_v07.py + finish_cut_v04.py (no re-render, about 10 min), or (B) name another S138 photo (re-render shot 138, v08 script). Work: ww2 branch codex/J6665-liberty-v03 a135570, 07_Edit/J6665_HANDOFF_v04.md. NAS v04 not written. GBP 0."
         }
       ],
       "remaining_action": "Chief: extend fsa.8b08495 seam ruling to S138 clip hash, or name another S138 photo; then gates + NAS copy",
