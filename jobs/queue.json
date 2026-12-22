@@ -1,5 +1,5 @@
 {
-  "next_id": 6608,
+  "next_id": 6609,
   "jobs": [
     {
       "id": "J0001",
@@ -592174,6 +592174,11 @@
           "at": "2026-12-21T18:09Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-22T01:00:00Z"
+        },
+        {
+          "at": "2026-12-22T02:19Z",
+          "by": "relay",
+          "what": "condition verification queued: J6608"
         }
       ],
       "remaining_action": "Merge the approved Darwin thumbnail records once the repository package check is green",
@@ -592208,10 +592213,11 @@
       "hold": {
         "type": "input",
         "condition": "UNMET at 18:10Z 21 Dec (J6566): HOS PR #1220 still OPEN, head 280c1be3; contract check still FAILURE (run 50550621087, [schedule.past]); origin/main (6492b505) 011 PACKAGE_MANIFEST.json still schedule 2026-12-17T18:00:00.000Z (last touched 068e1d87, 25 Nov) despite 18 Dec Chief ruling 47fcf679 moving 011 air to 11 Feb 2027 provisional. Only open PR touching that manifest is #1025, which keeps 17 Dec. No queued job fixes it. Needs: authorized HOS 011 manifest schedule update on main (Chief), rerun PR #1220 checks, then Chief merge. Do not rebuild thumbnails or waive the contract.",
-        "check_at": "2026-12-22T01:00:00Z",
+        "check_at": "2026-12-22T03:19:20+00:00",
         "last_recheck": "J6566",
         "checked_at": "2026-12-21T18:09:13+00:00",
-        "checked_by": "macbook"
+        "checked_by": "macbook",
+        "recheck_task": "J6608"
       }
     },
     {
@@ -610939,6 +610945,37 @@
         ]
       },
       "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1230"
+    },
+    {
+      "id": "J6608",
+      "title": "Verify condition for J6390",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6390: UNMET at 18:10Z 21 Dec (J6566): HOS PR #1220 still OPEN, head 280c1be3; contract check still FAILURE (run 50550621087, [schedule.past]); origin/main (6492b505) 011 PACKAGE_MANIFEST.json still schedule 2026-12-17T18:00:00.000Z (last touched 068e1d87, 25 Nov) despite 18 Dec Chief ruling 47fcf679 moving 011 air to 11 Feb 2027 provisional. Only open PR touching that manifest is #1025, which keeps 17 Dec. No queued job fixes it. Needs: authorized HOS 011 manifest schedule update on main (Chief), rerun PR #1220 checks, then Chief merge. Do not rebuild thumbnails or waive the contract.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6390 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T02:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T02:19Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Merge the approved Darwin thumbnail records once the repository package check is green",
+      "kind": "review",
+      "recheck_of": "J6390",
+      "due": "2026-12-22T03:19:20+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
