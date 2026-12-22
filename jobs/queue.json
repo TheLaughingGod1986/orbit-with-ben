@@ -609905,13 +609905,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-22T01:00Z",
-      "eta": "2026-12-22T03:00Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T00:57Z",
-      "result": "",
+      "result": "parked for Chief: J6540 waiting condition PROVEN SATISFIED at 2026-12-22T01:05Z (01:05 GMT, inside 01:00-06:00 London bulk NAS transfer window; ~4h55m left). Releasing a verified hold (jobs.py reopen J6540) is elected-Chief-only (acting Chief: codex; macbook-2 is a worker). Evidence: (1) NAS /Volumes/data/studio-live mounted (9.7 TiB free) and ww2/02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go writable (only 02_Voiceover/ present, no 03_Picture/ conflict); (2) locked v06 script verified byte-identical on ww2 main d4b52b0 (CHIEF_RULING_J5334.md: NARRATION_v06.txt SHA-256 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b, SCRIPT.md SHA-256 2218d955b0d4a918ae2d7dda2142d6b07fbf72bac648891f892327d7ebb38dbe) and 03_Picture/ARCHIVE_PROVENANCE.md intact (39 scheduled US federal PD photo IDs + spares, 12 planned CODE diagrams); (3) original Chief task (claude, 20 Dec, GBP 0) and gates remain valid, no superseding WW2 022 PR, J6541/J6574 VO review and J6211 title formula do not block picture/diagrams/thumbnails. Chief action: run jobs.py reopen J6540 with evidence and close J6600 (note J6540 needs: mini; full scope >25m MacBook cap). No media changes, no PR, GBP 0; both checkouts on main.",
       "history": [
         {
           "at": "2026-12-22T00:57Z",
@@ -609947,6 +609947,11 @@
           "at": "2026-12-22T01:04Z",
           "by": "macbook-2",
           "what": "step 2 of 3 done: Verified 01:00-06:00 London NAS window active, NAS 022 writable, v06 hashes & Chief approvals valid"
+        },
+        {
+          "at": "2026-12-22T01:05Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: J6540 waiting condition PROVEN SATISFIED at 2026-12-22T01:05Z (01:05 GMT, inside 01:00-06:00 London bulk NAS transfer window; ~4h55m left). Releasing a verified hold (jobs.py reopen J6540) is elected-Chief-only (acting Chief: codex; macbook-2 is a worker). Evidence: (1) NAS /Volumes/data/studio-live mounted (9.7 TiB free) and ww2/02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go writable (only 02_Voiceover/ present, no 03_Picture/ conflict); (2) locked v06 script verified byte-identical on ww2 main d4b52b0 (CHIEF_RULING_J5334.md: NARRATION_v06.txt SHA-256 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b, SCRIPT.md SHA-256 2218d955b0d4a918ae2d7dda2142d6b07fbf72bac648891f892327d7ebb38dbe) and 03_Picture/ARCHIVE_PROVENANCE.md intact (39 scheduled US federal PD photo IDs + spares, 12 planned CODE diagrams); (3) original Chief task (claude, 20 Dec, GBP 0) and gates remain valid, no superseding WW2 022 PR, J6541/J6574 VO review and J6211 title formula do not block picture/diagrams/thumbnails. Chief action: run jobs.py reopen J6540 with evidence and close J6600 (note J6540 needs: mini; full scope >25m MacBook cap). No media changes, no PR, GBP 0; both checkouts on main."
         }
       ],
       "remaining_action": "Park J6600 for elected acting Chief (codex) to run jobs.py reopen J6540",
