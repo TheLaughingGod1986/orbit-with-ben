@@ -610114,20 +610114,33 @@
           "at": "2026-12-22T01:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T01:14Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 137: correct cumulative Flow pricing before commissioning",
+      "remaining_action": "Inspecting HOS PR #1227, ai_spend Flow ledger, and pending Flow liabilities",
       "due": "2026-12-22T18:00:00Z",
       "kind": "studio",
       "plain": "Corrects the picture budget for Accidental Inventions before production",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T01:13Z",
+        "of": 5,
+        "at": "2026-12-22T01:14Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR #1227 and Flow ledger",
+          "Verify 15s Omni UI readout and balance",
+          "Reconcile balance delta and shared-pool liabilities",
+          "Fix cumulative pricing and add arithmetic checker",
+          "Verify, push PR #1227, and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     }
   ],
   "focus": [
