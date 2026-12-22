@@ -610275,9 +610275,14 @@
           "at": "2026-12-22T02:49Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T02:50Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Look at every photo, diagram and thumbnail on the NAS and write KEEP or FIX for each",
+      "remaining_action": "Inspecting WW2 013 manifest, provenance, script and NAS 03_Picture files",
       "due": "2026-12-27T12:00:00Z",
       "kind": "review",
       "escalated_at": "2026-12-22T02:20Z",
@@ -610292,12 +610297,20 @@
       "model": "gemini-argon",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T02:49Z",
+        "of": 5,
+        "at": "2026-12-22T02:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect manifest, provenance and script",
+          "Review all 38 archive photos",
+          "Review all 9 diagrams against script",
+          "Review 3 thumbnail options at 168 px",
+          "Write REVIEW.md and open ww2 PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J6598",
