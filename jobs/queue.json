@@ -244123,20 +244123,27 @@
           "at": "2026-12-22T14:49Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T14:50Z",
+          "by": "macbook-2",
+          "what": "step 1 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Verify independent Chief at 14:48 UTC; if unavailable check J4146 at 14:53. Checker draft J6695 queued.",
+      "remaining_action": "Verify independent authority and record unmet condition",
       "kind": "review",
       "recheck_of": "J6690",
       "due": "2026-12-22T15:48:09+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-22T14:48Z",
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-22T14:50Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check authority",
+          "Record verification"
+        ]
       }
     }
   ],
