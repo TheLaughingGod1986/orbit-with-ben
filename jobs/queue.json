@@ -618534,9 +618534,14 @@
           "at": "2026-12-22T12:06Z",
           "by": "codex",
           "what": "blocked: parked for Chief: independent non-producer review of repaired PR #2191 exact head 0e4fd461b727b4fe2fb2b29dcdebebbbfd0dbe55; required CI run 51052540590 PASS. Recovery, fixtures and evidence complete. Keep J6667 held; no merge, live compaction or archive activation approved."
+        },
+        {
+          "at": "2026-12-22T12:12Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T12:00:00Z"
         }
       ],
-      "remaining_action": "Independent Chief reviews repaired PR before acceptance",
+      "remaining_action": "Await independent review J6681 and resolve integration before acceptance",
       "due": "2026-12-23T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the job archive recover safely after an interrupted save",
@@ -618552,6 +618557,11 @@
           "Publish evidence for independent review"
         ],
         "note": "PR 2191 exact head 0e4fd461b7 required Rules check PASS, run 51052540590 (2m45s); core workflow skipped by design. Repai"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief HOLD ruling 22 Dec: J6681 Gemini independent non-producer review must assess PR 2191 head 0e4fd461b7 and diagnose mergeable=false integration conflict; then elected Chief decides acceptance. CI success and six recovery tests verified, not independent approval. Keep held; no merge or archive activation. Ruling efdddc0506.",
+        "check_at": "2026-12-23T12:00:00Z"
       }
     },
     {
