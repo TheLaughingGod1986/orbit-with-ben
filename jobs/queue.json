@@ -617238,25 +617238,28 @@
           "at": "2026-12-22T10:39Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T10:39Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "check direct queue.json readers + board diff, relay daily hook, PR with measurements, park for Chief",
+      "remaining_action": "Trace how job IDs and board pages read the queue",
       "due": "2026-12-31T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the studio's job list much smaller so every machine works faster",
       "progress": {
-        "step": 2,
-        "of": 5,
-        "at": "2026-12-22T10:32Z",
-        "by": "claudecode",
+        "step": 0,
+        "of": 4,
+        "at": "2026-12-22T10:39Z",
+        "by": "codex",
         "plan": [
-          "archive module + jobs.py load/save",
-          "archive command",
-          "tests",
-          "measurements",
-          "PR + park"
-        ],
-        "note": "steps 1-2 done on branch claudecode/J6667-queue-archive @76cb4c8c60: scripts/queue_archive.py, jobs.load merges archive "
+          "Trace queue readers",
+          "Implement archive storage",
+          "Test and measure",
+          "Publish for review"
+        ]
       }
     },
     {
