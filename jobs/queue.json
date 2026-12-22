@@ -620072,15 +620072,20 @@
           "at": "2026-12-22T14:21Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Candidate 81347c7 merged as f0b2446; candidate files identical on main; evidence PRs 2200 (2304cfb) and 2201 (dae7a20) merged"
+        },
+        {
+          "at": "2026-12-22T14:23Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Mini: all launchd readers (relay, board-publish, missed-runs, ai-spend, cursor worker) use shared checkout at main incl. f0b2446; 90 of 93 OWB worktrees predate archive readers but no process runs in any; 5 direct queue.json readers read active/claimed only. MacBook slots 1+2 pull main each tick; heartbeat 14:20Z idle after merge but carries no HEAD sha"
         }
       ],
-      "remaining_action": "Inventory archive-aware readers on Mini, MacBook and board builder",
+      "remaining_action": "Run disposable compaction rehearsal on current queue",
       "kind": "assembly",
       "plain": "Prepare every studio worker to read archived jobs safely",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-22T14:21Z",
+        "at": "2026-12-22T14:23Z",
         "by": "claudecode",
         "plan": [
           "Verify candidate on main",
@@ -620089,7 +620094,7 @@
           "Board fixture parity PR",
           "Activation checklist + Chief job"
         ],
-        "note": "Candidate 81347c7 merged as f0b2446; candidate files identical on main; evidence PRs 2200 (2304cfb) and 2201 (dae7a20) m"
+        "note": "Mini: all launchd readers (relay, board-publish, missed-runs, ai-spend, cursor worker) use shared checkout at main incl."
       }
     },
     {
