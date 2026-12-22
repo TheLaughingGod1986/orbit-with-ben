@@ -14,7 +14,7 @@ Watched directly on 22 Dec 2026 by Gemini (read_file `VideoOptions(ContentLayers
 
 ---
 
-## Clip 1 (Drop #1: `0:35–0:44`, -15.4 pp, 2/13 viewers): `clip1_live0020_0100.mp4` (Live `0:20–1:00`)
+## Clip 1 (Drop #1: `0:35–0:44`, -15.4 pp): `clip1_live0020_0100.mp4` (Live `0:20–1:00`)
 
 ### Shot Summary
 - **`0:19.83–0:37.75` (17.92 s):** `St Nazaire: RAF reconnaissance before the raid · Imperial War Museums C 2351` — busy, unannotated B&W overhead aerial photo, slow zoom, no highlight identifying the dock or gate.
@@ -38,7 +38,7 @@ Viewers endure 12.8 s on frozen map `G1` followed immediately by 17.9 s on an un
 
 ---
 
-## Clip 2 (Drop #2: `1:20–1:29`, -7.7 pp, 1/13 viewers): `clip2_live0104_0144.mp4` (Live `1:04–1:44`)
+## Clip 2 (Drop #2: `1:20–1:29`, -7.7 pp): `clip2_live0104_0144.mp4` (Live `1:04–1:44`)
 
 ### Shot Summary
 - **`1:01.58–1:08.71` (7.12 s; `1:04–1:08` in clip):** `Tirpitz in Kaafjord: later wartime photograph · Imperial War Museums A 22634`.
@@ -58,11 +58,11 @@ Viewers endure 12.8 s on frozen map `G1` followed immediately by 17.9 s on an un
 - **`1:39–1:44`:** `80-G-13065` dry-dock photo. Voice: *"...damaged below the waterline cannot be mended at sea. She has to be lifted..."*
 
 ### Drop Diagnosis (Clip 2)
-Single-viewer exit (`-7.7 pp`) during a 10 s static ship profile followed by a 13.3 s dark flight-deck hold while Churchill's memo is recited over calm repeating piano/strings.
+A -7.7 pp step in the aggregate curve during a 10 s static ship profile followed by a 13.3 s dark flight-deck hold while Churchill's memo is recited over calm repeating piano/strings.
 
 ---
 
-## Clip 3 (Drop #3: `2:13–2:22`, -7.7 pp, 1/13 viewers): `clip3_live0158_0238.mp4` (Live `1:58–2:38`)
+## Clip 3 (Drop #3: `2:13–2:22`, -7.7 pp): `clip3_live0158_0238.mp4` (Live `1:58–2:38`)
 
 ### Shot Summary
 - **`1:55.88–2:25.50` (29.62 s; `1:58–2:25` in clip):** Repeat of unannotated `St Nazaire: RAF reconnaissance before the raid · Imperial War Museums C 2351` (78 s after its first use ended), held unbroken for **29.62 s** with no highlight showing which dock is the Normandie dock.
@@ -79,14 +79,14 @@ Single-viewer exit (`-7.7 pp`) during a 10 s static ship profile followed by a 1
 - **`2:33–2:38`:** Completely frozen `G5` diagram (continues motionless to `2:57.33` — 31.83 s total). Voice: *"...out of a recess on rails to seal the dock."*
 
 ### Drop Diagnosis (Clip 3)
-Single-viewer exit (`-7.7 pp`) deep inside a **29.62 s** unbroken hold on an already-seen, unlabelled aerial reconnaissance grid, immediately followed by a **31.83 s** frozen rectangle diagram (`TIMELINE_RESOLVED_v05_J3746.json` dropped the planned `80-G-13065` cutaway to clear a 51 s repeat).
+A -7.7 pp step in the aggregate curve deep inside a **29.62 s** unbroken hold on an already-seen, unlabelled aerial reconnaissance grid, immediately followed by a **31.83 s** frozen rectangle diagram (`TIMELINE_RESOLVED_v05_J3746.json` dropped the planned `80-G-13065` cutaway to clear a 51 s repeat).
 
 ---
 
-## Clip 4 (Final measured exit: `3:15–3:24`, -7.7 pp, 1/13 viewers): `clip4_live0300_0340.mp4` (Live `3:00–3:40`)
+## Clip 4 (Last observed drop: `3:15–3:24`, -7.7 pp): `clip4_live0300_0340.mp4` (Live `3:00–3:40`)
 - **`2:57.33–3:05.33` (8.00 s; `3:00–3:05` in clip):** Repeat `IWM A 19624` (5-arrow aerial fjord recon). Voice: *"If Tirpitz broke out into the Atlantic and was damaged..."*
 - **`3:05.33–3:18.08` (12.75 s):** Repeat of completely static `G3` map (`THE THREAT / NORWAY · THE ATLANTIC · ONE DOCK`, cutaway dropped in J3746). Voice: *"...she had to be able to reach St Nazaire, or she would face a long and dangerous run home to Germany. Take away the dock, and the German admirals would think twice before sending her out at all."*
-- **`3:18.08–3:25.71` (7.62 s):** Repeat `IWM A 22634` (Tirpitz in Kaafjord). Voice: *"Destroying the Normandie dock would not sink Tirpitz. It would keep her in her fjord."* (Final exit `3:15–3:24` falls across the 12.75 s static map and Chapter 2→3 close.)
+- **`3:18.08–3:25.71` (7.62 s):** Repeat `IWM A 22634` (Tirpitz in Kaafjord). Voice: *"Destroying the Normandie dock would not sink Tirpitz. It would keep her in her fjord."* (The last observed drop, `3:15–3:24`, falls across the 12.75 s static map and Chapter 2→3 close.)
 - **`3:25.71–3:57.54` (31.83 s; `3:25–3:40` in clip):** Third use of `IWM C 2351` (60.2 s after its previous exit at `2:25.50`), **finally annotated with a yellow `NORMANDIE DOCK` callout box and pointer**. Voice: *"The first answer was bombing, and it was not good enough..."*
 
 ---
