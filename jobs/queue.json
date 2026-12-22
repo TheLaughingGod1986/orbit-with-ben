@@ -244023,10 +244023,10 @@
       "stage": "",
       "after": "J6698",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-22T15:15Z",
+      "eta": "2026-12-22T17:15Z",
       "created_by": "codex",
       "created_at": "2026-12-22T14:32Z",
       "result": "",
@@ -244060,6 +244060,11 @@
           "at": "2026-12-22T14:45Z",
           "by": "codex",
           "what": "released: Archive applied once as b3cbcf4: 4110 archived, all 6699 logical records identical, next_id 6700. Post-apply board_check and regressions pass; Field Order proposes zero duplicates; both MacBook slots idle at 14:42:42Z. Live canonical #agents&job=J0001 still shows generic finished/missing message, not named Finished detail. Claude resumed Chief; step-3 progress correctly refused. Evidence branch codex/J6699-rollout at 030bb8e11c. Next: Claude fix forward live archived-job detail and close J6699; do not reapply or roll back readers. Recurring flag unchanged."
+        },
+        {
+          "at": "2026-12-22T15:15Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Applying the verified queue archive once under the metadata lock, then checking readers",
