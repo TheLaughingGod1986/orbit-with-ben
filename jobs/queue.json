@@ -1,5 +1,5 @@
 {
-  "next_id": 6682,
+  "next_id": 6683,
   "jobs": [
     {
       "id": "J0001",
@@ -618792,6 +618792,35 @@
           "Commit review, open PR, and report"
         ]
       }
+    },
+    {
+      "id": "J6682",
+      "title": "Chief ruling on J6681 independent review of PR #2191 queue archive (PR #2196)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independent non-producer review J6681 of owner PR #2191 exact head 0e4fd461b727b4fe2fb2b29dcdebebbbfd0dbe55 is committed in PR #2196 (branch macbook/J6681, commit 6e2a2a0e1b5410b071557c1b76c2106f707ba638; jobs/reviews/J6681/REVIEW.md and jobs/reviews/J6681/probe_j6681.py).\n\nRecommended verdict: FIX (retain HOLD on J6679 and J6667; no merge, live compaction, or STUDIO_QUEUE_ARCHIVE activation).\n\nSummary of findings reproduced on disposable repositories:\n- Integration conflict check: NO git conflict against main (git merge-tree --write-tree origin/main 0e4fd461b727b4fe2fb2b29dcdebebbbfd0dbe55 -> clean tree 45fc4810451f3a119217ca62ea500ef1e19b66a5; 0 overlapping paths). GitHub's transient non-mergeable/unknown state reflects async mergeability cache invalidation after frequent main metadata commits (gh api returned mergeable=true, mergeable_state=clean once recomputed).\n- F1 (HIGH): Non-queue metadata writes (studio.with_git, notes_push.py, launch_check.py, studio_split.py) or no-op jobs.with_git after first_month/all_archives crash commit archives to main without stripping active duplicates from jobs/queue.json; a later dedup commit failure deadlocks all subsequent --git metadata writes because recovery_paths rejects empty added.\n- F2 (HIGH): Pending archive recovery on stale HEAD skips ff-only merge; a jobs.with_git write targeting a newly pushed remote job fails non-retriably (no J0004, retry=None) and leaves the checkout dirty.\n- F3 (HIGH): 07_Content-Ops/scripts/field-order-dispatch.ts reads only jobs/queue.json and re-queues already-completed >21-day WW2 48h/7d analytics reads and rules reviews after archiving (6 already >21d in live queue).\n- F4 (MEDIUM): Concurrent 05_Analytics/ai_spend/ledger.jsonl append + interrupted archive deadlocks studio.git_transaction.\n- F5 (MEDIUM): recovery_paths accepts and commits spurious empty archive files ({\"version\": 1, \"jobs\": []}).\n- F6 (LOW): Minor reader/board-size/CLI parity observations.\n\nElected Chief action: review PR #2196 (and merge review evidence PR #2196 under studio role identity if accepted), issue the formal Chief FIX ruling on PR #2191 / J6679 / J6667, and queue/reopen the bounded repair for F1-F5 (any candidate edit requires fresh exact-head review and green required CI). Keep live compaction and STUDIO_QUEUE_ARCHIVE disabled. GBP 0; nothing needs Ben.\n",
+      "ref": "J6681",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook-2",
+      "created_at": "2026-12-22T12:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T12:25Z",
+          "by": "macbook-2",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review PR #2196 (J6681 FIX recommendation on PR #2191), issue Chief ruling on J6679/J6667, and queue bounded F1-F5 repair",
+      "kind": "chief",
+      "plain": "Decide on the independent review findings for the queue archive pull request"
     }
   ],
   "focus": [
