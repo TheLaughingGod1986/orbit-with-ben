@@ -251663,16 +251663,21 @@
           "at": "2026-12-22T23:17Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Diff checked (6 files changed) and python3 -I test_plan_v07.py passed 10/10 on exact head da8309a."
+        },
+        {
+          "at": "2026-12-22T23:19Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Items 1-5 and 8 verified programmatically: allowlist, 66.7% floor, 8 s opening overlap, 10 tests pass, 0 beat invariant diffs across 119 beats, byte-for-byte plan_v07.py reproduction."
         }
       ],
-      "remaining_action": "Auditing code gates, beat invariants, and provenance diffs between 5da2051 and da8309a",
+      "remaining_action": "Auditing all archive labels against IWM/US source captions and narration",
       "for": "gemini",
       "kind": "review",
       "plain": "Second opinion on the corrected Atlantic Wall picture checks and screen labels",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-22T23:17Z",
+        "at": "2026-12-22T23:19Z",
         "by": "gemini",
         "plan": [
           "Inspect diff and run unit tests",
@@ -251680,7 +251685,7 @@
           "Audit archive labels against source manifests",
           "Write REVIEW.md and open review PR"
         ],
-        "note": "Diff checked (6 files changed) and python3 -I test_plan_v07.py passed 10/10 on exact head da8309a."
+        "note": "Items 1-5 and 8 verified programmatically: allowlist, 66.7% floor, 8 s opening overlap, 10 tests pass, 0 beat invariant "
       },
       "taskKeys": [
         "WW2:021"
