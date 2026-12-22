@@ -252044,9 +252044,14 @@
           "at": "2026-12-22T23:50Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T23:50Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Verify J6783 label+CI fix, independent non-producer KEEP, GREEN CI on PR #572/#594, and J6777 NAS checksum results before Chief acceptance",
+      "remaining_action": "Checking J6579 gates",
       "kind": "review",
       "recheck_of": "J6579",
       "mini_only": true,
@@ -252065,9 +252070,15 @@
         "of": 3,
         "at": "2026-12-22T23:50Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read gates",
+          "Check PRs, reviews, NAS copy",
+          "Record hold"
+        ]
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     }
   ],
   "focus": [
