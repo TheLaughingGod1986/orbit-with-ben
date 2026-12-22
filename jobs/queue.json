@@ -581999,6 +581999,11 @@
           "at": "2026-12-22T06:57Z",
           "by": "relay",
           "what": "condition verification queued: J6641"
+        },
+        {
+          "at": "2026-12-22T06:58Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T14:00:00Z"
         }
       ],
       "remaining_action": "After 2026-12-22 06:40Z analytics:snapshot populates detail.json through 2026-12-20, run field-order-studio-import.ts for -wX7mzNM4DY 48h (re-reading Studio if stale or 20 Dec audience settled), open import PR, and queue Rule 12 learnings review",
@@ -582023,9 +582028,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "channels/ww2/05_Analytics/detail.json is currently through 2026-12-19 (taken 2026-12-21T06:40:38Z); -wX7mzNM4DY 48h API window (2026-12-19..2026-12-20 PT) lands after 2026-12-22 06:40Z daily analytics:snapshot so field-order-studio-import.ts can accept PR #2176 dated read",
-        "check_at": "2026-12-22T07:57:14+00:00",
-        "recheck_task": "J6641"
+        "condition": "MET (J6641 claudecode 22 Dec ~08:40Z): channels/ww2/05_Analytics/detail.json now through 2026-12-20, takenAt 2026-12-22T06:40:38Z (commit 7c1c2b6b2a); -wX7mzNM4DY windows.48h = 2026-12-19..2026-12-20 matches PR #2176 studio_read 48h window exactly; channelId matches; PR read readAt 2026-12-21T19:33:13Z is newer than current studio_read.json readAt 2026-12-21T18:14:33Z (not stale); endDate <= readAt date. Importer field-order-studio-import.ts gates all pass. PR #2176 still OPEN/unmerged. Chief to reopen: python3 scripts/jobs.py reopen J6269 --reason 'J6641: detail.json through 2026-12-20; importer gates pass' --git (then import + commit from clean worktree; merge/close PR #2176).",
+        "check_at": "2026-12-22T14:00:00Z",
+        "last_recheck": "J6641",
+        "checked_at": "2026-12-22T06:58:55+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
