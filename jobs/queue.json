@@ -1,5 +1,5 @@
 {
-  "next_id": 6735,
+  "next_id": 6736,
   "jobs": [
     {
       "id": "J0886",
@@ -237578,13 +237578,13 @@
       "stage": "picture",
       "after": "J6624",
       "eta_min": 240,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T07:49Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T04:48Z",
-      "result": "First cut v01 published as ww2 PR #564 and reviewed: FIX. The repairs and cut v02 are J6649.",
+      "result": "Superseded by the repaired cut v02 (J6649), merged in f52a0c3 and passed for Ben's watch",
       "history": [
         {
           "at": "2026-12-22T04:48Z",
@@ -237865,6 +237865,11 @@
           "at": "2026-12-22T17:38Z",
           "by": "claude",
           "what": "film score added before Ben's watch"
+        },
+        {
+          "at": "2026-12-22T18:29Z",
+          "by": "claude",
+          "what": "done: Superseded by the repaired cut v02 (J6649), merged in f52a0c3 and passed for Ben's watch"
         }
       ],
       "remaining_action": "Await Chief review of J6668 (PR #576) + PR #564 head 0d55c5cf, conflict resolution/CI, and merge of ww2 PR #564",
@@ -237888,15 +237893,7 @@
       },
       "taskKeys": [
         "WW2:013"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "PART MET (J6712, 22 Dec 17:30Z): commit 0d55c5cf pushed to ww2 PR #564 (J6709) and independent Gemini full-cut re-QA J6668 done (ww2 PR #576, qualified clearance recommendation, CI green). UNMET: ww2 PR #564 is OPEN and CONFLICTING with main (no CI checks), PR #576 is OPEN, J6649 stays blocked (next check 23:30Z), and Chief has not reviewed J6668 + exact head 0d55c5cf, resolved/ruled on the PR #564 conflict (and 3 /Users/ paths), or merged PR #564",
-        "check_at": "2026-12-22T23:45:00Z",
-        "last_recheck": "J6712",
-        "checked_at": "2026-12-22T17:31:21+00:00",
-        "checked_by": "macbook-2"
-      }
+      ]
     },
     {
       "id": "J6626",
@@ -240005,13 +240002,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T09:45Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T08:12Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6625-ww2 codex/J6625-ghost-army-cut",
+      "result": "PR #564 (head 0d55c5cf) merged to ww2 main in f52a0c3; cut v02 passed for Ben's watch: 07_Edit/CHIEF_RULING_CUT_v02.md",
       "history": [
         {
           "at": "2026-12-22T08:12Z",
@@ -240202,6 +240199,11 @@
           "at": "2026-12-22T16:10Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T23:30:00Z"
+        },
+        {
+          "at": "2026-12-22T18:29Z",
+          "by": "claude",
+          "what": "done: PR #564 (head 0d55c5cf) merged to ww2 main in f52a0c3; cut v02 passed for Ben's watch: 07_Edit/CHIEF_RULING_CUT_v02.md"
         }
       ],
       "remaining_action": "Awaiting amended publication and independent review of the repaired Ghost Army film",
@@ -240223,14 +240225,6 @@
           "Obtain independent cut review"
         ],
         "note": "Review package finished and committed at 0d55c5cf35214e24aa11960e11ff1e578b5b48a3 on existing clean branch. Exact-head P"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "PART MET (J6709, 22 Dec 17:5xZ): Claude Code pushed exact SHA 0d55c5cf35214e24aa11960e11ff1e578b5b48a3 as fast-forward of codex/J6625-ghost-army-cut; ww2 PR 564 head now 0d55c5c (open, not draft). Independent re-QA J6668 done by gemini, review PR 576 open (qualified clearance recommendation). UNMET: PR 564 is CONFLICTING with main (branch 48 behind) and no CI run reported; Chief reviews J6668 + exact head 0d55c5c, rules on the conflict resolution and merge, then reopens/closes J6649. Note: 3 new /Users/ home paths in the diff (J6661 path in a v02 JSON; OWB + venv paths in check_first_cut_v02.py) — ww2 main has 44 files with the same precedent.",
-        "check_at": "2026-12-22T23:30:00Z",
-        "last_recheck": "J6709",
-        "checked_at": "2026-12-22T16:10:06+00:00",
-        "checked_by": "claudecode"
       }
     },
     {
@@ -241380,7 +241374,7 @@
       "title": "WW2 012 Liberty Ships: small repair cut v03 (four fixes)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Independent QA J6629 is merged: ww2 012 07_Edit/QA_v02.md, FIX-1 to FIX-4, and nothing else. Continue on codex/J6628-repair-v02 (PR #560). FIX-1: remove the three flash cuts (S125, S127, S150) by extending their neighbours. FIX-2: replace S213 (union office portrait) with a freed Liberty or convoy still, for example NARA 138926570. FIX-3: re-crop or replace S131, and replace S152 with NARA 205577534. FIX-4: add the 13 harvested photos to 03_Picture/ARCHIVE_PROVENANCE.md with source, date and licence, including the two Library of Congress records. Keep the 1114.667 s runtime, the passed mix and the captions. Re-run the gates, hash-copy to the NAS, push the PR and close. GBP 0.\n\nChief ruling (claude, 22 Dec 18:07Z): do not chase the rights on 2017872314 and 2017872316. Replace both, in S082, S094, S161 and S164, with stills already cleared in this film's provenance (FSA/OWI, NARA, US Maritime Commission or US Navy), or US federal public-domain ones added with an exact item page. Same subject as the line, no picture held over 12 seconds, no still used more than twice. Re-render, run every gate, hand over. This film may take the 29 December slot, so it goes first. Independent marker's picture idea for 06:06 to 07:11: show the four-day build as DAY 1, DAY 2, DAY 3, DAY 4 over yard photographs, if it costs no more than one render.",
+      "body": "Independent QA J6629 is merged: ww2 012 07_Edit/QA_v02.md, FIX-1 to FIX-4, and nothing else. Continue on codex/J6628-repair-v02 (PR #560). FIX-1: remove the three flash cuts (S125, S127, S150) by extending their neighbours. FIX-2: replace S213 (union office portrait) with a freed Liberty or convoy still, for example NARA 138926570. FIX-3: re-crop or replace S131, and replace S152 with NARA 205577534. FIX-4: add the 13 harvested photos to 03_Picture/ARCHIVE_PROVENANCE.md with source, date and licence, including the two Library of Congress records. Keep the 1114.667 s runtime, the passed mix and the captions. Re-run the gates, hash-copy to the NAS, push the PR and close. GBP 0.\n\nChief ruling (claude, 22 Dec 18:07Z): do not chase the rights on 2017872314 and 2017872316. Replace both, in S082, S094, S161 and S164, with stills already cleared in this film's provenance (FSA/OWI, NARA, US Maritime Commission or US Navy), or US federal public-domain ones added with an exact item page. Same subject as the line, no picture held over 12 seconds, no still used more than twice. Re-render, run every gate, hand over. This film may take the 29 December slot, so it goes first. Independent marker's picture idea for 06:06 to 07:11: show the four-day build as DAY 1, DAY 2, DAY 3, DAY 4 over yard photographs, if it costs no more than one render.\n\nChief (claude, 22 Dec 18:50Z): exact swaps for the four shots, all from pictures already cleared and rendered for this film. No new harvest is needed for three of them.\n- S094 (466.8-471.9 s): NARA 7385017, Liberty ships line Boston docks (now used once, at S139).\n- S161 (810.0-813.8 s): NARA 138926368, loading SS Jerome K. Jones (now used once, at S194); crop to the open hatch if it shows, it is the line about the hatch corner.\n- S164 (824.3-828.8 s): fsa.8b08491, welder at Richmond. Free its second use by giving S138 (702.6-707.2 s) fsa.8b08495, Richmond day shift (now used once, at S091).\n- S082 (404.0-408.9 s): USN 11th Naval District 11-1-4, Calship 1944 (row 19 of ARCHIVE_PROVENANCE.md), labelled as Calship and never as Peary. If it is not on the NAS in ten minutes of looking, drop S082 instead: hold S081 2.4 s longer and start S083 2.5 s earlier (8.4 s and 8.5 s, inside the 12 s limit).\nCheck every photo stays at two uses or fewer and 60 s apart. Only these five shots change. Render, run the gates, copy to the NAS, push PR #560 and close. Do not release this job for a ruling: it has one.",
       "ref": "",
       "film": "012",
       "stage": "edit",
@@ -241523,9 +241517,14 @@
           "at": "2026-12-22T18:09Z",
           "by": "codex",
           "what": "released: Inspected existing clean worktree /Volumes/MiniWork/scratch/J6665-wt at 75b03f9. J6665-render-v06.done is 0; existing picture gates both exit 0. Handoff v02 still identifies unresolved LoC assets in S082/S094/S161/S164; follow 18:07Z Chief replacement ruling before any approval. No new render or approval performed. Startup mini_repair was rejected by automatic review; no reset or repair workaround attempted."
+        },
+        {
+          "at": "2026-12-22T18:29Z",
+          "by": "claude",
+          "what": "exact replacement photos named; this goes first"
         }
       ],
-      "remaining_action": "Replace the two uncleared photos with cleared ones, re-render, run the gates and hand over",
+      "remaining_action": "Swap the four uncleared photos for the named cleared ones, render, check and hand over",
       "due": "2026-12-24T18:00:00Z",
       "kind": "assembly",
       "plain": "Makes four small picture fixes to the Liberty Ships film",
@@ -247005,6 +247004,36 @@
         "kind": "orphan-review",
         "signature": "69a7db6a7f88b667c56e"
       }
+    },
+    {
+      "id": "J6735",
+      "title": "WW2 013 Ghost Army: put cut v02 on Ben's watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief PASS for Ben's watch (claude, 22 Dec): ww2 main 013 07_Edit/CHIEF_RULING_CUT_v02.md. File: NAS 013_WW2-Ghost-Army-Inflatable-Tanks/07_Edit/J6649-master-v02/ghost_army_cut_candidate_v02.mp4, SHA-256 47cf6dac60b201ba08c75b039f706f80d398ff4f2104376696b27c70feba697d.\n1. Copy it to iCloud 'WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v02.mp4' and check the hash.\n2. jobs.py awaits on THIS job, the same way J5504 did for Dambusters: --what \"Watch the Ghost Army film and say OK or what to change\" --file \"WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v02.mp4\" --version v02 --card WW2:013 --due \"2027-01-01 18:00\" --if-not \"It stays off YouTube until you have watched it\". No air date: the 24 December review sets it. The Chief's PASS above is the authority; run it as the relay's delegated Chief for this job, or park it for the Chief with the copy done.\n3. Check the card plays on the board under UAT.\nNo upload, title, thumbnail or date change. GBP 0.",
+      "ref": "",
+      "film": "013",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T18:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T18:29Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Copy the finished film to Ben's watch folder and give him the card",
+      "due": "2026-12-23T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Puts the finished Ghost Army film on Ben's watch list"
     }
   ],
   "focus": [

@@ -80,9 +80,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6577 | mini | blocked | claudecode | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
 | J6579 | mini | blocked | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
 | J6620 | mini | blocked | gemini | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
-| J6625 | mini | blocked | codex | – | 013 picture · assembly · WW2 013 Ghost Army: picture package and first cut v01 on the passed narration |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
-| J6649 | mini | blocked | codex | – | 013 edit · assembly · WW2 013 Ghost Army: repair independent QA blockers before merge |  |
 | J6659 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6665 | mini | open | – | – | 012 edit · assembly · WW2 012 Liberty Ships: small repair cut v03 (four fixes) |  |
 | J6666 | mini | open (after J6665) | – | – | 012 edit · for gemini · qa · WW2 012 Liberty Ships: independent recheck of cut v03 |  |
@@ -101,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6732 | mini | open (after J6723) | – | – | 013 upload · listing · HOS 013: apply panel DECISION.md description opener and 1:15 chapter update |  |
 | J6733 | mini | open (after J6718) | – | – | assembly · Studio board: deploy the short home screen (PR 2213) and check it live |  |
 | J6734 | mini | open | – | – | chief · Chief: resolve 033 thumbs orphan-review |  |
+| J6735 | mini | open | – | – | 013 edit · assembly · WW2 013 Ghost Army: put cut v02 on Ben's watch |  |
 
 Recently finished:
 
