@@ -19,6 +19,6 @@ Rule 8 belowBarAt48h is true from this clean window. The next thumbnail test is 
 
 Details reload preserves the title. Details showed “Experiments / View all A/B Tests”; Reach showed no test card. These text observations do not establish active test state or variant artwork; historical no-test status is not asserted as current. J6555 must verify live test state before any action.
 
-Raw text remains outside git in /Users/benjaminoats/_desk/J6402. Only allowlisted channel metrics are committed.
+Raw text remains outside git in ~/_desk/J6402. Only allowlisted channel metrics are committed.
 
 Search drill-down, 17:41:36Z: Total 1 view / 0.0 hours, no itemized rows. Top 10 terms unavailable; none inferred.
