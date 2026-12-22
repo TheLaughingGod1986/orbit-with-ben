@@ -1,5 +1,5 @@
 {
-  "next_id": 6611,
+  "next_id": 6612,
   "jobs": [
     {
       "id": "J0001",
@@ -611273,6 +611273,35 @@
           "Finish job & post thread report"
         ]
       }
+    },
+    {
+      "id": "J6611",
+      "title": "WW2 021: correct IWM batch source substitutions and crop evidence",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief FIX ruling on J6578 (Codex, 22 Dec): PR 548 head d0ff4a95134ca92585dac79803965ee3dc556cb2 is not approved for merge or picture PASS. All 25 staged files passed SHA256 verification in this review. Resolve CL1200 and CL4070 before acceptance; J6579 depends on J6578 so cannot own prerequisite repair. Produce beat-specific replacement proposals against locked v06, without changing narration: Wizernes C5637 must never represent Calais or generic rail yards as documentary proof of another site. Correct A23995 and CL4157 captions; H22583 depicts return to Newhaven, not Dieppe beach. Supply exact 16:9 crop evidence for B10465 and H38090 retaining subjects, and check repeated B10465 use by asset ID. Reconcile stale inspection-log counts/status and attach full source/date/licence receipts. Keep existing files and checksums; no new spend, no public changes. Update PR 548 and return for independent Chief acceptance. Find/restore the missing WW2 AGENTS.md from authoritative history before production edits; do not invent instructions. Bounded 25 minutes. J6578 remains held for this correction; J6579 remains dependent. No dependency on J6578 for this repair job.\n",
+      "ref": "J6578",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T02:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T02:40Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 021: correct IWM batch source substitutions and crop evidence",
+      "kind": "assembly",
+      "plain": "Resolves the remaining archive photo mismatches for the Atlantic Wall film"
     }
   ],
   "focus": [
