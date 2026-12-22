@@ -97,10 +97,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6629 | mini | open (after J6628) | – | – | WW2:012 edit · qa · WW2 012 Liberty Ships: independent non-producer QA recheck of cut v02 |  |
 | J6632 | mini | blocked | codex | – | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
 | J6639 | mini | blocked | claudecode | – | review · Field Order History rules review -wX7mzNM4DY 48h |  |
-| J6642 | mini | claimed | gemini | 2026-12-22T07:49Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
+- J6642 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (25 OWB + 10 HOS longs and 158 Shorts (112 OWB + 46 HOS; HOS OhdDVA9kWBk omitted at 0 views) read via Studio yta_web/join (through 21 Dec PT); CTR hits vs 4%: OWB 5/25 (7WOH8YGkPgU 7.9%, h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 9.5%, VbPubYd6Fbs 7.6%, uAomPaOBrM8 6.7%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.5%, ETynHpIYLeY 5.1%); new OWB Short yDwDH-MV2wc added (1,078v, 31.2% stayed, 61.5% avg viewed); studio_reach morning no-op (day 22); rebuilt tracker + board published; commit f35a08913d)
 - J6641 done: Verify condition for J6269 (Condition MET: ww2 detail.json through 2026-12-20 (taken 22 Dec 06:40Z); 48h window 19-20 Dec matches PR #2176 read; channel + staleness gates pass. wait --recheck recorded on J6269 with MET condition; Chief to reopen J6269.)
 - J6640 done: Field Order History channel totals read 2026-12-22 (Chief PASS and complete: PR 2188 merged to main c7fca95d86f5e910d77df0300fda850e38a0263e; GitHub confirms MERGED. Studio screenshot and DOM verify 3 subscribers and 189.0 Lifetime watch hours read 2026-12-22T06:45:52Z, processed through 20 Dec. Separate 11 eligible hours and all video reads preserved. Exact importer reproduction clean; 22 tests pass; full diff and role-identity privacy checks pass. Follow-up: existing daily totals reader continues; no corrective task or external wait. No spend or YouTube changes.)
 - J6638 done: WW2 021: independently verify the final IWM corrections after J6635 FIX (Independent review complete: archive-batch acceptance recommendation for PR548 f2b0f07; 25 originals and old/new crops verified. WW2 PR562 records evidence. Chief acceptance and J6577 still required before J6579 resumes.)
@@ -110,4 +110,3 @@ Recently finished:
 - J6634 done: Verify condition for J6619 (done)
 - J6633 done: J6619: privacy-review completed Chief evidence before publication (Privacy review passed: three-file diff had no addresses/secrets/device details/raw exports; commit 53c22dadc2 published unchanged as PR #2186 for Chief merge. J6619/J6632 untouched.)
 - J6631 done: WW2 013: independent check of repaired diagrams and thumbnail crops (done)
-- J6630 done: Chief: resolve cancelled:J6611 (Resolved cancelled:J6611 under Claude consolidation ruling: J6578 reopened for corrections with stale edge removed; J6579 blocked on both archive batches and independent acceptance. Verified reconciliation; no media or approval changes. Report #7938676753.)
