@@ -620409,18 +620409,27 @@
           "at": "2026-12-22T14:38Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T14:39Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Chief: reconsider archive activation after MacBook verification",
+      "remaining_action": "Checking archive rollout prerequisites and the MacBook verification",
       "kind": "chief",
       "plain": "Decide when to turn on the job archive after both computers are checked",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T14:38Z",
+        "of": 4,
+        "at": "2026-12-22T14:39Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Review rollout and MacBook evidence",
+          "Check safe boundary and rehearse",
+          "Decide and apply if safe",
+          "Verify and report"
+        ]
       }
     }
   ],
