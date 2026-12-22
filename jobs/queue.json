@@ -610342,16 +610342,21 @@
           "at": "2026-12-22T01:39Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Verified v01/P10 SHA-256 hashes, v02 splice coords, and live ElevenLabs balance (41,001 remaining >= 10,106 reserve+take)"
+        },
+        {
+          "at": "2026-12-22T01:41Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Recorded single authorized ghost_army_P09_pickup_v02 (106 chars, 7.52 s, -20.5 LUFS, Scribe 88.24% looks/armor, 41,001 remaining before -> 47 API char delta; zero further retakes)"
         }
       ],
-      "remaining_action": "Recording single authorized P09 pickup v02 (106 chars) via vo_take.py",
+      "remaining_action": "Building lossless v03_candidate and v03_fallback PCM masters from hash-verified v01",
       "kind": "vo",
       "plain": "Re-record one sentence in the Ghost Army narration and prepare the final audio masters",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-22T01:39Z",
+        "at": "2026-12-22T01:41Z",
         "by": "gemini",
         "plan": [
           "Inspect v01/v02 receipts and live ElevenLabs balance",
@@ -610361,7 +610366,7 @@
           "Commit receipts/logs in ww2 PR and ledger",
           "Report on thread and finish job"
         ],
-        "note": "Verified v01/P10 SHA-256 hashes, v02 splice coords, and live ElevenLabs balance (41,001 remaining >= 10,106 reserve+take"
+        "note": "Recorded single authorized ghost_army_P09_pickup_v02 (106 chars, 7.52 s, -20.5 LUFS, Scribe 88.24% looks/armor, 41,001 r"
       },
       "taskKeys": [
         "WW2:013"
