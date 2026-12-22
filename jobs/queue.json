@@ -246396,13 +246396,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-22T18:06Z",
-      "eta": "2026-12-22T18:36Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T18:04Z",
-      "result": "",
+      "result": "Cleared YouTube schedules for all 18 Orbit Shorts (private, publishAt null, titles unchanged; settled readback 18/18 in jobs/readbacks/J6726.json); updated social/UPLOADS.json (commit b6a11c21fc); buffer-mirror.ts check --dry-run and live both exited 0 with 0 deletes (73 checked, 13 deferred via SOCIAL_ONLY.json, 4+1 kept in Buffer); lesson-6 thread report posted (#7962233988).",
       "history": [
         {
           "at": "2026-12-22T18:04Z",
@@ -246443,6 +246443,11 @@
           "at": "2026-12-22T18:11Z",
           "by": "gemini",
           "what": "step 6 of 6 done: Step 6 done: live buffer-mirror check exited 0 (73 checked, 0 deletes, 13 deferred), records committed b6a11c21fc, lesson-6 thread report posted"
+        },
+        {
+          "at": "2026-12-22T18:12Z",
+          "by": "gemini",
+          "what": "done: Cleared YouTube schedules for all 18 Orbit Shorts (private, publishAt null, titles unchanged; settled readback 18/18 in jobs/readbacks/J6726.json); updated social/UPLOADS.json (commit b6a11c21fc); buffer-mirror.ts check --dry-run and live both exited 0 with 0 deletes (73 checked, 13 deferred via SOCIAL_ONLY.json, 4+1 kept in Buffer); lesson-6 thread report posted (#7962233988)."
         }
       ],
       "remaining_action": "Completed all 6 steps of J6726",
@@ -246464,7 +246469,8 @@
           "Run real buffer-mirror check, commit records, post thread line"
         ],
         "note": "Step 6 done: live buffer-mirror check exited 0 (73 checked, 0 deletes, 13 deferred), records committed b6a11c21fc, lesso"
-      }
+      },
+      "done_ref": "b6a11c21fc,#7962233988"
     },
     {
       "id": "J6727",
