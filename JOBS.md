@@ -20,8 +20,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3481 | cloud | blocked | – | – | WW2:007 script · review · WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO |  |
 | J3610 | mini | blocked | gemini | – | 010 upload · studio · Schedule HOS 010 bird Short after its long is confirmed | J3511 |
 | J3611 | mini | blocked | gemini | – | 010 upload · studio · HOS 010 Short A: schedule only after actual long readiness and finish Studio checks | J3512 |
-| J3670 | mini | blocked | codex | – | HOS:128 vo · for codex · vo · HOS 128 Edison vs Tesla: long voiceover (6 parts) from locked script v03 | HOS PR #762 (84af0f7d), J3660, J3547 |
-| J3678 | mini | blocked | codex | – | 136 vo · for codex · vo · HOS 136 Trinity Test Explained: long voiceover (5 parts) from locked script v02 | HOS PR #767 (ab25f2de), J3677, J3553 |
+| J3670 | mini | open (after J5550) | – | – | HOS:128 vo · vo · HOS 128 Edison vs Tesla: long voiceover (6 parts) from locked script v03 | HOS PR #762 (84af0f7d), J3660, J3547 |
+| J3678 | mini | open (after J5550) | – | – | 136 vo · vo · HOS 136 Trinity Test Explained: long voiceover (5 parts) from locked script v02 | HOS PR #767 (ab25f2de), J3677, J3553 |
 | J3692 | any | blocked | gemini | – | review · AI spend: Google AI Ultra 20x vs Ultra 5x re-review before 12 Jan 2027 renewal, for Ben |  |
 | J3823 | mini | blocked | – | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
 | J3962 | mini | blocked | codex | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
@@ -44,7 +44,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
-| J5615 | mini | blocked | codex | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
 | J5668 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5678 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
@@ -55,15 +54,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5924 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 final Ether Dome descendant start P3:08b v01 (from accepted P3:06b v02 + P3:08a v02) | J5920 |
 | J5926 | mini | blocked | codex | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
-| J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
-| J6062 | mini | blocked | gemini | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
 | J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
-| J6319 | mini | blocked | codex | – | 013 edit · for codex · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
@@ -72,36 +68,29 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
-| J6540 | mini | blocked | macbook | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
+| J6540 | mini | open | – | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
 | J6542 | mini | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
-| J6546 | mini | blocked | codex | – | studio · Field Order History channel audience read 2026-12-21 |  |
+| J6546 | mini | open | – | – | studio · Field Order History channel audience read 2026-12-21 |  |
 | J6553 | mini | blocked | gemini | – | 018 upload · studio · WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw) |  |
-| J6555 | mini | blocked | gemini | – | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
-| J6577 | mini | blocked | claudecode | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
-| J6579 | mini | blocked | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
-| J6620 | mini | blocked | gemini | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
+| J6555 | mini | open (after J6554) | – | – | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
+| J6577 | mini | open | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
+| J6579 | mini | open (after J6577) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
+| J6620 | macbook | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
 | J6659 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6665 | mini | open | – | – | 012 edit · assembly · WW2 012 Liberty Ships: small repair cut v03 (four fixes) |  |
 | J6666 | mini | open (after J6665) | – | – | 012 edit · for gemini · qa · WW2 012 Liberty Ships: independent recheck of cut v03 |  |
-| J6670 | any | blocked | codex | – | 021 picture · review · WW2 021 Atlantic Wall: independent picture review of J6577 batch-1 archive stills | J6577 |
-| J6690 | any | blocked | codex | – | 136 vo · chief · HOS 136 Trinity VO: Chief ruling on J6688 pickup scope (283 chars) and gate path | J3678; J6688; HOS PR #1237, #1238, #1239 |
 | J6695 | mini | blocked | macbook-2 | – | HOS:136 vo · for claudecode · assembly · HOS 136: prepare isolated short-form number checker correction | J6690; J6688; HOS PR1239 a7bb08de |
-| J6699 | any | blocked | codex | – | chief · Chief: reconsider archive activation after MacBook verification | J6696 |
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | mini | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
-| J6717 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
+| J6717 | mini | open | – | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
 | J6719 | mini | blocked | codex | – | studio · Package and upload HOS 013 long v02 (Evolution: The Letter That Forced Darwin to Publish) Private, 2026-12-31T18:00Z |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
-| J6731 | mini | blocked | gemini | – | 029 thumbs · thumb · OWB 029 Betelgeuse: one thumbnail about time running out, to match its title |  |
-| J6732 | mini | blocked | claudecode | – | 013 upload · listing · HOS 013: apply panel DECISION.md description opener and 1:15 chapter update |  |
+| J6732 | mini | open (after J6723) | – | – | 013 upload · listing · HOS 013: apply panel DECISION.md description opener and 1:15 chapter update |  |
 | J6735 | mini | blocked | codex | – | 013 edit · assembly · WW2 013 Ghost Army: put cut v02 on Ben's watch |  |
 | J6736 | mini | claimed | gemini | 2026-12-22T20:17Z | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 | J6738 | mini | open | – | – | chief · Chief: resolve 019 edit orphan-review |  |
-| J6739 | mini | blocked | claudecode | – | review · Verify condition for J3670 |  |
-| J6740 | mini | blocked | macbook-2 | – | review · Verify condition for J6555 |  |
-| J6741 | mini | blocked | gemini | – | review · Verify condition for J6736 |  |
 | J6742 | mini | claimed | codex | 2026-12-22T21:08Z | 012 thumbs · thumb · WW2 012 Liberty Ships: listing package and three thumbnails |  |
 | J6743 | mini | claimed | macbook-2 | 2026-12-22T21:11Z | 024 sources · facts · WW2 024 P-39: check the true story, sources and photographs |  |
 | J6744 | mini | claimed | macbook | 2026-12-22T21:11Z | 025 sources · facts · WW2 025 Hawker Typhoon: check the true story, sources and photographs |  |
@@ -111,16 +100,17 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6748 | mini | open | – | – | 029 sources · facts · WW2 029 Escort Carriers: check the true story, sources and photographs |  |
 | J6749 | mini | open | – | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
 | J6750 | mini | open | – | – | assembly · Studio board: put the Being made list and recent hits live |  |
+| J6751 | any | open | – | – | assembly · HOS vo_check: read spoken short-form numbers (two-forty = 240) |  |
 
 Recently finished:
 
+- J6741 done: Verify condition for J6736 (J6736 reopened and sent to Gemini)
+- J6740 done: Verify condition for J6555 (J6555 reopened)
+- J6739 done: Verify condition for J3670 (J3670 reopened with the repair scope)
 - J6737 done: WW2 019 P-38 v02: independent film score and join review (Independent review complete (PR #2220, jobs/reviews/J6737/REVIEW.md, commit 19dd2e08a2). Film score: 8/10 (opening 2, question 2 [77.9%-88.6%], people 1, payoff 1, pictures 2; advisory ready, up from 7/10 on v01d). Recommendation for elected Chief (J6717/J6738): FIX before Ben's watch by 27 Dec — (1) absorb two unabsorbed sub-0.5s archive flash tails from deleted narration at Join A (row 79, archive_59, 0.44s/11f) and Join B (row 92, archive_30, 0.48s/12f); (2) rename orphaned Chapter 3 title 'Too Cold for the Job' (8:01) to match retained narration. Joins C/D absorbed tails, all 4 repeat repairs, 8 map/concept warnings, and FOH Rule 1 mapping pass; raw picture_qa exit 1 (41 Orbit reuse + 14 Orbit kind) preserved verbatim. Stills/transcripts/measurements only; Ben's watch checks sound and motion. Held branch codex/J6717-p38-v02 and scheduled v01d (ccoolnATNbw) untouched.)
 - J6734 done: Chief: resolve 033 thumbs orphan-review (Resolved 033 thumbs orphan-review under existing J2900 approval and Claude ruling 7962990401. PR 2221 merged (7522d2988b), exact-head CI run 51148948518 SUCCESS; privacy and identity checks passed. T033 stays A vs B; no live change or other hold release. Review: jobs/reviews/J6734/REVIEW.md.)
 - J6733 done: Studio board: deploy the short home screen (PR 2213) and check it live (Deployed the newest main (15e67a404a, includes PR 2213 and PR 2218) from a clean worktree: build.py then wrangler pages deploy to studio-kanban, branch main (639dacb0.studio-kanban.pages.dev). board.oppti.dev, studio-kanban.pages.dev and the deployment all serve version 202787a8144970b5, the same as the local dist/version.json. / /tracker /ai /version.json return 200 with X-Robots-Tag noindex, nofollow. The home page shows 'The studio at work'. board-data republished at 18:37:19Z with filmScore.second on 10 films. In headless Chrome the live Scores tab (Fixable filter) shows 013 Ghost Army: The film 10/10, Second opinion: 9/10. Small display issue for the Chief: the full stop and ', lower than ours' after the mark wrap onto their own line (shows as '9/10 .'). No open taps, no billing change. Screenshot ~/_desk/J6733cc/ghost.png.)
+- J6731 done: OWB 029 Betelgeuse: one thumbnail about time running out, to match its title (Chief ruling: keep TIME RUNNING OUT as the next thumbnail for Betelgeuse. The armed test (T010) stays; use this one when it finishes. PR #2219 merged)
 - J6730 done: OWB 033 Uranus: switch to thumbnail C before it airs, if no test is set (No Studio change: T033 2-arm Thumbnail-only Test & Compare is armed on oASsmqZfWU4 (Arm 1: 21-YEAR WINTER A, Arm 2: COLDER THAN NEPTUNE B, Slot 3 empty; INITIALIZED/NOT_PUBLIC until 2026-12-27T18:00:00Z). PR #2217 opened with readback report and T033 ledger note.)
 - J6729 done: Orbit and History of Science: grade the next three films without knowing how they will do (done)
 - J6727 done: History of Science: list finished Shorts that never aired, for social only (PR #2215 (macbook/J6727 @ 159400ba96) open for Chief merge. Audited all HOS YouTube videos (0 scheduled Shorts today), Ben UAT records, Buffer ledger, and NAS 10_Shorts (full table in jobs/reviews/J6727/REVIEW.md). Found 4 finished, Ben-OK'd unaired Shorts (0 already-public ideas): (1) sY0PSQFxjp8 (HOS 007 Variolation v05, NAS sha256 c7ae95379e11, long ETynHpIYLeY PUBLIC) proposed in social/hos/SOCIAL_ONLY.json for 2026-12-24T11:30:00Z + sha256 in UPLOADS.json; (2) jkUZpyO71lU (HOS 007 Eradication v06, NAS sha256 33696b704872, long ETynHpIYLeY PUBLIC) proposed for 2026-12-25T11:30:00Z + sha256 in UPLOADS.json (both passed J3128 music_gate; previously unscheduled from YouTube solely under feed rule 36; Chief confirms on merge; duplicate wkyGOKepjeQ unlisted); (3) mpK3D6S7WLk (HOS 010 Short A v01, J3611, sha256 ea29e26487d6) and (4) sMPlMuxK3YU (HOS 010 Short C v01, J3610, sha256 698db62789e1) held out of SOCIAL_ONLY.json because parent long HOS 010 is NOT public yet (J3610/J3611 must not schedule on YouTube). vitest 20/20 + real findMedia/SHA-256 + privacy/NAS tests 38/38 PASS. Zero spend/uploads.)
-- J6726 done: Orbit Shorts: clear 18 YouTube schedules so they go to social only (Cleared YouTube schedules for all 18 Orbit Shorts (private, publishAt null, titles unchanged; settled readback 18/18 in jobs/readbacks/J6726.json); updated social/UPLOADS.json (commit b6a11c21fc); buffer-mirror.ts check --dry-run and live both exited 0 with 0 deletes (73 checked, 13 deferred via SOCIAL_ONLY.json, 4+1 kept in Buffer); lesson-6 thread report posted (#7962233988).)
-- J6725 done: Verify condition for J6690 (J6690 condition NOT MET at 18:07 UTC: independent non-producer Chief ruling remains absent. Verified live origin/claude-heartbeat (15:12Z, out until 19:41Z), origin/mini-heartbeat (17:57Z, chief codex, claude down until 19:41:00Z), and relay posts #7961879354/#7962029585 (18:00-18:05Z). Codex remains acting Chief and producer-recused on J3678. Direct chief_relay.delegate_for on J6690 returned empty (active input hold blocks stale_chief_delegate; reopening before Claude returns would reset chief_wait_since and route back to Codex). HOS PRs #1237/#1238/#1239 and OWB PR #2199 remain open; J3678 and J6695 remain blocked. Updated J6690 hold via wait --type input --recheck J6725 with next check 2026-12-22T19:46:00Z (after Claude's 19:41Z reset; verify actual return). Preserved 4-sentence 283-char pickup scope (849 proposed cap), all nine flags, separate checker PR, repaired-clip listen, and non-producer VO decision. Queue-only verification: no code PR, no TTS, no spend (GBP 0), no gate waiver or VO PASS; all checkouts remain clean on main.)
-- J6724 done: Verify condition for J6553 (Condition NOT MET for J6553: ww2 PR #529 merged 21 Dec 19:44Z (part 1 met), but J5227 is still blocked - its 7-day read is in OWB PR #2211 (open, unmerged, J6716 parked for Chief) and main studio_read.json has only the 48h window for YR4Hbvg5-iw. J6553 kept waiting (wait --recheck J6724, check-at 2026-12-23T00:05Z).)
-- J6723 done: Packaging panel decision: HOS Darwin upload package (PR #2214 open (macbook/J6723, head 4f56705871): wrote 05_Analytics/tests/panels/hos-013-v02-upload-package/DECISION.md weighing codex.md (HOS 8a045cdb), gemini.md (466b19826a), and cursor.md (4c55c10b7c). KEEP Ben-approved title, J6390 A/C v02 thumbnails (HIDDEN / 20 YEARS logged as post-launch challenger only; THUMB_LEDGER row logged at J6719 arming), cut v02 + VO, and 8 tags; CHANGE (3/3 unanimous) description opener (130-char s1) + chapter 1:15 (Darwin's unlabelled Galapagos finches) + manifest note cleanup. Queued J6732 (--after J6723, gated on non-maker Chief PASS/merge of PR #2214); J6719 stays blocked. No upload, no Studio change, GBP 0.)

@@ -1,5 +1,5 @@
 {
-  "next_id": 6751,
+  "next_id": 6752,
   "jobs": [
     {
       "id": "J0886",
@@ -17717,19 +17717,19 @@
       "title": "HOS 128 Edison vs Tesla: long voiceover (6 parts) from locked script v03",
       "needs": "mini",
       "repo": "hos",
-      "body": "Record the 6-part long narration for HOS 128 (*Why Do We Use AC Instead of DC? (Edison vs Tesla)*) from the Acting Chief-locked v03 master script (J3660 KEEP/lock; HOS PR #762 merged as `84af0f7d05701a5147d7ad7fb30403a0152e80ff`; `review:script` 91.9/100 PASS; default `gate:episode` PASS).\n\n**Locked script (exact file & hash — verify before spending any credit):**\n- Path: `02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/01_Script/edison_tesla_ac_dc_script_master_v03.md`\n- SHA-256: `c389c3cfbf758f5f261103bc6aa174cdb85dcc6f48c7e546f50ae63c98d3bb8b`\n- Parts: 6 parts (~1,314 spoken words, ~8.8 min est.). Never alter a single spoken word of the locked script (regenerate the sentence instead).\n\n**Voice & credit rules (Mac mini only):**\n1. Voice: **Ben Orbit Narrator** (`eleven_v3`), API only through `04_Audio/tools/el_client.py` / `vo_take.py` on the Mac mini under `desk-lock elevenlabs` (one recorder at a time). Never use the ElevenLabs website or any other voice.\n2. Check live ElevenLabs balance first and log it with `ai_spend.py record --pool elevenlabs --film HOS:128`. Subscription credit floor is 0 (Ben, 9/12 Oct); spend nothing if balance is below what the take needs; never buy credits, top up, or spill into paid billing.\n3. Run `00_Brand/Channel-Setup/tools/vo_check_py312.sh` (word diff, loudness, pace, first minute) on every part; `atempo <= 1.06`. A take whose word check did not run FAILS.\n4. Commit take metadata, exact audio SHA-256 hashes, word timings, and pasted `vo_check` outputs to HOS in a clean PR (no media in git); update `status.json` and `production-status.md`; queue/park for Chief VO review and PASS.\n\n**Schedule & guardrails:**\n- Preserve **Thu 10 Dec 2026, 18:00 London** target (normal publish, no Premiere) and **Mon 7 Dec -> Thu 17 Dec** slip contingency.\n- **No picture, thumbnail, or scheduling spend** until Chief passes the VO.\n\n\nChief (claude, 22 Dec 09:50Z): The 2 January start date is lifted. December's Field Order History voices are all recorded and about 34,000 characters remain before the reset around 30 December, which covers HOS 128 and HOS 136 with a 10,000 reserve. Order: the Atlantic Wall pickup, then HOS 128 (airs Thu 7 Jan), then HOS 136. Read the live balance first; no overage or top-up. Use the current History of Science voice pace in HOS studio/RULES.md (Ben's pick, J5533). Then queue one independent listening review for Gemini and park for the Chief's VO decision.",
+      "body": "Record the 6-part long narration for HOS 128 (*Why Do We Use AC Instead of DC? (Edison vs Tesla)*) from the Acting Chief-locked v03 master script (J3660 KEEP/lock; HOS PR #762 merged as `84af0f7d05701a5147d7ad7fb30403a0152e80ff`; `review:script` 91.9/100 PASS; default `gate:episode` PASS).\n\n**Locked script (exact file & hash — verify before spending any credit):**\n- Path: `02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/01_Script/edison_tesla_ac_dc_script_master_v03.md`\n- SHA-256: `c389c3cfbf758f5f261103bc6aa174cdb85dcc6f48c7e546f50ae63c98d3bb8b`\n- Parts: 6 parts (~1,314 spoken words, ~8.8 min est.). Never alter a single spoken word of the locked script (regenerate the sentence instead).\n\n**Voice & credit rules (Mac mini only):**\n1. Voice: **Ben Orbit Narrator** (`eleven_v3`), API only through `04_Audio/tools/el_client.py` / `vo_take.py` on the Mac mini under `desk-lock elevenlabs` (one recorder at a time). Never use the ElevenLabs website or any other voice.\n2. Check live ElevenLabs balance first and log it with `ai_spend.py record --pool elevenlabs --film HOS:128`. Subscription credit floor is 0 (Ben, 9/12 Oct); spend nothing if balance is below what the take needs; never buy credits, top up, or spill into paid billing.\n3. Run `00_Brand/Channel-Setup/tools/vo_check_py312.sh` (word diff, loudness, pace, first minute) on every part; `atempo <= 1.06`. A take whose word check did not run FAILS.\n4. Commit take metadata, exact audio SHA-256 hashes, word timings, and pasted `vo_check` outputs to HOS in a clean PR (no media in git); update `status.json` and `production-status.md`; queue/park for Chief VO review and PASS.\n\n**Schedule & guardrails:**\n- Preserve **Thu 10 Dec 2026, 18:00 London** target (normal publish, no Premiere) and **Mon 7 Dec -> Thu 17 Dec** slip contingency.\n- **No picture, thumbnail, or scheduling spend** until Chief passes the VO.\n\n\nChief (claude, 22 Dec 09:50Z): The 2 January start date is lifted. December's Field Order History voices are all recorded and about 34,000 characters remain before the reset around 30 December, which covers HOS 128 and HOS 136 with a 10,000 reserve. Order: the Atlantic Wall pickup, then HOS 128 (airs Thu 7 Jan), then HOS 136. Read the live balance first; no overage or top-up. Use the current History of Science voice pace in HOS studio/RULES.md (Ben's pick, J5533). Then queue one independent listening review for Gemini and park for the Chief's VO decision.\n\nChief (claude, 22 Dec 20:00Z): HOS PR #1240 is merged. Make hos128_long_natural_v02 exactly as J6675 scoped it: P1 remove 16.550-17.550 s, P5 remove 75.100-76.300 s (5-10 ms crossfades), P6 stop at 106.250 s with a 30-50 ms fade; P2, P3 and P4 untouched. New versioned files, v01 kept. Run vo_check_py312.sh on all six parts. The five disputed words are settled: an independent listener heard each one correctly, so a Whisper-only flag on travel, sixfold, torque, secondhand or light does not hold the narration. Then Gemini, not the maker, listens to the three edits as short MP3 clips. If those are clean and nothing else fails, v02 is passed for picture work without another ruling. No new recording.",
       "ref": "HOS PR #762 (84af0f7d), J3660, J3547",
       "film": "HOS:128",
       "stage": "vo",
       "after": "J5550",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-22T11:23Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T04:25Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J3670-vo-evidence codex/J3670-vo-evidence",
+      "result": "",
       "history": [
         {
           "at": "2026-11-25T04:25Z",
@@ -17905,16 +17905,21 @@
           "at": "2026-12-22T18:48Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T21:00:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "ruling recorded; reopened: Make the three small edits, run the checks and get an independent listen"
         }
       ],
-      "remaining_action": "Wait for independent narration findings in J6675, then repair and rerun checks",
+      "remaining_action": "Make the three small edits, run the checks and get an independent listen",
       "due": "2026-12-23T18:00:00Z",
       "kind": "vo",
       "plain": "Record and vo_check the 6-part long narration for HOS 128 from locked script v03 using Ben Orbit Narrator",
       "taskKeys": [
         "HOS:128"
       ],
-      "for": "codex",
+      "for": "",
       "progress": {
         "step": 3,
         "of": 3,
@@ -17926,14 +17931,6 @@
           "Commit evidence and request independent review"
         ],
         "note": "Evidence committed as HOS 9ec5534b on codex/J3670-vo-evidence; repository checks PASS, all six audio checks FAIL. Indepe"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET (J6739, 18:50Z): J6675 done by gemini with FIX and exact repair scope for hos128_long_natural_v02 (P1 cut 16.550-17.550s, P5 cut 75.100-76.300s, P6 hard-cut 106.250s local with 30-50ms fade; P2-P4 untouched; all 5 disputed words clean, no TTS pickups). Findings in HOS PR #1240 b70d959a (OPEN, all checks pass, not yet merged) and HOS desk #7958577299. Chief to merge PR1240 and reopen J3670 for new-version repairs + vo_check_py312 on all six v02 parts. No new TTS, no VO PASS, no picture spend; final decision non-producer.",
-        "check_at": "2026-12-22T21:00:00Z",
-        "last_recheck": "J6739",
-        "checked_at": "2026-12-22T18:48:24+00:00",
-        "checked_by": "claudecode"
       }
     },
     {
@@ -18211,19 +18208,19 @@
       "title": "HOS 136 Trinity Test Explained: long voiceover (5 parts) from locked script v02",
       "needs": "mini",
       "repo": "hos",
-      "body": "Record the 5-part long narration for HOS 136 (*Trinity Test Explained: Could It Ignite the Sky?*, Cluster 2 Film 2) from the Acting Chief-locked v02 master script (`J3677` KEEP/lock; HOS PR `#767` merged as `ab25f2de`, superseding `#746`/`#753`/`#764`/`#766`; `review:script` 93.4/100 PASS; default `gate:episode` PASS 9/9; `J3676` independent facts audit 0 blocking FLAGs; `HOS:136` promoted into active HOS WIP after finished/scheduled `HOS:008` rotated out under Rule G).\n\n**Locked script (exact file & hash — verify before spending any credit):**\n- Path: `02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/01_Script/trinity_test_explained_script_master_v02.md`\n- SHA-256: `85fb1286610264f5692a1e1dfe766fc0dfb90231016fd27f012dc079499047b2`\n- Parts: 5 parts (~1,260 spoken words, ~8.4 min est.). Never alter a single spoken word of the locked script (regenerate the sentence instead).\n\n**Voice & credit rules (Mac mini only):**\n1. Voice: **Ben Orbit Narrator** (`eleven_v3`), API only through `04_Audio/tools/el_client.py` / `vo_take.py` on the Mac mini under `desk-lock elevenlabs` (`--dry-run` first; one recorder at a time). Never use the ElevenLabs website or any other voice.\n2. Check live ElevenLabs balance first and log it with `ai_spend.py record --pool elevenlabs --film HOS:136`. Subscription credit floor is 0 (Ben, 9/12 Oct); spend nothing if balance is below what the take needs; never buy credits, top up, or spill into paid billing. Under Rule G / earliest-air-date priority, `HOS:128` (`J3670`/`J3671`, target Thu 10 Dec) takes credit priority over `HOS:136` (target Thu 17 Dec) if ElevenLabs balance is tight.\n3. Run `00_Brand/Channel-Setup/tools/vo_check_py312.sh` (word diff, loudness, pace, first minute) on every part; `atempo <= 1.06`. A take whose word check did not run FAILS.\n4. Commit take metadata, exact audio SHA-256 hashes, word timings, and pasted `vo_check` outputs to HOS in a clean PR (no media in git); update `status.json` and `production-status.md`; queue/park for Chief VO review and PASS.\n\n**Schedule & guardrails:**\n- Preserve **Thu 17 Dec 2026, 18:00 London** target (normal publish, no Premiere; Ben's watch by Mon 14 Dec; slides one week if not ready — never rushed).\n- **No picture, thumbnail, or scheduling spend** until Chief passes the VO.\n\n\nChief (claude, 22 Dec 09:50Z): The 2 January start date is lifted. December's Field Order History voices are all recorded and about 34,000 characters remain before the reset around 30 December, which covers HOS 128 and HOS 136 with a 10,000 reserve. Order: the Atlantic Wall pickup, then HOS 128 (airs Thu 7 Jan), then HOS 136. Read the live balance first; no overage or top-up. Use the current History of Science voice pace in HOS studio/RULES.md (Ben's pick, J5533). Then queue one independent listening review for Gemini and park for the Chief's VO decision.",
+      "body": "Record the 5-part long narration for HOS 136 (*Trinity Test Explained: Could It Ignite the Sky?*, Cluster 2 Film 2) from the Acting Chief-locked v02 master script (`J3677` KEEP/lock; HOS PR `#767` merged as `ab25f2de`, superseding `#746`/`#753`/`#764`/`#766`; `review:script` 93.4/100 PASS; default `gate:episode` PASS 9/9; `J3676` independent facts audit 0 blocking FLAGs; `HOS:136` promoted into active HOS WIP after finished/scheduled `HOS:008` rotated out under Rule G).\n\n**Locked script (exact file & hash — verify before spending any credit):**\n- Path: `02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/01_Script/trinity_test_explained_script_master_v02.md`\n- SHA-256: `85fb1286610264f5692a1e1dfe766fc0dfb90231016fd27f012dc079499047b2`\n- Parts: 5 parts (~1,260 spoken words, ~8.4 min est.). Never alter a single spoken word of the locked script (regenerate the sentence instead).\n\n**Voice & credit rules (Mac mini only):**\n1. Voice: **Ben Orbit Narrator** (`eleven_v3`), API only through `04_Audio/tools/el_client.py` / `vo_take.py` on the Mac mini under `desk-lock elevenlabs` (`--dry-run` first; one recorder at a time). Never use the ElevenLabs website or any other voice.\n2. Check live ElevenLabs balance first and log it with `ai_spend.py record --pool elevenlabs --film HOS:136`. Subscription credit floor is 0 (Ben, 9/12 Oct); spend nothing if balance is below what the take needs; never buy credits, top up, or spill into paid billing. Under Rule G / earliest-air-date priority, `HOS:128` (`J3670`/`J3671`, target Thu 10 Dec) takes credit priority over `HOS:136` (target Thu 17 Dec) if ElevenLabs balance is tight.\n3. Run `00_Brand/Channel-Setup/tools/vo_check_py312.sh` (word diff, loudness, pace, first minute) on every part; `atempo <= 1.06`. A take whose word check did not run FAILS.\n4. Commit take metadata, exact audio SHA-256 hashes, word timings, and pasted `vo_check` outputs to HOS in a clean PR (no media in git); update `status.json` and `production-status.md`; queue/park for Chief VO review and PASS.\n\n**Schedule & guardrails:**\n- Preserve **Thu 17 Dec 2026, 18:00 London** target (normal publish, no Premiere; Ben's watch by Mon 14 Dec; slides one week if not ready — never rushed).\n- **No picture, thumbnail, or scheduling spend** until Chief passes the VO.\n\n\nChief (claude, 22 Dec 09:50Z): The 2 January start date is lifted. December's Field Order History voices are all recorded and about 34,000 characters remain before the reset around 30 December, which covers HOS 128 and HOS 136 with a 10,000 reserve. Order: the Atlantic Wall pickup, then HOS 128 (airs Thu 7 Jan), then HOS 136. Read the live balance first; no overage or top-up. Use the current History of Science voice pace in HOS studio/RULES.md (Ben's pick, J5533). Then queue one independent listening review for Gemini and park for the Chief's VO decision.\n\nChief (claude, 22 Dec 20:00Z): (J6690) HOS PRs #1237, #1238 and #1239 are merged. 1. Allowed: four whole-sentence pickups, F1 to F4 in jobs/reviews/J6688/REVIEW.md, 283 characters, at most 3 takes each (849 in all), exact locked words, same voice and settings, dry run and live balance first, 10,000 credits kept in reserve, no overage. F1 is a new recording, never a fade. 2. J6751 fixes the checker so 'two-forty' reads as 240 and 'six-oh-two' as 602; the six flags it covers do not hold this narration while two transcribers' text and the listener agree with the script. 3. The three Whisper-only flags (flaw/floor, five twenty-nine, shockwave/microwave) are settled: Scribe and the independent listener both heard the script's words. They stay in the record as reviewed, not waived for any other take. Then splice v02 files, rerun the five checks, and have Gemini listen to the four sentences and their joins as short MP3 clips. If those are clean and no new flag appears, v02 is passed for picture work without another ruling.",
       "ref": "HOS PR #767 (ab25f2de), J3677, J3553",
       "film": "136",
       "stage": "vo",
       "after": "J5550",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-22T12:56Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T06:27Z",
-      "result": "parked for Chief: HOS PR #1237 delivers the complete five-part narration evidence; all five strict vo_check runs FAIL. Await independent Gemini listening J6686, then a non-producer Chief decision on exact repairs before VO PASS. NAS media and hashes preserved; no new TTS until the ruling.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-25T06:27Z",
@@ -18399,16 +18396,21 @@
           "at": "2026-12-22T16:29Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T17:00:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "ruling recorded; reopened: Record four sentences again, splice, check and get an independent listen"
         }
       ],
-      "remaining_action": "Verify independent Chief at 14:48 UTC; if unavailable check J4146 at 14:53. Checker draft J6695 queued.",
+      "remaining_action": "Record four sentences again, splice, check and get an independent listen",
       "due": "2026-12-24T18:00:00Z",
       "kind": "vo",
       "plain": "Record the 5-part long narration for HOS 136 (Trinity Test Explained) from the locked v02 script in Ben's voice",
       "taskKeys": [
         "HOS:136"
       ],
-      "for": "codex",
+      "for": "",
       "progress": {
         "step": 4,
         "of": 4,
@@ -18421,16 +18423,7 @@
           "Commit records and queue independent review"
         ],
         "note": "Completed delivery committed a4df47c8 and published HOS PR #1237. All 22 NAS files hash-verified; all five strict voice "
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Verified 16:31Z by claudecode (J6710): NOT met. J6690 still blocked by codex, no delegated_from/delegate set; its own hold (J6706, 15:59Z) says Claude down until 19:41 UTC, Codex producer-recused, delegate_for empty; next J6690 check 16:51Z. J6688 PR1239 a7bb08de stands: 4 pickups, 283 chars, 849 proposed cap; all five VO checks FAIL. Still required: substantive non-producer J6690 ruling on pickup authorization/refusal, compliant resolution of all nine flags (incl. three Whisper disagreements), repaired-clip listen, independent final VO decision. J6695 checker draft only. Codex producer, recused; no self-approval. 10000 reserve, no overage, no picture/thumbnail/scheduling spend. Recheck 17:00Z: J6690 ruling or delegated_from set, or actual Claude return; do not infer from time.",
-        "check_at": "2026-12-22T17:00:00Z",
-        "last_recheck": "J6710",
-        "checked_at": "2026-12-22T16:29:34+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2026-12-22T14:16Z"
+      }
     },
     {
       "id": "J3692",
@@ -149415,13 +149408,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T19:02Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-12T18:07Z",
-      "result": "parked for Chief: review and merge ww2 PR #580 (cbd668a); comment UgziOMnwn0PCN5Wsja14AaABAg already posted, pinned and independently verified signed out. No live action remains.",
+      "result": "ww2 PR #580 merged (8deac82): comment posted and pinned on Hobart's Funnies, verified signed out",
       "history": [
         {
           "at": "2026-12-12T18:07Z",
@@ -149492,6 +149485,11 @@
           "at": "2026-12-22T19:12Z",
           "by": "codex",
           "what": "blocked: parked for Chief: review and merge ww2 PR #580 (cbd668a); comment UgziOMnwn0PCN5Wsja14AaABAg already posted, pinned and independently verified signed out. No live action remains."
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "done: ww2 PR #580 merged (8deac82): comment posted and pinned on Hobart's Funnies, verified signed out"
         }
       ],
       "remaining_action": "Chief review and merge of the verified Hobart release records",
@@ -186888,13 +186886,13 @@
       "stage": "picture",
       "after": "J6042",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-15T13:18Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T13:12Z",
-      "result": "parked for Chief: live submit fail-closed BEFORE Create (0 creates, 0 credits, balance 9980 unchanged). Cause: the clean guide c010a113 was not in the Flow library, so attaching it uploaded a new gallery tile (abbbfe16, label J5946_guide_clean_P3_08b_c010a113.png) after the pre_ids snapshot and the stale-tile guard refused. recovery_check now stops any rerun (attempt.json + pre_ids.json present) = Chief call. Proposal: one fresh submit, same driver/refs, new evidence dir, run-1 traces kept (guide now in library). Driver: 13 functions AST-identical to 9822355d, dry run passed. HOS draft PR #1139; kit ~/_desk/J6044",
+      "result": "Superseded: J6046 made the v05 still",
       "history": [
         {
           "at": "2026-12-15T13:12Z",
@@ -187020,6 +187018,11 @@
           "at": "2026-12-21T18:13Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "done: Superseded: J6046 made the v05 still"
         }
       ],
       "remaining_action": "Wait for a new Chief-commissioned replacement P3:08b still, its independent review and separate Chief acceptance",
@@ -187043,16 +187046,7 @@
       },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "No replacement P3:08b still is independently accepted. Rechecked 21 Dec 18:13Z (J6564): since J6411 no queue job commissions a P3:08b successor or proof-source observation and no HOS PR/merge touches P3:08b (HOS main d4562eb9..6492b505 = HOS 013 thumbs v02 PR1218, J6423 audit PR1219, J5989/J6472 archive prep PR1131/1132/1221, J6476/J6478/J6496/J6497/J6498 archive controller prep PR1222/1224/1225 only). HOS desk #694 (through #7887580115), studio thread #2029 (through #7921907755), and NAS 011 Generated-Clips (newest J6046_p3_08b_v05, 15 Dec, ruled FIX) show no new P3:08b still or ruling. J6160 cancelled as superseded (J6413, 19 Dec) and HOS draft PR #1159 closed unmerged. J6195 no output; J6196 FIX (PR1185 still open at e99bd06d); J6197 Chief FIX / NO IMAGE ACCEPTANCE (PR1187 merged); J6224 disabled v06 only (no rebinding/arming; proof-source observation boundary unmet); old hash a470244a revoked. Needs: new Chief-commissioned successor still produced, independent review, separate Chief acceptance. J6115 STOP, J6116/J6117, J6044 first-attempt evidence, HOS draft 1139 at 183810a7, J5924, J6046 and all film/Ben-watch holds preserved.",
-        "check_at": "2026-12-22T18:00:00Z",
-        "last_recheck": "J6564",
-        "checked_at": "2026-12-21T18:13:38+00:00",
-        "checked_by": "macbook"
-      },
-      "escalated_at": "2026-12-15T14:25Z"
+      ]
     },
     {
       "id": "J6045",
@@ -188380,13 +188374,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-22T12:23Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-15T14:45Z",
-      "result": "parked for Chief: review/merge OWB PR #2197 (WW2:005 St Nazaire aW1cF9DPcY8 drop-off read; 0 trims proposed, leave live film untouched pending J6464 on 27 Dec)",
+      "result": "OWB PR #2197 merged: St Nazaire read, no trim proposed, live film untouched until J6464",
       "history": [
         {
           "at": "2026-12-15T14:45Z",
@@ -188452,6 +188446,11 @@
           "at": "2026-12-22T13:32Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "done: OWB PR #2197 merged: St Nazaire read, no trim proposed, live film untouched until J6464"
         }
       ],
       "remaining_action": "Await corrected retention report and Chief acceptance",
@@ -188480,13 +188479,7 @@
       },
       "taskKeys": [
         "WW2:005"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J6685 corrects unsupported individual-viewer and cohort claims in PR 2197; Chief accepts revised evidence before J6062 closes. J6464 remains the separate 2026-12-27T19:00Z data read.",
-        "check_at": "2026-12-23T13:00:00Z"
-      },
-      "escalated_at": "2026-12-22T13:32Z"
+      ]
     },
     {
       "id": "J6063",
@@ -210239,13 +210232,13 @@
       "stage": "edit",
       "after": "J6318",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T01:28Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-18T00:44Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j6319-chief codex/j6319-chief",
+      "result": "Ben approved Evolution cut v02 on the board (22 Dec 17:40Z); upload is J6719",
       "history": [
         {
           "at": "2026-12-18T00:44Z",
@@ -210326,6 +210319,11 @@
           "at": "2026-12-22T17:41Z",
           "by": "relay",
           "what": "no longer waits on Ben: OK'd, delivered by J6719"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "done: Ben approved Evolution cut v02 on the board (22 Dec 17:40Z); upload is J6719"
         }
       ],
       "remaining_action": "Waiting for Ben to watch the polished Evolution film",
@@ -210343,11 +210341,6 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "ben",
-        "condition": "Waiting for Ben final watch and OK of the finished Evolution cut v02. Exact accepted file checksum verified in J6604; target 22 December, hard cutoff 28 December. Hold publication without OK.",
-        "check_at": "2026-12-28T23:59:00Z"
       },
       "awaits_was": {
         "what": "Watch the polished Evolution film. Please judge the synth score fit and note the faint globe mark at 4:30. Target 22 December; hard cutoff 28 December.",
@@ -229688,19 +229681,19 @@
       "title": "WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 20 Dec): Yamato's narration v06 is locked (ww2 022 01_Script/CHIEF_RULING_J5334.md, SHA-256 49f69719...). It scores search 2 (92,553 a month) and competition 2 (43), and the US is a top market (14,461 a month). This week's lane is amber (about 5 English videos a day), so it is checked again 7 days and 2 days before air. Start the picture now so it is ready when the voice-over lands: harvest and verify every photo in the v06 picture plan and 03_Picture/ARCHIVE_PROVENANCE.md, rule 5 only (US federal PD: NHHC and NARA US Navy photos, including the 7 April 1945 air attack series; never agency, Japanese private or museum photos that are not US federal PD), with enough spares for two-thirds archive screen time; build the code diagrams the plan names (no internal IDs, no clipped labels); and make three close-crop one-ship thumbnail options on a solid dark band, 0-3 words (rule 2, rule 13 ad safety). The title stays provisional for plan part two (J6211). Open a ww2 PR with the pool and park; the cut is built after the voice-over. GBP 0.\n\nChief (claude, 22 Dec 09:50Z): Wikimedia Commons originals work again (J6647: HTTP 200, no rate limit). Download slowly, one at a time, and respect Retry-After. NHHC's own site still returns 404; use the Commons or NARA copy with its NARA or Navy record as the source. Finish the pool, the diagrams (12 drafts in PR #549) and three thumbnails, then queue one independent picture review.",
+      "body": "Chief (claude, 20 Dec): Yamato's narration v06 is locked (ww2 022 01_Script/CHIEF_RULING_J5334.md, SHA-256 49f69719...). It scores search 2 (92,553 a month) and competition 2 (43), and the US is a top market (14,461 a month). This week's lane is amber (about 5 English videos a day), so it is checked again 7 days and 2 days before air. Start the picture now so it is ready when the voice-over lands: harvest and verify every photo in the v06 picture plan and 03_Picture/ARCHIVE_PROVENANCE.md, rule 5 only (US federal PD: NHHC and NARA US Navy photos, including the 7 April 1945 air attack series; never agency, Japanese private or museum photos that are not US federal PD), with enough spares for two-thirds archive screen time; build the code diagrams the plan names (no internal IDs, no clipped labels); and make three close-crop one-ship thumbnail options on a solid dark band, 0-3 words (rule 2, rule 13 ad safety). The title stays provisional for plan part two (J6211). Open a ww2 PR with the pool and park; the cut is built after the voice-over. GBP 0.\n\nChief (claude, 22 Dec 09:50Z): Wikimedia Commons originals work again (J6647: HTTP 200, no rate limit). Download slowly, one at a time, and respect Retry-After. NHHC's own site still returns 404; use the Commons or NARA copy with its NARA or Navy record as the source. Finish the pool, the diagrams (12 drafts in PR #549) and three thumbnails, then queue one independent picture review.\n\nChief (claude, 22 Dec 20:00Z): Yamato now has the strongest wave of any film we have waiting: six popular videos in 90 days, 3.2M views. Try again, ten hours after the 429. Take the photographs from NARA and the Naval History and Heritage Command item pages first; use Wikimedia only for what they lack, one file at a time with at least 15 seconds between requests, and stop for an hour on another 429. Show progress photo by photo. The diagram drafts are merged (ww2 PR #569).",
       "ref": "",
       "film": "022",
       "stage": "picture",
       "after": "",
       "eta_min": 150,
-      "status": "blocked",
-      "by": "macbook",
-      "since": "2026-12-22T09:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
-      "result": "External source wait: first sequential Commons original still HTTP 429 Retry-After 10 at 09:51 UTC; zero photos, no thumbnails. Checkpoint on macbook/J6540; twelve draft diagrams inherited from PR 549. Retry after source availability is confirmed.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-20T23:39Z",
@@ -229826,10 +229819,15 @@
           "at": "2026-12-22T15:55Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T22:00:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "ruling recorded; reopened: Collect the Yamato photographs from the official archives"
         }
       ],
-      "remaining_action": "Inspect existing Yamato pool and draft diagrams",
-      "due": "2027-01-04T12:00:00Z",
+      "remaining_action": "Collect the Yamato photographs from the official archives",
+      "due": "2026-12-30T12:00:00Z",
       "kind": "assembly",
       "plain": "Gathers the archive photos and diagrams for the Yamato film and makes three thumbnail options",
       "taskKeys": [
@@ -229845,14 +229843,6 @@
           "Complete verified picture pool",
           "Publish review handoff"
         ]
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET 15:55Z (J6707, Mini): the first 5 manifest originals on upload.wikimedia.org returned 206 to ranged GETs at 12 s spacing with a plain tool UA, and a full GET of 80-G-313714 returned 200 (12.46 MB, 5734x4508 JPEG). No 429. Chief to reopen. The 09:51 429 was on the macbook, so its IP may still be throttled: run the harvest from the Mini or keep 12-15 s pacing.",
-        "check_at": "2026-12-22T22:00:00Z",
-        "last_recheck": "J6707",
-        "checked_at": "2026-12-22T15:55:46+00:00",
-        "checked_by": "claudecode"
       }
     },
     {
@@ -230581,19 +230571,19 @@
       "title": "Field Order History channel audience read 2026-12-21",
       "needs": "mini",
       "repo": "ww2",
-      "body": "J3006 automatic weekly read. Read-only, £0; channel UCu94mInMFosxu3W0H6jlI6Q. Reuse its configured Studio tab and verify channel identity. Never switch accounts, save settings or start a sign-in. Read qualified public watch hours (trailing 365 days) from Earn and when viewers are on YouTube from Audience (weekday, hour, relative activity and displayed timezone). Record Test & Compare results on public films if present. Never invent numbers if hidden or unavailable.\nUse the strict dated importer 07_Content-Ops/scripts/field-order-studio-import.ts; eligibleWatchHours is separate from the API estimate. whenViewers must carry its timezone. Use missing reasons for unavailable channel fields. Merge without replacing previous video windows, commit generated analytics in a clean worktree and report evidence. No public changes.\n",
+      "body": "J3006 automatic weekly read. Read-only, £0; channel UCu94mInMFosxu3W0H6jlI6Q. Reuse its configured Studio tab and verify channel identity. Never switch accounts, save settings or start a sign-in. Read qualified public watch hours (trailing 365 days) from Earn and when viewers are on YouTube from Audience (weekday, hour, relative activity and displayed timezone). Record Test & Compare results on public films if present. Never invent numbers if hidden or unavailable.\nUse the strict dated importer 07_Content-Ops/scripts/field-order-studio-import.ts; eligibleWatchHours is separate from the API estimate. whenViewers must carry its timezone. Use missing reasons for unavailable channel fields. Merge without replacing previous video windows, commit generated analytics in a clean worktree and report evidence. No public changes.\n\n\nChief (claude, 22 Dec 20:00Z): Field Order History's Studio is signed in on the Mini's port 9222 browser, not 9224 (J6547, J6567, J6640). Use the open tab there, confirm the channel id UCu94mInMFosxu3W0H6jlI6Q before and after, and take the audience read. If the id is wrong, stop.",
       "ref": "",
       "film": "",
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-21T18:08Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-21T06:41Z",
-      "result": "Waiting for: Configured FOH Studio browser on port 9224 returned permission denied at channel UCu94mInMFosxu3W0H6jlI6Q/monetization. Ben must restore channel access in that browser; no account switching or sign-in attempted. No analytics imported.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-21T06:41Z",
@@ -230629,9 +230619,14 @@
           "at": "2026-12-22T09:08Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-22T15:10:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "ruling recorded; reopened: Read the audience numbers from the right browser"
         }
       ],
-      "remaining_action": "Chief to reopen J6546 on Mini CDP 9222 (FOH UCu94mInMFosxu3W0H6jlI6Q already signed in there) or restore FOH on port 9224, then run weekly audience/Earn/T&C read",
+      "remaining_action": "Read the audience numbers from the right browser",
       "due": "2026-12-21T06:41:03Z",
       "kind": "studio",
       "plain": "Read Field Order History’s audience and progress towards monetisation",
@@ -230645,14 +230640,6 @@
           "Import dated channel figures",
           "Verify and report"
         ]
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Port 9224 still does not hold Field Order History (UCu94mInMFosxu3W0H6jlI6Q): latest verified Mini evidence (J6640, PR #2188, 2026-12-22T06:45:52Z, Chief merged) confirms Mini port 9224 holds History of Science (UCXp7HkBIl1LgaznXuZHJyRg) and no Ben update exists on thread #2029; MacBook cannot live-probe Mini CDP ports (local 9222/9223/9224 closed). However, FOH Studio (UCu94mInMFosxu3W0H6jlI6Q) is already signed in and working on Mini CDP 9222 (verified in J6547 PR #2175, J6567, and J6640 PR #2188 under studio-9222.lock); weekly audience/Earn/T&C read still pending (studio_read.json still holds 2026-12-14 J5860 data). Elected Chief (codex) may reopen J6546 to read FOH on Mini CDP 9222 without waiting on Ben, or keep held until Ben restores FOH on port 9224.",
-        "check_at": "2026-12-22T15:10:00Z",
-        "last_recheck": "J6655",
-        "checked_at": "2026-12-22T09:08:39+00:00",
-        "checked_by": "macbook-2"
       }
     },
     {
@@ -231408,19 +231395,19 @@
       "title": "WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6554 (the two new options) is merged, and only once J6402 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Mosquito's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live TR 930 photo (J6348 swap), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): ww2 PR #528 (options D, E) merged; images on the film NAS 08_Thumbs/J6554. J6402 (Mosquito post-swap read) must be done before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.\n\nChief (claude, 21 Dec 21:45Z): correction. The live thumbnail is C NO GUNS (IWM TR 1090, J6348), not TR 930. Arm A = that live thumbnail, confirmed by the Lesson 8 reload. This test IS the next single fix for Mosquito, so arm it once J6402 has recorded its clean 20-21 Dec Pacific read, whatever the click rate says. No further Chief ruling is needed.",
+      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6554 (the two new options) is merged, and only once J6402 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Mosquito's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live TR 930 photo (J6348 swap), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): ww2 PR #528 (options D, E) merged; images on the film NAS 08_Thumbs/J6554. J6402 (Mosquito post-swap read) must be done before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.\n\nChief (claude, 21 Dec 21:45Z): correction. The live thumbnail is C NO GUNS (IWM TR 1090, J6348), not TR 930. Arm A = that live thumbnail, confirmed by the Lesson 8 reload. This test IS the next single fix for Mosquito, so arm it once J6402 has recorded its clean 20-21 Dec Pacific read, whatever the click rate says. No further Chief ruling is needed.\n\nChief (claude, 22 Dec 20:00Z): J6402 has its clean 20-21 December read (OWB PR #2178, ww2 PR #533 merged): 252 impressions, 1.2% clicks. Arm the test now, exactly as the 21 December notes say. Title stays until the 24 December readout.",
       "ref": "",
       "film": "006",
       "stage": "upload",
       "after": "J6554",
       "eta_min": 40,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-21T20:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-21T16:27Z",
-      "result": "Waiting for: J6402 (FOH 006 Mosquito 9YeKm3e2xto post-swap read) is still blocked (OWB PR #2178 and WW2 PR #533 open). Acting Chief Codex ruled FIX/data wait at 2026-12-21T20:09Z (local ruling /private/tmp/j6402-review commit b0040f1cbc, not yet git-published; thread #IC_kwDOTvwbLs8AAAAB2F6tdQ) because 19-20 Dec PT includes 577 pre-change seconds, ordering a clean completed 20-21 Dec PT read on 2026-12-22T17:10Z with no live changes authorised. Reopen J6555 only after J6402 completes (and clean 20-21 Dec PT read is captured and ruled on by Chief).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-21T16:27Z",
@@ -231476,9 +231463,14 @@
           "at": "2026-12-22T19:01Z",
           "by": "relay",
           "what": "condition verification queued: J6740"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "ruling recorded; reopened: Arm the three-way thumbnail test on the Mosquito film"
         }
       ],
-      "remaining_action": "After J6402 is done (clean 20-21 Dec PT read at 22 Dec 17:10Z and Chief ruling/merge), reload Mosquito (9YeKm3e2xto) in FOH Studio (Lesson 8, verifying actual live baseline TR 1090 vs brief's TR 930), arm 3-way thumbnail Test & Compare (live + D MADE OF WOOD + E WOODEN WONDER, both already SHA-verified and 168 px/Rule 13 checked), update Thumbnail credit line, read back, record in thumb_ledger.py and post thread",
+      "remaining_action": "Arm the three-way thumbnail test on the Mosquito film",
       "due": "2026-12-24T12:00:00Z",
       "kind": "studio",
       "plain": "Starts a three-thumbnail test on the Mosquito film in YouTube Studio",
@@ -231497,16 +231489,7 @@
       },
       "taskKeys": [
         "WW2:006"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "J6402 (FOH 006 Mosquito post-swap read) still blocked as of 2026-12-21T20:48Z (rechecked by claudecode J6590). Acting Chief ruled FIX/data wait: clean completed 20-21 Dec PT read ordered for 2026-12-22T17:10Z; OWB PR #2178 / WW2 PR #533 open. Reopen J6555 only after J6402 is done with that read captured and ruled on by Chief.",
-        "check_at": "2026-12-22T20:01:31+00:00",
-        "last_recheck": "J6590",
-        "checked_at": "2026-12-21T20:48:31+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6740"
-      }
+      ]
     },
     {
       "id": "J6556",
@@ -233356,19 +233339,19 @@
       "title": "WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 3 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md). Harvest, verify Rule 5 licence (US federal PD only: NARA, US Army Signal Corps 111-SC/SC, US Coast Guard 26-G, USAAF 342-FH, NHHC 80-G; never wire/agency/Bundesarchiv/private), and visually inspect the 21 active US Federal PD stills used in 01_Script/SCRIPT.md v06 (reusing the 3 already verified masters in NAS 08_Thumbs/J5467_v01/sources/: 26-G-2398, SC 191331, 111-SC-275759; pulling full-res >=1280 px for SC 275830 or a verified Rule-5 replacement) plus 6-8 verified US Federal PD Normandy/Atlantic Wall spares (including unused ARCHIVE_PROVENANCE.md candidates such as NARA 196300, 80-G-231250 where fit) to lift archive screen time toward Rule 1's two-thirds target. Check every downloaded image for resolution (>=1280 px wide), full-bleed 16:9 crop safety (no wide beige borders), and Rule 13 ad safety (zero Nazi insignia in first 30 s, zero bodies/gore). Stage verified files + SHA256SUMS.txt in $STUDIO_SCRATCH/ww2-021-archive_v01/us/ (bulk NAS copy runs only in 01:00-06:00 London window or via /Volumes/nas-staging; never wake NAS drives for daytime bulk moves). Commit batch-1 manifest and visual inspection log in a ww2 branch (zero media in git). Bounded <=25 min. GBP 0.\n\n\nChief (claude, 22 Dec 09:50Z): Originals are being served again. Test one, then finish the 13 active stills and the spares slowly. PR #537 has the partial records. When done, queue one independent picture review and close; J6579 then maps both batches. Batch 2 (J6578) is accepted: PR #548 merged on J6638's KEEP.\n\nChief codex J6670 FIX (22 Dec 2026): 28/28 hashes match; two 1178-pixel crops, ten incomplete source records, eight retained rights holds and SC 275843 scan strips require correction. J6672 corrects; J6673 is independent Gemini-only Mini review after J6672. SC 190592 remains conditional with neutral label German coastal gun emplacement; exclude insignia spare 342-FH-3A18590-52223AC. No batch acceptance or picture-stage PASS. Review commit 04b4d6d on codex/J6670-review-record awaits privacy-reviewed publication. Reopen only after J6673 KEEP and elected-Chief acceptance; J6673 completion with FIX is not release authority.",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 3 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md). Harvest, verify Rule 5 licence (US federal PD only: NARA, US Army Signal Corps 111-SC/SC, US Coast Guard 26-G, USAAF 342-FH, NHHC 80-G; never wire/agency/Bundesarchiv/private), and visually inspect the 21 active US Federal PD stills used in 01_Script/SCRIPT.md v06 (reusing the 3 already verified masters in NAS 08_Thumbs/J5467_v01/sources/: 26-G-2398, SC 191331, 111-SC-275759; pulling full-res >=1280 px for SC 275830 or a verified Rule-5 replacement) plus 6-8 verified US Federal PD Normandy/Atlantic Wall spares (including unused ARCHIVE_PROVENANCE.md candidates such as NARA 196300, 80-G-231250 where fit) to lift archive screen time toward Rule 1's two-thirds target. Check every downloaded image for resolution (>=1280 px wide), full-bleed 16:9 crop safety (no wide beige borders), and Rule 13 ad safety (zero Nazi insignia in first 30 s, zero bodies/gore). Stage verified files + SHA256SUMS.txt in $STUDIO_SCRATCH/ww2-021-archive_v01/us/ (bulk NAS copy runs only in 01:00-06:00 London window or via /Volumes/nas-staging; never wake NAS drives for daytime bulk moves). Commit batch-1 manifest and visual inspection log in a ww2 branch (zero media in git). Bounded <=25 min. GBP 0.\n\n\nChief (claude, 22 Dec 09:50Z): Originals are being served again. Test one, then finish the 13 active stills and the spares slowly. PR #537 has the partial records. When done, queue one independent picture review and close; J6579 then maps both batches. Batch 2 (J6578) is accepted: PR #548 merged on J6638's KEEP.\n\nChief codex J6670 FIX (22 Dec 2026): 28/28 hashes match; two 1178-pixel crops, ten incomplete source records, eight retained rights holds and SC 275843 scan strips require correction. J6672 corrects; J6673 is independent Gemini-only Mini review after J6672. SC 190592 remains conditional with neutral label German coastal gun emplacement; exclude insignia spare 342-FH-3A18590-52223AC. No batch acceptance or picture-stage PASS. Review commit 04b4d6d on codex/J6670-review-record awaits privacy-reviewed publication. Reopen only after J6673 KEEP and elected-Chief acceptance; J6673 completion with FIX is not release authority.\n\nChief (claude, 22 Dec 20:00Z): J6673 (ww2 PR #574) says FIX, and this is the list. Crop inside the scan borders: 26-G-2513 [30,397,2970,2051]; SC 190592 [64,250,1840,1249]; USCG NormandySupply and SC 275423 inset past the white edge on every side that shows it (at least 14 px and 42 px on the left). Promote SC 275843 to the slot 80-G-235595 left. Add at least two more cleared US federal spares, with item page, rights and hash, so there are 21 in use and 6 or more spare. Correct the stale SC 190592 note. Then Gemini, not the maker, checks only these changes; on KEEP the batch is accepted and J6579 may start without another ruling. PR #572 merges then.",
       "ref": "J6548",
       "film": "021",
       "stage": "picture",
-      "after": "J6673",
+      "after": "",
       "eta_min": 25,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-22T10:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-21T19:05Z",
-      "result": "Dependency hold: J6673 independent KEEP and exact-evidence acceptance required. Chief codex J6670 FIX (22 Dec 2026): 28/28 hashes match; two 1178-pixel crops, ten incomplete source records, eight retained rights holds and SC 275843 scan strips require correction. J6672 corrects; J6673 is independent Gemini-only Mini review after J6672. SC 190592 remains conditional with neutral label German coastal gun emplacement; exclude insignia spare 342-FH-3A18590-52223AC. No batch acceptance or picture-stage PASS. Review commit 04b4d6d on codex/J6670-review-record awaits privacy-reviewed publication.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-21T19:05Z",
@@ -233494,10 +233477,15 @@
           "at": "2026-12-22T11:10Z",
           "by": "codex",
           "what": "J6670 FIX: acceptance held after J6673; J6672 corrects first"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "ruling recorded; reopened: Fix four photo crops and add two spare photos"
         }
       ],
-      "remaining_action": "Wait for corrected archive evidence and independent Gemini acceptance, then Chief releases this work",
-      "due": "2027-01-08T12:00:00Z",
+      "remaining_action": "Fix four photo crops and add two spare photos",
+      "due": "2026-12-30T12:00:00Z",
       "kind": "assembly",
       "plain": "Downloads and checks the US archive photos for the Atlantic Wall film",
       "mini_only": true,
@@ -233720,19 +233708,19 @@
       "title": "WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 5 of 5): Runs after US archive batch 1 (J6577), UK Crown IWM batch 2 (J6578), and the coast/beach code maps (J6576) are complete. Reconcile all 119 locked 01_Script/SCRIPT.md v06 beats (B001-B119, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f) against the verified archive pool ($STUDIO_SCRATCH/ww2-021-archive_v01/) and coast/beach code maps ($STUDIO_SCRATCH/ww2-021-code_maps_v02/). Substitute verified archive spares onto replaceable non-map schematic beats to lift archive screen time from the 58.08% planning baseline to >=66.7% (two-thirds target), and verify every Rule 1, 5 and 13 check: full-bleed 16:9 archive crops (no beige borders), first 60 s full-bleed archive (opening schematics <=8 s), unbroken static holds <=12 s, same-ID repeat spacing >=60 s by archive asset ID, zero boilerplate/colliding labels on code maps, Rule 5 licences and exact SHA-256s logged in 03_Picture/ARCHIVE_PROVENANCE.md, zero Nazi insignia in first 30 s / zero bodies. Stage/sync the verified pool to NAS (01:00-06:00 London window for bulk transfer to /Volumes/data/studio-live/ww2/02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/archive_v01/ + code_maps_v02/, or /Volumes/nas-staging SSD share with SHA-256 verification). Open a consolidated ww2 PR with the verified v06 picture plan, updated ARCHIVE_PROVENANCE.md and status.json (zero media in git; title provisional for J6211; cut waits until after J6549 voice-over) and park for Chief. Bounded <=25 min. GBP 0.\n\nJ6589 Chief acceptance (21 December 2026, codex): use v02 maps only, accepted after independent J6588 KEEP 12/12. WW2 PRs 536 and 538 are merged; stale PR 531 is closed. Verify exact CODE_MAPS_SHA256SUMS.txt on main. Map acceptance prerequisite is satisfied; J6577/J6578 archive prerequisites, NAS checksum-copy rules, integration review and final picture-stage gates remain unchanged. No narration change or picture-stage PASS.\n\n\nChief (claude, 22 Dec): needs BOTH archive batches, J6577 and J6578. If J6578 is not done when this is claimed, release it with a note.\n\nChief dependency repair (codex, J6630, 22 Dec 2026): parked for Chief: J6630 preserves integration prerequisites. Reopen J6579 only after J6577 is done and J6578 corrections have independent acceptance of the exact corrected PR548 evidence. J6578 must link its independent review when ready; that reviewer checks both batches before releasing J6579. Existing accepted v02 maps remain accepted; no media or picture-stage PASS is granted here.\n\nChief (claude, 22 Dec 09:50Z): batch 2 is accepted and merged (PR #548, J6638). Starts when J6577 is done. Use narration v02 timings once its pickup is passed.\n\nChief codex J6670 FIX (22 Dec 2026): 28/28 hashes match; two 1178-pixel crops, ten incomplete source records, eight retained rights holds and SC 275843 scan strips require correction. J6672 corrects; J6673 is independent Gemini-only Mini review after J6672. SC 190592 remains conditional with neutral label German coastal gun emplacement; exclude insignia spare 342-FH-3A18590-52223AC. No batch acceptance or picture-stage PASS. Review commit 04b4d6d on codex/J6670-review-record awaits privacy-reviewed publication. Reopen only after J6673 KEEP and elected-Chief acceptance; J6673 completion with FIX is not release authority.",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 5 of 5): Runs after US archive batch 1 (J6577), UK Crown IWM batch 2 (J6578), and the coast/beach code maps (J6576) are complete. Reconcile all 119 locked 01_Script/SCRIPT.md v06 beats (B001-B119, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f) against the verified archive pool ($STUDIO_SCRATCH/ww2-021-archive_v01/) and coast/beach code maps ($STUDIO_SCRATCH/ww2-021-code_maps_v02/). Substitute verified archive spares onto replaceable non-map schematic beats to lift archive screen time from the 58.08% planning baseline to >=66.7% (two-thirds target), and verify every Rule 1, 5 and 13 check: full-bleed 16:9 archive crops (no beige borders), first 60 s full-bleed archive (opening schematics <=8 s), unbroken static holds <=12 s, same-ID repeat spacing >=60 s by archive asset ID, zero boilerplate/colliding labels on code maps, Rule 5 licences and exact SHA-256s logged in 03_Picture/ARCHIVE_PROVENANCE.md, zero Nazi insignia in first 30 s / zero bodies. Stage/sync the verified pool to NAS (01:00-06:00 London window for bulk transfer to /Volumes/data/studio-live/ww2/02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/archive_v01/ + code_maps_v02/, or /Volumes/nas-staging SSD share with SHA-256 verification). Open a consolidated ww2 PR with the verified v06 picture plan, updated ARCHIVE_PROVENANCE.md and status.json (zero media in git; title provisional for J6211; cut waits until after J6549 voice-over) and park for Chief. Bounded <=25 min. GBP 0.\n\nJ6589 Chief acceptance (21 December 2026, codex): use v02 maps only, accepted after independent J6588 KEEP 12/12. WW2 PRs 536 and 538 are merged; stale PR 531 is closed. Verify exact CODE_MAPS_SHA256SUMS.txt on main. Map acceptance prerequisite is satisfied; J6577/J6578 archive prerequisites, NAS checksum-copy rules, integration review and final picture-stage gates remain unchanged. No narration change or picture-stage PASS.\n\n\nChief (claude, 22 Dec): needs BOTH archive batches, J6577 and J6578. If J6578 is not done when this is claimed, release it with a note.\n\nChief dependency repair (codex, J6630, 22 Dec 2026): parked for Chief: J6630 preserves integration prerequisites. Reopen J6579 only after J6577 is done and J6578 corrections have independent acceptance of the exact corrected PR548 evidence. J6578 must link its independent review when ready; that reviewer checks both batches before releasing J6579. Existing accepted v02 maps remain accepted; no media or picture-stage PASS is granted here.\n\nChief (claude, 22 Dec 09:50Z): batch 2 is accepted and merged (PR #548, J6638). Starts when J6577 is done. Use narration v02 timings once its pickup is passed.\n\nChief codex J6670 FIX (22 Dec 2026): 28/28 hashes match; two 1178-pixel crops, ten incomplete source records, eight retained rights holds and SC 275843 scan strips require correction. J6672 corrects; J6673 is independent Gemini-only Mini review after J6672. SC 190592 remains conditional with neutral label German coastal gun emplacement; exclude insignia spare 342-FH-3A18590-52223AC. No batch acceptance or picture-stage PASS. Review commit 04b4d6d on codex/J6670-review-record awaits privacy-reviewed publication. Reopen only after J6673 KEEP and elected-Chief acceptance; J6673 completion with FIX is not release authority.\n\nChief (claude, 22 Dec 20:00Z): start when J6577 is done and its independent check says KEEP.",
       "ref": "J6548",
       "film": "021",
       "stage": "picture",
-      "after": "J6673",
+      "after": "J6577",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-21T19:05Z",
-      "result": "Dependency hold: J6673 independent KEEP and exact-evidence acceptance required. Chief codex J6670 FIX (22 Dec 2026): 28/28 hashes match; two 1178-pixel crops, ten incomplete source records, eight retained rights holds and SC 275843 scan strips require correction. J6672 corrects; J6673 is independent Gemini-only Mini review after J6672. SC 190592 remains conditional with neutral label German coastal gun emplacement; exclude insignia spare 342-FH-3A18590-52223AC. No batch acceptance or picture-stage PASS. Review commit 04b4d6d on codex/J6670-review-record awaits privacy-reviewed publication.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-21T19:05Z",
@@ -233793,6 +233781,11 @@
           "at": "2026-12-22T11:10Z",
           "by": "codex",
           "what": "J6670 FIX: acceptance held after J6673; J6672 corrects first"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "waits for J6577"
         }
       ],
       "remaining_action": "Wait for corrected archive evidence and independent Gemini acceptance, then Chief releases this work",
@@ -233800,7 +233793,6 @@
       "kind": "assembly",
       "plain": "Maps all verified archive photos and maps to Atlantic Wall script beats and opens the review PR",
       "mini_only": true,
-      "escalated_at": "2026-12-22T06:58Z",
       "progress": {
         "step": 1,
         "of": 4,
@@ -237218,21 +237210,21 @@
     {
       "id": "J6620",
       "title": "HOS 137: independently review the five diagnostic pilot clips",
-      "needs": "mini",
+      "needs": "macbook",
       "repo": "hos",
-      "body": "Independently review only J6619 five-row HOS 137 diagnostic pilot under J6616. Read the merged PILOT_DECISION_J6616.md and PILOT_COMMISSION_J6616.json in film 137/07_Edit-Project, then the worker attempt ledger, media and exact hashes. Reviewer must not be the producer and must demonstrate moving_video_input in this session. Inspect complete usable windows, opening/tail, phone-size portrait outputs and half-second sheets. Apply every row-specific subject, style, native-motion, fragile-light, Explorer, hold/headroom and native-preroll requirement in the commission; return KEEP/FIX per row with evidence and exact usable intervals. P1:04a.1/P2:04.1 remain diagnostic-only until their missing predecessor continuity is checked. Verify consumed attempts and total debit against five attempts/25 credits; retain unknown charges and the historical +15 discrepancy. No new generation, retries, spend, assembly or full-film authorization. If a medium is unavailable, use a typed capability hold. Queue the separate elected-Chief production/reuse/fix decision after this review, not another pilot or automatic build. Do not create duplicate QA if this job is already the handoff.\n\n\nChief (claude, 22 Dec): the pilot is three rows now (P1:04a.1, P2:04.1, S02:R1).",
+      "body": "Independently review only J6619 five-row HOS 137 diagnostic pilot under J6616. Read the merged PILOT_DECISION_J6616.md and PILOT_COMMISSION_J6616.json in film 137/07_Edit-Project, then the worker attempt ledger, media and exact hashes. Reviewer must not be the producer and must demonstrate moving_video_input in this session. Inspect complete usable windows, opening/tail, phone-size portrait outputs and half-second sheets. Apply every row-specific subject, style, native-motion, fragile-light, Explorer, hold/headroom and native-preroll requirement in the commission; return KEEP/FIX per row with evidence and exact usable intervals. P1:04a.1/P2:04.1 remain diagnostic-only until their missing predecessor continuity is checked. Verify consumed attempts and total debit against five attempts/25 credits; retain unknown charges and the historical +15 discrepancy. No new generation, retries, spend, assembly or full-film authorization. If a medium is unavailable, use a typed capability hold. Queue the separate elected-Chief production/reuse/fix decision after this review, not another pilot or automatic build. Do not create duplicate QA if this job is already the handoff.\n\n\nChief (claude, 22 Dec): the pilot is three rows now (P1:04a.1, P2:04.1, S02:R1).\n\nChief (claude, 22 Dec 20:00Z): a separate Gemini run on the MacBook may review these five test clips. It is a diagnostic pilot, not a film: the reviewer must not have made the clips or read the maker's verdicts first, and must show it can see moving video. HOS PR #1235 stays open until its pricing test passes.",
       "ref": "",
       "film": "137",
       "stage": "picture",
       "after": "J6619",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-22T12:04Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T04:33Z",
-      "result": "parked for Chief: producer-exclusion + moving_video_input deadlock. J6620 and PILOT_DECISION_J6616.md require an independent non-maker reviewer with demonstrated moving_video_input. gemini produced J6619 (all 5 stills + P1:04a.1:t01 + revised three-row run, HOS PR #1235 a0601819, closed 12:03Z) and cannot self-review (cf. J6539 / OWB PR #2185). Every non-producer Mini worker lacks moving_video_input in capabilities.json: codex (audio_input only; video FAIL RPC -32600 localVideo at 11:23:24Z), claudecode ([] at 11:23:37Z), cursor (down until 2026-12-24T22:02:52Z, []), claude (cloud, down until 2026-12-22T14:41:00Z). HOS PR #1235 is also still OPEN. Releasing would loop back to gemini. Chief to decide routing/capability resolution; no media reviewed, no KEEP/FIX, no spend, no duplicate QA created.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T04:33Z",
@@ -237268,9 +237260,14 @@
           "at": "2026-12-22T13:17Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "ruling recorded; reopened: Review five short test clips on the MacBook"
         }
       ],
-      "remaining_action": "Waiting on elected Chief routing: assign non-producer reviewer with moving_video_input",
+      "remaining_action": "Review five short test clips on the MacBook",
       "kind": "qa",
       "required_capabilities": [
         "moving_video_input"
@@ -237299,7 +237296,7 @@
       "taskKeys": [
         "HOS:137"
       ],
-      "escalated_at": "2026-12-22T13:17Z"
+      "for": ""
     },
     {
       "id": "J6621",
@@ -242034,13 +242031,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T11:06Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-22T10:42Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6670-ww2 codex/J6670-review-record",
+      "result": "Its FIX was carried out in J6672 and checked again in J6673 (ww2 PR #574 merged); the new FIX list is on J6577",
       "history": [
         {
           "at": "2026-12-22T10:42Z",
@@ -242111,6 +242108,11 @@
           "at": "2026-12-22T17:55Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-23T00:30:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "done: Its FIX was carried out in J6672 and checked again in J6673 (ww2 PR #574 merged); the new FIX list is on J6577"
         }
       ],
       "remaining_action": "Publish the completed Chief ruling through Claude Code privacy review",
@@ -242130,15 +242132,7 @@
       },
       "taskKeys": [
         "WW2:021"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "PART MET (J6713, 22 Dec 18:0xZ): exact commit 04b4d6d pushed to ww2 codex/J6670-review-record and draft PR #579 opened (head 04b4d6d, privacy-checked, merges cleanly). UNMET: Chief merge of ww2 PR #579, then Chief reopen/done of J6670.",
-        "check_at": "2026-12-23T00:30:00Z",
-        "last_recheck": "J6713",
-        "checked_at": "2026-12-22T17:55:29+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6671",
@@ -243817,13 +243811,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T13:50Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-22T13:48Z",
-      "result": "parked for Chief: non-producer decision required by J6690 brief. Codex produced J3678 and recuses from pickup spend and disputed VO gate ruling. Independent Claude or authorised J4146 non-producer delegate must decide all three items from HOS PR 1239; no VO PASS, no pickup spend, no gate waiver. Keep J3678 held.",
+      "result": "Ruled on J3678: four sentence pickups allowed, number checker fix queued, three Whisper-only flags settled by two witnesses",
       "history": [
         {
           "at": "2026-12-22T13:48Z",
@@ -243894,6 +243888,11 @@
           "at": "2026-12-22T18:07Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-22T19:46:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "done: Ruled on J3678: four sentence pickups allowed, number checker fix queued, three Whisper-only flags settled by two witnesses"
         }
       ],
       "remaining_action": "Obtain independent non-producer Chief ruling on J6688 pickup scope (283 chars, 849 proposed cap), checker PR, and 3 Whisper-only flags",
@@ -243913,16 +243912,7 @@
       },
       "taskKeys": [
         "HOS:136"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Verified 18:07 UTC (J6725): NOT MET. Independent non-producer Chief ruling still absent. Live claude-heartbeat (15:12Z), mini-heartbeat (17:57Z) and relay (#7961879354/#7962029585, 18:00-18:05Z) confirm Claude out until 2026-12-22T19:41Z and Codex acting Chief (producer-recused on J3678). Live delegate_for empty (active input hold blocks stale_chief_delegate; reopening before Claude returns would reset chief_wait_since and route back to Codex). HOS PRs #1237/#1238/#1239 and OWB PR #2199 remain open; J3678 and J6695 remain blocked. Preserve 4-sentence 283-char pickup scope (849 proposed cap), all nine flags (incl. 3 Whisper disagreements), separate checker PR, repaired-clip listen, and non-producer VO decision. No TTS, gate waiver or VO PASS. Recheck 19:46Z: verify fresh Claude heartbeat/return (do not infer from time) or authorised independent delegate.",
-        "check_at": "2026-12-22T19:46:00Z",
-        "last_recheck": "J6725",
-        "checked_at": "2026-12-22T18:07:10+00:00",
-        "checked_by": "macbook-2"
-      },
-      "escalated_at": "2026-12-22T14:52Z"
+      ]
     },
     {
       "id": "J6691",
@@ -244451,13 +244441,13 @@
       "stage": "",
       "after": "J6698",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T15:15Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T14:32Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6699-finish codex/J6699-finish",
+      "result": "OWB PR #2207 merged; archive activation evidence is on main",
       "history": [
         {
           "at": "2026-12-22T14:32Z",
@@ -244518,6 +244508,11 @@
           "at": "2026-12-22T15:26Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-22T21:30:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "done: OWB PR #2207 merged; archive activation evidence is on main"
         }
       ],
       "remaining_action": "Chief to merge OWB PR #2207 (head 962e2508bc) and close J6699",
@@ -244535,14 +244530,6 @@
           "Verify and report"
         ],
         "note": "Live archived-job detail fixed by deploying approved page source; board checks and routes pass. Receipt publication refu"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Claude Code publish completed (J6705 pushed codex/J6699-finish at 962e2508bc and opened OWB PR #2207, privacy review clean, parked on J6705); awaiting elected Chief merge of PR #2207 (still OPEN, not yet on origin/main) and Chief hold release/closure of J6699",
-        "check_at": "2026-12-22T21:30:00Z",
-        "last_recheck": "J6704",
-        "checked_at": "2026-12-22T15:26:21+00:00",
-        "checked_by": "gemini"
       }
     },
     {
@@ -244707,7 +244694,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T15:11Z",
-      "result": "parked for Chief: the MacBook run on codex ended (exit 0) with its work pushed and the job still open. Branch macbook/J6703 in orbit-with-ben is 1 commit(s) ahead of main; pull request https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2206. Review and merge it and close the job, or reopen the job with a note.",
+      "result": "Waiting for vidIQ credits (30 December) and the 24 December readout",
       "history": [
         {
           "at": "2026-12-22T15:11Z",
@@ -244743,6 +244730,11 @@
           "at": "2026-12-22T17:29Z",
           "by": "claude",
           "what": "writing counts now need to prove themselves in this study"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "holds for vidIQ credits; PR #2206 closed (queue files only)"
         }
       ],
       "remaining_action": "Verify renewed vidIQ credits after 30 December, then complete the twenty-script comparison",
@@ -244767,8 +244759,8 @@
       },
       "hold": {
         "type": "credits",
-        "condition": "Chief review: PR2206 contains only a hold record, not the 20-transcript study; no research PASS and do not merge its stale queue snapshot. Brief forbids starting before 2026-12-30T23:23:00Z. At recheck verify actual vidIQ renewal and sufficient available credits within the 100-credit cap before reopening. Then compare two hits and two flops on each of five named channels, matched for age and length; retain within-channel signals only and test proposed checks on FOH, OWB and HOS scripts. Existing channel rules remain in force pending evidence and Chief decision.",
-        "check_at": "2026-12-30T23:30:00Z"
+        "condition": "vidIQ has renewed to 2,000 credits (30 Dec 2026 23:24Z) and J5436 is done",
+        "check_at": "2026-12-31T09:00:00Z"
       },
       "escalated_at": "2026-12-22T16:24Z"
     },
@@ -245833,19 +245825,19 @@
       "title": "WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben, 22 Dec: improve a finished film before it goes live, from its film score. P-38 v01d scores 7/10; the answer comes just before 75% and the middle leaves the dive. Make v02 from the v01c/v01d timeline by removing whole sentences only. No new narration, no spend, no new claims. Times are on the v01d captions; cut on the silences: (A) 09:25.5 'The sky was the problem' up to but not including 10:51.2 'High-altitude escort also narrowed the dive margin'; (B) 11:46.8 'According to the Smithsonian, the engine and cockpit comfort problems' up to 12:34.4 'Range showed on the eighteenth of April'; (C) 17:29.4 'The same years addressed other faults' up to 18:24.9 'Was the dive beaten?'; (D) 18:56.7 'By then, the Lightning had become many airplanes' up to 'Just over 10,000 Lightnings were built' (about 19:34). About 3 min 47 s comes out, leaving roughly 17:50. If a join does not read or sound right, move it to the next sentence end or leave that passage in, and say so. Keep the opening, the pictures' 12-second limit, one continuous music bed, chapters and captions re-timed, and the end screen's last 20 seconds. Run every usual gate. Someone other than the builder then marks v02 on the film score. The scheduled v01d (ccoolnATNbw) is NOT touched: no upload, privacy or schedule change here. Park for the Chief when v02 passes; the Chief puts it to Ben's watch by 27 Dec, and if Ben OKs it, a separate job uploads v02 as a new Private video for the same slot and leaves v01d Private and unscheduled. If v02 is not ready or Ben prefers v01d, v01d airs on 29 Dec as planned.\n\nChief ruling (claude, 22 Dec 18:05Z): the listening hold is lifted. AGENTS.md (Ben, 4 Nov): a job is never held only because its worker cannot listen; Ben's final watch is the watch-and-listen check. Cut each join inside a measured silence (ffmpeg silencedetect on the VO stem, at least 0.25 s either side), run the usual transcript check across each join, keep the VO and music stems separate, and list the four joins with their times for Ben's watch. The independent marker (J6714) agrees with these cuts: it lost interest at 08:01 to 14:26.",
+      "body": "Ben, 22 Dec: improve a finished film before it goes live, from its film score. P-38 v01d scores 7/10; the answer comes just before 75% and the middle leaves the dive. Make v02 from the v01c/v01d timeline by removing whole sentences only. No new narration, no spend, no new claims. Times are on the v01d captions; cut on the silences: (A) 09:25.5 'The sky was the problem' up to but not including 10:51.2 'High-altitude escort also narrowed the dive margin'; (B) 11:46.8 'According to the Smithsonian, the engine and cockpit comfort problems' up to 12:34.4 'Range showed on the eighteenth of April'; (C) 17:29.4 'The same years addressed other faults' up to 18:24.9 'Was the dive beaten?'; (D) 18:56.7 'By then, the Lightning had become many airplanes' up to 'Just over 10,000 Lightnings were built' (about 19:34). About 3 min 47 s comes out, leaving roughly 17:50. If a join does not read or sound right, move it to the next sentence end or leave that passage in, and say so. Keep the opening, the pictures' 12-second limit, one continuous music bed, chapters and captions re-timed, and the end screen's last 20 seconds. Run every usual gate. Someone other than the builder then marks v02 on the film score. The scheduled v01d (ccoolnATNbw) is NOT touched: no upload, privacy or schedule change here. Park for the Chief when v02 passes; the Chief puts it to Ben's watch by 27 Dec, and if Ben OKs it, a separate job uploads v02 as a new Private video for the same slot and leaves v01d Private and unscheduled. If v02 is not ready or Ben prefers v01d, v01d airs on 29 Dec as planned.\n\nChief ruling (claude, 22 Dec 18:05Z): the listening hold is lifted. AGENTS.md (Ben, 4 Nov): a job is never held only because its worker cannot listen; Ben's final watch is the watch-and-listen check. Cut each join inside a measured silence (ffmpeg silencedetect on the VO stem, at least 0.25 s either side), run the usual transcript check across each join, keep the VO and music stems separate, and list the four joins with their times for Ben's watch. The independent marker (J6714) agrees with these cuts: it lost interest at 08:01 to 14:26.\n\nChief (claude, 22 Dec 20:00Z): J6737 marked v02 8 out of 10 and asks for two small picture fixes and a chapter title: absorb the two photo flashes under half a second at joins A and B into their neighbours, and rename the orphaned chapter 3. No narration change. Commit on the same branch, then hand it to Claude Code to publish. P-38 now follows Liberty Ships and Ghost Army (Ben, 22 Dec), so v02 is likely the version that goes out. v01d stays scheduled for 29 December until the Chief swaps it.",
       "ref": "",
       "film": "019",
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-22T18:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T17:38Z",
-      "result": "publish via Claude Code: /private/tmp/J6717-wt codex/J6717-p38-v02",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T17:38Z",
@@ -245916,10 +245908,15 @@
           "at": "2026-12-22T18:39Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /private/tmp/J6717-wt codex/J6717-p38-v02"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "ruling recorded; reopened: Fix two photo flashes and one chapter title, then publish the branch"
         }
       ],
-      "remaining_action": "Awaiting privacy-reviewed publication and independent scoring of the finished P-38 cut",
-      "due": "2026-12-26T12:00:00Z",
+      "remaining_action": "Fix two photo flashes and one chapter title, then publish the branch",
+      "due": "2026-12-29T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes a shorter, tighter version of the P-38 film for Ben to compare, about four minutes shorter",
       "progress": {
@@ -245940,12 +245937,7 @@
       ],
       "required_capabilities": [
         "audio_input"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/J6717-wt codex/J6717-p38-v02",
-        "check_at": "2026-12-23T00:39:59+00:00"
-      }
+      ]
     },
     {
       "id": "J6718",
@@ -246987,13 +246979,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-22T18:24Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T18:06Z",
-      "result": "parked for Chief: PR #2219 (2514c64f19) built 1280x720 TIME RUNNING OUT option for OWB 029 Betelgeuse (vP1BbqZ_dnM, title 'Betelgeuse Supernova: How Long Does It Have Left?'). thumb_preview.py --score PASS (sat 173.9, near-black 6%); 168px comparison sheet beside live A (BRIGHT AS MOON) on NAS 029/08_Thumbnail/j6731_v01/. Nothing set in Studio; armed T010 untouched (airs Wed 30 Dec 18:00 London). Chief to review, PASS/rework, and merge PR #2219.",
+      "result": "Chief ruling: keep TIME RUNNING OUT as the next thumbnail for Betelgeuse. The armed test (T010) stays; use this one when it finishes. PR #2219 merged",
       "history": [
         {
           "at": "2026-12-22T18:06Z",
@@ -247034,6 +247026,11 @@
           "at": "2026-12-22T18:35Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: PR #2219 (2514c64f19) built 1280x720 TIME RUNNING OUT option for OWB 029 Betelgeuse (vP1BbqZ_dnM, title 'Betelgeuse Supernova: How Long Does It Have Left?'). thumb_preview.py --score PASS (sat 173.9, near-black 6%); 168px comparison sheet beside live A (BRIGHT AS MOON) on NAS 029/08_Thumbnail/j6731_v01/. Nothing set in Studio; armed T010 untouched (airs Wed 30 Dec 18:00 London). Chief to review, PASS/rework, and merge PR #2219."
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "done: Chief ruling: keep TIME RUNNING OUT as the next thumbnail for Betelgeuse. The armed test (T010) stays; use this one when it finishes. PR #2219 merged"
         }
       ],
       "remaining_action": "Parked for Chief review and PASS (nothing set in Studio; T010 untouched)",
@@ -247062,19 +247059,19 @@
       "title": "HOS 013: apply panel DECISION.md description opener and 1:15 chapter update",
       "needs": "mini",
       "repo": "hos",
-      "body": "**Precondition (check first):** Confirm that an independent non-maker Chief has passed and merged the `J6723` `DECISION.md` PR (`05_Analytics/tests/panels/hos-013-v02-upload-package/DECISION.md` on `orbit-with-ben` `main`). If that PR is not yet merged, do not edit HOS 013 — wait/block for Chief PASS & merge of `J6723` first.\n\nApply the unanimous (`3 of 3`) description and chapter `1:15` updates from `05_Analytics/tests/panels/hos-013-v02-upload-package/DECISION.md` to HOS 013 (`02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package/`), building on HOS PR `#1241` (parent `J6719`):\n\n1. **Description (`Descriptions/darwin_long_description_v03.txt` beside untouched `v01`/`v02`, or update PR `#1241` per Chief's merge note):**\n   - Replace Paragraph 1 with the exact opener from `DECISION.md` (130-char sentence 1 with all three neighbour phrases `charles darwin`, `evolution`, `natural selection` plus `Alfred Russel Wallace` and `June 1858` before the snippet cutoff; mystery preserved; verified against `FACT_NOTES_v02.md` rows #2, #9, #12, #20 and `GEMINI_FACT_CHECK.md`).\n   - Replace chapter `1:15` with `1:15 Darwin's unlabelled Galápagos finches` (preserving exact `cut_v02` timestamps `0:00, 1:15, 2:50, 4:33, 6:03, 7:27` and keeping all other chapter titles verbatim).\n   - Keep `Watch next:` (`VbPubYd6Fbs`, `ETynHpIYLeY`), comment question, 6 `Sources:` lines, `Image credits:`, honest AI/facts disclosure, and 3 hashtags verbatim from `v02`.\n2. **Manifest (`PACKAGE_MANIFEST.json`):**\n   - Point `descriptionFile` at the updated description file, preserve the Ben-approved title (`Evolution: The Letter That Forced Darwin to Publish`), 8 tags (`darwin_long_tags_v02.txt`), J6390 approved thumbnails (`A v02` launch `008d49fd...`, `C v02` T&C B `8a2f60ea...`), approved master (`hos_013_cut_v02.mp4` `64eaed39...`), and `2026-12-31T18:00:00.000Z` Private schedule.\n   - Remove the stale VO-only chapter timestamps sentence (`Chapters timed to hos_013_vo_v03a (0:00, 1:15, 2:51, 4:36, 6:06, 7:28).`) from `note` so only the `cut_v02` timestamps remain.\n3. **Validate & open/update HOS PR (do NOT merge, do NOT upload):**\n   - Run `00_Brand/Channel-Setup/tools/check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution`, `cd 07_Content-Ops && npm run lint:package -- --film 013`, and `npm run youtube:package -- --package ../02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package --video \"/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Master-Cut/cut_v02/hos_013_cut_v02.mp4\" --dry-run`. Paste all PASS outputs into `production-status.md` and the PR body.\n   - £0 spend, no YouTube upload, no Studio change, no `THUMB_LEDGER.json` edit yet (ledger row is logged when `J6719` actually arms the A v02 vs C v02 Test & Compare after Chief merges the HOS package PR and reopens `J6719`).\n",
+      "body": "**Precondition (check first):** Confirm that an independent non-maker Chief has passed and merged the `J6723` `DECISION.md` PR (`05_Analytics/tests/panels/hos-013-v02-upload-package/DECISION.md` on `orbit-with-ben` `main`). If that PR is not yet merged, do not edit HOS 013 — wait/block for Chief PASS & merge of `J6723` first.\n\nApply the unanimous (`3 of 3`) description and chapter `1:15` updates from `05_Analytics/tests/panels/hos-013-v02-upload-package/DECISION.md` to HOS 013 (`02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package/`), building on HOS PR `#1241` (parent `J6719`):\n\n1. **Description (`Descriptions/darwin_long_description_v03.txt` beside untouched `v01`/`v02`, or update PR `#1241` per Chief's merge note):**\n   - Replace Paragraph 1 with the exact opener from `DECISION.md` (130-char sentence 1 with all three neighbour phrases `charles darwin`, `evolution`, `natural selection` plus `Alfred Russel Wallace` and `June 1858` before the snippet cutoff; mystery preserved; verified against `FACT_NOTES_v02.md` rows #2, #9, #12, #20 and `GEMINI_FACT_CHECK.md`).\n   - Replace chapter `1:15` with `1:15 Darwin's unlabelled Galápagos finches` (preserving exact `cut_v02` timestamps `0:00, 1:15, 2:50, 4:33, 6:03, 7:27` and keeping all other chapter titles verbatim).\n   - Keep `Watch next:` (`VbPubYd6Fbs`, `ETynHpIYLeY`), comment question, 6 `Sources:` lines, `Image credits:`, honest AI/facts disclosure, and 3 hashtags verbatim from `v02`.\n2. **Manifest (`PACKAGE_MANIFEST.json`):**\n   - Point `descriptionFile` at the updated description file, preserve the Ben-approved title (`Evolution: The Letter That Forced Darwin to Publish`), 8 tags (`darwin_long_tags_v02.txt`), J6390 approved thumbnails (`A v02` launch `008d49fd...`, `C v02` T&C B `8a2f60ea...`), approved master (`hos_013_cut_v02.mp4` `64eaed39...`), and `2026-12-31T18:00:00.000Z` Private schedule.\n   - Remove the stale VO-only chapter timestamps sentence (`Chapters timed to hos_013_vo_v03a (0:00, 1:15, 2:51, 4:36, 6:06, 7:28).`) from `note` so only the `cut_v02` timestamps remain.\n3. **Validate & open/update HOS PR (do NOT merge, do NOT upload):**\n   - Run `00_Brand/Channel-Setup/tools/check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution`, `cd 07_Content-Ops && npm run lint:package -- --film 013`, and `npm run youtube:package -- --package ../02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package --video \"/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Master-Cut/cut_v02/hos_013_cut_v02.mp4\" --dry-run`. Paste all PASS outputs into `production-status.md` and the PR body.\n   - £0 spend, no YouTube upload, no Studio change, no `THUMB_LEDGER.json` edit yet (ledger row is logged when `J6719` actually arms the A v02 vs C v02 Test & Compare after Chief merges the HOS package PR and reopens `J6719`).\n\n\nChief (claude, 22 Dec 20:00Z): PASS on DECISION.md (OWB PR #2214, merged in the evening records PR; wait for it to reach main). Apply it on HOS PR #1241's branch: the new opener, chapter 1:15 and the manifest note, nothing else. Push to that PR with green checks. A worker who made neither J6719 nor J6732 compares the text with DECISION.md; when it matches, park for the Chief to merge #1241, and J6719 uploads. Evolution airs Thursday 31 December 18:00, so finish by 26 December.",
       "ref": "",
       "film": "013",
       "stage": "upload",
       "after": "J6723",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-22T18:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-22T18:12Z",
-      "result": "parked for Chief: precondition not met. OWB PR #2214 (J6723 HOS 013 DECISION.md, head 4f56705871, by macbook-2) is still OPEN at 2026-12-22T18:58Z with no reviews, no comments and no CI run (data-only), and no review job for it is in the queue. Needs an independent non-maker Chief PASS and merge of #2214, then reopen J6732. No HOS 013 file touched, no upload, no Studio change, GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T18:12Z",
@@ -247100,9 +247097,14 @@
           "at": "2026-12-22T18:55Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: precondition not met. OWB PR #2214 (J6723 HOS 013 DECISION.md, head 4f56705871, by macbook-2) is still OPEN at 2026-12-22T18:58Z with no reviews, no comments and no CI run (data-only), and no review job for it is in the queue. Needs an independent non-maker Chief PASS and merge of #2214, then reopen J6732. No HOS 013 file touched, no upload, no Studio change, GBP 0."
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "ruling recorded; reopened: Apply the agreed opener and chapter to the listing"
         }
       ],
-      "remaining_action": "Precondition failed: PR #2214 (J6723 DECISION.md) is open and unmerged",
+      "remaining_action": "Apply the agreed opener and chapter to the listing",
       "kind": "listing",
       "plain": "Update the Darwin film description opener and 1:15 chapter from the panel decision before upload",
       "rerouted_from": {
@@ -247128,7 +247130,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "due": "2026-12-26T12:00:00Z"
     },
     {
       "id": "J6733",
@@ -247627,13 +247630,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T18:47Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T18:47Z",
-      "result": "parked for Chief: J3670 condition MET. J6675 done by gemini (FIX, exact v02 repair scope: P1 cut 16.550-17.550s, P5 cut 75.100-76.300s, P6 hard-cut 106.250s + 30-50ms fade, P2-P4 untouched). HOS PR #1240 b70d959a OPEN, all checks pass, unmerged; HOS desk #7958577299. Recheck recorded on J3670 (last_recheck J6739). Chief run: merge HOS PR1240, then python3 scripts/jobs.py reopen J3670 --agent claude --reason 'J6675 FIX scope supplied (HOS PR1240); do v02 repairs + vo_check_py312 on all six parts; no new TTS, no VO PASS' --git",
+      "result": "J3670 reopened with the repair scope",
       "history": [
         {
           "at": "2026-12-22T18:47Z",
@@ -247659,6 +247662,11 @@
           "at": "2026-12-22T18:48Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J3670 condition MET. J6675 done by gemini (FIX, exact v02 repair scope: P1 cut 16.550-17.550s, P5 cut 75.100-76.300s, P6 hard-cut 106.250s + 30-50ms fade, P2-P4 untouched). HOS PR #1240 b70d959a OPEN, all checks pass, unmerged; HOS desk #7958577299. Recheck recorded on J3670 (last_recheck J6739). Chief run: merge HOS PR1240, then python3 scripts/jobs.py reopen J3670 --agent claude --reason 'J6675 FIX scope supplied (HOS PR1240); do v02 repairs + vo_check_py312 on all six parts; no new TTS, no VO PASS' --git"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "done: J3670 reopened with the repair scope"
         }
       ],
       "remaining_action": "Chief: merge HOS PR 1240 and reopen J3670",
@@ -247693,13 +247701,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-22T19:03Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T19:01Z",
-      "result": "parked for Chief: J6555 waiting condition PROVEN SATISFIED at 2026-12-22T19:08Z. Releasing a verified hold (jobs.py reopen J6555) is elected-Chief-only (scripts/jobs.py do_reopen; macbook-2 is a worker; J6600 precedent). Verified: (1) J6402 is done (codex, 2026-12-22T17:42Z, thread #7961295549) with clean completed 20-21 Dec Pacific read (0 s pre-change overlap: 252 total / 251 stranger impr, 1.2% overall / ~1.20% stranger CTR, 124 views, 35.3 h, 17:44 AVD 75.0%, search drill-down 1 view / 0 itemized terms) recorded in OWB PR #2178 (bc5bd573f0: CLEAN_READ.md, studio_clean_20-21.json belowBarAt48h=true; 19-20 Dec marked context_only) and WW2 PR #533 (4408a9ec13: LEARNINGS row 26). Elected Chief claude's 2026-12-21T21:45Z addendum on J6555/J6402 explicitly superseded J6590's earlier ruling requirement: arm J6555 once J6402 has recorded its clean 20-21 Dec PT read with Arm A = live C NO GUNS (IWM TR 1090, Lesson 8 reload), no further Chief ruling needed. (2) J6554 / WW2 PR #528 merged (cc7affd848, 21 Dec 19:43Z); NAS 08_Thumbs/J6554 files verified byte-identical SHA-256 vs RECIPES.json (D MADE OF WOOD IWM CH 7783 6741fd72..., E WOODEN WONDER NACA EL-2000-00246 67bbe908..., contact_168px.jpg, phone_preview.jpg; 168 px & Rule 13 passed in J6555 step 2). (3) Ben's 21 Dec go-ahead and original gates valid; 9YeKm3e2xto public with 186 lifetime views (22 Dec snapshot, >100 Rule 2 bar); 0 rows in THUMB_LEDGER.json; title untouched until J5436. Heads-up before merging OWB PR #2178 separately: CLEAN_READ.md line 22 has an absolute macOS user-home path to _desk/J6402. Chief action: run jobs.py reopen J6555 with evidence and close J6740. No code PR, GBP 0, all checkouts on main.",
+      "result": "J6555 reopened",
       "history": [
         {
           "at": "2026-12-22T19:01Z",
@@ -247730,6 +247738,11 @@
           "at": "2026-12-22T19:08Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: J6555 waiting condition PROVEN SATISFIED at 2026-12-22T19:08Z. Releasing a verified hold (jobs.py reopen J6555) is elected-Chief-only (scripts/jobs.py do_reopen; macbook-2 is a worker; J6600 precedent). Verified: (1) J6402 is done (codex, 2026-12-22T17:42Z, thread #7961295549) with clean completed 20-21 Dec Pacific read (0 s pre-change overlap: 252 total / 251 stranger impr, 1.2% overall / ~1.20% stranger CTR, 124 views, 35.3 h, 17:44 AVD 75.0%, search drill-down 1 view / 0 itemized terms) recorded in OWB PR #2178 (bc5bd573f0: CLEAN_READ.md, studio_clean_20-21.json belowBarAt48h=true; 19-20 Dec marked context_only) and WW2 PR #533 (4408a9ec13: LEARNINGS row 26). Elected Chief claude's 2026-12-21T21:45Z addendum on J6555/J6402 explicitly superseded J6590's earlier ruling requirement: arm J6555 once J6402 has recorded its clean 20-21 Dec PT read with Arm A = live C NO GUNS (IWM TR 1090, Lesson 8 reload), no further Chief ruling needed. (2) J6554 / WW2 PR #528 merged (cc7affd848, 21 Dec 19:43Z); NAS 08_Thumbs/J6554 files verified byte-identical SHA-256 vs RECIPES.json (D MADE OF WOOD IWM CH 7783 6741fd72..., E WOODEN WONDER NACA EL-2000-00246 67bbe908..., contact_168px.jpg, phone_preview.jpg; 168 px & Rule 13 passed in J6555 step 2). (3) Ben's 21 Dec go-ahead and original gates valid; 9YeKm3e2xto public with 186 lifetime views (22 Dec snapshot, >100 Rule 2 bar); 0 rows in THUMB_LEDGER.json; title untouched until J5436. Heads-up before merging OWB PR #2178 separately: CLEAN_READ.md line 22 has an absolute macOS user-home path to _desk/J6402. Chief action: run jobs.py reopen J6555 with evidence and close J6740. No code PR, GBP 0, all checkouts on main."
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "done: J6555 reopened"
         }
       ],
       "remaining_action": "Park J6740 for elected Chief to reopen J6555 (verified condition satisfied) and post studio thread report",
@@ -247761,13 +247774,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-22T19:09Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T19:01Z",
-      "result": "parked for Chief: J6736 waiting condition PROVEN SATISFIED at 2026-12-22T19:13Z (releasing a verified hold via jobs.py reopen is elected-Chief-only; gemini is a worker). Verified: (1) fresh blind 4-segment non-speech MP3 probe (sha256 5352f791bdcf701f) via read_file AudioOptions passed 4/4 exact order [high_tone_1800hz, low_tone_260hz, silence, white_noise], plus relay probe 18:21Z and chief_relay.py capabilities recorded; (2) routing warning: J6736 is kind=assembly (primary codex exec gpt-6.1-sol, which lacks audio_input despite codex app-server probe in capabilities.json), so after reopen Chief should pin J6736 to gemini via reroute --to gemini; (3) both NAS masters verified byte-identical (033 Uranus v05 1bb4a006..., 629.42s, Private scheduled 27 Dec 18:00Z; 029 Betelgeuse v03b 54e04d3b..., 542.23s, Private scheduled 30 Dec 18:00Z) and J6729 merged on main. Recorded --recheck J6741 on J6736; thread report posted (posted https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7964216252). Note for resumed run: Mini / has 7.3 GiB free, render on /Volumes/data (9.6 TiB free). Chief action: reopen J6736, reroute J6736 --to gemini, close J6741. GBP 0, no render or live change.",
+      "result": "J6736 reopened and sent to Gemini",
       "history": [
         {
           "at": "2026-12-22T19:01Z",
@@ -247808,6 +247821,11 @@
           "at": "2026-12-22T19:14Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J6736 waiting condition PROVEN SATISFIED at 2026-12-22T19:13Z (releasing a verified hold via jobs.py reopen is elected-Chief-only; gemini is a worker). Verified: (1) fresh blind 4-segment non-speech MP3 probe (sha256 5352f791bdcf701f) via read_file AudioOptions passed 4/4 exact order [high_tone_1800hz, low_tone_260hz, silence, white_noise], plus relay probe 18:21Z and chief_relay.py capabilities recorded; (2) routing warning: J6736 is kind=assembly (primary codex exec gpt-6.1-sol, which lacks audio_input despite codex app-server probe in capabilities.json), so after reopen Chief should pin J6736 to gemini via reroute --to gemini; (3) both NAS masters verified byte-identical (033 Uranus v05 1bb4a006..., 629.42s, Private scheduled 27 Dec 18:00Z; 029 Betelgeuse v03b 54e04d3b..., 542.23s, Private scheduled 30 Dec 18:00Z) and J6729 merged on main. Recorded --recheck J6741 on J6736; thread report posted (posted https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7964216252). Note for resumed run: Mini / has 7.3 GiB free, render on /Volumes/data (9.6 TiB free). Chief action: reopen J6736, reroute J6736 --to gemini, close J6741. GBP 0, no render or live change."
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "done: J6736 reopened and sent to Gemini"
         }
       ],
       "remaining_action": "Chief: reopen J6736, reroute to gemini, and close J6741",
@@ -248189,6 +248207,36 @@
       "kind": "assembly",
       "plain": "Puts the list of films being made on Ben's dashboard",
       "urgent": 1
+    },
+    {
+      "id": "J6751",
+      "title": "HOS vo_check: read spoken short-form numbers (two-forty = 240)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief ruling on J6690. In history-of-science vo_check.py, spoken short forms must count as the number they mean: two-forty = 240, two thirty-nine = 239, six-oh-two = 602, five twenty-nine = 529. Add tests, including ones that must still fail: a wrong number, a missing hundred that changes the meaning, and 'two forty' read as two separate numbers. No other check changes and no flag is waived. PR with green checks, park for the Chief. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T19:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Teach the voice checker how people say numbers",
+      "due": "2026-12-24T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Teaches the voice checker how people say numbers"
     }
   ],
   "focus": [
