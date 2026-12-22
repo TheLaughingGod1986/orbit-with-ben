@@ -1,5 +1,5 @@
 {
-  "next_id": 6670,
+  "next_id": 6671,
   "jobs": [
     {
       "id": "J0001",
@@ -617332,6 +617332,35 @@
       "kind": "assembly",
       "publish_key": "ww2@2edbc8e181",
       "mini_only": true
+    },
+    {
+      "id": "J6670",
+      "title": "WW2 021 Atlantic Wall: independent picture review of J6577 batch-1 archive stills",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Independent picture review of J6577 batch 1 (WW2 021 Atlantic Wall US federal PD stills). Reviewer must NOT be claudecode (claudecode made the batch-1 completion). Read ww2 PR #572 (MANIFEST.json, VISUAL_INSPECTION.md, SHA256SUMS.txt under 03_Picture/J6577). Files are in scratch /Volumes/MiniWork/scratch/ww2-021-archive_v01/us/ (21 active + 7 spares; sheets claudecode_sheet_a-e.jpg in the parent folder). Check each still and its recorded crop_box_xyxy: width at least 1280 px, 16:9 full bleed with no scan borders, Rule 13 (no Nazi insignia in the first 30 s: SC 320884, 26-G-2398, 26-G-2343; no bodies or gore anywhere), and that the Rule 5 federal authorship in each record matches its Commons source. Rule on two flagged items: SC 190592 replacing SC 275830 at B020 (needs an on-screen label change; spoken line unchanged), and spare 342-FH-3A18590 restricted for its swastika. Write a KEEP/FIX verdict in a review note (ww2 jobs/reviews/J6577/REVIEW.md PR). GBP 0, no media in git. J6579 maps both batches after this.\n",
+      "ref": "J6577",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-22T10:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T10:42Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 021 Atlantic Wall: independent picture review of J6577 batch-1 archive stills",
+      "kind": "review",
+      "plain": "Check the 28 harvested US archive stills for Atlantic Wall before mapping"
     }
   ],
   "focus": [
