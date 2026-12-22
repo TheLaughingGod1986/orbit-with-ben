@@ -1,5 +1,5 @@
 {
-  "next_id": 6699,
+  "next_id": 6700,
   "jobs": [
     {
       "id": "J0001",
@@ -620344,6 +620344,35 @@
       "remaining_action": "Verify both MacBook archive reader versions",
       "kind": "assembly",
       "plain": "Check both MacBook workers can read archived jobs"
+    },
+    {
+      "id": "J6699",
+      "title": "Chief: reconsider archive activation after MacBook verification",
+      "needs": "any",
+      "repo": "owb",
+      "body": "J6696 decision: NOT YET. PR 2202 merged as 99f33a35a8; board regression and nine queue-store tests passed. Review J6698 exact slot HEADs and fresh heartbeats, then complete ROLLOUT.md section 5: fresh safe-boundary checks, rehearsal against current records, dry-run eligible count, elected-Chief status, serialized apply only if all prerequisites pass, and post-apply checks. No activation authorized by the J6696 deferral itself. GBP 0; no Ben gate.",
+      "ref": "J6696",
+      "film": "",
+      "stage": "",
+      "after": "J6698",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T14:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T14:32Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief: reconsider archive activation after MacBook verification",
+      "kind": "chief",
+      "plain": "Decide when to turn on the job archive after both computers are checked"
     }
   ],
   "focus": [

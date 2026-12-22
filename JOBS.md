@@ -94,6 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6695 | mini | blocked | macbook-2 | – | HOS:136 vo · for claudecode · assembly · HOS 136: prepare isolated short-form number checker correction | J6690; J6688; HOS PR1239 a7bb08de |
 | J6696 | any | claimed | codex | 2026-12-22T16:29Z | chief · Chief: decide queue archive activation (J6694 rollout prep, PR #2202) | J6694 |
 | J6698 | macbook | open | – | – | assembly · Verify both MacBook archive reader versions | J6696 |
+| J6699 | any | open (after J6698) | – | – | chief · Chief: reconsider archive activation after MacBook verification | J6696 |
 
 Recently finished:
 
