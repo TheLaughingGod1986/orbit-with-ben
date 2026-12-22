@@ -322068,21 +322068,25 @@
           "at": "2026-12-22T07:19Z",
           "by": "relay",
           "what": "condition verification queued: J6643"
+        },
+        {
+          "at": "2026-12-22T07:25Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-22T13:30:00Z"
         }
       ],
-      "remaining_action": "Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
+      "remaining_action": "Recheck floating dry docks vidIQ demand on a vidIQ-capable worker (when vidIQ credit allows) before script lock or VO",
       "due": "2026-12-14T18:00:00Z",
       "kind": "review",
       "plain": "Run Claude's viewer test on WW2 film 007 opening, confirm vidIQ keyword demand, lock topic and script, and queue voice-over for after 30 Nov reset.",
       "cloud_only": true,
       "hold": {
         "type": "input",
-        "condition": "UNVERIFIED 19 Dec 07:19Z (J6400, claudecode on Mini): still no vidIQ tool on the Mini (claude mcp list: no MCP servers; ~/.codex/config.toml and ~/.gemini/settings.json have no vidIQ/MCP entry; none in this Claude session), so the exact-phrase demand re-read could not run; Data API cannot proxy estimatedMonthlySearch. Last proven reading stays J5412 (10 Dec, PR #1868): floating dry dock, floating dry dock ww2 and ulithi each <750 estimated monthly searches, below the 10000 requirement; markets unknown. Needs a vidIQ-capable worker (J5412 was Codex). Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.",
-        "check_at": "2026-12-22T08:19:50+00:00",
-        "last_recheck": "J6400",
-        "checked_at": "2026-12-19T07:19:31+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6643"
+        "condition": "UNVERIFIED 22 Dec 07:25Z (J6643, macbook-2): no vidIQ MCP/CLI tool on the MacBook (claude mcp list: none; Codex MCP list has no vidIQ server; Gemini MCP configs absent; none in this session), so the exact-phrase demand re-read could not run; Data API cannot proxy estimatedMonthlySearch or topMarkets. Checked git/analytics: no newer vidIQ read for WW2:007 since J5412 (10 Dec, PR #1868: floating dry dock, floating dry dock ww2 and ulithi each <750/mo, markets none; fails both the 10000/mo rule and Ben's 21 Dec 5/6 near-score floor of 5000-10000/mo plus Anglosphere audience check). Chief's 20 Dec search record (ww2 05_Analytics/search_research/2026-12-20.md, J6542) and video_overrides.json also note only 88 vidIQ credits left until the 30 Dec reset and hold 007 demand re-read until vidIQ credit allows. Needs a vidIQ-capable worker (Claude cloud or vidIQ-enabled Codex). Keep WW2 007 undated and production held. All original claims fixes (J3480), Rule-6 viewer review and script-lock gates remain.",
+        "check_at": "2026-12-22T13:30:00Z",
+        "last_recheck": "J6643",
+        "checked_at": "2026-12-22T07:25:10+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
