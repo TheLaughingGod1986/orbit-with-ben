@@ -237716,9 +237716,14 @@
           "at": "2026-12-22T17:27Z",
           "by": "relay",
           "what": "condition verification queued: J6712"
+        },
+        {
+          "at": "2026-12-22T17:31Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-22T23:45:00Z"
         }
       ],
-      "remaining_action": "Await J6649 v02 push to ww2 PR #564, independent Gemini re-QA J6668 pass, and Chief merge of PR #564",
+      "remaining_action": "Await Chief review of J6668 (PR #576) + PR #564 head 0d55c5cf, conflict resolution/CI, and merge of ww2 PR #564",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first full cut of the Ghost Army film",
@@ -237742,12 +237747,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J6649 cut v02 (commit 0d55c5cf, NAS SHA-256 47cf6dac) awaits Claude Code push to ww2 PR #564 (still OPEN at 6fb25be5), independent Gemini full-cut re-QA J6668 (open, unclaimed) must pass cut v02, and Chief must merge PR #564",
-        "check_at": "2026-12-22T18:27:05+00:00",
-        "last_recheck": "J6674",
-        "checked_at": "2026-12-22T11:17:30+00:00",
-        "checked_by": "macbook-2",
-        "recheck_task": "J6712"
+        "condition": "PART MET (J6712, 22 Dec 17:30Z): commit 0d55c5cf pushed to ww2 PR #564 (J6709) and independent Gemini full-cut re-QA J6668 done (ww2 PR #576, qualified clearance recommendation, CI green). UNMET: ww2 PR #564 is OPEN and CONFLICTING with main (no CI checks), PR #576 is OPEN, J6649 stays blocked (next check 23:30Z), and Chief has not reviewed J6668 + exact head 0d55c5cf, resolved/ruled on the PR #564 conflict (and 3 /Users/ paths), or merged PR #564",
+        "check_at": "2026-12-22T23:45:00Z",
+        "last_recheck": "J6712",
+        "checked_at": "2026-12-22T17:31:21+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
