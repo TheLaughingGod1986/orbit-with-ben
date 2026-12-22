@@ -245944,7 +245944,7 @@
     {
       "id": "J6723",
       "title": "Packaging panel decision: HOS Darwin upload package",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "hos",
       "body": "**Packaging panel decision: HOS Darwin v02 upload package; new description review, approved title and J6390 thumbnails retained.** Read the three critiques in `05_Analytics/tests/panels/hos-013-v02-upload-package/` (codex.md, gemini.md, cursor.md). If one is missing after 24 h, decide with what's there.\nWeigh them; where two or more agree, act on it. Write `DECISION.md` in the same folder:\n- keep / change: each change with its exact new text;\n- for the thumbnail, either 'keep' or the best alternative to build as Test & Compare B (a `thumb` job for Codex, logged in THUMB_LEDGER.json).\nPost a 3-line summary on #99 and queue any build or Studio job it needs. The Chief's PASS stands on DECISION.md.\nParent J6719, HOS PR #1241. Panel CLI failed validation before saving jobs; same rubric queued with required film and stage. Preserve Ben-approved title and J6390 thumbnails. No upload until decision.",
       "ref": "",
@@ -245964,10 +245964,23 @@
           "at": "2026-12-22T17:53Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-22T17:55Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-22T19:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Decide whether the Darwin listing is ready to upload",
-      "kind": "review"
+      "kind": "review",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
