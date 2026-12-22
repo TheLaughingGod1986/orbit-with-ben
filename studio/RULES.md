@@ -44,7 +44,7 @@ Lessons 3, 4 and 6 are the studio's and stay in `AGENTS.md`.
 
 1. **Neighbour → Search-led topic method (effective for topics locked from 1 Jan 2027 · Ben, 20 Nov 2026 · `J3222`).** Ben, 20 Nov 2026 (recorded by Claude, 20 Nov 11:21Z): *"It sounds like a very strong, sensible idea. I think we should go ahead and implement this from after the test in December. ... starting from January, have this new method of researching films, find if they fit in the Anglosphere, the demands on the field, if they're adult films, and if they've got high view rates."* Effective for topics locked from **1 Jan 2027**, the 8-step search-led topic method (`STUDIO_PLAYBOOK.md` §2, `05_Analytics/LEARNINGS.md` rule 37) **replaces** the 1 Oct 2026 neighbour pass (≥3 ≈1M+ videos) as the blocking gate: (1) weekly demand (~50 space subjects via vidIQ, signed-out US YouTube autocomplete, Google Trends; keep 10k–150k/mo at competition ≤45); (2) value (Anglosphere US/UK/CA/AU top markets, adult intent — no kids/made-for-kids, evergreen, 10–20 min + series, vidIQ RPM proxy); (3) signed-out top-10 results-page gap (count old 3+ yr, weak, off-target or small-channel results); (4) small-channel proof (vidIQ outliers, last 12 mo, <50k subs, ≥5× usual views; none = no real opening); (5) package first (query words + one hook; score 3 titles and 2 thumb ideas vs outliers before any script); (6) 3–4 clusters of 5–10 films chained by playlists/end screens, Shorts → long; (7) Shorts as tests (fed Short with high stayed-to-watch); (8) monthly own search terms in YouTube Analytics (double down on growing clusters, drop after ~3 films below bar). The neighbour list (≥3 ≈1M+ education/space videos; subject words in title/desc/tags, never channel names; 1 Oct 2026) becomes a **tie-breaker only**. December's three format tests (readouts 22/26/30 Dec) and Rule 34's pause stay unchanged: those tests decide format, and this method decides topics.
 2. **Edit (v03b):** cards wait for the VO sentence, 0.5–0.8 s breath, ~0.4 s xfade; never clip a line; picture+music past last word, hold 2–3 s, then fade; music full runtime, and it's the film's own (lesson 7); fill 16:9 (feathered blur OK); upscale ≤~2.35×; mix ~−14 LUFS; check repeated/stumbled VO before delivery.
-5. **Shorts feed (5 Oct):**
+5. **Shorts feed (5 Oct):** *(Shorts are paused on YouTube since 22 Dec 2026 and go to social only, `AGENTS.md`, Locked weekly targets. How a Short is made does not change.)*
    - Judge a Short by its day-1 Shorts-feed share (50% or more means fed), not by % viewed under ~50 views.
    - Stop a topic after 2 not-fed Shorts in a row, and run at most 6 in a row on one topic; then give it a 2-week break.
    - Every Short gets its own open, with frame 0 showing the titled subject and no opening background reused from the last 10 Shorts.
@@ -313,7 +313,7 @@ These add to the Never list in `AGENTS.md`. They remove nothing from it.
   - Use any voice other than Ben Orbit Narrator.
 - **Social:**
   - Post any way other than the Buffer mirror (`STUDIO_PLAYBOOK.md` §12).
-  - Schedule a Buffer post for any time other than the YouTube go-public time.
+  - Schedule a Buffer post for any time other than the YouTube go-public time, or, for a social-only Short, its time in `SOCIAL_ONLY.json`.
   - TikTok: connect, upload or retry while it's paused.
 
 

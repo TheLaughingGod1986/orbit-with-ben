@@ -119,6 +119,7 @@ export function profileFiles(profile: BufferProfile, repoRoot: string) {
     ledger: path.join(dir, "BUFFER_POSTS.json"),
     uploads: path.join(dir, "UPLOADS.json"),
     plans: path.join(dir, "buffer-plans"),
+    socialOnly: path.join(dir, "SOCIAL_ONLY.json"),
   };
 }
 

@@ -15,6 +15,7 @@ import { checkChannelsFile, firstClipHold, getProfile, ownedByOtherProfile, prof
 import { createFileBufferStore } from "@/lib/publishing/buffer-store";
 import { checkMediaUrl } from "@/lib/publishing/media-host";
 import { createR2Host, r2Config } from "@/lib/publishing/media-host-r2";
+import { loadSocialOnly, withSocialTime } from "@/lib/publishing/social-only";
 import { findMedia, loadRegistry, scanProjectRecords, validateShortSource } from "@/lib/publishing/media-finder";
 import type { MirrorDeps } from "@/lib/publishing/buffer-runner";
 import {
@@ -101,11 +102,12 @@ export function createMirrorDeps(opts: { channelIds?: ChannelIds; ledgerFile?: s
   // removed on 29 Oct). Without the R2_* keys nothing can be hosted and the mirror stops with an error naming them.
   const r2 = r2Config();
   const r2Host = r2 ? createR2Host(r2) : null;
+  const socialOnly = () => loadSocialOnly(files.socialOnly);
   return {
     youtubeChannelId: profile.youtubeChannelId,
     youtubeToken: profile.id === "owb" ? getYouTubeAccessToken : () => getChannelAccessToken(profile.youtubeTokenEnv, profile.youtubeChannelId),
     fetchVideos: async (token, ids) => {
-      const videos = await fetchYouTubeVideos(token, ids);
+      const videos = new Map([...(await fetchYouTubeVideos(token, ids))].map(([id, v]) => [id, withSocialTime(v, socialOnly())]));
       const registry = loadRegistry(files.uploads);
       for (const [id, video] of videos) {
         // Immediately after upload, the live read can be missing tags. Only use
@@ -114,7 +116,12 @@ export function createMirrorDeps(opts: { channelIds?: ChannelIds; ledgerFile?: s
       }
       return videos;
     },
-    listScheduled: (token, now) => scheduledWithRegistry(token, now, Object.keys(loadRegistry(files.uploads).videos)),
+    listScheduled: (token, now) => {
+      const list = socialOnly();
+      const ids = [...new Set([...Object.keys(loadRegistry(files.uploads).videos), ...Object.keys(list)])];
+      return scheduledWithRegistry(token, now, ids, listScheduledUploads, async (tok, some) =>
+        new Map([...(await fetchYouTubeVideos(tok, some))].map(([id, v]) => [id, withSocialTime(v, list)])));
+    },
     listRecentlyPublic: (token, now) => listRecentlyPublic(token, now),
     client: key ? routeFacebookReels(createBufferApiClient(key), metaClient(profile)) : null,
     facebookReels: profile.facebookReels,
