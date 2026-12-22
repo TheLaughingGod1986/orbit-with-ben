@@ -605063,9 +605063,14 @@
           "at": "2026-12-22T02:49Z",
           "by": "codex",
           "what": "step 1 of 4 done: Resumed clean checkpoint 75b9f53 and handoff v17: 203 shots, 56.85 percent planned archive, no over-cap stills. Restored prior completed step after startup reset. Re-rendering archive motion is next."
+        },
+        {
+          "at": "2026-12-22T02:54Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Checkpoint 0881c8a: 119 source-bound float-motion archive renders running detached on NAS scratch. First two decoded clips pass polish_gate with jitter enabled. Full render and full-film gates unfinished. Handoff v18 records session, log, done file and resumption checks."
         }
       ],
-      "remaining_action": "Replacing jittery archive camera moves in the Liberty Ships first cut",
+      "remaining_action": "Rendering smoother archive camera moves before assembling the Liberty Ships first cut",
       "due": "2027-01-02T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
@@ -605075,7 +605080,7 @@
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-22T02:49Z",
+        "at": "2026-12-22T02:54Z",
         "by": "codex",
         "plan": [
           "Verify narration and allocate picture",
@@ -605083,7 +605088,7 @@
           "Mix captions and run checks",
           "Deliver for QA"
         ],
-        "note": "Resumed clean checkpoint 75b9f53 and handoff v17: 203 shots, 56.85 percent planned archive, no over-cap stills. Restored"
+        "note": "Checkpoint 0881c8a: 119 source-bound float-motion archive renders running detached on NAS scratch. First two decoded cli"
       }
     },
     {
