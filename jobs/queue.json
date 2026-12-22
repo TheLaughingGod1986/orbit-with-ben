@@ -247213,13 +247213,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T19:22Z",
-      "eta": "2026-12-22T21:22Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T18:23Z",
-      "result": "",
+      "result": "Resolved 033 thumbs orphan-review under existing J2900 approval and Claude ruling 7962990401. PR 2221 merged (7522d2988b), exact-head CI run 51148948518 SUCCESS; privacy and identity checks passed. T033 stays A vs B; no live change or other hold release. Review: jobs/reviews/J6734/REVIEW.md.",
       "history": [
         {
           "at": "2026-12-22T18:23Z",
@@ -247250,6 +247250,11 @@
           "at": "2026-12-22T19:31Z",
           "by": "codex",
           "what": "step 3 of 3 done: PR 2221 merged as 7522d2988b after exact-head Rules check 51148948518 SUCCESS, 13 privacy tests and role-identity verification. Thumbs restored done; all other stages and holds preserved."
+        },
+        {
+          "at": "2026-12-22T19:31Z",
+          "by": "codex",
+          "what": "done: Resolved 033 thumbs orphan-review under existing J2900 approval and Claude ruling 7962990401. PR 2221 merged (7522d2988b), exact-head CI run 51148948518 SUCCESS; privacy and identity checks passed. T033 stays A vs B; no live change or other hold release. Review: jobs/reviews/J6734/REVIEW.md."
         }
       ],
       "remaining_action": "Recording the completed Uranus thumbnail handoff",
@@ -247274,7 +247279,8 @@
       },
       "taskKeys": [
         "OWB:033"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2221"
     },
     {
       "id": "J6735",
