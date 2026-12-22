@@ -80,10 +80,35 @@ def now():
     return studio.now()
 
 
-def load(path: pathlib.Path = QUEUE) -> dict:
-    if path.exists():
-        return json.loads(path.read_text())
-    return {"next_id": 1, "jobs": []}
+import queue_archive  # noqa: E402
+
+_ARCHIVED: dict[str, dict[str, str]] = {}   # queue path -> {archived id: its archived line}, from the last load()
+
+
+def load(path: pathlib.Path = QUEUE, archive: bool = True) -> dict:
+    """The queue, with old closed jobs merged back in from jobs/archive/ (J6667); a live copy wins over an archived one."""
+    data = json.loads(path.read_text()) if path.exists() else {"next_id": 1, "jobs": []}
+    if archive:
+        lines = queue_archive.load(path)
+        _ARCHIVED[str(path)] = lines
+        live = {j["id"] for j in data["jobs"]}
+        old = [json.loads(ln) for jid, ln in lines.items() if jid not in live]
+        if old:
+            data["jobs"] = sorted(old + data["jobs"], key=lambda j: _id_key(j["id"]))
+    return data
+
+
+def _id_key(jid: str):
+    m = re.match(r"J(\d+)(.*)", jid)
+    return (int(m.group(1)), m.group(2)) if m else (10 ** 9, jid)
+
+
+def live_jobs(data: dict, path: pathlib.Path = QUEUE) -> list[dict]:
+    """The jobs save() writes to the live file: all but those unchanged from their archived copy."""
+    lines = _ARCHIVED.get(str(path))
+    if lines is None:
+        lines = queue_archive.load(path)
+    return [j for j in data["jobs"] if j["id"] not in lines or queue_archive.line(j) != lines[j["id"]]]
 
 
 # The queue is public and every write goes straight to main with no review, so a worker's result line is the one
@@ -120,7 +145,30 @@ def scrub(text: str) -> str:
 
 def save(data: dict, path: pathlib.Path = QUEUE) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    data = {**data, "jobs": live_jobs(data, path)}
     path.write_text(scrub(json.dumps(data, indent=2, ensure_ascii=False)) + "\n")
+
+
+def archive_old(path: pathlib.Path = QUEUE, at: dt.datetime | None = None, days: int = queue_archive.AGE_DAYS,
+                dry: bool = False) -> dict:
+    """Move closed jobs untouched for `days` (and named by no live job) into jobs/archive/queue_YYYY-MM.json.
+    Archive first, live queue second, so an interruption leaves a job in both places, never in neither."""
+    at = at or now()
+    data = load(path)
+    lines = _ARCHIVED[str(path)]
+    moving = [j for j in queue_archive.eligible(data, at, days) if j["id"] not in lines]
+    by_month: dict[str, list[str]] = {}
+    for j in moving:
+        by_month.setdefault(queue_archive.last_change(j)[:7], []).append(queue_archive.line(scrub_job(j)))
+    if not dry:
+        for month, new in sorted(by_month.items()):
+            queue_archive.append(queue_archive.archive_dir(path) / f"queue_{month}.json", new)
+        save(load(path), path)
+    return {"moved": len(moving), "months": {m: len(v) for m, v in sorted(by_month.items())}}
+
+
+def scrub_job(job: dict) -> dict:
+    return json.loads(scrub(json.dumps(job, ensure_ascii=False)))
 
 
 def find(data: dict, jid: str) -> dict | None:
@@ -1662,6 +1710,10 @@ def main(argv=None) -> int:
     ur.add_argument("--by", default="claude")
     lst = sub.add_parser("list")
     lst.add_argument("--all", action="store_true")
+    arc = sub.add_parser("archive", help="move closed jobs untouched for --days (default 21) and named by no live job "
+                         "into jobs/archive/queue_YYYY-MM.json (J6667); safe to rerun after an interruption")
+    arc.add_argument("--days", type=int, default=queue_archive.AGE_DAYS)
+    arc.add_argument("--dry-run", action="store_true")
     for p in sub.choices.values():
         p.add_argument("--git", action="store_true")
     args = ap.parse_args(argv)
@@ -1674,6 +1726,25 @@ def main(argv=None) -> int:
     at = now()
     heartbeat(getattr(args, "agent", ""))
 
+    if args.cmd == "archive":
+        if args.days < queue_archive.AGE_DAYS:
+            ap.error(f"--days must be at least {queue_archive.AGE_DAYS}")
+        if args.git and not args.dry_run:
+            def write():
+                res = archive_old(QUEUE, at, args.days)
+                write.res = res
+                if not res["moved"]:
+                    return res, None, []
+                paths = [QUEUE] + [queue_archive.archive_dir(QUEUE) / f"queue_{m}.json" for m in res["months"]]
+                return res, None, paths
+            res, err = studio.git_transaction(write, f"jobs: archive {at:%Y-%m-%d} by {getattr(args, 'agent', '') or 'relay'}", 3)
+            if err:
+                print(f"jobs: {err}", file=sys.stderr)
+                return 1
+        else:
+            res = archive_old(QUEUE, at, args.days, dry=args.dry_run)
+        print(json.dumps(res))
+        return 0
     if args.cmd == "list":
         data = load()
         for j in data["jobs"]:
