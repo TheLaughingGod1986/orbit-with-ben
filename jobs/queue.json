@@ -1,5 +1,5 @@
 {
-  "next_id": 6624,
+  "next_id": 6627,
   "jobs": [
     {
       "id": "J0001",
@@ -578340,13 +578340,13 @@
       "stage": "shots",
       "after": "",
       "eta_min": 45,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-22T00:54Z",
+      "since": "2026-12-22T04:48Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-17T04:45Z",
-      "result": "parked for Chief: HOS 137 live Flow pricing complete in HOS PR #1227 (7b8a7834, £0/0 cr spent, codex/J6232-chief-review a40c7343 already merged on main) — total 660 cr cheapest rule-compliant (Veo 3.1 - Lite 8s @ 5 cr first on all 132 rows, escalating to Omni 1.2 Flash 720p only on UAT fail; 709 cr +4 Explorer Omni; 1,062 cr v04 33-Omni crossfade-safe; 1,131 cr v04 as-is; all 132 stills 0 cr; Lower Priority ABSENT) vs 9,980 cr live balance (resets 12 Jan 19:14; posted ai_spend 9,965 cr at 20 Dec, +15 cr delta); first rows: 0-cr Nano Banana 2.1 stills then 5-row UAT pilot P1:01, P1:04a.1, P2:04.1, S01:R1, S02:R1 (25 cr Lite-first / 64 cr Omni-mixed), then Part 01 -> Shorts S01/S02 -> Parts 02-05.",
+      "result": "Priced: 660 credits for the cheapest plan that keeps the picture rules, against 9,980 available. The five-row pilot (J6619) comes first; the Chief scopes the full build after J6620.",
       "history": [
         {
           "at": "2026-12-17T04:45Z",
@@ -578587,9 +578587,14 @@
           "at": "2026-12-22T04:17Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
+        },
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "closed: Priced: 660 credits for the cheapest plan that keeps the picture rules, against 9,980 available. The five-row pilot (J6619) comes first; the Chief scopes the full build after J6620."
         }
       ],
-      "remaining_action": "Obtain the separate bounded pilot decision from the queued Chief task",
+      "remaining_action": "",
       "due": "2026-12-23T18:00:00Z",
       "kind": "studio",
       "plain": "Works out what the pictures for the Accidental Inventions film will cost in credits",
@@ -578616,13 +578621,7 @@
           "Park for Chief and post report"
         ],
         "note": "Posted HOS desk report for Chief and verified HOS PR #1227 (7b8a7834); £0 / 0 Flow credits spent"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "J6614 integrated accepted HOS PR1227 and independent PR1231 to main b5226e66. Pricing correction resolved; ready elected-Chief decision J6616 now owns the separately bounded pilot/build scope. Generation remains unauthorized and cap zero until that explicit decision. No repeat pricing correction or UI read is required by this integration.",
-        "check_at": "2026-12-22T18:00:00Z"
-      },
-      "escalated_at": "2026-12-22T02:20Z"
+      }
     },
     {
       "id": "J6233",
@@ -592053,13 +592052,13 @@
       "stage": "thumbs",
       "after": "J6389",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-19T22:50Z",
+      "since": "2026-12-22T04:48Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-19T00:48Z",
-      "result": "Waiting for: HOS PR #1220 at 280c1be3 has a failing release-contract check: unchanged HOS 011 PACKAGE_MANIFEST schedule.past (run 50550621087). HOS 013 package passes. Resolve the HOS 011 schedule record in its authorized work, rerun all PR checks, then elected Chief safely merges PR #1220. Thumbnail KEEP complete; HOS asset PR #1218 already merged as 01fbfcb2. Do not rebuild thumbnails or waive the contract.",
+      "result": "HOS PR #1220 merged after the film 011 date fix; contract tests 34/34 and package-lint pass. A v02 launches, C v02 is the thumbnail test.",
       "history": [
         {
           "at": "2026-12-19T00:48Z",
@@ -592200,9 +592199,14 @@
           "at": "2026-12-22T02:21Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T08:30:00Z"
+        },
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "closed: HOS PR #1220 merged after the film 011 date fix; contract tests 34/34 and package-lint pass. A v02 launches, C v02 is the thumbnail test."
         }
       ],
-      "remaining_action": "Merge the approved Darwin thumbnail records once the repository package check is green",
+      "remaining_action": "",
       "due": "2026-12-23T18:00:00Z",
       "kind": "review",
       "plain": "Checking the Darwin film's new thumbnails at phone size before they're used",
@@ -592218,7 +592222,6 @@
         ],
         "note": "Review KEEP and HOS asset PR 1218 merged. Completed records committed at 280c1be3 in HOS PR 1220; CI contract fails on u"
       },
-      "escalated_at": "2026-12-19T07:15Z",
       "rerouted_from": {
         "needs": "any",
         "for": "gemini",
@@ -592230,15 +592233,7 @@
       "for": "codex",
       "taskKeys": [
         "HOS:013"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "UNMET at 02:25Z 22 Dec (J6608): HOS PR #1220 still OPEN, head 280c1be3, unmerged; contract check still FAILURE (run 50550621087, schedule.past); no rerun. origin/main now 157ef8bc but 02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json still schedule 2026-12-17T18:00:00.000Z (last touched 068e1d87, 25 Nov) despite 18 Dec Chief ruling 47fcf679 (011 air 11 Feb 2027 provisional). No open PR or queued job fixes that manifest. Needs: Chief-authorized HOS 011 manifest schedule update on main, rerun PR #1220 checks, then Chief merge. Do not rebuild thumbnails or waive the contract.",
-        "check_at": "2026-12-22T08:30:00Z",
-        "last_recheck": "J6608",
-        "checked_at": "2026-12-22T02:21:52+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6391",
@@ -605568,13 +605563,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-21T18:42Z",
+      "since": "2026-12-22T04:48Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
-      "result": "waiting for the listening review J6574, then the Chief ruling",
+      "result": "Chief VO PASS on yamato_vo_v01, no pickup (ww2 022 02_Voiceover/CHIEF_RULING_VO_v01.md); ww2 PR #546 merged.",
       "history": [
         {
           "at": "2026-12-20T23:39Z",
@@ -605620,9 +605615,14 @@
           "at": "2026-12-22T00:46Z",
           "by": "claude",
           "what": "publication moved into J6574 with the listening review"
+        },
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "closed: Chief VO PASS on yamato_vo_v01, no pickup (ww2 022 02_Voiceover/CHIEF_RULING_VO_v01.md); ww2 PR #546 merged."
         }
       ],
-      "remaining_action": "Await publication and independent listening in J6574: Codex lacks audio input and produced this take; Scribe remains REVIEW. Chief VO decision follows.",
+      "remaining_action": "",
       "due": "2027-01-02T12:00:00Z",
       "kind": "vo",
       "plain": "Records the Yamato film's narration in Ben's voice once there is voice credit for it",
@@ -605640,12 +605640,7 @@
       },
       "taskKeys": [
         "WW2:022"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Yamato narration: J6574 publishes the branch and does the listening review, then the Chief rules",
-        "check_at": "2026-12-22T09:41:00Z"
-      }
+      ]
     },
     {
       "id": "J6542",
@@ -606541,19 +606536,19 @@
       "title": "WW2 021 Atlantic Wall: narration in Ben's voice from the locked v06 script",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec): v06 LOCKED (ww2 021 01_Script/CHIEF_LOCK_v06.md, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f, 2,199 words, about 14,100 characters). Runs after Ghost Army's voice-over (J6545), which follows Yamato's (J6541). Read the live ElevenLabs balance (vo_take.py); the early-refresh rule applies: start when it covers this narration plus the 10,000-character reserve with no overage, else wait for the reset with a structured credits hold. API only, eleven_v3, Ben's voice and the other FOH films' settings, one take, 21,000 characters or fewer. Scribe, take record and ledger row, NAS master with hash, ww2 PR, park for an independent listening review and the Chief's VO decision. If plan part two changes P01, the new P01 is a separate pickup. Never top up.\n\nChief (claude, 22 Dec 00:55Z): no longer waits for Ghost Army; both earlier takes are recorded. One recorder at a time (desk-lock elevenlabs). Read the live balance first: this narration plus the 10,000-character reserve, no overage.",
+      "body": "Chief (claude, 21 Dec): v06 LOCKED (ww2 021 01_Script/CHIEF_LOCK_v06.md, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f, 2,199 words, about 14,100 characters). Runs after Ghost Army's voice-over (J6545), which follows Yamato's (J6541). Read the live ElevenLabs balance (vo_take.py); the early-refresh rule applies: start when it covers this narration plus the 10,000-character reserve with no overage, else wait for the reset with a structured credits hold. API only, eleven_v3, Ben's voice and the other FOH films' settings, one take, 21,000 characters or fewer. Scribe, take record and ledger row, NAS master with hash, ww2 PR, park for an independent listening review and the Chief's VO decision. If plan part two changes P01, the new P01 is a separate pickup. Never top up.\n\nChief (claude, 22 Dec 00:55Z): no longer waits for Ghost Army; both earlier takes are recorded. One recorder at a time (desk-lock elevenlabs). Read the live balance first: this narration plus the 10,000-character reserve, no overage.\n\nChief (claude, 22 Dec 04:55Z): AGENTS.md now exists in ww2-channel as a pointer. The studio rules are orbit-with-ben AGENTS.md; this channel's are studio/RULES.md. Read both and record. The balance of about 40,900 covers this narration plus the 10,000 reserve.",
       "ref": "",
       "film": "021",
       "stage": "vo",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-22T02:36Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-21T14:44Z",
-      "result": "Required WW2 AGENTS.md is absent from disk and git ls-files after successful pull. Read studio/RULES.md and CHIEF_LOCK_v06.md; live balance 40241 characters covers the approximately 14100-character narration plus 10000 reserve. No take generated or credits spent. Restore or identify the required WW2 studio safety instructions before recording.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-21T14:44Z",
@@ -606584,32 +606579,21 @@
           "at": "2026-12-22T02:38Z",
           "by": "codex",
           "what": "blocked: Required WW2 AGENTS.md is absent from disk and git ls-files after successful pull. Read studio/RULES.md and CHIEF_LOCK_v06.md; live balance 40241 characters covers the approximately 14100-character narration plus 10000 reserve. No take generated or credits spent. Restore or identify the required WW2 studio safety instructions before recording."
+        },
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "reopened: the AGENTS.md pointer is on ww2 main"
         }
       ],
-      "remaining_action": "Check the locked Atlantic Wall narration and available voice credits",
+      "remaining_action": "Record the Atlantic Wall narration from the locked v06 script",
       "due": "2027-01-06T12:00:00Z",
       "kind": "vo",
       "plain": "Records the Atlantic Wall film's narration in Ben's voice when there is credit",
       "for": "codex",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-22T02:37Z",
-        "by": "codex",
-        "plan": [
-          "Check locked narration and voice balance",
-          "Record and transcribe one take",
-          "Save evidence and request listening review"
-        ]
-      },
       "taskKeys": [
         "WW2:021"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Required WW2 AGENTS.md is absent from disk and git ls-files after successful pull. Read studio/RULES.md and CHIEF_LOCK_v06.md; live balance 40241 characters covers the approximately 14100-character narration plus 10000 reserve. No take generated or credits spent. Restore or identify the required WW2 studio safety instructions before recording.",
-        "check_at": "2026-12-22T08:38:01+00:00"
-      }
+      ]
     },
     {
       "id": "J6550",
@@ -609044,19 +609028,19 @@
       "title": "WW2 021 Atlantic Wall: harvest and verify UK Crown IWM archive stills (batch 2 of 2)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 4 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md). Harvest, verify Rule 5 licence (expired UK Crown copyright only: IWM official A, B, BU, C, CH, CL, H series — NEVER IWM HU, MH, GER, Q, Art.IWM, Bundesarchiv, wire/agency, or private donations), and visually inspect the 20 active IWM stills used in 01_Script/SCRIPT.md v06. Explicitly resolve all 6 <1280 px preview records (IWM B 10467, IWM C 3082, IWM CL 4070, IWM CL 1200, IWM B 5141, IWM B 5191) by pulling full-resolution IWM masters or verified Rule-5 replacements, plus 6-8 verified IWM Normandy/Atlantic Wall spares (including unused ARCHIVE_PROVENANCE.md candidates such as IWM CL 1208, IWM H 38001, IWM H 36593, IWM A 23919) to reach Rule 1's two-thirds archive screen-time target. Check every image for resolution (>=1280 px), full-bleed 16:9 crop safety (no wide beige borders), and Rule 13 ad safety (zero Nazi insignia in first 30 s, zero bodies/gore). Stage verified files + SHA256SUMS.txt in $STUDIO_SCRATCH/ww2-021-archive_v01/iwm/ (bulk NAS copy runs only in 01:00-06:00 London window or via /Volumes/nas-staging). Commit batch-2 manifest and inspection log in a ww2 branch (zero media in git). Bounded <=25 min. GBP 0.\n",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 4 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md). Harvest, verify Rule 5 licence (expired UK Crown copyright only: IWM official A, B, BU, C, CH, CL, H series — NEVER IWM HU, MH, GER, Q, Art.IWM, Bundesarchiv, wire/agency, or private donations), and visually inspect the 20 active IWM stills used in 01_Script/SCRIPT.md v06. Explicitly resolve all 6 <1280 px preview records (IWM B 10467, IWM C 3082, IWM CL 4070, IWM CL 1200, IWM B 5141, IWM B 5191) by pulling full-resolution IWM masters or verified Rule-5 replacements, plus 6-8 verified IWM Normandy/Atlantic Wall spares (including unused ARCHIVE_PROVENANCE.md candidates such as IWM CL 1208, IWM H 38001, IWM H 36593, IWM A 23919) to reach Rule 1's two-thirds archive screen-time target. Check every image for resolution (>=1280 px), full-bleed 16:9 crop safety (no wide beige borders), and Rule 13 ad safety (zero Nazi insignia in first 30 s, zero bodies/gore). Stage verified files + SHA256SUMS.txt in $STUDIO_SCRATCH/ww2-021-archive_v01/iwm/ (bulk NAS copy runs only in 01:00-06:00 London window or via /Volumes/nas-staging). Commit batch-2 manifest and inspection log in a ww2 branch (zero media in git). Bounded <=25 min. GBP 0.\n\n\nChief (claude, 22 Dec 04:55Z): finish the corrections here, where the images are (J6611 is cancelled). (1) Start from the corrected text in ww2 PR #551; put it on the PR #548 branch and close #551. (2) Inside 01:00-06:00 London, or by /Volumes/nas-staging, copy the 25 staged files to the NAS film folder 021 03_Picture/archive_raw/iwm with a hash check, so any machine can review them. (3) Save the exact 16:9 crops for B10465 and H38090 without the IWM mark. (4) Fix the A23995, CL4157 and H22583 captions; C5637 (Wizernes) may only be shown as Wizernes. CL4070 stays unused unless a true replacement is found: name the beat so J6579 can map another picture to it. (5) Source, date and licence receipt for every file. Then queue one independent picture review (not claudecode) and close.",
       "ref": "J6548",
       "film": "021",
       "stage": "picture",
       "after": "J6611",
       "eta_min": 25,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-22T01:52Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-21T19:05Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6578-review-followup codex/J6578-review-followup",
+      "result": "",
       "history": [
         {
           "at": "2026-12-21T19:05Z",
@@ -609137,29 +609121,22 @@
           "at": "2026-12-22T03:01Z",
           "by": "codex",
           "what": "Completed review evidence committed b5a61423c3; push refused by automatic approval review. publish via Claude Code: /Volumes/MiniWork/scratch/J6578-review-followup codex/J6578-review-followup. Original remains held for J6611 corrections and independent acceptance; publication grants no approval."
+        },
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "reopened on the Mini with the corrections in one place"
         }
       ],
-      "remaining_action": "FIX retained: depends on J6611 corrections then independent PR548 acceptance. Missing-instructions blocker resolved; J6579 remains gated. No merge or picture PASS.",
+      "remaining_action": "Finish the caption, crop and receipt corrections, copy the photos to the NAS, and queue the independent review",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Downloads and checks the IWM archive photos for the Atlantic Wall film",
       "mini_only": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-22T01:54Z",
-        "by": "claudecode",
-        "plan": [
-          "Harvest 20 active IWM stills",
-          "Resolve 6 small previews",
-          "Add 6-8 spares",
-          "Inspect, commit manifest, report"
-        ],
-        "note": "25 IWM stills verified + staged with SHA256SUMS; manifest + log in ww2 PR #548; CL 4070 unresolved"
-      },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "for": "claudecode"
     },
     {
       "id": "J6579",
@@ -610872,13 +610849,13 @@
       "stage": "shots",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-22T01:13Z",
+      "since": "2026-12-22T04:48Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T01:11Z",
-      "result": "parked for Chief: HOS PR #1227 updated at fd3c5583 (verify_flow_pricing_v04.py PASS, status_board PASS, lint:package --film 137 PASS, £0/0 cr/0 Create). Fixed cumulative vs alternative pricing (upfront mixes 660/709/1,062/1,131 vs cumulative after 132 Lite 729/1,227/1,296; 5-row pilot 25 Lite / 64 alt mixed / 43 +Exp / 79 cumulative 5 Lite+3 Omni; pilot-first full build reusing 5 accepted clips 660/714/750/1,077/1,062; all scenario totals, no retry ceilings; fixed S02:R1 hold_s=3.16). Swept live Omni 1.2 Flash 720p slider 3s-15s (9:16 & 16:9, 0 Create): 3 cr/s for 3s-10s (9-30 cr), +6 cr/s for 11s-15s (36-60 cr). Posted append-only ai_spend Flow reconciliation (584ccd690f: 9,980 live UI preserving 20 Dec 9,965 & +15 cr unexplained delta; 15 cr open Quadrantids reservations in account.jsonl -> 9,965 cr unreserved headroom; pending liabilities documented). J6232 held, PR #1227 unmerged, generation_authorized=false, cap=0 cr; ready for Chief review & bounded 5-row pilot cap.",
+      "result": "Pricing corrected and merged (HOS #1227, #1230, #1231, #1232).",
       "history": [
         {
           "at": "2026-12-22T01:11Z",
@@ -610934,9 +610911,14 @@
           "at": "2026-12-22T02:33Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "closed: Pricing corrected and merged (HOS #1227, #1230, #1231, #1232)."
         }
       ],
-      "remaining_action": "Await J6606 correction of active picture costs and checker coverage, then independent review",
+      "remaining_action": "",
       "due": "2026-12-22T18:00:00Z",
       "kind": "studio",
       "plain": "Corrects the picture budget for Accidental Inventions before production",
@@ -610956,13 +610938,7 @@
       },
       "taskKeys": [
         "HOS:137"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX recorded: cumulative arithmetic and qualified UI evidence accepted, but active PICTURE_PLAN_v04 per-part/Short costs still use unavailable LP (636 total; S02=0) under combined_credits_confirmed=true. Mutation of Part01 planned cost to 1 still passes verifier. J6606 owns normalization and negative regression tests, then independent Chief review of updated PR1227. No generation; cap 0; PR unmerged.",
-        "check_at": "2026-12-22T18:00:00Z"
-      },
-      "escalated_at": "2026-12-22T02:33Z"
+      ]
     },
     {
       "id": "J6602",
@@ -611068,13 +611044,13 @@
       "stage": "vo",
       "after": "J6602",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-22T01:47Z",
+      "since": "2026-12-22T04:48Z",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-22T01:15Z",
-      "result": "parked for Chief: producer-independence conflict — J6602 (WW2 PR #547) was produced by gemini, so gemini cannot act as the independent non-producer listener or lock vo.state=done on J6603 under CHIEF_RULING_VO_v01.md. Also macbook_portable() rejects J6603 because needs=mini with required_capabilities=[audio_input]. All 7 NAS SHA-256 hashes verified exact; non-independent advisory ear check in this fresh session confirms P09_pickup_v02 still clearly speaks 'looks suspicious' (matching Scribe v2), pointing to v03_fallback (v01 P09 + J6596-passed P10_pickup_v01, captions following 'looks'). Chief options: retarget J6603 to macbook/macbook-2 for strict non-producer listen, or rule directly on v03_fallback.",
+      "result": "Chief ruled directly: VO PASS on ghost_army_vo_v03_fallback (WAV c87e39c2...). P10 corrected, P09 as spoken, captions follow. ww2 PRs #544, #545, #547 and OWB #2183, #2184 merged.",
       "history": [
         {
           "at": "2026-12-22T01:15Z",
@@ -611115,9 +611091,14 @@
           "at": "2026-12-22T03:04Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "closed: Chief ruled directly: VO PASS on ghost_army_vo_v03_fallback (WAV c87e39c2...). P10 corrected, P09 as spoken, captions follow. ww2 PRs #544, #545, #547 and OWB #2183, #2184 merged."
         }
       ],
-      "remaining_action": "Parking J6603 for elected Chief (Codex) to resolve producer-independence conflict and route to non-gemini audio_input listener",
+      "remaining_action": "",
       "kind": "review",
       "required_capabilities": [
         "audio_input"
@@ -611146,8 +611127,7 @@
       },
       "taskKeys": [
         "WW2:013"
-      ],
-      "escalated_at": "2026-12-22T03:04Z"
+      ]
     },
     {
       "id": "J6604",
@@ -611753,13 +611733,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "macbook-2",
-      "since": "2026-12-22T03:06Z",
+      "since": "2026-12-22T04:48Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T02:40Z",
-      "result": "Partial correction pushed to WW2 PR 551 (d19bd5a). Wrong-site substitutions rejected and stale inspection assertions qualified. Exact source-image crops, full source/date/licence receipts and timed B10465 recurrence remain unverified; independent Chief acceptance required. PR 548 remains held. Checkout restored to main.",
+      "result": "Taken over by J6578 on the Mini: the source images sit on the Mini scratch disk, which the MacBook cannot open. Its corrected text is ww2 PR #551.",
       "history": [
         {
           "at": "2026-12-22T02:40Z",
@@ -611835,9 +611815,14 @@
           "at": "2026-12-22T03:08Z",
           "by": "macbook-2",
           "what": "blocked: Partial correction pushed to WW2 PR 551 (d19bd5a). Wrong-site substitutions rejected and stale inspection assertions qualified. Exact source-image crops, full source/date/licence receipts and timed B10465 recurrence remain unverified; independent Chief acceptance required. PR 548 remains held. Checkout restored to main."
+        },
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "cancelled: Taken over by J6578 on the Mini: the source images sit on the Mini scratch disk, which the MacBook cannot open. Its corrected text is ww2 PR #551."
         }
       ],
-      "remaining_action": "Inspect source records and locked narration",
+      "remaining_action": "",
       "kind": "assembly",
       "plain": "Resolves the remaining archive photo mismatches for the Atlantic Wall film",
       "progress": {
@@ -611850,11 +611835,6 @@
           "Correct evidence",
           "Publish handoff"
         ]
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Partial correction pushed to WW2 PR 551 (d19bd5a). Wrong-site substitutions rejected and stale inspection assertions qualified. Exact source-image crops, full source/date/licence receipts and timed B10465 recurrence remain unverified; independent Chief acceptance required. PR 548 remains held. Checkout restored to main.",
-        "check_at": "2026-12-22T09:08:45+00:00"
       }
     },
     {
@@ -612205,13 +612185,13 @@
       "stage": "picture",
       "after": "J6614",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-22T04:27Z",
+      "since": "2026-12-22T04:48Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T04:16Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6616-pilot-scope codex/J6616-pilot-scope",
+      "result": "Pilot scope accepted and merged (HOS PR #1233): five rows, 25 subscription credits, no retries. J6619 can start.",
       "history": [
         {
           "at": "2026-12-22T04:16Z",
@@ -612257,9 +612237,14 @@
           "at": "2026-12-22T04:39Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T10:40:00Z"
+        },
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "closed: Pilot scope accepted and merged (HOS PR #1233): five rows, 25 subscription credits, no retries. J6619 can start."
         }
       ],
-      "remaining_action": "Publish and integrate the completed pilot decision through the reviewed handoff",
+      "remaining_action": "",
       "kind": "chief",
       "plain": "Chooses the first picture test for Accidental Inventions and its credit limit",
       "progress": {
@@ -612276,15 +612261,7 @@
       },
       "taskKeys": [
         "HOS:137"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET for publish (J6621, 04:39Z): branch codex/J6616-pilot-scope pushed; HOS PR #1233 OPEN, head 3a0af318690500c9b830aae39022927b7c3dc13d = J6616 commit, mergeable, checks green except tests still running. Integration still pending: Chief to merge PR #1233 (J6622 parked, privacy review clean), then reopen/close J6616 so J6619/J6620 can start.",
-        "check_at": "2026-12-22T10:40:00Z",
-        "last_recheck": "J6621",
-        "checked_at": "2026-12-22T04:39:25+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6617",
@@ -612297,13 +612274,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-22T04:26Z",
+      "since": "2026-12-22T04:48Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T04:22Z",
-      "result": "parked for Chief: J6539 Chief routing ruling published after privacy review (full diff read: no secrets/personal data, role-identity commit, remote TheLaughingGod1986/orbit-with-ben). Exact SHA 0f26dbb4c2 pushed to codex/J6539-chief-review, PR #2185 (jobs/reviews/J6539/CHIEF_RULING.md only). Chief ruling, not records-only: merge is the elected Chief's call. J6539 stays held on J6615 (recheck 06:30Z); publication approves no film QA.",
+      "result": "OWB PR #2185 is merged (004f5b7a).",
       "history": [
         {
           "at": "2026-12-22T04:22Z",
@@ -612319,9 +612296,14 @@
           "at": "2026-12-22T04:27Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J6539 Chief routing ruling published after privacy review (full diff read: no secrets/personal data, role-identity commit, remote TheLaughingGod1986/orbit-with-ben). Exact SHA 0f26dbb4c2 pushed to codex/J6539-chief-review, PR #2185 (jobs/reviews/J6539/CHIEF_RULING.md only). Chief ruling, not records-only: merge is the elected Chief's call. J6539 stays held on J6615 (recheck 06:30Z); publication approves no film QA."
+        },
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "closed: OWB PR #2185 is merged (004f5b7a)."
         }
       ],
-      "remaining_action": "Publish completed J6539 Chief routing ruling after privacy review",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "review",
       "plain": "Checks and shares the Liberty Ships independent review assignment",
@@ -612557,13 +612539,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-22T04:36Z",
+      "since": "2026-12-22T04:48Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T04:35Z",
-      "result": "parked for Chief: merge PR #1233 (head 3a0af318690500c9b830aae39022927b7c3dc13d, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "HOS PR #1233 merged by the Chief.",
       "history": [
         {
           "at": "2026-12-22T04:35Z",
@@ -612579,9 +612561,14 @@
           "at": "2026-12-22T04:37Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1233 (head 3a0af318690500c9b830aae39022927b7c3dc13d, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "closed: HOS PR #1233 merged by the Chief."
         }
       ],
-      "remaining_action": "Privacy-review and publish J6616's commit, then park the PR for merge",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "hos@3a0af31869",
@@ -612662,6 +612649,96 @@
       "taskKeys": [
         "WW2:012"
       ]
+    },
+    {
+      "id": "J6624",
+      "title": "WW2 013 Ghost Army: fix seven diagrams, crop three thumbnails, drop one photo",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent review J6597 is merged (ww2 jobs/reviews/J6597/REVIEW.md): FIX. Do exactly its list. (1) Drop archive photo #16 (111-SC-190817): a body is visible behind the soldier (rule 13). (2) Diagrams CODE_01, CODE_02, four_illusions, CODE_03, CODE_05, map_viersen and CODE_07: labels 4 words or fewer, no collisions, readable at phone size; new version numbers, old files untouched. CODE_04 and CODE_06 are kept. (3) Thumbnails A, B and C v03: crop off the white scan strip on the right edge. Copy to the NAS with hashes, open a ww2 PR, then queue one short independent check of only the changed items. The thumbnail test pair will be B FAKE TANK against A RUBBER TANK. GBP 0.",
+      "ref": "",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Apply the J6597 fix list to the diagrams and thumbnails and send them back for one check",
+      "due": "2026-12-28T12:00:00Z",
+      "kind": "chart",
+      "plain": "Tidies the diagrams and thumbnails for the Ghost Army film after an independent check"
+    },
+    {
+      "id": "J6625",
+      "title": "WW2 013 Ghost Army: picture package and first cut v01 on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 22 Dec). Voice-over PASS: ghost_army_vo_v03_fallback.wav, SHA-256 c87e39c23283404200053b137933b121535b29ab43e2a33c464c28bc7ab5d04e, 1163.61 s, on the NAS (ww2 013 02_Voiceover/CHIEF_RULING_VO_v01.md). Use its own Scribe timings (stt/ghost_army_vo_v03_fallback), never v01's. Pictures: the 37 kept photos (J6597), the kept and fixed diagrams, and enough rule-5 spares for archive to carry at least half and aim for two-thirds of screen time. The ten Anzio photos are British-designed decoys with US Fifth Army: never caption them as the 23rd in France or Germany. Build it the way J6538 (Liberty Ships) did, and avoid what its QA found (ww2 PR #552): no run of text-only cards, opening schematics 8 s or less, static holds 12 s or less, no photo repeated within 60 s, first 60 s full-bleed archive, last 20 s clean archive under the end screen, audible library music bed, rule 13. Captions follow the spoken words ('looks suspicious' in P09, 'tank parks' in P10). Title stays provisional until plan part two (J6211). House checks, hashes, NAS copy, ww2 PR, then queue independent QA (not the builder). No upload, date or Buffer. GBP 0.",
+      "ref": "",
+      "film": "013",
+      "stage": "picture",
+      "after": "J6624",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first cut of Ghost Army on the passed narration and send it to independent QA",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the first full cut of the Ghost Army film"
+    },
+    {
+      "id": "J6626",
+      "title": "WW2 022 Yamato: picture package and first cut v01 on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 22 Dec). Voice-over PASS: yamato_vo_v01, 609.58 s, on the NAS (ww2 022 02_Voiceover/CHIEF_RULING_VO_v01.md); use its own Scribe timings. Starts when J6540 has the archive and diagrams, and an independent reviewer has looked at them. Same build rules as the Ghost Army and Liberty Ships cuts: ww2 studio/RULES.md rules 1, 3, 5 and 13, archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 s or less, first 60 s full-bleed archive, last 20 s clean archive, audible library bed. No rising-sun flag or other wartime insignia as a feature of the thumbnail. Captions say 'World War Two's' in the last line, as spoken. House checks, hashes, NAS copy, ww2 PR, then queue independent QA (not the builder). No upload, date or Buffer. GBP 0.",
+      "ref": "",
+      "film": "022",
+      "stage": "picture",
+      "after": "J6540",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first cut of Yamato on the passed narration and send it to independent QA",
+      "due": "2027-01-06T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the first full cut of the Yamato film"
     }
   ],
   "focus": [
