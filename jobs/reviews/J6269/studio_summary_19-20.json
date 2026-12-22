@@ -1,5 +1,5 @@
 {
-  "note": "Sanitized allowlisted summary of YouTube Studio Advanced-mode tables and Details/tab checks for J6269 (no raw page-text exports, URLs, credentials, or account identity). Studio-reported figures only; API detail.json is a separate source (currently through 2026-12-19, so 48h window 2026-12-19..2026-12-20 is pending 2026-12-22 06:40Z snapshot).",
+  "note": "Sanitized allowlisted summary of YouTube Studio Advanced-mode tables and Details/tab checks for J6269 (no raw page-text exports, URLs, credentials, or account identity). Studio-reported figures (collected 2026-12-21, re-verified identical 2026-12-22T10:12:30Z-10:15:57Z); paired with API detail.json through 2026-12-20 (taken 2026-12-22T06:40:38Z).",
   "source": "YouTube Studio Advanced mode + Details/Analytics tabs (read-only)",
   "channelId": "UCu94mInMFosxu3W0H6jlI6Q",
   "videoId": "-wX7mzNM4DY",
@@ -47,14 +47,15 @@
         }
       },
       "byDateAudience": {
-        "readAt": "2026-12-21T19:33:13Z",
+        "readAt": "2026-12-22T10:15:20Z",
+        "initialReadAt": "2026-12-21T19:33:13Z",
         "columns": ["uniqueViewers", "newViewers", "returningViewers"],
         "rows": {
-          "total": [3, null, 3],
+          "total": [7, null, 3],
           "2026-12-19": [3, null, 3],
-          "2026-12-20": null
+          "2026-12-20": [4, null, null]
         },
-        "note": "2026-12-20 (12/17 views, 70.6% of window) has no row yet in Studio unique-viewer breakdown (processing lag); Audience Watch behaviour says Not enough data. Stored null in studio_read JSON rather than treating partial 1-day count as settled."
+        "note": "Re-verified 2026-12-22T10:15:20Z: 2026-12-20 row now reports 4 unique viewers (7 total) with dashes for New and Returning viewers; Audience Watch behaviour still says Not enough data. Stored null in studio_read JSON rather than treating partial 1-day returning count as settled."
       }
     },
     "day1_2026_12_19_pt_straddling_swap": {

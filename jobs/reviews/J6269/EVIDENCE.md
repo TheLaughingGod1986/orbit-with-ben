@@ -10,13 +10,13 @@ Gemini covering (specialist worker; Codex is Chief for Field Order History). Str
   - **Day 2 (first complete post-swap E1 day):** `2026-12-20` PT (`1797753600000,1797840000000`; 100% single Option E1 `60 FEET HIGH`).
 - Sanitized allowlisted summary saved in `studio_summary_19-20.json`; no raw browser responses, page chrome, URLs, credentials, or account identity persisted.
 
-## Live Packaging Verification (`2026-12-21T19:32:16Z`)
+## Live Packaging Verification (`2026-12-21T19:32:16Z`; re-verified `2026-12-22T10:13:30Z`)
 - **Live title (Studio Details):** `"The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles"` — confirms **`J6282` person-led hook title launch** (set pre-air on 17 Dec, superseding the initial `J6256` Private upload search title `"Dambusters: How the Bouncing Bomb Worked"` referenced in J6269's original `J6256`-era brief). `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md` Test 2 is accurately classified as a **person-led hook title launch**, not a search-title launch.
 - **Visibility:** `Public` (published `2026-12-19T17:00:13Z`, `PT22M29S`).
 - **Live thumbnail:** Single custom thumbnail **Option E1 (`60 FEET HIGH`, `IWM FLM 2340`)**, Studio `v=6b270bf1`, `i.ytimg.com` `maxresdefault.jpg` (`HTTP 200`, `184,945` bytes, `etag: "1797721073"`, `sha256: f62eb3e8d246e69c6c64c11fc99a6280fa1db686c70d1ff7490cba054ddcc87d`) — **byte-for-byte identical** to `J6456_THUMBNAIL_SWAP_READBACK.json`.
 - **Test & Compare:** None running (`status: "unavailable"`, `variants: []`; Details shows A/B testing setup only, Reach tab has no A/B card).
 
-## Combined 48h Window (`19–20 Dec 2026` PT, Studio Advanced Mode, read `19:30:49Z`)
+## Combined 48h Window (`19–20 Dec 2026` PT, Studio Advanced Mode, read `2026-12-21T19:30:49Z`, re-verified identical `2026-12-22T10:12:30Z`)
 | Source | Impressions | CTR | Studio Views | Studio Watch Hours | Studio AVD | Studio Avg % |
 |---|---:|---:|---:|---:|---:|---:|
 | **Total** | **89** | **3.4%** | **17** | **1.4** | **10:42** | **47.6%** |
@@ -45,16 +45,18 @@ Gemini covering (specialist worker; Codex is Chief for Field Order History). Str
   - **`"tr 1000"`**: **`1` view** (`20%`, `8.9%` of search watch time).
 - **Rule 8 vidIQ title-phrase rank (US top 50):** Not queried in this job because `J6269` is strictly `£0` / zero-spend and vidIQ search API consumes credits (same as `J6485` precedent).
 
-## Audience & Retention (`19:27:23Z`–`19:33:13Z`)
-- **New viewers:** `null` — Advanced mode `19–20 Dec 2026` Date breakdown shows `—` on Total and `19 Dec`, with `20 Dec` absent; Audience tab Watch behaviour (`Since published`) says `Not enough data` (`3` unique viewers).
-- **Returning viewers:** `null` — Advanced mode `19–20 Dec 2026` Date breakdown shows provisional `3` on Total and `19 Dec` (`100%`), but omits `20 Dec` (`12` of `17` views = `70.6%` of window) inside unique-viewer processing lag; Audience tab Watch behaviour says `Not enough data`. Stored `null`, not a settled 2-day total.
-- **Retention (`0:30` & curve/checkpoints):** Unavailable — Studio Engagement tab (`Since published`, `19:27:23Z`) says `Audience retention isn't ready yet. Processing can take up to two days.` (Overview: `Not enough data`). API `detail.json` (`through: 2026-12-19`, taken `2026-12-21T06:40:38Z`) has `windows: {}`, `retention: []`, `suggested: []`.
+## Audience & Retention (`2026-12-21` & re-verified `2026-12-22T10:13:19Z`–`10:15:20Z`)
+- **New viewers:** `null` — Advanced mode `19–20 Dec 2026` Date breakdown (`2026-12-22T10:15:20Z`) now includes `20 Dec` (`7` total unique viewers: `3` on `19 Dec` + `4` on `20 Dec`), but `New viewers` remains `—` on Total, `19 Dec`, and `20 Dec`; Audience tab Watch behaviour (`Since published`, `10:13:24Z`) says `Not enough data` (`7` unique viewers).
+- **Returning viewers:** `null` — Advanced mode `19–20 Dec 2026` Date breakdown (`2026-12-22T10:15:20Z`) shows `3` on Total and `19 Dec`, but `—` on `20 Dec` (`12` of `17` views, `4` of `7` unique viewers); Audience tab Watch behaviour says `Not enough data`. Stored `null`, not a settled 2-day total.
+- **Retention (`0:30` & curve/checkpoints):** Unavailable — Studio Engagement tab (`Since published`, re-verified `2026-12-22T10:13:19Z`) still says `Audience retention isn't ready yet. Processing can take up to two days.` API `detail.json` (`through: 2026-12-20`, `takenAt: 2026-12-22T06:40:38.961Z`) has `retention: []`.
+- **API `detail.json` paired 48h window (`2026-12-19`–`2026-12-20` PT, `takenAt: 2026-12-22T06:40:38.961Z`):** `5` views, `61` min (`1.02` h), `914` s (`15:14`) AVD, `67.78%` avg viewed, `0` subs gained; sources `SUBSCRIBER: 2`, `RELATED_VIDEO: 2`, `END_SCREEN: 1`, `NO_LINK_OTHER: 0`; `suggested`: `99XmHBmRoTs` (1), `YTNLpf92bEY` (1). *(Note: API totals match `19 Dec PT` while `20 Dec PT`'s `12` Studio views remain inside normal YouTube Analytics API lag.)*
 
 ## Rule 8 Triggers & Breakout Test 2 Assessment (No Packaging Changes Made)
 - **Rule 8 (`2.0%` CTR / `25%` avg viewed / `~1,000` impr trigger):** **NO PACKAGING FIX TRIGGERED.** Combined 48h CTR is **`3.4%`** (`2.9%` on 19 Dec straddling day; **`3.7%`** on 20 Dec complete E1 day), above both the `2.0%` Rule 8 bar and `3.0%` Breakout CTR pass mark. Studio AVD is **`10:42` (`47.6%`)** overall (Suggested `15:26` / `68.7%`, Browse `19:06` / `85.0%`), well above `25%`, and impressions (`89`) are far below `1,000`.
 - **Breakout Test 2 (48h):** Impressions **`89 < 300` (48h reach FAIL)**; CTR **`3.4% >= 3.0%` (48h CTR PASS)**; 7d views pending (`26 Dec`).
 - **Recommendation:** Hold live person-led title (`J6282`) and single thumbnail E1 (`60 FEET HIGH`, `J6456`) unchanged through the `24 Dec` Breakout readout (`J5436`) and 7-day read.
 
-## API Import Status & Next Step
-- `studio_read_-wX7mzNM4DY_48h_2026-12-21.json` passes strict `studioSchema` validation in `07_Content-Ops/scripts/field-order-studio-import.ts`, and is refused only because `channels/ww2/05_Analytics/detail.json` is currently `through: 2026-12-19` (`takenAt: 2026-12-21T06:40:38.191Z`, 2-day API lag).
-- The `48h` API window (`2026-12-19` through `2026-12-20`) lands after the `2026-12-22T06:40Z` daily snapshot. `J6269` is placed in a typed `input` wait for `2026-12-22T06:55:00Z` to run `field-order-studio-import.ts` (re-reading Studio if `readAt` is stale or `20 Dec` audience settles), verify API vs Studio numbers, rebuild `READS.md` / `board.json`, and queue the Rule 12 learnings review immediately after import.
+## API Import Status & Rule 12 Follow-up (`2026-12-22`)
+- After `2026-12-22T06:40Z` daily `analytics:snapshot` populated `channels/ww2/05_Analytics/detail.json` through `2026-12-20` (confirmed by `J6641`) and `J6640` updated `studio_read.json` `readAt` to `2026-12-22T06:45:52Z`, Gemini ran a fresh read-only Studio verification (`2026-12-22T10:12:30Z`–`10:15:57Z`), confirming identical 48h/per-day traffic-source & search-term figures and live E1 packaging, plus `20 Dec` unique viewers (`4`, Total `7`, New/Returning still suppressed).
+- Imported `jobs/reviews/J6269/studio_read_-wX7mzNM4DY_48h_2026-12-22.json` via `07_Content-Ops/scripts/field-order-studio-import.ts` into `channels/ww2/05_Analytics/{studio_read.json,board.json,READS.md}`, preserving `J6640` channel totals and all prior film windows.
+- Rule 12 learnings review is already queued as **`J6639`** (`open`, *"Field Order History rules review -wX7mzNM4DY 48h"*); ready to run once Chief merges PR #2176.
