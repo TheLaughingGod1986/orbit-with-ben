@@ -60,7 +60,7 @@ The curve is monotonically non-increasing (zero rewatch bumps or artifacts). **E
   - `1:01.6–1:08.7` (7.12 s): `IWM A 22634` (Tirpitz in Kaafjord, aerial smoke-shrouded fjord).
   - `1:08.7–1:14.7` (6.00 s): `IWM A 19624` (bright overexposed Alten Fjord aerial print covered in 5+ large black wartime intelligence arrows pointing at tiny specks — the third aerial snowy Norwegian fjord shot in 33 s).
   - `1:14.7–1:24.6` (9.92 s): `IWM A 7322` (HMS Renown profile, 10 s slow push).
-  - `1:24.6–1:37.9` (**13.25 s**): `IWM A 7900` (HMS Victorious flight deck with parked Albacore biplanes, handwritten archive edge mark `0/3/...` on far left) held **13.25 s** (exceeding 12 s) straight across the exit window while Churchill's memo is read.
+  - `1:24.6–1:37.9` (**13.25 s**): `IWM A 7900` (HMS Victorious flight deck with parked Albacore biplanes, handwritten archive edge mark `0/3/...` on far left) held **13.25 s** (exceeding 12 s) straight across the drop window while Churchill's memo is read.
   - `1:37.9–1:50.4` (12.50 s): `NARA 80-G-13065` (USS Yorktown in Pearl Harbor dry dock — strong, clear photo, though also 12.5 s).
 - **Voice & audio:** Strategic context on Tirpitz moving to Norway and Churchill's January 1942 minute ("...the destruction or even crippling of this ship was the greatest event at sea at the present time..."). Same calm string/piano bed, steady British narration, clean audio.
 - **Reading:** A single -7.7 pp step here; the visual pacing slows onto a 10 s ship profile + 13.3 s dark flight-deck hold during a quoted memorandum rather than action.
