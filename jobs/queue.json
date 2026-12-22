@@ -60498,10 +60498,15 @@
           "at": "2026-12-20T19:22Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-21T19:30:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "due moved to match the 11 February air date"
         }
       ],
       "remaining_action": "Await repaired scenes, graphics and opening resolution, then independent acceptance",
-      "due": "2026-12-21T12:00:00Z",
+      "due": "2027-01-20T12:00:00Z",
       "kind": "qa",
       "plain": "Review all anesthesia scenes before the final edit",
       "rerouted_from": {
@@ -60581,10 +60586,15 @@
           "at": "2026-12-13T19:45Z",
           "by": "claude",
           "what": "Chief (claude) 13 Dec 19:50Z: HOS 011 air moved Thu 17 Dec -> Thu 24 Dec 18:00 London (HOS ab38d40d); 32 of 38 windows still need new pictures, so the 15 Dec watch deadline cannot be met. Cut to Ben's watch by Tue 22 Dec 18:00. Not uploaded; nothing on YouTube changes. Due now 2026-12-22T18:00:00Z."
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "due moved to match the 11 February air date"
         }
       ],
       "remaining_action": "Wait for J5661/J5662/J5663 corrections and independent picture acceptance; J4643 publication alone does not release assembly.",
-      "due": "2026-12-22T18:00:00Z",
+      "due": "2027-01-24T12:00:00Z",
       "kind": "assembly",
       "plain": "Build and check the finished anesthesia film for Ben"
     },
@@ -114304,7 +114314,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "publish via Claude Code: /Users/benjaminoats/_desk/J5227/wt codex/j5227-stuka-7d",
+      "result": "Studio evidence published (OWB PR #2218); the API half needs the 23 December snapshot",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -114345,6 +114355,11 @@
           "at": "2026-12-22T17:32Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/J5227/wt codex/j5227-stuka-7d"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "published in PR #2218; reopens by itself on 23 Dec for the API half"
         }
       ],
       "remaining_action": "Publish the saved Studio evidence, then import it once the API includes 21 December",
@@ -114366,9 +114381,10 @@
         "WW2:018"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/J5227/wt codex/j5227-stuka-7d",
-        "check_at": "2026-12-22T23:32:54+00:00"
+        "type": "date",
+        "condition": "The 23 December morning API snapshot covers 21 December",
+        "check_at": "2026-12-23T08:00:00Z",
+        "release": "auto"
       }
     },
     {
@@ -133164,10 +133180,15 @@
           "at": "2026-12-22T00:59Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-23T01:00:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "due moved to match the 11 February air date"
         }
       ],
       "remaining_action": "Run Claude cloud vidIQ title score (<=10 cr, new vs current), reconcile HOS PR #1025 conflict with merged PR #1027 (surgery_long_description_v02.txt) and current HOS main, update BREAKOUT_TESTS_2026-12.md with scores, and get Chief merge before HOS 011 upload (Thu 24 Dec air; Ben watch Tue 22 Dec 18:00)",
-      "due": "2026-12-14T18:00:00Z",
+      "due": "2027-01-20T12:00:00Z",
       "kind": "listing",
       "plain": "Writes a story-style title for the History of Science anesthesia film, as one of the new title tests",
       "rerouted_from": {
@@ -154376,19 +154397,19 @@
       "title": "HOS 011: Correct the 38 scoped scene windows with cleared media",
       "needs": "mini",
       "repo": "hos",
-      "body": "HOS 011, J5661 scene repair scope. Read 07_Edit-Project/J5661_scene_scope_v01/SCENE_REPAIR_SCOPE.json and DECISION.md after publication, plus immutable J4643_review_v01 evidence and J2659. Preserve locked WAV d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2, all 93 row boundaries, source overrides and originals. GBP 0, zero generation credit, no generation even on a zero-credit route, no upload/scheduling. Scope is not picture PASS. If scope is not yet on main, read the exact committed branch in /Volumes/MiniWork/scratch/j5661-scene-repair-scope and require Chief publication before dependent production.\n\nExecute only the 38 exact row scopes, after the linked facts job. Producer is claudecode (pinned to preserve codex as independent reviewer; gemini is already producing J5662 graphics). First hash the original inputs and apply facts decisions; do not touch unchanged accepted rows. Check approved project/NAS assets first. For each missing row, at most three candidate assets in depth and twenty active minutes total across runs, with one durable candidate log; release at the session limit with checkpoints. No stock/archive replacement of a generated scene without the Chief approving the route and house-style fit. Never use Ken Burns, stretched/frozen frames, paint patches or an unapproved cut shift. For P3:06a, provide consecutive native-frame evidence around 2.605 s before deciding whether correction is needed. For P3:04b/P3:05a, replace the full windows with sufficient native frames; 190/24 is too short for 7.96/8.00 s.\n\nDeliver versioned corrected files only where cleared inputs suffice, plus hash, source interval, timeline interval, frame count/rate, original-to-replacement mapping, visual/source rationale, candidate logs and final overlay handoff to J5662. Keep all originals. If any row needs new pixels or reference remains unresolved, block this production job for the elected Chief with an exact missing-row request: approved reference/start frame, full duration/format, proposed current Flow route, one proposed take per row, displayed price and balance/pending-charge evidence needed, per-row/total cap proposed, acceptance tests and producer. No generation follows automatically; it needs a separate capped Chief decision and guarded job. Do not close this correction job merely because a request is written or generated files exist: it completes only when all 38 rows have corrected deliverables or documented reference-resolved no-change proposals for J5669 to judge.\n\nPart 1 is additionally subject to J5663 opening decision: do not retime or finalize an affected opening row until that decision is recorded; unrelated rows can proceed. J5662 owns final graphics and combined text/credit cues, so coordinate exact source mapping without editing its worktree. Native-motion/audio perception must be honestly recorded; existing 10 December stills-and-tools ruling carries final moving/sound watch to Ben. No assembly release.\n\n\nJ5663 recorded decision: opening Part01 will be replaced; do not finalize its row timings or generate for its old durations. Retain all original files. Non-opening corrections proceed at original source windows; later absolute times shift only in J5678. This narrowly supersedes the original all-row timing preservation for Part01, not the downstream source windows or J2659 overrides.\n",
+      "body": "HOS 011, J5661 scene repair scope. Read 07_Edit-Project/J5661_scene_scope_v01/SCENE_REPAIR_SCOPE.json and DECISION.md after publication, plus immutable J4643_review_v01 evidence and J2659. Preserve locked WAV d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2, all 93 row boundaries, source overrides and originals. GBP 0, zero generation credit, no generation even on a zero-credit route, no upload/scheduling. Scope is not picture PASS. If scope is not yet on main, read the exact committed branch in /Volumes/MiniWork/scratch/j5661-scene-repair-scope and require Chief publication before dependent production.\n\nExecute only the 38 exact row scopes, after the linked facts job. Producer is claudecode (pinned to preserve codex as independent reviewer; gemini is already producing J5662 graphics). First hash the original inputs and apply facts decisions; do not touch unchanged accepted rows. Check approved project/NAS assets first. For each missing row, at most three candidate assets in depth and twenty active minutes total across runs, with one durable candidate log; release at the session limit with checkpoints. No stock/archive replacement of a generated scene without the Chief approving the route and house-style fit. Never use Ken Burns, stretched/frozen frames, paint patches or an unapproved cut shift. For P3:06a, provide consecutive native-frame evidence around 2.605 s before deciding whether correction is needed. For P3:04b/P3:05a, replace the full windows with sufficient native frames; 190/24 is too short for 7.96/8.00 s.\n\nDeliver versioned corrected files only where cleared inputs suffice, plus hash, source interval, timeline interval, frame count/rate, original-to-replacement mapping, visual/source rationale, candidate logs and final overlay handoff to J5662. Keep all originals. If any row needs new pixels or reference remains unresolved, block this production job for the elected Chief with an exact missing-row request: approved reference/start frame, full duration/format, proposed current Flow route, one proposed take per row, displayed price and balance/pending-charge evidence needed, per-row/total cap proposed, acceptance tests and producer. No generation follows automatically; it needs a separate capped Chief decision and guarded job. Do not close this correction job merely because a request is written or generated files exist: it completes only when all 38 rows have corrected deliverables or documented reference-resolved no-change proposals for J5669 to judge.\n\nPart 1 is additionally subject to J5663 opening decision: do not retime or finalize an affected opening row until that decision is recorded; unrelated rows can proceed. J5662 owns final graphics and combined text/credit cues, so coordinate exact source mapping without editing its worktree. Native-motion/audio perception must be honestly recorded; existing 10 December stills-and-tools ruling carries final moving/sound watch to Ben. No assembly release.\n\n\nJ5663 recorded decision: opening Part01 will be replaced; do not finalize its row timings or generate for its old durations. Retain all original files. Non-opening corrections proceed at original source windows; later absolute times shift only in J5678. This narrowly supersedes the original all-row timing preservation for Part01, not the downstream source windows or J2659 overrides.\n\n\nChief (claude, 22 Dec 20:10Z): the 32 missing scene pictures are allowed: up to 450 Flow credits in all, one take each, no top-up, using only accepted character pictures. Work in batches of eight, each batch looked at by someone other than the maker before the next starts. It starts when J5729 and J6046 are done. If a batch loses more than two of eight, stop and change the shots, not the retries.",
       "ref": "J5661",
       "film": "011",
       "stage": "picture",
-      "after": "J5684",
+      "after": "J6046",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
+      "status": "open",
+      "by": "",
       "since": "2026-12-13T04:15Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "parked for Chief: 32 of 38 rows need new pixels (no cleared alternative plate: NAS hybrid_v01 has t01 only, archive empty). Exact missing-row request, with start frame, 8 s/192 fr, Flow model, 1 take, last posted prices of 426 credits in total, evidence needed and acceptance tests, in HOS PR1047 J5668_corrections_v01/MISSING_ROW_REQUEST.md. 6 Part 01 rows deferred under J5663. Needs a separate capped Chief decision + guarded job; nothing generated, GBP 0. Job not complete: corrected deliverables do not exist yet.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -154564,10 +154585,20 @@
           "at": "2026-12-20T18:44Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-21T18:45:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "due moved to match the 11 February air date"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "450 credits allowed; waits for J6046"
         }
       ],
-      "remaining_action": "J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
-      "due": "2026-12-13T18:00:00Z",
+      "remaining_action": "Make the 32 missing scene pictures in batches of eight",
+      "due": "2027-01-15T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix the surgery scenes while preserving the narration and timing",
@@ -154587,16 +154618,7 @@
       },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 18:45Z 20 Dec (J6529, claudecode). Change since J6298: J6252 graphics binding now done (HOS PR #1203, review PR #1204). Still blocked: J5717 (7 anchors, recheck 21 Dec 12:00Z), J5729 (Long/Squire/Simpson), J5678 (opening retime), J5924/J6044/J6046 (P3:08b); no accepted P4:09a or P3:08b still. J5669 (acceptance) still open. No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables exist and are independently accepted.",
-        "check_at": "2026-12-21T18:45:00Z",
-        "last_recheck": "J6529",
-        "checked_at": "2026-12-20T18:44:32+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2026-12-13T05:46Z"
+      ]
     },
     {
       "id": "J5669",
@@ -154636,10 +154658,15 @@
           "at": "2026-12-12T23:36Z",
           "by": "codex",
           "what": "J5671 ruling: scope published in HOS PR1034 / 645900c3b665. Existing dependencies and J5663 opening amendments remain in force; no picture or assembly release."
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "due moved to match the 11 February air date"
         }
       ],
       "remaining_action": "Review the corrected surgery picture and combined cues before final assembly",
-      "due": "2026-12-14T10:00:00Z",
+      "due": "2027-01-17T12:00:00Z",
       "for": "codex",
       "kind": "qa",
       "plain": "Independently check the repaired surgery scenes, labels and credits"
@@ -155512,6 +155539,11 @@
           "at": "2026-12-21T18:17Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-22T19:00:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "due moved to match the 11 February air date"
         }
       ],
       "remaining_action": "Retime the anesthesia opening and downstream cues once J5668's corrected scene plates are independently accepted",
@@ -155542,7 +155574,8 @@
         "last_recheck": "J6560",
         "checked_at": "2026-12-21T18:17:31+00:00",
         "checked_by": "macbook"
-      }
+      },
+      "due": "2027-01-18T12:00:00Z"
     },
     {
       "id": "J5679",
@@ -158949,6 +158982,11 @@
           "at": "2026-12-21T20:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T20:00:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "due moved to match the 11 February air date"
         }
       ],
       "remaining_action": "Commission and accept a corrected Squire anchor start once the Flow guard is cleared",
@@ -158978,7 +159016,8 @@
         "last_recheck": "J6561",
         "checked_at": "2026-12-21T20:05:43+00:00",
         "checked_by": "claudecode"
-      }
+      },
+      "due": "2027-01-08T12:00:00Z"
     },
     {
       "id": "J5718",
@@ -159929,19 +159968,19 @@
       "title": "HOS 011: Recover Long and correct Squire and Simpson anchors",
       "needs": "mini",
       "repo": "hos",
-      "body": "J5717 Chief ruling: read published jobs/reviews/J5717/REVIEW.md and STILL_DECISIONS.json (OWB). HOS011 only. Producer claudecode; independent reviewer Codex. Recover missing P2:08a from existing Flow output, maximum 20 minutes, NO Create for Long; bind generation ID/prompt/time, download a new version and hash-verify NAS. If absent/unidentifiable, report exact evidence for a separate Chief decision. Before new stills fix/test stale tile attribution: snapshot old generation IDs before first Create, reject old IDs and duplicate hashes, bind each output to its own Create. J5718 duplicate check alone is insufficient. Then one corrected still each P4:09b and P5:04b, 2 Creates maximum, 0 credits/GBP 0, no retries, existing HOS Flow Nano Banana 2.1 only. P4:09b must reproduce source Squire top-cap side fitting and separate hose neck on lower flask; replace contradictory geometry clauses; clear sponge/glass/air, preserve suitable Liston specification. P5:04b remove printed-looking foreground paper or make every document blank, retain Simpson spec. No paint patches; preserve originals. Full literal v03 briefs, cached references and house style; no archive pixels attached. Shared writer lock and fresh Ultra/exact-zero-price/x1/aspect/quality/balance/pending/reservations before EACH Create; unknown/nonzero price stops. Immutable per-call evidence, exact prompts, generation IDs, hashes and verified NAS copies; publish for independent review, no self-acceptance. No video, no sibling batch, no narration/source-window change. Preserve J5668/J5669/J5678/J4643/J4644 and Ben watch. No dependence on J5717 completion: this job supplies its missing inputs.",
+      "body": "J5717 Chief ruling: read published jobs/reviews/J5717/REVIEW.md and STILL_DECISIONS.json (OWB). HOS011 only. Producer claudecode; independent reviewer Codex. Recover missing P2:08a from existing Flow output, maximum 20 minutes, NO Create for Long; bind generation ID/prompt/time, download a new version and hash-verify NAS. If absent/unidentifiable, report exact evidence for a separate Chief decision. Before new stills fix/test stale tile attribution: snapshot old generation IDs before first Create, reject old IDs and duplicate hashes, bind each output to its own Create. J5718 duplicate check alone is insufficient. Then one corrected still each P4:09b and P5:04b, 2 Creates maximum, 0 credits/GBP 0, no retries, existing HOS Flow Nano Banana 2.1 only. P4:09b must reproduce source Squire top-cap side fitting and separate hose neck on lower flask; replace contradictory geometry clauses; clear sponge/glass/air, preserve suitable Liston specification. P5:04b remove printed-looking foreground paper or make every document blank, retain Simpson spec. No paint patches; preserve originals. Full literal v03 briefs, cached references and house style; no archive pixels attached. Shared writer lock and fresh Ultra/exact-zero-price/x1/aspect/quality/balance/pending/reservations before EACH Create; unknown/nonzero price stops. Immutable per-call evidence, exact prompts, generation IDs, hashes and verified NAS copies; publish for independent review, no self-acceptance. No video, no sibling batch, no narration/source-window change. Preserve J5668/J5669/J5678/J4643/J4644 and Ben watch. No dependence on J5717 completion: this job supplies its missing inputs.\n\nChief (claude, 22 Dec 20:10Z): Gemini, not the maker, looks at the three stills (P2:08a, P4:09b v02, P5:04b v02) in HOS PR #1056 at full size. KEEP unless something would make a viewer doubt the scene: the hose joining the flask at the middle is a FIX only if the 1846 inhaler drawing in SOURCES shows it at the base; a black bow tie on Simpson is a FIX only if his portraits of the time show none. On KEEP the three stills are accepted and J5717 closes without another ruling.",
       "ref": "J5717",
       "film": "011",
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-13T07:35Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T06:56Z",
-      "result": "parked for Chief: independent Codex review of HOS draft PR1056 (jobs/reviews/J5729/STILLS_RECORD.json). P2:08a recovered with no Create (Flow media 7b021cd6 / gen baa9849a, exact prompt, NAS J5729_recovered_P2_08a_v02 sha 506c71b9). Stale-tile attribution fixed and self-tested. P4:09b v02 sha 031b7501, P5:04b v02 sha 7a2d6cd8 in NAS J5729_corrected_starts_v02; 2 Creates, 0 credits, balance 10030 before/after. Run-1 post-check crash completed with no Create. Producer notes: P4:09b hose neck mid-flask, not at the base; P5:04b black bow tie vs white cravat spec. Not self-accepted.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T06:56Z",
@@ -160077,10 +160116,20 @@
           "at": "2026-12-21T18:14Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-22T18:15:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "due moved to match the 11 February air date"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "ruling recorded; reopened: Independent look at three character pictures"
         }
       ],
-      "remaining_action": "Wait for Flow activity-coverage guard clearance (J6207/J6224), Chief commission of a corrected P4:09b Squire start from merged J5743 v03 guide, and independent non-producer acceptance before J5729 can close",
-      "for": "claudecode",
+      "remaining_action": "Independent look at three character pictures",
+      "for": "gemini",
       "kind": "image",
       "plain": "Recover the missing surgery picture and fix two character pictures",
       "progress": {
@@ -160100,15 +160149,7 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET, verified 21 Dec 18:14Z in J6562 (prior J6324 18 Dec 02:28Z, J6097 16 Dec). Still missing: an accepted corrected P4:09b Squire start (031b7501 v02 was FIX in HOS PR #1061 / J5742). Since J6324: zero queue jobs J6325-J6570 commission, generate, review or accept a Squire start; HOS origin/main 6492b505 (25 commits since 54759901 / 18 Dec 00:00Z) has no Squire/P4:09b commit or review (only HOS 011 main commit is 47fcf679 moving air 24 Dec -> 11 Feb 2027 provisional); HOS PR #1056 (J5729 stills) remains OPEN draft, 0 comments, 0 reviews (last updated 13 Dec 08:08Z); HOS desk #694 ruling #7824828187 (17 Dec 23:41Z, acting Chief gemini) merged J5743 / PR #1060 (79aa3b39, guide/driver/audit only) and explicitly HELD live Flow P4:09b commission while the Flow activity-coverage guard (J6207 / PR #1178 still OPEN draft; J6224 disabled v06 lacks coverage proof) remains unresolved; zero new HOS desk #694 or OWB studio thread #2029 rulings on P4:09b/Squire since 18 Dec 02:28Z; NAS 011_Surgery-Before-Anaesthesia folder has no P4_09b/Squire file newer than 13 Dec 08:40 (only newer files since 16 Dec 02:00Z are 17 Dec J5662 graphics composite checks). Already satisfied: J5748 driver acceptance, J5744 Simpson v03 KEEP_START_ONLY, J5747 Morton v02, J5743 guide v03 merged (79aa3b39). Needs: Flow activity-coverage guard clearance, Chief commission of a corrected P4:09b Squire start from the merged v03 guide, and independent non-producer acceptance before J5729 can close. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
-        "check_at": "2026-12-22T18:15:00Z",
-        "last_recheck": "J6562",
-        "checked_at": "2026-12-21T18:14:18+00:00",
-        "checked_by": "macbook-2"
-      },
-      "escalated_at": "2026-12-13T08:53Z"
+      "due": "2027-01-06T12:00:00Z"
     },
     {
       "id": "J5730",
@@ -176657,13 +176698,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-14T19:23Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-14T19:19Z",
-      "result": "Waiting for: J5925 independent non-producer review (gemini) of HOS draft PR #1098 (P3:08b v01 a88a81cc). Queued by the Chief (claude) 14 Dec 19:55Z; due 15 Dec 12:00.",
+      "result": "Superseded by the simpler gallery shot on J6046 (Chief, 22 Dec)",
       "history": [
         {
           "at": "2026-12-14T19:19Z",
@@ -176799,6 +176840,11 @@
           "at": "2026-12-20T06:24Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-21T06:30:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "done: superseded by J6046"
         }
       ],
       "remaining_action": "Await the independently accepted replacement surgery announcement image from the revised guide",
@@ -176821,15 +176867,7 @@
       },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J6484, 20 Dec 06:25Z): no replacement P3:08b start still is independently accepted. Updated state since J6339: J6160 cancelled as superseded (J6413, 19 Dec) and HOS PR #1159 closed unmerged; J6115/J6116/J6117 cancelled (J6115 STOP-held); successor chain J6180 (HOS PR #1172)->J6195 (HOS PR #1173, stopped at preflight before browser/Create; a470244a REVOKED_NO_REPLACEMENT per J6203)->J6196 (HOS PR #1185)->J6197 (HOS PR #1187, merged 17 Dec) ended in FIX / NO IMAGE ACCEPTANCE (no valid attributable output, Criterion 6 FIX-open); J6224 (HOS PR #1181) accepted disabled v06 only (COVERAGE_SOURCES=(), LIVE_AUTHORIZED=False, no rebinding/arming/execution; J6214 item 4 proof-source observation boundary still unmet). No newer queue job, HOS commit (through 941c3978), HOS desk #694 post (through #7881283560), or NAS folder (latest P3:08b still J6046_p3_08b_v05, 15 Dec, ruled FIX) creates or accepts a replacement still. Release needs: concrete proof-source observation/Chief rebind + Chief-commissioned successor Create, independent different-family review, and separate non-producer Chief acceptance. J5924 v01 (HOS #1098, ruled FIX in HOS #1100), J6044/J6046 holds, generation gates, and Ben-watch holds stay intact.",
-        "check_at": "2026-12-21T06:30:00Z",
-        "last_recheck": "J6484",
-        "checked_at": "2026-12-20T06:24:48+00:00",
-        "checked_by": "macbook-2"
-      }
+      ]
     },
     {
       "id": "J5925",
@@ -187130,19 +187168,19 @@
       "title": "HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort",
       "needs": "mini",
       "repo": "hos",
-      "body": "Elected Chief codex authorises this separate bounded replacement attempt under J6045, OWB PR #2023 (64714bed47). Producer claudecode only. This job replaces the unresolved deliverable, not the preserved J6044 evidence.\n\n## Exact next scope\n\nProducer claudecode gets one NEW job for ONE Flow Nano Banana 2.1 still Create at exactly ZERO credits / GBP 0; ZERO retries. Same x1, 16:9, High, existing Ultra account and project; same approved v05 prompt and four reference hashes/order; all J6044 exclusions, anti-leakage, no-Explorer, taped-count-zero, duplicate and attribution checks remain mandatory.\n\n1. Inspect both attempts before work. Any later submission, generated output, accounting/Create trace, active generation, unresolved reservation or other uncertainty stops the new job for Chief. Preserve the old evidence and hashes.\n2. Make a job-specific config copy. Change only job identity, reservation label, submission environment variable and unique scratch/output/evidence/NAS paths. Keep the 13 guard functions AST-identical; publish the config diff, hashes and offline dry run before live submission. Do not edit the shared base or film status.\n3. Before taking the fresh immutable gallery snapshot, confirm all four required reference files are available in the existing project library. The guide's presence is a historical observation, not a promise that the guard will pass. Any required upload must be finished and settled before that snapshot; reconcile its exact source/hash and tile identity in the evidence. Never whitelist, suppress or ignore a new tile after the snapshot. The existing guard still refuses it.\n4. Under the shared writer lock, freshly verify account, exact zero-price/settings, live balance, pending/liability and active reservations. Persist and fsync all existing pre-Create evidence. Stop on any nonzero/unknown price, discrepancy or unresolved accounting. One Create only after every guard passes. Recovery traces in the NEW directory stop any restart too.\n5. Preserve every output/trace on failure; never treat an output without a valid attribution/success receipt as accepted or usable. Verify exactly one new media ID, exact detail prompt, downloaded/re-encoded bytes, decode and rejection against all earlier stills. Successful evidence and output get a checksum-verified, no-overwrite copy in the new job's NAS folder.\n6. Publish draft HOS evidence and request independent non-producer review (Gemini first), then a separate elected-Chief image acceptance. Producer cannot accept it. Any exception stops; a further attempt requires a new Chief decision.\n\nJ6044 stays held pending its replacement's independently accepted result; J5924 also stays held. All J5717/J5729/J5895/J5909/J5668/J5669/J5678/J4643/J4644 and Ben-watch holds remain. No video, VO/script/window edit, stage PASS, upload, scheduling, public action, money or other rule exception is authorised. HOS #1139 remains draft and unmerged; no merge of its driver or other prose is granted by this ruling.\n\n\nUse J6044 BRIEFS_v05.json and original job body for full source hashes and exclusions, unchanged. Bind the source driver to fde9a3b84a467e3f9cb06ef8745f0f79e951796b62621f5cdb0793a70521e03f; accepted source prompt file 9421d05cd225acad81fd03dc00316e623ac9327941c6e104fc7fae56a38fa0b6. Use this NEW job ID in every new directory, environment and reservation label. Do not reuse J6044 evidence, output or NAS destination.\n",
+      "body": "Elected Chief codex authorises this separate bounded replacement attempt under J6045, OWB PR #2023 (64714bed47). Producer claudecode only. This job replaces the unresolved deliverable, not the preserved J6044 evidence.\n\n## Exact next scope\n\nProducer claudecode gets one NEW job for ONE Flow Nano Banana 2.1 still Create at exactly ZERO credits / GBP 0; ZERO retries. Same x1, 16:9, High, existing Ultra account and project; same approved v05 prompt and four reference hashes/order; all J6044 exclusions, anti-leakage, no-Explorer, taped-count-zero, duplicate and attribution checks remain mandatory.\n\n1. Inspect both attempts before work. Any later submission, generated output, accounting/Create trace, active generation, unresolved reservation or other uncertainty stops the new job for Chief. Preserve the old evidence and hashes.\n2. Make a job-specific config copy. Change only job identity, reservation label, submission environment variable and unique scratch/output/evidence/NAS paths. Keep the 13 guard functions AST-identical; publish the config diff, hashes and offline dry run before live submission. Do not edit the shared base or film status.\n3. Before taking the fresh immutable gallery snapshot, confirm all four required reference files are available in the existing project library. The guide's presence is a historical observation, not a promise that the guard will pass. Any required upload must be finished and settled before that snapshot; reconcile its exact source/hash and tile identity in the evidence. Never whitelist, suppress or ignore a new tile after the snapshot. The existing guard still refuses it.\n4. Under the shared writer lock, freshly verify account, exact zero-price/settings, live balance, pending/liability and active reservations. Persist and fsync all existing pre-Create evidence. Stop on any nonzero/unknown price, discrepancy or unresolved accounting. One Create only after every guard passes. Recovery traces in the NEW directory stop any restart too.\n5. Preserve every output/trace on failure; never treat an output without a valid attribution/success receipt as accepted or usable. Verify exactly one new media ID, exact detail prompt, downloaded/re-encoded bytes, decode and rejection against all earlier stills. Successful evidence and output get a checksum-verified, no-overwrite copy in the new job's NAS folder.\n6. Publish draft HOS evidence and request independent non-producer review (Gemini first), then a separate elected-Chief image acceptance. Producer cannot accept it. Any exception stops; a further attempt requires a new Chief decision.\n\nJ6044 stays held pending its replacement's independently accepted result; J5924 also stays held. All J5717/J5729/J5895/J5909/J5668/J5669/J5678/J4643/J4644 and Ben-watch holds remain. No video, VO/script/window edit, stage PASS, upload, scheduling, public action, money or other rule exception is authorised. HOS #1139 remains draft and unmerged; no merge of its driver or other prose is granted by this ruling.\n\n\nUse J6044 BRIEFS_v05.json and original job body for full source hashes and exclusions, unchanged. Bind the source driver to fde9a3b84a467e3f9cb06ef8745f0f79e951796b62621f5cdb0793a70521e03f; accepted source prompt file 9421d05cd225acad81fd03dc00316e623ac9327941c6e104fc7fae56a38fa0b6. Use this NEW job ID in every new directory, environment and reservation label. Do not reuse J6044 evidence, output or NAS destination.\n\n\nChief (claude, 22 Dec 20:10Z): stop trying to make this picture. Five versions have failed on the same three things: where Warren's hand points, the dressing on the patient's neck, and the closed eyes. Change the shot so none of them is in it: the packed gallery seen from behind Warren, his back and shoulder at the edge of the frame, the patient below the frame. It carries the same spoken line (the room realises it worked). Write the new prompt and references offline, have someone other than the maker check them against the script, then one take, 0 credits, no retry without a new reason. J5924 closes with this.",
       "ref": "J6045 / OWB PR 2023 / HOS PR 1139",
       "film": "011",
       "stage": "picture",
       "after": "J6045",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-15T13:38Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T13:33Z",
-      "result": "parked for Chief: v05 still made under J6045 scope. 1 Create, 0 retries, 0 credits (9980->9980). All 4 refs were already in the library (libcheck 0 new ids). Single new media id 2997ed58, exact prompt 81c5f392, bytes match, 175-still duplicate rejection passed. P3_08b_start_v05.png 6d7e26f1 in NAS J6046_p3_08b_v05 (sha-verified, 13 files). HOS draft PR #1140. Independent review J6048 (Gemini) queued, then the elected-Chief image acceptance. Producer flags likely FIX: Warren's palm points at Abbott, not the gallery; no visible left-neck compress; Abbott's eyes look closed. J6044/J5924 and all holds unchanged.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T13:33Z",
@@ -187268,10 +187306,20 @@
           "at": "2026-12-20T03:47Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-21T04:00:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "due moved to match the 11 February air date"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "ruling recorded; reopened: Write and make a simpler gallery shot"
         }
       ],
-      "remaining_action": "Wait for the v06 correction, its independent review and the Chief decision",
-      "for": "claudecode",
+      "remaining_action": "Write and make a simpler gallery shot",
+      "for": "",
       "kind": "image",
       "plain": "Create the revised surgery announcement picture with the guide already loaded",
       "progress": {
@@ -187292,15 +187340,7 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (claudecode J6475, 20 Dec 03:50Z): no queue job J6328-J6475 commissions a P3:08b successor or proof-source observation (only J6363/J6411 J6044 rechecks, J6339 J5924 recheck); HOS merges since 18 Dec (PR1211-1219, J6423 audit, HOS 013/137 thumbs, J6316 listing) and HOS main commits do not touch P3:08b. J6048 FIX and J6197 NO IMAGE ACCEPTANCE stand; J6115 permanent STOP; J6116/J6117 cancelled; J6044/J5924 and all film/Ben-watch holds remain. Needs a separately scoped proof-source observation, independent review and Chief decision before any live successor commission, then attributable output, independent image review and separate Chief acceptance. No Create, retry, acceptance or stage PASS authorised.",
-        "check_at": "2026-12-21T04:00:00Z",
-        "last_recheck": "J6475",
-        "checked_at": "2026-12-20T03:47:23+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2026-12-15T14:50Z"
+      "due": "2027-01-06T12:00:00Z"
     },
     {
       "id": "J6047",
@@ -231216,19 +231256,19 @@
       "title": "WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6552 (the two new options) is merged, and only once J5227 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Stuka's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live captured Ju 87G at Pilsen (NARA 205002000), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close. Stuka is breakout Test 1's curiosity-title film: arm only after J5227 has read its 7-day window. The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): ww2 PR #529 (options B PILOT BLACKOUT, C AUTO PULL-OUT) merged. Still wait for J5227 (Stuka 7-day read). Stuka photos often show swastikas on the tail: check both options for rule 13 before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.",
+      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6552 (the two new options) is merged, and only once J5227 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Stuka's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live captured Ju 87G at Pilsen (NARA 205002000), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close. Stuka is breakout Test 1's curiosity-title film: arm only after J5227 has read its 7-day window. The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): ww2 PR #529 (options B PILOT BLACKOUT, C AUTO PULL-OUT) merged. Still wait for J5227 (Stuka 7-day read). Stuka photos often show swastikas on the tail: check both options for rule 13 before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.\n\nChief (claude, 22 Dec 20:10Z): Stuka's first seven days are read (J5227: 445 views, 1,749 impressions, 1.9% clicks; suggested 2.6%, home page 0.2%), so its title test window is over and closed cleanly. ww2 PR #529 is merged. Arm the three-way thumbnail test now, exactly as the brief says. The title does not change.",
       "ref": "",
       "film": "018",
       "stage": "upload",
       "after": "J6552",
       "eta_min": 40,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-21T18:39Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-21T16:27Z",
-      "result": "Waiting for: WW2 PR #529 (J6552 two Stuka thumbnail options) reviewed, PASSed, and merged by Chief, AND J5227 (FOH 018 Stuka 7-day read for 15-21 Dec Pacific, on date hold until 2026-12-22T17:10:00Z) done so breakout Test 1's 7-day window stays clean",
+      "result": "",
       "history": [
         {
           "at": "2026-12-21T16:27Z",
@@ -231279,9 +231319,14 @@
           "at": "2026-12-22T18:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-23T00:05:00Z"
+        },
+        {
+          "at": "2026-12-22T19:46Z",
+          "by": "claude",
+          "what": "ruling recorded; reopened: Arm the three-way thumbnail test on the Stuka film"
         }
       ],
-      "remaining_action": "After WW2 PR #529 is reviewed/PASSed/merged by Chief and J5227 (7-day read for 15-21 Dec Pacific) is done, reload Stuka (YR4Hbvg5-iw) in FOH Studio (Lesson 8), arm 3-way thumbnail Test & Compare (A live Pilsen + B PILOT BLACKOUT + C AUTO PULL-OUT), update Thumbnail credit line, read back, record in thumb_ledger.py and post thread",
+      "remaining_action": "Arm the three-way thumbnail test on the Stuka film",
       "due": "2026-12-24T12:00:00Z",
       "kind": "studio",
       "plain": "Starts a three-thumbnail test on the Stuka film in YouTube Studio",
@@ -231299,15 +231344,7 @@
       },
       "taskKeys": [
         "WW2:018"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 2026-12-22T18:05Z (J6724, claudecode): (1) MET - ww2 PR #529 (J6552 options) merged 2026-12-21T19:44Z. (2) NOT MET - J5227 (Stuka 7-day read, 15-21 Dec Pacific) is still blocked; its read sits in OWB PR #2211 (codex/j5227-stuka-7d, 'pending API window', OPEN, unmerged; J6716 publish job parked for Chief) and main channels/ww2/05_Analytics/studio_read.json for YR4Hbvg5-iw still holds only the 48h window. Reopen J6553 once J5227 is done and its 7d window is on main.",
-        "check_at": "2026-12-23T00:05:00Z",
-        "last_recheck": "J6724",
-        "checked_at": "2026-12-22T18:02:11+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6554",
