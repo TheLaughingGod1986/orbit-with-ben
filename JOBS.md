@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6667 | mini | blocked | codex | – | assembly · Studio queue: move old finished jobs into an archive file so commits are fast again |  |
 | J6668 | mini | open | – | – | 013 edit · for gemini · qa · WW2 013 Ghost Army: independent full-cut v02 re-QA |  |
 | J6670 | any | blocked | codex | – | 021 picture · review · WW2 021 Atlantic Wall: independent picture review of J6577 batch-1 archive stills | J6577 |
-| J6671 | mini | claimed | claudecode | 2026-12-22T13:11Z | for claudecode · assembly · Publish J6663 voice ledger after privacy review |  |
+| J6671 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6663 voice ledger after privacy review |  |
 | J6672 | mini | open | – | – | 021 picture · assembly · WW2 021: correct archive crop and provenance defects from J6670 | J6670 |
 | J6673 | mini | open (after J6672) | – | – | 021 picture · for gemini · review · WW2 021: independent Gemini review of corrected US archive batch | J6670 |
 | J6674 | mini | open | – | – | review · Verify condition for J6625 |  |
