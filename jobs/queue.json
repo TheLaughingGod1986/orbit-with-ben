@@ -617091,13 +617091,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 40,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T11:37Z",
-      "eta": "2026-12-22T12:17Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T09:48Z",
-      "result": "",
+      "result": "Delivered under J6671 Chief review: WW2 PR 573 merged ffd5a18c03 and ledger PR 2192 merged 94830fe83a. All 31 NAS files match hashes and sizes; ledger calls match pickup receipts. No VO stage done or listening PASS. Existing J6664, independent Gemini with real audio input, now checks P36 and P38 plus four joins under CHIEF_RULING_VO_v01.md before picture use.",
       "history": [
         {
           "at": "2026-12-22T09:48Z",
@@ -617163,6 +617163,11 @@
           "at": "2026-12-22T11:38Z",
           "by": "codex",
           "what": "step 4 of 4 done: J6671 review verified merged WW2 PR 573 and OWB ledger PR 2192, matched API receipts and all 31 NAS hashes. Delivery only; no VO PASS."
+        },
+        {
+          "at": "2026-12-22T11:38Z",
+          "by": "codex",
+          "what": "done: Delivered under J6671 Chief review: WW2 PR 573 merged ffd5a18c03 and ledger PR 2192 merged 94830fe83a. All 31 NAS files match hashes and sizes; ledger calls match pickup receipts. No VO stage done or listening PASS. Existing J6664, independent Gemini with real audio input, now checks P36 and P38 plus four joins under CHIEF_RULING_VO_v01.md before picture use."
         }
       ],
       "remaining_action": "Delivery complete; independent listening checks the repaired paragraphs and joins next",
@@ -617179,7 +617184,8 @@
         "at": "2026-12-22T11:38Z",
         "by": "codex",
         "note": "J6671 review verified merged WW2 PR 573 and OWB ledger PR 2192, matched API receipts and all 31 NAS hashes. Delivery onl"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2192"
     },
     {
       "id": "J6664",
