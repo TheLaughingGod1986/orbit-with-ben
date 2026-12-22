@@ -89,7 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6665 | mini | blocked | codex | – | 012 edit · assembly · WW2 012 Liberty Ships: small repair cut v03 (four fixes) |  |
 | J6666 | mini | open (after J6665) | – | – | 012 edit · for gemini · qa · WW2 012 Liberty Ships: independent recheck of cut v03 |  |
 | J6670 | any | blocked | codex | – | 021 picture · review · WW2 021 Atlantic Wall: independent picture review of J6577 batch-1 archive stills | J6577 |
-| J6675 | mini | blocked | gemini | – | HOS:128 vo · for gemini · review · HOS 128 long narration: independent Gemini listening and repair scope | J3670 |
+| J6675 | mini | open | – | – | HOS:128 vo · for gemini · review · HOS 128 long narration: independent Gemini listening and repair scope | J3670 |
 | J6690 | any | blocked | codex | – | 136 vo · chief · HOS 136 Trinity VO: Chief ruling on J6688 pickup scope (283 chars) and gate path | J3678; J6688; HOS PR #1237, #1238, #1239 |
 | J6695 | mini | blocked | macbook-2 | – | HOS:136 vo · for claudecode · assembly · HOS 136: prepare isolated short-form number checker correction | J6690; J6688; HOS PR1239 a7bb08de |
 | J6699 | any | blocked | codex | – | chief · Chief: reconsider archive activation after MacBook verification | J6696 |

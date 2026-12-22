@@ -242152,13 +242152,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-22T11:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T11:28Z",
-      "result": "Waiting for: This Gemini session lacks genuine acoustic audio_input: read_file AudioOptions on HOS 128 ch00.mp3, ch00.wav, ch01.wav, ch02.wav, ch03.wav, ch04.wav, and silent gap.wav returns only a 1-second-timestamped ASR text transcript in part_0 (e.g. gap.wav -> '00:00'; ch02.wav 54-59s -> '00:54 s, quiet, relentless talk.', repeating Whisper's ASR homophone error) and evicts earlier clips to '[audio ...; omitted: unavailable]'. Note that capability_probe.py gemini passed at 2026-12-22T11:23:18Z only because it grades word transcription. All 15 NAS/local audio SHA-256 hashes and locked v03 script hash (c389c3cf...) verified 100% match against AUDIO_HASHES_natural_v01.json; no listening claimed, no spend, J3670 not reopened.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T11:28Z",
@@ -242214,6 +242214,11 @@
           "at": "2026-12-22T16:05Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-22T18:15:00Z"
+        },
+        {
+          "at": "2026-12-22T16:12Z",
+          "by": "codex",
+          "what": "reopened: J6708 Chief ruling: audio-input condition MET for Gemini agy read_file short MP3 route, supported by J6688 independent non-speech probe outputs in HOS PR1239 a7bb08de and J6708 fresh probe ce6bd092. PR1236 merge 1e1621e4 confirmed; independently rehashed all 15 local and NAS audio files and locked v03 c389c3cf: exact matches. Resume independent listening only; measured cut points, session acoustic probe, no spend or gate waiver. J3670 remains held for findings and repairs; non-producer VO decision required."
         }
       ],
       "remaining_action": "Chief to release verified J6675 hold and reopen J6675 for Gemini independent listening on short MP3 clips",
@@ -242221,32 +242226,9 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Listen to the Edison and Tesla narration and identify the exact repairs it needs",
-      "progress": {
-        "step": 1,
-        "of": 6,
-        "at": "2026-12-22T11:39Z",
-        "by": "gemini",
-        "plan": [
-          "Verify hashes, evidence & audio_input",
-          "Listen to Parts 1-3 & check faults",
-          "Listen to Parts 4-6 & tail cut",
-          "Cross-check full narration vs script",
-          "Write HOS evidence PR & desk post",
-          "Reopen J3670 & complete J6675"
-        ],
-        "note": "All 15 NAS/local audio SHA-256 hashes and locked v03 script hash verified; read_file AudioOptions returns only 1s-timest"
-      },
       "taskKeys": [
         "HOS:128"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "MET at 2026-12-22T16:04Z (J6708): (1) Acoustic audio_input proven on Gemini agy read_file MP3 route — corroborates J6688/HOS PR #1239 @ a7bb08de (non-speech probes sample_k.mp3/sample_q.mp3; J6675 prior ASR-only claim was a mistaken self-report), plus fresh blind 4-segment non-speech MP3 probe in this session (sha256 ce6bd092bfe71aa4) passed 4/4 exact order [low_tone_280hz, white_noise, silence, high_tone_2200hz] before reading truth, and direct read_file AudioOptions on HOS 128 ch02.mp3 (54-59s) confirmed live voice playback (recorded via chief_relay.py capabilities); (2) HOS PR #1236 (J6677, head 4a2366d2) merged to HOS main as 1e1621e4 at 2026-12-22T13:28:48Z; (3) 15/15 NAS+local audio SHA-256 hashes and locked v03 script hash c389c3cf... verified exact match. Chief to reopen J6675 (J6708 parked for Chief; use short MP3 clips, one per read, and tool-measured cut points; J3670 stays held).",
-        "check_at": "2026-12-22T18:15:00Z",
-        "last_recheck": "J6708",
-        "checked_at": "2026-12-22T16:05:38+00:00",
-        "checked_by": "gemini"
-      },
       "required_capabilities": [
         "audio_input"
       ]
