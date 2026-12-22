@@ -1,5 +1,5 @@
 {
-  "next_id": 6679,
+  "next_id": 6680,
   "jobs": [
     {
       "id": "J0001",
@@ -618331,6 +618331,36 @@
       "kind": "assembly",
       "publish_key": "owb@35e9ebfee3",
       "mini_only": true
+    },
+    {
+      "id": "J6679",
+      "title": "Repair queue archive interruption recovery and failing checks",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief FIX on J6667 / PR #2191 head dcfa8a6bc9. See jobs/reviews/J6667/CHIEF_REVIEW.md and its disposable recovery probe. Repair interruption recovery across archive writes, queue replacement and git commit: validate/commit all recovered archives under the metadata lock without accepting unrelated edits, preserve privacy and role identity, test fresh-clone record equality, subsequent normal writes, and push rejection/races. Fix the board approval fixture next_id mismatch without relaxing ID uniqueness. Diagnose the two StaleChiefDispatch CI failures against baseline; achieve green required CI on the revised exact head. Update PR #2191 and measurements/validation as needed, then park for independent Chief review. Do not compact live data or enable STUDIO_QUEUE_ARCHIVE. Original J6667 remains held until repaired evidence is accepted. GBP 0.\n",
+      "ref": "J6667",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T11:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T11:52Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair interruption recovery and restore passing checks for the archive change",
+      "due": "2026-12-23T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Makes the job archive recover safely after an interrupted save"
     }
   ],
   "focus": [

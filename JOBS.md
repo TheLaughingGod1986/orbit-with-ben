@@ -95,6 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6675 | mini | blocked | gemini | – | HOS:128 vo · for gemini · review · HOS 128 long narration: independent Gemini listening and repair scope | J3670 |
 | J6677 | mini | open | – | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (9ec5534bd6) |  |
 | J6678 | mini | open | – | – | for claudecode · assembly · Publish J6665 via Claude Code after privacy review (35e9ebfee3) |  |
+| J6679 | mini | open | – | – | assembly · Repair queue archive interruption recovery and failing checks | J6667 |
 
 Recently finished:
 
