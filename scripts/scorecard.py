@@ -22,6 +22,8 @@ import statistics
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import film_score  # noqa: E402
 LEDGER = "05_Analytics/scorecard/scores.json"
 TRACKER = "05_Analytics/dashboard/data.json"             # the tracker's channels: views, first-7-day views per video
 FILM_READS = {"ww2": "channels/ww2/05_Analytics/board.json"}  # 48-hour reads: views, impressions, click rate
@@ -556,8 +558,12 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | 
         if it:
             it["numbers"] = row
             row.update(scoredId=it["id"], total=it["total"], verdict=it["verdict"])
+    films = film_score.build(root)   # how well the finished film is made, beside how good its topic is (Ben, 22 Dec)
+    for it in items:
+        it["filmScore"] = films["films"].get(it["id"])
     return {"schemaVersion": 1, "updatedAt": ledger.get("updatedAt", ""), "rules": rules, "items": items,
-            "calibration": calibration(items), "expect": EXPECT, "published": pub}
+            "calibration": calibration(items), "expect": EXPECT, "published": pub,
+            "filmScores": {k: films[k] for k in ("updatedAt", "provisional", "rules", "channels", "records")}}
 
 
 def main() -> int:

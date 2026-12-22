@@ -39,3 +39,12 @@ data clearly backs it. Each audit is logged in `AUDIT_LOG.md`; the first baselin
 panel shows how often the score was right.
 
 Rules: `ww2-channel` `00_Brand/PLAYBOOK.md` §7 step 5; HOS and Orbit `studio/RULES.md`.
+
+## Film score (Ben, 22 Dec 2026)
+
+Ben: *"once a film is built, we can then qualify the film is correct and improve the film before the film goes live based off the score system."* The topic score says whether a film is worth making; the film score says whether the finished cut is ready.
+
+- **`film_scores.json`** holds what was measured on each cut; **`scripts/film_score.py`** turns it into five checks of 2 points each: opening, question held, someone to follow, planted and paid off, pictures. Ready is 8/10 with no 0.
+- **When:** every finished Field Order History cut is marked by someone other than its builder, before it goes to Ben's watch. A cut below the mark goes back with the fixes on its row, and the new cut is marked again. A row is never changed after launch.
+- **Provisional until the 24 December review (`J5436`).** Until then the score advises and holds nothing. The five marks came from three films that took off and four that did not, so they are a theory under test: Stuka has the most views and scores 6/10, because its reach came from where YouTube placed it. Design and back-test: `ww2-channel` `05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md`.
+- Plain writing is not a check: on our own films it ranks the winners last. `ww2-channel` `scripts/script_score.py` counts it as something to aim for.

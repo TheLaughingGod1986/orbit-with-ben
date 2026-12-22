@@ -6,6 +6,7 @@ import pathlib
 import unittest
 
 import plan_board
+import queue_store
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 NOW = dt.datetime(2026, 11, 14, 23, 0, tzinfo=dt.timezone.utc)
@@ -32,7 +33,7 @@ def every_job(plans, overrides=()):
 class PlanBoardTest(unittest.TestCase):
     def test_real_plan_jobs_exist_and_dates_parse(self):
         plans = json.loads((ROOT / "studio" / "plan.json").read_text())
-        queue = json.loads((ROOT / "jobs" / "queue.json").read_text())
+        queue = queue_store.load(ROOT / "jobs" / "queue.json")   # a plan step may name a job that is now archived
         plan_board.validate(plans, {row["id"] for row in queue["jobs"]})
         block = plan_board.section(plans, queue["jobs"], [], None, "2026-11-14T23:00:00Z", now=NOW)
         card = block["plans"][0]["card"]

@@ -49,6 +49,7 @@ def run_cli(data, argv):
     with tempfile.TemporaryDirectory() as tmp:
         with mock.patch.object(jobs, "load", lambda *a: data), \
              mock.patch.object(jobs, "save", lambda d, *a: saved.append(d)), \
+             mock.patch.object(jobs, "QUEUE", pathlib.Path(tmp) / "queue.json"), \
              mock.patch.object(jobs, "JOBS_MD", pathlib.Path(tmp) / "JOBS.md"), \
              mock.patch.object(jobs, "publish_board", lambda: None), \
              mock.patch.object(jobs, "heartbeat", lambda a: None), \
