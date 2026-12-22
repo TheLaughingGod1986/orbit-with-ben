@@ -52,6 +52,22 @@ Each comes from the film's own narration. The listing job confirms them, and the
 
 For Orbit and HOS, compare with each channel's median long. Orbit's 48-hour reads run 15 to 60 for recent longs. One pass is a signal, not a verdict. A pass on 2 of the 3 FOH films changes our title and topic rules.
 
+## Correction to tests 2 and 3 (Ben, 22 Dec 2026)
+
+Ben: *"Sounds like the test is a bit off as the title should be related to the film, so future test if we were to try a people led title the video would follow."*
+
+He is right. Tests 2 and 3 fitted a people-led title to a film that was already written about a machine:
+
+| Test | Film | Title's story starts in the film | Fair test of its title? |
+|---|---|---|---|
+| 1 | Stuka | 0:36 or earlier (pilot blacking out) | Yes |
+| 2 | Dambusters | 3:36 (the marbles) | No |
+| 3 | Hobart's Funnies | one line at 0:51, properly at 3:02 | Partly |
+
+- **The readout must not say people-led films fail.** Tests 2 and 3 can only show what happens when title and film do not match. Test 1 is the only clean title test on Field Order History.
+- **A future people-led test is a people-led film.** The person opens it, carries it, and is in the title and thumbnail, chosen before the script is written. It is compared with a machine-led film of similar topic score, and nothing else changes.
+- The readout on 24 December says whether to make that film, and which one. Nothing starts before then.
+
 ## Readout
 
 - Test 8 compares viewers still watching at 0:30 and average % viewed (48 h and 7 d retention autopsies) with the FOH films narrated in D or today's voice, at a similar number of views. If it does better, storyteller becomes FOH's voice; if it does worse or the same, FOH stays on D.
