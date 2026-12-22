@@ -620227,17 +620227,25 @@
           "at": "2026-12-22T14:29Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T14:29Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Chief: decide queue archive activation (J6694 rollout prep, PR #2202)",
+      "remaining_action": "Verify archive rollout prerequisites and review the fixture change",
       "kind": "chief",
       "progress": {
         "step": 0,
         "of": 3,
         "at": "2026-12-22T14:29Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Review rollout evidence",
+          "Verify reader versions and checks",
+          "Record activation decision"
+        ]
       }
     },
     {
