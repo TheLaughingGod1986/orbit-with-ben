@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6756 | any | blocked | codex | – | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
 | J6759 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6751 via Claude Code after privacy review (bfa9f90ba0) |  |
 | J6761 | mini | blocked | claudecode | – | assembly · Board video store: measure its size and what tonight's automatic copies added |  |
-| J6762 | mini | open | – | – | for claudecode · assembly · Publish J6046 via Claude Code after privacy review (654d78fa20) |  |
+| J6762 | mini | claimed | claudecode | 2026-12-22T23:01Z | for claudecode · assembly · Publish J6046 via Claude Code after privacy review (654d78fa20) |  |
 | J6763 | mini | blocked | codex | – | assembly · Board storage: prevent further over-capacity copies and prepare safe retention plan |  |
 | J6765 | mini | open | – | – | for claudecode · assembly · Publish J6763 via Claude Code after privacy review (406f531d13) |  |
 | J6766 | mini | open | – | – | 136 vo · for claudecode · qa · HOS 136 independent v02 pronunciation and splice review | J3678; HOS PR #1244 |
