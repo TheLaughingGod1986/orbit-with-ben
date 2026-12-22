@@ -1,5 +1,5 @@
 {
-  "next_id": 6631,
+  "next_id": 6632,
   "jobs": [
     {
       "id": "J0001",
@@ -613003,6 +613003,36 @@
       "remaining_action": "Chief: resolve cancelled:J6611",
       "kind": "chief",
       "dependency_resolution": "cancelled:J6611"
+    },
+    {
+      "id": "J6631",
+      "title": "WW2 013: independent check of repaired diagrams and thumbnail crops",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independently review only J6624's changed WW2:013 Ghost Army items in PR https://github.com/TheLaughingGod1986/ww2-channel/pull/554 (head 97ca44d8579db4f68c9eb913cd25fda682ab3ca1). Producer was codex; do not route acceptance back to the producer.\n\nRead jobs/reviews/J6597/REVIEW.md and jobs/reviews/J6624/REPORT.md, NAS_HASHES.json, GRAPHICS_MANIFEST.json and THUMBS_MANIFEST_v03.json from the PR branch. NAS root: /Volumes/data/studio-live/ww2/02_Video-Projects/013_WW2-Ghost-Army-Inflatable-Tanks/03_Picture.\n\nInspect the seven revised diagrams (CODE_01/02/03/05/07 v02, four_illusions and map_viersen v03) at full size and 640px previews, and A/B/C thumbnail v03 at full size and 168x94. Verify every referenced hash, concise labels <=4 words per line, phone readability, no river/border/dot/arrow/label collisions and correct script/geography. Check white scan strips are absent and the pair remains B FAKE TANK versus A RUBBER TANK. Confirm photo #16 (111-SC-190817) is excluded from the usable pool, with the NAS original retained. Do not repeat the 37 unchanged archive-photo review or CODE_04/CODE_06 review. Preserve Anzio, stretcher and seasonal guards.\n\nWrite KEEP or an exact FIX list and a PR for the review. On KEEP, hand PR #554 and the original J6624 deliverable to the elected Chief for acceptance/merge; do not self-merge without authority. No spend, generation, NAS deletion, upload, scheduling or live test change.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/554",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T05:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T05:02Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Independently check the changed Ghost Army pictures before acceptance",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Check the corrected Ghost Army diagrams and thumbnail crops"
     }
   ],
   "focus": [
