@@ -1,5 +1,5 @@
 {
-  "next_id": 6753,
+  "next_id": 6754,
   "jobs": [
     {
       "id": "J0886",
@@ -248605,6 +248605,39 @@
       "kind": "assembly",
       "publish_key": "ww2@299be24433",
       "mini_only": true
+    },
+    {
+      "id": "J6753",
+      "title": "HOS 128 natural v02: independent listen to three repaired joins",
+      "needs": "gemini",
+      "repo": "hos",
+      "body": "Independent Gemini listening only, following J3670 Chief claude instruction 22 Dec 20:00Z and J6675. Producer Codex built natural v02: P1 removes 16.550–17.550 s; P5 removes 75.100–76.300 s; 8 ms qsin crossfades; P6 ends 106.250 s with 50 ms qsin fade. P2–P4 byte-identical to v01. No recording or spend.\n\nEvidence worktree: /Volumes/MiniWork/scratch/J3670-natural-v02 on codex/J3670-natural-v02; 02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/delivery_natural_v02/ contains EDIT_RECIPE, AUDIO_HASHES, NAS_COPY, WORD_TIMINGS, full six-part raw checks, and VO_STATUS.\n\nAUTOMATIC REVIEW BLOCK: launching agy with the private narration was rejected as sensitive audio egress and insufficient explicit destination authorization. Do not send the clips to Gemini or use another transfer route until authorization is resolved. This job records the prepared handoff, not authorization to bypass that rejection.\n\nAfter authorization, demonstrate actual acoustic input, then listen to ONE short MP3 per tool call: parts/hos128_long_natural_v02/review_clips/part01_edit.mp3 (P1 13–22 s), part05_edit.mp3 (P5 71–80 s), part06_edit.mp3 (P6 100–106.25 s). Files are under the HOS 128 local and NAS voiceover folders; verify hashes in AUDIO_HASHES.json. Check clean joins, no clicks/clipped words, and clean final itself decay with no metadata. Write GEMINI_EDIT_LISTEN.md with exact hashes, real capability evidence, individual KEEP/FIX, and acoustic observations. No transcript-only listening claims.\n\nAll six pinned vo_check runs completed: edited P1/P5/P6 PASS; unchanged P2/P3/P4 only five prior ASR flags already independently resolved by J6675 and Chief instruction (travel/sixfold/torque/secondhand/light). Raw FAILs preserved. No additional failure. No need to re-hear those five words. Under the existing Chief instruction, clean independent listening with no other failure passes v02 for picture work without another ruling. Until then no VO PASS or picture/thumbnail spend. Air Thu 7 Jan 2027 unchanged.\n",
+      "ref": "J3670",
+      "film": "128",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T20:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T20:13Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Resolve audio-transfer authorization, then independently listen to three repaired narration clips",
+      "for": "gemini",
+      "kind": "review",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Listen to the three repaired narration clips for the Edison and Tesla film"
     }
   ],
   "focus": [
