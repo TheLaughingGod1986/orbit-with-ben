@@ -251798,24 +251798,33 @@
           "at": "2026-12-22T23:25Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T23:26Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Fixture now uses a real temp dir (no mkdir mock) and asserts empty/stale handoff -> watch_checks() None, fresh -> accepted. Local: prelaunch 5, publisher 52, watch 31, storage.mjs 6, studio_app pass. Pushed ccee0d03bb."
         }
       ],
-      "remaining_action": "Reproducing the failing prelaunch test on PR 2234 head",
+      "remaining_action": "Waiting for PR 2234 CI on ccee0d03bb",
       "due": "2026-12-23T00:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the failed dashboard test before the storage safeguard can be approved",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-22T23:25Z",
+        "at": "2026-12-22T23:26Z",
         "by": "claudecode",
         "plan": [
           "Reproduce failing test",
           "Fix test fixture",
           "Run suites + push",
           "CI green + park for Chief"
-        ]
-      }
+        ],
+        "note": "Fixture now uses a real temp dir (no mkdir mock) and asserts empty/stale handoff -> watch_checks() None, fresh -> accept"
+      },
+      "taskKeys": [
+        "OWB:000"
+      ]
     }
   ],
   "focus": [
