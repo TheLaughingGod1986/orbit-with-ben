@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6713 | mini | open | – | – | review · Verify condition for J6670 |  |
 | J6714 | any | open | – | – | for gemini · review · FOH: grade the story of 11 scripts without seeing their views |  |
 | J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
+| J6716 | mini | open | – | – | for claudecode · assembly · Publish J5227 via Claude Code after privacy review (3dd966acfa) |  |
 
 Recently finished:
 
