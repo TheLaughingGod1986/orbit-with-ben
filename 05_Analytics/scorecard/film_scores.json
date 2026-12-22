@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updatedAt": "2026-12-22",
   "provisional": true,
-  "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow.",
+  "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views.",
   "channels": [
     "ww2",
     "owb",
@@ -71,7 +71,12 @@
           "thumbnail": "LOCKED DIVE: the same story as the title"
         }
       },
-      "packFixes": []
+      "packFixes": [],
+      "second": {
+        "mark": 6,
+        "by": "gemini",
+        "at": "2026-12-22"
+      }
     },
     {
       "id": "WW2:010",
@@ -111,6 +116,103 @@
           "title": "A person, a wrong and a turn",
           "thumbnail": "43 STEEL CHAINS on a mine-clearing tank: clear, but not the general in the title"
         }
+      },
+      "second": {
+        "mark": 8,
+        "by": "gemini",
+        "at": "2026-12-22"
+      }
+    },
+    {
+      "id": "WW2:013",
+      "cut": "v02",
+      "seconds": 1166,
+      "markedAt": "2026-12-22",
+      "markedBy": "claude",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 0,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 984,
+        "followed": "all through",
+        "payoffs": [
+          "The tanks that deflate on the Rhine, 0:00 and 13:44",
+          "The artists named at 1:43 come back at 18:03"
+        ],
+        "longestPicture": 11.7
+      },
+      "why": {
+        "opening": "Shells hit tanks that deflate at 0:00",
+        "question": "How so few men held the gap and pulled the Germans away is fully answered at 16:24, 84% of the way through",
+        "people": "One secret unit, from start to finish",
+        "payoff": "Two: the Rhine scene and the artists",
+        "pictures": "Longest picture 11.7 seconds"
+      },
+      "fixes": [],
+      "packaging": {
+        "title": "Ghost Army WW2: 93-Pound Tanks Fooled Germany",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": null,
+        "thumbSameStory": null,
+        "why": {
+          "title": "Names the unit, a number and what it did",
+          "thumbnail": "Not marked yet: the thumbnail is not chosen"
+        }
+      },
+      "packFixes": [],
+      "second": {
+        "mark": 9,
+        "by": "gemini",
+        "at": "2026-12-22"
+      }
+    },
+    {
+      "id": "WW2:012",
+      "cut": "v03",
+      "seconds": 1115,
+      "markedAt": "2026-12-22",
+      "markedBy": "claude",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 0,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 921,
+        "followed": "partly",
+        "payoffs": [
+          "Rivets, given up at 3:29 and brought back as the cure at 14:36",
+          "The four-day ship, 5:15 and 17:21"
+        ],
+        "longestPicture": 11.6
+      },
+      "why": {
+        "opening": "The keel goes down at 0:00 and the ship is afloat by 0:12",
+        "question": "How to build a ship in four days is answered at 7:11, and why the hulls snapped at 15:21, 83% of the way through",
+        "people": "Kaiser leads the first half, then Constance Tipper solves the cracks",
+        "payoff": "Two: the rivets and the four-day ship",
+        "pictures": "Longest picture 11.6 seconds"
+      },
+      "fixes": [
+        "Replace the two photos whose rights are not clear. This is under way."
+      ],
+      "packaging": {
+        "title": "Liberty Ships: How America Built One in 4 Days",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": null,
+        "thumbSameStory": null,
+        "why": {
+          "title": "Names the ships and asks one clear question",
+          "thumbnail": "Not marked yet: the thumbnail is not chosen"
+        }
+      },
+      "packFixes": [],
+      "second": {
+        "mark": 9,
+        "by": "gemini",
+        "at": "2026-12-22"
       }
     },
     {
@@ -139,7 +241,8 @@
         "pictures": "Longest picture 6.5 seconds"
       },
       "fixes": [
-        "Move the collision answer from 3:30 to 3:55 to just before the closing line at 9:52, so the title's question stays open to the end. No new narration."
+        "Move the collision answer from 3:30 to 3:55 to just before the closing line at 9:52, so the title's question stays open to the end. No new narration.",
+        "Cut how the planet got its name (1:21 to 1:47) and the repeat of the 21-year winter (4:00 to 4:12)."
       ],
       "packaging": {
         "title": "Uranus Facts: What Knocked This Planet Onto Its Side?",
@@ -154,7 +257,12 @@
       },
       "packFixes": [
         "Use the finished thumbnail C, 97.77° SIDEWAYS: it tells the same story as the title."
-      ]
+      ],
+      "second": {
+        "mark": 5,
+        "by": "gemini",
+        "at": "2026-12-22"
+      }
     },
     {
       "id": "OWB:029",
@@ -182,7 +290,9 @@
         "payoff": "Two: the daytime star and the honest answer",
         "pictures": "Longest picture 13.7 seconds"
       },
-      "fixes": [],
+      "fixes": [
+        "Cut the line that lists what the film will show (\"In this film, I will show you\", 0:22 to 0:37), so the story starts sooner."
+      ],
       "packaging": {
         "title": "Betelgeuse Supernova: How Long Does It Have Left?",
         "titlePlain": true,
@@ -196,7 +306,12 @@
       },
       "packFixes": [
         "Try a thumbnail about time running out, to match the title."
-      ]
+      ],
+      "second": {
+        "mark": 7,
+        "by": "gemini",
+        "at": "2026-12-22"
+      }
     },
     {
       "id": "HOS:013",
@@ -237,7 +352,12 @@
           "thumbnail": "Not marked yet: the final thumbnail is not in the record"
         }
       },
-      "packFixes": []
+      "packFixes": [],
+      "second": {
+        "mark": 8,
+        "by": "gemini",
+        "at": "2026-12-22"
+      }
     },
     {
       "id": "WW2:018",
@@ -273,6 +393,11 @@
           "title": "One problem in plain words",
           "thumbnail": "6-G DIVE with the pilot's seat marked: the same story"
         }
+      },
+      "second": {
+        "mark": 7,
+        "by": "gemini",
+        "at": "2026-12-22"
       }
     },
     {
@@ -312,6 +437,11 @@
           "title": "The boat, a number and D-Day",
           "thumbnail": "WOODEN BOAT, head on: the same story"
         }
+      },
+      "second": {
+        "mark": 9,
+        "by": "gemini",
+        "at": "2026-12-22"
       }
     },
     {
@@ -351,6 +481,11 @@
           "title": "Names the plane and asks one clear question",
           "thumbnail": "NO GUNS: clear, but the title is about wood"
         }
+      },
+      "second": {
+        "mark": 7,
+        "by": "gemini",
+        "at": "2026-12-22"
       }
     }
   ]

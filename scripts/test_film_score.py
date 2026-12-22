@@ -79,5 +79,18 @@ class FilmScore(unittest.TestCase):
                 self.assertTrue(all(c["why"] for c in g["packaging"]["checks"]))
 
 
+class SecondOpinion(unittest.TestCase):
+    def test_it_sits_beside_the_score_and_never_changes_it(self):
+        film = {"id": "X", "seconds": 1000, "measured": {"storyStarts": 5, "questionAsked": True, "answeredAt": 900,
+                                                         "followed": "all through", "payoffs": ["a", "b"], "longestPicture": 8}}
+        with_mark = film_score.grade({**film, "second": {"mark": 5, "by": "gemini", "at": "2026-12-22"}})
+        self.assertEqual(with_mark["total"], film_score.grade(film)["total"])
+        self.assertEqual(with_mark["second"]["mark"], 5)
+
+    def test_missing_or_impossible_marks_are_left_out(self):
+        for bad in (None, {}, {"mark": None}, {"mark": 11}, {"mark": "9"}, {"mark": True}, 9):
+            self.assertIsNone(film_score.grade({"id": "X", "second": bad})["second"], bad)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -49,6 +49,7 @@ Ben: *"once a film is built, we can then qualify the film is correct and improve
 
 - **`film_scores.json`** holds what was measured on each cut and its live title and thumbnail; **`scripts/film_score.py`** turns it into points and explains each check.
 - **When:** every finished long is marked by someone other than its builder, before it goes to Ben's watch. Below the mark, it goes back with the fixes on its row: a better-matched thumbnail, whole-sentence cuts, a reordered passage or new pictures, never new narration without the voice rules. The new cut is marked again. A row is never changed after launch.
+- **Second opinion** (`second`): an independent marker reads only the script, with no views and none of our marks, and says out of 10 how much a viewer would want to keep watching. It never changes the score. Where it is 2 or more below ours, trust the lower one and look for the fix it names.
 - **Sleep films** (`format: calm`) are not marked: they are meant to be slow.
 - **Provisional until the 24 December review (`J5436`).** Until then the scores advise and hold nothing. The film checks came from three films that took off and four that did not, so they are a theory under test: Stuka has the most views and its film scores 6, because its reach came from where YouTube placed it. Design and back-test: `ww2-channel` `05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md`.
 - **Keep improving it:** every film's 7-day and 28-day result goes beside its scores. A mark changes only when films that were not used to set it agree.
