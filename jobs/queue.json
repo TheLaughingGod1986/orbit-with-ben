@@ -613123,13 +613123,13 @@
       "stage": "picture",
       "after": "J6624",
       "eta_min": 240,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T07:49Z",
-      "eta": "2026-12-22T11:49Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T04:48Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6625-ww2 codex/J6625-ghost-army-cut",
       "history": [
         {
           "at": "2026-12-22T04:48Z",
@@ -613350,6 +613350,11 @@
           "at": "2026-12-22T07:55Z",
           "by": "codex",
           "what": "step 4 of 6 done: Local commit ebe7014; eight review records copied/hash-verified beside NAS candidate. Independent Gemini QA J6644 queued, builders excluded, audio/motion capabilities required. Raw failures retained and unresolved; no cut approval. Existing automatic-review push rejection is not retried; publication handoff follows."
+        },
+        {
+          "at": "2026-12-22T07:55Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6625-ww2 codex/J6625-ghost-army-cut"
         }
       ],
       "remaining_action": "Publish the saved Ghost Army package through Claude Code for independent review",
@@ -613373,7 +613378,12 @@
       },
       "taskKeys": [
         "WW2:013"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6625-ww2 codex/J6625-ghost-army-cut",
+        "check_at": "2026-12-22T13:55:10+00:00"
+      }
     },
     {
       "id": "J6626",
