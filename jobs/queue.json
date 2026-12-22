@@ -606225,13 +606225,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T02:36Z",
-      "eta": "2026-12-22T03:36Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-21T14:44Z",
-      "result": "",
+      "result": "Required WW2 AGENTS.md is absent from disk and git ls-files after successful pull. Read studio/RULES.md and CHIEF_LOCK_v06.md; live balance 40241 characters covers the approximately 14100-character narration plus 10000 reserve. No take generated or credits spent. Restore or identify the required WW2 studio safety instructions before recording.",
       "history": [
         {
           "at": "2026-12-21T14:44Z",
@@ -606257,6 +606257,11 @@
           "at": "2026-12-22T02:37Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-22T02:38Z",
+          "by": "codex",
+          "what": "blocked: Required WW2 AGENTS.md is absent from disk and git ls-files after successful pull. Read studio/RULES.md and CHIEF_LOCK_v06.md; live balance 40241 characters covers the approximately 14100-character narration plus 10000 reserve. No take generated or credits spent. Restore or identify the required WW2 studio safety instructions before recording."
         }
       ],
       "remaining_action": "Check the locked Atlantic Wall narration and available voice credits",
@@ -606277,7 +606282,12 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Required WW2 AGENTS.md is absent from disk and git ls-files after successful pull. Read studio/RULES.md and CHIEF_LOCK_v06.md; live balance 40241 characters covers the approximately 14100-character narration plus 10000 reserve. No take generated or credits spent. Restore or identify the required WW2 studio safety instructions before recording.",
+        "check_at": "2026-12-22T08:38:01+00:00"
+      }
     },
     {
       "id": "J6550",
