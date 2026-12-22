@@ -247622,10 +247622,10 @@
       "stage": "upload",
       "after": "J6723",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-22T21:36Z",
+      "eta": "2026-12-22T23:36Z",
       "created_by": "macbook-2",
       "created_at": "2026-12-22T18:12Z",
       "result": "",
@@ -247699,6 +247699,11 @@
           "at": "2026-12-22T21:36Z",
           "by": "codex",
           "what": "reopened"
+        },
+        {
+          "at": "2026-12-22T21:36Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Claude to review and merge the updated Darwin package pull request",
@@ -247715,7 +247720,15 @@
       "taskKeys": [
         "HOS:013"
       ],
-      "due": "2026-12-26T12:00:00Z"
+      "due": "2026-12-26T12:00:00Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T21:36Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6733",
