@@ -249654,9 +249654,14 @@
           "at": "2026-12-22T20:29Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-23T01:00:00Z"
+        },
+        {
+          "at": "2026-12-22T23:18Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T01:00:00Z"
         }
       ],
-      "remaining_action": "Publish review evidence via Claude Code; await J6756 repair and Chief review",
+      "remaining_action": "Await independent review and merge of the corrected number checker under J6756",
       "due": "2026-12-24T18:00:00Z",
       "kind": "assembly",
       "plain": "Teaches the voice checker how people say numbers",
@@ -249670,7 +249675,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Chief FIX REQUIRED recorded on HOS desk 7966501425. J6756 must repair the two proven parser regressions and return green tests for independent Chief review; PR1242 remains unmerged. Local review evidence publication also awaits the recorded Claude Code handoff; publication alone does not approve this code.",
+        "condition": "J6759 Chief review approved evidence-only PR1247. J6756 has delivered corrected PR1242 at e1dbcab6c5a32aa9216e7bc88e24d388e81f9a1a; independent non-producer Chief review and merge remain required. Original FIX REQUIRED remains until that review; evidence publication is not code approval.",
         "check_at": "2026-12-23T01:00:00Z"
       }
     },
