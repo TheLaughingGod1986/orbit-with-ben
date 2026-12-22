@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | mini | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6713 | mini | open | – | – | review · Verify condition for J6670 |  |
-| J6714 | any | open | – | – | for gemini · review · FOH: grade the story of 15 scripts without seeing their views |  |
+| J6714 | any | claimed | gemini | 2026-12-22T18:26Z | for gemini · review · FOH: grade the story of 15 scripts without seeing their views |  |
 | J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
 | J6716 | mini | open | – | – | for claudecode · assembly · Publish J5227 via Claude Code after privacy review (3dd966acfa) |  |
 | J6717 | mini | open | – | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
