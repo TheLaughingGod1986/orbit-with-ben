@@ -1,5 +1,5 @@
 {
-  "next_id": 6675,
+  "next_id": 6676,
   "jobs": [
     {
       "id": "J0001",
@@ -617932,6 +617932,37 @@
           "Report and finish J6674"
         ]
       }
+    },
+    {
+      "id": "J6675",
+      "title": "HOS 128 long narration: independent Gemini listening and repair scope",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independently listen to HOS 128 long narration hos128_long_natural_v01, produced by Codex under J3670. Do not claim listening without demonstrated audio_input. Read the J3670 evidence branch codex/J3670-vo-evidence in /Volumes/MiniWork/scratch/J3670-vo-evidence, especially 02_Voiceover/VO_STATUS_natural_v01.md and checks_natural_v01. Media and hashes are on the NAS at /Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/02_Voiceover/; local originals at the corresponding HOS checkout path. Verify exact hashes before review.\n\nSix pinned per-part checks ran and all FAIL. Known mechanical faults: Part 1 1.56s pause at 16.25; Part 5 1.85s pause at 74.82; Part 6 spoke production notes after the intended final sentence. Intended final word itself ends at ASR full 636.508s / part6 local 105.808s, Revision starts full 637.628s. Listen and specify safe new-version cut points, never approve the raw contaminated tail.\n\nResolve conflicting Whisper/Scribe evidence: part2 travel at 27.20s and sixfold at 91.44s; part3 torque at 56.04s; part4 secondhand at 54.20s and light at 96.58s. Report what is actually audible at each timestamp, and exact sentence-only pickup scope if an error is real. Check all parts for omitted/repeated/stumbled lines, delivery and opening timing. No spend, no rewrite of spoken words, no whole-part re-recording. Preserve raw failures and media.\n\nWrite independent findings in HOS evidence PR/branch and post on HOS desk. Return FIX with concrete repair instructions; reopen J3670 for new-version pause trims and non-spoken-tail removal, then required vo_check_py312 checks on traceable spoken-only extraction of unchanged locked master. A separate non-producer Chief VO decision follows; no picture or thumbnail spend or live changes authorized. Air Thu 7 Jan 2027.\n",
+      "ref": "J3670",
+      "film": "HOS:128",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T11:28Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T11:28Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 128 long narration: independent Gemini listening and repair scope",
+      "due": "2026-12-23T18:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Listen to the Edison and Tesla narration and identify the exact repairs it needs"
     }
   ],
   "focus": [
