@@ -1,5 +1,5 @@
 {
-  "next_id": 6756,
+  "next_id": 6757,
   "jobs": [
     {
       "id": "J0886",
@@ -248865,6 +248865,36 @@
       "kind": "assembly",
       "plain": "Makes the Ghost Army film play on Ben's review page",
       "urgent": 1
+    },
+    {
+      "id": "J6756",
+      "title": "Repair short-hundreds parser boundaries after J6751 review",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief FIX REQUIRED on J6751, HOS PR #1242 at ca77d27d68f46e7041a7f37a5a8ba8cfe64e51bf. Repair only short-hundreds token boundaries so they cannot consume part of an existing compound number or ordinal. Reproduced regressions: in twenty-one twenty-five vs in 2125 passed before but now fails (20,125 vs 2125); one forty-second of the sample vs one 42nd of the sample passed before but now fails (140,2nd vs 1,42nd). Add real-verdict regressions for both directions, plus nearby compound-number and ordinal cases. Retain all four requested short-hundred equivalents and every wrong/missing/separate-number FAIL case. Do not alter thresholds, spoken scripts, media, flags, or unrelated checks. Update PR #1242 or provide a clearly linked replacement; run test_vo_check.py and check_all.sh, require green CI, then park for elected Chief. Original J6751 remains held until corrected code is independently reviewed and merged. GBP 0. Evidence: jobs/reviews/J6751/probe.py and REVIEW.md on codex/J6751-chief-review. No listening claim or audio-input requirement: this is code-only testing.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T20:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T20:26Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair compound-number boundaries and add verdict regressions",
+      "due": "2026-12-24T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes number parsing without breaking years and fractions"
     }
   ],
   "focus": [

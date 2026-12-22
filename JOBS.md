@@ -100,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6753 | gemini | open | – | – | 128 vo · for gemini · review · HOS 128 natural v02: independent listen to three repaired joins | J3670 |
 | J6754 | mini | open | – | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (4e2cc483cc) |  |
 | J6755 | mini | open | – | – | 013 edit · assembly · Watch page: put the Ghost Army film in the board's player for Ben |  |
+| J6756 | any | open | – | – | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
 
 Recently finished:
 
