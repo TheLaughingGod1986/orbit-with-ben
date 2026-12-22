@@ -1,5 +1,5 @@
 {
-  "next_id": 6672,
+  "next_id": 6673,
   "jobs": [
     {
       "id": "J0001",
@@ -617602,6 +617602,36 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publishes the credit records for the Atlantic Wall narration fixes",
+      "mini_only": true
+    },
+    {
+      "id": "J6672",
+      "title": "WW2 021: correct archive crop and provenance defects from J6670",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief FIX ruling J6670, 22 Dec 2026. Correct WW2 PR572 batch-1 evidence before independent review. See jobs/reviews/J6577/REVIEW.md on codex/J6670-review-record. Fix 1178-pixel cropped sources 26-G-2513 and 26-G-2420 with larger sources or exclusions/replacements; fix SC 275843 scan strips. Add missing source URLs and captured federal authorship/licence evidence for the ten incomplete manifest rows. Resolve eight STAGED_RIGHTS_HOLD entries with direct collection evidence or exclude/replace, especially NARA 196300. Exclude insignia-bearing spare 342-FH-3A18590-52223AC from this cut. Keep 21 usable active slots plus 6-8 usable spares. SC 190592 B020 substitution remains conditional on evidence; neutral label German coastal gun emplacement, spoken words unchanged. Preserve original files, update exact crops/hashes/provenance in a new PR or PR572 update. No stage PASS, no spend, no media in git. Mini only; bounded 20 minutes active investigation. Any real HTTP/access block gets typed input hold with exact endpoint and next retry, not repeated blind fetching. Independent Gemini review follows; do not self-approve. Original J6577 and integration J6579 remain held until that review accepts exact evidence.",
+      "ref": "J6670",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T11:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T11:08Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 021: correct archive crop and provenance defects from J6670",
+      "kind": "assembly",
+      "plain": "Fixes the Atlantic Wall photo crops and source records before independent review",
       "mini_only": true
     }
   ],
