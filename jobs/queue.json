@@ -230695,22 +230695,29 @@
           "at": "2026-12-22T20:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T20:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: claimed; 9222 has no Studio tab open right now (only Flow/Gemini); opening one Studio tab to the FOH channel URL and checking ytcfg CHANNEL_ID"
         }
       ],
-      "remaining_action": "Read the audience numbers from the right browser",
+      "remaining_action": "Open the FOH Studio tab on port 9222 and confirm the channel id",
       "due": "2026-12-21T06:41:03Z",
       "kind": "studio",
       "plain": "Read Field Order History’s audience and progress towards monetisation",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-21T18:08Z",
-        "by": "codex",
+        "of": 4,
+        "at": "2026-12-22T20:12Z",
+        "by": "claudecode",
         "plan": [
-          "Read Studio evidence",
-          "Import dated channel figures",
-          "Verify and report"
-        ]
+          "Open FOH Studio on 9222 + verify id",
+          "Read Earn, Audience, T&C pages",
+          "Build read file + import in worktree",
+          "PR + park for Chief"
+        ],
+        "note": "claimed; 9222 has no Studio tab open right now (only Flow/Gemini); opening one Studio tab to the FOH channel URL and che"
       }
     },
     {
