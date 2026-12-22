@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J6665, J6718, J6733.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J6665, J6733.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -95,7 +95,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
 | J6716 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5227 via Claude Code after privacy review (3dd966acfa) |  |
 | J6717 | mini | open | – | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
-| J6718 | mini | claimed | codex | 2026-12-22T18:31Z | assembly · Studio board: deploy the Score tab's two scores and check it live |  |
 | J6719 | mini | blocked | codex | – | studio · Package and upload HOS 013 long v02 (Evolution: The Letter That Forced Darwin to Publish) Private, 2026-12-31T18:00Z |  |
 | J6727 | mini | claimed | macbook | 2026-12-22T18:51Z | review · History of Science: list finished Shorts that never aired, for social only |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
@@ -114,6 +113,6 @@ Recently finished:
 - J6722 done: Packaging panel (cursor): HOS Darwin upload package (Critique on OWB main 4c55c10b7c (05_Analytics/tests/panels/hos-013-v02-upload-package/cursor.md). Single change: thumbnail A text BREAK THE SEAL? -> BEATEN TO IT? so the image carries the threat to Darwin's discovery.)
 - J6721 done: Packaging panel (gemini): HOS Darwin upload package (done)
 - J6720 done: Packaging panel (codex): HOS Darwin upload package (Independent critique on HOS main 8a045cdb; all checks pass. Single CTR hypothesis: future 20 YEARS HIDDEN thumbnail-copy test; approved A/C unchanged. Current-scope fix: shorter description opener preserving the letter mystery.)
+- J6718 done: Studio board: deploy the Score tab's two scores and check it live (Deployed approved board version 65d510e3b8c86dbe to Cloudflare Pages (deployment 3b941db7). All required live routes, version match, noindex headers, closed approval taps (dry-run 401), three film-score channels and P-38 8/10 plus 7/10 verified. Live board-data fd18f458. No billing or YouTube changes.)
 - J6714 done: FOH: grade the story of 15 scripts without seeing their views (done)
 - J6713 done: Verify condition for J6670 (J6670 condition PART MET: published Codex review commit 04b4d6d to ww2 codex/J6670-review-record, draft PR #579 (head 04b4d6d, CI check SUCCESS, privacy-checked, merges cleanly). Recorded on J6670 via wait --recheck J6713; UNMET: Chief merge of PR #579 then Chief reopen/done of J6670.)
-- J6712 done: Verify condition for J6625 (J6625 condition PART MET / NOT MET for reopen: J6709 pushed commit 0d55c5cf35214e24aa11960e11ff1e578b5b48a3 to ww2 PR #564 (NAS v02 candidate 47cf6dac present) and independent Gemini full-cut re-QA J6668 is done (ww2 PR #576 head ead10474, OPEN, CI green, qualified clearance recommendation only). UNMET: ww2 PR #564 is OPEN and CONFLICTING with main with no CI checks, ww2 PR #576 is OPEN, J6649 stays blocked (next check 2026-12-22T23:30:00Z), and Chief has not reviewed J6668 + head 0d55c5cf, resolved/ruled on the PR #564 conflict (and 3 /Users/ paths), or merged PR #564. Recorded wait --type input --recheck J6712 on J6625, next check 2026-12-22T23:45:00Z. Queue-only verification: no code PR, no merge, no spend (GBP 0), no live change.)
