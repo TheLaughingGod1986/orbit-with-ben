@@ -617150,19 +617150,29 @@
           "at": "2026-12-22T10:30Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T10:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Split old closed jobs out of jobs/queue.json without breaking lookups, and prove it with tests",
+      "remaining_action": "write the archive module and jobs.py archive command on branch claudecode/J6667-queue-archive",
       "due": "2026-12-31T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the studio's job list much smaller so every machine works faster",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T10:30Z",
+        "of": 5,
+        "at": "2026-12-22T10:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "archive module + jobs.py load/save",
+          "archive command",
+          "tests",
+          "measurements",
+          "PR + park"
+        ]
       }
     },
     {
