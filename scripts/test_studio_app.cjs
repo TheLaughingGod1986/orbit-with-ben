@@ -1998,12 +1998,35 @@ console.log('score views ok');
   assert.equal(t.scorecardSection({}), '');
 }
 
-// Old job links keep their closed state and result when the record is archived.
+// Old job links keep their closed state when the record is archived (J6694, after J6692 O1). The fixture is the
+// real snapshot output: kanban_snapshot.job_state_records carries no result, and completed_jobs (q.done) supplies a
+// recent one; an old archived job outside q.done shows its state and name but no result.
 {
-  const b={owb:{jobs:[],jobStates:{J0001:{id:'J0001',status:'done',plain:'Build the old film',title:'Old build',result:'Delivered the finished cut'}}},tracker:{videos:[]}};
-  const html=t.jobPage(b,'J0001',NOW);
-  assert(html.includes('Build the old film'));
-  assert(html.includes('Finished'));
-  assert(html.includes('Delivered the finished cut'));
-  assert(!html.includes('In the queue'));
+  const {execFileSync} = require('child_process');
+  const gen = String.raw`
+import json, sys
+from datetime import datetime, timezone
+sys.path.insert(0, sys.argv[1])
+import kanban_snapshot as k
+at = datetime(2026, 10, 28, 20, tzinfo=timezone.utc)
+def job(i, status, when, result=''):
+    return {'id': i, 'title': 'Title ' + i, 'plain': 'Plain ' + i, 'status': status, 'by': 'codex', 'needs': 'any',
+            'result': result, 'history': [{'at': when, 'by': 'codex', 'what': status + (': ' + result if result else '')}]}
+jobs = [job('J0001', 'done', '2026-09-01T10:00Z', 'Archived old result'),
+        job('J0002', 'done', '2026-10-28T19:00Z', 'Delivered the finished cut'),
+        job('J0003', 'cancelled', '2026-09-02T10:00Z')]
+jobs += [job('J%04d' % n, 'done', '2026-10-28T18:%02dZ' % (n - 100), 'filler') for n in range(100, 160)]
+print(json.dumps({'jobStates': k.job_state_records(jobs), 'done': k.completed_jobs(jobs, at)}))`;
+  const real = JSON.parse(execFileSync('python3', ['-c', gen, __dirname], {encoding: 'utf8'}));
+  assert(Object.values(real.jobStates).every(s => !('result' in s)), 'jobStates carries no result');
+  assert(real.done.some(x => x.id === 'J0002') && !real.done.some(x => x.id === 'J0001'), 'only the recent result is in q.done');
+  const b = {owb: {jobs: [], jobStates: real.jobStates, done: real.done}, tracker: {videos: []}};
+  const recent = t.jobPage(b, 'J0002', NOW);
+  assert(recent.includes('Plain J0002') && recent.includes('Finished') && recent.includes('Delivered the finished cut'));
+  assert(!recent.includes('In the queue'));
+  const old = t.jobPage(b, 'J0001', NOW);
+  assert(old.includes('Plain J0001') && old.includes('Finished') && old.includes('Title J0001'));
+  assert(!old.includes('Archived old result') && !old.includes('Result so far') && !old.includes('In the queue'));
+  const gone = t.jobPage(b, 'J0003', NOW);
+  assert(gone.includes('Plain J0003') && gone.includes('Cancelled') && !gone.includes('In the queue'));
 }
