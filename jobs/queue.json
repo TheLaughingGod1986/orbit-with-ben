@@ -615164,13 +615164,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-22T08:01Z",
-      "eta": "2026-12-22T10:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T08:00Z",
-      "result": "",
+      "result": "MET (verified 2026-12-22T08:03Z, macbook-2): Commons original retrieval for J6540 is restored — single probe of planned original 80-G-313714 returned HTTP/2 200 (image/jpeg, 12,463,835 bytes, valid 5734x4508 JPEG, x-ratelimit-remaining 599999, no 429/Retry-After). NHHC history.navy.mil still returns HTTP/2 404 (awselb/2.0); NARA /proxy/records/search returns HTTP/2 200 JSON. Locked v06/script/provenance hashes, Claude 20 Dec GBP 0 auth, Chief VO PASS (PR #546), WW2 draft PR #549 and 12 NAS diagram drafts verified intact; archive/ empty. Recorded MET hold recheck on J6540 via jobs.py wait --recheck J6647 (next check 2026-12-22T10:00:00Z) for elected Chief to reopen (macbook-2 is not elected Chief). Noted 01:00-06:00 London bulk NAS window caveat (use Mini scratch / paced Commons fetch if reopened daytime) and that captions, federal authorship, crops and three thumbnails remain unapproved. No media/PR changes.",
       "history": [
         {
           "at": "2026-12-22T08:00Z",
@@ -615201,6 +615201,11 @@
           "at": "2026-12-22T08:06Z",
           "by": "macbook-2",
           "what": "step 3 of 3 done"
+        },
+        {
+          "at": "2026-12-22T08:06Z",
+          "by": "macbook-2",
+          "what": "done: MET (verified 2026-12-22T08:03Z, macbook-2): Commons original retrieval for J6540 is restored — single probe of planned original 80-G-313714 returned HTTP/2 200 (image/jpeg, 12,463,835 bytes, valid 5734x4508 JPEG, x-ratelimit-remaining 599999, no 429/Retry-After). NHHC history.navy.mil still returns HTTP/2 404 (awselb/2.0); NARA /proxy/records/search returns HTTP/2 200 JSON. Locked v06/script/provenance hashes, Claude 20 Dec GBP 0 auth, Chief VO PASS (PR #546), WW2 draft PR #549 and 12 NAS diagram drafts verified intact; archive/ empty. Recorded MET hold recheck on J6540 via jobs.py wait --recheck J6647 (next check 2026-12-22T10:00:00Z) for elected Chief to reopen (macbook-2 is not elected Chief). Noted 01:00-06:00 London bulk NAS window caveat (use Mini scratch / paced Commons fetch if reopened daytime) and that captions, federal authorship, crops and three thumbnails remain unapproved. No media/PR changes."
         }
       ],
       "remaining_action": "Record MET verification on J6540, close J6647, and post studio thread report",
