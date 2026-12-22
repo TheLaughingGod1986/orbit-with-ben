@@ -615520,9 +615520,14 @@
           "at": "2026-12-22T08:21Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #564 (head 2d5533611ac27b6a8ef2949987a319dc9daa061b, privacy review clean). Pushed as a fast-forward from ebe7014, no force. Note: the new J6649 handoff in the PR says v01 is still FIX and PR 564 should not merge unchanged; the v02 rebuild is still pending."
+        },
+        {
+          "at": "2026-12-22T08:29Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T12:00:00Z"
         }
       ],
-      "remaining_action": "Parking the Ghost Army pull request for the Chief",
+      "remaining_action": "Review the corrected Ghost Army cut after repairs and independent quality checks",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@2d5533611a",
@@ -615542,7 +615547,12 @@
       },
       "taskKeys": [
         "WW2:013"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief review J6650 retains the existing FIX ruling (thread 7942816454). PR 564 is OPEN on main at 2d5533611ac27b6a8ef2949987a319dc9daa061b with green CI and recorded privacy review, but that head adds only partial repair code, not a corrected cut. Do not merge unchanged or close publication as merged. Await existing repair J6649, amended publication and independent non-builder Gemini re-QA, then Chief reviews the exact amended head. Local d205e21 is also an incomplete checkpoint. Original J6625 and J6646 remain held; no media PASS or live action.",
+        "check_at": "2026-12-22T12:00:00Z"
+      }
     },
     {
       "id": "J6651",
