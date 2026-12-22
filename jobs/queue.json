@@ -564500,13 +564500,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-15T14:45Z",
-      "result": "Waiting for: a retention curve for aW1cF9DPcY8 (0 rows on 15 Dec); next look 22 Dec.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T14:45Z",
@@ -564517,17 +564517,16 @@
           "at": "2026-12-15T14:45Z",
           "by": "claude",
           "what": "date hold to 2026-12-22T12:00Z (curve had 0 rows on 15 Dec)"
+        },
+        {
+          "at": "2026-12-22T12:03Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-22T12:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "When St Nazaire has a retention curve, read where viewers leave and report",
       "kind": "review",
-      "plain": "Reads where viewers stop watching the St Nazaire film, once there is enough data",
-      "hold": {
-        "type": "date",
-        "condition": "St Nazaire retention curve may exist (0 rows on 15 Dec)",
-        "check_at": "2026-12-22T12:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Reads where viewers stop watching the St Nazaire film, once there is enough data"
     },
     {
       "id": "J6063",
