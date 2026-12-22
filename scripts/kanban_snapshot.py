@@ -973,7 +973,10 @@ def start_phone_copy(wid: str, path: Path, rel: str) -> bool:
     return True
 
 
-def auto_upload(wid: str, path: Path, rel: str) -> bool:
+def auto_upload(wid: str, path: Path, rel: str, big_ok: bool = False) -> bool:
+    """Send a cut to the board's player. A cut over WATCH_AUTO_MAX gets a phone copy only with `big_ok`, which ask_watch
+    sets for a cut waiting on Ben. Without that limit every old film in the UAT folders was queued for one (22 Dec 2026:
+    it began with Orbit 019), and the video store is free only up to 10 GB."""
     from engine_guard import require_active
     require_active(ROOT)
     # R2 only (29 Oct 2026): WATCH_UPLOAD_KEY no longer enables an upload, because the Vercel Blob fallback is gone.
@@ -982,6 +985,8 @@ def auto_upload(wid: str, path: Path, rel: str) -> bool:
             return False
         big = path.stat().st_size > WATCH_AUTO_MAX
     except OSError:
+        return False
+    if big and not big_ok:
         return False
     try:
         cur = json.loads(WATCH_LOCAL_REGISTER.read_text())
@@ -1155,7 +1160,7 @@ def ask_watch(e: dict) -> dict | None:
     wid = watch_register().get(rel)
     if not wid:
         wid = watch_id(e.get("channel", channels.default()), e["id"], e.get("version") or version_of(pick.name), pick.name)
-        if not auto_upload(wid, pick, rel):
+        if not auto_upload(wid, pick, rel, big_ok=True):
             return None
     return {"url": sign_watch_url(f"{SITE_URL}/api/watch?v={wid}"), "version": e.get("version") or version_of(pick.name),
             "label": f"Watch {e.get('version') or 'cut'}", "kind": "stream", "file": rel,
