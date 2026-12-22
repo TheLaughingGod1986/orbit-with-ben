@@ -472,5 +472,30 @@ class Reach(unittest.TestCase):
         self.assertEqual(scorecard.reach({}, {}), {})
 
 
+class Wave(unittest.TestCase):
+    """Recent hits on the same subject are shown and never scored (22 Dec 2026)."""
+
+    def item(self, **over):
+        return {"id": "WW2:X", "channel": "ww2", "film": "X", "title": "T", "air": None, "score": {}, **over}
+
+    def grade(self, **over):
+        return scorecard.grade(self.item(**over), scorecard.RULES, {}, dt.date(2026, 12, 22))
+
+    def test_levels(self):
+        for hits, small, level in ((3, 3, "strong"), (7, 1, "some"), (0, 0, "none")):
+            self.assertEqual(scorecard.wave({"hits": hits, "small": small})["level"], level)
+        for bad in (None, {}, {"hits": None}, {"hits": True}, 4):
+            self.assertIsNone(scorecard.wave(bad))
+
+    def test_it_adds_no_points_and_changes_no_verdict(self):
+        with_wave = self.grade(wave={"hits": 9, "views": 9, "small": 9, "days": 90})
+        self.assertEqual((with_wave["points"], with_wave["total"], with_wave["verdict"]), (self.grade()["points"], None, "unscored"))
+
+    def test_a_film_being_made_is_not_on_hold(self):
+        self.assertEqual(self.grade(making=5)["stage"], "making")
+        self.assertEqual(self.grade()["stage"], "held")
+        self.assertEqual(self.grade(making=5, air="2027-01-16")["stage"], "upcoming")
+
+
 if __name__ == "__main__":
     unittest.main()
