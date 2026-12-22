@@ -1,5 +1,5 @@
 {
-  "next_id": 6598,
+  "next_id": 6599,
   "jobs": [
     {
       "id": "J0001",
@@ -609654,6 +609654,35 @@
       "remaining_action": "Look at every photo, diagram and thumbnail on the NAS and write KEEP or FIX for each",
       "due": "2026-12-27T12:00:00Z",
       "kind": "review"
+    },
+    {
+      "id": "J6598",
+      "title": "WW2 013 Ghost Army: correct two spoken words in new narration v02",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J6585 delegated Chief ruling (codex, 22 Dec 2026): FIX; no waiver and no VO PASS. This is the concrete follow-up to the independent Gemini review in ww2-channel PR #540, already merged at head 86ed0ac6872765c8faad1c7a6ea7c0d33d583e5e. Original J6545 stays held; do not release it or any other job. No change to the locked script or film direction.\n\nCreate a new v02 narration from the hash-verified v01 in /Volumes/data/studio-live/ww2/02_Video-Projects/013_WW2-Ghost-Army-Inflatable-Tanks/02_Voiceover/. Preserve v01 and its receipts. Only two sentence pickups are authorized:\n1. P09, v01 error at 191.62 seconds: A dummy tank parked in open pasture looked suspicious, because no real commander exposed armour like that.\n2. P10, v01 error at 259.18 seconds: Crews patrolled their own tank parks with patch kits and pumps, propping up drooping gun barrels before sunrise.\n\nUse the existing vo_take.py guarded ElevenLabs API route, Ben Orbit Narrator, eleven_v3, natural preset and original settings. One take per sentence; at most 219 spoken characters total, plus the normal Scribe verification, existing subscription credits only. Read the live balance before recording and preserve any stricter active reserve/order hold. No top-up, overage, new service, full-chapter retake or second attempt authorized. If either take fails, return the exact failure for review, do not loop generation. This scopes the later correction job only; J6585 itself spent nothing.\n\nSplice complete sentences at verified word/silence boundaries; do not cut phonemes or stretch speech. Keep the remaining audio unchanged. Record actual source/replacement intervals and all downstream timing shifts; do not reuse v01 timestamps blindly. Re-run decode, duration, loudness, Scribe matching and all applicable VO checks, save new receipt/hash manifest and a NAS safety copy. Keep media out of git and records free of private details. The separate dependent independent listener must hear both replacements and every new join in context, plus original joins if shifted, before a fresh Chief VO decision. A successful automated check is not a listening PASS. No upload, scheduling, picture spend or release of another job's hold.\n",
+      "ref": "J6585",
+      "film": "013",
+      "stage": "vo",
+      "after": "J6585",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T00:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T00:47Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record two exact sentence pickups and verify the new narration",
+      "kind": "vo",
+      "plain": "Corrects two spoken words in the Ghost Army narration"
     }
   ],
   "focus": [
