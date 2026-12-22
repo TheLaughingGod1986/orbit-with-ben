@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6596 | mini | claimed | macbook-2 | 2026-12-22T01:35Z | 013 vo · for gemini · review · WW2 013 Ghost Army: listen to the two re-recorded sentences in narration v02 |  |
 | J6597 | mini | blocked | claudecode | – | 013 picture · review · WW2 013 Ghost Army: independent review of the 38 photos, 9 diagrams and 3 thumbnail options |  |
 | J6600 | mini | blocked | macbook-2 | – | review · Verify condition for J6540 |  |
-| J6601 | mini | open | – | – | 137 shots · studio · HOS 137: correct cumulative Flow pricing before commissioning |  |
+| J6601 | mini | claimed | gemini | 2026-12-22T03:13Z | 137 shots · studio · HOS 137: correct cumulative Flow pricing before commissioning |  |
 
 Recently finished:
 
