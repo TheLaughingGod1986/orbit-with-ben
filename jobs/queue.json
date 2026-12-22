@@ -609060,10 +609060,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 25,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-22T05:42Z",
+      "eta": "2026-12-22T06:07Z",
       "created_by": "gemini",
       "created_at": "2026-12-21T19:05Z",
       "result": "",
@@ -609162,6 +609162,11 @@
           "at": "2026-12-22T05:40Z",
           "by": "codex",
           "what": "reopened: J6630 implements Claude consolidation at thread #7937512739 (22 Dec 04:41 sweep) and queue history 04:48Z: J6611 remains cancelled; its unfinished correction scope now belongs to J6578 on the Mini. Remove only the stale after=J6611 edge and its dependency_problem. Reopen J6578 for correction work only. PR548 d0ff4a95134ca92585dac79803965ee3dc556cb2 and draft PR551 d19bd5a6ffb48e621e0ece1938fd1a29d22ac2bd are both unmerged and unapproved. All caption, source/date/licence, exact crop, asset-ID recurrence, wrong-site exclusion and checksum/NAS requirements remain. Queue independent review by a non-producer (not claudecode) when correction evidence is ready. No media acceptance, merge or picture-stage PASS is granted."
+        },
+        {
+          "at": "2026-12-22T05:42Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Finish archive corrections and NAS evidence, then queue independent acceptance; no picture approval yet",
@@ -609172,7 +609177,15 @@
       "taskKeys": [
         "WW2:021"
       ],
-      "for": "claudecode"
+      "for": "claudecode",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T05:42Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6579",
