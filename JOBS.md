@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6629 | mini | open (after J6628) | – | – | WW2:012 edit · qa · WW2 012 Liberty Ships: independent non-producer QA recheck of cut v02 |  |
 | J6632 | mini | blocked | codex | – | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
 | J6639 | mini | blocked | claudecode | – | review · Field Order History rules review -wX7mzNM4DY 48h |  |
-| J6642 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J6642 | mini | claimed | gemini | 2026-12-22T07:49Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
