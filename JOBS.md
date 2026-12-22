@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6722 | mini | open | – | – | 013 upload · review · Packaging panel (cursor): HOS Darwin upload package |  |
 | J6723 | mini | open (after J6722) | – | – | 013 upload · review · Packaging panel decision: HOS Darwin upload package |  |
 | J6725 | mini | claimed | macbook-2 | 2026-12-22T20:02Z | review · Verify condition for J6690 |  |
-| J6726 | mini | open | – | – | studio · Orbit Shorts: clear 18 YouTube schedules so they go to social only |  |
+| J6726 | mini | claimed | gemini | 2026-12-22T18:36Z | studio · Orbit Shorts: clear 18 YouTube schedules so they go to social only |  |
 | J6727 | mini | claimed | macbook | 2026-12-22T18:51Z | review · History of Science: list finished Shorts that never aired, for social only |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 
