@@ -617446,16 +617446,28 @@
           "at": "2026-12-22T11:01Z",
           "by": "codex",
           "what": "reopened: Chief ruling: delivery-record merge approved and WW2 PR 573 merged to main as ffd5a18c03f417d86ad783c8e366e9503a65aa7e after complete diff, hash and CI review. Reopen only to record and close this publication review; J6663 remains held for ledger publication, with J6664 listening unchanged."
+        },
+        {
+          "at": "2026-12-22T11:02Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication worker finished; elected Chief records the already completed merge review and closes this handoff."
         }
       ],
       "remaining_action": "Park the merge for the Chief",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "ww2@2edbc8e181",
       "mini_only": true,
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6670",
