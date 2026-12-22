@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6619 | mini | open (after J6616) | – | – | 137 picture · video · HOS 137: run the bounded five-row Lite diagnostic pilot |  |
 | J6620 | mini | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
 | J6622 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6616 via Claude Code after privacy review (3a0af31869) |  |
+| J6623 | mini | open (after J6615) | – | – | WW2:012 edit · for gemini · review · WW2 012: reconcile independent QA and assign exact repairs |  |
 
 Recently finished:
 

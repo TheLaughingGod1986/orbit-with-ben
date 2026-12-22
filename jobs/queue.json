@@ -1,5 +1,5 @@
 {
-  "next_id": 6623,
+  "next_id": 6624,
   "jobs": [
     {
       "id": "J0001",
@@ -612594,6 +612594,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6623",
+      "title": "WW2 012: reconcile independent QA and assign exact repairs",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J6617 Chief follow-up, codex, 22 December. Reconcile completed J6615 evidence in WW2 PR552 head 425f251859072843e52cde5bdd866922bc811a85 with the original J6539 tool-and-still checklist. Gemini is a non-producer; codex and claudecode are excluded from independent film QA. J6539 stays held until this reconciliation and repair handoff are recorded; preserve its 06:30Z verification.\n\nRead the complete report and the actual input/probe evidence for any audio/motion claim. Do not infer perception or its absence solely from processing duration. Separate tool/still findings from actual perception. The original scope allows Ben's final watch to supply watch/listen; do not block tool/still reconciliation solely on media-input limitations.\n\nResolve two rubric issues explicitly against WW2 rule 1: its 8-second ceiling applies to opening schematics, whereas J6615 used a blanket cap; six consecutive text-heavy summary cards at 17:21-17:54 were marked non-blocking despite the rule against consecutive text-only cards. Check asset IDs, captions, source provenance, thumbnail phone evidence and every original criterion. Produce a corrected checklist and exact timestamped repair handoff for valid F1-F6 defects. Queue the necessary bounded assembly/provenance repairs and independent recheck, linking their IDs on J6539. Do not duplicate existing repair jobs: inspect the live queue first.\n\nRecord on J6539 what remains unmet and the concrete dependencies; no completion merely because J6615 is done. PR539 remains unmerged, no KEEP/PASS/UAT from this routing decision, no VO rewrite, spend, upload, schedule or Buffer. PR2185 is only the routing record and was merged as 004f5b7afc4822d58ca998399b55097d0e8d9a30. GBP 0.\n",
+      "ref": "",
+      "film": "WW2:012",
+      "stage": "edit",
+      "after": "J6615",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T04:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T04:40Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Reconcile Liberty Ships QA evidence and queue the required repairs",
+      "due": "2026-12-22T06:30:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Checks the Liberty Ships review and assigns the picture repairs"
     }
   ],
   "focus": [
