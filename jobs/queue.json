@@ -612426,13 +612426,13 @@
       "stage": "picture",
       "after": "J6616",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-22T04:55Z",
-      "eta": "2026-12-22T06:55Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T04:32Z",
-      "result": "",
+      "result": "parked for Chief: Phase A generated all 5 Nano Banana 2.1 start stills at 0 cr (9980->9980); visual inspection PASSED P1:04a.1, P2:04.1, S02:R1 and FAILED P1:01 & S01:R1 (wrong resistor colour bands vs locked 1 MOhm Brown-Black-Green fact; halted at 0 video cr per J6616). Phase B submitted P1:04a.1 (HOS:137:J6619:P1:04a.1:t01 under HOS137_PILOT_J6619 cap 15 cr) at 9980 cr; wait loop clicked wrong tile and timed out while live balance remained 9980 (unposted CHARGED entry). Per J6616 fail-closed rule, halted without retrying P1:04a.1 or starting P2:04.1/S02:R1 pending reconciliation of P1:04a.1 chat outcome in Flow project 2632e682-3b98-428f-b65a-f1f3f681ab0b.",
       "history": [
         {
           "at": "2026-12-22T04:32Z",
@@ -612463,6 +612463,11 @@
           "at": "2026-12-22T05:09Z",
           "by": "gemini",
           "what": "step 3 of 6 done: All 5 start stills generated at 0 cr (balance 9,980->9,980). Visual inspection: P1:04a.1 PASS, P2:04.1 PASS (dead-on Explorer match), S02:R1 PASS; P1:01 FAIL (wrong resistor colour bands Brown-Yellow-Green-Red vs 1 MOhm Brown-Black-Green) and S01:R1 FAIL (wrong resistor bands Red-Orange-Yellow). Stopping P1:01 & S01:R1 with 0 video spend per J6616."
+        },
+        {
+          "at": "2026-12-22T05:19Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: Phase A generated all 5 Nano Banana 2.1 start stills at 0 cr (9980->9980); visual inspection PASSED P1:04a.1, P2:04.1, S02:R1 and FAILED P1:01 & S01:R1 (wrong resistor colour bands vs locked 1 MOhm Brown-Black-Green fact; halted at 0 video cr per J6616). Phase B submitted P1:04a.1 (HOS:137:J6619:P1:04a.1:t01 under HOS137_PILOT_J6619 cap 15 cr) at 9980 cr; wait loop clicked wrong tile and timed out while live balance remained 9980 (unposted CHARGED entry). Per J6616 fail-closed rule, halted without retrying P1:04a.1 or starting P2:04.1/S02:R1 pending reconciliation of P1:04a.1 chat outcome in Flow project 2632e682-3b98-428f-b65a-f1f3f681ab0b."
         }
       ],
       "remaining_action": "Running guarded Veo 3.1 - Lite 8s clips for the 3 passed stills (P1:04a.1, P2:04.1, S02:R1; max 15 cr)",
