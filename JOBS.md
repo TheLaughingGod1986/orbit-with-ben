@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6761 | mini | blocked | claudecode | – | assembly · Board video store: measure its size and what tonight's automatic copies added |  |
 | J6762 | mini | open | – | – | for claudecode · assembly · Publish J6046 via Claude Code after privacy review (654d78fa20) |  |
 | J6763 | mini | claimed | codex | 2026-12-22T23:19Z | assembly · Board storage: prevent further over-capacity copies and prepare safe retention plan |  |
-| J6764 | mini | open | – | – | 019 edit · for claudecode · assembly · Publish J6717 via Claude Code after privacy review (dc948dc2df) |  |
+| J6764 | mini | claimed | claudecode | 2026-12-22T21:59Z | 019 edit · for claudecode · assembly · Publish J6717 via Claude Code after privacy review (dc948dc2df) |  |
 
 Recently finished:
 
