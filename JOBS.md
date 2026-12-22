@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6731 | mini | blocked | gemini | – | 029 thumbs · thumb · OWB 029 Betelgeuse: one thumbnail about time running out, to match its title |  |
 | J6732 | mini | blocked | claudecode | – | 013 upload · listing · HOS 013: apply panel DECISION.md description opener and 1:15 chapter update |  |
 | J6735 | mini | blocked | codex | – | 013 edit · assembly · WW2 013 Ghost Army: put cut v02 on Ben's watch |  |
-| J6736 | mini | open | – | – | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
+| J6736 | mini | claimed | gemini | 2026-12-22T20:17Z | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 | J6738 | mini | open | – | – | chief · Chief: resolve 019 edit orphan-review |  |
 | J6739 | mini | blocked | claudecode | – | review · Verify condition for J3670 |  |
 | J6740 | mini | blocked | macbook-2 | – | review · Verify condition for J6555 |  |
