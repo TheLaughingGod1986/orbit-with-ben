@@ -249888,24 +249888,30 @@
           "at": "2026-12-22T21:19Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T21:22Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Confirmed publisher checkout includes PR 2228 behavior; approved_doc still supplies big_ok=True and ask_entries includes done jobs. Whole-bucket writer guard is drafted."
         }
       ],
-      "remaining_action": "Inspecting board storage uploads and current references",
+      "remaining_action": "Adding storage admission and pending-watch eligibility checks",
       "due": "2026-12-23T00:00:00Z",
       "kind": "assembly",
       "plain": "Stops extra dashboard video copies and checks which old copies can safely be cleared",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T21:19Z",
+        "at": "2026-12-22T21:22Z",
         "by": "codex",
         "plan": [
           "Inspect upload paths and publisher",
           "Add capacity and pending-watch guards",
           "Test concurrency and watch states",
           "Build retention manifest and handoff"
-        ]
+        ],
+        "note": "Confirmed publisher checkout includes PR 2228 behavior; approved_doc still supplies big_ok=True and ask_entries includes"
       }
     }
   ],
