@@ -613235,16 +613235,21 @@
           "at": "2026-12-22T07:24Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: claudecode resumed: first-cut render reached decode verification (all 120 shots, master + stems on SSD); house checks waiting on it"
+        },
+        {
+          "at": "2026-12-22T07:27Z",
+          "by": "claudecode",
+          "what": "step 3 of 6 done: Render passed every technical check (27927 frames, sync 0.02 s, -15.6 LUFS, TP -1.5) but its NAS copy hit a sandbox EPERM; claudecode started finish_first_cut_v01.py + house checks in tmux J6625-finish-v01"
         }
       ],
-      "remaining_action": "Finish the full cut render check, then run house checks and publish",
+      "remaining_action": "Copy the master to the NAS, run house checks, then publish and queue QA",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first full cut of the Ghost Army film",
       "progress": {
         "step": 3,
         "of": 6,
-        "at": "2026-12-22T07:24Z",
+        "at": "2026-12-22T07:27Z",
         "by": "claudecode",
         "plan": [
           "Verify narration and pictures",
@@ -613254,7 +613259,7 @@
           "Run checks and copy master to NAS",
           "Publish package and queue independent QA"
         ],
-        "note": "claudecode resumed: first-cut render reached decode verification (all 120 shots, master + stems on SSD); house checks wa"
+        "note": "Render passed every technical check (27927 frames, sync 0.02 s, -15.6 LUFS, TP -1.5) but its NAS copy hit a sandbox EPER"
       },
       "taskKeys": [
         "WW2:013"
