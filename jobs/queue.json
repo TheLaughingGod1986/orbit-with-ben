@@ -1,5 +1,5 @@
 {
-  "next_id": 6780,
+  "next_id": 6781,
   "jobs": [
     {
       "id": "J0886",
@@ -248190,6 +248190,11 @@
           "at": "2026-12-22T19:49Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-22T23:05Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J6780"
         }
       ],
       "remaining_action": "Chief to register and verify the Ghost Army watch card",
@@ -248211,15 +248216,15 @@
       "taskKeys": [
         "WW2:013"
       ],
-      "awaits_ben": {
+      "escalated_at": "2026-12-22T19:49Z",
+      "awaits_was": {
         "what": "Watch the Ghost Army film and say OK or what to change",
         "file": "WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v02.mp4",
         "version": "v02",
         "due": "2027-01-01T18:00Z",
         "ifNot": "It stays off YouTube until you have watched it",
         "card": "WW2:013"
-      },
-      "escalated_at": "2026-12-22T19:49Z"
+      }
     },
     {
       "id": "J6736",
@@ -251453,6 +251458,59 @@
       "taskKeys": [
         "WW2:010"
       ]
+    },
+    {
+      "id": "J6780",
+      "title": "Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Ghost Army WW2: 93-Pound Tanks Fooled Germany\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:013; cut: v02.\nApproval/watch job: J6735.\nWatch file: WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v02.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T23:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T23:05Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-22T23:05Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v02 (asked in J6735)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v02.mp4",
+        "version": "v02",
+        "card": "WW2:013",
+        "airs": "2026-12-26T17:00Z",
+        "channel": "WW2",
+        "type": "long",
+        "title": "Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z",
+        "number": "013",
+        "destination": "youtube",
+        "job": "J6735",
+        "okAt": "2026-12-22T23:01:46.305Z"
+      },
+      "board_ok": {
+        "id": "WW2-013",
+        "at": "2026-12-22T23:01:46.305Z",
+        "version": "v02",
+        "handled": true
+      }
     }
   ],
   "focus": [
