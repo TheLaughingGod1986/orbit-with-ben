@@ -95,7 +95,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6577 | mini | blocked | codex | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
 | J6578 | mini | open | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify UK Crown IWM archive stills (batch 2 of 2) | J6548 |
 | J6579 | mini | open (after J6577) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
-| J6585 | mini | claimed | codex | 2026-12-22T02:46Z | 013 vo · review · WW2 013 Ghost Army: independent listening and VO recommendation |  |
 | J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6596 | mini | open (after J6545) | – | – | 013 vo · for gemini · review · WW2 013 Ghost Army: listen to the two re-recorded sentences in narration v02 |  |
 | J6597 | mini | open | – | – | 013 picture · review · WW2 013 Ghost Army: independent review of the 38 photos, 9 diagrams and 3 thumbnail options |  |
