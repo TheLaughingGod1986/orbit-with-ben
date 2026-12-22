@@ -246194,9 +246194,14 @@
           "at": "2026-12-22T18:08Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T18:10Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Decide whether the Darwin listing is ready to upload",
+      "remaining_action": "Weigh all three critiques and draft DECISION.md for Chief PASS",
       "kind": "review",
       "rerouted_from": {
         "needs": "cloud",
@@ -246207,12 +246212,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-22T18:08Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-22T18:10Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read panel critiques and package",
+          "Weigh critiques and write DECISION.md",
+          "Open PR and validate",
+          "Post summary and hand off to Chief"
+        ]
       }
     },
     {
