@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6629 | mini | open (after J6628) | – | – | WW2:012 edit · qa · WW2 012 Liberty Ships: independent non-producer QA recheck of cut v02 |  |
 | J6632 | mini | blocked | codex | – | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
 | J6639 | mini | blocked | claudecode | – | review · Field Order History rules review -wX7mzNM4DY 48h |  |
-| J6644 | mini | open | – | – | 013 picture · for gemini · qa · WW2 013 Ghost Army: independent first-cut motion, audio and phone QA |  |
+| J6644 | mini | claimed | gemini | 2026-12-22T09:57Z | 013 picture · for gemini · qa · WW2 013 Ghost Army: independent first-cut motion, audio and phone QA |  |
 | J6645 | mini | open | – | – | review · Verify condition for J6625 |  |
 | J6646 | mini | open | – | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (ebe7014ada) |  |
 
