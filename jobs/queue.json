@@ -249077,23 +249077,28 @@
           "at": "2026-12-22T20:39Z",
           "by": "codex",
           "what": "step 2 of 3 done: Published e1dbcab6 to HOS PR 1242; 25 VO tests OK; check_all.sh ALL CHECKS PASS. GitHub currently reports no checks for the updated branch."
+        },
+        {
+          "at": "2026-12-22T20:42Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Repair published at e1dbcab6; 25 VO tests OK; check_all ALL CHECKS PASS; all applicable GitHub CI green."
         }
       ],
-      "remaining_action": "Obtain green CI and independent Chief review of the corrected parser",
+      "remaining_action": "Await independent Chief review of corrected HOS PR 1242",
       "due": "2026-12-24T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes number parsing without breaking years and fractions",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-22T20:39Z",
+        "at": "2026-12-22T20:42Z",
         "by": "codex",
         "plan": [
           "Inspect boundaries",
           "Repair and test",
           "Publish for Chief"
         ],
-        "note": "Published e1dbcab6 to HOS PR 1242; 25 VO tests OK; check_all.sh ALL CHECKS PASS. GitHub currently reports no checks for "
+        "note": "Repair published at e1dbcab6; 25 VO tests OK; check_all ALL CHECKS PASS; all applicable GitHub CI green."
       }
     },
     {
