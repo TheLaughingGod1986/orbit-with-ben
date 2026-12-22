@@ -611297,8 +611297,8 @@
       "stage": "shots",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-22T01:49Z",
       "eta": "",
       "created_by": "codex",
@@ -611349,6 +611349,11 @@
           "at": "2026-12-22T03:04Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-22T04:16Z",
+          "by": "codex",
+          "what": "cancelled: Resolved and superseded by completed integration in J6614: accepted correction HOS PR1227 merged as 9915ad9f329ffe4267aa4c8cd26a58569b9ee86e; independent PR1231 merged as b5226e66abb8c1b01a02b4250738a7759b30089b, verified remote main. No correction work remains. J6609 is already done; J6232 stays held for separate build-scope decision. Generation remains false, cap zero."
         }
       ],
       "remaining_action": "Await J6609 corrected cost table and independent exact-head verification",
