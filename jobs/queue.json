@@ -619905,23 +619905,28 @@
           "at": "2026-12-22T14:11Z",
           "by": "codex",
           "what": "step 2 of 3 done: ACCEPT exact head 81347c7 in ruling 250d8988fa. Keep archived jobStates context; accept payload cost. No activation. Candidate integration and job records remain."
+        },
+        {
+          "at": "2026-12-22T14:15Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Merged PRs 2191, 2200, 2201; cancelled duplicate J6693; released J6667/J6679 holds with completion-only actions; J6694 prepares reader rollout. Activation stays off."
         }
       ],
-      "remaining_action": "Publish the acceptance and hand off controlled rollout",
+      "remaining_action": "Finished: accepted repair and evidence merged; rollout queued",
       "due": "2026-12-23T12:00:00Z",
       "kind": "chief",
       "plain": "Decide whether the repaired job archive is accepted",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-22T14:11Z",
+        "at": "2026-12-22T14:15Z",
         "by": "codex",
         "plan": [
           "Verify independent review",
           "Decide acceptance and board scope",
           "Record ruling and update jobs"
         ],
-        "note": "ACCEPT exact head 81347c7 in ruling 250d8988fa. Keep archived jobStates context; accept payload cost. No activation. Can"
+        "note": "Merged PRs 2191, 2200, 2201; cancelled duplicate J6693; released J6667/J6679 holds with completion-only actions; J6694 p"
       }
     },
     {
