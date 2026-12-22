@@ -617651,26 +617651,35 @@
           "at": "2026-12-22T11:12Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T11:13Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: PR #2192 open, head a156f09e; rebased over one main spend row, both kept"
         }
       ],
-      "remaining_action": "Checking for an existing J6663 ledger PR",
+      "remaining_action": "Waiting on CI for PR #2192, then park for Chief",
       "due": "2026-12-23T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publishes the credit records for the Atlantic Wall narration fixes",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-22T11:12Z",
+        "at": "2026-12-22T11:13Z",
         "by": "claudecode",
         "plan": [
           "Check existing publication",
           "Review diff + privacy",
           "Push + open PR",
           "Park for Chief"
-        ]
-      }
+        ],
+        "note": "PR #2192 open, head a156f09e; rebased over one main spend row, both kept"
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J6672",
