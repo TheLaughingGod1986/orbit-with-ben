@@ -582039,9 +582039,14 @@
           "at": "2026-12-22T10:10Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J6269 after J6641 confirmed detail.json through 2026-12-20"
+        },
+        {
+          "at": "2026-12-22T10:11Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Clean worktree /Volumes/MiniWork/scratch/J6269-wt on PR #2176 branch merged cleanly with origin/main; studio_read.json on main has newer readAt 2026-12-22T06:45:52Z (J6640), so fresh read-only Studio read required before import"
         }
       ],
-      "remaining_action": "Inspecting PR #2176 files, detail.json, studio_read.json, and Rule 12 queue state",
+      "remaining_action": "Re-reading Studio 19-20 Dec PT (fresh readAt > 2026-12-22T06:45:52Z) and importing via field-order-studio-import.ts",
       "due": "2026-12-22T15:00:00Z",
       "kind": "studio",
       "plain": "Reads Dambusters' 48-hour stranger reach, CTR, search terms and retention after 19 Dec launch",
@@ -582050,9 +582055,9 @@
       ],
       "for": "gemini",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T10:10Z",
+        "at": "2026-12-22T10:11Z",
         "by": "gemini",
         "plan": [
           "Prepare clean worktree on PR #2176",
@@ -582060,7 +582065,7 @@
           "Commit and push PR #2176",
           "Post thread report and close J6269"
         ],
-        "note": "Claimed J6269 after J6641 confirmed detail.json through 2026-12-20"
+        "note": "Clean worktree /Volumes/MiniWork/scratch/J6269-wt on PR #2176 branch merged cleanly with origin/main; studio_read.json o"
       }
     },
     {
