@@ -614982,9 +614982,14 @@
           "at": "2026-12-22T08:03Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Reviewed 0:00-3:00 at phone size (video+audio), all 12 seams, end-screen footprint, and captions; found critical white-screen defect on S035/S094 (NARA:404790637), duplicate DVIDS:8302974 replacing CODE_07 on S117 (19s hold/0s gap), and missing CODE_05_BETTEMBOURG_GAP_v02"
+        },
+        {
+          "at": "2026-12-22T08:04Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Completed 100% native moving-video and audio QA across 0:00-19:23.625; confirmed S035/S094 blank white screens, S117 duplicate DVIDS:8302974 replacing CODE_07 (19s hold/0s gap), S046/S047/S116-119 editorial mismatches, and S003/S093 bad artillery crop"
         }
       ],
-      "remaining_action": "Watching and listening to full film video+audio (03:00-19:24) in 3-minute native windows",
+      "remaining_action": "Running final pixel-level verification on NARA:404790637 white-screen root cause and scan borders across all 120 cuts",
       "due": "2027-01-08T12:00:00Z",
       "for": "gemini",
       "kind": "qa",
@@ -614994,9 +614999,9 @@
       ],
       "plain": "Independently checks the Ghost Army film picture, sound and phone readability",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-22T08:03Z",
+        "at": "2026-12-22T08:04Z",
         "by": "gemini",
         "plan": [
           "Verify hashes & probe media capabilities",
@@ -615006,7 +615011,7 @@
           "Verify flagged seams, repeats, contextual distinctions & Rule 13",
           "Write QA report, commit to WW2 worktree & post to studio thread"
         ],
-        "note": "Reviewed 0:00-3:00 at phone size (video+audio), all 12 seams, end-screen footprint, and captions; found critical white-s"
+        "note": "Completed 100% native moving-video and audio QA across 0:00-19:23.625; confirmed S035/S094 blank white screens, S117 dup"
       },
       "taskKeys": [
         "WW2:013"
