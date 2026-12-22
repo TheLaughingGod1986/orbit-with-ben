@@ -616334,9 +616334,14 @@
           "at": "2026-12-22T09:10Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #564 (head 802ba2e3eaa1a2a9d8d9c892536a4aecf2250199, privacy review clean). Fast-forward push from 4a7c83a, no force. Note: 802ba2e is a J6649 repair checkpoint (v02 master, gates and independent re-QA still pending per J6625 hold), so PR 564 should not merge until J6649 finishes and re-QA is recorded. Whole diff vs origin/main (95 files, 33,389 lines) scanned: no email except role identity, no token/key/password, no private network address, no revenue or Studio export; only public archive hosts and local /Users and /Volumes paths already common in ww2 main. No ruling, spend or live change."
+        },
+        {
+          "at": "2026-12-22T09:20Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T15:00:00Z"
         }
       ],
-      "remaining_action": "Privacy review of commit 802ba2e, then push to update PR 564",
+      "remaining_action": "Wait for Ghost Army repairs and independent full-cut review before merge decision",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@802ba2e3ea",
@@ -616356,7 +616361,12 @@
       },
       "taskKeys": [
         "WW2:013"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: DO NOT MERGE PR 564 at checkpoint 802ba2e3eaa1a2a9d8d9c892536a4aecf2250199 despite green CI. Publication verified on GitHub. J6649 must finish repaired v02 master, gates, NAS hashes and amended publication, then queue independent full-cut Gemini re-QA excluding builders. J6654 changed-input review is done but cannot substitute for full-cut review. After J6649 and independent re-QA, elected Chief reviews exact amended head; J6625 and J6646 remain held. Existing J6649 owns follow-up, no duplicate repair job.",
+        "check_at": "2026-12-22T15:00:00Z"
+      }
     },
     {
       "id": "J6659",
