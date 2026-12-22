@@ -97,13 +97,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6632 | mini | blocked | codex | – | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
 | J6639 | mini | blocked | claudecode | – | review · Field Order History rules review -wX7mzNM4DY 48h |  |
 | J6644 | mini | claimed | gemini | 2026-12-22T09:57Z | 013 picture · for gemini · qa · WW2 013 Ghost Army: independent first-cut motion, audio and phone QA |  |
-| J6645 | mini | claimed | claudecode | 2026-12-22T10:03Z | review · Verify condition for J6625 |  |
 | J6646 | mini | open | – | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (ebe7014ada) |  |
 | J6647 | mini | claimed | macbook-2 | 2026-12-22T10:01Z | review · Verify condition for J6540 |  |
 | J6648 | mini | open | – | – | review · Verify condition for J6632 |  |
 
 Recently finished:
 
+- J6645 done: Verify condition for J6625 (NOT MET: J6625 commit ebe7014 still local only (no remote codex/J6625-ghost-army-cut branch, no ww2 PR at 08:06Z); publish job J6646 open. Recorded wait --recheck J6645, next check 10:00Z.)
 - J6643 done: Verify condition for J3481 (UNVERIFIED (22 Dec 07:25Z): no vidIQ MCP/CLI tool on the MacBook (Claude/Codex/Gemini configs checked; none in session), so exact-phrase demand could not be re-read; Data API cannot proxy estimatedMonthlySearch/topMarkets. Verified no newer vidIQ read in git/analytics since J5412 (10 Dec, PR #1868: floating dry dock, floating dry dock ww2, ulithi all <750/mo, markets none; fails both 10k/mo and 21 Dec 5/6 near-score floor of 5k-10k/mo + Anglosphere check; Chief 20 Dec research/J6542 also notes only 88 vidIQ credits left until 30 Dec reset). Kept J3481 blocked and updated hold via jobs.py wait --recheck J6643 --type input --check-at 2026-12-22T13:30:00Z (6 h retry rule). Needs vidIQ-capable worker (Claude cloud or vidIQ-enabled Codex). No PR needed (queue-only update), £0 spend, no YouTube/schedule changes.)
 - J6642 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (25 OWB + 10 HOS longs and 158 Shorts (112 OWB + 46 HOS; HOS OhdDVA9kWBk omitted at 0 views) read via Studio yta_web/join (through 21 Dec PT); CTR hits vs 4%: OWB 5/25 (7WOH8YGkPgU 7.9%, h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 9.5%, VbPubYd6Fbs 7.6%, uAomPaOBrM8 6.7%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.5%, ETynHpIYLeY 5.1%); new OWB Short yDwDH-MV2wc added (1,078v, 31.2% stayed, 61.5% avg viewed); studio_reach morning no-op (day 22); rebuilt tracker + board published; commit f35a08913d)
 - J6641 done: Verify condition for J6269 (Condition MET: ww2 detail.json through 2026-12-20 (taken 22 Dec 06:40Z); 48h window 19-20 Dec matches PR #2176 read; channel + staleness gates pass. wait --recheck recorded on J6269 with MET condition; Chief to reopen J6269.)
@@ -113,4 +113,3 @@ Recently finished:
 - J6636 done: Verify condition for J6539 (done)
 - J6635 done: WW2 021 Atlantic Wall: independent picture review of J6578 IWM corrections (Chief FIX upheld and review resolved: WW2 PR561, commit 21f1218. J6578 reopened for manifest reconciliation, source-date precision and versioned exact crops; independent J6638 depends on J6578. J6579 remains held until J6577 completion and Chief acceptance of J6638. No archive acceptance, merge or picture-stage PASS. Crop hashes and actual images rechecked; privacy, records, channel and two tests passed.)
 - J6634 done: Verify condition for J6619 (done)
-- J6633 done: J6619: privacy-review completed Chief evidence before publication (Privacy review passed: three-file diff had no addresses/secrets/device details/raw exports; commit 53c22dadc2 published unchanged as PR #2186 for Chief merge. J6619/J6632 untouched.)

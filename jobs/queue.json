@@ -615023,13 +615023,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T08:03Z",
-      "eta": "2026-12-22T10:03Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T07:56Z",
-      "result": "",
+      "result": "NOT MET: J6625 commit ebe7014 still local only (no remote codex/J6625-ghost-army-cut branch, no ww2 PR at 08:06Z); publish job J6646 open. Recorded wait --recheck J6645, next check 10:00Z.",
       "history": [
         {
           "at": "2026-12-22T07:56Z",
@@ -615045,6 +615045,11 @@
           "at": "2026-12-22T08:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T08:03Z",
+          "by": "claudecode",
+          "what": "done: NOT MET: J6625 commit ebe7014 still local only (no remote codex/J6625-ghost-army-cut branch, no ww2 PR at 08:06Z); publish job J6646 open. Recorded wait --recheck J6645, next check 10:00Z."
         }
       ],
       "remaining_action": "Verify readiness: Publish the saved Ghost Army package through Claude Code for independent review",
