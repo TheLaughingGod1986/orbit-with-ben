@@ -20,8 +20,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3481 | cloud | blocked | – | – | WW2:007 script · review · WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO |  |
 | J3610 | mini | blocked | gemini | – | 010 upload · studio · Schedule HOS 010 bird Short after its long is confirmed | J3511 |
 | J3611 | mini | blocked | gemini | – | 010 upload · studio · HOS 010 Short A: schedule only after actual long readiness and finish Studio checks | J3512 |
-| J3670 | mini | open (after J5550) | – | – | HOS:128 vo · vo · HOS 128 Edison vs Tesla: long voiceover (6 parts) from locked script v03 | HOS PR #762 (84af0f7d), J3660, J3547 |
-| J3678 | mini | open (after J5550) | – | – | 136 vo · vo · HOS 136 Trinity Test Explained: long voiceover (5 parts) from locked script v02 | HOS PR #767 (ab25f2de), J3677, J3553 |
+| J3670 | mini | open (after J5550) | – | – | HOS:128 vo · for codex · vo · HOS 128 Edison vs Tesla: long voiceover (6 parts) from locked script v03 | HOS PR #762 (84af0f7d), J3660, J3547 |
+| J3678 | mini | open (after J5550) | – | – | 136 vo · for codex · vo · HOS 136 Trinity Test Explained: long voiceover (5 parts) from locked script v02 | HOS PR #767 (ab25f2de), J3677, J3553 |
 | J3692 | any | blocked | gemini | – | review · AI spend: Google AI Ultra 20x vs Ultra 5x re-review before 12 Jan 2027 renewal, for Ben |  |
 | J3823 | mini | blocked | – | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
 | J3962 | mini | blocked | codex | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
@@ -62,7 +62,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
-| J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
+| J6269 | mini | open | – | – | 014 upload · for gemini · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
 | J6319 | mini | blocked | codex | – | 013 edit · for codex · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
@@ -70,47 +70,41 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
 | J6402 | mini | blocked | gemini | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
-| J6441 | ben | open (after J6531) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
-| J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6521 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
-| J6539 | mini | blocked | claudecode | – | 012 edit · qa · WW2 012 Liberty Ships: independent QA of first cut v01 (not the builder) |  |
-| J6540 | mini | blocked | codex | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
+| J6540 | mini | open | – | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
 | J6542 | mini | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6546 | mini | blocked | codex | – | studio · Field Order History channel audience read 2026-12-21 |  |
-| J6549 | mini | blocked | codex | – | 021 vo · for codex · vo · WW2 021 Atlantic Wall: narration in Ben's voice from the locked v06 script |  |
 | J6553 | mini | blocked | gemini | – | 018 upload · studio · WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw) |  |
 | J6555 | mini | blocked | gemini | – | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
 | J6569 | mini | open (after J6269) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
-| J6577 | mini | blocked | codex | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
-| J6579 | mini | blocked | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
-| J6619 | mini | blocked | gemini | – | 137 picture · video · HOS 137: run the bounded five-row Lite diagnostic pilot |  |
+| J6577 | mini | open | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
+| J6579 | mini | open (after J6577) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
+| J6619 | mini | open (after J6616) | – | – | 137 picture · video · HOS 137: run the bounded five-row Lite diagnostic pilot |  |
 | J6620 | mini | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
 | J6625 | mini | blocked | codex | – | 013 picture · assembly · WW2 013 Ghost Army: picture package and first cut v01 on the passed narration |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
-| J6632 | mini | blocked | codex | – | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
-| J6639 | mini | blocked | claudecode | – | review · Field Order History rules review -wX7mzNM4DY 48h |  |
-| J6646 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (ebe7014ada) |  |
+| J6639 | mini | open (after J6269) | – | – | review · Field Order History rules review -wX7mzNM4DY 48h |  |
 | J6649 | mini | claimed | codex | 2026-12-22T11:45Z | 013 edit · assembly · WW2 013 Ghost Army: repair independent QA blockers before merge |  |
-| J6650 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (2d5533611a) |  |
-| J6651 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (d205e213f8) |  |
-| J6653 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (4a7c83a988) |  |
-| J6658 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (802ba2e3ea) |  |
 | J6659 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6662 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (6fb25be5be) |  |
+| J6663 | mini | open | – | – | 021 vo · for codex · vo · WW2 021 Atlantic Wall: two-paragraph pickup for the narration (v02) |  |
+| J6664 | mini | open (after J6663) | – | – | 021 vo · for gemini · review · WW2 021 Atlantic Wall: listen to the two re-recorded paragraphs in narration v02 |  |
+| J6665 | mini | open | – | – | 012 edit · assembly · WW2 012 Liberty Ships: small repair cut v03 (four fixes) |  |
+| J6666 | mini | open (after J6665) | – | – | 012 edit · for gemini · qa · WW2 012 Liberty Ships: independent recheck of cut v03 |  |
+| J6667 | mini | open | – | – | assembly · Studio queue: move old finished jobs into an archive file so commits are fast again |  |
 
 Recently finished:
 
+- J6662 done: Publish J6625 via Claude Code after privacy review (6fb25be5be) (Published: ww2 PR #564 carries this commit. The PR merges once, after J6649 delivers cut v02 and it passes independent QA. No further publish job is needed per checkpoint.)
 - J6661 done: WW2 013: independently check the two J6649 replacement radio photos (done)
 - J6660 done: Verify condition for J6577 (Condition still MET 09:17Z: Commons original Normandy4.jpg HEAD HTTP 200, 545173 bytes, no Retry-After. Recorded on J6577 via wait --recheck J6660 (check_at 15:20Z) with the exact Chief reopen command; reopen is Chief-only.)
+- J6658 done: Publish J6625 via Claude Code after privacy review (802ba2e3ea) (Published: ww2 PR #564 carries this commit. The PR merges once, after J6649 delivers cut v02 and it passes independent QA. No further publish job is needed per checkpoint.)
 - J6657 done: Verify condition for J6639 (Condition UNMET (2026-12-22T09:07Z): detail.json is now through 2026-12-20 (taken 2026-12-22T06:40:38Z, 7c1c2b6b2a), but J6269 remains blocked awaiting Chief reopen (J6641 marked MET, next check 2026-12-22T14:00:00Z), PR #2176 is still OPEN/unmerged, studio_read.json (readAt 2026-12-22T06:45:52Z, b902f4a930) has no -wX7mzNM4DY entry, and READS.md/board.json still show impressions=pending/null, ctr=pending/null ('No matching dated Studio read'). Kept J6639 blocked with jobs.py wait --type input --recheck J6657 --check-at 2026-12-22T15:00:00Z.)
 - J6656 done: Verify condition for J6625 (J6625 condition NOT MET: J6649 repairs open at 1/5 (prep render running, 34/117 shots), J6654 Gemini check open; J6646 FIX hold kept. wait --type input --recheck J6656 recorded, next check 2026-12-22T15:00Z. No reopen, no merge, no live action.)
 - J6655 done: Verify condition for J6546 (Port 9224 UNMET / FOH live on Mini CDP 9222 (verified 2026-12-22T09:08Z, macbook-2): latest Chief-merged Mini evidence (J6640 PR #2188, 2026-12-22T06:45:52Z) confirms Mini port 9224 still holds History of Science (UCXp7HkBIl1LgaznXuZHJyRg) and no Ben update exists on thread #2029; MacBook cannot live-probe Mini CDP ports (local 9222/9223/9224 closed, no browser launched, no sign-in attempted). However, Field Order History (UCu94mInMFosxu3W0H6jlI6Q) Studio is already signed in and working on Mini CDP 9222 (verified in J6547 PR #2175, J6567, and J6640 PR #2188); weekly audience/Earn/T&C read still pending (studio_read.json still holds 2026-12-14 J5860 data). Kept J6546 blocked (macbook-2 is not elected Chief) and recorded jobs.py wait J6546 --type input --recheck J6655 --check-at 2026-12-22T15:10:00Z (commit 2a7ccff7ad) so elected Chief (codex) can reopen J6546 on Mini CDP 9222 or wait for port 9224 restore. No PR needed (queue-only update), £0 spend, no YouTube/schedule changes.)
 - J6654 done: WW2 013: independently check J6649 repaired input candidates (done)
+- J6653 done: Publish J6625 via Claude Code after privacy review (4a7c83a988) (Published: ww2 PR #564 carries this commit. The PR merges once, after J6649 delivers cut v02 and it passes independent QA. No further publish job is needed per checkpoint.)
 - J6652 done: Verify condition for J6619 (NOT MET (08:36Z): J6632 recovery still blocked (J6648 08:08Z: Greatbatch chat 'Video has been deleted', balance 9980, charge HOS:137:J6619:P1:04a.1:t01 CHARGED/unposted, reservation active; next check 14:10Z); HOS PR #1234 still open; no Chief release. Recorded wait J6619 --type input --recheck J6652, next check 14:30Z. No reopen, no Flow access, no spend.)
-- J6648 done: Verify condition for J6632 (Condition for J6632 still UNMET at 08:08Z (guarded read-only probe, ~/_desk/J6648): exact chat still 'Video has been deleted', 0 video sources; verified balance 9980; shared ledger unchanged since 05:12:05Z; charge P1:04a.1:t01 CHARGED/unposted. wait --type input --recheck J6648 recorded on J6632, next check 2026-12-22T14:10Z. No clicks, no spend, no generation.)
-- J6647 done: Verify condition for J6540 (MET (verified 2026-12-22T08:03Z, macbook-2): Commons original retrieval for J6540 is restored — single probe of planned original 80-G-313714 returned HTTP/2 200 (image/jpeg, 12,463,835 bytes, valid 5734x4508 JPEG, x-ratelimit-remaining 599999, no 429/Retry-After). NHHC history.navy.mil still returns HTTP/2 404 (awselb/2.0); NARA /proxy/records/search returns HTTP/2 200 JSON. Locked v06/script/provenance hashes, Claude 20 Dec GBP 0 auth, Chief VO PASS (PR #546), WW2 draft PR #549 and 12 NAS diagram drafts verified intact; archive/ empty. Recorded MET hold recheck on J6540 via jobs.py wait --recheck J6647 (next check 2026-12-22T10:00:00Z) for elected Chief to reopen (macbook-2 is not elected Chief). Noted 01:00-06:00 London bulk NAS window caveat (use Mini scratch / paced Commons fetch if reopened daytime) and that captions, federal authorship, crops and three thumbnails remain unapproved. No media/PR changes.)
-- J6645 done: Verify condition for J6625 (NOT MET: J6625 commit ebe7014 still local only (no remote codex/J6625-ghost-army-cut branch, no ww2 PR at 08:06Z); publish job J6646 open. Recorded wait --recheck J6645, next check 10:00Z.)
