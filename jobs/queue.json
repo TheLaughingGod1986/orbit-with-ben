@@ -606428,9 +606428,14 @@
           "at": "2026-12-22T09:03Z",
           "by": "relay",
           "what": "condition verification queued: J6655"
+        },
+        {
+          "at": "2026-12-22T09:08Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-22T15:10:00Z"
         }
       ],
-      "remaining_action": "Restore Field Order History Studio access, then read audience and Earn figures",
+      "remaining_action": "Chief to reopen J6546 on Mini CDP 9222 (FOH UCu94mInMFosxu3W0H6jlI6Q already signed in there) or restore FOH on port 9224, then run weekly audience/Earn/T&C read",
       "due": "2026-12-21T06:41:03Z",
       "kind": "studio",
       "plain": "Read Field Order History’s audience and progress towards monetisation",
@@ -606446,10 +606451,12 @@
         ]
       },
       "hold": {
-        "type": "ben",
-        "condition": "Configured FOH Studio browser on port 9224 returned permission denied at channel UCu94mInMFosxu3W0H6jlI6Q/monetization. Ben must restore channel access in that browser; no account switching or sign-in attempted. No analytics imported.",
-        "check_at": "2026-12-22T10:03:34+00:00",
-        "recheck_task": "J6655"
+        "type": "input",
+        "condition": "Port 9224 still does not hold Field Order History (UCu94mInMFosxu3W0H6jlI6Q): latest verified Mini evidence (J6640, PR #2188, 2026-12-22T06:45:52Z, Chief merged) confirms Mini port 9224 holds History of Science (UCXp7HkBIl1LgaznXuZHJyRg) and no Ben update exists on thread #2029; MacBook cannot live-probe Mini CDP ports (local 9222/9223/9224 closed). However, FOH Studio (UCu94mInMFosxu3W0H6jlI6Q) is already signed in and working on Mini CDP 9222 (verified in J6547 PR #2175, J6567, and J6640 PR #2188 under studio-9222.lock); weekly audience/Earn/T&C read still pending (studio_read.json still holds 2026-12-14 J5860 data). Elected Chief (codex) may reopen J6546 to read FOH on Mini CDP 9222 without waiting on Ben, or keep held until Ben restores FOH on port 9224.",
+        "check_at": "2026-12-22T15:10:00Z",
+        "last_recheck": "J6655",
+        "checked_at": "2026-12-22T09:08:39+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
