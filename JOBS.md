@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6736 | mini | blocked | codex | – | 033 edit · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 | J6738 | mini | open | – | – | chief · Chief: resolve 019 edit orphan-review |  |
 | J6739 | mini | blocked | claudecode | – | review · Verify condition for J3670 |  |
-| J6740 | mini | open | – | – | review · Verify condition for J6555 |  |
+| J6740 | mini | claimed | macbook-2 | 2026-12-22T21:03Z | review · Verify condition for J6555 |  |
 | J6741 | mini | open | – | – | review · Verify condition for J6736 |  |
 
 Recently finished:
