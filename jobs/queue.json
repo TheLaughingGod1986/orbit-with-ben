@@ -246439,16 +246439,21 @@
           "at": "2026-12-22T21:15Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Heartbeat (5 min): v02 rebuild and gates running in background"
+        },
+        {
+          "at": "2026-12-22T21:19Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Rebuild and media/polish/picture gates completed (exit 0); min cut >= 1.0s assertion passed; audio/caption check PASS (-15.47 LUFS, -0.83 dBTP, 289 cues)"
         }
       ],
-      "remaining_action": "Wait for build_p38_v02_J6717.py and check_p38_v02_J6717.py to finish",
+      "remaining_action": "Inspect gate outputs, visually verify Joins A-D stills, update records and deliver to NAS",
       "due": "2026-12-29T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes a shorter, tighter version of the P-38 film for Ben to compare, about four minutes shorter",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-22T21:15Z",
+        "at": "2026-12-22T21:19Z",
         "by": "gemini",
         "plan": [
           "Inspect branch and plan Join A/B and Chapter 3 fixes",
@@ -246456,7 +246461,7 @@
           "Run gates, verify stills and deliver to NAS",
           "Commit on branch and hand off to Claude Code to publish"
         ],
-        "note": "Heartbeat (5 min): v02 rebuild and gates running in background"
+        "note": "Rebuild and media/polish/picture gates completed (exit 0); min cut >= 1.0s assertion passed; audio/caption check PASS (-"
       },
       "taskKeys": [
         "WW2:019"
