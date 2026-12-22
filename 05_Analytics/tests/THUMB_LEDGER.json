@@ -2584,7 +2584,7 @@
     },
     {
       "id": "T053",
-      "status": "running",
+      "status": "done",
       "started": "2026-12-07",
       "channel": "ww2",
       "video": "ek9F61FVYqY",
@@ -2604,7 +2604,18 @@
         "text": "6,000 TONS",
         "arm": 2
       },
-      "result": null,
+      "result": {
+        "winner": "draw",
+        "read": "2026-12-21",
+        "wt_a": null,
+        "wt_b": null,
+        "views_during_test": 4,
+        "experiment_id": 2,
+        "started_at_utc": "2026-12-07T13:40:40.840Z",
+        "finished_at_utc": "2026-12-21T14:15:00Z",
+        "studio_verdict": "Not enough impressions to declare a winner (4 views during test period, em-dash watch-time share on both arms; Arm 1 TOWED BY TUGS kept visible to all viewers; ran 7 Dec 13:40 to 21 Dec 14:15)",
+        "evidence": "ww2-channel/02_Video-Projects/001_Mulberry-Harbours-Floating-Ports-D-Day/11_Upload-Package/J6557_THUMB_TEST_RECEIPT.md"
+      },
       "started_at_utc": "2026-12-07T13:40:40.840Z",
       "film": "001",
       "mode": "thumbnail_only",
@@ -2998,6 +3009,50 @@
         "conditions": "AGENTS.md standing finished-test exception met; reloaded Studio page confirmed prior T031 exp 2 FINISHED and zero hand edits; exact J6109-PASSed v02 hash verified; thumbnail-only, 2 arms, live A and title unchanged."
       },
       "evidence": "jobs/reviews/J6300/ARM_REPORT.md"
+    },
+    {
+      "id": "T062",
+      "status": "running",
+      "started": "2026-12-21",
+      "channel": "ww2",
+      "video": "ek9F61FVYqY",
+      "title": "Mulberry Harbours: D-Day's Floating Ports",
+      "job": "J6557",
+      "a": {
+        "maker": "house",
+        "file": "10_Thumbnail/ww2_001_thumb_D_towed_by_tugs_v04.jpg",
+        "sha256": "f6ddddb2f5e415cdfcb1a275b4ad686c58df02d583175aff06ee8639b995407d",
+        "text": "TOWED BY TUGS",
+        "source_id": "IWM A 25799",
+        "arm": 1
+      },
+      "b": {
+        "maker": "codex",
+        "file": "08_Thumbs/J6556/ww2_001_J6556_F_v01.jpg",
+        "sha256": "d0717a2e944086d57ad230ca697fe1d158336cb3c067d169261d6a9f9d86cbac",
+        "text": "CONCRETE AFLOAT",
+        "source_id": "IWM A 24084",
+        "arm": 2
+      },
+      "result": null,
+      "c": {
+        "maker": "codex",
+        "file": "08_Thumbs/J6556/ww2_001_J6556_G_v01.jpg",
+        "sha256": "bbbe8f9f003f4176658ae0fac7253ddd753359c5fb9b1501f098756b72a6a15c",
+        "text": "NO DOCK NEEDED",
+        "source_id": "IWM A 24678",
+        "arm": 3
+      },
+      "film": "001",
+      "mode": "thumbnail_only",
+      "test_type": "thumbnail_only",
+      "experiment_id": 3,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "arm_count": 3,
+      "started_at_utc": "2026-12-21T21:45:17.166Z",
+      "readBack": "2027-01-04",
+      "readback_due_utc": "2027-01-04T21:45:17Z",
+      "note": "FOH 001 Mulberry Harbours (ek9F61FVYqY) 3-way Thumbnail-only Test & Compare armed in J6557 after prior 2-way test T053 finished naturally on 2026-12-21 at 14:15 with Not enough impressions to declare a winner (4 views, no watch-time shares). Both J6556 options F and G (ww2 PR #525) passed 168px thumb_preview.py + Rule 13 inspection. Armed 2026-12-21T21:45:17.166Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, 13d 23h remaining on hard reload): Arm 1 unchanged live D (TOWED BY TUGS, IWM A 25799), Arm 2 F (CONCRETE AFLOAT, IWM A 24084), Arm 3 G (NO DOCK NEEDED, IWM A 24678). Description Thumbnail: credit line updated to name all three IWM photos; title, privacy, tags, end screen, cards, captions, and trims untouched. Receipt: ww2/02_Video-Projects/001_Mulberry-Harbours-Floating-Ports-D-Day/11_Upload-Package/J6557_THUMB_TEST_RECEIPT.json."
     }
   ]
 }
