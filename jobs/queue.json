@@ -1,5 +1,5 @@
 {
-  "next_id": 6752,
+  "next_id": 6753,
   "jobs": [
     {
       "id": "J0886",
@@ -248420,6 +248420,37 @@
         "at": "2026-12-22T19:54Z",
         "by": "macbook"
       }
+    },
+    {
+      "id": "J6752",
+      "title": "Publish J6742 via Claude Code after privacy review (299be24433)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Codex finished J6742 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Volumes/MiniWork/scratch/J6742-liberty-package\nbranch: codex/J6742-liberty-package\ncommit: 299be244334a2a0efc36a17500ebe0ea0afa36e3\nrepo: ww2 (treat it as PUBLIC)\n1. Read J6742. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T20:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T20:01Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish J6742's commit, then park the PR for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "ww2@299be24433",
+      "mini_only": true
     }
   ],
   "focus": [
