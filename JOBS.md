@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6655 | mini | open | – | – | review · Verify condition for J6546 |  |
 | J6656 | mini | open | – | – | review · Verify condition for J6625 |  |
 | J6657 | mini | open | – | – | review · Verify condition for J6639 |  |
+| J6658 | mini | open | – | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (802ba2e3ea) |  |
 
 Recently finished:
 
