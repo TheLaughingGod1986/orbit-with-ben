@@ -246415,17 +246415,22 @@
           "at": "2026-12-22T18:09Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Steps 3-4 done: cleared YouTube schedules for all 18 Shorts, verified 18/18 settled Private/publishAt=null/titleUnchanged in jobs/readbacks/J6726.json, updated UPLOADS.json"
+        },
+        {
+          "at": "2026-12-22T18:10Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Step 5 done: buffer-mirror.ts check --dry-run checked 73 videos, 0 changes/deletes, 13 deferred beyond 7d window, 4+1 Shorts kept in Buffer"
         }
       ],
-      "remaining_action": "Run buffer-mirror.ts check --dry-run and verify no deletes for the 18 Shorts",
+      "remaining_action": "Run real buffer-mirror.ts check, commit UPLOADS.json and readback, post thread line, and close J6726",
       "due": "2026-12-22T23:00:00Z",
       "kind": "studio",
       "plain": "Takes the 18 waiting Orbit Shorts off YouTube's schedule and keeps their social media posts",
       "urgent": 1,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-22T18:09Z",
+        "at": "2026-12-22T18:10Z",
         "by": "gemini",
         "plan": [
           "Verify social-only guards and tests",
@@ -246435,7 +246440,7 @@
           "Dry-run buffer-mirror check",
           "Run real buffer-mirror check, commit records, post thread line"
         ],
-        "note": "Steps 3-4 done: cleared YouTube schedules for all 18 Shorts, verified 18/18 settled Private/publishAt=null/titleUnchange"
+        "note": "Step 5 done: buffer-mirror.ts check --dry-run checked 73 videos, 0 changes/deletes, 13 deferred beyond 7d window, 4+1 Sh"
       }
     },
     {
