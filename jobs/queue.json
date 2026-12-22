@@ -244344,13 +244344,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-22T15:23Z",
-      "eta": "2026-12-22T17:23Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T15:19Z",
-      "result": "",
+      "result": "J6699 publish condition MET at PR stage: J6705 pushed codex/J6699-finish (exact head 962e2508bc, 13-line jobs/reviews/J6699/REVIEW.md, privacy review clean) and opened OWB PR #2207 (OPEN, not yet merged to origin/main). Recheck recorded on J6699 via wait --type input --recheck J6704 (check_at 2026-12-22T21:30:00Z); worker cannot release hold or merge. Chief: merge PR #2207 and close J6699/J6705.",
       "history": [
         {
           "at": "2026-12-22T15:19Z",
@@ -244381,6 +244381,11 @@
           "at": "2026-12-22T15:26Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded J6699 wait --type input --recheck J6704 (check_at 2026-12-22T21:30:00Z)"
+        },
+        {
+          "at": "2026-12-22T15:26Z",
+          "by": "gemini",
+          "what": "done: J6699 publish condition MET at PR stage: J6705 pushed codex/J6699-finish (exact head 962e2508bc, 13-line jobs/reviews/J6699/REVIEW.md, privacy review clean) and opened OWB PR #2207 (OPEN, not yet merged to origin/main). Recheck recorded on J6699 via wait --type input --recheck J6704 (check_at 2026-12-22T21:30:00Z); worker cannot release hold or merge. Chief: merge PR #2207 and close J6699/J6705."
         }
       ],
       "remaining_action": "Finished verification and updated J6699 hold; closing J6704",
@@ -244407,7 +244412,8 @@
           "Update J6699 hold or reopen and finish J6704"
         ],
         "note": "Recorded J6699 wait --type input --recheck J6704 (check_at 2026-12-22T21:30:00Z)"
-      }
+      },
+      "done_ref": "962e2508bc"
     },
     {
       "id": "J6705",
