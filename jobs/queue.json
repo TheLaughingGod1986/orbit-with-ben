@@ -620238,13 +620238,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T14:27Z",
-      "eta": "2026-12-22T16:27Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T14:27Z",
-      "result": "",
+      "result": "Condition for J3678 NOT met at 14:28Z: J6690 still blocked with no delegated_from (J4146 eligible only from 14:52Z); Claude not back (primary out of usage, MacBook claude paused to 16:23Z). Recorded wait J3678 --type input --recheck J6697, check_at 14:53Z (commit b2ec95ad6d). No reopen, no TTS, no spend.",
       "history": [
         {
           "at": "2026-12-22T14:27Z",
@@ -620260,6 +620260,11 @@
           "at": "2026-12-22T14:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T14:28Z",
+          "by": "claudecode",
+          "what": "done: Condition for J3678 NOT met at 14:28Z: J6690 still blocked with no delegated_from (J4146 eligible only from 14:52Z); Claude not back (primary out of usage, MacBook claude paused to 16:23Z). Recorded wait J3678 --type input --recheck J6697, check_at 14:53Z (commit b2ec95ad6d). No reopen, no TTS, no spend."
         }
       ],
       "remaining_action": "Verify readiness: Verify independent Chief at 14:48 UTC; if unavailable check J4146 at 14:53. Checker draft J6695 queued.",
