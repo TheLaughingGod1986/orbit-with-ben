@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J6665, J6733.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J6665.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -97,7 +97,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6731 | mini | blocked | gemini | – | 029 thumbs · thumb · OWB 029 Betelgeuse: one thumbnail about time running out, to match its title |  |
 | J6732 | mini | open (after J6723) | – | – | 013 upload · listing · HOS 013: apply panel DECISION.md description opener and 1:15 chapter update |  |
-| J6733 | mini | claimed | claudecode | 2026-12-22T18:51Z | assembly · Studio board: deploy the short home screen (PR 2213) and check it live |  |
 | J6734 | mini | open | – | – | chief · Chief: resolve 033 thumbs orphan-review |  |
 | J6735 | mini | blocked | codex | – | 013 edit · assembly · WW2 013 Ghost Army: put cut v02 on Ben's watch |  |
 | J6736 | mini | open | – | – | 033 edit · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
@@ -106,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J6733 done: Studio board: deploy the short home screen (PR 2213) and check it live (Deployed the newest main (15e67a404a, includes PR 2213 and PR 2218) from a clean worktree: build.py then wrangler pages deploy to studio-kanban, branch main (639dacb0.studio-kanban.pages.dev). board.oppti.dev, studio-kanban.pages.dev and the deployment all serve version 202787a8144970b5, the same as the local dist/version.json. / /tracker /ai /version.json return 200 with X-Robots-Tag noindex, nofollow. The home page shows 'The studio at work'. board-data republished at 18:37:19Z with filmScore.second on 10 films. In headless Chrome the live Scores tab (Fixable filter) shows 013 Ghost Army: The film 10/10, Second opinion: 9/10. Small display issue for the Chief: the full stop and ', lower than ours' after the mark wrap onto their own line (shows as '9/10 .'). No open taps, no billing change. Screenshot ~/_desk/J6733cc/ghost.png.)
 - J6730 done: OWB 033 Uranus: switch to thumbnail C before it airs, if no test is set (No Studio change: T033 2-arm Thumbnail-only Test & Compare is armed on oASsmqZfWU4 (Arm 1: 21-YEAR WINTER A, Arm 2: COLDER THAN NEPTUNE B, Slot 3 empty; INITIALIZED/NOT_PUBLIC until 2026-12-27T18:00:00Z). PR #2217 opened with readback report and T033 ledger note.)
 - J6729 done: Orbit and History of Science: grade the next three films without knowing how they will do (done)
 - J6727 done: History of Science: list finished Shorts that never aired, for social only (PR #2215 (macbook/J6727 @ 159400ba96) open for Chief merge. Audited all HOS YouTube videos (0 scheduled Shorts today), Ben UAT records, Buffer ledger, and NAS 10_Shorts (full table in jobs/reviews/J6727/REVIEW.md). Found 4 finished, Ben-OK'd unaired Shorts (0 already-public ideas): (1) sY0PSQFxjp8 (HOS 007 Variolation v05, NAS sha256 c7ae95379e11, long ETynHpIYLeY PUBLIC) proposed in social/hos/SOCIAL_ONLY.json for 2026-12-24T11:30:00Z + sha256 in UPLOADS.json; (2) jkUZpyO71lU (HOS 007 Eradication v06, NAS sha256 33696b704872, long ETynHpIYLeY PUBLIC) proposed for 2026-12-25T11:30:00Z + sha256 in UPLOADS.json (both passed J3128 music_gate; previously unscheduled from YouTube solely under feed rule 36; Chief confirms on merge; duplicate wkyGOKepjeQ unlisted); (3) mpK3D6S7WLk (HOS 010 Short A v01, J3611, sha256 ea29e26487d6) and (4) sMPlMuxK3YU (HOS 010 Short C v01, J3610, sha256 698db62789e1) held out of SOCIAL_ONLY.json because parent long HOS 010 is NOT public yet (J3610/J3611 must not schedule on YouTube). vitest 20/20 + real findMedia/SHA-256 + privacy/NAS tests 38/38 PASS. Zero spend/uploads.)
@@ -115,4 +115,3 @@ Recently finished:
 - J6723 done: Packaging panel decision: HOS Darwin upload package (PR #2214 open (macbook/J6723, head 4f56705871): wrote 05_Analytics/tests/panels/hos-013-v02-upload-package/DECISION.md weighing codex.md (HOS 8a045cdb), gemini.md (466b19826a), and cursor.md (4c55c10b7c). KEEP Ben-approved title, J6390 A/C v02 thumbnails (HIDDEN / 20 YEARS logged as post-launch challenger only; THUMB_LEDGER row logged at J6719 arming), cut v02 + VO, and 8 tags; CHANGE (3/3 unanimous) description opener (130-char s1) + chapter 1:15 (Darwin's unlabelled Galapagos finches) + manifest note cleanup. Queued J6732 (--after J6723, gated on non-maker Chief PASS/merge of PR #2214); J6719 stays blocked. No upload, no Studio change, GBP 0.)
 - J6722 done: Packaging panel (cursor): HOS Darwin upload package (Critique on OWB main 4c55c10b7c (05_Analytics/tests/panels/hos-013-v02-upload-package/cursor.md). Single change: thumbnail A text BREAK THE SEAL? -> BEATEN TO IT? so the image carries the threat to Darwin's discovery.)
 - J6721 done: Packaging panel (gemini): HOS Darwin upload package (done)
-- J6720 done: Packaging panel (codex): HOS Darwin upload package (Independent critique on HOS main 8a045cdb; all checks pass. Single CTR hypothesis: future 20 YEARS HIDDEN thumbnail-copy test; approved A/C unchanged. Current-scope fix: shorter description opener preserving the letter mystery.)

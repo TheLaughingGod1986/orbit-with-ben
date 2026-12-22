@@ -246965,13 +246965,13 @@
       "stage": "",
       "after": "J6718",
       "eta_min": 15,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T18:36Z",
-      "eta": "2026-12-22T18:51Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T18:13Z",
-      "result": "",
+      "result": "Deployed the newest main (15e67a404a, includes PR 2213 and PR 2218) from a clean worktree: build.py then wrangler pages deploy to studio-kanban, branch main (639dacb0.studio-kanban.pages.dev). board.oppti.dev, studio-kanban.pages.dev and the deployment all serve version 202787a8144970b5, the same as the local dist/version.json. / /tracker /ai /version.json return 200 with X-Robots-Tag noindex, nofollow. The home page shows 'The studio at work'. board-data republished at 18:37:19Z with filmScore.second on 10 films. In headless Chrome the live Scores tab (Fixable filter) shows 013 Ghost Army: The film 10/10, Second opinion: 9/10. Small display issue for the Chief: the full stop and ', lower than ours' after the mark wrap onto their own line (shows as '9/10 .'). No open taps, no billing change. Screenshot ~/_desk/J6733cc/ghost.png.",
       "history": [
         {
           "at": "2026-12-22T18:13Z",
@@ -247022,6 +247022,11 @@
           "at": "2026-12-22T18:38Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Live board.oppti.dev, studio-kanban.pages.dev and 639dacb0 all serve 202787a8144970b5 = local build of 15e67a404a; / /tracker /ai /version.json 200 with noindex. Published board.json (data 18:35:02Z) predates the PR 2218 merge, waiting for the 5-min publish."
+        },
+        {
+          "at": "2026-12-22T18:45Z",
+          "by": "claudecode",
+          "what": "done: Deployed the newest main (15e67a404a, includes PR 2213 and PR 2218) from a clean worktree: build.py then wrangler pages deploy to studio-kanban, branch main (639dacb0.studio-kanban.pages.dev). board.oppti.dev, studio-kanban.pages.dev and the deployment all serve version 202787a8144970b5, the same as the local dist/version.json. / /tracker /ai /version.json return 200 with X-Robots-Tag noindex, nofollow. The home page shows 'The studio at work'. board-data republished at 18:37:19Z with filmScore.second on 10 films. In headless Chrome the live Scores tab (Fixable filter) shows 013 Ghost Army: The film 10/10, Second opinion: 9/10. Small display issue for the Chief: the full stop and ', lower than ours' after the mark wrap onto their own line (shows as '9/10 .'). No open taps, no billing change. Screenshot ~/_desk/J6733cc/ghost.png."
         }
       ],
       "remaining_action": "Check Ghost Army second-opinion line once board data republishes",
