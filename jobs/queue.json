@@ -616354,13 +616354,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T09:15Z",
-      "eta": "2026-12-22T11:15Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T09:14Z",
-      "result": "",
+      "result": "Waiting for: Daily Orbit With Ben comments check starts at 09:00 London on 23 December 2026",
       "history": [
         {
           "at": "2026-12-22T09:14Z",
@@ -616371,9 +616371,19 @@
           "at": "2026-12-22T09:15Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T09:15Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Daily Orbit With Ben comments check starts at 09:00 London on 23 December 2026"
+        },
+        {
+          "at": "2026-12-22T09:15Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T09:00:00Z"
         }
       ],
-      "remaining_action": "Check new unanswered Orbit With Ben viewer comments",
+      "remaining_action": "Read unanswered viewer comments after tomorrow’s daily start time",
       "kind": "studio",
       "plain": "Read new Orbit With Ben comments and answer simple questions and thanks",
       "progress": {
@@ -616383,6 +616393,12 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Daily Orbit With Ben comments check starts at 09:00 London on 23 December 2026",
+        "check_at": "2026-12-23T09:00:00Z",
+        "release": "auto"
       }
     },
     {
