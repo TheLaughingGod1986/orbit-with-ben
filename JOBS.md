@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6624 | mini | open | – | – | 013 picture · chart · WW2 013 Ghost Army: fix seven diagrams, crop three thumbnails, drop one photo |  |
 | J6625 | mini | open (after J6624) | – | – | 013 picture · assembly · WW2 013 Ghost Army: picture package and first cut v01 on the passed narration |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
+| J6627 | mini | open | – | – | WW2:012 edit · facts · WW2 012 Liberty Ships: official catalogue cross-check for 12 Commons spares2 assets (F6) |  |
 
 Recently finished:
 
