@@ -1,5 +1,5 @@
 {
-  "next_id": 6701,
+  "next_id": 6702,
   "jobs": [
     {
       "id": "J0886",
@@ -243421,6 +243421,11 @@
           "at": "2026-12-22T14:24Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T14:48:00Z"
+        },
+        {
+          "at": "2026-12-22T14:48Z",
+          "by": "relay",
+          "what": "condition verification queued: J6701"
         }
       ],
       "remaining_action": "Verify independent Chief at 14:48 UTC; if unavailable check J4146 at 14:53. Checker draft J6695 queued.",
@@ -243444,7 +243449,8 @@
       "hold": {
         "type": "input",
         "condition": "Routing ruling 22 Dec: retain FIX/HOLD; substantive non-producer pickup and gate decision still required. J6688 PR1239 a7bb08de evidence reviewed; Codex produced J3678 and cannot decide its own VO. J6695 now delegates the separate checker draft and regression tests to claudecode; production gate unchanged. Attempted decision handoff to claudecode was refused by authority guard because J4146 is not yet eligible. Recheck at 14:53Z: actual Claude return after forecast 14:41Z, or a free independent J4146 delegate after the original 13:52Z block plus 60 minutes. Verify live elected/delegated authority before reopening and assigning; do not infer recovery from time alone. Preserve original decision scope: 283-char pickups, proposed 849 cap; all nine flags including three Whisper disagreements; independent repaired-clip listen and final non-producer VO decision. No TTS, gate waiver or VO PASS. Desk 7953630696 read: preserve its earlier 14:48Z availability check; if Claude has not returned then verify J4146 delegation at 14:53Z. Existing no-self-approval ruling stands.",
-        "check_at": "2026-12-22T14:48:00Z"
+        "check_at": "2026-12-22T15:48:09+00:00",
+        "recheck_task": "J6701"
       }
     },
     {
@@ -244078,6 +244084,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6701",
+      "title": "Verify condition for J6690",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6690: Routing ruling 22 Dec: retain FIX/HOLD; substantive non-producer pickup and gate decision still required. J6688 PR1239 a7bb08de evidence reviewed; Codex produced J3678 and cannot decide its own VO. J6695 now delegates the separate checker draft and regression tests to claudecode; production gate unchanged. Attempted decision handoff to claudecode was refused by authority guard because J4146 is not yet eligible. Recheck at 14:53Z: actual Claude return after forecast 14:41Z, or a free independent J4146 delegate after the original 13:52Z block plus 60 minutes. Verify live elected/delegated authority before reopening and assigning; do not infer recovery from time alone. Preserve original decision scope: 283-char pickups, proposed 849 cap; all nine flags including three Whisper disagreements; independent repaired-clip listen and final non-producer VO decision. No TTS, gate waiver or VO PASS. Desk 7953630696 read: preserve its earlier 14:48Z availability check; if Claude has not returned then verify J4146 delegation at 14:53Z. Existing no-self-approval ruling stands.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6690 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T14:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T14:48Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Verify independent Chief at 14:48 UTC; if unavailable check J4146 at 14:53. Checker draft J6695 queued.",
+      "kind": "review",
+      "recheck_of": "J6690",
+      "due": "2026-12-22T15:48:09+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
