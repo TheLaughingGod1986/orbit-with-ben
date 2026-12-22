@@ -71,10 +71,29 @@ class Prelaunch(unittest.TestCase):
     def test_publisher_uses_embedded_folder_in_fresh_studio_copy(self):
         self.assertEqual(bp.wt('ww2'), bp.wt() / 'channels/ww2')
         calls = []
-        with mock.patch.object(bp, 'worktree', side_effect=lambda *a: calls.append(a)), mock.patch.object(bp.subprocess, 'run'), mock.patch.object(bp.pathlib.Path, 'mkdir'):
-            bp.build(Path('/tmp/nonexistent-j3007-docs'))
+        out_dir = tempfile.TemporaryDirectory()
+        self.addCleanup(out_dir.cleanup)
+        out = Path(out_dir.name) / 'docs'  # build() must create it itself
+        with mock.patch.object(bp, 'worktree', side_effect=lambda *a: calls.append(a)), mock.patch.object(bp.subprocess, 'run') as run:
+            bp.build(out)
         self.assertNotIn(channels.repo_path('ww2'), [c[0] for c in calls])
         self.assertIn(str(bp.wt('ww2')), bp.snapshot_command(Path('/tmp/out')))
+        # No live check read: the snapshot gets an empty handoff, which cannot authorise a new phone copy.
+        check_file = out / 'watch_checks.json'
+        self.assertEqual(run.call_args.kwargs['env']['WATCH_CHECKS_FILE'], str(check_file))
+        self.assertEqual(json.loads(check_file.read_text()), {})
+        with mock.patch.dict(ks.os.environ, {'WATCH_CHECKS_FILE': str(check_file)}):
+            self.assertIsNone(ks.watch_checks())
+        # A fresh live read is handed over intact and accepted.
+        with mock.patch.object(bp, 'worktree'), mock.patch.object(bp.subprocess, 'run') as run:
+            bp.build(out, {'WW2-001': {'verdict': 'ok'}})
+        self.assertEqual(run.call_args.kwargs['env']['WATCH_CHECKS_FILE'], str(check_file))
+        with mock.patch.dict(ks.os.environ, {'WATCH_CHECKS_FILE': str(check_file)}):
+            self.assertEqual(ks.watch_checks(), {'WW2-001': {'verdict': 'ok'}})
+        # A stale handoff is refused.
+        check_file.write_text(json.dumps({'at': 0, 'checks': {'WW2-001': {'verdict': 'ok'}}}))
+        with mock.patch.dict(ks.os.environ, {'WATCH_CHECKS_FILE': str(check_file)}):
+            self.assertIsNone(ks.watch_checks())
 
     def test_approved_cut_waits_before_listing_or_delivery(self):
         film = {'key': 'WW2:001', 'channel': 'WW2', 'number': '001', 'lane': 'approved', 'type': 'long'}
