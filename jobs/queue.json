@@ -605083,9 +605083,14 @@
           "at": "2026-12-22T03:01Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: claudecode resumed from handoff v18: float render tmux J6538-float-v01 at 88/119 shots, still running"
+        },
+        {
+          "at": "2026-12-22T03:03Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: claudecode: 84 code clips hash/format checked; render_picture_v01.py chained after float render (108/119)"
         }
       ],
-      "remaining_action": "Wait for float render to finish, then build the assembly timeline",
+      "remaining_action": "Float + picture renders running detached; then run gates on the picture master",
       "due": "2027-01-02T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
@@ -605095,7 +605100,7 @@
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-22T03:01Z",
+        "at": "2026-12-22T03:03Z",
         "by": "claudecode",
         "plan": [
           "Verify narration and allocate picture",
@@ -605103,7 +605108,7 @@
           "Mix captions and run checks",
           "Deliver for QA"
         ],
-        "note": "claudecode resumed from handoff v18: float render tmux J6538-float-v01 at 88/119 shots, still running"
+        "note": "claudecode: 84 code clips hash/format checked; render_picture_v01.py chained after float render (108/119)"
       }
     },
     {
