@@ -578562,9 +578562,14 @@
           "at": "2026-12-22T01:08Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: HOS 137 live Flow pricing complete in HOS PR #1227 (7b8a7834, £0/0 cr spent, codex/J6232-chief-review a40c7343 already merged on main) — total 660 cr cheapest rule-compliant (Veo 3.1 - Lite 8s @ 5 cr first on all 132 rows, escalating to Omni 1.2 Flash 720p only on UAT fail; 709 cr +4 Explorer Omni; 1,062 cr v04 33-Omni crossfade-safe; 1,131 cr v04 as-is; all 132 stills 0 cr; Lower Priority ABSENT) vs 9,980 cr live balance (resets 12 Jan 19:14; posted ai_spend 9,965 cr at 20 Dec, +15 cr delta); first rows: 0-cr Nano Banana 2.1 stills then 5-row UAT pilot P1:01, P1:04a.1, P2:04.1, S01:R1, S02:R1 (25 cr Lite-first / 64 cr Omni-mixed), then Part 01 -> Shorts S01/S02 -> Parts 02-05."
+        },
+        {
+          "at": "2026-12-22T01:12Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief build-scope decision and pilot commission (HOS PR #1227)",
+      "remaining_action": "Await corrected picture budget from J6601, then review the pilot cap",
       "due": "2026-12-23T18:00:00Z",
       "kind": "studio",
       "plain": "Works out what the pictures for the Accidental Inventions film will cost in credits",
@@ -578591,6 +578596,11 @@
           "Park for Chief and post report"
         ],
         "note": "Posted HOS desk report for Chief and verified HOS PR #1227 (7b8a7834); £0 / 0 Flow credits spent"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX: PR1227 understates sequential escalation (1227 not 1062; Explorer 729 not 709; comparison pilot 79 not 64). Await J6601 corrected cumulative budgets, reproducible arithmetic, qualified Omni price range and reconciled ledger; then Chief re-review. Cap remains 0; no generation or merge authorized.",
+        "check_at": "2026-12-22T18:00:00Z"
       }
     },
     {
