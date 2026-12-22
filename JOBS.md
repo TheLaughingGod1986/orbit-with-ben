@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6712 | mini | claimed | macbook-2 | 2026-12-22T19:28Z | review · Verify condition for J6625 |  |
 | J6713 | mini | open | – | – | review · Verify condition for J6670 |  |
 | J6714 | any | open | – | – | for gemini · review · FOH: grade the story of 11 scripts without seeing their views |  |
+| J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
 
 Recently finished:
 
