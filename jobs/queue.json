@@ -609185,6 +609185,11 @@
           "at": "2026-12-22T09:15Z",
           "by": "relay",
           "what": "condition verification queued: J6660"
+        },
+        {
+          "at": "2026-12-22T09:17Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T15:20:00Z"
         }
       ],
       "remaining_action": "Waiting for archive access to recover before finishing the Atlantic Wall photo harvest",
@@ -609209,12 +609214,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET 2026-12-22T03:13Z (J6612, claudecode): one paced HEAD of previously 429-blocked Commons original https://upload.wikimedia.org/wikipedia/commons/e/e1/Normandy4.jpg (NARA Normandy4, FETCH_HOLD in PR 537 manifest) returned HTTP 200, 545173 bytes image/jpeg, no Retry-After. Archive access has recovered; no batch fetch run. Chief to reopen: python3 scripts/jobs.py reopen J6577 --reason 'J6612: Commons originals reachable again (HTTP 200 03:13Z); resume assembly lane per hold: finish 13 active stills incl. SC 275830 resolution/replacement, verify federal authorship for 8 held staged files, reach 6-8 cleared spares; pace about 12 s per call and 20 s or more per original, stop on first 429; reuse manifest + SHA256SUMS at ww2 021 03_Picture/J6577; preserve rights and visual holds; no picture PASS' --git",
-        "check_at": "2026-12-22T10:15:35+00:00",
-        "last_recheck": "J6612",
-        "checked_at": "2026-12-22T03:13:36+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6660"
+        "condition": "MET 2026-12-22T09:17Z (J6660, claudecode; also J6612 03:13Z): one paced HEAD of previously 429-blocked Commons original https://upload.wikimedia.org/wikipedia/commons/e/e1/Normandy4.jpg returned HTTP 200, 545173 bytes image/jpeg, no Retry-After. No batch fetch run. Chief to reopen: python3 scripts/jobs.py reopen J6577 --reason 'J6612/J6660: Commons originals reachable again (HTTP 200 03:13Z and 09:17Z); resume assembly lane per hold: finish 13 active stills incl. SC 275830 resolution/replacement, verify federal authorship for 8 held staged files, reach 6-8 cleared spares; pace about 12 s per call and 20 s or more per original, stop on first 429; reuse manifest + SHA256SUMS at ww2 021 03_Picture/J6577; preserve rights and visual holds; no picture PASS' --git",
+        "check_at": "2026-12-22T15:20:00Z",
+        "last_recheck": "J6660",
+        "checked_at": "2026-12-22T09:17:17+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
