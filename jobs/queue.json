@@ -593645,13 +593645,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-22T07:32Z",
-      "eta": "2026-12-22T08:02Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-19T12:00Z",
-      "result": "",
+      "result": "Read-only retention re-read complete (£0, no Studio edits): 2026-12-22.json (analytics through 2026-12-20) shows 186 Data API views, 79 YTA lifetime views (69 last7), and N=69 viewers behind the retention curve (exact 1/69 step size, max_err 0.0033; >=30 gate met, no 3-day hold needed). Opening cliff did NOT hold: 0:14->0:28 is 100.00%->85.51% (-14.49 pp), 0:14->1:11 is 100.00%->79.71% (-20.29 pp cumulative, below >=30 pp threshold), rebounding to 82.61% (rel 0.7067) at 1:39-1:54, averaging 65.75% lifetime / 71.97% last7 (15:32 / 17:01), and finishing at 53.62% (37/69) at 23:39 with zero mid-film or outro cliffs. Worker recommendation for Chief: Trim: none; full evidence & caption/edit mapping in ww2-channel PR #563 (b68a37a5, jobs/reviews/J6407/REVIEW.md, local checks green, awaiting Chief merge). Retention is not the bottleneck; CTR/packaging continues via J6402 (today 17:10Z) and J6554/J6555.",
       "history": [
         {
           "at": "2026-12-19T12:00Z",
@@ -593692,6 +593692,11 @@
           "at": "2026-12-22T07:38Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Opened ww2-channel PR #563 (b68a37a5) with Trim: none recommendation and posted studio thread report"
+        },
+        {
+          "at": "2026-12-22T07:38Z",
+          "by": "gemini",
+          "what": "done: Read-only retention re-read complete (£0, no Studio edits): 2026-12-22.json (analytics through 2026-12-20) shows 186 Data API views, 79 YTA lifetime views (69 last7), and N=69 viewers behind the retention curve (exact 1/69 step size, max_err 0.0033; >=30 gate met, no 3-day hold needed). Opening cliff did NOT hold: 0:14->0:28 is 100.00%->85.51% (-14.49 pp), 0:14->1:11 is 100.00%->79.71% (-20.29 pp cumulative, below >=30 pp threshold), rebounding to 82.61% (rel 0.7067) at 1:39-1:54, averaging 65.75% lifetime / 71.97% last7 (15:32 / 17:01), and finishing at 53.62% (37/69) at 23:39 with zero mid-film or outro cliffs. Worker recommendation for Chief: Trim: none; full evidence & caption/edit mapping in ww2-channel PR #563 (b68a37a5, jobs/reviews/J6407/REVIEW.md, local checks green, awaiting Chief merge). Retention is not the bottleneck; CTR/packaging continues via J6402 (today 17:10Z) and J6554/J6555."
         }
       ],
       "remaining_action": "Complete J6407",
