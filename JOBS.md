@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6757 | mini | blocked | codex | – | assembly · Studio board: deploy the watch page note (PR 2225) |  |
 | J6758 | mini | claimed | macbook | 2026-12-22T22:54Z | review · Verify condition for J6695 |  |
 | J6759 | mini | open | – | – | for claudecode · assembly · Publish J6751 via Claude Code after privacy review (bfa9f90ba0) |  |
+| J6760 | gemini | open | – | – | 021 picture · for gemini · review · WW2 021: Gemini change-only check of J6577 Chief-fix (PR #572 a547fb7) | J6577 |
 
 Recently finished:
 

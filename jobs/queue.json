@@ -1,5 +1,5 @@
 {
-  "next_id": 6760,
+  "next_id": 6761,
   "jobs": [
     {
       "id": "J0886",
@@ -249473,6 +249473,36 @@
       "kind": "assembly",
       "publish_key": "hos@bfa9f90ba0",
       "mini_only": true
+    },
+    {
+      "id": "J6760",
+      "title": "WW2 021: Gemini change-only check of J6577 Chief-fix (PR #572 a547fb7)",
+      "needs": "gemini",
+      "repo": "ww2",
+      "body": "Gemini-only, change-only check of the J6577 fixes for the Chief's 22 Dec 20:00Z list (after J6673 FIX, ww2 PR #574). Claude Code made these changes, so Claude Code and Codex are both excluded as reviewers. The check is limited to the changes, not the whole batch.\n\nExact head: ww2 PR #572, branch claudecode/J6577-batch1-complete, commit a547fb7. Read 02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/J6577/J6577_CHIEF_FIX_2000Z.md, then the MANIFEST.json rows it names. Media is in /Volumes/MiniWork/scratch/ww2-021-archive_v01/us/ (new spares are in J6577fix_dl/).\n\nCheck each item by eye on the exact crop box applied to the source file, and verify hashes with shasum:\n1. 26-G-2513 (J6672_dl/026-G-002513_28-1184M.TIF): crop [30,397,2970,2051] shows no scan border.\n2. SC 190592 (SC_190592.thumb1920.jpg): crop [64,250,1840,1249] shows no black border and no caption.\n3. USCG NormandySupply (USCG_NormandySupply.thumb1920.jpg): crop [16,230,1904,1292] shows no white edge on any side.\n4. SC 275423 (SC_275423.thumb1920.jpg): crop [72,310,1832,1300] shows no white edge on any side.\n5. SC 275843 is active in the slot 80-G-235595 left, and 80-G-235595 is inactive and excluded.\n6. The three new spares, 111-SC-275768, 111-SC-320856 and 111-SC-275765: each has a NARA item page (RG 111, use Unrestricted, matching local ID in J6577fix_evidence/), a matching SHA-256, native width of at least 1280 inside the crop, no border inside the crop, and no Nazi insignia, bodies or gore.\n7. The SC 190592 note in MANIFEST and VISUAL_INSPECTION.md gives the label \"German coastal gun emplacement\", and no stale label is left.\n8. The pool counts 21 usable active and at least 6 usable spares.\n\nWrite an enumerated KEEP/FIX in a WW2 review PR (records only, no media). Per the Chief's 20:00Z ruling, KEEP accepts the batch, J6579 may start without another ruling, and PR #572 merges then (the merge itself is the elected Chief's). On FIX, list exact corrections. GBP 0.\n",
+      "ref": "J6577",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-22T20:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T20:56Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "WW2 021: Gemini change-only check of J6577 Chief-fix (PR #572 a547fb7)",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Gemini checks the 021 archive fixes; KEEP accepts batch 1"
     }
   ],
   "focus": [
