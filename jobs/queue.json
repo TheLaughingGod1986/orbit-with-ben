@@ -1,5 +1,5 @@
 {
-  "next_id": 6732,
+  "next_id": 6733,
   "jobs": [
     {
       "id": "J0886",
@@ -246664,6 +246664,35 @@
       "due": "2026-12-27T12:00:00Z",
       "kind": "thumb",
       "plain": "Designs a Betelgeuse thumbnail that matches its title"
+    },
+    {
+      "id": "J6732",
+      "title": "HOS 013: apply panel DECISION.md description opener and 1:15 chapter update",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "**Precondition (check first):** Confirm that an independent non-maker Chief has passed and merged the `J6723` `DECISION.md` PR (`05_Analytics/tests/panels/hos-013-v02-upload-package/DECISION.md` on `orbit-with-ben` `main`). If that PR is not yet merged, do not edit HOS 013 — wait/block for Chief PASS & merge of `J6723` first.\n\nApply the unanimous (`3 of 3`) description and chapter `1:15` updates from `05_Analytics/tests/panels/hos-013-v02-upload-package/DECISION.md` to HOS 013 (`02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package/`), building on HOS PR `#1241` (parent `J6719`):\n\n1. **Description (`Descriptions/darwin_long_description_v03.txt` beside untouched `v01`/`v02`, or update PR `#1241` per Chief's merge note):**\n   - Replace Paragraph 1 with the exact opener from `DECISION.md` (130-char sentence 1 with all three neighbour phrases `charles darwin`, `evolution`, `natural selection` plus `Alfred Russel Wallace` and `June 1858` before the snippet cutoff; mystery preserved; verified against `FACT_NOTES_v02.md` rows #2, #9, #12, #20 and `GEMINI_FACT_CHECK.md`).\n   - Replace chapter `1:15` with `1:15 Darwin's unlabelled Galápagos finches` (preserving exact `cut_v02` timestamps `0:00, 1:15, 2:50, 4:33, 6:03, 7:27` and keeping all other chapter titles verbatim).\n   - Keep `Watch next:` (`VbPubYd6Fbs`, `ETynHpIYLeY`), comment question, 6 `Sources:` lines, `Image credits:`, honest AI/facts disclosure, and 3 hashtags verbatim from `v02`.\n2. **Manifest (`PACKAGE_MANIFEST.json`):**\n   - Point `descriptionFile` at the updated description file, preserve the Ben-approved title (`Evolution: The Letter That Forced Darwin to Publish`), 8 tags (`darwin_long_tags_v02.txt`), J6390 approved thumbnails (`A v02` launch `008d49fd...`, `C v02` T&C B `8a2f60ea...`), approved master (`hos_013_cut_v02.mp4` `64eaed39...`), and `2026-12-31T18:00:00.000Z` Private schedule.\n   - Remove the stale VO-only chapter timestamps sentence (`Chapters timed to hos_013_vo_v03a (0:00, 1:15, 2:51, 4:36, 6:06, 7:28).`) from `note` so only the `cut_v02` timestamps remain.\n3. **Validate & open/update HOS PR (do NOT merge, do NOT upload):**\n   - Run `00_Brand/Channel-Setup/tools/check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution`, `cd 07_Content-Ops && npm run lint:package -- --film 013`, and `npm run youtube:package -- --package ../02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package --video \"/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Master-Cut/cut_v02/hos_013_cut_v02.mp4\" --dry-run`. Paste all PASS outputs into `production-status.md` and the PR body.\n   - £0 spend, no YouTube upload, no Studio change, no `THUMB_LEDGER.json` edit yet (ledger row is logged when `J6719` actually arms the A v02 vs C v02 Test & Compare after Chief merges the HOS package PR and reopens `J6719`).\n",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "J6723",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook-2",
+      "created_at": "2026-12-22T18:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T18:12Z",
+          "by": "macbook-2",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait for Chief PASS on J6723 DECISION.md PR, then update HOS 013 description and re-validate package",
+      "kind": "listing",
+      "plain": "Update the Darwin film description opener and 1:15 chapter from the panel decision before upload"
     }
   ],
   "focus": [
