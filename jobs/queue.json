@@ -248858,9 +248858,14 @@
           "at": "2026-12-22T20:01Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6742-liberty-package codex/J6742-liberty-package"
+        },
+        {
+          "at": "2026-12-22T22:46Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T12:00:00Z"
         }
       ],
-      "remaining_action": "Awaiting Claude Code publication and Chief packaging decision",
+      "remaining_action": "Await final Liberty Ships master, then verify credits and finish package review",
       "due": "2026-12-26T12:00:00Z",
       "kind": "thumb",
       "plain": "Makes the thumbnail and description for the Liberty Ships film",
@@ -248882,9 +248887,9 @@
         "WW2:012"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6742-liberty-package codex/J6742-liberty-package",
-        "check_at": "2026-12-23T02:01:13+00:00"
+        "type": "dependency",
+        "condition": "J6752 merged PR 592 at fe34ef12. Preparation records accepted only. Await J6665 gated final master; then reconcile actual asset rights and credits, bind master hash, and obtain final Chief package decision. Ben watch and separate schedule approval remain required.",
+        "check_at": "2026-12-23T12:00:00Z"
       }
     },
     {
