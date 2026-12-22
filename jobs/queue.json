@@ -1,5 +1,5 @@
 {
-  "next_id": 6632,
+  "next_id": 6633,
   "jobs": [
     {
       "id": "J0001",
@@ -613204,6 +613204,36 @@
       "taskKeys": [
         "WW2:013"
       ]
+    },
+    {
+      "id": "J6632",
+      "title": "HOS 137: recover existing Lite pilot asset and reconcile its debit without Create",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "# HOS 137: recover the existing pilot submission, no Create\n\nCommissioned by Codex, elected acting Chief, in the J6619 review of 22 December 2026. This is a recovery job, not generation authority. J6619 remains held.\n\nUse the existing Flow tab and shared writer/account lock. Inventory active runners before touching the browser; never duplicate or interrupt another writer. Project: 2632e682-3b98-428f-b65a-f1f3f681ab0b. Chat: Wilson Greatbatch 1956 Workbench. Exact consumed attempt: HOS:137:J6619:P1:04a.1:t01; reservation HOS137_PILOT_J6619, cap 15 credits. Local evidence: ~/_desk/state/flow/hos137-j6619-pilot/ and ~/_desk/J6619/report.md; original commission on HOS main under film 137/07_Edit-Project/PILOT_COMMISSION_J6616.json.\n\n1. Read the original commission and Chief review. Use a no-Create recovery path: expand the exact existing chat and identify its video by asset identity, prompt, source still and submission time. The 05:18 screenshot says Generated 1 video, but its DOM videos array is empty. That does not establish a downloadable clip. Never click Create, retry, animate, upscale, regenerate or any charge-incurring control. Do not rerun run_pilot_videos.py: its first intent already exists and its recovery selection needs repair.\n2. Harvest only that already-submitted asset, if available. Save original and separately audio-stripped output under the existing NAS pilot folder, with full SHA-256, provider identity, timestamps, dimensions, duration, streams and decode results. Never overwrite existing files or delete anything on NAS. Check aspect and full-bleed coverage: recorded start stills are 1376x768 and 768x1376, not exact 16:9/9:16. Do not silently stretch or crop them. Keep recovered output unapproved for independent motion QA.\n3. Freshly read the verified studio Ultra balance and all shared accounting events under the guard. Reconcile this exact 5-credit charge using observed evidence and the existing supported guarded reconciliation method. The recorded 9980 balance and charged event are historical, not today's settlement proof. A later 5-credit balance drop alone is not enough if other activity could explain it. No invented debit, refund, free attempt, manual ledger rewrite, reservation release for another job, or closure of the historical unexplained +15. Keep unresolved amounts reserved/consumed. Export consistent ai_spend evidence only through existing tooling.\n4. Produce an append-only sanitized receipt/manifest including all five existing still outcomes (currently attempts.jsonl says visual_inspection PENDING; the outcomes exist only in the report), the one video's recovery outcome, evidence hashes, and any unresolved accounting/tool fault. Preserve the worker's original records. Open a HOS evidence PR from a clean worktree. Report exact remaining prerequisites to the Chief on J6619 and desk. Do not reopen J6619 yourself or claim picture PASS. If the provider has not settled, record a typed credit/input wait with a concrete next UTC check and the evidence needed, not a retry of generation.\n\nScope: zero new credits, zero cash. P1:01 and S01:R1 are stopped failed-still rows; neither may be reminted or animated. P2:04.1 and S02:R1 remain unsubmitted and held. The existing J6620 independent non-maker motion review remains after J6619; no duplicate QA job. After recovery the Chief checks reconciliation and the corrected harvesting path before releasing only those two original attempts, at most 10 further credits under J6616. No new allowance, Omni, production build or assembly. No YouTube changes. If recovery fails, return the concrete evidence and next technical dependency; do not turn this into another generation job.\n",
+      "ref": "",
+      "film": "137",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T05:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T05:24Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Recover the submitted test clip and settle its recorded charge without generating anything",
+      "kind": "studio",
+      "plain": "Recovers the existing Accidental Inventions test clip and checks its credit charge",
+      "mini_only": true
     }
   ],
   "focus": [
