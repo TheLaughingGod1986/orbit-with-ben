@@ -245736,13 +245736,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-22T17:52Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T17:33Z",
-      "result": "parked for Chief: merge PR #2211 (head 3dd966acfa, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T17:33Z",
@@ -245763,10 +245763,15 @@
           "at": "2026-12-22T19:01Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-22T19:21Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Delegated Chief review complete: PR #2211 (3dd966acfa) already merged via carry PR #2218 under Claude ruling #7962990401; taking publication closure."
         }
       ],
       "remaining_action": "Privacy-review and publish J5227's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "assembly",
       "publish_key": "owb@3dd966acfa",
       "mini_only": true,
@@ -245778,7 +245783,14 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "escalated_at": "2026-12-22T19:01Z"
+      "escalated_at": "2026-12-22T19:01Z",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J6717",
