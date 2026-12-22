@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6623 | mini | blocked | gemini | – | WW2:012 edit · for gemini · review · WW2 012: reconcile independent QA and assign exact repairs |  |
 | J6625 | mini | open (after J6624) | – | – | 013 picture · assembly · WW2 013 Ghost Army: picture package and first cut v01 on the passed narration |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
-| J6628 | mini | claimed | codex | 2026-12-22T07:20Z | WW2:012 edit · assembly · WW2 012 Liberty Ships: picture and caption repair cut v02 (F1-F6) |  |
+| J6628 | mini | open (after J6627) | – | – | WW2:012 edit · assembly · WW2 012 Liberty Ships: picture and caption repair cut v02 (F1-F6) |  |
 | J6629 | mini | open (after J6628) | – | – | WW2:012 edit · qa · WW2 012 Liberty Ships: independent non-producer QA recheck of cut v02 |  |
 | J6630 | any | open | – | – | chief · Chief: resolve cancelled:J6611 |  |
 | J6631 | mini | claimed | gemini | 2026-12-22T07:20Z | 013 picture · for gemini · review · WW2 013: independent check of repaired diagrams and thumbnail crops | https://github.com/TheLaughingGod1986/ww2-channel/pull/554 |
