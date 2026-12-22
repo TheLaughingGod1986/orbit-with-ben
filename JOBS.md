@@ -68,7 +68,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
-| J6402 | mini | claimed | codex | 2026-12-22T19:37Z | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
