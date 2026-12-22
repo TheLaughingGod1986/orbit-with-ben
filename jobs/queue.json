@@ -180673,6 +180673,11 @@
           "at": "2026-12-22T00:15Z",
           "by": "relay",
           "what": "condition verification queued: J6595"
+        },
+        {
+          "at": "2026-12-22T00:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T00:00:00Z"
         }
       ],
       "remaining_action": "Wait for Ben confirmation at the Mini and fresh-session acceptance evidence for the Codex allow-list (PR #490)",
@@ -180696,12 +180701,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J6416 (19 Dec 17:20Z, claudecode): NOT MET. Codex 0.178.0; ~/.codex/config.toml efa1987b, rules default b6d57758, studio e3b8c84f, studio-no-server-merge 4c42f112 (sha256) unchanged since J6293. PR490 still OPEN draft f521bcd3f1, updated 17 Nov, 0 reviews. No Ben confirmation or fresh-session allow-list acceptance evidence in OWB/HOS issue comments or git logs since 17 Dec 17:00Z, nor in Codex session rollouts since then; Codex out of usage until 21 Dec 23:05Z. Still needed: Ben at the Mini confirms the allow-list plus fresh-session acceptance evidence before PR490 resolves. Preserve approval controls and fallback routing; never retry cancelled J2007.",
-        "check_at": "2026-12-22T01:15:26+00:00",
-        "last_recheck": "J6416",
-        "checked_at": "2026-12-19T17:16:38+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6595"
+        "condition": "J6595 (22 Dec 00:25Z, claudecode): NOT MET. Codex 0.178.0; ~/.codex/config.toml efa1987b, rules default b6d57758, studio e3b8c84f, studio-no-server-merge 4c42f112 (sha256) unchanged since J6293 (rules dir last modified 13 Dec). PR490 still OPEN draft f521bcd3f1, updated 17 Nov, 0 reviews. No Ben confirmation or fresh-session allow-list acceptance evidence in OWB/HOS issue comments or git logs since 19 Dec 17:00Z, nor in 199 Codex session rollouts since then (only AGENTS.md text and relay queue mentions). Still needed: Ben at the Mini confirms the allow-list plus fresh-session acceptance evidence before PR490 resolves. Preserve approval controls and fallback routing; never retry cancelled J2007.",
+        "check_at": "2026-12-24T00:00:00Z",
+        "last_recheck": "J6595",
+        "checked_at": "2026-12-22T00:19:24+00:00",
+        "checked_by": "claudecode"
       },
       "plain": "Let Codex run the studio's routine commands on the Mac mini without asking each time (needs you at the Mini)"
     },
