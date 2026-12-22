@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6717 | mini | open | – | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
 | J6718 | mini | blocked | claudecode | – | assembly · Studio board: deploy the Score tab's two scores and check it live |  |
 | J6719 | mini | blocked | codex | – | studio · Package and upload HOS 013 long v02 (Evolution: The Letter That Forced Darwin to Publish) Private, 2026-12-31T18:00Z |  |
-| J6723 | mini | open (after J6722) | – | – | 013 upload · review · Packaging panel decision: HOS Darwin upload package |  |
+| J6723 | mini | claimed | macbook-2 | 2026-12-22T20:08Z | 013 upload · review · Packaging panel decision: HOS Darwin upload package |  |
 | J6726 | mini | claimed | gemini | 2026-12-22T18:36Z | studio · Orbit Shorts: clear 18 YouTube schedules so they go to social only |  |
 | J6727 | mini | claimed | macbook | 2026-12-22T18:51Z | review · History of Science: list finished Shorts that never aired, for social only |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
