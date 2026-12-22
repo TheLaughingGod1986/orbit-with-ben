@@ -342068,9 +342068,14 @@
           "at": "2026-12-22T13:20Z",
           "by": "relay",
           "what": "condition verification queued: J6689"
+        },
+        {
+          "at": "2026-12-22T13:24Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-22T17:30:00Z"
         }
       ],
-      "remaining_action": "Waiting for independent listening-evidence validation and exact Trinity sentence repairs in J6688",
+      "remaining_action": "Complete J6688 (claudecode validation of J6686 acoustic provenance, exact Trinity sentence repair scope and compliant gate path), then record repair and non-producer VO decision dependencies on J3678",
       "due": "2026-12-24T18:00:00Z",
       "kind": "vo",
       "plain": "Record the 5-part long narration for HOS 136 (Trinity Test Explained) from the locked v02 script in Ben's voice",
@@ -342092,10 +342097,12 @@
         "note": "Completed delivery committed a4df47c8 and published HOS PR #1237. All 22 NAS files hash-verified; all five strict voice "
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling 22 Dec: FIX/HOLD, no VO PASS. Five strict checks FAIL with nine flags. Complete J6688 (independent claudecode validation of J6686 acoustic provenance against the J6675 ASR-only probe, exact sentence repair scope and compliant gate path), then record the resulting repair and non-producer VO decision dependencies. No TTS or picture/thumbnail/scheduling spend under this ruling. Locked script hash verified.",
-        "check_at": "2026-12-22T14:20:55+00:00",
-        "recheck_task": "J6689"
+        "type": "input",
+        "condition": "UNMET at 2026-12-22T13:26Z (J6689): Chief ruling 22 Dec (HOS desk #7952466354) remains FIX/HOLD, no VO PASS. Five strict vo_check_py312.sh runs FAIL (1/1/4/2/1 = 9 flags; verified in NAS J3678/VO_STATUS.md). J6688 (independent claudecode validation of J6686 acoustic provenance against J6675 ASR-only probe, exact sentence repair scope and compliant gate path) is still open and unclaimed (created 13:19Z for claudecode, currently claimed on J6687 since 13:18Z; no J6688 branch, PR or desk post). HOS PR #1237 (a4df47c8) and PR #1238 (fec666bf) remain OPEN. Locked v02 script SHA-256 85fb1286610264f5692a1e1dfe766fc0dfb90231016fd27f012dc079499047b2 verified on disk. No TTS or picture/thumbnail/scheduling spend authorized.",
+        "check_at": "2026-12-22T17:30:00Z",
+        "last_recheck": "J6689",
+        "checked_at": "2026-12-22T13:24:54+00:00",
+        "checked_by": "gemini"
       }
     },
     {
