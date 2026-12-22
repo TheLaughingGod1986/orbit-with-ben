@@ -251306,13 +251306,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-22T23:08Z",
-      "eta": "2026-12-23T01:08Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T22:52Z",
-      "result": "",
+      "result": "Waiting for: NAS checksum copy (J6579 sync_at_window.sh, pid 94528, waits for 01:00-06:00 London window) cannot be checked before 01:15Z. Then read ~/_desk/logs/J6579-nas.done + log + ~/_desk/J6579/nas/verify_*.txt and record hashes/exit; do not launch a second copy. Independent review J6781 of PR #594 da8309a also pending",
       "history": [
         {
           "at": "2026-12-22T22:52Z",
@@ -251333,9 +251333,19 @@
           "at": "2026-12-22T23:14Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Steps 1-3 done: plan_v07.py allowlists 4 cleared statuses, fails <66.7% archive and >8 s total opening-code overlap, fails caveats in archive labels; 10 fixtures OK; 119 beats recomputed, timings/assets/hashes identical to 5da2051, 0 failures; labels split from caveats (B092, B110 + 7 tightened from IWM/Commons captions). PR #594 head da8309a supersedes #593; review J6781 queued for gemini"
+        },
+        {
+          "at": "2026-12-22T23:14Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: NAS checksum copy (J6579 sync_at_window.sh, pid 94528, waits for 01:00-06:00 London window) cannot be checked before 01:15Z. Then read ~/_desk/logs/J6579-nas.done + log + ~/_desk/J6579/nas/verify_*.txt and record hashes/exit; do not launch a second copy. Independent review J6781 of PR #594 da8309a also pending"
+        },
+        {
+          "at": "2026-12-22T23:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T01:20:00Z"
         }
       ],
-      "remaining_action": "Independent review J6781 of PR #594; NAS transfer check after 01:15Z",
+      "remaining_action": "After 01:15Z: record NAS transfer exit + hashes; check J6781 review; then park PR #594 for Chief acceptance",
       "kind": "assembly",
       "plain": "Fixes the Atlantic Wall picture checks and separates screen labels from source notes",
       "progress": {
@@ -251354,7 +251364,13 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "NAS checksum copy (J6579 sync_at_window.sh, pid 94528, waits for 01:00-06:00 London window) cannot be checked before 01:15Z. Then read ~/_desk/logs/J6579-nas.done + log + ~/_desk/J6579/nas/verify_*.txt and record hashes/exit; do not launch a second copy. Independent review J6781 of PR #594 da8309a also pending",
+        "check_at": "2026-12-23T01:20:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J6778",
