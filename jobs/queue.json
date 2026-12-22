@@ -247168,13 +247168,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T18:46Z",
-      "eta": "2026-12-22T19:31Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T18:35Z",
-      "result": "",
+      "result": "Waiting for: The actual video_understanding.video_tool_mock_media probe returned: audio content omitted because you do not support audio input. This session cannot listen for clipped words or music jumps at the three required joins. Resume with a worker/session that demonstrates audio_input, then choose exact silence boundaries, render and verify both previews before UAT. No render, UAT request or YouTube change has been made.",
       "history": [
         {
           "at": "2026-12-22T18:35Z",
@@ -247195,9 +247195,19 @@
           "at": "2026-12-22T18:47Z",
           "by": "codex",
           "what": "step 0 of 3 done: Corrected film link: Betelgeuse is OWB:029. Actual media probe omitted audio because this session does not support audio input. No cuts, renders, UAT requests or YouTube changes made; preparation step remains incomplete."
+        },
+        {
+          "at": "2026-12-22T18:48Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: The actual video_understanding.video_tool_mock_media probe returned: audio content omitted because you do not support audio input. This session cannot listen for clipped words or music jumps at the three required joins. Resume with a worker/session that demonstrates audio_input, then choose exact silence boundaries, render and verify both previews before UAT. No render, UAT request or YouTube change has been made."
+        },
+        {
+          "at": "2026-12-22T18:48Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T19:00:00Z"
         }
       ],
-      "remaining_action": "Resume with demonstrated audio input to cut and listen to three sentence joins",
+      "remaining_action": "Use a worker with demonstrated audio input to cut and listen to the Uranus and Betelgeuse previews",
       "due": "2026-12-24T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes slightly shorter versions of the Uranus and Betelgeuse films for Ben to compare",
@@ -247216,6 +247226,17 @@
       "taskKeys": [
         "OWB:033",
         "OWB:029"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "The actual video_understanding.video_tool_mock_media probe returned: audio content omitted because you do not support audio input. This session cannot listen for clipped words or music jumps at the three required joins. Resume with a worker/session that demonstrates audio_input, then choose exact silence boundaries, render and verify both previews before UAT. No render, UAT request or YouTube change has been made.",
+        "check_at": "2026-12-22T19:00:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      },
+      "required_capabilities": [
+        "audio_input"
       ]
     },
     {
