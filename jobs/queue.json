@@ -610871,9 +610871,14 @@
           "at": "2026-12-22T01:57Z",
           "by": "codex",
           "what": "blocked: parked for Chief: finished correction published to HOS PR 1227 at d0da755656dcb1c988624c94acd8b4fccb75a2fc; independent non-maker review queued as J6607 before acceptance. All scoped checks pass; aggregate check_all retains pre-existing film 011 schedule.past. J6232 remains held; generation_authorized=false cap=0."
+        },
+        {
+          "at": "2026-12-22T02:23Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for independent review of the published picture cost correction",
+      "remaining_action": "Await J6609 corrected cost table and independent exact-head verification",
       "due": "2026-12-22T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the remaining contradictory picture costs for Accidental Inventions",
@@ -610891,7 +610896,12 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX on PR1227 d0da7556: active Alt D normalization accepted as evidence, but Markdown Part01 Cum D is 368 instead of 358 (column sum 1306 vs 1296); verifier incorrectly passes. Await ready correction J6609 and independent exact-head review. Full ruling in J6609 body. No merge or generation; cap 0.",
+        "check_at": "2026-12-22T18:00:00Z"
+      }
     },
     {
       "id": "J6607",
