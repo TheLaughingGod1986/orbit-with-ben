@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6650 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (2d5533611a) |  |
 | J6651 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (d205e213f8) |  |
 | J6653 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (4a7c83a988) |  |
+| J6654 | mini | open | – | – | 013 picture · for gemini · review · WW2 013: independently check J6649 repaired input candidates |  |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 6654,
+  "next_id": 6655,
   "jobs": [
     {
       "id": "J0001",
@@ -615881,6 +615881,36 @@
         "condition": "Chief ruling: DEFER merge of PR 564 at 4a7c83a9889b407da6a1079420a1c38971a6aba5. Publication verified and CI green; J6649_HANDOFF_v02/v03 explicitly identify incomplete repairs and prohibit unchanged merge. Existing J6649 must finish source/crop/chronology/diagram/music repairs, v02 render and gates, NAS hashes and independent Gemini re-QA excluding builders; then Chief reviews amended exact head. J6625 original hold retained. No cut PASS or live action.",
         "check_at": "2026-12-22T12:00:00Z"
       }
+    },
+    {
+      "id": "J6654",
+      "title": "WW2 013: independently check J6649 repaired input candidates",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independently review J6649's changed Ghost Army input candidates before full-master assembly. Gemini only: producers Codex and Claude Code must not accept their own work. This is a changed-input review, not the later full-cut moving/audio/phone re-QA.\n\nRead local branch codex/J6625-ghost-army-cut in /Volumes/MiniWork/scratch/J6625-ww2, film 013_WW2-Ghost-Army-Inflatable-Tanks, particularly 07_Edit/SHOT_ALLOCATION_v08_candidate.json, ALLOCATION_PREFLIGHT_v08.json, MAP_REPAIR_CANDIDATE_v03.json, RADIO_REPLACEMENTS_v01.json, EDITORIAL_REPAIRS_v03.json, CHANGED_INPUTS_NAS_v03.json and SOURCE_REGISTRY_EVIDENCE_v02.json. Bind the exact allocation SHA 442dc001 is v07 only; use v08's actual SHA from ALLOCATION_PREFLIGHT_v08, never infer it. Read original J6631 FIX in PR 556 and independent J6644 FIX in PR 565. Work from exact candidate hashes, not the older PR 564 head.\n\nDurable changed-media packet: /Volumes/data/studio-live/ww2/02_Video-Projects/013_WW2-Ghost-Army-Inflatable-Tanks/07_Edit/J6649-changed-inputs-v03/. CHANGED_INPUTS_NAS_v03 lists every file and hash. No NAS deletion or overwrite.\n\nRequired checks:\n- CODE_05_BETTEMBOURG_GAP_v03: full-size and 640px, removed red pointer and relocated German dashed arrow are clear of labels, cities and backing pills; no new collision, false geography or orphan arrow. Actual J6631 rejected v02, contrary to J6644's KEEP reference. v03 has no acceptance yet.\n- CODE_12_TRUCK_LOOPS_v02, CODE_13_BETTEMBOURG_FORCE_v02, CODE_16_VIERSEN_FORCE_v02: crew legs/wheels, quantity baselines and cream pennant-label contrast, full size and phone. Verify source-bound hashes and unchanged spoken quantities. Check allocation timing for truck loops and seven days.\n- S003 now uses NARA:531199 with visible howitzer and truthful Carentan caption; S022 new source crop keeps helmet/face; postwar-career S113/S114 are explicitly NYU 1943 camouflage/design context, never portraits of the named veterans. Check crop proof and actual source/crop hashes. Jeep now three uses.\n- Both unresolved Commons-route radio photos are excluded. New NARA:176888666 (111-SC-320887, Normandy, 6 June 1944) and NARA:178140810 (111-SC-189382, Bougainville, 4 April 1944) have official proxy Unrestricted use/access and source-hash evidence. Inspect exact crops for quality, scan edges, historic subject match and truthful contextual labels. These are general radio context, never the Ghost Army or Luxembourg. Do not accept private/donation/agency material merely for its host.\n- Ending S116 onwards: no 2024 medal photo during 1996 declassification; law diagram starts 18:41.25; two distinct ceremony images, then final twenty seconds clean wartime archive with no context labels. New duration 1165.625 s includes two-second music-only tail; original approved narration hash unchanged. Explicit tradeoff: final part of medal sentence bridges to archival closing picture to preserve mandated final twenty seconds. Judge exact timing without pretending to have seen/heard an unrendered master.\n\nReturn KEEP or exact FIX per changed item, with exact candidate paths/hashes, reviewer id and actual still/phone capabilities. Record a durable review in own clean WW2 worktree/branch and report to studio thread. No full-cut PASS, no merge, spend, upload, schedule, privacy or Buffer action. Existing J6649 completes the full v02 master/gates/NAS and then queues separate independent full-cut Gemini re-QA; J6625/J6646 remain held. Four changed diagrams must stay excluded from actual master until accepted. Preparation-cache tmux J6649-preparation-v02 skips them, makes no master, and is not approval.\n",
+      "ref": "",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T09:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T09:02Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Independently inspect the repaired maps, source photographs and ending plan",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Check repaired Ghost Army maps and archive pictures before the full rebuild"
     }
   ],
   "focus": [
