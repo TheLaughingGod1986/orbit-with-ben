@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J6665.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J6665, J6742.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -82,7 +82,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6620 | mini | blocked | gemini | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
 | J6659 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6665 | mini | blocked | claudecode | – | 012 edit · assembly · WW2 012 Liberty Ships: small repair cut v03 (four fixes) |  |
+| J6665 | mini | open | – | – | 012 edit · assembly · WW2 012 Liberty Ships: small repair cut v03 (four fixes) |  |
 | J6666 | mini | open (after J6665) | – | – | 012 edit · for gemini · qa · WW2 012 Liberty Ships: independent recheck of cut v03 |  |
 | J6670 | any | blocked | codex | – | 021 picture · review · WW2 021 Atlantic Wall: independent picture review of J6577 batch-1 archive stills | J6577 |
 | J6690 | any | blocked | codex | – | 136 vo · chief · HOS 136 Trinity VO: Chief ruling on J6688 pickup scope (283 chars) and gate path | J3678; J6688; HOS PR #1237, #1238, #1239 |
@@ -98,11 +98,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6732 | mini | blocked | claudecode | – | 013 upload · listing · HOS 013: apply panel DECISION.md description opener and 1:15 chapter update |  |
 | J6734 | mini | claimed | codex | 2026-12-22T21:22Z | chief · Chief: resolve 033 thumbs orphan-review |  |
 | J6735 | mini | blocked | codex | – | 013 edit · assembly · WW2 013 Ghost Army: put cut v02 on Ben's watch |  |
-| J6736 | mini | blocked | codex | – | 033 edit · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
+| J6736 | mini | open | – | – | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 | J6738 | mini | open | – | – | chief · Chief: resolve 019 edit orphan-review |  |
 | J6739 | mini | blocked | claudecode | – | review · Verify condition for J3670 |  |
 | J6740 | mini | blocked | macbook-2 | – | review · Verify condition for J6555 |  |
 | J6741 | mini | blocked | gemini | – | review · Verify condition for J6736 |  |
+| J6742 | mini | open | – | – | 012 thumbs · thumb · WW2 012 Liberty Ships: listing package and three thumbnails |  |
 
 Recently finished:
 
