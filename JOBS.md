@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6603 | mini | blocked | gemini | – | 013 vo · review · WW2 013 Ghost Army: listen to final P09 retake in v03 candidate and lock passed VO master |  |
 | J6611 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021: correct IWM batch source substitutions and crop evidence | J6578 |
 | J6614 | mini | claimed | codex | 2026-12-22T06:11Z | 137 shots · chief · HOS 137: integrate accepted pricing correction and independent review |  |
-| J6615 | mini | open | – | – | WW2:012 edit · for gemini · qa · WW2 012 Liberty Ships: independent non-producer watch and listen QA of first cut v01 |  |
+| J6615 | mini | claimed | gemini | 2026-12-22T06:16Z | WW2:012 edit · for gemini · qa · WW2 012 Liberty Ships: independent non-producer watch and listen QA of first cut v01 |  |
 | J6616 | mini | open (after J6614) | – | – | 137 picture · chief · HOS 137: decide bounded pilot scope after accepted pricing integration |  |
 
 Recently finished:
