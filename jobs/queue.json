@@ -615562,13 +615562,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-22T09:19Z",
-      "eta": "2026-12-22T11:19Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T08:12Z",
-      "result": "",
+      "result": "Waiting for: J6661 (Gemini independent still check of the two replacement radio photos, NARA:176888740 at S040 and NARA:176887826 at S074) is done with a KEEP for both, and ~/_desk/logs/J6649-preparation-v02.done reads 0. Then run 07_Edit/render_master_v02.py --independent-keep <J6661 REVIEW.md> detached per J6649_HANDOFF_v06.md (branch codex/J6625-ghost-army-cut at 6fb25be, worktree /Volumes/MiniWork/scratch/J6625-ww2). A FIX means another RG 111 radio original and a v10 allocation.",
       "history": [
         {
           "at": "2026-12-22T08:12Z",
@@ -615689,6 +615689,16 @@
           "at": "2026-12-22T09:25Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Branch codex/J6625-ghost-army-cut now 6fb25be: J6654 FIX answered (NARA:176888666 replaced by NARA 176888740 at S040 and 176887826 at S074, both RG 111 Unrestricted read from NARA proxy, TIFF originals, clean crops; v09 allocation with summary recomputed: 1165.625 s, archive 982.292 s; registry v03; 4 files hash-copied to NAS J6649-changed-inputs-v04). Guarded render_master_v02.py written and guard-tested, not run. status.json updated. J6661 queued for Gemini."
+        },
+        {
+          "at": "2026-12-22T09:25Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: J6661 (Gemini independent still check of the two replacement radio photos, NARA:176888740 at S040 and NARA:176887826 at S074) is done with a KEEP for both, and ~/_desk/logs/J6649-preparation-v02.done reads 0. Then run 07_Edit/render_master_v02.py --independent-keep <J6661 REVIEW.md> detached per J6649_HANDOFF_v06.md (branch codex/J6625-ghost-army-cut at 6fb25be, worktree /Volumes/MiniWork/scratch/J6625-ww2). A FIX means another RG 111 radio original and a v10 allocation."
+        },
+        {
+          "at": "2026-12-22T09:25Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T11:30:00Z"
         }
       ],
       "remaining_action": "After Gemini clears the two replacement radio photos, run the v02 master builder, then gates, NAS copy and re-QA",
@@ -615710,7 +615720,12 @@
       },
       "taskKeys": [
         "WW2:013"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J6661 (Gemini independent still check of the two replacement radio photos, NARA:176888740 at S040 and NARA:176887826 at S074) is done with a KEEP for both, and ~/_desk/logs/J6649-preparation-v02.done reads 0. Then run 07_Edit/render_master_v02.py --independent-keep <J6661 REVIEW.md> detached per J6649_HANDOFF_v06.md (branch codex/J6625-ghost-army-cut at 6fb25be, worktree /Volumes/MiniWork/scratch/J6625-ww2). A FIX means another RG 111 radio original and a v10 allocation.",
+        "check_at": "2026-12-22T11:30:00Z"
+      }
     },
     {
       "id": "J6650",
