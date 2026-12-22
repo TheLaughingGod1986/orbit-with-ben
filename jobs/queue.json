@@ -244398,9 +244398,14 @@
           "at": "2026-12-22T15:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T15:23Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J6699's commit, then park the PR for merge",
+      "remaining_action": "Checking the finished archive branch is safe for a public repo, then publishing it",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@962e2508bc",
@@ -244410,8 +244415,11 @@
         "of": 3,
         "at": "2026-12-22T15:23Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check job and branch",
+          "Privacy review of the diff",
+          "Push and open PR"
+        ]
       }
     }
   ],
