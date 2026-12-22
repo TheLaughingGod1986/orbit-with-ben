@@ -605405,6 +605405,11 @@
           "at": "2026-12-22T05:46Z",
           "by": "relay",
           "what": "condition verification queued: J6636"
+        },
+        {
+          "at": "2026-12-22T05:48Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T17:50:00Z"
         }
       ],
       "remaining_action": "Complete Liberty Ships picture repairs, then independent QA and title-dependent thumbnail evidence",
@@ -605428,10 +605433,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief J6623 review: accept Gemini PR553 9f294651 as corrected FIX/repaired-checklist handoff, not film approval. J6627 delivered PR555 cad0707: nine verified assets, DROP c02/c08/c12; J6628 must integrate provenance and replace all six DROP placements plus F1-F5c/d, then J6629 independent non-producer recheck must close every original criterion. J6628 worklist 03b66f9 reports 34 replacement slots and depleted pool: acquire verified on-topic archive within that existing job, no duplicate repair job. Preserve locked VO/runtime; PR539 stays unmerged. Thumbnail approval remains dependent on J6211 and repaired phone evidence. Actual current Gemini fresh-clip probe supports media capability but is not retrospective proof of full-film ingestion; reported listening remains attributed to Gemini, not independently certified by Codex. Ben final watch follows agent QA, not a present approval blocker. No film KEEP/PASS/UAT or live action.",
-        "check_at": "2026-12-22T06:46:55+00:00",
-        "recheck_task": "J6636"
+        "type": "input",
+        "condition": "UNMET at 05:50Z 22 Dec (J6636 recheck): J6628 v02 picture/caption repair is open at step 1/4 only (worklist 03b66f9 on ww2 branch claudecode/J6628-repair-worklist; 34 replacement slots, pool depleted, archive harvest still needed); no v02 render, no replacement of the six DROP placements or F1-F5c/d yet; J6629 independent non-producer recheck not started. Original chain otherwise unchanged: Chief J6623 accepted Gemini PR553 9f294651 as FIX handoff, not approval; J6627 PR555 cad0707 nine verified assets, DROP c02/c08/c12; preserve locked VO/runtime; PR539 stays unmerged; thumbnail approval depends on J6211 + repaired phone evidence. No film KEEP/PASS/UAT or live action. Reopen only after J6629 closes every original criterion.",
+        "check_at": "2026-12-22T17:50:00Z",
+        "last_recheck": "J6636",
+        "checked_at": "2026-12-22T05:48:27+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-22T05:43Z"
     },
