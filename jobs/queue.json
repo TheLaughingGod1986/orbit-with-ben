@@ -610440,9 +610440,14 @@
           "at": "2026-12-22T01:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T01:47Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Listen ONLY to P09 and Joins 1-2 in ghost_army_vo_v03_candidate; pass candidate or fall back to v03_fallback and set 013 vo done",
+      "remaining_action": "Reading WW2 rules, Chief ruling, and locating hash-verified v03 candidate on NAS",
       "kind": "review",
       "required_capabilities": [
         "audio_input"
@@ -610458,12 +610463,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-22T01:47Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify rules, Chief ruling, and candidate files",
+          "Extract WAV excerpts and listen to P09 and Joins 1-2",
+          "Write LISTENING_REVIEW_v03.md, update status.json, open PR",
+          "Post report and close job"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J6604",
