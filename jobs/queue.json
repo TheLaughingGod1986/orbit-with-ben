@@ -249680,23 +249680,37 @@
           "at": "2026-12-22T21:04Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-22T21:05Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: No phone copy running (lock free, last upload 20:43Z, fix PR 2228 on main 21:04Z). owb-media = 14.28 GB (watch/ 14.04 GB, 381 objects; social/ 16). Tonight since 20:30Z: 6 copies, 720 MB."
         }
       ],
-      "remaining_action": "Checking running phone-copy jobs",
+      "remaining_action": "Park for Chief: bucket over 7 GB",
       "due": "2026-12-23T10:00:00Z",
       "kind": "assembly",
       "plain": "Checks the dashboard's video storage stays inside the free limit",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-22T21:04Z",
+        "at": "2026-12-22T21:05Z",
         "by": "claudecode",
         "plan": [
           "Check phone-copy runs",
           "Measure watch/ in R2",
           "Report or park"
-        ]
-      }
+        ],
+        "note": "No phone copy running (lock free, last upload 20:43Z, fix PR 2228 on main 21:04Z). owb-media = 14.28 GB (watch/ 14.04 GB"
+      },
+      "taskKeys": [
+        "OWB:019",
+        "OWB:024",
+        "OWB:029",
+        "OWB:033",
+        "OWB:034",
+        "WW2:013"
+      ]
     }
   ],
   "focus": [
