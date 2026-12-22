@@ -611151,10 +611151,10 @@
       "stage": "shots",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-22T02:35Z",
+      "eta": "2026-12-22T04:35Z",
       "created_by": "codex",
       "created_at": "2026-12-22T02:34Z",
       "result": "",
@@ -611163,6 +611163,11 @@
           "at": "2026-12-22T02:34Z",
           "by": "codex",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-22T02:35Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Review the corrected cost table and its validation before acceptance",
@@ -611170,7 +611175,15 @@
       "for": "gemini",
       "kind": "review",
       "model": "gemini-argon",
-      "plain": "Independently checks the corrected picture costs for Accidental Inventions"
+      "plain": "Independently checks the corrected picture costs for Accidental Inventions",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T02:35Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
