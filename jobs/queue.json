@@ -615819,9 +615819,14 @@
           "at": "2026-12-22T08:44Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #564 (head 4a7c83a988, privacy review clean). Fast-forward push d205e213->4a7c83a9 (2 J6649 commits: HANDOFF_v03 + cache receipt asserts), no force. Note: branch's own J6649_HANDOFF_v03 says v02 is incomplete and 'Do not merge PR 564 unchanged'; J6649 still open. /Users and DVIDS cloudfront paths have main precedent (44 and 2 files)."
+        },
+        {
+          "at": "2026-12-22T08:48Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T12:00:00Z"
         }
       ],
-      "remaining_action": "Privacy-review and publish J6625's commit, then park the PR for merge",
+      "remaining_action": "Await Ghost Army repairs and independent re-review before merging the published package",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@4a7c83a988",
@@ -615833,6 +615838,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: DEFER merge of PR 564 at 4a7c83a9889b407da6a1079420a1c38971a6aba5. Publication verified and CI green; J6649_HANDOFF_v02/v03 explicitly identify incomplete repairs and prohibit unchanged merge. Existing J6649 must finish source/crop/chronology/diagram/music repairs, v02 render and gates, NAS hashes and independent Gemini re-QA excluding builders; then Chief reviews amended exact head. J6625 original hold retained. No cut PASS or live action.",
+        "check_at": "2026-12-22T12:00:00Z"
       }
     }
   ],
