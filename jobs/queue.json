@@ -612483,6 +612483,11 @@
           "at": "2026-12-22T05:26Z",
           "by": "relay",
           "what": "condition verification queued: J6634"
+        },
+        {
+          "at": "2026-12-22T05:31Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T08:30:00Z"
         }
       ],
       "remaining_action": "Await existing-clip recovery, credit reconciliation and privacy review of the completed evidence",
@@ -612508,10 +612513,12 @@
         "HOS:137"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling recorded 22 Dec: fail-closed stop upheld. J6632 must recover the existing P1:04a.1:t01 asset, reconcile its unresolved 5-credit charge through the guard, and demonstrate a corrected harvest path. J6633 privacy-reviews completed local evidence before any publication; publish via Claude Code: /Volumes/MiniWork/scratch/J6619-chief-review codex/J6619-chief-review. Two rejected still rows get no retries; only the two original unsubmitted attempts may resume after Chief verifies recovery, at most 10 further credits. J6620 independent QA remains after J6619. No automatic release, production KEEP or larger scope.",
-        "check_at": "2026-12-22T06:26:54+00:00",
-        "recheck_task": "J6634"
+        "type": "input",
+        "condition": "Unmet at 05:33Z 22 Dec (J6634): J6632 recovery still claimed by codex at step 1/4 (asset recovery, exact 5-credit debit reconciliation and corrected harvest path not yet shown). Chief must verify recovery before the two unsubmitted attempts resume (max 10 credits). Original Chief ruling: fail-closed stop upheld; J6633 privacy review done; J6620 QA after J6619; no automatic release, production KEEP or larger scope.",
+        "check_at": "2026-12-22T08:30:00Z",
+        "last_recheck": "J6634",
+        "checked_at": "2026-12-22T05:31:30+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
