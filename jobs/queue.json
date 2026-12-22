@@ -249377,10 +249377,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-22T22:57Z",
-      "eta": "2026-12-23T00:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T19:38Z",
       "result": "",
@@ -249469,6 +249469,11 @@
           "at": "2026-12-22T22:59Z",
           "by": "codex",
           "what": "step 2 of 4 done: Resumed existing fixes worktree; quota schema, negative/mismatched usage and incorrect endpoint costs now fail closed. Twelve offline tests pass. Existing live quota spent: 2941/3000; no new API calls."
+        },
+        {
+          "at": "2026-12-22T22:59Z",
+          "by": "codex",
+          "what": "released: Clean tested checkpoint in /private/tmp/J6749-fixes branch codex/J6749-fixes: strict quota schema and endpoint-cost validation; 12 offline tests pass. Existing implementation and PR require further coverage/concurrency tests, tighter Zero/Catalina patterns, J4776 and due-lane integration, fresh comparison after Pacific reset, PR update and independent review. No API calls or background process this run; do not merge or write operational scores yet."
         }
       ],
       "remaining_action": "Finish search coverage, workflow integration and independent review",
