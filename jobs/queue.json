@@ -246587,6 +246587,11 @@
           "at": "2026-12-22T22:11Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-23T12:00:00Z"
+        },
+        {
+          "at": "2026-12-22T22:19Z",
+          "by": "claudecode",
+          "what": "waits on Ben: P-38 v02b: the 17:49 tighter cut (four whole-sentence trims) instead of the scheduled 21:36 v01d. Listen at the joins 9:24.9, 10:20.6, 15:15.3, 15:47.4. Film score 8/10 vs v01d 7/10 (J6737, J6768 KEEP) (by 2026-12-27 18:00 London)"
         }
       ],
       "remaining_action": "Await J6768 final candidate ruling and verified watch delivery",
@@ -246616,6 +246621,16 @@
         "type": "dependency",
         "condition": "PR 590 merged; J6768 independently reviews final fixed candidate and delivers watch on KEEP. Film approval remains held until that ruling.",
         "check_at": "2026-12-23T12:00:00Z"
+      },
+      "awaits_ben": {
+        "what": "P-38 v02b: the 17:49 tighter cut (four whole-sentence trims) instead of the scheduled 21:36 v01d. Listen at the joins 9:24.9, 10:20.6, 15:15.3, 15:47.4. Film score 8/10 vs v01d 7/10 (J6737, J6768 KEEP)",
+        "file": "WW2 UAT/019_P38-Lightning-Twin-Booms-Compressibility-Dive/p38_v02b.mp4",
+        "version": "v02b",
+        "due": "2026-12-27T18:00Z",
+        "airs": "2026-12-29T17:00Z",
+        "ifNot": "v01d airs on 29 Dec as scheduled; v02b is not uploaded",
+        "card": "WW2:019",
+        "type": "long"
       }
     },
     {
