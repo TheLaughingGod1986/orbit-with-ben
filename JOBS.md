@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6703 | mini | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
 | J6716 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5227 via Claude Code after privacy review (3dd966acfa) |  |
-| J6717 | mini | claimed | codex | 2026-12-22T20:22Z | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
+| J6717 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
 | J6719 | mini | blocked | codex | – | studio · Package and upload HOS 013 long v02 (Evolution: The Letter That Forced Darwin to Publish) Private, 2026-12-31T18:00Z |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6731 | mini | blocked | gemini | – | 029 thumbs · thumb · OWB 029 Betelgeuse: one thumbnail about time running out, to match its title |  |
