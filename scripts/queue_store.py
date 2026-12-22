@@ -147,7 +147,7 @@ def compact(path, at, apply=False, after_archive=None):
     return report
 
 
-def recovery_paths(root, git, at=None):
+def recovery_paths(root, git, at=None, ignore=()):
     """Prove an interrupted archive-only edit against HEAD, under metadata lock.
 
     No journal or untrusted payload is authoritative: every complete record must
@@ -158,7 +158,8 @@ def recovery_paths(root, git, at=None):
     status = git('status', '--porcelain', '-uall')
     if status.returncode:
         raise ValueError('cannot inspect archive recovery state')
-    entries = status.stdout.splitlines()
+    # ignore: dirty paths another settler owns (the spend ledger, J6687 F4).
+    entries = [line for line in status.stdout.splitlines() if line[3:] not in set(ignore)]
     if not entries:
         return []
     names = [line[3:] for line in entries]
@@ -202,14 +203,18 @@ def recovery_paths(root, git, at=None):
         recovered = archives(root / 'jobs/queue.json')
         allowed = {j['id']: j for j in candidates(before, at or dt.datetime.now(dt.timezone.utc))}
         added = set(recovered) - set(old)
-        if not added or any(recovered.get(jid) != row for jid, row in old.items()):
+        dirty_archives = [name for name in names if pattern.fullmatch(name)]
+        # A dirty queue.json alone (no new archive) is a pure re-serialization of
+        # HEAD, e.g. an interrupted de-duplication; it is restored, never committed.
+        if (dirty_archives and not added) or any(recovered.get(jid) != row for jid, row in old.items()):
             raise ValueError('archive recovery requires unchanged existing archives and new eligible rows')
-        for name in names:
-            if not pattern.fullmatch(name):
-                continue
+        for name in dirty_archives:
             doc = json.loads((root / name).read_text())
             if set(doc) != {'version', 'jobs'} or doc['version'] != 1:
                 raise ValueError('invalid archive document')
+            # J6687 F5: every dirty archive file must carry at least one newly archived row.
+            if not doc['jobs'] or not any(row['id'] in added for row in doc['jobs']):
+                raise ValueError('archive recovery refuses empty or row-less archive files')
             for row in doc['jobs']:
                 if row['id'] in added:
                     changed = last_change(row)

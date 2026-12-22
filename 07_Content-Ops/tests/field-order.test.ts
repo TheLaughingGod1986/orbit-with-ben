@@ -148,6 +148,26 @@ describe('Queue and import integration with disk fixtures',()=>{
    expect(read[read.indexOf('--kind')+1]).toBe('studio');expect(read[read.indexOf('--needs')+1]).toBe('mini');
   } finally {fs.rmSync(root,{recursive:true,force:true});}
  });
+ it('counts archived completed reads so they are not re-queued (J6687 F3)',async()=>{
+  const fs=await import('fs'),os=await import('os'),path=await import('path');
+  const {dispatchReads}=await import('../scripts/field-order-dispatch');
+  const root=fs.mkdtempSync(path.join(os.tmpdir(),'ww2-dispatch-archive-'));
+  try {
+   fs.mkdirSync(path.join(root,'jobs/archive'),{recursive:true});
+   const file=path.join(root,'jobs/queue.json');fs.writeFileSync(file,JSON.stringify({jobs:[]}));
+   const snapshot:Snapshot={...snapFixture(),channel:'ww2',channelId:'UC'+'a'.repeat(22),videos:[{id:'abcdefghijk',title:'Film',privacy:'public',format:'long',publishedAt:'2026-11-01T18:00:00Z',seconds:600,views:0,likes:0,comments:0}]};
+   const titles:string[]=[];
+   const run=(args:string[])=>{titles.push(args[args.indexOf('--title')+1]);return Buffer.from('');};
+   dispatchReads(snapshot,root,new Date('2026-11-09'),run);
+   expect(titles.length).toBeGreaterThan(0);
+   // Every created read is now closed and archived out of the active queue.
+   fs.writeFileSync(path.join(root,'jobs/archive/queue_2026-11.json'),JSON.stringify({version:1,jobs:titles.map(title=>({title,status:'done'}))}));
+   fs.writeFileSync(path.join(root,'jobs/archive/notes.json'),JSON.stringify({jobs:[]}));
+   const again:string[]=[];
+   expect(dispatchReads(snapshot,root,new Date('2026-11-09'),(args:string[])=>{again.push(args.join(' '));return Buffer.from('');})).toEqual([]);
+   expect(again).toEqual([]);
+  } finally {fs.rmSync(root,{recursive:true,force:true});}
+ });
  it('validates before writing and merges earlier reads on disk',async()=>{
   const fs=await import('fs'),os=await import('os'),path=await import('path');
   const {importStudio}=await import('../scripts/field-order-studio-import');

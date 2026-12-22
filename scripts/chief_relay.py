@@ -3651,7 +3651,7 @@ def gemini_line() -> str:
     """Gemini is both the facts checker and the last Chief fallback. Show CLI presence and queued fact work."""
     b = find_bin("AGY_BIN", "agy")
     try:
-        q = json.loads((STUDIO / "jobs" / "queue.json").read_text())["jobs"]
+        q = (read_json(STUDIO / "jobs" / "queue.json") or {})["jobs"]     # validated, archive-aware (J6681 F6.1)
         waiting = sum(1 for j in q if j.get("needs") == "gemini" and j.get("status") in ("open", "claimed"))
         jobs = f"{waiting} gemini job{'s' if waiting != 1 else ''} waiting"
     except (OSError, ValueError, KeyError):
