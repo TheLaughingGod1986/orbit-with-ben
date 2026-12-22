@@ -617309,16 +617309,21 @@
           "at": "2026-12-22T10:49Z",
           "by": "codex",
           "what": "step 2 of 4 done: Real-queue rehearsal preserves every record and board count; 4,089 records archive, active file drops 59.8%, local load/write/commit median improves about 31%. Completing board-link and interruption regressions."
+        },
+        {
+          "at": "2026-12-22T10:51Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Archive invariants, CLI/relay behavior, board links, job/relay/board/tracker regressions and real-queue rehearsal pass. Live compaction remains disabled."
         }
       ],
-      "remaining_action": "Finish archive and board regression checks and write review evidence",
+      "remaining_action": "Commit and publish the implementation and measurements for Chief review",
       "due": "2026-12-31T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the studio's job list much smaller so every machine works faster",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-22T10:49Z",
+        "at": "2026-12-22T10:51Z",
         "by": "codex",
         "plan": [
           "Trace queue readers",
@@ -617326,7 +617331,7 @@
           "Test and measure",
           "Publish for review"
         ],
-        "note": "Real-queue rehearsal preserves every record and board count; 4,089 records archive, active file drops 59.8%, local load/"
+        "note": "Archive invariants, CLI/relay behavior, board links, job/relay/board/tracker regressions and real-queue rehearsal pass. "
       }
     },
     {
