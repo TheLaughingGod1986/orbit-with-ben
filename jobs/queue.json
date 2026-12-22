@@ -245124,9 +245124,14 @@
           "at": "2026-12-22T17:28Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T17:29Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await J6649 v02 push to ww2 PR #564, independent Gemini re-QA J6668 pass, and Chief merge of PR #564",
+      "remaining_action": "Inspecting J6625, related jobs, ww2 PR 564, and thread history",
       "kind": "review",
       "recheck_of": "J6625",
       "due": "2026-12-22T18:27:05+00:00",
@@ -245140,12 +245145,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-22T17:28Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-22T17:29Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J6625 history and PR 564",
+          "Check J6668 QA and Chief rulings",
+          "Update J6625 wait or reopen",
+          "Finish J6712 and post report"
+        ]
       }
     },
     {
