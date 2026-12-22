@@ -617499,13 +617499,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T11:06Z",
-      "eta": "2026-12-22T13:06Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-22T10:42Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6670-ww2 codex/J6670-review-record",
       "history": [
         {
           "at": "2026-12-22T10:42Z",
@@ -617556,6 +617556,11 @@
           "at": "2026-12-22T11:10Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX committed as WW2 04b4d6d; J6672 corrections then J6673 Gemini-only Mini review. J6577 and J6579 held on independent acceptance. Public push refused; completed branch retained for privacy-reviewed publication."
+        },
+        {
+          "at": "2026-12-22T11:10Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6670-ww2 codex/J6670-review-record"
         }
       ],
       "remaining_action": "Publish the completed Chief ruling through Claude Code privacy review",
@@ -617575,7 +617580,12 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6670-ww2 codex/J6670-review-record",
+        "check_at": "2026-12-22T17:10:15+00:00"
+      }
     },
     {
       "id": "J6671",
