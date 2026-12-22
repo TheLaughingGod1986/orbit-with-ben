@@ -617069,9 +617069,14 @@
           "at": "2026-12-22T10:17Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6663-wt codex/j6663-vo-v02"
+        },
+        {
+          "at": "2026-12-22T11:02Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T16:17:43Z"
         }
       ],
-      "remaining_action": "Publish the completed narration and ledger branches through Claude Code",
+      "remaining_action": "Await the reviewed voice ledger from J6671, then verify delivery so independent listening can start",
       "due": "2026-12-23T12:00:00Z",
       "kind": "vo",
       "for": "codex",
@@ -617093,9 +617098,9 @@
         "WW2:021"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6663-wt codex/j6663-vo-v02",
-        "check_at": "2026-12-22T16:17:43+00:00"
+        "type": "dependency",
+        "condition": "J6669 Chief ruling: WW2 PR 573 merged to main as ffd5a18c03f417d86ad783c8e366e9503a65aa7e; delivery records and 31 NAS hashes accepted. J6671 must publish the separate voice ledger and its PR must be Chief-reviewed and merged before J6663 closes as delivered. J6664 remains the independent listening gate; no VO PASS or picture use.",
+        "check_at": "2026-12-22T16:17:43Z"
       }
     },
     {
