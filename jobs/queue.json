@@ -246830,9 +246830,14 @@
           "at": "2026-12-22T22:03Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: UPLOADED bJkyjRru668 (DO NOT UPLOAD AGAIN), Private + publishAt 2026-12-31T18:00:00Z read back via API (title/description/8 tags match package). Thumbnail-only T&C armed (A v02 live vs C v02, state INITIALIZED, starts at publish). Merge HOS PR #1245 (UPLOADS register + readback) and OWB PR #2230 (THUMB_LEDGER T064). Still open: end screen + cards (Studio), and no captions track uploaded, which needs a follow-up job if wanted."
+        },
+        {
+          "at": "2026-12-22T22:30Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T09:00:00Z"
         }
       ],
-      "remaining_action": "Chief: merge HOS PR #1245 + OWB PR #2230; queue end screen + cards",
+      "remaining_action": "Finish the Evolution upload checks through J6769, then review the evidence",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -246868,6 +246873,11 @@
           "Record in UPLOADS register"
         ],
         "note": "Readback PASS (private, publishAt 2026-12-31T18:00Z, title/desc/8 tags match). T&C A v02 vs C v02 armed 22:02:35Z (INITI"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 22 Dec: accept existing upload bJkyjRru668; HOS PR 1245 merged at 361a109e. FIX before final release PASS: J6769 must finish captions, end screen/cards, playlist/comment and Studio disclosure/processing/audit checks, reconcile board records, and correct T064 armed-versus-running state before OWB PR 2230 merge. Then Chief reviews evidence and closes J6719. Ben approval and 31 Dec 18:00Z schedule retained; never upload again. Ruling: jobs/reviews/J6719/CHIEF_RULING.md.",
+        "check_at": "2026-12-23T09:00:00Z"
       }
     },
     {
