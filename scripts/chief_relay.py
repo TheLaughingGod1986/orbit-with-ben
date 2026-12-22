@@ -470,6 +470,9 @@ def d(*parts) -> pathlib.Path:
 
 def read_json(p: pathlib.Path):
     try:
+        if p.name == "queue.json":
+            import queue_store
+            return queue_store.load(p)
         return json.loads(p.read_text())
     except (OSError, ValueError):
         return None
@@ -3149,6 +3152,26 @@ def recorded_task_outcome(job, who, started):
     return ""
 
 
+def archive_queue_daily(at, slot=0):
+    """Opt-in after Chief rollout review; run once a day before worker dispatch.
+
+    jobs.py owns the metadata lock, so other relay slots and MacBook writes
+    serialize with compaction. Mark success only after a successful git transaction.
+    """
+    if slot != 0 or os.environ.get("STUDIO_QUEUE_ARCHIVE") != "1":
+        return
+    marker = d("queue-archive.json")
+    if (read_json(marker) or {}).get("day") == at.date().isoformat():
+        return
+    result = subprocess.run([sys.executable, str(STUDIO / "scripts/jobs.py"),
+                             "archive", "--apply", "--agent", "relay", "--git"],
+                            capture_output=True, text=True, timeout=180)
+    if result.returncode:
+        log("queue archive failed; retry next safe boundary: " + (result.stderr or result.stdout)[-250:])
+        return
+    write_json(marker, {"day": at.date().isoformat(), "at": iso(at)})
+
+
 def run_locked(at: dt.datetime, slot: int = 0) -> int:
     note_grok_posts(at)
     fetch_claude_beat(at)
@@ -3161,6 +3184,7 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
     if not healthy:
         log("disk still too full to run a worker: waiting for the next repair")
         return 0
+    archive_queue_daily(at, slot)
     refresh_probes(at)
     if (STUDIO / "scripts" / "refill.py").exists():
         escalate_stale()
@@ -3627,7 +3651,7 @@ def gemini_line() -> str:
     """Gemini is both the facts checker and the last Chief fallback. Show CLI presence and queued fact work."""
     b = find_bin("AGY_BIN", "agy")
     try:
-        q = json.loads((STUDIO / "jobs" / "queue.json").read_text())["jobs"]
+        q = (read_json(STUDIO / "jobs" / "queue.json") or {})["jobs"]     # validated, archive-aware (J6681 F6.1)
         waiting = sum(1 for j in q if j.get("needs") == "gemini" and j.get("status") in ("open", "claimed"))
         jobs = f"{waiting} gemini job{'s' if waiting != 1 else ''} waiting"
     except (OSError, ValueError, KeyError):

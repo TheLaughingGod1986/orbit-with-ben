@@ -15,6 +15,8 @@ money (spend, credits, prices), publishing (upload, visibility, schedule, Studio
   python3 scripts/review_lane.py            # what it would move
   python3 scripts/review_lane.py --apply --git
 """
+
+import queue_store
 import argparse
 import datetime as dt
 import re
@@ -108,7 +110,7 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     if not a.apply:
         import json
-        data = json.loads((Path(__file__).resolve().parents[1] / "jobs" / "queue.json").read_text())
+        data = queue_store.load(Path(__file__).resolve().parents[1] / "jobs" / "queue.json")
         for j, action in candidates(data):
             print(action, j["id"], j.get("kind"), str(j.get("title"))[:80])
         return 0

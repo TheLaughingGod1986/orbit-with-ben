@@ -164,6 +164,9 @@ def digest(obj) -> str:
 
 def _read_json(path: pathlib.Path):
     try:
+        if path.name == "queue.json":
+            import queue_store
+            return queue_store.load(path)
         return json.loads(path.read_text())
     except (OSError, ValueError):
         return None

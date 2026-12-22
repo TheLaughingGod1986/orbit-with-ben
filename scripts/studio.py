@@ -349,6 +349,18 @@ def git_transaction(write, message, tries=3):
             return None, ("metadata --git refused: main is checked out in more than one worktree; remove the extra one "
                           "(git worktree list) and use `git worktree add --detach <dir> origin/main` instead")
         state = git("status", "--porcelain")
+        if not state.returncode and [l for l in state.stdout.splitlines() if l != f" M {SPEND_LEDGER}"]:
+            # An interrupted `jobs.py archive` leaves archive/queue files that are proven logically identical
+            # to HEAD. They are restored to HEAD before any write, never committed by another writer (J6687
+            # F1/F2/F4): main never gets archives without their de-duplicated queue, stale-HEAD recovery
+            # cannot block a write, and a concurrent spend-ledger row is settled as usual below.
+            # The archive itself is simply re-run; compaction is idempotent from a clean tree.
+            import queue_store
+            try:
+                discard_recovery(queue_store.recovery_paths(ROOT, git, ignore={SPEND_LEDGER}))
+            except (ValueError, OSError, KeyError, TypeError):
+                return None, "metadata --git requires a clean working tree and index"
+            state = git("status", "--porcelain")
         if not state.returncode and state.stdout.splitlines() == [f" M {SPEND_LEDGER}"]:
             problem = settle_spend_rows()             # a picture run's unsaved rows are saved, not a reason to stop
             if problem:
@@ -381,6 +393,18 @@ def git_transaction(write, message, tries=3):
         return result
 
 
+def discard_recovery(paths):
+    """Restore proven-redundant interrupted-archive paths to HEAD (tracked) or remove them (new files)."""
+    for path in paths:
+        name = str(pathlib.Path(path).resolve().relative_to(ROOT.resolve()))
+        if git("cat-file", "-e", "HEAD:" + name).returncode == 0:
+            if git("checkout", "-q", "HEAD", "--", name).returncode:
+                raise OSError("cannot restore " + name)
+        else:
+            git("rm", "-q", "--cached", "--ignore-unmatch", "--", name)
+            pathlib.Path(path).unlink()
+
+
 def _metadata_attempt(write, message):
     """((out, err), (verified commit, base) to roll back on push failure, else None)."""
     if git("fetch", "-q", "--no-write-fetch-head", "origin", "refs/heads/main:refs/remotes/origin/main").returncode:
@@ -397,11 +421,16 @@ def _metadata_attempt(write, message):
     if git("merge-base", "--is-ancestor", base, "refs/remotes/origin/main").returncode:
         return (None, "main changed concurrently to unpublished history; no changes applied"), None
     out, err, paths = write()
-    if err or not paths:
+    if err:
         return (out, err), None
+    paths = list(paths)
+    if not paths:
+        return (out, None), None
     paths = [str(pathlib.Path(p).resolve().relative_to(ROOT.resolve())) for p in paths]
     if git("add", "--", *paths).returncode:
         return (None, "metadata git add failed; changes preserved"), None
+    if git("diff", "--cached", "--quiet", "--", *paths).returncode == 0:
+        return (out, None), None
     import git_identity
     why = git_identity.refuse_reason(ROOT)
     if why:

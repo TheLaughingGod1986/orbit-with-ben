@@ -1994,8 +1994,15 @@
     vo: "Recording or checking the voice-over", image: "Making pictures", video: "Making video shots", thumb: "Making the thumbnail pictures",
     chart: "Making a chart or diagram", assembly: "Putting the video together", qa: "Checking the finished video for faults",
     listing: "Writing the title, description and tags", studio: "A YouTube Studio task (upload, schedule or settings)", chief: "A decision for the Chief" };
-  const JOB_STATE = { claimed: ["green", "Working now"], open: ["", "In the queue"], blocked: ["amber", "Waiting"] };
-  const boardJob = (b, id) => id ? ((((b || {}).owb || {}).jobs) || []).find(x => x.id === id) : undefined;
+  const JOB_STATE = { claimed: ["green", "Working now"], open: ["", "In the queue"], blocked: ["amber", "Waiting"], done: ["green", "Finished"], cancelled: ["", "Cancelled"] };
+  const boardJob = (b, id) => {
+    if (!id) return undefined;
+    const q = (b || {}).owb || {};
+    const live = (q.jobs || []).find(x => x.id === id);
+    if (live) return live;
+    const state = (q.jobStates || {})[id];
+    return state ? {...state, ...((q.done || []).find(x => x.id === id) || {})} : undefined;
+  };
   const jobPlain = (b, j) => String((j && j.plain) || (boardJob(b, j && j.id) || {}).plain || JOB_KIND_PLAIN[(j && j.kind) || ""] || (j && j.title) || "A studio task").trim();
   const agentName = id => AGENT_NAMES[id] || id || "";
   const lowerFirst = text => text ? text.charAt(0).toLowerCase() + text.slice(1) : "";

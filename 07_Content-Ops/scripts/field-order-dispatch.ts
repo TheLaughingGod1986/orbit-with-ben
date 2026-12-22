@@ -41,7 +41,13 @@ export function planReads(s:Snapshot, now:Date):ReadJob[] {
 }
 export function dispatchReads(s:Snapshot, queueRepo:string, now=new Date(), run=(args:string[])=>execFileSync('python3',args,{cwd:queueRepo,stdio:'pipe',timeout:120000})) {
   if(!/^UC[\w-]{22}$/.test(s.channelId) || s.channel!=='ww2')throw Error('Invalid Field Order History snapshot');
-  const queue=()=>JSON.parse(fs.readFileSync(path.join(queueRepo,'jobs/queue.json'),'utf8')).jobs as {title:string}[];
+  // Closed jobs older than 21 days move to jobs/archive/queue_YYYY-MM.json (queue_store.py); they still count (J6687 F3).
+  const queue=()=>{
+    const jobs=JSON.parse(fs.readFileSync(path.join(queueRepo,'jobs/queue.json'),'utf8')).jobs as {title:string}[];
+    const dir=path.join(queueRepo,'jobs/archive');
+    const files=fs.existsSync(dir)?fs.readdirSync(dir).filter(f=>/^queue_\d{4}-\d{2}\.json$/.test(f)).sort():[];
+    return [...jobs,...files.flatMap(f=>JSON.parse(fs.readFileSync(path.join(dir,f),'utf8')).jobs as {title:string}[])];
+  };
   const created:string[]=[];
   for(const job of planReads(s,now)) {
     // All statuses count: completed/suppressed reads must not regenerate every morning.

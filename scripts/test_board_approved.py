@@ -105,7 +105,7 @@ class JobsApproved(unittest.TestCase):
             J.heartbeat = lambda *a, **k: None
             try:
                 for jid, extra in (("J0940", []), ("J0941", ["--dropped"])):
-                    q.write_text(json.dumps({"next_id": 2, "jobs": [held_short(jid, status="open")]}))
+                    q.write_text(json.dumps({"next_id": int(jid[1:]) + 1, "jobs": [held_short(jid, status="open")]}))
                     with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
                         self.assertEqual(J.main(["awaits", jid, "--clear", "--agent", "chief", *extra]), 0)
                     got = json.loads(q.read_text())["jobs"][0]
