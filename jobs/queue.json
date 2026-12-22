@@ -610124,16 +610124,21 @@
           "at": "2026-12-22T01:14Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-22T01:15Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Inspected HOS PR #1227, ai_spend ledger (last 9,965 at 20 Dec), and shared account.jsonl (2 open Quadrantids reservations totaling 15 cr remaining)"
         }
       ],
-      "remaining_action": "Inspecting HOS PR #1227, ai_spend Flow ledger, and pending Flow liabilities",
+      "remaining_action": "Verifying Flow 15s Omni UI pricing and live balance on CDP :9222 (read-only, zero Create)",
       "due": "2026-12-22T18:00:00Z",
       "kind": "studio",
       "plain": "Corrects the picture budget for Accidental Inventions before production",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-22T01:14Z",
+        "at": "2026-12-22T01:15Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #1227 and Flow ledger",
@@ -610141,7 +610146,8 @@
           "Reconcile balance delta and shared-pool liabilities",
           "Fix cumulative pricing and add arithmetic checker",
           "Verify, push PR #1227, and park for Chief"
-        ]
+        ],
+        "note": "Inspected HOS PR #1227, ai_spend ledger (last 9,965 at 20 Dec), and shared account.jsonl (2 open Quadrantids reservation"
       },
       "taskKeys": [
         "HOS:137"
