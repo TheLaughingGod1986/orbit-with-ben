@@ -1209,7 +1209,7 @@
         "rule14"
       ],
       "result": null,
-      "note": "Armed by J2986 (claudecode) on scheduled Private long oASsmqZfWU4 (publishAt 2026-12-09T18:00Z): Studio CDP 9223 A/B testing, Thumbnail only; slot 1 = live A 21-YEAR WINTER (set at upload), slot 2 = B COLDER THAN NEPTUNE (033_thumb_B_v01.jpg, sha256 1185ea68 checked), slot 3 empty. No test was set before. Title unchanged. Set test + Save ~10:26Z; read-back after reload: Studio offers 'Start a new experiment? This deletes your current experiment', answered Cancel, so the test is held. Starts when the video goes public. C not a test side. Screenshots ~/_desk/jobs/J2986/ab3.png, ab5.png.",
+      "note": "Armed by J2986 (claudecode) on scheduled Private long oASsmqZfWU4 (publishAt 2026-12-09T18:00Z): Studio CDP 9223 A/B testing, Thumbnail only; slot 1 = live A 21-YEAR WINTER (set at upload), slot 2 = B COLDER THAN NEPTUNE (033_thumb_B_v01.jpg, sha256 1185ea68 checked), slot 3 empty. No test was set before. Title unchanged. Set test + Save ~10:26Z; read-back after reload: Studio offers 'Start a new experiment? This deletes your current experiment', answered Cancel, so the test is held. Starts when the video goes public. C not a test side. Screenshots ~/_desk/jobs/J2986/ab3.png, ab5.png. | J6730 Studio hard-reload check (2026-12-22T18:20:55Z, gemini, CDP 9223, read-only): confirmed experimentId=1 CREATOR_EXPERIMENT_STATE_INITIALIZED (NOT_PUBLIC; video Private scheduled 2026-12-27T18:00:00Z, title 'Uranus Facts: What Knocked This Planet Onto Its Side?'), 2-arm thumbnail-only test armed: Arm 1 = 21-YEAR WINTER (033_thumb_A_v01.jpg), Arm 2 = COLDER THAN NEPTUNE (033_thumb_B_v01.jpg), slot 3 empty (033_thumb_C_v01.jpg 97.77° SIDEWAYS not set). Per J6730, changed nothing in Studio; 14-day readback due ~2027-01-10. Evidence: jobs/reviews/J6730/REPORT.md.",
       "a": {
         "maker": "cursor",
         "file": "02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/08_Thumbnail/033_thumb_A_v01.jpg",
@@ -1229,7 +1229,13 @@
         "text": "97.77° SIDEWAYS"
       },
       "type": "thumbnail_only",
-      "startedAt": "2026-11-18T10:26:00Z"
+      "startedAt": "2026-11-18T10:26:00Z",
+      "experiment_id": 1,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
+      "arm_count": 2,
+      "readBack": "2027-01-10",
+      "studio_read_utc": "2026-12-22T18:20:55Z",
+      "evidence": "jobs/reviews/J6730/REPORT.md"
     },
     {
       "id": "T034",
