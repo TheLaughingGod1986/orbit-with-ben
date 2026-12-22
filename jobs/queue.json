@@ -610401,16 +610401,21 @@
           "at": "2026-12-22T01:35Z",
           "by": "codex",
           "what": "step 1 of 4 done: Reviewed exact PR heads 1214, 1226 and published ruling 1228; all applicable CI checks green, full-content privacy scan clean; sole conflict is stale film summary."
+        },
+        {
+          "at": "2026-12-22T01:36Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Integrated exact heads locally; corrected picture QA summary to read required failed list. Four regression checks pass; check_all passes scoped HOS 013 checks, with only pre-existing HOS 011 schedule.past failure. Exact NAS master SHA-256 verified."
         }
       ],
-      "remaining_action": "Integrate the accepted cut records and repair the gate summary",
+      "remaining_action": "Upload and verify the exact accepted watch copy",
       "due": "2026-12-22T18:00:00Z",
       "kind": "chief",
       "plain": "Preparing the reviewed Evolution film for Ben to watch",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-22T01:35Z",
+        "at": "2026-12-22T01:36Z",
         "by": "codex",
         "plan": [
           "Check accepted records",
@@ -610418,7 +610423,7 @@
           "Stage exact watch copy",
           "Verify and record handover"
         ],
-        "note": "Reviewed exact PR heads 1214, 1226 and published ruling 1228; all applicable CI checks green, full-content privacy scan "
+        "note": "Integrated exact heads locally; corrected picture QA summary to read required failed list. Four regression checks pass; "
       },
       "taskKeys": [
         "HOS:013"
