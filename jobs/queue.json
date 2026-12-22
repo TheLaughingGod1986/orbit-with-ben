@@ -614199,13 +614199,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-22T06:42Z",
-      "eta": "2026-12-22T08:42Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T06:41Z",
-      "result": "",
+      "result": "Waiting for: J6269 (48h analytics read of -wX7mzNM4DY) not yet imported: READS.md has no -wX7mzNM4DY row, detail.json through 2026-12-19 (taken 2026-12-21T06:40Z), PR #2176 open, J6269 on input hold until the 2026-12-22 06:40Z snapshot lands. Brief says wait rather than guess; resume once J6269 is done and its read is in READS.md/board.json",
       "history": [
         {
           "at": "2026-12-22T06:41Z",
@@ -614221,9 +614221,19 @@
           "at": "2026-12-22T06:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T06:43Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: J6269 (48h analytics read of -wX7mzNM4DY) not yet imported: READS.md has no -wX7mzNM4DY row, detail.json through 2026-12-19 (taken 2026-12-21T06:40Z), PR #2176 open, J6269 on input hold until the 2026-12-22 06:40Z snapshot lands. Brief says wait rather than guess; resume once J6269 is done and its read is in READS.md/board.json"
+        },
+        {
+          "at": "2026-12-22T06:43Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T09:00:00Z"
         }
       ],
-      "remaining_action": "Update the channel's rules from what The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles's first two days taught us",
+      "remaining_action": "Wait for J6269 48h read import, then run the rules review",
       "due": "2026-12-22T05:00:13Z",
       "kind": "review",
       "plain": "Update the channel's rules from what The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles's first two days taught us",
@@ -614242,6 +614252,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J6269 (48h analytics read of -wX7mzNM4DY) not yet imported: READS.md has no -wX7mzNM4DY row, detail.json through 2026-12-19 (taken 2026-12-21T06:40Z), PR #2176 open, J6269 on input hold until the 2026-12-22 06:40Z snapshot lands. Brief says wait rather than guess; resume once J6269 is done and its read is in READS.md/board.json",
+        "check_at": "2026-12-22T09:00:00Z"
       }
     },
     {
