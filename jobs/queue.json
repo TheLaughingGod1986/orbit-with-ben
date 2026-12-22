@@ -187268,13 +187268,13 @@
       "stage": "picture",
       "after": "J6045",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T21:06Z",
-      "eta": "2026-12-22T23:06Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T13:33Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J6046-gallery codex/J6046-gallery-offline",
       "history": [
         {
           "at": "2026-12-15T13:33Z",
@@ -187430,6 +187430,11 @@
           "at": "2026-12-22T21:13Z",
           "by": "codex",
           "what": "step 2 of 3 done: Offline proposal committed 654d78fa in /private/tmp/J6046-gallery. Gemini Neon textual FIX preserved; v02 fixes framing and wording. All repo checks pass. Visual reference review, complete predecessor exclusions and Chief scope clarification remain. Direct push rejected; authorised Claude Code publication handoff follows."
+        },
+        {
+          "at": "2026-12-22T21:13Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J6046-gallery codex/J6046-gallery-offline"
         }
       ],
       "remaining_action": "Waiting for publication and independent review of the revised gallery proposal",
@@ -187451,7 +187456,12 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "due": "2027-01-06T12:00:00Z"
+      "due": "2027-01-06T12:00:00Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /private/tmp/J6046-gallery codex/J6046-gallery-offline",
+        "check_at": "2026-12-23T03:13:52+00:00"
+      }
     },
     {
       "id": "J6047",
