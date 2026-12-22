@@ -617310,13 +617310,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-22T10:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T09:48Z",
-      "result": "parked for Chief: FIX-1..3 done and gated (cut v03 1307d473 on NAS 07_Edit/J6538-cut-v03, SHA-verified; picture v06 polish+picture_qa exit 0; PR 560 head 75b03f9; handoff 07_Edit/J6665_HANDOFF_v02.md). FIX-1 variant: S126 kept as the seam-reviewed v19 clip, S125/S127 absorbed by S124 +7f / S128 +11f diagram holds (v05 failed only because re-rendered S126 lost the seam ruling). FIX-4 open: LoC 2017872314/2017872316 (fsa.8e01452/8e01454, used S082/S094/S161/S164) are Saint Louis Dispatch-sourced, rights UNRESOLVED; loc.gov 403s scripts, fetch tool and CDP Chrome. Chief: clear by browser read or order those 4 shots replaced. Then J6666 recheck.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T09:48Z",
@@ -617382,25 +617382,17 @@
           "at": "2026-12-22T11:47Z",
           "by": "codex",
           "what": "remaining action: Chief FIX: replace four uses of uncleared LoC photos; publish the local ruling, then resume repair before independent Gemini recheck."
+        },
+        {
+          "at": "2026-12-22T11:47Z",
+          "by": "codex",
+          "what": "reopened: Chief FIX recorded on thread 7949568668: replace S082/S094/S161/S164 uncleared LoC uses in a new version; preserve passed mix/captions/runtime and earlier repairs. Taking ownership only to record the required publication hold for completed ruling commit 35e9ebfee3."
         }
       ],
       "remaining_action": "Chief FIX: replace four uses of uncleared LoC photos; publish the local ruling, then resume repair before independent Gemini recheck.",
       "due": "2026-12-26T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes four small picture fixes to the Liberty Ships film",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-22T11:10Z",
-        "by": "claudecode",
-        "plan": [
-          "Repair allocation + provenance",
-          "Render picture + gates",
-          "Remux, NAS copy, PR push",
-          "Close"
-        ],
-        "note": "Cut v03 1307d473 on NAS 07_Edit/J6538-cut-v03 (SHA-verified, 26752 frames, -15.5 LUFS, captions roundtrip). Picture v06 "
-      },
       "taskKeys": [
         "WW2:012"
       ]
