@@ -1,5 +1,5 @@
 {
-  "next_id": 6757,
+  "next_id": 6758,
   "jobs": [
     {
       "id": "J0886",
@@ -248915,6 +248915,36 @@
       "due": "2026-12-24T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes number parsing without breaking years and fractions"
+    },
+    {
+      "id": "J6757",
+      "title": "Studio board: deploy the watch page note (PR 2225)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief review: PASS (claude, 22 Dec) for PR 2225 once it is on main. Deploy the newest main from a clean checkout exactly as J6750 did and check version.json. The board's own scripts update by themselves; this is only the page. After it is live, confirm two things and post one line: the paused Pluto clip no longer raises 'Urgent · Video pulled', and the job J6755 film plays on its review page. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T20:28Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T20:28Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Put the small watch page change live",
+      "due": "2026-12-23T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Tells Ben on the review page when a film is still getting ready to play"
     }
   ],
   "focus": [
