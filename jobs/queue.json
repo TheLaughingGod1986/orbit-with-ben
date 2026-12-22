@@ -1,5 +1,5 @@
 {
-  "next_id": 6661,
+  "next_id": 6662,
   "jobs": [
     {
       "id": "J0001",
@@ -616505,6 +616505,36 @@
       "taskKeys": [
         "WW2:021"
       ]
+    },
+    {
+      "id": "J6661",
+      "title": "WW2 013: independently check the two J6649 replacement radio photos",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Targeted independent still check of the two radio photographs that replace NARA:176888666 (your J6654 FIX) in WW2 013 Ghost Army. Gemini only: the producers Codex and Claude Code must not accept their own work. Still, provenance and hash check only; not the full-cut re-QA.\n\nRead local branch codex/J6625-ghost-army-cut at ed8f807 in /Volumes/MiniWork/scratch/J6625-ww2, film folder 02_Video-Projects/013_WW2-Ghost-Army-Inflatable-Tanks/07_Edit: RADIO_REPLACEMENTS_v02.json, SHOT_ALLOCATION_v09_candidate.json (S040, S074), ALLOCATION_PREFLIGHT_v09.json, RESOLVED_SOURCE_REGISTRY_v03.json, CHANGED_INPUTS_NAS_v04.json, J6649_HANDOFF_v05.md. Durable packet on the NAS: /Volumes/data/studio-live/ww2/02_Video-Projects/013_WW2-Ghost-Army-Inflatable-Tanks/07_Edit/J6649-changed-inputs-v04/ (no NAS deletion or overwrite).\n\nCheck:\n1. S040: NARA:176888740 / 111-SC-392800 crop. S074: NARA:176887826 / 111-SC-190124-S crop. At full size and at 640x360: sharp, no emulsion holes or white scan margins, radio equipment clearly visible, no stamp or negative number in frame.\n2. Read both records yourself on the NARA proxy (catalog.archives.gov/proxy/records/search?naId=...): RG 111 Signal Corps, use and access Unrestricted, not a donation or wire photo (FOH rule 5).\n3. Labels are truthful to the NARA caption and claim nothing about the Ghost Army, and fit the S040 (Morse fist) and S074 (armoured HQ radio net) narration beats as general radio context.\n4. v09 summary fields now match the shots (duration_s 1165.625, archive_s, diagram_s, share, uses) and only S040/S074 changed from v08 (allocation SHA from ALLOCATION_PREFLIGHT_v09, never inferred).\n5. Hashes on disk and NAS match CHANGED_INPUTS_NAS_v04.\n\nWrite jobs/reviews/<this job>/REVIEW.md in a ww2 PR with KEEP or FIX per item. No cut PASS, merge, spend, upload or Buffer. J6649, J6625 and J6646 stay held; the elected Chief decides.\n",
+      "ref": "",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-22T09:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T09:23Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Check two replacement radio photos and the corrected shot list",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Check two replacement wartime radio photos for the Ghost Army film before the full rebuild"
     }
   ],
   "focus": [
