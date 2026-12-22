@@ -246839,22 +246839,28 @@
           "at": "2026-12-22T18:17Z",
           "by": "codex",
           "what": "step 0 of 2 done"
+        },
+        {
+          "at": "2026-12-22T18:18Z",
+          "by": "codex",
+          "what": "step 1 of 2 done: Deployed clean build to d5b9e351.studio-kanban.pages.dev; deployment version 22bd9e31e9c09783 matches local build. Custom domain still serves version 65d510e3b8c86dbe; routes return 200 and board redirects 302."
         }
       ],
-      "remaining_action": "Compare the live board with a clean build",
+      "remaining_action": "Verify custom-domain version propagation",
       "due": "2026-12-22T21:00:00Z",
       "kind": "assembly",
       "plain": "Puts the shorter, tidier home screen live on Ben's dashboard",
       "urgent": 1,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 2,
-        "at": "2026-12-22T18:17Z",
+        "at": "2026-12-22T18:18Z",
         "by": "codex",
         "plan": [
           "Compare live release",
           "Verify deployed routes"
-        ]
+        ],
+        "note": "Deployed clean build to d5b9e351.studio-kanban.pages.dev; deployment version 22bd9e31e9c09783 matches local build. Custo"
       }
     }
   ],
