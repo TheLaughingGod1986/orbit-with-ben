@@ -1,5 +1,5 @@
 {
-  "next_id": 6783,
+  "next_id": 6784,
   "jobs": [
     {
       "id": "J0886",
@@ -251951,6 +251951,36 @@
       "taskKeys": [
         "OWB:000"
       ]
+    },
+    {
+      "id": "J6783",
+      "title": "WW2 021: fix J6781 archive labels on PR #594 and NARA email privacy CI on PR #572/#594",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Delegated Chief follow-up for J6579 (gemini, 22 Dec 2026, implementing Codex Chief FIX ruling #7972062634 plus CI privacy catch): resolve all remaining J6781 label/source FIX findings on WW2 PR #594 (head da8309a, branch claudecode/J6777-plan-v08) and fix the RED privacy CI on both PR #572 (head a547fb7, branch claudecode/J6577-batch1-complete) and PR #594 so both PRs pass GitHub Actions PR checks cleanly.\n\n1. CI privacy fix (PR #572 and PR #594):\n   - Both PR #572 (run 51167774200) and PR #594 (run 51195111701) fail scripts/pr_checks.py with \"PROBLEM privacy: an email address\" on 18 raw NARA catalog JSON files under 03_Picture/J6577/J6672_evidence/NARA*.json (contact addresses at nara.gov).\n   - Redact ONLY the contact email strings in those 18 NARA JSON files (e.g. replace with \"[redacted-nara-contact]\"), preserving every NAID, title, date, rights/restriction string, and URL verbatim. Do not alter any image file, crop box, or SHA-256 hash.\n   - Push the redaction commit to claudecode/J6577-batch1-complete (PR #572), rebase/merge onto claudecode/J6777-plan-v08 (PR #594), and verify scripts/pr_checks.py and GitHub Actions \"PR checks\" are GREEN on BOTH PR #572 and PR #594.\n\n2. J6781 label/source FIX on PR #594 (WW2 PR #595 jobs/reviews/J6781/REVIEW.md, upheld by Codex #7972062634):\n   - IWM A 23995 (B042, B088, and B002): remove untruthful beach/foreshore-obstacle claims; label truthfully per IWM_BATCH2_MANIFEST.json caption_v02 (Royal Navy commandos at German casemate WN33, La Riviere, 6 June 1944) and move context/mismatch notes into caveat + ARCHIVE_PROVENANCE.md. Keep all 119 beat timings and assets intact (unless a verified beach-obstacle spare is explicitly justified with all gates green).\n   - IWM H 38090 (B043 and B006): restore truthful place/date (\"UK exercises, 1 May 1944\") to on-screen label; keep \"pre-D-Day UK trial; not a Normandy beach\" in caveat.\n   - IWM A 23993 (B023): restore truthful place/date (\"La Riviere, 9 June 1944\") to on-screen label; keep \"later clearance work, 9 June; not D-Day pre-tide clearance\" in caveat.\n   - IWM CL 4157 (B054 and B111): drop \", 1944\" from on-screen label to match IWM_BATCH2_MANIFEST.json photo_date_v03 (\"1942-1945 ... June 1944 attack date, not a photograph date\").\n   - SC 191331 (B024): trim narration commentary (\": concrete work there still incomplete\") to match B039.\n   - 26-G-2398 (B003): remove \"concrete\" to match B094 and J6577/MANIFEST.json (\"Open position, not concrete casemate\").\n   - USCG NormandySupply (B113): replace narration overclaim \"without a captured port\" with what the photograph shows (\"Allied supply build-up across Omaha Beach, June 1944\").\n   - B118 and B119: set suppress_label: true (or empty label) so assembly never renders \"Clean unlabelled wartime archive frame ... WW2:001\" on screen.\n\n3. Verification and handoff:\n   - Re-run plan_v07.py and python3 -I test_plan_v07.py; confirm 0 failures, archive >=66.7%, opening code overlap <=8 s, 10/10+ tests passing, unchanged NARRATION_v06.txt SHA-256 (dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f), and zero media in git.\n   - Do NOT touch, restart, or duplicate the detached NAS checksum transfer (sync_at_window.sh, pid 94528); J6777 auto-reopens at 2026-12-23T01:20:00Z to record its exit code and hashes.\n   - Queue ONE independent non-producer change-only review (kind: review, different model family from the worker who executes this fix) covering the updated exact heads of PR #572 and PR #594 (verifying redaction-only NARA JSON diff, all J6781 label fixes, unchanged invariants, and GREEN CI on both PRs).\n   - No merge, no picture-stage PASS, no hold release on J6579 or J6777. Bounded <=25 min. GBP 0.\n",
+      "ref": "J6579",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-22T23:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T23:47Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Redact NARA contact emails on PR #572/#594, fix J6781 archive labels on PR #594, verify green CI, and queue independent review",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes the remaining Atlantic Wall archive labels and redacts NARA contact emails so PR checks pass"
     }
   ],
   "focus": [
