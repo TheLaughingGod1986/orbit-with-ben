@@ -1,5 +1,5 @@
 {
-  "next_id": 6652,
+  "next_id": 6653,
   "jobs": [
     {
       "id": "J0001",
@@ -612730,6 +612730,11 @@
           "at": "2026-12-22T06:29Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-22T08:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J6652"
         }
       ],
       "remaining_action": "Await existing-clip recovery, credit reconciliation and privacy review of the completed evidence",
@@ -612757,10 +612762,11 @@
       "hold": {
         "type": "input",
         "condition": "Unmet at 05:33Z 22 Dec (J6634): J6632 recovery still claimed by codex at step 1/4 (asset recovery, exact 5-credit debit reconciliation and corrected harvest path not yet shown). Chief must verify recovery before the two unsubmitted attempts resume (max 10 credits). Original Chief ruling: fail-closed stop upheld; J6633 privacy review done; J6620 QA after J6619; no automatic release, production KEEP or larger scope.",
-        "check_at": "2026-12-22T08:30:00Z",
+        "check_at": "2026-12-22T09:30:24+00:00",
         "last_recheck": "J6634",
         "checked_at": "2026-12-22T05:31:30+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6652"
       },
       "escalated_at": "2026-12-22T06:29Z"
     },
@@ -615619,6 +615625,38 @@
       "taskKeys": [
         "WW2:013"
       ]
+    },
+    {
+      "id": "J6652",
+      "title": "Verify condition for J6619",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6619: Unmet at 05:33Z 22 Dec (J6634): J6632 recovery still claimed by codex at step 1/4 (asset recovery, exact 5-credit debit reconciliation and corrected harvest path not yet shown). Chief must verify recovery before the two unsubmitted attempts resume (max 10 credits). Original Chief ruling: fail-closed stop upheld; J6633 privacy review done; J6620 QA after J6619; no automatic release, production KEEP or larger scope.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6619 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T08:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T08:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await existing-clip recovery, credit reconciliation and privacy review of the completed evidence",
+      "kind": "review",
+      "recheck_of": "J6619",
+      "mini_only": true,
+      "due": "2026-12-22T09:30:24+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
