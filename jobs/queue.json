@@ -17900,6 +17900,11 @@
           "at": "2026-12-22T18:47Z",
           "by": "relay",
           "what": "condition verification queued: J6739"
+        },
+        {
+          "at": "2026-12-22T18:48Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T21:00:00Z"
         }
       ],
       "remaining_action": "Wait for independent narration findings in J6675, then repair and rerun checks",
@@ -17923,10 +17928,12 @@
         "note": "Evidence committed as HOS 9ec5534b on codex/J3670-vo-evidence; repository checks PASS, all six audio checks FAIL. Indepe"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J6708 Chief ruling: evidence publication is complete (HOS PR1236 merged 1e1621e4) and Gemini MP3 acoustic route is demonstrated. J6675 is released for independent listening. J3670 remains held until J6675 supplies exact findings and repair scope, then new-version repairs and required checks; all six raw checks still FAIL. No VO PASS or picture spend; final decision must be non-producer.",
-        "check_at": "2026-12-22T19:47:00+00:00",
-        "recheck_task": "J6739"
+        "type": "input",
+        "condition": "MET (J6739, 18:50Z): J6675 done by gemini with FIX and exact repair scope for hos128_long_natural_v02 (P1 cut 16.550-17.550s, P5 cut 75.100-76.300s, P6 hard-cut 106.250s local with 30-50ms fade; P2-P4 untouched; all 5 disputed words clean, no TTS pickups). Findings in HOS PR #1240 b70d959a (OPEN, all checks pass, not yet merged) and HOS desk #7958577299. Chief to merge PR1240 and reopen J3670 for new-version repairs + vo_check_py312 on all six v02 parts. No new TTS, no VO PASS, no picture spend; final decision non-producer.",
+        "check_at": "2026-12-22T21:00:00Z",
+        "last_recheck": "J6739",
+        "checked_at": "2026-12-22T18:48:24+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
