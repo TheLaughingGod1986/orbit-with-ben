@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6611 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021: correct IWM batch source substitutions and crop evidence | J6578 |
 | J6616 | mini | claimed | codex | 2026-12-22T06:27Z | 137 picture · chief · HOS 137: decide bounded pilot scope after accepted pricing integration |  |
 | J6617 | mini | blocked | claudecode | – | for claudecode · review · Publish completed J6539 Chief routing ruling after privacy review |  |
+| J6619 | mini | open (after J6616) | – | – | 137 picture · video · HOS 137: run the bounded five-row Lite diagnostic pilot |  |
 
 Recently finished:
 
