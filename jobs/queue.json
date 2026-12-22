@@ -608455,21 +608455,33 @@
           "at": "2026-12-22T01:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T01:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Download, SHA-256 verify, and visually inspect the 20 active IWM stills (resolving 6 <1280px previews) plus 6-8 spares",
+      "remaining_action": "Downloading the 20 active IWM stills from Commons",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Downloads and checks the IWM archive photos for the Atlantic Wall film",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T01:11Z",
+        "of": 4,
+        "at": "2026-12-22T01:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Harvest 20 active IWM stills",
+          "Resolve 6 small previews",
+          "Add 6-8 spares",
+          "Inspect, commit manifest, report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J6579",
