@@ -610155,16 +610155,21 @@
           "at": "2026-12-22T01:19Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Posted append-only ai_spend Flow reconciliation (584ccd690f): 9,980 live UI (+15 cr unexplained delta vs preserved 20 Dec 9,965), 15 cr open Quadrantids reservations in account.jsonl (9,965 cr unreserved headroom), and pending liabilities catalogued"
+        },
+        {
+          "at": "2026-12-22T01:23Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Updated FLOW_PRICING_LIVE_2026-12-22_J6232.json, PICTURE_PLAN_v04.json, COST_MANIFEST_v04.md, status.json and added verify_flow_pricing_v04.py with exact cumulative vs alternative vs pilot-first math"
         }
       ],
-      "remaining_action": "Correcting cumulative vs alternative pricing math across HOS 137 files and building reproducible arithmetic checker",
+      "remaining_action": "Running arithmetic verification, HOS CI checks, pushing updated PR #1227, and parking for Chief review",
       "due": "2026-12-22T18:00:00Z",
       "kind": "studio",
       "plain": "Corrects the picture budget for Accidental Inventions before production",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-22T01:19Z",
+        "at": "2026-12-22T01:23Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #1227 and Flow ledger",
@@ -610173,7 +610178,7 @@
           "Fix cumulative pricing and add arithmetic checker",
           "Verify, push PR #1227, and park for Chief"
         ],
-        "note": "Posted append-only ai_spend Flow reconciliation (584ccd690f): 9,980 live UI (+15 cr unexplained delta vs preserved 20 De"
+        "note": "Updated FLOW_PRICING_LIVE_2026-12-22_J6232.json, PICTURE_PLAN_v04.json, COST_MANIFEST_v04.md, status.json and added veri"
       },
       "taskKeys": [
         "HOS:137"
