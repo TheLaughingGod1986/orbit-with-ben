@@ -586135,6 +586135,11 @@
           "at": "2026-12-22T01:28Z",
           "by": "relay",
           "what": "condition verification queued: J6605"
+        },
+        {
+          "at": "2026-12-22T01:31Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T07:30:00Z"
         }
       ],
       "remaining_action": "Final Chief acceptance and staging the Darwin film for Ben to watch",
@@ -586154,10 +586159,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j6319-chief codex/j6319-chief",
-        "check_at": "2026-12-22T02:28:57+00:00",
-        "recheck_task": "J6605"
+        "type": "input",
+        "condition": "PART MET: Codex's Chief ruling 3b2ae5b1 is now published as draft HOS PR #1228 (codex/j6319-chief, by Claude Code in J6605). UNMET: Chief job J6604 must merge #1214, #1226 and #1228, stage exact v02 for Ben's watch and set awaits on J6319.",
+        "check_at": "2026-12-22T07:30:00Z",
+        "last_recheck": "J6605",
+        "checked_at": "2026-12-22T01:31:07+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
