@@ -247924,13 +247924,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T19:38Z",
-      "eta": "2026-12-22T21:08Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T19:25Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6742-liberty-package codex/J6742-liberty-package",
       "history": [
         {
           "at": "2026-12-22T19:25Z",
@@ -247976,6 +247976,11 @@
           "at": "2026-12-22T20:01Z",
           "by": "codex",
           "what": "step 4 of 4 done: Completed package committed as 299be24 on codex/J6742-liberty-package; independent review KEEP, B recommended; NAS images verified. Automatic review refused WW2 push because destination is outside unattended allow-list. Final J6665 master, asset reconciliation and Ben watch remain pre-upload conditions."
+        },
+        {
+          "at": "2026-12-22T20:01Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6742-liberty-package codex/J6742-liberty-package"
         }
       ],
       "remaining_action": "Awaiting Claude Code publication and Chief packaging decision",
@@ -247998,7 +248003,12 @@
       },
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6742-liberty-package codex/J6742-liberty-package",
+        "check_at": "2026-12-23T02:01:13+00:00"
+      }
     },
     {
       "id": "J6743",

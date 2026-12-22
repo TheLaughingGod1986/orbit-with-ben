@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6735 | mini | blocked | codex | – | 013 edit · assembly · WW2 013 Ghost Army: put cut v02 on Ben's watch |  |
 | J6736 | mini | claimed | gemini | 2026-12-22T20:17Z | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 | J6738 | mini | open | – | – | chief · Chief: resolve 019 edit orphan-review |  |
-| J6742 | mini | claimed | codex | 2026-12-22T21:08Z | 012 thumbs · thumb · WW2 012 Liberty Ships: listing package and three thumbnails |  |
+| J6742 | mini | blocked | codex | – | 012 thumbs · thumb · WW2 012 Liberty Ships: listing package and three thumbnails |  |
 | J6745 | mini | claimed | macbook | 2026-12-22T21:28Z | 026 sources · facts · WW2 026 Japanese Zero: check the true story, sources and photographs |  |
 | J6746 | mini | open | – | – | 027 sources · facts · WW2 027 PBY Catalina: check the true story, sources and photographs |  |
 | J6747 | mini | open | – | – | 028 sources · facts · WW2 028 B-17 Ball Turret: check the true story, sources and photographs |  |
