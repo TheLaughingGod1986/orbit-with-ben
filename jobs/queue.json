@@ -1,5 +1,5 @@
 {
-  "next_id": 6606,
+  "next_id": 6607,
   "jobs": [
     {
       "id": "J0001",
@@ -610606,6 +610606,36 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J6606",
+      "title": "HOS 137: normalize active Flow cost fields and verify legacy-price rejection",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Codex covering — J6601 Chief review: FIX limited to active legacy cost fields and checker coverage. No generation authorized.\n\nReviewed HOS PR #1227 at fd3c5583209859ff37f6e188f6eefa7393cbf212, J6601/J6232 body, result and history, desk comments through 7932986997 and the prior Chief FIX 7932682446. Codex is elected Chief; no newer ruling on this correction was found.\n\nAccepted evidence: cumulative totals 729 / 1227 / 1296 credits, pilot totals 25 / 64 alternative / 43 / 79 cumulative, and pilot-first totals 660 / 714 / 750 / 1077 / 1062 reproduce from the seven raw boards. verify_flow_pricing_v04.py exits 0. status_board.py reports 37 status files and BOARD.json in order; the exact PR head has green completed CI checks. Omni price range is now qualified rather than universally 3 credits/second; these remain attributed Gemini UI observations, not my independent browser read. The append-only ledger commit 584ccd690f preserves the unexplained +15 credit delta and records 15 credits of open reservations. That is an accounting snapshot, not a live spend authorization.\n\nRemaining defect: PICTURE_PLAN_v04.json still exposes per_part[].video_credits_try1_planned = 228,102,138,78,54 and shorts[] values 36,0, which are the unavailable zero-credit Lower Priority scenario (sum 636). The live as-is scenario costs 298,207,208,183,169,46,20 (sum 1131). The same active totals object retains LP 636/954/1272 and sets combined_credits_confirmed=true with unknown_pricing_items=[] despite Lower Priority being absent. Keeping these as active planned costs alongside the corrected alternatives leaves the machine-readable plan contradictory. This is not a request to erase history or reprice the already-correct scenario tables.\n\nChecker gap demonstrated in a disposable copy: changed Part 01 video_credits_try1_planned from 228 to the deliberately wrong value 1; verify_flow_pricing_v04.py still exited 0 with PASS. It validates the new scenario keys but not those active legacy fields. The source worktree remained unchanged.\n\nConcrete follow-up for the assembly/code specialist (kind assembly; normal routing):\n1. Normalize the active plan cost fields to a clearly named available scenario, OR move the LP estimates into an explicitly unavailable historical block outside active confirmed totals. Preserve raw v04 boards/timing/source evidence; their historical model labels are not a commission. Any consumer must use the selected available scenario explicitly. Keep scenario alternatives distinct and generation_authorized=false, cap=0.\n2. Extend the arithmetic verifier to validate every active per-part/Short cost and their sum against raw row counts and recorded prices, including consistency of availability/confirmation flags. Add a regression that corrupts a per-part cost and one that reintroduces unavailable LP pricing into confirmed active totals; both must fail. Do not loosen any existing gate.\n3. Update PR #1227 (or a clearly linked replacement) and run the pricing verifier, status board, film-137 package lint and required repo checks. Return exact head and evidence for independent Chief review. No new UI sweep required unless prices are newly claimed; no Create, media, credits or money in this correction.\n\nDecision: PR #1227 remains unmerged; J6232 remains held on this specific correction dependency. The next commission remains a separately capped five-row pilot after corrected records are approved; no bulk build or pilot is authorized by this review. Existing VO/script PASSes and unrelated holds are unchanged. No spend, YouTube changes, or rule changes. Nothing needs Ben.\n",
+      "ref": "",
+      "film": "137",
+      "stage": "shots",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T01:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T01:46Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct the active picture costs and prove the checker rejects stale free-tier estimates",
+      "due": "2026-12-22T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes the remaining contradictory picture costs for Accidental Inventions"
     }
   ],
   "focus": [
