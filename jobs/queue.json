@@ -234399,6 +234399,11 @@
           "at": "2026-12-22T23:48Z",
           "by": "relay",
           "what": "condition verification queued: J6784"
+        },
+        {
+          "at": "2026-12-22T23:51Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T01:30:00Z"
         }
       ],
       "remaining_action": "Verify J6783 label+CI fix, independent non-producer KEEP, GREEN CI on PR #572/#594, and J6777 NAS checksum results before Chief acceptance",
@@ -234424,10 +234429,12 @@
       ],
       "escalated_at": "2026-12-22T23:43Z",
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX (Codex #7972062634, recorded by delegated Chief gemini) remains in force: awaits (1) J6783 resolving J6781 label/source FIX on PR #594 plus redacting 18 nara.gov contact emails in J6672_evidence/NARA*.json for GREEN PR checks CI on PR #572 and PR #594, (2) independent non-producer KEEP on updated PR #572/#594 heads, and (3) J6777 recording detached NAS checksum copy exit + hashes after 2026-12-23T01:20:00Z (no duplicate copy). No merge or picture-stage PASS.",
-        "check_at": "2026-12-23T00:48:47+00:00",
-        "recheck_task": "J6784"
+        "type": "input",
+        "condition": "UNMET at 23:51Z 22 Dec (J6784): (1) J6783 still claimed by macbook-2, PR #572 head a547fb7c and PR #594 head da8309a8 both check=FAILURE; (2) no independent non-producer KEEP on updated heads; (3) J6777 NAS checksum copy exit+hashes not due before 2026-12-23T01:20Z. Chief FIX #7972062634 stays in force; no merge or picture-stage PASS.",
+        "check_at": "2026-12-23T01:30:00Z",
+        "last_recheck": "J6784",
+        "checked_at": "2026-12-22T23:51:14+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
