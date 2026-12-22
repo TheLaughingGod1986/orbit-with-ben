@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6632 | mini | blocked | codex | – | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
 | J6639 | mini | blocked | claudecode | – | review · Field Order History rules review -wX7mzNM4DY 48h |  |
 | J6646 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (ebe7014ada) |  |
-| J6649 | mini | open | – | – | 013 edit · assembly · WW2 013 Ghost Army: repair independent QA blockers before merge |  |
+| J6649 | mini | claimed | codex | 2026-12-22T10:50Z | 013 edit · assembly · WW2 013 Ghost Army: repair independent QA blockers before merge |  |
 | J6650 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (2d5533611a) |  |
 | J6651 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (d205e213f8) |  |
 | J6653 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (4a7c83a988) |  |
