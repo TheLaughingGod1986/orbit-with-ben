@@ -248757,9 +248757,14 @@
           "at": "2026-12-22T20:28Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/worktrees/J6751-chief codex/J6751-chief-review"
+        },
+        {
+          "at": "2026-12-22T20:29Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T01:00:00Z"
         }
       ],
-      "remaining_action": "Await J6756 parser repair, then Chief review and merge",
+      "remaining_action": "Publish review evidence via Claude Code; await J6756 repair and Chief review",
       "due": "2026-12-24T18:00:00Z",
       "kind": "assembly",
       "plain": "Teaches the voice checker how people say numbers",
@@ -248772,9 +248777,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/worktrees/J6751-chief codex/J6751-chief-review",
-        "check_at": "2026-12-23T02:28:45+00:00"
+        "type": "dependency",
+        "condition": "Chief FIX REQUIRED recorded on HOS desk 7966501425. J6756 must repair the two proven parser regressions and return green tests for independent Chief review; PR1242 remains unmerged. Local review evidence publication also awaits the recorded Claude Code handoff; publication alone does not approve this code.",
+        "check_at": "2026-12-23T01:00:00Z"
       }
     },
     {
