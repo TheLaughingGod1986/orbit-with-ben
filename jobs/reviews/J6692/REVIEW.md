@@ -23,3 +23,9 @@ Live compaction and STUDIO_QUEUE_ARCHIVE remain DISABLED. Acceptance is not roll
 J6693 duplicates this ruling and is cancelled in favour of J6692. This session performs only J6692 and its necessary handoffs.
 
 Disk preflight: about 11.2 GB free; the prescribed nas_offload dry run found no eligible scratch (would/moved empty). No NAS files deleted or media moved. No audio or motion perception is claimed.
+
+## Completion and evidence integration
+
+PR #2191 merged to main as `f0b2446324f00389230c77d37f19d99af7affb0e`; GitHub read-back confirms merged. The safe-merge receipt found zero personal-address matches and zero unapproved identities across five commits. J6694 owns reader rollout preparation and fixture parity; activation remains off.
+
+PRs #2200 and #2201 contain only the reviewed decision/evidence Markdown under jobs/reviews. Rules CI explicitly excludes jobs/** on pull requests, so neither has a CI run; this is not a failed or pending check. The Chief authorises these two evidence-only merges with the safe_merge no-check exception referencing this paragraph, after exact-head/owner/base validation and role/privacy scanning. Local privacy regressions on the ruling branch: 13 tests passed (test_email_ratchet and test_no_private_network). No code, gate or required candidate CI is exempted. This supplements the ordinary-check instruction above with the verified path-filter case.
