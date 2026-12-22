@@ -609657,18 +609657,23 @@
           "at": "2026-12-22T10:45Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: J6577 done (PR #572 unmerged, review J6670 running); J6578 accepted. VO v02 pickup not yet passed, so planning timings stay @135 wpm"
+        },
+        {
+          "at": "2026-12-22T10:46Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Inventory done (~/_desk/J6579/beats_v06_inventory.json, inventory.py): 20 of 119 archive beats (168 s) use stills not cleared: 8 beats on US STAGED_RIGHTS_HOLD (26-G-2513 x3, 342-FH-3A18622, 342-FH-3A16618 x2, 342-FH-3A17207, 80-G-235595), 12 on SC 275830/IWM stills kept out of the pool (B 5141, B 5191, C 3082, B 10467, CL 4070, CL 1200). Cleared archive = 40.88% of runtime vs 66.7% target"
         }
       ],
-      "remaining_action": "Inventory the verified pool against the 119 beats",
+      "remaining_action": "Wait for J6670 batch-1 review and the 8 US rights holds to clear, then substitute spares and build the v07 plan",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Maps all verified archive photos and maps to Atlantic Wall script beats and opens the review PR",
       "mini_only": true,
       "escalated_at": "2026-12-22T06:58Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T10:45Z",
+        "at": "2026-12-22T10:46Z",
         "by": "claudecode",
         "plan": [
           "Pool + beat inventory",
@@ -609676,7 +609681,7 @@
           "v07 plan + provenance PR",
           "Park for Chief"
         ],
-        "note": "J6577 done (PR #572 unmerged, review J6670 running); J6578 accepted. VO v02 pickup not yet passed, so planning timings s"
+        "note": "Inventory done (~/_desk/J6579/beats_v06_inventory.json, inventory.py): 20 of 119 archive beats (168 s) use stills not cl"
       },
       "taskKeys": [
         "WW2:021"
