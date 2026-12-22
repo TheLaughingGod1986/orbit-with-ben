@@ -616097,13 +616097,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-22T09:04Z",
-      "eta": "2026-12-22T11:04Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T09:03Z",
-      "result": "",
+      "result": "Condition UNMET (2026-12-22T09:07Z): detail.json is now through 2026-12-20 (taken 2026-12-22T06:40:38Z, 7c1c2b6b2a), but J6269 remains blocked awaiting Chief reopen (J6641 marked MET, next check 2026-12-22T14:00:00Z), PR #2176 is still OPEN/unmerged, studio_read.json (readAt 2026-12-22T06:45:52Z, b902f4a930) has no -wX7mzNM4DY entry, and READS.md/board.json still show impressions=pending/null, ctr=pending/null ('No matching dated Studio read'). Kept J6639 blocked with jobs.py wait --type input --recheck J6657 --check-at 2026-12-22T15:00:00Z.",
       "history": [
         {
           "at": "2026-12-22T09:03Z",
@@ -616129,6 +616129,11 @@
           "at": "2026-12-22T09:07Z",
           "by": "macbook",
           "what": "step 2 of 3 done"
+        },
+        {
+          "at": "2026-12-22T09:07Z",
+          "by": "macbook",
+          "what": "done: Condition UNMET (2026-12-22T09:07Z): detail.json is now through 2026-12-20 (taken 2026-12-22T06:40:38Z, 7c1c2b6b2a), but J6269 remains blocked awaiting Chief reopen (J6641 marked MET, next check 2026-12-22T14:00:00Z), PR #2176 is still OPEN/unmerged, studio_read.json (readAt 2026-12-22T06:45:52Z, b902f4a930) has no -wX7mzNM4DY entry, and READS.md/board.json still show impressions=pending/null, ctr=pending/null ('No matching dated Studio read'). Kept J6639 blocked with jobs.py wait --type input --recheck J6657 --check-at 2026-12-22T15:00:00Z."
         }
       ],
       "remaining_action": "Recording unmet condition hold on J6639",
