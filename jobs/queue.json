@@ -251793,19 +251793,28 @@
           "at": "2026-12-22T23:24Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T23:25Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Repair PR 2234 prelaunch test and return storage guard for review",
+      "remaining_action": "Reproducing the failing prelaunch test on PR 2234 head",
       "due": "2026-12-23T00:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the failed dashboard test before the storage safeguard can be approved",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T23:24Z",
+        "of": 4,
+        "at": "2026-12-22T23:25Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Reproduce failing test",
+          "Fix test fixture",
+          "Run suites + push",
+          "CI green + park for Chief"
+        ]
       }
     }
   ],
