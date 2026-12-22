@@ -153,6 +153,6 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 | [Why Do Astronauts Float in Space?](https://youtu.be/TRkMMfqGez4) | 8 d | 189 | 32.0% | MISS | 83.3% | PASS |
 | [Who Proved Lightning Is Electricity?](https://youtu.be/WFg4FpyoEkE) | 9 d | 321 | 27.4% | MISS | 467.6% | LOOP |
 | [When Did Halley's Comet Come Back?](https://youtu.be/FZTj5Pt8ae4) | 10 d | 27 | 39.1% | too few to judge | 70.8% | too few to judge |
-| [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | 13 d | 47 | 31.2% | too few to judge | 144.7% | too few to judge |
+| [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | 13 d | 48 | 31.2% | too few to judge | 144.7% | too few to judge |
 
 Stayed to watch: 0 of 2 judged Shorts at 60%+. Average viewed: 2 of 2 at 70%+.
