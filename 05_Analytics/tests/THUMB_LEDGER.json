@@ -3107,8 +3107,8 @@
     },
     {
       "id": "T064",
-      "status": "running",
-      "started": "2026-12-31",
+      "status": "armed",
+      "started": "",
       "channel": "hos",
       "video": "bJkyjRru668",
       "title": "Evolution: The Letter That Forced Darwin to Publish",
@@ -3132,7 +3132,10 @@
       "experiment_state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
       "arm_count": 2,
       "armed_at_utc": "2026-12-22T22:02:35Z",
-      "note": "HOS 013 Darwin long bJkyjRru668 2-way thumbnail-only Test & Compare armed in Studio (CDP 9460) by J6719 on 2026-12-22 while Private, scheduled 2026-12-31T18:00:00Z. A = live A v02 (launch/default), B = C v02, both KEEP in J6390 (made by claudecode in J6389). Studio readback: armCount 2, hasThumbnails true, hasTitles false, state INITIALIZED, ineligibility NOT_PUBLIC (starts when the video goes public). Run thumb_ledger.py start on/after 31 Dec once Studio shows STARTED."
+      "note": "J6769 correction of PR #2230: armed/planned only. Hard reload 2026-12-22T22:35:47Z shows experiment 1 INITIALIZED, NOT_PUBLIC, two thumbnail arms and no title arms. Actual start remains empty until observed STARTED after Public. Both J6390 hashes and claudecode attribution retained. No Studio experiment replacement or restart.",
+      "planned_start_date": "2026-12-31",
+      "planned_publish_at_utc": "2026-12-31T18:00:00Z",
+      "evidence": "jobs/reviews/J6769/THUMB_TEST_READBACK.json"
     }
   ]
 }
