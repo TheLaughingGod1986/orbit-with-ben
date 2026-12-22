@@ -617714,20 +617714,32 @@
           "at": "2026-12-22T11:15Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T11:16Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "WW2 021: correct archive crop and provenance defects from J6670",
+      "remaining_action": "Fetch Commons source records and rights evidence",
       "kind": "assembly",
       "plain": "Fixes the Atlantic Wall photo crops and source records before independent review",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T11:15Z",
+        "of": 4,
+        "at": "2026-12-22T11:16Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Fetch source records for 10 rows + 8 holds",
+          "Resolve holds and 1178 px crops",
+          "Fix SC 275843 strips, exclude insignia spare",
+          "Records PR + handoff to J6673"
+        ]
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J6673",
