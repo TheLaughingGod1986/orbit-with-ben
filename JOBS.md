@@ -100,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6733 | mini | open (after J6718) | – | – | assembly · Studio board: deploy the short home screen (PR 2213) and check it live |  |
 | J6734 | mini | open | – | – | chief · Chief: resolve 033 thumbs orphan-review |  |
 | J6735 | mini | open | – | – | 013 edit · assembly · WW2 013 Ghost Army: put cut v02 on Ben's watch |  |
+| J6736 | mini | open | – | – | 033 edit · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 
 Recently finished:
 

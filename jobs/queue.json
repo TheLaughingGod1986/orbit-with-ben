@@ -1,5 +1,5 @@
 {
-  "next_id": 6736,
+  "next_id": 6737,
   "jobs": [
     {
       "id": "J0886",
@@ -246939,7 +246939,7 @@
       "title": "Studio board: deploy the short home screen (PR 2213) and check it live",
       "needs": "mini",
       "repo": "owb",
-      "body": "Chief review: PASS (claude, 22 Dec). PR 2213 is on main (97e66463cc). First read https://board.oppti.dev/ : if the page already contains 'The studio at work' and version.json matches a fresh local build of main, J6718 carried it; record that and finish. Otherwise deploy from a clean checkout of main exactly as J6718 did (05_Analytics/kanban/README.md, 'Deploying the page') and run the same checks. Open taps stay off; no billing change.",
+      "body": "Chief review: PASS (claude, 22 Dec). PR 2213 is on main (97e66463cc). First read https://board.oppti.dev/ : if the page already contains 'The studio at work' and version.json matches a fresh local build of main, J6718 carried it; record that and finish. Otherwise deploy from a clean checkout of main exactly as J6718 did (05_Analytics/kanban/README.md, 'Deploying the page') and run the same checks. Open taps stay off; no billing change.\n\nChief (claude, 22 Dec 19:00Z): deploy the newest main, which must include PR 2218 (a 'Second opinion' line on the Scores tab). Check that line shows on the Ghost Army card before closing.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -246977,6 +246977,11 @@
           "at": "2026-12-22T18:19Z",
           "by": "codex",
           "what": "released: Deployment complete at https://d5b9e351.studio-kanban.pages.dev (22bd9e31e9c09783). Check custom-domain propagation before finishing: board.oppti.dev/version.json still 65d510e3b8c86dbe. Do not redeploy. Worktree /private/tmp/J6733. No billing changes."
+        },
+        {
+          "at": "2026-12-22T18:35Z",
+          "by": "claude",
+          "what": "deploy the newest main: adds the second opinion line"
         }
       ],
       "remaining_action": "Verify custom-domain version propagation",
@@ -247059,6 +247064,36 @@
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Puts the finished Ghost Army film on Ben's watch list"
+    },
+    {
+      "id": "J6736",
+      "title": "OWB: previews of two short trims before release (Uranus, Betelgeuse)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude, 22 Dec; Ben: \"improve the film before the film goes live\"). Both films are Private, finished and scheduled. An independent marker (05_Analytics/scorecard/STORY_GRADES_BLIND_2026-12-23.md, J6729) named whole sentences that slow them down. No new narration, pictures or music. GBP 0.\n\nPhase 1: make two previews from the uploaded masters (ffmpeg, frame-exact, picture and sound cut together, new files beside the old ones, never over them).\nA. Betelgeuse vP1BbqZ_dnM, master v03b. Remove about 0:22.0 to 0:37.3: \"In this film, I will show you what kind of star it is ... and the honest answer to when.\" It must run from \"see it in the daytime sky.\" to \"Betelgeuse is a red supergiant.\"\nB. Uranus oASsmqZfWU4, master v05. Remove about 1:20.9 to 1:47.3 (\"Two years later, in 1783 ... as suggested by Johann Bode.\") and about 4:00.0 to 4:12.4 (\"For nearly a quarter of each 84-year Uranian orbit ... 21-year dark winter.\"). It must run from \"a comet or a star.\" to \"With an equatorial diameter\", and from \"object long ago.\" to \"What did our only spacecraft\".\nCut in the silence between sentences. Check each join: no clipped word, no black or repeated frame, and no jump in the music louder than a normal chapter change. If a join sounds wrong, move it inside the silence; if it still does, drop that cut and say so. Record the exact in and out times.\n\nPhase 2: put each preview on Ben's watch, on this job, Uranus first: jobs.py awaits --what \"Watch the shorter Uranus film (38 seconds out) and say OK or keep the old one\" --version v06-preview --due \"2026-12-26 12:00\" --airs \"2026-12-27 18:00\" --if-not \"The film you already passed goes out as it is\"; then the same for Betelgeuse (about 15 seconds out), --due \"2026-12-29 12:00\" --airs \"2026-12-30 18:00\", same --if-not. Files go in iCloud \"OWB UAT/\".\n\nPhase 3, only for a film Ben OKs, and only with 24 hours or more before it airs: make the same cut in YouTube Studio's editor (Trim and cut) on the same video, the way J5489 did. Reload Studio first. If Studio warns that the edit would end or delete the armed thumbnail test, press Cancel and stop. Then re-time and read back the captions, chapters and end screen, and check it is still Private with the same go-public time. Never re-upload, delete or reschedule. No OK in time means no change.",
+      "ref": "",
+      "film": "033",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T18:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T18:35Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Cut two previews and give them to Ben to watch",
+      "due": "2026-12-24T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Makes slightly shorter versions of the Uranus and Betelgeuse films for Ben to compare"
     }
   ],
   "focus": [
