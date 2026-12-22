@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6763 | mini | blocked | codex | – | assembly · Board storage: prevent further over-capacity copies and prepare safe retention plan |  |
 | J6765 | mini | open | – | – | for claudecode · assembly · Publish J6763 via Claude Code after privacy review (406f531d13) |  |
 | J6766 | mini | open | – | – | 136 vo · for claudecode · qa · HOS 136 independent v02 pronunciation and splice review | J3678; HOS PR #1244 |
-| J6768 | mini | open | – | – | 019 edit · for claudecode · review · WW2 019 final fixed P-38 candidate review and watch delivery |  |
+| J6768 | mini | claimed | claudecode | 2026-12-23T00:15Z | 019 edit · for claudecode · review · WW2 019 final fixed P-38 candidate review and watch delivery |  |
 
 Recently finished:
 
