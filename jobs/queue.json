@@ -613866,9 +613866,14 @@
           "at": "2026-12-22T08:42Z",
           "by": "gemini",
           "what": "step 1 of 6 done: PR #560 (J6628 by claudecode), PR #555 (J6627 F6: 9 VERIFIED, 3 DROP), and PR #553 (J6623) inspected; producer exclusion clear; audio_input+moving_video_input verified"
+        },
+        {
+          "at": "2026-12-22T08:44Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: NAS SHA256SUMS 5/5 OK; v19 archive share 58.59%, 0 DROP assets, 0 >12s holds, min gap 60.04s, SRT v03 251 cues (min 0.90s, exact wording + overlap); flagged short shots S125 0.29s, S127 0.46s, S150 1.33s and ARCHIVE_PROVENANCE.md coverage for verification"
         }
       ],
-      "remaining_action": "Verifying v02 NAS master SHA-256, streams, gate exits, and allocation/provenance data",
+      "remaining_action": "Extracting v02 rendered frames and contact sheets to visually inspect F1-F6, reflow edges, and caption clearance",
       "due": "2027-01-03T12:00:00Z",
       "kind": "qa",
       "plain": "Independently rechecks the repaired Liberty Ships cut v02 against all F1-F6 fixes and channel rules",
@@ -613881,9 +613886,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-22T08:42Z",
+        "at": "2026-12-22T08:44Z",
         "by": "gemini",
         "plan": [
           "Inspect PRs & J6628/J6627 handoffs",
@@ -613893,7 +613898,7 @@
           "Write QA_v02.md & open ww2 PR",
           "Post thread report & finish job"
         ],
-        "note": "PR #560 (J6628 by claudecode), PR #555 (J6627 F6: 9 VERIFIED, 3 DROP), and PR #553 (J6623) inspected; producer exclusion"
+        "note": "NAS SHA256SUMS 5/5 OK; v19 archive share 58.59%, 0 DROP assets, 0 >12s holds, min gap 60.04s, SRT v03 251 cues (min 0.90"
       },
       "for": "gemini",
       "model": "gemini-argon",
