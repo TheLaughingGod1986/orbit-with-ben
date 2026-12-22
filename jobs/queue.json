@@ -1,5 +1,5 @@
 {
-  "next_id": 6634,
+  "next_id": 6635,
   "jobs": [
     {
       "id": "J0001",
@@ -612478,6 +612478,11 @@
           "at": "2026-12-22T05:26Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T08:00:00Z"
+        },
+        {
+          "at": "2026-12-22T05:26Z",
+          "by": "relay",
+          "what": "condition verification queued: J6634"
         }
       ],
       "remaining_action": "Await existing-clip recovery, credit reconciliation and privacy review of the completed evidence",
@@ -612505,7 +612510,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling recorded 22 Dec: fail-closed stop upheld. J6632 must recover the existing P1:04a.1:t01 asset, reconcile its unresolved 5-credit charge through the guard, and demonstrate a corrected harvest path. J6633 privacy-reviews completed local evidence before any publication; publish via Claude Code: /Volumes/MiniWork/scratch/J6619-chief-review codex/J6619-chief-review. Two rejected still rows get no retries; only the two original unsubmitted attempts may resume after Chief verifies recovery, at most 10 further credits. J6620 independent QA remains after J6619. No automatic release, production KEEP or larger scope.",
-        "check_at": "2026-12-22T08:00:00Z"
+        "check_at": "2026-12-22T06:26:54+00:00",
+        "recheck_task": "J6634"
       }
     },
     {
@@ -613289,6 +613295,38 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Checks the completed test-clip review for private information before publication"
+    },
+    {
+      "id": "J6634",
+      "title": "Verify condition for J6619",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6619: Chief ruling recorded 22 Dec: fail-closed stop upheld. J6632 must recover the existing P1:04a.1:t01 asset, reconcile its unresolved 5-credit charge through the guard, and demonstrate a corrected harvest path. J6633 privacy-reviews completed local evidence before any publication; publish via Claude Code: /Volumes/MiniWork/scratch/J6619-chief-review codex/J6619-chief-review. Two rejected still rows get no retries; only the two original unsubmitted attempts may resume after Chief verifies recovery, at most 10 further credits. J6620 independent QA remains after J6619. No automatic release, production KEEP or larger scope.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6619 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T05:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T05:26Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await existing-clip recovery, credit reconciliation and privacy review of the completed evidence",
+      "kind": "review",
+      "recheck_of": "J6619",
+      "mini_only": true,
+      "due": "2026-12-22T06:26:54+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

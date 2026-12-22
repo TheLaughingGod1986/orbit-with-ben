@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6631 | mini | claimed | gemini | 2026-12-22T07:20Z | 013 picture · for gemini · review · WW2 013: independent check of repaired diagrams and thumbnail crops | https://github.com/TheLaughingGod1986/ww2-channel/pull/554 |
 | J6632 | mini | open | – | – | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
 | J6633 | mini | open | – | – | for claudecode · assembly · J6619: privacy-review completed Chief evidence before publication |  |
+| J6634 | mini | open | – | – | review · Verify condition for J6619 |  |
 
 Recently finished:
 
