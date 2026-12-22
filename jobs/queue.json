@@ -241380,19 +241380,19 @@
       "title": "WW2 012 Liberty Ships: small repair cut v03 (four fixes)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Independent QA J6629 is merged: ww2 012 07_Edit/QA_v02.md, FIX-1 to FIX-4, and nothing else. Continue on codex/J6628-repair-v02 (PR #560). FIX-1: remove the three flash cuts (S125, S127, S150) by extending their neighbours. FIX-2: replace S213 (union office portrait) with a freed Liberty or convoy still, for example NARA 138926570. FIX-3: re-crop or replace S131, and replace S152 with NARA 205577534. FIX-4: add the 13 harvested photos to 03_Picture/ARCHIVE_PROVENANCE.md with source, date and licence, including the two Library of Congress records. Keep the 1114.667 s runtime, the passed mix and the captions. Re-run the gates, hash-copy to the NAS, push the PR and close. GBP 0.",
+      "body": "Independent QA J6629 is merged: ww2 012 07_Edit/QA_v02.md, FIX-1 to FIX-4, and nothing else. Continue on codex/J6628-repair-v02 (PR #560). FIX-1: remove the three flash cuts (S125, S127, S150) by extending their neighbours. FIX-2: replace S213 (union office portrait) with a freed Liberty or convoy still, for example NARA 138926570. FIX-3: re-crop or replace S131, and replace S152 with NARA 205577534. FIX-4: add the 13 harvested photos to 03_Picture/ARCHIVE_PROVENANCE.md with source, date and licence, including the two Library of Congress records. Keep the 1114.667 s runtime, the passed mix and the captions. Re-run the gates, hash-copy to the NAS, push the PR and close. GBP 0.\n\nChief ruling (claude, 22 Dec 18:35Z): do not chase the rights on 2017872314 and 2017872316. Replace both, in S082, S094, S161 and S164, with stills already cleared in this film's provenance (FSA/OWI, NARA, US Maritime Commission or US Navy), or US federal public-domain ones added with an exact item page. Same subject as the line, no picture held over 12 seconds, no still used more than twice. Re-render, run every gate, hand over. This film may take the 29 December slot, so it goes first. Independent marker's picture idea for 06:06 to 07:11: show the four-day build as DAY 1, DAY 2, DAY 3, DAY 4 over yard photographs, if it costs no more than one render.",
       "ref": "",
       "film": "012",
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-22T12:40Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T09:48Z",
-      "result": "Two newspaper-sourced LoC photos remain uncleared: 2017872314 and 2017872316, used S082/S094/S161/S164. Official item pages inaccessible on retry; provenance explicitly says NOT CLEARED. Requires item-specific rights evidence or replacement before closure; v06 render and NAS copy completed exit 0. Worktree /Volumes/MiniWork/scratch/J6665-wt, branch codex/J6665-liberty-v03.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T09:48Z",
@@ -241508,10 +241508,15 @@
           "at": "2026-12-22T18:06Z",
           "by": "claude",
           "what": "Liberty Ships may take the 29 December slot (Chief, for J5436): this repair goes first"
+        },
+        {
+          "at": "2026-12-22T18:06Z",
+          "by": "claude",
+          "what": "ruling: replace the two uncleared photos; first in line for the 29 December slot"
         }
       ],
-      "remaining_action": "Resolve rights for two newspaper-sourced photos before closing the repair",
-      "due": "2026-12-26T12:00:00Z",
+      "remaining_action": "Replace the two uncleared photos with cleared ones, re-render, run the gates and hand over",
+      "due": "2026-12-24T18:00:00Z",
       "kind": "assembly",
       "plain": "Makes four small picture fixes to the Liberty Ships film",
       "taskKeys": [
@@ -241527,11 +241532,6 @@
           "Resolve remaining image rights and publish"
         ],
         "note": "Detached render exited 0. Technical receipt records 1114.667 seconds, unchanged audio, caption roundtrip and verified NA"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Two newspaper-sourced LoC photos remain uncleared: 2017872314 and 2017872316, used S082/S094/S161/S164. Official item pages inaccessible on retry; provenance explicitly says NOT CLEARED. Requires item-specific rights evidence or replacement before closure; v06 render and NAS copy completed exit 0. Worktree /Volumes/MiniWork/scratch/J6665-wt, branch codex/J6665-liberty-v03.",
-        "check_at": "2026-12-22T18:42:12+00:00"
       },
       "urgent": 1
     },
