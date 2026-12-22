@@ -605303,9 +605303,14 @@
           "at": "2026-12-22T04:07Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Captions built: 07_Edit/liberty_en-GB_v01.srt, 275 cues, exact script reconstruction with the Chief-accepted 'overlap' at 13:48; foremen/floodgates spans match the cleared listening review. Music mix running detached."
+        },
+        {
+          "at": "2026-12-22T04:13Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Master e522f1f5 (26,752 frames, -15.5 LUFS, -1.5 dBTP, archive 56.85%) hash-verified on NAS 07_Edit/J6538-cut-v01; ww2 PR #539 updated; QA J6615 queued for gemini"
         }
       ],
-      "remaining_action": "Check the music mix (running in tmux J6538-mix-v01), then thumbnails, NAS master and the PR",
+      "remaining_action": "Independent QA J6615",
       "due": "2027-01-02T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
@@ -605313,9 +605318,9 @@
         "WW2:012"
       ],
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-22T04:07Z",
+        "at": "2026-12-22T04:13Z",
         "by": "claudecode",
         "plan": [
           "Verify sources and allocate pictures",
@@ -605323,7 +605328,7 @@
           "Mix music and captions",
           "Verify final master and submit for QA"
         ],
-        "note": "Captions built: 07_Edit/liberty_en-GB_v01.srt, 275 cues, exact script reconstruction with the Chief-accepted 'overlap' a"
+        "note": "Master e522f1f5 (26,752 frames, -15.5 LUFS, -1.5 dBTP, archive 56.85%) hash-verified on NAS 07_Edit/J6538-cut-v01; ww2 P"
       }
     },
     {
