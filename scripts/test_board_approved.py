@@ -97,9 +97,10 @@ class JobsApproved(unittest.TestCase):
         import io, json, tempfile, contextlib
         with tempfile.TemporaryDirectory() as d:
             q = Path(d) / "queue.json"
-            orig = (J.load, J.save, J.JOBS_MD, J.publish_board, J.heartbeat)
+            orig = (J.load, J.save, J.QUEUE, J.JOBS_MD, J.publish_board, J.heartbeat)
             ld, sv = J.load, J.save
             J.load, J.save = (lambda path=None: ld(q)), (lambda data, path=None: sv(data, q))
+            J.QUEUE = q   # the real archive must not decide a test job's fate
             J.JOBS_MD = Path(d) / "JOBS.md"
             J.publish_board = lambda *a, **k: None
             J.heartbeat = lambda *a, **k: None
@@ -112,7 +113,7 @@ class JobsApproved(unittest.TestCase):
                     self.assertNotIn("awaits_ben", got)
                     self.assertEqual("approved_from" in got, not extra, jid)
             finally:
-                J.load, J.save, J.JOBS_MD, J.publish_board, J.heartbeat = orig
+                J.load, J.save, J.QUEUE, J.JOBS_MD, J.publish_board, J.heartbeat = orig
 
     def test_cli_has_the_commands(self):
         src = (HERE / "jobs.py").read_text()
