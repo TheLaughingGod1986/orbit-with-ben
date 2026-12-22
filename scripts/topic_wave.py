@@ -1,0 +1,384 @@
+#!/usr/bin/env python3
+"""Topic research on the official YouTube Data API (J6749, Ben 22 Dec 2026: new films "in the pipe line and a scoring
+system").
+
+For one topic (search phrases plus a title pattern) it reads:
+  - wave:   English videos of 4 minutes or longer, published in the last 90 days, with 30,000+ views: how many, their
+            views together, and how many came from channels under 25,000 subscribers;
+  - rivals: English longs (4 min+) published in the last 7 days from channels with 1,000+ subscribers, per day, and any
+            from a 100k+ channel (the scorecard's busy / big-channel lane check);
+  - gap:    of the top 10 by relevance for the title question, how many are 3+ years old, from a channel under 50,000
+            subscribers, off topic, or a Short (a union of flags, not a sum);
+  - every video it counted, so a person can strike out off-topic ones (--exclude VIDEO_ID) and run it again.
+
+Only search.list, videos.list and channels.list are called. No youtube.com page is read and nothing is played.
+
+Quota: search.list costs 100 units, the others 1. Uploads draw on the same Google project quota, so this tool keeps its
+own hard cap of 3,000 units a YouTube quota day (midnight Pacific), shared by every worktree through a locked ledger
+outside the checkout (~/_desk/state/youtube_quota/topic_wave.json, override with TOPIC_WAVE_QUOTA_FILE). Units are
+reserved before each request and stay spent if it fails. A run first checks that its whole plan fits in what is left;
+if the cap is hit mid-run it stops, reports `complete: false`, and never writes partial numbers to the scorecard.
+
+Limits worth knowing: the API's relevance order is not signed-out browser page one; `relevanceLanguage=en` is a
+preference, so language is read from each video's audio/default language and an unset language is reported as
+unknown (counted, but flagged, when the title matches the topic pattern); hidden subscriber counts are unknown and never
+count as small; view counts are today's totals, not views inside the window.
+
+  python3 scripts/topic_wave.py --topic WW2:024 --phrase "p-39 airacobra" --pattern "p-?39|airacobra"
+  python3 scripts/topic_wave.py --topic WW2:024 --write          # phrase/pattern from the scorecard row
+  python3 scripts/topic_wave.py --topic WW2:026 --rescore read.json --pattern "japanese zero|a6m" --exclude ID
+  python3 scripts/topic_wave.py --quota                           # units used today
+"""
+from __future__ import annotations
+
+import argparse
+import contextlib
+import datetime as dt
+import json
+import os
+import pathlib
+import re
+import sys
+import urllib.error
+from typing import Any
+from zoneinfo import ZoneInfo
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import market_track  # noqa: E402  (reuses its read-only API client, env loader and ISO helpers)
+
+BASE = pathlib.Path(__file__).resolve().parents[1]
+SCORES_PATH = BASE / "05_Analytics" / "scorecard" / "scores.json"
+DEFAULT_QUOTA_FILE = pathlib.Path.home() / "_desk" / "state" / "youtube_quota" / "topic_wave.json"
+DAILY_CAP = 3000            # brief: under 3,000 units a day; uploads share the project quota
+COST = {"search.list": 100, "videos.list": 1, "channels.list": 1}
+PACIFIC = ZoneInfo("America/Los_Angeles")   # YouTube Data API quota resets at midnight Pacific
+
+LONG_MIN_S = 240            # 4 minutes or longer (inclusive, per the brief)
+WAVE_DAYS = 90
+WAVE_MIN_VIEWS = 30_000
+WAVE_SMALL_SUBS = 25_000
+RIVAL_DAYS = 7
+RIVAL_MIN_SUBS = 1_000
+BIG_SUBS = 100_000
+GAP_TOP = 10
+GAP_OLD_YEARS = 3
+GAP_SMALL_SUBS = 50_000
+
+
+class QuotaExhausted(RuntimeError):
+    pass
+
+
+def quota_day(now: dt.datetime | None = None) -> str:
+    return (now or market_track.utc_now()).astimezone(PACIFIC).date().isoformat()
+
+
+class QuotaLedger:
+    """Daily unit cap shared across processes and worktrees (fcntl lock on a file outside the checkout)."""
+
+    def __init__(self, path: pathlib.Path | None = None, cap: int = DAILY_CAP, now: dt.datetime | None = None) -> None:
+        env = os.environ.get("TOPIC_WAVE_QUOTA_FILE", "").strip()
+        self.path = path or (pathlib.Path(env) if env else DEFAULT_QUOTA_FILE)
+        self.cap = min(int(cap), DAILY_CAP)
+        self._now = now
+
+    @contextlib.contextmanager
+    def _locked(self):
+        import fcntl
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        with open(self.path.with_suffix(".lock"), "a+") as lk:
+            fcntl.flock(lk, fcntl.LOCK_EX)
+            try:
+                try:
+                    data = json.loads(self.path.read_text())
+                except (OSError, ValueError):
+                    data = {}
+                days = data.get("days") if isinstance(data, dict) else None
+                data = {"schemaVersion": 1, "cap": self.cap, "days": days if isinstance(days, dict) else {}}
+                yield data
+                keep = sorted(data["days"])[-30:]
+                data["days"] = {k: data["days"][k] for k in keep}
+                tmp = self.path.with_suffix(".tmp")
+                tmp.write_text(json.dumps(data, indent=2) + "\n")
+                tmp.replace(self.path)
+            finally:
+                fcntl.flock(lk, fcntl.LOCK_UN)
+
+    def used(self) -> int:
+        with self._locked() as data:
+            return int((data["days"].get(quota_day(self._now)) or {}).get("used", 0))
+
+    def remaining(self) -> int:
+        return max(0, self.cap - self.used())
+
+    def consume(self, endpoint: str, cost: int) -> None:
+        """Reserve `cost` units before a request (market_track client hook). Raises QuotaExhausted at the cap."""
+        if endpoint not in COST:
+            raise QuotaExhausted(f"{endpoint} is not allowed in topic research")
+        with self._locked() as data:
+            day = data["days"].setdefault(quota_day(self._now), {"used": 0, "byEndpoint": {}})
+            if day["used"] + cost > self.cap:
+                raise QuotaExhausted(f"topic research cap reached: {day['used']} + {cost} > {self.cap} units today")
+            day["used"] += cost
+            day["byEndpoint"][endpoint] = day["byEndpoint"].get(endpoint, 0) + cost
+
+
+class Client(market_track.YouTubeDataClient):
+    """market_track's read-only client plus search.list; errors never carry the request URL (it may hold a key)."""
+
+    def _get(self, resource, endpoint_name, params, cost=1):
+        try:
+            return super()._get(resource, endpoint_name, params, cost=COST[endpoint_name])
+        except urllib.error.HTTPError as e:
+            reason = ""
+            with contextlib.suppress(Exception):
+                reason = json.loads(e.read()).get("error", {}).get("errors", [{}])[0].get("reason", "")
+            if reason in ("quotaExceeded", "dailyLimitExceeded"):
+                raise QuotaExhausted(f"Google project quota exhausted ({reason})") from None
+            raise RuntimeError(f"{endpoint_name} failed: HTTP {e.code} {reason}".strip()) from None
+        except urllib.error.URLError as e:
+            raise RuntimeError(f"{endpoint_name} failed: network error {type(e.reason).__name__}") from None
+
+    def search(self, q: str, order: str, max_results: int, published_after: str | None = None,
+               duration: str = "any") -> list[str]:
+        params = {"part": "id", "q": q, "type": "video", "order": order, "maxResults": max_results,
+                  "relevanceLanguage": "en", "videoDuration": duration, "safeSearch": "none"}
+        if published_after:
+            params["publishedAfter"] = published_after
+        res = self._get("search", "search.list", params)
+        return [i["id"]["videoId"] for i in res.get("items") or [] if (i.get("id") or {}).get("videoId")]
+
+
+def plan_cost(phrases: list[str], wave_durations: list[str]) -> int:
+    """Units a full run needs: searches plus a generous allowance for videos.list/channels.list batches."""
+    searches = len(phrases) * 2 * len(wave_durations) + 1
+    ids = searches * 50
+    return searches * COST["search.list"] + 2 * (ids // 50 + 1)
+
+
+def language(v: dict) -> str:
+    sn = v.get("snippet") or {}
+    lang = str(sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "").lower()
+    if not lang:
+        return "unknown"
+    return "en" if lang.startswith("en") else "other"
+
+
+def video_row(v: dict, subs: dict[str, int | None], pattern: re.Pattern, now: dt.datetime) -> dict:
+    sn, st = v.get("snippet") or {}, v.get("statistics") or {}
+    pub = market_track.parse_iso_utc(sn.get("publishedAt"))
+    cid = sn.get("channelId", "")
+    return {
+        "id": v.get("id", ""), "title": sn.get("title", ""), "channel": sn.get("channelTitle", ""), "channelId": cid,
+        "published": market_track.iso_utc(pub) if pub else "", "ageDays": round((now - pub).total_seconds() / 86400, 1) if pub else None,
+        "seconds": market_track.parse_iso_duration((v.get("contentDetails") or {}).get("duration")),
+        "views": int(st["viewCount"]) if str(st.get("viewCount", "")).isdigit() else None,
+        "subs": subs.get(cid), "lang": language(v), "onTopic": bool(pattern.search(sn.get("title", ""))),
+    }
+
+
+def subscriber_map(channels: list[dict]) -> dict[str, int | None]:
+    out: dict[str, int | None] = {}
+    for c in channels:
+        st = c.get("statistics") or {}
+        hidden = st.get("hiddenSubscriberCount") or not str(st.get("subscriberCount", "")).isdigit()
+        out[c.get("id", "")] = None if hidden else int(st["subscriberCount"])
+    return out
+
+
+def fetch_rows(client: Client, ids: list[str], pattern: re.Pattern, now: dt.datetime) -> dict[str, dict]:
+    ids = list(dict.fromkeys(ids))
+    vids = client.videos_by_ids(ids)
+    subs = subscriber_map(client.channels_by_ids([(v.get("snippet") or {}).get("channelId", "") for v in vids]))
+    return {v["id"]: video_row(v, subs, pattern, now) for v in vids if v.get("id")}
+
+
+def english(r: dict) -> bool:
+    """Confirmed English, or language unset with an on-topic (English-pattern) title; the latter is flagged."""
+    return r["lang"] == "en" or (r["lang"] == "unknown" and r["onTopic"])
+
+
+def summarise(wave_rows: list[dict], rival_rows: list[dict], gap_rows: list[dict], exclude: set[str],
+              now: dt.datetime, gap_phrase: str) -> dict:
+    today = now.date().isoformat()
+    hits = [r for r in wave_rows if r["id"] not in exclude and r["onTopic"] and english(r)
+            and r["seconds"] >= LONG_MIN_S and (r["views"] or 0) >= WAVE_MIN_VIEWS
+            and r["ageDays"] is not None and r["ageDays"] <= WAVE_DAYS]
+    hits.sort(key=lambda r: -(r["views"] or 0))
+    wave = {"at": today, "days": WAVE_DAYS, "hits": len(hits), "views": sum(r["views"] or 0 for r in hits),
+            "small": sum(1 for r in hits if r["subs"] is not None and r["subs"] < WAVE_SMALL_SUBS),
+            "langUnknown": sum(1 for r in hits if r["lang"] == "unknown"),
+            "subsUnknown": sum(1 for r in hits if r["subs"] is None), "source": "youtube-data-api"}
+
+    rivals = [r for r in rival_rows if r["id"] not in exclude and r["onTopic"] and english(r)
+              and r["seconds"] >= LONG_MIN_S and r["subs"] is not None and r["subs"] >= RIVAL_MIN_SUBS
+              and r["ageDays"] is not None and r["ageDays"] <= RIVAL_DAYS]
+    rivals.sort(key=lambda r: r["published"], reverse=True)
+    big = [r for r in rivals if r["subs"] >= BIG_SUBS]
+    rival = {"at": today, "days": RIVAL_DAYS, "count": len(rivals), "busyRealPerDay": round(len(rivals) / RIVAL_DAYS, 1),
+             "bigChannel": bool(big)}
+    if big:
+        last_big = max(market_track.parse_iso_utc(r["published"]) for r in big)
+        rival["bigChannelUntil"] = (last_big + dt.timedelta(days=RIVAL_DAYS)).date().isoformat()
+
+    ranked = []
+    for pos, r in enumerate(gap_rows[:GAP_TOP], 1):
+        flags = []
+        if r["ageDays"] is not None and r["ageDays"] >= GAP_OLD_YEARS * 365.25:
+            flags.append("old")
+        if r["subs"] is not None and r["subs"] < GAP_SMALL_SUBS:
+            flags.append("small")
+        if r["id"] in exclude or not r["onTopic"]:
+            flags.append("offTopic")
+        if r["seconds"] < LONG_MIN_S:
+            flags.append("short")
+        ranked.append({**r, "rank": pos, "weak": flags})
+    gap = {"phrase": gap_phrase, "weak": sum(1 for r in ranked if r["weak"]), "of": len(ranked), "at": today,
+           "source": "youtube-data-api relevance (not signed-out browser page one)"}
+    return {"wave": wave, "rivals": rival, "gap": gap,
+            "videos": {"wave": hits, "rivals": rivals, "gap": ranked}}
+
+
+def run(client: Client, ledger: QuotaLedger, phrases: list[str], pattern: str, gap_phrase: str | None = None,
+        exclude: set[str] | None = None, wave_durations: tuple[str, ...] = ("medium", "long"),
+        now: dt.datetime | None = None) -> dict:
+    now = now or market_track.utc_now()
+    pat = re.compile(pattern, re.I)
+    gap_phrase = gap_phrase or phrases[0]
+    need, left = plan_cost(phrases, list(wave_durations)), ledger.remaining()
+    if need > left:
+        return {"complete": False, "stopped": f"plan needs about {need} units, {left} left today; nothing read"}
+    wave_after = market_track.iso_utc(now - dt.timedelta(days=WAVE_DAYS))
+    rival_after = market_track.iso_utc(now - dt.timedelta(days=RIVAL_DAYS))
+    wave_ids, rival_ids, notes = [], [], []
+    try:
+        for p in phrases:
+            for d in wave_durations:
+                wave_ids += client.search(p, "viewCount", 50, wave_after, d)
+            for d in wave_durations:   # medium (4-20 min) + long (20+): Shorts cannot crowd out the 50-result page
+                got = client.search(p, "date", 50, rival_after, d)
+                if len(got) == 50:
+                    notes.append(f"rivals search '{p}' ({d}) filled one 50-result page; the 7-day count may be low")
+                rival_ids += got
+        gap_ids = client.search(gap_phrase, "relevance", GAP_TOP)
+        rows = fetch_rows(client, wave_ids + rival_ids + gap_ids, pat, now)
+    except QuotaExhausted as e:
+        return {"complete": False, "stopped": str(e)}
+    pick = lambda ids: [rows[i] for i in dict.fromkeys(ids) if i in rows]  # noqa: E731
+    raw = {"wave": pick(wave_ids), "rivals": pick(rival_ids), "gap": pick(gap_ids)}
+    out = summarise(raw["wave"], raw["rivals"], raw["gap"], exclude or set(), now, gap_phrase)
+    return {"complete": True, "readAt": market_track.iso_utc(now), "phrases": phrases, "pattern": pattern,
+            "gapPhrase": gap_phrase, "exclude": sorted(exclude or ()), "notes": notes, **out, "raw": raw,
+            "quotaUsedToday": ledger.used(), "quotaCap": ledger.cap}
+
+
+def rescore(saved: dict, pattern: str | None = None, exclude: set[str] | None = None) -> dict:
+    """Re-apply a tighter title pattern or strike-outs to a saved read: no API call, no quota."""
+    if not saved.get("complete") or "raw" not in saved:
+        raise ValueError("saved read is incomplete or has no raw rows")
+    pat = re.compile(pattern or saved["pattern"], re.I)
+    raw = {k: [{**r, "onTopic": bool(pat.search(r["title"]))} for r in rows] for k, rows in saved["raw"].items()}
+    now = market_track.parse_iso_utc(saved["readAt"])
+    ex = set(saved.get("exclude") or ()) | set(exclude or ())
+    out = summarise(raw["wave"], raw["rivals"], raw["gap"], ex, now, saved["gapPhrase"])
+    return {**saved, **out, "pattern": pat.pattern, "exclude": sorted(ex), "raw": raw, "rescored": True}
+
+
+def lane(busy: float, big: bool, rules: dict) -> str:
+    if big or busy > rules.get("busyNear", 6):
+        return "red"
+    return "green" if busy <= rules.get("busyPass", 3) else "amber"
+
+
+def write_scores(result: dict, topic: str, path: pathlib.Path = SCORES_PATH, now: dt.datetime | None = None) -> dict:
+    """Put wave, score.gap and a dated lane check on the topic's row. Refuses incomplete results."""
+    if not result.get("complete"):
+        raise ValueError("incomplete result; scorecard not written")
+    doc = json.loads(path.read_text())
+    row = next((r for r in doc["items"] if r.get("id") == topic), None)
+    if row is None:
+        raise KeyError(f"{topic} not in {path.name}")
+    w, g, rv = result["wave"], result["gap"], result["rivals"]
+    row["wave"] = {k: w[k] for k in ("at", "days", "hits", "views", "small")} | {"source": w["source"]}
+    flagged = [f"{r['rank']}:{'/'.join(r['weak'])}" for r in result["videos"]["gap"] if r["weak"]]
+    row.setdefault("score", {})["gap"] = {"phrase": g["phrase"], "weak": g["weak"], "at": g["at"],
+                                          "basis": f"YouTube Data API relevance top {g['of']} (topic_wave.py): {', '.join(flagged) or 'none weak'}."}
+    check = {"at": rv["at"], "busyRealPerDay": rv["busyRealPerDay"], "bigChannel": rv["bigChannel"],
+             "lane": lane(rv["busyRealPerDay"], rv["bigChannel"], doc.get("rules") or {}),
+             "basis": f"YouTube Data API (topic_wave.py): {rv['count']} English longs 4 min+ from 1k+ channels in 7 days"
+                      + (f"; a 100k+ channel posted, counts until {rv['bigChannelUntil']}" if rv["bigChannel"] else "") + "."}
+    if rv.get("bigChannelUntil"):
+        check["bigChannelUntil"] = rv["bigChannelUntil"]
+    air = market_track.parse_iso_utc(str(row.get("air") or "")[:10] + "T00:00:00Z") if row.get("air") else None
+    if air:
+        check["daysBefore"] = (air.date() - dt.date.fromisoformat(rv["at"])).days
+    checks = [c for c in row.get("laneChecks") or [] if c.get("at") != rv["at"] or c.get("source") != "topic_wave"]
+    row["laneChecks"] = checks + [check | {"source": "topic_wave"}]
+    doc["updatedAt"] = market_track.iso_utc(now or market_track.utc_now())
+    path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
+    return row
+
+
+def markdown(result: dict, topic: str) -> str:
+    if not result.get("complete"):
+        return f"# {topic}: not read\n\n{result.get('stopped', '')}\n"
+    w, rv, g = result["wave"], result["rivals"], result["gap"]
+    lines = [f"# {topic}: topic research {w['at']} (YouTube Data API)", "",
+             f"- Wave: {w['hits']} videos 4 min+ with 30k+ views in 90 days, {w['views']:,} views, {w['small']} from channels under 25k"
+             f" (language unset on {w['langUnknown']}, subscribers hidden on {w['subsUnknown']}).",
+             f"- Rivals: {rv['count']} English longs from 1k+ channels in 7 days = {rv['busyRealPerDay']}/day; 100k+ channel: {'yes' if rv['bigChannel'] else 'no'}.",
+             f"- Gap: {g['weak']} of {g['of']} beatable for '{g['phrase']}' (API relevance, not browser page one).", ""]
+    lines += [f"- {n}" for n in result.get("notes") or []]
+    for name, rows in result["videos"].items():   # raw rows stay in the JSON only
+        lines += ["", f"## {name} (strike off-topic ones with --exclude ID)", "", "| id | title | channel | subs | views | min | age d | lang | flags |", "|---|---|---|---|---|---|---|---|---|"]
+        for r in rows:
+            t = r["title"].replace("|", "/")
+            lines.append(f"| {r['id']} | {t} | {r['channel'].replace('|', '/')} | {r['subs'] if r['subs'] is not None else '?'} | {r['views']} | {r['seconds'] // 60} | {r['ageDays']} | {r['lang']} | {'/'.join(r.get('weak') or [])} |")
+    return "\n".join(lines) + "\n"
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--topic", help="scorecard row id, e.g. WW2:024")
+    ap.add_argument("--phrase", action="append", default=[], help="search phrase (repeat); default: the row's phrase")
+    ap.add_argument("--pattern", help="title regex for on-topic (case-insensitive); default: the phrase words")
+    ap.add_argument("--gap-phrase", help="title question for the page-one gap; default: first phrase")
+    ap.add_argument("--exclude", action="append", default=[], help="video id struck out as off-topic (repeat)")
+    ap.add_argument("--write", action="store_true", help="write wave, score.gap and a lane check to scores.json")
+    ap.add_argument("--scores", type=pathlib.Path, default=SCORES_PATH)
+    ap.add_argument("--out", type=pathlib.Path, help="write the full JSON result here (and a .md beside it)")
+    ap.add_argument("--quota", action="store_true", help="print units used today and stop")
+    ap.add_argument("--rescore", type=pathlib.Path, help="re-apply --pattern/--exclude to a saved --out JSON (no quota)")
+    a = ap.parse_args(argv)
+    ledger = QuotaLedger()
+    if a.quota:
+        print(json.dumps({"day": quota_day(), "used": ledger.used(), "cap": ledger.cap}))
+        return 0
+    if not a.topic:
+        ap.error("--topic is required")
+    row = next((r for r in json.loads(a.scores.read_text())["items"] if r.get("id") == a.topic), {})
+    phrases = a.phrase or ([row["phrase"]] if row.get("phrase") else [])
+    if not phrases:
+        ap.error("no --phrase given and the scorecard row has none")
+    pattern = a.pattern or "|".join(re.escape(w) for w in phrases[0].split() if len(w) > 2)
+    if a.rescore:
+        result = rescore(json.loads(a.rescore.read_text()), a.pattern, set(a.exclude))
+    else:
+        result = run(Client(ledger), ledger, phrases, pattern, a.gap_phrase, set(a.exclude))
+    md = markdown(result, a.topic)
+    if a.out:
+        a.out.parent.mkdir(parents=True, exist_ok=True)
+        a.out.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
+        a.out.with_suffix(".md").write_text(md)
+    print(md)
+    if a.write:
+        if not result.get("complete"):
+            print("not written: incomplete read", file=sys.stderr)
+            return 3
+        write_scores(result, a.topic, a.scores)
+        print(f"wrote {a.topic} to {a.scores}")
+    return 0 if result.get("complete") else 3
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
