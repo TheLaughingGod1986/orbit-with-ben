@@ -509236,6 +509236,11 @@
           "at": "2026-12-22T00:57Z",
           "by": "relay",
           "what": "condition verification queued: J6599"
+        },
+        {
+          "at": "2026-12-22T00:59Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T01:00:00Z"
         }
       ],
       "remaining_action": "Run Claude cloud vidIQ title score (<=10 cr, new vs current), reconcile HOS PR #1025 conflict with merged PR #1027 (surgery_long_description_v02.txt) and current HOS main, update BREAKOUT_TESTS_2026-12.md with scores, and get Chief merge before HOS 011 upload (Thu 24 Dec air; Ben watch Tue 22 Dec 18:00)",
@@ -509265,12 +509270,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Rechecked by claudecode J6394 at 01:00Z 19 Dec: still unmet. vidIQ title score (new vs current title, <=10 cr) still not recorded: OWB main 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md line 87 still says 'vidIQ score pending Claude cloud, 0/10 cr' (no change to the file since 16 Dec bar unrelated Test 2/FOH rows); no vidIQ MCP in this Mini claudecode session. HOS PR #1025 (8f90c031) still OPEN, 0 reviews/comments, last updated 13 Dec, mergeable CONFLICTING / DIRTY against HOS main d4562eb9. HOS 011 status.json now shows air 2027-02-11 (picture fixes J5661-J5677 pending), so no 24 Dec upload pressure. Needs: Claude cloud vidIQ title score run (<=10 cr), PR #1025 rebase onto current 011 main/description template, BREAKOUT_TESTS score update, Chief merge before 011 upload. No live video changed.",
-        "check_at": "2026-12-22T01:57:32+00:00",
-        "last_recheck": "J6394",
-        "checked_at": "2026-12-19T00:57:04+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6599"
+        "condition": "Rechecked by claudecode J6599 at 00:59Z 22 Dec: still unmet. vidIQ title score (new vs current title, <=10 cr) not recorded: OWB main 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md Test 4 row still says 'vidIQ score pending Claude cloud, 0/10 cr' (last file change 20 Dec, unrelated J6509 row); no vidIQ MCP in this Mini claudecode session. HOS PR #1025 (8f90c031) still OPEN, 0 reviews/comments, last updated 13 Dec, CONFLICTING/DIRTY against HOS main c3212287. HOS 011 status.json air 2027-02-11, no upload pressure. Needs: Claude cloud vidIQ title score run (<=10 cr), PR #1025 rebase, BREAKOUT_TESTS score update, Chief merge before 011 upload. No live video changed.",
+        "check_at": "2026-12-23T01:00:00Z",
+        "last_recheck": "J6599",
+        "checked_at": "2026-12-22T00:59:01+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
