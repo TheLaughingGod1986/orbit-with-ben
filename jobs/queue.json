@@ -613034,20 +613034,32 @@
           "at": "2026-12-22T05:20Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T05:20Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Implement F1-F6 repairs (including F5c 17:21-17:54 summary cards) after J6627, run gates, and deliver v02 master to NAS",
+      "remaining_action": "Inspecting the Liberty Ships repair inputs and build tools",
       "due": "2027-01-03T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the framing, ship identity, off-topic cutaways, diagram cards and caption clearance defects in Liberty Ships cut v02",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-22T05:20Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect repair inputs",
+          "Repair picture and captions",
+          "Render and verify",
+          "Publish repair handoff"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J6629",
