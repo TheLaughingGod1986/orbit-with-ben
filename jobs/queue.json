@@ -341219,9 +341219,14 @@
           "at": "2026-12-22T11:29Z",
           "by": "codex",
           "what": "step 2 of 3 done: Independent Gemini listening queued as J6675. Evidence includes exact six failed checks, hashes, timings, raw receipts, and metadata-tail fault. Corrected status schema to blocked; repository checks rerunning."
+        },
+        {
+          "at": "2026-12-22T11:30Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Evidence committed as HOS 9ec5534b on codex/J3670-vo-evidence; repository checks PASS, all six audio checks FAIL. Independent Gemini review J6675 queued. Push rejected by automatic approval review; using prescribed Claude Code publication handoff. No VO PASS."
         }
       ],
-      "remaining_action": "Commit the evidence and hold narration for independent review and repairs",
+      "remaining_action": "Publish the narration evidence through Claude Code, then resolve the failed checks after Gemini listening",
       "due": "2026-12-23T18:00:00Z",
       "kind": "vo",
       "plain": "Record and vo_check the 6-part long narration for HOS 128 from locked script v03 using Ben Orbit Narrator",
@@ -341230,16 +341235,16 @@
       ],
       "for": "codex",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-22T11:29Z",
+        "at": "2026-12-22T11:30Z",
         "by": "codex",
         "plan": [
           "Verify script and available credit",
           "Record and check six narration parts",
           "Commit evidence and request independent review"
         ],
-        "note": "Independent Gemini listening queued as J6675. Evidence includes exact six failed checks, hashes, timings, raw receipts, "
+        "note": "Evidence committed as HOS 9ec5534b on codex/J3670-vo-evidence; repository checks PASS, all six audio checks FAIL. Indepe"
       }
     },
     {
