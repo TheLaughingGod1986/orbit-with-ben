@@ -611601,9 +611601,14 @@
           "at": "2026-12-22T03:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T03:13Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: One paced HEAD of previously 429-blocked upload.wikimedia.org original Normandy4.jpg at 03:13:20Z returned HTTP 200, 545173 bytes image/jpeg, no Retry-After"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for archive access to recover before finishing the Atlantic Wall photo harvest",
+      "remaining_action": "Record the recovered archive access on J6577 for the Chief to reopen",
       "kind": "review",
       "recheck_of": "J6577",
       "mini_only": true,
@@ -611618,13 +611623,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-22T03:12Z",
+        "at": "2026-12-22T03:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Test one blocked archive source",
+          "Record recheck on J6577",
+          "Report to Chief"
+        ],
+        "note": "One paced HEAD of previously 429-blocked upload.wikimedia.org original Normandy4.jpg at 03:13:20Z returned HTTP 200, 545"
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     }
   ],
   "focus": [
