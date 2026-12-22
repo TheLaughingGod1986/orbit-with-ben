@@ -610173,10 +610173,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-22T02:01Z",
+      "eta": "2026-12-22T04:01Z",
       "created_by": "relay",
       "created_at": "2026-12-22T00:57Z",
       "result": "",
@@ -610225,6 +610225,11 @@
           "at": "2026-12-22T02:01Z",
           "by": "codex",
           "what": "reopened: Chief decision recorded: J6540 transfer condition verified and original job reopened with evidence and bounded follow-up. Reopen this verification solely for Codex to claim and close its completed Chief review; worker progress preserved."
+        },
+        {
+          "at": "2026-12-22T02:01Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Park J6600 for elected acting Chief (codex) to run jobs.py reopen J6540",
@@ -610239,7 +610244,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T02:01Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6601",
