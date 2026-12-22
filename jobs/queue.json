@@ -240022,6 +240022,11 @@
           "at": "2026-12-22T16:07Z",
           "by": "relay",
           "what": "condition verification queued: J6709"
+        },
+        {
+          "at": "2026-12-22T16:10Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T23:30:00Z"
         }
       ],
       "remaining_action": "Awaiting amended publication and independent review of the repaired Ghost Army film",
@@ -240046,9 +240051,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6625-ww2 codex/J6625-ghost-army-cut",
-        "check_at": "2026-12-22T17:07:52+00:00",
-        "recheck_task": "J6709"
+        "condition": "PART MET (J6709, 22 Dec 17:5xZ): Claude Code pushed exact SHA 0d55c5cf35214e24aa11960e11ff1e578b5b48a3 as fast-forward of codex/J6625-ghost-army-cut; ww2 PR 564 head now 0d55c5c (open, not draft). Independent re-QA J6668 done by gemini, review PR 576 open (qualified clearance recommendation). UNMET: PR 564 is CONFLICTING with main (branch 48 behind) and no CI run reported; Chief reviews J6668 + exact head 0d55c5c, rules on the conflict resolution and merge, then reopens/closes J6649. Note: 3 new /Users/ home paths in the diff (J6661 path in a v02 JSON; OWB + venv paths in check_first_cut_v02.py) — ww2 main has 44 files with the same precedent.",
+        "check_at": "2026-12-22T23:30:00Z",
+        "last_recheck": "J6709",
+        "checked_at": "2026-12-22T16:10:06+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
