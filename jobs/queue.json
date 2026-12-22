@@ -615271,9 +615271,14 @@
           "at": "2026-12-22T08:07Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T08:08Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for the missing pilot video and its exact credit settlement",
+      "remaining_action": "Read J6632 evidence and freshly check the asset and credit settlement",
       "kind": "review",
       "recheck_of": "J6632",
       "mini_only": true,
@@ -615290,11 +615295,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-22T08:07Z",
+        "at": "2026-12-22T08:08Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read parent + PR #1234 evidence",
+          "Fresh guarded balance + ledger read",
+          "Record wait on J6632 and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     }
   ],
   "focus": [
