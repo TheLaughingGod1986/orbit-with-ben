@@ -92,7 +92,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6738 | mini | open | – | – | chief · Chief: resolve 019 edit orphan-review |  |
 | J6742 | mini | claimed | codex | 2026-12-22T21:08Z | 012 thumbs · thumb · WW2 012 Liberty Ships: listing package and three thumbnails |  |
 | J6743 | mini | claimed | macbook-2 | 2026-12-22T21:11Z | 024 sources · facts · WW2 024 P-39: check the true story, sources and photographs |  |
-| J6744 | mini | claimed | macbook | 2026-12-22T21:11Z | 025 sources · facts · WW2 025 Hawker Typhoon: check the true story, sources and photographs |  |
 | J6745 | mini | open | – | – | 026 sources · facts · WW2 026 Japanese Zero: check the true story, sources and photographs |  |
 | J6746 | mini | open | – | – | 027 sources · facts · WW2 027 PBY Catalina: check the true story, sources and photographs |  |
 | J6747 | mini | open | – | – | 028 sources · facts · WW2 028 B-17 Ball Turret: check the true story, sources and photographs |  |
@@ -103,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J6744 done: WW2 025 Hawker Typhoon: check the true story, sources and photographs (WW2 025 Hawker Typhoon pre-script source check, story brief, and 59-photo IWM Crown-copyright provenance opened in ww2-channel PR #581 (commit 008e512, parked for Chief; GBP 0 spend, no downloads/script). Verdict: CHANGE (open on Aug 1942 R7692 following Philip Lucas alone rather than May 1940 behind-cockpit P5212 split; use true multi-stage 1943-45 RAE elevator-flutter/vertical-bending arc; keep Normandy to short coda per FORMULA.md Rule 7; close 3 flags before script lock), then GO pending 24 Dec J5436 and 30 Dec J6542 vidIQ score. Fresh title hooks: 'Hawker Typhoon: The Flaw That Tore Off Its Tail' (47 chars) or 'Hawker Typhoon: How Engineers Fixed Its Tail' (44 chars).)
 - J6741 done: Verify condition for J6736 (J6736 reopened and sent to Gemini)
 - J6740 done: Verify condition for J6555 (J6555 reopened)
 - J6739 done: Verify condition for J3670 (J3670 reopened with the repair scope)
@@ -112,4 +112,3 @@ Recently finished:
 - J6731 done: OWB 029 Betelgeuse: one thumbnail about time running out, to match its title (Chief ruling: keep TIME RUNNING OUT as the next thumbnail for Betelgeuse. The armed test (T010) stays; use this one when it finishes. PR #2219 merged)
 - J6730 done: OWB 033 Uranus: switch to thumbnail C before it airs, if no test is set (No Studio change: T033 2-arm Thumbnail-only Test & Compare is armed on oASsmqZfWU4 (Arm 1: 21-YEAR WINTER A, Arm 2: COLDER THAN NEPTUNE B, Slot 3 empty; INITIALIZED/NOT_PUBLIC until 2026-12-27T18:00:00Z). PR #2217 opened with readback report and T033 ledger note.)
 - J6729 done: Orbit and History of Science: grade the next three films without knowing how they will do (done)
-- J6727 done: History of Science: list finished Shorts that never aired, for social only (PR #2215 (macbook/J6727 @ 159400ba96) open for Chief merge. Audited all HOS YouTube videos (0 scheduled Shorts today), Ben UAT records, Buffer ledger, and NAS 10_Shorts (full table in jobs/reviews/J6727/REVIEW.md). Found 4 finished, Ben-OK'd unaired Shorts (0 already-public ideas): (1) sY0PSQFxjp8 (HOS 007 Variolation v05, NAS sha256 c7ae95379e11, long ETynHpIYLeY PUBLIC) proposed in social/hos/SOCIAL_ONLY.json for 2026-12-24T11:30:00Z + sha256 in UPLOADS.json; (2) jkUZpyO71lU (HOS 007 Eradication v06, NAS sha256 33696b704872, long ETynHpIYLeY PUBLIC) proposed for 2026-12-25T11:30:00Z + sha256 in UPLOADS.json (both passed J3128 music_gate; previously unscheduled from YouTube solely under feed rule 36; Chief confirms on merge; duplicate wkyGOKepjeQ unlisted); (3) mpK3D6S7WLk (HOS 010 Short A v01, J3611, sha256 ea29e26487d6) and (4) sMPlMuxK3YU (HOS 010 Short C v01, J3610, sha256 698db62789e1) held out of SOCIAL_ONLY.json because parent long HOS 010 is NOT public yet (J3610/J3611 must not schedule on YouTube). vitest 20/20 + real findMedia/SHA-256 + privacy/NAS tests 38/38 PASS. Zero spend/uploads.)
