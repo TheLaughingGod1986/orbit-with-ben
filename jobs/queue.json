@@ -249899,23 +249899,29 @@
           "at": "2026-12-22T22:00Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T22:01Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Fetched PR #572 commit a547fb7 and read J6577_CHIEF_FIX_2000Z.md, MANIFEST.json, VISUAL_INSPECTION.md, and PR #574 baseline"
         }
       ],
-      "remaining_action": "Fetching ww2 PR #572 commit a547fb7 and reading J6577 fix records",
+      "remaining_action": "Verifying SHA-256 hashes, NARA evidence records, SC 190592 notes, and pool counts",
       "for": "gemini",
       "kind": "review",
       "plain": "Gemini checks the 021 archive fixes; KEEP accepts batch 1",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T22:00Z",
+        "at": "2026-12-22T22:01Z",
         "by": "gemini",
         "plan": [
           "Fetch PR #572 and inspect records",
           "Verify hashes, evidence, and pool counts",
           "Render exact crops and inspect by eye",
           "Write review PR and update job"
-        ]
+        ],
+        "note": "Fetched PR #572 commit a547fb7 and read J6577_CHIEF_FIX_2000Z.md, MANIFEST.json, VISUAL_INSPECTION.md, and PR #574 basel"
       },
       "taskKeys": [
         "WW2:021"
