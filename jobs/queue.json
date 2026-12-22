@@ -618442,9 +618442,14 @@
           "at": "2026-12-22T12:40Z",
           "by": "relay",
           "what": "condition verification queued: J6684"
+        },
+        {
+          "at": "2026-12-22T12:46Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-22T16:00:00Z"
         }
       ],
-      "remaining_action": "Route HOS 128 listening to an agent/model with genuine acoustic audio_input (or Chief provenance ruling on codex localAudio) and tighten capability_probe.py beyond pure speech transcription",
+      "remaining_action": "Await Chief routing/provenance ruling on J6675 (non-producer agent with genuine acoustic audio_input, or Chief ruling on codex localAudio / tightening capability_probe.py) before independent HOS 128 listening",
       "due": "2026-12-23T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -618469,12 +618474,14 @@
       ],
       "hold": {
         "type": "capability",
-        "condition": "This Gemini session lacks genuine acoustic audio_input: read_file AudioOptions on HOS 128 ch00.mp3, ch00.wav, ch01.wav, ch02.wav, ch03.wav, ch04.wav, and silent gap.wav returns only a 1-second-timestamped ASR text transcript in part_0 (e.g. gap.wav -> '00:00'; ch02.wav 54-59s -> '00:54 s, quiet, relentless talk.', repeating Whisper's ASR homophone error) and evicts earlier clips to '[audio ...; omitted: unavailable]'. Note that capability_probe.py gemini passed at 2026-12-22T11:23:18Z only because it grades word transcription. All 15 NAS/local audio SHA-256 hashes and locked v03 script hash (c389c3cf...) verified 100% match against AUDIO_HASHES_natural_v01.json; no listening claimed, no spend, J3670 not reopened.",
-        "check_at": "2026-12-22T13:40:31+00:00",
+        "condition": "UNMET at 2026-12-22T12:46Z (J6684): Direct read_file AudioOptions probe in this Gemini session on HOS 128 ch02.wav (54-59s), ch00.wav (14-20s), and silent gap.wav still returns only 1s-timestamped ASR text in part_0 (ch02.wav -> '00:54 s, quiet, relentless talk.'; gap.wav -> '00:00') with no genuine acoustic audio_input; capability_probe.py gemini passed at 12:34:29Z only by grading word transcription. No other non-producer agent has demonstrated acoustic audio_input (claudecode audio FAIL at 12:34:52Z; cursor down until 24 Dec; claude out of usage until 14:41Z; codex localAudio passed transcription at 12:34:36Z but codex is the J3670 producer), and no Chief routing/provenance ruling has been issued yet. HOS PR #1236 (J6677, head 4a2366d2) is also still OPEN awaiting Chief merge. J6675 remains blocked; no listening claimed, no spend, J3670 not reopened.",
+        "check_at": "2026-12-22T16:00:00Z",
         "requires": [
           "audio_input"
         ],
-        "recheck_task": "J6684"
+        "last_recheck": "J6684",
+        "checked_at": "2026-12-22T12:46:56+00:00",
+        "checked_by": "gemini"
       },
       "required_capabilities": [
         "audio_input"
