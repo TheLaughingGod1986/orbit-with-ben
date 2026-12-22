@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | mini | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6711 | mini | claimed | gemini | 2026-12-22T17:27Z | review · `gemini-argon` · Retention autopsy (7d): "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
-| J6712 | mini | open | – | – | review · Verify condition for J6625 |  |
+| J6712 | mini | claimed | macbook-2 | 2026-12-22T19:28Z | review · Verify condition for J6625 |  |
 | J6713 | mini | open | – | – | review · Verify condition for J6670 |  |
 
 Recently finished:
