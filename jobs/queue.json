@@ -250812,10 +250812,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-22T22:32Z",
-      "eta": "2026-12-23T00:32Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T22:30Z",
       "result": "",
@@ -250844,6 +250844,11 @@
           "at": "2026-12-22T22:43Z",
           "by": "codex",
           "what": "step 4 of 5 done: Plan reordered after Studio froze: readback, records, ledger and follow-ups completed; Studio finishing remains. HOS PR 1249 d1ca2121; OWB PR 2230 updated to 1a0d9a13e9. Local checks PASS; follow-ups J6770-J6776. No live writes or release PASS; J6719 stays held."
+        },
+        {
+          "at": "2026-12-22T22:44Z",
+          "by": "codex",
+          "what": "released: Clean checkpoint: HOS PR1249 d1ca2121 and amended OWB PR2230 1a0d9a13e9 pushed; local checks PASS, follow-ups J6770-J6776. Studio became unresponsive before any writes; next run completes final Studio step (end screen/cards/playlist/captions/checklist). Read jobs/reviews/J6769/READBACK.md in HOS PR1249. No release PASS; J6719 remains held."
         }
       ],
       "remaining_action": "Finish the Darwin end screen, cards, playlist, captions and final Studio checklist when the page responds",
