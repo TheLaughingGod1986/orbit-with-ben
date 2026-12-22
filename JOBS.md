@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6579 | mini | open (after J6577) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
 | J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6597 | mini | blocked | claudecode | – | 013 picture · review · WW2 013 Ghost Army: independent review of the 38 photos, 9 diagrams and 3 thumbnail options |  |
-| J6600 | mini | blocked | macbook-2 | – | review · Verify condition for J6540 |  |
+| J6600 | mini | open | – | – | review · Verify condition for J6540 |  |
 | J6601 | mini | blocked | gemini | – | 137 shots · studio · HOS 137: correct cumulative Flow pricing before commissioning |  |
 | J6603 | mini | blocked | gemini | – | 013 vo · review · WW2 013 Ghost Army: listen to final P09 retake in v03 candidate and lock passed VO master |  |
 | J6606 | mini | blocked | codex | – | 137 shots · assembly · HOS 137: normalize active Flow cost fields and verify legacy-price rejection |  |
