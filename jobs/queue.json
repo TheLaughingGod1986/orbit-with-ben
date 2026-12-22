@@ -249833,9 +249833,14 @@
           "at": "2026-12-22T22:28Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge HOS PR #1246 (head 582a93c445, privacy review clean; checks green). Head = Codex 4e2cc483 + one Claude Code commit that makes the /Users home paths in the v02 check JSONs, EDIT_RECIPE.json and build_v02.py repo-relative (J6677 rule); no other change. Still open on J3670: the independent Gemini listen to the 3 edits was never run (Codex launch refused); no listening claimed. No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-22T22:56Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T02:00:00Z"
         }
       ],
-      "remaining_action": "Privacy review of the v02 diff, then push and PR",
+      "remaining_action": "Await independent listening in J6778, then finish exact-head merge review",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "hos@4e2cc483cc",
@@ -249855,7 +249860,12 @@
       },
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: no merge or VO PASS yet. HOS PR 1246 checks green at 582a93c445; complete independent edited-audio review J6778, then full exact-head diff/merge review. Parent J3670 stays held.",
+        "check_at": "2026-12-23T02:00:00Z"
+      }
     },
     {
       "id": "J6755",
