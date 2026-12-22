@@ -251336,9 +251336,14 @@
           "at": "2026-12-22T23:02Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J6778; read J6754 Chief ruling, J3670, J6753, J6675, and HOS PR #1246 at 582a93c445"
+        },
+        {
+          "at": "2026-12-22T23:03Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified PR #1246 (582a93c445), locked script c389c3cf, 18/18 local + 18/18 NAS audio hashes (0 mismatches), and blind non-speech acoustic probe (falling 1040->520 Hz, no click)"
         }
       ],
-      "remaining_action": "Verify HOS PR 1246 evidence, 18/18 local+NAS hashes, and demonstrated audio_input before listening",
+      "remaining_action": "Independently listen to P1, P5, and P6 short MP3 edit clips one per read",
       "for": "gemini",
       "kind": "review",
       "required_capabilities": [
@@ -251346,9 +251351,9 @@
       ],
       "plain": "Listen to the three repaired narration joins for Edison versus Tesla",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T23:02Z",
+        "at": "2026-12-22T23:03Z",
         "by": "gemini",
         "plan": [
           "Verify PR 1246, hashes and acoustic capability",
@@ -251356,7 +251361,7 @@
           "Write evidence report and verify repo checks",
           "Post report and update queue for J6754"
         ],
-        "note": "Claimed J6778; read J6754 Chief ruling, J3670, J6753, J6675, and HOS PR #1246 at 582a93c445"
+        "note": "Verified PR #1246 (582a93c445), locked script c389c3cf, 18/18 local + 18/18 NAS audio hashes (0 mismatches), and blind n"
       },
       "taskKeys": [
         "HOS:128"
