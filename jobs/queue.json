@@ -613233,9 +613233,14 @@
           "at": "2026-12-22T12:04Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T12:07Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Refused self-review: gemini produced J6619 (HOS PR #1235); parking J6620 for elected Chief routing."
         }
       ],
-      "remaining_action": "Review exact pilot motion, style and credit evidence independently",
+      "remaining_action": "Waiting on elected Chief routing: assign non-producer reviewer with moving_video_input",
       "kind": "qa",
       "required_capabilities": [
         "moving_video_input"
@@ -613252,11 +613257,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-22T12:04Z",
+        "at": "2026-12-22T12:07Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify non-maker eligibility & J6619 evidence",
+          "Review pilot clips & accounting",
+          "Record KEEP/FIX & hand off to Chief"
+        ],
+        "note": "Refused self-review: gemini produced J6619 (HOS PR #1235); parking J6620 for elected Chief routing."
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6621",
