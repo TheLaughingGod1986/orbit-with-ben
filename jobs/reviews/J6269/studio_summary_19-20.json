@@ -1,0 +1,167 @@
+{
+  "note": "Sanitized allowlisted summary of YouTube Studio Advanced-mode tables and Details/tab checks for J6269 (no raw page-text exports, URLs, credentials, or account identity). Studio-reported figures (collected 2026-12-21, re-verified identical 2026-12-22T10:12:30Z-10:15:57Z); paired with API detail.json through 2026-12-20 (taken 2026-12-22T06:40:38Z).",
+  "source": "YouTube Studio Advanced mode + Details/Analytics tabs (read-only)",
+  "channelId": "UCu94mInMFosxu3W0H6jlI6Q",
+  "videoId": "-wX7mzNM4DY",
+  "windows": {
+    "combined_48h": {
+      "period": {
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-20",
+        "timezone": "America/Los_Angeles",
+        "studioLabel": "19 - 20 Dec 2026 Custom"
+      },
+      "trafficSource": {
+        "readAt": "2026-12-21T19:30:49Z",
+        "columns": ["impressions", "ctrPercent", "views", "viewsSharePercent", "watchHours", "watchHoursSharePercent", "avgViewDuration", "avgPercentViewed"],
+        "rows": {
+          "total": [89, 3.4, 17, null, 1.4, null, "10:42", 47.6],
+          "browseFeatures": [31, 3.2, 6, 35.3, 0.3, 22.4, "19:06", 85.0],
+          "youtubeSearch": [46, 2.2, 5, 29.4, 0.0, 1.2, "0:54", 4.0],
+          "suggestedVideos": [11, 9.1, 4, 23.5, 1.0, 71.8, "15:26", 68.7],
+          "external": [null, null, 1, 5.9, 0.0, 0.2, "0:11", 0.8],
+          "endScreens": [null, null, 1, 5.9, 0.1, 4.3, "3:42", 16.5],
+          "directOrUnknown": [null, null, 0, 0.0, 0.0, 0.0, null, null],
+          "otherYouTubeFeatures": [null, null, 0, 0.0, 0.0, 0.0, null, null],
+          "channelPages": [1, 0.0, null, null, null, null, null, null]
+        },
+        "nullMeans": "Studio showed a dash or no value; not zero."
+      },
+      "searchTerms": {
+        "readAt": "2026-12-21T19:30:55Z",
+        "columns": ["impressions", "ctrPercent", "views", "viewsSharePercent", "watchHours", "watchHoursSharePercent", "avgViewDuration", "avgPercentViewed"],
+        "rows": {
+          "total": [46, 2.2, 5, null, 0.0, null, "0:54", 4.0],
+          "derwent": [0, null, 3, 60.0, 0.0, 91.1, "0:54", 4.0],
+          "tr 1000": [0, null, 1, 20.0, 0.0, 8.9, null, null]
+        },
+        "note": "1 of 5 search views is not itemized; no terms inferred."
+      },
+      "byDateCore": {
+        "readAt": "2026-12-21T19:31:27Z",
+        "columns": ["views", "viewsSharePercent", "impressions", "ctrPercent", "watchHours", "watchHoursSharePercent", "avgViewDuration", "avgPercentViewed"],
+        "rows": {
+          "total": [17, null, 89, 3.4, 1.4, null, "10:42", 47.6],
+          "2026-12-19": [5, 29.4, 35, 2.9, 1.0, 71.0, "15:14", 67.8],
+          "2026-12-20": [12, 70.6, 54, 3.7, 0.4, 29.0, "6:10", 27.5]
+        }
+      },
+      "byDateAudience": {
+        "readAt": "2026-12-22T10:15:20Z",
+        "initialReadAt": "2026-12-21T19:33:13Z",
+        "columns": ["uniqueViewers", "newViewers", "returningViewers"],
+        "rows": {
+          "total": [7, null, 3],
+          "2026-12-19": [3, null, 3],
+          "2026-12-20": [4, null, null]
+        },
+        "note": "Re-verified 2026-12-22T10:15:20Z: 2026-12-20 row now reports 4 unique viewers (7 total) with dashes for New and Returning viewers; Audience Watch behaviour still says Not enough data. Stored null in studio_read JSON rather than treating partial 1-day returning count as settled."
+      }
+    },
+    "day1_2026_12_19_pt_straddling_swap": {
+      "period": {
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "timezone": "America/Los_Angeles",
+        "studioLabel": "19 Dec 2026 Custom"
+      },
+      "packagingNote": "Video went public 2026-12-19T17:00:13Z (09:00:13 PT) with single launch thumbnail A (IT BOUNCED); J6456 swapped thumbnail to single E1 (60 FEET HIGH) at 2026-12-19T22:57:54Z (14:57:54 PT). This day straddles the swap.",
+      "trafficSource": {
+        "readAt": "2026-12-21T19:31:01Z",
+        "columns": ["impressions", "ctrPercent", "views", "viewsSharePercent", "watchHours", "watchHoursSharePercent", "avgViewDuration", "avgPercentViewed"],
+        "rows": {
+          "total": [35, 2.9, 5, null, 1.0, null, "15:14", 67.8],
+          "browseFeatures": [12, 8.3, 2, 40.0, 0.3, 31.5, "19:06", 85.0],
+          "suggestedVideos": [4, 0.0, 2, 40.0, 0.6, 62.5, "19:04", 84.8],
+          "endScreens": [null, null, 1, 20.0, 0.1, 6.1, "3:42", 16.5],
+          "directOrUnknown": [null, null, 0, 0.0, 0.0, 0.0, null, null],
+          "youtubeSearch": [19, 0.0, null, null, null, null, null, null]
+        }
+      },
+      "searchTerms": {
+        "readAt": "2026-12-21T19:31:08Z",
+        "rows": {
+          "total": [19, 0.0, null, null, null, null, null, null]
+        },
+        "note": "0 search views and 0 itemized terms on 19 Dec PT."
+      }
+    },
+    "day2_2026_12_20_pt_first_complete_e1_day": {
+      "period": {
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "timezone": "America/Los_Angeles",
+        "studioLabel": "20 Dec 2026 Custom"
+      },
+      "packagingNote": "First complete Pacific calendar day on single E1 thumbnail (60 FEET HIGH, IWM FLM 2340); person-led J6282 title unchanged.",
+      "trafficSource": {
+        "readAt": "2026-12-21T19:31:14Z",
+        "columns": ["impressions", "ctrPercent", "views", "viewsSharePercent", "watchHours", "watchHoursSharePercent", "avgViewDuration", "avgPercentViewed"],
+        "rows": {
+          "total": [54, 3.7, 12, null, 0.4, null, "6:10", 27.5],
+          "youtubeSearch": [27, 3.7, 5, 41.7, 0.0, 4.1, "0:54", 4.0],
+          "browseFeatures": [19, 0.0, 4, 33.3, 0.0, 0.4, null, null],
+          "suggestedVideos": [7, 14.3, 2, 16.7, 0.4, 94.8, "11:48", 52.5],
+          "external": [null, null, 1, 8.3, 0.0, 0.7, "0:11", 0.8],
+          "otherYouTubeFeatures": [null, null, 0, 0.0, 0.0, 0.0, null, null],
+          "channelPages": [1, 0.0, null, null, null, null, null, null]
+        }
+      },
+      "searchTerms": {
+        "readAt": "2026-12-21T19:31:21Z",
+        "rows": {
+          "total": [27, 3.7, 5, null, 0.0, null, "0:54", 4.0],
+          "derwent": [0, null, 3, 60.0, 0.0, 91.1, "0:54", 4.0],
+          "tr 1000": [0, null, 1, 20.0, 0.0, 8.9, null, null]
+        },
+        "note": "All 5 YouTube search views in the 48h window occurred on 20 Dec PT; 1 of 5 not itemized."
+      }
+    }
+  },
+  "sincePublishedContext": {
+    "readAt": "2026-12-21T19:27:12Z",
+    "note": "Context only — NOT substituted for the strict dated 19-20 Dec PT import.",
+    "overviewViews": 17,
+    "engagedViews": 8,
+    "watchHours": 1.4,
+    "subscribers": 0,
+    "impressionsHeadline": 92,
+    "ctrHeadlinePercent": 3.3,
+    "funnelImpressions": 89,
+    "funnelCtrPercent": 3.4,
+    "funnelEngagedViewsFromImpressions": 3,
+    "funnelAvd": "7:03",
+    "funnelWatchHours": 0.4,
+    "avd": "10:42",
+    "avgPercentViewed": 47,
+    "retentionStatus": "Audience retention isn't ready yet. Processing can take up to two days. (Overview: Not enough data)",
+    "uniqueViewers": 3,
+    "watchBehaviourStatus": "Not enough data",
+    "deviceWatchTimeSharePercent": {
+      "tv": 78.9,
+      "computer": 19.4,
+      "mobilePhone": 1.7
+    },
+    "externalAppShareSincePublish": {
+      "com.facebook.aura": 100.0
+    },
+    "contentSuggestingThisVideoSincePublish": [
+      {"title": "Kerch Bridge Hit Again — Satellite Images Reveal the Damage", "sharePercent": 25.0},
+      {"title": "Higgins Boat: How 23,000 Plywood Hulls Made D-Day", "sharePercent": 25.0},
+      {"title": "Карл Дёниц — кто правил Германией после смерти Гитлера?", "sharePercent": 25.0},
+      {"title": "What happened To Mid-Engined Aircraft?", "sharePercent": 25.0}
+    ]
+  },
+  "livePackagingVerification": {
+    "readAt": "2026-12-21T19:32:16Z",
+    "title": "The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles",
+    "visibility": "Public",
+    "thumbnailVersion": "v=6b270bf1",
+    "maxresHttpStatus": 200,
+    "maxresBytes": 184945,
+    "maxresEtag": "\"1797721073\"",
+    "maxresSha256": "f62eb3e8d246e69c6c64c11fc99a6280fa1db686c70d1ff7490cba054ddcc87d",
+    "matchesJ6456PickedE1ByteForByte": true,
+    "testAndCompareRunning": false
+  }
+}
