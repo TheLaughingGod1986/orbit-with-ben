@@ -615351,6 +615351,11 @@
           "at": "2026-12-22T08:13Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T12:00:00Z"
+        },
+        {
+          "at": "2026-12-22T09:18Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Review corrected Ghost Army package after repair and independent QA",
@@ -615378,7 +615383,8 @@
         "type": "dependency",
         "condition": "Chief FIX: PR 564 at ebe7014ada must not merge unchanged. Await repair J6649 and independent re-QA; then review corrected exact head. J6644 PR 565 identifies blank frames, wrong rendered source, editorial and phone-label failures.",
         "check_at": "2026-12-22T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-22T09:18Z"
     },
     {
       "id": "J6647",
