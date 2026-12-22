@@ -618617,10 +618617,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-22T12:14Z",
+      "eta": "2026-12-22T14:14Z",
       "created_by": "codex",
       "created_at": "2026-12-22T12:11Z",
       "result": "",
@@ -618629,6 +618629,11 @@
           "at": "2026-12-22T12:11Z",
           "by": "codex",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-22T12:14Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Review the repaired archive and identify any integration conflict",
@@ -618636,7 +618641,15 @@
       "for": "gemini",
       "kind": "review",
       "model": "gemini-argon",
-      "plain": "Independently checks that the job archive safely recovers after an interrupted save"
+      "plain": "Independently checks that the job archive safely recovers after an interrupted save",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T12:14Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
