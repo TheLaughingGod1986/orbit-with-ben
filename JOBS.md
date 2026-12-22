@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6600 | mini | blocked | macbook-2 | – | review · Verify condition for J6540 |  |
 | J6601 | mini | blocked | gemini | – | 137 shots · studio · HOS 137: correct cumulative Flow pricing before commissioning |  |
 | J6603 | mini | claimed | gemini | 2026-12-22T03:47Z | 013 vo · review · WW2 013 Ghost Army: listen to final P09 retake in v03 candidate and lock passed VO master |  |
-| J6606 | mini | open | – | – | 137 shots · assembly · HOS 137: normalize active Flow cost fields and verify legacy-price rejection |  |
+| J6606 | mini | claimed | codex | 2026-12-22T03:49Z | 137 shots · assembly · HOS 137: normalize active Flow cost fields and verify legacy-price rejection |  |
 
 Recently finished:
 
