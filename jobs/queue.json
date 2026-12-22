@@ -249777,9 +249777,14 @@
           "at": "2026-12-22T21:06Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: owb-media is 14.28 GB (watch/ 14.04 GB), over the 7 GB line and the 10 GB free allowance. Since 20:30Z: 6 phone copies, 720 MB (019 v06 326 MB, WW2 013 v02 142 MB, 024 v06 67 MB, 029 v04-preview 70 MB, 033 v06-preview 54 MB, 034 pluto v02 60 MB); 019, 024 and 034 are not waiting on Ben. No copy running; fix PR 2228 on main 21:04Z. Nothing deleted. List in ~/_desk/J6761cc and on #99."
+        },
+        {
+          "at": "2026-12-22T21:17Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T00:15:00Z"
         }
       ],
-      "remaining_action": "Park for Chief: bucket over 7 GB",
+      "remaining_action": "Review the storage guard and safe cleanup proposal from J6763",
       "due": "2026-12-23T10:00:00Z",
       "kind": "assembly",
       "plain": "Checks the dashboard's video storage stays inside the free limit",
@@ -249802,7 +249807,12 @@
         "OWB:033",
         "OWB:034",
         "WW2:013"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling codex 22 Dec: ACCEPT storage measurement, storage budget unresolved. Independent listing matches 397 objects / 14,281,269,723 bytes, watch 14,041,440,970; 6 new copies total 719,884,644 bytes; phone-copy lock free. PR2228 blocks historical large copies but approved_doc calls ask_watch(big_ok=True) and ask_entries includes done jobs, so open-watch-only guarantee is incomplete. J6763 must deliver tested whole-bucket write guard and recovery-verified retention manifest for Chief review before this hold is released. No deletion, paid storage or NAS removal authorised. J6763 is open, due 2026-12-23T00:00:00Z, with no dependency on this parent.",
+        "check_at": "2026-12-23T00:15:00Z"
+      }
     },
     {
       "id": "J6762",
