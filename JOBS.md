@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6601 | mini | blocked | gemini | – | 137 shots · studio · HOS 137: correct cumulative Flow pricing before commissioning |  |
 | J6603 | mini | blocked | gemini | – | 013 vo · review · WW2 013 Ghost Army: listen to final P09 retake in v03 candidate and lock passed VO master |  |
 | J6611 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021: correct IWM batch source substitutions and crop evidence | J6578 |
-| J6616 | mini | claimed | codex | 2026-12-22T06:27Z | 137 picture · chief · HOS 137: decide bounded pilot scope after accepted pricing integration |  |
+| J6616 | mini | blocked | codex | – | 137 picture · chief · HOS 137: decide bounded pilot scope after accepted pricing integration |  |
 | J6617 | mini | blocked | claudecode | – | for claudecode · review · Publish completed J6539 Chief routing ruling after privacy review |  |
 | J6619 | mini | open (after J6616) | – | – | 137 picture · video · HOS 137: run the bounded five-row Lite diagnostic pilot |  |
 | J6620 | mini | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
