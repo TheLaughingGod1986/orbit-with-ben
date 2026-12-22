@@ -246118,13 +246118,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T18:01Z",
-      "eta": "2026-12-22T20:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T18:00Z",
-      "result": "",
+      "result": "Condition NOT MET for J6553: ww2 PR #529 merged 21 Dec 19:44Z (part 1 met), but J5227 is still blocked - its 7-day read is in OWB PR #2211 (open, unmerged, J6716 parked for Chief) and main studio_read.json has only the 48h window for YR4Hbvg5-iw. J6553 kept waiting (wait --recheck J6724, check-at 2026-12-23T00:05Z).",
       "history": [
         {
           "at": "2026-12-22T18:00Z",
@@ -246140,6 +246140,11 @@
           "at": "2026-12-22T18:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T18:02Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT MET for J6553: ww2 PR #529 merged 21 Dec 19:44Z (part 1 met), but J5227 is still blocked - its 7-day read is in OWB PR #2211 (open, unmerged, J6716 parked for Chief) and main studio_read.json has only the 48h window for YR4Hbvg5-iw. J6553 kept waiting (wait --recheck J6724, check-at 2026-12-23T00:05Z)."
         }
       ],
       "remaining_action": "Verify readiness: After WW2 PR #529 is reviewed/PASSed/merged by Chief and J5227 (7-day read for 15-21 Dec Pacific) is done, reload Stuka (YR4Hbvg5-iw) in FOH Studio (Lesson 8), ar",

@@ -100,11 +100,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6719 | mini | blocked | codex | – | studio · Package and upload HOS 013 long v02 (Evolution: The Letter That Forced Darwin to Publish) Private, 2026-12-31T18:00Z |  |
 | J6722 | mini | open | – | – | 013 upload · review · Packaging panel (cursor): HOS Darwin upload package |  |
 | J6723 | mini | open (after J6722) | – | – | 013 upload · review · Packaging panel decision: HOS Darwin upload package |  |
-| J6724 | mini | claimed | claudecode | 2026-12-22T20:01Z | review · Verify condition for J6553 |  |
 | J6725 | mini | open | – | – | review · Verify condition for J6690 |  |
 
 Recently finished:
 
+- J6724 done: Verify condition for J6553 (Condition NOT MET for J6553: ww2 PR #529 merged 21 Dec 19:44Z (part 1 met), but J5227 is still blocked - its 7-day read is in OWB PR #2211 (open, unmerged, J6716 parked for Chief) and main studio_read.json has only the 48h window for YR4Hbvg5-iw. J6553 kept waiting (wait --recheck J6724, check-at 2026-12-23T00:05Z).)
 - J6721 done: Packaging panel (gemini): HOS Darwin upload package (done)
 - J6720 done: Packaging panel (codex): HOS Darwin upload package (Independent critique on HOS main 8a045cdb; all checks pass. Single CTR hypothesis: future 20 YEARS HIDDEN thumbnail-copy test; approved A/C unchanged. Current-scope fix: shorter description opener preserving the letter mystery.)
 - J6714 done: FOH: grade the story of 15 scripts without seeing their views (done)
@@ -114,4 +114,3 @@ Recently finished:
 - J6710 done: Verify condition for J3678 (Condition NOT met (16:31Z): J6690 still blocked by codex with no ruling and no delegated_from; Claude reported down until 19:41 UTC. J3678 kept blocked; hold updated with last_recheck J6710, next check 17:00Z.)
 - J6709 done: Verify condition for J6649 (J6649 publish PART MET: pushed 0d55c5c fast-forward to codex/J6625-ghost-army-cut, ww2 PR 564 updated (CONFLICTING with main, no CI). J6668 re-QA done (PR 576). wait --recheck recorded; Chief to review + merge/resolve.)
 - J6708 done: Verify condition for J6675 (Chief ruling recorded: J6675 capability condition satisfied; reopened and pinned to independent Gemini MP3 listening. Evidence: independent J6688 non-speech probes (HOS PR1239 a7bb08de), J6708 fresh probe, verified PR1236 merge 1e1621e4, all 15 local and 15 NAS audio hashes plus locked script reverified. J3670 remains dependency-held on J6675 findings then repairs and required checks; next check 2026-12-22T18:15:00Z. All six raw checks FAIL; no VO PASS, spend, live action or self-approval. Ruling: HOS desk 7958225617; OWB thread 7958240327.)
-- J6707 done: Verify condition for J6540 (J6540 Commons 429 hold MET at 15:55Z from the Mini: 5 sequential manifest originals returned 206 at 12 s pacing, and a full 12.46 MB GET of 80-G-313714 returned 200. No 429. Recheck recorded on J6540 (last_recheck J6707). Reopen left for the Chief. The macbook IP may still be throttled: harvest from the Mini or keep 12-15 s pacing.)
