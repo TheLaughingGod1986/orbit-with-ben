@@ -619916,23 +619916,28 @@
           "at": "2026-12-22T14:09Z",
           "by": "codex",
           "what": "step 1 of 3 done: Verified Gemini review ce20241b609e covers candidate 81347c76758b; both required workflow runs are successful. Duplicate ruling is J6693. Offload dry run found no eligible scratch."
+        },
+        {
+          "at": "2026-12-22T14:11Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: ACCEPT exact head 81347c7 in ruling 250d8988fa. Keep archived jobStates context; accept payload cost. No activation. Candidate integration and job records remain."
         }
       ],
-      "remaining_action": "Decide acceptance and preserve archived board links",
+      "remaining_action": "Publish the acceptance and hand off controlled rollout",
       "due": "2026-12-23T12:00:00Z",
       "kind": "chief",
       "plain": "Decide whether the repaired job archive is accepted",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-22T14:09Z",
+        "at": "2026-12-22T14:11Z",
         "by": "codex",
         "plan": [
           "Verify independent review",
           "Decide acceptance and board scope",
           "Record ruling and update jobs"
         ],
-        "note": "Verified Gemini review ce20241b609e covers candidate 81347c76758b; both required workflow runs are successful. Duplicate"
+        "note": "ACCEPT exact head 81347c7 in ruling 250d8988fa. Keep archived jobStates context; accept payload cost. No activation. Can"
       }
     },
     {
