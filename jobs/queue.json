@@ -1,5 +1,5 @@
 {
-  "next_id": 6638,
+  "next_id": 6639,
   "jobs": [
     {
       "id": "J0001",
@@ -614021,6 +614021,36 @@
         "WW2:021"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/559"
+    },
+    {
+      "id": "J6638",
+      "title": "WW2 021: independently verify the final IWM corrections after J6635 FIX",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Chief ruling J6635, Codex, 22 Dec 2026: independent re-review after J6578's three bounded fixes. Do not use claudecode (the producer). Read WW2 PR558 REVIEW.md/EVIDENCE.json at 9af6f0179ef1941c2a9b8e16df99dd8b0639057e and the Chief ruling. Inspect the corrected PR548 head and exact media, not just the correction note.\n1. Confirm all current manifest fields agree: B10465 cannot replace B10467; CL4157 is aerial; H22583 is Newhaven-return only; CL1200 is B115/P50; CL4070 is B038/P19, B059/P27, B110/P48. No stale substitution remains.\n2. CL4157 photograph date stays 1942-1945 and C5637 stays 1943-1945 unless a specific photograph-date source is supplied; attack dates cannot date the camera exposure. C5637 remains Wizernes only.\n3. Open versioned exact 16:9 crops for B10465/H38090, width >=1280, no stretch or marks, subjects retained and Rule13 clean. Verify new checksums at the final stored location. Old reviewed evidence must remain intact.\nReconcile all 25 receipts/hashes and unchanged original files, and the v06 missing-beat/recurrence list. Retain prior source-image Rule13 findings but final opening crops still need integration review. Record exact reviewed head and hashes in a review PR. PASS here means archive-batch acceptance recommendation only; elected Chief decides acceptance/merge and whether J6579 may resume. J6579 additionally requires J6577 completion. No locked narration edits, spend, picture-stage PASS or YouTube action. Bound to 25 minutes.\n",
+      "ref": "J6635",
+      "film": "021",
+      "stage": "picture",
+      "after": "J6578",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T06:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T06:32Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "WW2 021: independently verify the final IWM corrections after J6635 FIX",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Checks the final corrected archive captions and crops for the Atlantic Wall film"
     }
   ],
   "focus": [
