@@ -246957,13 +246957,13 @@
       "stage": "upload",
       "after": "J6723",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-22T18:54Z",
-      "eta": "2026-12-22T20:54Z",
+      "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-22T18:12Z",
-      "result": "",
+      "result": "parked for Chief: precondition not met. OWB PR #2214 (J6723 HOS 013 DECISION.md, head 4f56705871, by macbook-2) is still OPEN at 2026-12-22T18:58Z with no reviews, no comments and no CI run (data-only), and no review job for it is in the queue. Needs an independent non-maker Chief PASS and merge of #2214, then reopen J6732. No HOS 013 file touched, no upload, no Studio change, GBP 0.",
       "history": [
         {
           "at": "2026-12-22T18:12Z",
@@ -246984,6 +246984,11 @@
           "at": "2026-12-22T18:55Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Checked 18:58Z: gh pr view 2214 = OPEN, no reviews, no comments, no CI checks; head 4f56705871. No HOS 013 edit made."
+        },
+        {
+          "at": "2026-12-22T18:55Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: precondition not met. OWB PR #2214 (J6723 HOS 013 DECISION.md, head 4f56705871, by macbook-2) is still OPEN at 2026-12-22T18:58Z with no reviews, no comments and no CI run (data-only), and no review job for it is in the queue. Needs an independent non-maker Chief PASS and merge of #2214, then reopen J6732. No HOS 013 file touched, no upload, no Studio change, GBP 0."
         }
       ],
       "remaining_action": "Precondition failed: PR #2214 (J6723 DECISION.md) is open and unmerged",
