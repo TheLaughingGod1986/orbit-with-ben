@@ -250343,9 +250343,14 @@
           "at": "2026-12-22T22:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T22:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J6046's commit, then park the PR for merge",
+      "remaining_action": "Read the whole J6046 diff for private material",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "hos@654d78fa20",
@@ -250355,9 +250360,15 @@
         "of": 3,
         "at": "2026-12-22T22:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Privacy review of diff",
+          "Push branch and open PR",
+          "Park merge for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6763",
