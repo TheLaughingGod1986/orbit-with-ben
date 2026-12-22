@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6755 | mini | claimed | claudecode | 2026-12-22T20:50Z | 013 edit · assembly · Watch page: put the Ghost Army film in the board's player for Ben |  |
 | J6756 | any | claimed | codex | 2026-12-22T22:37Z | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
 | J6757 | mini | blocked | codex | – | assembly · Studio board: deploy the watch page note (PR 2225) |  |
-| J6758 | mini | claimed | macbook | 2026-12-22T22:38Z | review · Verify condition for J6695 |  |
+| J6758 | mini | open | – | – | review · Verify condition for J6695 |  |
 | J6759 | mini | open | – | – | for claudecode · assembly · Publish J6751 via Claude Code after privacy review (bfa9f90ba0) |  |
 
 Recently finished:
