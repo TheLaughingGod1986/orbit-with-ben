@@ -222,13 +222,14 @@ class Stuck(unittest.TestCase):
         jobs.do_next(d, "cursor", {"mini"}, T0)
         saved = []
         with tempfile.TemporaryDirectory() as tmp:
-            old = (jobs.load, jobs.save, jobs.JOBS_MD, jobs.publish_board, jobs.heartbeat)
+            old = (jobs.load, jobs.save, jobs.QUEUE, jobs.JOBS_MD, jobs.publish_board, jobs.heartbeat)
             jobs.load, jobs.save = (lambda *a: d), (lambda data, *a: saved.append(data))
+            jobs.QUEUE = pathlib.Path(tmp) / "queue.json"   # the real archive must not decide a test job's fate
             jobs.JOBS_MD, jobs.publish_board, jobs.heartbeat = pathlib.Path(tmp) / "JOBS.md", (lambda: None), (lambda a: None)
             try:
                 rc = jobs.main(["stuck", "J0001", "--agent", "relay", "--runs", "3"])
             finally:
-                jobs.load, jobs.save, jobs.JOBS_MD, jobs.publish_board, jobs.heartbeat = old
+                jobs.load, jobs.save, jobs.QUEUE, jobs.JOBS_MD, jobs.publish_board, jobs.heartbeat = old
         self.assertEqual(rc, 0)
         self.assertEqual(saved[0]["jobs"][0]["status"], "blocked")
         self.assertIn("parked for Chief: 3 runs in a row", saved[0]["jobs"][0]["result"])
@@ -410,13 +411,14 @@ class Progress(unittest.TestCase):
         jobs.do_next(d, "cursor", {"mini"}, T0)
         saved = []
         with tempfile.TemporaryDirectory() as tmp:
-            old = (jobs.load, jobs.save, jobs.JOBS_MD, jobs.publish_board, jobs.heartbeat)
+            old = (jobs.load, jobs.save, jobs.QUEUE, jobs.JOBS_MD, jobs.publish_board, jobs.heartbeat)
             jobs.load, jobs.save = (lambda *a: d), (lambda data, *a: saved.append(data))
+            jobs.QUEUE = pathlib.Path(tmp) / "queue.json"   # the real archive must not decide a test job's fate
             jobs.JOBS_MD, jobs.publish_board, jobs.heartbeat = pathlib.Path(tmp) / "JOBS.md", (lambda: None), (lambda a: None)
             try:
                 rc = jobs.main(["progress", "J0001", "--agent", "cursor", "--step", "2", "--of", "5"])
             finally:
-                jobs.load, jobs.save, jobs.JOBS_MD, jobs.publish_board, jobs.heartbeat = old
+                jobs.load, jobs.save, jobs.QUEUE, jobs.JOBS_MD, jobs.publish_board, jobs.heartbeat = old
         self.assertEqual(rc, 0)
         self.assertEqual(saved[0]["jobs"][0]["progress"]["step"], 2)
 
