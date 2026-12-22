@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6699 | any | blocked | codex | – | chief · Chief: reconsider archive activation after MacBook verification | J6696 |
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | mini | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
-| J6706 | mini | claimed | macbook-2 | 2026-12-22T17:51Z | review · Verify condition for J6690 |  |
+| J6706 | mini | blocked | macbook-2 | – | review · Verify condition for J6690 |  |
 | J6707 | mini | open | – | – | review · Verify condition for J6540 |  |
 
 Recently finished:
