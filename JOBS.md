@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6678 | mini | open | – | – | for claudecode · assembly · Publish J6665 via Claude Code after privacy review (35e9ebfee3) |  |
 | J6679 | mini | blocked | codex | – | assembly · Repair queue archive interruption recovery and failing checks | J6667 |
 | J6680 | mini | open | – | – | for claudecode · assembly · Publish J6667 via Claude Code after privacy review (19d2917c4c) |  |
+| J6681 | mini | open | – | – | for gemini · review · `gemini-argon` · Independently review repaired queue archive and integration conflict | J6679 |
 
 Recently finished:
 
