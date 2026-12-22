@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6670 | any | blocked | codex | – | 021 picture · review · WW2 021 Atlantic Wall: independent picture review of J6577 batch-1 archive stills | J6577 |
 | J6675 | mini | blocked | gemini | – | HOS:128 vo · for gemini · review · HOS 128 long narration: independent Gemini listening and repair scope | J3670 |
 | J6679 | mini | blocked | codex | – | assembly · Repair queue archive interruption recovery and failing checks | J6667 |
-| J6687 | mini | claimed | claudecode | 2026-12-22T15:18Z | assembly · Repair queue archive F1-F5 after J6682 FIX | J6682 |
+| J6687 | mini | open | – | – | assembly · Repair queue archive F1-F5 after J6682 FIX | J6682 |
 | J6688 | mini | open | – | – | HOS:136 vo · for claudecode · review · HOS 136: validate acoustic review evidence and specify exact narration repairs | J3678; J6686; HOS PR #1237 and #1238 |
 
 Recently finished:

@@ -619509,10 +619509,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-22T13:18Z",
-      "eta": "2026-12-22T15:18Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T13:12Z",
       "result": "",
@@ -619531,6 +619531,11 @@
           "at": "2026-12-22T13:18Z",
           "by": "claudecode",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-22T13:35Z",
+          "by": "claudecode",
+          "what": "released: Step 5 of 6 done: repair head 81347c76758bd28d4a6d43f9ca577ef86c3236e0 pushed to codex/J6667-queue-archive (PR 2191). F1/F2/F4: proven interrupted-archive edits restored to HEAD before writes (never committed by other writers); F5 empty/row-less archives refused; F3 field-order-dispatch.ts reads jobs/archive; F6.1 chief_relay read_json; F6.2/F6.3 assessed in jobs/reviews/J6687/HANDOFF.md. New regressions fail on 0e4fd46 and pass on repair; local suites 35+192 tests pass (one test_git_identity error = race from running two suites concurrently on shared ~/_desk/state/chief; passes alone on old head). Remaining: confirm green required CI on 81347c7, then queue fresh independent non-producer review (exclude claudecode) and elected-Chief ruling. Holds J6679/J6667 unchanged, no compaction/activation, GBP 0."
         }
       ],
       "remaining_action": "Reading J6681 review and candidate code",
