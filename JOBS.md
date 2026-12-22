@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6736 | mini | blocked | codex | – | 033 edit · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 | J6737 | any | open | – | – | 019 edit · for gemini · review · WW2 019 P-38 v02: independent film score and join review |  |
 | J6738 | mini | open | – | – | chief · Chief: resolve 019 edit orphan-review |  |
-| J6739 | mini | claimed | claudecode | 2026-12-22T20:47Z | review · Verify condition for J3670 |  |
+| J6739 | mini | blocked | claudecode | – | review · Verify condition for J3670 |  |
 
 Recently finished:
 

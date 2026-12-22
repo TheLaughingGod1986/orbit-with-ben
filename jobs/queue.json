@@ -247322,13 +247322,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-22T18:47Z",
-      "eta": "2026-12-22T20:47Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T18:47Z",
-      "result": "",
+      "result": "parked for Chief: J3670 condition MET. J6675 done by gemini (FIX, exact v02 repair scope: P1 cut 16.550-17.550s, P5 cut 75.100-76.300s, P6 hard-cut 106.250s + 30-50ms fade, P2-P4 untouched). HOS PR #1240 b70d959a OPEN, all checks pass, unmerged; HOS desk #7958577299. Recheck recorded on J3670 (last_recheck J6739). Chief run: merge HOS PR1240, then python3 scripts/jobs.py reopen J3670 --agent claude --reason 'J6675 FIX scope supplied (HOS PR1240); do v02 repairs + vo_check_py312 on all six parts; no new TTS, no VO PASS' --git",
       "history": [
         {
           "at": "2026-12-22T18:47Z",
@@ -247349,6 +247349,11 @@
           "at": "2026-12-22T18:48Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: wait --recheck J6739 recorded on J3670 (condition MET, Chief to reopen)"
+        },
+        {
+          "at": "2026-12-22T18:48Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J3670 condition MET. J6675 done by gemini (FIX, exact v02 repair scope: P1 cut 16.550-17.550s, P5 cut 75.100-76.300s, P6 hard-cut 106.250s + 30-50ms fade, P2-P4 untouched). HOS PR #1240 b70d959a OPEN, all checks pass, unmerged; HOS desk #7958577299. Recheck recorded on J3670 (last_recheck J6739). Chief run: merge HOS PR1240, then python3 scripts/jobs.py reopen J3670 --agent claude --reason 'J6675 FIX scope supplied (HOS PR1240); do v02 repairs + vo_check_py312 on all six parts; no new TTS, no VO PASS' --git"
         }
       ],
       "remaining_action": "Chief: merge HOS PR 1240 and reopen J3670",
