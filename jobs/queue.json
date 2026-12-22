@@ -605527,13 +605527,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 150,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-22T09:49Z",
-      "eta": "2026-12-22T12:19Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
-      "result": "",
+      "result": "External source wait: first sequential Commons original still HTTP 429 Retry-After 10 at 09:51 UTC; zero photos, no thumbnails. Checkpoint on macbook/J6540; twelve draft diagrams inherited from PR 549. Retry after source availability is confirmed.",
       "history": [
         {
           "at": "2026-12-20T23:39Z",
@@ -605644,6 +605644,11 @@
           "at": "2026-12-22T09:50Z",
           "by": "macbook",
           "what": "step 1 of 3 done"
+        },
+        {
+          "at": "2026-12-22T09:51Z",
+          "by": "macbook",
+          "what": "blocked: External source wait: first sequential Commons original still HTTP 429 Retry-After 10 at 09:51 UTC; zero photos, no thumbnails. Checkpoint on macbook/J6540; twelve draft diagrams inherited from PR 549. Retry after source availability is confirmed."
         }
       ],
       "remaining_action": "Inspect existing Yamato pool and draft diagrams",
@@ -605663,6 +605668,11 @@
           "Complete verified picture pool",
           "Publish review handoff"
         ]
+      },
+      "hold": {
+        "type": "input",
+        "condition": "External source wait: first sequential Commons original still HTTP 429 Retry-After 10 at 09:51 UTC; zero photos, no thumbnails. Checkpoint on macbook/J6540; twelve draft diagrams inherited from PR 549. Retry after source availability is confirmed.",
+        "check_at": "2026-12-22T15:51:50+00:00"
       }
     },
     {
