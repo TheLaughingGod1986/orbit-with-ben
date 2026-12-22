@@ -613205,16 +613205,21 @@
           "at": "2026-12-22T07:14Z",
           "by": "codex",
           "what": "step 3 of 6 done: Completed source-bound allocation v05 with zero picture gaps, 84.89 percent archive, no adjacent diagrams, first 60 seconds archive and last 20 seconds archive. Nine original drawing candidates copied/hash-verified on NAS. Detached tmux J6625-first-cut-v01 waits for prior cache writer, then renders missing shots, mixes the approved library tracks, adds captions and verifies/copies candidate master and stems to NAS. Not a QA PASS."
+        },
+        {
+          "at": "2026-12-22T07:17Z",
+          "by": "codex",
+          "what": "step 3 of 6 done: Checkpoint 66dfa6e committed on existing J6625 branch. Exact-head privacy/usable-record scanner passed all 51 branch files; two PR-check unit tests passed. Original assigned cache finished exit 0; the full render acquired its lock and advanced to candidate shot 14 of 120. House checks wait behind full render. No full master or QA PASS claimed."
         }
       ],
-      "remaining_action": "Render and mix the full Ghost Army candidate, then run house checks and independent QA",
+      "remaining_action": "Finish the detached candidate render, inspect house findings, then arrange independent QA",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first full cut of the Ghost Army film",
       "progress": {
         "step": 3,
         "of": 6,
-        "at": "2026-12-22T07:14Z",
+        "at": "2026-12-22T07:17Z",
         "by": "codex",
         "plan": [
           "Verify narration and pictures",
@@ -613224,7 +613229,7 @@
           "Run checks and copy master to NAS",
           "Publish package and queue independent QA"
         ],
-        "note": "Completed source-bound allocation v05 with zero picture gaps, 84.89 percent archive, no adjacent diagrams, first 60 seco"
+        "note": "Checkpoint 66dfa6e committed on existing J6625 branch. Exact-head privacy/usable-record scanner passed all 51 branch fil"
       },
       "taskKeys": [
         "WW2:013"
