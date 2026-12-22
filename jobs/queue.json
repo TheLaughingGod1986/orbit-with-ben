@@ -618385,23 +618385,29 @@
           "at": "2026-12-22T11:56Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T11:59Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Confirmed archive dirty-tree deadlock; both StaleChiefDispatch failures use next_id 100 with IDs above 41460, rejected by the new uniqueness guard."
         }
       ],
-      "remaining_action": "Inspect interrupted archive recovery and failing checks",
+      "remaining_action": "Repair recovery and add interruption regressions",
       "due": "2026-12-23T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the job archive recover safely after an interrupted save",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T11:56Z",
+        "at": "2026-12-22T11:59Z",
         "by": "codex",
         "plan": [
           "Inspect recovery failures",
           "Repair recovery and fixtures",
           "Run regression and CI checks",
           "Publish evidence for independent review"
-        ]
+        ],
+        "note": "Confirmed archive dirty-tree deadlock; both StaleChiefDispatch failures use next_id 100 with IDs above 41460, rejected b"
       }
     },
     {
