@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6601 | mini | blocked | gemini | – | 137 shots · studio · HOS 137: correct cumulative Flow pricing before commissioning |  |
 | J6602 | mini | open | – | – | 013 vo · vo · WW2 013 Ghost Army: one final P09 pickup retake and v03 candidate + fallback masters |  |
 | J6603 | mini | open (after J6602) | – | – | 013 vo · review · WW2 013 Ghost Army: listen to final P09 retake in v03 candidate and lock passed VO master |  |
-| J6604 | mini | open | – | – | 013 edit · chief · HOS 013: integrate accepted records and stage Ben watch |  |
+| J6604 | mini | claimed | codex | 2026-12-22T03:33Z | 013 edit · chief · HOS 013: integrate accepted records and stage Ben watch |  |
 
 Recently finished:
 
