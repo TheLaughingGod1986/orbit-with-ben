@@ -605103,9 +605103,14 @@
           "at": "2026-12-22T03:07Z",
           "by": "codex",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-22T03:08Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Recovered existing checkpoint eab9d12 and handoff v19; restoring the prior four-step plan and completed source-allocation step after startup reset. Existing detached float and picture render sessions will be reused."
         }
       ],
-      "remaining_action": "Checking the Liberty Ships narration and existing picture work",
+      "remaining_action": "Checking the existing Liberty Ships picture render before the sound mix",
       "due": "2027-01-02T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
@@ -605113,17 +605118,17 @@
         "WW2:012"
       ],
       "progress": {
-        "step": 0,
-        "of": 5,
-        "at": "2026-12-22T03:07Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-22T03:08Z",
         "by": "codex",
         "plan": [
-          "Verify narration and existing picture work",
-          "Gather and verify archive",
-          "Build first cut and thumbnails",
+          "Verify sources and fill picture timeline",
+          "Render and assemble first cut",
           "Run house checks and copy master",
-          "Open review handoff"
-        ]
+          "Submit package for independent QA"
+        ],
+        "note": "Recovered existing checkpoint eab9d12 and handoff v19; restoring the prior four-step plan and completed source-allocatio"
       }
     },
     {
