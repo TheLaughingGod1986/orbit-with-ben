@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6668 | mini | open | – | – | 013 edit · for gemini · qa · WW2 013 Ghost Army: independent full-cut v02 re-QA |  |
 | J6670 | any | blocked | codex | – | 021 picture · review · WW2 021 Atlantic Wall: independent picture review of J6577 batch-1 archive stills | J6577 |
 | J6671 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6663 voice ledger after privacy review |  |
-| J6673 | mini | open (after J6672) | – | – | 021 picture · for gemini · review · WW2 021: independent Gemini review of corrected US archive batch | J6670 |
+| J6673 | mini | claimed | gemini | 2026-12-22T11:49Z | 021 picture · for gemini · review · WW2 021: independent Gemini review of corrected US archive batch | J6670 |
 
 Recently finished:
 
