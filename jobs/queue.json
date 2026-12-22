@@ -604947,9 +604947,14 @@
           "at": "2026-12-22T01:59Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Claude Code resumed checkpoint 3d397ed (handoff v13); testing crop-motion jitter on a sample before the full render."
+        },
+        {
+          "at": "2026-12-22T02:03Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Jitter test: all existing zoompan archive pushes fail polish_gate (about 1 px, limit 0.35). New float_push_v01.py passes (also at the 10.29 s hold). v15 reuses 29 stills in 127 appearances; picture_qa caps a still at 2, so it would fail by 72 appearances. Local commit 9b22375, handoff v14."
         }
       ],
-      "remaining_action": "Jitter-test crop motion, then start the full render from the v15 allocation",
+      "remaining_action": "Harvest about 35 more verified archive stills, rebuild the allocation under picture_qa's 2-use cap, re-render archive with the float push",
       "due": "2027-01-02T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
@@ -604959,7 +604964,7 @@
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-22T01:59Z",
+        "at": "2026-12-22T02:03Z",
         "by": "claudecode",
         "plan": [
           "Source-bound picture and timeline",
@@ -604967,7 +604972,7 @@
           "Run gates and verify NAS master",
           "Submit complete evidence for QA"
         ],
-        "note": "Claude Code resumed checkpoint 3d397ed (handoff v13); testing crop-motion jitter on a sample before the full render."
+        "note": "Jitter test: all existing zoompan archive pushes fail polish_gate (about 1 px, limit 0.35). New float_push_v01.py passes"
       }
     },
     {
