@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J6726.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -71,7 +71,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
-| J6521 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
 | J6540 | mini | blocked | macbook | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
 | J6542 | mini | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
@@ -96,11 +95,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
 | J6716 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5227 via Claude Code after privacy review (3dd966acfa) |  |
 | J6717 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
-| J6718 | mini | blocked | claudecode | – | assembly · Studio board: deploy the Score tab's film score (PR 2209) and check it live |  |
+| J6718 | mini | blocked | claudecode | – | assembly · Studio board: deploy the Score tab's two scores and check it live |  |
 | J6719 | mini | blocked | codex | – | studio · Package and upload HOS 013 long v02 (Evolution: The Letter That Forced Darwin to Publish) Private, 2026-12-31T18:00Z |  |
 | J6722 | mini | open | – | – | 013 upload · review · Packaging panel (cursor): HOS Darwin upload package |  |
 | J6723 | mini | open (after J6722) | – | – | 013 upload · review · Packaging panel decision: HOS Darwin upload package |  |
 | J6725 | mini | claimed | macbook-2 | 2026-12-22T20:02Z | review · Verify condition for J6690 |  |
+| J6726 | mini | open | – | – | studio · Orbit Shorts: clear 18 YouTube schedules so they go to social only |  |
+| J6727 | mini | open | – | – | review · History of Science: list finished Shorts that never aired, for social only |  |
+| J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 
 Recently finished:
 
