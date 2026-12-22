@@ -18472,9 +18472,14 @@
           "at": "2026-12-22T21:38Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T21:39Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Checking the four approved narration repairs",
+      "remaining_action": "Verify live balance, dry-run F1-F4 pickups, and map exact splice points in v01 stems",
       "due": "2026-12-24T18:00:00Z",
       "kind": "vo",
       "plain": "Record the 5-part long narration for HOS 136 (Trinity Test Explained) from the locked v02 script in Ben's voice",
@@ -18484,13 +18489,16 @@
       "for": "",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T20:59Z",
-        "by": "codex",
+        "of": 6,
+        "at": "2026-12-22T21:39Z",
+        "by": "gemini",
         "plan": [
-          "Inspect approved pickups",
-          "Record and splice pickups",
-          "Check files and request listening review"
+          "Verify balance and dry-run pickups",
+          "Record F1-F4 pickups (<=3 takes each)",
+          "Splice v02 stems and master",
+          "Run five vo_check runs and verify NAS hashes",
+          "Extract and verify short MP3 clips",
+          "Open HOS PR and park for Chief"
         ]
       }
     },
