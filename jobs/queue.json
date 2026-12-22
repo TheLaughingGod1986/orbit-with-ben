@@ -613225,22 +613225,27 @@
           "at": "2026-12-22T05:40Z",
           "by": "codex",
           "what": "J6630 implements Claude consolidation at thread #7937512739 (22 Dec 04:41 sweep) and queue history 04:48Z: J6611 remains cancelled; its unfinished correction scope now belongs to J6578 on the Mini. Remove only the stale after=J6611 edge and its dependency_problem. Reopen J6578 for correction work only. PR548 d0ff4a95134ca92585dac79803965ee3dc556cb2 and draft PR551 d19bd5a6ffb48e621e0ece1938fd1a29d22ac2bd are both unmerged and unapproved. All caption, source/date/licence, exact crop, asset-ID recurrence, wrong-site exclusion and checksum/NAS requirements remain. Queue independent review by a non-producer (not claudecode) when correction evidence is ready. No media acceptance, merge or picture-stage PASS is granted. parked for Chief: J6630 preserves integration prerequisites. Reopen J6579 only after J6577 is done and J6578 corrections have independent acceptance of the exact corrected PR548 evidence. J6578 must link its independent review when ready; that reviewer checks both batches before releasing J6579. Existing accepted v02 maps remain accepted; no media or picture-stage PASS is granted here."
+        },
+        {
+          "at": "2026-12-22T05:40Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Removed stale J6578-to-J6611 edge; reopened correction scope; explicitly gated J6579 on both batches and independent acceptance."
         }
       ],
-      "remaining_action": "Repairing the stale cancelled dependency while retaining correction and review gates",
+      "remaining_action": "Verifying the recorded dependency repair and posting the handover",
       "kind": "chief",
       "dependency_resolution": "cancelled:J6611",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-22T05:38Z",
+        "at": "2026-12-22T05:40Z",
         "by": "codex",
         "plan": [
           "Inspect cancelled dependency and approvals",
           "Record and apply dependency ruling",
           "Verify queue and report"
         ],
-        "note": "Confirmed Claude consolidated J6611 corrections into J6578 at 04:48Z; PR548 and draft PR551 remain unmerged."
+        "note": "Removed stale J6578-to-J6611 edge; reopened correction scope; explicitly gated J6579 on both batches and independent acc"
       },
       "taskKeys": [
         "WW2:021"
