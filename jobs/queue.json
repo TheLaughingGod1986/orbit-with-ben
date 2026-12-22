@@ -612468,9 +612468,14 @@
           "at": "2026-12-22T05:19Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: Phase A generated all 5 Nano Banana 2.1 start stills at 0 cr (9980->9980); visual inspection PASSED P1:04a.1, P2:04.1, S02:R1 and FAILED P1:01 & S01:R1 (wrong resistor colour bands vs locked 1 MOhm Brown-Black-Green fact; halted at 0 video cr per J6616). Phase B submitted P1:04a.1 (HOS:137:J6619:P1:04a.1:t01 under HOS137_PILOT_J6619 cap 15 cr) at 9980 cr; wait loop clicked wrong tile and timed out while live balance remained 9980 (unposted CHARGED entry). Per J6616 fail-closed rule, halted without retrying P1:04a.1 or starting P2:04.1/S02:R1 pending reconciliation of P1:04a.1 chat outcome in Flow project 2632e682-3b98-428f-b65a-f1f3f681ab0b."
+        },
+        {
+          "at": "2026-12-22T05:25Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T08:00:00Z"
         }
       ],
-      "remaining_action": "Running guarded Veo 3.1 - Lite 8s clips for the 3 passed stills (P1:04a.1, P2:04.1, S02:R1; max 15 cr)",
+      "remaining_action": "Await recovery of the existing test clip and verified credit accounting before the remaining two attempts",
       "kind": "video",
       "plain": "Makes five test clips for Accidental Inventions within a fixed credit limit",
       "mini_only": true,
@@ -612491,7 +612496,12 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 22 Dec: fail-closed stop upheld. Await J6632 no-Create recovery of consumed P1:04a.1:t01 and evidence-backed guarded settlement of its unresolved 5-credit charge plus corrected harvest path. P1:01 and S01:R1 remain failed, no retries. Only after Chief verifies J6632 may the two original unsubmitted rows resume, at most 10 further credits; J6620 remains independent QA after J6619. No production KEEP or larger scope.",
+        "check_at": "2026-12-22T08:00:00Z"
+      }
     },
     {
       "id": "J6620",
