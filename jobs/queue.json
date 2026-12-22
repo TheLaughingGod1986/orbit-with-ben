@@ -578527,9 +578527,14 @@
           "at": "2026-12-22T00:54Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T00:55Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the Flow prices, total the picture plan, and park the total for the Chief",
+      "remaining_action": "Checking codex/J6232-chief-review branch and HOS 137 v04 picture plan",
       "due": "2026-12-23T18:00:00Z",
       "kind": "studio",
       "plain": "Works out what the pictures for the Accidental Inventions film will cost in credits",
@@ -578546,11 +578551,15 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T00:54Z",
+        "of": 4,
+        "at": "2026-12-22T00:55Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check codex branch and v04 plan",
+          "Read live Flow prices and balance",
+          "Write priced plan and open HOS PR",
+          "Park for Chief and post report"
+        ]
       }
     },
     {
