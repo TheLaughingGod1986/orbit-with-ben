@@ -614933,9 +614933,14 @@
           "at": "2026-12-22T07:57Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T07:57Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Review the exact Ghost Army first cut and resolve its picture-check findings",
+      "remaining_action": "Verifying SHA-256 hashes and testing actual video/audio input capabilities",
       "due": "2027-01-08T12:00:00Z",
       "for": "gemini",
       "kind": "qa",
@@ -614946,12 +614951,21 @@
       "plain": "Independently checks the Ghost Army film picture, sound and phone readability",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-22T07:57Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify hashes & probe media capabilities",
+          "Inspect receipts, provenance, allocation & raw QA reports",
+          "Review opening 3 min (video+audio+phone) & captions",
+          "Review full film video & audio (3:00-19:24)",
+          "Verify flagged seams, repeats, contextual distinctions & Rule 13",
+          "Write QA report, commit to WW2 worktree & post to studio thread"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J6645",
