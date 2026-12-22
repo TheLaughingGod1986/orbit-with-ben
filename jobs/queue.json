@@ -1,5 +1,5 @@
 {
-  "next_id": 6694,
+  "next_id": 6695,
   "jobs": [
     {
       "id": "J0001",
@@ -619973,6 +619973,35 @@
       "remaining_action": "Review PR #2200 and issue formal Chief ruling on PR #2191 head 81347c7675",
       "kind": "chief",
       "plain": "Decide on PR #2191 queue archive repair after J6691 independent ACCEPT review"
+    },
+    {
+      "id": "J6694",
+      "title": "Prepare accepted queue archive rollout and board fixture parity",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J6692 accepts PR #2191 exact head 81347c76758bd28d4a6d43f9ca577ef86c3236e0 using independent Gemini J6691 review (PR #2200). Read jobs/reviews/J6692/REVIEW.md on branch codex/J6692-ruling. This is rollout preparation, not activation permission. Verify accepted candidate is on main; verify archive-aware readers are installed on each active Mini/MacBook worker and board builder and identify any old-reader processes/checkouts. Coordinate safe boundaries without killing active work. Rehearse compaction on disposable current data: all complete logical records, IDs, references, old job links and counts must match; record bytes and time. Keep full current jobStates names/context (payload cost explicitly accepted; compaction does not shrink it). Align board result fixture with real generated state and q.done through a small tested PR; do not change archived records. Record active reader versions and a concrete activation checklist, then queue elected-Chief activation decision. No live compaction and no STUDIO_QUEUE_ARCHIVE enablement in this job. GBP 0; no Ben gate. Also integrate accepted evidence PR #2200 and J6692 ruling through ordinary checks if still unmerged; protected merges go to current Chief. Do not rerun the acceptance review on unchanged code.",
+      "ref": "J6692",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T14:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T14:12Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readers and rehearse archiving before activation approval",
+      "kind": "assembly",
+      "plain": "Prepare every studio worker to read archived jobs safely"
     }
   ],
   "focus": [
