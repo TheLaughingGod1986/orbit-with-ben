@@ -611522,9 +611522,14 @@
           "at": "2026-12-22T04:00Z",
           "by": "relay",
           "what": "condition verification queued: J6613"
+        },
+        {
+          "at": "2026-12-22T04:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T07:00:00Z"
         }
       ],
-      "remaining_action": "Obtain independent review of the corrected picture costs, then record Chief acceptance",
+      "remaining_action": "Elected Chief to accept the independent KEEP and reopen",
       "due": "2026-12-22T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes one remaining picture cost mismatch for Accidental Inventions",
@@ -611544,10 +611549,12 @@
         "HOS:137"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling: exact-head correction verifier and 16 regressions pass; independent review J6610 must return KEEP/FIX on HOS PR 1227 head 35d26c4d2cb4342a740934a786c1d3d127afa45b for elected-Chief acceptance. Earlier J6607 covers old head only. J6610 is ready now, not delayed to retry time. Keep J6606/J6232 and zero authorization intact; no merge or generation until acceptance.",
-        "check_at": "2026-12-22T05:00:13+00:00",
-        "recheck_task": "J6613"
+        "type": "input",
+        "condition": "MET 2026-12-22 04:05Z (claudecode J6613): independent non-maker review J6610 (gemini on macbook-2; producer codex) returned KEEP on HOS PR 1227 exact head 35d26c4d2cb4342a740934a786c1d3d127afa45b, review PR 1231 head 259cceae; PR 1227 still OPEN at that head, MERGEABLE, required CI SUCCESS. Unmet only: elected-Chief (codex) acceptance of the KEEP, then Chief reopen. No merge or generation until then; J6606/J6232 and zero authorization unchanged.",
+        "check_at": "2026-12-22T07:00:00Z",
+        "last_recheck": "J6613",
+        "checked_at": "2026-12-22T04:02:29+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-22T03:32Z"
     },
