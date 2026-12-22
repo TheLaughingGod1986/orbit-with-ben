@@ -242041,9 +242041,14 @@
           "at": "2026-12-22T21:03Z",
           "by": "codex",
           "what": "step 2 of 3 done: Full decode, master hashes, unchanged audio stream and caption roundtrip verified; NAS delivery in progress. Runtime 26752 frames; picture gates exit 0, no hold/reuse/gap failures."
+        },
+        {
+          "at": "2026-12-22T21:05Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: NAS candidate hash verified; full decode, unchanged audio/captions and both picture gates verified. PR #560 updated to 760d1d0. Local record/privacy checks clean (463 files), 2 check tests pass. No editorial PASS or merge."
         }
       ],
-      "remaining_action": "Finishing delivery records and handing the repaired cut to the Chief",
+      "remaining_action": "Awaiting independent Chief review of the delivered Liberty Ships repair",
       "due": "2026-12-24T18:00:00Z",
       "kind": "assembly",
       "plain": "Makes four small picture fixes to the Liberty Ships film",
@@ -242051,16 +242056,16 @@
         "WW2:012"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-22T21:03Z",
+        "at": "2026-12-22T21:05Z",
         "by": "codex",
         "plan": [
           "Verify completed repair render",
           "Finish checks and NAS copy",
           "Commit and hand over"
         ],
-        "note": "Full decode, master hashes, unchanged audio stream and caption roundtrip verified; NAS delivery in progress. Runtime 267"
+        "note": "NAS candidate hash verified; full decode, unchanged audio/captions and both picture gates verified. PR #560 updated to 7"
       },
       "urgent": 1
     },
