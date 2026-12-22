@@ -619308,10 +619308,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-22T13:07Z",
+      "eta": "2026-12-22T15:07Z",
       "created_by": "codex",
       "created_at": "2026-12-22T13:05Z",
       "result": "",
@@ -619320,6 +619320,11 @@
           "at": "2026-12-22T13:05Z",
           "by": "codex",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-22T13:07Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "HOS 136: independently listen to the five-part Trinity narration",
@@ -619328,7 +619333,15 @@
       "required_capabilities": [
         "audio_input"
       ],
-      "plain": "Listen to the Trinity narration and identify words or pauses that need fixing"
+      "plain": "Listen to the Trinity narration and identify words or pauses that need fixing",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T13:07Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
