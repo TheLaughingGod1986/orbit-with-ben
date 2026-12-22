@@ -249393,13 +249393,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T23:26Z",
-      "eta": "2026-12-23T01:26Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T19:38Z",
-      "result": "",
+      "result": "Waiting for: Verify shared YouTube research quota after Pacific reset; previous usage 2941/3000 and existing Chief ruling forbids fresh reads before 2026-12-23T08:00:00Z. Continue corrected P-39 and tighter Zero/Catalina comparisons from PR 2229 b17a0f86af, then rollout and independent review. No operational writes before corrected evidence is reviewed.",
       "history": [
         {
           "at": "2026-12-22T19:38Z",
@@ -249510,9 +249510,19 @@
           "at": "2026-12-22T23:33Z",
           "by": "codex",
           "what": "step 2 of 4 done: Published corrections b17a0f86af to PR #2229. Twenty offline tests plus privacy regression suites pass. Due-lane/weekly planner and tighter configurations built; fresh corrected comparisons and independent review remain. Clean worktree /private/tmp/J6749-fixes branch codex/J6749-reviewed-fixes."
+        },
+        {
+          "at": "2026-12-22T23:33Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Verify shared YouTube research quota after Pacific reset; previous usage 2941/3000 and existing Chief ruling forbids fresh reads before 2026-12-23T08:00:00Z. Continue corrected P-39 and tighter Zero/Catalina comparisons from PR 2229 b17a0f86af, then rollout and independent review. No operational writes before corrected evidence is reviewed."
+        },
+        {
+          "at": "2026-12-22T23:33Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T08:00:00Z"
         }
       ],
-      "remaining_action": "After quota resets, repeat corrected API reads and finish comparison and rollout",
+      "remaining_action": "Waiting for the daily research allowance before checking the corrected results",
       "due": "2026-12-29T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds a free tool that spots which subjects are getting popular on YouTube",
@@ -249536,7 +249546,12 @@
         "WW2:027",
         "WW2:028",
         "WW2:029"
-      ]
+      ],
+      "hold": {
+        "type": "credits",
+        "condition": "Verify shared YouTube research quota after Pacific reset; previous usage 2941/3000 and existing Chief ruling forbids fresh reads before 2026-12-23T08:00:00Z. Continue corrected P-39 and tighter Zero/Catalina comparisons from PR 2229 b17a0f86af, then rollout and independent review. No operational writes before corrected evidence is reviewed.",
+        "check_at": "2026-12-23T08:00:00Z"
+      }
     },
     {
       "id": "J6750",
