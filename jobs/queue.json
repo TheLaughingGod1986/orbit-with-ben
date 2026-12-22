@@ -620414,22 +620414,28 @@
           "at": "2026-12-22T14:39Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T14:40Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Both MacBook slot HEADs contain f0b2446 and queue_store.py; fresh non-error heartbeats confirmed in J6698 PR 2203. Nine queue-store tests pass; only J6699 claimed; metadata lock free; no old worktree reader found. Scratch offload already running under relay."
         }
       ],
-      "remaining_action": "Checking archive rollout prerequisites and the MacBook verification",
+      "remaining_action": "Rehearsing archive compaction against the current queue before deciding activation",
       "kind": "chief",
       "plain": "Decide when to turn on the job archive after both computers are checked",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T14:39Z",
+        "at": "2026-12-22T14:40Z",
         "by": "codex",
         "plan": [
           "Review rollout and MacBook evidence",
           "Check safe boundary and rehearse",
           "Decide and apply if safe",
           "Verify and report"
-        ]
+        ],
+        "note": "Both MacBook slot HEADs contain f0b2446 and queue_store.py; fresh non-error heartbeats confirmed in J6698 PR 2203. Nine "
       }
     }
   ],
