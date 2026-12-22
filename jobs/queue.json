@@ -1,5 +1,5 @@
 {
-  "next_id": 6637,
+  "next_id": 6638,
   "jobs": [
     {
       "id": "J0001",
@@ -613785,6 +613785,38 @@
       "taskKeys": [
         "WW2:012"
       ]
+    },
+    {
+      "id": "J6637",
+      "title": "WW2 021 Atlantic Wall: independent listening review of narration",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Independent non-producer native audio listening review of J6549 Atlantic Wall narration, not a transcript-only or loudness review. Producer codex must not self-approve this take. Use demonstrated audio_input capability; preserve a typed capability hold if unavailable.\n\nDelivery WW2 PR #557, commit 9ee8bb34c6f0a1a03f03e55eb2756bb201701346, branch codex/J6549-atlantic-vo in /private/tmp/J6549-ww2. Master and original TAKE receipt on /Volumes/data/studio-live/ww2/02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/02_Voiceover/ (atlantic_wall_vo_v01.wav and .mp3). Verify NAS_HASHES_J6549.json. Locked NARRATION_v06 SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f.\n\nOne natural FOH preset take, 1045.78 seconds, Scribe v2 95.53% / 83 mismatch runs, automated check PASS. Listen to the whole take for delivery and every mismatch region for actual word errors; check numbers, names, opening, closing handoff and all three chapter joins (exact times in VO_REPORT_J6549.md). Distinguish harmless written-number/spelling flags from audible substitutions. Record timestamps and exact findings with an advisory recommendation, no spoken rewrites and no retakes/spend. P01 is still provisional for plan part two; any pickup is separately commissioned.\n\nOpen a WW2 review-record PR. Hand the completed evidence to the elected Chief for VO decision and delivery/ledger acceptance (Orbit ledger PR #2187). No picture spend or film-stage PASS until the Chief decides. Update parent J6549 with the review link; the parent remains held until its deliverable is checked. Zero spend.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/557",
+      "film": "021",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T05:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T05:59Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Listen independently to the completed Atlantic Wall narration",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Listen to the Atlantic Wall narration and check any spoken errors"
     }
   ],
   "focus": [
