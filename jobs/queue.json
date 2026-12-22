@@ -593682,16 +593682,21 @@
           "at": "2026-12-22T07:34Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Trim rule applied: >=100 API views (186) and >=300 impr (453 7d), N=69 curve viewers, but max drop is -14.49 pp (not a >=30 pp cliff) and avg viewed is 65.75%"
+        },
+        {
+          "at": "2026-12-22T07:36Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Mapped 0:00-1:10 curve to ww2_006_en-GB_v03.srt (cues 1-17) and EDIT_PLAN_v03.json (S01-S03); confirmed Trim: none"
         }
       ],
-      "remaining_action": "Verify curve-to-caption/edit mapping and double-check all drop magnitudes before writing final review",
+      "remaining_action": "Write jobs/reviews/J6407/REVIEW.md in clean ww2 worktree, open PR, post thread report, and finish J6407",
       "due": "2026-12-23T12:00:00Z",
       "kind": "review",
       "plain": "Checking where viewers leave the Mosquito film once there's enough data, to see if its slow start should be cut",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-22T07:34Z",
+        "at": "2026-12-22T07:36Z",
         "by": "gemini",
         "plan": [
           "Read 22 Dec retention curve and viewer count",
@@ -593699,7 +593704,7 @@
           "Map curve against captions and edit plan",
           "Write report and complete or park J6407"
         ],
-        "note": "Trim rule applied: >=100 API views (186) and >=300 impr (453 7d), N=69 curve viewers, but max drop is -14.49 pp (not a >"
+        "note": "Mapped 0:00-1:10 curve to ww2_006_en-GB_v03.srt (cues 1-17) and EDIT_PLAN_v03.json (S01-S03); confirmed Trim: none"
       },
       "taskKeys": [
         "WW2:006"
