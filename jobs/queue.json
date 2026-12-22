@@ -604400,10 +604400,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-22T01:58Z",
-      "eta": "2026-12-22T04:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
       "result": "",
@@ -604952,6 +604952,11 @@
           "at": "2026-12-22T02:03Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Jitter test: all existing zoompan archive pushes fail polish_gate (about 1 px, limit 0.35). New float_push_v01.py passes (also at the 10.29 s hold). v15 reuses 29 stills in 127 appearances; picture_qa caps a still at 2, so it would fail by 72 appearances. Local commit 9b22375, handoff v14."
+        },
+        {
+          "at": "2026-12-22T02:04Z",
+          "by": "claudecode",
+          "what": "released: Checkpoint 64a3786 in /Volumes/MiniWork/scratch/J6538-wt on codex/J6538-liberty-picture (local only, not pushed). Read 07_Edit/J6538_HANDOFF_v14.md. No full render started, because v15 would fail two gates: (1) every existing zoompan archive push fails polish_gate jitter at about 1 px (limit 0.35); the new 07_Edit/float_push_v01.py (PIL float crop) passes, including the 10.29 s hold. fsa.8b01683 still trips split-panel because of real hull framing, so it needs a reviewed-ok ruling or a drop. (2) picture_qa caps a still at 2 appearances; v15 puts 29 stills into 127 appearances (72 over the cap), so about 35 more verified stills are needed. Unscreened head start: 03_Picture/COMMONS_CANDIDATES_v01.json, 146 files, 121 PD, 69 at least 900 px wide. Next: screen and verify spares into ARCHIVE_PROVENANCE, build allocation v16 under the cap, re-render archive with the float push (detached, about 15 min), then the gates, music, captions, LUFS, the NAS master and the PR. Nothing running. GBP 0; no live action."
         }
       ],
       "remaining_action": "Harvest about 35 more verified archive stills, rebuild the allocation under picture_qa's 2-use cap, re-render archive with the float push",
