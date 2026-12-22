@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6754 | mini | open | – | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (4e2cc483cc) |  |
 | J6756 | any | blocked | codex | – | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
 | J6757 | mini | blocked | codex | – | assembly · Studio board: deploy the watch page note (PR 2225) |  |
-| J6758 | mini | open | – | – | review · Verify condition for J6695 |  |
+| J6758 | mini | claimed | macbook | 2026-12-22T22:54Z | review · Verify condition for J6695 |  |
 | J6759 | mini | open | – | – | for claudecode · assembly · Publish J6751 via Claude Code after privacy review (bfa9f90ba0) |  |
 
 Recently finished:
