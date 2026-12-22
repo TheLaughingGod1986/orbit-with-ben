@@ -62,7 +62,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
-| J6232 | mini | claimed | gemini | 2026-12-22T01:39Z | 137 shots · studio · HOS 137: read the Flow prices for the picture plan and total it for the Chief |  |
+| J6232 | mini | blocked | gemini | – | 137 shots · studio · HOS 137: read the Flow prices for the picture plan and total it for the Chief |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
 | J6319 | mini | blocked | codex | – | 013 edit · for codex · review · HOS 013: independent review of cut v02 before Ben's watch |  |
