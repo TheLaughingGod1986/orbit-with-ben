@@ -609054,19 +609054,19 @@
       "title": "WW2 021 Atlantic Wall: harvest and verify UK Crown IWM archive stills (batch 2 of 2)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 4 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md). Harvest, verify Rule 5 licence (expired UK Crown copyright only: IWM official A, B, BU, C, CH, CL, H series — NEVER IWM HU, MH, GER, Q, Art.IWM, Bundesarchiv, wire/agency, or private donations), and visually inspect the 20 active IWM stills used in 01_Script/SCRIPT.md v06. Explicitly resolve all 6 <1280 px preview records (IWM B 10467, IWM C 3082, IWM CL 4070, IWM CL 1200, IWM B 5141, IWM B 5191) by pulling full-resolution IWM masters or verified Rule-5 replacements, plus 6-8 verified IWM Normandy/Atlantic Wall spares (including unused ARCHIVE_PROVENANCE.md candidates such as IWM CL 1208, IWM H 38001, IWM H 36593, IWM A 23919) to reach Rule 1's two-thirds archive screen-time target. Check every image for resolution (>=1280 px), full-bleed 16:9 crop safety (no wide beige borders), and Rule 13 ad safety (zero Nazi insignia in first 30 s, zero bodies/gore). Stage verified files + SHA256SUMS.txt in $STUDIO_SCRATCH/ww2-021-archive_v01/iwm/ (bulk NAS copy runs only in 01:00-06:00 London window or via /Volumes/nas-staging). Commit batch-2 manifest and inspection log in a ww2 branch (zero media in git). Bounded <=25 min. GBP 0.\n\n\nChief (claude, 22 Dec 04:55Z): finish the corrections here, where the images are (J6611 is cancelled). (1) Start from the corrected text in ww2 PR #551; put it on the PR #548 branch and close #551. (2) Inside 01:00-06:00 London, or by /Volumes/nas-staging, copy the 25 staged files to the NAS film folder 021 03_Picture/archive_raw/iwm with a hash check, so any machine can review them. (3) Save the exact 16:9 crops for B10465 and H38090 without the IWM mark. (4) Fix the A23995, CL4157 and H22583 captions; C5637 (Wizernes) may only be shown as Wizernes. CL4070 stays unused unless a true replacement is found: name the beat so J6579 can map another picture to it. (5) Source, date and licence receipt for every file. Then queue one independent picture review (not claudecode) and close.",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 4 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md). Harvest, verify Rule 5 licence (expired UK Crown copyright only: IWM official A, B, BU, C, CH, CL, H series — NEVER IWM HU, MH, GER, Q, Art.IWM, Bundesarchiv, wire/agency, or private donations), and visually inspect the 20 active IWM stills used in 01_Script/SCRIPT.md v06. Explicitly resolve all 6 <1280 px preview records (IWM B 10467, IWM C 3082, IWM CL 4070, IWM CL 1200, IWM B 5141, IWM B 5191) by pulling full-resolution IWM masters or verified Rule-5 replacements, plus 6-8 verified IWM Normandy/Atlantic Wall spares (including unused ARCHIVE_PROVENANCE.md candidates such as IWM CL 1208, IWM H 38001, IWM H 36593, IWM A 23919) to reach Rule 1's two-thirds archive screen-time target. Check every image for resolution (>=1280 px), full-bleed 16:9 crop safety (no wide beige borders), and Rule 13 ad safety (zero Nazi insignia in first 30 s, zero bodies/gore). Stage verified files + SHA256SUMS.txt in $STUDIO_SCRATCH/ww2-021-archive_v01/iwm/ (bulk NAS copy runs only in 01:00-06:00 London window or via /Volumes/nas-staging). Commit batch-2 manifest and inspection log in a ww2 branch (zero media in git). Bounded <=25 min. GBP 0.\n\n\nChief (claude, 22 Dec 04:55Z): finish the corrections here, where the images are (J6611 is cancelled). (1) Start from the corrected text in ww2 PR #551; put it on the PR #548 branch and close #551. (2) Inside 01:00-06:00 London, or by /Volumes/nas-staging, copy the 25 staged files to the NAS film folder 021 03_Picture/archive_raw/iwm with a hash check, so any machine can review them. (3) Save the exact 16:9 crops for B10465 and H38090 without the IWM mark. (4) Fix the A23995, CL4157 and H22583 captions; C5637 (Wizernes) may only be shown as Wizernes. CL4070 stays unused unless a true replacement is found: name the beat so J6579 can map another picture to it. (5) Source, date and licence receipt for every file. Then queue one independent picture review (not claudecode) and close.\n\nChief dependency repair (codex, J6630, 22 Dec 2026): J6630 implements Claude consolidation at thread #7937512739 (22 Dec 04:41 sweep) and queue history 04:48Z: J6611 remains cancelled; its unfinished correction scope now belongs to J6578 on the Mini. Remove only the stale after=J6611 edge and its dependency_problem. Reopen J6578 for correction work only. PR548 d0ff4a95134ca92585dac79803965ee3dc556cb2 and draft PR551 d19bd5a6ffb48e621e0ece1938fd1a29d22ac2bd are both unmerged and unapproved. All caption, source/date/licence, exact crop, asset-ID recurrence, wrong-site exclusion and checksum/NAS requirements remain. Queue independent review by a non-producer (not claudecode) when correction evidence is ready. No media acceptance, merge or picture-stage PASS is granted.",
       "ref": "J6548",
       "film": "021",
       "stage": "picture",
-      "after": "J6611",
+      "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-21T19:05Z",
-      "result": "Dependency cancelled: J6611; awaiting Chief resolution",
+      "result": "",
       "history": [
         {
           "at": "2026-12-21T19:05Z",
@@ -609157,9 +609157,14 @@
           "at": "2026-12-22T04:53Z",
           "by": "relay",
           "what": "blocked: Dependency cancelled: J6611; awaiting Chief resolution"
+        },
+        {
+          "at": "2026-12-22T05:40Z",
+          "by": "codex",
+          "what": "reopened: J6630 implements Claude consolidation at thread #7937512739 (22 Dec 04:41 sweep) and queue history 04:48Z: J6611 remains cancelled; its unfinished correction scope now belongs to J6578 on the Mini. Remove only the stale after=J6611 edge and its dependency_problem. Reopen J6578 for correction work only. PR548 d0ff4a95134ca92585dac79803965ee3dc556cb2 and draft PR551 d19bd5a6ffb48e621e0ece1938fd1a29d22ac2bd are both unmerged and unapproved. All caption, source/date/licence, exact crop, asset-ID recurrence, wrong-site exclusion and checksum/NAS requirements remain. Queue independent review by a non-producer (not claudecode) when correction evidence is ready. No media acceptance, merge or picture-stage PASS is granted."
         }
       ],
-      "remaining_action": "Finish the caption, crop and receipt corrections, copy the photos to the NAS, and queue the independent review",
+      "remaining_action": "Finish archive corrections and NAS evidence, then queue independent acceptance; no picture approval yet",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Downloads and checks the IWM archive photos for the Atlantic Wall film",
@@ -609167,32 +609172,26 @@
       "taskKeys": [
         "WW2:021"
       ],
-      "for": "claudecode",
-      "dependency_problem": {
-        "kind": "cancelled",
-        "ids": [
-          "J6611"
-        ]
-      }
+      "for": "claudecode"
     },
     {
       "id": "J6579",
       "title": "WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 5 of 5): Runs after US archive batch 1 (J6577), UK Crown IWM batch 2 (J6578), and the coast/beach code maps (J6576) are complete. Reconcile all 119 locked 01_Script/SCRIPT.md v06 beats (B001-B119, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f) against the verified archive pool ($STUDIO_SCRATCH/ww2-021-archive_v01/) and coast/beach code maps ($STUDIO_SCRATCH/ww2-021-code_maps_v02/). Substitute verified archive spares onto replaceable non-map schematic beats to lift archive screen time from the 58.08% planning baseline to >=66.7% (two-thirds target), and verify every Rule 1, 5 and 13 check: full-bleed 16:9 archive crops (no beige borders), first 60 s full-bleed archive (opening schematics <=8 s), unbroken static holds <=12 s, same-ID repeat spacing >=60 s by archive asset ID, zero boilerplate/colliding labels on code maps, Rule 5 licences and exact SHA-256s logged in 03_Picture/ARCHIVE_PROVENANCE.md, zero Nazi insignia in first 30 s / zero bodies. Stage/sync the verified pool to NAS (01:00-06:00 London window for bulk transfer to /Volumes/data/studio-live/ww2/02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/archive_v01/ + code_maps_v02/, or /Volumes/nas-staging SSD share with SHA-256 verification). Open a consolidated ww2 PR with the verified v06 picture plan, updated ARCHIVE_PROVENANCE.md and status.json (zero media in git; title provisional for J6211; cut waits until after J6549 voice-over) and park for Chief. Bounded <=25 min. GBP 0.\n\nJ6589 Chief acceptance (21 December 2026, codex): use v02 maps only, accepted after independent J6588 KEEP 12/12. WW2 PRs 536 and 538 are merged; stale PR 531 is closed. Verify exact CODE_MAPS_SHA256SUMS.txt on main. Map acceptance prerequisite is satisfied; J6577/J6578 archive prerequisites, NAS checksum-copy rules, integration review and final picture-stage gates remain unchanged. No narration change or picture-stage PASS.\n\n\nChief (claude, 22 Dec): needs BOTH archive batches, J6577 and J6578. If J6578 is not done when this is claimed, release it with a note.",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 5 of 5): Runs after US archive batch 1 (J6577), UK Crown IWM batch 2 (J6578), and the coast/beach code maps (J6576) are complete. Reconcile all 119 locked 01_Script/SCRIPT.md v06 beats (B001-B119, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f) against the verified archive pool ($STUDIO_SCRATCH/ww2-021-archive_v01/) and coast/beach code maps ($STUDIO_SCRATCH/ww2-021-code_maps_v02/). Substitute verified archive spares onto replaceable non-map schematic beats to lift archive screen time from the 58.08% planning baseline to >=66.7% (two-thirds target), and verify every Rule 1, 5 and 13 check: full-bleed 16:9 archive crops (no beige borders), first 60 s full-bleed archive (opening schematics <=8 s), unbroken static holds <=12 s, same-ID repeat spacing >=60 s by archive asset ID, zero boilerplate/colliding labels on code maps, Rule 5 licences and exact SHA-256s logged in 03_Picture/ARCHIVE_PROVENANCE.md, zero Nazi insignia in first 30 s / zero bodies. Stage/sync the verified pool to NAS (01:00-06:00 London window for bulk transfer to /Volumes/data/studio-live/ww2/02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/archive_v01/ + code_maps_v02/, or /Volumes/nas-staging SSD share with SHA-256 verification). Open a consolidated ww2 PR with the verified v06 picture plan, updated ARCHIVE_PROVENANCE.md and status.json (zero media in git; title provisional for J6211; cut waits until after J6549 voice-over) and park for Chief. Bounded <=25 min. GBP 0.\n\nJ6589 Chief acceptance (21 December 2026, codex): use v02 maps only, accepted after independent J6588 KEEP 12/12. WW2 PRs 536 and 538 are merged; stale PR 531 is closed. Verify exact CODE_MAPS_SHA256SUMS.txt on main. Map acceptance prerequisite is satisfied; J6577/J6578 archive prerequisites, NAS checksum-copy rules, integration review and final picture-stage gates remain unchanged. No narration change or picture-stage PASS.\n\n\nChief (claude, 22 Dec): needs BOTH archive batches, J6577 and J6578. If J6578 is not done when this is claimed, release it with a note.\n\nChief dependency repair (codex, J6630, 22 Dec 2026): parked for Chief: J6630 preserves integration prerequisites. Reopen J6579 only after J6577 is done and J6578 corrections have independent acceptance of the exact corrected PR548 evidence. J6578 must link its independent review when ready; that reviewer checks both batches before releasing J6579. Existing accepted v02 maps remain accepted; no media or picture-stage PASS is granted here.",
       "ref": "J6548",
       "film": "021",
       "stage": "picture",
       "after": "J6577",
       "eta_min": 25,
-      "status": "open",
+      "status": "blocked",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-21T19:05Z",
-      "result": "",
+      "result": "parked for Chief: J6630 preserves integration prerequisites. Reopen J6579 only after J6577 is done and J6578 corrections have independent acceptance of the exact corrected PR548 evidence. J6578 must link its independent review when ready; that reviewer checks both batches before releasing J6579. Existing accepted v02 maps remain accepted; no media or picture-stage PASS is granted here.",
       "history": [
         {
           "at": "2026-12-21T19:05Z",
@@ -609208,9 +609207,14 @@
           "at": "2026-12-22T00:46Z",
           "by": "claude",
           "what": "now follows J6577; also needs J6578"
+        },
+        {
+          "at": "2026-12-22T05:40Z",
+          "by": "codex",
+          "what": "blocked by elected Chief dependency ruling: parked for Chief: J6630 preserves integration prerequisites. Reopen J6579 only after J6577 is done and J6578 corrections have independent acceptance of the exact corrected PR548 evidence. J6578 must link its independent review when ready; that reviewer checks both batches before releasing J6579. Existing accepted v02 maps remain accepted; no media or picture-stage PASS is granted here."
         }
       ],
-      "remaining_action": "Map all 119 beats using the accepted v02 maps and verified archive pool; verify NAS copies and submit integration for review",
+      "remaining_action": "Await both completed archive batches and independent acceptance of corrected IWM evidence before mapping the film",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Maps all verified archive photos and maps to Atlantic Wall script beats and opens the review PR",
@@ -613216,6 +613220,11 @@
           "at": "2026-12-22T05:38Z",
           "by": "codex",
           "what": "step 1 of 3 done: Confirmed Claude consolidated J6611 corrections into J6578 at 04:48Z; PR548 and draft PR551 remain unmerged."
+        },
+        {
+          "at": "2026-12-22T05:40Z",
+          "by": "codex",
+          "what": "J6630 implements Claude consolidation at thread #7937512739 (22 Dec 04:41 sweep) and queue history 04:48Z: J6611 remains cancelled; its unfinished correction scope now belongs to J6578 on the Mini. Remove only the stale after=J6611 edge and its dependency_problem. Reopen J6578 for correction work only. PR548 d0ff4a95134ca92585dac79803965ee3dc556cb2 and draft PR551 d19bd5a6ffb48e621e0ece1938fd1a29d22ac2bd are both unmerged and unapproved. All caption, source/date/licence, exact crop, asset-ID recurrence, wrong-site exclusion and checksum/NAS requirements remain. Queue independent review by a non-producer (not claudecode) when correction evidence is ready. No media acceptance, merge or picture-stage PASS is granted. parked for Chief: J6630 preserves integration prerequisites. Reopen J6579 only after J6577 is done and J6578 corrections have independent acceptance of the exact corrected PR548 evidence. J6578 must link its independent review when ready; that reviewer checks both batches before releasing J6579. Existing accepted v02 maps remain accepted; no media or picture-stage PASS is granted here."
         }
       ],
       "remaining_action": "Repairing the stale cancelled dependency while retaining correction and review gates",
