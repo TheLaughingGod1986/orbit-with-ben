@@ -432,6 +432,7 @@ class AsksTheLoader(unittest.TestCase):
             "/02_Video-Projects/*/status.json", "/02_Video-Projects/*/11_Upload-Package/PACKAGE_UPLOAD_RESULT*.json",
             "/02_Video-Projects/*/10_Shorts/*/11_Upload-Package/PACKAGE_UPLOAD_RESULT*.json",
             "/00_Brand/Channel-Setup/social/UPLOADS.json", "/00_Brand/Channel-Setup/social/*/UPLOADS.json",
+            "/00_Brand/Channel-Setup/social/SOCIAL_ONLY.json", "/00_Brand/Channel-Setup/social/*/SOCIAL_ONLY.json",
             "/05_Analytics/dashboard/data.json", "/05_Analytics/market/board.json", "/05_Analytics/scorecard/",
             "/05_Analytics/*/studio_read.json", "/05_Analytics/*/snapshots/", *shared]))
         import channel_pins
