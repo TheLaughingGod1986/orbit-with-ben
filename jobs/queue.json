@@ -611077,9 +611077,14 @@
           "at": "2026-12-22T02:25Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T02:25Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Correct the table and add checks that catch wrong displayed costs",
+      "remaining_action": "Check and correct the published cost table and its validation",
       "due": "2026-12-22T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes one remaining picture cost mismatch for Accidental Inventions",
@@ -611088,9 +611093,15 @@
         "of": 3,
         "at": "2026-12-22T02:25Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect pricing inputs",
+          "Correct table and verifier",
+          "Run checks and submit for review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     }
   ],
   "focus": [
