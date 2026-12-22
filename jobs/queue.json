@@ -1,5 +1,5 @@
 {
-  "next_id": 6609,
+  "next_id": 6610,
   "jobs": [
     {
       "id": "J0001",
@@ -611023,6 +611023,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6609",
+      "title": "HOS 137: correct Cum D table mismatch and validate Markdown cost cells",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Codex covering — J6606 Chief review: FIX limited to one remaining published cost-table inconsistency and its missing verifier coverage.\n\nReviewed original J6606 body/result/history, J6601 scope, J6607 independent non-maker KEEP recommendation (HOS PR #1230 b07188d94cdde1646e03ec85cdab47b6c45799b7), and HOS PR #1227 exact head d0da755656dcb1c988624c94acd8b4fccb75a2fc. Codex is elected Chief; original jobs remain held.\n\nAccepted evidence: active Alt D parts 298/207/208/183/169 + Shorts 46/20 = 1131; unavailable LP estimates excluded from confirmed active costs and preserved separately; explicit scenario selection; no raw-board, timing or source rewrite; generation_authorized=false and cap=0. Fresh verifier, 11 real CLI regressions and status_board pass. Independent J6607 reports 545 tests OK (3 skips) and scoped film-137 checks passing. Aggregate check_all is NOT a PASS: unrelated pre-existing film 011 schedule.past remains, with no waiver or reopening here. UI observations remain attributed to Gemini, not a fresh Chief browser read.\n\nRemaining finding at exact head: COST_MANIFEST_v04.md line 105, Part 01 / Cum D cell, says 368. Correct arithmetic is 26 Lite attempts x 5 + the original Omni attempts costing 228 = 358. FLOW_PRICING_LIVE_2026-12-22_J6232.json correctly records 358. The seven Markdown Cum D entries 368/232/243/203/184/56/20 add to 1306, contradicting the table total 1296 and the correctly computed JSON sum 1296. verify_flow_pricing_v04.py nonetheless exits 0; its Markdown checks search for selected number tokens rather than checking table cells. J6607 missed this pre-existing-within-PR mismatch; its KEEP is accepted for active-cost normalization only, not blanket acceptance of the published pricing package.\n\nDecision: no merge of PR #1227 at this head. Keep J6606 and J6232 held on a concrete assembly/code correction dependency. Scope only: correct 368 to 358; check every numeric scenario-cost cell and column total in the seven-row Markdown segment table against independently computed raw-board scenarios; add real CLI regressions corrupting the Part 01 Cum D cell and a table total, both rejected. Keep all already-correct active and alternative arithmetic, raw evidence, flags and zero authorization unchanged. No new browser sweep needed because no new prices are claimed. Return corrected exact head plus verifier/regression/status/film-137 lint and required repo checks for independent review. Preserve and report the unrelated film 011 aggregate failure honestly. Do not expand into pricing changes, generation, a pilot commission, or unrelated holds.\n\nThe correction is ready internal work, not an external wait. Queue it immediately, then review its exact head before merging; only after corrected records are accepted may a separate bounded five-row pilot commission be decided. No money, credit, Create, YouTube change or rule change. Nothing needs Ben.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1227",
+      "film": "137",
+      "stage": "shots",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T02:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T02:23Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct the table and add checks that catch wrong displayed costs",
+      "due": "2026-12-22T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes one remaining picture cost mismatch for Accidental Inventions"
     }
   ],
   "focus": [
