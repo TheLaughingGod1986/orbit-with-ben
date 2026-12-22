@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6629 | mini | open (after J6628) | – | – | WW2:012 edit · qa · WW2 012 Liberty Ships: independent non-producer QA recheck of cut v02 |  |
 | J6632 | mini | blocked | codex | – | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
 | J6635 | any | claimed | codex | 2026-12-22T06:27Z | 021 picture · for codex · review · WW2 021 Atlantic Wall: independent picture review of J6578 IWM corrections | J6578 |
-| J6637 | mini | open | – | – | 021 vo · qa · WW2 021 Atlantic Wall: independent listening review of narration | https://github.com/TheLaughingGod1986/ww2-channel/pull/557 |
+| J6637 | mini | claimed | gemini | 2026-12-22T08:04Z | 021 vo · qa · WW2 021 Atlantic Wall: independent listening review of narration | https://github.com/TheLaughingGod1986/ww2-channel/pull/557 |
 
 Recently finished:
 
