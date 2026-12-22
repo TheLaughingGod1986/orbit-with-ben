@@ -613861,9 +613861,14 @@
           "at": "2026-12-22T08:41Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-22T08:42Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: PR #560 (J6628 by claudecode), PR #555 (J6627 F6: 9 VERIFIED, 3 DROP), and PR #553 (J6623) inspected; producer exclusion clear; audio_input+moving_video_input verified"
         }
       ],
-      "remaining_action": "Inspecting J6628/J6627/J6623 PRs, v02 NAS files, and studio board",
+      "remaining_action": "Verifying v02 NAS master SHA-256, streams, gate exits, and allocation/provenance data",
       "due": "2027-01-03T12:00:00Z",
       "kind": "qa",
       "plain": "Independently rechecks the repaired Liberty Ships cut v02 against all F1-F6 fixes and channel rules",
@@ -613876,9 +613881,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-22T08:41Z",
+        "at": "2026-12-22T08:42Z",
         "by": "gemini",
         "plan": [
           "Inspect PRs & J6628/J6627 handoffs",
@@ -613887,7 +613892,8 @@
           "Audit J6539 & Rules 1/3/5/13",
           "Write QA_v02.md & open ww2 PR",
           "Post thread report & finish job"
-        ]
+        ],
+        "note": "PR #560 (J6628 by claudecode), PR #555 (J6627 F6: 9 VERIFIED, 3 DROP), and PR #553 (J6623) inspected; producer exclusion"
       },
       "for": "gemini",
       "model": "gemini-argon",
