@@ -615549,13 +615549,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T09:45Z",
-      "eta": "2026-12-22T11:45Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T08:12Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6625-ww2 codex/J6625-ghost-army-cut",
       "history": [
         {
           "at": "2026-12-22T08:12Z",
@@ -615731,6 +615731,11 @@
           "at": "2026-12-22T10:07Z",
           "by": "codex",
           "what": "step 3 of 5 done: Review package finished and committed at 0d55c5cf35214e24aa11960e11ff1e578b5b48a3 on existing clean branch. Exact-head PR/privacy checks clean across 121 changed files. Independent full-cut Gemini re-QA queued as J6668, explicitly excluding codex and claudecode, bound to master 47cf6dac... and exact head. One final publication handoff only; no protected approval."
+        },
+        {
+          "at": "2026-12-22T10:07Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6625-ww2 codex/J6625-ghost-army-cut"
         }
       ],
       "remaining_action": "Awaiting amended publication and independent review of the repaired Ghost Army film",
@@ -615752,6 +615757,11 @@
           "Obtain independent cut review"
         ],
         "note": "Review package finished and committed at 0d55c5cf35214e24aa11960e11ff1e578b5b48a3 on existing clean branch. Exact-head P"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6625-ww2 codex/J6625-ghost-army-cut",
+        "check_at": "2026-12-22T16:07:26+00:00"
       }
     },
     {

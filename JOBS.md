@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6625 | mini | blocked | codex | – | 013 picture · assembly · WW2 013 Ghost Army: picture package and first cut v01 on the passed narration |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
 | J6639 | mini | open (after J6269) | – | – | review · Field Order History rules review -wX7mzNM4DY 48h |  |
-| J6649 | mini | claimed | codex | 2026-12-22T11:45Z | 013 edit · assembly · WW2 013 Ghost Army: repair independent QA blockers before merge |  |
+| J6649 | mini | blocked | codex | – | 013 edit · assembly · WW2 013 Ghost Army: repair independent QA blockers before merge |  |
 | J6659 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6663 | mini | open | – | – | 021 vo · for codex · vo · WW2 021 Atlantic Wall: two-paragraph pickup for the narration (v02) |  |
 | J6664 | mini | open (after J6663) | – | – | 021 vo · for gemini · review · WW2 021 Atlantic Wall: listen to the two re-recorded paragraphs in narration v02 |  |
