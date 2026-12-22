@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6619 | mini | open (after J6616) | – | – | 137 picture · video · HOS 137: run the bounded five-row Lite diagnostic pilot |  |
 | J6620 | mini | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
-| J6623 | mini | claimed | gemini | 2026-12-22T06:42Z | WW2:012 edit · for gemini · review · WW2 012: reconcile independent QA and assign exact repairs |  |
+| J6623 | mini | blocked | gemini | – | WW2:012 edit · for gemini · review · WW2 012: reconcile independent QA and assign exact repairs |  |
 | J6624 | mini | open | – | – | 013 picture · chart · WW2 013 Ghost Army: fix seven diagrams, crop three thumbnails, drop one photo |  |
 | J6625 | mini | open (after J6624) | – | – | 013 picture · assembly · WW2 013 Ghost Army: picture package and first cut v01 on the passed narration |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
