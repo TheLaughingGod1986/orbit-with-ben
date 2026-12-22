@@ -249487,10 +249487,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-22T22:05Z",
+      "eta": "2026-12-23T00:05Z",
       "created_by": "codex",
       "created_at": "2026-12-22T20:13Z",
       "result": "",
@@ -249499,6 +249499,11 @@
           "at": "2026-12-22T20:13Z",
           "by": "codex",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-22T22:05Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Resolve audio-transfer authorization, then independently listen to three repaired narration clips",
@@ -249507,7 +249512,15 @@
       "required_capabilities": [
         "audio_input"
       ],
-      "plain": "Listen to the three repaired narration clips for the Edison and Tesla film"
+      "plain": "Listen to the three repaired narration clips for the Edison and Tesla film",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T22:05Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6754",
