@@ -1,5 +1,5 @@
 {
-  "next_id": 6605,
+  "next_id": 6606,
   "jobs": [
     {
       "id": "J0001",
@@ -586130,6 +586130,11 @@
           "at": "2026-12-22T01:28Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j6319-chief codex/j6319-chief"
+        },
+        {
+          "at": "2026-12-22T01:28Z",
+          "by": "relay",
+          "what": "condition verification queued: J6605"
         }
       ],
       "remaining_action": "Final Chief acceptance and staging the Darwin film for Ben to watch",
@@ -586151,7 +586156,8 @@
       "hold": {
         "type": "dependency",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j6319-chief codex/j6319-chief",
-        "check_at": "2026-12-22T07:28:42+00:00"
+        "check_at": "2026-12-22T02:28:57+00:00",
+        "recheck_task": "J6605"
       }
     },
     {
@@ -610347,6 +610353,37 @@
       "due": "2026-12-22T18:00:00Z",
       "kind": "chief",
       "plain": "Preparing the reviewed Evolution film for Ben to watch"
+    },
+    {
+      "id": "J6605",
+      "title": "Verify condition for J6319",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6319: publish via Claude Code: /Volumes/MiniWork/scratch/j6319-chief codex/j6319-chief. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6319 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T01:28Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T01:28Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Final Chief acceptance and staging the Darwin film for Ben to watch",
+      "kind": "review",
+      "recheck_of": "J6319",
+      "due": "2026-12-21T12:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
