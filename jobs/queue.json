@@ -618631,13 +618631,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-22T12:35Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T11:32Z",
-      "result": "parked for Chief: merge PR #1236 (head 4a2366d2f7b5984dc83d484ffb585d94a28c2e41, privacy review clean). Chief FIX applied: 12 absolute home-directory paths in the six vo_check JSONs made repo-relative (fast-forward, no force); every added file re-scanned; hashes, measurements and all six FAIL outcomes unchanged; all required checks pass. No VO PASS; J3670 and J6675 holds unchanged. No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T11:32Z",
@@ -618693,6 +618693,11 @@
           "at": "2026-12-22T12:39Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1236 (head 4a2366d2f7b5984dc83d484ffb585d94a28c2e41, privacy review clean). Chief FIX applied: 12 absolute home-directory paths in the six vo_check JSONs made repo-relative (fast-forward, no force); every added file re-scanned; hashes, measurements and all six FAIL outcomes unchanged; all required checks pass. No VO PASS; J3670 and J6675 holds unchanged. No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-22T13:29Z",
+          "by": "codex",
+          "what": "reopened: Chief merged PR 1236; reclaim solely to record completion"
         }
       ],
       "remaining_action": "Wait for PR #1236 checks, then park for Chief merge review",
@@ -618702,20 +618707,7 @@
       "mini_only": true,
       "taskKeys": [
         "HOS:128"
-      ],
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-22T12:37Z",
-        "by": "claudecode",
-        "plan": [
-          "Read Chief FIX ruling",
-          "Replace home paths in evidence",
-          "Push to PR 1236, run checks",
-          "Park for Chief merge review"
-        ],
-        "note": "12 absolute home-directory paths (6 check JSONs) made repo-relative; JSON valid; re-scan clean (NAS /Volumes/data paths "
-      }
+      ]
     },
     {
       "id": "J6678",
