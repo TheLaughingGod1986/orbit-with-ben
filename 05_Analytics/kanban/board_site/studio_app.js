@@ -2694,6 +2694,7 @@
     if (!at || isNaN(at)) return '<p class="meta score-checked"><span class="tag amber">Never checked: re-check due</span></p>';
     const days = Math.max(0, Math.floor(((now ? +new Date(now) : Date.now()) - at.getTime()) / 86400000));
     const ago = days === 0 ? "today" : days === 1 ? "yesterday" : `${days} days ago`;
+    if (it.verdict === "unscored") return `<p class="meta score-checked">Rivals checked ${esc(scoreDate(it.checkedAt))} (${esc(ago)}) <span class="tag">Searches not read yet</span></p>`;
     const state = it.checkDue ? `<span class="tag amber">${esc(it.checkDue)}</span>` : '<span class="tag green">Still valid</span>';
     return `<p class="meta score-checked">Score checked ${esc(scoreDate(it.checkedAt))} (${esc(ago)}) ${state}</p>`;
   }
@@ -2741,7 +2742,7 @@
     return `<div class="film-score">
       ${first ? line(1, "Topic, title and thumbnail", first.total, first.outOf, firstOk, firstState) : ""}
       ${line(first ? 2 : 1, "The film", f.total, f.outOf, f.ready, filmState)}
-      ${f.second ? `<p class="meta"><b>Second opinion: ${esc(f.second.mark)}/${esc(f.second.outOf)}</b>${f.total != null && f.total - f.second.mark >= 2 ? ", lower than ours. Trust the lower one." : "."}</p>` : ""}
+      ${f.second ? `<p class="meta"><b>Second opinion: ${esc(f.second.mark)}/${esc(f.second.outOf)}</b>${f.total != null && f.total - f.second.mark >= 2 ? " Lower than ours. Trust the lower one." : ""}</p>` : ""}
       ${fixes.length ? `<p class="meta score-fix"><b>To fix:</b> ${fixes.map(esc).join(" ")}</p>` : ""}
       <details data-disclosure="marked-${esc(it.id)}"><summary>How it was marked</summary><div class="flags score-gates">${all.map(chip).join("")}</div>
       <ul class="meta">${all.filter(c => c.why).map(c => `<li><b>${esc(c.label)}:</b> ${esc(c.why)}.</li>`).join("")}</ul>
@@ -2774,7 +2775,8 @@
     const p = it.points || {};
     const [vcls, vlabel] = SCORE_VERDICT[it.verdict] || SCORE_VERDICT.unscored;
     const search = it.searchMonthly != null ? `${fmtCompact(it.searchMonthly)}/mo` : (it.belowFloor ? "under 750" : "?");
-    const busy = it.bigChannel ? `${it.busyPerDay != null ? it.busyPerDay : "?"}/day + big channel` : `${it.busyPerDay != null ? it.busyPerDay : "?"}/day`;
+    const rivals = it.busyRealPerDay != null ? it.busyRealPerDay : it.busyPerDay;   // the number the score uses
+    const busy = `${rivals != null ? rivals : "?"}/day${it.bigChannel ? " + big channel" : ""}`;
     const when = (next ? "Next · " : "") + (it.stage === "idea" ? "Idea" : it.stage === "making" ? "Being made, no date yet" : it.stage === "held" ? "No date: on hold" : it.aired ? `Aired ${scoreDate(it.air)}` : `Airs ${scoreDate(it.air)}`);
     const o = it.outcome || {};
     const views28 = o.views28d != null ? `<span><b>${esc(fmtCompact(o.views28d))}</b> views in 28 days</span>` : "";
