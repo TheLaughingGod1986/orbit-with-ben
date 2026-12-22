@@ -618832,13 +618832,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T14:17Z",
-      "eta": "2026-12-22T16:17Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T11:52Z",
-      "result": "",
+      "result": "Completion only, per J6692 Chief ACCEPT: repair work for this job (0e4fd461b7, then J6687 F1-F5 repair 81347c76758b) is on PR #2191, merged to main as f0b2446324f0 (verified both are ancestors of origin/main at 14:20Z). No code changes, rebuild or re-review in this run. Live compaction not run (no jobs/archive/ on main); STUDIO_QUEUE_ARCHIVE stays off. Rollout is J6694. GBP 0.",
       "history": [
         {
           "at": "2026-12-22T11:52Z",
@@ -618909,6 +618909,11 @@
           "at": "2026-12-22T14:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T14:18Z",
+          "by": "claudecode",
+          "what": "done: Completion only, per J6692 Chief ACCEPT: repair work for this job (0e4fd461b7, then J6687 F1-F5 repair 81347c76758b) is on PR #2191, merged to main as f0b2446324f0 (verified both are ancestors of origin/main at 14:20Z). No code changes, rebuild or re-review in this run. Live compaction not run (no jobs/archive/ on main); STUDIO_QUEUE_ARCHIVE stays off. Rollout is J6694. GBP 0."
         }
       ],
       "remaining_action": "Accepted and merged by J6692; close the implementation record only. No rebuild or re-review. Rollout preparation is J6694; archiving stays disabled.",
