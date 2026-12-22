@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6719 | mini | blocked | codex | – | studio · Package and upload HOS 013 long v02 (Evolution: The Letter That Forced Darwin to Publish) Private, 2026-12-31T18:00Z |  |
 | J6722 | mini | open | – | – | 013 upload · review · Packaging panel (cursor): HOS Darwin upload package |  |
 | J6723 | mini | open (after J6722) | – | – | 013 upload · review · Packaging panel decision: HOS Darwin upload package |  |
-| J6725 | mini | open | – | – | review · Verify condition for J6690 |  |
+| J6725 | mini | claimed | macbook-2 | 2026-12-22T20:02Z | review · Verify condition for J6690 |  |
 
 Recently finished:
 
