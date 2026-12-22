@@ -564599,9 +564599,14 @@
           "at": "2026-12-22T12:32Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review/merge OWB PR #2197 (WW2:005 St Nazaire aW1cF9DPcY8 drop-off read; 0 trims proposed, leave live film untouched pending J6464 on 27 Dec)"
+        },
+        {
+          "at": "2026-12-22T12:46Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T13:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for Chief review/merge of OWB PR #2197",
+      "remaining_action": "Await corrected retention report and Chief acceptance",
       "kind": "review",
       "plain": "Reads where viewers stop watching the St Nazaire film, once there is enough data",
       "rerouted_from": {
@@ -564627,7 +564632,12 @@
       },
       "taskKeys": [
         "WW2:005"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J6685 corrects unsupported individual-viewer and cohort claims in PR 2197; Chief accepts revised evidence before J6062 closes. J6464 remains the separate 2026-12-27T19:00Z data read.",
+        "check_at": "2026-12-23T13:00:00Z"
+      }
     },
     {
       "id": "J6063",
