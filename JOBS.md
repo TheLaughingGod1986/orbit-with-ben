@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6716 | mini | open | – | – | for claudecode · assembly · Publish J5227 via Claude Code after privacy review (3dd966acfa) |  |
 | J6717 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
 | J6718 | mini | blocked | claudecode | – | assembly · Studio board: deploy the Score tab's film score (PR 2209) and check it live |  |
-| J6719 | mini | open | – | – | studio · Package and upload HOS 013 long v02 (Evolution: The Letter That Forced Darwin to Publish) Private, 2026-12-31T18:00Z |  |
+| J6719 | mini | claimed | codex | 2026-12-22T19:45Z | studio · Package and upload HOS 013 long v02 (Evolution: The Letter That Forced Darwin to Publish) Private, 2026-12-31T18:00Z |  |
 
 Recently finished:
 
