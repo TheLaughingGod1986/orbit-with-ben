@@ -1,5 +1,5 @@
 {
-  "next_id": 6630,
+  "next_id": 6631,
   "jobs": [
     {
       "id": "J0001",
@@ -609034,13 +609034,13 @@
       "stage": "picture",
       "after": "J6611",
       "eta_min": 25,
-      "status": "open",
+      "status": "blocked",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-21T19:05Z",
-      "result": "",
+      "result": "Dependency cancelled: J6611; awaiting Chief resolution",
       "history": [
         {
           "at": "2026-12-21T19:05Z",
@@ -609126,6 +609126,11 @@
           "at": "2026-12-22T04:48Z",
           "by": "claude",
           "what": "reopened on the Mini with the corrections in one place"
+        },
+        {
+          "at": "2026-12-22T04:53Z",
+          "by": "relay",
+          "what": "blocked: Dependency cancelled: J6611; awaiting Chief resolution"
         }
       ],
       "remaining_action": "Finish the caption, crop and receipt corrections, copy the photos to the NAS, and queue the independent review",
@@ -609136,7 +609141,13 @@
       "taskKeys": [
         "WW2:021"
       ],
-      "for": "claudecode"
+      "for": "claudecode",
+      "dependency_problem": {
+        "kind": "cancelled",
+        "ids": [
+          "J6611"
+        ]
+      }
     },
     {
       "id": "J6579",
@@ -612867,6 +612878,35 @@
       "due": "2027-01-03T12:00:00Z",
       "kind": "qa",
       "plain": "Independently rechecks the repaired Liberty Ships cut v02 against all F1-F6 fixes and channel rules"
+    },
+    {
+      "id": "J6630",
+      "title": "Chief: resolve cancelled:J6611",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Resolve dependency problem cancelled:J6611. Inspect affected jobs and their existing approvals. Record an explicit replacement dependency, repair or cancellation decision; never bypass a hold. Do not upload or change media as part of this task.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T04:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T04:53Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief: resolve cancelled:J6611",
+      "kind": "chief",
+      "dependency_resolution": "cancelled:J6611"
     }
   ],
   "focus": [
