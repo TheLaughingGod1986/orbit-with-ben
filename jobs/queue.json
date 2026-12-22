@@ -618440,16 +618440,21 @@
           "at": "2026-12-22T12:03Z",
           "by": "codex",
           "what": "step 3 of 4 done: Repair 0e4fd461b7 pushed to PR 2191. 44 focused Python tests, final 6 recovery tests, Node app, core/rules/status checks pass. Disposable measurement preserves all 6669 records and board output; GitHub required check running."
+        },
+        {
+          "at": "2026-12-22T12:06Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: PR 2191 exact head 0e4fd461b7 required Rules check PASS, run 51052540590 (2m45s); core workflow skipped by design. Repair and evidence published; independent review remains required. No merge or activation."
         }
       ],
-      "remaining_action": "Wait for exact-head CI and hand off independent review",
+      "remaining_action": "Independent Chief reviews repaired PR before acceptance",
       "due": "2026-12-23T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the job archive recover safely after an interrupted save",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-22T12:03Z",
+        "at": "2026-12-22T12:06Z",
         "by": "codex",
         "plan": [
           "Inspect recovery failures",
@@ -618457,7 +618462,7 @@
           "Run regression and CI checks",
           "Publish evidence for independent review"
         ],
-        "note": "Repair 0e4fd461b7 pushed to PR 2191. 44 focused Python tests, final 6 recovery tests, Node app, core/rules/status checks"
+        "note": "PR 2191 exact head 0e4fd461b7 required Rules check PASS, run 51052540590 (2m45s); core workflow skipped by design. Repai"
       }
     },
     {
