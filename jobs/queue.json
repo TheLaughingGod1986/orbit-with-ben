@@ -243484,9 +243484,14 @@
           "at": "2026-12-22T15:51Z",
           "by": "relay",
           "what": "condition verification queued: J6706"
+        },
+        {
+          "at": "2026-12-22T15:59Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T16:51:07Z"
         }
       ],
-      "remaining_action": "Verify independent Chief at 14:48 UTC; if unavailable check J4146 at 14:53. Checker draft J6695 queued.",
+      "remaining_action": "Obtain independent authorised ruling on pickup scope and disputed voice checks",
       "due": "2026-12-24T18:00:00Z",
       "kind": "chief",
       "progress": {
@@ -243506,12 +243511,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "14:50 UTC: Claude down; Codex elected but producer-recused. Live delegate_for returned none; stale_chief_job false. Recheck actual Claude return or independent authorised J4146 delegate at 14:53. Preserve pickup, all nine flags, listening and non-producer decision gates. No TTS or PASS.",
-        "check_at": "2026-12-22T16:51:07+00:00",
-        "last_recheck": "J6701",
-        "checked_at": "2026-12-22T14:51:10+00:00",
-        "checked_by": "macbook-2",
-        "recheck_task": "J6706"
+        "condition": "Independent non-producer Chief ruling absent: Claude down until 19:41 UTC, Codex producer-recused, live delegate_for empty at 15:58 UTC. Preserve all nine flags, pickup scope, listening and decision gates. No TTS or PASS.",
+        "check_at": "2026-12-22T16:51:07Z",
+        "last_recheck": "J6706",
+        "checked_at": "2026-12-22T15:59:33+00:00",
+        "checked_by": "codex"
       },
       "escalated_at": "2026-12-22T14:52Z"
     },
