@@ -617539,9 +617539,14 @@
           "at": "2026-12-22T10:55Z",
           "by": "codex",
           "what": "blocked: parked for Chief: independent review of PR #2191 (dcfa8a6bc9); implementation, measurements and validation complete; daily archive remains disabled"
+        },
+        {
+          "at": "2026-12-22T11:53Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T12:00:00Z"
         }
       ],
-      "remaining_action": "Obtain independent Chief review of the queue archive PR",
+      "remaining_action": "Await J6679 recovery fixes, green checks and independent review; publish the FIX ruling via Claude Code",
       "due": "2026-12-31T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the studio's job list much smaller so every machine works faster",
@@ -617557,6 +617562,11 @@
           "Publish for review"
         ],
         "note": "Published branch dcfa8a6bc9 and opened PR #2191 with raw measurements, 501-test validation and activation notes. No live"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX: J6679 must repair archive/git interruption recovery and achieve green PR #2191 checks, then independent Chief review must accept the revised head. Publish ruling commit 19d2917c4c via Claude Code first; live archiving stays disabled.",
+        "check_at": "2026-12-23T12:00:00Z"
       }
     },
     {
