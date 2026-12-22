@@ -612628,17 +612628,22 @@
           "at": "2026-12-22T04:42Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-22T04:43Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read WW2 rules, live queue (no duplicate WW2:012 repair jobs), J6539, J6615, J6617, PR539 records, PR552 QA_v01.md, and capability probe records"
         }
       ],
-      "remaining_action": "Reading WW2 rules, studio thread, live queue, J6539 and PR552 evidence",
+      "remaining_action": "Verifying J6615 claims, rubric rules, asset IDs, provenance, captions, and thumbnail evidence",
       "due": "2026-12-22T06:30:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the Liberty Ships review and assigns the picture repairs",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-22T04:42Z",
+        "at": "2026-12-22T04:43Z",
         "by": "gemini",
         "plan": [
           "Read rules, queue, J6539 and PR552 evidence",
@@ -612646,7 +612651,8 @@
           "Write reconciled checklist and F1-F6 repair handoff",
           "Queue bounded repair/recheck jobs and update J6539",
           "Post studio report and finish J6623"
-        ]
+        ],
+        "note": "Read WW2 rules, live queue (no duplicate WW2:012 repair jobs), J6539, J6615, J6617, PR539 records, PR552 QA_v01.md, and "
       },
       "taskKeys": [
         "WW2:012"
