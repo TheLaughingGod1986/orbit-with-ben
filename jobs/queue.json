@@ -1,5 +1,5 @@
 {
-  "next_id": 6621,
+  "next_id": 6622,
   "jobs": [
     {
       "id": "J0001",
@@ -612247,6 +612247,11 @@
           "at": "2026-12-22T04:34Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6616-pilot-scope codex/J6616-pilot-scope"
+        },
+        {
+          "at": "2026-12-22T04:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J6621"
         }
       ],
       "remaining_action": "Publish and integrate the completed pilot decision through the reviewed handoff",
@@ -612270,7 +612275,8 @@
       "hold": {
         "type": "dependency",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6616-pilot-scope codex/J6616-pilot-scope",
-        "check_at": "2026-12-22T10:34:36+00:00"
+        "check_at": "2026-12-22T05:35:35+00:00",
+        "recheck_task": "J6621"
       }
     },
     {
@@ -612457,6 +612463,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6621",
+      "title": "Verify condition for J6616",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6616: publish via Claude Code: /Volumes/MiniWork/scratch/J6616-pilot-scope codex/J6616-pilot-scope. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6616 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T04:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T04:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish and integrate the completed pilot decision through the reviewed handoff",
+      "kind": "review",
+      "recheck_of": "J6616",
+      "due": "2026-12-22T05:35:35+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

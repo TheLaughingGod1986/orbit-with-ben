@@ -100,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6617 | mini | blocked | claudecode | – | for claudecode · review · Publish completed J6539 Chief routing ruling after privacy review |  |
 | J6619 | mini | open (after J6616) | – | – | 137 picture · video · HOS 137: run the bounded five-row Lite diagnostic pilot |  |
 | J6620 | mini | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
+| J6621 | mini | open | – | – | review · Verify condition for J6616 |  |
 
 Recently finished:
 
