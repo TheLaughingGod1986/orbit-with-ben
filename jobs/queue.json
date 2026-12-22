@@ -620419,13 +620419,18 @@
           "at": "2026-12-22T14:40Z",
           "by": "codex",
           "what": "step 1 of 4 done: Both MacBook slot HEADs contain f0b2446 and queue_store.py; fresh non-error heartbeats confirmed in J6698 PR 2203. Nine queue-store tests pass; only J6699 claimed; metadata lock free; no old worktree reader found. Scratch offload already running under relay."
+        },
+        {
+          "at": "2026-12-22T14:40Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Current rehearsal: 6699 logical jobs, next_id 6700, 4110 eligible, complete-record and board parity true. Dry run matches exactly. Active queue projected 38,576,669 to 15,467,766 bytes."
         }
       ],
-      "remaining_action": "Rehearsing archive compaction against the current queue before deciding activation",
+      "remaining_action": "Applying the verified queue archive once under the metadata lock, then checking readers",
       "kind": "chief",
       "plain": "Decide when to turn on the job archive after both computers are checked",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
         "at": "2026-12-22T14:40Z",
         "by": "codex",
@@ -620435,7 +620440,7 @@
           "Decide and apply if safe",
           "Verify and report"
         ],
-        "note": "Both MacBook slot HEADs contain f0b2446 and queue_store.py; fresh non-error heartbeats confirmed in J6698 PR 2203. Nine "
+        "note": "Current rehearsal: 6699 logical jobs, next_id 6700, 4110 eligible, complete-record and board parity true. Dry run matche"
       }
     }
   ],
