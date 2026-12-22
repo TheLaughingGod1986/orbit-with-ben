@@ -617258,16 +617258,21 @@
           "at": "2026-12-22T10:41Z",
           "by": "codex",
           "what": "step 1 of 4 done: Traced jobs, relay, board snapshots and tracker; archives need merged read compatibility and immutable-write guards."
+        },
+        {
+          "at": "2026-12-22T10:43Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Implemented archive-first atomic compaction, complete merged reads, immutable record guards and opt-in daily relay maintenance; five archive invariant tests pass."
         }
       ],
-      "remaining_action": "Build archive storage and connect queue readers",
+      "remaining_action": "Run regression checks and measure queue and board behavior",
       "due": "2026-12-31T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the studio's job list much smaller so every machine works faster",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-22T10:41Z",
+        "at": "2026-12-22T10:43Z",
         "by": "codex",
         "plan": [
           "Trace queue readers",
@@ -617275,7 +617280,7 @@
           "Test and measure",
           "Publish for review"
         ],
-        "note": "Traced jobs, relay, board snapshots and tracker; archives need merged read compatibility and immutable-write guards."
+        "note": "Implemented archive-first atomic compaction, complete merged reads, immutable record guards and opt-in daily relay maint"
       }
     },
     {
