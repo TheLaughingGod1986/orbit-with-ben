@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-18T12:00Z",
+ "updatedAt": "2026-12-22",
  "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
  "rules": {
   "searchPass": 10000,
@@ -454,6 +454,15 @@
      "bigChannel": false,
      "lane": "green",
      "basis": "2-day check (Chief claude, 20 Dec 14:41 sweep): vidIQ 'hobart's funnies' medium + long, newest first, 13-20 Dec. 2 longs over 4 min (Aftermathgg 388 subs, Ukrainian; The Untold Front 36 subs, English), none from a 1k+ channel, no 100k+ channel. Shorts on the topic are warming up (18-19 Dec: four Shorts at 1.2-2.0k views, e.g. 'Why This Sherman Whipped the Ground With Chains'). Hook check (vidIQ 'Percy Hobart tank general', 14 days): 1 title uses the sacked or forced-out general hook ('A sacked general, a pike, and the tanks of D-Day', a Short), so under 5; two Short descriptions echo 'best tank general'. Title kept. Launches with tank thumbnail B (J6509, done)."
+    },
+    {
+     "at": "2026-12-22",
+     "daysBefore": 0,
+     "busyPerDay": 2.29,
+     "busyRealPerDay": 0.57,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "Launch-morning check (Chief claude, 22 Dec 09:41 sweep): vidIQ \"hobart's funnies\", videos, newest first, 15-22 Dec: 16 results, all listed. English longs over 4 min from 1k+ channels: Vante Bushnell 1.9k (reaction), History Dig 3.2k (James Holland), Centurion 10.3k (reaction), British WarBrief 1.1k = 4 in 7 days. No 100k+ channel; The Fat Electrician's Hobart film that two of them react to is older than its last 15 uploads (since Feb 2026). 11 Shorts on the topic at about 1,000-2,400 views each. Goes out as planned."
     }
    ]
   },
