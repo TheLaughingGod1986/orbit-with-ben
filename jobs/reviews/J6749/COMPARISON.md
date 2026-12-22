@@ -24,3 +24,7 @@
 - Today's saved runs came before `raw` rows were kept, so they can't be rescored offline. From now on `--out` saves every row it read. `--rescore FILE --pattern ... --exclude ...` then re-applies a tighter topic without spending quota.
 - One topic costs about 510 units (5 searches + metadata), so a 3,000-unit day covers 5 topics. Weekly research (J4776) and the 7-day / 2-day lane checks must be planned within that. They are **not wired in yet**; that is a follow-up once the Chief accepts the tool and the gap reading.
 - Fixture tests: `python3 scripts/test_topic_wave.py` (8 tests, no network).
+
+## Correction status, 22 December 2026
+
+The table above is historical output from the original implementation, before the Chief's FIX review. It is not operational evidence: the original code counted undeclared language as English and 024 had incomplete rival coverage. The corrected tool excludes unknown language, records uncertainty, refuses incomplete writes, and preserves the browser gate as separate from advisory API gap. Earlier files lack full raw rows and must not be treated as corrected by offline rescoring. Fresh bounded reads with the final duration logic and TOPICS.json exclusions remain due after 23 Dec 08:00 UTC. Exact set reconciliation against the browser aggregates is impossible because the browser report contains no video IDs. No claim is made that all differences are explained.

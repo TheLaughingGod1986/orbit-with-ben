@@ -1,13 +1,29 @@
-# J6749 implementation checkpoint
+# J6749 correction checkpoint — 22 December 2026
 
-Inspection only; no implementation or API measurements yet.
+The original implementation and six live reads are preserved on PR #2229. Corrections live on `codex/J6749-fixes`.
 
-- The canonical scorecard is in Orbit `05_Analytics/scorecard/scores.json`, not the WW2 checkout. Its root has `items`, keyed by IDs such as `WW2:024`; preserve unrelated fields and append dated lane checks.
-- `scripts/market_track.py` provides `YouTubeDataClient`, `videos_by_ids`, `channels_by_ids`, and `_get`. Its OAuth loader can locate the studio environment file from another checkout. Never print credentials or raw request errors containing URLs with API keys.
-- Its QuotaGuard is unsuitable unchanged: capped at 1,500, search disabled by default, state saved explicitly, no interprocess reservation. The new tool needs a persistent, locked daily reservation before requests, including failed requests, shared across worktrees. Keep topic research strictly below 3,000 units/day; do not increase the market tracker's budget.
-- Search relevance language is a preference, not proof of English audio. Unknown language and hidden subscriber counts must remain unknown, not become English or small channels. Record coverage and pagination limits; exhausted budget must not produce a passing lane or write incomplete scores.
-- Wave and rival searches need different order/window choices; deduplicate video IDs across phrases. Fetch exact durations, dates, views and channel counts through metadata endpoints. Four minutes inclusive is the brief's wave threshold, unlike market_track's strictly-over-four-minute definition.
-- Page-one gap is a union of old/small/off-topic flags, not their sum. Preserve ranking and let a person exclude IDs; do not drop off-topic results before calculating gap. API relevance results must not be described as signed-out browser page one.
-- WW2 `05_Analytics/search_research/2026-12-22.md` contains aggregate counts but no video IDs. Exact set reconciliation is therefore impossible from that file alone. Differences can arise from API ranking, precise rather than rounded date boundaries, current view counts, language uncertainty and different query coverage. Do not invent matching results.
+- Confirmed counts require declared English. Unknown languages stay in raw evidence and wave uncertainty counts. Unknown rival language, subscriber counts or dates prevent an operational write.
+- Coverage is bounded to one page per query/duration band. A full page, next-page token or missing video metadata marks coverage incomplete. Incomplete coverage never writes a lane or score. Raw rows allow offline strike-outs without quota.
+- Existing malformed quota ledgers (including empty arrays/objects) fail closed. Endpoint names and costs are validated; reservations are atomic across processes. Four concurrent processes are tested against the shared cap.
+- Keep browser-era `score.gap` and `gapWeakMin` unchanged under the existing Chief ruling. API relevance gaps are separately labelled `apiGap` advice. A short duration alone is not a gap flag.
+- TOPICS.json supplies candidate configurations for the six fresh reads. Zero now requires aircraft context; explicit exclusions remove the known unrelated languages, cars, anime, film clips and toy unboxing. Catalina explicitly excludes RC builds, model reviews and air-tanker footage. These are title-only screening decisions, not video reviews; fresh results still need a person to inspect every match.
 
-Remaining: implement CLI and quota guard, fixture tests, bounded official-API comparison, scorecard writes, weekly/lane workflow integration, PR and Chief review. No video played, no YouTube page read, no quota consumed by this checkpoint.
+## Workflow entry points
+
+`python3 scripts/topic_research.py --mode due --config jobs/reviews/J6749/TOPICS.json`
+
+This lists the 7-day, 2-day and launch-morning checks from scorecard dates without API calls. It catches missed milestones and orders nearer launch dates first. Verify current dates against the live listing before launch decisions; this tool cannot move a date.
+
+`python3 scripts/topic_research.py --mode weekly --config jobs/reviews/J6749/TOPICS.json --run --out <new-evidence-directory>`
+
+This is the API component of J4776: due lane checks first, then topics without a wave read in seven days. It shares topic_wave's quota ledger, stops at the first budget deferral and records which later topics remain. It neither claims/completes J4776 nor replaces its demand, audience, outlier, season or title work. Rows without reviewed phrases/patterns are listed for configuration instead of using an unsafe word-match default. Configurations can live in each row's `topicResearch` or an external --config file.
+
+Both workflows save evidence for review only. They never write operational scores automatically. Review a complete fresh JSON, then use `topic_wave.py --topic <id> --rescore <file> --write --scores <canonical-scores>` in a clean worktree. API gap stays advisory. --out directories must be new; existing evidence is preserved.
+
+## Remaining before completion
+
+Fresh P-39 medium/long read and fresh tighter Zero/Catalina reads, comparison update, any approved score writes, workflow operational rollout and independent Chief re-review remain. No new API calls this run: the existing ledger reports 2,941/3,000, and Chief required waiting until 23 December 08:00 UTC. No score, schedule or YouTube state was changed.
+
+Validation: 20 offline tests cover counts, strike-outs, quota corruption and concurrency, bounded coverage, uncertainty, workflow deadline ordering and exhausted-budget deferral. Privacy regression suites and diff whitespace checks pass.
+
+Quota accounting remains conservative at 100 internal budget units per search and 1 per metadata call. Google's [current quota documentation](https://developers.google.com/youtube/data/determine_quota_cost) describes a separate 100-search daily bucket; this implementation does not infer or increase the studio project's actual entitlement from that page. At most 30 searches fit the existing internal cap, shared across these workflows. Keep the cap and existing ledger reservations until the project's quota is verified separately.

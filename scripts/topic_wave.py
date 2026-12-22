@@ -8,7 +8,7 @@ For one topic (search phrases plus a title pattern) it reads:
   - rivals: English longs (4 min+) published in the last 7 days from channels with 1,000+ subscribers, per day, and any
             from a 100k+ channel (the scorecard's busy / big-channel lane check);
   - gap:    of the top 10 by relevance for the title question, how many are 3+ years old, from a channel under 50,000
-            subscribers, off topic, or a Short (a union of flags, not a sum);
+            subscribers, off topic, (a union of flags, not a sum);
   - every video it counted, so a person can strike out off-topic ones (--exclude VIDEO_ID) and run it again.
 
 Only search.list, videos.list and channels.list are called. No youtube.com page is read and nothing is played.
@@ -21,7 +21,7 @@ if the cap is hit mid-run it stops, reports `complete: false`, and never writes 
 
 Limits worth knowing: the API's relevance order is not signed-out browser page one; `relevanceLanguage=en` is a
 preference, so language is read from each video's audio/default language and an unset language is reported as
-unknown (counted, but flagged, when the title matches the topic pattern); hidden subscriber counts are unknown and never
+unknown (excluded from confirmed English counts); hidden subscriber counts are unknown and never
 count as small; view counts are today's totals, not views inside the window.
 
   python3 scripts/topic_wave.py --topic WW2:024 --phrase "p-39 airacobra" --pattern "p-?39|airacobra"
@@ -91,8 +91,18 @@ class QuotaLedger:
             try:
                 try:
                     data = json.loads(self.path.read_text())
+                except FileNotFoundError:
+                    data = {"schemaVersion": 1, "days": {}}
                 except (OSError, ValueError):
-                    data = {}
+                    raise QuotaExhausted("Quota ledger unreadable or corrupt; refusing to reset usage") from None
+                if (not isinstance(data, dict) or data.get("schemaVersion") != 1 or not isinstance(data.get("days"), dict)):
+                    raise QuotaExhausted("Invalid quota ledger schema; refusing to reset usage")
+                for day in (data.get("days", {}) if isinstance(data, dict) else {}).values():
+                    if (not isinstance(day, dict) or type(day.get("used")) is not int or day["used"] < 0
+                            or not isinstance(day.get("byEndpoint"), dict)
+                            or any(k not in COST or type(v) is not int or v < 0 for k, v in day["byEndpoint"].items())
+                            or sum(day["byEndpoint"].values()) != day["used"]):
+                        raise QuotaExhausted("Invalid quota usage; refusing to reset usage")
                 days = data.get("days") if isinstance(data, dict) else None
                 data = {"schemaVersion": 1, "cap": self.cap, "days": days if isinstance(days, dict) else {}}
                 yield data
@@ -113,7 +123,7 @@ class QuotaLedger:
 
     def consume(self, endpoint: str, cost: int) -> None:
         """Reserve `cost` units before a request (market_track client hook). Raises QuotaExhausted at the cap."""
-        if endpoint not in COST:
+        if endpoint not in COST or type(cost) is not int or cost != COST.get(endpoint):
             raise QuotaExhausted(f"{endpoint} is not allowed in topic research")
         with self._locked() as data:
             day = data["days"].setdefault(quota_day(self._now), {"used": 0, "byEndpoint": {}})
@@ -146,6 +156,7 @@ class Client(market_track.YouTubeDataClient):
         if published_after:
             params["publishedAfter"] = published_after
         res = self._get("search", "search.list", params)
+        self.search_has_more = bool(res.get("nextPageToken"))
         return [i["id"]["videoId"] for i in res.get("items") or [] if (i.get("id") or {}).get("videoId")]
 
 
@@ -161,7 +172,7 @@ def language(v: dict) -> str:
     lang = str(sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "").lower()
     if not lang:
         return "unknown"
-    return "en" if lang.startswith("en") else "other"
+    return "en" if lang == "en" or lang.startswith("en-") else "other"
 
 
 def video_row(v: dict, subs: dict[str, int | None], pattern: re.Pattern, now: dt.datetime) -> dict:
@@ -194,8 +205,8 @@ def fetch_rows(client: Client, ids: list[str], pattern: re.Pattern, now: dt.date
 
 
 def english(r: dict) -> bool:
-    """Confirmed English, or language unset with an on-topic (English-pattern) title; the latter is flagged."""
-    return r["lang"] == "en" or (r["lang"] == "unknown" and r["onTopic"])
+    """Only declared English counts as confirmed English; raw rows retain unknowns."""
+    return r["lang"] == "en"
 
 
 def summarise(wave_rows: list[dict], rival_rows: list[dict], gap_rows: list[dict], exclude: set[str],
@@ -203,16 +214,16 @@ def summarise(wave_rows: list[dict], rival_rows: list[dict], gap_rows: list[dict
     today = now.date().isoformat()
     hits = [r for r in wave_rows if r["id"] not in exclude and r["onTopic"] and english(r)
             and r["seconds"] >= LONG_MIN_S and (r["views"] or 0) >= WAVE_MIN_VIEWS
-            and r["ageDays"] is not None and r["ageDays"] <= WAVE_DAYS]
+            and r["ageDays"] is not None and 0 <= r["ageDays"] <= WAVE_DAYS]
     hits.sort(key=lambda r: -(r["views"] or 0))
     wave = {"at": today, "days": WAVE_DAYS, "hits": len(hits), "views": sum(r["views"] or 0 for r in hits),
             "small": sum(1 for r in hits if r["subs"] is not None and r["subs"] < WAVE_SMALL_SUBS),
-            "langUnknown": sum(1 for r in hits if r["lang"] == "unknown"),
+            "langUnknown": sum(1 for r in wave_rows if r["lang"] == "unknown" and r["onTopic"] and r["id"] not in exclude),
             "subsUnknown": sum(1 for r in hits if r["subs"] is None), "source": "youtube-data-api"}
 
     rivals = [r for r in rival_rows if r["id"] not in exclude and r["onTopic"] and english(r)
               and r["seconds"] >= LONG_MIN_S and r["subs"] is not None and r["subs"] >= RIVAL_MIN_SUBS
-              and r["ageDays"] is not None and r["ageDays"] <= RIVAL_DAYS]
+              and r["ageDays"] is not None and 0 <= r["ageDays"] <= RIVAL_DAYS]
     rivals.sort(key=lambda r: r["published"], reverse=True)
     big = [r for r in rivals if r["subs"] >= BIG_SUBS]
     rival = {"at": today, "days": RIVAL_DAYS, "count": len(rivals), "busyRealPerDay": round(len(rivals) / RIVAL_DAYS, 1),
@@ -230,8 +241,6 @@ def summarise(wave_rows: list[dict], rival_rows: list[dict], gap_rows: list[dict
             flags.append("small")
         if r["id"] in exclude or not r["onTopic"]:
             flags.append("offTopic")
-        if r["seconds"] < LONG_MIN_S:
-            flags.append("short")
         ranked.append({**r, "rank": pos, "weak": flags})
     gap = {"phrase": gap_phrase, "weak": sum(1 for r in ranked if r["weak"]), "of": len(ranked), "at": today,
            "source": "youtube-data-api relevance (not signed-out browser page one)"}
@@ -245,7 +254,10 @@ def run(client: Client, ledger: QuotaLedger, phrases: list[str], pattern: str, g
     now = now or market_track.utc_now()
     pat = re.compile(pattern, re.I)
     gap_phrase = gap_phrase or phrases[0]
-    need, left = plan_cost(phrases, list(wave_durations)), ledger.remaining()
+    try:
+        need, left = plan_cost(phrases, list(wave_durations)), ledger.remaining()
+    except QuotaExhausted as e:
+        return {"complete": False, "stopped": str(e)}
     if need > left:
         return {"complete": False, "stopped": f"plan needs about {need} units, {left} left today; nothing read"}
     wave_after = market_track.iso_utc(now - dt.timedelta(days=WAVE_DAYS))
@@ -254,21 +266,34 @@ def run(client: Client, ledger: QuotaLedger, phrases: list[str], pattern: str, g
     try:
         for p in phrases:
             for d in wave_durations:
-                wave_ids += client.search(p, "viewCount", 50, wave_after, d)
+                got = client.search(p, "viewCount", 50, wave_after, d)
+                if len(got) == 50 or getattr(client, "search_has_more", False):
+                    notes.append(f"wave search '{p}' ({d}) has bounded coverage")
+                wave_ids += got
             for d in wave_durations:   # medium (4-20 min) + long (20+): Shorts cannot crowd out the 50-result page
                 got = client.search(p, "date", 50, rival_after, d)
-                if len(got) == 50:
+                if len(got) == 50 or getattr(client, "search_has_more", False):
                     notes.append(f"rivals search '{p}' ({d}) filled one 50-result page; the 7-day count may be low")
                 rival_ids += got
         gap_ids = client.search(gap_phrase, "relevance", GAP_TOP)
         rows = fetch_rows(client, wave_ids + rival_ids + gap_ids, pat, now)
+        missing = set(wave_ids + rival_ids + gap_ids) - rows.keys()
+        if missing:
+            notes.append(f"metadata missing for {len(missing)} videos")
+        if len(gap_ids) < GAP_TOP:
+            notes.append(f"gap has only {len(gap_ids)} of {GAP_TOP} requested results")
     except QuotaExhausted as e:
         return {"complete": False, "stopped": str(e)}
     pick = lambda ids: [rows[i] for i in dict.fromkeys(ids) if i in rows]  # noqa: E731
     raw = {"wave": pick(wave_ids), "rivals": pick(rival_ids), "gap": pick(gap_ids)}
+    uncertain = [r for r in raw["rivals"] if r["id"] not in (exclude or set()) and r["onTopic"]
+                 and r["seconds"] >= LONG_MIN_S and r["lang"] != "other"
+                 and (r["lang"] == "unknown" or r["subs"] is None or r["ageDays"] is None)]
+    if uncertain:
+        notes.append(f"{len(uncertain)} potential rivals have unknown language, subscribers or date")
     out = summarise(raw["wave"], raw["rivals"], raw["gap"], exclude or set(), now, gap_phrase)
     return {"complete": True, "readAt": market_track.iso_utc(now), "phrases": phrases, "pattern": pattern,
-            "gapPhrase": gap_phrase, "exclude": sorted(exclude or ()), "notes": notes, **out, "raw": raw,
+            "gapPhrase": gap_phrase, "exclude": sorted(exclude or ()), "notes": notes, "coverageComplete": not notes, **out, "raw": raw,
             "quotaUsedToday": ledger.used(), "quotaCap": ledger.cap}
 
 
@@ -291,17 +316,19 @@ def lane(busy: float, big: bool, rules: dict) -> str:
 
 
 def write_scores(result: dict, topic: str, path: pathlib.Path = SCORES_PATH, now: dt.datetime | None = None) -> dict:
-    """Put wave, score.gap and a dated lane check on the topic's row. Refuses incomplete results."""
+    """Put confirmed wave, advisory apiGap and lane check on the row; reject incomplete coverage."""
     if not result.get("complete"):
         raise ValueError("incomplete result; scorecard not written")
+    if not result.get("coverageComplete", False):
+        raise ValueError("coverage incomplete; scorecard not written")
     doc = json.loads(path.read_text())
     row = next((r for r in doc["items"] if r.get("id") == topic), None)
     if row is None:
         raise KeyError(f"{topic} not in {path.name}")
     w, g, rv = result["wave"], result["gap"], result["rivals"]
-    row["wave"] = {k: w[k] for k in ("at", "days", "hits", "views", "small")} | {"source": w["source"]}
+    row["wave"] = {k: w[k] for k in ("at", "days", "hits", "views", "small", "langUnknown", "subsUnknown")} | {"source": w["source"]}
     flagged = [f"{r['rank']}:{'/'.join(r['weak'])}" for r in result["videos"]["gap"] if r["weak"]]
-    row.setdefault("score", {})["gap"] = {"phrase": g["phrase"], "weak": g["weak"], "at": g["at"],
+    row["apiGap"] = {"phrase": g["phrase"], "weak": g["weak"], "at": g["at"],
                                           "basis": f"YouTube Data API relevance top {g['of']} (topic_wave.py): {', '.join(flagged) or 'none weak'}."}
     check = {"at": rv["at"], "busyRealPerDay": rv["busyRealPerDay"], "bigChannel": rv["bigChannel"],
              "lane": lane(rv["busyRealPerDay"], rv["bigChannel"], doc.get("rules") or {}),
@@ -344,7 +371,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--pattern", help="title regex for on-topic (case-insensitive); default: the phrase words")
     ap.add_argument("--gap-phrase", help="title question for the page-one gap; default: first phrase")
     ap.add_argument("--exclude", action="append", default=[], help="video id struck out as off-topic (repeat)")
-    ap.add_argument("--write", action="store_true", help="write wave, score.gap and a lane check to scores.json")
+    ap.add_argument("--write", action="store_true", help="write wave, advisory apiGap and a lane check to scores.json")
     ap.add_argument("--scores", type=pathlib.Path, default=SCORES_PATH)
     ap.add_argument("--out", type=pathlib.Path, help="write the full JSON result here (and a .md beside it)")
     ap.add_argument("--quota", action="store_true", help="print units used today and stop")

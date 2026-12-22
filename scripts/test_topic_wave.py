@@ -8,6 +8,9 @@ import pathlib
 import sys
 import tempfile
 import unittest
+import subprocess
+import concurrent.futures
+import topic_research as workflow
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import topic_wave as tw  # noqa: E402
@@ -39,6 +42,9 @@ VIDEOS = {
     "g2": vid("g2", "Bell P-39 history", 100, 1800, 200_000, "big"),        # strong
     "g3": vid("g3", "Some other plane", 100, 1800, 200_000, "big"),         # off topic
 }
+for i in range(4, 11):
+    VIDEOS[f"g{i}"] = vid(f"g{i}", "P-39 history", 100, 900, 5000, "big")
+
 CHANNELS = {"small": 5_000, "big": 500_000, "mid": 20_000, "tiny": 400, "hidden": None}
 
 
@@ -50,7 +56,7 @@ class FakeClient:
         self.ledger.consume("search.list", 100)
         self.calls.append((order, duration))
         return {"viewCount": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"], "date": ["r1", "r2", "r3"],
-                "relevance": ["g1", "g2", "g3"]}[order]
+                "relevance": ["g1", "g2", "g3"] + [f"g{i}" for i in range(4, 11)]}[order]
 
     def videos_by_ids(self, ids):
         self.ledger.consume("videos.list", 1)
@@ -73,9 +79,9 @@ class TopicWaveTest(unittest.TestCase):
     def test_wave_rivals_gap(self):
         r = tw.run(FakeClient(self.ledger), self.ledger, ["p-39 airacobra"], r"p-?39|airacobra", now=NOW)
         self.assertTrue(r["complete"])
-        self.assertEqual([v["id"] for v in r["videos"]["wave"]], ["w1", "w2", "w5"])
-        self.assertEqual(r["wave"]["hits"], 3)
-        self.assertEqual(r["wave"]["views"], 570_000)
+        self.assertEqual([v["id"] for v in r["videos"]["wave"]], ["w1", "w2"])
+        self.assertEqual(r["wave"]["hits"], 2)
+        self.assertEqual(r["wave"]["views"], 540_000)
         self.assertEqual(r["wave"]["small"], 1)          # hidden subs never count as small
         self.assertEqual(r["wave"]["langUnknown"], 1)
         self.assertEqual(r["rivals"]["count"], 2)
@@ -86,7 +92,7 @@ class TopicWaveTest(unittest.TestCase):
 
     def test_exclude_strikes_video(self):
         r = tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], r"p-?39|airacobra", exclude={"w1", "g2"}, now=NOW)
-        self.assertEqual(r["wave"]["hits"], 2)
+        self.assertEqual(r["wave"]["hits"], 1)
         self.assertEqual(r["gap"]["weak"], 3)
 
     def test_rescore_offline(self):
@@ -94,7 +100,7 @@ class TopicWaveTest(unittest.TestCase):
         used = self.ledger.used()
         r2 = tw.rescore(json.loads(json.dumps(r)), r"airacobra", {"w5"})
         self.assertEqual([v["id"] for v in r2["videos"]["wave"]], ["w1"])
-        self.assertEqual(r2["gap"]["weak"], 3)          # g2 'Bell P-39 history' now off topic
+        self.assertEqual(r2["gap"]["weak"], 10)          # g2 'Bell P-39 history' now off topic
         self.assertEqual(self.ledger.used(), used)
 
     def test_plan_too_big_reads_nothing(self):
@@ -128,6 +134,34 @@ class TopicWaveTest(unittest.TestCase):
         with self.assertRaises(tw.QuotaExhausted):
             self.ledger.consume("playlistItems.insert", 50)
 
+    def test_corrupt_ledger_fails_closed(self):
+        self.ledger.path.write_text("broken json")
+        with self.assertRaises(tw.QuotaExhausted):
+            self.ledger.consume("search.list", 100)
+        self.assertEqual(self.ledger.path.read_text(), "broken json")
+
+    def test_invalid_quota_schema_fails_closed(self):
+        for value in ({}, [], "", [1], {"days": {}}, {"schemaVersion": 1, "days": {"today": {"used": -1, "byEndpoint": {}}}},
+                      {"schemaVersion": 1, "days": {"today": {"used": 100, "byEndpoint": {}}}}):
+            text = json.dumps(value)
+            self.ledger.path.write_text(text)
+            with self.assertRaises(tw.QuotaExhausted):
+                self.ledger.used()
+            self.assertEqual(self.ledger.path.read_text(), text)
+
+    def test_incorrect_endpoint_cost_refused(self):
+        for cost in (0, -100, 1, True, 100.0):
+            with self.assertRaises(tw.QuotaExhausted):
+                self.ledger.consume("search.list", cost)
+        self.assertEqual(self.ledger.used(), 0)
+
+    def test_incomplete_coverage_preserves_scorecard(self):
+        scores = self.tmp / "scores.json"
+        scores.write_text('{"items": []}')
+        with self.assertRaises(ValueError):
+            tw.write_scores({"complete": True, "coverageComplete": False}, "WW2:024", scores)
+        self.assertEqual(scores.read_text(), '{"items": []}')
+
     def test_quota_day_is_pacific(self):
         self.assertEqual(tw.quota_day(dt.datetime(2026, 12, 23, 5, 0, tzinfo=dt.timezone.utc)), "2026-12-22")
 
@@ -141,12 +175,97 @@ class TopicWaveTest(unittest.TestCase):
         tw.write_scores(r, "WW2:024", scores, now=NOW)   # same-day rerun replaces, not duplicates
         row = json.loads(scores.read_text())["items"][0]
         self.assertEqual(row["other"], 1)
-        self.assertEqual(row["wave"]["hits"], 3)
-        self.assertEqual(row["score"]["gap"]["weak"], 2)
+        self.assertEqual(row["wave"]["hits"], 2)
+        self.assertEqual(row["apiGap"]["weak"], 2)
         self.assertEqual(row["score"]["at"], "x")
         self.assertEqual(len(row["laneChecks"]), 2)
         self.assertEqual(row["laneChecks"][-1]["lane"], "red")   # 100k+ channel
         self.assertEqual(row["laneChecks"][-1]["daysBefore"], 2)
+
+    def test_concurrent_quota_reservations(self):
+        script = """import sys
+from pathlib import Path
+from topic_wave import QuotaLedger, QuotaExhausted
+q=QuotaLedger(Path(sys.argv[1]))
+for _ in range(20):
+ try: q.consume('search.list',100)
+ except QuotaExhausted: break
+"""
+        def worker(_):
+            return subprocess.run([sys.executable, "-c", script, str(self.tmp / "parallel.json")],
+                                  cwd=pathlib.Path(tw.__file__).parent, capture_output=True)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            results = list(pool.map(worker, range(4)))
+        self.assertTrue(all(r.returncode == 0 for r in results), [r.stderr for r in results])
+        self.assertEqual(tw.QuotaLedger(self.tmp / "parallel.json").used(), 3000)
+
+    def test_full_wave_page_and_missing_metadata_prevent_write(self):
+        class Full(FakeClient):
+            def search(self, q, order, *args):
+                ids = super().search(q, order, *args)
+                return [f"absent{i}" for i in range(50)] if order == "viewCount" else ids
+        r = tw.run(Full(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW)
+        self.assertFalse(r["coverageComplete"])
+        self.assertTrue(any("metadata missing" in n for n in r["notes"]))
+        with self.assertRaises(ValueError):
+            tw.write_scores(r, "WW2:024", self.tmp / "not-written.json")
+
+    def test_unknown_rival_is_not_a_green_lane(self):
+        class Unknown(FakeClient):
+            def videos_by_ids(self, ids):
+                result = super().videos_by_ids(ids)
+                return [dict(v, snippet={k: val for k, val in v["snippet"].items() if k != "defaultAudioLanguage"})
+                        if v["id"] == "r2" else v for v in result]
+        r = tw.run(Unknown(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW)
+        self.assertFalse(r["coverageComplete"])
+        self.assertEqual(r["rivals"]["count"], 1)
+
+    def test_next_page_token_blocks_write_even_on_short_page(self):
+        class Paged(FakeClient):
+            search_has_more = True
+        r = tw.run(Paged(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW)
+        self.assertFalse(r["coverageComplete"])
+
+    def test_corrupt_ledger_returns_clean_stop_before_api(self):
+        self.ledger.path.write_text("[]")
+        client = FakeClient(self.ledger)
+        result = tw.run(client, self.ledger, ["p-39"], "p-39", now=NOW)
+        self.assertFalse(result["complete"])
+        self.assertEqual(client.calls, [])
+
+    def test_workflow_preserves_existing_evidence_before_read(self):
+        out = self.tmp / "out"
+        out.mkdir()
+        (out / "WW2-024.json").write_text("original")
+        tasks = workflow.plan({"items": [{"id": "WW2:024", "topicResearch": {
+            "phrases": ["p-39"], "pattern": "p-39"}}]}, NOW.date(), "weekly")
+        client = FakeClient(self.ledger)
+        with self.assertRaises(ValueError):
+            workflow.execute(tasks, client, self.ledger, out, NOW)
+        self.assertEqual(client.calls, [])
+        self.assertEqual((out / "WW2-024.json").read_text(), "original")
+
+    def test_workflow_deadline_priority_and_milestones(self):
+        doc = {"items": [
+            {"id": "weekly", "topicResearch": {"phrases": ["p-39"], "pattern": "p-39"}},
+            {"id": "two", "air": "2026-12-24", "laneChecks": [{"at": "2026-12-17"}]},
+            {"id": "seven", "air": "2026-12-29"},
+            {"id": "done", "air": "2026-12-24", "wave": {"at": "2026-12-22"}, "laneChecks": [{"at": "2026-12-22"}]},
+            {"id": "past", "air": "2026-12-21"}]}
+        tasks = workflow.plan(doc, NOW.date(), "weekly")
+        self.assertEqual([t["topic"] for t in tasks], ["two", "seven", "weekly"])
+        self.assertEqual([t["topic"] for t in workflow.plan(doc, NOW.date(), "due")], ["two", "seven"])
+
+    def test_workflow_budget_defers_without_score_changes(self):
+        config = {"phrases": ["p-39"], "pattern": "p-39"}
+        tasks = workflow.plan({"items": [{"id": "lane", "air": "2026-12-24", "topicResearch": config},
+                                        {"id": "weekly", "topicResearch": config}]}, NOW.date(), "weekly")
+        ledger = tw.QuotaLedger(self.tmp / "small-budget.json", cap=500, now=NOW)
+        client = FakeClient(ledger)
+        result = workflow.execute(tasks, client, ledger, self.tmp / "out", NOW)
+        self.assertEqual(result[0]["status"], "quota deferred")
+        self.assertEqual(result[1]["status"], "deferred behind quota stop")
+        self.assertEqual(client.calls, [])
 
 
 if __name__ == "__main__":
