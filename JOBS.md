@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6628 | mini | open (after J6627) | – | – | WW2:012 edit · assembly · WW2 012 Liberty Ships: picture and caption repair cut v02 (F1-F6) |  |
 | J6629 | mini | open (after J6628) | – | – | WW2:012 edit · qa · WW2 012 Liberty Ships: independent non-producer QA recheck of cut v02 |  |
 | J6630 | any | open | – | – | chief · Chief: resolve cancelled:J6611 |  |
-| J6632 | mini | claimed | codex | 2026-12-22T05:48Z | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
+| J6632 | mini | blocked | codex | – | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
 
 Recently finished:
 

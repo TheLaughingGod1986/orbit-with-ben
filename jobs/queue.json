@@ -613285,13 +613285,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T05:28Z",
-      "eta": "2026-12-22T05:48Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T05:24Z",
-      "result": "",
+      "result": "Waiting for: HOS evidence PR #1234 (a0dace12): exact existing Greatbatch chat expands to Video has been deleted; fresh verified Ultra balance 9980 at 05:31:25Z. Exact charge HOS:137:J6619:P1:04a.1:t01 remains CHARGED/unposted and consumed; reservation HOS137_PILOT_J6619 remains active. Need attributable charge-level debit or explicit provider settlement, exact asset availability/identity and corrected no-Create harvest proof before Chief considers J6619 release. No retries or new generation; other two original attempts remain held. Historical +15 unresolved. Check current guarded evidence at 08:00Z; time alone never releases.",
       "history": [
         {
           "at": "2026-12-22T05:24Z",
@@ -613322,9 +613322,19 @@
           "at": "2026-12-22T05:33Z",
           "by": "codex",
           "what": "step 4 of 4 done: Recovery attempt documented; all five still outcomes appended without rewriting originals. Guarded ai_spend export added zero rows. Sanitized evidence ready; asset and exact debit remain unresolved, next check 08:00 UTC."
+        },
+        {
+          "at": "2026-12-22T05:35Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: HOS evidence PR #1234 (a0dace12): exact existing Greatbatch chat expands to Video has been deleted; fresh verified Ultra balance 9980 at 05:31:25Z. Exact charge HOS:137:J6619:P1:04a.1:t01 remains CHARGED/unposted and consumed; reservation HOS137_PILOT_J6619 remains active. Need attributable charge-level debit or explicit provider settlement, exact asset availability/identity and corrected no-Create harvest proof before Chief considers J6619 release. No retries or new generation; other two original attempts remain held. Historical +15 unresolved. Check current guarded evidence at 08:00Z; time alone never releases."
+        },
+        {
+          "at": "2026-12-22T05:35Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T08:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for the existing Flow asset and exact charge settlement evidence",
+      "remaining_action": "Waiting for the missing pilot video and its exact credit settlement",
       "kind": "studio",
       "plain": "Recovers the existing Accidental Inventions test clip and checks its credit charge",
       "mini_only": true,
@@ -613343,7 +613353,12 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "hold": {
+        "type": "credits",
+        "condition": "HOS evidence PR #1234 (a0dace12): exact existing Greatbatch chat expands to Video has been deleted; fresh verified Ultra balance 9980 at 05:31:25Z. Exact charge HOS:137:J6619:P1:04a.1:t01 remains CHARGED/unposted and consumed; reservation HOS137_PILOT_J6619 remains active. Need attributable charge-level debit or explicit provider settlement, exact asset availability/identity and corrected no-Create harvest proof before Chief considers J6619 release. No retries or new generation; other two original attempts remain held. Historical +15 unresolved. Check current guarded evidence at 08:00Z; time alone never releases.",
+        "check_at": "2026-12-22T08:00:00Z"
+      }
     },
     {
       "id": "J6633",
