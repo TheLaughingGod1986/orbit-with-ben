@@ -612401,7 +612401,7 @@
     {
       "id": "J6620",
       "title": "HOS 137: independently review the five diagnostic pilot clips",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Independently review only J6619 five-row HOS 137 diagnostic pilot under J6616. Read the merged PILOT_DECISION_J6616.md and PILOT_COMMISSION_J6616.json in film 137/07_Edit-Project, then the worker attempt ledger, media and exact hashes. Reviewer must not be the producer and must demonstrate moving_video_input in this session. Inspect complete usable windows, opening/tail, phone-size portrait outputs and half-second sheets. Apply every row-specific subject, style, native-motion, fragile-light, Explorer, hold/headroom and native-preroll requirement in the commission; return KEEP/FIX per row with evidence and exact usable intervals. P1:04a.1/P2:04.1 remain diagnostic-only until their missing predecessor continuity is checked. Verify consumed attempts and total debit against five attempts/25 credits; retain unknown charges and the historical +15 discrepancy. No new generation, retries, spend, assembly or full-film authorization. If a medium is unavailable, use a typed capability hold. Queue the separate elected-Chief production/reuse/fix decision after this review, not another pilot or automatic build. Do not create duplicate QA if this job is already the handoff.\n",
       "ref": "",
@@ -612421,6 +612421,11 @@
           "at": "2026-12-22T04:33Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-22T04:34Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-12-22T04:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
         }
       ],
       "remaining_action": "Review exact pilot motion, style and credit evidence independently",
@@ -612428,7 +612433,15 @@
       "required_capabilities": [
         "moving_video_input"
       ],
-      "plain": "Checks the five Accidental Inventions test clips before more pictures are made"
+      "plain": "Checks the five Accidental Inventions test clips before more pictures are made",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
