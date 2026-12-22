@@ -341107,10 +341107,10 @@
       "stage": "vo",
       "after": "J5550",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-22T10:23Z",
-      "eta": "2026-12-22T12:23Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T04:25Z",
       "result": "",
@@ -341184,6 +341184,11 @@
           "at": "2026-12-22T10:25Z",
           "by": "codex",
           "what": "step 1 of 3 done: Locked SHA verified; live balance 33406 vs 9062 chars; natural preset explicitly selected. Detached session J3670-record launched under desk-lock elevenlabs. Log ~/_desk/logs/J3670-record.log; exit file ~/_desk/logs/J3670-record.done. Check before starting any new take."
+        },
+        {
+          "at": "2026-12-22T10:26Z",
+          "by": "codex",
+          "what": "released: Recording detached in tmux J3670-record. Check /Users/benjaminoats/_desk/logs/J3670-record.done and J3670-record.log; missing done means still running, never duplicate. Stem hos128_long_natural_v01 in HOS128 02_Voiceover. After recording run required per-part vo_check_py312.sh, commit metadata/status from clean worktree, queue independent Gemini listening and Chief decision. No listening or VO PASS claimed."
         }
       ],
       "remaining_action": "Finish recording and check all six narration parts",
