@@ -2678,11 +2678,39 @@
     return `<p class="meta score-fix"><b>${it.verdict === "amber" ? "To fix" : "Why"}:</b> ${esc(why.join("; "))}.</p>`;
   }
 
+  // Film score (Ben, 22 Dec 2026: "once a film is built, we can then qualify the film is correct and improve the film
+  // before the film goes live"): how well the finished cut is made, out of 10, with what to fix while it still can be.
+  function filmScoreBlock(it, meta) {
+    const f = it.filmScore;
+    const covered = ((meta || {}).channels || []).includes(it.channel);
+    if (!f) return covered && it.stage === "upcoming" ? '<p class="meta film-score"><b>The film:</b> not marked yet. It gets its score once the cut is built.</p>' : "";
+    const cls = f.ready == null ? "" : f.ready ? "green" : "amber";
+    const live = it.aired || ["out", "history"].includes(it.stage);
+    const state = f.ready == null ? "Not fully marked" : f.ready ? (live ? "Well made" : "Ready to go live") : live ? "Below the mark" : "Fix before it goes live";
+    const chips = (f.checks || []).map(c => `<span class="tag ${c.points === 2 ? "green" : c.points === 1 ? "amber" : c.points === 0 ? "red" : ""}">${esc(c.label)} ${c.points != null ? esc(c.points) : "?"}/2</span>`).join("");
+    const why = (f.checks || []).filter(c => c.why).map(c => `<li><b>${esc(c.label)}:</b> ${esc(c.why)}.</li>`).join("");
+    const fixes = !live && (f.fixes || []).length ? `<p class="meta score-fix"><b>To fix:</b> ${f.fixes.map(esc).join(" ")}</p>` : "";
+    return `<div class="film-score">
+      <p class="meta"><b>The film: <span class="${cls}">${f.total != null ? esc(f.total) : "?"}/${esc(f.outOf)}</span></b> <span class="tag ${cls}">${esc(state)}</span></p>
+      ${fixes}
+      <details><summary>How it was marked</summary><div class="flags score-gates">${chips}</div><ul class="meta">${why}</ul>
+      <p class="meta">Marked ${esc(scoreDate(f.markedAt))}${f.knewResult ? ", after its results were known" : ", before its results were known"}. Needs ${esc(f.passMark)}/${esc(f.outOf)} with no 0.</p></details>
+    </div>`;
+  }
+
+  function filmRecords(meta) {
+    const r = (meta || {}).records || [];
+    if (!r.length) return "";
+    return `<section aria-label="Records to beat"><h2>Records to beat</h2><div class="mkt-panel">
+      <div class="mkt-stats">${r.map(x => `<span>${esc(x.name)}: <b>${esc(x.mark)}</b> (${esc(x.film)})</span>`).join("")}</div>
+      <p class="meta">Field Order History. A film that beats one sets the new mark.</p></div></section>`;
+  }
+
   // The bar a dated film must clear to keep its date (Ben, 2 Dec): Field Order History 6/6; Orbit and HOS keep a
   // finished film at 4/6 or better. New topics need 6/6 everywhere.
   const scoreBar = it => it.channel === "ww2" ? 6 : 4;
 
-  function scoreCard(it, next, now) {
+  function scoreCard(it, next, now, meta) {
     const p = it.points || {};
     const [vcls, vlabel] = SCORE_VERDICT[it.verdict] || SCORE_VERDICT.unscored;
     const search = it.searchMonthly != null ? `${fmtCompact(it.searchMonthly)}/mo` : (it.belowFloor ? "under 750" : "?");
@@ -2759,6 +2787,7 @@
       </div>
       ${scoreFresh(it, now)}
       ${scoreFix(it)}
+      ${filmScoreBlock(it, meta)}
       ${result}
       ${reachLine}
       ${extra ? `<p class="meta score-basis">${esc(extra)}</p>` : ""}
@@ -2846,12 +2875,12 @@
     const going = view === "upcoming" ? list.filter(clears) : list;
     const review = view === "upcoming" ? list.filter(it => !clears(it)) : [];
     const nextId = view === "upcoming" ? (going[0] || {}).id : "";
-    const cards = going.map(it => scoreCard(it, it.id === nextId, now)).join("");
+    const cards = going.map(it => scoreCard(it, it.id === nextId, now, sc.filmScores)).join("");
     const reviewBlock = review.length ? `
       <section aria-label="Under review">
         <h2>Under review: not going out unless it reaches the bar <span class="n">${review.length}</span></h2>
         <p class="meta">Scheduled before the 6/6 rule. Each is re-checked with better-searched names at the next score decision: it keeps its date only if it reaches the bar (Field Order History 6/6, Orbit and HOS 4/6); otherwise it is held (kept Private, never deleted) and a 6/6 topic takes the slot.</p>
-        ${review.map(it => scoreCard(it, false, now)).join("")}
+        ${review.map(it => scoreCard(it, false, now, sc.filmScores)).join("")}
       </section>` : "";
     const none = !all.length ? (sc.note || "No scores recorded yet.") : {
       upcoming: "Nothing scored is dated on this channel. Ready for a slot shows the topics that can take a date.",
@@ -2873,8 +2902,10 @@
         <summary>Every published long with its numbers <span class="n">${pub.length}</span></summary>
         ${pub.length ? pub.map(scorePublishedRow).join("") : '<p class="empty">No published long videos with numbers on this channel yet.</p>'}
       </details>
+      ${scoreCh === "all" || scoreCh === "ww2" ? filmRecords(sc.filmScores) : ""}
       ${scoreCalibration(sc.calibration)}`;
     return `<div class="top"><h1>Score</h1></div>
+      <p class="meta"><b>Two scores.</b> The topic, out of 6, says whether a film is worth making. The film, out of 10, says whether the finished cut is ready to go live, and what to fix if it isn't. It starts with Field Order History${(sc.filmScores || {}).provisional ? ", and its pass marks are being tested" : ""}.</p>
       <p class="meta"><b class="green">Pass 6/6</b> goes ahead. <b class="amber">Amber</b> is one point short and can often be fixed. <b class="red">Fail</b> is shelved. New topics need 6/6 on every channel; Orbit and History of Science keep a finished film's date at 4/6 or better. Scores are re-checked every Monday, and 7 days, 2 days and on the morning before air.</p>
       <div class="chips mkt-chips" role="group" aria-label="Filter by channel">${chips}</div>
       <div class="chips mkt-chips" role="group" aria-label="View">${viewChips}</div>

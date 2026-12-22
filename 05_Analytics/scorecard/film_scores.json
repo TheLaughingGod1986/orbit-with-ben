@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22",
+  "provisional": true,
+  "about": "Film score ledger (Ben, 22 Dec 2026). One row per cut, measured on its final captions and cut list. scripts/film_score.py turns the measurements into points. A row is written before launch and never changed after it; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did.",
+  "channels": ["ww2"],
+  "records": [
+    {"name": "Still watching at 1 minute", "mark": "91%", "film": "Higgins"},
+    {"name": "Still watching at 10 minutes", "mark": "68%", "film": "Higgins and Mosquito"},
+    {"name": "Clicks when shown", "mark": "2.3%", "film": "Higgins"},
+    {"name": "Views in 7 days", "mark": "443", "film": "Stuka"}
+  ],
+  "films": [
+    {
+      "id": "WW2:019", "cut": "v01d", "seconds": 1296, "markedAt": "2026-12-22", "markedBy": "claude", "knewResult": false,
+      "measured": {"storyStarts": 29, "answerGivenAway": false, "questionAsked": true, "answeredAt": 912, "followed": "partly", "payoffs": ["Virden's death, 0:00 and 20:45"], "longestPicture": 12.0},
+      "why": {
+        "opening": "A pilot dies in the dive at 0:00 and the controls lock at 0:29",
+        "question": "What lets pilots pull out is answered at about 15:12, 70% of the way through",
+        "people": "Ralph Virden opens and closes the film, but nobody is followed in between",
+        "payoff": "One: Virden's death comes back at the end",
+        "pictures": "Longest picture 12 seconds"
+      },
+      "fixes": [
+        "Tighten the middle: from about 7:50 to 14:10 the film leaves the dive for cockpit heating, spark plugs and the Pacific.",
+        "Shorten the list of later upgrades at 17:13 to 18:16, so the film ends soon after its answer."
+      ]
+    },
+    {
+      "id": "WW2:010", "cut": "v03", "seconds": 1425, "markedAt": "2026-12-22", "markedBy": "claude", "knewResult": false,
+      "measured": {"storyStarts": 51, "answerGivenAway": false, "questionAsked": true, "answeredAt": 1276, "followed": "partly", "payoffs": ["Dieppe, 0:00 and 21:16", "Blue clay under the sand, 6:45 and 18:30", "The lance corporal, 3:38 and 23:16"], "longestPicture": 11.6},
+      "why": {
+        "opening": "The general in the title arrives at 0:51",
+        "question": "Whether the machines work is settled at 21:16, 90% of the way through",
+        "people": "Hobart leads the start and the end; the machines carry the middle",
+        "payoff": "Three: Dieppe, the blue clay and the lance corporal",
+        "pictures": "Longest picture 11.6 seconds"
+      },
+      "fixes": []
+    },
+    {
+      "id": "WW2:018", "cut": "v02", "seconds": 1455, "markedAt": "2026-12-22", "markedBy": "claude", "knewResult": true,
+      "measured": {"storyStarts": 32, "answerGivenAway": false, "questionAsked": true, "answeredAt": 960, "followed": "partly", "payoffs": [], "longestPicture": 12},
+      "why": {
+        "opening": "A test pilot dies at 0:00 and the title's question comes at 0:32",
+        "question": "The title's question is answered by 7:00 and the second one by about 16:00, 66% of the way through",
+        "people": "The pilots in danger are only in the opening",
+        "payoff": "Nothing planted early comes back",
+        "pictures": "Longest picture 12 seconds"
+      },
+      "fixes": []
+    },
+    {
+      "id": "WW2:015", "cut": "v02", "seconds": 1350, "markedAt": "2026-12-22", "markedBy": "claude", "knewResult": true,
+      "measured": {"storyStarts": 20, "answerGivenAway": false, "questionAsked": true, "answeredAt": 1052, "followed": "all through", "payoffs": ["The Lake Pontchartrain test, 0:00 and 7:30", "Eisenhower's words, 0:31 and 22:02"], "longestPicture": 14},
+      "why": {
+        "opening": "The plywood boats and D-Day are there by 0:20",
+        "question": "Where the boat failed is answered at 17:32, 78% of the way through",
+        "people": "Andrew Higgins, from start to finish",
+        "payoff": "Two: the lake test and Eisenhower's words",
+        "pictures": "Longest picture 14 seconds"
+      },
+      "fixes": []
+    },
+    {
+      "id": "WW2:006", "cut": "v03", "seconds": 1425, "markedAt": "2026-12-22", "markedBy": "claude", "knewResult": true,
+      "measured": {"storyStarts": 65, "answerGivenAway": false, "questionAsked": false, "answeredAt": null, "followed": "partly", "payoffs": ["Goering's Berlin broadcast, 0:00 and 15:35", "Freeman's Folly, 4:55 and 12:10"], "longestPicture": 19},
+      "why": {
+        "opening": "The wood in the title arrives at about 1:05",
+        "question": "No question is asked",
+        "people": "De Havilland and Freeman lead the first quarter, then the raids take over",
+        "payoff": "Two: Goering's broadcast and Freeman's Folly",
+        "pictures": "Longest picture 19 seconds"
+      },
+      "fixes": []
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""film_score.py: a finished film's marks come from what was measured on the cut, and a missing one never passes."""
+import json
+import pathlib
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import film_score  # noqa: E402
+
+GOOD = {"id": "WW2:001", "seconds": 1200, "measured": {
+    "storyStarts": 20, "answerGivenAway": False, "questionAsked": True, "answeredAt": 960, "followed": "all through",
+    "payoffs": ["a", "b"], "longestPicture": 12}}
+
+
+def film(**measured):
+    return {**GOOD, "measured": {**GOOD["measured"], **measured}}
+
+
+class FilmScore(unittest.TestCase):
+    def test_a_film_that_meets_every_mark_is_ready(self):
+        g = film_score.grade(GOOD)
+        self.assertEqual((g["total"], g["outOf"], g["ready"]), (10, 10, True))
+
+    def test_each_check_steps_down(self):
+        cases = [("opening", {"storyStarts": 41}, 1), ("opening", {"storyStarts": 71}, 0),
+                 ("opening", {"answerGivenAway": True}, 0), ("question", {"answeredAt": 700}, 1),
+                 ("question", {"answeredAt": 500}, 0), ("question", {"questionAsked": False}, 0),
+                 ("people", {"followed": "partly"}, 1), ("people", {"followed": "no"}, 0),
+                 ("payoff", {"payoffs": ["a"]}, 1), ("payoff", {"payoffs": []}, 0),
+                 ("pictures", {"longestPicture": 19}, 1), ("pictures", {"longestPicture": 19.5}, 0)]
+        for key, measured, want in cases:
+            with self.subTest(key=key, measured=measured):
+                self.assertEqual(film_score.grade(film(**measured))["points"][key], want)
+
+    def test_one_zero_stops_a_film_even_at_eight(self):
+        g = film_score.grade(film(payoffs=[]))
+        self.assertEqual(g["total"], 8)
+        self.assertFalse(g["ready"])
+
+    def test_a_missing_measurement_is_unknown_never_a_pass(self):
+        for key in ("storyStarts", "answeredAt", "followed", "payoffs", "longestPicture"):
+            with self.subTest(key=key):
+                g = film_score.grade(film(**{key: None}))
+                self.assertIsNone(g["total"])
+                self.assertIsNone(g["ready"])
+
+    def test_no_ledger_gives_an_empty_score(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(film_score.build(pathlib.Path(d))["films"], {})
+
+    def test_the_real_ledger_is_complete(self):
+        ledger = json.loads((film_score.ROOT / film_score.LEDGER).read_text())
+        ids = [f["id"] for f in ledger["films"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        for f in ledger["films"]:
+            g = film_score.grade(f)
+            with self.subTest(film=f["id"]):
+                self.assertIsNotNone(g["total"], "every row needs all five measurements")
+                self.assertTrue(f["markedAt"] and f["markedBy"])
+                self.assertIsInstance(f["knewResult"], bool)
+                self.assertTrue(all(c["why"] for c in g["checks"]))
+
+
+if __name__ == "__main__":
+    unittest.main()
