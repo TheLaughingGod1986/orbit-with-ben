@@ -615607,9 +615607,14 @@
           "at": "2026-12-22T08:30Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #564 (head d205e213f88382bc64068cbc895e9c552d2597fe, privacy review clean). Note: the head commit is a J6649 repair checkpoint; its handoff (07_Edit/J6649_HANDOFF_v02.md) says v01 is FIX, v06 allocation is not render-ready, and asks not to merge PR 564 before the amended cut, so the merge timing is the Chief's call."
+        },
+        {
+          "at": "2026-12-22T08:32Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T12:00:00Z"
         }
       ],
-      "remaining_action": "park PR #564 merge for Chief",
+      "remaining_action": "Await J6649 repaired cut and independent review before deciding merge",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@d205e213f8",
@@ -615628,7 +615633,12 @@
       },
       "taskKeys": [
         "WW2:013"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: do not merge PR 564 at d205e213f88382bc64068cbc895e9c552d2597fe. Publication checkpoint confirmed on GitHub with green CI, but repair handoff is incomplete/not render-ready. Existing J6649 must finish source, chronology, crop, label and music repairs, deliver v02 with gates and NAS evidence, and queue independent non-builder re-QA; Chief then reviews amended head. J6625 original dependency hold remains unchanged. No cut approval.",
+        "check_at": "2026-12-22T12:00:00Z"
+      }
     },
     {
       "id": "J6652",
