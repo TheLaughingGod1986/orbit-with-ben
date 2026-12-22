@@ -249909,16 +249909,21 @@
           "at": "2026-12-22T22:01Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified 35/35 SHA-256 hashes on disk, 21 usable active + 7 usable spares in MANIFEST.json, and NARA RG 111 evidence records"
+        },
+        {
+          "at": "2026-12-22T22:02Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Inspected all exact crops and 4x edge strips by eye: all 8 Chief-fix items pass (KEEP)"
         }
       ],
-      "remaining_action": "Inspecting exact crop boxes and edge strips by eye for all modified and new images",
+      "remaining_action": "Writing WW2 review PR (records only), posting thread report, and completing J6760",
       "for": "gemini",
       "kind": "review",
       "plain": "Gemini checks the 021 archive fixes; KEEP accepts batch 1",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-22T22:01Z",
+        "at": "2026-12-22T22:02Z",
         "by": "gemini",
         "plan": [
           "Fetch PR #572 and inspect records",
@@ -249926,7 +249931,7 @@
           "Render exact crops and inspect by eye",
           "Write review PR and update job"
         ],
-        "note": "Verified 35/35 SHA-256 hashes on disk, 21 usable active + 7 usable spares in MANIFEST.json, and NARA RG 111 evidence rec"
+        "note": "Inspected all exact crops and 4x edge strips by eye: all 8 Chief-fix items pass (KEEP)"
       },
       "taskKeys": [
         "WW2:021"
