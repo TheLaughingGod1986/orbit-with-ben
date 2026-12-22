@@ -617790,13 +617790,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-22T11:14Z",
-      "eta": "2026-12-22T13:14Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T11:11Z",
-      "result": "",
+      "result": "J6625 condition NOT MET: J6649 cut v02 exists on NAS (SHA-256 47cf6dac60b201ba08c75b039f706f80d398ff4f2104376696b27c70feba697d, raw polish/picture_qa FAIL preserved) but J6649 is still blocked (3/5) awaiting Claude Code push of commit 0d55c5cf to ww2 PR #564 (still OPEN at 6fb25be5), independent Gemini full-cut re-QA J6668 is open/unclaimed, and PR #564 is unmerged. Recorded wait --type input --recheck J6674, next check 2026-12-22T17:15:00Z. Queue-only verification: no code PR, no merge, no spend, no live change.",
       "history": [
         {
           "at": "2026-12-22T11:11Z",
@@ -617827,6 +617827,11 @@
           "at": "2026-12-22T11:17Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-22T11:17Z",
+          "by": "macbook-2",
+          "what": "done: J6625 condition NOT MET: J6649 cut v02 exists on NAS (SHA-256 47cf6dac60b201ba08c75b039f706f80d398ff4f2104376696b27c70feba697d, raw polish/picture_qa FAIL preserved) but J6649 is still blocked (3/5) awaiting Claude Code push of commit 0d55c5cf to ww2 PR #564 (still OPEN at 6fb25be5), independent Gemini full-cut re-QA J6668 is open/unclaimed, and PR #564 is unmerged. Recorded wait --type input --recheck J6674, next check 2026-12-22T17:15:00Z. Queue-only verification: no code PR, no merge, no spend, no live change."
         }
       ],
       "remaining_action": "Record unmet condition on J6625 via jobs.py wait and finish J6674",
