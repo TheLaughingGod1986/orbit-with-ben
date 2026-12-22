@@ -95,7 +95,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6623 | mini | blocked | gemini | – | WW2:012 edit · for gemini · review · WW2 012: reconcile independent QA and assign exact repairs |  |
 | J6625 | mini | claimed | codex | 2026-12-22T09:06Z | 013 picture · assembly · WW2 013 Ghost Army: picture package and first cut v01 on the passed narration |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
-| J6627 | mini | claimed | macbook-2 | 2026-12-22T06:52Z | WW2:012 edit · facts · WW2 012 Liberty Ships: official catalogue cross-check for 12 Commons spares2 assets (F6) |  |
 | J6628 | mini | open (after J6627) | – | – | WW2:012 edit · assembly · WW2 012 Liberty Ships: picture and caption repair cut v02 (F1-F6) |  |
 | J6629 | mini | open (after J6628) | – | – | WW2:012 edit · qa · WW2 012 Liberty Ships: independent non-producer QA recheck of cut v02 |  |
 | J6630 | any | open | – | – | chief · Chief: resolve cancelled:J6611 |  |
@@ -103,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J6627 done: WW2 012 Liberty Ships: official catalogue cross-check for 12 Commons spares2 assets (F6) (ww2-channel PR #555 (macbook/J6627, cad0707): completed official LoC/NARA/NHHC catalogue cross-check for all 12 Commons spares2 assets (24 shots) in 03_Picture/SPARES2_CATALOGUE_CHECK_v01.json and SPARES2_PROVENANCE_ADDENDUM_v01.md. 9 VERIFIED (c00, c03, c04, c05 [RG 336], c09 [USMC 1929 w/ 540 caveat], c10, c15 [PRIORITY CLEARED: NARA 38330131 RG 181 Unrestricted], c16, c17) / 3 DROP (c08 fsa.8e00940 untitled LC-USW33-021111-ZC copy-neg w/ third-party restriction warning; c02 80-G-207590 and c12 80-G-207591 unindexed on catalog.archives.gov and 404 on history.navy.mil). Local pr_checks.py clean; PR #539 untouched; GBP 0 spend.)
 - J6624 done: WW2 013 Ghost Army: fix seven diagrams, crop three thumbnails, drop one photo (Delivered seven revised diagrams, A/B/C v03 thumbnail crops and photo-16 exclusion; 24 NAS files hash-verified. PR #554 checks green. Independent changed-items review J6631 queued for Gemini; picture acceptance remains pending.)
 - J6622 done: Publish J6616 via Claude Code after privacy review (3a0af31869) (HOS PR #1233 merged by the Chief.)
 - J6621 done: Verify condition for J6616 (J6616 publish condition MET: HOS PR #1233 open at head 3a0af318 (pushed by J6622). Recheck recorded on J6616 (check_at 10:40Z). Chief: merge PR #1233, then reopen/close J6616.)
@@ -112,4 +112,3 @@ Recently finished:
 - J6615 done: WW2 012 Liberty Ships: independent non-producer watch and listen QA of first cut v01 (done)
 - J6614 done: HOS 137: integrate accepted pricing correction and independent review (Integrated accepted HOS PR1227 at 9915ad9f and independent PR1231 at b5226e66; GitHub MERGED and remote main verified. Local studio-role merges, complete privacy review, exact accepted hashes, 550 tests OK (3 skips), verifier/status/core pass and all post-merge CI green. Aggregate check_all retains unrelated film011 schedule.past, no waiver. J6609 already done; J6606 resolved as superseded by this integration. J6232 stays held on concrete separate Chief decision J6616, now queued. Generation false, cap zero; no spend or live changes. HOS desk receipt 7936823554.)
 - J6613 done: Verify condition for J6609 (Elected-Chief ACCEPT of independent J6610 KEEP for HOS PR1227 exact 35d26c4d2cb4342a740934a786c1d3d127afa45b, evidence PR1231 259cceae. Fresh verifier, 16 CLI regressions and status-board check PASS; current head and CI verified. J6609 reopened with detailed ruling and action pointing to queued elected-Chief integration J6614. J6606/J6232 stay held and generation_authorized=false cap=0. Aggregate check_all remains FAIL on unrelated film011 schedule.past, no waiver. No merge, spend or live operation. Concrete next step J6614 is ready now; no external wait.)
-- J6612 done: Verify condition for J6577 (done)
