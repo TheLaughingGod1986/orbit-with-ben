@@ -244706,13 +244706,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-22T16:01Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T16:00Z",
-      "result": "parked for Chief: J6675 waiting condition SATISFIED (verified by J6708, 2026-12-22T16:04Z) — release verified hold on J6675 so Gemini can execute independent HOS 128 listening on short MP3 clips (one per read, tool-measured cut points), then close J6708. Evidence: (1) J6688/HOS PR #1239 @ a7bb08de + fresh blind 4-segment non-speech MP3 probe (sha256 ce6bd092bfe71aa4) 4/4 exact order [low_tone_280hz, white_noise, silence, high_tone_2200hz] + direct HOS 128 ch02.mp3 (54-59s) playback confirm acoustic audio_input on Gemini agy read_file MP3 route; (2) HOS PR #1236 (J6677) merged at 1e1621e4 (13:28:48Z); (3) 15/15 NAS+local audio hashes and locked v03 script hash c389c3cf... verified. J3670 stays held; no VO PASS, GBP 0 spend.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T16:00Z",
@@ -244758,6 +244758,11 @@
           "at": "2026-12-22T16:05Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J6675 waiting condition SATISFIED (verified by J6708, 2026-12-22T16:04Z) — release verified hold on J6675 so Gemini can execute independent HOS 128 listening on short MP3 clips (one per read, tool-measured cut points), then close J6708. Evidence: (1) J6688/HOS PR #1239 @ a7bb08de + fresh blind 4-segment non-speech MP3 probe (sha256 ce6bd092bfe71aa4) 4/4 exact order [low_tone_280hz, white_noise, silence, high_tone_2200hz] + direct HOS 128 ch02.mp3 (54-59s) playback confirm acoustic audio_input on Gemini agy read_file MP3 route; (2) HOS PR #1236 (J6677) merged at 1e1621e4 (13:28:48Z); (3) 15/15 NAS+local audio hashes and locked v03 script hash c389c3cf... verified. J3670 stays held; no VO PASS, GBP 0 spend."
+        },
+        {
+          "at": "2026-12-22T16:11Z",
+          "by": "codex",
+          "what": "reopened: Acting Chief taking the requested routing/hold-release decision; evidence reviewed, no acoustic review or VO PASS by producer."
         }
       ],
       "remaining_action": "Parked for Chief to release verified hold on J6675 and close J6708",
@@ -244776,19 +244781,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-22T16:05Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect J6675 state and agent capabilities",
-          "Probe direct read_file AudioOptions on HOS 128 audio",
-          "Check HOS PR 1236, desk rulings and agent status",
-          "Update J6675 wait or reopen and report"
-        ],
-        "note": "Recorded MET condition on J6675 (--recheck J6708); parking J6708 for Chief to reopen J6675"
-      },
       "taskKeys": [
         "HOS:128"
       ]
