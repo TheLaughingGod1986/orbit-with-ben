@@ -617817,15 +617817,20 @@
           "at": "2026-12-22T11:26Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read J6670 FIX record (04b4d6d) and PR #572 head 41c7cecc (J6672 corrections); pool currently 20 active + 5 spares (or 21+4 if SC 275843 promoted), short of 21+6-8 floor; running full independent audit"
+        },
+        {
+          "at": "2026-12-22T11:26Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Verified 32/32 SHA256SUMS hashes and all 25 usable crop boxes >=1280px & ~16:9 in-bounds; audited all J6672_evidence NARA/NHHC records; starting direct visual inspection of all 25 usable images"
         }
       ],
-      "remaining_action": "Verifying hashes, crop geometry, and federal source/licence evidence across all MANIFEST entries",
+      "remaining_action": "Inspecting every usable source image and exact 16:9 crop (25 usable images + verso/edge strips)",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checks the corrected Atlantic Wall photos and source evidence on the Mini",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
         "at": "2026-12-22T11:26Z",
         "by": "gemini",
@@ -617836,7 +617841,7 @@
           "Check Rule 5/13 and J6670 defect fixes",
           "Write review PR and route verdict"
         ],
-        "note": "Read J6670 FIX record (04b4d6d) and PR #572 head 41c7cecc (J6672 corrections); pool currently 20 active + 5 spares (or 2"
+        "note": "Verified 32/32 SHA256SUMS hashes and all 25 usable crop boxes >=1280px & ~16:9 in-bounds; audited all J6672_evidence NAR"
       },
       "taskKeys": [
         "WW2:021"
