@@ -252032,13 +252032,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T23:50Z",
-      "eta": "2026-12-23T01:50Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T23:48Z",
-      "result": "",
+      "result": "J6579 condition UNMET at 23:51Z: J6783 still in progress (macbook-2); PR #572 a547fb7c and #594 da8309a8 check=FAILURE; no independent KEEP on updated heads; J6777 NAS copy check not due until 01:20Z 23 Dec. J6579 kept blocked via wait --recheck J6784, check-at 2026-12-23T01:30Z.",
       "history": [
         {
           "at": "2026-12-22T23:48Z",
@@ -252059,6 +252059,11 @@
           "at": "2026-12-22T23:50Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-22T23:51Z",
+          "by": "claudecode",
+          "what": "done: J6579 condition UNMET at 23:51Z: J6783 still in progress (macbook-2); PR #572 a547fb7c and #594 da8309a8 check=FAILURE; no independent KEEP on updated heads; J6777 NAS copy check not due until 01:20Z 23 Dec. J6579 kept blocked via wait --recheck J6784, check-at 2026-12-23T01:30Z."
         }
       ],
       "remaining_action": "Checking J6579 gates",
