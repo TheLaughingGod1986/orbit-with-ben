@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6653 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (4a7c83a988) |  |
 | J6658 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (802ba2e3ea) |  |
 | J6659 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6661 | mini | open | – | – | 013 picture · for gemini · review · WW2 013: independently check the two J6649 replacement radio photos |  |
+| J6661 | mini | claimed | gemini | 2026-12-22T11:27Z | 013 picture · for gemini · review · WW2 013: independently check the two J6649 replacement radio photos |  |
 | J6662 | mini | open | – | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (6fb25be5be) |  |
 
 Recently finished:
