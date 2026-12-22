@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6675 | mini | blocked | gemini | – | HOS:128 vo · for gemini · review · HOS 128 long narration: independent Gemini listening and repair scope | J3670 |
 | J6690 | any | blocked | codex | – | 136 vo · chief · HOS 136 Trinity VO: Chief ruling on J6688 pickup scope (283 chars) and gate path | J3678; J6688; HOS PR #1237, #1238, #1239 |
 | J6694 | mini | claimed | claudecode | 2026-12-22T16:21Z | assembly · Prepare accepted queue archive rollout and board fixture parity | J6692 |
-| J6695 | mini | open | – | – | HOS:136 vo · for claudecode · assembly · HOS 136: prepare isolated short-form number checker correction | J6690; J6688; HOS PR1239 a7bb08de |
+| J6695 | mini | claimed | macbook-2 | 2026-12-22T16:24Z | HOS:136 vo · for claudecode · assembly · HOS 136: prepare isolated short-form number checker correction | J6690; J6688; HOS PR1239 a7bb08de |
 
 Recently finished:
 
