@@ -242219,6 +242219,11 @@
           "at": "2026-12-22T16:12Z",
           "by": "codex",
           "what": "reopened: J6708 Chief ruling: audio-input condition MET for Gemini agy read_file short MP3 route, supported by J6688 independent non-speech probe outputs in HOS PR1239 a7bb08de and J6708 fresh probe ce6bd092. PR1236 merge 1e1621e4 confirmed; independently rehashed all 15 local and NAS audio files and locked v03 c389c3cf: exact matches. Resume independent listening only; measured cut points, session acoustic probe, no spend or gate waiver. J3670 remains held for findings and repairs; non-producer VO decision required."
+        },
+        {
+          "at": "2026-12-22T16:12Z",
+          "by": "codex",
+          "what": "rerouted to gemini on gemini-argon: J6708 routing decision: independent Gemini listener on demonstrated agy MP3 route, short clips one per read; demonstrate session audio, measure cut points, complete all six parts and five disputed words. Return FIX with exact scope; no TTS, no VO PASS."
         }
       ],
       "remaining_action": "Chief to release verified J6675 hold and reopen J6675 for Gemini independent listening on short MP3 clips",
@@ -242231,7 +242236,15 @@
       ],
       "required_capabilities": [
         "audio_input"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "gemini",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "model": "gemini-argon"
     },
     {
       "id": "J6676",
