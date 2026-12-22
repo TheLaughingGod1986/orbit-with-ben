@@ -613274,20 +613274,32 @@
           "at": "2026-12-22T05:28Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T05:28Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Recover the submitted test clip and settle its recorded charge without generating anything",
+      "remaining_action": "Recovering the existing pacemaker pilot clip and checking its credit charge",
       "kind": "studio",
       "plain": "Recovers the existing Accidental Inventions test clip and checks its credit charge",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-22T05:28Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read commission and guard",
+          "Recover existing asset",
+          "Reconcile exact debit",
+          "Publish evidence and handover"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6633",
