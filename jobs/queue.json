@@ -1,5 +1,5 @@
 {
-  "next_id": 6740,
+  "next_id": 6742,
   "jobs": [
     {
       "id": "J0886",
@@ -231440,6 +231440,11 @@
           "at": "2026-12-21T21:43Z",
           "by": "claude",
           "what": "brief corrected: live thumbnail is IWM TR 1090; arm as soon as J6402 has its clean read"
+        },
+        {
+          "at": "2026-12-22T19:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6740"
         }
       ],
       "remaining_action": "After J6402 is done (clean 20-21 Dec PT read at 22 Dec 17:10Z and Chief ruling/merge), reload Mosquito (9YeKm3e2xto) in FOH Studio (Lesson 8, verifying actual live baseline TR 1090 vs brief's TR 930), arm 3-way thumbnail Test & Compare (live + D MADE OF WOOD + E WOODEN WONDER, both already SHA-verified and 168 px/Rule 13 checked), update Thumbnail credit line, read back, record in thumb_ledger.py and post thread",
@@ -231465,10 +231470,11 @@
       "hold": {
         "type": "input",
         "condition": "J6402 (FOH 006 Mosquito post-swap read) still blocked as of 2026-12-21T20:48Z (rechecked by claudecode J6590). Acting Chief ruled FIX/data wait: clean completed 20-21 Dec PT read ordered for 2026-12-22T17:10Z; OWB PR #2178 / WW2 PR #533 open. Reopen J6555 only after J6402 is done with that read captured and ruled on by Chief.",
-        "check_at": "2026-12-22T19:00:00Z",
+        "check_at": "2026-12-22T20:01:31+00:00",
         "last_recheck": "J6590",
         "checked_at": "2026-12-21T20:48:31+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6740"
       }
     },
     {
@@ -247280,6 +247286,11 @@
           "at": "2026-12-22T18:48Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T19:00:00Z"
+        },
+        {
+          "at": "2026-12-22T19:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6741"
         }
       ],
       "remaining_action": "Use a worker with demonstrated audio input to cut and listen to the Uranus and Betelgeuse previews",
@@ -247305,10 +247316,11 @@
       "hold": {
         "type": "capability",
         "condition": "The actual video_understanding.video_tool_mock_media probe returned: audio content omitted because you do not support audio input. This session cannot listen for clipped words or music jumps at the three required joins. Resume with a worker/session that demonstrates audio_input, then choose exact silence boundaries, render and verify both previews before UAT. No render, UAT request or YouTube change has been made.",
-        "check_at": "2026-12-22T19:00:00Z",
+        "check_at": "2026-12-22T20:01:31+00:00",
         "requires": [
           "audio_input"
-        ]
+        ],
+        "recheck_task": "J6741"
       },
       "required_capabilities": [
         "audio_input"
@@ -247501,6 +247513,71 @@
       "taskKeys": [
         "HOS:128"
       ]
+    },
+    {
+      "id": "J6740",
+      "title": "Verify condition for J6555",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6555: J6402 (FOH 006 Mosquito post-swap read) still blocked as of 2026-12-21T20:48Z (rechecked by claudecode J6590). Acting Chief ruled FIX/data wait: clean completed 20-21 Dec PT read ordered for 2026-12-22T17:10Z; OWB PR #2178 / WW2 PR #533 open. Reopen J6555 only after J6402 is done with that read captured and ruled on by Chief.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6555 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T19:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T19:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After J6402 is done (clean 20-21 Dec PT read at 22 Dec 17:10Z and Chief ruling/merge), reload Mosquito (9YeKm3e2xto) in FOH Studio (Lesson 8, verifying actual liv",
+      "kind": "review",
+      "recheck_of": "J6555",
+      "due": "2026-12-22T20:01:31+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6741",
+      "title": "Verify condition for J6736",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6736: The actual video_understanding.video_tool_mock_media probe returned: audio content omitted because you do not support audio input. This session cannot listen for clipped words or music jumps at the three required joins. Resume with a worker/session that demonstrates audio_input, then choose exact silence boundaries, render and verify both previews before UAT. No render, UAT request or YouTube change has been made.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6736 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T19:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T19:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Use a worker with demonstrated audio input to cut and listen to the Uranus and Betelgeuse previews",
+      "kind": "review",
+      "recheck_of": "J6736",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "due": "2026-12-22T20:01:31+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
