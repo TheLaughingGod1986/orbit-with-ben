@@ -175,7 +175,8 @@ def section(root, now=None, videos=None):
     # Resolve plan films through the same explicit film/job keys as the plan card.
     # This honours real publish dates after slips without guessing from a title.
     from plan_board import _video_for
-    queue = read(root / 'jobs/queue.json')
+    from queue_store import load as load_queue
+    queue = load_queue(root / 'jobs/queue.json')
     jobs = {j['id']: j for j in queue.get('jobs', [])}
     for plan in plans:
         for step in plan.get('steps', []):

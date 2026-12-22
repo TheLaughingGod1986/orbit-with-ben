@@ -100,6 +100,9 @@ def parse_iso(raw) -> dt.datetime | None:
 
 def _read_json(path: pathlib.Path, default):
     try:
+        if pathlib.Path(path).name == "queue.json":
+            import queue_store
+            return queue_store.load(path)
         return json.loads(path.read_text())
     except (OSError, ValueError):
         return default

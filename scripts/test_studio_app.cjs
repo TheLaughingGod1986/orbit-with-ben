@@ -1997,3 +1997,13 @@ console.log('score views ok');
   assert(t.channelsPage(sc).includes('Monthly channel scorecard'));
   assert.equal(t.scorecardSection({}), '');
 }
+
+// Old job links keep their closed state and result when the record is archived.
+{
+  const b={owb:{jobs:[],jobStates:{J0001:{id:'J0001',status:'done',plain:'Build the old film',title:'Old build',result:'Delivered the finished cut'}}},tracker:{videos:[]}};
+  const html=t.jobPage(b,'J0001',NOW);
+  assert(html.includes('Build the old film'));
+  assert(html.includes('Finished'));
+  assert(html.includes('Delivered the finished cut'));
+  assert(!html.includes('In the queue'));
+}

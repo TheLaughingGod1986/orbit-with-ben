@@ -27,6 +27,8 @@ board_publish.py starts it in the background after a run, at most every CHECK_EV
 """
 from __future__ import annotations
 
+import queue_store
+
 from board_site import read_url, site_url
 
 import argparse
@@ -275,7 +277,7 @@ def main(argv: list[str] | None = None) -> int:
     except (OSError, ValueError):
         prev = {}
     try:
-        jobs = json.loads((ROOT / "jobs" / "queue.json").read_text())["jobs"]
+        jobs = queue_store.load(ROOT / "jobs" / "queue.json")["jobs"]
         res = check(jobs, published_board())
     except Exception as e:  # noqa: BLE001 - the check itself failing is a problem to report too
         res = {"ok": False, "expected": 0, "problems": [f"board check could not run: {e!r}"[:300]], "cards": [], "site": 0}

@@ -19,6 +19,8 @@ uploads or jobs. Parents that already have uploaded/live Shorts do not get extra
 """
 from __future__ import annotations
 
+import queue_store
+
 from board_site import read_url, site_url
 
 import json
@@ -1908,7 +1910,7 @@ def build_from_docs(docs: dict, checks: dict | None = None, overrides: dict | No
     qpath = ROOT / "jobs" / "queue.json"
     if qpath.exists():
         try:
-            all_jobs = json.loads(qpath.read_text())["jobs"]
+            all_jobs = queue_store.load(qpath)["jobs"]
             live_jobs = [j for j in all_jobs if j.get("status") in LIVE_STATUSES]
         except (OSError, ValueError, KeyError):
             pass
@@ -1917,7 +1919,7 @@ def build_from_docs(docs: dict, checks: dict | None = None, overrides: dict | No
     asks = briefs_doc.get("asks") if isinstance(briefs_doc, dict) and isinstance(briefs_doc.get("asks"), list) else None
     if asks is None and qpath.exists():
         try:
-            asks = ask_entries(json.loads(qpath.read_text())["jobs"])
+            asks = ask_entries(queue_store.load(qpath)["jobs"])
         except (OSError, ValueError, KeyError):
             asks = []
     # Approved, on its way: the queue is the truth for each job's state (it moves every minute); the snapshot's copy
@@ -1982,7 +1984,7 @@ if __name__ == "__main__":
                 film["release"] = rec
         documents[slug] = films
     briefs = json.loads(channels.studio_records("kanban", "film_briefs.json").read_text())["films"]
-    jobs = json.loads((ROOT / "jobs" / "queue.json").read_text())["jobs"]
+    jobs = queue_store.load(ROOT / "jobs" / "queue.json")["jobs"]
     doc = build_videos(documents=documents, briefs=briefs, jobs=jobs, checks=checks)
     print(", ".join(f"{lane['label']} {lane['count']}" for lane in doc["lanes"]))
     for v in doc["videos"]:

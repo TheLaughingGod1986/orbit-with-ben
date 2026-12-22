@@ -11,6 +11,8 @@ new upload, and never reuses TtgHNLXfDSs or k9pXeeJvLpc as destinations.
 """
 from __future__ import annotations
 
+import queue_store
+
 import argparse
 import datetime as dt
 import json
@@ -835,7 +837,7 @@ def run(*, apply: bool = False, git: bool = False, agent: str = "relay",
     root = root or ROOT
     at = at or now_utc()
     qpath = root / "jobs" / "queue.json"
-    data = json.loads(qpath.read_text()) if qpath.is_file() else {"next_id": 1, "jobs": []}
+    data = queue_store.load(qpath) if qpath.is_file() else {"next_id": 1, "jobs": []}
     if videos is None:
         try:
             videos = load_delivery_videos(root, data["jobs"], now=at)

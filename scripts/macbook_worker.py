@@ -33,6 +33,8 @@ The `macbook` lane is separate: the Mini's workers never take these jobs and thi
 """
 from __future__ import annotations
 
+import queue_store
+
 import argparse
 import datetime as dt
 import fcntl
@@ -465,7 +467,7 @@ def agent_cmd(agent: str, prompt: str, model: str = "") -> list | None:
 
 def job_record(job_id: str) -> dict:
     try:
-        return next((j for j in json.loads((STUDIO / "jobs" / "queue.json").read_text()).get("jobs", [])
+        return next((j for j in queue_store.load(STUDIO / "jobs" / "queue.json").get("jobs", [])
                      if j.get("id") == job_id), {})
     except (OSError, ValueError):
         return {}

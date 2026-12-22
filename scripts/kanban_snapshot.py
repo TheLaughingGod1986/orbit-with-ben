@@ -24,6 +24,8 @@ and it is gone.
 """
 from __future__ import annotations
 
+import queue_store
+
 from board_site import site_url
 
 import argparse
@@ -126,6 +128,15 @@ def learn_estimates(alljobs: list[dict]) -> None:
 # Ben, 12 Oct 15:49: job board numbers. All from the queue's own history; nothing estimated or made up.
 def _done_at(j: dict) -> str:
     return next((h["at"] for h in reversed(j.get("history") or []) if str(h.get("what", "")).startswith("done")), "")
+
+
+def job_state_records(alljobs):
+    """Stable ID lookup for live and archived job links, outside the runnable list."""
+    fields = ("id", "title", "plain", "status", "by", "needs", "repo", "film", "stage",
+              "taskKeys", "ref")
+    return {j["id"]: {**{k: j.get(k, "") for k in fields},
+                       "plain": _plain(j),
+                       "at": (j.get("history") or [{}])[-1].get("at", "")} for j in alljobs}
 
 
 def completed_jobs(alljobs: list[dict], at=None) -> list[dict]:
@@ -1259,9 +1270,10 @@ def main(argv: list[str] | None = None) -> int:
         if slug != queue_slug:
             (a.db_out / f"{slug}.json").write_text(json.dumps(store[slug], ensure_ascii=False))
     q = ROOT / "jobs" / "queue.json"
-    alljobs = json.loads(q.read_text())["jobs"] if q.exists() else []
+    queue = queue_store.load(q) if q.exists() else {}
+    alljobs = queue.get("jobs", [])
     learn_estimates(alljobs)
-    focus = json.loads(q.read_text()).get("focus", []) if q.exists() else []
+    focus = queue.get("focus", [])
     ro = run_order(alljobs, focus)
     gate = gates(alljobs)
     typ = typical_minutes(alljobs)
@@ -1292,8 +1304,7 @@ def main(argv: list[str] | None = None) -> int:
     import chief_relay
     idle = chief_relay.idle_reason(alljobs, datetime.now(timezone.utc))
     doc = {**store[queue_slug], "jobs": live, "idleReason": idle, "lanes": lanes, "focus": focus, "runOrder": ro["lines"], "recent": recent,
-           "jobStates": {j["id"]: {"status": j.get("status", ""), "by": j.get("by", ""),
-                                  "at": (j.get("history") or [{}])[-1].get("at", "")} for j in alljobs},
+           "jobStates": job_state_records(alljobs),
            "estimates": {(", ".join(EST[k][0][:2]) if k >= 0 else "other"): m for k, m in sorted(LEARNED.items())},
            "routing": routing_doc(), "typical": typ, "day": day_numbers(alljobs), "week": week_numbers(alljobs),
            "done": completed_jobs(alljobs)}

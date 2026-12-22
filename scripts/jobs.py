@@ -62,6 +62,7 @@ import channels  # noqa: E402
 import workflow_state as workflow
 import workflow_handoffs as handoffs
 import studio  # noqa: E402
+import queue_store
 
 ROOT = studio.ROOT
 QUEUE = ROOT / "jobs" / "queue.json"
@@ -81,9 +82,7 @@ def now():
 
 
 def load(path: pathlib.Path = QUEUE) -> dict:
-    if path.exists():
-        return json.loads(path.read_text())
-    return {"next_id": 1, "jobs": []}
+    return queue_store.load(path)
 
 
 # The queue is public and every write goes straight to main with no review, so a worker's result line is the one
@@ -119,8 +118,7 @@ def scrub(text: str) -> str:
 
 
 def save(data: dict, path: pathlib.Path = QUEUE) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(scrub(json.dumps(data, indent=2, ensure_ascii=False)) + "\n")
+    queue_store.save(data, path, scrub)
 
 
 def find(data: dict, jid: str) -> dict | None:
@@ -1536,6 +1534,9 @@ def main(argv=None) -> int:
     require_active()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
+    ar = sub.add_parser("archive", help="archive closed jobs unchanged for more than 21 days (dry run by default)")
+    ar.add_argument("--apply", action="store_true")
+    ar.add_argument("--agent", default="relay")
     a = sub.add_parser("add")
     a.add_argument("--title", required=True)
     a.add_argument("--needs", required=True, choices=NEEDS)
@@ -1674,6 +1675,38 @@ def main(argv=None) -> int:
     at = now()
     heartbeat(getattr(args, "agent", ""))
 
+    if args.cmd == "archive":
+        if args.git and not args.apply:
+            ap.error("archive --git requires --apply")
+        def archive_write():
+            before_queue = QUEUE.read_bytes()
+            before_board = JOBS_MD.read_bytes() if JOBS_MD.exists() else None
+            report = queue_store.compact(QUEUE, at, apply=True)
+            JOBS_MD.write_text(render(load(), at))
+            paths = ([QUEUE] if QUEUE.read_bytes() != before_queue else [])
+            paths += [JOBS_MD] if JOBS_MD.read_bytes() != before_board else []
+            paths += [pathlib.Path(p) for p in report["files"]]
+            return report, None, paths
+        if args.git:
+            report, err = studio.git_transaction(archive_write, "jobs: archive old closed jobs")
+            if err:
+                print(f"jobs: {err}", file=sys.stderr)
+                return 1
+        else:
+            # Local branch rehearsal and tests; share the same lock as git writers.
+            import fcntl
+            common = studio.git("rev-parse", "--git-common-dir").stdout.strip()
+            lock = pathlib.Path(common)
+            if not lock.is_absolute():
+                lock = ROOT / lock
+            with (lock / "studio-metadata.lock").open("a") as handle:
+                fcntl.flock(handle, fcntl.LOCK_EX)
+                report = queue_store.compact(QUEUE, at, apply=args.apply)
+                if args.apply:
+                    JOBS_MD.write_text(render(load(), at))
+        print(json.dumps(report, indent=2))
+        return 0
+
     if args.cmd == "list":
         data = load()
         for j in data["jobs"]:
@@ -1751,6 +1784,8 @@ def main(argv=None) -> int:
             job = find(data, args.id)
             if not job:
                 return None, f"no {args.id}", touched
+            if job['id'] in queue_store.archives(QUEUE):
+                raise ValueError(f"archived job {job['id']} is immutable; create a follow-up job")
             if args.cmd == "due":
                 job["due"] = workflow.normalize_due(args.due)
                 log(job, at, args.agent, "deadline: " + (job["due"] or "cleared"))

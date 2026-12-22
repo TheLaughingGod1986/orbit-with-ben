@@ -1,4 +1,6 @@
 """Read-only stage/queue reconciliation. Findings request decisions, never grant approvals."""
+
+import queue_store
 import datetime as dt
 import hashlib
 import json
@@ -184,7 +186,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
     args = parser.parse_args()
-    data = json.loads((args.root / 'jobs/queue.json').read_text())
+    data = queue_store.load(args.root / 'jobs/queue.json')
     gaps = findings(data, list(records(args.root / '02_Video-Projects')), dt.datetime.now(dt.timezone.utc))
     print(json.dumps({'readOnly':True, 'count':len(gaps), 'findings':gaps}, indent=2))
     return 1 if gaps else 0
