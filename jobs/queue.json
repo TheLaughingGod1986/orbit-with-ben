@@ -243471,9 +243471,14 @@
           "at": "2026-12-22T15:51Z",
           "by": "relay",
           "what": "condition verification queued: J6706"
+        },
+        {
+          "at": "2026-12-22T15:52Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-22T16:51:07Z"
         }
       ],
-      "remaining_action": "Verify independent Chief at 14:48 UTC; if unavailable check J4146 at 14:53. Checker draft J6695 queued.",
+      "remaining_action": "Obtain independent authorised Chief ruling on pickup scope and disputed VO flags",
       "due": "2026-12-24T18:00:00Z",
       "kind": "chief",
       "progress": {
@@ -243493,12 +243498,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "14:50 UTC: Claude down; Codex elected but producer-recused. Live delegate_for returned none; stale_chief_job false. Recheck actual Claude return or independent authorised J4146 delegate at 14:53. Preserve pickup, all nine flags, listening and non-producer decision gates. No TTS or PASS.",
-        "check_at": "2026-12-22T16:51:07+00:00",
-        "last_recheck": "J6701",
-        "checked_at": "2026-12-22T14:51:10+00:00",
-        "checked_by": "macbook-2",
-        "recheck_task": "J6706"
+        "condition": "15:52 UTC: Claude unavailable; Codex elected but producer-recused. Live delegate_for returned no delegate, although stale_chief_job is now true. Independent authorised non-producer ruling remains absent. Preserve pickup scope, all nine flags, independent listening and final decision gates; no TTS or PASS.",
+        "check_at": "2026-12-22T16:51:07Z",
+        "last_recheck": "J6706",
+        "checked_at": "2026-12-22T15:52:38+00:00",
+        "checked_by": "macbook-2"
       },
       "escalated_at": "2026-12-22T14:52Z"
     },
@@ -244522,13 +244526,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-22T15:51Z",
-      "eta": "2026-12-22T17:51Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T15:51Z",
-      "result": "",
+      "result": "Verified at 15:52 UTC: Claude unavailable, Codex producer-recused, live delegate_for empty; stale_chief_job true does not grant authority. J6690 remains held; next check 16:51:07 UTC. Report jobs/reviews/J6706/REVIEW.md. No TTS or PASS.",
       "history": [
         {
           "at": "2026-12-22T15:51Z",
@@ -244544,9 +244548,19 @@
           "at": "2026-12-22T15:51Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T15:52Z",
+          "by": "macbook-2",
+          "what": "step 1 of 2 done"
+        },
+        {
+          "at": "2026-12-22T15:52Z",
+          "by": "macbook-2",
+          "what": "done: Verified at 15:52 UTC: Claude unavailable, Codex producer-recused, live delegate_for empty; stale_chief_job true does not grant authority. J6690 remains held; next check 16:51:07 UTC. Report jobs/reviews/J6706/REVIEW.md. No TTS or PASS."
         }
       ],
-      "remaining_action": "Verify readiness: Verify independent Chief at 14:48 UTC; if unavailable check J4146 at 14:53. Checker draft J6695 queued.",
+      "remaining_action": "Record unmet independent authority condition",
       "kind": "review",
       "recheck_of": "J6690",
       "due": "2026-12-22T16:51:07+00:00",
@@ -244560,12 +244574,14 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-22T15:51Z",
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-22T15:52Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check live authority",
+          "Record condition and report"
+        ]
       }
     }
   ],
