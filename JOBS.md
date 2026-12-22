@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6677 | mini | open | – | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (9ec5534bd6) |  |
 | J6678 | mini | open | – | – | for claudecode · assembly · Publish J6665 via Claude Code after privacy review (35e9ebfee3) |  |
 | J6679 | mini | open | – | – | assembly · Repair queue archive interruption recovery and failing checks | J6667 |
+| J6680 | mini | open | – | – | for claudecode · assembly · Publish J6667 via Claude Code after privacy review (19d2917c4c) |  |
 
 Recently finished:
 
