@@ -246362,17 +246362,22 @@
           "at": "2026-12-22T18:06Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-22T18:07Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Step 1 done: social-only.ts and SOCIAL_ONLY.json verified; vitest buffer-social-only.test.ts 7/7 pass"
         }
       ],
-      "remaining_action": "Verify social-only files and run buffer-social-only vitest suite",
+      "remaining_action": "Dry-run set-private.ts on the 18 Shorts and verify each is Private, future publishAt, and a Short",
       "due": "2026-12-22T23:00:00Z",
       "kind": "studio",
       "plain": "Takes the 18 waiting Orbit Shorts off YouTube's schedule and keeps their social media posts",
       "urgent": 1,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-22T18:06Z",
+        "at": "2026-12-22T18:07Z",
         "by": "gemini",
         "plan": [
           "Verify social-only guards and tests",
@@ -246381,7 +246386,8 @@
           "Update UPLOADS.json unscheduled fields",
           "Dry-run buffer-mirror check",
           "Run real buffer-mirror check, commit records, post thread line"
-        ]
+        ],
+        "note": "Step 1 done: social-only.ts and SOCIAL_ONLY.json verified; vitest buffer-social-only.test.ts 7/7 pass"
       }
     },
     {
