@@ -450,6 +450,28 @@ class PullTriggerTests(unittest.TestCase):
             self.assertEqual(len(r2["sent"]), 1)
             self.assertEqual(len(r2["board"]["active"]), 1)
 
+    def test_a_short_moved_to_social_only_raises_no_banner(self):
+        """Ben, 22 Dec 2026: Shorts are paused on YouTube and go to social. Taking one off the schedule is not an alarm."""
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "orbit"
+            social = root / "00_Brand" / "Channel-Setup" / "social"
+            social.mkdir(parents=True)
+            row = {"kind": "short", "title": "Why Did Astronomers Reclassify Pluto?", "privacyStatus": "private"}
+            write = lambda name, vids: (social / name).write_text(json.dumps({"videos": vids}))  # noqa: E731
+            load = lambda: ba.load_channel_uploads({"owb": root})  # noqa: E731
+            run = lambda at, sent: ba.evaluate(at=at, uploads=load(), state_file=Path(tmp) / "s.json",  # noqa: E731
+                                               config_file=Path(tmp) / "c.json", notify_fn=lambda m: sent.append(m) or True)
+            sent = []
+            write("UPLOADS.json", {"NVkx": {**row, "publishAt": "2026-12-23T11:30:00Z"}})
+            run(utc(2026, 12, 22, 17, 0), sent)
+            write("UPLOADS.json", {"NVkx": {**row, "publishAt": None, "unscheduledAt": "2026-12-22T18:00:00Z",
+                                            "previousPublishAt": "2026-12-23T11:30:00Z"}})
+            pulled = run(utc(2026, 12, 22, 18, 5), sent)
+            self.assertEqual(len(pulled["board"]["active"]), 1)      # not listed for social: still an alarm
+            write("SOCIAL_ONLY.json", {"NVkx": {"at": "2026-12-23T11:30:00Z"}})
+            self.assertEqual(run(utc(2026, 12, 22, 18, 10), sent)["board"]["active"], [])
+            self.assertEqual(len(sent), 1)
+
     def test_banner_names_video_gives_clear_action_and_never_repeats(self):
         """J3313 (c)+(d): banner names the video (not only channel), says what to do or nothing needed, never repeats itself."""
         at = utc(2026, 11, 21, 17, 30)

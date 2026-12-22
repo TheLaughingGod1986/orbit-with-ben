@@ -180,6 +180,8 @@ def check(queue_jobs: list[dict], board: dict, site_status=status_of, files: dic
             problems.append(f"{e['id']}: Play file not found on the Mini: {e.get('file') or '(none named)'}")
         if not url:
             problems.append(f"{e['id']}: card has no Play link")
+        elif not url.startswith("https://"):
+            problems.append(f"{e['id']}: the film opens in iCloud Drive and does not play on the page")
         elif v.get("lane") == "ready":
             code = site_status(url, follow=False)
             row["play"] = code

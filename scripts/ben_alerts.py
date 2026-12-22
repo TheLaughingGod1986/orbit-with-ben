@@ -482,6 +482,10 @@ def load_channel_uploads(channel_roots: dict[str, pathlib.Path], studio_root: pa
                 for vid, meta in raw["videos"].items():
                     if isinstance(meta, dict):
                         merged[vid] = meta
+            social = (_read_json(p.with_name("SOCIAL_ONLY.json"), None) or {}).get("videos")
+            for vid, row in (social if isinstance(social, dict) else {}).items():
+                if vid in merged:   # left YouTube's schedule on purpose; it goes out on social (Ben, 22 Dec 2026)
+                    merged[vid] = {**merged[vid], "socialOnlyAt": str((row or {}).get("at") or "yes")}
         if merged:
             out[label] = merged
     return out
@@ -825,6 +829,10 @@ def evaluate(*, at: dt.datetime | None = None, jobs: list[dict] | None = None, c
             vtype = "short" if str(pull.get("type") or "").lower() == "short" else "long"
             if (ch, vid) in public_ids:
                 pull["resolvedAt"] = iso(at)
+                continue
+            if (((uploads or {}).get(ch) or {}).get(vid) or {}).get("socialOnlyAt"):
+                pull["resolvedAt"] = iso(at)
+                pull["resolution"] = "goes to social media instead"
                 continue
             # Back (or still) in its own slot: the alert was wrong or the pull was undone.
             back = scheduled.get((ch, vid))
