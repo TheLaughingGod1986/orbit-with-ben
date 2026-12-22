@@ -245421,17 +245421,22 @@
           "at": "2026-12-22T17:42Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-22T17:43Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Located all 15 newest/passed SRTs and titles without opening any analytics, LEARNINGS or score files"
         }
       ],
-      "remaining_action": "Locating newest en-GB SRTs, passed narration SRTs, and titles for all 15 films",
+      "remaining_action": "Blind-grading films 001, 002, 003, 004, 005 and 006 from their newest en-GB SRTs",
       "due": "2026-12-24T15:00:00Z",
       "kind": "review",
       "plain": "Reads 15 of our scripts and marks how strong each story is, without knowing how the films did",
       "for": "gemini",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-22T17:42Z",
+        "at": "2026-12-22T17:43Z",
         "by": "gemini",
         "plan": [
           "Locate 15 film SRTs and titles",
@@ -245439,7 +245444,8 @@
           "Blind-grade films 010 to 019",
           "Blind-grade 4 uncut films with fixes",
           "Write blind report and open PR"
-        ]
+        ],
+        "note": "Located all 15 newest/passed SRTs and titles without opening any analytics, LEARNINGS or score files"
       },
       "taskKeys": [
         "WW2:001",
