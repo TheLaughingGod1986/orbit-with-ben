@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6751 | any | blocked | macbook | – | assembly · HOS vo_check: read spoken short-form numbers (two-forty = 240) |  |
 | J6752 | mini | open | – | – | for claudecode · assembly · Publish J6742 via Claude Code after privacy review (299be24433) |  |
 | J6753 | gemini | open | – | – | 128 vo · for gemini · review · HOS 128 natural v02: independent listen to three repaired joins | J3670 |
+| J6754 | mini | open | – | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (4e2cc483cc) |  |
 
 Recently finished:
 
