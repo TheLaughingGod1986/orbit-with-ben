@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6653 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (4a7c83a988) |  |
 | J6658 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (802ba2e3ea) |  |
 | J6659 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6660 | mini | open | – | – | review · Verify condition for J6577 |  |
+| J6660 | mini | claimed | claudecode | 2026-12-22T11:16Z | review · Verify condition for J6577 |  |
 
 Recently finished:
 
