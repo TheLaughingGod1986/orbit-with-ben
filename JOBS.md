@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6747 | mini | open | – | – | 028 sources · facts · WW2 028 B-17 Ball Turret: check the true story, sources and photographs |  |
 | J6748 | mini | open | – | – | 029 sources · facts · WW2 029 Escort Carriers: check the true story, sources and photographs |  |
 | J6749 | mini | open | – | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
-| J6750 | mini | open | – | – | assembly · Studio board: put the Being made list and recent hits live |  |
+| J6750 | mini | claimed | codex | 2026-12-22T20:18Z | assembly · Studio board: put the Being made list and recent hits live |  |
 | J6751 | any | blocked | macbook | – | assembly · HOS vo_check: read spoken short-form numbers (two-forty = 240) |  |
 | J6752 | mini | open | – | – | for claudecode · assembly · Publish J6742 via Claude Code after privacy review (299be24433) |  |
 
