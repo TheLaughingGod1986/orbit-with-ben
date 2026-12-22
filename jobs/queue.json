@@ -619363,9 +619363,14 @@
           "at": "2026-12-22T13:08Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Listened to Parts 1-3 (ch00-ch02): all vo_check word fails in Parts 1-3 are ASR homophone/number-tokenization false positives; Bethe, Konopinski, Bremsstrahlung, Segre all clean; checking ch02 tail next."
+        },
+        {
+          "at": "2026-12-22T13:10Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Completed direct acoustic listening to all 5 parts (ch00-ch04 MP3) and all 4 master joins + final tail (hos136_long_natural_v01.mp3). Found 4 real acoustic issues (Part 3 clipped final /k/ on work?, Part 4 Bethe's -> Better's, Part 4 silent -> silence, Part 5 Bethe -> Better); all 9 vo_check FAIL flags verified as ASR false positives."
         }
       ],
-      "remaining_action": "Listening to Parts 4-5 (ch03-ch04), ch02 ending, and master joins against locked v02 script",
+      "remaining_action": "Writing and committing independent VO review record in clean HOS PR",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -619373,9 +619378,9 @@
       ],
       "plain": "Listen to the Trinity narration and identify words or pauses that need fixing",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-22T13:08Z",
+        "at": "2026-12-22T13:10Z",
         "by": "gemini",
         "plan": [
           "Verify files, hashes and audio_input",
@@ -619384,7 +619389,7 @@
           "Commit review record in clean HOS PR",
           "Post to HOS desk and finish J6686"
         ],
-        "note": "Listened to Parts 1-3 (ch00-ch02): all vo_check word fails in Parts 1-3 are ASR homophone/number-tokenization false posi"
+        "note": "Completed direct acoustic listening to all 5 parts (ch00-ch04 MP3) and all 4 master joins + final tail (hos136_long_natu"
       },
       "taskKeys": [
         "HOS:136"
