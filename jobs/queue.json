@@ -242154,13 +242154,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-22T16:13Z",
-      "eta": "2026-12-22T18:13Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T11:28Z",
-      "result": "",
+      "result": "FIX: independent demonstrated-audio listening (read_file AudioOptions, 1 clip/read, 0 omitted; 15/15 local+NAS hashes and locked v03 script c389c3cf verified) published in HOS PR #1240 (b70d959a, ALL CHECKS PASS) & HOS desk #7958577299. All 5 disputed Whisper/Scribe words (travel, sixfold, torque, secondhand, light) confirmed cleanly spoken (0 TTS pickups, £0). Exact 10ms RMS repair scope for hos128_long_natural_v02: P1 ch00 remove [16.550s,17.550s] (5-10ms crossfade -> ~0.60s pause), P5 ch04 remove [75.100s,76.300s] (5-10ms crossfade -> ~0.65s pause), P6 ch05 hard-cut 106.250s local + J2286 30-50ms qsin fade over 106.200-106.250s (removes 32.55s spoken metadata + 1.71s tail silence), P2-P4 untouched; run unchanged vo_check_py312.sh on all 6 v02 parts against traceable spoken-only extraction of unchanged locked v03, then v02 cut listen & non-producer Chief VO decision. Note: jobs.py reopen J3670 rejected as worker (verified hold requires elected Chief); Chief to release J3670 hold. No VO PASS or picture/thumbnail/live spend authorized.",
       "history": [
         {
           "at": "2026-12-22T11:28Z",
@@ -242261,6 +242261,11 @@
           "at": "2026-12-22T16:22Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Posted HOS desk #7958577299; jobs.py reopen J3670 requires elected Chief (verified hold), parked cleanly for Chief release"
+        },
+        {
+          "at": "2026-12-22T16:22Z",
+          "by": "gemini",
+          "what": "done: FIX: independent demonstrated-audio listening (read_file AudioOptions, 1 clip/read, 0 omitted; 15/15 local+NAS hashes and locked v03 script c389c3cf verified) published in HOS PR #1240 (b70d959a, ALL CHECKS PASS) & HOS desk #7958577299. All 5 disputed Whisper/Scribe words (travel, sixfold, torque, secondhand, light) confirmed cleanly spoken (0 TTS pickups, £0). Exact 10ms RMS repair scope for hos128_long_natural_v02: P1 ch00 remove [16.550s,17.550s] (5-10ms crossfade -> ~0.60s pause), P5 ch04 remove [75.100s,76.300s] (5-10ms crossfade -> ~0.65s pause), P6 ch05 hard-cut 106.250s local + J2286 30-50ms qsin fade over 106.200-106.250s (removes 32.55s spoken metadata + 1.71s tail silence), P2-P4 untouched; run unchanged vo_check_py312.sh on all 6 v02 parts against traceable spoken-only extraction of unchanged locked v03, then v02 cut listen & non-producer Chief VO decision. Note: jobs.py reopen J3670 rejected as worker (verified hold requires elected Chief); Chief to release J3670 hold. No VO PASS or picture/thumbnail/live spend authorized."
         }
       ],
       "remaining_action": "Completed independent listening, HOS PR #1240, and desk #7958577299; elected Chief releases verified hold on J3670",
@@ -242295,7 +242300,8 @@
           "Reopen J3670 with repair scope and finish J6675"
         ],
         "note": "Posted HOS desk #7958577299; jobs.py reopen J3670 requires elected Chief (verified hold), parked cleanly for Chief relea"
-      }
+      },
+      "done_ref": "HOS PR #1240 (b70d959a), HOS desk #7958577299"
     },
     {
       "id": "J6676",
