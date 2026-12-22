@@ -613887,13 +613887,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-22T06:04Z",
-      "eta": "2026-12-22T08:04Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T05:59Z",
-      "result": "",
+      "result": "Completed 100% native audio_input listening review of atlantic_wall_vo_v01 (1045.78s; 6 full windows + 9 zoomed listens), verified all NAS_HASHES_J6549.json / NARRATION_v06 SHA-256 / 4 API receipts (6202 credits), and opened WW2 PR #559 (commit af101e4, pr_checks clean). Advisory recommendation: FIX via targeted P38 pickup (389 nominal chars) before VO PASS for two unflagged ear-only errors in P38 (11:49.83 'dropping their bongs' instead of 'bombs'; 11:36.33 'have missed' instead of 'had missed'). Also logged P36 11:07.33 'amphitheatre' (/p/), P18 04:26.26 #23 'emplaced'->'in place', Join 1/2 ch01 pace/room-tone shift (15.25->12.39->13.14 chars/s), and deferred P01 for plan part two; closing P52 and 78/83 Scribe flags clean. Cross-referenced on PR #557 and studio thread; J6549 remains held for elected Chief ruling (PR #557, PR #559, Orbit ledger PR #2187). Zero spend, no VO PASS.",
       "history": [
         {
           "at": "2026-12-22T05:59Z",
@@ -613939,6 +613939,11 @@
           "at": "2026-12-22T06:15Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Posted independent review handoff on PR #557 and studio thread; handing J6549, PR #557, PR #559, and Orbit PR #2187 to elected Chief"
+        },
+        {
+          "at": "2026-12-22T06:16Z",
+          "by": "gemini",
+          "what": "done: Completed 100% native audio_input listening review of atlantic_wall_vo_v01 (1045.78s; 6 full windows + 9 zoomed listens), verified all NAS_HASHES_J6549.json / NARRATION_v06 SHA-256 / 4 API receipts (6202 credits), and opened WW2 PR #559 (commit af101e4, pr_checks clean). Advisory recommendation: FIX via targeted P38 pickup (389 nominal chars) before VO PASS for two unflagged ear-only errors in P38 (11:49.83 'dropping their bongs' instead of 'bombs'; 11:36.33 'have missed' instead of 'had missed'). Also logged P36 11:07.33 'amphitheatre' (/p/), P18 04:26.26 #23 'emplaced'->'in place', Join 1/2 ch01 pace/room-tone shift (15.25->12.39->13.14 chars/s), and deferred P01 for plan part two; closing P52 and 78/83 Scribe flags clean. Cross-referenced on PR #557 and studio thread; J6549 remains held for elected Chief ruling (PR #557, PR #559, Orbit ledger PR #2187). Zero spend, no VO PASS."
         }
       ],
       "remaining_action": "Closing J6637",
@@ -613971,7 +613976,8 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/559"
     }
   ],
   "focus": [
