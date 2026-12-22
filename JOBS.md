@@ -40,11 +40,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
-| J5227 | mini | blocked | – | – | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific) |  |
+| J5227 | mini | open | – | – | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific) |  |
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
-| J5615 | mini | blocked | gemini | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
+| J5615 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
 | J5668 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5678 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
@@ -68,7 +68,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
-| J6402 | mini | blocked | gemini | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
+| J6402 | mini | open | – | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
@@ -95,6 +95,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | mini | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6711 | mini | claimed | gemini | 2026-12-22T17:27Z | review · `gemini-argon` · Retention autopsy (7d): "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
+| J6712 | mini | open | – | – | review · Verify condition for J6625 |  |
+| J6713 | any | open | – | – | review · Verify condition for J6670 |  |
 
 Recently finished:
 

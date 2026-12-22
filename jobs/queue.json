@@ -1,5 +1,5 @@
 {
-  "next_id": 6712,
+  "next_id": 6714,
   "jobs": [
     {
       "id": "J0886",
@@ -114272,13 +114272,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "Waiting for: 2026-12-22",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -114289,17 +114289,16 @@
           "at": "2026-12-09T00:59Z",
           "by": "claude",
           "what": "record search terms too"
+        },
+        {
+          "at": "2026-12-22T17:27Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-22T17:10:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific)",
       "due": "2026-12-23T12:00:00Z",
-      "kind": "studio",
-      "hold": {
-        "type": "date",
-        "condition": "the read window has closed and Studio has reported it (2026-12-22T17:10:00Z)",
-        "check_at": "2026-12-22T17:10:00Z",
-        "release": "auto"
-      }
+      "kind": "studio"
     },
     {
       "id": "J5228",
@@ -149323,13 +149322,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-12T18:10Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-12T18:07Z",
-      "result": "Waiting for: FOH:010 vmGsNriZV4g is scheduled to go Public Tue 22 Dec 2026 17:00Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T18:07Z",
@@ -149350,26 +149349,17 @@
           "at": "2026-12-12T18:10Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-22T17:15:00Z"
+        },
+        {
+          "at": "2026-12-22T17:27Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-22T17:15:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Wait for Public on 22 Dec 17:00Z, then post, pin and read back PINNED_COMMENT_v01.txt",
       "due": "2026-12-23T12:00:00Z",
       "kind": "studio",
-      "plain": "Posts and pins Hobart's Funnies' source question comment once it goes Public on 22 Dec",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T18:10Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "FOH:010 vmGsNriZV4g is scheduled to go Public Tue 22 Dec 2026 17:00Z",
-        "check_at": "2026-12-22T17:15:00Z",
-        "release": "auto"
-      }
+      "plain": "Posts and pins Hobart's Funnies' source question comment once it goes Public on 22 Dec"
     },
     {
       "id": "J5616",
@@ -217203,13 +217193,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-21T19:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-19T08:12Z",
-      "result": "waiting for the completed 20-21 Dec Pacific days; opens by itself 22 Dec 17:10Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-19T08:12Z",
@@ -217290,34 +217280,19 @@
           "at": "2026-12-21T21:43Z",
           "by": "claude",
           "what": "hold changed to a start time (22 Dec 17:10Z, opens by itself) so the clean read actually runs; the ruling is unchanged"
+        },
+        {
+          "at": "2026-12-22T17:27Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-22T17:10:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read two complete days after the Mosquito thumbnail change and correct the conclusions before deciding another fix",
       "kind": "studio",
       "plain": "Check whether Mosquito's new thumbnail and description lifted clicks over 19-20 Dec",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-21T20:05Z",
-        "by": "gemini",
-        "plan": [
-          "Check rules & Studio CDP 9222",
-          "Read 19-20 Dec PT traffic & search terms",
-          "Verify & import dated read (PR)",
-          "Update ww2 LEARNINGS.md row 26 (PR)",
-          "Post report & park Chief call"
-        ],
-        "note": "Posted studio thread report and parked OWB PR #2178, WW2 PR #533, and Rule 8 next-fix ruling for Chief."
-      },
       "taskKeys": [
         "WW2:006"
       ],
-      "hold": {
-        "type": "date",
-        "condition": "Start time for the clean 20-21 Dec Pacific Studio read (Codex ruling 21 Dec 20:09Z); the time is the whole condition",
-        "check_at": "2026-12-22T17:10:00Z",
-        "release": "auto"
-      },
       "escalated_at": "2026-12-21T21:32Z"
     },
     {
@@ -237707,6 +237682,11 @@
           "at": "2026-12-22T11:17Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-22T17:15:00Z"
+        },
+        {
+          "at": "2026-12-22T17:27Z",
+          "by": "relay",
+          "what": "condition verification queued: J6712"
         }
       ],
       "remaining_action": "Await J6649 v02 push to ww2 PR #564, independent Gemini re-QA J6668 pass, and Chief merge of PR #564",
@@ -237734,10 +237714,11 @@
       "hold": {
         "type": "input",
         "condition": "J6649 cut v02 (commit 0d55c5cf, NAS SHA-256 47cf6dac) awaits Claude Code push to ww2 PR #564 (still OPEN at 6fb25be5), independent Gemini full-cut re-QA J6668 (open, unclaimed) must pass cut v02, and Chief must merge PR #564",
-        "check_at": "2026-12-22T17:15:00Z",
+        "check_at": "2026-12-22T18:27:05+00:00",
         "last_recheck": "J6674",
         "checked_at": "2026-12-22T11:17:30+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J6712"
       }
     },
     {
@@ -241801,6 +241782,11 @@
           "at": "2026-12-22T11:10Z",
           "by": "codex",
           "what": "Chief codex J6670 FIX (22 Dec 2026): 28/28 hashes match; two 1178-pixel crops, ten incomplete source records, eight retained rights holds and SC 275843 scan strips require correction. J6672 corrects; J6673 is independent Gemini-only Mini review after J6672. SC 190592 remains conditional with neutral label German coastal gun emplacement; exclude insignia spare 342-FH-3A18590-52223AC. No batch acceptance or picture-stage PASS. Review commit 04b4d6d on codex/J6670-review-record awaits privacy-reviewed publication."
+        },
+        {
+          "at": "2026-12-22T17:27Z",
+          "by": "relay",
+          "what": "condition verification queued: J6713"
         }
       ],
       "remaining_action": "Publish the completed Chief ruling through Claude Code privacy review",
@@ -241824,7 +241810,8 @@
       "hold": {
         "type": "input",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6670-ww2 codex/J6670-review-record",
-        "check_at": "2026-12-22T17:10:15+00:00"
+        "check_at": "2026-12-22T18:27:05+00:00",
+        "recheck_task": "J6713"
       }
     },
     {
@@ -245080,6 +245067,68 @@
       "taskKeys": [
         "WW2:018"
       ]
+    },
+    {
+      "id": "J6712",
+      "title": "Verify condition for J6625",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6625: J6649 cut v02 (commit 0d55c5cf, NAS SHA-256 47cf6dac) awaits Claude Code push to ww2 PR #564 (still OPEN at 6fb25be5), independent Gemini full-cut re-QA J6668 (open, unclaimed) must pass cut v02, and Chief must merge PR #564. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6625 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T17:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T17:27Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J6649 v02 push to ww2 PR #564, independent Gemini re-QA J6668 pass, and Chief merge of PR #564",
+      "kind": "review",
+      "recheck_of": "J6625",
+      "due": "2026-12-22T18:27:05+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6713",
+      "title": "Verify condition for J6670",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6670: publish via Claude Code: /Volumes/MiniWork/scratch/J6670-ww2 codex/J6670-review-record. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6670 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T17:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T17:27Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish the completed Chief ruling through Claude Code privacy review",
+      "kind": "review",
+      "recheck_of": "J6670",
+      "due": "2026-12-22T18:27:05+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
