@@ -248732,9 +248732,14 @@
           "at": "2026-12-22T19:55Z",
           "by": "macbook",
           "what": "blocked: parked for Chief: HOS PR #1242, ca77d27d; check_all.sh ALL CHECKS PASS including 24 VO tests. GitHub reports no checks yet. Checkout restored to main; no merge."
+        },
+        {
+          "at": "2026-12-22T20:27Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T01:00:00Z"
         }
       ],
-      "remaining_action": "Chief review of HOS PR 1242; all local checks green",
+      "remaining_action": "Await J6756 parser repair, then Chief review and merge",
       "due": "2026-12-24T18:00:00Z",
       "kind": "assembly",
       "plain": "Teaches the voice checker how people say numbers",
@@ -248743,6 +248748,11 @@
         "of": 3,
         "at": "2026-12-22T19:54Z",
         "by": "macbook"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "FIX REQUIRED on HOS PR 1242 at ca77d27d: new regex breaks existing 2125 year and one forty-second fraction parsing. Repair job J6756 must deliver corrected code, regression tests and green CI, followed by elected-Chief review and merge. No merge or flag waiver approved.",
+        "check_at": "2026-12-23T01:00:00Z"
       }
     },
     {
