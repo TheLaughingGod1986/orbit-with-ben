@@ -247321,13 +247321,13 @@
       "stage": "upload",
       "after": "J6723",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T20:44Z",
-      "eta": "2026-12-22T22:44Z",
+      "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-22T18:12Z",
-      "result": "",
+      "result": "parked for Chief: merge HOS PR #1241 at 10a18617; all six CI checks green, required local checks and dry run pass, independent Gemini text comparison MATCH. Then reopen J6719 for upload.",
       "history": [
         {
           "at": "2026-12-22T18:12Z",
@@ -247388,6 +247388,11 @@
           "at": "2026-12-22T20:50Z",
           "by": "codex",
           "what": "step 3 of 3 done: PR 1241 head 10a18617: all six CI checks green; local checks and dry run pass; independent Gemini comparison MATCH. Worker edits complete, no release approval."
+        },
+        {
+          "at": "2026-12-22T20:50Z",
+          "by": "codex",
+          "what": "blocked: parked for Chief: merge HOS PR #1241 at 10a18617; all six CI checks green, required local checks and dry run pass, independent Gemini text comparison MATCH. Then reopen J6719 for upload."
         }
       ],
       "remaining_action": "Claude to review and merge the updated Darwin package pull request",
