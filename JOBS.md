@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6754 | mini | open | – | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (4e2cc483cc) |  |
 | J6756 | any | blocked | codex | – | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
 | J6759 | mini | open | – | – | for claudecode · assembly · Publish J6751 via Claude Code after privacy review (bfa9f90ba0) |  |
-| J6760 | gemini | open | – | – | 021 picture · for gemini · review · WW2 021: Gemini change-only check of J6577 Chief-fix (PR #572 a547fb7) | J6577 |
+| J6760 | gemini | claimed | gemini | 2026-12-22T23:59Z | 021 picture · for gemini · review · WW2 021: Gemini change-only check of J6577 Chief-fix (PR #572 a547fb7) | J6577 |
 | J6761 | mini | blocked | claudecode | – | assembly · Board video store: measure its size and what tonight's automatic copies added |  |
 | J6762 | mini | open | – | – | for claudecode · assembly · Publish J6046 via Claude Code after privacy review (654d78fa20) |  |
 | J6763 | mini | blocked | codex | – | assembly · Board storage: prevent further over-capacity copies and prepare safe retention plan |  |
