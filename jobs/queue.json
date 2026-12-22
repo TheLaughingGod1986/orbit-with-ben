@@ -618634,21 +618634,31 @@
           "at": "2026-12-22T12:14Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T12:14Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Review the repaired archive and identify any integration conflict",
+      "remaining_action": "Inspect J6667/J6679 specs, prior review, and PR #2191 diff",
       "due": "2026-12-23T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "model": "gemini-argon",
       "plain": "Independently checks that the job archive safely recovers after an interrupted save",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2026-12-22T12:14Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J6667/J6679 specs and PR #2191",
+          "Audit code, failure modes, and requirements",
+          "Diagnose merge conflict against main",
+          "Run disposable regression suite",
+          "Commit review, open PR, and report"
+        ]
       }
     }
   ],
