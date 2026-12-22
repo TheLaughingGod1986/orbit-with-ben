@@ -605587,13 +605587,13 @@
       "stage": "vo",
       "after": "J6543",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T01:01Z",
-      "eta": "2026-12-22T01:31Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-21T00:09Z",
-      "result": "",
+      "result": "Two authorized pickups delivered once into NAS ghost_army_vo_v02, WAV 61ebff8825b9a12917b2957114ac204a73eaaee8e98bb44df3c5ae948b39b1b6; v01 untouched, retained PCM identical; timings/receipts/Scribe in WW2 branch codex/J6545-pickups at 729a459. Decode PASS, automated VO REVIEW. J6596 must listen to P09/P10 and four joins; P09 still transcribes looks. Ledger PR 2183. No VO PASS.",
       "history": [
         {
           "at": "2026-12-21T00:09Z",
@@ -605724,6 +605724,11 @@
           "at": "2026-12-22T01:08Z",
           "by": "codex",
           "what": "step 3 of 3 done: NAS v02 hash verified; decode PASS; 19:21.95, -19.9 LUFS. Scribe 94.94%, automated REVIEW. WW2 branch 729a459; ledger PR 2183. Existing J6596 owns listening; P09 still transcribes looks, so no VO PASS."
+        },
+        {
+          "at": "2026-12-22T01:09Z",
+          "by": "codex",
+          "what": "done: Two authorized pickups delivered once into NAS ghost_army_vo_v02, WAV 61ebff8825b9a12917b2957114ac204a73eaaee8e98bb44df3c5ae948b39b1b6; v01 untouched, retained PCM identical; timings/receipts/Scribe in WW2 branch codex/J6545-pickups at 729a459. Decode PASS, automated VO REVIEW. J6596 must listen to P09/P10 and four joins; P09 still transcribes looks. Ledger PR 2183. No VO PASS."
         }
       ],
       "remaining_action": "Independent listener checks the two Ghost Army pickups and four joins",
@@ -605745,7 +605750,8 @@
           "Check and publish records"
         ],
         "note": "NAS v02 hash verified; decode PASS; 19:21.95, -19.9 LUFS. Scribe 94.94%, automated REVIEW. WW2 branch 729a459; ledger PR"
-      }
+      },
+      "done_ref": "729a459"
     },
     {
       "id": "J6546",
