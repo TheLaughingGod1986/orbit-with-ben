@@ -612623,21 +612623,34 @@
           "at": "2026-12-22T04:42Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T04:42Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Reconcile Liberty Ships QA evidence and queue the required repairs",
+      "remaining_action": "Reading WW2 rules, studio thread, live queue, J6539 and PR552 evidence",
       "due": "2026-12-22T06:30:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the Liberty Ships review and assigns the picture repairs",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-22T04:42Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules, queue, J6539 and PR552 evidence",
+          "Verify rubric, asset provenance, captions and thumbnail",
+          "Write reconciled checklist and F1-F6 repair handoff",
+          "Queue bounded repair/recheck jobs and update J6539",
+          "Post studio report and finish J6623"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     }
   ],
   "focus": [
