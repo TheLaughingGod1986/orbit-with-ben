@@ -1,5 +1,5 @@
 {
-  "next_id": 6612,
+  "next_id": 6613,
   "jobs": [
     {
       "id": "J0001",
@@ -608756,6 +608756,11 @@
           "at": "2026-12-21T21:21Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T03:10:00Z"
+        },
+        {
+          "at": "2026-12-22T03:11Z",
+          "by": "relay",
+          "what": "condition verification queued: J6612"
         }
       ],
       "remaining_action": "Waiting for archive access to recover before finishing the Atlantic Wall photo harvest",
@@ -608781,7 +608786,8 @@
       "hold": {
         "type": "input",
         "condition": "J6591 Chief ruling: PR 537 merged as partial records at 793c53d60b0ae26877716eb51f65ccddfc7d85a7. Publication hold resolved; harvest remains incomplete. At recheck test one previously blocked archive source with a paced request, honoring Retry-After; no batch retries while HTTP 429 persists. If access recovers, reopen original J6577 for the assembly lane: finish 13 active stills including SC 275830 resolution/replacement, verify federal authorship for 8 held staged files and reach 6-8 cleared spares. Preserve all rights and visual holds; no picture-stage PASS. Use existing manifest and hashes to avoid duplicates. If still blocked record response and a new evidence-based retry.",
-        "check_at": "2026-12-22T03:10:00Z"
+        "check_at": "2026-12-22T04:11:49+00:00",
+        "recheck_task": "J6612"
       }
     },
     {
@@ -611561,6 +611567,38 @@
         "condition": "Partial correction pushed to WW2 PR 551 (d19bd5a). Wrong-site substitutions rejected and stale inspection assertions qualified. Exact source-image crops, full source/date/licence receipts and timed B10465 recurrence remain unverified; independent Chief acceptance required. PR 548 remains held. Checkout restored to main.",
         "check_at": "2026-12-22T09:08:45+00:00"
       }
+    },
+    {
+      "id": "J6612",
+      "title": "Verify condition for J6577",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6577: J6591 Chief ruling: PR 537 merged as partial records at 793c53d60b0ae26877716eb51f65ccddfc7d85a7. Publication hold resolved; harvest remains incomplete. At recheck test one previously blocked archive source with a paced request, honoring Retry-After; no batch retries while HTTP 429 persists. If access recovers, reopen original J6577 for the assembly lane: finish 13 active stills including SC 275830 resolution/replacement, verify federal authorship for 8 held staged files and reach 6-8 cleared spares. Preserve all rights and visual holds; no picture-stage PASS. Use existing manifest and hashes to avoid duplicates. If still blocked record response and a new evidence-based retry.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6577 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T03:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T03:11Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for archive access to recover before finishing the Atlantic Wall photo harvest",
+      "kind": "review",
+      "recheck_of": "J6577",
+      "mini_only": true,
+      "due": "2026-12-22T04:11:49+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
