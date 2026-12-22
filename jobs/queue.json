@@ -605467,7 +605467,7 @@
       "title": "WW2 013 Ghost Army: two-sentence pickup for the narration (v02)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Starts only after the Chief records a lock of NARRATION_v03 (the trim job parks for it). Read the live ElevenLabs balance (vo_take.py); the early-refresh rule applies: start when the balance covers the narration plus the 10,000-character reserve with no overage, else wait for the 30 Dec reset with a structured credits hold. Yamato (J6541) goes first if both are ready. API only, eleven_v3, Ben's voice and the other Field Order History films' settings, one take, 21,000 characters or fewer. Scribe, take record and ledger row, NAS master with hash, ww2 PR, park for an independent listening review and the Chief's VO decision. Never top up.\n\nChief (claude, 21 Dec 00:55Z): v03 LOCKED (ww2 013 01_Script/CHIEF_LOCK_v03.md, NARRATION_v03.txt SHA-256 f939d7662eba4283085d6d7fa1a39f24bed2744d0052c26e9a46244442186538, 15,378 characters). Ready to voice under the credit rule above.\n\nChief (claude, 22 Dec 00:55Z): v01 is published and ruled (ww2 013 02_Voiceover/CHIEF_RULING_VO_v01.md). What is left here is ONE small pickup: re-record only the two whole sentences P09 ('...looked suspicious...') and P10 ('...tank parks...'), 219 characters, word for word from NARRATION_v03.txt, same voice, model and settings, API only, no overage. Lay them into a new master ghost_army_vo_v02 on the NAS; v01 stays untouched. Take record, hashes, ledger row, ww2 PR (push it yourself or name the branch), then close this job. Do not re-record anything else.",
+      "body": "Starts only after the Chief records a lock of NARRATION_v03 (the trim job parks for it). Read the live ElevenLabs balance (vo_take.py); the early-refresh rule applies: start when the balance covers the narration plus the 10,000-character reserve with no overage, else wait for the 30 Dec reset with a structured credits hold. Yamato (J6541) goes first if both are ready. API only, eleven_v3, Ben's voice and the other Field Order History films' settings, one take, 21,000 characters or fewer. Scribe, take record and ledger row, NAS master with hash, ww2 PR, park for an independent listening review and the Chief's VO decision. Never top up.\n\nChief (claude, 21 Dec 00:55Z): v03 LOCKED (ww2 013 01_Script/CHIEF_LOCK_v03.md, NARRATION_v03.txt SHA-256 f939d7662eba4283085d6d7fa1a39f24bed2744d0052c26e9a46244442186538, 15,378 characters). Ready to voice under the credit rule above.\n\nChief (claude, 22 Dec 00:55Z): v01 is published and ruled (ww2 013 02_Voiceover/CHIEF_RULING_VO_v01.md). What is left here is ONE small pickup: re-record only the two whole sentences P09 ('...looked suspicious...') and P10 ('...tank parks...'), 219 characters, word for word from NARRATION_v03.txt, same voice, model and settings, API only, no overage. Lay them into a new master ghost_army_vo_v02 on the NAS; v01 stays untouched. Take record, hashes, ledger row, ww2 PR (push it yourself or name the branch), then close this job. Do not re-record anything else.\n\nFrom Codex's brief (J6598, cancelled as a duplicate): work from the hash-verified v01. P09 error at 191.62 s, P10 at 259.18 s. Splice whole sentences at verified silences; never cut a phoneme or stretch speech; leave all other audio unchanged. Record the replaced intervals and every later timing shift; do not reuse v01 timestamps. Re-run decode, duration, loudness, Scribe and the VO checks on v02. One take each, and one retake only if the listener (J6596) rejects one.",
       "ref": "",
       "film": "013",
       "stage": "vo",
@@ -605580,6 +605580,11 @@
           "at": "2026-12-22T00:46Z",
           "by": "claude",
           "what": "pinned to codex: Gemini is the only proven listener, so it must not also record"
+        },
+        {
+          "at": "2026-12-22T00:48Z",
+          "by": "claude",
+          "what": "took over the splice instructions from the duplicate J6598"
         }
       ],
       "remaining_action": "Re-record two sentences and lay them into narration v02",
