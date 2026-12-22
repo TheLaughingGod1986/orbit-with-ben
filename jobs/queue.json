@@ -615943,20 +615943,34 @@
           "at": "2026-12-22T09:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T09:08Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Independently inspect the repaired maps, source photographs and ending plan",
+      "remaining_action": "Auditing J6649 manifests, PRs 556/565, and verifying candidate SHA-256 hashes",
       "for": "gemini",
       "kind": "review",
       "plain": "Check repaired Ghost Army maps and archive pictures before the full rebuild",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T09:07Z",
+        "of": 6,
+        "at": "2026-12-22T09:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit manifests, PRs 556/565, and SHA-256 hashes",
+          "Inspect CODE_05_BETTEMBOURG_GAP_v03 full and 640px",
+          "Inspect CODE_12/13/16_v02 and allocation timing",
+          "Inspect S003/S022/S113/S114 and NARA radio crops",
+          "Audit ending S116+ timing, narration hash, and assets",
+          "Write durable WW2 review, report to thread, close job"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J6655",
