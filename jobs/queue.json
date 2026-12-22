@@ -244729,9 +244729,14 @@
           "at": "2026-12-22T16:03Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Blind non-speech MP3 probe (sha256 ce6bd092...) passed 4/4 exact order (low_tone_280hz, white_noise, silence, high_tone_2200hz); direct read_file AudioOptions on HOS 128 ch02.mp3 (54-59s) confirmed live acoustic voice playback"
+        },
+        {
+          "at": "2026-12-22T16:03Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified 15/15 NAS+local audio hashes, locked v03 script hash c389c3cf..., merged HOS PR #1236 (1e1621e4), and recorded demonstrated audio_input via chief_relay.py capabilities"
         }
       ],
-      "remaining_action": "Checking HOS 128 status, PR #1236 merged records, J3670 state, and jobs.py reopen syntax",
+      "remaining_action": "Reopening J6675 with verified evidence note, closing J6708, and posting HOS desk + studio thread reports",
       "kind": "review",
       "recheck_of": "J6675",
       "required_capabilities": [
@@ -244748,7 +244753,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
         "at": "2026-12-22T16:03Z",
         "by": "gemini",
@@ -244758,7 +244763,7 @@
           "Check HOS PR 1236, desk rulings and agent status",
           "Update J6675 wait or reopen and report"
         ],
-        "note": "Blind non-speech MP3 probe (sha256 ce6bd092...) passed 4/4 exact order (low_tone_280hz, white_noise, silence, high_tone_"
+        "note": "Verified 15/15 NAS+local audio hashes, locked v03 script hash c389c3cf..., merged HOS PR #1236 (1e1621e4), and recorded "
       },
       "taskKeys": [
         "HOS:128"
