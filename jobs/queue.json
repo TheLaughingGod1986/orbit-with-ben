@@ -619777,9 +619777,14 @@
           "at": "2026-12-22T13:52Z",
           "by": "codex",
           "what": "blocked: parked for Chief: non-producer decision required by J6690 brief. Codex produced J3678 and recuses from pickup spend and disputed VO gate ruling. Independent Claude or authorised J4146 non-producer delegate must decide all three items from HOS PR 1239; no VO PASS, no pickup spend, no gate waiver. Keep J3678 held."
+        },
+        {
+          "at": "2026-12-22T13:56Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T14:48:00Z"
         }
       ],
-      "remaining_action": "Obtain a non-producer Chief ruling on pickup limits and unresolved voice checks",
+      "remaining_action": "Independent Chief decides Trinity voice repairs and disputed checks",
       "due": "2026-12-24T18:00:00Z",
       "kind": "chief",
       "progress": {
@@ -619796,7 +619801,12 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Non-producer Chief required. Recheck Claude after 14:41Z reset or validated J4146 delegation; decide all three PR1239 items. Codex produced J3678. No pickup spend, gate waiver or VO PASS; J3678 remains held.",
+        "check_at": "2026-12-22T14:48:00Z"
+      }
     },
     {
       "id": "J6691",
