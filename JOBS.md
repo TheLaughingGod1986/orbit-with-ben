@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6730 | mini | open | – | – | 033 thumbs · studio · OWB 033 Uranus: switch to thumbnail C before it airs, if no test is set |  |
 | J6731 | mini | open | – | – | 029 thumbs · thumb · OWB 029 Betelgeuse: one thumbnail about time running out, to match its title |  |
 | J6732 | mini | open (after J6723) | – | – | 013 upload · listing · HOS 013: apply panel DECISION.md description opener and 1:15 chapter update |  |
-| J6733 | mini | claimed | codex | 2026-12-22T18:32Z | assembly · Studio board: deploy the short home screen (PR 2213) and check it live |  |
+| J6733 | mini | open (after J6718) | – | – | assembly · Studio board: deploy the short home screen (PR 2213) and check it live |  |
 
 Recently finished:
 

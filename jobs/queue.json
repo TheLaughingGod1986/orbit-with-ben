@@ -246817,10 +246817,10 @@
       "stage": "",
       "after": "J6718",
       "eta_min": 15,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-22T18:17Z",
-      "eta": "2026-12-22T18:32Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T18:13Z",
       "result": "",
@@ -246844,6 +246844,11 @@
           "at": "2026-12-22T18:18Z",
           "by": "codex",
           "what": "step 1 of 2 done: Deployed clean build to d5b9e351.studio-kanban.pages.dev; deployment version 22bd9e31e9c09783 matches local build. Custom domain still serves version 65d510e3b8c86dbe; routes return 200 and board redirects 302."
+        },
+        {
+          "at": "2026-12-22T18:19Z",
+          "by": "codex",
+          "what": "released: Deployment complete at https://d5b9e351.studio-kanban.pages.dev (22bd9e31e9c09783). Check custom-domain propagation before finishing: board.oppti.dev/version.json still 65d510e3b8c86dbe. Do not redeploy. Worktree /private/tmp/J6733. No billing changes."
         }
       ],
       "remaining_action": "Verify custom-domain version propagation",
