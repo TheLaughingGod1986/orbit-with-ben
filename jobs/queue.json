@@ -1,5 +1,5 @@
 {
-  "next_id": 6761,
+  "next_id": 6762,
   "jobs": [
     {
       "id": "J0886",
@@ -249398,13 +249398,13 @@
       "stage": "",
       "after": "",
       "eta_min": 15,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T20:32Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T20:28Z",
-      "result": "parked for Chief: page deployment complete (c37a7ee4; live/build version 35363d5d508c7f16). Verification unresolved: published paused Pluto still raises Urgent Video pulled; WW2:013 remains iCloud fallback pending claudecode J6755. Preparation note live; routes 200 and board redirect 302. Resolve alert and recheck published stream; no duplicate copy started.",
+      "result": "Page live (35363d5d508c7f16). At 20:58Z the paused Short raises no alert and the watch film plays from the board store (J6755).",
       "history": [
         {
           "at": "2026-12-22T20:28Z",
@@ -249435,6 +249435,11 @@
           "at": "2026-12-22T20:35Z",
           "by": "codex",
           "what": "blocked: parked for Chief: page deployment complete (c37a7ee4; live/build version 35363d5d508c7f16). Verification unresolved: published paused Pluto still raises Urgent Video pulled; WW2:013 remains iCloud fallback pending claudecode J6755. Preparation note live; routes 200 and board redirect 302. Resolve alert and recheck published stream; no duplicate copy started."
+        },
+        {
+          "at": "2026-12-22T21:01Z",
+          "by": "claude",
+          "what": "done: alert cleared and the film plays, read from the 20:58Z board"
         }
       ],
       "remaining_action": "Verify refreshed board data and Ghost Army stream",
@@ -249596,6 +249601,36 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Gemini checks the 021 archive fixes; KEEP accepts batch 1"
+    },
+    {
+      "id": "J6761",
+      "title": "Board video store: measure its size and what tonight's automatic copies added",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude, 22 Dec). PR 2225 started phone copies for every old cut over 120 MB in the UAT folders; the next PR limits them to cuts waiting on Ben. 1. If scripts/watch_phone_copy.py is running for a cut that is not on an open awaits_ben entry, let the current one finish; no new one should start once the fix is on main. Confirm that. 2. Read the total size of watch/ in the R2 bucket owb-media and list the copies added since 20:30Z on 22 December, with sizes. The free allowance is 10 GB for the whole bucket. 3. If the bucket is over 7 GB, park for the Chief with the list. Delete nothing. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T21:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T21:01Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the store's size and stop any copy of an old cut",
+      "due": "2026-12-23T10:00:00Z",
+      "kind": "assembly",
+      "plain": "Checks the dashboard's video storage stays inside the free limit"
     }
   ],
   "focus": [
