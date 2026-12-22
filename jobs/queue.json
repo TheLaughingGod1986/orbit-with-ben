@@ -610305,9 +610305,14 @@
           "at": "2026-12-22T02:54Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Reviewed all 9 code diagrams at 1920x1080 against SCRIPT_v03.md, phone readability, and <=4-word label rules"
+        },
+        {
+          "at": "2026-12-22T02:56Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Reviewed thumb_A/B/C_v02 at 1280x720 and 168x94 px (found 25-54 px right white scan borders on all three due to x1>width in build_thumbs_013.py; selected Option B vs Option A for test)"
         }
       ],
-      "remaining_action": "Opening and reviewing thumb_A/B/C_v02 at full size and 168 px",
+      "remaining_action": "Writing jobs/reviews/J6597/REVIEW.md in a clean ww2 worktree and opening PR",
       "due": "2026-12-27T12:00:00Z",
       "kind": "review",
       "escalated_at": "2026-12-22T02:20Z",
@@ -610321,9 +610326,9 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-22T02:54Z",
+        "at": "2026-12-22T02:56Z",
         "by": "gemini",
         "plan": [
           "Inspect manifest, provenance and script",
@@ -610332,7 +610337,7 @@
           "Review 3 thumbnail options at 168 px",
           "Write REVIEW.md and open ww2 PR"
         ],
-        "note": "Reviewed all 9 code diagrams at 1920x1080 against SCRIPT_v03.md, phone readability, and <=4-word label rules"
+        "note": "Reviewed thumb_A/B/C_v02 at 1280x720 and 168x94 px (found 25-54 px right white scan borders on all three due to x1>width"
       },
       "taskKeys": [
         "WW2:013"
