@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6722 | mini | open | – | – | 013 upload · review · Packaging panel (cursor): HOS Darwin upload package |  |
 | J6723 | mini | open (after J6722) | – | – | 013 upload · review · Packaging panel decision: HOS Darwin upload package |  |
 | J6724 | mini | open | – | – | review · Verify condition for J6553 |  |
-| J6725 | any | open | – | – | review · Verify condition for J6690 |  |
+| J6725 | mini | open | – | – | review · Verify condition for J6690 |  |
 
 Recently finished:
 
