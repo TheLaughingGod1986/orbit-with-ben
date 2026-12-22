@@ -617832,17 +617832,22 @@
           "at": "2026-12-22T11:26Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified 32/32 SHA256SUMS hashes and all 25 usable crop boxes >=1280px & ~16:9 in-bounds; audited all J6672_evidence NARA/NHHC records; starting direct visual inspection of all 25 usable images"
+        },
+        {
+          "at": "2026-12-22T11:30Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Inspected all 25 usable sources + exact crops + 1:1 edge strips + 26-G-2420 verso; caught 4 remaining scan borders (26-G-2513 L+R, USCG NormandySupply L+R, SC 190592 L black edge, SC 275423 L white edge), verified 20 active + 5 spares (2 spares short of 21+6-8 even if SC 275843 promoted), confirmed SC 275843 border fixed and all 25 pass Rule 13 & federal PD authorship"
         }
       ],
-      "remaining_action": "Inspecting every usable source image and exact 16:9 crop (25 usable images + verso/edge strips)",
+      "remaining_action": "Compiling enumerated per-asset checks and writing WW2 review PR (verdict: FIX)",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checks the corrected Atlantic Wall photos and source evidence on the Mini",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-22T11:26Z",
+        "at": "2026-12-22T11:30Z",
         "by": "gemini",
         "plan": [
           "Read J6670 defects and PR572 head",
@@ -617851,7 +617856,7 @@
           "Check Rule 5/13 and J6670 defect fixes",
           "Write review PR and route verdict"
         ],
-        "note": "Verified 32/32 SHA256SUMS hashes and all 25 usable crop boxes >=1280px & ~16:9 in-bounds; audited all J6672_evidence NAR"
+        "note": "Inspected all 25 usable sources + exact crops + 1:1 edge strips + 26-G-2420 verso; caught 4 remaining scan borders (26-G"
       },
       "taskKeys": [
         "WW2:021"
