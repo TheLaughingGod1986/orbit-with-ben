@@ -612458,16 +612458,21 @@
           "at": "2026-12-22T05:01Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Live Flow verified: Nano Banana 2.1 0 cr (16:9 & 9:16 x1 High) and /animate Veo 3.1 - Lite 5 cr (16:9 & 9:16 8s x1); fresh HOS 137 project created; starting guarded Phase A still generation."
+        },
+        {
+          "at": "2026-12-22T05:09Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: All 5 start stills generated at 0 cr (balance 9,980->9,980). Visual inspection: P1:04a.1 PASS, P2:04.1 PASS (dead-on Explorer match), S02:R1 PASS; P1:01 FAIL (wrong resistor colour bands Brown-Yellow-Green-Red vs 1 MOhm Brown-Black-Green) and S01:R1 FAIL (wrong resistor bands Red-Orange-Yellow). Stopping P1:01 & S01:R1 with 0 video spend per J6616."
         }
       ],
-      "remaining_action": "Generating 5 zero-credit Nano Banana 2.1 start stills with pinned references",
+      "remaining_action": "Running guarded Veo 3.1 - Lite 8s clips for the 3 passed stills (P1:04a.1, P2:04.1, S02:R1; max 15 cr)",
       "kind": "video",
       "plain": "Makes five test clips for Accidental Inventions within a fixed credit limit",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-22T05:01Z",
+        "at": "2026-12-22T05:09Z",
         "by": "gemini",
         "plan": [
           "Verify commission hashes and Flow state",
@@ -612477,7 +612482,7 @@
           "Verify media, strip audio, write manifest",
           "Open HOS PR, update status, and report"
         ],
-        "note": "Live Flow verified: Nano Banana 2.1 0 cr (16:9 & 9:16 x1 High) and /animate Veo 3.1 - Lite 5 cr (16:9 & 9:16 8s x1); fre"
+        "note": "All 5 start stills generated at 0 cr (balance 9,980->9,980). Visual inspection: P1:04a.1 PASS, P2:04.1 PASS (dead-on Exp"
       },
       "taskKeys": [
         "HOS:137"
