@@ -608161,9 +608161,14 @@
           "at": "2026-12-22T01:29Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified all hashes (locked NARRATION_v06, NAS WAV/MP3/TAKE), parity, and mapped all 48 Scribe mismatches; demonstrated native audio_input on Window 1 (00:00-03:05)"
+        },
+        {
+          "at": "2026-12-22T01:31Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Completed 100% native audio_input listen (4 overlapping full-runtime windows + 4 single-window forensic zooms): 47/48 Scribe diffs clean normalization (incl. #05 British yod-coalesced 'duel'), 1 confirmed minor spoken insertion (#46 P35 09:57.07 'World War Two's'), chunk join 05:43.68 click-free with natural somber register shift"
         }
       ],
-      "remaining_action": "Listening to 100% of yamato_vo_v01 (Windows 2-4 + forensic zooms)",
+      "remaining_action": "Writing LISTENING_REVIEW.md & LISTENING_REVIEW.json, running pr_checks.py, and opening ww2 PR",
       "kind": "review",
       "plain": "Listens to the whole Yamato narration for spoken mistakes",
       "open_claim": true,
@@ -608172,9 +608177,9 @@
       ],
       "for": "gemini",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-22T01:29Z",
+        "at": "2026-12-22T01:31Z",
         "by": "gemini",
         "plan": [
           "Read rules, privacy-check & push J6541 branch",
@@ -608183,7 +608188,7 @@
           "Write LISTENING_REVIEW.md & open ww2 PR",
           "Update J6541, report & finish J6574"
         ],
-        "note": "Verified all hashes (locked NARRATION_v06, NAS WAV/MP3/TAKE), parity, and mapped all 48 Scribe mismatches; demonstrated "
+        "note": "Completed 100% native audio_input listen (4 overlapping full-runtime windows + 4 single-window forensic zooms): 47/48 Sc"
       }
     },
     {
