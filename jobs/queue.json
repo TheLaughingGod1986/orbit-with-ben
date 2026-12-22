@@ -619074,13 +619074,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-22T12:43Z",
-      "eta": "2026-12-22T14:43Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T12:40Z",
-      "result": "",
+      "result": "Condition UNMET (2026-12-22T12:46Z): direct read_file AudioOptions probe on HOS 128 ch02.wav (54-59s), ch00.wav (14-20s), and gap.wav still returns only 1s-timestamped ASR text in part_0 (no acoustic audio_input); capability_probe.py gemini passed at 12:34:29Z only on word transcription; no other non-producer agent has acoustic audio_input and no Chief ruling issued (PR #1236 still open). Kept J6675 blocked with typed capability hold audio_input (--recheck J6684, next check 2026-12-22T16:00:00Z). Recorded session probe via chief_relay.py capabilities. No listening claimed, no spend, J3670 not reopened.",
       "history": [
         {
           "at": "2026-12-22T12:40Z",
@@ -619116,6 +619116,11 @@
           "at": "2026-12-22T12:47Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Updated J6675 capability hold (--recheck J6684, check-at 2026-12-22T16:00:00Z); closing J6684."
+        },
+        {
+          "at": "2026-12-22T12:47Z",
+          "by": "gemini",
+          "what": "done: Condition UNMET (2026-12-22T12:46Z): direct read_file AudioOptions probe on HOS 128 ch02.wav (54-59s), ch00.wav (14-20s), and gap.wav still returns only 1s-timestamped ASR text in part_0 (no acoustic audio_input); capability_probe.py gemini passed at 12:34:29Z only on word transcription; no other non-producer agent has acoustic audio_input and no Chief ruling issued (PR #1236 still open). Kept J6675 blocked with typed capability hold audio_input (--recheck J6684, next check 2026-12-22T16:00:00Z). Recorded session probe via chief_relay.py capabilities. No listening claimed, no spend, J3670 not reopened."
         }
       ],
       "remaining_action": "Done: J6675 capability hold updated with --recheck J6684 (next check 2026-12-22T16:00:00Z)",
