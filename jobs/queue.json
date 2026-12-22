@@ -613206,13 +613206,13 @@
       "stage": "picture",
       "after": "J6619",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-22T12:04Z",
-      "eta": "2026-12-22T14:04Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T04:33Z",
-      "result": "",
+      "result": "parked for Chief: producer-exclusion + moving_video_input deadlock. J6620 and PILOT_DECISION_J6616.md require an independent non-maker reviewer with demonstrated moving_video_input. gemini produced J6619 (all 5 stills + P1:04a.1:t01 + revised three-row run, HOS PR #1235 a0601819, closed 12:03Z) and cannot self-review (cf. J6539 / OWB PR #2185). Every non-producer Mini worker lacks moving_video_input in capabilities.json: codex (audio_input only; video FAIL RPC -32600 localVideo at 11:23:24Z), claudecode ([] at 11:23:37Z), cursor (down until 2026-12-24T22:02:52Z, []), claude (cloud, down until 2026-12-22T14:41:00Z). HOS PR #1235 is also still OPEN. Releasing would loop back to gemini. Chief to decide routing/capability resolution; no media reviewed, no KEEP/FIX, no spend, no duplicate QA created.",
       "history": [
         {
           "at": "2026-12-22T04:33Z",
@@ -613238,6 +613238,11 @@
           "at": "2026-12-22T12:07Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Refused self-review: gemini produced J6619 (HOS PR #1235); parking J6620 for elected Chief routing."
+        },
+        {
+          "at": "2026-12-22T12:07Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: producer-exclusion + moving_video_input deadlock. J6620 and PILOT_DECISION_J6616.md require an independent non-maker reviewer with demonstrated moving_video_input. gemini produced J6619 (all 5 stills + P1:04a.1:t01 + revised three-row run, HOS PR #1235 a0601819, closed 12:03Z) and cannot self-review (cf. J6539 / OWB PR #2185). Every non-producer Mini worker lacks moving_video_input in capabilities.json: codex (audio_input only; video FAIL RPC -32600 localVideo at 11:23:24Z), claudecode ([] at 11:23:37Z), cursor (down until 2026-12-24T22:02:52Z, []), claude (cloud, down until 2026-12-22T14:41:00Z). HOS PR #1235 is also still OPEN. Releasing would loop back to gemini. Chief to decide routing/capability resolution; no media reviewed, no KEEP/FIX, no spend, no duplicate QA created."
         }
       ],
       "remaining_action": "Waiting on elected Chief routing: assign non-producer reviewer with moving_video_input",
