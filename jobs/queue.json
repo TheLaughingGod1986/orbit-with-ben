@@ -244096,10 +244096,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-22T14:49Z",
+      "eta": "2026-12-22T16:49Z",
       "created_by": "relay",
       "created_at": "2026-12-22T14:48Z",
       "result": "",
@@ -244118,6 +244118,11 @@
           "at": "2026-12-22T14:49Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on gemini ended (exit 3) with the job still open; picked up again next run; gemini paused on the MacBook until 2026-12-22T16:49:14Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-22T14:49Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Verify independent Chief at 14:48 UTC; if unavailable check J4146 at 14:53. Checker draft J6695 queued.",
