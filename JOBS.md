@@ -90,7 +90,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6553 | mini | blocked | gemini | – | 018 upload · studio · WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw) |  |
 | J6555 | mini | blocked | gemini | – | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
 | J6569 | mini | open (after J6269) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
-| J6574 | mini | claimed | gemini | 2026-12-22T03:27Z | 022 vo · for gemini · review · WW2 022 Yamato: independent listening review of narration v01 |  |
 | J6577 | mini | blocked | codex | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
 | J6578 | mini | open | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify UK Crown IWM archive stills (batch 2 of 2) | J6548 |
 | J6579 | mini | open (after J6577) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
