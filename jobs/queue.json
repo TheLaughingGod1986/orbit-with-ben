@@ -604421,13 +604421,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T04:05Z",
-      "eta": "2026-12-22T07:05Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
-      "result": "",
+      "result": "First cut v01 ready for independent QA (not a PASS). Master liberty_cut_captions_v01.mp4 SHA-256 e522f1f5...9b8f, 26,752 frames / 1114.667 s, on the NAS at 012 07_Edit/J6538-cut-v01 (hash checked). Picture v02: polish_gate and picture_qa PASS, archive 56.85%. Cohort music bed 18.9 LU under the voice; -15.5 LUFS / -1.5 dBTP; selectable en-GB captions v02 with the spoken 'overlap' at 13:48. Three provisional thumbnails on the NAS. ww2 PR #539 (draft, do not merge before QA). Independent QA queued as J6615 (for gemini, needs audio and video input).",
       "history": [
         {
           "at": "2026-12-20T23:39Z",
@@ -605308,6 +605308,11 @@
           "at": "2026-12-22T04:13Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: Master e522f1f5 (26,752 frames, -15.5 LUFS, -1.5 dBTP, archive 56.85%) hash-verified on NAS 07_Edit/J6538-cut-v01; ww2 PR #539 updated; QA J6615 queued for gemini"
+        },
+        {
+          "at": "2026-12-22T04:13Z",
+          "by": "claudecode",
+          "what": "done: First cut v01 ready for independent QA (not a PASS). Master liberty_cut_captions_v01.mp4 SHA-256 e522f1f5...9b8f, 26,752 frames / 1114.667 s, on the NAS at 012 07_Edit/J6538-cut-v01 (hash checked). Picture v02: polish_gate and picture_qa PASS, archive 56.85%. Cohort music bed 18.9 LU under the voice; -15.5 LUFS / -1.5 dBTP; selectable en-GB captions v02 with the spoken 'overlap' at 13:48. Three provisional thumbnails on the NAS. ww2 PR #539 (draft, do not merge before QA). Independent QA queued as J6615 (for gemini, needs audio and video input)."
         }
       ],
       "remaining_action": "Independent QA J6615",
@@ -605329,7 +605334,8 @@
           "Verify final master and submit for QA"
         ],
         "note": "Master e522f1f5 (26,752 frames, -15.5 LUFS, -1.5 dBTP, archive 56.85%) hash-verified on NAS 07_Edit/J6538-cut-v01; ww2 P"
-      }
+      },
+      "done_ref": "ww2#539"
     },
     {
       "id": "J6539",
