@@ -247552,20 +247552,29 @@
           "at": "2026-12-22T19:03Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T19:04Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: After J6402 is done (clean 20-21 Dec PT read at 22 Dec 17:10Z and Chief ruling/merge), reload Mosquito (9YeKm3e2xto) in FOH Studio (Lesson 8, verifying actual liv",
+      "remaining_action": "Check J6402 completion, OWB PR #2178, WW2 PR #533, and studio thread",
       "kind": "review",
       "recheck_of": "J6555",
       "due": "2026-12-22T20:01:31+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-22T19:03Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-22T19:04Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J6402 and PRs",
+          "Verify J6555 gates and approvals",
+          "Reopen or re-wait J6555",
+          "Close J6740 and post thread report"
+        ]
       }
     },
     {
