@@ -1,5 +1,5 @@
 {
-  "next_id": 6649,
+  "next_id": 6650,
   "jobs": [
     {
       "id": "J0001",
@@ -615339,6 +615339,35 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J6649",
+      "title": "WW2 013 Ghost Army: repair independent QA blockers before merge",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling codex, J6646: FIX; PR 564 merge deferred. Continue existing J6625 worktree/branch, preserving v01 evidence. Read independent QA J6644 in ww2 PR 565 (d02a3aa). Repair all four blocker groups: 16-bit white frames S035/S094; crop_path/source mismatch S117 and medal chronology; archive crops and narration mismatches; phone labels. Correct diagram contrast/timing and music tail. Resolve CODE_05 approval discrepancy against actual J6631 ruling before using it (QA calls it KEEP; earlier builder record says FIX). Verify Commons Signal Corps provenance against rule 5, or replace with approved source; no blanket rights approval. Preserve last 20 seconds clean archive and approved narration. Add source-resolution checks so audits check rendered source, not merely intended asset ID. Update stale status.json checkpoint text. Render v02, rerun gates, hash-copy NAS, publish amended PR through authorized route, queue independent Gemini re-QA excluding builders. No cut PASS, upload, schedule, Buffer or spend. J6625 and J6646 remain held pending repair and independent re-QA; Chief then reviews exact amended head for merge. Do not merge PR 564 unchanged.",
+      "ref": "",
+      "film": "013",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T08:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T08:12Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair the candidate and obtain independent review of the corrected cut",
+      "kind": "assembly",
+      "plain": "Fix blank pictures and mismatched scenes in the Ghost Army film"
     }
   ],
   "focus": [
