@@ -94,6 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6677 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (9ec5534bd6) |  |
 | J6679 | mini | blocked | codex | – | assembly · Repair queue archive interruption recovery and failing checks | J6667 |
 | J6682 | mini | open | – | – | chief · Chief ruling on J6681 independent review of PR #2191 queue archive (PR #2196) | J6681 |
+| J6686 | mini | open | – | – | HOS:136 vo · for gemini · qa · HOS 136: independently listen to the five-part Trinity narration |  |
 
 Recently finished:
 

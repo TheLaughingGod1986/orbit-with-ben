@@ -1,5 +1,5 @@
 {
-  "next_id": 6686,
+  "next_id": 6687,
   "jobs": [
     {
       "id": "J0001",
@@ -619285,6 +619285,39 @@
       "taskKeys": [
         "WW2:005"
       ]
+    },
+    {
+      "id": "J6686",
+      "title": "HOS 136: independently listen to the five-part Trinity narration",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independently listen to the complete five-part HOS 136 Trinity narration hos136_long_natural_v01. Producer is codex; reviewer must be independent and demonstrate real audio_input in this session. Use the exact locked v02 script (SHA-256 85fb1286610264f5692a1e1dfe766fc0dfb90231016fd27f012dc079499047b2). Inspect the J3678 take records and per-part checks, verify audio hashes, listen through every part and the joins, and give exact timestamps and KEEP/FIX advice for word errors, names, pauses, clipped ends and natural pace. Pay attention to Bethe, Konopinski, Segrè, Bremsstrahlung and the numerical phrases. Never infer listening from ASR or measurements. If audio_input is unavailable, use a typed capability hold with the actual probe result. Commit a review record through a clean HOS PR, post to the HOS desk, and leave final VO PASS to a non-producer Chief. No new TTS, picture spend or YouTube changes. The files are in the HOS 136 NAS 02_Voiceover directory under studio-live; the exact master and part hashes will be in 02_Voiceover/J3678/HASHES.json. Parent job J3678.\n",
+      "ref": "",
+      "film": "HOS:136",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T13:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T13:05Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 136: independently listen to the five-part Trinity narration",
+      "for": "gemini",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Listen to the Trinity narration and identify words or pauses that need fixing"
     }
   ],
   "focus": [
