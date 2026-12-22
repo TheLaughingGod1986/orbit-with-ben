@@ -248372,23 +248372,29 @@
           "at": "2026-12-22T20:03Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-22T20:04Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: PR 2222 merged at f0621723e7; clean build version 8590a310a6a97d9b."
         }
       ],
-      "remaining_action": "Checking whether the reviewed board update is merged",
+      "remaining_action": "Deploying the reviewed board page and checking the live result",
       "due": "2026-12-22T22:00:00Z",
       "kind": "assembly",
       "plain": "Puts the list of films being made on Ben's dashboard",
       "urgent": 1,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-22T20:03Z",
+        "at": "2026-12-22T20:04Z",
         "by": "codex",
         "plan": [
           "Check merged build",
           "Deploy reviewed page",
           "Verify live page"
-        ]
+        ],
+        "note": "PR 2222 merged at f0621723e7; clean build version 8590a310a6a97d9b."
       }
     },
     {
