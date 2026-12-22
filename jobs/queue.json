@@ -1,5 +1,5 @@
 {
-  "next_id": 6695,
+  "next_id": 6696,
   "jobs": [
     {
       "id": "J0001",
@@ -620079,6 +620079,36 @@
         ],
         "note": "Candidate 81347c7 merged as f0b2446; candidate files identical on main; evidence PRs 2200 (2304cfb) and 2201 (dae7a20) m"
       }
+    },
+    {
+      "id": "J6695",
+      "title": "HOS 136: prepare isolated short-form number checker correction",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Follow-up commissioned by Codex acting Chief during J6690, 22 December 2026. Prepare a separate narrow draft HOS PR for the short-form number normalization defect documented in HOS PR #1239 at a7bb08debd428fef22d7c8281a59f80ed29eb311, jobs/reviews/J6688/REVIEW.md sections 2 and 4. This is code preparation, not authorization to replace a production gate or approve narration. Independent worker claudecode; Codex produced J3678.\n\nRead HOS AGENTS.md and studio/RULES.md. Confirm the six exact failing lines against producer PR #1237 a4df47c8. Work only on vo_check.py numeric normalization and its regression tests, from a clean worktree. Handle contextually valid spoken short forms two-forty/240, two-thirty-nine/239 and six-oh-two or six-O-two/602 without collapsing unrelated adjacent numbers. Include positive tests for all six reported lines and negative tests for genuinely wrong isotope/report numbers and unrelated number sequences. Do not whitelist the Trinity film, hashes, sentences, or the three disputed Whisper-only flags. Keep loudness, timing, pace and every other check unchanged. Inspect whether this is a studio-core file; if so use the canonical OWB source and core-sync protocol.\n\nDeliver a reviewable diff, tests and before/after fixture results. Preserve the existing production checker and FAIL records. HOS RULES Definition of done requires a separate PR and its specified approval for a checker correction; identify any existing explicit authorization or leave activation/merge pending that approval. Do not request a new approval until the concrete patch is reviewable. Do not alter the three Whisper-only flags or convert any film stage to PASS. No TTS, credits, media repair, live changes or rule edits.\n\nReport the draft PR and test evidence on J6690 and the HOS desk. J3678 stays held. The independent substantive J6690 decision remains separate: proposed four pickups (283 nominal characters, proposed maximum 849), gate resolution, independent repaired-clip listening, then non-producer VO decision. This job does not grant those permissions.\n",
+      "ref": "J6690; J6688; HOS PR1239 a7bb08de",
+      "film": "HOS:136",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T14:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T14:22Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Prepare and test a separate checker correction for independent review",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Fix how the narration checker compares spoken numbers in the Trinity film"
     }
   ],
   "focus": [
