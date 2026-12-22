@@ -243426,6 +243426,11 @@
           "at": "2026-12-22T14:48Z",
           "by": "relay",
           "what": "condition verification queued: J6701"
+        },
+        {
+          "at": "2026-12-22T14:51Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-22T14:53:00Z"
         }
       ],
       "remaining_action": "Verify independent Chief at 14:48 UTC; if unavailable check J4146 at 14:53. Checker draft J6695 queued.",
@@ -243448,9 +243453,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Routing ruling 22 Dec: retain FIX/HOLD; substantive non-producer pickup and gate decision still required. J6688 PR1239 a7bb08de evidence reviewed; Codex produced J3678 and cannot decide its own VO. J6695 now delegates the separate checker draft and regression tests to claudecode; production gate unchanged. Attempted decision handoff to claudecode was refused by authority guard because J4146 is not yet eligible. Recheck at 14:53Z: actual Claude return after forecast 14:41Z, or a free independent J4146 delegate after the original 13:52Z block plus 60 minutes. Verify live elected/delegated authority before reopening and assigning; do not infer recovery from time alone. Preserve original decision scope: 283-char pickups, proposed 849 cap; all nine flags including three Whisper disagreements; independent repaired-clip listen and final non-producer VO decision. No TTS, gate waiver or VO PASS. Desk 7953630696 read: preserve its earlier 14:48Z availability check; if Claude has not returned then verify J4146 delegation at 14:53Z. Existing no-self-approval ruling stands.",
-        "check_at": "2026-12-22T15:48:09+00:00",
-        "recheck_task": "J6701"
+        "condition": "14:50 UTC: Claude down; Codex elected but producer-recused. Live delegate_for returned none; stale_chief_job false. Recheck actual Claude return or independent authorised J4146 delegate at 14:53. Preserve pickup, all nine flags, listening and non-producer decision gates. No TTS or PASS.",
+        "check_at": "2026-12-22T14:53:00Z",
+        "last_recheck": "J6701",
+        "checked_at": "2026-12-22T14:51:10+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
