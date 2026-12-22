@@ -247332,9 +247332,14 @@
           "at": "2026-12-22T19:01Z",
           "by": "relay",
           "what": "condition verification queued: J6741"
+        },
+        {
+          "at": "2026-12-22T19:13Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-22T20:15:00Z"
         }
       ],
-      "remaining_action": "Use a worker with demonstrated audio input to cut and listen to the Uranus and Betelgeuse previews",
+      "remaining_action": "Chief: reopen J6736 and reroute to gemini (demonstrated acoustic audio_input)",
       "due": "2026-12-24T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes slightly shorter versions of the Uranus and Betelgeuse films for Ben to compare",
@@ -247356,12 +247361,14 @@
       ],
       "hold": {
         "type": "capability",
-        "condition": "The actual video_understanding.video_tool_mock_media probe returned: audio content omitted because you do not support audio input. This session cannot listen for clipped words or music jumps at the three required joins. Resume with a worker/session that demonstrates audio_input, then choose exact silence boundaries, render and verify both previews before UAT. No render, UAT request or YouTube change has been made.",
-        "check_at": "2026-12-22T20:01:31+00:00",
+        "condition": "MET (verified by J6741 at 2026-12-22T19:13Z): Gemini agy read_file MP3 route demonstrated genuine acoustic audio_input (blind 4/4 non-speech probe sha256 5352f791bdcf701f: high_tone_1800hz, low_tone_260hz, silence, white_noise; plus relay probe 18:21Z). Both NAS masters verified byte-identical (029 v03b 54e04d3b, 542.23s; 033 v05 1bb4a006, 629.42s), both Private scheduled >24h out (27 Dec & 30 Dec), J6729 merged. Awaiting elected Chief to reopen J6736 and reroute to gemini (codex exec gpt-6.1-sol lacks audio_input despite app-server probe).",
+        "check_at": "2026-12-22T20:15:00Z",
         "requires": [
           "audio_input"
         ],
-        "recheck_task": "J6741"
+        "last_recheck": "J6741",
+        "checked_at": "2026-12-22T19:13:48+00:00",
+        "checked_by": "gemini"
       },
       "required_capabilities": [
         "audio_input"
