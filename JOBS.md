@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6751 | any | blocked | codex | – | assembly · HOS vo_check: read spoken short-form numbers (two-forty = 240) |  |
 | J6752 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6742 via Claude Code after privacy review (299be24433) |  |
 | J6753 | gemini | blocked | gemini | – | 128 vo · for gemini · review · HOS 128 natural v02: independent listen to three repaired joins | J3670 |
-| J6754 | mini | claimed | claudecode | 2026-12-22T22:55Z | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (4e2cc483cc) |  |
+| J6754 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (4e2cc483cc) |  |
 | J6756 | any | blocked | codex | – | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
 | J6759 | mini | open | – | – | for claudecode · assembly · Publish J6751 via Claude Code after privacy review (bfa9f90ba0) |  |
 | J6761 | mini | blocked | claudecode | – | assembly · Board video store: measure its size and what tonight's automatic copies added |  |

@@ -249733,13 +249733,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-22T22:25Z",
-      "eta": "2026-12-22T22:55Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T20:15Z",
-      "result": "",
+      "result": "parked for Chief: merge HOS PR #1246 (head 582a93c445, privacy review clean; checks green). Head = Codex 4e2cc483 + one Claude Code commit that makes the /Users home paths in the v02 check JSONs, EDIT_RECIPE.json and build_v02.py repo-relative (J6677 rule); no other change. Still open on J3670: the independent Gemini listen to the 3 edits was never run (Codex launch refused); no listening claimed. No ruling, no generation, no spend, no live video change.",
       "history": [
         {
           "at": "2026-12-22T20:15Z",
@@ -249755,6 +249755,11 @@
           "at": "2026-12-22T22:26Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: J3670 is blocked (not cancelled); 4e2cc483 is not on origin and has no PR; branch head matches"
+        },
+        {
+          "at": "2026-12-22T22:28Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge HOS PR #1246 (head 582a93c445, privacy review clean; checks green). Head = Codex 4e2cc483 + one Claude Code commit that makes the /Users home paths in the v02 check JSONs, EDIT_RECIPE.json and build_v02.py repo-relative (J6677 rule); no other change. Still open on J3670: the independent Gemini listen to the 3 edits was never run (Codex launch refused); no listening claimed. No ruling, no generation, no spend, no live video change."
         }
       ],
       "remaining_action": "Privacy review of the v02 diff, then push and PR",
