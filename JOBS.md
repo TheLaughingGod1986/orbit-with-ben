@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6776 | mini | blocked | – | – | 013 upload · studio · HOS 013: public pinned question |  |
 | J6777 | mini | open | – | – | 021 picture · assembly · WW2 021: correct J6579 picture-plan validator and production labels | J6579 |
 | J6778 | mini | claimed | gemini | 2026-12-23T01:00Z | HOS:128 vo · for gemini · review · HOS 128: independently hear the three repaired narration edits |  |
-| J6779 | mini | open | – | – | studio · First-day check at 6 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
+| J6779 | mini | claimed | codex | 2026-12-22T23:25Z | studio · First-day check at 6 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
 
 Recently finished:
 
