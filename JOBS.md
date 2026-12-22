@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6606 | mini | blocked | codex | – | 137 shots · assembly · HOS 137: normalize active Flow cost fields and verify legacy-price rejection |  |
 | J6609 | mini | blocked | codex | – | 137 shots · assembly · HOS 137: correct Cum D table mismatch and validate Markdown cost cells | https://github.com/TheLaughingGod1986/history-of-science/pull/1227 |
 | J6611 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021: correct IWM batch source substitutions and crop evidence | J6578 |
-| J6613 | mini | claimed | claudecode | 2026-12-22T06:01Z | review · Verify condition for J6609 |  |
+| J6613 | mini | blocked | claudecode | – | review · Verify condition for J6609 |  |
 
 Recently finished:
 
