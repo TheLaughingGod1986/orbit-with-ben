@@ -246979,9 +246979,14 @@
           "at": "2026-12-22T18:54Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T18:55Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Checked 18:58Z: gh pr view 2214 = OPEN, no reviews, no comments, no CI checks; head 4f56705871. No HOS 013 edit made."
         }
       ],
-      "remaining_action": "Wait for Chief PASS on J6723 DECISION.md PR, then update HOS 013 description and re-validate package",
+      "remaining_action": "Precondition failed: PR #2214 (J6723 DECISION.md) is open and unmerged",
       "kind": "listing",
       "plain": "Update the Darwin film description opener and 1:15 chapter from the panel decision before upload",
       "rerouted_from": {
@@ -246994,12 +246999,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T18:54Z",
+        "of": 4,
+        "at": "2026-12-22T18:55Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J6723 PR merged",
+          "Write description v03",
+          "Update manifest",
+          "Validate and open HOS PR"
+        ],
+        "note": "Checked 18:58Z: gh pr view 2214 = OPEN, no reviews, no comments, no CI checks; head 4f56705871. No HOS 013 edit made."
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J6733",
