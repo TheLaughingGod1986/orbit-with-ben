@@ -578567,9 +578567,14 @@
           "at": "2026-12-22T01:12Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
+        },
+        {
+          "at": "2026-12-22T01:47Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
         }
       ],
-      "remaining_action": "Await corrected picture budget from J6601, then review the pilot cap",
+      "remaining_action": "Await J6606 corrected active pricing and independent review before a separate pilot cap",
       "due": "2026-12-23T18:00:00Z",
       "kind": "studio",
       "plain": "Works out what the pictures for the Accidental Inventions film will cost in credits",
@@ -578599,7 +578604,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Chief FIX: PR1227 understates sequential escalation (1227 not 1062; Explorer 729 not 709; comparison pilot 79 not 64). Await J6601 corrected cumulative budgets, reproducible arithmetic, qualified Omni price range and reconciled ledger; then Chief re-review. Cap remains 0; no generation or merge authorized.",
+        "condition": "J6601 Chief review recorded FIX on PR1227 fd3c5583: main cumulative totals verified, but active per-part and Short LP costs remain contradictory and unvalidated. Await J6606 corrected available-scenario fields and regression tests, then independent Chief review and separate bounded pilot commission. PR1227 unmerged; generation_authorized=false; cap 0. Preserve existing VO/script rulings and unrelated holds.",
         "check_at": "2026-12-22T18:00:00Z"
       }
     },
