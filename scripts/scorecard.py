@@ -181,6 +181,18 @@ def rank_gap(gap, rules: dict | None = None) -> dict | None:
             "ok": _num(gap["weak"]) >= need}
 
 
+def wave(raw) -> dict | None:
+    """Recent popular videos on the same subject (Ben, 22 Dec 2026: new films "in a scoring system"). `raw` = {"at",
+    "days", "hits", "views", "small"}: videos with 30,000+ views in the last `days`, their views together, and how many
+    came from channels under 25,000 subscribers. A measure we watch, worth no points: Stuka, Higgins and Mosquito each had
+    one, but so did B-29, which nobody watched."""
+    if not isinstance(raw, dict) or _num(raw.get("hits")) is None:
+        return None
+    hits, small = _num(raw["hits"]), _num(raw.get("small")) or 0
+    return {"at": raw.get("at", ""), "days": _num(raw.get("days")), "hits": hits, "views": _num(raw.get("views")), "small": small,
+            "level": "strong" if small >= 3 else "some" if hits else "none"}
+
+
 def audience(top_markets, us_monthly=None, us_pass: int = RULES["usMonthlyPass"]) -> tuple[str, list[str]]:
     """'english' when vidIQ's top markets include the US, UK, Canada, Australia, Ireland or New Zealand, or when the US
     alone searches the topic `us_pass`+ times a month (vidIQ country volume); 'other' when it lists markets, none is
@@ -337,13 +349,14 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
         "air": air, "aired": aired, "videoId": item.get("videoId", ""),
         # A film scored after the fact (J4163 backtest, `retro`) is history: it tests the score in the published list and
         # calibration, never in the schedule.
-        "stage": "history" if item.get("retro") else ("held" if item.get("film") else "idea") if not air else "out" if aired else "upcoming",
+        "stage": "history" if item.get("retro") else ("making" if _num(item.get("making")) else "held" if item.get("film") else "idea") if not air else "out" if aired else "upcoming",
         "searchMonthly": _num(score.get("searchMonthly")), "belowFloor": bool(score.get("belowFloor")),
         "competition": _num(score.get("competition")),
         "busyPerDay": _num((last or score).get("busyPerDay")), "busyRealPerDay": _num((last or score).get("busyRealPerDay")),
         "bigChannel": bool((last or score).get("bigChannel")),
         "busyFrom": f"lane check {last.get('at', '')}".strip() if last else f"score {score.get('at', '')}".strip(),
         "topMarkets": score.get("topMarkets", ""), "audience": aud, "markets": markets, "gap": gap,
+        "wave": wave(item.get("wave")), "making": _num(item.get("making")),
         "basis": score.get("basis", ""), "note": item.get("note", ""),
         "points": pts, "total": total, "verdict": v, "expect": EXPECT.get(v, ""),
         "outcome": res, "result": result, "prediction": prediction(v, result), "reach": reach(item, reads),

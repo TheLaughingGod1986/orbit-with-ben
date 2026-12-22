@@ -2761,12 +2761,21 @@
   // finished film at 4/6 or better. New topics need 6/6 everywhere.
   const scoreBar = it => it.channel === "ww2" ? 6 : 4;
 
+  // Recent popular videos on the same subject. Shown, never scored, until films we have not tested yet agree (22 Dec).
+  function waveLine(it) {
+    const w = it.wave;
+    if (!w || it.aired) return "";
+    const tag = { strong: ["green", "Strong"], some: ["amber", "Some"], none: ["", "None"] }[w.level] || ["", ""];
+    const what = w.hits ? `${w.hits} popular video${w.hits === 1 ? "" : "s"} on this subject in ${w.days || 90} days${w.views != null ? `, ${fmtCompact(w.views)} views` : ""}, ${w.small} from small channels` : `no popular video on this subject in ${w.days || 90} days`;
+    return `<p class="meta score-wave"><b>Recent hits:</b> ${esc(what)} <span class="tag ${tag[0]}">${esc(tag[1])}</span></p>`;
+  }
+
   function scoreCard(it, next, now, meta) {
     const p = it.points || {};
     const [vcls, vlabel] = SCORE_VERDICT[it.verdict] || SCORE_VERDICT.unscored;
     const search = it.searchMonthly != null ? `${fmtCompact(it.searchMonthly)}/mo` : (it.belowFloor ? "under 750" : "?");
     const busy = it.bigChannel ? `${it.busyPerDay != null ? it.busyPerDay : "?"}/day + big channel` : `${it.busyPerDay != null ? it.busyPerDay : "?"}/day`;
-    const when = (next ? "Next · " : "") + (it.stage === "idea" ? "Idea" : it.stage === "held" ? "No date: on hold" : it.aired ? `Aired ${scoreDate(it.air)}` : `Airs ${scoreDate(it.air)}`);
+    const when = (next ? "Next · " : "") + (it.stage === "idea" ? "Idea" : it.stage === "making" ? "Being made, no date yet" : it.stage === "held" ? "No date: on hold" : it.aired ? `Aired ${scoreDate(it.air)}` : `Airs ${scoreDate(it.air)}`);
     const o = it.outcome || {};
     const views28 = o.views28d != null ? `<span><b>${esc(fmtCompact(o.views28d))}</b> views in 28 days</span>` : "";
     let result = "";
@@ -2841,6 +2850,7 @@
         </div>
       </div>
       ${filmScoreBlock(it, meta)}
+      ${waveLine(it)}
       ${scored && !it.aired ? "" : result}
       ${scored ? `<details class="score-numbers" data-disclosure="score-${esc(it.id)}"><summary>The topic's numbers</summary>${gates}${scoreFix(it)}${it.aired ? "" : result}${reachLine}${basis}</details>`
         : `${gates}${scoreFix(it)}${reachLine}${basis ? `<details class="score-numbers" data-disclosure="basis-${esc(it.id)}"><summary>Where these numbers come from</summary>${basis}</details>` : ""}`}
@@ -2900,7 +2910,7 @@
 
   // Ben, 3 Dec: "I want to see the next video to go live ... and the ones after that, and the dates"; past films on their
   // own view to see "why a particular film done badly". One row of views; Coming up is the default.
-  const SCORE_VIEWS = [["upcoming", "Coming up"], ["ready", "Ready for a slot"], ["fixable", "Fixable (amber)"],
+  const SCORE_VIEWS = [["upcoming", "Coming up"], ["making", "Being made"], ["ready", "Ready for a slot"], ["fixable", "Fixable (amber)"],
     ["shelved", "Shelved (fail)"], ["out", "Already out"]];
 
   function scoreTab(b, now) {
@@ -2912,6 +2922,7 @@
     const undated = it => it.stage === "idea" || it.stage === "held";
     const lists = {
       upcoming: items.filter(it => it.stage === "upcoming").sort(byAir),
+      making: items.filter(it => it.stage === "making").sort((x, y) => (x.making || 0) - (y.making || 0)),
       ready: items.filter(it => undated(it) && it.verdict === "pass").sort(byScore),
       fixable: items.filter(it => undated(it) && (it.verdict === "amber" || it.verdict === "unscored")).sort(byScore),
       shelved: items.filter(it => undated(it) && it.verdict === "fail").sort(byScore),
@@ -2937,6 +2948,7 @@
       </section>` : "";
     const none = !all.length ? (sc.note || "No scores recorded yet.") : {
       upcoming: "Nothing scored is dated on this channel. Ready for a slot shows the topics that can take a date.",
+      making: "No film without a date is being made on this channel.",
       ready: "No 6/6 topic is waiting for a slot. The weekly search research adds new ones on Fridays.",
       fixable: "Nothing is one point short.",
       shelved: "Nothing shelved.",
@@ -2944,6 +2956,7 @@
     }[view];
     const intro = {
       upcoming: going.length ? "Films going out, next one first, with the score that cleared the bar." : "No film that clears the bar has a date yet. Ready for a slot shows the 6/6 topics being made next.",
+      making: "Films being made with no date yet, in the order we expect to finish them. A new film gets its searches and rivals before its script is recorded.",
       ready: "6/6 topics with no date yet. New ones come from the weekly search research (Fridays); the score decision gives them free dates.",
       fixable: "One point short. Which point is short says the fix: a better-searched name, a narrower angle, or a quieter week. Re-checked, they become Pass or are shelved.",
       shelved: "Not made: the topic fails on searches, rival videos or audience. A film already made stays on hold, never deleted.",

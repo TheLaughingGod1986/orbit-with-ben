@@ -2053,6 +2053,11 @@ print(json.dumps({'jobStates': k.job_state_records(jobs), 'done': k.completed_jo
   assert(aired.includes('Below the mark') && !aired.includes('To fix:</b> New thumbnail'), 'an aired film shows its marks, not fixes');
   assert(aired.includes('Records to beat') && aired.includes('445'), 'the records to beat sit with the aired films');
   t.setScoreView('upcoming');
+  const wave = (w, o = {}) => { t.setScoreView('making'); const h = t.scoreTab(bd([mk('WW2:007', {stage: 'making', making: 2, air: '', wave: w, ...o}), mk('WW2:008', {stage: 'making', making: 1, air: ''})]), NOWT); t.setScoreView('upcoming'); return h; };
+  const busyWave = wave({hits: 3, views: 991224, small: 3, days: 90, level: 'strong'});
+  assert(busyWave.includes('3 popular videos') && busyWave.includes('3 from small channels') && busyWave.includes('Strong') && busyWave.includes('Being made, no date yet'), 'a film being made shows its recent hits and no date');
+  assert(busyWave.indexOf('Film WW2:008') < busyWave.indexOf('Film WW2:007'), 'films being made are listed in order');
+  assert(wave({hits: 0, views: 0, small: 0, days: 90, level: 'none'}).includes('no popular video on this subject') && !wave(null).includes('Recent hits'), 'no wave is said plainly, and a missing one is not shown');
   const opinion = m => { const f = mk('WW2:006'); f.filmScore.second = {mark: m, outOf: 10}; return t.scoreTab(bd([f]), NOWT); };
   assert(opinion(5).includes('Second opinion: 5/10') && opinion(5).includes('Trust the lower one'), 'a much lower second opinion is pointed out');
   assert(opinion(6).includes('Second opinion: 6/10') && !opinion(6).includes('Trust the lower one') && !tab.includes('Second opinion'), 'a close one is only shown, and none is invented');
