@@ -242231,9 +242231,14 @@
           "at": "2026-12-22T16:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T16:13Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Chief to release verified J6675 hold and reopen J6675 for Gemini independent listening on short MP3 clips",
+      "remaining_action": "Reading rules, J3670 evidence, and verifying VO hashes",
       "due": "2026-12-23T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -242254,11 +242259,16 @@
       "model": "gemini-argon",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-22T16:13Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules and J3670 evidence, verify hashes",
+          "Listen to parts 1-3 and verify audio_input",
+          "Listen to parts 4-6 and audit flagged timestamps",
+          "Write independent findings branch and HOS desk post",
+          "Reopen J3670 with repair scope and finish J6675"
+        ]
       }
     },
     {
