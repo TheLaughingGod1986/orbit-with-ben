@@ -608477,9 +608477,14 @@
           "at": "2026-12-22T10:20Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T10:21Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on -wX7mzNM4DY, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/-wX7mzNM4DY_48h.md",
+      "remaining_action": "Inspecting 48h RSI and funnel metrics for WW2:014 (-wX7mzNM4DY)",
       "due": "2026-12-22T06:03:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -608491,12 +608496,20 @@
       "plain": "Analyse why viewers stayed or left on \"The Engineer Who Tested a Dam-Busting Bomb With His Chil\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T10:20Z",
+        "of": 5,
+        "at": "2026-12-22T10:21Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect 48h RSI and funnel",
+          "Locate master MP4 and cut watch clips",
+          "Watch clips with audio and inspect drops",
+          "Write autopsy report and LEARNINGS update",
+          "Commit, push, and hand off report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     },
     {
       "id": "J6570",
