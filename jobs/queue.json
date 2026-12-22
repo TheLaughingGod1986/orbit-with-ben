@@ -614663,13 +614663,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-22T07:21Z",
-      "eta": "2026-12-22T09:21Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T07:19Z",
-      "result": "",
+      "result": "UNVERIFIED (22 Dec 07:25Z): no vidIQ MCP/CLI tool on the MacBook (Claude/Codex/Gemini configs checked; none in session), so exact-phrase demand could not be re-read; Data API cannot proxy estimatedMonthlySearch/topMarkets. Verified no newer vidIQ read in git/analytics since J5412 (10 Dec, PR #1868: floating dry dock, floating dry dock ww2, ulithi all <750/mo, markets none; fails both 10k/mo and 21 Dec 5/6 near-score floor of 5k-10k/mo + Anglosphere check; Chief 20 Dec research/J6542 also notes only 88 vidIQ credits left until 30 Dec reset). Kept J3481 blocked and updated hold via jobs.py wait --recheck J6643 --type input --check-at 2026-12-22T13:30:00Z (6 h retry rule). Needs vidIQ-capable worker (Claude cloud or vidIQ-enabled Codex). No PR needed (queue-only update), £0 spend, no YouTube/schedule changes.",
       "history": [
         {
           "at": "2026-12-22T07:19Z",
@@ -614710,6 +614710,11 @@
           "at": "2026-12-22T07:24Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-22T07:25Z",
+          "by": "macbook-2",
+          "what": "done: UNVERIFIED (22 Dec 07:25Z): no vidIQ MCP/CLI tool on the MacBook (Claude/Codex/Gemini configs checked; none in session), so exact-phrase demand could not be re-read; Data API cannot proxy estimatedMonthlySearch/topMarkets. Verified no newer vidIQ read in git/analytics since J5412 (10 Dec, PR #1868: floating dry dock, floating dry dock ww2, ulithi all <750/mo, markets none; fails both 10k/mo and 21 Dec 5/6 near-score floor of 5k-10k/mo + Anglosphere check; Chief 20 Dec research/J6542 also notes only 88 vidIQ credits left until 30 Dec reset). Kept J3481 blocked and updated hold via jobs.py wait --recheck J6643 --type input --check-at 2026-12-22T13:30:00Z (6 h retry rule). Needs vidIQ-capable worker (Claude cloud or vidIQ-enabled Codex). No PR needed (queue-only update), £0 spend, no YouTube/schedule changes."
         }
       ],
       "remaining_action": "Record UNVERIFIED wait on J3481 with --recheck J6643 and verify queue state",
