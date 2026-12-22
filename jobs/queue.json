@@ -593677,14 +593677,19 @@
           "at": "2026-12-22T07:34Z",
           "by": "gemini",
           "what": "step 1 of 4 done: 22 Dec snapshot read: 186 API views, 79 YTA views thru 20 Dec, N=69 curve viewers; opening cliff disappeared (-14.49 pp, not >=30 pp)"
+        },
+        {
+          "at": "2026-12-22T07:34Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Trim rule applied: >=100 API views (186) and >=300 impr (453 7d), N=69 curve viewers, but max drop is -14.49 pp (not a >=30 pp cliff) and avg viewed is 65.75%"
         }
       ],
-      "remaining_action": "Evaluate retention-trim rule against the 22 Dec curve (N=69, 85.51% at 0:28, 79.71% at 1:11, 65.75% avg viewed)",
+      "remaining_action": "Verify curve-to-caption/edit mapping and double-check all drop magnitudes before writing final review",
       "due": "2026-12-23T12:00:00Z",
       "kind": "review",
       "plain": "Checking where viewers leave the Mosquito film once there's enough data, to see if its slow start should be cut",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
         "at": "2026-12-22T07:34Z",
         "by": "gemini",
@@ -593694,7 +593699,7 @@
           "Map curve against captions and edit plan",
           "Write report and complete or park J6407"
         ],
-        "note": "22 Dec snapshot read: 186 API views, 79 YTA views thru 20 Dec, N=69 curve viewers; opening cliff disappeared (-14.49 pp,"
+        "note": "Trim rule applied: >=100 API views (186) and >=300 impr (453 7d), N=69 curve viewers, but max drop is -14.49 pp (not a >"
       },
       "taskKeys": [
         "WW2:006"
