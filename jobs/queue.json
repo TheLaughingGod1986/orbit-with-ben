@@ -619826,9 +619826,14 @@
           "at": "2026-12-22T13:54Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T13:54Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review PR 2191 head 81347c7 against J6681 F1-F6 and return for Chief ruling",
+      "remaining_action": "Fetching candidate SHA and reading J6681, J6682, and J6687 artifacts",
       "due": "2026-12-23T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -619836,11 +619841,15 @@
       "plain": "Independently checks the repaired job archive before the Chief decides",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-22T13:54Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect diff and baseline rulings",
+          "Audit code and edge cases",
+          "Run probes, tests, and merge check",
+          "Commit review PR and queue Chief ruling"
+        ]
       }
     },
     {
