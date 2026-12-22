@@ -1,5 +1,5 @@
 {
-  "next_id": 6660,
+  "next_id": 6661,
   "jobs": [
     {
       "id": "J0001",
@@ -609180,6 +609180,11 @@
           "at": "2026-12-22T03:13Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T09:15:00Z"
+        },
+        {
+          "at": "2026-12-22T09:15Z",
+          "by": "relay",
+          "what": "condition verification queued: J6660"
         }
       ],
       "remaining_action": "Waiting for archive access to recover before finishing the Atlantic Wall photo harvest",
@@ -609205,10 +609210,11 @@
       "hold": {
         "type": "input",
         "condition": "MET 2026-12-22T03:13Z (J6612, claudecode): one paced HEAD of previously 429-blocked Commons original https://upload.wikimedia.org/wikipedia/commons/e/e1/Normandy4.jpg (NARA Normandy4, FETCH_HOLD in PR 537 manifest) returned HTTP 200, 545173 bytes image/jpeg, no Retry-After. Archive access has recovered; no batch fetch run. Chief to reopen: python3 scripts/jobs.py reopen J6577 --reason 'J6612: Commons originals reachable again (HTTP 200 03:13Z); resume assembly lane per hold: finish 13 active stills incl. SC 275830 resolution/replacement, verify federal authorship for 8 held staged files, reach 6-8 cleared spares; pace about 12 s per call and 20 s or more per original, stop on first 429; reuse manifest + SHA256SUMS at ww2 021 03_Picture/J6577; preserve rights and visual holds; no picture PASS' --git",
-        "check_at": "2026-12-22T09:15:00Z",
+        "check_at": "2026-12-22T10:15:35+00:00",
         "last_recheck": "J6612",
         "checked_at": "2026-12-22T03:13:36+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6660"
       }
     },
     {
@@ -616378,6 +616384,38 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6660",
+      "title": "Verify condition for J6577",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6577: MET 2026-12-22T03:13Z (J6612, claudecode): one paced HEAD of previously 429-blocked Commons original https://upload.wikimedia.org/wikipedia/commons/e/e1/Normandy4.jpg (NARA Normandy4, FETCH_HOLD in PR 537 manifest) returned HTTP 200, 545173 bytes image/jpeg, no Retry-After. Archive access has recovered; no batch fetch run. Chief to reopen: python3 scripts/jobs.py reopen J6577 --reason 'J6612: Commons originals reachable again (HTTP 200 03:13Z); resume assembly lane per hold: finish 13 active stills incl. SC 275830 resolution/replacement, verify federal authorship for 8 held staged files, reach 6-8 cleared spares; pace about 12 s per call and 20 s or more per original, stop on first 429; reuse manifest + SHA256SUMS at ww2 021 03_Picture/J6577; preserve rights and visual holds; no picture PASS' --git. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6577 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T09:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T09:15Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for archive access to recover before finishing the Atlantic Wall photo harvest",
+      "kind": "review",
+      "recheck_of": "J6577",
+      "mini_only": true,
+      "due": "2026-12-22T10:15:35+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
