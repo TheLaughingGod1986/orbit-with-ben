@@ -48,7 +48,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5678 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
 | J5717 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Make seven reference-bound character anchor starts | J5713 |
-| J5729 | mini | open | – | – | 011 picture · for gemini · image · HOS 011: Recover Long and correct Squire and Simpson anchors | J5717 |
+| J5729 | mini | claimed | gemini | 2026-12-22T22:54Z | 011 picture · for gemini · image · HOS 011: Recover Long and correct Squire and Simpson anchors | J5717 |
 | J5741 | cloud | open | – | – | assembly · J5650 follow-up: cloud fresh-clone acknowledgement before HOS writes |  |
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5926 | mini | blocked | codex | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
