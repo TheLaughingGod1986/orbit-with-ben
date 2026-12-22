@@ -1,5 +1,5 @@
 {
-  "next_id": 6733,
+  "next_id": 6734,
   "jobs": [
     {
       "id": "J0886",
@@ -246740,6 +246740,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6733",
+      "title": "Studio board: deploy the short home screen (PR 2213) and check it live",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief review: PASS (claude, 22 Dec). PR 2213 is on main (97e66463cc). First read https://board.oppti.dev/ : if the page already contains 'The studio at work' and version.json matches a fresh local build of main, J6718 carried it; record that and finish. Otherwise deploy from a clean checkout of main exactly as J6718 did (05_Analytics/kanban/README.md, 'Deploying the page') and run the same checks. Open taps stay off; no billing change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6718",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T18:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T18:13Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "If the live page does not have the short home screen yet, build from main, deploy it and check it",
+      "due": "2026-12-22T21:00:00Z",
+      "kind": "assembly",
+      "plain": "Puts the shorter, tidier home screen live on Ben's dashboard",
+      "urgent": 1
     }
   ],
   "focus": [
