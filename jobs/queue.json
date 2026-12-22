@@ -605143,9 +605143,14 @@
           "at": "2026-12-22T03:17Z",
           "by": "codex",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-22T03:18Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Restored existing four-step plan after startup reset. Clean checkpoint 72af432 and handoff v20 retained. tmux J6538-picture-v01 active; log parts ok 203, completion file absent. No duplicate started."
         }
       ],
-      "remaining_action": "Verify the Liberty Ships voice-over and available archive pictures",
+      "remaining_action": "Wait for the running Liberty Ships picture assembly, then check the finished picture",
       "due": "2027-01-02T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
@@ -605153,17 +605158,17 @@
         "WW2:012"
       ],
       "progress": {
-        "step": 0,
-        "of": 5,
-        "at": "2026-12-22T03:17Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-22T03:18Z",
         "by": "codex",
         "plan": [
-          "Verify master and archive",
-          "Harvest and plan picture",
-          "Build picture and captions",
-          "Render and run checks",
-          "Copy master and submit for QA"
-        ]
+          "Verify sources and picture allocation",
+          "Render and check picture",
+          "Add sound captions and thumbnails",
+          "Verify NAS master and submit QA"
+        ],
+        "note": "Restored existing four-step plan after startup reset. Clean checkpoint 72af432 and handoff v20 retained. tmux J6538-pict"
       }
     },
     {
