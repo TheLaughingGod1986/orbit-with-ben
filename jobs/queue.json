@@ -249903,17 +249903,22 @@
           "at": "2026-12-22T21:22Z",
           "by": "codex",
           "what": "step 1 of 4 done: Confirmed publisher checkout includes PR 2228 behavior; approved_doc still supplies big_ok=True and ask_entries includes done jobs. Whole-bucket writer guard is drafted."
+        },
+        {
+          "at": "2026-12-22T21:25Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Capacity guard and pending-only automatic starts drafted. Fresh inventory unchanged: 14,281,269,723 bytes; every object remains protected without exact recovery proof. Initial watch tests 28/28 and publisher tests 52/52 pass."
         }
       ],
-      "remaining_action": "Adding storage admission and pending-watch eligibility checks",
+      "remaining_action": "Testing upload admission and preparing the exact-object retention evidence",
       "due": "2026-12-23T00:00:00Z",
       "kind": "assembly",
       "plain": "Stops extra dashboard video copies and checks which old copies can safely be cleared",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-22T21:22Z",
+        "at": "2026-12-22T21:25Z",
         "by": "codex",
         "plan": [
           "Inspect upload paths and publisher",
@@ -249921,7 +249926,7 @@
           "Test concurrency and watch states",
           "Build retention manifest and handoff"
         ],
-        "note": "Confirmed publisher checkout includes PR 2228 behavior; approved_doc still supplies big_ok=True and ask_entries includes"
+        "note": "Capacity guard and pending-only automatic starts drafted. Fresh inventory unchanged: 14,281,269,723 bytes; every object "
       }
     },
     {
