@@ -619567,13 +619567,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T13:41Z",
-      "eta": "2026-12-22T15:41Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T13:19Z",
-      "result": "",
+      "result": "HOS PR #1239: audio did reach J6686 (agy mp3 route, proven with non-speech probes; J6675's retraction was a self-report error). FIX/HOLD: 4 sentence pickups, 283 locked chars; vo_check short-form number PR covers 6 of 9 FAILs; 3 Whisper-only flags await a Chief ruling. Next dependency for J3678: Chief J6690. Desk 7953364336.",
       "history": [
         {
           "at": "2026-12-22T13:19Z",
@@ -619594,6 +619594,11 @@
           "at": "2026-12-22T13:45Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Evidence settled: two non-speech tone/noise probes on the same agy read_file mp3 route (gemini-4-neon-high) were described correctly, so sound reached J6686. J6675's text-only claim was a mistaken self-report. F1 tail truncation measured (ch02 ends at -20.9 dB, no decay). Exact locked pickup text = 283 characters across 4 sentences."
+        },
+        {
+          "at": "2026-12-22T13:48Z",
+          "by": "claudecode",
+          "what": "done: HOS PR #1239: audio did reach J6686 (agy mp3 route, proven with non-speech probes; J6675's retraction was a self-report error). FIX/HOLD: 4 sentence pickups, 283 locked chars; vo_check short-form number PR covers 6 of 9 FAILs; 3 Whisper-only flags await a Chief ruling. Next dependency for J3678: Chief J6690. Desk 7953364336."
         }
       ],
       "remaining_action": "Write the review into a clean HOS PR, then update J3678 and the desk",
