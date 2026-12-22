@@ -605395,9 +605395,14 @@
           "at": "2026-12-22T05:43Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-22T05:46Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T06:30:00Z"
         }
       ],
-      "remaining_action": "Await Gemini independent Liberty Ships evidence, then record the full QA verdict",
+      "remaining_action": "Complete Liberty Ships picture repairs, then independent QA and title-dependent thumbnail evidence",
       "due": "2027-01-03T12:00:00Z",
       "kind": "qa",
       "plain": "Checks the Liberty Ships first cut against the channel's rules before Ben watches it",
@@ -605418,12 +605423,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "UNMET at 04:25Z (J6618): J6615 still claimed by gemini (until 06:16Z), progress 4/5, no ww2 07_Edit/QA_v01.md or PR yet. Await J6615's finished KEEP/FIX evidence covering every J6539 criterion, then reconcile; never close on job status alone. Note for reconciler: J6615 logged watch/listen of 0:00-18:35 between 04:20Z and 04:23Z (faster than real time) - check its evidence covers real perception per criterion. Producer exclusion stands (codex, claudecode). PR 539 unmerged; no film approval.",
-        "check_at": "2026-12-22T06:30:00Z",
-        "last_recheck": "J6618",
-        "checked_at": "2026-12-22T04:24:29+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "Chief J6623 review: accept Gemini PR553 9f294651 as corrected FIX/repaired-checklist handoff, not film approval. J6627 delivered PR555 cad0707: nine verified assets, DROP c02/c08/c12; J6628 must integrate provenance and replace all six DROP placements plus F1-F5c/d, then J6629 independent non-producer recheck must close every original criterion. J6628 worklist 03b66f9 reports 34 replacement slots and depleted pool: acquire verified on-topic archive within that existing job, no duplicate repair job. Preserve locked VO/runtime; PR539 stays unmerged. Thumbnail approval remains dependent on J6211 and repaired phone evidence. Actual current Gemini fresh-clip probe supports media capability but is not retrospective proof of full-film ingestion; reported listening remains attributed to Gemini, not independently certified by Codex. Ben final watch follows agent QA, not a present approval blocker. No film KEEP/PASS/UAT or live action.",
+        "check_at": "2026-12-22T06:30:00Z"
       },
       "escalated_at": "2026-12-22T05:43Z"
     },
