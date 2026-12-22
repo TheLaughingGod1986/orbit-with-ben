@@ -241513,6 +241513,16 @@
           "at": "2026-12-22T18:06Z",
           "by": "claude",
           "what": "ruling: replace the two uncleared photos; first in line for the 29 December slot"
+        },
+        {
+          "at": "2026-12-22T18:09Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T18:09Z",
+          "by": "codex",
+          "what": "released: Inspected existing clean worktree /Volumes/MiniWork/scratch/J6665-wt at 75b03f9. J6665-render-v06.done is 0; existing picture gates both exit 0. Handoff v02 still identifies unresolved LoC assets in S082/S094/S161/S164; follow 18:07Z Chief replacement ruling before any approval. No new render or approval performed. Startup mini_repair was rejected by automatic review; no reset or repair workaround attempted."
         }
       ],
       "remaining_action": "Replace the two uncleared photos with cleared ones, re-render, run the gates and hand over",
@@ -246184,9 +246194,14 @@
           "at": "2026-12-22T18:08Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T18:10Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Decide whether the Darwin listing is ready to upload",
+      "remaining_action": "Weigh all three critiques and draft DECISION.md for Chief PASS",
       "kind": "review",
       "rerouted_from": {
         "needs": "cloud",
@@ -246197,12 +246212,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-22T18:08Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-22T18:10Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read panel critiques and package",
+          "Weigh critiques and write DECISION.md",
+          "Open PR and validate",
+          "Post summary and hand off to Chief"
+        ]
       }
     },
     {
@@ -246391,17 +246410,27 @@
           "at": "2026-12-22T18:08Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Step 2 done: dry-run confirmed all 18 are Private, future publishAt (2026-12-23..2027-01-29), Short (17-34s), on Orbit channel"
+        },
+        {
+          "at": "2026-12-22T18:09Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Steps 3-4 done: cleared YouTube schedules for all 18 Shorts, verified 18/18 settled Private/publishAt=null/titleUnchanged in jobs/readbacks/J6726.json, updated UPLOADS.json"
+        },
+        {
+          "at": "2026-12-22T18:10Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Step 5 done: buffer-mirror.ts check --dry-run checked 73 videos, 0 changes/deletes, 13 deferred beyond 7d window, 4+1 Shorts kept in Buffer"
         }
       ],
-      "remaining_action": "Run live set-private.ts to clear 18 YouTube schedules and verify readbacks",
+      "remaining_action": "Run real buffer-mirror.ts check, commit UPLOADS.json and readback, post thread line, and close J6726",
       "due": "2026-12-22T23:00:00Z",
       "kind": "studio",
       "plain": "Takes the 18 waiting Orbit Shorts off YouTube's schedule and keeps their social media posts",
       "urgent": 1,
       "progress": {
-        "step": 2,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-22T18:08Z",
+        "at": "2026-12-22T18:10Z",
         "by": "gemini",
         "plan": [
           "Verify social-only guards and tests",
@@ -246411,7 +246440,7 @@
           "Dry-run buffer-mirror check",
           "Run real buffer-mirror check, commit records, post thread line"
         ],
-        "note": "Step 2 done: dry-run confirmed all 18 are Private, future publishAt (2026-12-23..2027-01-29), Short (17-34s), on Orbit c"
+        "note": "Step 5 done: buffer-mirror.ts check --dry-run checked 73 videos, 0 changes/deletes, 13 deferred beyond 7d window, 4+1 Sh"
       }
     },
     {
