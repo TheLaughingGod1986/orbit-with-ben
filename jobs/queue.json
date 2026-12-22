@@ -615286,9 +615286,14 @@
           "at": "2026-12-22T08:08Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-22T08:09Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: 08:08Z guarded read-only probe (J6632 reload_probe copy, ~/_desk/J6648): exact chat still shows Video has been deleted, 0 video elements; verified balance 9980; shared ledger 815 lines, last event 05:12:05Z; HOS:137:J6619:P1:04a.1:t01 still CHARGED/unposted (unposted 5, liability 30); no pilot writer running"
         }
       ],
-      "remaining_action": "Read J6632 evidence and freshly check the asset and credit settlement",
+      "remaining_action": "Record the unmet wait on J6632 and finish",
       "kind": "review",
       "recheck_of": "J6632",
       "mini_only": true,
@@ -615303,15 +615308,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-22T08:08Z",
+        "at": "2026-12-22T08:09Z",
         "by": "claudecode",
         "plan": [
           "Read parent + PR #1234 evidence",
           "Fresh guarded balance + ledger read",
           "Record wait on J6632 and finish"
-        ]
+        ],
+        "note": "08:08Z guarded read-only probe (J6632 reload_probe copy, ~/_desk/J6648): exact chat still shows Video has been deleted, "
       },
       "taskKeys": [
         "HOS:137"
