@@ -246957,10 +246957,10 @@
       "stage": "upload",
       "after": "J6723",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-22T18:54Z",
+      "eta": "2026-12-22T20:54Z",
       "created_by": "macbook-2",
       "created_at": "2026-12-22T18:12Z",
       "result": "",
@@ -246974,6 +246974,11 @@
           "at": "2026-12-22T18:12Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-22T19:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-22T18:54Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for Chief PASS on J6723 DECISION.md PR, then update HOS 013 description and re-validate package",
@@ -246986,7 +246991,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T18:54Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6733",
