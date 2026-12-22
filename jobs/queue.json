@@ -608761,6 +608761,11 @@
           "at": "2026-12-22T03:11Z",
           "by": "relay",
           "what": "condition verification queued: J6612"
+        },
+        {
+          "at": "2026-12-22T03:13Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T09:15:00Z"
         }
       ],
       "remaining_action": "Waiting for archive access to recover before finishing the Atlantic Wall photo harvest",
@@ -608785,9 +608790,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J6591 Chief ruling: PR 537 merged as partial records at 793c53d60b0ae26877716eb51f65ccddfc7d85a7. Publication hold resolved; harvest remains incomplete. At recheck test one previously blocked archive source with a paced request, honoring Retry-After; no batch retries while HTTP 429 persists. If access recovers, reopen original J6577 for the assembly lane: finish 13 active stills including SC 275830 resolution/replacement, verify federal authorship for 8 held staged files and reach 6-8 cleared spares. Preserve all rights and visual holds; no picture-stage PASS. Use existing manifest and hashes to avoid duplicates. If still blocked record response and a new evidence-based retry.",
-        "check_at": "2026-12-22T04:11:49+00:00",
-        "recheck_task": "J6612"
+        "condition": "MET 2026-12-22T03:13Z (J6612, claudecode): one paced HEAD of previously 429-blocked Commons original https://upload.wikimedia.org/wikipedia/commons/e/e1/Normandy4.jpg (NARA Normandy4, FETCH_HOLD in PR 537 manifest) returned HTTP 200, 545173 bytes image/jpeg, no Retry-After. Archive access has recovered; no batch fetch run. Chief to reopen: python3 scripts/jobs.py reopen J6577 --reason 'J6612: Commons originals reachable again (HTTP 200 03:13Z); resume assembly lane per hold: finish 13 active stills incl. SC 275830 resolution/replacement, verify federal authorship for 8 held staged files, reach 6-8 cleared spares; pace about 12 s per call and 20 s or more per original, stop on first 429; reuse manifest + SHA256SUMS at ww2 021 03_Picture/J6577; preserve rights and visual holds; no picture PASS' --git",
+        "check_at": "2026-12-22T09:15:00Z",
+        "last_recheck": "J6612",
+        "checked_at": "2026-12-22T03:13:36+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
