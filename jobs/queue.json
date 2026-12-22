@@ -247673,9 +247673,14 @@
           "at": "2026-12-22T19:13Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Blind 4-segment non-speech MP3 probe (sha256 5352f791bdcf701f) passed 4/4 via read_file AudioOptions; both NAS masters verified byte-identical (029 v03b 54e04d3b..., 542.23s; 033 v05 1bb4a006..., 629.42s); recorded audio_input via chief_relay.py capabilities; confirmed codex exec vs app-server mismatch."
+        },
+        {
+          "at": "2026-12-22T19:13Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Recorded MET condition check on J6736 (--recheck J6741); ready to post thread report and park J6741 for Chief."
         }
       ],
-      "remaining_action": "Record MET verification on J6736 and park J6741 for elected Chief reopen + gemini reroute",
+      "remaining_action": "Post studio thread report and park J6741 for elected Chief",
       "kind": "review",
       "recheck_of": "J6736",
       "required_capabilities": [
@@ -247684,7 +247689,7 @@
       "due": "2026-12-22T20:01:31+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
         "at": "2026-12-22T19:13Z",
         "by": "gemini",
@@ -247694,7 +247699,7 @@
           "Apply or park hold verdict on J6736",
           "Report on thread and finish J6741"
         ],
-        "note": "Blind 4-segment non-speech MP3 probe (sha256 5352f791bdcf701f) passed 4/4 via read_file AudioOptions; both NAS masters v"
+        "note": "Recorded MET condition check on J6736 (--recheck J6741); ready to post thread report and park J6741 for Chief."
       },
       "taskKeys": [
         "OWB:033",
