@@ -614397,13 +614397,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T06:58Z",
-      "eta": "2026-12-22T08:58Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T06:57Z",
-      "result": "",
+      "result": "Condition MET: ww2 detail.json through 2026-12-20 (taken 22 Dec 06:40Z); 48h window 19-20 Dec matches PR #2176 read; channel + staleness gates pass. wait --recheck recorded on J6269 with MET condition; Chief to reopen J6269.",
       "history": [
         {
           "at": "2026-12-22T06:57Z",
@@ -614419,6 +614419,11 @@
           "at": "2026-12-22T06:58Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T06:59Z",
+          "by": "claudecode",
+          "what": "done: Condition MET: ww2 detail.json through 2026-12-20 (taken 22 Dec 06:40Z); 48h window 19-20 Dec matches PR #2176 read; channel + staleness gates pass. wait --recheck recorded on J6269 with MET condition; Chief to reopen J6269."
         }
       ],
       "remaining_action": "Verify readiness: After 2026-12-22 06:40Z analytics:snapshot populates detail.json through 2026-12-20, run field-order-studio-import.ts for -wX7mzNM4DY 48h (re-reading Studio if st",
