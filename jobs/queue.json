@@ -608117,9 +608117,14 @@
           "at": "2026-12-22T01:27Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T01:27Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Publish the Yamato narration records, listen to all of it, and recommend KEEP or name the sentences to fix",
+      "remaining_action": "Reading WW2 rules, checking J6541 branch for privacy, and inspecting VO report and NAS audio",
       "kind": "review",
       "plain": "Listens to the whole Yamato narration for spoken mistakes",
       "open_claim": true,
@@ -608129,11 +608134,16 @@
       "for": "gemini",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-22T01:27Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules, privacy-check & push J6541 branch",
+          "Inspect VO report, receipt, hash & audio metadata",
+          "Listen to 100% of yamato_vo_v01 via native audio",
+          "Write LISTENING_REVIEW.md & open ww2 PR",
+          "Update J6541, report & finish J6574"
+        ]
       }
     },
     {
