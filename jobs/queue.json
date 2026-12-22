@@ -610408,10 +610408,10 @@
       "stage": "vo",
       "after": "J6602",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-22T01:47Z",
+      "eta": "2026-12-22T03:47Z",
       "created_by": "macbook-2",
       "created_at": "2026-12-22T01:15Z",
       "result": "",
@@ -610425,6 +610425,11 @@
           "at": "2026-12-22T01:24Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-12-22T04:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
+        },
+        {
+          "at": "2026-12-22T01:47Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Listen ONLY to P09 and Joins 1-2 in ghost_army_vo_v03_candidate; pass candidate or fall back to v03_fallback and set 013 vo done",
@@ -610440,7 +610445,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T01:47Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6604",
