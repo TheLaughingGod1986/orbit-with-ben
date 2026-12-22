@@ -609167,9 +609167,14 @@
           "at": "2026-12-22T05:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T05:43Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: 25 staged stills copied to NAS 021 03_Picture/archive_raw/iwm in window (05:43 London); SHA256SUMS 25/25 OK on NAS"
         }
       ],
-      "remaining_action": "Finish archive corrections and NAS evidence, then queue independent acceptance; no picture approval yet",
+      "remaining_action": "Move PR #551 corrections onto PR #548, crops, captions, receipts, review job",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Downloads and checks the IWM archive photos for the Atlantic Wall film",
@@ -609179,12 +609184,18 @@
       ],
       "for": "claudecode",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-22T05:42Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-22T05:43Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "NAS copy with hash check",
+          "Move PR551 text onto PR548, close 551",
+          "Exact 16:9 crops B10465 + H38090",
+          "Captions, CL4070 beat, receipts",
+          "Queue independent review and close"
+        ],
+        "note": "25 staged stills copied to NAS 021 03_Picture/archive_raw/iwm in window (05:43 London); SHA256SUMS 25/25 OK on NAS"
       }
     },
     {
