@@ -605058,9 +605058,14 @@
           "at": "2026-12-22T02:48Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T02:49Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Resumed clean checkpoint 75b9f53 and handoff v17: 203 shots, 56.85 percent planned archive, no over-cap stills. Restored prior completed step after startup reset. Re-rendering archive motion is next."
         }
       ],
-      "remaining_action": "Verifying the Liberty Ships narration and archive before building its first cut",
+      "remaining_action": "Replacing jittery archive camera moves in the Liberty Ships first cut",
       "due": "2027-01-02T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
@@ -605068,16 +605073,17 @@
         "WW2:012"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T02:48Z",
+        "at": "2026-12-22T02:49Z",
         "by": "codex",
         "plan": [
-          "Verify narration and archive",
-          "Build picture timeline and thumbnails",
-          "Render and run checks",
+          "Verify narration and allocate picture",
+          "Render picture and thumbnails",
+          "Mix captions and run checks",
           "Deliver for QA"
-        ]
+        ],
+        "note": "Resumed clean checkpoint 75b9f53 and handoff v17: 203 shots, 56.85 percent planned archive, no over-cap stills. Restored"
       }
     },
     {
