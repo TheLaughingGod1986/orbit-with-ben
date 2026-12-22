@@ -77,7 +77,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6620 | macbook | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
 | J6659 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6665 | mini | open | – | – | 012 edit · assembly · WW2 012 Liberty Ships: small repair cut v03 (four fixes) |  |
+| J6665 | mini | claimed | codex | 2026-12-22T21:49Z | 012 edit · assembly · WW2 012 Liberty Ships: small repair cut v03 (four fixes) |  |
 | J6666 | mini | open (after J6665) | – | – | 012 edit · for gemini · qa · WW2 012 Liberty Ships: independent recheck of cut v03 |  |
 | J6695 | mini | blocked | macbook-2 | – | HOS:136 vo · for claudecode · assembly · HOS 136: prepare isolated short-form number checker correction | J6690; J6688; HOS PR1239 a7bb08de |
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
