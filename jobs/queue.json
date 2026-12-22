@@ -231211,6 +231211,11 @@
           "at": "2026-12-22T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J6724"
+        },
+        {
+          "at": "2026-12-22T18:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T00:05:00Z"
         }
       ],
       "remaining_action": "After WW2 PR #529 is reviewed/PASSed/merged by Chief and J5227 (7-day read for 15-21 Dec Pacific) is done, reload Stuka (YR4Hbvg5-iw) in FOH Studio (Lesson 8), arm 3-way thumbnail Test & Compare (A live Pilsen + B PILOT BLACKOUT + C AUTO PULL-OUT), update Thumbnail credit line, read back, record in thumb_ledger.py and post thread",
@@ -231234,12 +231239,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 2026-12-21T18:45Z (J6572, macbook-2): (1) WW2 PR #529 (J6552 two Stuka thumbnail options, head 6daedeb, CI check SUCCESS) is still OPEN with 0 reviews/comments and unmerged (ww2 origin/main f4dcc95 lacks J6552_HANDOFF.md/J6552_RECIPES.json; no separate Chief review/merge job queued yet; Codex handoff marks options as worker recommendations awaiting independent Chief PASS); (2) J5227 (FOH 018 Stuka YR4Hbvg5-iw 7-day read for 15-21 Dec Pacific) is still blocked on date hold (auto-release 2026-12-22T17:10:00Z) because the 15-21 Dec Pacific window is still open (10:45 PST 21 Dec) and channels/ww2/05_Analytics/studio_read.json has only the 48h window (15-16 Dec), no 7d window. Reopen J6553 only after Chief reviews/PASSes/merges WW2 PR #529 AND J5227 completes so breakout Test 1's 7-day window stays clean.",
-        "check_at": "2026-12-22T19:00:33+00:00",
-        "last_recheck": "J6572",
-        "checked_at": "2026-12-21T18:46:14+00:00",
-        "checked_by": "macbook-2",
-        "recheck_task": "J6724"
+        "condition": "NOT MET at 2026-12-22T18:05Z (J6724, claudecode): (1) MET - ww2 PR #529 (J6552 options) merged 2026-12-21T19:44Z. (2) NOT MET - J5227 (Stuka 7-day read, 15-21 Dec Pacific) is still blocked; its read sits in OWB PR #2211 (codex/j5227-stuka-7d, 'pending API window', OPEN, unmerged; J6716 publish job parked for Chief) and main channels/ww2/05_Analytics/studio_read.json for YR4Hbvg5-iw still holds only the 48h window. Reopen J6553 once J5227 is done and its 7d window is on main.",
+        "check_at": "2026-12-23T00:05:00Z",
+        "last_recheck": "J6724",
+        "checked_at": "2026-12-22T18:02:11+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
