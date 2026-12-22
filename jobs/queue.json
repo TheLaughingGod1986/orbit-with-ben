@@ -617737,13 +617737,13 @@
       "stage": "",
       "after": "",
       "eta_min": 180,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-22T10:39Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T09:48Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6667-chief-review codex/J6667-chief-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T09:48Z",
@@ -617824,30 +617824,17 @@
           "at": "2026-12-22T12:54Z",
           "by": "codex",
           "what": "remaining action: FIX ruling published in PR 2195; await J6682 decision on independent findings before accepting implementation"
+        },
+        {
+          "at": "2026-12-22T14:14Z",
+          "by": "codex",
+          "what": "reopened: J6692 Chief ACCEPT of exact repaired head 81347c76758b following Gemini J6691 independent review and green required CI. PR 2191 verified merged on main as f0b2446324f0. Implementation complete and accepted; queue completion only remains. No rebuild or re-review. J6694 owns separate rollout preparation; activation remains disabled."
         }
       ],
       "remaining_action": "FIX ruling published in PR 2195; await J6682 decision on independent findings before accepting implementation",
       "due": "2026-12-31T12:00:00Z",
       "kind": "assembly",
-      "plain": "Makes the studio's job list much smaller so every machine works faster",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-22T10:55Z",
-        "by": "codex",
-        "plan": [
-          "Trace queue readers",
-          "Implement archive storage",
-          "Test and measure",
-          "Publish for review"
-        ],
-        "note": "Published branch dcfa8a6bc9 and opened PR #2191 with raw measurements, 501-test validation and activation notes. No live"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX: J6679 must repair archive/git interruption recovery and achieve green PR #2191 checks, then independent Chief review must accept the revised head. Publish ruling commit 19d2917c4c via Claude Code first; live archiving stays disabled.",
-        "check_at": "2026-12-23T12:00:00Z"
-      }
+      "plain": "Makes the studio's job list much smaller so every machine works faster"
     },
     {
       "id": "J6668",
