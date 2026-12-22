@@ -244724,9 +244724,14 @@
           "at": "2026-12-22T16:02Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Reviewed J6675, J6684, J6688/PR #1239 (settled agy MP3 audio provenance), and confirmed HOS PR #1236 merged at 1e1621e4"
+        },
+        {
+          "at": "2026-12-22T16:03Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Blind non-speech MP3 probe (sha256 ce6bd092...) passed 4/4 exact order (low_tone_280hz, white_noise, silence, high_tone_2200hz); direct read_file AudioOptions on HOS 128 ch02.mp3 (54-59s) confirmed live acoustic voice playback"
         }
       ],
-      "remaining_action": "Probing direct read_file AudioOptions on a blind non-speech MP3 and HOS 128 MP3",
+      "remaining_action": "Checking HOS 128 status, PR #1236 merged records, J3670 state, and jobs.py reopen syntax",
       "kind": "review",
       "recheck_of": "J6675",
       "required_capabilities": [
@@ -244743,9 +244748,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-22T16:02Z",
+        "at": "2026-12-22T16:03Z",
         "by": "gemini",
         "plan": [
           "Inspect J6675 state and agent capabilities",
@@ -244753,7 +244758,7 @@
           "Check HOS PR 1236, desk rulings and agent status",
           "Update J6675 wait or reopen and report"
         ],
-        "note": "Reviewed J6675, J6684, J6688/PR #1239 (settled agy MP3 audio provenance), and confirmed HOS PR #1236 merged at 1e1621e4"
+        "note": "Blind non-speech MP3 probe (sha256 ce6bd092...) passed 4/4 exact order (low_tone_280hz, white_noise, silence, high_tone_"
       },
       "taskKeys": [
         "HOS:128"
