@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6601 | mini | blocked | gemini | – | 137 shots · studio · HOS 137: correct cumulative Flow pricing before commissioning |  |
 | J6603 | mini | blocked | gemini | – | 013 vo · review · WW2 013 Ghost Army: listen to final P09 retake in v03 candidate and lock passed VO master |  |
 | J6606 | mini | blocked | codex | – | 137 shots · assembly · HOS 137: normalize active Flow cost fields and verify legacy-price rejection |  |
-| J6609 | mini | blocked | codex | – | 137 shots · assembly · HOS 137: correct Cum D table mismatch and validate Markdown cost cells | https://github.com/TheLaughingGod1986/history-of-science/pull/1227 |
+| J6609 | mini | open | – | – | 137 shots · assembly · HOS 137: correct Cum D table mismatch and validate Markdown cost cells | https://github.com/TheLaughingGod1986/history-of-science/pull/1227 |
 | J6611 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021: correct IWM batch source substitutions and crop evidence | J6578 |
 | J6613 | mini | blocked | claudecode | – | review · Verify condition for J6609 |  |
 

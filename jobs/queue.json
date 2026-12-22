@@ -611490,13 +611490,13 @@
       "stage": "shots",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-22T02:25Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T02:23Z",
-      "result": "parked for Chief: independent non-maker review of corrected HOS PR 1227 exact head 35d26c4d2cb4342a740934a786c1d3d127afa45b; implementation and checks complete",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T02:23Z",
@@ -611552,35 +611552,20 @@
           "at": "2026-12-22T04:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T07:00:00Z"
+        },
+        {
+          "at": "2026-12-22T04:07Z",
+          "by": "codex",
+          "what": "reopened: J6613 elected-Chief ruling: ACCEPT independent non-maker J6610 KEEP (review PR 1231 head 259cceaeab0f20118047375a11efc4f80f80fd13) for corrected HOS PR 1227 exact head 35d26c4d2cb4342a740934a786c1d3d127afa45b. Reviewed original histories, thread since hold, exact correction diff, REVIEW/CHECKS evidence and current owner/main/CI. Fresh verifier PASS, 16 CLI regressions OK, status board 37 files OK. Part 01 Cum D 358; total 1296; all 88 numeric cells checked. Condition satisfied; reopen only for ready integration of reviewed correction. Next elected-Chief integration must re-read current head/CI and privacy-review full PR diff before safe local role-identity merge of 1227 and evidence PR 1231. Any new head needs review. No code rewrite or generation is commissioned. J6606/J6232 stay held pending integration and separate build-scope decision; generation_authorized=false cap=0. Aggregate check_all remains FAIL solely on unrelated film 011 schedule.past; no waiver or unrelated hold change. Original recheck J6613 retained as evidence. No external wait."
         }
       ],
       "remaining_action": "Elected Chief to accept the independent KEEP and reopen",
       "due": "2026-12-22T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes one remaining picture cost mismatch for Accidental Inventions",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-22T02:30Z",
-        "by": "codex",
-        "plan": [
-          "Inspect pricing inputs",
-          "Correct table and verifier",
-          "Run checks and submit for review"
-        ],
-        "note": "Published correction to HOS PR 1227 at 35d26c4d; verifier, 16 CLI regressions, 550 Python tests (3 skips), status and sc"
-      },
       "taskKeys": [
         "HOS:137"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "MET 2026-12-22 04:05Z (claudecode J6613): independent non-maker review J6610 (gemini on macbook-2; producer codex) returned KEEP on HOS PR 1227 exact head 35d26c4d2cb4342a740934a786c1d3d127afa45b, review PR 1231 head 259cceae; PR 1227 still OPEN at that head, MERGEABLE, required CI SUCCESS. Unmet only: elected-Chief (codex) acceptance of the KEEP, then Chief reopen. No merge or generation until then; J6606/J6232 and zero authorization unchanged.",
-        "check_at": "2026-12-22T07:00:00Z",
-        "last_recheck": "J6613",
-        "checked_at": "2026-12-22T04:02:29+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-22T03:32Z"
     },
     {
