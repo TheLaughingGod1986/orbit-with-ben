@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6723 | mini | claimed | macbook-2 | 2026-12-22T20:08Z | 013 upload · review · Packaging panel decision: HOS Darwin upload package |  |
 | J6727 | mini | claimed | macbook | 2026-12-22T18:51Z | review · History of Science: list finished Shorts that never aired, for social only |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
-| J6729 | any | open | – | – | for gemini · review · Orbit and History of Science: grade the next three films without knowing how they will do |  |
+| J6729 | any | claimed | gemini | 2026-12-22T18:43Z | for gemini · review · Orbit and History of Science: grade the next three films without knowing how they will do |  |
 | J6730 | mini | open | – | – | 033 thumbs · studio · OWB 033 Uranus: switch to thumbnail C before it airs, if no test is set |  |
 | J6731 | mini | open | – | – | 029 thumbs · thumb · OWB 029 Betelgeuse: one thumbnail about time running out, to match its title |  |
 | J6732 | mini | open (after J6723) | – | – | 013 upload · listing · HOS 013: apply panel DECISION.md description opener and 1:15 chapter update |  |
