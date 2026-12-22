@@ -18487,9 +18487,14 @@
           "at": "2026-12-22T21:43Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Recorded 7 takes (589 nominal chars, 271 counter delta, 21,741 left): F1 t1 KEEP (-47.2 dB tail), F3 t1 KEEP ('silent'), F4 t2 KEEP ('BAY-tuh'); F2 hit 3-take cap with all 3 takes saying 'Bets' (worse than v01 'BET-tuh's)"
+        },
+        {
+          "at": "2026-12-22T21:44Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Spliced v02 stems (ch02 F1 pre-fade last 10ms -68.9 dB / final -88.8 dB; ch03 F3 spliced +1.0 dB, v01 F2 preserved; ch04 F4 spliced -0.5 dB) and assembled hos136_long_natural_v02 (605.08 s)"
         }
       ],
-      "remaining_action": "Splice v02 stems (F1 t1, F3 t1, F4 t2; F2 3/3 takes said 'Bets' so keep v01 F2 pending Chief ruling) and assemble v02 master",
+      "remaining_action": "Run five vo_check_py312.sh checks on v02 stems, verify short MP3 clips by ear, and sync+hash on NAS",
       "due": "2026-12-24T18:00:00Z",
       "kind": "vo",
       "plain": "Record the 5-part long narration for HOS 136 (Trinity Test Explained) from the locked v02 script in Ben's voice",
@@ -18498,9 +18503,9 @@
       ],
       "for": "",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-22T21:43Z",
+        "at": "2026-12-22T21:44Z",
         "by": "gemini",
         "plan": [
           "Verify balance and dry-run pickups",
@@ -18510,7 +18515,7 @@
           "Extract and verify short MP3 clips",
           "Open HOS PR and park for Chief"
         ],
-        "note": "Recorded 7 takes (589 nominal chars, 271 counter delta, 21,741 left): F1 t1 KEEP (-47.2 dB tail), F3 t1 KEEP ('silent'),"
+        "note": "Spliced v02 stems (ch02 F1 pre-fade last 10ms -68.9 dB / final -88.8 dB; ch03 F3 spliced +1.0 dB, v01 F2 preserved; ch04"
       }
     },
     {
