@@ -251409,13 +251409,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T23:05Z",
-      "eta": "2026-12-22T23:25Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-22T23:04Z",
-      "result": "",
+      "result": "Waiting for: Field Order History signed-in Studio access is restored: CDP 9224 currently opens History of Science, its existing account selector has no Field Order History, and vmGsNriZV4g edit and analytics show Oops something went wrong. Need the authorised channel session to verify pinned comment and six-hour metrics; no login or channel settings changed.",
       "history": [
         {
           "at": "2026-12-22T23:04Z",
@@ -251441,9 +251441,19 @@
           "at": "2026-12-22T23:08Z",
           "by": "codex",
           "what": "step 0 of 3 done: CDP 9224 reloads History of Science. The available account selector lists OpptiAI, Orbit With Ben and History of Science only; no Field Order History. Direct video edit and analytics cannot load. No figures or pinned-comment status inferred."
+        },
+        {
+          "at": "2026-12-22T23:08Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Field Order History signed-in Studio access is restored: CDP 9224 currently opens History of Science, its existing account selector has no Field Order History, and vmGsNriZV4g edit and analytics show Oops something went wrong. Need the authorised channel session to verify pinned comment and six-hour metrics; no login or channel settings changed."
+        },
+        {
+          "at": "2026-12-22T23:08Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T00:45:00Z"
         }
       ],
-      "remaining_action": "Waiting for signed-in Field Order History Studio access to verify the launch",
+      "remaining_action": "Restore access to the Field Order History Studio session, then read the launch results",
       "due": "2026-12-23T01:04:00Z",
       "kind": "studio",
       "launch": "vmGsNriZV4g@6",
@@ -251462,7 +251472,12 @@
       },
       "taskKeys": [
         "WW2:010"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Field Order History signed-in Studio access is restored: CDP 9224 currently opens History of Science, its existing account selector has no Field Order History, and vmGsNriZV4g edit and analytics show Oops something went wrong. Need the authorised channel session to verify pinned comment and six-hour metrics; no login or channel settings changed.",
+        "check_at": "2026-12-23T00:45:00Z"
+      }
     },
     {
       "id": "J6780",
