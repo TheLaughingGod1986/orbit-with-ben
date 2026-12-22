@@ -94,10 +94,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6699 | any | blocked | codex | – | chief · Chief: reconsider archive activation after MacBook verification | J6696 |
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | mini | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
-| J6710 | mini | claimed | claudecode | 2026-12-22T18:28Z | review · Verify condition for J3678 |  |
 
 Recently finished:
 
+- J6710 done: Verify condition for J3678 (Condition NOT met (16:31Z): J6690 still blocked by codex with no ruling and no delegated_from; Claude reported down until 19:41 UTC. J3678 kept blocked; hold updated with last_recheck J6710, next check 17:00Z.)
 - J6709 done: Verify condition for J6649 (J6649 publish PART MET: pushed 0d55c5c fast-forward to codex/J6625-ghost-army-cut, ww2 PR 564 updated (CONFLICTING with main, no CI). J6668 re-QA done (PR 576). wait --recheck recorded; Chief to review + merge/resolve.)
 - J6708 done: Verify condition for J6675 (Chief ruling recorded: J6675 capability condition satisfied; reopened and pinned to independent Gemini MP3 listening. Evidence: independent J6688 non-speech probes (HOS PR1239 a7bb08de), J6708 fresh probe, verified PR1236 merge 1e1621e4, all 15 local and 15 NAS audio hashes plus locked script reverified. J3670 remains dependency-held on J6675 findings then repairs and required checks; next check 2026-12-22T18:15:00Z. All six raw checks FAIL; no VO PASS, spend, live action or self-approval. Ruling: HOS desk 7958225617; OWB thread 7958240327.)
 - J6707 done: Verify condition for J6540 (J6540 Commons 429 hold MET at 15:55Z from the Mini: 5 sequential manifest originals returned 206 at 12 s pacing, and a full 12.46 MB GET of 80-G-313714 returned 200. No 429. Recheck recorded on J6540 (last_recheck J6707). Reopen left for the Chief. The macbook IP may still be throttled: harvest from the Mini or keep 12-15 s pacing.)
@@ -107,4 +107,3 @@ Recently finished:
 - J6701 done: Verify condition for J6690 (Verified at 14:50 UTC: Claude down, no authorised delegate yet; J6690 remains blocked with 14:53 UTC recheck. Evidence PR #2205; no approval or production changes. Checkout returned to main.)
 - J6700 done: Verify condition for J3670 (J3670 condition UNMET at 14:47Z: J6675 independent listening still blocked on audio_input (next check 16:00Z). Hold re-recorded with --recheck J6700, next check 17:00Z. Not reopened; no spend.)
 - J6698 done: Verify both MacBook archive reader versions (Both configured MacBook clones at e1ae43dfaa7b78546bd93f7e0d4ced24bfbc7768 contain required ancestor f0b2446 and scripts/queue_store.py. Fresh non-error heartbeats 14:33:20Z and 14:33:19Z. Receipt PR #2203 open for Chief; no activation; checkout restored to main.)
-- J6697 done: Verify condition for J3678 (Condition for J3678 NOT met at 14:28Z: J6690 still blocked with no delegated_from (J4146 eligible only from 14:52Z); Claude not back (primary out of usage, MacBook claude paused to 16:23Z). Recorded wait J3678 --type input --recheck J6697, check_at 14:53Z (commit b2ec95ad6d). No reopen, no TTS, no spend.)
