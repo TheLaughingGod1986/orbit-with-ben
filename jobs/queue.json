@@ -613691,16 +613691,21 @@
           "at": "2026-12-22T07:42Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: picture v03 rendered (41821daf, 26752 frames, archive 58.6%); both gates exit 1 with 8 failing rows; triaging"
+        },
+        {
+          "at": "2026-12-22T07:53Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: 8 failing rows repaired (7 dark diagrams lifted+reflowed, S121 wavy sea), allocation v19; picture v04 f08647e4 rendered 26752 frames; gates running (PR 560 4ebbc2c)"
         }
       ],
-      "remaining_action": "Fix 8 polish/picture_qa failures on picture v03, rerun gates, finish cut v02",
+      "remaining_action": "Gates on picture v04, then finish cut v02 to NAS",
       "due": "2027-01-03T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the framing, ship identity, off-topic cutaways, diagram cards and caption clearance defects in Liberty Ships cut v02",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-22T07:42Z",
+        "at": "2026-12-22T07:53Z",
         "by": "claudecode",
         "plan": [
           "Inspect repair handoff and verified assets",
@@ -613708,7 +613713,7 @@
           "Render and run technical gates",
           "Commit deliverables and report"
         ],
-        "note": "picture v03 rendered (41821daf, 26752 frames, archive 58.6%); both gates exit 1 with 8 failing rows; triaging"
+        "note": "8 failing rows repaired (7 dark diagrams lifted+reflowed, S121 wavy sea), allocation v19; picture v04 f08647e4 rendered "
       },
       "taskKeys": [
         "WW2:012"
