@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6667 | mini | blocked | codex | – | assembly · Studio queue: move old finished jobs into an archive file so commits are fast again |  |
 | J6670 | any | blocked | codex | – | 021 picture · review · WW2 021 Atlantic Wall: independent picture review of J6577 batch-1 archive stills | J6577 |
 | J6675 | mini | blocked | gemini | – | HOS:128 vo · for gemini · review · HOS 128 long narration: independent Gemini listening and repair scope | J3670 |
-| J6679 | mini | blocked | codex | – | assembly · Repair queue archive interruption recovery and failing checks | J6667 |
+| J6679 | mini | open | – | – | assembly · Repair queue archive interruption recovery and failing checks | J6667 |
 | J6690 | any | blocked | codex | – | 136 vo · chief · HOS 136 Trinity VO: Chief ruling on J6688 pickup scope (283 chars) and gate path | J3678; J6688; HOS PR #1237, #1238, #1239 |
 | J6692 | mini | claimed | codex | 2026-12-22T15:07Z | chief · Chief ruling on J6691 review of J6687 queue archive repair (PR #2191 head 81347c7) | J6691 |
 | J6694 | mini | open | – | – | assembly · Prepare accepted queue archive rollout and board fixture parity | J6692 |
