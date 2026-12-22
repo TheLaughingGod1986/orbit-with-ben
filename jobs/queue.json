@@ -1,5 +1,5 @@
 {
-  "next_id": 6647,
+  "next_id": 6649,
   "jobs": [
     {
       "id": "J0001",
@@ -605618,6 +605618,11 @@
           "at": "2026-12-22T02:14Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T08:00:00Z"
+        },
+        {
+          "at": "2026-12-22T08:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6647"
         }
       ],
       "remaining_action": "Waiting for archive image access to finish the Yamato picture pool and thumbnails",
@@ -605643,7 +605648,8 @@
       "hold": {
         "type": "input",
         "condition": "Archive original retrieval is unavailable: all 59 Commons originals returned HTTP 429; NHHC exact catalogue URL returned 404 via curl and web reader could not open it. WW2 draft PR 549 preserves metadata and 12 NAS diagram drafts. Check one original after the retry time, respect Retry-After, continue only on success; captions, federal authorship, crops and three thumbnails remain unapproved.",
-        "check_at": "2026-12-22T08:00:00Z"
+        "check_at": "2026-12-22T09:00:51+00:00",
+        "recheck_task": "J6647"
       }
     },
     {
@@ -614023,6 +614029,11 @@
           "at": "2026-12-22T05:35Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T08:00:00Z"
+        },
+        {
+          "at": "2026-12-22T08:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6648"
         }
       ],
       "remaining_action": "Waiting for the missing pilot video and its exact credit settlement",
@@ -614048,7 +614059,8 @@
       "hold": {
         "type": "credits",
         "condition": "HOS evidence PR #1234 (a0dace12): exact existing Greatbatch chat expands to Video has been deleted; fresh verified Ultra balance 9980 at 05:31:25Z. Exact charge HOS:137:J6619:P1:04a.1:t01 remains CHARGED/unposted and consumed; reservation HOS137_PILOT_J6619 remains active. Need attributable charge-level debit or explicit provider settlement, exact asset availability/identity and corrected no-Create harvest proof before Chief considers J6619 release. No retries or new generation; other two original attempts remain held. Historical +15 unresolved. Check current guarded evidence at 08:00Z; time alone never releases.",
-        "check_at": "2026-12-22T08:00:00Z"
+        "check_at": "2026-12-22T09:00:51+00:00",
+        "recheck_task": "J6648"
       }
     },
     {
@@ -615057,6 +615069,69 @@
       "kind": "assembly",
       "publish_key": "ww2@ebe7014ada",
       "mini_only": true
+    },
+    {
+      "id": "J6647",
+      "title": "Verify condition for J6540",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6540: Archive original retrieval is unavailable: all 59 Commons originals returned HTTP 429; NHHC exact catalogue URL returned 404 via curl and web reader could not open it. WW2 draft PR 549 preserves metadata and 12 NAS diagram drafts. Check one original after the retry time, respect Retry-After, continue only on success; captions, federal authorship, crops and three thumbnails remain unapproved.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6540 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T08:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T08:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for archive image access to finish the Yamato picture pool and thumbnails",
+      "kind": "review",
+      "recheck_of": "J6540",
+      "due": "2026-12-22T09:00:51+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6648",
+      "title": "Verify condition for J6632",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6632: HOS evidence PR #1234 (a0dace12): exact existing Greatbatch chat expands to Video has been deleted; fresh verified Ultra balance 9980 at 05:31:25Z. Exact charge HOS:137:J6619:P1:04a.1:t01 remains CHARGED/unposted and consumed; reservation HOS137_PILOT_J6619 remains active. Need attributable charge-level debit or explicit provider settlement, exact asset availability/identity and corrected no-Create harvest proof before Chief considers J6619 release. No retries or new generation; other two original attempts remain held. Historical +15 unresolved. Check current guarded evidence at 08:00Z; time alone never releases.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6632 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T08:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T08:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for the missing pilot video and its exact credit settlement",
+      "kind": "review",
+      "recheck_of": "J6632",
+      "mini_only": true,
+      "due": "2026-12-22T09:00:51+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
