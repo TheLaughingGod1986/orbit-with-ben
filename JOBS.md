@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6755 | mini | open | – | – | 013 edit · assembly · Watch page: put the Ghost Army film in the board's player for Ben |  |
 | J6756 | any | open | – | – | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
 | J6757 | mini | open | – | – | assembly · Studio board: deploy the watch page note (PR 2225) |  |
+| J6758 | mini | open | – | – | review · Verify condition for J6695 |  |
 
 Recently finished:
 
