@@ -244570,9 +244570,14 @@
           "at": "2026-12-22T20:29Z",
           "by": "relay",
           "what": "condition verification queued: J6758"
+        },
+        {
+          "at": "2026-12-22T20:58Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-23T01:00:00Z"
         }
       ],
-      "remaining_action": "Prepare and test a separate checker correction for independent review",
+      "remaining_action": "Await elected Chief review of HOS PR #1242 (J6751/J6756) and cancellation or disposition of duplicate J6695",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix how the narration checker compares spoken numbers in the Trinity film",
@@ -244586,9 +244591,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Routing conflict: brief requires independent claudecode worker because Codex produced J3678; this session is Codex. Route to claudecode. No production changes.",
-        "check_at": "2026-12-22T21:29:22+00:00",
-        "recheck_task": "J6758"
+        "condition": "Superseded by Chief-commissioned J6751/J6756 (HOS PR #1242 @ e1dbcab6, 25 VO tests and green CI, parked for independent Chief review). Do not reopen duplicate vo_check.py work; await elected Chief disposition/cancellation after PR #1242 review (note: confirm whether J6695 extra six-O-two or 6-line Trinity fixtures are still wanted).",
+        "check_at": "2026-12-23T01:00:00Z",
+        "last_recheck": "J6758",
+        "checked_at": "2026-12-22T20:58:39+00:00",
+        "checked_by": "macbook"
       }
     },
     {
