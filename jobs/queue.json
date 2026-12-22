@@ -244227,7 +244227,7 @@
     {
       "id": "J6703",
       "title": "FOH: compare 20 scripts, hits against flops on the same breakout channels",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "owb",
       "body": "Runs after vidIQ renews on 30 December 23:23Z. Five English breakout channels closest to Field Order History (WWII After Action, WW2 Escape Stories, Iron Behemoth, War Monger, Ship Tales): two hits and two flops each, similar age and length, vidIQ transcripts, 100 credits. For each: people words, long words, sentence length, direct address, planted and paid-off details, when the main question is asked and answered, all per ww2 05_Analytics/THOUSANDS_GAP_2026-12-22.md. Report which signals separate hits from flops WITHIN a channel; drop the ones that do not. Then set the script checks for Field Order History, and test them on Orbit and History of Science scripts. No video is played.",
       "ref": "",
@@ -244247,12 +244247,25 @@
           "at": "2026-12-22T15:11Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-22T15:13Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-22T19:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "After the 30 December credit renewal, read 20 transcripts and test which writing signals separate hits from flops",
       "due": "2026-12-31T12:00:00Z",
       "kind": "review",
-      "plain": "Reads 20 scripts from channels that took off to find what separates their hits from their flops"
+      "plain": "Reads 20 scripts from channels that took off to find what separates their hits from their flops",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
