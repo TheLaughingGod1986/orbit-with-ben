@@ -40,7 +40,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
-| J5227 | mini | claimed | codex | 2026-12-22T17:53Z | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific) |  |
+| J5227 | mini | blocked | codex | – | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific) |  |
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
@@ -68,7 +68,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
-| J6402 | mini | open | – | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
+| J6402 | mini | claimed | codex | 2026-12-22T19:37Z | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
@@ -95,13 +95,16 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | mini | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6711 | mini | claimed | gemini | 2026-12-22T17:27Z | review · `gemini-argon` · Retention autopsy (7d): "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
-| J6712 | mini | claimed | macbook-2 | 2026-12-22T19:28Z | review · Verify condition for J6625 |  |
 | J6713 | mini | open | – | – | review · Verify condition for J6670 |  |
-| J6714 | any | open | – | – | for gemini · review · FOH: grade the story of 11 scripts without seeing their views |  |
+| J6714 | any | open | – | – | for gemini · review · FOH: grade the story of 15 scripts without seeing their views |  |
 | J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
+| J6716 | mini | open | – | – | for claudecode · assembly · Publish J5227 via Claude Code after privacy review (3dd966acfa) |  |
+| J6717 | mini | open | – | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
+| J6718 | mini | open | – | – | assembly · Studio board: deploy the Score tab's film score (PR 2209) and check it live |  |
 
 Recently finished:
 
+- J6712 done: Verify condition for J6625 (J6625 condition PART MET / NOT MET for reopen: J6709 pushed commit 0d55c5cf35214e24aa11960e11ff1e578b5b48a3 to ww2 PR #564 (NAS v02 candidate 47cf6dac present) and independent Gemini full-cut re-QA J6668 is done (ww2 PR #576 head ead10474, OPEN, CI green, qualified clearance recommendation only). UNMET: ww2 PR #564 is OPEN and CONFLICTING with main with no CI checks, ww2 PR #576 is OPEN, J6649 stays blocked (next check 2026-12-22T23:30:00Z), and Chief has not reviewed J6668 + head 0d55c5cf, resolved/ruled on the PR #564 conflict (and 3 /Users/ paths), or merged PR #564. Recorded wait --type input --recheck J6712 on J6625, next check 2026-12-22T23:45:00Z. Queue-only verification: no code PR, no merge, no spend (GBP 0), no live change.)
 - J6710 done: Verify condition for J3678 (Condition NOT met (16:31Z): J6690 still blocked by codex with no ruling and no delegated_from; Claude reported down until 19:41 UTC. J3678 kept blocked; hold updated with last_recheck J6710, next check 17:00Z.)
 - J6709 done: Verify condition for J6649 (J6649 publish PART MET: pushed 0d55c5c fast-forward to codex/J6625-ghost-army-cut, ww2 PR 564 updated (CONFLICTING with main, no CI). J6668 re-QA done (PR 576). wait --recheck recorded; Chief to review + merge/resolve.)
 - J6708 done: Verify condition for J6675 (Chief ruling recorded: J6675 capability condition satisfied; reopened and pinned to independent Gemini MP3 listening. Evidence: independent J6688 non-speech probes (HOS PR1239 a7bb08de), J6708 fresh probe, verified PR1236 merge 1e1621e4, all 15 local and 15 NAS audio hashes plus locked script reverified. J3670 remains dependency-held on J6675 findings then repairs and required checks; next check 2026-12-22T18:15:00Z. All six raw checks FAIL; no VO PASS, spend, live action or self-approval. Ruling: HOS desk 7958225617; OWB thread 7958240327.)
@@ -111,4 +114,3 @@ Recently finished:
 - J6704 done: Verify condition for J6699 (J6699 publish condition MET at PR stage: J6705 pushed codex/J6699-finish (exact head 962e2508bc, 13-line jobs/reviews/J6699/REVIEW.md, privacy review clean) and opened OWB PR #2207 (OPEN, not yet merged to origin/main). Recheck recorded on J6699 via wait --type input --recheck J6704 (check_at 2026-12-22T21:30:00Z); worker cannot release hold or merge. Chief: merge PR #2207 and close J6699/J6705.)
 - J6701 done: Verify condition for J6690 (Verified at 14:50 UTC: Claude down, no authorised delegate yet; J6690 remains blocked with 14:53 UTC recheck. Evidence PR #2205; no approval or production changes. Checkout returned to main.)
 - J6700 done: Verify condition for J3670 (J3670 condition UNMET at 14:47Z: J6675 independent listening still blocked on audio_input (next check 16:00Z). Hold re-recorded with --recheck J6700, next check 17:00Z. Not reopened; no spend.)
-- J6698 done: Verify both MacBook archive reader versions (Both configured MacBook clones at e1ae43dfaa7b78546bd93f7e0d4ced24bfbc7768 contain required ancestor f0b2446 and scripts/queue_store.py. Fresh non-error heartbeats 14:33:20Z and 14:33:19Z. Receipt PR #2203 open for Chief; no activation; checkout restored to main.)

@@ -1,5 +1,5 @@
 {
-  "next_id": 6716,
+  "next_id": 6719,
   "jobs": [
     {
       "id": "J0886",
@@ -114272,13 +114272,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T17:28Z",
-      "eta": "2026-12-22T17:53Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "",
+      "result": "publish via Claude Code: /Users/benjaminoats/_desk/J5227/wt codex/j5227-stuka-7d",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -114304,25 +114304,46 @@
           "at": "2026-12-22T17:29Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-22T17:31Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Studio 15–21 Dec Pacific: 1749 impressions, 1.9% CTR; Suggested 1177 at 2.6%, Browse 425 at 0.2%, Search 138 at 1.5%. API snapshot stops 20 Dec; import needs its 7d window."
+        },
+        {
+          "at": "2026-12-22T17:32Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Sanitized Studio read and evidence committed at 3dd966acfa in /Users/benjaminoats/_desk/J5227/wt, branch codex/j5227-stuka-7d. Import attempted and correctly rejected: API through 20 Dec has no 7d window. Auto-review refused push; Claude Code publication required. After publication, retain typed input hold until exact 15–21 Dec API window exists."
+        },
+        {
+          "at": "2026-12-22T17:32Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/J5227/wt codex/j5227-stuka-7d"
         }
       ],
-      "remaining_action": "Reading Stuka traffic sources and search terms for its first seven days",
+      "remaining_action": "Publish the saved Studio evidence, then import it once the API includes 21 December",
       "due": "2026-12-23T12:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-22T17:29Z",
+        "at": "2026-12-22T17:32Z",
         "by": "codex",
         "plan": [
           "Read exact Studio window",
           "Import and verify source metrics",
           "Commit and report findings"
-        ]
+        ],
+        "note": "Sanitized Studio read and evidence committed at 3dd966acfa in /Users/benjaminoats/_desk/J5227/wt, branch codex/j5227-stu"
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/J5227/wt codex/j5227-stuka-7d",
+        "check_at": "2026-12-22T23:32:54+00:00"
+      }
     },
     {
       "id": "J5228",
@@ -133158,7 +133179,7 @@
       "title": "Breakout tests: read the results and report to Ben",
       "needs": "cloud",
       "repo": "owb",
-      "body": "Ben, 10 Dec 2026 in chat: 'Ok let's do some test', after the breakout-channel study (orbit-with-ben 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md). Test plan and pass marks: orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n\nReadout on Thu 24 Dec, after the 48-hour reads for SLEEP01, Mosquito, Stuka, Every Planet, HOS 011 and Dambusters. Add Hobart's Funnies on 24 Dec if it aired on the 22nd.\n\n- Fill the results table in orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md from the first-day and 48-hour Studio reads: times shown, click rate, and 7-day views where available.\n- Judge each film against its pass mark (300+ shown in 48 h, 3%+ click rate, 100+ views in 7 days) and against the channel's baseline.\n- Tell Ben in plain words what passed and what it changes: titles, the 6/6 search rule, people-led topics, Orbit formats.\n- Rule changes go to the Chief as LEARNINGS rows with the evidence.\n\nBen, 16 Dec 2026 (in chat): *\"can we remember this plan and not another\"*. This readout is the FOH strategy decision. Include J5380's 19 Dec kickstart numbers. If the hooks pass, say which single title formula FOH would use on every film next (the study's winners each use one); recommend, don't apply.\n\nBen, 16 Dec 2026: yes to part two. Name the single title formula FOH uses from 29 Dec; J6211 applies it and J6212 reads the run at the end of January.\n\nBen, 16 Dec 2026 (in chat): Orbit's and HOS's January search-led plans (studio/plan.json orbit-search-2027-01, hos-search-2027-01) stay until this readout. In the readout, keep or replace the Orbit and HOS January plans: if the person or surprise hooks win, propose an audit-based plan for each (hooks, one title formula, one promise) for Ben, and update studio/plan.json once he agrees.\n\nBen, 21 Dec (in chat), on the Chief's recommendation: *\"Sounds fair, I would go with your recommendation\"*, and *\"don't we rebuild the score system soon after the test?\"* So this readout also rebuilds the topic score, as already planned (BREAKOUT_SCORE_2026-12.md: the shadow Breakout Score stays shadow until this readout):\n1. Read the blind Breakout Scores against the test films' results. If the high scorers beat the low ones, propose the leaner 5-signal version (subject fame, autocomplete, a hook rather than a 'Subject: Subtitle' label, a channel title formula, a concise title) beside the search floor.\n2. Keep the floor checks that held up: an English-speaking audience, competition, and no 100k+ channel long on the subject in the last 7 days (B-29's lesson).\n3. Ben has OK'd FOH rule 6 letting a 5/6 film out when its only miss is an amber lane (3-6 a day from 1k+ channels). Write it into ww2 studio/RULES.md rule 6 as part of the rebuild, so it changes once, here, with the readout's evidence beside it.\n4. Judge the score by 14- and 28-day views and watch hours, not only 48-hour impressions (Higgins rose after day 14), and test the 'Suggested-fit' input from the 20 Dec audit note.\n5. Rule 10 now judges growth (one film past 1,000 views, or 28-day views or watch hours up 1.5x; Ben, 21 Dec); report its numbers too.\n\nChief (claude, 21 Dec): Ben then said *\"Ok to 5/6\"*, so rule 6 changed now, not at the readout: a 5/6 film may publish when its one missing point is a near score (search 5-10k, competition 51-55, or an amber lane); a red lane, a 100k+ channel's long or a failed audience check still stops it. Report at the readout how many films it let through.\n\nChief (claude, 21 Dec 14:41): P-38 (WW2:019, Tue 29 Dec) re-scored 4/6 today: competition jumped from 42 to 57 (search 45,867, US 3,528, lane green). Its date is kept for now; this readout's rebuilt score decides whether it keeps 29 Dec or is held (unscheduled to Private by the Mini before 27 Dec). Atlantic Wall passed its US check and is locked (5/6).\n\nBen, 21 Dec ~15:00Z: *\"Seems like the FOH boost is over, how can we kick start it to get thousands not hundreds of viewers\"*. Public views 08:55Z -> 15:00Z: Stuka 318 -> 339, Mosquito 131 -> 158, Higgins 255 -> 249, Dambusters 16 -> 17 (overnight it was +270 in 12 h). The readout turns the Chief's kick-start plan into jobs:\n1. **Click rate is the lever** (Higgins 1.8% on 724 impressions, watched 69%). Stuka, Higgins and Mosquito have each passed ~100 views in 7 days, so rule 2 allows Test & Compare again: queue a 3-way thumbnail test on each riser (three close-crop archive options, one machine, solid band), the day after the readout.\n2. **Retitle the flat films once each** with the winning title formula (B-29 J6506, Torpedoes, St Nazaire, Atlantic, Mulberry), one change per film, with the clock-restart rule.\n3. **Score rebuild adds Suggested-fit:** subjects next to high-view videos (Higgins drew from a tanker-wreck and a PT-boat video), not crowded mill lanes.\n4. **Two films a week from January** (Liberty Ships, Yamato, Ghost Army, Atlantic Wall, then the February slate J6542), all in the machine and ship cluster, with the end-screen loop finished (J6536).\n\nBen, 21 Dec ~15:30Z: *\"Can we start the thumbnail tests now\"*. Queued now, before the readout: 3-way thumbnail tests on Higgins, Stuka (after its 7-day read), Mosquito and Mulberry (its stalled November test ended first): Higgins Boat J6550/J6551; Stuka J6552/J6553; Mosquito J6554/J6555; Mulberry Harbours J6556/J6557. Held to keep the readout honest: Dambusters, St Nazaire and Torpedoes (swapped 19 Dec; 7-day reads 27 Dec) and Hobart's (launches 22 Dec).\n\nChief (claude, 22 Dec; Ben: \"Ok please make note and remember this\"): also report, per film, engaged views out of all views and the second at which the title's story starts in the film (ww2 studio/LEARNINGS.md row 57, RULES.md rule 3). Say whether the match between title, thumbnail and first 30 seconds explains results better than the title style does. Then confirm or change the Dambusters title in the follow-up job.\n\nChief (claude, 22 Dec; Ben: the title should be related to the film, so in a future people-led test the video would follow): read 'Correction to tests 2 and 3' in 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md first. Tests 2 and 3 put a people-led title on machine-led films, so do not conclude anything about people-led films from them. Stuka is the only clean title test. Recommend to Ben whether to make one true people-led film (person in the script, opening, title and thumbnail from the start), which subject, and which machine-led film to compare it with.\n\nChief (claude, 22 Dec; Ben: do a full breakdown of what was different about Stuka and why it did well): read ww2 05_Analytics/STUKA_BREAKDOWN_2026-12-22.md and update its table with J5227 (Stuka 7-day, impressions and click rate by source) and Hobart's 48 hours. Tell Ben whether the six-point recipe holds, and put it into the topic score (videos it could sit beside) and part two.\n\nChief (claude, 22 Dec; Ben: we need thousands of viewers, not hundreds): read ww2 05_Analytics/THOUSANDS_GAP_2026-12-22.md. The readout must recommend ONE film built to beat hundreds: which machine, whose story, the question held to the last quarter, and whether to re-write one of the four January films (recorded, old style) or start a new one. Ignore the slow-voice advice in the Stuka breakdown; it is withdrawn.\n\nChief (claude, 22 Dec; Ben asked for a film score built on what worked): the score rebuild starts from ww2 05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md (four gates, one writing aim, a record to beat for each result). Rule on each gate. Note the back-test: the topic score alone does not separate our films, and plain writing ranks them backwards, so writing stays an aim until J6703.",
+      "body": "Ben, 10 Dec 2026 in chat: 'Ok let's do some test', after the breakout-channel study (orbit-with-ben 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md). Test plan and pass marks: orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n\nReadout on Thu 24 Dec, after the 48-hour reads for SLEEP01, Mosquito, Stuka, Every Planet, HOS 011 and Dambusters. Add Hobart's Funnies on 24 Dec if it aired on the 22nd.\n\n- Fill the results table in orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md from the first-day and 48-hour Studio reads: times shown, click rate, and 7-day views where available.\n- Judge each film against its pass mark (300+ shown in 48 h, 3%+ click rate, 100+ views in 7 days) and against the channel's baseline.\n- Tell Ben in plain words what passed and what it changes: titles, the 6/6 search rule, people-led topics, Orbit formats.\n- Rule changes go to the Chief as LEARNINGS rows with the evidence.\n\nBen, 16 Dec 2026 (in chat): *\"can we remember this plan and not another\"*. This readout is the FOH strategy decision. Include J5380's 19 Dec kickstart numbers. If the hooks pass, say which single title formula FOH would use on every film next (the study's winners each use one); recommend, don't apply.\n\nBen, 16 Dec 2026: yes to part two. Name the single title formula FOH uses from 29 Dec; J6211 applies it and J6212 reads the run at the end of January.\n\nBen, 16 Dec 2026 (in chat): Orbit's and HOS's January search-led plans (studio/plan.json orbit-search-2027-01, hos-search-2027-01) stay until this readout. In the readout, keep or replace the Orbit and HOS January plans: if the person or surprise hooks win, propose an audit-based plan for each (hooks, one title formula, one promise) for Ben, and update studio/plan.json once he agrees.\n\nBen, 21 Dec (in chat), on the Chief's recommendation: *\"Sounds fair, I would go with your recommendation\"*, and *\"don't we rebuild the score system soon after the test?\"* So this readout also rebuilds the topic score, as already planned (BREAKOUT_SCORE_2026-12.md: the shadow Breakout Score stays shadow until this readout):\n1. Read the blind Breakout Scores against the test films' results. If the high scorers beat the low ones, propose the leaner 5-signal version (subject fame, autocomplete, a hook rather than a 'Subject: Subtitle' label, a channel title formula, a concise title) beside the search floor.\n2. Keep the floor checks that held up: an English-speaking audience, competition, and no 100k+ channel long on the subject in the last 7 days (B-29's lesson).\n3. Ben has OK'd FOH rule 6 letting a 5/6 film out when its only miss is an amber lane (3-6 a day from 1k+ channels). Write it into ww2 studio/RULES.md rule 6 as part of the rebuild, so it changes once, here, with the readout's evidence beside it.\n4. Judge the score by 14- and 28-day views and watch hours, not only 48-hour impressions (Higgins rose after day 14), and test the 'Suggested-fit' input from the 20 Dec audit note.\n5. Rule 10 now judges growth (one film past 1,000 views, or 28-day views or watch hours up 1.5x; Ben, 21 Dec); report its numbers too.\n\nChief (claude, 21 Dec): Ben then said *\"Ok to 5/6\"*, so rule 6 changed now, not at the readout: a 5/6 film may publish when its one missing point is a near score (search 5-10k, competition 51-55, or an amber lane); a red lane, a 100k+ channel's long or a failed audience check still stops it. Report at the readout how many films it let through.\n\nChief (claude, 21 Dec 14:41): P-38 (WW2:019, Tue 29 Dec) re-scored 4/6 today: competition jumped from 42 to 57 (search 45,867, US 3,528, lane green). Its date is kept for now; this readout's rebuilt score decides whether it keeps 29 Dec or is held (unscheduled to Private by the Mini before 27 Dec). Atlantic Wall passed its US check and is locked (5/6).\n\nBen, 21 Dec ~15:00Z: *\"Seems like the FOH boost is over, how can we kick start it to get thousands not hundreds of viewers\"*. Public views 08:55Z -> 15:00Z: Stuka 318 -> 339, Mosquito 131 -> 158, Higgins 255 -> 249, Dambusters 16 -> 17 (overnight it was +270 in 12 h). The readout turns the Chief's kick-start plan into jobs:\n1. **Click rate is the lever** (Higgins 1.8% on 724 impressions, watched 69%). Stuka, Higgins and Mosquito have each passed ~100 views in 7 days, so rule 2 allows Test & Compare again: queue a 3-way thumbnail test on each riser (three close-crop archive options, one machine, solid band), the day after the readout.\n2. **Retitle the flat films once each** with the winning title formula (B-29 J6506, Torpedoes, St Nazaire, Atlantic, Mulberry), one change per film, with the clock-restart rule.\n3. **Score rebuild adds Suggested-fit:** subjects next to high-view videos (Higgins drew from a tanker-wreck and a PT-boat video), not crowded mill lanes.\n4. **Two films a week from January** (Liberty Ships, Yamato, Ghost Army, Atlantic Wall, then the February slate J6542), all in the machine and ship cluster, with the end-screen loop finished (J6536).\n\nBen, 21 Dec ~15:30Z: *\"Can we start the thumbnail tests now\"*. Queued now, before the readout: 3-way thumbnail tests on Higgins, Stuka (after its 7-day read), Mosquito and Mulberry (its stalled November test ended first): Higgins Boat J6550/J6551; Stuka J6552/J6553; Mosquito J6554/J6555; Mulberry Harbours J6556/J6557. Held to keep the readout honest: Dambusters, St Nazaire and Torpedoes (swapped 19 Dec; 7-day reads 27 Dec) and Hobart's (launches 22 Dec).\n\nChief (claude, 22 Dec; Ben: \"Ok please make note and remember this\"): also report, per film, engaged views out of all views and the second at which the title's story starts in the film (ww2 studio/LEARNINGS.md row 57, RULES.md rule 3). Say whether the match between title, thumbnail and first 30 seconds explains results better than the title style does. Then confirm or change the Dambusters title in the follow-up job.\n\nChief (claude, 22 Dec; Ben: the title should be related to the film, so in a future people-led test the video would follow): read 'Correction to tests 2 and 3' in 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md first. Tests 2 and 3 put a people-led title on machine-led films, so do not conclude anything about people-led films from them. Stuka is the only clean title test. Recommend to Ben whether to make one true people-led film (person in the script, opening, title and thumbnail from the start), which subject, and which machine-led film to compare it with.\n\nChief (claude, 22 Dec; Ben: do a full breakdown of what was different about Stuka and why it did well): read ww2 05_Analytics/STUKA_BREAKDOWN_2026-12-22.md and update its table with J5227 (Stuka 7-day, impressions and click rate by source) and Hobart's 48 hours. Tell Ben whether the six-point recipe holds, and put it into the topic score (videos it could sit beside) and part two.\n\nChief (claude, 22 Dec; Ben: we need thousands of viewers, not hundreds): read ww2 05_Analytics/THOUSANDS_GAP_2026-12-22.md. The readout must recommend ONE film built to beat hundreds: which machine, whose story, the question held to the last quarter, and whether to re-write one of the four January films (recorded, old style) or start a new one. Ignore the slow-voice advice in the Stuka breakdown; it is withdrawn.\n\nChief (claude, 22 Dec; Ben asked for a film score built on what worked): the score rebuild starts from ww2 05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md (four gates, one writing aim, a record to beat for each result). Rule on each gate. Note the back-test: the topic score alone does not separate our films, and plain writing ranks them backwards, so writing stays an aim until J6703.\n\nChief (claude, 22 Dec): also rule on the film score's pass marks (now on the Score tab, 5 checks out of 10) using J6714's blind grades, and on swapping P-38 v01d for the tighter v02 (J6717).",
       "ref": "",
       "film": "",
       "stage": "",
@@ -133286,6 +133307,11 @@
           "at": "2026-12-22T17:29Z",
           "by": "claude",
           "what": "draft film score added as the starting point for the score rebuild"
+        },
+        {
+          "at": "2026-12-22T17:38Z",
+          "by": "claude",
+          "what": "film score pass marks and the P-38 v02 choice added"
         }
       ],
       "remaining_action": "Fill the results table from the 48-hour Studio reads, judge each against its pass mark, tell Ben what changes",
@@ -149383,12 +149409,41 @@
           "at": "2026-12-22T17:27Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-22T17:15:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-22T17:34Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T17:34Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-22T17:36Z",
+          "by": "codex",
+          "what": "released"
         }
       ],
-      "remaining_action": "Wait for Public on 22 Dec 17:00Z, then post, pin and read back PINNED_COMMENT_v01.txt",
+      "remaining_action": "Checking the live Hobart film before posting its comment",
       "due": "2026-12-23T12:00:00Z",
       "kind": "studio",
-      "plain": "Posts and pins Hobart's Funnies' source question comment once it goes Public on 22 Dec"
+      "plain": "Posts and pins Hobart's Funnies' source question comment once it goes Public on 22 Dec",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T17:34Z",
+        "by": "codex",
+        "plan": [
+          "Verify live film",
+          "Post and pin comment",
+          "Record receipt"
+        ]
+      },
+      "taskKeys": [
+        "WW2:010"
+      ]
     },
     {
       "id": "J5616",
@@ -217222,10 +217277,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-22T17:37Z",
+      "eta": "2026-12-22T19:37Z",
       "created_by": "claudecode",
       "created_at": "2026-12-19T08:12Z",
       "result": "",
@@ -217314,15 +217369,36 @@
           "at": "2026-12-22T17:27Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-22T17:10:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-22T17:37Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T17:37Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Read two complete days after the Mosquito thumbnail change and correct the conclusions before deciding another fix",
+      "remaining_action": "Read Mosquito results for 20–21 December in Studio",
       "kind": "studio",
       "plain": "Check whether Mosquito's new thumbnail and description lifted clicks over 19-20 Dec",
       "taskKeys": [
         "WW2:006"
       ],
-      "escalated_at": "2026-12-21T21:32Z"
+      "escalated_at": "2026-12-21T21:32Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T17:37Z",
+        "by": "codex",
+        "plan": [
+          "Read completed Pacific days",
+          "Correct both review branches",
+          "Verify and report"
+        ]
+      }
     },
     {
       "id": "J6403",
@@ -237433,7 +237509,7 @@
       "title": "WW2 013 Ghost Army: picture package and first cut v01 on the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 22 Dec). Voice-over PASS: ghost_army_vo_v03_fallback.wav, SHA-256 c87e39c23283404200053b137933b121535b29ab43e2a33c464c28bc7ab5d04e, 1163.61 s, on the NAS (ww2 013 02_Voiceover/CHIEF_RULING_VO_v01.md). Use its own Scribe timings (stt/ghost_army_vo_v03_fallback), never v01's. Pictures: the 37 kept photos (J6597), the kept and fixed diagrams, and enough rule-5 spares for archive to carry at least half and aim for two-thirds of screen time. The ten Anzio photos are British-designed decoys with US Fifth Army: never caption them as the 23rd in France or Germany. Build it the way J6538 (Liberty Ships) did, and avoid what its QA found (ww2 PR #552): no run of text-only cards, opening schematics 8 s or less, static holds 12 s or less, no photo repeated within 60 s, first 60 s full-bleed archive, last 20 s clean archive under the end screen, audible library music bed, rule 13. Captions follow the spoken words ('looks suspicious' in P09, 'tank parks' in P10). Title stays provisional until plan part two (J6211). House checks, hashes, NAS copy, ww2 PR, then queue independent QA (not the builder). No upload, date or Buffer. GBP 0.",
+      "body": "Chief (claude, 22 Dec). Voice-over PASS: ghost_army_vo_v03_fallback.wav, SHA-256 c87e39c23283404200053b137933b121535b29ab43e2a33c464c28bc7ab5d04e, 1163.61 s, on the NAS (ww2 013 02_Voiceover/CHIEF_RULING_VO_v01.md). Use its own Scribe timings (stt/ghost_army_vo_v03_fallback), never v01's. Pictures: the 37 kept photos (J6597), the kept and fixed diagrams, and enough rule-5 spares for archive to carry at least half and aim for two-thirds of screen time. The ten Anzio photos are British-designed decoys with US Fifth Army: never caption them as the 23rd in France or Germany. Build it the way J6538 (Liberty Ships) did, and avoid what its QA found (ww2 PR #552): no run of text-only cards, opening schematics 8 s or less, static holds 12 s or less, no photo repeated within 60 s, first 60 s full-bleed archive, last 20 s clean archive under the end screen, audible library music bed, rule 13. Captions follow the spoken words ('looks suspicious' in P09, 'tank parks' in P10). Title stays provisional until plan part two (J6211). House checks, hashes, NAS copy, ww2 PR, then queue independent QA (not the builder). No upload, date or Buffer. GBP 0.\n\nChief (claude, 22 Dec; Ben: \"qualify the film is correct and improve the film before the film goes live\"): when the cut passes its technical checks and before it goes to Ben, someone other than its builder adds its row to orbit-with-ben 05_Analytics/scorecard/film_scores.json (how: 05_Analytics/scorecard/README.md, Film score) and runs scripts/film_score.py. Under 8/10, or any 0: fix what can be fixed with whole-sentence cuts, picture changes or a reordered passage, with no new narration, then mark it again. It advises and holds nothing until J5436 sets the pass marks.",
       "ref": "",
       "film": "013",
       "stage": "picture",
@@ -237716,9 +237792,19 @@
           "at": "2026-12-22T17:27Z",
           "by": "relay",
           "what": "condition verification queued: J6712"
+        },
+        {
+          "at": "2026-12-22T17:31Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-22T23:45:00Z"
+        },
+        {
+          "at": "2026-12-22T17:38Z",
+          "by": "claude",
+          "what": "film score added before Ben's watch"
         }
       ],
-      "remaining_action": "Await J6649 v02 push to ww2 PR #564, independent Gemini re-QA J6668 pass, and Chief merge of PR #564",
+      "remaining_action": "Await Chief review of J6668 (PR #576) + PR #564 head 0d55c5cf, conflict resolution/CI, and merge of ww2 PR #564",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first full cut of the Ghost Army film",
@@ -237742,12 +237828,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J6649 cut v02 (commit 0d55c5cf, NAS SHA-256 47cf6dac) awaits Claude Code push to ww2 PR #564 (still OPEN at 6fb25be5), independent Gemini full-cut re-QA J6668 (open, unclaimed) must pass cut v02, and Chief must merge PR #564",
-        "check_at": "2026-12-22T18:27:05+00:00",
-        "last_recheck": "J6674",
-        "checked_at": "2026-12-22T11:17:30+00:00",
-        "checked_by": "macbook-2",
-        "recheck_task": "J6712"
+        "condition": "PART MET (J6712, 22 Dec 17:30Z): commit 0d55c5cf pushed to ww2 PR #564 (J6709) and independent Gemini full-cut re-QA J6668 done (ww2 PR #576, qualified clearance recommendation, CI green). UNMET: ww2 PR #564 is OPEN and CONFLICTING with main (no CI checks), PR #576 is OPEN, J6649 stays blocked (next check 23:30Z), and Chief has not reviewed J6668 + exact head 0d55c5cf, resolved/ruled on the PR #564 conflict (and 3 /Users/ paths), or merged PR #564",
+        "check_at": "2026-12-22T23:45:00Z",
+        "last_recheck": "J6712",
+        "checked_at": "2026-12-22T17:31:21+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
@@ -237755,7 +237840,7 @@
       "title": "WW2 022 Yamato: picture package and first cut v01 on the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 22 Dec). Voice-over PASS: yamato_vo_v01, 609.58 s, on the NAS (ww2 022 02_Voiceover/CHIEF_RULING_VO_v01.md); use its own Scribe timings. Starts when J6540 has the archive and diagrams, and an independent reviewer has looked at them. Same build rules as the Ghost Army and Liberty Ships cuts: ww2 studio/RULES.md rules 1, 3, 5 and 13, archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 s or less, first 60 s full-bleed archive, last 20 s clean archive, audible library bed. No rising-sun flag or other wartime insignia as a feature of the thumbnail. Captions say 'World War Two's' in the last line, as spoken. House checks, hashes, NAS copy, ww2 PR, then queue independent QA (not the builder). No upload, date or Buffer. GBP 0.",
+      "body": "Chief (claude, 22 Dec). Voice-over PASS: yamato_vo_v01, 609.58 s, on the NAS (ww2 022 02_Voiceover/CHIEF_RULING_VO_v01.md); use its own Scribe timings. Starts when J6540 has the archive and diagrams, and an independent reviewer has looked at them. Same build rules as the Ghost Army and Liberty Ships cuts: ww2 studio/RULES.md rules 1, 3, 5 and 13, archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 s or less, first 60 s full-bleed archive, last 20 s clean archive, audible library bed. No rising-sun flag or other wartime insignia as a feature of the thumbnail. Captions say 'World War Two's' in the last line, as spoken. House checks, hashes, NAS copy, ww2 PR, then queue independent QA (not the builder). No upload, date or Buffer. GBP 0.\n\nChief (claude, 22 Dec; Ben: \"qualify the film is correct and improve the film before the film goes live\"): when the cut passes its technical checks and before it goes to Ben, someone other than its builder adds its row to orbit-with-ben 05_Analytics/scorecard/film_scores.json (how: 05_Analytics/scorecard/README.md, Film score) and runs scripts/film_score.py. Under 8/10, or any 0: fix what can be fixed with whole-sentence cuts, picture changes or a reordered passage, with no new narration, then mark it again. It advises and holds nothing until J5436 sets the pass marks.",
       "ref": "",
       "film": "022",
       "stage": "picture",
@@ -237773,6 +237858,11 @@
           "at": "2026-12-22T04:48Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-22T17:38Z",
+          "by": "claude",
+          "what": "film score added before Ben's watch"
         }
       ],
       "remaining_action": "Build the first cut of Yamato on the passed narration and send it to independent QA",
@@ -241381,7 +241471,7 @@
       "title": "WW2 012 Liberty Ships: independent recheck of cut v03",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Not a builder (codex and claudecode built it). Check only FIX-1 to FIX-4 from ww2 012 07_Edit/QA_v02.md on the v03 master, that nothing else changed, and that gates and hashes hold. KEEP or FIX in a ww2 PR. On KEEP, park for the Chief to merge and set the film for Ben's watch. GBP 0.",
+      "body": "Not a builder (codex and claudecode built it). Check only FIX-1 to FIX-4 from ww2 012 07_Edit/QA_v02.md on the v03 master, that nothing else changed, and that gates and hashes hold. KEEP or FIX in a ww2 PR. On KEEP, park for the Chief to merge and set the film for Ben's watch. GBP 0.\n\nChief (claude, 22 Dec; Ben: \"qualify the film is correct and improve the film before the film goes live\"): when the cut passes its technical checks and before it goes to Ben, someone other than its builder adds its row to orbit-with-ben 05_Analytics/scorecard/film_scores.json (how: 05_Analytics/scorecard/README.md, Film score) and runs scripts/film_score.py. Under 8/10, or any 0: fix what can be fixed with whole-sentence cuts, picture changes or a reordered passage, with no new narration, then mark it again. It advises and holds nothing until J5436 sets the pass marks.",
       "ref": "",
       "film": "012",
       "stage": "edit",
@@ -241404,6 +241494,11 @@
           "at": "2026-12-22T12:38Z",
           "by": "codex",
           "what": "remaining action: After J6665, independently check new v04 exact hash, four replacement shots and earlier fixes per merged J6665 ruling; Gemini only, no producer self-review."
+        },
+        {
+          "at": "2026-12-22T17:38Z",
+          "by": "claude",
+          "what": "film score added before Ben's watch"
         }
       ],
       "remaining_action": "After J6665, independently check new v04 exact hash, four replacement shots and earlier fixes per merged J6665 ruling; Gemini only, no producer self-review.",
@@ -245072,9 +245167,29 @@
           "at": "2026-12-22T17:05Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Watched & heard all 3 measured drop clips (0:02-0:42, 0:47-1:27, 5:43-6:23) plus 7:30-8:10 & 23:59-24:39 with moving video + audio; capabilities recorded"
+        },
+        {
+          "at": "2026-12-22T17:31Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6711; initial retention_autopsy.py inspect ran (422 views, 50.04% Avg%, 85.2% 0:30, 3 CURVE drop windows)"
+        },
+        {
+          "at": "2026-12-22T17:33Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Watched and listened directly to all 3 CURVE drop clips (0:02-0:42, 0:47-1:27, 5:43-6:23) plus 3 supplementary clips (0:25-1:05, 7:34-8:14, 23:59-24:39) from verified 1:1 v03c master; recorded audio_input,moving_video_input capabilities"
+        },
+        {
+          "at": "2026-12-22T17:34Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Trim check complete: Trim: none (criteria (b)-(c) fail: 0:15-0:44 starts from 102.47% with rising rel 0.412->0.485 and carries the core V1 crash + 6-G title hook; post-0:44 drops are <5 pp on n~81; outro drops only -2.47 pp and hosts the 20s end screen). Verified J6343 HOLD, J6536 Dambusters end-screen loop update, and unmerged J5227 Studio Reach read (1,749 impr / 1.9% CTR / 445 views)"
+        },
+        {
+          "at": "2026-12-22T17:37Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Committed channels/ww2/05_Analytics/autopsy/YR4Hbvg5-iw_7d.md (783e411291) and ww2 studio/LEARNINGS.md Row #60 (6da9eaf); channel_check clean"
         }
       ],
-      "remaining_action": "Writing 7d autopsy report and LEARNINGS row in clean worktrees",
+      "remaining_action": "Pushing branches, opening OWB/WW2 PRs, and posting Studio thread report",
       "due": "2026-12-23T05:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -245085,18 +245200,18 @@
       "autopsy": "YR4Hbvg5-iw@7d",
       "plain": "Analyse why viewers stayed or left on \"The Dive Bomber Built to Pull Out Even If Its Pilot Blac\" (7d) and write up to 3 fixes",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-22T17:05Z",
+        "at": "2026-12-22T17:37Z",
         "by": "gemini",
         "plan": [
-          "Inspect RSI & Studio/7d metrics",
-          "Locate master MP4 & cut 3 watch clips",
-          "Watch clips with video+audio & diagnose drops",
-          "Write 7d autopsy & LEARNINGS in clean worktree",
-          "Verify, commit/PR & report"
+          "Inspect metrics and 7d Studio data",
+          "Cut and watch retention drop clips",
+          "Assess retention trim eligibility",
+          "Write 7d autopsy and learnings",
+          "Open PR and post report"
         ],
-        "note": "Watched & heard all 3 measured drop clips (0:02-0:42, 0:47-1:27, 5:43-6:23) plus 7:30-8:10 & 23:59-24:39 with moving vid"
+        "note": "Committed channels/ww2/05_Analytics/autopsy/YR4Hbvg5-iw_7d.md (783e411291) and ww2 studio/LEARNINGS.md Row #60 (6da9eaf)"
       },
       "taskKeys": [
         "WW2:018"
@@ -245113,13 +245228,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-22T17:28Z",
-      "eta": "2026-12-22T19:28Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T17:27Z",
-      "result": "",
+      "result": "J6625 condition PART MET / NOT MET for reopen: J6709 pushed commit 0d55c5cf35214e24aa11960e11ff1e578b5b48a3 to ww2 PR #564 (NAS v02 candidate 47cf6dac present) and independent Gemini full-cut re-QA J6668 is done (ww2 PR #576 head ead10474, OPEN, CI green, qualified clearance recommendation only). UNMET: ww2 PR #564 is OPEN and CONFLICTING with main with no CI checks, ww2 PR #576 is OPEN, J6649 stays blocked (next check 2026-12-22T23:30:00Z), and Chief has not reviewed J6668 + head 0d55c5cf, resolved/ruled on the PR #564 conflict (and 3 /Users/ paths), or merged PR #564. Recorded wait --type input --recheck J6712 on J6625, next check 2026-12-22T23:45:00Z. Queue-only verification: no code PR, no merge, no spend (GBP 0), no live change.",
       "history": [
         {
           "at": "2026-12-22T17:27Z",
@@ -245155,9 +245270,24 @@
           "at": "2026-12-22T17:29Z",
           "by": "macbook-2",
           "what": "step 2 of 4 done"
+        },
+        {
+          "at": "2026-12-22T17:31Z",
+          "by": "macbook-2",
+          "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-22T17:31Z",
+          "by": "macbook-2",
+          "what": "step 4 of 4 done"
+        },
+        {
+          "at": "2026-12-22T17:31Z",
+          "by": "macbook-2",
+          "what": "done: J6625 condition PART MET / NOT MET for reopen: J6709 pushed commit 0d55c5cf35214e24aa11960e11ff1e578b5b48a3 to ww2 PR #564 (NAS v02 candidate 47cf6dac present) and independent Gemini full-cut re-QA J6668 is done (ww2 PR #576 head ead10474, OPEN, CI green, qualified clearance recommendation only). UNMET: ww2 PR #564 is OPEN and CONFLICTING with main with no CI checks, ww2 PR #576 is OPEN, J6649 stays blocked (next check 2026-12-22T23:30:00Z), and Chief has not reviewed J6668 + head 0d55c5cf, resolved/ruled on the PR #564 conflict (and 3 /Users/ paths), or merged PR #564. Recorded wait --type input --recheck J6712 on J6625, next check 2026-12-22T23:45:00Z. Queue-only verification: no code PR, no merge, no spend (GBP 0), no live change."
         }
       ],
-      "remaining_action": "Checking J6625/J6649 queue records, PR 564/576 merge/CI status, and Chief status",
+      "remaining_action": "Finishing J6712 and posting studio thread report",
       "kind": "review",
       "recheck_of": "J6625",
       "due": "2026-12-22T18:27:05+00:00",
@@ -245171,9 +245301,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-22T17:29Z",
+        "at": "2026-12-22T17:31Z",
         "by": "macbook-2",
         "plan": [
           "Inspect J6625 history and PR 564",
@@ -245229,10 +245359,10 @@
     },
     {
       "id": "J6714",
-      "title": "FOH: grade the story of 11 scripts without seeing their views",
+      "title": "FOH: grade the story of 15 scripts without seeing their views",
       "needs": "any",
       "repo": "ww2",
-      "body": "An independent grading, so the film score is not marked by the person who already knows the results. Do NOT open any analytics, LEARNINGS, breakdown or score file, and do not look up views, until your grades are written. Read only the newest en-GB .srt in 11_Upload-Package for films 001, 002, 003, 004, 005, 006, 010, 014, 015, 018 and 019 in ww2-channel, plus each film's title. For each, give with timestamps: (1) when the title's story starts; (2) whether its answer is given away in the first minute; (3) any background before 1:00; (4) is there a person in danger or an idea nobody believed, and who; (5) the main question, when it is asked and when it is fully answered, as a percentage of the film; (6) details planted early and paid off late, with both timestamps; (7) one mark of 0 to 10 for how much you wanted to keep watching. Write 05_Analytics/STORY_GRADES_BLIND_2026-12-24.md and open a pull request. No video is played and nothing live changes. Claude compares the grades with the results in the J5436 readout.",
+      "body": "An independent grading, so the film score is not marked by the person who already knows the results. Do NOT open any analytics, LEARNINGS, breakdown or score file, and do not look up views, until your grades are written. Read only the newest en-GB .srt in 11_Upload-Package for films 001, 002, 003, 004, 005, 006, 010, 014, 015, 018 and 019 in ww2-channel, plus each film's title. For each, give with timestamps: (1) when the title's story starts; (2) whether its answer is given away in the first minute; (3) any background before 1:00; (4) is there a person in danger or an idea nobody believed, and who; (5) the main question, when it is asked and when it is fully answered, as a percentage of the film; (6) details planted early and paid off late, with both timestamps; (7) one mark of 0 to 10 for how much you wanted to keep watching. Write 05_Analytics/STORY_GRADES_BLIND_2026-12-24.md and open a pull request. No video is played and nothing live changes. Claude compares the grades with the results in the J5436 readout.\n\nChief (claude, 22 Dec): also grade the four films not yet cut, from their newest passed narration words.srt: 012 Liberty Ships, 013 Ghost Army, 021 Atlantic Wall and 022 Yamato. For those four add up to three fixes each that need no new narration (a whole-sentence cut, a reordered passage, a picture choice), so the first cut can use them. Do NOT open orbit-with-ben 05_Analytics/scorecard/film_scores.json or ww2 studio/RULES.md rule 7 examples until your grades are written.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -245250,12 +245380,17 @@
           "at": "2026-12-22T17:29Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-22T17:38Z",
+          "by": "claude",
+          "what": "four January films added, with fixes that need no new narration"
         }
       ],
       "remaining_action": "Read 11 Field Order History caption files and grade each one's opening and story, without looking up any view counts",
       "due": "2026-12-24T15:00:00Z",
       "kind": "review",
-      "plain": "Reads 11 of our scripts and marks how strong each story is, without knowing how the films did",
+      "plain": "Reads 15 of our scripts and marks how strong each story is, without knowing how the films did",
       "for": "gemini"
     },
     {
@@ -245263,7 +245398,7 @@
       "title": "Score tab: add the film score beside the topic score",
       "needs": "cloud",
       "repo": "owb",
-      "body": "Ben, 22 Dec: he wants the topic score he sees on the dashboard AND a second score for the video itself. Start only from what J5436 rules; the draft is ww2 05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md. Build: (1) a film-score ledger beside scores.json, one row per film, holding each gate's mark, who graded it, when, and the evidence timestamp; grades are entered by someone other than the script's writer, before launch, and never changed after launch. (2) scripts/scorecard.py reads it; the Score tab shows one line per film: Topic x/6, Film x/4 gates, the weakest gate in plain words, the prediction, then the result at 7 and 28 days. (3) A panel, 'Is the score working?': of films that passed every gate, how many reached 100, 443 and 1,000 views at 28 days, against films that did not pass, with the film counts shown. (4) A records panel (1-minute hold, 10-minute hold, clicks, 7-day views), updated when a film beats one. (5) Tests, and a board check on a phone-size screen. Field Order History first; Orbit and History of Science only after it has been shown to work there.",
+      "body": "Ben, 22 Dec: he wants the topic score he sees on the dashboard AND a second score for the video itself. Start only from what J5436 rules; the draft is ww2 05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md. Build: (1) a film-score ledger beside scores.json, one row per film, holding each gate's mark, who graded it, when, and the evidence timestamp; grades are entered by someone other than the script's writer, before launch, and never changed after launch. (2) scripts/scorecard.py reads it; the Score tab shows one line per film: Topic x/6, Film x/4 gates, the weakest gate in plain words, the prediction, then the result at 7 and 28 days. (3) A panel, 'Is the score working?': of films that passed every gate, how many reached 100, 443 and 1,000 views at 28 days, against films that did not pass, with the film counts shown. (4) A records panel (1-minute hold, 10-minute hold, clicks, 7-day views), updated when a film beats one. (5) Tests, and a board check on a phone-size screen. Field Order History first; Orbit and History of Science only after it has been shown to work there.\n\nChief (claude, 22 Dec): Ben asked for it now, so parts 1, 2 and 4 are built (PR 2209; scripts/film_score.py, film_scores.json, the Score tab block and Records to beat). Left for this job after J5436: the ruled pass marks, the blind grades from J6714 in place of Claude's hindsight ones, and part 3, the panel showing how many ready films reached 100, 443 and 1,000 views against those that were not.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -245281,12 +245416,108 @@
           "at": "2026-12-22T17:29Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-22T17:38Z",
+          "by": "claude",
+          "what": "most of it built early; pass marks and the results panel remain"
         }
       ],
       "remaining_action": "Once the 24 December readout has ruled on the film score, show both scores on the dashboard for every film",
       "due": "2026-12-29T12:00:00Z",
       "kind": "assembly",
       "plain": "Adds a second score to the dashboard, for how well the video itself is made"
+    },
+    {
+      "id": "J6716",
+      "title": "Publish J5227 via Claude Code after privacy review (3dd966acfa)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Codex finished J5227 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Users/benjaminoats/_desk/J5227/wt\nbranch: codex/j5227-stuka-7d\ncommit: 3dd966acfa26caeab04c4e50bf6f26047dd5ac5a\nrepo: owb (treat it as PUBLIC)\n1. Read J5227. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T17:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T17:33Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish J5227's commit, then park the PR for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "owb@3dd966acfa",
+      "mini_only": true
+    },
+    {
+      "id": "J6717",
+      "title": "WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 22 Dec: improve a finished film before it goes live, from its film score. P-38 v01d scores 7/10; the answer comes just before 75% and the middle leaves the dive. Make v02 from the v01c/v01d timeline by removing whole sentences only. No new narration, no spend, no new claims. Times are on the v01d captions; cut on the silences: (A) 09:25.5 'The sky was the problem' up to but not including 10:51.2 'High-altitude escort also narrowed the dive margin'; (B) 11:46.8 'According to the Smithsonian, the engine and cockpit comfort problems' up to 12:34.4 'Range showed on the eighteenth of April'; (C) 17:29.4 'The same years addressed other faults' up to 18:24.9 'Was the dive beaten?'; (D) 18:56.7 'By then, the Lightning had become many airplanes' up to 'Just over 10,000 Lightnings were built' (about 19:34). About 3 min 47 s comes out, leaving roughly 17:50. If a join does not read or sound right, move it to the next sentence end or leave that passage in, and say so. Keep the opening, the pictures' 12-second limit, one continuous music bed, chapters and captions re-timed, and the end screen's last 20 seconds. Run every usual gate. Someone other than the builder then marks v02 on the film score. The scheduled v01d (ccoolnATNbw) is NOT touched: no upload, privacy or schedule change here. Park for the Chief when v02 passes; the Chief puts it to Ben's watch by 27 Dec, and if Ben OKs it, a separate job uploads v02 as a new Private video for the same slot and leaves v01d Private and unscheduled. If v02 is not ready or Ben prefers v01d, v01d airs on 29 Dec as planned.",
+      "ref": "",
+      "film": "019",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T17:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T17:38Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Cut four side passages from the P-38 film, re-time its captions, chapters, pictures and music, run every gate and prepare it for Ben's watch",
+      "due": "2026-12-26T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Makes a shorter, tighter version of the P-38 film for Ben to compare, about four minutes shorter"
+    },
+    {
+      "id": "J6718",
+      "title": "Studio board: deploy the Score tab's film score (PR 2209) and check it live",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief review: PASS (claude, 22 Dec). Start only when scripts/film_score.py is on origin/main. From a clean checkout of main, follow 05_Analytics/kanban/README.md, 'Deploying the page': in 05_Analytics/kanban/board_site run python3 build.py, then npx wrangler pages deploy dist --project-name studio-kanban --branch main. Keep open taps off; no billing change. Check /, /tracker, /ai and /version.json answer 200, version.json matches the local build, the noindex header is present, and the published board.json carries scorecard.filmScores and P-38 at 7/10. Record the version on the job.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T17:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T17:38Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Once PR 2209 is on main, build the board page and deploy it to Cloudflare Pages, then check the live Score tab",
+      "due": "2026-12-23T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Puts the new film score live on Ben's dashboard"
     }
   ],
   "focus": [
