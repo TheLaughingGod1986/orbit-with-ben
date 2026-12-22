@@ -246737,14 +246737,19 @@
           "at": "2026-12-22T18:19Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T18:19Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified 033_thumb_A_v01.jpg and 033_thumb_C_v01.jpg exist; T033 exists in THUMB_LEDGER.json as armed; checking live Studio state now"
         }
       ],
-      "remaining_action": "Inspecting OWB 033 thumbnail C, rollback A, THUMB_LEDGER, and CDP 9223 scripts",
+      "remaining_action": "Reloading oASsmqZfWU4 in Orbit Studio (CDP 9223) to inspect live thumbnail and Test & Compare state",
       "due": "2026-12-26T12:00:00Z",
       "kind": "studio",
       "plain": "Gives the Uranus film a thumbnail that matches its title, before it goes out",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-22T18:19Z",
         "by": "gemini",
@@ -246753,7 +246758,8 @@
           "Reload oASsmqZfWU4 in Studio and inspect live thumb and tests",
           "Set thumb C and verify readback if no test and live is A",
           "Update THUMB_LEDGER and records and report"
-        ]
+        ],
+        "note": "Verified 033_thumb_A_v01.jpg and 033_thumb_C_v01.jpg exist; T033 exists in THUMB_LEDGER.json as armed; checking live Stu"
       },
       "taskKeys": [
         "OWB:033"
