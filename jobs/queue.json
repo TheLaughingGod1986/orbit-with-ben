@@ -251695,16 +251695,21 @@
           "at": "2026-12-22T23:19Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Items 1-5 and 8 verified programmatically: allowlist, 66.7% floor, 8 s opening overlap, 10 tests pass, 0 beat invariant diffs across 119 beats, byte-for-byte plan_v07.py reproduction."
+        },
+        {
+          "at": "2026-12-22T23:21Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Label & source audit complete: items 1,2,3,4,5,8 KEEP; items 6,7 FIX (IWM A 23995 B042/B088/B002 beach-obstacle caption mismatch, B043/B023 stripped place/date, B054/B111 1944 date vs photo_date_v03, B024 commentary, plus untouched B003/B113/B118-B119)."
         }
       ],
-      "remaining_action": "Auditing all archive labels against IWM/US source captions and narration",
+      "remaining_action": "Writing jobs/reviews/J6781/REVIEW.md and opening WW2 review PR",
       "for": "gemini",
       "kind": "review",
       "plain": "Second opinion on the corrected Atlantic Wall picture checks and screen labels",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-22T23:19Z",
+        "at": "2026-12-22T23:21Z",
         "by": "gemini",
         "plan": [
           "Inspect diff and run unit tests",
@@ -251712,7 +251717,7 @@
           "Audit archive labels against source manifests",
           "Write REVIEW.md and open review PR"
         ],
-        "note": "Items 1-5 and 8 verified programmatically: allowlist, 66.7% floor, 8 s opening overlap, 10 tests pass, 0 beat invariant "
+        "note": "Label & source audit complete: items 1,2,3,4,5,8 KEEP; items 6,7 FIX (IWM A 23995 B042/B088/B002 beach-obstacle caption "
       },
       "taskKeys": [
         "WW2:021"
