@@ -2741,6 +2741,7 @@
     return `<div class="film-score">
       ${first ? line(1, "Topic, title and thumbnail", first.total, first.outOf, firstOk, firstState) : ""}
       ${line(first ? 2 : 1, "The film", f.total, f.outOf, f.ready, filmState)}
+      ${f.second ? `<p class="meta"><b>Second opinion: ${esc(f.second.mark)}/${esc(f.second.outOf)}</b>${f.total != null && f.total - f.second.mark >= 2 ? ", lower than ours. Trust the lower one." : "."}</p>` : ""}
       ${fixes.length ? `<p class="meta score-fix"><b>To fix:</b> ${fixes.map(esc).join(" ")}</p>` : ""}
       <details data-disclosure="marked-${esc(it.id)}"><summary>How it was marked</summary><div class="flags score-gates">${all.map(chip).join("")}</div>
       <ul class="meta">${all.filter(c => c.why).map(c => `<li><b>${esc(c.label)}:</b> ${esc(c.why)}.</li>`).join("")}</ul>

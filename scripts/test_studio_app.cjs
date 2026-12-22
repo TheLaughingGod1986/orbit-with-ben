@@ -2053,6 +2053,9 @@ print(json.dumps({'jobStates': k.job_state_records(jobs), 'done': k.completed_jo
   assert(aired.includes('Below the mark') && !aired.includes('To fix:</b> New thumbnail'), 'an aired film shows its marks, not fixes');
   assert(aired.includes('Records to beat') && aired.includes('445'), 'the records to beat sit with the aired films');
   t.setScoreView('upcoming');
+  const opinion = m => { const f = mk('WW2:006'); f.filmScore.second = {mark: m, outOf: 10}; return t.scoreTab(bd([f]), NOWT); };
+  assert(opinion(5).includes('Second opinion: 5/10') && opinion(5).includes('Trust the lower one'), 'a much lower second opinion is pointed out');
+  assert(opinion(6).includes('Second opinion: 6/10') && !opinion(6).includes('Trust the lower one') && !tab.includes('Second opinion'), 'a close one is only shown, and none is invented');
   const weak = t.scoreTab(bd([mk('WW2:003', {total: 4, verdict: 'fail', firstScore: {total: 8, outOf: 10}})]), NOWT);
   assert(weak.includes('Topic below its mark'), 'good packaging never hides a weak topic');
   const blank = t.scoreTab(bd([mk('OWB:004', {channel: 'owb', filmScore: null, firstScore: null})]), NOWT);

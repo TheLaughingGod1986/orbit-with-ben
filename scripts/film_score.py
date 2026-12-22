@@ -90,6 +90,13 @@ def first_score(topic: int | None, pack: dict | None) -> dict | None:
     return {"total": topic + pack["total"] if known else None, "outOf": 10}
 
 
+def second(film: dict) -> dict | None:
+    """The independent keep-watching mark, 0 to 10, or None. It sits beside the score and never changes it."""
+    s = film.get("second")
+    mark = _num(s.get("mark")) if isinstance(s, dict) else None
+    return {"mark": mark, "outOf": 10, "by": s.get("by", ""), "at": s.get("at", "")} if mark is not None and 0 <= mark <= 10 else None
+
+
 def grade(film: dict, rules: dict = RULES) -> dict:
     pts = points(film, rules)
     known = [v for v in pts.values() if v is not None]
@@ -101,7 +108,7 @@ def grade(film: dict, rules: dict = RULES) -> dict:
             "fixes": [f for f in film.get("fixes") or [] if isinstance(f, str)],
             "packaging": packaging(film), "calm": film.get("format") == "calm",
             "markedAt": film.get("markedAt", ""), "markedBy": film.get("markedBy", ""),
-            "knewResult": bool(film.get("knewResult"))}
+            "knewResult": bool(film.get("knewResult")), "second": second(film)}
 
 
 def build(root: pathlib.Path = ROOT) -> dict:
