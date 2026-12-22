@@ -604421,10 +604421,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-22T03:13Z",
-      "eta": "2026-12-22T06:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
       "result": "",
@@ -605128,6 +605128,11 @@
           "at": "2026-12-22T03:14Z",
           "by": "codex",
           "what": "step 1 of 4 done: Resumed checkpoint 72af432; existing tmux J6538-picture-v01 remains active, log says parts ok 203. No duplicate started."
+        },
+        {
+          "at": "2026-12-22T03:15Z",
+          "by": "codex",
+          "what": "released: Existing detached picture render remains active: tmux J6538-picture-v01, log /Users/benjaminoats/_desk/logs/J6538-picture-v01.log reports parts ok 203; /Users/benjaminoats/_desk/logs/J6538-picture-v01.done absent. No duplicate started. Continue clean checkpoint 72af432 in /Volumes/MiniWork/scratch/J6538-wt branch codex/J6538-liberty-picture; handoff 07_Edit/J6538_HANDOFF_v20.md. After exit 0 verify master hash and 26752 frames, then full gates, cleared cohort music, captions, loudness, verified NAS master and independent QA. Progress remains 1/4; no new step complete, no PASS, no spend or live action."
         }
       ],
       "remaining_action": "Checking the existing Liberty Ships picture render before adding sound and captions",
