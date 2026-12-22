@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6753 | gemini | blocked | gemini | – | 128 vo · for gemini · review · HOS 128 natural v02: independent listen to three repaired joins | J3670 |
 | J6754 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (4e2cc483cc) |  |
 | J6756 | any | blocked | codex | – | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
-| J6759 | mini | open | – | – | for claudecode · assembly · Publish J6751 via Claude Code after privacy review (bfa9f90ba0) |  |
+| J6759 | mini | claimed | claudecode | 2026-12-22T22:59Z | for claudecode · assembly · Publish J6751 via Claude Code after privacy review (bfa9f90ba0) |  |
 | J6761 | mini | blocked | claudecode | – | assembly · Board video store: measure its size and what tonight's automatic copies added |  |
 | J6762 | mini | open | – | – | for claudecode · assembly · Publish J6046 via Claude Code after privacy review (654d78fa20) |  |
 | J6763 | mini | blocked | codex | – | assembly · Board storage: prevent further over-capacity copies and prepare safe retention plan |  |
