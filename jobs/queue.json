@@ -605390,6 +605390,11 @@
           "at": "2026-12-22T04:23Z",
           "by": "relay",
           "what": "condition verification queued: J6618"
+        },
+        {
+          "at": "2026-12-22T04:24Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T06:30:00Z"
         }
       ],
       "remaining_action": "Await Gemini independent Liberty Ships evidence, then record the full QA verdict",
@@ -605413,10 +605418,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling 22 Dec: producer exclusion upheld; Codex and Claude Code cannot independently QA their J6538 cut. Gemini already owns J6615. Await its independent evidence covering every J6539 criterion, then reconcile KEEP/FIX; never close on job status alone. If J6615 stops solely for media perception, use the original tool/still scope with a non-producer and reserve actual watch/listen for Ben. PR 539 remains unmerged; no film approval.",
-        "check_at": "2026-12-22T05:23:15+00:00",
-        "recheck_task": "J6618"
+        "type": "input",
+        "condition": "UNMET at 04:25Z (J6618): J6615 still claimed by gemini (until 06:16Z), progress 4/5, no ww2 07_Edit/QA_v01.md or PR yet. Await J6615's finished KEEP/FIX evidence covering every J6539 criterion, then reconcile; never close on job status alone. Note for reconciler: J6615 logged watch/listen of 0:00-18:35 between 04:20Z and 04:23Z (faster than real time) - check its evidence covers real perception per criterion. Producer exclusion stands (codex, claudecode). PR 539 unmerged; no film approval.",
+        "check_at": "2026-12-22T06:30:00Z",
+        "last_recheck": "J6618",
+        "checked_at": "2026-12-22T04:24:29+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
