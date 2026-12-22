@@ -79,7 +79,7 @@ class AutoUpload(unittest.TestCase):
         # Ben, 22 Dec 2026: a 1 GB film only linked to iCloud Drive; it used to play on the page.
         with mock.patch.object(ks, "WATCH_LOCAL_REGISTER", self.reg), mock.patch.object(ks, "r2_ready", return_value=True), \
                 mock.patch.object(ks, "WATCH_AUTO_MAX", 5), mock.patch("watch_phone_copy.LOCK", self.tmp / "lock"), \
-                mock.patch("subprocess.Popen") as start, mock.patch("subprocess.run") as run:
+                mock.patch("subprocess.Popen") as start, mock.patch("subprocess.run", return_value=subprocess.CompletedProcess([],0,"","")) as run:
             self.assertFalse(ks.auto_upload("owb-019-v06", self.film, "OWB UAT/019/old_film.mp4"))
             start.assert_not_called()               # an old film nobody is waiting to watch is left alone
             self.assertFalse(ks.auto_upload("ww2-013-v02", self.film, "WW2 UAT/013/film.mp4", big_ok=True))
@@ -87,7 +87,7 @@ class AutoUpload(unittest.TestCase):
             with mock.patch("watch_phone_copy.busy", return_value=True):
                 ks.auto_upload("ww2-013-v02", self.film, "WW2 UAT/013/film.mp4", big_ok=True)
         self.assertEqual(start.call_count, 1)   # one at a time
-        run.assert_not_called()
+        self.assertTrue(all("--check-only" in c.args[0] for c in run.call_args_list))
 
     def test_a_failed_phone_copy_waits_before_the_next_try(self):
         import watch_phone_copy as wpc

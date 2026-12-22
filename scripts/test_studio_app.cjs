@@ -2078,3 +2078,9 @@ print(json.dumps({'jobStates': k.job_state_records(jobs), 'done': k.completed_jo
   t.setScoreCh('all');
   console.log('two scores and tidy home ok');
 }
+const storageBoard=JSON.parse(JSON.stringify(readyBoard));
+storageBoard.briefs={watchStorage:{held:true,message:'Storage hold: new copies paused <unsafe>'}};
+assert(t.renderTab('review',storageBoard,NOW).includes('Storage hold: new copies paused &lt;unsafe&gt;'));
+assert(t.uat(storageBoard,'watch-now').includes('Storage hold: new copies paused &lt;unsafe&gt;'));
+assert(!t.uat(storageBoard,'watch-now').includes('usually within half an hour'));
+console.log('storage hold is visible and escaped on review and player');

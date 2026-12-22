@@ -475,14 +475,18 @@ def films_summary(docs: dict) -> str:
     return ", ".join(f"{len(films(docs[s]))} {channels.label(s)} films" for s in sorted(channels.slugs()))
 
 
-def build(out: pathlib.Path) -> dict:
+def build(out: pathlib.Path, checks: dict | None = None) -> dict:
     for slug in channels.slugs():
         if not channels.get(slug).get("local"):
             worktree(REPOS[slug], wt(slug), sparse(slug))
     if not STUDIO:                    # the studio's own repo: its files only, no channel's
         worktree(STUDIO_REPO, wt(), STUDIO_SPARSE)
     out.mkdir(parents=True, exist_ok=True)
-    subprocess.run(snapshot_command(out), capture_output=True, text=True, timeout=300, check=True)
+    # Pass this run's live check read to the snapshot before it may start phone copies.
+    check_file = out / "watch_checks.json"
+    check_file.write_text(json.dumps({"at": time.time(), "checks": checks}) if checks is not None else "{}")
+    subprocess.run(snapshot_command(out), capture_output=True, text=True, timeout=300, check=True,
+                   env={**os.environ, "WATCH_CHECKS_FILE": str(check_file)})
     docs = {s: json.loads((out / f"{s}.json").read_text()) for s in SECTIONS if (out / f"{s}.json").exists()}
     if "tracker" not in docs:
         docs["tracker"] = {"updatedAt": "", "lanes": [], "videos": []}
@@ -962,7 +966,7 @@ def run_once(a) -> int:
         if not a.quiet:
             print("unchanged (quick check)")
         return 0
-    docs = build(STATE / "out")
+    docs = build(STATE / "out", checks if not health.get("checksStale") and health.get("checksOkAt") and _age(health["checksOkAt"], at) <= 600 else None)
     docs = refresh_tracker(docs, checks)
     board, hashes = assemble(docs, prev, checks, at)
     board["checksStatus"] = checks_status_doc(health, checks_at)
