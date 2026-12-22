@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6675 | mini | blocked | gemini | – | HOS:128 vo · for gemini · review · HOS 128 long narration: independent Gemini listening and repair scope | J3670 |
 | J6677 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (9ec5534bd6) |  |
 | J6679 | mini | blocked | codex | – | assembly · Repair queue archive interruption recovery and failing checks | J6667 |
-| J6682 | mini | open | – | – | chief · Chief ruling on J6681 independent review of PR #2191 queue archive (PR #2196) | J6681 |
+| J6682 | mini | claimed | codex | 2026-12-22T15:09Z | chief · Chief ruling on J6681 independent review of PR #2191 queue archive (PR #2196) | J6681 |
 | J6686 | mini | claimed | gemini | 2026-12-22T15:07Z | HOS:136 vo · for gemini · qa · HOS 136: independently listen to the five-part Trinity narration |  |
 
 Recently finished:
