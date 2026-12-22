@@ -75,6 +75,50 @@ class AutoUpload(unittest.TestCase):
         self.assertTrue(ok)
         self.assertEqual(json.loads(self.reg.read_text())["files"], {"HOS UAT/007/hos_007_master_v02_PHONE.mp4": "hos-007-v02"})
 
+    def test_a_big_film_gets_a_phone_copy_in_the_background(self):
+        # Ben, 22 Dec 2026: a 1 GB film only linked to iCloud Drive; it used to play on the page.
+        with mock.patch.object(ks, "WATCH_LOCAL_REGISTER", self.reg), mock.patch.object(ks, "r2_ready", return_value=True), \
+                mock.patch.object(ks, "WATCH_AUTO_MAX", 5), mock.patch("watch_phone_copy.LOCK", self.tmp / "lock"), \
+                mock.patch("subprocess.Popen") as start, mock.patch("subprocess.run") as run:
+            self.assertFalse(ks.auto_upload("ww2-013-v02", self.film, "WW2 UAT/013/film.mp4"))
+            self.assertEqual(start.call_args[0][0][2:], ["ww2-013-v02", str(self.film), "WW2 UAT/013/film.mp4"])
+            with mock.patch("watch_phone_copy.busy", return_value=True):
+                ks.auto_upload("ww2-013-v02", self.film, "WW2 UAT/013/film.mp4")
+        self.assertEqual(start.call_count, 1)   # one at a time
+        run.assert_not_called()
+
+    def test_a_failed_phone_copy_waits_before_the_next_try(self):
+        import watch_phone_copy as wpc
+        with mock.patch.object(ks, "WATCH_LOCAL_REGISTER", self.reg), mock.patch.object(ks, "r2_ready", return_value=True), \
+                mock.patch.object(ks, "WATCH_AUTO_MAX", 5), mock.patch("subprocess.Popen") as start:
+            wpc.record("ww2-013-v02", "WW2 UAT/013/film.mp4", False)
+            self.assertFalse(ks.auto_upload("ww2-013-v02", self.film, "WW2 UAT/013/film.mp4"))
+            start.assert_not_called()
+            wpc.record("ww2-013-v02", "WW2 UAT/013/film.mp4", True)
+            self.assertEqual(ks.watch_register()["WW2 UAT/013/film.mp4"], "ww2-013-v02")
+            self.assertEqual(json.loads(self.reg.read_text())["failed"], {})
+
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "ffmpeg not installed")
+    def test_the_phone_copy_is_real_720p_with_the_same_length_and_is_cleaned_up(self):
+        import watch_phone_copy as wpc
+        src, seen = self.tmp / "film.mp4", {}
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "testsrc2=s=1920x1080:r=24:d=2", "-f", "lavfi", "-i",
+                        "sine=d=2", "-c:v", "libx264", "-preset", "ultrafast", "-c:a", "aac", str(src)], check=True)
+        real = subprocess.run
+        def fake(cmd, *a, **k):
+            if "watch_upload.mjs" in " ".join(map(str, cmd)):
+                out = pathlib.Path(cmd[-1])
+                seen.update(path=out, length=wpc.length(out), size=real(["ffprobe", "-v", "error", "-select_streams", "v:0",
+                            "-show_entries", "stream=width,height", "-of", "csv=p=0", str(out)], capture_output=True, text=True).stdout.strip())
+                return subprocess.CompletedProcess(cmd, 0, "", "")
+            return real(cmd, *a, **k)
+        with mock.patch.object(ks, "materialise", return_value=True), mock.patch("subprocess.run", side_effect=fake):
+            self.assertTrue(wpc.make("x-v01", src, "x"))
+        self.assertEqual(seen["size"], "1280,720")
+        self.assertAlmostEqual(seen["length"], wpc.length(src), delta=wpc.MAX_LENGTH_DIFF_S)
+        self.assertFalse(seen["path"].exists())
+        self.assertTrue(src.exists())
+
     def test_no_r2_means_no_upload_even_with_the_old_blob_key(self):
         # 29 Oct 2026: the Vercel Blob fallback is gone, so WATCH_UPLOAD_KEY alone never starts an upload.
         with mock.patch.object(ks, "WATCH_LOCAL_REGISTER", self.reg), mock.patch.object(ks, "r2_ready", return_value=False), \

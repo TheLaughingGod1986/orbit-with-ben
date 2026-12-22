@@ -959,13 +959,28 @@ def r2_ready(env_file: Path | None = None) -> bool:
     return all(k in found or os.environ.get(k) for k in R2_KEYS)
 
 
+def start_phone_copy(wid: str, path: Path, rel: str) -> bool:
+    """Start scripts/watch_phone_copy.py for a cut too big to send as it is (Ben, 22 Dec 2026). True when one was started."""
+    import subprocess
+    import watch_phone_copy
+    if watch_phone_copy.busy():
+        return False
+    log = WATCH_LOCAL_REGISTER.parent / "watch_phone_copy.log"
+    log.parent.mkdir(parents=True, exist_ok=True)
+    with open(log, "a") as out:
+        subprocess.Popen([sys.executable, str(Path(__file__).resolve().parent / "watch_phone_copy.py"), wid, str(path), rel],
+                         stdin=subprocess.DEVNULL, stdout=out, stderr=out, start_new_session=True)
+    return True
+
+
 def auto_upload(wid: str, path: Path, rel: str) -> bool:
     from engine_guard import require_active
     require_active(ROOT)
     # R2 only (29 Oct 2026): WATCH_UPLOAD_KEY no longer enables an upload, because the Vercel Blob fallback is gone.
     try:
-        if not r2_ready() or path.stat().st_size > WATCH_AUTO_MAX:
+        if not r2_ready():
             return False
+        big = path.stat().st_size > WATCH_AUTO_MAX
     except OSError:
         return False
     try:
@@ -976,6 +991,9 @@ def auto_upload(wid: str, path: Path, rel: str) -> bool:
     if time() - float((cur.get("failed") or {}).get(wid, 0)) < WATCH_RETRY_S:
         return False
     import subprocess
+    if big:   # a full film: a phone-size copy is made and uploaded in the background, and the player shows once it's there
+        start_phone_copy(wid, path, rel)
+        return False
     if not materialise(path):
         print(f"watch upload {wid}: {path.name} is still only in iCloud (not downloaded); trying again next run",
               file=sys.stderr)
