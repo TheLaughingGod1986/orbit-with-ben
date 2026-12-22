@@ -94,6 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6679 | mini | blocked | codex | – | assembly · Repair queue archive interruption recovery and failing checks | J6667 |
 | J6687 | mini | open | – | – | assembly · Repair queue archive F1-F5 after J6682 FIX | J6682 |
 | J6688 | mini | claimed | claudecode | 2026-12-22T15:41Z | HOS:136 vo · for claudecode · review · HOS 136: validate acoustic review evidence and specify exact narration repairs | J3678; J6686; HOS PR #1237 and #1238 |
+| J6690 | any | open | – | – | 136 vo · chief · HOS 136 Trinity VO: Chief ruling on J6688 pickup scope (283 chars) and gate path | J3678; J6688; HOS PR #1237, #1238, #1239 |
 
 Recently finished:
 
