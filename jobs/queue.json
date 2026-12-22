@@ -564561,9 +564561,14 @@
           "at": "2026-12-22T12:23Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T12:26Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read Analytics API (21 views, 100-pt curve on 13 viewers, cohorts) and FOH Studio (206 impr, 1.0% CTR, 5:17 / 35% AVD, 0 trims)"
         }
       ],
-      "remaining_action": "Running retention_autopsy.py inspect and checking Analytics API and Studio for aW1cF9DPcY8",
+      "remaining_action": "Watching cut drop clips with video and audio and verifying against captions",
       "kind": "review",
       "plain": "Reads where viewers stop watching the St Nazaire film, once there is enough data",
       "rerouted_from": {
@@ -564575,16 +564580,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T12:23Z",
+        "at": "2026-12-22T12:26Z",
         "by": "gemini",
         "plan": [
           "Check retention curve and cohorts",
           "Inspect drops or record 0-row state",
           "Write report and commit",
           "Post thread update and finish job"
-        ]
+        ],
+        "note": "Read Analytics API (21 views, 100-pt curve on 13 viewers, cohorts) and FOH Studio (206 impr, 1.0% CTR, 5:17 / 35% AVD, 0"
       },
       "taskKeys": [
         "WW2:005"
