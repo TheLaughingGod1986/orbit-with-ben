@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6774 | mini | blocked | – | – | 013 upload · studio · HOS 013: T064 post-public start confirmation |  |
 | J6775 | mini | blocked | – | – | 013 upload · studio · HOS 013: T064 14-day result |  |
 | J6776 | mini | blocked | – | – | 013 upload · studio · HOS 013: public pinned question |  |
+| J6777 | mini | open | – | – | 021 picture · assembly · WW2 021: correct J6579 picture-plan validator and production labels | J6579 |
 
 Recently finished:
 

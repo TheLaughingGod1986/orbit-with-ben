@@ -1,5 +1,5 @@
 {
-  "next_id": 6777,
+  "next_id": 6778,
   "jobs": [
     {
       "id": "J0886",
@@ -251228,6 +251228,35 @@
         "condition": "Observe bJkyjRru668 Public before posting the exact question as the channel and pinning it: Would you have published early, or waited until you had more evidence? Reuse an existing identical channel comment; no duplicate. No early API workaround.",
         "check_at": "2026-12-31T18:10:00Z"
       }
+    },
+    {
+      "id": "J6777",
+      "title": "WW2 021: correct J6579 picture-plan validator and production labels",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief codex review of PR593 head 5da2051ad99393994a44ad59fcbd9b0d94789ed3: FIX before merge. Correct plan_v07.py to accept only explicitly cleared archive statuses (startswith STAGED also admits STAGED_RIGHTS_HOLD), fail below 66.7 percent archive, and fail when total code overlap in first 60 seconds exceeds 8 seconds. Add meaningful negative fixtures for those cases and recompute all 119 beats. Separate short production labels from provenance caveats: B092 label currently includes not a destroyer off Omaha; B110 includes not evidence of the 6 June delay. Keep truthful subject/location labels on screen and caveats in provenance per WW2 Rule 1. Verify substitutions remain honest against narration. Preserve accepted map and archive evidence and unchanged narration. Check existing detached NAS transfer after 2026-12-23T01:15:00Z; do not launch duplicate. Record exact hashes and exit result. Open corrected PR and obtain independent review before requesting Chief acceptance. J6579 remains held; no picture-stage PASS. 26 diagrams remain separate downstream work; more than two uses is not itself prohibited by WW2 rules when spacing passes. GBP 0.",
+      "ref": "J6579",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T22:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T22:52Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 021: correct J6579 picture-plan validator and production labels",
+      "kind": "assembly",
+      "plain": "Fixes the Atlantic Wall picture checks and separates screen labels from source notes"
     }
   ],
   "focus": [
