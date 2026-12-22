@@ -615684,15 +615684,20 @@
           "at": "2026-12-22T09:20Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Resumed at 802ba2e; prep cache J6649-preparation-v02 still running (90+/121). J6654 Gemini: 4 diagrams KEEP; NARA:176888666 radio crop FIX (white emulsion hole, blur); v08 summary fields stale. Finding a clean RG 111 radio replacement for S040/S074."
+        },
+        {
+          "at": "2026-12-22T09:25Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Branch codex/J6625-ghost-army-cut now 6fb25be: J6654 FIX answered (NARA:176888666 replaced by NARA 176888740 at S040 and 176887826 at S074, both RG 111 Unrestricted read from NARA proxy, TIFF originals, clean crops; v09 allocation with summary recomputed: 1165.625 s, archive 982.292 s; registry v03; 4 files hash-copied to NAS J6649-changed-inputs-v04). Guarded render_master_v02.py written and guard-tested, not run. status.json updated. J6661 queued for Gemini."
         }
       ],
-      "remaining_action": "Replace the one radio photo Gemini rejected, rebuild the shot list, then render the revised cut",
+      "remaining_action": "After Gemini clears the two replacement radio photos, run the v02 master builder, then gates, NAS copy and re-QA",
       "kind": "assembly",
       "plain": "Fix blank pictures and mismatched scenes in the Ghost Army film",
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-12-22T09:20Z",
+        "at": "2026-12-22T09:25Z",
         "by": "claudecode",
         "plan": [
           "Repair source and allocation blockers",
@@ -615701,7 +615706,7 @@
           "Publish amended evidence",
           "Request independent non-builder review"
         ],
-        "note": "Resumed at 802ba2e; prep cache J6649-preparation-v02 still running (90+/121). J6654 Gemini: 4 diagrams KEEP; NARA:176888"
+        "note": "Branch codex/J6625-ghost-army-cut now 6fb25be: J6654 FIX answered (NARA:176888666 replaced by NARA 176888740 at S040 and"
       },
       "taskKeys": [
         "WW2:013"
