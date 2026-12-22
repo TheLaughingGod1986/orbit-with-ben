@@ -618865,13 +618865,25 @@
           "at": "2026-12-22T12:52Z",
           "by": "codex",
           "what": "reopened: Chief approves publication of existing FIX ruling only: whole-diff privacy review clean, probe reproduced, 13 privacy tests pass. Scoped no-CI exception: jobs-only PR 2195 head 19d2917c4c intentionally matches no workflow. Originals remain held; further findings assigned to J6682."
+        },
+        {
+          "at": "2026-12-22T12:53Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication finished; elected Chief takes the approved merge and closes this publication job only."
         }
       ],
       "remaining_action": "Park for Chief merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@19d2917c4c",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6681",
