@@ -604400,10 +604400,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-22T02:07Z",
-      "eta": "2026-12-22T05:07Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
       "result": "",
@@ -604982,6 +604982,11 @@
           "at": "2026-12-22T02:18Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: 36 new screened spare stills (20 NARA-direct Unrestricted, 16 Commons) + 2 reserves; all 38 on NAS J6538_spares_v02, SHA-256 match. Local commit ab5fe27, handoff v15."
+        },
+        {
+          "at": "2026-12-22T02:18Z",
+          "by": "claudecode",
+          "what": "released: Checkpoint ab5fe27 in /Volumes/MiniWork/scratch/J6538-wt on codex/J6538-liberty-picture (local only, not pushed). Read 07_Edit/J6538_HANDOFF_v15.md. Reuse-cap harvest done as a screen (no PASS): 36 new stills (20 from the NARA catalogue, all Unrestricted: Hampton Roads POE 336-H, MARAD 357-G, USAAF 342-FH, Boston POE; 16 Commons mirrors of LoC OWI / USN 80-G) + 2 reserves, 3 dropped. Records: 03_Picture/SPARES2_SCREEN_v01.md + SPARES2_HARVEST_v01.json; all 38 on NAS 03_Picture/J6538_spares_v02 with SHA-256 match. Open: catalogue cross-check of the 16 Commons items, crops (stamps/captions; 315834880 rotated), rule 13 call on the Paul Hamilton explosion, then allocation v16 under cap 2, float_push re-render (~15 min detached), gates, music, captions, LUFS, NAS master, PR. NARA also holds Liberty newsreel MP4s (428-NPC) worth harvesting for moving archive. Nothing running. GBP 0; no live action."
         }
       ],
       "remaining_action": "Cross-check Commons spares, crop, build allocation v16 under the reuse cap, then render",
