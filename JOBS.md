@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6752 | mini | open | – | – | for claudecode · assembly · Publish J6742 via Claude Code after privacy review (299be24433) |  |
 | J6753 | gemini | open | – | – | 128 vo · for gemini · review · HOS 128 natural v02: independent listen to three repaired joins | J3670 |
 | J6754 | mini | open | – | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (4e2cc483cc) |  |
-| J6755 | mini | open | – | – | 013 edit · assembly · Watch page: put the Ghost Army film in the board's player for Ben |  |
+| J6755 | mini | claimed | claudecode | 2026-12-22T20:50Z | 013 edit · assembly · Watch page: put the Ghost Army film in the board's player for Ben |  |
 | J6756 | any | open | – | – | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
 | J6757 | mini | open | – | – | assembly · Studio board: deploy the watch page note (PR 2225) |  |
 | J6758 | mini | open | – | – | review · Verify condition for J6695 |  |
