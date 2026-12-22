@@ -610791,20 +610791,29 @@
           "at": "2026-12-22T01:57Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T01:57Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Independently verify the corrected picture costs and rejection tests",
+      "remaining_action": "Reading HOS rules, J6606/J6601 briefs, and PR #1227 diff",
       "for": "gemini",
       "kind": "review",
       "model": "gemini-argon",
       "plain": "Double checking the corrected picture costs for the inventions film",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2026-12-22T01:57Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules and briefs",
+          "Audit PR diff and arithmetic",
+          "Run verifier and tests",
+          "Deliver review verdict"
+        ]
       }
     }
   ],
