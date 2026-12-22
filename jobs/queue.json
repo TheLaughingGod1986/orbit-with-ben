@@ -249024,9 +249024,14 @@
           "at": "2026-12-22T20:32Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T20:32Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Put the small watch page change live",
+      "remaining_action": "Build and deploy the reviewed watch page change",
       "due": "2026-12-23T12:00:00Z",
       "kind": "assembly",
       "plain": "Tells Ben on the review page when a film is still getting ready to play",
@@ -249035,9 +249040,16 @@
         "of": 3,
         "at": "2026-12-22T20:32Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check merged build",
+          "Deploy reviewed page",
+          "Verify live review pages"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034",
+        "WW2:013"
+      ]
     },
     {
       "id": "J6758",
