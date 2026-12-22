@@ -610711,23 +610711,28 @@
           "at": "2026-12-22T01:51Z",
           "by": "codex",
           "what": "step 1 of 3 done: Reviewed PR 1227 exact head fd3c5583; active segment estimates still sum to unavailable LP 636. Isolated correction worktree created."
+        },
+        {
+          "at": "2026-12-22T01:53Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Active Alt D costs now 298/207/208/183/169 + 46/20 = 1131; LP history excluded. Real CLI regression suite 11/11 passes including all seven segment mutations and confirmed-LP rejection; film 137 package lint passes."
         }
       ],
-      "remaining_action": "Correcting the active costs and adding rejection tests",
+      "remaining_action": "Running repository checks and preparing the correction for review",
       "due": "2026-12-22T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the remaining contradictory picture costs for Accidental Inventions",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-22T01:51Z",
+        "at": "2026-12-22T01:53Z",
         "by": "codex",
         "plan": [
           "Inspect active cost records",
           "Normalize pricing and strengthen verifier",
           "Run checks and publish correction"
         ],
-        "note": "Reviewed PR 1227 exact head fd3c5583; active segment estimates still sum to unavailable LP 636. Isolated correction work"
+        "note": "Active Alt D costs now 298/207/208/183/169 + 46/20 = 1131; LP history excluded. Real CLI regression suite 11/11 passes i"
       },
       "taskKeys": [
         "HOS:137"
