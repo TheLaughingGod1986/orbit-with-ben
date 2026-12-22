@@ -247289,17 +247289,22 @@
           "at": "2026-12-22T18:50Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-22T18:51Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read film_score rubric, film_scores.json, and all J6717 v02 summary/join/QA reports"
         }
       ],
-      "remaining_action": "Reading film-score rubric and locating v02 artifacts in /private/tmp/J6717-wt",
+      "remaining_action": "Inspecting full v02 SRT, chapters, and story timestamps against the 5 rubric checks",
       "due": "2026-12-26T17:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Scores the shorter P-38 film and checks its four joins before Ben watches it",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-22T18:50Z",
+        "at": "2026-12-22T18:51Z",
         "by": "gemini",
         "plan": [
           "Read rubric and v02 reports",
@@ -247307,7 +247312,8 @@
           "Inspect join and repair frames",
           "Verify QA mapping and warnings",
           "Write scorecard and hand to Chief"
-        ]
+        ],
+        "note": "Read film_score rubric, film_scores.json, and all J6717 v02 summary/join/QA reports"
       },
       "taskKeys": [
         "WW2:019"
