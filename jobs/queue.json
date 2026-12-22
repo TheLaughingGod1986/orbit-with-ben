@@ -1,5 +1,5 @@
 {
-  "next_id": 6696,
+  "next_id": 6697,
   "jobs": [
     {
       "id": "J0001",
@@ -620174,6 +620174,34 @@
         "condition": "Routing conflict: brief requires independent claudecode worker because Codex produced J3678; this session is Codex. Route to claudecode. No production changes.",
         "check_at": "2026-12-22T20:24:47+00:00"
       }
+    },
+    {
+      "id": "J6696",
+      "title": "Chief: decide queue archive activation (J6694 rollout prep, PR #2202)",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Elected-Chief decision: activate the queue archive (J6667/J6692), or not yet.\n\nRead jobs/reviews/J6694/ROLLOUT.md on PR #2202 (branch claudecode/J6694-board-fixture, head 3d11945e55). J6694 verified the accepted candidate f0b2446 on main, inventoried readers (Mini launchd/workers/board builder on the shared checkout = archive-aware; MacBook slots pull main every tick but their heartbeat has no HEAD sha; no old-reader processes running; 90 stale finished-job worktrees in ~/_desk with nothing running in them), and ran the disposable rehearsal on current records (6,695 jobs, 4,108 eligible, active queue 38.6 MB -> 15.5 MB, all records and board view identical, next_id 6696).\n\nChief actions:\n1. Review and merge PR #2202 (test fixture + evidence only) through its ordinary checks.\n2. Decide activation against the ROLLOUT.md section 5 checklist, including confirming the MacBook clone HEADs (step 2) and a fresh rehearsal right before applying (step 4).\n3. If approved, choose one serialized `jobs.py archive --apply --agent relay --git` or enabling STUDIO_QUEUE_ARCHIVE=1 on com.owb.chief-relay. Neither has been done.\n\nGBP 0. No Ben gate. Workers must not activate.\n",
+      "ref": "J6694",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-22T14:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T14:26Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief: decide queue archive activation (J6694 rollout prep, PR #2202)",
+      "kind": "chief"
     }
   ],
   "focus": [
