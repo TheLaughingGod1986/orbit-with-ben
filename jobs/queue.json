@@ -17723,13 +17723,13 @@
       "stage": "vo",
       "after": "J5550",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T20:07Z",
-      "eta": "2026-12-22T22:07Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T04:25Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J3670-natural-v02 codex/J3670-natural-v02",
       "history": [
         {
           "at": "2026-11-25T04:25Z",
@@ -17935,6 +17935,11 @@
           "at": "2026-12-22T20:12Z",
           "by": "codex",
           "what": "step 3 of 4 done: All six required checks complete: edited P1/P5/P6 PASS; unchanged P2-P4 only five previously cleared ASR flags. NAS SHA-256 verified 18 new files. Independent Gemini launch rejected by automatic review for private-audio egress; no listening claimed."
+        },
+        {
+          "at": "2026-12-22T20:14Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J3670-natural-v02 codex/J3670-natural-v02"
         }
       ],
       "remaining_action": "Obtain authorization for Gemini to hear three edited narration clips",
@@ -17957,6 +17962,11 @@
           "Request independent listening and record handoff"
         ],
         "note": "All six required checks complete: edited P1/P5/P6 PASS; unchanged P2-P4 only five previously cleared ASR flags. NAS SHA-"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J3670-natural-v02 codex/J3670-natural-v02",
+        "check_at": "2026-12-23T02:14:11+00:00"
       }
     },
     {
