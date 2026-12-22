@@ -610144,16 +610144,21 @@
           "at": "2026-12-22T01:18Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Re-read live Flow UI (zero Create): balance 9,980 cr (resets 12 Jan 19:14); swept Omni 1.2 Flash 720p slider 3s-15s in 9:16 & 16:9 confirming 3 cr/s for 3s-10s (9-30 cr) and +6 cr/s for 11s-15s (36, 42, 48, 54, 60 cr)"
+        },
+        {
+          "at": "2026-12-22T01:19Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Posted append-only ai_spend Flow reconciliation (584ccd690f): 9,980 live UI (+15 cr unexplained delta vs preserved 20 Dec 9,965), 15 cr open Quadrantids reservations in account.jsonl (9,965 cr unreserved headroom), and pending liabilities catalogued"
         }
       ],
-      "remaining_action": "Auditing shared account.jsonl liabilities and posting append-only ai_spend Flow balance reconciliation",
+      "remaining_action": "Correcting cumulative vs alternative pricing math across HOS 137 files and building reproducible arithmetic checker",
       "due": "2026-12-22T18:00:00Z",
       "kind": "studio",
       "plain": "Corrects the picture budget for Accidental Inventions before production",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-22T01:18Z",
+        "at": "2026-12-22T01:19Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #1227 and Flow ledger",
@@ -610162,7 +610167,7 @@
           "Fix cumulative pricing and add arithmetic checker",
           "Verify, push PR #1227, and park for Chief"
         ],
-        "note": "Re-read live Flow UI (zero Create): balance 9,980 cr (resets 12 Jan 19:14); swept Omni 1.2 Flash 720p slider 3s-15s in 9"
+        "note": "Posted append-only ai_spend Flow reconciliation (584ccd690f): 9,980 live UI (+15 cr unexplained delta vs preserved 20 De"
       },
       "taskKeys": [
         "HOS:137"
