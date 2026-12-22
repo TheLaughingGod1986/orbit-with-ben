@@ -613360,10 +613360,10 @@
       "stage": "edit",
       "after": "J6627",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-22T07:12Z",
-      "eta": "2026-12-22T09:12Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-22T04:51Z",
       "result": "",
@@ -613532,6 +613532,11 @@
           "at": "2026-12-22T07:22Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: run 8: allocation v18 + diagram fixes pushed (b10bbbe, c29f46c on codex/J6628-repair-v02, PR 560): F5b S153 transition curve, S121 hull card, F5d 62 diagrams reflowed above y=885 (all 80 verified), S005/S098 margin trimmed, S065 label at y=800"
+        },
+        {
+          "at": "2026-12-22T07:22Z",
+          "by": "claudecode",
+          "what": "released: run 8 clean stop, £0. Pushed b10bbbe + c29f46c to ww2 codex/J6628-repair-v02 (draft PR 560); read 07_Edit/J6628_HANDOFF_v07.md. Done: SHOT_ALLOCATION_v18 = v17 + F5b (S153 -> ductile-to-brittle curve), S121 stick figures -> broken-hull card, F5d (62 of 80 diagrams reflowed so all content sits above y=885; all 80 rescanned, pass), S005/S098 margin-trimmed crop v03, S065 label raised to y=800. RUNNING: tmux J6628-float-v02 (30 changed archive shots; log ~/_desk/logs/J6628-float-v02.log, exit ~/_desk/logs/J6628-float-v02.done), then chained tmux J6628-picture-v03 (render_picture_v03.py -> /Volumes/MiniWork/scratch/J6628-picture-v03/liberty_picture_v03.mp4 + EDIT_TIMELINE_v03.json; log ~/_desk/logs/J6628-picture-v03.log, exit ~/_desk/logs/J6628-picture-v03.done). Do not start a second copy. Next: commit timeline + receipts, gates, mix, captions v03, NAS J6538-cut-v02 + manifest, CUT_v02.md, PR."
         }
       ],
       "remaining_action": "Float render v02 and picture render v03 running in tmux; then gates, mix, captions, NAS, PR",
