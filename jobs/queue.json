@@ -608590,15 +608590,20 @@
           "at": "2026-12-22T01:53Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: resumed: both detached harvests finished (exit 0); reading logs"
+        },
+        {
+          "at": "2026-12-22T01:53Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: all 30 downloaded files inspected by eye: clean. 5 of 6 small records replaced (B 10465, H 22583, B 5111, B 5128, C 5637); CL 4070 rail yards has no replacement; 7 spares verified"
         }
       ],
-      "remaining_action": "Read finished harvest logs, inspect remaining IWM files, resolve 6 small records",
+      "remaining_action": "Write SHA256SUMS + manifest, commit, open ww2 PR, park for Chief",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Downloads and checks the IWM archive photos for the Atlantic Wall film",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
         "at": "2026-12-22T01:53Z",
         "by": "claudecode",
@@ -608608,7 +608613,7 @@
           "Add 6-8 spares",
           "Inspect, commit manifest, report"
         ],
-        "note": "resumed: both detached harvests finished (exit 0); reading logs"
+        "note": "all 30 downloaded files inspected by eye: clean. 5 of 6 small records replaced (B 10465, H 22583, B 5111, B 5128, C 5637"
       },
       "taskKeys": [
         "WW2:021"
