@@ -341199,9 +341199,14 @@
           "at": "2026-12-22T11:23Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-22T11:24Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Resumed prior run: detached recording exited 0; six parts and full 669.5-second take exist. Reusing all recorded media; no new TTS."
         }
       ],
-      "remaining_action": "Verify the locked script, current voice settings and available narration credit",
+      "remaining_action": "Check the six existing narration parts and prepare the evidence for independent review",
       "due": "2026-12-23T18:00:00Z",
       "kind": "vo",
       "plain": "Record and vo_check the 6-part long narration for HOS 128 from locked script v03 using Ben Orbit Narrator",
@@ -341210,15 +341215,16 @@
       ],
       "for": "codex",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-22T11:23Z",
+        "at": "2026-12-22T11:24Z",
         "by": "codex",
         "plan": [
           "Verify script and available credit",
           "Record and check six narration parts",
           "Commit evidence and request independent review"
-        ]
+        ],
+        "note": "Resumed prior run: detached recording exited 0; six parts and full 669.5-second take exist. Reusing all recorded media; "
       }
     },
     {
