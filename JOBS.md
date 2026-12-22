@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6602 | mini | open | – | – | 013 vo · vo · WW2 013 Ghost Army: one final P09 pickup retake and v03 candidate + fallback masters |  |
 | J6603 | mini | open (after J6602) | – | – | 013 vo · review · WW2 013 Ghost Army: listen to final P09 retake in v03 candidate and lock passed VO master |  |
 | J6604 | mini | open | – | – | 013 edit · chief · HOS 013: integrate accepted records and stage Ben watch |  |
-| J6605 | mini | open | – | – | review · Verify condition for J6319 |  |
+| J6605 | mini | claimed | claudecode | 2026-12-22T03:30Z | review · Verify condition for J6319 |  |
 
 Recently finished:
 
