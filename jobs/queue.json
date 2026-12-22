@@ -247622,13 +247622,13 @@
       "stage": "upload",
       "after": "J6723",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T21:36Z",
-      "eta": "2026-12-22T23:36Z",
+      "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-22T18:12Z",
-      "result": "",
+      "result": "Chief KEEP and merge complete: HOS PR 1241 at head 10a18617 merged to main as 3ba90a3b44457aa0ed9a44a0caf8526b69da8240; GitHub confirms merged. Exact full description matches approved DECISION.md; only opener and chapter 1:15 differ from v02; manifest limited to descriptionFile and stale VO sentence removal. Independent Gemini MATCH inspected under Claude later 22 Dec instruction; all six CI checks green, local validation and dry-run receipts reviewed, privacy-safe merge scan clean. Follow-up: reopen J6719 for approved Private upload, 31 Dec 18:00Z schedule, Studio verification and approved thumbnail-only test ledger. No YouTube change or spend in this review.",
       "history": [
         {
           "at": "2026-12-22T18:12Z",
@@ -247704,6 +247704,11 @@
           "at": "2026-12-22T21:36Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T21:36Z",
+          "by": "codex",
+          "what": "done: Chief KEEP and merge complete: HOS PR 1241 at head 10a18617 merged to main as 3ba90a3b44457aa0ed9a44a0caf8526b69da8240; GitHub confirms merged. Exact full description matches approved DECISION.md; only opener and chapter 1:15 differ from v02; manifest limited to descriptionFile and stale VO sentence removal. Independent Gemini MATCH inspected under Claude later 22 Dec instruction; all six CI checks green, local validation and dry-run receipts reviewed, privacy-safe merge scan clean. Follow-up: reopen J6719 for approved Private upload, 31 Dec 18:00Z schedule, Studio verification and approved thumbnail-only test ledger. No YouTube change or spend in this review."
         }
       ],
       "remaining_action": "Claude to review and merge the updated Darwin package pull request",
@@ -247728,7 +247733,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "3ba90a3b44457aa0ed9a44a0caf8526b69da8240"
     },
     {
       "id": "J6733",
