@@ -246751,9 +246751,14 @@
           "at": "2026-12-22T21:57Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: UPLOADED as bJkyjRru668 (dryRun false, exit 0) 22 Dec 21:57Z. DO NOT UPLOAD AGAIN. Studio-only left: thumbnail A/B test (A/C v02), end screen + cards"
+        },
+        {
+          "at": "2026-12-22T22:03Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: Readback PASS (private, publishAt 2026-12-31T18:00Z, title/desc/8 tags match). T&C A v02 vs C v02 armed 22:02:35Z (INITIALIZED, starts at publish). Register HOS PR #1245, ledger T064 OWB PR #2230."
         }
       ],
-      "remaining_action": "Read back bJkyjRru668 Private + scheduled; record in HOS UPLOADS register",
+      "remaining_action": "Chief: merge HOS PR #1245 + OWB PR #2230; queue end screen + cards",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -246779,16 +246784,16 @@
         "HOS:013"
       ],
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-22T21:57Z",
+        "at": "2026-12-22T22:03Z",
         "by": "claudecode",
         "plan": [
           "Upload v02 Private + scheduled",
           "Read back listing + thumbnail",
           "Record in UPLOADS register"
         ],
-        "note": "UPLOADED as bJkyjRru668 (dryRun false, exit 0) 22 Dec 21:57Z. DO NOT UPLOAD AGAIN. Studio-only left: thumbnail A/B test "
+        "note": "Readback PASS (private, publishAt 2026-12-31T18:00Z, title/desc/8 tags match). T&C A v02 vs C v02 armed 22:02:35Z (INITI"
       }
     },
     {
