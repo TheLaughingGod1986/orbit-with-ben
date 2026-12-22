@@ -2678,23 +2678,34 @@
     return `<p class="meta score-fix"><b>${it.verdict === "amber" ? "To fix" : "Why"}:</b> ${esc(why.join("; "))}.</p>`;
   }
 
-  // Film score (Ben, 22 Dec 2026: "once a film is built, we can then qualify the film is correct and improve the film
-  // before the film goes live"): how well the finished cut is made, out of 10, with what to fix while it still can be.
+  // Two scores out of 10 on every channel (Ben, 22 Dec 2026: "scoring the packaging, the title and research, and scoring
+  // the video itself"): the topic with its title and thumbnail, then the finished cut, with what to fix while it still can be.
   function filmScoreBlock(it, meta) {
     const f = it.filmScore;
     const covered = ((meta || {}).channels || []).includes(it.channel);
-    if (!f) return covered && it.stage === "upcoming" ? '<p class="meta film-score"><b>The film:</b> not marked yet. It gets its score once the cut is built.</p>' : "";
-    const cls = f.ready == null ? "" : f.ready ? "green" : "amber";
+    if (!f) return covered && it.stage === "upcoming" ? '<p class="meta film-score"><b>The film:</b> not marked yet. It gets its scores once the cut is built.</p>' : "";
+    if (f.calm) return '<p class="meta film-score"><b>The film:</b> a sleep film, so it is not marked. It is meant to be slow.</p>';
     const live = it.aired || ["out", "history"].includes(it.stage);
-    const state = f.ready == null ? "Not fully marked" : f.ready ? (live ? "Well made" : "Ready to go live") : live ? "Below the mark" : "Fix before it goes live";
-    const chips = (f.checks || []).map(c => `<span class="tag ${c.points === 2 ? "green" : c.points === 1 ? "amber" : c.points === 0 ? "red" : ""}">${esc(c.label)} ${c.points != null ? esc(c.points) : "?"}/2</span>`).join("");
-    const why = (f.checks || []).filter(c => c.why).map(c => `<li><b>${esc(c.label)}:</b> ${esc(c.why)}.</li>`).join("");
-    const fixes = !live && (f.fixes || []).length ? `<p class="meta score-fix"><b>To fix:</b> ${f.fixes.map(esc).join(" ")}</p>` : "";
+    const pack = f.packaging;
+    const chip = c => `<span class="tag ${c.points === 2 ? "green" : c.points === 1 ? "amber" : c.points === 0 ? "red" : ""}">${esc(c.label)} ${c.points != null ? esc(c.points) : "?"}/2</span>`;
+    const line = (n, label, total, outOf, ok, state) => {
+      const cls = ok == null ? "" : ok ? "green" : "amber";
+      return `<p class="meta"><b>${n}. ${label}: <span class="${cls}">${total != null ? esc(total) : "?"}/${esc(outOf)}</span></b> <span class="tag ${cls}">${esc(state)}</span></p>`;
+    };
+    const first = it.firstScore;
+    const topicOk = it.total != null && it.total >= scoreBar(it);
+    const firstOk = !first || first.total == null ? null : topicOk && first.total >= 8;
+    const firstState = firstOk == null ? "Not fully marked" : firstOk ? "Strong" : topicOk ? "Title or thumbnail to fix" : "Topic below its mark";
+    const filmState = f.ready == null ? "Not fully marked" : f.ready ? (live ? "Well made" : "Ready to go live") : live ? "Below the mark" : "Fix before it goes live";
+    const fixes = live ? [] : [...((pack || {}).fixes || []), ...(f.fixes || [])];
+    const all = [...((pack || {}).checks || []), ...(f.checks || [])];
     return `<div class="film-score">
-      <p class="meta"><b>The film: <span class="${cls}">${f.total != null ? esc(f.total) : "?"}/${esc(f.outOf)}</span></b> <span class="tag ${cls}">${esc(state)}</span></p>
-      ${fixes}
-      <details><summary>How it was marked</summary><div class="flags score-gates">${chips}</div><ul class="meta">${why}</ul>
-      <p class="meta">Marked ${esc(scoreDate(f.markedAt))}${f.knewResult ? ", after its results were known" : ", before its results were known"}. Needs ${esc(f.passMark)}/${esc(f.outOf)} with no 0.</p></details>
+      ${first ? line(1, "Topic, title and thumbnail", first.total, first.outOf, firstOk, firstState) : ""}
+      ${line(first ? 2 : 1, "The film", f.total, f.outOf, f.ready, filmState)}
+      ${fixes.length ? `<p class="meta score-fix"><b>To fix:</b> ${fixes.map(esc).join(" ")}</p>` : ""}
+      <details><summary>How it was marked</summary><div class="flags score-gates">${all.map(chip).join("")}</div>
+      <ul class="meta">${all.filter(c => c.why).map(c => `<li><b>${esc(c.label)}:</b> ${esc(c.why)}.</li>`).join("")}</ul>
+      <p class="meta">Marked ${esc(scoreDate(f.markedAt))}${f.knewResult ? ", after its results were known" : ", before its results were known"}. The film needs ${esc(f.passMark)}/${esc(f.outOf)} with no 0.</p></details>
     </div>`;
   }
 
@@ -2905,7 +2916,7 @@
       ${scoreCh === "all" || scoreCh === "ww2" ? filmRecords(sc.filmScores) : ""}
       ${scoreCalibration(sc.calibration)}`;
     return `<div class="top"><h1>Score</h1></div>
-      <p class="meta"><b>Two scores.</b> The topic, out of 6, says whether a film is worth making. The film, out of 10, says whether the finished cut is ready to go live, and what to fix if it isn't. It starts with Field Order History${(sc.filmScores || {}).provisional ? ", and its pass marks are being tested" : ""}.</p>
+      <p class="meta"><b>Two scores out of 10, on every channel.</b> The first marks the topic, the title and the thumbnail. The second marks the finished film. Anything weak is listed on the card, so it can be fixed before the film goes live.${(sc.filmScores || {}).provisional ? " The pass marks are still being tested." : ""}</p>
       <p class="meta"><b class="green">Pass 6/6</b> goes ahead. <b class="amber">Amber</b> is one point short and can often be fixed. <b class="red">Fail</b> is shelved. New topics need 6/6 on every channel; Orbit and History of Science keep a finished film's date at 4/6 or better. Scores are re-checked every Monday, and 7 days, 2 days and on the morning before air.</p>
       <div class="chips mkt-chips" role="group" aria-label="Filter by channel">${chips}</div>
       <div class="chips mkt-chips" role="group" aria-label="View">${viewChips}</div>
