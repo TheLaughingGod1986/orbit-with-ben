@@ -249067,23 +249067,28 @@
           "at": "2026-12-22T20:38Z",
           "by": "codex",
           "what": "step 2 of 3 done: Boundary repair and 25 VO tests pass, including bidirectional compound and ordinal verdict regressions."
+        },
+        {
+          "at": "2026-12-22T20:39Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Published e1dbcab6 to HOS PR 1242; 25 VO tests OK; check_all.sh ALL CHECKS PASS. GitHub currently reports no checks for the updated branch."
         }
       ],
-      "remaining_action": "Finish repository checks and publish correction for Chief review",
+      "remaining_action": "Obtain green CI and independent Chief review of the corrected parser",
       "due": "2026-12-24T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes number parsing without breaking years and fractions",
       "progress": {
         "step": 2,
         "of": 3,
-        "at": "2026-12-22T20:38Z",
+        "at": "2026-12-22T20:39Z",
         "by": "codex",
         "plan": [
           "Inspect boundaries",
           "Repair and test",
           "Publish for Chief"
         ],
-        "note": "Boundary repair and 25 VO tests pass, including bidirectional compound and ordinal verdict regressions."
+        "note": "Published e1dbcab6 to HOS PR 1242; 25 VO tests OK; check_all.sh ALL CHECKS PASS. GitHub currently reports no checks for "
       }
     },
     {
