@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6646 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (ebe7014ada) |  |
 | J6649 | mini | open | – | – | 013 edit · assembly · WW2 013 Ghost Army: repair independent QA blockers before merge |  |
 | J6650 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (2d5533611a) |  |
+| J6651 | mini | open | – | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (d205e213f8) |  |
 
 Recently finished:
 
