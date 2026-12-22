@@ -1,5 +1,5 @@
 {
-  "next_id": 6655,
+  "next_id": 6658,
   "jobs": [
     {
       "id": "J0001",
@@ -606423,6 +606423,11 @@
           "at": "2026-12-21T18:09Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T09:00:00Z"
+        },
+        {
+          "at": "2026-12-22T09:03Z",
+          "by": "relay",
+          "what": "condition verification queued: J6655"
         }
       ],
       "remaining_action": "Restore Field Order History Studio access, then read audience and Earn figures",
@@ -606443,7 +606448,8 @@
       "hold": {
         "type": "ben",
         "condition": "Configured FOH Studio browser on port 9224 returned permission denied at channel UCu94mInMFosxu3W0H6jlI6Q/monetization. Ben must restore channel access in that browser; no account switching or sign-in attempted. No analytics imported.",
-        "check_at": "2026-12-22T09:00:00Z"
+        "check_at": "2026-12-22T10:03:34+00:00",
+        "recheck_task": "J6655"
       }
     },
     {
@@ -610078,13 +610084,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-21T20:29Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-21T20:27Z",
-      "result": "Waiting for: Daily OWB comment check: not before 09:00 London on 22 Dec 2026",
+      "result": "",
       "history": [
         {
           "at": "2026-12-21T20:27Z",
@@ -610105,24 +610111,15 @@
           "at": "2026-12-21T20:29Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-22T09:00:00Z"
+        },
+        {
+          "at": "2026-12-22T09:03Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-22T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
-      "kind": "studio",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-21T20:29Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily OWB comment check: not before 09:00 London on 22 Dec 2026",
-        "check_at": "2026-12-22T09:00:00Z",
-        "release": "auto"
-      }
+      "kind": "studio"
     },
     {
       "id": "J6588",
@@ -613393,6 +613390,11 @@
           "at": "2026-12-22T08:13Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T12:00:00Z"
+        },
+        {
+          "at": "2026-12-22T09:03Z",
+          "by": "relay",
+          "what": "condition verification queued: J6656"
         }
       ],
       "remaining_action": "Await Ghost Army repairs and independent review before deliverable acceptance",
@@ -613420,7 +613422,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief J6646 FIX: retain original work hold pending J6649 repairs and independent re-QA; publication is not cut approval.",
-        "check_at": "2026-12-22T12:00:00Z"
+        "check_at": "2026-12-22T10:03:34+00:00",
+        "recheck_task": "J6656"
       }
     },
     {
@@ -614712,6 +614715,11 @@
           "at": "2026-12-22T06:43Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T09:00:00Z"
+        },
+        {
+          "at": "2026-12-22T09:03Z",
+          "by": "relay",
+          "what": "condition verification queued: J6657"
         }
       ],
       "remaining_action": "Wait for J6269 48h read import, then run the rules review",
@@ -614737,7 +614745,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J6269 (48h analytics read of -wX7mzNM4DY) not yet imported: READS.md has no -wX7mzNM4DY row, detail.json through 2026-12-19 (taken 2026-12-21T06:40Z), PR #2176 open, J6269 on input hold until the 2026-12-22 06:40Z snapshot lands. Brief says wait rather than guess; resume once J6269 is done and its read is in READS.md/board.json",
-        "check_at": "2026-12-22T09:00:00Z"
+        "check_at": "2026-12-22T10:03:34+00:00",
+        "recheck_task": "J6657"
       }
     },
     {
@@ -615921,6 +615930,99 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Check repaired Ghost Army maps and archive pictures before the full rebuild"
+    },
+    {
+      "id": "J6655",
+      "title": "Verify condition for J6546",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6546: Configured FOH Studio browser on port 9224 returned permission denied at channel UCu94mInMFosxu3W0H6jlI6Q/monetization. Ben must restore channel access in that browser; no account switching or sign-in attempted. No analytics imported.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6546 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T09:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T09:03Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Restore Field Order History Studio access, then read audience and Earn figures",
+      "kind": "review",
+      "recheck_of": "J6546",
+      "due": "2026-12-21T06:41:03+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6656",
+      "title": "Verify condition for J6625",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6625: Chief J6646 FIX: retain original work hold pending J6649 repairs and independent re-QA; publication is not cut approval.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6625 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T09:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T09:03Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await Ghost Army repairs and independent review before deliverable acceptance",
+      "kind": "review",
+      "recheck_of": "J6625",
+      "due": "2026-12-22T10:03:34+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6657",
+      "title": "Verify condition for J6639",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6639: J6269 (48h analytics read of -wX7mzNM4DY) not yet imported: READS.md has no -wX7mzNM4DY row, detail.json through 2026-12-19 (taken 2026-12-21T06:40Z), PR #2176 open, J6269 on input hold until the 2026-12-22 06:40Z snapshot lands. Brief says wait rather than guess; resume once J6269 is done and its read is in READS.md/board.json. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6639 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T09:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T09:03Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J6269 48h read import, then run the rules review",
+      "kind": "review",
+      "recheck_of": "J6639",
+      "due": "2026-12-22T05:00:13+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

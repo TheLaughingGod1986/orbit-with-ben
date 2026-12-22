@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6569 | mini | open (after J6269) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
 | J6577 | mini | blocked | codex | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
 | J6579 | mini | blocked | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
-| J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J6587 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6619 | mini | blocked | gemini | – | 137 picture · video · HOS 137: run the bounded five-row Lite diagnostic pilot |  |
 | J6620 | mini | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
 | J6625 | mini | blocked | codex | – | 013 picture · assembly · WW2 013 Ghost Army: picture package and first cut v01 on the passed narration |  |
@@ -100,6 +100,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6651 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (d205e213f8) |  |
 | J6653 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (4a7c83a988) |  |
 | J6654 | mini | open | – | – | 013 picture · for gemini · review · WW2 013: independently check J6649 repaired input candidates |  |
+| J6655 | mini | open | – | – | review · Verify condition for J6546 |  |
+| J6656 | mini | open | – | – | review · Verify condition for J6625 |  |
+| J6657 | mini | open | – | – | review · Verify condition for J6639 |  |
 
 Recently finished:
 
