@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6659 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6663 | mini | blocked | codex | – | 021 vo · for codex · vo · WW2 021 Atlantic Wall: two-paragraph pickup for the narration (v02) |  |
 | J6664 | mini | open (after J6663) | – | – | 021 vo · for gemini · review · WW2 021 Atlantic Wall: listen to the two re-recorded paragraphs in narration v02 |  |
-| J6665 | mini | open | – | – | 012 edit · assembly · WW2 012 Liberty Ships: small repair cut v03 (four fixes) |  |
+| J6665 | mini | claimed | codex | 2026-12-22T11:57Z | 012 edit · assembly · WW2 012 Liberty Ships: small repair cut v03 (four fixes) |  |
 | J6666 | mini | open (after J6665) | – | – | 012 edit · for gemini · qa · WW2 012 Liberty Ships: independent recheck of cut v03 |  |
 | J6667 | mini | open | – | – | assembly · Studio queue: move old finished jobs into an archive file so commits are fast again |  |
 | J6668 | mini | open | – | – | 013 edit · for gemini · qa · WW2 013 Ghost Army: independent full-cut v02 re-QA |  |
