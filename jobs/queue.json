@@ -246732,20 +246732,32 @@
           "at": "2026-12-22T18:19Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T18:19Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Set the finished 97.77° SIDEWAYS thumbnail on the Private Uranus film so it matches the title",
+      "remaining_action": "Inspecting OWB 033 thumbnail C, rollback A, THUMB_LEDGER, and CDP 9223 scripts",
       "due": "2026-12-26T12:00:00Z",
       "kind": "studio",
       "plain": "Gives the Uranus film a thumbnail that matches its title, before it goes out",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-22T18:19Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect 033 files and Studio scripts",
+          "Reload oASsmqZfWU4 in Studio and inspect live thumb and tests",
+          "Set thumb C and verify readback if no test and live is A",
+          "Update THUMB_LEDGER and records and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J6731",
