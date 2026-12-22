@@ -244085,9 +244085,14 @@
           "at": "2026-12-22T15:19Z",
           "by": "relay",
           "what": "condition verification queued: J6704"
+        },
+        {
+          "at": "2026-12-22T15:26Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-22T21:30:00Z"
         }
       ],
-      "remaining_action": "Publish the completed rollout receipt through Claude Code",
+      "remaining_action": "Chief to merge OWB PR #2207 (head 962e2508bc) and close J6699",
       "kind": "chief",
       "plain": "Decide when to turn on the job archive after both computers are checked",
       "progress": {
@@ -244104,10 +244109,12 @@
         "note": "Live archived-job detail fixed by deploying approved page source; board checks and routes pass. Receipt publication refu"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6699-finish codex/J6699-finish",
-        "check_at": "2026-12-22T16:19:50+00:00",
-        "recheck_task": "J6704"
+        "type": "input",
+        "condition": "Claude Code publish completed (J6705 pushed codex/J6699-finish at 962e2508bc and opened OWB PR #2207, privacy review clean, parked on J6705); awaiting elected Chief merge of PR #2207 (still OPEN, not yet on origin/main) and Chief hold release/closure of J6699",
+        "check_at": "2026-12-22T21:30:00Z",
+        "last_recheck": "J6704",
+        "checked_at": "2026-12-22T15:26:21+00:00",
+        "checked_by": "gemini"
       }
     },
     {
