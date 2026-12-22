@@ -610128,13 +610128,13 @@
       "stage": "shots",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-22T01:13Z",
-      "eta": "2026-12-22T03:13Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T01:11Z",
-      "result": "",
+      "result": "parked for Chief: HOS PR #1227 updated at fd3c5583 (verify_flow_pricing_v04.py PASS, status_board PASS, lint:package --film 137 PASS, £0/0 cr/0 Create). Fixed cumulative vs alternative pricing (upfront mixes 660/709/1,062/1,131 vs cumulative after 132 Lite 729/1,227/1,296; 5-row pilot 25 Lite / 64 alt mixed / 43 +Exp / 79 cumulative 5 Lite+3 Omni; pilot-first full build reusing 5 accepted clips 660/714/750/1,077/1,062; all scenario totals, no retry ceilings; fixed S02:R1 hold_s=3.16). Swept live Omni 1.2 Flash 720p slider 3s-15s (9:16 & 16:9, 0 Create): 3 cr/s for 3s-10s (9-30 cr), +6 cr/s for 11s-15s (36-60 cr). Posted append-only ai_spend Flow reconciliation (584ccd690f: 9,980 live UI preserving 20 Dec 9,965 & +15 cr unexplained delta; 15 cr open Quadrantids reservations in account.jsonl -> 9,965 cr unreserved headroom; pending liabilities documented). J6232 held, PR #1227 unmerged, generation_authorized=false, cap=0 cr; ready for Chief review & bounded 5-row pilot cap.",
       "history": [
         {
           "at": "2026-12-22T01:11Z",
@@ -610175,6 +610175,11 @@
           "at": "2026-12-22T01:25Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Pushed HOS PR #1227 head fd3c5583 (verify_flow_pricing_v04.py PASS, status_board PASS, film 137 lint:package PASS, contract tests PASS); ai_spend reconciled in orbit-with-ben 584ccd690f; generation_authorized=false cap=0"
+        },
+        {
+          "at": "2026-12-22T01:25Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: HOS PR #1227 updated at fd3c5583 (verify_flow_pricing_v04.py PASS, status_board PASS, lint:package --film 137 PASS, £0/0 cr/0 Create). Fixed cumulative vs alternative pricing (upfront mixes 660/709/1,062/1,131 vs cumulative after 132 Lite 729/1,227/1,296; 5-row pilot 25 Lite / 64 alt mixed / 43 +Exp / 79 cumulative 5 Lite+3 Omni; pilot-first full build reusing 5 accepted clips 660/714/750/1,077/1,062; all scenario totals, no retry ceilings; fixed S02:R1 hold_s=3.16). Swept live Omni 1.2 Flash 720p slider 3s-15s (9:16 & 16:9, 0 Create): 3 cr/s for 3s-10s (9-30 cr), +6 cr/s for 11s-15s (36-60 cr). Posted append-only ai_spend Flow reconciliation (584ccd690f: 9,980 live UI preserving 20 Dec 9,965 & +15 cr unexplained delta; 15 cr open Quadrantids reservations in account.jsonl -> 9,965 cr unreserved headroom; pending liabilities documented). J6232 held, PR #1227 unmerged, generation_authorized=false, cap=0 cr; ready for Chief review & bounded 5-row pilot cap."
         }
       ],
       "remaining_action": "Complete — parked for Chief review of HOS PR #1227",
