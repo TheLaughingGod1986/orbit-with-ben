@@ -247641,13 +247641,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-22T19:09Z",
-      "eta": "2026-12-22T21:09Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T19:01Z",
-      "result": "",
+      "result": "parked for Chief: J6736 waiting condition PROVEN SATISFIED at 2026-12-22T19:13Z (releasing a verified hold via jobs.py reopen is elected-Chief-only; gemini is a worker). Verified: (1) fresh blind 4-segment non-speech MP3 probe (sha256 5352f791bdcf701f) via read_file AudioOptions passed 4/4 exact order [high_tone_1800hz, low_tone_260hz, silence, white_noise], plus relay probe 18:21Z and chief_relay.py capabilities recorded; (2) routing warning: J6736 is kind=assembly (primary codex exec gpt-6.1-sol, which lacks audio_input despite codex app-server probe in capabilities.json), so after reopen Chief should pin J6736 to gemini via reroute --to gemini; (3) both NAS masters verified byte-identical (033 Uranus v05 1bb4a006..., 629.42s, Private scheduled 27 Dec 18:00Z; 029 Betelgeuse v03b 54e04d3b..., 542.23s, Private scheduled 30 Dec 18:00Z) and J6729 merged on main. Recorded --recheck J6741 on J6736; thread report posted (posted https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7964216252). Note for resumed run: Mini / has 7.3 GiB free, render on /Volumes/data (9.6 TiB free). Chief action: reopen J6736, reroute J6736 --to gemini, close J6741. GBP 0, no render or live change.",
       "history": [
         {
           "at": "2026-12-22T19:01Z",
@@ -247683,6 +247683,11 @@
           "at": "2026-12-22T19:14Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Posted studio thread report (posted https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7964216252); parking J6741 for elected Chief to reopen J6736 and pin to gemini."
+        },
+        {
+          "at": "2026-12-22T19:14Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: J6736 waiting condition PROVEN SATISFIED at 2026-12-22T19:13Z (releasing a verified hold via jobs.py reopen is elected-Chief-only; gemini is a worker). Verified: (1) fresh blind 4-segment non-speech MP3 probe (sha256 5352f791bdcf701f) via read_file AudioOptions passed 4/4 exact order [high_tone_1800hz, low_tone_260hz, silence, white_noise], plus relay probe 18:21Z and chief_relay.py capabilities recorded; (2) routing warning: J6736 is kind=assembly (primary codex exec gpt-6.1-sol, which lacks audio_input despite codex app-server probe in capabilities.json), so after reopen Chief should pin J6736 to gemini via reroute --to gemini; (3) both NAS masters verified byte-identical (033 Uranus v05 1bb4a006..., 629.42s, Private scheduled 27 Dec 18:00Z; 029 Betelgeuse v03b 54e04d3b..., 542.23s, Private scheduled 30 Dec 18:00Z) and J6729 merged on main. Recorded --recheck J6741 on J6736; thread report posted (posted https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7964216252). Note for resumed run: Mini / has 7.3 GiB free, render on /Volumes/data (9.6 TiB free). Chief action: reopen J6736, reroute J6736 --to gemini, close J6741. GBP 0, no render or live change."
         }
       ],
       "remaining_action": "Chief: reopen J6736, reroute to gemini, and close J6741",

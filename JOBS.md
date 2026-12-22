@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6738 | mini | open | – | – | chief · Chief: resolve 019 edit orphan-review |  |
 | J6739 | mini | blocked | claudecode | – | review · Verify condition for J3670 |  |
 | J6740 | mini | blocked | macbook-2 | – | review · Verify condition for J6555 |  |
-| J6741 | mini | claimed | gemini | 2026-12-22T21:09Z | review · Verify condition for J6736 |  |
+| J6741 | mini | blocked | gemini | – | review · Verify condition for J6736 |  |
 
 Recently finished:
 
