@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6748 | mini | open | – | – | 029 sources · facts · WW2 029 Escort Carriers: check the true story, sources and photographs |  |
 | J6749 | mini | open | – | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
 | J6750 | mini | open | – | – | assembly · Studio board: put the Being made list and recent hits live |  |
-| J6751 | any | claimed | macbook | 2026-12-22T20:37Z | assembly · HOS vo_check: read spoken short-form numbers (two-forty = 240) |  |
+| J6751 | any | blocked | macbook | – | assembly · HOS vo_check: read spoken short-form numbers (two-forty = 240) |  |
 
 Recently finished:
 
