@@ -618984,13 +618984,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T12:41Z",
-      "eta": "2026-12-22T14:41Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T12:40Z",
-      "result": "",
+      "result": "Condition NOT met (13:42Z): PR #1236 sanitised (head 4a2366d2) but still OPEN awaiting Chief merge; J6675 blocked on capability (no acoustic audio_input). J3670 hold re-recorded via wait --recheck J6683, next check 2026-12-22T16:00Z. No reopen, no spend.",
       "history": [
         {
           "at": "2026-12-22T12:40Z",
@@ -619011,6 +619011,11 @@
           "at": "2026-12-22T12:42Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: HOS PR #1236 still OPEN (not merged; head sanitised by J6677 at 4a2366d2, parked for Chief merge); J6675 blocked on capability (Gemini lacks acoustic audio_input). Condition NOT met."
+        },
+        {
+          "at": "2026-12-22T12:42Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met (13:42Z): PR #1236 sanitised (head 4a2366d2) but still OPEN awaiting Chief merge; J6675 blocked on capability (no acoustic audio_input). J3670 hold re-recorded via wait --recheck J6683, next check 2026-12-22T16:00Z. No reopen, no spend."
         }
       ],
       "remaining_action": "Record unmet condition on J3670 and finish this verification",
