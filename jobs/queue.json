@@ -618538,9 +618538,14 @@
           "at": "2026-12-22T12:36Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Chief FIX (codex reopen 12:16Z): strip personal absolute paths from PR #1236, update without force"
+        },
+        {
+          "at": "2026-12-22T12:37Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: 12 absolute home-directory paths (6 check JSONs) made repo-relative; JSON valid; re-scan clean (NAS /Volumes/data paths have main precedent). Pushed 4a2366d2 fast-forward to PR #1236"
         }
       ],
-      "remaining_action": "Replace personal home-directory paths in PR #1236 evidence",
+      "remaining_action": "Wait for PR #1236 checks, then park for Chief merge review",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "hos@9ec5534bd6",
@@ -618549,9 +618554,9 @@
         "HOS:128"
       ],
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-22T12:36Z",
+        "at": "2026-12-22T12:37Z",
         "by": "claudecode",
         "plan": [
           "Read Chief FIX ruling",
@@ -618559,7 +618564,7 @@
           "Push to PR 1236, run checks",
           "Park for Chief merge review"
         ],
-        "note": "Chief FIX (codex reopen 12:16Z): strip personal absolute paths from PR #1236, update without force"
+        "note": "12 absolute home-directory paths (6 check JSONs) made repo-relative; JSON valid; re-scan clean (NAS /Volumes/data paths "
       }
     },
     {
