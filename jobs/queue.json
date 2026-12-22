@@ -247300,17 +247300,22 @@
           "at": "2026-12-22T18:51Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read film_score rubric, film_scores.json, and all J6717 v02 summary/join/QA reports"
+        },
+        {
+          "at": "2026-12-22T18:52Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Completed independent SRT/story audit and timeline check; spotted two sub-0.5s archive flashes at Join A (row 79, 0.44s) and Join B (row 92, 0.48s)"
         }
       ],
-      "remaining_action": "Inspecting full v02 SRT, chapters, and story timestamps against the 5 rubric checks",
+      "remaining_action": "Checking canonical_asset_id spacing and extracting/inspecting rendered stills for joins, repeat repairs, absorbed tails, and QA warnings",
       "due": "2026-12-26T17:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Scores the shorter P-38 film and checks its four joins before Ben watches it",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-22T18:51Z",
+        "at": "2026-12-22T18:52Z",
         "by": "gemini",
         "plan": [
           "Read rubric and v02 reports",
@@ -247319,7 +247324,7 @@
           "Verify QA mapping and warnings",
           "Write scorecard and hand to Chief"
         ],
-        "note": "Read film_score rubric, film_scores.json, and all J6717 v02 summary/join/QA reports"
+        "note": "Completed independent SRT/story audit and timeline check; spotted two sub-0.5s archive flashes at Join A (row 79, 0.44s)"
       },
       "taskKeys": [
         "WW2:019"
