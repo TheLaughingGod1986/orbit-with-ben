@@ -1,5 +1,5 @@
 {
-  "next_id": 6689,
+  "next_id": 6690,
   "jobs": [
     {
       "id": "J0001",
@@ -342063,6 +342063,11 @@
           "at": "2026-12-22T13:20Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-23T13:30:00Z"
+        },
+        {
+          "at": "2026-12-22T13:20Z",
+          "by": "relay",
+          "what": "condition verification queued: J6689"
         }
       ],
       "remaining_action": "Waiting for independent listening-evidence validation and exact Trinity sentence repairs in J6688",
@@ -342089,7 +342094,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling 22 Dec: FIX/HOLD, no VO PASS. Five strict checks FAIL with nine flags. Complete J6688 (independent claudecode validation of J6686 acoustic provenance against the J6675 ASR-only probe, exact sentence repair scope and compliant gate path), then record the resulting repair and non-producer VO decision dependencies. No TTS or picture/thumbnail/scheduling spend under this ruling. Locked script hash verified.",
-        "check_at": "2026-12-23T13:30:00Z"
+        "check_at": "2026-12-22T14:20:55+00:00",
+        "recheck_task": "J6689"
       }
     },
     {
@@ -619537,6 +619543,37 @@
       "for": "claudecode",
       "kind": "review",
       "plain": "Check the Trinity voice review and specify the sentences and checks that need fixing"
+    },
+    {
+      "id": "J6689",
+      "title": "Verify condition for J3678",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3678: Chief ruling 22 Dec: FIX/HOLD, no VO PASS. Five strict checks FAIL with nine flags. Complete J6688 (independent claudecode validation of J6686 acoustic provenance against the J6675 ASR-only probe, exact sentence repair scope and compliant gate path), then record the resulting repair and non-producer VO decision dependencies. No TTS or picture/thumbnail/scheduling spend under this ruling. Locked script hash verified.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3678 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T13:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T13:20Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for independent listening-evidence validation and exact Trinity sentence repairs in J6688",
+      "kind": "review",
+      "recheck_of": "J3678",
+      "due": "2026-12-22T14:20:55+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
