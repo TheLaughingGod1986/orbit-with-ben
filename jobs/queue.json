@@ -614512,19 +614512,29 @@
           "at": "2026-12-22T07:04Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T07:05Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read the latest Studio performance figures",
+      "remaining_action": "Inspecting video lists in data.json and verifying Studio CDP sessions",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T07:04Z",
+        "of": 5,
+        "at": "2026-12-22T07:05Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check CDP sessions and video lists",
+          "Read OWB Studio lifetime stats",
+          "Read HOS Studio lifetime stats",
+          "Run morning reach check and rebuild tracker",
+          "Commit updates and close job"
+        ]
       }
     }
   ],
