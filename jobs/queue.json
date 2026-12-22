@@ -617669,9 +617669,14 @@
           "at": "2026-12-22T12:12Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-22T12:12Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified clean head 0d55c5cf, NAS master SHA-256 47cf6dac, CUT_V02_RECEIPT, DELIVERY_AUDIT_v02, and GATE_NAS_HASHES_v02 all match"
         }
       ],
-      "remaining_action": "Verify branch head, NAS master SHA-256, receipts, audits, and read QA brief",
+      "remaining_action": "Probe actual moving_video_input and audio_input on lossless chunks of hash-verified v02 master",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -617680,7 +617685,7 @@
       ],
       "plain": "Check the repaired Ghost Army film for picture, sound and phone readability",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
         "at": "2026-12-22T12:12Z",
         "by": "gemini",
@@ -617691,7 +617696,8 @@
           "Audit blockers, changes, end-screen",
           "Disposition raw gate findings",
           "Commit QA report and post"
-        ]
+        ],
+        "note": "Verified clean head 0d55c5cf, NAS master SHA-256 47cf6dac, CUT_V02_RECEIPT, DELIVERY_AUDIT_v02, and GATE_NAS_HASHES_v02 "
       },
       "taskKeys": [
         "WW2:013"
