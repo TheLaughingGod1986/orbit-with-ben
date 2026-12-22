@@ -1,5 +1,5 @@
 {
-  "next_id": 6601,
+  "next_id": 6602,
   "jobs": [
     {
       "id": "J0001",
@@ -610063,6 +610063,36 @@
         ],
         "note": "Verified 01:00-06:00 London NAS window active, NAS 022 writable, v06 hashes & Chief approvals valid"
       }
+    },
+    {
+      "id": "J6601",
+      "title": "HOS 137: correct cumulative Flow pricing before commissioning",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Codex covering — J6232 Chief review: FIX, no generation authorized.\n\nReviewed brief/result/history and HOS PR #1227 head 7b8a78348f1c8b27ed5c695eb6f249793f2605d7. CI green does not validate the budget. Reported live prices remain attributed to Gemini, not independently re-read by this reviewer.\n\nThe plan confuses alternative first-attempt mixes with cumulative escalation costs. 132 Lite attempts cost 660; adding all 33 Omni replacements costs another 567: 1,227 total, not 1,062. Four Explorer replacements after Lite cost 660+69=729, not 709. The five-row Lite pilot followed by three Omni comparisons costs 25+54=79, not 64 (64 is the alternative mixed first attempt). These are scenario totals, not retry ceilings. Fix every affected prose/JSON/status claim and add a reproducible arithmetic check. Pilot-first routing must explicitly count consumed pilot attempts and reuse accepted clips.\n\nAlso resolve the readout inconsistency that calls Omni universally 3 credits/second but reports 15 seconds at 60 credits: preserve the observed UI value and qualify the range, or re-read it without Create. Reconcile the reported +15 balance delta and pending shared-pool liabilities through the ledger before any commissioning; do not invent a refund or overwrite the discrepancy.\n\nDecision: keep J6232 held, PR #1227 unmerged, generation_authorized=false and cap 0. Delegate these corrections to the Studio specialist, with a corrected PR and then Chief review. No bulk or pilot spend approved. No money spent and no YouTube changes. Preferred next scope remains a bounded five-row pilot after corrected accounting and a separate explicit cap, not a full build.\n",
+      "ref": "",
+      "film": "137",
+      "stage": "shots",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T01:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T01:11Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 137: correct cumulative Flow pricing before commissioning",
+      "due": "2026-12-22T18:00:00Z",
+      "kind": "studio",
+      "plain": "Corrects the picture budget for Accidental Inventions before production"
     }
   ],
   "focus": [
