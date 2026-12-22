@@ -246567,9 +246567,14 @@
           "at": "2026-12-22T21:22Z",
           "by": "gemini",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6717-wt codex/J6717-p38-v02 dc948dc2df1e7c243e8fd8b7302da9f3e6c446eb (queued as J6764; parked for Chief after PR opens for Ben's watch by 27 Dec)"
+        },
+        {
+          "at": "2026-12-22T22:11Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T12:00:00Z"
         }
       ],
-      "remaining_action": "Await Claude Code privacy-reviewed publication (J6764) and Chief review for Ben's watch by 27 Dec",
+      "remaining_action": "Await J6768 final candidate ruling and verified watch delivery",
       "due": "2026-12-29T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes a shorter, tighter version of the P-38 film for Ben to compare, about four minutes shorter",
@@ -246591,7 +246596,12 @@
       ],
       "required_capabilities": [
         "audio_input"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "PR 590 merged; J6768 independently reviews final fixed candidate and delivers watch on KEEP. Film approval remains held until that ruling.",
+        "check_at": "2026-12-23T12:00:00Z"
+      }
     },
     {
       "id": "J6718",
