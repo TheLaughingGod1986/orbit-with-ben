@@ -610686,22 +610686,28 @@
           "at": "2026-12-22T01:50Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-22T01:51Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Reviewed PR 1227 exact head fd3c5583; active segment estimates still sum to unavailable LP 636. Isolated correction worktree created."
         }
       ],
-      "remaining_action": "Checking the active picture costs for the science film",
+      "remaining_action": "Correcting the active costs and adding rejection tests",
       "due": "2026-12-22T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the remaining contradictory picture costs for Accidental Inventions",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-22T01:50Z",
+        "at": "2026-12-22T01:51Z",
         "by": "codex",
         "plan": [
           "Inspect active cost records",
           "Normalize pricing and strengthen verifier",
           "Run checks and publish correction"
-        ]
+        ],
+        "note": "Reviewed PR 1227 exact head fd3c5583; active segment estimates still sum to unavailable LP 636. Isolated correction work"
       },
       "taskKeys": [
         "HOS:137"
