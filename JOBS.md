@@ -83,7 +83,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6735 | mini | blocked | codex | – | 013 edit · assembly · WW2 013 Ghost Army: put cut v02 on Ben's watch |  |
 | J6736 | mini | blocked | gemini | – | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
-| J6738 | mini | open | – | – | chief · Chief: resolve 019 edit orphan-review |  |
+| J6738 | mini | claimed | claudecode | 2026-12-23T00:11Z | chief · Chief: resolve 019 edit orphan-review |  |
 | J6742 | mini | blocked | codex | – | 012 thumbs · thumb · WW2 012 Liberty Ships: listing package and three thumbnails |  |
 | J6749 | mini | blocked | claudecode | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
 | J6751 | any | blocked | codex | – | assembly · HOS vo_check: read spoken short-form numbers (two-forty = 240) |  |
