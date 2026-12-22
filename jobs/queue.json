@@ -604421,10 +604421,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-22T03:54Z",
-      "eta": "2026-12-22T06:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
       "result": "",
@@ -605258,6 +605258,11 @@
           "at": "2026-12-22T03:55Z",
           "by": "codex",
           "what": "step 1 of 4 done: Recovered continuation 3172dd0 and handoff v23; restored existing four-step plan and completed source-allocation step after startup reset."
+        },
+        {
+          "at": "2026-12-22T03:56Z",
+          "by": "codex",
+          "what": "released: Existing detached repair render remains active in tmux J6538-picture-v02; completion /Users/benjaminoats/_desk/logs/J6538-picture-v02.done absent. Log /Users/benjaminoats/_desk/logs/J6538-picture-v02.log. No duplicate started. Resume clean checkpoint 3172dd0 in /Volumes/MiniWork/scratch/J6538-wt branch codex/J6538-liberty-picture; read 07_Edit/J6538_HANDOFF_v23.md. Progress remains 1/4. After completion inspect all v02 gates and exact master hash before music/captions, final checks, NAS master and independent QA. No PASS, spend or live changes."
         }
       ],
       "remaining_action": "Check the running repaired Liberty Ships picture render before completing sound and captions",
