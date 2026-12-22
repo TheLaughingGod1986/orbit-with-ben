@@ -609605,10 +609605,10 @@
       "stage": "picture",
       "after": "J6577",
       "eta_min": 25,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-22T10:44Z",
-      "eta": "2026-12-22T11:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-21T19:05Z",
       "result": "",
@@ -609662,6 +609662,11 @@
           "at": "2026-12-22T10:46Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Inventory done (~/_desk/J6579/beats_v06_inventory.json, inventory.py): 20 of 119 archive beats (168 s) use stills not cleared: 8 beats on US STAGED_RIGHTS_HOLD (26-G-2513 x3, 342-FH-3A18622, 342-FH-3A16618 x2, 342-FH-3A17207, 80-G-235595), 12 on SC 275830/IWM stills kept out of the pool (B 5141, B 5191, C 3082, B 10467, CL 4070, CL 1200). Cleared archive = 40.88% of runtime vs 66.7% target"
+        },
+        {
+          "at": "2026-12-22T10:46Z",
+          "by": "claudecode",
+          "what": "released: Released at a clean point, not started on substitution. Pool is not mapping-ready: J6577 batch 1 closed with 8 active US stills on STAGED_RIGHTS_HOLD (no direct NARA/NHHC catalogue read), PR #572 is unmerged, and J6670 (independent batch-1 review) is still running. Inventory: ~/_desk/J6579/beats_v06_inventory.json + inventory.py. 20 of 119 archive beats (168 s) lack a cleared still. Cleared archive is 40.88% vs the 66.7% target. Known swaps: B020 SC 190592 (label change needs Chief), B021/B105 IWM B 5111, B022/B104 IWM B 5128. Still need pictures for B026 (C 3082), B036/B117 (B 10467), B038/B059/B110 (CL 4070), B115 (CL 1200). VO v02 pickup (J6663/J6664) not passed, so timings stay at 135 wpm planning. Next run: once J6670 reports and the holds are cleared by direct catalogue read or Chief ruling, substitute spares and build the v07 plan."
         }
       ],
       "remaining_action": "Wait for J6670 batch-1 review and the 8 US rights holds to clear, then substitute spares and build the v07 plan",
