@@ -618578,10 +618578,10 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-22T12:38Z",
+      "eta": "2026-12-22T13:08Z",
       "created_by": "relay",
       "created_at": "2026-12-22T11:48Z",
       "result": "",
@@ -618610,6 +618610,11 @@
           "at": "2026-12-22T12:37Z",
           "by": "codex",
           "what": "rerouted to codex on gpt-6.1-sol: Publication is already merged and verified; elected Chief takes only final closure of J6678 per review-priority assignment, not publication work."
+        },
+        {
+          "at": "2026-12-22T12:38Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Privacy-review and publish J6665's commit, then park the PR for merge",
@@ -618624,7 +618629,15 @@
         "status": "open",
         "by": ""
       },
-      "model": "gpt-6.1-sol"
+      "model": "gpt-6.1-sol",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-22T12:38Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6679",
