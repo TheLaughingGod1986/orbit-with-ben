@@ -249029,22 +249029,28 @@
           "at": "2026-12-22T20:32Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-22T20:33Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: PR 2225 merge 88e6fe93a1 is on main; clean checkout built successfully."
         }
       ],
-      "remaining_action": "Build and deploy the reviewed watch page change",
+      "remaining_action": "Deploy the reviewed page and check live review links",
       "due": "2026-12-23T12:00:00Z",
       "kind": "assembly",
       "plain": "Tells Ben on the review page when a film is still getting ready to play",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-22T20:32Z",
+        "at": "2026-12-22T20:33Z",
         "by": "codex",
         "plan": [
           "Check merged build",
           "Deploy reviewed page",
           "Verify live review pages"
-        ]
+        ],
+        "note": "PR 2225 merge 88e6fe93a1 is on main; clean checkout built successfully."
       },
       "taskKeys": [
         "OWB:034",
