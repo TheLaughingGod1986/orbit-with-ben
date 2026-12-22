@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6579 | mini | open (after J6577) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
 | J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6596 | mini | open (after J6545) | – | – | 013 vo · for gemini · review · WW2 013 Ghost Army: listen to the two re-recorded sentences in narration v02 |  |
-| J6597 | mini | claimed | claudecode | 2026-12-22T02:09Z | 013 picture · review · WW2 013 Ghost Army: independent review of the 38 photos, 9 diagrams and 3 thumbnail options |  |
+| J6597 | mini | blocked | claudecode | – | 013 picture · review · WW2 013 Ghost Army: independent review of the 38 photos, 9 diagrams and 3 thumbnail options |  |
 | J6600 | mini | blocked | macbook-2 | – | review · Verify condition for J6540 |  |
 
 Recently finished:
