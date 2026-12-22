@@ -95,6 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6690 | any | blocked | codex | – | 136 vo · chief · HOS 136 Trinity VO: Chief ruling on J6688 pickup scope (283 chars) and gate path | J3678; J6688; HOS PR #1237, #1238, #1239 |
 | J6691 | mini | claimed | gemini | 2026-12-22T15:54Z | for gemini · review · `gemini-argon` · Independently review J6687 queue archive repair (PR #2191 head 81347c7) | J6687 |
 | J6692 | mini | open (after J6691) | – | – | chief · Chief ruling on J6691 review of J6687 queue archive repair (PR #2191 head 81347c7) | J6691 |
+| J6693 | mini | open | – | – | chief · Chief ruling on J6691 independent review of PR #2191 queue archive repair (PR #2200) | J6691 |
 
 Recently finished:
 

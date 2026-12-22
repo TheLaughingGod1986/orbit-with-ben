@@ -1,5 +1,5 @@
 {
-  "next_id": 6693,
+  "next_id": 6694,
   "jobs": [
     {
       "id": "J0001",
@@ -619897,6 +619897,35 @@
       "due": "2026-12-23T12:00:00Z",
       "kind": "chief",
       "plain": "Decide whether the repaired job archive is accepted"
+    },
+    {
+      "id": "J6693",
+      "title": "Chief ruling on J6691 independent review of PR #2191 queue archive repair (PR #2200)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independent non-producer review J6691 by gemini of owner PR #2191 exact head 81347c76758bd28d4a6d43f9ca577ef86c3236e0 (codex/J6667-queue-archive, J6687 repair) is committed in PR #2200 (branch gemini/J6691-review, commit ce20241b609e79677ab7e7e9b554c29544d08e14; jobs/reviews/J6691/REVIEW.md).\n\nRecommended verdict: ACCEPT PR #2191 exact head 81347c76758bd28d4a6d43f9ca577ef86c3236e0 (0 Critical, 0 High, 0 Medium findings; 3 Low/advisory observations).\n\nSummary of independent verification on disposable repositories:\n- Required CI verified green on exact head 81347c76758bd28d4a6d43f9ca577ef86c3236e0: Rules check run 51070942529 (success), Content Ops checks run 51070942590 (success), Studio core check run 51070942612 (skipped).\n- Mergeability against current origin/main (bce08101b72cc38bbad5023bbd3e389a4418a9ea, merge-base 1dc4b90dbe1937347b64f9f7bdb75112704bf7e5): 0 overlapping paths; git merge-tree --write-tree --name-only exited 0 with clean tree abc46c17d10154fd3f74b8d7ce4fee260bf365bd.\n- All J6682 required repairs (F1-F5) and F6.1 are verified resolved:\n  - discard_recovery restores only recovery_paths-proven interrupted-archive edits to HEAD under studio-metadata.lock before fast-forward + write; logical records, immutable archives, ID uniqueness, reference retention, and unrelated/private/conflicting/role-identity refusals remain intact.\n  - J6681 probe_j6681.py (Probes 1-8) + 8 additional adversarial probes (E1-E8: compound F2+F4 stale HEAD + concurrent remote/local spend + remote J0004; staged/edited spend ledger; spend + private.txt; touched committed archive with zero new rows; archive push-race rollback & retry; commit fail after append to existing monthly archive -> retry; chief_relay.gemini_line archive-aware count) all PASS.\n  - Sequential suites on 81347c7675: 227 Python tests OK (test_queue_*.py 35, test_metadata_git.py 21, test_jobs.py 77, test_email_ratchet/test_no_private_network/test_git_identity 43, test_board_approved/test_chief_succession 51), 18 Vitest tests OK (07_Content-Ops/tests/field-order.test.ts), node scripts/test_studio_app.cjs PASS, core_sync.py check OK, studio.py status --check OK, git_identity.range_problems None.\n- Advisory Low observations (non-blocking): O1 factual note that kanban_snapshot.py jobStates (+1.80 MB at 6,692 jobs) does not shrink after compaction because alljobs includes archived rows (plus test_studio_app.cjs:2003 result fixture parity); O2 unchecked git rm --cached returncode in discard_recovery (still fails closed on clean-tree check); O3 ignore={SPEND_LEDGER} filters by path before line 371 status check (preserves staged/deleted spend ledger untouched).\n\nElected Chief action: review PR #2200 (and merge evidence PR #2200 under studio role identity if accepted), issue the formal Chief ruling on PR #2191 exact head 81347c76758bd28d4a6d43f9ca577ef86c3236e0 (and decide merge / release of J6679 & J6667 holds / whether to trim archived jobStates in a follow-up). J6679 and J6667 remain held; no live compaction or STUDIO_QUEUE_ARCHIVE activation was done here. GBP 0; nothing needs Ben.\n",
+      "ref": "J6691",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-22T14:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T14:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review PR #2200 and issue formal Chief ruling on PR #2191 head 81347c7675",
+      "kind": "chief",
+      "plain": "Decide on PR #2191 queue archive repair after J6691 independent ACCEPT review"
     }
   ],
   "focus": [
