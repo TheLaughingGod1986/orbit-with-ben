@@ -614048,6 +614048,11 @@
           "at": "2026-12-22T08:00Z",
           "by": "relay",
           "what": "condition verification queued: J6648"
+        },
+        {
+          "at": "2026-12-22T08:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T14:10:00Z"
         }
       ],
       "remaining_action": "Waiting for the missing pilot video and its exact credit settlement",
@@ -614071,10 +614076,12 @@
         "HOS:137"
       ],
       "hold": {
-        "type": "credits",
-        "condition": "HOS evidence PR #1234 (a0dace12): exact existing Greatbatch chat expands to Video has been deleted; fresh verified Ultra balance 9980 at 05:31:25Z. Exact charge HOS:137:J6619:P1:04a.1:t01 remains CHARGED/unposted and consumed; reservation HOS137_PILOT_J6619 remains active. Need attributable charge-level debit or explicit provider settlement, exact asset availability/identity and corrected no-Create harvest proof before Chief considers J6619 release. No retries or new generation; other two original attempts remain held. Historical +15 unresolved. Check current guarded evidence at 08:00Z; time alone never releases.",
-        "check_at": "2026-12-22T09:00:51+00:00",
-        "recheck_task": "J6648"
+        "type": "input",
+        "condition": "Rechecked 08:08Z by claudecode (J6648, guarded read-only probe, no clicks beyond entitlement read; evidence ~/_desk/J6648): exact Greatbatch chat 2632e682.../2ae3e2fd... still shows Video has been deleted after reload, 0 video sources; verified Ultra balance still 9980; shared account.jsonl unchanged since 05:12:05Z; charge HOS:137:J6619:P1:04a.1:t01 still CHARGED/unposted and consumed, reservation HOS137_PILOT_J6619 active. Still needed: attributable charge-level debit or explicit provider settlement, exact asset availability/identity and corrected no-Create harvest proof before Chief considers J6619 release (PR #1234 open). No retries or new generation. Historical +15 unresolved. Time alone never releases.",
+        "check_at": "2026-12-22T14:10:00Z",
+        "last_recheck": "J6648",
+        "checked_at": "2026-12-22T08:09:13+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
