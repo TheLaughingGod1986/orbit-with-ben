@@ -617242,13 +617242,13 @@
       "stage": "vo",
       "after": "J6663",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-22T11:39Z",
-      "eta": "2026-12-22T12:04Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T09:48Z",
-      "result": "",
+      "result": "PASS under CHIEF_RULING_VO_v01.md: independent native audio listening of atlantic_wall_vo_v02 (650-724 s excerpt verified PCM bit-identical to master WAV ed591e10...f5397d4, all NAS hashes verified) confirmed P36 'amphitheatre' (/f/), P38 'had missed' and 'bombs' (no 'bongs'; fallback 'loads' not needed), and all four splice joins (655.71 s, 676.51 s, 689.45 s, 717.37 s) click-free and seamless. Set vo stage done in 021 status.json, added LISTENING_REVIEW_v02.md, opened WW2 PR #575 (pr_checks.py clean, ready for Chief merge). GBP 0.",
       "history": [
         {
           "at": "2026-12-22T09:48Z",
@@ -617274,6 +617274,11 @@
           "at": "2026-12-22T11:42Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-22T11:43Z",
+          "by": "macbook-2",
+          "what": "done: PASS under CHIEF_RULING_VO_v01.md: independent native audio listening of atlantic_wall_vo_v02 (650-724 s excerpt verified PCM bit-identical to master WAV ed591e10...f5397d4, all NAS hashes verified) confirmed P36 'amphitheatre' (/f/), P38 'had missed' and 'bombs' (no 'bongs'; fallback 'loads' not needed), and all four splice joins (655.71 s, 676.51 s, 689.45 s, 717.37 s) click-free and seamless. Set vo stage done in 021 status.json, added LISTENING_REVIEW_v02.md, opened WW2 PR #575 (pr_checks.py clean, ready for Chief merge). GBP 0."
         }
       ],
       "remaining_action": "Write LISTENING_REVIEW_v02.md, update 021 status.json (vo done), run checks and open WW2 PR",
