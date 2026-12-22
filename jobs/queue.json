@@ -606563,13 +606563,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T05:50Z",
-      "eta": "2026-12-22T06:50Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-21T14:44Z",
-      "result": "",
+      "result": "parked for independent listening J6637 and Chief VO decision; delivery WW2 PR 557 (9ee8bb3), original ledger Orbit PR 2187 (d81ea81a53); NAS masters verified, no VO approval yet",
       "history": [
         {
           "at": "2026-12-21T14:44Z",
@@ -606650,6 +606650,11 @@
           "at": "2026-12-22T05:59Z",
           "by": "codex",
           "what": "step 4 of 4 done: Delivery WW2 PR 557 checks green; supporting ledger Orbit PR 2187 published. Independent non-producer audio review queued as J6637 with audio_input required. Production complete; no listening approval or Chief VO PASS."
+        },
+        {
+          "at": "2026-12-22T06:00Z",
+          "by": "codex",
+          "what": "blocked: parked for independent listening J6637 and Chief VO decision; delivery WW2 PR 557 (9ee8bb3), original ledger Orbit PR 2187 (d81ea81a53); NAS masters verified, no VO approval yet"
         }
       ],
       "remaining_action": "Await independent listening and the Chief voice decision for Atlantic Wall",
@@ -606672,6 +606677,11 @@
           "Submit for independent listening"
         ],
         "note": "Delivery WW2 PR 557 checks green; supporting ledger Orbit PR 2187 published. Independent non-producer audio review queue"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "parked for independent listening J6637 and Chief VO decision; delivery WW2 PR 557 (9ee8bb3), original ledger Orbit PR 2187 (d81ea81a53); NAS masters verified, no VO approval yet",
+        "check_at": "2026-12-22T12:00:07+00:00"
       }
     },
     {
