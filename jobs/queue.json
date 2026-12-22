@@ -612422,16 +612422,21 @@
           "at": "2026-12-22T04:56Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J6619; confirmed J6616 PR #1233 integrated on HOS main."
+        },
+        {
+          "at": "2026-12-22T04:59Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified all 5 board/row/reference SHA-256 hashes match PILOT_COMMISSION_J6616.json; shared ledger clean (pending=False, unposted=0, liability=15 cr from J6433/J6480); live Flow balance 9,980 cr on verified studio Ultra account; zero prior HOS:137 attempts in Flow or ledger."
         }
       ],
-      "remaining_action": "Inspecting Flow guard tools, ledger, and pinned inputs before any Create",
+      "remaining_action": "Inspecting live Flow /image and /animate controls and acquiring shared accounting lock",
       "kind": "video",
       "plain": "Makes five test clips for Accidental Inventions within a fixed credit limit",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-22T04:56Z",
+        "at": "2026-12-22T04:59Z",
         "by": "gemini",
         "plan": [
           "Verify commission hashes and Flow state",
@@ -612441,7 +612446,7 @@
           "Verify media, strip audio, write manifest",
           "Open HOS PR, update status, and report"
         ],
-        "note": "Claimed J6619; confirmed J6616 PR #1233 integrated on HOS main."
+        "note": "Verified all 5 board/row/reference SHA-256 hashes match PILOT_COMMISSION_J6616.json; shared ledger clean (pending=False,"
       },
       "taskKeys": [
         "HOS:137"
