@@ -1,5 +1,5 @@
 {
-  "next_id": 6673,
+  "next_id": 6674,
   "jobs": [
     {
       "id": "J0001",
@@ -617632,6 +617632,37 @@
       "remaining_action": "WW2 021: correct archive crop and provenance defects from J6670",
       "kind": "assembly",
       "plain": "Fixes the Atlantic Wall photo crops and source records before independent review",
+      "mini_only": true
+    },
+    {
+      "id": "J6673",
+      "title": "WW2 021: independent Gemini review of corrected US archive batch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent acceptance after J6672 corrections to WW2 021 US archive batch. Gemini only on the Mini: both Codex and Claude Code produced this batch, so neither supplies independent KEEP. Read J6670 Chief FIX record jobs/reviews/J6577/REVIEW.md and J6670_CHECKS.json, PR572 and correction PR at their exact heads. View every usable source and exact crop from /Volumes/MiniWork/scratch/ww2-021-archive_v01/us/. Verify 21 usable active slots plus 6-8 cleared spares, all hashes, >=1280 native cropped width, no scan borders, correct federal author and licence against actual source pages, no Nazi insignia in opening 30 seconds and no bodies/gore. SC 190592 conditional substitution uses neutral label German coastal gun emplacement without changing narration; exclude 342-FH-3A18590-52223AC from this cut. Check all J6670 defects individually, not only producer sheets. Write enumerated KEEP/FIX in a WW2 review PR. On KEEP, route exact-head evidence acceptance to elected Chief; original J6577 and J6579 do not advance until acceptance. On FIX, return exact corrections and retain hold. Zero spend, no media in git, no full picture-stage PASS.",
+      "ref": "J6670",
+      "film": "021",
+      "stage": "picture",
+      "after": "J6672",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T11:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T11:09Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "WW2 021: independent Gemini review of corrected US archive batch",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Independently checks the corrected Atlantic Wall photos and source evidence on the Mini",
       "mini_only": true
     }
   ],
