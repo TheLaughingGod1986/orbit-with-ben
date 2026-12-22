@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6739 | mini | blocked | claudecode | – | review · Verify condition for J3670 |  |
 | J6740 | mini | blocked | macbook-2 | – | review · Verify condition for J6555 |  |
 | J6741 | mini | blocked | gemini | – | review · Verify condition for J6736 |  |
-| J6742 | mini | open | – | – | 012 thumbs · thumb · WW2 012 Liberty Ships: listing package and three thumbnails |  |
+| J6742 | mini | claimed | codex | 2026-12-22T21:08Z | 012 thumbs · thumb · WW2 012 Liberty Ships: listing package and three thumbnails |  |
 | J6743 | mini | open | – | – | 024 sources · facts · WW2 024 P-39: check the true story, sources and photographs |  |
 | J6744 | mini | open | – | – | 025 sources · facts · WW2 025 Hawker Typhoon: check the true story, sources and photographs |  |
 | J6745 | mini | open | – | – | 026 sources · facts · WW2 026 Japanese Zero: check the true story, sources and photographs |  |
