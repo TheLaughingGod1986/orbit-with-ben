@@ -578577,9 +578577,14 @@
           "at": "2026-12-22T02:20Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-22T02:23Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
         }
       ],
-      "remaining_action": "Await J6606 corrected active pricing and independent review before a separate pilot cap",
+      "remaining_action": "Await J6609 table correction and independent review before a separate pilot cap",
       "due": "2026-12-23T18:00:00Z",
       "kind": "studio",
       "plain": "Works out what the pictures for the Accidental Inventions film will cost in credits",
@@ -578609,7 +578614,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J6601 Chief review recorded FIX on PR1227 fd3c5583: main cumulative totals verified, but active per-part and Short LP costs remain contradictory and unvalidated. Await J6606 corrected available-scenario fields and regression tests, then independent Chief review and separate bounded pilot commission. PR1227 unmerged; generation_authorized=false; cap 0. Preserve existing VO/script rulings and unrelated holds.",
+        "condition": "J6606 Chief review FIX: active costs check out, but PR1227 d0da7556 Markdown Part01 Cum D 368 must be 358; table sum is 1306 vs correct 1296. J6609 immediately queued to correct and validate table cells; await its independent exact-head review before merge and separate bounded pilot commission. Generation false, cap 0. Existing VO/script approvals unchanged.",
         "check_at": "2026-12-22T18:00:00Z"
       },
       "escalated_at": "2026-12-22T02:20Z"
