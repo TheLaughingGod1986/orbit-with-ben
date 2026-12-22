@@ -614948,9 +614948,14 @@
           "at": "2026-12-22T07:57Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-22T08:00Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified candidate mp4 SHA-256 a30b23e6... and VO SHA-256 c87e39c2... match receipts; demonstrated native audio_input and moving_video_input via read_file on 10s candidate probes"
         }
       ],
-      "remaining_action": "Verifying SHA-256 hashes and testing actual video/audio input capabilities",
+      "remaining_action": "Inspecting receipts, provenance, captions, shot-to-narration alignment, and preparing audio/motion review windows",
       "due": "2027-01-08T12:00:00Z",
       "for": "gemini",
       "kind": "qa",
@@ -614960,9 +614965,9 @@
       ],
       "plain": "Independently checks the Ghost Army film picture, sound and phone readability",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-22T07:57Z",
+        "at": "2026-12-22T08:00Z",
         "by": "gemini",
         "plan": [
           "Verify hashes & probe media capabilities",
@@ -614971,7 +614976,8 @@
           "Review full film video & audio (3:00-19:24)",
           "Verify flagged seams, repeats, contextual distinctions & Rule 13",
           "Write QA report, commit to WW2 worktree & post to studio thread"
-        ]
+        ],
+        "note": "Verified candidate mp4 SHA-256 a30b23e6... and VO SHA-256 c87e39c2... match receipts; demonstrated native audio_input an"
       },
       "taskKeys": [
         "WW2:013"
