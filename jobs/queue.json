@@ -342085,9 +342085,14 @@
           "at": "2026-12-22T14:22Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T14:53:00Z"
+        },
+        {
+          "at": "2026-12-22T14:24Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T14:48:00Z"
         }
       ],
-      "remaining_action": "Await independent pickup and gate ruling on J6690; J6695 prepares the checker correction",
+      "remaining_action": "Verify independent Chief at 14:48 UTC; if unavailable check J4146 at 14:53. Checker draft J6695 queued.",
       "due": "2026-12-24T18:00:00Z",
       "kind": "vo",
       "plain": "Record the 5-part long narration for HOS 136 (Trinity Test Explained) from the locked v02 script in Ben's voice",
@@ -342110,8 +342115,8 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J6688 is complete (HOS PR1239 a7bb08de): proposed 4 pickups, 283 nominal characters, 849 proposed maximum; all five required VO checks still FAIL. J6690 must receive a substantive non-producer Chief ruling before TTS; Codex is producer and recused. J6695 is open for independent claudecode checker draft and regression tests only, no activation. At 14:53Z verify actual Claude recovery (forecast 14:41Z) or J4146 delegated_from authority after original J6690 block at 13:52Z; do not assume availability. Then record pickup authorization/refusal, compliant resolution of all nine flags, repaired-clip listening and independent final VO decision dependencies. Existing 10000 reserve, no overage and no picture/thumbnail/scheduling spend remain.",
-        "check_at": "2026-12-22T14:53:00Z"
+        "condition": "J6688 is complete (HOS PR1239 a7bb08de): proposed 4 pickups, 283 nominal characters, 849 proposed maximum; all five required VO checks still FAIL. J6690 must receive a substantive non-producer Chief ruling before TTS; Codex is producer and recused. J6695 is open for independent claudecode checker draft and regression tests only, no activation. At 14:53Z verify actual Claude recovery (forecast 14:41Z) or J4146 delegated_from authority after original J6690 block at 13:52Z; do not assume availability. Then record pickup authorization/refusal, compliant resolution of all nine flags, repaired-clip listening and independent final VO decision dependencies. Existing 10000 reserve, no overage and no picture/thumbnail/scheduling spend remain. Desk 7953630696 read: preserve its earlier 14:48Z availability check; if Claude has not returned then verify J4146 delegation at 14:53Z. Existing no-self-approval ruling stands.",
+        "check_at": "2026-12-22T14:48:00Z"
       },
       "escalated_at": "2026-12-22T14:16Z"
     },
