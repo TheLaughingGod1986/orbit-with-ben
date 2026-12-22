@@ -619831,25 +619831,31 @@
           "at": "2026-12-22T13:54Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T13:55Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Fetched candidate 81347c7675, read J6681 REVIEW/probe, J6682 FIX ruling, J6687 HANDOFF, and full 8-file diff"
         }
       ],
-      "remaining_action": "Fetching candidate SHA and reading J6681, J6682, and J6687 artifacts",
+      "remaining_action": "Auditing queue_store.py, studio.py, field-order-dispatch.ts, and edge cases",
       "due": "2026-12-23T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "model": "gemini-argon",
       "plain": "Independently checks the repaired job archive before the Chief decides",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T13:54Z",
+        "at": "2026-12-22T13:55Z",
         "by": "gemini",
         "plan": [
           "Inspect diff and baseline rulings",
           "Audit code and edge cases",
           "Run probes, tests, and merge check",
           "Commit review PR and queue Chief ruling"
-        ]
+        ],
+        "note": "Fetched candidate 81347c7675, read J6681 REVIEW/probe, J6682 FIX ruling, J6687 HANDOFF, and full 8-file diff"
       }
     },
     {
