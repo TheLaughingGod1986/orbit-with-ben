@@ -578572,6 +578572,11 @@
           "at": "2026-12-22T01:47Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
+        },
+        {
+          "at": "2026-12-22T02:20Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await J6606 corrected active pricing and independent review before a separate pilot cap",
@@ -578606,7 +578611,8 @@
         "type": "dependency",
         "condition": "J6601 Chief review recorded FIX on PR1227 fd3c5583: main cumulative totals verified, but active per-part and Short LP costs remain contradictory and unvalidated. Await J6606 corrected available-scenario fields and regression tests, then independent Chief review and separate bounded pilot commission. PR1227 unmerged; generation_authorized=false; cap 0. Preserve existing VO/script rulings and unrelated holds.",
         "check_at": "2026-12-22T18:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-22T02:20Z"
     },
     {
       "id": "J6233",
@@ -610141,6 +610147,11 @@
           "at": "2026-12-22T01:09Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: claudecode is a builder of this pool (J6544 21:00-21:10Z: 16 NARA photos incl. the 12-photo Anzio series, four_illusions + map_viersen v01, thumbs A/B/C v01; PR #535 commits co-authored by Claude). The brief requires a reviewer independent of macbook-2 and claudecode. Please reroute to gemini or cursor, or Claude cloud after 04:41Z. No review done, no files changed. GBP 0."
+        },
+        {
+          "at": "2026-12-22T02:20Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Look at every photo, diagram and thumbnail on the NAS and write KEEP or FIX for each",
@@ -610161,7 +610172,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "escalated_at": "2026-12-22T02:20Z"
     },
     {
       "id": "J6598",
