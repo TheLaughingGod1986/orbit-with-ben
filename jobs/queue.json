@@ -1,5 +1,5 @@
 {
-  "next_id": 6614,
+  "next_id": 6615,
   "jobs": [
     {
       "id": "J0001",
@@ -611917,6 +611917,35 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J6614",
+      "title": "HOS 137: integrate accepted pricing correction and independent review",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J6613 elected-Chief acceptance is recorded on J6609: independent non-maker J6610 KEEP accepted for HOS PR 1227 exact head 35d26c4d2cb4342a740934a786c1d3d127afa45b, supported by review PR 1231 head 259cceaeab0f20118047375a11efc4f80f80fd13. Correction implementation is complete. Fresh Chief verifier, 16 CLI regressions and 37-file status-board check pass; independent review reports 550 tests OK (3 skips) and all required CI successful. Aggregate check_all remains failed solely on unrelated film 011 schedule.past; no waiver.\n\nReady internal integration, not a timed external wait. Elected Chief only: recheck chief_relay status, current PR heads/base main, owner/non-fork status, CI and complete diff privacy. Read the independent evidence and exact correction. If unchanged and acceptable, integrate 1227 and 1231 with local merge commits using the studio role identity (never GitHub merge API), in an isolated clean worktree. Check status/required checks on integration; do not bypass a failure. Changed heads require fresh review. Record merged main evidence, then close J6609 and resolve J6606 pricing correction. J6232 stays held for a separately scoped build/pilot decision; queue that Chief decision when integration is complete. If blocked, record the precise new evidence and concrete dependency.\n\nNo generation, Create, credit spend, pilot commission, YouTube changes, rule change or unrelated hold reopening. generation_authorized=false and authorized_spend_cap_credits=0 remain. No new Flow browser price claim; Gemini observations remain attributed. This job is the concrete follow-up to J6613, not a request to repeat the accepted KEEP.\n",
+      "ref": "",
+      "film": "137",
+      "stage": "shots",
+      "after": "J6613",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T04:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T04:07Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Integrate the accepted correction and independent evidence, then record the next build-scope decision",
+      "kind": "chief",
+      "plain": "Adds the checked picture costs for Accidental Inventions to the production records"
     }
   ],
   "focus": [

@@ -100,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6609 | mini | open | – | – | 137 shots · assembly · HOS 137: correct Cum D table mismatch and validate Markdown cost cells | https://github.com/TheLaughingGod1986/history-of-science/pull/1227 |
 | J6611 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021: correct IWM batch source substitutions and crop evidence | J6578 |
 | J6613 | mini | blocked | claudecode | – | review · Verify condition for J6609 |  |
+| J6614 | mini | open (after J6613) | – | – | 137 shots · chief · HOS 137: integrate accepted pricing correction and independent review |  |
 
 Recently finished:
 
