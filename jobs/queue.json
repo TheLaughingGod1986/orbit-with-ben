@@ -564664,6 +564664,11 @@
           "at": "2026-12-22T12:46Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-23T13:00:00Z"
+        },
+        {
+          "at": "2026-12-22T13:32Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await corrected retention report and Chief acceptance",
@@ -564697,7 +564702,8 @@
         "type": "dependency",
         "condition": "J6685 corrects unsupported individual-viewer and cohort claims in PR 2197; Chief accepts revised evidence before J6062 closes. J6464 remains the separate 2026-12-27T19:00Z data read.",
         "check_at": "2026-12-23T13:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-22T13:32Z"
     },
     {
       "id": "J6063",
