@@ -613527,16 +613527,21 @@
           "at": "2026-12-22T07:18Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: run 8: S153 transition curve + S121 broken-hull diagrams built (F5b, stick figure gone); F5d scan found 62/80 diagrams with content below y=885, batch reflow running in tmux J6628-f5d"
+        },
+        {
+          "at": "2026-12-22T07:22Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: run 8: allocation v18 + diagram fixes pushed (b10bbbe, c29f46c on codex/J6628-repair-v02, PR 560): F5b S153 transition curve, S121 hull card, F5d 62 diagrams reflowed above y=885 (all 80 verified), S005/S098 margin trimmed, S065 label at y=800"
         }
       ],
-      "remaining_action": "Finish F5d reflow of 62 diagrams, bind allocation v18, S005/S098 trim, then render",
+      "remaining_action": "Float render v02 and picture render v03 running in tmux; then gates, mix, captions, NAS, PR",
       "due": "2027-01-03T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the framing, ship identity, off-topic cutaways, diagram cards and caption clearance defects in Liberty Ships cut v02",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-22T07:18Z",
+        "at": "2026-12-22T07:22Z",
         "by": "claudecode",
         "plan": [
           "Plan replacement slots",
@@ -613544,7 +613549,7 @@
           "Render cut v02",
           "Gates, NAS and PR"
         ],
-        "note": "run 8: S153 transition curve + S121 broken-hull diagrams built (F5b, stick figure gone); F5d scan found 62/80 diagrams w"
+        "note": "run 8: allocation v18 + diagram fixes pushed (b10bbbe, c29f46c on codex/J6628-repair-v02, PR 560): F5b S153 transition c"
       },
       "taskKeys": [
         "WW2:012"
