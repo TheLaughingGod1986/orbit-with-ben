@@ -1,5 +1,5 @@
 {
-  "next_id": 6629,
+  "next_id": 6630,
   "jobs": [
     {
       "id": "J0001",
@@ -612804,6 +612804,36 @@
       "due": "2027-01-03T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the framing, ship identity, off-topic cutaways, diagram cards and caption clearance defects in Liberty Ships cut v02"
+    },
+    {
+      "id": "J6629",
+      "title": "WW2 012 Liberty Ships: independent non-producer QA recheck of cut v02",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer QA recheck of `WW2:012` (*Liberty Ships*) repaired cut `v02`, queued from `J6623` (`ww2-channel` PR #553, head `9f294651cd78adf2ba458edc44f56a08ffe6bfe8`, `07_Edit/QA_v01_RECONCILIATION_J6623.md`) after `J6627` (F6 catalogue cross-check) and `J6628` (`v02` picture & caption repair cut).\n\n**Producer exclusion (binding):** `codex`, `claudecode`, and any agent that executed `J6628` are strictly excluded from this independent QA recheck. If claimed by an excluded producer, immediately park for Chief without giving a verdict.\n\n**Verification checklist (`studio/RULES.md` Rules 1, 3, 5, 13 + `J6539` + `J6623`):**\n1. Verify `v02` NAS master SHA-256, frame count (`26,752` / `1114.667 s` if audio reused), stream integrity, `polish_gate` PASS, and `picture_qa` PASS.\n2. Verify closure of every blocking `v01` defect from PR #553:\n   - **F1:** `NARA 204911319` (`11:26`, `12:44`) clean full-bleed (no 3-ring binder margin or punch hole).\n   - **F2:** `NARA 148728242` (`07:35`, `13:03`) clean full-bleed (no lower-right white MARAD caption box).\n   - **F3:** No unlabelled *SS Nathanael Greene* (`NARA 315834880`) during *Robert E. Peary* build (`05:24`, `06:44`).\n   - **F4:** All 20 off-topic cargo/horse/Armed Guard/warm-water Canal Zone/union-portrait cutaways (`11:03–15:59`) and 3 flash cuts (`1.25–1.33 s`) resolved with on-topic archive stills.\n   - **F5a–d:** Blank-box `Reports` card (`09:47`) replaced with real map/archive; duplicate warm/cold steel bars (`12:36`/`12:53`) resolved; 6 consecutive `gapfill_*` summary cards (`17:21–17:54`, `S205–S210`) broken up with verified archive and duplicate `S209`/`S210` ship-icon cards removed; diagram footers clear of YouTube's bottom-18% caption zone (`y <= 885 px`). *(Remember Rule 1's 8 s ceiling applies to opening schematics only; mid-/late-film single holds are ≤12 s.)*\n   - **F6:** Every retained Wikimedia Commons `spares2` asset has a verified official LoC/NARA/NHHC catalogue cross-check from `J6627` logged in `ARCHIVE_PROVENANCE.md` (and any `DROP` item is absent from `v02`).\n3. Re-verify all original `J6539` criteria: archive share ≥50%, max hold ≤12.0 s, same-asset-ID gap ≥60.0 s, reuse cap ≤2, first 60 s 100% full-bleed archive, opening schematics ≤8.0 s, last 20 s clean archive, Rule 3 opening & chapters, Rule 13 ad safety, captions (`13:48` `\"plates overlap\"`, wording, sync, cue lengths), loudness (`-15.5 LUFS`) and music bed under voice (`18.9 LU` / reused mix `v01`).\n4. **Separate tool/still findings from actual perception:** Record actual input/probe evidence for any audio/motion check; never claim perception without demonstrated capability. If media perception is unavailable, complete full tool-and-still QA and reserve human watch/listen for Ben's final watch (per `J6539` and the 4 Nov order).\n5. Provisional thumbnails remain gated on `J6211` title lock; confirm no unapproved thumbnail/title lock was introduced.\n\n**Deliverables:**\n- Push `02_Video-Projects/012_Liberty-Ships-Built-In-Four-Days/07_Edit/QA_v02.md` in a clean `ww2-channel` PR with `KEEP` or timestamped `FIX`, and prepare `J6539` reconciliation evidence for Chief.\n- No merge of PR #539, no film PASS/UAT, no VO rewrite, no upload, schedule, Buffer, or spend (`£0`).\n",
+      "ref": "",
+      "film": "WW2:012",
+      "stage": "edit",
+      "after": "J6628",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-22T04:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T04:51Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently verify J6627/J6628 v02 fixes and full J6539 checklist after J6628 completes (non-producer only)",
+      "due": "2027-01-03T12:00:00Z",
+      "kind": "qa",
+      "plain": "Independently rechecks the repaired Liberty Ships cut v02 against all F1-F6 fixes and channel rules"
     }
   ],
   "focus": [
