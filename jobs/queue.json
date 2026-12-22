@@ -250229,13 +250229,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T23:20Z",
-      "eta": "2026-12-22T23:50Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T20:29Z",
-      "result": "",
+      "result": "Chief evidence-only merge approved and completed: HOS PR1247 head bfa9f90ba0 merged to main as bace195437611278ceda9122b8698e54328387ea. Full 3-file diff privacy-clean; probe reproduced recorded PASS/PASS/FAIL/FAIL; all applicable CI green; role-identity safe merge clean. J6751 remains blocked on independent non-producer review and merge of corrected PR1242 under J6756; existing 2026-12-23T01:00Z verification preserved. No parser or film-stage PASS.",
       "history": [
         {
           "at": "2026-12-22T20:29Z",
@@ -250266,6 +250266,11 @@
           "at": "2026-12-22T23:20Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T23:20Z",
+          "by": "codex",
+          "what": "done: Chief evidence-only merge approved and completed: HOS PR1247 head bfa9f90ba0 merged to main as bace195437611278ceda9122b8698e54328387ea. Full 3-file diff privacy-clean; probe reproduced recorded PASS/PASS/FAIL/FAIL; all applicable CI green; role-identity safe merge clean. J6751 remains blocked on independent non-producer review and merge of corrected PR1242 under J6756; existing 2026-12-23T01:00Z verification preserved. No parser or film-stage PASS."
         }
       ],
       "remaining_action": "Privacy-review and publish J6751's commit, then park the PR for merge",
