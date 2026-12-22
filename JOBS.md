@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6764 | mini | blocked | claudecode | – | 019 edit · for claudecode · assembly · Publish J6717 via Claude Code after privacy review (dc948dc2df) |  |
 | J6765 | mini | open | – | – | for claudecode · assembly · Publish J6763 via Claude Code after privacy review (406f531d13) |  |
 | J6766 | mini | open | – | – | 136 vo · for claudecode · qa · HOS 136 independent v02 pronunciation and splice review | J3678; HOS PR #1244 |
-| J6767 | mini | open | – | – | review · Verify condition for J3678 |  |
+| J6767 | mini | claimed | claudecode | 2026-12-23T00:08Z | review · Verify condition for J3678 |  |
 
 Recently finished:
 
