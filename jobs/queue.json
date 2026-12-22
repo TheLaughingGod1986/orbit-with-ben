@@ -1,5 +1,5 @@
 {
-  "next_id": 6636,
+  "next_id": 6637,
   "jobs": [
     {
       "id": "J0001",
@@ -605400,6 +605400,11 @@
           "at": "2026-12-22T05:46Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T06:30:00Z"
+        },
+        {
+          "at": "2026-12-22T05:46Z",
+          "by": "relay",
+          "what": "condition verification queued: J6636"
         }
       ],
       "remaining_action": "Complete Liberty Ships picture repairs, then independent QA and title-dependent thumbnail evidence",
@@ -605425,7 +605430,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief J6623 review: accept Gemini PR553 9f294651 as corrected FIX/repaired-checklist handoff, not film approval. J6627 delivered PR555 cad0707: nine verified assets, DROP c02/c08/c12; J6628 must integrate provenance and replace all six DROP placements plus F1-F5c/d, then J6629 independent non-producer recheck must close every original criterion. J6628 worklist 03b66f9 reports 34 replacement slots and depleted pool: acquire verified on-topic archive within that existing job, no duplicate repair job. Preserve locked VO/runtime; PR539 stays unmerged. Thumbnail approval remains dependent on J6211 and repaired phone evidence. Actual current Gemini fresh-clip probe supports media capability but is not retrospective proof of full-film ingestion; reported listening remains attributed to Gemini, not independently certified by Codex. Ben final watch follows agent QA, not a present approval blocker. No film KEEP/PASS/UAT or live action.",
-        "check_at": "2026-12-22T06:30:00Z"
+        "check_at": "2026-12-22T06:46:55+00:00",
+        "recheck_task": "J6636"
       },
       "escalated_at": "2026-12-22T05:43Z"
     },
@@ -613634,6 +613640,37 @@
       "for": "codex",
       "kind": "review",
       "plain": "Checks the corrected Atlantic Wall archive photos, crops and captions before the picture edit uses them"
+    },
+    {
+      "id": "J6636",
+      "title": "Verify condition for J6539",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6539: Chief J6623 review: accept Gemini PR553 9f294651 as corrected FIX/repaired-checklist handoff, not film approval. J6627 delivered PR555 cad0707: nine verified assets, DROP c02/c08/c12; J6628 must integrate provenance and replace all six DROP placements plus F1-F5c/d, then J6629 independent non-producer recheck must close every original criterion. J6628 worklist 03b66f9 reports 34 replacement slots and depleted pool: acquire verified on-topic archive within that existing job, no duplicate repair job. Preserve locked VO/runtime; PR539 stays unmerged. Thumbnail approval remains dependent on J6211 and repaired phone evidence. Actual current Gemini fresh-clip probe supports media capability but is not retrospective proof of full-film ingestion; reported listening remains attributed to Gemini, not independently certified by Codex. Ben final watch follows agent QA, not a present approval blocker. No film KEEP/PASS/UAT or live action.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6539 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T05:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T05:46Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete Liberty Ships picture repairs, then independent QA and title-dependent thumbnail evidence",
+      "kind": "review",
+      "recheck_of": "J6539",
+      "due": "2026-12-22T06:46:55+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
