@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | mini | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6704 | mini | open | – | – | review · Verify condition for J6699 |  |
+| J6705 | mini | open | – | – | for claudecode · assembly · Publish J6699 via Claude Code after privacy review (962e2508bc) |  |
 
 Recently finished:
 
