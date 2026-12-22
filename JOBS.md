@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6667 | mini | claimed | codex | 2026-12-22T13:39Z | assembly · Studio queue: move old finished jobs into an archive file so commits are fast again |  |
 | J6668 | mini | open | – | – | 013 edit · for gemini · qa · WW2 013 Ghost Army: independent full-cut v02 re-QA |  |
 | J6669 | mini | open | – | – | for claudecode · assembly · Publish J6663 via Claude Code after privacy review (2edbc8e181) |  |
-| J6670 | any | open | – | – | 021 picture · review · WW2 021 Atlantic Wall: independent picture review of J6577 batch-1 archive stills | J6577 |
+| J6670 | any | claimed | macbook-2 | 2026-12-22T12:43Z | 021 picture · review · WW2 021 Atlantic Wall: independent picture review of J6577 batch-1 archive stills | J6577 |
 
 Recently finished:
 
