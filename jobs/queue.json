@@ -618823,13 +618823,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T12:53Z",
-      "eta": "2026-12-22T13:23Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T11:55Z",
-      "result": "",
+      "result": "Chief publication APPROVED and merged PR #2195 exact head 19d2917c4c to main as 5b15cc22f936da6dc1d1dcff795a093b1d417a35; GitHub confirms MERGED. Whole diff privacy clean, 13 privacy tests pass, original failure probe reproduced. Scoped no-check exception: jobs-only paths excluded by workflows. This publishes the existing FIX, not implementation acceptance. J6667 and J6679 remain held; J6682 resolves the independent J6681 findings, existing verification deadline 2026-12-23T12:00Z retained. No archive activation or live compaction.",
       "history": [
         {
           "at": "2026-12-22T11:55Z",
@@ -618875,6 +618875,11 @@
           "at": "2026-12-22T12:53Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T12:54Z",
+          "by": "codex",
+          "what": "done: Chief publication APPROVED and merged PR #2195 exact head 19d2917c4c to main as 5b15cc22f936da6dc1d1dcff795a093b1d417a35; GitHub confirms MERGED. Whole diff privacy clean, 13 privacy tests pass, original failure probe reproduced. Scoped no-check exception: jobs-only paths excluded by workflows. This publishes the existing FIX, not implementation acceptance. J6667 and J6679 remain held; J6682 resolves the independent J6681 findings, existing verification deadline 2026-12-23T12:00Z retained. No archive activation or live compaction."
         }
       ],
       "remaining_action": "Park for Chief merge",
@@ -618896,7 +618901,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "5b15cc22f936da6dc1d1dcff795a093b1d417a35"
     },
     {
       "id": "J6681",
