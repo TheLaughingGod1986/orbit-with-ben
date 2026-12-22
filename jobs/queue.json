@@ -618409,16 +618409,21 @@
           "at": "2026-12-22T12:01Z",
           "by": "codex",
           "what": "step 2 of 4 done: Recovery boundary, fresh-clone, subsequent-write, push-race/rejection and identity regressions pass. Both CI fixture errors corrected without relaxing ID uniqueness or authority."
+        },
+        {
+          "at": "2026-12-22T12:03Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Repair 0e4fd461b7 pushed to PR 2191. 44 focused Python tests, final 6 recovery tests, Node app, core/rules/status checks pass. Disposable measurement preserves all 6669 records and board output; GitHub required check running."
         }
       ],
-      "remaining_action": "Verify repaired recovery and required checks",
+      "remaining_action": "Wait for exact-head CI and hand off independent review",
       "due": "2026-12-23T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the job archive recover safely after an interrupted save",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-22T12:01Z",
+        "at": "2026-12-22T12:03Z",
         "by": "codex",
         "plan": [
           "Inspect recovery failures",
@@ -618426,7 +618431,7 @@
           "Run regression and CI checks",
           "Publish evidence for independent review"
         ],
-        "note": "Recovery boundary, fresh-clone, subsequent-write, push-race/rejection and identity regressions pass. Both CI fixture err"
+        "note": "Repair 0e4fd461b7 pushed to PR 2191. 44 focused Python tests, final 6 recovery tests, Node app, core/rules/status checks"
       }
     },
     {
