@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6762 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6046 via Claude Code after privacy review (654d78fa20) |  |
 | J6763 | mini | blocked | codex | – | assembly · Board storage: prevent further over-capacity copies and prepare safe retention plan |  |
 | J6766 | mini | open | – | – | 136 vo · for claudecode · qa · HOS 136 independent v02 pronunciation and splice review | J3678; HOS PR #1244 |
-| J6769 | mini | open | – | – | 013 upload · studio · HOS 013: finish existing Darwin upload and correct release records |  |
+| J6769 | mini | claimed | claudecode | 2026-12-23T01:30Z | 013 upload · studio · HOS 013: finish existing Darwin upload and correct release records |  |
 | J6770 | mini | blocked | – | – | 013 upload · review · HOS 013: 24 December pre-air lane check |  |
 | J6771 | mini | blocked | – | – | 013 upload · review · HOS 013: 29 December pre-air lane check |  |
 | J6772 | mini | blocked | – | – | 013 upload · review · HOS 013: 6-hour launch read |  |
