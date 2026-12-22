@@ -1,5 +1,5 @@
 {
-  "next_id": 6616,
+  "next_id": 6617,
   "jobs": [
     {
       "id": "J0001",
@@ -612097,6 +612097,35 @@
         "moving_video_input"
       ],
       "plain": "Independent watch-and-listen QA of the Liberty Ships first cut v01 (ww2 PR #539)"
+    },
+    {
+      "id": "J6616",
+      "title": "HOS 137: decide bounded pilot scope after accepted pricing integration",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS 137 pricing correction and independent review are integrated by J6614 (HOS PR 1227 exact 35d26c4d2cb4342a740934a786c1d3d127afa45b; review PR 1231 exact 259cceaeab0f20118047375a11efc4f80f80fd13). Read the merged evidence and J6614 desk receipt before deciding.\n\nElected Chief decision only: resolve J6232 remaining build/pilot scope from the accepted pricing evidence. Choose a bounded pilot or explain a concrete remaining dependency. A commission must separately name exact rows/references, approved HOS Flow route, bounded attempts, explicit credit cap, live balance and reservation checks, acceptance evidence and capable worker. Account for consumed attempts; scenario totals are not retry ceilings. Preserve raw boards, locked VO/script, the unexplained +15-credit ledger delta and outstanding shared reservations. Check current Chief status before any protected decision. Queue the resulting worker task; do not generate in this decision job.\n\nUntil that separate decision, generation_authorized=false and authorized_spend_cap_credits=0 remain. No automatic full-film build, no Create, no real-money spend, no YouTube changes. J6232 remains held for this concrete internal decision; this is not a timed external input wait. Aggregate check_all retains unrelated film 011 schedule.past and is not an aggregate PASS.\n",
+      "ref": "",
+      "film": "137",
+      "stage": "picture",
+      "after": "J6614",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T04:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T04:16Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Decide the bounded picture pilot and queue its authorised worker task",
+      "kind": "chief",
+      "plain": "Chooses the first picture test for Accidental Inventions and its credit limit"
     }
   ],
   "focus": [
