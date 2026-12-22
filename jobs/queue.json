@@ -612482,13 +612482,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T04:38Z",
-      "eta": "2026-12-22T06:38Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T04:35Z",
-      "result": "",
+      "result": "J6616 publish condition MET: HOS PR #1233 open at head 3a0af318 (pushed by J6622). Recheck recorded on J6616 (check_at 10:40Z). Chief: merge PR #1233, then reopen/close J6616.",
       "history": [
         {
           "at": "2026-12-22T04:35Z",
@@ -612509,6 +612509,11 @@
           "at": "2026-12-22T04:39Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: J6622 pushed codex/J6616-pilot-scope; HOS PR #1233 OPEN, head 3a0af318 matches, mergeable"
+        },
+        {
+          "at": "2026-12-22T04:39Z",
+          "by": "claudecode",
+          "what": "done: J6616 publish condition MET: HOS PR #1233 open at head 3a0af318 (pushed by J6622). Recheck recorded on J6616 (check_at 10:40Z). Chief: merge PR #1233, then reopen/close J6616."
         }
       ],
       "remaining_action": "Record the recheck on J6616 and report to the Chief",
@@ -612538,7 +612543,8 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "done_ref": "3a0af31869"
     },
     {
       "id": "J6622",
