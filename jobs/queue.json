@@ -114272,13 +114272,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T17:28Z",
-      "eta": "2026-12-22T17:53Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "",
+      "result": "publish via Claude Code: /Users/benjaminoats/_desk/J5227/wt codex/j5227-stuka-7d",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -114314,6 +114314,11 @@
           "at": "2026-12-22T17:32Z",
           "by": "codex",
           "what": "step 1 of 3 done: Sanitized Studio read and evidence committed at 3dd966acfa in /Users/benjaminoats/_desk/J5227/wt, branch codex/j5227-stuka-7d. Import attempted and correctly rejected: API through 20 Dec has no 7d window. Auto-review refused push; Claude Code publication required. After publication, retain typed input hold until exact 15–21 Dec API window exists."
+        },
+        {
+          "at": "2026-12-22T17:32Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/J5227/wt codex/j5227-stuka-7d"
         }
       ],
       "remaining_action": "Publish the saved Studio evidence, then import it once the API includes 21 December",
@@ -114333,7 +114338,12 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/J5227/wt codex/j5227-stuka-7d",
+        "check_at": "2026-12-22T23:32:54+00:00"
+      }
     },
     {
       "id": "J5228",
