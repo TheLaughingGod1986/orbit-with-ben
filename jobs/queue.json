@@ -1,5 +1,5 @@
 {
-  "next_id": 6610,
+  "next_id": 6611,
   "jobs": [
     {
       "id": "J0001",
@@ -611139,6 +611139,38 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J6610",
+      "title": "HOS 137: independent review of J6609 Markdown cost validation",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-maker review of J6609, HOS PR #1227 exact head 35d26c4d2cb4342a740934a786c1d3d127afa45b, correction from d0da755656dcb1c988624c94acd8b4fccb75a2fc. Producer: Codex. Earlier J6607 recommendation covers the previous head, not this correction. This job is ready now; do not wait for the held parent J6609.\n\nRead J6609 original body/result/history and HOS jobs/reviews/J6609/REVIEW.md. Independently inspect the five-file correction diff and verify Part 01 Cum D = 26*5+228 = 358 and seven-row Cum D sum = 1296. Inspect verifier calculations against all seven raw boards, every numeric Markdown scenario cell and total (including composites), and run real CLI tests including the 368-cell and 1306-total corruptions. Confirm malformed/missing/duplicate/extra table rows fail and all active cost/availability/scenario/zero-authorization checks remain. Check unchanged raw boards, source/timing evidence, pricing JSON and picture plan. Verify exact PR head/base/main and CI; preserve the known unrelated film 011 schedule.past aggregate failure honestly, never claim aggregate PASS. Fresh Chief smoke checks of verifier and 16 regressions pass, but are not the independent review.\n\nWrite exact-head KEEP/FIX with concrete evidence in a review PR and return to elected Chief for acceptance. Check the PR description, which still describes the old d0da7556 head and 11 tests; provide corrected description text or update it to describe the final 35d26c4d implementation and 16 tests, without changing code or claiming approval. No merge, generation, spend, new pricing browser claim, pilot commission, YouTube operation, rule change or unrelated hold change. generation_authorized=false and cap=0 remain. J6609, J6606 and J6232 stay held until the elected Chief accepts the independent result. No audio/video input needed. Nothing needs Ben.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1227",
+      "film": "137",
+      "stage": "shots",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T02:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T02:34Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Review the corrected cost table and its validation before acceptance",
+      "due": "2026-12-22T18:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "model": "gemini-argon",
+      "plain": "Independently checks the corrected picture costs for Accidental Inventions"
     }
   ],
   "focus": [
