@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6756 | any | open | – | – | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
 | J6757 | mini | open | – | – | assembly · Studio board: deploy the watch page note (PR 2225) |  |
 | J6758 | mini | open | – | – | review · Verify condition for J6695 |  |
+| J6759 | mini | open | – | – | for claudecode · assembly · Publish J6751 via Claude Code after privacy review (bfa9f90ba0) |  |
 
 Recently finished:
 
