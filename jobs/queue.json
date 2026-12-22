@@ -610280,9 +610280,14 @@
           "at": "2026-12-22T01:25Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: HOS PR #1227 updated at fd3c5583 (verify_flow_pricing_v04.py PASS, status_board PASS, lint:package --film 137 PASS, £0/0 cr/0 Create). Fixed cumulative vs alternative pricing (upfront mixes 660/709/1,062/1,131 vs cumulative after 132 Lite 729/1,227/1,296; 5-row pilot 25 Lite / 64 alt mixed / 43 +Exp / 79 cumulative 5 Lite+3 Omni; pilot-first full build reusing 5 accepted clips 660/714/750/1,077/1,062; all scenario totals, no retry ceilings; fixed S02:R1 hold_s=3.16). Swept live Omni 1.2 Flash 720p slider 3s-15s (9:16 & 16:9, 0 Create): 3 cr/s for 3s-10s (9-30 cr), +6 cr/s for 11s-15s (36-60 cr). Posted append-only ai_spend Flow reconciliation (584ccd690f: 9,980 live UI preserving 20 Dec 9,965 & +15 cr unexplained delta; 15 cr open Quadrantids reservations in account.jsonl -> 9,965 cr unreserved headroom; pending liabilities documented). J6232 held, PR #1227 unmerged, generation_authorized=false, cap=0 cr; ready for Chief review & bounded 5-row pilot cap."
+        },
+        {
+          "at": "2026-12-22T01:47Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
         }
       ],
-      "remaining_action": "Complete — parked for Chief review of HOS PR #1227",
+      "remaining_action": "Await J6606 correction of active picture costs and checker coverage, then independent review",
       "due": "2026-12-22T18:00:00Z",
       "kind": "studio",
       "plain": "Corrects the picture budget for Accidental Inventions before production",
@@ -610302,7 +610307,12 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded: cumulative arithmetic and qualified UI evidence accepted, but active PICTURE_PLAN_v04 per-part/Short costs still use unavailable LP (636 total; S02=0) under combined_credits_confirmed=true. Mutation of Part01 planned cost to 1 still passes verifier. J6606 owns normalization and negative regression tests, then independent Chief review of updated PR1227. No generation; cap 0; PR unmerged.",
+        "check_at": "2026-12-22T18:00:00Z"
+      }
     },
     {
       "id": "J6602",
