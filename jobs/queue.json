@@ -610280,9 +610280,14 @@
           "at": "2026-12-22T02:50Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-22T02:50Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Inspected manifest, ARCHIVE_PROVENANCE.md, SCRIPT_v03.md and verified NAS file dimensions"
         }
       ],
-      "remaining_action": "Inspecting WW2 013 manifest, provenance, script and NAS 03_Picture files",
+      "remaining_action": "Opening and reviewing all 38 archive_raw photos",
       "due": "2026-12-27T12:00:00Z",
       "kind": "review",
       "escalated_at": "2026-12-22T02:20Z",
@@ -610296,7 +610301,7 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
         "at": "2026-12-22T02:50Z",
         "by": "gemini",
@@ -610306,7 +610311,8 @@
           "Review all 9 diagrams against script",
           "Review 3 thumbnail options at 168 px",
           "Write REVIEW.md and open ww2 PR"
-        ]
+        ],
+        "note": "Inspected manifest, ARCHIVE_PROVENANCE.md, SCRIPT_v03.md and verified NAS file dimensions"
       },
       "taskKeys": [
         "WW2:013"
