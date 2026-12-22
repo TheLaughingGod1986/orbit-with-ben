@@ -245736,13 +245736,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-22T19:21Z",
-      "eta": "2026-12-22T19:51Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T17:33Z",
-      "result": "",
+      "result": "Delegated Chief review (from claude) complete: closed as already published under existing Chief ruling (#7962990401). Whole 3-file diff at 3dd966acfa26caeab04c4e50bf6f26047dd5ac5a (jobs/reviews/J5227/*) independently verified privacy-clean (allowlisted Studio metrics, public IDs, one search term; no emails, paths, credentials, payment figures or raw exports; missing values null with reasons) and matches origin/main verbatim. PR #2211 (owner PR targeting main) confirmed MERGED at 2026-12-22T18:35:23Z (merge c6c738d46b9d27d9663248b1ee2e45ecf162687f) via carry PR #2218 (be0dd5c640e5cbcd4ae477aa09bf070ffd1ecc94; Rules check SUCCESS, Studio core check SKIPPED; exact #2211 head has 0 check runs). No new push/merge needed; publication evidence only, not a paired read or film/packaging PASS. Follow-up: J5227 stays held untouched (existing input hold check_at 2026-12-22T23:32:54Z); if exact 15-21 Dec Pacific API 7d window is still absent then, retain input hold to 2026-12-23T07:00:00Z (after 06:40Z snapshot, before 12:00Z due) before running field-order-studio-import.ts and completing the paired read. No other holds released, £0, no live changes.",
       "history": [
         {
           "at": "2026-12-22T17:33Z",
@@ -245773,6 +245773,11 @@
           "at": "2026-12-22T19:21Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T19:21Z",
+          "by": "gemini",
+          "what": "done: Delegated Chief review (from claude) complete: closed as already published under existing Chief ruling (#7962990401). Whole 3-file diff at 3dd966acfa26caeab04c4e50bf6f26047dd5ac5a (jobs/reviews/J5227/*) independently verified privacy-clean (allowlisted Studio metrics, public IDs, one search term; no emails, paths, credentials, payment figures or raw exports; missing values null with reasons) and matches origin/main verbatim. PR #2211 (owner PR targeting main) confirmed MERGED at 2026-12-22T18:35:23Z (merge c6c738d46b9d27d9663248b1ee2e45ecf162687f) via carry PR #2218 (be0dd5c640e5cbcd4ae477aa09bf070ffd1ecc94; Rules check SUCCESS, Studio core check SKIPPED; exact #2211 head has 0 check runs). No new push/merge needed; publication evidence only, not a paired read or film/packaging PASS. Follow-up: J5227 stays held untouched (existing input hold check_at 2026-12-22T23:32:54Z); if exact 15-21 Dec Pacific API 7d window is still absent then, retain input hold to 2026-12-23T07:00:00Z (after 06:40Z snapshot, before 12:00Z due) before running field-order-studio-import.ts and completing the paired read. No other holds released, £0, no live changes."
         }
       ],
       "remaining_action": "Privacy-review and publish J5227's commit, then park the PR for merge",
