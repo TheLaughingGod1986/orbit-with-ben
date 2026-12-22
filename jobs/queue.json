@@ -613871,9 +613871,14 @@
           "at": "2026-12-22T08:44Z",
           "by": "gemini",
           "what": "step 2 of 6 done: NAS SHA256SUMS 5/5 OK; v19 archive share 58.59%, 0 DROP assets, 0 >12s holds, min gap 60.04s, SRT v03 251 cues (min 0.90s, exact wording + overlap); flagged short shots S125 0.29s, S127 0.46s, S150 1.33s and ARCHIVE_PROVENANCE.md coverage for verification"
+        },
+        {
+          "at": "2026-12-22T08:47Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Visually inspected 5 contact sheets + 6 moving-video/audio clips: F1, F2, F3, F5a-c, F6 DROP removal PASS; caught blocking FIX items: 3 flash cuts (S125 0.29s, S127 0.46s, unmerged S150 1.33s), S213 off-topic NARA 542397 portrait, S131 sky-only/torn crop, S152 right-edge tear/border, and 13 HARVEST_v17 assets omitted from ARCHIVE_PROVENANCE.md"
         }
       ],
-      "remaining_action": "Extracting v02 rendered frames and contact sheets to visually inspect F1-F6, reflow edges, and caption clearance",
+      "remaining_action": "Checking remaining diagram reflow edges (S099/S120/S156), S131/S152 crop defects, and first-60s/Rule-13 sanity",
       "due": "2027-01-03T12:00:00Z",
       "kind": "qa",
       "plain": "Independently rechecks the repaired Liberty Ships cut v02 against all F1-F6 fixes and channel rules",
@@ -613886,9 +613891,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-22T08:44Z",
+        "at": "2026-12-22T08:47Z",
         "by": "gemini",
         "plan": [
           "Inspect PRs & J6628/J6627 handoffs",
@@ -613898,7 +613903,7 @@
           "Write QA_v02.md & open ww2 PR",
           "Post thread report & finish job"
         ],
-        "note": "NAS SHA256SUMS 5/5 OK; v19 archive share 58.59%, 0 DROP assets, 0 >12s holds, min gap 60.04s, SRT v03 251 cues (min 0.90"
+        "note": "Visually inspected 5 contact sheets + 6 moving-video/audio clips: F1, F2, F3, F5a-c, F6 DROP removal PASS; caught blocki"
       },
       "for": "gemini",
       "model": "gemini-argon",
