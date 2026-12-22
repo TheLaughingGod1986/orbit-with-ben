@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6717 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
 | J6718 | mini | blocked | claudecode | – | assembly · Studio board: deploy the Score tab's two scores and check it live |  |
 | J6719 | mini | blocked | codex | – | studio · Package and upload HOS 013 long v02 (Evolution: The Letter That Forced Darwin to Publish) Private, 2026-12-31T18:00Z |  |
-| J6722 | mini | open | – | – | 013 upload · review · Packaging panel (cursor): HOS Darwin upload package |  |
+| J6722 | mini | claimed | claudecode | 2026-12-22T20:06Z | 013 upload · review · Packaging panel (cursor): HOS Darwin upload package |  |
 | J6723 | mini | open (after J6722) | – | – | 013 upload · review · Packaging panel decision: HOS Darwin upload package |  |
 | J6725 | mini | claimed | macbook-2 | 2026-12-22T20:02Z | review · Verify condition for J6690 |  |
 | J6726 | mini | claimed | gemini | 2026-12-22T18:36Z | studio · Orbit Shorts: clear 18 YouTube schedules so they go to social only |  |
