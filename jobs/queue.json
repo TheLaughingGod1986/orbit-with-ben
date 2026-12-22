@@ -1,5 +1,5 @@
 {
-  "next_id": 6700,
+  "next_id": 6701,
   "jobs": [
     {
       "id": "J0886",
@@ -17855,6 +17855,11 @@
           "at": "2026-12-22T13:29Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T16:00:00Z"
+        },
+        {
+          "at": "2026-12-22T14:46Z",
+          "by": "relay",
+          "what": "condition verification queued: J6700"
         }
       ],
       "remaining_action": "Complete independent listening, repair narration and rerun required checks",
@@ -17880,7 +17885,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Evidence publication completed: HOS PR #1236 merged as 1e1621e4. Still requires J6675 independent listening with demonstrated audio_input, followed by repairs and unchanged required checks before non-producer VO decision. All six raw checks remain FAIL; no picture spend.",
-        "check_at": "2026-12-22T16:00:00Z"
+        "check_at": "2026-12-22T15:46:08+00:00",
+        "recheck_task": "J6700"
       }
     },
     {
@@ -244011,6 +244017,37 @@
         ],
         "note": "Current rehearsal: 6699 logical jobs, next_id 6700, 4110 eligible, complete-record and board parity true. Dry run matche"
       }
+    },
+    {
+      "id": "J6700",
+      "title": "Verify condition for J3670",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3670: Evidence publication completed: HOS PR #1236 merged as 1e1621e4. Still requires J6675 independent listening with demonstrated audio_input, followed by repairs and unchanged required checks before non-producer VO decision. All six raw checks remain FAIL; no picture spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3670 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-22T14:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T14:46Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete independent listening, repair narration and rerun required checks",
+      "kind": "review",
+      "recheck_of": "J3670",
+      "due": "2026-12-22T15:46:08+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
