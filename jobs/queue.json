@@ -1,5 +1,5 @@
 {
-  "next_id": 6635,
+  "next_id": 6636,
   "jobs": [
     {
       "id": "J0001",
@@ -613592,6 +613592,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6635",
+      "title": "WW2 021 Atlantic Wall: independent picture review of J6578 IWM corrections",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Independent picture review of the J6578 IWM batch 2 corrections for WW2 021 Atlantic Wall. The reviewer must not be claudecode, which produced the batch. Do not review from text alone: open the images.\n\nEvidence: ww2 PR #548 (branch claudecode/J6578-iwm, head 2d3c54c). The record is in 02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/J6578/: CORRECTIONS_v02.md, IWM_BATCH2_MANIFEST.json (receipt_v02, caption_v02, exact_crop_v02 and nas_copy_v02 fields), IWM_RECEIPTS_v02.json, SHA256SUMS_iwm.txt and SHA256SUMS_iwm_crops.txt. The media is on the NAS at /Volumes/data/studio-live/ww2/02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/archive_raw/iwm/ (25 stills) and at ../iwm_crops/ (2 exact crops).\n\nCheck:\n(1) Run shasum -a 256 -c in both NAS folders.\n(2) Look at both crops (B 10465, H 38090). Confirm each is 16:9, has no IWM mark, keeps its subject whole, and has no insignia or gore.\n(3) Check the A 23995, CL 4157, H 22583 and C 5637 captions against each file's Commons/IWM page and against the picture itself. C 5637 may only be shown as Wizernes.\n(4) Every file has a source, date and licence (expired UK Crown, series A/B/BU/C/CH/CL/H only).\n(5) The missing-beat list (CL 4070: B038/B059/B110; CL 1200: B115; B 10467: B036/B117) and the asset-ID recurrence notes (B 10465, A 23995 against the cap of 2) agree with 01_Script/SCRIPT.md v06.\n(6) Rule 13 on every still that falls in the first 30 s.\n\nWrite your verdict (PASS / FIX with item list) to jobs/reviews/<this job id>/REVIEW.md in a PR, then park it for the Chief. You may not merge or grant a picture-stage PASS yourself.\n",
+      "ref": "J6578",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-22T05:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T05:45Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "WW2 021 Atlantic Wall: independent picture review of J6578 IWM corrections",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Checks the corrected Atlantic Wall archive photos, crops and captions before the picture edit uses them"
     }
   ],
   "focus": [
