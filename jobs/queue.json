@@ -616554,20 +616554,33 @@
           "at": "2026-12-22T09:27Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T09:28Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check two replacement radio photos and the corrected shot list",
+      "remaining_action": "Reading branch ed8f807 artifacts, NAS packet, and NARA proxy records",
       "for": "gemini",
       "kind": "review",
       "plain": "Check two replacement wartime radio photos for the Ghost Army film before the full rebuild",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T09:27Z",
+        "of": 5,
+        "at": "2026-12-22T09:28Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read branch and NAS artifacts",
+          "Inspect full-size and 640x360 radio stills",
+          "Verify NARA proxy provenance and labels",
+          "Audit v09 allocation diff and SHA hashes",
+          "Write REVIEW.md PR and finish job"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J6662",
