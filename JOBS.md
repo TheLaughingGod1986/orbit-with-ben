@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6616 | mini | claimed | codex | 2026-12-22T06:27Z | 137 picture · chief · HOS 137: decide bounded pilot scope after accepted pricing integration |  |
 | J6617 | mini | blocked | claudecode | – | for claudecode · review · Publish completed J6539 Chief routing ruling after privacy review |  |
 | J6619 | mini | open (after J6616) | – | – | 137 picture · video · HOS 137: run the bounded five-row Lite diagnostic pilot |  |
+| J6620 | any | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
 
 Recently finished:
 
