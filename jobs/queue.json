@@ -249655,9 +249655,14 @@
           "at": "2026-12-22T21:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T21:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Read the store's size and stop any copy of an old cut",
+      "remaining_action": "Checking running phone-copy jobs",
       "due": "2026-12-23T10:00:00Z",
       "kind": "assembly",
       "plain": "Checks the dashboard's video storage stays inside the free limit",
@@ -249666,8 +249671,11 @@
         "of": 3,
         "at": "2026-12-22T21:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check phone-copy runs",
+          "Measure watch/ in R2",
+          "Report or park"
+        ]
       }
     }
   ],
