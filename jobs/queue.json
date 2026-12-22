@@ -619811,9 +619811,14 @@
           "at": "2026-12-22T13:52Z",
           "by": "codex",
           "what": "blocked: parked for Chief: non-producer decision required by J6690 brief. Codex produced J3678 and recuses from pickup spend and disputed VO gate ruling. Independent Claude or authorised J4146 non-producer delegate must decide all three items from HOS PR 1239; no VO PASS, no pickup spend, no gate waiver. Keep J3678 held."
+        },
+        {
+          "at": "2026-12-22T14:23Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T14:53:00Z"
         }
       ],
-      "remaining_action": "Obtain a non-producer Chief ruling on pickup limits and unresolved voice checks",
+      "remaining_action": "Verify independent Chief authority at 14:53 UTC, then decide pickups and gate path; checker draft J6695 is ready",
       "due": "2026-12-24T18:00:00Z",
       "kind": "chief",
       "progress": {
@@ -619830,7 +619835,12 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Routing ruling 22 Dec: retain FIX/HOLD; substantive non-producer pickup and gate decision still required. J6688 PR1239 a7bb08de evidence reviewed; Codex produced J3678 and cannot decide its own VO. J6695 now delegates the separate checker draft and regression tests to claudecode; production gate unchanged. Attempted decision handoff to claudecode was refused by authority guard because J4146 is not yet eligible. Recheck at 14:53Z: actual Claude return after forecast 14:41Z, or a free independent J4146 delegate after the original 13:52Z block plus 60 minutes. Verify live elected/delegated authority before reopening and assigning; do not infer recovery from time alone. Preserve original decision scope: 283-char pickups, proposed 849 cap; all nine flags including three Whisper disagreements; independent repaired-clip listen and final non-producer VO decision. No TTS, gate waiver or VO PASS.",
+        "check_at": "2026-12-22T14:53:00Z"
+      }
     },
     {
       "id": "J6691",
