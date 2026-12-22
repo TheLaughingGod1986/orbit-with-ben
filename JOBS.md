@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6615 | mini | claimed | gemini | 2026-12-22T06:16Z | WW2:012 edit · for gemini · qa · WW2 012 Liberty Ships: independent non-producer watch and listen QA of first cut v01 |  |
 | J6616 | mini | open (after J6614) | – | – | 137 picture · chief · HOS 137: decide bounded pilot scope after accepted pricing integration |  |
 | J6617 | mini | open | – | – | for claudecode · review · Publish completed J6539 Chief routing ruling after privacy review |  |
-| J6618 | mini | open | – | – | review · Verify condition for J6539 |  |
+| J6618 | mini | claimed | claudecode | 2026-12-22T06:24Z | review · Verify condition for J6539 |  |
 
 Recently finished:
 
