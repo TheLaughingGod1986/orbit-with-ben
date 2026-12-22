@@ -244023,13 +244023,13 @@
       "stage": "",
       "after": "J6698",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T15:15Z",
-      "eta": "2026-12-22T17:15Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T14:32Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6699-finish codex/J6699-finish",
       "history": [
         {
           "at": "2026-12-22T14:32Z",
@@ -244075,6 +244075,11 @@
           "at": "2026-12-22T15:19Z",
           "by": "codex",
           "what": "step 4 of 4 done: Live archived-job detail fixed by deploying approved page source; board checks and routes pass. Receipt publication refused by automatic review; handing finished local branch to Claude Code."
+        },
+        {
+          "at": "2026-12-22T15:19Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6699-finish codex/J6699-finish"
         }
       ],
       "remaining_action": "Publish the completed rollout receipt through Claude Code",
@@ -244092,6 +244097,11 @@
           "Verify and report"
         ],
         "note": "Live archived-job detail fixed by deploying approved page source; board checks and routes pass. Receipt publication refu"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6699-finish codex/J6699-finish",
+        "check_at": "2026-12-22T21:19:26+00:00"
       }
     },
     {
