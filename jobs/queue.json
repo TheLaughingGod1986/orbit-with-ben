@@ -341239,9 +341239,14 @@
           "at": "2026-12-22T11:40Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T13:00:00Z"
+        },
+        {
+          "at": "2026-12-22T12:16Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T15:00:00Z"
         }
       ],
-      "remaining_action": "Publish the narration evidence through Claude Code, then resolve the failed checks after Gemini listening",
+      "remaining_action": "Wait for sanitised evidence publication and independent listening before narration repairs",
       "due": "2026-12-23T18:00:00Z",
       "kind": "vo",
       "plain": "Record and vo_check the 6-part long narration for HOS 128 from locked script v03 using Ben Orbit Narrator",
@@ -341262,12 +341267,9 @@
         "note": "Evidence committed as HOS 9ec5534b on codex/J3670-vo-evidence; repository checks PASS, all six audio checks FAIL. Indepe"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: HOS branch codex/J3670-vo-evidence (local commit 9ec5534bd6 in /Volumes/MiniWork/scratch/J3670-vo-evidence) not yet on origin and no PR; publish job J6677 still open (checked J6676, 11:40Z)",
-        "check_at": "2026-12-22T13:00:00Z",
-        "last_recheck": "J6676",
-        "checked_at": "2026-12-22T11:40:33+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J6677 must sanitise personal home-directory paths and obtain Chief merge of HOS PR #1236; then J6675 independent acoustic listening must complete before repairs and non-producer VO review. All six raw checks remain FAIL.",
+        "check_at": "2026-12-22T15:00:00Z"
       }
     },
     {
