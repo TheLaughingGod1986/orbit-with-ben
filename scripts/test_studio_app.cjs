@@ -1387,7 +1387,11 @@ console.log('Jobs running count checks OK');
   assert(home.includes('1 thing needs you: lock the every-planet film'), 'the card says what needs Ben');
   assert(!home.includes('Best long so far'), 'the score so far lives on the plan page, not Home (Ben, 30 Nov: very busy)');
   assert(home.includes('href="#plan"'), 'a tap opens the plan page');
-  assert(home.indexOf('aria-label="Plan"') < home.indexOf('aria-label="First day"'), 'the plan card sits above First day');
+  // Ben, 22 Dec 2026: "clean up the board ... anything that's not used much, minimise it". Plans fold away under First day,
+  // and the closed fold still says when one needs him.
+  const planFold = home.slice(home.indexOf('data-disclosure="home-plans"'));
+  assert(home.indexOf('aria-label="First day"') < home.indexOf('data-disclosure="home-plans"') && planFold.includes('aria-label="Plan"'), 'plans fold away under First day');
+  assert(planFold.slice(0, planFold.indexOf('</summary>')).includes('1 thing needs you'), 'the closed fold says what needs Ben');
   assert(!home.includes('J2859') && !home.includes('J2863'), 'the overview card has no job numbers');
   const page = t.planPage(board);
   for (const heading of ['Why', "What we're doing and when", "How it's doing", 'Decisions']) {
@@ -1950,8 +1954,8 @@ console.log('simpler board ok');
   assert(at(up, '006') > -1 && at(up, '006') < at(up, '015') && at(up, '015') < at(up, '009'), 'Coming up: next film first, then by date');
   assert((up.match(/Next · /g) || []).length === 1 && /Next · Airs 5 Dec/.test(up), 'only the next film is marked Next');
   assert(at(up, '001') === -1 && at(up, '018') === -1 && at(up, '016') === -1, 'aired, idea and shelved films stay off Coming up');
-  assert(up.includes('Under review: not going out unless it reaches the bar') && up.includes('Below the bar (needs 6/6)'), 'a dated FOH film under 6/6 sits under review');
-  assert(up.indexOf('Under review') > at(up, '015') && up.indexOf('Under review') < at(up, '009'), 'films going out come first; under review below');
+  assert(up.includes('Dated, but the topic is below the mark') && up.includes('Topic below the mark (needs 6/6)'), 'a dated FOH film under 6/6 sits under review');
+  assert(up.indexOf('Dated, but the topic') > at(up, '015') && up.indexOf('Dated, but the topic') < at(up, '009'), 'films going out come first; under review below');
   assert(up.includes('Coming up 2'), 'Coming up counts only films going out');
   assert(up.includes('Score checked 3 Dec (today)') && up.includes('Still valid'), 'each card says when its score was checked');
   assert(up.includes('Re-check due: last checked 13 days ago'), 'a stale score says it needs a re-check');
@@ -2029,4 +2033,38 @@ print(json.dumps({'jobStates': k.job_state_records(jobs), 'done': k.completed_jo
   assert(!old.includes('Archived old result') && !old.includes('Result so far') && !old.includes('In the queue'));
   const gone = t.jobPage(b, 'J0003', NOW);
   assert(gone.includes('Plain J0003') && gone.includes('Cancelled') && !gone.includes('In the queue'));
+}
+
+// Two scores and a tidier Home (Ben, 22 Dec 2026).
+{
+  const NOWT = Date.parse('2026-12-22T18:00:00Z');
+  const checks = pts => [['opening', 'Opening'], ['question', 'Question held']].map(([key, label], i) => ({key, label, points: pts[i], why: `why <${key}>`}));
+  const mk = (id, over = {}) => ({id, channel: 'ww2', channelName: 'Field Order History', film: id.slice(4), title: `Film ${id}`, stage: 'upcoming', air: '2026-12-29', total: 6, verdict: 'pass', points: {}, laneChecks: [],
+    firstScore: {total: 9, outOf: 10}, filmScore: {total: 7, outOf: 10, ready: false, passMark: 8, checks: checks([2, 1]), fixes: ['Cut the <middle>.'], packaging: {total: 3, fixes: ['New thumbnail.'], checks: []}, markedAt: '2026-12-22'}, ...over});
+  const bd = items => ({tracker: {videos: []}, scorecard: {items, published: [], calibration: {n: 0}, filmScores: {channels: ['ww2', 'owb', 'hos'], records: [{name: 'Views in 7 days', mark: '445', film: 'Stuka'}]}},
+    fieldOrder: {name: 'Field Order History', targets: [{name: 'Subscribers', current: 3, target: 1000, asOf: '2026-12-22T06:45Z'}, {name: 'Public watch hours (estimate)', current: 189, target: 4000}, {name: 'Public watch hours (estimate)', current: 189, target: 8000}]}});
+  t.setScoreCh('all'); t.setScoreView('upcoming');
+  const tab = t.scoreTab(bd([mk('WW2:001')]), NOWT);
+  assert(tab.includes('1. Topic, title and thumbnail') && tab.includes('9/10') && tab.includes('2. The film') && tab.includes('7/10'), 'both scores are on the card');
+  assert(tab.includes('Fix before it goes live') && tab.includes('New thumbnail. Cut the &lt;middle&gt;.'), 'an unreleased film names every fix, escaped');
+  assert(tab.includes('why &lt;opening&gt;'), 'each mark says why, escaped');
+  t.setScoreView('out');
+  const aired = t.scoreTab(bd([mk('WW2:002', {stage: 'out', aired: true, air: '2026-12-15'})]), NOWT);
+  assert(aired.includes('Below the mark') && !aired.includes('To fix:</b> New thumbnail'), 'an aired film shows its marks, not fixes');
+  assert(aired.includes('Records to beat') && aired.includes('445'), 'the records to beat sit with the aired films');
+  t.setScoreView('upcoming');
+  const weak = t.scoreTab(bd([mk('WW2:003', {total: 4, verdict: 'fail', firstScore: {total: 8, outOf: 10}})]), NOWT);
+  assert(weak.includes('Topic below its mark'), 'good packaging never hides a weak topic');
+  const blank = t.scoreTab(bd([mk('OWB:004', {channel: 'owb', filmScore: null, firstScore: null})]), NOWT);
+  assert(blank.includes('not marked yet'), 'an unmarked film on any channel says so');
+  const calm = t.scoreTab(bd([mk('OWB:005', {channel: 'owb', filmScore: {calm: true}})]), NOWT);
+  assert(calm.includes('It is meant to be slow'), 'a sleep film is not marked');
+  const home = t.overview(bd([mk('WW2:001'), mk('WW2:006', {air: '2026-12-27', firstScore: {total: null, outOf: 10}})]), NOWT);
+  assert(home.includes('3 of 1,000') && home.includes('189 of 4,000') && !home.includes('of 8,000'), "Home shows the main channel's two goals once each");
+  assert(home.indexOf('Film WW2:006') < home.indexOf('Film WW2:001') && home.includes('Topic 9/10') && home.includes('Film 7/10') && home.includes('Topic ?/10'), 'Home lists the next films by date with both scores');
+  assert(home.indexOf('aria-label="Next films"') < home.indexOf('data-disclosure="home-studio"'), 'what matters comes before the folds');
+  assert(!/<details class="home-fold"[^>]* open/.test(home), 'the folds start closed');
+  assert(t.overview({tracker: {videos: []}}, NOWT).includes('<h1>Studio</h1>'), 'Home still draws with none of this data');
+  t.setScoreCh('all');
+  console.log('two scores and tidy home ok');
 }
