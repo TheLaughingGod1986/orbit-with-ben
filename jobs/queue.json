@@ -608538,10 +608538,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 25,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-22T01:52Z",
+      "eta": "2026-12-22T02:17Z",
       "created_by": "gemini",
       "created_at": "2026-12-21T19:05Z",
       "result": "",
@@ -608580,6 +608580,11 @@
           "at": "2026-12-22T01:24Z",
           "by": "claudecode",
           "what": "released: Run-cap stop, harvest still running detached. 13/24 IWM files in /Volumes/MiniWork/scratch/ww2-021-archive_v01/iwm, inspected and clean; log + harvester on ww2 branch claudecode/J6578-iwm (5728ef6, no PR yet), file 02_Video-Projects/021*/03_Picture/J6578/IWM_INSPECTION_v01.md. Detached: tmux J6578-harvest (log ~/_desk/logs/J6578-harvest.log, .done) then tmux J6578-rep for 7 replacement candidates (J6578-rep.log/.done, ../iwm_candidates). Commons originals 429; thumbs (iiurlwidth 1920) work, so files <=1920 px wide (H 38090, small records) may fail: re-run. The 6 small records have only 800 px Commons copies and iwm.org.uk blocks scripts, so replacements are the route (candidates in REPLACEMENT_CANDIDATES.json; no Calais or rail-yard replacement yet). Next: read .done files, inspect the rest, write SHA256SUMS + manifest, open PR, park for Chief. Do not start a second harvester while tmux sessions are alive."
+        },
+        {
+          "at": "2026-12-22T01:52Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Finish IWM downloads (detached), inspect the other 11, resolve the 6 small records",
