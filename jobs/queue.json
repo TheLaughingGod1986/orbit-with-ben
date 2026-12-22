@@ -242246,6 +242246,11 @@
           "at": "2026-12-22T21:56Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-23T01:00:00Z"
+        },
+        {
+          "at": "2026-12-22T22:21Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Publish Chief ruling, then independent Gemini review of delivered cut",
@@ -242272,7 +242277,8 @@
         "type": "dependency",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6665-review-final codex/J6665-review-final",
         "check_at": "2026-12-23T01:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-22T22:21Z"
     },
     {
       "id": "J6666",
@@ -250130,6 +250136,11 @@
           "at": "2026-12-22T21:17Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-23T00:15:00Z"
+        },
+        {
+          "at": "2026-12-22T22:21Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Review the storage guard and safe cleanup proposal from J6763",
@@ -250160,7 +250171,8 @@
         "type": "dependency",
         "condition": "Chief ruling codex 22 Dec: ACCEPT storage measurement, storage budget unresolved. Independent listing matches 397 objects / 14,281,269,723 bytes, watch 14,041,440,970; 6 new copies total 719,884,644 bytes; phone-copy lock free. PR2228 blocks historical large copies but approved_doc calls ask_watch(big_ok=True) and ask_entries includes done jobs, so open-watch-only guarantee is incomplete. J6763 must deliver tested whole-bucket write guard and recovery-verified retention manifest for Chief review before this hold is released. No deletion, paid storage or NAS removal authorised. J6763 is open, due 2026-12-23T00:00:00Z, with no dependency on this parent.",
         "check_at": "2026-12-23T00:15:00Z"
-      }
+      },
+      "escalated_at": "2026-12-22T22:21Z"
     },
     {
       "id": "J6762",
