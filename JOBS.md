@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J6665, J6742.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J6665, J6742, J6750.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -103,6 +103,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6740 | mini | blocked | macbook-2 | – | review · Verify condition for J6555 |  |
 | J6741 | mini | blocked | gemini | – | review · Verify condition for J6736 |  |
 | J6742 | mini | open | – | – | 012 thumbs · thumb · WW2 012 Liberty Ships: listing package and three thumbnails |  |
+| J6743 | mini | open | – | – | 024 sources · facts · WW2 024 P-39: check the true story, sources and photographs |  |
+| J6744 | mini | open | – | – | 025 sources · facts · WW2 025 Hawker Typhoon: check the true story, sources and photographs |  |
+| J6745 | mini | open | – | – | 026 sources · facts · WW2 026 Japanese Zero: check the true story, sources and photographs |  |
+| J6746 | mini | open | – | – | 027 sources · facts · WW2 027 PBY Catalina: check the true story, sources and photographs |  |
+| J6747 | mini | open | – | – | 028 sources · facts · WW2 028 B-17 Ball Turret: check the true story, sources and photographs |  |
+| J6748 | mini | open | – | – | 029 sources · facts · WW2 029 Escort Carriers: check the true story, sources and photographs |  |
+| J6749 | mini | open | – | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
+| J6750 | mini | open | – | – | assembly · Studio board: put the Being made list and recent hits live |  |
 
 Recently finished:
 
