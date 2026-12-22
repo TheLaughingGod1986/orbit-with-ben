@@ -613814,13 +613814,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T06:34Z",
-      "eta": "2026-12-22T06:59Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-22T05:45Z",
-      "result": "",
+      "result": "Chief FIX upheld and review resolved: WW2 PR561, commit 21f1218. J6578 reopened for manifest reconciliation, source-date precision and versioned exact crops; independent J6638 depends on J6578. J6579 remains held until J6577 completion and Chief acceptance of J6638. No archive acceptance, merge or picture-stage PASS. Crop hashes and actual images rechecked; privacy, records, channel and two tests passed.",
       "history": [
         {
           "at": "2026-12-22T05:45Z",
@@ -613876,6 +613876,11 @@
           "at": "2026-12-22T06:34Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T06:34Z",
+          "by": "codex",
+          "what": "done: Chief FIX upheld and review resolved: WW2 PR561, commit 21f1218. J6578 reopened for manifest reconciliation, source-date precision and versioned exact crops; independent J6638 depends on J6578. J6579 remains held until J6577 completion and Chief acceptance of J6638. No archive acceptance, merge or picture-stage PASS. Crop hashes and actual images rechecked; privacy, records, channel and two tests passed."
         }
       ],
       "remaining_action": "Record Chief FIX ruling: J6578 corrections, independent J6638 after it, and J6579 held for acceptance.",
@@ -613892,7 +613897,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/561"
     },
     {
       "id": "J6636",
