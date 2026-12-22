@@ -610731,23 +610731,28 @@
           "at": "2026-12-22T01:53Z",
           "by": "codex",
           "what": "step 2 of 3 done: Active Alt D costs now 298/207/208/183/169 + 46/20 = 1131; LP history excluded. Real CLI regression suite 11/11 passes including all seven segment mutations and confirmed-LP rejection; film 137 package lint passes."
+        },
+        {
+          "at": "2026-12-22T01:56Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Published HOS PR 1227 head d0da755656dcb1c988624c94acd8b4fccb75a2fc; pricing/11 regressions/545 offline tests/status/film 137 lint pass. Aggregate check_all fails only pre-existing film 011 schedule.past. Independent review queued J6607; no generation or spend."
         }
       ],
-      "remaining_action": "Running repository checks and preparing the correction for review",
+      "remaining_action": "Waiting for independent review of the published picture cost correction",
       "due": "2026-12-22T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the remaining contradictory picture costs for Accidental Inventions",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-22T01:53Z",
+        "at": "2026-12-22T01:56Z",
         "by": "codex",
         "plan": [
           "Inspect active cost records",
           "Normalize pricing and strengthen verifier",
           "Run checks and publish correction"
         ],
-        "note": "Active Alt D costs now 298/207/208/183/169 + 46/20 = 1131; LP history excluded. Real CLI regression suite 11/11 passes i"
+        "note": "Published HOS PR 1227 head d0da755656dcb1c988624c94acd8b4fccb75a2fc; pricing/11 regressions/545 offline tests/status/fil"
       },
       "taskKeys": [
         "HOS:137"
