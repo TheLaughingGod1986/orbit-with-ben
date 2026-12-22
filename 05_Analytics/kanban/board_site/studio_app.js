@@ -24,7 +24,7 @@
   const boardFetch = sha => window.__boardUpdates ? window.__boardUpdates(sha, own, fullBoardFetch) : fullBoardFetch(sha);
   const DATA_AT = sha => `https://raw.githubusercontent.com/TheLaughingGod1986/orbit-with-ben/${sha}/board.json`;
   const DATA = "https://raw.githubusercontent.com/TheLaughingGod1986/orbit-with-ben/board-data/board.json";
-  const TABS = [["overview", "Overview", "⌂"], ["videos", "Videos", "▤"], ["review", "Review", "▶︎"], ["agents", "Agents", "◉"], ["schedule", "Schedule", "▦"], ["topics", "Topics", "◎"]];
+  const TABS = [["overview", "Overview", "⌂"], ["videos", "Videos", "▤"], ["review", "Review", "▶︎"], ["agents", "Agents", "◉"], ["schedule", "Schedule", "▦"], ["topics", "Scores", "◎"]];
   const TOPIC_VIEWS = [["score", "Score"], ["market", "Market"]];
   const QUIET_MIN = 75;  // the relay checks in every 10-20 min; this long without it, the Mac mini is quiet
   const AGENTS = { chief: "Grok", claude: "Claude", codex: "Codex", gemini: "Gemini", cursor: "Cursor", macbook: "MacBook", "macbook-2": "MacBook 2" };
@@ -1772,6 +1772,47 @@
     return `<section class="overview-p24" aria-label="Field Order History monetisation"><div class="ov-section-head"><h2>Field Order History · monetisation</h2></div><p>Planning line: ${esc(d.deadline||'2027-02-01')} · data through ${esc(d.through||'pending')}</p><ul>${targets||'<li>Subscribers: pending / 1,000</li><li>Watch hours: pending / 4,000 and 8,000</li>'}</ul><p>Qualified public hours from Studio Earn: ${value(d.eligibleWatchHours)} · read ${esc(d.studioReadAt||'pending')}</p><p>${esc(d.note||'')}</p><details><summary>Films against the channel median</summary><ul>${films||'<li>No film reads yet.</li>'}</ul></details></section>`;
   }
 
+  // Ben, 22 Dec 2026: "clean up the board ... anything that's not used much, minimise it". Home shows the main channel's
+  // goals, the next films with their two scores, and how the newest videos started. The rest folds away, still one tap off.
+  const plansHint = b => {
+    const needs = planList(b).map(p => (p.card || {}).needs).filter(Boolean);
+    return needs.length ? needs.join(" · ") : "every plan, each channel's month and the channel list";
+  };
+  function homeFold(id, title, hint, body) {
+    if (!String(body || "").trim()) return "";
+    return `<details class="home-fold" data-disclosure="home-${id}"><summary><b>${esc(title)}</b><span>${esc(hint)}</span></summary>${body}</details>`;
+  }
+
+  // Field Order History is the main channel (Ben, 22 Dec 2026). Its two goals, from the channel's own dated reads.
+  function mainChannelCard(b) {
+    const d = b.fieldOrder;
+    if (!d) return "";
+    const seen = new Set();
+    const goals = (d.targets || []).filter(x => x && x.name && !seen.has(x.name) && seen.add(x.name)).map(x => {
+      const pct = x.current != null && x.target ? Math.min(100, 100 * x.current / x.target) : 0;
+      const n = v => v == null ? "?" : Math.round(v).toLocaleString("en-GB");
+      return `<div class="goal"><p><span>${esc(String(x.name).replace(/^Public watch hours.*$/, "Watch hours"))}</span><b>${esc(n(x.current))} of ${esc(n(x.target))}</b></p><i aria-hidden="true"><u style="width:${pct.toFixed(1)}%"></u></i></div>`;
+    }).join("");
+    if (!goals) return "";
+    const at = ((d.targets || [])[0] || {}).asOf;
+    return `<section class="overview-main" aria-label="Main channel"><div class="ov-section-head"><h2>${esc(d.name || "Field Order History")}</h2><span class="ov-count">main channel</span></div>
+      <div class="ov-card">${goals}${at ? `<p class="meta">Read ${esc(scoreDate(at))}. Watch hours count all viewing, so the figure YouTube accepts is lower.</p>` : ""}</div></section>`;
+  }
+
+  // The next films out on every channel, with both scores (Ben, 22 Dec 2026).
+  const NEXT_FILMS = 5;
+  function nextFilmsCard(b) {
+    const items = ((b.scorecard || {}).items || []).filter(it => it.stage === "upcoming" && it.air).sort((x, y) => String(x.air).localeCompare(String(y.air))).slice(0, NEXT_FILMS);
+    if (!items.length) return "";
+    const pill = (label, total, ok) => `<span class="tag ${ok == null ? "" : ok ? "green" : "amber"}">${label} ${total != null ? esc(total) : "?"}/10</span>`;
+    const row = it => {
+      const f = it.filmScore;
+      const scores = f && !f.calm ? pill("Topic", (it.firstScore || {}).total, firstScoreOk(it)) + pill("Film", f.total, f.ready) : `<span class="tag">${f && f.calm ? "Sleep film" : "Not marked yet"}</span>`;
+      return `<li><div><b>${esc(it.title)}</b><span>${esc(scoreDate(it.air))} · ${esc(it.channelName)}</span></div><div class="flags">${scores}</div></li>`;
+    };
+    return `<section class="overview-next" aria-label="Next films"><a class="ov-card plan-card plan-list" href="#topics"><div class="ov-section-head"><h2>Next films</h2><span class="more">Scores ›</span></div><ul role="list">${items.map(row).join("")}</ul></a></section>`;
+  }
+
   function overview(b, now) {
     const s=overviewModel(b,now);
     return `<div class="overview-home"><header class="overview-header"><div><h1>Studio</h1><p>${esc(channelList().map(c => c.name).join(" · "))}</p></div><a class="operation-status ${s.status.tone}" href="#agents" aria-label="Studio status: ${s.status.text}. Open Agents"><i aria-hidden="true"></i>${s.status.text}</a></header>
@@ -1779,14 +1820,11 @@
       ${checksStaleBanner(b)}
       ${needsAttentionBanner(b)}
       ${stuckSection(b, now)}
-      ${planSection(b)}
-      ${scorecardSection(b)}
+      ${mainChannelCard(b)}
+      ${nextFilmsCard(b)}
       ${firstDaySection(b,now)}
-      ${machinesCard(b,now)}
-      ${activityCard(b,now)}
-      ${workingOnNow(b)}
-      ${last24Section(b)}
-      ${channelsSection(b)}</div>`;
+      ${homeFold("studio", "The studio at work", "machines, jobs and the last 24 hours", machinesCard(b,now) + activityCard(b,now) + workingOnNow(b) + last24Section(b))}
+      ${homeFold("plans", "Plans and monthly figures", plansHint(b), planSection(b) + scorecardSection(b) + channelsSection(b))}</div>`;
   }
 
   // Nine exclusive Videos swim lanes (Ben, 7 Nov 2026). Only UAT needs Ben; UAT OK → Passed, notes → In progress.
@@ -2495,7 +2533,7 @@
       ${section("This week · scheduled",actualWeek.length,byDay(actualWeek)||empty("Nothing scheduled this week."))}
       ${planned.length?section("This week · planned",planned.length,byDay(planned)):''}
       ${section("Next week",next.length,byDay(next)||empty("Nothing yet."))}
-      ${section("Later",later.length,byDay(later)||empty("Nothing yet."))}`;
+      ${later.length ? `<details class="home-fold" data-disclosure="schedule-later"><summary><b>Later</b><span>${later.length} more dated</span></summary>${byDay(later)}</details>` : ""}`;
   }
 
   // Urgent alerts red banner at the top of every page (Ben, 21 Nov 2026, J3292).
@@ -2680,6 +2718,8 @@
 
   // Two scores out of 10 on every channel (Ben, 22 Dec 2026: "scoring the packaging, the title and research, and scoring
   // the video itself"): the topic with its title and thumbnail, then the finished cut, with what to fix while it still can be.
+  const topicClears = it => it.total != null && it.total >= scoreBar(it);
+  const firstScoreOk = it => !it.firstScore || it.firstScore.total == null ? null : topicClears(it) && it.firstScore.total >= 8;
   function filmScoreBlock(it, meta) {
     const f = it.filmScore;
     const covered = ((meta || {}).channels || []).includes(it.channel);
@@ -2693,8 +2733,7 @@
       return `<p class="meta"><b>${n}. ${label}: <span class="${cls}">${total != null ? esc(total) : "?"}/${esc(outOf)}</span></b> <span class="tag ${cls}">${esc(state)}</span></p>`;
     };
     const first = it.firstScore;
-    const topicOk = it.total != null && it.total >= scoreBar(it);
-    const firstOk = !first || first.total == null ? null : topicOk && first.total >= 8;
+    const topicOk = topicClears(it), firstOk = firstScoreOk(it);
     const firstState = firstOk == null ? "Not fully marked" : firstOk ? "Strong" : topicOk ? "Title or thumbnail to fix" : "Topic below its mark";
     const filmState = f.ready == null ? "Not fully marked" : f.ready ? (live ? "Well made" : "Ready to go live") : live ? "Below the mark" : "Fix before it goes live";
     const fixes = live ? [] : [...((pack || {}).fixes || []), ...(f.fixes || [])];
@@ -2703,7 +2742,7 @@
       ${first ? line(1, "Topic, title and thumbnail", first.total, first.outOf, firstOk, firstState) : ""}
       ${line(first ? 2 : 1, "The film", f.total, f.outOf, f.ready, filmState)}
       ${fixes.length ? `<p class="meta score-fix"><b>To fix:</b> ${fixes.map(esc).join(" ")}</p>` : ""}
-      <details><summary>How it was marked</summary><div class="flags score-gates">${all.map(chip).join("")}</div>
+      <details data-disclosure="marked-${esc(it.id)}"><summary>How it was marked</summary><div class="flags score-gates">${all.map(chip).join("")}</div>
       <ul class="meta">${all.filter(c => c.why).map(c => `<li><b>${esc(c.label)}:</b> ${esc(c.why)}.</li>`).join("")}</ul>
       <p class="meta">Marked ${esc(scoreDate(f.markedAt))}${f.knewResult ? ", after its results were known" : ", before its results were known"}. The film needs ${esc(f.passMark)}/${esc(f.outOf)} with no 0.</p></details>
     </div>`;
@@ -2779,29 +2818,31 @@
     const reachLine = reachBits.length ? `<div class="mkt-stats score-reach">${reachBits.join("")}</div>` : "";
     // Ben, 30 Nov: "time stamp these and check them regularly, definitely before launch".
     const below = it.stage === "upcoming" && it.total != null && it.total < scoreBar(it)
-      ? `<span class="tag red">Below the bar (needs ${esc(scoreBar(it))}/6): not going out unless a better name gets it there</span>` : "";
-    return `<article class="mkt-card score-card">
-      <div class="score-head">
-        <span class="score-total ${vcls}" aria-label="Score ${it.total != null ? it.total : "unknown"} out of 6">${it.total != null ? esc(it.total) : "?"}<small>/6</small></span>
-        <div class="mkt-head">
-          <h3 class="mkt-title">${esc(it.film ? it.film + " " : "")}${esc(it.title)}</h3>
-          <p class="meta">${esc(it.channelName)} · ${esc(when)} · <span class="${vcls}">${esc(vlabel)}</span></p>
-          ${below}
-        </div>
-      </div>
-      <div class="flags score-gates">
+      ? `<span class="tag red">Topic below the mark (needs ${esc(scoreBar(it))}/6)</span>` : "";
+    const gates = `<div class="flags score-gates">
         ${scoreGate("Search", search, p.search)}
         ${scoreGate("Competition", it.competition != null ? it.competition : "?", p.competition)}
         ${scoreGate("Busy", busy, p.busy)}
         ${it.audience === "english" ? scoreGate("Audience", "English", 2) : it.audience === "other" ? scoreGate("Audience", `not English (${(it.markets || []).join(", ")})`, 0) : ""}
         ${it.gap ? scoreGate("Can rank", `${it.gap.weak} beatable on page one`, it.gap.ok ? 2 : 0) : ""}
       </div>
-      ${scoreFresh(it, now)}
-      ${scoreFix(it)}
+      ${scoreFresh(it, now)}`;
+    const basis = extra ? `<p class="meta score-basis">${esc(extra)}</p>` : "";
+    const scored = it.filmScore && !it.filmScore.calm;
+    // A film with both scores leads with them; the topic's own numbers sit in one fold (Ben, 22 Dec: "easier to understand").
+    return `<article class="mkt-card score-card">
+      <div class="score-head">
+        ${scored ? "" : `<span class="score-total ${vcls}" aria-label="Score ${it.total != null ? it.total : "unknown"} out of 6">${it.total != null ? esc(it.total) : "?"}<small>/6</small></span>`}
+        <div class="mkt-head">
+          <h3 class="mkt-title">${esc(it.film ? it.film + " " : "")}${esc(it.title)}</h3>
+          <p class="meta">${esc(it.channelName)} · ${esc(when)} · <span class="${vcls}">${scored ? `Topic ${it.total != null ? esc(it.total) : "?"}/6` : esc(vlabel)}</span></p>
+          ${below}
+        </div>
+      </div>
       ${filmScoreBlock(it, meta)}
-      ${result}
-      ${reachLine}
-      ${extra ? `<p class="meta score-basis">${esc(extra)}</p>` : ""}
+      ${scored && !it.aired ? "" : result}
+      ${scored ? `<details class="score-numbers" data-disclosure="score-${esc(it.id)}"><summary>The topic's numbers</summary>${gates}${scoreFix(it)}${it.aired ? "" : result}${reachLine}${basis}</details>`
+        : `${gates}${scoreFix(it)}${reachLine}${basis ? `<details class="score-numbers" data-disclosure="basis-${esc(it.id)}"><summary>Where these numbers come from</summary>${basis}</details>` : ""}`}
     </article>`;
   }
 
@@ -2889,8 +2930,8 @@
     const cards = going.map(it => scoreCard(it, it.id === nextId, now, sc.filmScores)).join("");
     const reviewBlock = review.length ? `
       <section aria-label="Under review">
-        <h2>Under review: not going out unless it reaches the bar <span class="n">${review.length}</span></h2>
-        <p class="meta">Scheduled before the 6/6 rule. Each is re-checked with better-searched names at the next score decision: it keeps its date only if it reaches the bar (Field Order History 6/6, Orbit and HOS 4/6); otherwise it is held (kept Private, never deleted) and a 6/6 topic takes the slot.</p>
+        <h2>Dated, but the topic is below the mark <span class="n">${review.length}</span></h2>
+        <p class="meta">Each is checked again before it airs. It keeps its date only if the Chief says so; otherwise a stronger film takes the slot.</p>
         ${review.map(it => scoreCard(it, false, now, sc.filmScores)).join("")}
       </section>` : "";
     const none = !all.length ? (sc.note || "No scores recorded yet.") : {
@@ -2917,7 +2958,7 @@
       ${scoreCalibration(sc.calibration)}`;
     return `<div class="top"><h1>Score</h1></div>
       <p class="meta"><b>Two scores out of 10, on every channel.</b> The first marks the topic, the title and the thumbnail. The second marks the finished film. Anything weak is listed on the card, so it can be fixed before the film goes live.${(sc.filmScores || {}).provisional ? " The pass marks are still being tested." : ""}</p>
-      <p class="meta"><b class="green">Pass 6/6</b> goes ahead. <b class="amber">Amber</b> is one point short and can often be fixed. <b class="red">Fail</b> is shelved. New topics need 6/6 on every channel; Orbit and History of Science keep a finished film's date at 4/6 or better. Scores are re-checked every Monday, and 7 days, 2 days and on the morning before air.</p>
+      <details class="score-numbers" data-disclosure="score-how"><summary>How a topic is scored</summary><p class="meta"><b class="green">Pass 6/6</b> goes ahead. <b class="amber">Amber</b> is one point short and can often be fixed. <b class="red">Fail</b> is shelved. New topics need 6/6 on every channel; Orbit and History of Science keep a finished film's date at 4/6 or better. Scores are re-checked every Monday, and 7 days, 2 days and on the morning before air.</p></details>
       <div class="chips mkt-chips" role="group" aria-label="Filter by channel">${chips}</div>
       <div class="chips mkt-chips" role="group" aria-label="View">${viewChips}</div>
       <section aria-label="${esc((SCORE_VIEWS.find(([v]) => v === view) || [])[1] || "")}">

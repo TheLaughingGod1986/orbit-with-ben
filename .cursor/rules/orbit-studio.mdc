@@ -330,6 +330,14 @@ Never two Shorts on the same day.
 
 This is measurement only. It changes no spend rule.
 
+**Field Order History comes first (Ben, 22 Dec 2026: *"the main channel we should really work on and try to get successful is the FOH channel ... lock down what worked well with them videos, and keep repeating it"*).**
+- After real deadlines, a free agent takes Field Order History work before Orbit or History of Science (`jobs.py focus` holds its next films). The other two keep their weekly longs and run on whatever is left.
+- Voice and picture credits go to its next film first, then by air date.
+- What it repeats is `ww2-channel` `studio/FORMULA.md`. Its two films a week do not change.
+- This outranks the channel order in *Four a month* below.
+
+**Two scores before every film goes live (Ben, 22 Dec 2026: *"qualify the film is correct and improve the film before the film goes live"*).** On every channel, someone other than the builder marks a finished long before Ben's watch: topic, title and thumbnail out of 10, then the film out of 10. Anything weak goes back with its fixes named. How: `05_Analytics/scorecard/README.md`. The scores advise until the 24 December review sets the pass marks, and each film's result goes beside its scores so the marks keep improving.
+
 **Four a month on each channel (Ben, 9 Oct 2026).** *"Each channel has 4 videos a month. If we have 4 videos already set up on Orbit and complete, then we need to work on History of Science. Allocate credits accordingly."*
 - `python3 scripts/channel_balance.py --hos <HOS checkout>` counts each channel's long videos per month: planned, and complete (edit passed). The channel whose earliest month is short of 4 complete goes first. If both are short in the same month, the one further from 4 goes first.
 - **Work:** the Chief relay checks it before every run. When History of Science is first, its oldest desk task goes ahead of the OWB queue. The other channel's work still runs when the first has nothing doable right now.
@@ -364,6 +372,8 @@ This is measurement only. It changes no spend rule.
 2. When a production job is added and becomes live on the card, the chip moves To do → In progress (or straight into In progress / QA when that job is a review).
 3. When the cut is ready for Ben, `jobs.py awaits` + a Playable file put it in **UAT**. Only Ben acts there.
 4. After Ben Passes, agents package and upload on the **Mini**, then set a real YouTube `publishAt` in a locked slot → **Scheduled** → **Live**, with leftover follow-ups → **Post-live**.
+
+**Home stays short (Ben, 22 Dec 2026: *"clean up the board ... anything that's not used much, minimise it"*).** Overview shows only what needs Ben, the main channel's goals, the next films with their two scores, and how the newest videos started. Machines, jobs, plans and monthly figures sit in two closed folds under it. Nothing new goes on Home unless something comes off or it goes in a fold.
 
 **Dashboard behaviours (live on studio-kanban; `board_site/studio_app.js`, 7 Nov 2026).** Standing UI rules for how Videos classifies and lists cuts.
 
