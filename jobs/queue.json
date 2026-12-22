@@ -244714,9 +244714,14 @@
           "at": "2026-12-22T16:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T16:01Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await Chief routing/provenance ruling on J6675 (non-producer agent with genuine acoustic audio_input, or Chief ruling on codex localAudio / tightening capability_",
+      "remaining_action": "Inspecting J6675 history, studio thread, HOS desk, and capability records",
       "kind": "review",
       "recheck_of": "J6675",
       "required_capabilities": [
@@ -244734,12 +244739,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-22T16:01Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J6675 state and agent capabilities",
+          "Probe direct read_file AudioOptions on HOS 128 audio",
+          "Check HOS PR 1236, desk rulings and agent status",
+          "Update J6675 wait or reopen and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     }
   ],
   "focus": [
