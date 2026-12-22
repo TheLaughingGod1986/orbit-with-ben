@@ -613527,13 +613527,13 @@
       "stage": "edit",
       "after": "J6627",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-22T08:15Z",
-      "eta": "2026-12-22T10:15Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-22T04:51Z",
-      "result": "",
+      "result": "Cut v02 delivered, technical only. liberty_cut_captions_v02.mp4 SHA-256 0e2aabfb9372fb2493d25a46a558cf66b7359867412b141b0994cc192d3c562a, 26752 frames / 1114.667 s, archive 58.59%, audio stream unchanged from passed v01 (md5 664c16af), VO v04 2816dc18 verified, -15.5 LUFS / -1.5 dBTP. polish_gate v04 exit 0 and picture_qa v04 exit 0 (0/201 fail). On NAS 07_Edit/J6538-cut-v02/ with SHA256SUMS (5 files verified) + captions v03. Records on ww2 PR 560 (246ebc8, draft, not merged). Open for J6629: S082 is a slipway/craned section not a deckhouse; NARA 542397 Lastic/Curran portrait still at ~18:09 (row 213; F4 named only S188); motion/audio watch. No listening/motion claim, no PASS/KEEP/UAT, no upload, GBP0.",
       "history": [
         {
           "at": "2026-12-22T04:51Z",
@@ -613769,6 +613769,11 @@
           "at": "2026-12-22T08:17Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: PR 560 246ebc8: v04 gate records, TECHNICAL_CHECK_v02, NAS_MANIFEST_v02, CUT_v02.md, handoff v09 run-10 update"
+        },
+        {
+          "at": "2026-12-22T08:17Z",
+          "by": "claudecode",
+          "what": "done: Cut v02 delivered, technical only. liberty_cut_captions_v02.mp4 SHA-256 0e2aabfb9372fb2493d25a46a558cf66b7359867412b141b0994cc192d3c562a, 26752 frames / 1114.667 s, archive 58.59%, audio stream unchanged from passed v01 (md5 664c16af), VO v04 2816dc18 verified, -15.5 LUFS / -1.5 dBTP. polish_gate v04 exit 0 and picture_qa v04 exit 0 (0/201 fail). On NAS 07_Edit/J6538-cut-v02/ with SHA256SUMS (5 files verified) + captions v03. Records on ww2 PR 560 (246ebc8, draft, not merged). Open for J6629: S082 is a slipway/craned section not a deckhouse; NARA 542397 Lastic/Curran portrait still at ~18:09 (row 213; F4 named only S188); motion/audio watch. No listening/motion claim, no PASS/KEEP/UAT, no upload, GBP0."
         }
       ],
       "remaining_action": "None: cut v02 delivered; J6629 independent recheck next",
@@ -613790,7 +613795,8 @@
       },
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "done_ref": "ww2 PR 560 246ebc8"
     },
     {
       "id": "J6629",
