@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6649 | mini | open | – | – | 013 edit · assembly · WW2 013 Ghost Army: repair independent QA blockers before merge |  |
 | J6650 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (2d5533611a) |  |
 | J6651 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (d205e213f8) |  |
-| J6653 | mini | claimed | claudecode | 2026-12-22T09:13Z | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (4a7c83a988) |  |
+| J6653 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6625 via Claude Code after privacy review (4a7c83a988) |  |
 
 Recently finished:
 

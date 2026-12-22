@@ -615787,13 +615787,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-22T08:43Z",
-      "eta": "2026-12-22T09:13Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T08:42Z",
-      "result": "",
+      "result": "parked for Chief: merge PR #564 (head 4a7c83a988, privacy review clean). Fast-forward push d205e213->4a7c83a9 (2 J6649 commits: HANDOFF_v03 + cache receipt asserts), no force. Note: branch's own J6649_HANDOFF_v03 says v02 is incomplete and 'Do not merge PR 564 unchanged'; J6649 still open. /Users and DVIDS cloudfront paths have main precedent (44 and 2 files).",
       "history": [
         {
           "at": "2026-12-22T08:42Z",
@@ -615804,6 +615804,11 @@
           "at": "2026-12-22T08:43Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T08:44Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge PR #564 (head 4a7c83a988, privacy review clean). Fast-forward push d205e213->4a7c83a9 (2 J6649 commits: HANDOFF_v03 + cache receipt asserts), no force. Note: branch's own J6649_HANDOFF_v03 says v02 is incomplete and 'Do not merge PR 564 unchanged'; J6649 still open. /Users and DVIDS cloudfront paths have main precedent (44 and 2 files)."
         }
       ],
       "remaining_action": "Privacy-review and publish J6625's commit, then park the PR for merge",
