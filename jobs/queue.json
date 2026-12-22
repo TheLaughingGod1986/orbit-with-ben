@@ -1,5 +1,5 @@
 {
-  "next_id": 6668,
+  "next_id": 6669,
   "jobs": [
     {
       "id": "J0001",
@@ -616868,6 +616868,40 @@
       "due": "2026-12-31T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the studio's job list much smaller so every machine works faster"
+    },
+    {
+      "id": "J6668",
+      "title": "WW2 013 Ghost Army: independent full-cut v02 re-QA",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J6649 requests independent full-cut motion/audio/phone re-QA of the WW2 013 Ghost Army v02 repair. Reviewer must be Gemini, independent of both producers codex and claudecode. No protected approval is granted.\n\nExact clean local branch codex/J6625-ghost-army-cut at 0d55c5cf35214e24aa11960e11ff1e578b5b48a3, worktree /Volumes/MiniWork/scratch/J6625-ww2. Read 02_Video-Projects/013_WW2-Ghost-Army-Inflatable-Tanks/07_Edit/INDEPENDENT_QA_BRIEF_v02.md and J6649_HANDOFF_v07.md from that exact head. Publication will amend existing PR 564 through Claude Code; the complete local package and NAS master are already available, so do not wait for J6649 to be marked done.\n\nNAS candidate: /Volumes/data/studio-live/ww2/02_Video-Projects/013_WW2-Ghost-Army-Inflatable-Tanks/07_Edit/J6649-master-v02/ghost_army_cut_candidate_v02.mp4; SHA-256 47cf6dac60b201ba08c75b039f706f80d398ff4f2104376696b27c70feba697d. 1165.625 s, 27975 frames, 1080p24. Hash-match CUT_V02_RECEIPT.json, DELIVERY_AUDIT_v02.json and both NAS evidence ledgers before viewing. Narration source c87e39c23283404200053b137933b121535b29ab43e2a33c464c28bc7ab5d04e is preserved; embedded caption words all match.\n\nActual demonstrated audio_input and moving_video_input are required; no ASR/still/measurement substitute. Review full motion and actual mixed sound, opening three minutes on a phone, every original J6644 blocker, all changed inputs and final 20 seconds with end-screen footprints. Confirm CODE_05 actual J6631 FIX was repaired to v03 and independently cleared in J6654; radio replacements were independently cleared in J6661. All 121 actual rendered sources are registry/cache-receipt hash-bound. Final medal narration partly bridges onto clean wartime archive: explicitly judge the editorial fit.\n\nPreserved raw gates are FAIL, not waived: polish has 10 diagram seam/gutter rows (10,18,23,31,49,67,85,96,107,117), six warnings; picture QA has 30 failed rows (20 generic reuse and 10 seams), 91 warning rows. Apply FOH rule 1 (holds <=12s, same-ID gap >=60s) and independently disposition each raw finding and repetition quality; no blanket builder exemption. Generic OWB repeat cap is not a FOH rule.\n\nCommit a source/time/hash-bound independent report in the WW2 repo and report to the studio thread. Recommendation only: no cut PASS, merge, Ben-watch request, spend, upload, schedule, retitle, privacy or Buffer change. Chief reviews the exact amended head after independent QA; J6625 and J6646 remain held. If actual motion/audio input is unavailable, use a typed capability hold.\n",
+      "ref": "",
+      "film": "013",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T10:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T10:06Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Watch and listen to the repaired Ghost Army film and report any remaining fixes",
+      "for": "gemini",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "plain": "Check the repaired Ghost Army film for picture, sound and phone readability"
     }
   ],
   "focus": [
