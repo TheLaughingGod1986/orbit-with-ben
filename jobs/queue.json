@@ -246638,24 +246638,30 @@
           "at": "2026-12-22T18:13Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T18:15Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read ww2 J6714 blind-grade template and all three transcripts without opening film_scores.json or analytics"
         }
       ],
-      "remaining_action": "Reading WW2 blind-grading template and locating the three transcripts",
+      "remaining_action": "Grading OWB 033, OWB 029, and HOS 013 blind from transcripts and titles",
       "due": "2026-12-23T12:00:00Z",
       "kind": "review",
       "plain": "Marks how strong the next Orbit and History of Science films are, without anyone's opinion first",
       "for": "gemini",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T18:13Z",
+        "at": "2026-12-22T18:15Z",
         "by": "gemini",
         "plan": [
           "Read blind template and transcripts",
           "Grade all three films blind",
           "Write report in worktree and open PR",
           "Post thread report and finish job"
-        ]
+        ],
+        "note": "Read ww2 J6714 blind-grade template and all three transcripts without opening film_scores.json or analytics"
       },
       "taskKeys": [
         "OWB:033",
