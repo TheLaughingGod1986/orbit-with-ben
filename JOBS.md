@@ -101,6 +101,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6721 | mini | claimed | gemini | 2026-12-22T19:57Z | 013 upload · for gemini · review · Packaging panel (gemini): HOS Darwin upload package |  |
 | J6722 | mini | open | – | – | 013 upload · review · Packaging panel (cursor): HOS Darwin upload package |  |
 | J6723 | mini | open (after J6722) | – | – | 013 upload · review · Packaging panel decision: HOS Darwin upload package |  |
+| J6724 | mini | open | – | – | review · Verify condition for J6553 |  |
+| J6725 | any | open | – | – | review · Verify condition for J6690 |  |
 
 Recently finished:
 
