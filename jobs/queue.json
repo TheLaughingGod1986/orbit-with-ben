@@ -608595,17 +608595,22 @@
           "at": "2026-12-22T01:53Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: all 30 downloaded files inspected by eye: clean. 5 of 6 small records replaced (B 10465, H 22583, B 5111, B 5128, C 5637); CL 4070 rail yards has no replacement; 7 spares verified"
+        },
+        {
+          "at": "2026-12-22T01:54Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: 25 IWM stills verified + staged with SHA256SUMS; manifest + log in ww2 PR #548; CL 4070 unresolved"
         }
       ],
-      "remaining_action": "Write SHA256SUMS + manifest, commit, open ww2 PR, park for Chief",
+      "remaining_action": "Chief review of ww2 PR #548",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Downloads and checks the IWM archive photos for the Atlantic Wall film",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-22T01:53Z",
+        "at": "2026-12-22T01:54Z",
         "by": "claudecode",
         "plan": [
           "Harvest 20 active IWM stills",
@@ -608613,7 +608618,7 @@
           "Add 6-8 spares",
           "Inspect, commit manifest, report"
         ],
-        "note": "all 30 downloaded files inspected by eye: clean. 5 of 6 small records replaced (B 10465, H 22583, B 5111, B 5128, C 5637"
+        "note": "25 IWM stills verified + staged with SHA256SUMS; manifest + log in ww2 PR #548; CL 4070 unresolved"
       },
       "taskKeys": [
         "WW2:021"
