@@ -245072,9 +245072,14 @@
           "at": "2026-12-22T17:05Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Watched & heard all 3 measured drop clips (0:02-0:42, 0:47-1:27, 5:43-6:23) plus 7:30-8:10 & 23:59-24:39 with moving video + audio; capabilities recorded"
+        },
+        {
+          "at": "2026-12-22T17:31Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6711; initial retention_autopsy.py inspect ran (422 views, 50.04% Avg%, 85.2% 0:30, 3 CURVE drop windows)"
         }
       ],
-      "remaining_action": "Writing 7d autopsy report and LEARNINGS row in clean worktrees",
+      "remaining_action": "Inspecting 7d RSI metrics, Studio reach data, and locating v03c master",
       "due": "2026-12-23T05:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -245085,18 +245090,18 @@
       "autopsy": "YR4Hbvg5-iw@7d",
       "plain": "Analyse why viewers stayed or left on \"The Dive Bomber Built to Pull Out Even If Its Pilot Blac\" (7d) and write up to 3 fixes",
       "progress": {
-        "step": 3,
+        "step": 0,
         "of": 5,
-        "at": "2026-12-22T17:05Z",
+        "at": "2026-12-22T17:31Z",
         "by": "gemini",
         "plan": [
-          "Inspect RSI & Studio/7d metrics",
-          "Locate master MP4 & cut 3 watch clips",
-          "Watch clips with video+audio & diagnose drops",
-          "Write 7d autopsy & LEARNINGS in clean worktree",
-          "Verify, commit/PR & report"
+          "Inspect metrics and 7d Studio data",
+          "Cut and watch retention drop clips",
+          "Assess retention trim eligibility",
+          "Write 7d autopsy and learnings",
+          "Open PR and post report"
         ],
-        "note": "Watched & heard all 3 measured drop clips (0:02-0:42, 0:47-1:27, 5:43-6:23) plus 7:30-8:10 & 23:59-24:39 with moving vid"
+        "note": "Claimed J6711; initial retention_autopsy.py inspect ran (422 views, 50.04% Avg%, 85.2% 0:30, 3 CURVE drop windows)"
       },
       "taskKeys": [
         "WW2:018"
