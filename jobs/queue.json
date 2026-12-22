@@ -605380,9 +605380,14 @@
           "at": "2026-12-22T04:15Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: brief says 'not the builder', but claudecode built the J6538 first cut v01 (claimed 04:05Z, picture QA, captions, music mix, master e522f1f5, ww2 PR #539, done 04:13Z). Maker can't QA its own cut. Please reroute to Claude cloud, gemini or cursor (not claudecode; codex also touched J6538 picture v02). J6615 non-producer watch/listen QA is already queued for gemini. No review done, no verdict."
+        },
+        {
+          "at": "2026-12-22T04:21Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T06:30:00Z"
         }
       ],
-      "remaining_action": "Check the Liberty Ships first cut against the house rules and report KEEP or FIX with timestamps",
+      "remaining_action": "Await Gemini independent Liberty Ships evidence, then record the full QA verdict",
       "due": "2027-01-03T12:00:00Z",
       "kind": "qa",
       "plain": "Checks the Liberty Ships first cut against the channel's rules before Ben watches it",
@@ -605401,6 +605406,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 22 Dec: producer exclusion upheld; Codex and Claude Code cannot independently QA their J6538 cut. Gemini already owns J6615. Await its independent evidence covering every J6539 criterion, then reconcile KEEP/FIX; never close on job status alone. If J6615 stops solely for media perception, use the original tool/still scope with a non-producer and reserve actual watch/listen for Ben. PR 539 remains unmerged; no film approval.",
+        "check_at": "2026-12-22T06:30:00Z"
       }
     },
     {
