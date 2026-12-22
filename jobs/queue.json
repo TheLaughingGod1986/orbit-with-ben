@@ -1,5 +1,5 @@
 {
-  "next_id": 6628,
+  "next_id": 6629,
   "jobs": [
     {
       "id": "J0001",
@@ -612774,6 +612774,36 @@
       "due": "2027-01-03T12:00:00Z",
       "kind": "facts",
       "plain": "Checks official LoC, NARA and NHHC records for the 12 Wikimedia Commons archive photos in Liberty Ships"
+    },
+    {
+      "id": "J6628",
+      "title": "WW2 012 Liberty Ships: picture and caption repair cut v02 (F1-F6)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Bounded picture & caption repair cut `v02` for `WW2:012` (*Liberty Ships*), implementing the exact timestamped repair handoff in `J6623` (`ww2-channel` PR #553, head `9f294651cd78adf2ba458edc44f56a08ffe6bfe8`, `07_Edit/QA_v01_RECONCILIATION_J6623.md`) after `J6627` completes the F6 official catalogue cross-check.\n\n**Hard constraints (zero spend, no VO rewrite):**\n- Preserve exact runtime `1114.667 s` (`26,752` frames @ `24 fps`) so locked VO `v04` (`2816dc18…`) and passed music mix `v01` (`664c16af…`) are reused untouched.\n- Drop/replace any of the 12 Commons `spares2` assets marked `DROP` by `J6627` and integrate `J6627`'s verified catalogue rows into `03_Picture/ARCHIVE_PROVENANCE.md`.\n- Maintain `studio/RULES.md` Rule 1 & Rule 5 throughout: archive share ≥50%, max single hold ≤12.0 s, first 60 s 100% full-bleed archive, opening schematics ≤8.0 s, same-asset-ID gap ≥60.0 s, reuse cap ≤2, final 20 s clean full-bleed archive under end screen, Rule 13 ad safety.\n- Note per `J6623` Rubric Resolution 1: mid-/late-film schematics `S107` (10.29 s), `S167` (8.21 s), and `S199` (8.58 s) are NOT Rule 1 duration failures (Rule 1's 8 s ceiling is opening schematics only).\n\n**Exact blocking fixes required (`F1–F6`):**\n1. **F1 (`NARA 204911319` at `S135` `11:26.08–11:31.58`, `S151` `12:44.17–12:48.58`):** Re-crop inward past left white 3-ring binder margin, black punch hole, and right border (or replace with verified full-bleed hull/yard archive).\n2. **F2 (`NARA 148728242` *SS John H. Murphy* at `S092` `07:35.67–07:41.62`, `S155` `13:03.92–13:06.00`):** Re-crop upward past protruding lower-right white MARAD caption box; add context label if kept near named-ship beat.\n3. **F3 (*SS Nathanael Greene* `NARA 315834880`):** Replace `S082` (`06:44.04–06:48.92`, Beat 19 *Peary* Day 3 slipway deckhouse) with an actual slipway/deckhouse prefabrication photo; replace or explicitly context-label `S065` (`05:24.88–05:29.75`, Beat 17 immediately after naming *Robert E. Peary*).\n4. **F4 (Off-topic cutaways & flash cuts, `11:03.79–15:59.75`):**\n   - Beat 45 (`14:36.71–15:06.25`): replace `S175` (`14:42.71`, light tank), `S177` (`14:52.71`, M4 tank), and `S179` (`15:05.00`, 1.25 s P-47 flash cut).\n   - Beat 46 (`15:06.25–15:24.71`): replace `S180` (`15:06.25`, truck), `S181` (`15:10.88`, horses in stalls), `S182` (`15:15.50`, crate), `S183` (`15:20.08`, P-38). (Keep war-cargo stills in Beat 49/50 `16:10–16:43`.)\n   - Chapter 4 (`11:03.79–14:33.33`): separate/replace paired Panama Canal Zone grounding views `80-G-207590`/`80-G-207591` (`S131`, `S134`, `S148`, `S150` 1.33 s flash) over winter-sea fracture narration; replace smiling Armed Guard portraits (`S137`, `S152`) and ferry commuters (`S154`); replace cargo-vehicle cutaways `S157` (1.33 s flash), `S160`, `S161`, `S164`, `S166`, `S169`, `S172` with on-topic hull/welding/steelwork/shipyard/sea archive stills.\n   - Beat 48 (`15:48.21–15:59.75`): replace `S188` (`NARA 542397` Capt. Lastic & NMU President Curran office portrait) with Liberty launching/fleet/yard archive.\n5. **F5a–d (Rule 1 diagrams, consecutive cards & caption clearance):**\n   - **F5a:** Replace blank grey `Reports` box `S114` (`09:47.67–09:53.21`, `code:gapfill_reports`) with a real Natural Earth North Atlantic / North Pacific map or ocean-convoy archive still.\n   - **F5b:** Eliminate duplicate warm/cold steel bar animation 10.17 s apart (`S149` `12:36.83` vs `S153` `12:53.00`) by replacing one with a distinct visual (e.g., Tipper notch-impact / temperature curve or steelwork archive).\n   - **F5c (UPGRADED blocking under Rule 1):** Break up the 6 consecutive `gapfill_*` summary cards at `17:21.33–17:54.25` (`S205–S210`, 32.92 s) by interleaving verified archive photographs (respecting reuse cap ≤2 and ≥60 s same-ID gap), removing duplicate generic ship-icon cards (`S209`/`S210`) and stick-figure casualty card (`S206`).\n   - **F5d:** Shift bottom diagram labels/footers upward to clear the bottom 18% YouTube caption zone (`y <= 885 px` on 1080p), especially 2-line bottom footers (`01:46–01:51`, `03:24–03:28`, `05:58–06:04`, `14:33–14:36`, `14:57–15:05` `S178`) and low footers across `01:14–03:11`, `S102–S121`, `13:06–14:52`, and any retained Beat 51 card.\n6. **Recommended non-blocking polish (in the same `v02` render):** Trim right-edge grey scan margin on `fsa.8e01532` (`S005`, `S098`); swap riveted-hole plate `S045` (`03:44.62`, `Lot-3452-2`) over *\"Welded plates met edge to edge\"* to an electric-welding still; replace stick-figure `S121` (`10:22.88`); optionally defer `S101` *Schenectady* until after `09:13`; merge the 27 short `<0.85 s` orphan caption cues into `liberty_en-GB_v03.srt` while keeping locked `NARRATION_v03` wording and verified `13:48` `\"plates overlap\"`.\n\n**Deliverables:**\n- Run `polish_gate`, `picture_qa`, asset-ID ≥60 s / reuse ≤2 / archive share ≥50% checks, and `check_cut_v01`-equivalent technical check on `v02`.\n- Deliver `liberty_cut_captions_v02.mp4` to NAS `07_Edit/J6538-cut-v02/` with SHA-256 manifest and updated build report (`07_Edit/CUT_v02.md`) in a clean `ww2-channel` PR (or updating draft PR #539 cleanly).\n- Leave provisional thumbnails untouched until `J6211` title lock. No merge, no KEEP/PASS/UAT, no VO rewrite, no upload, schedule, Buffer, or spend (`£0`).\n",
+      "ref": "",
+      "film": "WW2:012",
+      "stage": "edit",
+      "after": "J6627",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-22T04:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T04:51Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Implement F1-F6 repairs (including F5c 17:21-17:54 summary cards) after J6627, run gates, and deliver v02 master to NAS",
+      "due": "2027-01-03T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes the framing, ship identity, off-topic cutaways, diagram cards and caption clearance defects in Liberty Ships cut v02"
     }
   ],
   "focus": [
