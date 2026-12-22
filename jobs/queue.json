@@ -620354,18 +620354,26 @@
           "at": "2026-12-22T14:33Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T14:35Z",
+          "by": "macbook-2",
+          "what": "step 3 of 3 done"
         }
       ],
-      "remaining_action": "Verify both MacBook archive reader versions",
+      "remaining_action": "Receipt published in PR 2203; record completion",
       "kind": "assembly",
       "plain": "Check both MacBook workers can read archived jobs",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-22T14:33Z",
+        "at": "2026-12-22T14:35Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect both slots",
+          "Write verification receipt",
+          "Open review PR"
+        ]
       }
     },
     {
