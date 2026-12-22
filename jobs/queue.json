@@ -617381,9 +617381,14 @@
           "at": "2026-12-22T10:47Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T10:47Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J6663's commit, then park the PR for merge",
+      "remaining_action": "Read the whole J6663 diff for privacy",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@2edbc8e181",
@@ -617393,9 +617398,15 @@
         "of": 3,
         "at": "2026-12-22T10:47Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Privacy review of diff",
+          "Push branch and open PR",
+          "Park merge for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J6670",
