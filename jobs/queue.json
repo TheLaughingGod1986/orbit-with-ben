@@ -248936,21 +248936,35 @@
           "at": "2026-12-22T20:30Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T20:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: No copy yet: no lock, no log, not in register. Publish run in progress started 20:27, before PR 2225 landed 20:30"
         }
       ],
-      "remaining_action": "Upload a phone copy so the film plays on the page",
+      "remaining_action": "See if the board starts its own phone copy; else make it by hand",
       "due": "2026-12-22T21:15:00Z",
       "kind": "assembly",
       "plain": "Makes the Ghost Army film play on Ben's review page",
       "urgent": 1,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T20:30Z",
+        "of": 5,
+        "at": "2026-12-22T20:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check the board's own copy",
+          "Phone copy made",
+          "Uploaded and registered",
+          "Card plays (302 then 206)",
+          "Thread line"
+        ],
+        "note": "No copy yet: no lock, no log, not in register. Publish run in progress started 20:27, before PR 2225 landed 20:30"
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J6756",
