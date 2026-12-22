@@ -249887,13 +249887,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T21:19Z",
-      "eta": "2026-12-22T23:19Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T21:17Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6763-storage codex/J6763-storage",
       "history": [
         {
           "at": "2026-12-22T21:17Z",
@@ -249929,6 +249929,11 @@
           "at": "2026-12-22T21:30Z",
           "by": "codex",
           "what": "step 4 of 4 done: Completed on branch codex/J6763-storage at 406f531d13. Code and 31 watch, 52 publisher, 6 storage tests pass; UI passes. Raw inventory and exact-object protected manifest in /Users/benjaminoats/_desk/J6763. Push auto-review rejected disclosure of internal storage metrics/review metadata; publication must resolve that concern before any external transfer. No deployment or cleanup."
+        },
+        {
+          "at": "2026-12-22T21:30Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6763-storage codex/J6763-storage"
         }
       ],
       "remaining_action": "Waiting for privacy-reviewed publication and Chief review of the prepared storage guard",
@@ -249948,6 +249953,11 @@
           "Build retention manifest and handoff"
         ],
         "note": "Completed on branch codex/J6763-storage at 406f531d13. Code and 31 watch, 52 publisher, 6 storage tests pass; UI passes."
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6763-storage codex/J6763-storage",
+        "check_at": "2026-12-23T03:30:47+00:00"
       }
     },
     {
