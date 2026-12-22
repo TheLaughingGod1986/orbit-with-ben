@@ -618698,16 +618698,28 @@
           "at": "2026-12-22T13:29Z",
           "by": "codex",
           "what": "reopened: Chief merged PR 1236; reclaim solely to record completion"
+        },
+        {
+          "at": "2026-12-22T13:29Z",
+          "by": "codex",
+          "what": "rerouted to codex: Acting Chief completion recording after verified merge"
         }
       ],
       "remaining_action": "Wait for PR #1236 checks, then park for Chief merge review",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "hos@9ec5534bd6",
       "mini_only": true,
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6678",
