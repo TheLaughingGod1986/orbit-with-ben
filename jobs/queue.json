@@ -612735,6 +612735,11 @@
           "at": "2026-12-22T08:30Z",
           "by": "relay",
           "what": "condition verification queued: J6652"
+        },
+        {
+          "at": "2026-12-22T08:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T14:30:00Z"
         }
       ],
       "remaining_action": "Await existing-clip recovery, credit reconciliation and privacy review of the completed evidence",
@@ -612761,12 +612766,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Unmet at 05:33Z 22 Dec (J6634): J6632 recovery still claimed by codex at step 1/4 (asset recovery, exact 5-credit debit reconciliation and corrected harvest path not yet shown). Chief must verify recovery before the two unsubmitted attempts resume (max 10 credits). Original Chief ruling: fail-closed stop upheld; J6633 privacy review done; J6620 QA after J6619; no automatic release, production KEEP or larger scope.",
-        "check_at": "2026-12-22T09:30:24+00:00",
-        "last_recheck": "J6634",
-        "checked_at": "2026-12-22T05:31:30+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6652"
+        "condition": "Unmet at 08:36Z 22 Dec (J6652): J6632 recovery is still blocked (last guarded recheck J6648 08:08Z: Greatbatch chat shows Video has been deleted, 0 video sources; verified Ultra balance 9980; charge HOS:137:J6619:P1:04a.1:t01 still CHARGED/unposted and consumed; reservation HOS137_PILOT_J6619 active; next J6632 check 14:10Z). Evidence PR HOS #1234 (a0dace12) still OPEN, unmerged. No attributable debit/settlement, no recovered asset and no corrected no-Create harvest proof yet, and no Chief release. Chief must verify recovery before the two unsubmitted attempts (P2:04.1, S02:R1; max 10 credits) resume. Original Chief ruling stands: fail-closed stop upheld; J6633 privacy review done; J6620 QA after J6619; no automatic release, production KEEP or larger scope. Time alone never releases.",
+        "check_at": "2026-12-22T14:30:00Z",
+        "last_recheck": "J6652",
+        "checked_at": "2026-12-22T08:32:47+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-22T06:29Z"
     },
