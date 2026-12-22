@@ -1,5 +1,5 @@
 {
-  "next_id": 6615,
+  "next_id": 6616,
   "jobs": [
     {
       "id": "J0001",
@@ -612024,6 +612024,40 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J6615",
+      "title": "WW2 012 Liberty Ships: independent non-producer watch and listen QA of first cut v01",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer QA for Field Order History `WW2:012` (*Liberty Ships*, title provisional for J6211), first cut v01.\n\n**Producers (J6538):** `codex` and `claudecode`. Neither may do this review. The reviewer needs demonstrated `audio_input` and `moving_video_input`. Never claim to hear audio or judge motion from text, stills or measurements.\n\n**Exact master:**\n- NAS: `/Volumes/data/studio-live/ww2/02_Video-Projects/012_Liberty-Ships-Built-In-Four-Days/07_Edit/J6538-cut-v01/liberty_cut_captions_v01.mp4`\n- 1,156,876,866 bytes, 1920x1080 24 fps, 26,752 frames / 1114.667 s, selectable en-GB captions\n- SHA-256 `e522f1f542b896177d927847243b189de0dec0971f2ed5939a3612b8ec3e9b8f` (check it first)\n- ww2 PR #539 (draft): https://github.com/TheLaughingGod1986/ww2-channel/pull/539 ; report `07_Edit/FIRST_CUT_v01.md`\n\n**Automated results (not a PASS):** polish_gate PASS and picture_qa PASS on picture v02 (0 failures); archive share 56.85%; -15.5 LUFS, -1.5 dBTP; music bed 18.9 LU under the voice; captions from the locked script over the passed v04 timings.\n\n**Check:** studio/RULES.md rule 1 in full (first 60 s full-bleed archive, schematics 8 s or less, holds 12 s or less, no repeat within 60 s, last 20 s clean archive under the end screen); rule 13 ad safety; picture against narration, including the beat-45 cargo cutaways and every ship identity (Zebulon B. Vance is not Robert E. Peary); whether the music bed is audible but under the voice; caption sync and legibility over diagram labels; the spoken \"plates overlap like fish scales\" at 13:48 shows \"overlap\"; first-30 s stranger check; the three provisional thumbnails on NAS `08_Thumbs/J6538-thumbs-v01/`.\n\nRecord KEEP or FIX with timestamps in a ww2 PR (`07_Edit/QA_v01.md`). No upload, date or Buffer. GBP 0.\n",
+      "ref": "",
+      "film": "WW2:012",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-22T04:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T04:13Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Watch and listen to the Liberty Ships first cut and record KEEP or FIX",
+      "for": "gemini",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "plain": "Independent watch-and-listen QA of the Liberty Ships first cut v01 (ww2 PR #539)"
     }
   ],
   "focus": [
