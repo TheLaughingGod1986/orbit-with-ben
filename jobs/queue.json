@@ -1,5 +1,5 @@
 {
-  "next_id": 6685,
+  "next_id": 6686,
   "jobs": [
     {
       "id": "J0001",
@@ -619127,6 +619127,35 @@
       "taskKeys": [
         "HOS:128"
       ]
+    },
+    {
+      "id": "J6685",
+      "title": "Correct St Nazaire retention report inference before Chief acceptance",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Codex covering — J6062 Chief review: FIX documentation; leave the live film unchanged.\n\nReviewed PR #2197 at d96f7ef929f4f90644207b3228596d1769918171, job body/result/history, recorded Studio totals, cohort rows and Gemini watch log. This is a documentary review, not a new audio/motion watch.\n\n21 views and 206 impressions do not meet the retention-trim volume threshold. No trim or packaging change is authorised. Preserve J6464: completed 20–26 Dec Pacific post-swap window, check 27 Dec 2026 at 19:00Z; retain J5436 and all existing holds.\n\nBefore merging, correct the report and analytical statements in GEMINI_WATCH.md: (1) describe the curve in percentage-point changes only; 0.0769 increments do not establish 13 unique viewers or exact exit counts; (2) remove claims that five individual Suggested viewers completed, that everyone passing minute one finished, and that specific traffic cohorts caused specific curve exits. Source-level averages cannot establish those individual trajectories; (3) label a flat 30.8% tail as the observed aggregate curve, not four known people; (4) replace the categorical claim that retention is not the bottleneck with insufficient evidence to diagnose a causal bottleneck. Preserve observed source averages, shot timings and Gemini-attributed perception findings. No spoken lines or raw evidence should be rewritten.\n\nDelegate these bounded corrections through a review job, return the revised PR for Chief acceptance, and keep J6062 held until that is completed. No new rule or live-film intervention follows from this small sample.\n\nThread read to #2029.\n",
+      "ref": "J6062",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T12:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T12:46Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct aggregate retention interpretations and return the report for review",
+      "kind": "review",
+      "plain": "Corrects unsupported viewer claims in the St Nazaire report"
     }
   ],
   "focus": [
