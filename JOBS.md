@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6731 | mini | blocked | gemini | – | 029 thumbs · thumb · OWB 029 Betelgeuse: one thumbnail about time running out, to match its title |  |
 | J6732 | mini | open (after J6723) | – | – | 013 upload · listing · HOS 013: apply panel DECISION.md description opener and 1:15 chapter update |  |
-| J6733 | mini | open (after J6718) | – | – | assembly · Studio board: deploy the short home screen (PR 2213) and check it live |  |
+| J6733 | mini | claimed | claudecode | 2026-12-22T18:51Z | assembly · Studio board: deploy the short home screen (PR 2213) and check it live |  |
 | J6734 | mini | open | – | – | chief · Chief: resolve 033 thumbs orphan-review |  |
 | J6735 | mini | open | – | – | 013 edit · assembly · WW2 013 Ghost Army: put cut v02 on Ben's watch |  |
 | J6736 | mini | open | – | – | 033 edit · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
