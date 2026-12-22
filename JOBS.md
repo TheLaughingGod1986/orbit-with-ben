@@ -65,7 +65,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6232 | mini | blocked | codex | – | 137 shots · review · HOS 137: re-time the picture plan to the passed voice-overs and price it |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
-| J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
+| J6319 | mini | open (after J6318) | – | – | 013 edit · for codex · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
@@ -85,18 +85,19 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6540 | mini | blocked | macbook-2 | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
 | J6541 | mini | blocked | codex | – | 022 vo · vo · WW2 022 Yamato: narration in Ben's voice from the locked v06 script |  |
 | J6542 | mini | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
-| J6545 | mini | blocked | codex | – | 013 vo · vo · WW2 013 Ghost Army: narration in Ben's voice from the locked v03 script |  |
+| J6545 | mini | open (after J6543) | – | – | 013 vo · vo · WW2 013 Ghost Army: two-sentence pickup for the narration (v02) |  |
 | J6546 | mini | blocked | codex | – | studio · Field Order History channel audience read 2026-12-21 |  |
-| J6549 | mini | open (after J6545) | – | – | 021 vo · vo · WW2 021 Atlantic Wall: narration in Ben's voice from the locked v06 script |  |
+| J6549 | mini | open | – | – | 021 vo · vo · WW2 021 Atlantic Wall: narration in Ben's voice from the locked v06 script |  |
 | J6553 | mini | blocked | gemini | – | 018 upload · studio · WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw) |  |
 | J6555 | mini | blocked | gemini | – | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
 | J6569 | mini | open (after J6269) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
-| J6574 | mini | blocked | codex | – | 022 vo · review · WW2 022 Yamato: independent listening review of narration v01 |  |
+| J6574 | mini | open | – | – | 022 vo · for gemini · review · WW2 022 Yamato: independent listening review of narration v01 |  |
 | J6577 | mini | blocked | codex | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
-| J6578 | mini | open (after J6577) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify UK Crown IWM archive stills (batch 2 of 2) | J6548 |
-| J6579 | mini | open (after J6578) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
-| J6585 | mini | blocked | gemini | – | 013 vo · review · WW2 013 Ghost Army: independent listening and VO recommendation |  |
+| J6578 | mini | open | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify UK Crown IWM archive stills (batch 2 of 2) | J6548 |
+| J6579 | mini | open (after J6577) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
 | J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J6596 | mini | open (after J6545) | – | – | 013 vo · review · WW2 013 Ghost Army: listen to the two re-recorded sentences in narration v02 |  |
+| J6597 | mini | open | – | – | 013 picture · review · WW2 013 Ghost Army: independent review of the 38 photos, 9 diagrams and 3 thumbnail options |  |
 
 Recently finished:
 
@@ -109,4 +110,4 @@ Recently finished:
 - J6589 done: WW2 021: accept Atlantic Wall maps v02 (J6588 KEEP 12/12) and merge PR 536 (Accepted Atlantic Wall v02 maps after independent J6588 KEEP 12/12; WW2 PRs 536 and 538 merged with role identities, PR 531 closed superseded. J6584/J6576 resolved; J6579 now uses v02, retaining archive, NAS integration and final picture gates. No full picture-stage PASS; GBP 0.)
 - J6588 done: WW2 021: independent third-party review of repaired Atlantic Wall maps (KEEP 12/12 on WW2 PR #536 head 6e2d59e: all J6581 FIX items resolved; hashes + byte-identical re-render verified; dot guard rejects v01 collisions and gaps under 8 px; privacy PASS. Review WW2 PR #538 (ee0ab05). Chief acceptance/merge of #536 queued as J6589; J6584/J6576 stay held; do not merge #531.)
 - J6586 done: Verify condition for J6545 (NOT MET (verified 2026-12-21T20:24Z): J6545 kept blocked and wait updated via jobs.py wait --type input --recheck J6586 --check-at 2026-12-21T22:30:00Z (commit 4b5992dd94). (1) ww2-channel has no remote branch matching *J6545*/*ghost*, commit b722b325574c337f82ac2c69bba5aa33ec3bf303 is absent from origin, gh pr list --search J6545 is empty, and origin/main (39e991d) lacks 013 02_Voiceover/ evidence; (2) orbit-with-ben has no remote branch matching *J6545*/*ghost*, commit 644f35cf2e is absent from origin, gh pr list --search J6545 is empty, and 04_Audio/elevenlabs_ledger.jsonl / 05_Analytics/ai_spend/ledger.jsonl on origin/main lack J6545; (3) /private/tmp/J6545-ww2 and /private/tmp/J6545-owb sit locally on the Mini (absent on MacBook) and no Claude Code publish job for J6545 is queued yet; (4) independent listening J6585 remains open with no VO PASS. Original Chief script lock (CHIEF_LOCK_v03.md, NARRATION_v03.txt SHA-256 f939d766...) and NAS deliverables (ghost_army_vo_v01.wav, .mp3 SHA-256 814c6850... matching TAKE.json, _TAKE.json) verified intact. Read-only verification only; no code PR needed, GBP 0 / 0 credits, zero upload/schedule/NAS changes.)
-- J6584 done: WW2 021 Atlantic Wall: repair 7 code maps (v02) per J6581 FIX (J6589 Chief acceptance by codex: v02 maps accepted after independent J6588 KEEP 12/12; WW2 PR 536 merged at 85077eba85294b6f80e8dbf41eb2a8b8586ba9ab and review PR 538 at a0be79385251b87ddb9001f71731710b2d6fcb04. PR 531 closed superseded, never merged. Map-pool acceptance only; NAS integration and picture-stage approval remain with J6579.)
+- J6585 done: WW2 013 Ghost Army: independent listening and VO recommendation (Chief ruling 22 Dec: v01 PASS except P09 and P10, which get one 219-character pickup (J6545). ww2 PR #540 and OWB PR #2179 merged. ww2 013 02_Voiceover/CHIEF_RULING_VO_v01.md)

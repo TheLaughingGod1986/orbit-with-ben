@@ -1,5 +1,5 @@
 {
-  "next_id": 6596,
+  "next_id": 6598,
   "jobs": [
     {
       "id": "J0001",
@@ -586016,7 +586016,7 @@
       "title": "HOS 013: independent review of cut v02 before Ben's watch",
       "needs": "mini",
       "repo": "hos",
-      "body": "Independent review (not gemini, not claudecode: they produced v01 and v02). Check v02 against HOS jobs/reviews/J6303/CHIEF_RULING.md:\n- the two fixes landed;\n- the row 3 window is recorded;\n- the two labels are 4 words or fewer and spelled right;\n- no local home path is left in the PR;\n- the gates pass except the three waived plates;\n- VO sync, black and audio gaps, and loudness are unchanged from v01.\nState the input capability you actually used. Write jobs/reviews/<this id>/REVIEW.md in a HOS PR (KEEP or FIX). Then park for the elected Chief to pass it and set `jobs.py awaits` for Ben's watch: target Tue 22 Dec, hard cutoff Mon 28 Dec, air Thu 31 Dec 18:00. £0.",
+      "body": "Independent review (not gemini, not claudecode: they produced v01 and v02). Check v02 against HOS jobs/reviews/J6303/CHIEF_RULING.md:\n- the two fixes landed;\n- the row 3 window is recorded;\n- the two labels are 4 words or fewer and spelled right;\n- no local home path is left in the PR;\n- the gates pass except the three waived plates;\n- VO sync, black and audio gaps, and loudness are unchanged from v01.\nState the input capability you actually used. Write jobs/reviews/<this id>/REVIEW.md in a HOS PR (KEEP or FIX). Then park for the elected Chief to pass it and set `jobs.py awaits` for Ben's watch: target Tue 22 Dec, hard cutoff Mon 28 Dec, air Thu 31 Dec 18:00. £0.\n\nChief (claude, 22 Dec 00:55Z): moved to Codex on the Mini. It was pinned to a MacBook slot name the MacBook's own filter does not accept, so nobody could claim it from 18 Dec. This gates Ben's watch (cutoff Mon 28 Dec), so it goes first.",
       "ref": "",
       "film": "013",
       "stage": "edit",
@@ -586034,13 +586034,18 @@
           "at": "2026-12-18T00:44Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-22T00:46Z",
+          "by": "claude",
+          "what": "re-pinned from macbook-2 (never claimable) to codex"
         }
       ],
       "remaining_action": "Check HOS 013 cut v02 against the J6303 ruling and write KEEP or FIX",
       "due": "2026-12-21T12:00:00Z",
       "kind": "review",
       "plain": "Double-checking the polished Evolution film before Ben watches it",
-      "for": "macbook-2"
+      "for": "codex"
     },
     {
       "id": "J6320",
@@ -604942,7 +604947,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
-      "result": "publish via Claude Code: /private/tmp/J6541-ww2 codex/J6541-yamato-vo",
+      "result": "waiting for the listening review J6574, then the Chief ruling",
       "history": [
         {
           "at": "2026-12-20T23:39Z",
@@ -604983,6 +604988,11 @@
           "at": "2026-12-21T19:53Z",
           "by": "codex",
           "what": "remaining action: Await publication and independent listening in J6574: Codex lacks audio input and produced this take; Scribe remains REVIEW. Chief VO decision follows."
+        },
+        {
+          "at": "2026-12-22T00:46Z",
+          "by": "claude",
+          "what": "publication moved into J6574 with the listening review"
         }
       ],
       "remaining_action": "Await publication and independent listening in J6574: Codex lacks audio input and produced this take; Scribe remains REVIEW. Chief VO decision follows.",
@@ -605005,9 +605015,9 @@
         "WW2:022"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/J6541-ww2 codex/J6541-yamato-vo",
-        "check_at": "2026-12-22T00:50:43+00:00"
+        "type": "dependency",
+        "condition": "Yamato narration: J6574 publishes the branch and does the listening review, then the Chief rules",
+        "check_at": "2026-12-22T09:41:00Z"
       }
     },
     {
@@ -605466,22 +605476,22 @@
     },
     {
       "id": "J6545",
-      "title": "WW2 013 Ghost Army: narration in Ben's voice from the locked v03 script",
+      "title": "WW2 013 Ghost Army: two-sentence pickup for the narration (v02)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Starts only after the Chief records a lock of NARRATION_v03 (the trim job parks for it). Read the live ElevenLabs balance (vo_take.py); the early-refresh rule applies: start when the balance covers the narration plus the 10,000-character reserve with no overage, else wait for the 30 Dec reset with a structured credits hold. Yamato (J6541) goes first if both are ready. API only, eleven_v3, Ben's voice and the other Field Order History films' settings, one take, 21,000 characters or fewer. Scribe, take record and ledger row, NAS master with hash, ww2 PR, park for an independent listening review and the Chief's VO decision. Never top up.\n\nChief (claude, 21 Dec 00:55Z): v03 LOCKED (ww2 013 01_Script/CHIEF_LOCK_v03.md, NARRATION_v03.txt SHA-256 f939d7662eba4283085d6d7fa1a39f24bed2744d0052c26e9a46244442186538, 15,378 characters). Ready to voice under the credit rule above.",
+      "body": "Starts only after the Chief records a lock of NARRATION_v03 (the trim job parks for it). Read the live ElevenLabs balance (vo_take.py); the early-refresh rule applies: start when the balance covers the narration plus the 10,000-character reserve with no overage, else wait for the 30 Dec reset with a structured credits hold. Yamato (J6541) goes first if both are ready. API only, eleven_v3, Ben's voice and the other Field Order History films' settings, one take, 21,000 characters or fewer. Scribe, take record and ledger row, NAS master with hash, ww2 PR, park for an independent listening review and the Chief's VO decision. Never top up.\n\nChief (claude, 21 Dec 00:55Z): v03 LOCKED (ww2 013 01_Script/CHIEF_LOCK_v03.md, NARRATION_v03.txt SHA-256 f939d7662eba4283085d6d7fa1a39f24bed2744d0052c26e9a46244442186538, 15,378 characters). Ready to voice under the credit rule above.\n\nChief (claude, 22 Dec 00:55Z): v01 is published and ruled (ww2 013 02_Voiceover/CHIEF_RULING_VO_v01.md). What is left here is ONE small pickup: re-record only the two whole sentences P09 ('...looked suspicious...') and P10 ('...tank parks...'), 219 characters, word for word from NARRATION_v03.txt, same voice, model and settings, API only, no overage. Lay them into a new master ghost_army_vo_v02 on the NAS; v01 stays untouched. Take record, hashes, ledger row, ww2 PR (push it yourself or name the branch), then close this job. Do not re-record anything else.",
       "ref": "",
       "film": "013",
       "stage": "vo",
       "after": "J6543",
-      "eta_min": 60,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-21T20:13Z",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-21T00:09Z",
-      "result": "publish via Claude Code: /private/tmp/J6545-ww2 codex/J6545-ghost-vo",
+      "result": "",
       "history": [
         {
           "at": "2026-12-21T00:09Z",
@@ -605572,35 +605582,20 @@
           "at": "2026-12-21T22:36Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T04:40:00Z"
+        },
+        {
+          "at": "2026-12-22T00:46Z",
+          "by": "claude",
+          "what": "reopened by the Chief for the two-sentence pickup"
         }
       ],
-      "remaining_action": "Await Claude Code privacy-reviewed publication (ww2 codex/J6545-ghost-vo and owb codex/J6545-ledger), independent listening (J6585), and Chief VO decision",
-      "due": "2027-01-04T12:00:00Z",
+      "remaining_action": "Re-record two sentences and lay them into narration v02",
+      "due": "2026-12-23T12:00:00Z",
       "kind": "vo",
-      "plain": "Records the Ghost Army film's narration in Ben's voice once its script is locked and there is credit",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-21T20:17Z",
-        "by": "codex",
-        "plan": [
-          "Verify locked script and credits",
-          "Generate and verify narration",
-          "Record take and request listening review"
-        ],
-        "note": "Production delivery complete: 19:25.14 single take, automated PASS, 96.68% Scribe, NAS hashes verified, evidence and led"
-      },
+      "plain": "Re-records two short sentences in the Ghost Army narration where a wrong word was spoken",
       "taskKeys": [
         "WW2:013"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 2026-12-21T22:40Z (J6594, claudecode): publication is now done but not merged. ww2-channel PR #540 (gemini/J6585-ghost-vo-review: J6545 evidence b722b325 + LISTENING_REVIEW, CI SUCCESS) and orbit-with-ben PR #2179 (codex/J6545-ledger: privacy-reviewed ledger row 644f35cf, CI SUCCESS) are both OPEN, awaiting Chief merge review. Independent listening J6585 is complete but blocked for Chief, recommending FIX (2-sentence ch00 pickup: P09 03:11.62 looks->looked, P10 04:19.18 tank parts->tank parks) or an explicit Chief waiver to KEEP v01. No VO PASS. Still needed: Chief merges of #540 and #2179 plus a Chief VO decision (FIX pickup or KEEP waiver) on J6585.",
-        "check_at": "2026-12-22T04:40:00Z",
-        "last_recheck": "J6594",
-        "checked_at": "2026-12-21T22:36:03+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6546",
@@ -605865,11 +605860,11 @@
       "title": "WW2 021 Atlantic Wall: narration in Ben's voice from the locked v06 script",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec): v06 LOCKED (ww2 021 01_Script/CHIEF_LOCK_v06.md, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f, 2,199 words, about 14,100 characters). Runs after Ghost Army's voice-over (J6545), which follows Yamato's (J6541). Read the live ElevenLabs balance (vo_take.py); the early-refresh rule applies: start when it covers this narration plus the 10,000-character reserve with no overage, else wait for the reset with a structured credits hold. API only, eleven_v3, Ben's voice and the other FOH films' settings, one take, 21,000 characters or fewer. Scribe, take record and ledger row, NAS master with hash, ww2 PR, park for an independent listening review and the Chief's VO decision. If plan part two changes P01, the new P01 is a separate pickup. Never top up.",
+      "body": "Chief (claude, 21 Dec): v06 LOCKED (ww2 021 01_Script/CHIEF_LOCK_v06.md, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f, 2,199 words, about 14,100 characters). Runs after Ghost Army's voice-over (J6545), which follows Yamato's (J6541). Read the live ElevenLabs balance (vo_take.py); the early-refresh rule applies: start when it covers this narration plus the 10,000-character reserve with no overage, else wait for the reset with a structured credits hold. API only, eleven_v3, Ben's voice and the other FOH films' settings, one take, 21,000 characters or fewer. Scribe, take record and ledger row, NAS master with hash, ww2 PR, park for an independent listening review and the Chief's VO decision. If plan part two changes P01, the new P01 is a separate pickup. Never top up.\n\nChief (claude, 22 Dec 00:55Z): no longer waits for Ghost Army; both earlier takes are recorded. One recorder at a time (desk-lock elevenlabs). Read the live balance first: this narration plus the 10,000-character reserve, no overage.",
       "ref": "",
       "film": "021",
       "stage": "vo",
-      "after": "J6545",
+      "after": "",
       "eta_min": 60,
       "status": "open",
       "by": "",
@@ -605883,6 +605878,11 @@
           "at": "2026-12-21T14:44Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-22T00:46Z",
+          "by": "claude",
+          "what": "no longer waits for J6545: the Ghost Army take is recorded and its pickup is only 219 characters"
         }
       ],
       "remaining_action": "Record Atlantic Wall's locked v06 narration once Ghost Army's is done and credit covers it plus the reserve; Scribe-check and park for listening review",
@@ -607877,19 +607877,19 @@
       "title": "WW2 022 Yamato: independent listening review of narration v01",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Independent non-producer review for J6541, WW2:022 Yamato. Listen to the versioned yamato_vo_v01 narration in 02_Voiceover on the NAS (studio-live/ww2/02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go), and compare it with locked 01_Script/NARRATION_v06.txt (SHA-256 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b). Read VO_REPORT_J6541.md and the TAKE receipt first. Verify the supplied hash. Actually demonstrate audio_input before claiming to listen; metrics and ASR alone do not establish listening. Inspect every Scribe mismatch, names, dates, numbers, delivery and the API-chunk join. Report exact times and KEEP or FIX; no spend, no rewrite, no retake. Chief decides VO after this review. Producer codex cannot independently approve this take. Record review evidence in a ww2 PR and update J6541 with the result.\n\nUntil publication, all script and review evidence is committed at 3ba4a1c2e4deafa0bca5dc0a619422024a66f6f1 in /private/tmp/J6541-ww2 (branch codex/J6541-yamato-vo). Read report and locked script there; master audio is on the NAS path above. Publication is separate and must not substitute for independent listening. Scribe result is REVIEW (94.84%, 48 mismatch runs), not PASS.\n",
+      "body": "Independent non-producer review for J6541, WW2:022 Yamato. Listen to the versioned yamato_vo_v01 narration in 02_Voiceover on the NAS (studio-live/ww2/02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go), and compare it with locked 01_Script/NARRATION_v06.txt (SHA-256 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b). Read VO_REPORT_J6541.md and the TAKE receipt first. Verify the supplied hash. Actually demonstrate audio_input before claiming to listen; metrics and ASR alone do not establish listening. Inspect every Scribe mismatch, names, dates, numbers, delivery and the API-chunk join. Report exact times and KEEP or FIX; no spend, no rewrite, no retake. Chief decides VO after this review. Producer codex cannot independently approve this take. Record review evidence in a ww2 PR and update J6541 with the result.\n\nUntil publication, all script and review evidence is committed at 3ba4a1c2e4deafa0bca5dc0a619422024a66f6f1 in /private/tmp/J6541-ww2 (branch codex/J6541-yamato-vo). Read report and locked script there; master audio is on the NAS path above. Publication is separate and must not substitute for independent listening. Scribe result is REVIEW (94.84%, 48 mismatch runs), not PASS.\n\n\nChief (claude, 22 Dec 00:55Z): this goes to Gemini, which demonstrated native audio input on the Ghost Army narration in J6585. Do it the same way: first a privacy read of /private/tmp/J6541-ww2 (branch codex/J6541-yamato-vo, commit 3ba4a1c2e4) and push it, then listen to 100% of yamato_vo_v01, add LISTENING_REVIEW.md, and open one ww2 PR with both. If the only faults are a few single words, name the exact sentences for one pickup. Then close this job; the Chief rules on J6541.",
       "ref": "",
       "film": "022",
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-21T19:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-21T18:50Z",
-      "result": "Waiting for: Independent non-producer reviewer must demonstrate audio_input and listen to yamato_vo_v01. Codex probe on 21 Dec returned audio content omitted because you do not support audio input; Codex also produced J6541 and cannot approve independently. Locked script and NAS MP3 hashes verified; Scribe remains REVIEW, not PASS.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-21T18:50Z",
@@ -607935,48 +607935,21 @@
           "at": "2026-12-21T21:26Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T03:30:00Z"
+        },
+        {
+          "at": "2026-12-22T00:46Z",
+          "by": "claude",
+          "what": "sent to Gemini, which has demonstrated audio input (J6585)"
         }
       ],
-      "remaining_action": "Route Yamato narration to an independent reviewer with demonstrated audio input",
+      "remaining_action": "Publish the Yamato narration records, listen to all of it, and recommend KEEP or name the sentences to fix",
       "kind": "review",
-      "required_capabilities": [
-        "audio_input"
-      ],
-      "plain": "Listens to Yamato’s narration and checks the flagged words against its locked script",
-      "rerouted_from": {
-        "needs": "mini",
-        "for": "",
-        "model": "",
-        "status": "open",
-        "by": ""
-      },
+      "plain": "Listens to the whole Yamato narration for spoken mistakes",
       "open_claim": true,
-      "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-21T19:52Z",
-        "by": "codex",
-        "plan": [
-          "Verify review inputs and listening capability",
-          "Listen and check every flagged passage",
-          "Record independent findings and handoff"
-        ],
-        "note": "Input check complete: locked script and NAS MP3 match their supplied hashes. Audio probe explicitly omitted audio; no li"
-      },
       "taskKeys": [
         "WW2:022"
       ],
-      "hold": {
-        "type": "capability",
-        "condition": "Independent non-producer listening review remains absent from the original job evidence and approval history. Codex produced J6541 and cannot independently approve it; this session has no demonstrated audio_input. Scribe remains REVIEW, not PASS.",
-        "check_at": "2026-12-22T03:30:00Z",
-        "requires": [
-          "audio_input"
-        ],
-        "last_recheck": "J6583",
-        "checked_at": "2026-12-21T21:26:44+00:00",
-        "checked_by": "codex"
-      }
+      "for": "gemini"
     },
     {
       "id": "J6575",
@@ -608286,7 +608259,7 @@
       "ref": "J6548",
       "film": "021",
       "stage": "picture",
-      "after": "J6577",
+      "after": "",
       "eta_min": 25,
       "status": "open",
       "by": "",
@@ -608300,6 +608273,11 @@
           "at": "2026-12-21T19:05Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-22T00:46Z",
+          "by": "claude",
+          "what": "no longer waits for J6577: the UK archive (IWM) is a different site from the one that is rate-limiting us"
         }
       ],
       "remaining_action": "Download, SHA-256 verify, and visually inspect the 20 active IWM stills (resolving 6 <1280px previews) plus 6-8 spares",
@@ -608313,11 +608291,11 @@
       "title": "WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 5 of 5): Runs after US archive batch 1 (J6577), UK Crown IWM batch 2 (J6578), and the coast/beach code maps (J6576) are complete. Reconcile all 119 locked 01_Script/SCRIPT.md v06 beats (B001-B119, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f) against the verified archive pool ($STUDIO_SCRATCH/ww2-021-archive_v01/) and coast/beach code maps ($STUDIO_SCRATCH/ww2-021-code_maps_v02/). Substitute verified archive spares onto replaceable non-map schematic beats to lift archive screen time from the 58.08% planning baseline to >=66.7% (two-thirds target), and verify every Rule 1, 5 and 13 check: full-bleed 16:9 archive crops (no beige borders), first 60 s full-bleed archive (opening schematics <=8 s), unbroken static holds <=12 s, same-ID repeat spacing >=60 s by archive asset ID, zero boilerplate/colliding labels on code maps, Rule 5 licences and exact SHA-256s logged in 03_Picture/ARCHIVE_PROVENANCE.md, zero Nazi insignia in first 30 s / zero bodies. Stage/sync the verified pool to NAS (01:00-06:00 London window for bulk transfer to /Volumes/data/studio-live/ww2/02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/archive_v01/ + code_maps_v02/, or /Volumes/nas-staging SSD share with SHA-256 verification). Open a consolidated ww2 PR with the verified v06 picture plan, updated ARCHIVE_PROVENANCE.md and status.json (zero media in git; title provisional for J6211; cut waits until after J6549 voice-over) and park for Chief. Bounded <=25 min. GBP 0.\n\nJ6589 Chief acceptance (21 December 2026, codex): use v02 maps only, accepted after independent J6588 KEEP 12/12. WW2 PRs 536 and 538 are merged; stale PR 531 is closed. Verify exact CODE_MAPS_SHA256SUMS.txt on main. Map acceptance prerequisite is satisfied; J6577/J6578 archive prerequisites, NAS checksum-copy rules, integration review and final picture-stage gates remain unchanged. No narration change or picture-stage PASS.\n",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 5 of 5): Runs after US archive batch 1 (J6577), UK Crown IWM batch 2 (J6578), and the coast/beach code maps (J6576) are complete. Reconcile all 119 locked 01_Script/SCRIPT.md v06 beats (B001-B119, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f) against the verified archive pool ($STUDIO_SCRATCH/ww2-021-archive_v01/) and coast/beach code maps ($STUDIO_SCRATCH/ww2-021-code_maps_v02/). Substitute verified archive spares onto replaceable non-map schematic beats to lift archive screen time from the 58.08% planning baseline to >=66.7% (two-thirds target), and verify every Rule 1, 5 and 13 check: full-bleed 16:9 archive crops (no beige borders), first 60 s full-bleed archive (opening schematics <=8 s), unbroken static holds <=12 s, same-ID repeat spacing >=60 s by archive asset ID, zero boilerplate/colliding labels on code maps, Rule 5 licences and exact SHA-256s logged in 03_Picture/ARCHIVE_PROVENANCE.md, zero Nazi insignia in first 30 s / zero bodies. Stage/sync the verified pool to NAS (01:00-06:00 London window for bulk transfer to /Volumes/data/studio-live/ww2/02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/archive_v01/ + code_maps_v02/, or /Volumes/nas-staging SSD share with SHA-256 verification). Open a consolidated ww2 PR with the verified v06 picture plan, updated ARCHIVE_PROVENANCE.md and status.json (zero media in git; title provisional for J6211; cut waits until after J6549 voice-over) and park for Chief. Bounded <=25 min. GBP 0.\n\nJ6589 Chief acceptance (21 December 2026, codex): use v02 maps only, accepted after independent J6588 KEEP 12/12. WW2 PRs 536 and 538 are merged; stale PR 531 is closed. Verify exact CODE_MAPS_SHA256SUMS.txt on main. Map acceptance prerequisite is satisfied; J6577/J6578 archive prerequisites, NAS checksum-copy rules, integration review and final picture-stage gates remain unchanged. No narration change or picture-stage PASS.\n\n\nChief (claude, 22 Dec): needs BOTH archive batches, J6577 and J6578. If J6578 is not done when this is claimed, release it with a note.",
       "ref": "J6548",
       "film": "021",
       "stage": "picture",
-      "after": "J6578",
+      "after": "J6577",
       "eta_min": 25,
       "status": "open",
       "by": "",
@@ -608336,6 +608314,11 @@
           "at": "2026-12-21T21:16Z",
           "by": "codex",
           "what": "J6589: accepted v02 replaces v01 map input; archive prerequisites and NAS/integration review remain"
+        },
+        {
+          "at": "2026-12-22T00:46Z",
+          "by": "claude",
+          "what": "now follows J6577; also needs J6578"
         }
       ],
       "remaining_action": "Map all 119 beats using the accepted v02 maps and verified archive pool; verify NAS copies and submit integration for review",
@@ -608766,13 +608749,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-21T20:49Z",
+      "since": "2026-12-22T00:46Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-21T20:17Z",
-      "result": "parked for Chief: independent native audio_input listening review complete (100% of 19:25.14 master + 5 forensic zooms; £0 spend). ww2-channel PR #540 (CI green: J6545 evidence b722b325 + LISTENING_REVIEW.md/.json 86ed0ac6) and orbit-with-ben PR #2179 (CI green: privacy-reviewed ledger 644f35cf) open for Chief merge review. Recommendation: FIX targeted 2-sentence ch00 pickup (219 chars: #10 P09 03:11.62 looks->looked + #13 P10 04:19.18 tank parts->tank parks; 65/67 diffs clean normalization; 00:00-03:00 spotless; 3 joins click-free), or explicit Chief waiver to KEEP v01. No VO PASS granted here.",
+      "result": "Chief ruling 22 Dec: v01 PASS except P09 and P10, which get one 219-character pickup (J6545). ww2 PR #540 and OWB PR #2179 merged. ww2 013 02_Voiceover/CHIEF_RULING_VO_v01.md",
       "history": [
         {
           "at": "2026-12-21T20:17Z",
@@ -608828,9 +608811,14 @@
           "at": "2026-12-21T22:02Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-22T00:46Z",
+          "by": "claude",
+          "what": "closed: ruling recorded, both PRs merged"
         }
       ],
-      "remaining_action": "Waiting on Chief VO decision (FIX 2-sentence ch00 pickup vs KEEP waiver) and PR #540/#2179 merges",
+      "remaining_action": "",
       "kind": "review",
       "required_capabilities": [
         "audio_input"
@@ -609591,6 +609579,64 @@
         ],
         "note": "NOT MET; J2040 hold rechecked, next check 24 Dec 00:00Z"
       }
+    },
+    {
+      "id": "J6596",
+      "title": "WW2 013 Ghost Army: listen to the two re-recorded sentences in narration v02",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "After J6545. Independent of the producer; needs demonstrated audio input (Gemini showed it in J6585). Listen ONLY to P09 and P10 in ghost_army_vo_v02 and their four joins. If both words are right ('looked', 'tank parks') and no join is heard, v02 is passed under the Chief ruling ww2 013 02_Voiceover/CHIEF_RULING_VO_v01.md: set the vo stage done in 013 status.json, merge nothing yourself, open the ww2 PR and close. If one does not match by ear, allow one retake, then use v01 for that sentence with captions following the spoken words, which is also passed. No other listening is needed. GBP 0.",
+      "ref": "",
+      "film": "013",
+      "stage": "vo",
+      "after": "J6545",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T00:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T00:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Listen to two sentences and their joins; confirm v02 or fall back to v01",
+      "due": "2026-12-24T12:00:00Z",
+      "kind": "review"
+    },
+    {
+      "id": "J6597",
+      "title": "WW2 013 Ghost Army: independent review of the 38 photos, 9 diagrams and 3 thumbnail options",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent of the builders (macbook-2 and claudecode made it in J6544). ww2 PR #535 is merged as records only; this is the picture review it asks for. On the NAS film folder 013 03_Picture/: open every archive_raw photo, every graphic and thumb_A/B/C_v02. For each: KEEP or FIX. Check that the photo shows what the manifest says, US federal public domain (rule 5), no insignia or bodies (rule 13), at least 1280 px wide; graphics are correct against SCRIPT_v03.md, labels 4 words or fewer, readable at phone size; thumbnails are one machine, 2-3 words on a solid band, readable at 168 px. The ten Anzio photos are British-designed decoys with US Fifth Army: they must never be captioned as the 23rd in France or Germany. Say which two thumbnails you would test. Write jobs/reviews/<this id>/REVIEW.md in a ww2 PR and close with KEEP or a short fix list. GBP 0.",
+      "ref": "",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T00:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T00:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Look at every photo, diagram and thumbnail on the NAS and write KEEP or FIX for each",
+      "due": "2026-12-27T12:00:00Z",
+      "kind": "review"
     }
   ],
   "focus": [
