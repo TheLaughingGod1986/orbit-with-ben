@@ -611097,23 +611097,28 @@
           "at": "2026-12-22T02:28Z",
           "by": "codex",
           "what": "step 2 of 3 done: Corrected 358; verifier checks 88 numeric cells including composites and totals; 16 real CLI tests pass."
+        },
+        {
+          "at": "2026-12-22T02:30Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Published correction to HOS PR 1227 at 35d26c4d; verifier, 16 CLI regressions, 550 Python tests (3 skips), status and scoped lint pass. Aggregate only fails existing film 011 schedule.past."
         }
       ],
-      "remaining_action": "Run repository checks and submit the correction for independent review",
+      "remaining_action": "Obtain independent review of the corrected published pricing package",
       "due": "2026-12-22T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes one remaining picture cost mismatch for Accidental Inventions",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-22T02:28Z",
+        "at": "2026-12-22T02:30Z",
         "by": "codex",
         "plan": [
           "Inspect pricing inputs",
           "Correct table and verifier",
           "Run checks and submit for review"
         ],
-        "note": "Corrected 358; verifier checks 88 numeric cells including composites and totals; 16 real CLI tests pass."
+        "note": "Published correction to HOS PR 1227 at 35d26c4d; verifier, 16 CLI regressions, 550 Python tests (3 skips), status and sc"
       },
       "taskKeys": [
         "HOS:137"
