@@ -247641,9 +247641,14 @@
           "at": "2026-12-22T19:09Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T19:10Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6741; inspecting J6736 hold, queue rules, and capability evidence."
         }
       ],
-      "remaining_action": "Verify readiness: Use a worker with demonstrated audio input to cut and listen to the Uranus and Betelgeuse previews",
+      "remaining_action": "Check J6736 history, approval gates, source masters, and audio_input capability evidence",
       "kind": "review",
       "recheck_of": "J6736",
       "required_capabilities": [
@@ -247653,12 +247658,21 @@
       "due_kind": "condition-verification",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T19:09Z",
+        "of": 4,
+        "at": "2026-12-22T19:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J6736 history, gates, and masters",
+          "Verify audio input capability and routing",
+          "Apply or park hold verdict on J6736",
+          "Report on thread and finish J6741"
+        ],
+        "note": "Claimed J6741; inspecting J6736 hold, queue rules, and capability evidence."
+      },
+      "taskKeys": [
+        "OWB:033",
+        "OWB:029"
+      ]
     }
   ],
   "focus": [
