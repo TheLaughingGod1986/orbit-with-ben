@@ -605158,9 +605158,14 @@
           "at": "2026-12-22T03:21Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T03:22Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Existing detached render finished; log reports 26752 frames and archive share 56.85%. Checking output before accepting it."
         }
       ],
-      "remaining_action": "Wait for the running Liberty Ships picture assembly, then check the finished picture",
+      "remaining_action": "Verify the completed Liberty Ships picture render, then mix and check the first cut",
       "due": "2027-01-02T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
@@ -605170,15 +605175,15 @@
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-22T03:18Z",
+        "at": "2026-12-22T03:22Z",
         "by": "codex",
         "plan": [
-          "Verify sources and picture allocation",
-          "Render and check picture",
-          "Add sound captions and thumbnails",
-          "Verify NAS master and submit QA"
+          "Verify archive and voice inputs",
+          "Build the picture edit",
+          "Mix and check the first cut",
+          "Deliver for independent review"
         ],
-        "note": "Restored existing four-step plan after startup reset. Clean checkpoint 72af432 and handoff v20 retained. tmux J6538-pict"
+        "note": "Existing detached render finished; log reports 26752 frames and archive share 56.85%. Checking output before accepting i"
       }
     },
     {
