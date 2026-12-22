@@ -17860,6 +17860,11 @@
           "at": "2026-12-22T14:46Z",
           "by": "relay",
           "what": "condition verification queued: J6700"
+        },
+        {
+          "at": "2026-12-22T14:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T17:00:00Z"
         }
       ],
       "remaining_action": "Complete independent listening, repair narration and rerun required checks",
@@ -17883,10 +17888,12 @@
         "note": "Evidence committed as HOS 9ec5534b on codex/J3670-vo-evidence; repository checks PASS, all six audio checks FAIL. Indepe"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Evidence publication completed: HOS PR #1236 merged as 1e1621e4. Still requires J6675 independent listening with demonstrated audio_input, followed by repairs and unchanged required checks before non-producer VO decision. All six raw checks remain FAIL; no picture spend.",
-        "check_at": "2026-12-22T15:46:08+00:00",
-        "recheck_task": "J6700"
+        "type": "input",
+        "condition": "UNMET at 2026-12-22T15:50Z (J6700): HOS PR #1236 merged as 1e1621e4, but J6675 independent listening is still blocked (capability hold, requires audio_input, next check 16:00Z; last recheck J6684 UNMET). No independent listening, repairs or rerun checks yet; all six raw checks remain FAIL; no picture spend; J3670 not reopened.",
+        "check_at": "2026-12-22T17:00:00Z",
+        "last_recheck": "J6700",
+        "checked_at": "2026-12-22T14:47:20+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
