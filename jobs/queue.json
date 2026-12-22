@@ -615562,13 +615562,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-22T09:19Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T08:12Z",
-      "result": "Waiting for: J6661 (Gemini independent still check of the two replacement radio photos, NARA:176888740 at S040 and NARA:176887826 at S074) is done with a KEEP for both, and ~/_desk/logs/J6649-preparation-v02.done reads 0. Then run 07_Edit/render_master_v02.py --independent-keep <J6661 REVIEW.md> detached per J6649_HANDOFF_v06.md (branch codex/J6625-ghost-army-cut at 6fb25be, worktree /Volumes/MiniWork/scratch/J6625-ww2). A FIX means another RG 111 radio original and a v10 allocation.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T08:12Z",
@@ -615699,33 +615699,19 @@
           "at": "2026-12-22T09:25Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T11:30:00Z"
+        },
+        {
+          "at": "2026-12-22T09:39Z",
+          "by": "codex",
+          "what": "reopened: J6662 ruling posted at studio thread 7945678575. Input dependency MET: independent Gemini J6661 PR 568 clears both replacement photos and preparation completion is 0. Resume existing repair at prior 1/5 plan; provenance sync, guarded detached v02 master, gates, NAS hashes, final publication, independent full-cut review remain. J6625 held; PR 564 must not merge yet."
         }
       ],
       "remaining_action": "After Gemini clears the two replacement radio photos, run the v02 master builder, then gates, NAS copy and re-QA",
       "kind": "assembly",
       "plain": "Fix blank pictures and mismatched scenes in the Ghost Army film",
-      "progress": {
-        "step": 1,
-        "of": 5,
-        "at": "2026-12-22T09:25Z",
-        "by": "claudecode",
-        "plan": [
-          "Repair source and allocation blockers",
-          "Render revised candidate",
-          "Run gates and verify NAS copy",
-          "Publish amended evidence",
-          "Request independent non-builder review"
-        ],
-        "note": "Branch codex/J6625-ghost-army-cut now 6fb25be: J6654 FIX answered (NARA:176888666 replaced by NARA 176888740 at S040 and"
-      },
       "taskKeys": [
         "WW2:013"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J6661 (Gemini independent still check of the two replacement radio photos, NARA:176888740 at S040 and NARA:176887826 at S074) is done with a KEEP for both, and ~/_desk/logs/J6649-preparation-v02.done reads 0. Then run 07_Edit/render_master_v02.py --independent-keep <J6661 REVIEW.md> detached per J6649_HANDOFF_v06.md (branch codex/J6625-ghost-army-cut at 6fb25be, worktree /Volumes/MiniWork/scratch/J6625-ww2). A FIX means another RG 111 radio original and a v10 allocation.",
-        "check_at": "2026-12-22T11:30:00Z"
-      }
+      ]
     },
     {
       "id": "J6650",
