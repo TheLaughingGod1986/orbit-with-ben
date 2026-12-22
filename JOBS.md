@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J6665, J6742, J6755.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J6665, J6742.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -96,7 +96,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6752 | mini | open | – | – | for claudecode · assembly · Publish J6742 via Claude Code after privacy review (299be24433) |  |
 | J6753 | gemini | open | – | – | 128 vo · for gemini · review · HOS 128 natural v02: independent listen to three repaired joins | J3670 |
 | J6754 | mini | open | – | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (4e2cc483cc) |  |
-| J6755 | mini | claimed | claudecode | 2026-12-22T20:50Z | 013 edit · assembly · Watch page: put the Ghost Army film in the board's player for Ben |  |
 | J6756 | any | claimed | codex | 2026-12-22T22:37Z | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
 | J6757 | mini | blocked | codex | – | assembly · Studio board: deploy the watch page note (PR 2225) |  |
 | J6758 | mini | open | – | – | review · Verify condition for J6695 |  |
@@ -104,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J6755 done: Watch page: put the Ghost Army film in the board's player for Ben (WW2:013 v02 plays in the board player again (Review > Ghost Army: video 19:25, readyState 4, no iCloud button; screenshot ~/_desk/J6755cc/ghost.png). The board's own copy was busy with OWB 019 v06 (one at a time), so steps 2-4 were done by hand: source SHA 47cf6dac matched; 1280x720 H.264 crf23 + AAC 160k faststart, 142 MB, 27975 frames in both files, audio 1165.61 s in both; uploaded as ww2-013-v02 and registered in watch_uploads.json. Board data 20:37Z card link answers 302 then 206 video/mp4. Thread #2029 posted. No YouTube change, GBP 0.)
 - J6750 done: Studio board: put the Being made list and recent hits live (done)
 - J6747 done: WW2 028 B-17 Ball Turret: check the true story, sources and photographs (GO recommendation parked for Chief in ww2-channel PR #586: verified all 5 TOPIC.md leads in 01_Script/SOURCES.md (USAAF 1944/1945 B-17 manuals, AAFHS-54, Wound Ballistics Table 184, 303rd BG MACR 15464/POW/aircraft records; flagged Magee skylight attribution, deadliest-seat myth, and unverified Rooney/Pogue Ma Hone belly-landing tales), logged 57 wartime US Federal PD / UK Crown expired photos in 03_Picture/ARCHIVE_PROVENANCE.md (56 >= 1,200 px, 0 agency/private; flagged 3 direct ball-turret close-ups + 7 planned code diagrams), and wrote story spine (Alan Magee, 3 Jan 1943, answer at 75-88%) and 3 titles <= 50 chars in TOPIC_REVIEW.md. GBP 0 spend.)
 - J6746 done: WW2 027 PBY Catalina: check the true story, sources and photographs (GO (with 2 truth updates) — opened ww2-channel PR #585 (pr_checks clean, GBP 0). Checked all 5 TOPIC.md leads against 6 opened HTTP 200 primary/official sources (3 OK, 2 FLAG: Catalina Z lost contact at 10:45 after AA hits rather than staying in contact; earliest verified official U.S. Navy disclosure is Dec 1943 BuPers Bulletin No. 321 U.S. Navy DFC; FDR impeachment quote & British DFC for Smith unverified; official RAF spelling Denis Alfred Briggs). Logged 66 strictly verified >=1,200 px US Federal PD & UK Crown-expired IWM official photos (+4 sub-1,200 px direct-chase IWM reserves; 0 agency/private/Bundesarchiv). Recommended single protagonist Ensign Leonard B. Smith opening 03:25 26 May 1941, payoff at 75–88%, lead unused 14-day title 'PBY Catalina: 80 Knots, No Radar, One Battleship' (48 chars). Parked for Chief ruling.)
@@ -113,4 +113,3 @@ Recently finished:
 - J6741 done: Verify condition for J6736 (J6736 reopened and sent to Gemini)
 - J6740 done: Verify condition for J6555 (J6555 reopened)
 - J6739 done: Verify condition for J3670 (J3670 reopened with the repair scope)
-- J6737 done: WW2 019 P-38 v02: independent film score and join review (Independent review complete (PR #2220, jobs/reviews/J6737/REVIEW.md, commit 19dd2e08a2). Film score: 8/10 (opening 2, question 2 [77.9%-88.6%], people 1, payoff 1, pictures 2; advisory ready, up from 7/10 on v01d). Recommendation for elected Chief (J6717/J6738): FIX before Ben's watch by 27 Dec — (1) absorb two unabsorbed sub-0.5s archive flash tails from deleted narration at Join A (row 79, archive_59, 0.44s/11f) and Join B (row 92, archive_30, 0.48s/12f); (2) rename orphaned Chapter 3 title 'Too Cold for the Job' (8:01) to match retained narration. Joins C/D absorbed tails, all 4 repeat repairs, 8 map/concept warnings, and FOH Rule 1 mapping pass; raw picture_qa exit 1 (41 Orbit reuse + 14 Orbit kind) preserved verbatim. Stills/transcripts/measurements only; Ben's watch checks sound and motion. Held branch codex/J6717-p38-v02 and scheduled v01d (ccoolnATNbw) untouched.)
