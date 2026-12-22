@@ -95,6 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6679 | mini | blocked | codex | – | assembly · Repair queue archive interruption recovery and failing checks | J6667 |
 | J6682 | mini | claimed | codex | 2026-12-22T15:09Z | chief · Chief ruling on J6681 independent review of PR #2191 queue archive (PR #2196) | J6681 |
 | J6686 | mini | claimed | gemini | 2026-12-22T15:07Z | HOS:136 vo · for gemini · qa · HOS 136: independently listen to the five-part Trinity narration |  |
+| J6687 | mini | open | – | – | assembly · Repair queue archive F1-F5 after J6682 FIX | J6682 |
 
 Recently finished:
 

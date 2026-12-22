@@ -1,5 +1,5 @@
 {
-  "next_id": 6687,
+  "next_id": 6688,
   "jobs": [
     {
       "id": "J0001",
@@ -619408,6 +619408,35 @@
       "taskKeys": [
         "HOS:136"
       ]
+    },
+    {
+      "id": "J6687",
+      "title": "Repair queue archive F1-F5 after J6682 FIX",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J6682 Chief FIX ruling accepts J6681 review (PR #2196) of PR #2191 head 0e4fd461b727b4fe2fb2b29dcdebebbbfd0dbe55. Repair F1-F5 on candidate branch codex/J6667-queue-archive in an isolated worktree: atomic recovery/dedup for non-queue and no-op writers plus commit-failure retry; stale HEAD recovery before application writes; archive-aware Field Order dispatch deduplication; concurrent ledger append recovery; reject spurious empty archives. Read full J6681 REVIEW.md and probe. Convert reproductions into regression assertions; preserve logical records, immutable archives, ID uniqueness, reference retention and unrelated-edit rejection. Assess F6 advisory items. No live compaction or STUDIO_QUEUE_ARCHIVE activation, no candidate merge. Keep J6679/J6667 holds. Publish repaired exact head with green required CI, then queue fresh independent non-producer review and elected-Chief ruling. GBP 0. Do not close parents on publication alone.",
+      "ref": "J6682",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T13:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T13:12Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repairing and testing five task archive defects",
+      "kind": "assembly",
+      "plain": "Fixing interrupted task archiving so work is neither blocked nor repeated"
     }
   ],
   "focus": [
