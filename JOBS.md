@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6578 | mini | blocked | – | – | 021 picture · for claudecode · assembly · WW2 021 Atlantic Wall: harvest and verify UK Crown IWM archive stills (batch 2 of 2) | J6548 |
 | J6579 | mini | open (after J6577) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
 | J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6619 | mini | open (after J6616) | – | – | 137 picture · video · HOS 137: run the bounded five-row Lite diagnostic pilot |  |
+| J6619 | mini | claimed | gemini | 2026-12-22T06:55Z | 137 picture · video · HOS 137: run the bounded five-row Lite diagnostic pilot |  |
 | J6620 | mini | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
 | J6623 | mini | blocked | gemini | – | WW2:012 edit · for gemini · review · WW2 012: reconcile independent QA and assign exact repairs |  |
 | J6624 | mini | claimed | codex | 2026-12-22T05:55Z | 013 picture · chart · WW2 013 Ghost Army: fix seven diagrams, crop three thumbnails, drop one photo |  |
