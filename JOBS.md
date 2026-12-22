@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6732 | mini | open (after J6723) | – | – | 013 upload · listing · HOS 013: apply panel DECISION.md description opener and 1:15 chapter update |  |
 | J6735 | mini | blocked | codex | – | 013 edit · assembly · WW2 013 Ghost Army: put cut v02 on Ben's watch |  |
-| J6736 | mini | claimed | gemini | 2026-12-22T20:17Z | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
+| J6736 | mini | blocked | gemini | – | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 | J6738 | mini | open | – | – | chief · Chief: resolve 019 edit orphan-review |  |
 | J6742 | mini | blocked | codex | – | 012 thumbs · thumb · WW2 012 Liberty Ships: listing package and three thumbnails |  |
 | J6745 | mini | claimed | macbook | 2026-12-22T21:28Z | 026 sources · facts · WW2 026 Japanese Zero: check the true story, sources and photographs |  |
