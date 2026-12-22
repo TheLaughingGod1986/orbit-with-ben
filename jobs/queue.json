@@ -1,5 +1,5 @@
 {
-  "next_id": 6602,
+  "next_id": 6603,
   "jobs": [
     {
       "id": "J0001",
@@ -610146,6 +610146,36 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J6602",
+      "title": "WW2 013 Ghost Army: one final P09 pickup retake and v03 candidate + fallback masters",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Authorized by Chief ruling ww2 013 02_Voiceover/CHIEF_RULING_VO_v01.md after independent listening review J6596 (02_Voiceover/LISTENING_REVIEW_v02.md) rejected P09 pickup v01 and passed P10 pickup v01.\n\nListening verdict from J6596:\n- P10 (ghost_army_P10_pickup_v01, \"tank parks\", Joins 3 & 4): PASSED by ear. Do NOT re-record P10.\n- P09 (ghost_army_P09_pickup_v01): REJECTED by ear — still speaks \"looks suspicious\" instead of \"looked suspicious\", plus audible mid-paragraph brightness/pace jump across Joins 1 & 2 (and \"that.\" ends ~10-20 ms before Join 2 at 194.80 s).\n\nWhat to do (Mini-only, API only, eleven_v3, Ben Orbit Narrator, same settings as v01, live balance + 10,000-character reserve check, no overage, no top-up):\n1. Re-record ONLY P09 ONCE (106 chars, word for word from NARRATION_v03.txt: \"A dummy tank parked in open pasture looked suspicious, because no real commander exposed armour like that.\") into ghost_army_P09_pickup_v02.{wav,mp3} + TAKE receipt + Scribe + shared ledger row. Zero further retakes; do not re-record P10 or anything else.\n2. From hash-verified ghost_army_vo_v01.wav (SHA-256 4eda0d8049c1a4b9afbc7b201fc6be4010e977fc0e07b1d2e8b4a958c803c7bc), build TWO lossless PCM masters on NAS (leaving v01 and v02 untouched):\n   - ghost_army_vo_v03_candidate.{wav,mp3}: v01 + P09_pickup_v02 (preserve natural trailing silence after \"that.\" before Join 2; match active RMS; never stretch speech) + already-passed P10_pickup_v01 (SHA-256 946dbde9831bd8c4df6cc96cb886f3163e686fb6a58cde0134e711fc6d6d3db2).\n   - ghost_army_vo_v03_fallback.{wav,mp3} (0 extra TTS credits): v01 keeping original v01 P09 untouched + ONLY already-passed P10_pickup_v01 spliced at v01 256.74-265.63 s (single shift -1.53 s after P10, ~1163.61 s total).\n3. Run decode, duration, loudness, Scribe, splice/shift JSON and NAS SHA-256 hashes for both v03 masters. Open ww2 PR (and ledger PR if needed) and close this job. Do not set vo stage done yourself — the follow-up independent listener job will listen ONLY to P09 + Joins 1 & 2 in v03_candidate and immediately pass either v03_candidate or v03_fallback (captions following spoken \"looks\" at P09) under CHIEF_RULING_VO_v01.md with no third return to the Chief.\n",
+      "ref": "",
+      "film": "013",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook-2",
+      "created_at": "2026-12-22T01:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T01:14Z",
+          "by": "macbook-2",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Re-record ONLY P09 once (106 chars) on Mini API, build v03 candidate and v01-P09/P10 fallback masters on NAS, open ww2 PR",
+      "kind": "vo",
+      "plain": "Re-record one sentence in the Ghost Army narration and prepare the final audio masters",
+      "mini_only": true
     }
   ],
   "focus": [
