@@ -613884,9 +613884,14 @@
           "at": "2026-12-22T06:04Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-22T06:05Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified NAS hashes (WAV/MP3/TAKE.json) and NARRATION_v06 SHA-256 match PR #557; demonstrated native audio_input on 0-30s clip and recorded capability"
         }
       ],
-      "remaining_action": "Verifying NAS hashes, reading PR #557 artefacts, and probing native audio_input",
+      "remaining_action": "Listening to chapters 0 and 1 and inspecting all mismatch regions",
       "kind": "qa",
       "required_capabilities": [
         "audio_input"
@@ -613901,9 +613906,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-22T06:04Z",
+        "at": "2026-12-22T06:05Z",
         "by": "gemini",
         "plan": [
           "Verify NAS hashes and audio_input capability",
@@ -613911,7 +613916,8 @@
           "Listen to chapters 2 and 3 and check joins/closing",
           "Write review record and open WW2 PR",
           "Update J6549 and hand off to Chief"
-        ]
+        ],
+        "note": "Verified NAS hashes (WAV/MP3/TAKE.json) and NARRATION_v06 SHA-256 match PR #557; demonstrated native audio_input on 0-30"
       },
       "taskKeys": [
         "WW2:021"
