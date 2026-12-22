@@ -141,5 +141,86 @@ def compact(path, at, apply=False, after_archive=None):
     if after_archive:
         after_archive()
     save(data, path)
+    # Include earlier durable files recovered after an interrupted invocation.
+    report['files'] = [str(p) for p in sorted(path.parent.glob('archive/queue_????-??.json'))]
     report['queue_bytes_after'] = path.stat().st_size
     return report
+
+
+def recovery_paths(root, git, at=None):
+    """Prove an interrupted archive-only edit against HEAD, under metadata lock.
+
+    No journal or untrusted payload is authoritative: every complete record must
+    equal the committed logical queue. Unrelated/staged-conflicting edits fail
+    closed. Returns all paths needed by the next verified metadata commit.
+    """
+    root = pathlib.Path(root)
+    status = git('status', '--porcelain', '-uall')
+    if status.returncode:
+        raise ValueError('cannot inspect archive recovery state')
+    entries = status.stdout.splitlines()
+    if not entries:
+        return []
+    names = [line[3:] for line in entries]
+    pattern = re.compile(r'jobs/archive/queue_\d{4}-\d{2}\.json')
+    if any(name != 'jobs/queue.json' and not pattern.fullmatch(name) for name in names):
+        raise ValueError('archive recovery refuses unrelated edits')
+    if any((root / name).is_symlink() or not (root / name).is_file() for name in names):
+        raise ValueError('archive recovery refuses missing or linked files')
+    # A partially staged payload must not hide a different index version.
+    for line, name in zip(entries, names):
+        if line[:2] != '??' and line[0] != ' ' and git('diff', '--quiet', '--', name).returncode:
+            raise ValueError('archive recovery refuses conflicting index edits')
+    with tempfile.TemporaryDirectory() as tmp:
+        baseline = pathlib.Path(tmp) / 'jobs/queue.json'
+        tracked = git('ls-tree', '-r', '--name-only', 'HEAD', '--', 'jobs/queue.json', 'jobs/archive')
+        if tracked.returncode:
+            raise ValueError('cannot inspect committed queue')
+        for name in tracked.stdout.splitlines():
+            if name != 'jobs/queue.json' and not pattern.fullmatch(name):
+                continue
+            blob = git('show', 'HEAD:' + name)
+            if blob.returncode:
+                raise ValueError('cannot read committed archive')
+            dest = pathlib.Path(tmp) / name
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_text(blob.stdout)
+        before = load(baseline)
+        current = load(root / 'jobs/queue.json')
+        # Equality after parsing alone would accept hidden duplicate JSON keys
+        # or other uncommitted bytes. Recover only the exact writer format.
+        for name in names:
+            text = (root / name).read_text()
+            doc = json.loads(text)
+            if text != json.dumps(doc, indent=2, ensure_ascii=False) + '\n':
+                raise ValueError('archive recovery refuses noncanonical payloads')
+        # Readers sort once archives exist; compare in canonical ID order.
+        canonical = lambda doc: {**doc, 'jobs': sorted(doc['jobs'], key=lambda j: int(j['id'][1:]))}
+        if canonical(before) != canonical(current):
+            raise ValueError('archive recovery would change logical queue records')
+        old = archives(baseline)
+        recovered = archives(root / 'jobs/queue.json')
+        allowed = {j['id']: j for j in candidates(before, at or dt.datetime.now(dt.timezone.utc))}
+        added = set(recovered) - set(old)
+        if not added or any(recovered.get(jid) != row for jid, row in old.items()):
+            raise ValueError('archive recovery requires unchanged existing archives and new eligible rows')
+        for name in names:
+            if not pattern.fullmatch(name):
+                continue
+            doc = json.loads((root / name).read_text())
+            if set(doc) != {'version', 'jobs'} or doc['version'] != 1:
+                raise ValueError('invalid archive document')
+            for row in doc['jobs']:
+                if row['id'] in added:
+                    changed = last_change(row)
+                    if allowed.get(row['id']) != row or changed is None or changed.astimezone(dt.timezone.utc).strftime('%Y-%m') != name[-12:-5]:
+                        raise ValueError('archive recovery refuses ineligible or misplaced records')
+        # Existing monthly records keep their position and contents, not just
+        # their ID-level meaning across the combined reader.
+        for committed in baseline.parent.glob('archive/queue_????-??.json'):
+            relative = committed.relative_to(pathlib.Path(tmp))
+            old_rows = json.loads(committed.read_text())['jobs']
+            new_rows = json.loads((root / relative).read_text())['jobs']
+            if new_rows[:len(old_rows)] != old_rows:
+                raise ValueError('archive recovery refuses rewritten monthly records')
+        return [root / name for name in names]

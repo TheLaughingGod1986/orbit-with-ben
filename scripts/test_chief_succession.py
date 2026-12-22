@@ -54,7 +54,7 @@ class ChiefTestCase(unittest.TestCase):
         self.addCleanup(patch.stop)
 
     def queue(self, rows):
-        self.routed_queue(json.dumps({'next_id': 100, 'jobs': rows}))
+        self.routed_queue(json.dumps({'next_id': max((int(j['id'][1:]) for j in rows), default=0) + 1, 'jobs': rows}))
 
 
 class ChiefSuccession(ChiefTestCase):

@@ -1680,11 +1680,9 @@ def main(argv=None) -> int:
             ap.error("archive --git requires --apply")
         def archive_write():
             before_queue = QUEUE.read_bytes()
-            before_board = JOBS_MD.read_bytes() if JOBS_MD.exists() else None
             report = queue_store.compact(QUEUE, at, apply=True)
-            JOBS_MD.write_text(render(load(), at))
+            # Logical queue and board are unchanged by compaction.
             paths = ([QUEUE] if QUEUE.read_bytes() != before_queue else [])
-            paths += [JOBS_MD] if JOBS_MD.read_bytes() != before_board else []
             paths += [pathlib.Path(p) for p in report["files"]]
             return report, None, paths
         if args.git:

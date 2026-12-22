@@ -356,15 +356,23 @@ def git_transaction(write, message, tries=3):
             state = git("status", "--porcelain")      # a row added since then stays for the next write
             if not state.returncode and state.stdout.splitlines() == [f" M {SPEND_LEDGER}"]:
                 state = subprocess.CompletedProcess(state.args, 0, "", "")
-        if state.returncode or state.stdout.strip():
+        recovery = []
+        if not state.returncode and state.stdout.strip():
+            import queue_store
+            try:
+                recovery = queue_store.recovery_paths(ROOT, git)
+            except (ValueError, OSError, KeyError, TypeError):
+                return None, "metadata --git requires a clean working tree and index"
+        if state.returncode:
             return None, "metadata --git requires a clean working tree and index"
         for attempt in range(max(1, tries)):
-            result, retry = _metadata_attempt(write, message)
+            result, retry = _metadata_attempt(write, message, recovery)
             if not retry:
                 return result
             # Another machine pushed first (5 Nov 2026: the Mini and the MacBook both write the queue). Our own
             # verified commit, and nothing else, goes; the change is re-applied on the new main. Never replayed.
             commit, base = retry
+            recovery = []
             # Never remove a commit another writer put on HEAD, or any concurrent local edits.
             state = git("status", "--porcelain")
             if git("rev-parse", "HEAD").stdout.strip() != commit or state.returncode or state.stdout.strip():
@@ -381,7 +389,7 @@ def git_transaction(write, message, tries=3):
         return result
 
 
-def _metadata_attempt(write, message):
+def _metadata_attempt(write, message, recovery=()):
     """((out, err), (verified commit, base) to roll back on push failure, else None)."""
     if git("fetch", "-q", "--no-write-fetch-head", "origin", "refs/heads/main:refs/remotes/origin/main").returncode:
         return (None, "metadata fetch failed; no changes applied"), None
@@ -389,7 +397,10 @@ def _metadata_attempt(write, message):
     head = git("rev-parse", "HEAD").stdout.strip()
     if git("merge-base", "--is-ancestor", head, base).returncode:
         return (None, "main has unpublished/diverged commits; no changes applied"), None
-    if git("merge", "-q", "--ff-only", base).returncode:
+    # A proven archive recovery may be based on an older published main. Commit
+    # on that parent; the existing push-race rollback then replays the requested
+    # write on the new main, with all original records still present there.
+    if not recovery and git("merge", "-q", "--ff-only", base).returncode:
         return (None, "main fast-forward failed; no changes applied"), None
     # An unlocked background pull can fast-forward main between fetch and merge.
     # Verify against the parent actually being edited, never a stale FETCH_HEAD.
@@ -397,11 +408,16 @@ def _metadata_attempt(write, message):
     if git("merge-base", "--is-ancestor", base, "refs/remotes/origin/main").returncode:
         return (None, "main changed concurrently to unpublished history; no changes applied"), None
     out, err, paths = write()
-    if err or not paths:
+    if err:
         return (out, err), None
+    paths = list(paths) + list(recovery)
+    if not paths:
+        return (out, None), None
     paths = [str(pathlib.Path(p).resolve().relative_to(ROOT.resolve())) for p in paths]
     if git("add", "--", *paths).returncode:
         return (None, "metadata git add failed; changes preserved"), None
+    if git("diff", "--cached", "--quiet", "--", *paths).returncode == 0:
+        return (out, None), None
     import git_identity
     why = git_identity.refuse_reason(ROOT)
     if why:

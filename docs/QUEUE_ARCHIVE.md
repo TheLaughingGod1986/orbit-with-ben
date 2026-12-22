@@ -36,8 +36,16 @@ The CLI `jobs.py show` resolves the complete original record.
 Update readers on every worker and board builder before enabling compaction.
 Do not roll back to readers that only read the active file after activation.
 If a metadata transaction stops before committing, preserve both queue and archive
-files and resume the transaction under the existing studio lock; do not discard
-archive files as temporary debris. Existing clean-main and privacy/identity guards
+files. Every metadata writer checks interrupted archive edits under the existing
+studio lock before the clean-tree guard. Recovery requires canonical writer bytes,
+exact equality with HEAD's complete logical queue (including next_id and focus),
+unchanged existing monthly records, and new rows that satisfy the age/reference
+and UTC-month rules. All recovered files join the verified metadata commit.
+Unrelated edits, conflicting index versions, missing files and symlinks are refused.
+Compaction does not rewrite JOBS.md because the logical board is unchanged.
+A rejected push uses the existing verified-commit rollback and retry; original
+records remain on the published parent even if the compaction must be repeated.
+Do not discard archive files as temporary debris. Existing clean-main and privacy/identity guards
 still apply. No record or archive needs deletion for recovery.
 
 Reproduce the disposable rehearsal with:
