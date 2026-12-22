@@ -612252,6 +612252,11 @@
           "at": "2026-12-22T04:35Z",
           "by": "relay",
           "what": "condition verification queued: J6621"
+        },
+        {
+          "at": "2026-12-22T04:39Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T10:40:00Z"
         }
       ],
       "remaining_action": "Publish and integrate the completed pilot decision through the reviewed handoff",
@@ -612273,10 +612278,12 @@
         "HOS:137"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6616-pilot-scope codex/J6616-pilot-scope",
-        "check_at": "2026-12-22T05:35:35+00:00",
-        "recheck_task": "J6621"
+        "type": "input",
+        "condition": "MET for publish (J6621, 04:39Z): branch codex/J6616-pilot-scope pushed; HOS PR #1233 OPEN, head 3a0af318690500c9b830aae39022927b7c3dc13d = J6616 commit, mergeable, checks green except tests still running. Integration still pending: Chief to merge PR #1233 (J6622 parked, privacy review clean), then reopen/close J6616 so J6619/J6620 can start.",
+        "check_at": "2026-12-22T10:40:00Z",
+        "last_recheck": "J6621",
+        "checked_at": "2026-12-22T04:39:25+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
