@@ -99,11 +99,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6629 | mini | open (after J6628) | – | – | WW2:012 edit · qa · WW2 012 Liberty Ships: independent non-producer QA recheck of cut v02 |  |
 | J6630 | any | open | – | – | chief · Chief: resolve cancelled:J6611 |  |
 | J6632 | mini | claimed | codex | 2026-12-22T05:48Z | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
-| J6633 | mini | claimed | claudecode | 2026-12-22T07:29Z | for claudecode · assembly · J6619: privacy-review completed Chief evidence before publication |  |
 | J6634 | mini | open | – | – | review · Verify condition for J6619 |  |
 
 Recently finished:
 
+- J6633 done: J6619: privacy-review completed Chief evidence before publication (Privacy review passed: three-file diff had no addresses/secrets/device details/raw exports; commit 53c22dadc2 published unchanged as PR #2186 for Chief merge. J6619/J6632 untouched.)
 - J6631 done: WW2 013: independent check of repaired diagrams and thumbnail crops (done)
 - J6627 done: WW2 012 Liberty Ships: official catalogue cross-check for 12 Commons spares2 assets (F6) (ww2-channel PR #555 (macbook/J6627, cad0707): completed official LoC/NARA/NHHC catalogue cross-check for all 12 Commons spares2 assets (24 shots) in 03_Picture/SPARES2_CATALOGUE_CHECK_v01.json and SPARES2_PROVENANCE_ADDENDUM_v01.md. 9 VERIFIED (c00, c03, c04, c05 [RG 336], c09 [USMC 1929 w/ 540 caveat], c10, c15 [PRIORITY CLEARED: NARA 38330131 RG 181 Unrestricted], c16, c17) / 3 DROP (c08 fsa.8e00940 untitled LC-USW33-021111-ZC copy-neg w/ third-party restriction warning; c02 80-G-207590 and c12 80-G-207591 unindexed on catalog.archives.gov and 404 on history.navy.mil). Local pr_checks.py clean; PR #539 untouched; GBP 0 spend.)
 - J6624 done: WW2 013 Ghost Army: fix seven diagrams, crop three thumbnails, drop one photo (Delivered seven revised diagrams, A/B/C v03 thumbnail crops and photo-16 exclusion; 24 NAS files hash-verified. PR #554 checks green. Independent changed-items review J6631 queued for Gemini; picture acceptance remains pending.)
@@ -113,4 +113,3 @@ Recently finished:
 - J6617 done: Publish completed J6539 Chief routing ruling after privacy review (OWB PR #2185 is merged (004f5b7a).)
 - J6616 done: HOS 137: decide bounded pilot scope after accepted pricing integration (Pilot scope accepted and merged (HOS PR #1233): five rows, 25 subscription credits, no retries. J6619 can start.)
 - J6615 done: WW2 012 Liberty Ships: independent non-producer watch and listen QA of first cut v01 (done)
-- J6614 done: HOS 137: integrate accepted pricing correction and independent review (Integrated accepted HOS PR1227 at 9915ad9f and independent PR1231 at b5226e66; GitHub MERGED and remote main verified. Local studio-role merges, complete privacy review, exact accepted hashes, 550 tests OK (3 skips), verifier/status/core pass and all post-merge CI green. Aggregate check_all retains unrelated film011 schedule.past, no waiver. J6609 already done; J6606 resolved as superseded by this integration. J6232 stays held on concrete separate Chief decision J6616, now queued. Generation false, cap zero; no spend or live changes. HOS desk receipt 7936823554.)
