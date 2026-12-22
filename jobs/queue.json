@@ -615775,6 +615775,11 @@
           "at": "2026-12-22T08:29Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T12:00:00Z"
+        },
+        {
+          "at": "2026-12-22T09:28Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Review the corrected Ghost Army cut after repairs and independent quality checks",
@@ -615802,7 +615807,8 @@
         "type": "dependency",
         "condition": "Chief review J6650 retains the existing FIX ruling (thread 7942816454). PR 564 is OPEN on main at 2d5533611ac27b6a8ef2949987a319dc9daa061b with green CI and recorded privacy review, but that head adds only partial repair code, not a corrected cut. Do not merge unchanged or close publication as merged. Await existing repair J6649, amended publication and independent non-builder Gemini re-QA, then Chief reviews the exact amended head. Local d205e21 is also an incomplete checkpoint. Original J6625 and J6646 remain held; no media PASS or live action.",
         "check_at": "2026-12-22T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-22T09:28Z"
     },
     {
       "id": "J6651",
