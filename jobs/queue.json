@@ -615298,9 +615298,14 @@
           "at": "2026-12-22T08:09Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: 08:08Z guarded read-only probe (J6632 reload_probe copy, ~/_desk/J6648): exact chat still shows Video has been deleted, 0 video elements; verified balance 9980; shared ledger 815 lines, last event 05:12:05Z; HOS:137:J6619:P1:04a.1:t01 still CHARGED/unposted (unposted 5, liability 30); no pilot writer running"
+        },
+        {
+          "at": "2026-12-22T08:09Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: wait --recheck J6648 recorded on J6632; next check 14:10Z"
         }
       ],
-      "remaining_action": "Record the unmet wait on J6632 and finish",
+      "remaining_action": "None: verification recorded",
       "kind": "review",
       "recheck_of": "J6632",
       "mini_only": true,
@@ -615315,7 +615320,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
         "at": "2026-12-22T08:09Z",
         "by": "claudecode",
@@ -615324,7 +615329,7 @@
           "Fresh guarded balance + ledger read",
           "Record wait on J6632 and finish"
         ],
-        "note": "08:08Z guarded read-only probe (J6632 reload_probe copy, ~/_desk/J6648): exact chat still shows Video has been deleted, "
+        "note": "wait --recheck J6648 recorded on J6632; next check 14:10Z"
       },
       "taskKeys": [
         "HOS:137"
