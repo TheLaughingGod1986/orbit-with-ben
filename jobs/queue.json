@@ -610447,16 +610447,21 @@
           "at": "2026-12-22T01:36Z",
           "by": "codex",
           "what": "step 2 of 4 done: Integrated exact heads locally; corrected picture QA summary to read required failed list. Four regression checks pass; check_all passes scoped HOS 013 checks, with only pre-existing HOS 011 schedule.past failure. Exact NAS master SHA-256 verified."
+        },
+        {
+          "at": "2026-12-22T01:38Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Exact 396688843-byte v02 uploaded and fetched back with matching SHA-256; Watch endpoint HTTP 200 and Range 206 verified. Ben watch card recorded on J6319 with score/globe notes and Dec 28 cutoff."
         }
       ],
-      "remaining_action": "Upload and verify the exact accepted watch copy",
+      "remaining_action": "Verify the published watch card and finish integration records",
       "due": "2026-12-22T18:00:00Z",
       "kind": "chief",
       "plain": "Preparing the reviewed Evolution film for Ben to watch",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-22T01:36Z",
+        "at": "2026-12-22T01:38Z",
         "by": "codex",
         "plan": [
           "Check accepted records",
@@ -610464,7 +610469,7 @@
           "Stage exact watch copy",
           "Verify and record handover"
         ],
-        "note": "Integrated exact heads locally; corrected picture QA summary to read required failed list. Four regression checks pass; "
+        "note": "Exact 396688843-byte v02 uploaded and fetched back with matching SHA-256; Watch endpoint HTTP 200 and Range 206 verified"
       },
       "taskKeys": [
         "HOS:013"
