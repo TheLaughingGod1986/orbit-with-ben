@@ -247656,9 +247656,14 @@
           "at": "2026-12-22T19:10Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J6741; inspecting J6736 hold, queue rules, and capability evidence."
+        },
+        {
+          "at": "2026-12-22T19:12Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Reviewed J6736 brief/hold, J6729 blind grades (PR #2216 merged), OWB 029/033 status & upload records, and codex exec vs app-server probe mismatch."
         }
       ],
-      "remaining_action": "Check J6736 history, approval gates, source masters, and audio_input capability evidence",
+      "remaining_action": "Verify acoustic audio_input via blind probe and inspect worker routing mismatch",
       "kind": "review",
       "recheck_of": "J6736",
       "required_capabilities": [
@@ -247667,9 +247672,9 @@
       "due": "2026-12-22T20:01:31+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T19:10Z",
+        "at": "2026-12-22T19:12Z",
         "by": "gemini",
         "plan": [
           "Check J6736 history, gates, and masters",
@@ -247677,7 +247682,7 @@
           "Apply or park hold verdict on J6736",
           "Report on thread and finish J6741"
         ],
-        "note": "Claimed J6741; inspecting J6736 hold, queue rules, and capability evidence."
+        "note": "Reviewed J6736 brief/hold, J6729 blind grades (PR #2216 merged), OWB 029/033 status & upload records, and codex exec vs "
       },
       "taskKeys": [
         "OWB:033",
