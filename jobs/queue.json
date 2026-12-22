@@ -249919,17 +249919,22 @@
           "at": "2026-12-22T21:25Z",
           "by": "codex",
           "what": "step 2 of 4 done: Capacity guard and pending-only automatic starts drafted. Fresh inventory unchanged: 14,281,269,723 bytes; every object remains protected without exact recovery proof. Initial watch tests 28/28 and publisher tests 52/52 pass."
+        },
+        {
+          "at": "2026-12-22T21:27Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Guard tests cover actual uploader entry point, whole-bucket pagination, failed reads and concurrent admissions. Watch and retention tests pass; publisher 52 tests pass. Read-only manifest protects all 381 watch objects; safe reclaimable bytes 0."
         }
       ],
-      "remaining_action": "Testing upload admission and preparing the exact-object retention evidence",
+      "remaining_action": "Writing the storage review handoff and publishing the prepared code",
       "due": "2026-12-23T00:00:00Z",
       "kind": "assembly",
       "plain": "Stops extra dashboard video copies and checks which old copies can safely be cleared",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-22T21:25Z",
+        "at": "2026-12-22T21:27Z",
         "by": "codex",
         "plan": [
           "Inspect upload paths and publisher",
@@ -249937,7 +249942,7 @@
           "Test concurrency and watch states",
           "Build retention manifest and handoff"
         ],
-        "note": "Capacity guard and pending-only automatic starts drafted. Fresh inventory unchanged: 14,281,269,723 bytes; every object "
+        "note": "Guard tests cover actual uploader entry point, whole-bucket pagination, failed reads and concurrent admissions. Watch an"
       }
     },
     {
