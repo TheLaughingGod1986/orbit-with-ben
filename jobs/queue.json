@@ -251648,20 +251648,33 @@
           "at": "2026-12-22T23:16Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T23:16Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6781; fetched PR #594 head da8309a (6 files changed vs 5da2051)."
         }
       ],
-      "remaining_action": "WW2 021: independent change-only review of J6777 fix (PR #594 da8309a)",
+      "remaining_action": "Inspecting git diff 5da2051..da8309a and running test_plan_v07.py",
       "for": "gemini",
       "kind": "review",
       "plain": "Second opinion on the corrected Atlantic Wall picture checks and screen labels",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-22T23:16Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect diff and run unit tests",
+          "Audit code gates and beat invariants",
+          "Audit archive labels against source manifests",
+          "Write REVIEW.md and open review PR"
+        ],
+        "note": "Claimed J6781; fetched PR #594 head da8309a (6 files changed vs 5da2051)."
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     }
   ],
   "focus": [
