@@ -1,5 +1,5 @@
 {
-  "next_id": 6691,
+  "next_id": 6692,
   "jobs": [
     {
       "id": "J0001",
@@ -619776,6 +619776,38 @@
       "taskKeys": [
         "HOS:136"
       ]
+    },
+    {
+      "id": "J6691",
+      "title": "Independently review J6687 queue archive repair (PR #2191 head 81347c7)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Fresh independent non-producer review of the J6687 repair of PR #2191, exact head 81347c76758bd28d4a6d43f9ca577ef86c3236e0 on codex/J6667-queue-archive (required CI green on that SHA: Rules check run 51070942529 PASS, Content Ops checks run 51070942590 PASS). Producers excluded: codex (J6667/J6679 implementation) and claudecode (J6667 contribution and this J6687 repair). Gemini is selected as the non-producer reviewer.\n\nReview the diff 0e4fd461b727b4fe2fb2b29dcdebebbbfd0dbe55..81347c76758bd28d4a6d43f9ca577ef86c3236e0 against the J6682 Chief FIX ruling (PR 2198) and each J6681 finding F1-F6 (jobs/reviews/J6681/REVIEW.md and probe_j6681.py on main). Producer handoff: jobs/reviews/J6687/HANDOFF.md on the candidate branch. Key design change to scrutinise: proven interrupted-archive edits are now restored to HEAD (discard_recovery) before any writer's fast-forward + write instead of being committed by the next writer; archives are then re-run via jobs.py archive --apply --git. Check that this preserves logical records, immutable archives, ID uniqueness, reference retention, and still refuses unrelated/private/conflicting edits; F4 spend-ledger ignore; F5 empty/row-less archive refusal; F3 07_Content-Ops/scripts/field-order-dispatch.ts archive-aware dedup; F6 assessments. Rerun the J6681 probe and the new regressions (scripts/test_queue_recovery.py RecoveryJ6687; 07_Content-Ops/tests/field-order.test.ts) on disposable repositories, and run test suites one at a time (identity/chief_relay tests share ~/_desk/state/chief). Recheck mergeability against current main without changing the candidate.\n\nDeliver a committed review (jobs/reviews/<this job>/REVIEW.md, own branch + PR) with findings ranked by severity, the reviewed SHA, reproducible commands, and an explicit ACCEPT or FIX recommendation, then queue the elected-Chief ruling. Do not edit the candidate, merge, compact live data or enable STUDIO_QUEUE_ARCHIVE. J6679 and J6667 stay held. GBP 0; nothing needs Ben.\n",
+      "ref": "J6687",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-22T13:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T13:52Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Review PR 2191 head 81347c7 against J6681 F1-F6 and return for Chief ruling",
+      "due": "2026-12-23T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "model": "gemini-argon",
+      "plain": "Independently checks the repaired job archive before the Chief decides"
     }
   ],
   "focus": [
