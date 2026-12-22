@@ -341107,10 +341107,10 @@
       "stage": "vo",
       "after": "J5550",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-22T11:23Z",
+      "eta": "2026-12-22T13:23Z",
       "created_by": "gemini",
       "created_at": "2026-11-25T04:25Z",
       "result": "",
@@ -341189,6 +341189,11 @@
           "at": "2026-12-22T10:26Z",
           "by": "codex",
           "what": "released: Recording detached in tmux J3670-record. Check /Users/benjaminoats/_desk/logs/J3670-record.done and J3670-record.log; missing done means still running, never duplicate. Stem hos128_long_natural_v01 in HOS128 02_Voiceover. After recording run required per-part vo_check_py312.sh, commit metadata/status from clean worktree, queue independent Gemini listening and Chief decision. No listening or VO PASS claimed."
+        },
+        {
+          "at": "2026-12-22T11:23Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Finish recording and check all six narration parts",
