@@ -610465,6 +610465,11 @@
           "at": "2026-12-22T01:47Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
+        },
+        {
+          "at": "2026-12-22T02:33Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await J6606 correction of active picture costs and checker coverage, then independent review",
@@ -610492,7 +610497,8 @@
         "type": "dependency",
         "condition": "Chief FIX recorded: cumulative arithmetic and qualified UI evidence accepted, but active PICTURE_PLAN_v04 per-part/Short costs still use unavailable LP (636 total; S02=0) under combined_credits_confirmed=true. Mutation of Part01 planned cost to 1 still passes verifier. J6606 owns normalization and negative regression tests, then independent Chief review of updated PR1227. No generation; cap 0; PR unmerged.",
         "check_at": "2026-12-22T18:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-22T02:33Z"
     },
     {
       "id": "J6602",
