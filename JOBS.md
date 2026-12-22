@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6695 | mini | blocked | macbook-2 | – | HOS:136 vo · for claudecode · assembly · HOS 136: prepare isolated short-form number checker correction | J6690; J6688; HOS PR1239 a7bb08de |
 | J6699 | any | open (after J6698) | – | – | chief · Chief: reconsider archive activation after MacBook verification | J6696 |
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
-| J6703 | mini | open | – | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
+| J6703 | mini | claimed | macbook-2 | 2026-12-22T16:13Z | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 
 Recently finished:
 
