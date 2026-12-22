@@ -604421,10 +604421,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-22T02:47Z",
-      "eta": "2026-12-22T05:47Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
       "result": "",
@@ -605068,6 +605068,11 @@
           "at": "2026-12-22T02:54Z",
           "by": "codex",
           "what": "step 1 of 4 done: Checkpoint 0881c8a: 119 source-bound float-motion archive renders running detached on NAS scratch. First two decoded clips pass polish_gate with jitter enabled. Full render and full-film gates unfinished. Handoff v18 records session, log, done file and resumption checks."
+        },
+        {
+          "at": "2026-12-22T02:54Z",
+          "by": "codex",
+          "what": "released: Checkpoint 0881c8a in /Volumes/MiniWork/scratch/J6538-wt on codex/J6538-liberty-picture; read 07_Edit/J6538_HANDOFF_v18.md. Detached tmux J6538-float-v01 is rebuilding all 119 archive shots with float motion on NAS scratch /Volumes/data/studio-live/scratch/J6538-float-v01. Log /Users/benjaminoats/_desk/logs/J6538-float-v01.log; completion /Users/benjaminoats/_desk/logs/J6538-float-v01.done. Missing done means running: do not duplicate. First two new clips fully decoded and polish_gate PASS with jitter; all crops/source hashes checked. Progress stays 1/4. Next inspect done/receipts, assemble all 203 shots, full gates, music, captions, LUFS, verified NAS master and QA. Existing seam/editorial issues remain per v17. Unfinished checkpoint stays local; earlier push refusal not retried. GBP 0; no live action."
         }
       ],
       "remaining_action": "Rendering smoother archive camera moves before assembling the Liberty Ships first cut",
