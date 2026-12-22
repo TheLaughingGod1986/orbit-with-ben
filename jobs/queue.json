@@ -605049,13 +605049,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 150,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T02:03Z",
-      "eta": "2026-12-22T04:33Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
-      "result": "",
+      "result": "Waiting for: Archive original retrieval is unavailable: all 59 Commons originals returned HTTP 429; NHHC exact catalogue URL returned 404 via curl and web reader could not open it. WW2 draft PR 549 preserves metadata and 12 NAS diagram drafts. Check one original after the retry time, respect Retry-After, continue only on success; captions, federal authorship, crops and three thumbnails remain unapproved.",
       "history": [
         {
           "at": "2026-12-20T23:39Z",
@@ -605131,9 +605131,19 @@
           "at": "2026-12-22T02:14Z",
           "by": "codex",
           "what": "step 1 of 4 done: Source metadata covers all 39 planned photographs and 20 spares; all originals failed HTTP 429. Rendered and checksum-verified all 12 diagram drafts on NAS, checked label bounds and corrected map wrap. No photos or thumbnails approved."
+        },
+        {
+          "at": "2026-12-22T02:14Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Archive original retrieval is unavailable: all 59 Commons originals returned HTTP 429; NHHC exact catalogue URL returned 404 via curl and web reader could not open it. WW2 draft PR 549 preserves metadata and 12 NAS diagram drafts. Check one original after the retry time, respect Retry-After, continue only on success; captions, federal authorship, crops and three thumbnails remain unapproved."
+        },
+        {
+          "at": "2026-12-22T02:14Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T08:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for archive image access before photograph checks and three thumbnails",
+      "remaining_action": "Waiting for archive image access to finish the Yamato picture pool and thumbnails",
       "due": "2027-01-04T12:00:00Z",
       "kind": "assembly",
       "plain": "Gathers the archive photos and diagrams for the Yamato film and makes three thumbnail options",
@@ -605152,7 +605162,12 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Archive original retrieval is unavailable: all 59 Commons originals returned HTTP 429; NHHC exact catalogue URL returned 404 via curl and web reader could not open it. WW2 draft PR 549 preserves metadata and 12 NAS diagram drafts. Check one original after the retry time, respect Retry-After, continue only on success; captions, federal authorship, crops and three thumbnails remain unapproved.",
+        "check_at": "2026-12-22T08:00:00Z"
+      }
     },
     {
       "id": "J6541",
