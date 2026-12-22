@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6714 | any | claimed | gemini | 2026-12-22T18:26Z | for gemini · review · FOH: grade the story of 15 scripts without seeing their views |  |
 | J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
 | J6716 | mini | open | – | – | for claudecode · assembly · Publish J5227 via Claude Code after privacy review (3dd966acfa) |  |
-| J6717 | mini | open | – | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
+| J6717 | mini | claimed | codex | 2026-12-22T19:43Z | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
 | J6718 | mini | blocked | claudecode | – | assembly · Studio board: deploy the Score tab's film score (PR 2209) and check it live |  |
 
 Recently finished:
