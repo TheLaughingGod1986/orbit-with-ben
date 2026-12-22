@@ -246819,20 +246819,27 @@
           "at": "2026-12-22T18:17Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T18:17Z",
+          "by": "codex",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "If the live page does not have the short home screen yet, build from main, deploy it and check it",
+      "remaining_action": "Compare the live board with a clean build",
       "due": "2026-12-22T21:00:00Z",
       "kind": "assembly",
       "plain": "Puts the shorter, tidier home screen live on Ben's dashboard",
       "urgent": 1,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-22T18:17Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Compare live release",
+          "Verify deployed routes"
+        ]
       }
     }
   ],
