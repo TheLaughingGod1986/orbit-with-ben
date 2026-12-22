@@ -243763,9 +243763,14 @@
           "at": "2026-12-22T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J6725"
+        },
+        {
+          "at": "2026-12-22T18:07Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-22T19:46:00Z"
         }
       ],
-      "remaining_action": "Obtain independent authorised ruling on pickup scope and disputed voice checks",
+      "remaining_action": "Obtain independent non-producer Chief ruling on J6688 pickup scope (283 chars, 849 proposed cap), checker PR, and 3 Whisper-only flags",
       "due": "2026-12-24T18:00:00Z",
       "kind": "chief",
       "progress": {
@@ -243785,12 +243790,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Independent non-producer Chief ruling absent: Claude down until 19:41 UTC, Codex producer-recused, live delegate_for empty at 15:58 UTC. Preserve all nine flags, pickup scope, listening and decision gates. No TTS or PASS.",
-        "check_at": "2026-12-22T19:00:33+00:00",
-        "last_recheck": "J6706",
-        "checked_at": "2026-12-22T15:59:33+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J6725"
+        "condition": "Verified 18:07 UTC (J6725): NOT MET. Independent non-producer Chief ruling still absent. Live claude-heartbeat (15:12Z), mini-heartbeat (17:57Z) and relay (#7961879354/#7962029585, 18:00-18:05Z) confirm Claude out until 2026-12-22T19:41Z and Codex acting Chief (producer-recused on J3678). Live delegate_for empty (active input hold blocks stale_chief_delegate; reopening before Claude returns would reset chief_wait_since and route back to Codex). HOS PRs #1237/#1238/#1239 and OWB PR #2199 remain open; J3678 and J6695 remain blocked. Preserve 4-sentence 283-char pickup scope (849 proposed cap), all nine flags (incl. 3 Whisper disagreements), separate checker PR, repaired-clip listen, and non-producer VO decision. No TTS, gate waiver or VO PASS. Recheck 19:46Z: verify fresh Claude heartbeat/return (do not infer from time) or authorised independent delegate.",
+        "check_at": "2026-12-22T19:46:00Z",
+        "last_recheck": "J6725",
+        "checked_at": "2026-12-22T18:07:10+00:00",
+        "checked_by": "macbook-2"
       },
       "escalated_at": "2026-12-22T14:52Z"
     },
