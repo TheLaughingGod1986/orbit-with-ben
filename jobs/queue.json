@@ -613305,23 +613305,31 @@
           "at": "2026-12-22T07:40Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T07:41Z",
+          "by": "codex",
+          "what": "step 3 of 6 done: Recovered continuation f1cdc30 and handoff v08; NAS candidate exists, approved narration SHA verified. House-checks-v02 completion absent; log reports POLISH_PICTURE_v01 exit 1. Do not duplicate running checks. Earlier progress reset corrected to existing 3/6."
         }
       ],
-      "remaining_action": "Checking the Ghost Army narration and approved pictures",
+      "remaining_action": "Waiting for house checks to finish, then investigate failures",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first full cut of the Ghost Army film",
       "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2026-12-22T07:40Z",
+        "step": 3,
+        "of": 6,
+        "at": "2026-12-22T07:41Z",
         "by": "codex",
         "plan": [
-          "Inspect approved inputs",
-          "Build picture timeline",
-          "Render and run checks",
-          "Publish package for independent review"
-        ]
+          "Verify narration and pictures",
+          "Allocate archive and drawings",
+          "Render candidate master",
+          "Resolve house checks",
+          "Publish picture package",
+          "Queue independent QA"
+        ],
+        "note": "Recovered continuation f1cdc30 and handoff v08; NAS candidate exists, approved narration SHA verified. House-checks-v02 "
       },
       "taskKeys": [
         "WW2:013"
