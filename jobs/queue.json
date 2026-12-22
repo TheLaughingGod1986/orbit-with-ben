@@ -610352,16 +610352,21 @@
           "at": "2026-12-22T01:42Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Built lossless ghost_army_vo_v03_candidate.wav (1163.40 s, joins <= 0.000214 FS, exact PCM verified) and ghost_army_vo_v03_fallback.wav (1163.61 s, single shift -1.53 s, exact PCM verified)"
+        },
+        {
+          "at": "2026-12-22T01:44Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Encoded 128k MP3s, verified decode/duration/loudness/Scribe on v03_candidate (1163.40 s, -19.9 LUFS, Scribe 94.86%) and v03_fallback (1163.61 s, -19.9 LUFS, Scribe 95.40%), copied all 9 files to NAS with exact SHA-256 verification, and confirmed v01/v02/P10 untouched"
         }
       ],
-      "remaining_action": "Encoding MP3s, running decode/duration/loudness/Scribe on both v03 masters, and copying to NAS with SHA-256 verification",
+      "remaining_action": "Creating clean ww2 and OWB ledger worktrees, running pr_checks, and opening PRs",
       "kind": "vo",
       "plain": "Re-record one sentence in the Ghost Army narration and prepare the final audio masters",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-22T01:42Z",
+        "at": "2026-12-22T01:44Z",
         "by": "gemini",
         "plan": [
           "Inspect v01/v02 receipts and live ElevenLabs balance",
@@ -610371,7 +610376,7 @@
           "Commit receipts/logs in ww2 PR and ledger",
           "Report on thread and finish job"
         ],
-        "note": "Built lossless ghost_army_vo_v03_candidate.wav (1163.40 s, joins <= 0.000214 FS, exact PCM verified) and ghost_army_vo_v"
+        "note": "Encoded 128k MP3s, verified decode/duration/loudness/Scribe on v03_candidate (1163.40 s, -19.9 LUFS, Scribe 94.86%) and "
       },
       "taskKeys": [
         "WW2:013"
