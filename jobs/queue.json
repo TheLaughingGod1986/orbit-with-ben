@@ -618729,13 +618729,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-22T12:14Z",
-      "eta": "2026-12-22T14:14Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T12:11Z",
-      "result": "",
+      "result": "Independent review of PR #2191 exact head 0e4fd461b727b4fe2fb2b29dcdebebbbfd0dbe55 committed in PR #2196 (macbook/J6681, 6e2a2a0e1b; jobs/reviews/J6681/REVIEW.md & probe_j6681.py): recommend FIX for F1-F3 (HIGH: incomplete recovery duplicate-commit/dedup deadlock, stale-HEAD non-retriable remote-job failure, unupdated 07_Content-Ops/scripts/field-order-dispatch.ts re-queuing completed WW2 reads), F4-F5 (MEDIUM: concurrent SPEND_LEDGER deadlock, empty spurious archive accepted), F6 (LOW). Integration check: 0 git conflicts against main (clean merge-tree 45fc481045; gh api mergeable=true/clean after async recompute). Returned for elected Chief ruling via runnable J6682; J6679 and J6667 remain held. GBP 0.",
       "history": [
         {
           "at": "2026-12-22T12:11Z",
@@ -618771,6 +618771,11 @@
           "at": "2026-12-22T12:23Z",
           "by": "macbook-2",
           "what": "step 5 of 5 done"
+        },
+        {
+          "at": "2026-12-22T12:26Z",
+          "by": "macbook-2",
+          "what": "done: Independent review of PR #2191 exact head 0e4fd461b727b4fe2fb2b29dcdebebbbfd0dbe55 committed in PR #2196 (macbook/J6681, 6e2a2a0e1b; jobs/reviews/J6681/REVIEW.md & probe_j6681.py): recommend FIX for F1-F3 (HIGH: incomplete recovery duplicate-commit/dedup deadlock, stale-HEAD non-retriable remote-job failure, unupdated 07_Content-Ops/scripts/field-order-dispatch.ts re-queuing completed WW2 reads), F4-F5 (MEDIUM: concurrent SPEND_LEDGER deadlock, empty spurious archive accepted), F6 (LOW). Integration check: 0 git conflicts against main (clean merge-tree 45fc481045; gh api mergeable=true/clean after async recompute). Returned for elected Chief ruling via runnable J6682; J6679 and J6667 remain held. GBP 0."
         }
       ],
       "remaining_action": "Commit review and probe on macbook/J6681, open PR, switch to main, mark done, queue Chief ruling, and post studio thread report",
@@ -618791,7 +618796,8 @@
           "Run disposable regression suite",
           "Commit review, open PR, and report"
         ]
-      }
+      },
+      "done_ref": "PR #2196"
     },
     {
       "id": "J6682",
