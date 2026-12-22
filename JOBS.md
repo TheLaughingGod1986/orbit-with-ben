@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6619 | mini | blocked | gemini | – | 137 picture · video · HOS 137: run the bounded five-row Lite diagnostic pilot |  |
 | J6620 | mini | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
-| J6625 | mini | open (after J6624) | – | – | 013 picture · assembly · WW2 013 Ghost Army: picture package and first cut v01 on the passed narration |  |
+| J6625 | mini | claimed | codex | 2026-12-22T10:44Z | 013 picture · assembly · WW2 013 Ghost Army: picture package and first cut v01 on the passed narration |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
 | J6628 | mini | open (after J6627) | – | – | WW2:012 edit · assembly · WW2 012 Liberty Ships: picture and caption repair cut v02 (F1-F6) |  |
 | J6629 | mini | open (after J6628) | – | – | WW2:012 edit · qa · WW2 012 Liberty Ships: independent non-producer QA recheck of cut v02 |  |
