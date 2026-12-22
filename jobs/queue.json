@@ -578532,9 +578532,14 @@
           "at": "2026-12-22T00:55Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-22T00:56Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified codex/J6232-chief-review (a40c7343) matches origin and is already merged on HOS main; mapped v04 models/lengths/aspects (132 stills, 33 Omni 1.2 Flash, 99 Veo 3.1 Lite)"
         }
       ],
-      "remaining_action": "Checking codex/J6232-chief-review branch and HOS 137 v04 picture plan",
+      "remaining_action": "Reading live Flow credit balance and model/length/aspect prices on CDP 9222 (read-only, no Create)",
       "due": "2026-12-23T18:00:00Z",
       "kind": "studio",
       "plain": "Works out what the pictures for the Accidental Inventions film will cost in credits",
@@ -578550,16 +578555,17 @@
         "HOS:137"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-22T00:55Z",
+        "at": "2026-12-22T00:56Z",
         "by": "gemini",
         "plan": [
           "Check codex branch and v04 plan",
           "Read live Flow prices and balance",
           "Write priced plan and open HOS PR",
           "Park for Chief and post report"
-        ]
+        ],
+        "note": "Verified codex/J6232-chief-review (a40c7343) matches origin and is already merged on HOS main; mapped v04 models/lengths"
       }
     },
     {
