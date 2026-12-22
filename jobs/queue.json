@@ -1,5 +1,5 @@
 {
-  "next_id": 6698,
+  "next_id": 6699,
   "jobs": [
     {
       "id": "J0001",
@@ -620309,6 +620309,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6698",
+      "title": "Verify both MacBook archive reader versions",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "J6696 activation prerequisite: on the MacBook read the actual studio clone HEAD and branch for both worker slots (worker directory and slot2; resolve configured paths). Prove f0b2446324f00389230c77d37f19d99af7affb0e is an ancestor of each HEAD and queue_store.py exists. Record both exact hashes and fresh non-error heartbeat timestamps in a review receipt. Do not activate archives or change another running checkout. If a slot is stale, report the concrete blocker. GBP 0.",
+      "ref": "J6696",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T14:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T14:31Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify both MacBook archive reader versions",
+      "kind": "assembly",
+      "plain": "Check both MacBook workers can read archived jobs"
     }
   ],
   "focus": [
