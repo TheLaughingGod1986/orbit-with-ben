@@ -615565,13 +615565,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-22T08:28Z",
-      "eta": "2026-12-22T08:58Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T08:27Z",
-      "result": "",
+      "result": "parked for Chief: merge PR #564 (head d205e213f88382bc64068cbc895e9c552d2597fe, privacy review clean). Note: the head commit is a J6649 repair checkpoint; its handoff (07_Edit/J6649_HANDOFF_v02.md) says v01 is FIX, v06 allocation is not render-ready, and asks not to merge PR 564 before the amended cut, so the merge timing is the Chief's call.",
       "history": [
         {
           "at": "2026-12-22T08:27Z",
@@ -615592,6 +615592,11 @@
           "at": "2026-12-22T08:29Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: PR #564 already open; whole diff (76 files, 14 commits) privacy-clean; fast-forward push 2d55336..d205e21"
+        },
+        {
+          "at": "2026-12-22T08:30Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge PR #564 (head d205e213f88382bc64068cbc895e9c552d2597fe, privacy review clean). Note: the head commit is a J6649 repair checkpoint; its handoff (07_Edit/J6649_HANDOFF_v02.md) says v01 is FIX, v06 allocation is not render-ready, and asks not to merge PR 564 before the amended cut, so the merge timing is the Chief's call."
         }
       ],
       "remaining_action": "park PR #564 merge for Chief",
