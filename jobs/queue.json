@@ -246514,13 +246514,13 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-22T18:06Z",
-      "eta": "2026-12-22T18:51Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T18:04Z",
-      "result": "",
+      "result": "PR #2215 (macbook/J6727 @ 159400ba96) open for Chief merge. Audited all HOS YouTube videos (0 scheduled Shorts today), Ben UAT records, Buffer ledger, and NAS 10_Shorts (full table in jobs/reviews/J6727/REVIEW.md). Found 4 finished, Ben-OK'd unaired Shorts (0 already-public ideas): (1) sY0PSQFxjp8 (HOS 007 Variolation v05, NAS sha256 c7ae95379e11, long ETynHpIYLeY PUBLIC) proposed in social/hos/SOCIAL_ONLY.json for 2026-12-24T11:30:00Z + sha256 in UPLOADS.json; (2) jkUZpyO71lU (HOS 007 Eradication v06, NAS sha256 33696b704872, long ETynHpIYLeY PUBLIC) proposed for 2026-12-25T11:30:00Z + sha256 in UPLOADS.json (both passed J3128 music_gate; previously unscheduled from YouTube solely under feed rule 36; Chief confirms on merge; duplicate wkyGOKepjeQ unlisted); (3) mpK3D6S7WLk (HOS 010 Short A v01, J3611, sha256 ea29e26487d6) and (4) sMPlMuxK3YU (HOS 010 Short C v01, J3610, sha256 698db62789e1) held out of SOCIAL_ONLY.json because parent long HOS 010 is NOT public yet (J3610/J3611 must not schedule on YouTube). vitest 20/20 + real findMedia/SHA-256 + privacy/NAS tests 38/38 PASS. Zero spend/uploads.",
       "history": [
         {
           "at": "2026-12-22T18:04Z",
@@ -246551,6 +246551,11 @@
           "at": "2026-12-22T18:13Z",
           "by": "macbook",
           "what": "step 4 of 5 done"
+        },
+        {
+          "at": "2026-12-22T18:16Z",
+          "by": "macbook",
+          "what": "done: PR #2215 (macbook/J6727 @ 159400ba96) open for Chief merge. Audited all HOS YouTube videos (0 scheduled Shorts today), Ben UAT records, Buffer ledger, and NAS 10_Shorts (full table in jobs/reviews/J6727/REVIEW.md). Found 4 finished, Ben-OK'd unaired Shorts (0 already-public ideas): (1) sY0PSQFxjp8 (HOS 007 Variolation v05, NAS sha256 c7ae95379e11, long ETynHpIYLeY PUBLIC) proposed in social/hos/SOCIAL_ONLY.json for 2026-12-24T11:30:00Z + sha256 in UPLOADS.json; (2) jkUZpyO71lU (HOS 007 Eradication v06, NAS sha256 33696b704872, long ETynHpIYLeY PUBLIC) proposed for 2026-12-25T11:30:00Z + sha256 in UPLOADS.json (both passed J3128 music_gate; previously unscheduled from YouTube solely under feed rule 36; Chief confirms on merge; duplicate wkyGOKepjeQ unlisted); (3) mpK3D6S7WLk (HOS 010 Short A v01, J3611, sha256 ea29e26487d6) and (4) sMPlMuxK3YU (HOS 010 Short C v01, J3610, sha256 698db62789e1) held out of SOCIAL_ONLY.json because parent long HOS 010 is NOT public yet (J3610/J3611 must not schedule on YouTube). vitest 20/20 + real findMedia/SHA-256 + privacy/NAS tests 38/38 PASS. Zero spend/uploads."
         }
       ],
       "remaining_action": "Creating branch macbook/J6727 and writing proposed social/hos/UPLOADS.json, SOCIAL_ONLY.json rows and J6727 audit report",
