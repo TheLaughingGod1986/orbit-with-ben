@@ -612763,13 +612763,13 @@
       "stage": "edit",
       "after": "J6615",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-22T04:42Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T04:40Z",
-      "result": "parked for Chief: reconciled QA checklist and exact timestamped F1-F6 repair handoff published in ww2-channel PR #553 (9f294651, 07_Edit/QA_v01_RECONCILIATION_J6623.md) and bounded repair chain queued as J6627 (F6 12-asset Commons catalogue cross-check, open) -> J6628 (v02 picture/caption repair cut, including upgraded F5c 17:21-17:54 summary cards & F5d caption clearance) -> J6629 (independent non-producer v02 QA recheck). Only remaining step is updating J6539's hold text to link PR #553 and J6627/J6628/J6629 while preserving its 2026-12-22T06:30:00Z verification: jobs.py wait J6539 rejected worker gemini ('Only the holder or elected Chief may update this hold'; J6539 is held by claudecode). PR #539 stays unmerged; no film KEEP/PASS/UAT, VO rewrite, spend, upload, schedule, or Buffer.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T04:40Z",
@@ -612810,11 +612810,16 @@
           "at": "2026-12-22T04:53Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: reconciled QA checklist and exact timestamped F1-F6 repair handoff published in ww2-channel PR #553 (9f294651, 07_Edit/QA_v01_RECONCILIATION_J6623.md) and bounded repair chain queued as J6627 (F6 12-asset Commons catalogue cross-check, open) -> J6628 (v02 picture/caption repair cut, including upgraded F5c 17:21-17:54 summary cards & F5d caption clearance) -> J6629 (independent non-producer v02 QA recheck). Only remaining step is updating J6539's hold text to link PR #553 and J6627/J6628/J6629 while preserving its 2026-12-22T06:30:00Z verification: jobs.py wait J6539 rejected worker gemini ('Only the holder or elected Chief may update this hold'; J6539 is held by claudecode). PR #539 stays unmerged; no film KEEP/PASS/UAT, VO rewrite, spend, upload, schedule, or Buffer."
+        },
+        {
+          "at": "2026-12-22T05:47Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief taking administrative closure only after recording the J6539 dependency hold. Gemini independent reconciliation retained; no producer QA substituted."
         }
       ],
       "remaining_action": "Awaiting Chief to update J6539 dependency hold linking PR #553 and J6627->J6628->J6629 (preserving 06:30Z check) and close J6623",
       "due": "2026-12-22T06:30:00Z",
-      "for": "gemini",
+      "for": "codex",
       "kind": "review",
       "plain": "Checks the Liberty Ships review and assigns the picture repairs",
       "progress": {
@@ -612833,7 +612838,14 @@
       },
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "gemini",
+        "model": "",
+        "status": "blocked",
+        "by": "gemini"
+      }
     },
     {
       "id": "J6624",
