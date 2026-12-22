@@ -242196,9 +242196,14 @@
           "at": "2026-12-22T16:00Z",
           "by": "relay",
           "what": "condition verification queued: J6708"
+        },
+        {
+          "at": "2026-12-22T16:05Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-22T18:15:00Z"
         }
       ],
-      "remaining_action": "Await Chief routing/provenance ruling on J6675 (non-producer agent with genuine acoustic audio_input, or Chief ruling on codex localAudio / tightening capability_probe.py) before independent HOS 128 listening",
+      "remaining_action": "Chief to release verified J6675 hold and reopen J6675 for Gemini independent listening on short MP3 clips",
       "due": "2026-12-23T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -242222,16 +242227,12 @@
         "HOS:128"
       ],
       "hold": {
-        "type": "capability",
-        "condition": "UNMET at 2026-12-22T12:46Z (J6684): Direct read_file AudioOptions probe in this Gemini session on HOS 128 ch02.wav (54-59s), ch00.wav (14-20s), and silent gap.wav still returns only 1s-timestamped ASR text in part_0 (ch02.wav -> '00:54 s, quiet, relentless talk.'; gap.wav -> '00:00') with no genuine acoustic audio_input; capability_probe.py gemini passed at 12:34:29Z only by grading word transcription. No other non-producer agent has demonstrated acoustic audio_input (claudecode audio FAIL at 12:34:52Z; cursor down until 24 Dec; claude out of usage until 14:41Z; codex localAudio passed transcription at 12:34:36Z but codex is the J3670 producer), and no Chief routing/provenance ruling has been issued yet. HOS PR #1236 (J6677, head 4a2366d2) is also still OPEN awaiting Chief merge. J6675 remains blocked; no listening claimed, no spend, J3670 not reopened.",
-        "check_at": "2026-12-22T17:00:08+00:00",
-        "requires": [
-          "audio_input"
-        ],
-        "last_recheck": "J6684",
-        "checked_at": "2026-12-22T12:46:56+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J6708"
+        "type": "input",
+        "condition": "MET at 2026-12-22T16:04Z (J6708): (1) Acoustic audio_input proven on Gemini agy read_file MP3 route — corroborates J6688/HOS PR #1239 @ a7bb08de (non-speech probes sample_k.mp3/sample_q.mp3; J6675 prior ASR-only claim was a mistaken self-report), plus fresh blind 4-segment non-speech MP3 probe in this session (sha256 ce6bd092bfe71aa4) passed 4/4 exact order [low_tone_280hz, white_noise, silence, high_tone_2200hz] before reading truth, and direct read_file AudioOptions on HOS 128 ch02.mp3 (54-59s) confirmed live voice playback (recorded via chief_relay.py capabilities); (2) HOS PR #1236 (J6677, head 4a2366d2) merged to HOS main as 1e1621e4 at 2026-12-22T13:28:48Z; (3) 15/15 NAS+local audio SHA-256 hashes and locked v03 script hash c389c3cf... verified exact match. Chief to reopen J6675 (J6708 parked for Chief; use short MP3 clips, one per read, and tool-measured cut points; J3670 stays held).",
+        "check_at": "2026-12-22T18:15:00Z",
+        "last_recheck": "J6708",
+        "checked_at": "2026-12-22T16:05:38+00:00",
+        "checked_by": "gemini"
       },
       "required_capabilities": [
         "audio_input"
