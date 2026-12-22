@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6732 | mini | open (after J6723) | – | – | 013 upload · listing · HOS 013: apply panel DECISION.md description opener and 1:15 chapter update |  |
 | J6733 | mini | claimed | claudecode | 2026-12-22T18:51Z | assembly · Studio board: deploy the short home screen (PR 2213) and check it live |  |
 | J6734 | mini | open | – | – | chief · Chief: resolve 033 thumbs orphan-review |  |
-| J6735 | mini | claimed | codex | 2026-12-22T19:07Z | 013 edit · assembly · WW2 013 Ghost Army: put cut v02 on Ben's watch |  |
+| J6735 | mini | blocked | codex | – | 013 edit · assembly · WW2 013 Ghost Army: put cut v02 on Ben's watch |  |
 | J6736 | mini | open | – | – | 033 edit · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 | J6737 | any | open | – | – | 019 edit · for gemini · review · WW2 019 P-38 v02: independent film score and join review |  |
 | J6738 | mini | open | – | – | chief · Chief: resolve 019 edit orphan-review |  |
