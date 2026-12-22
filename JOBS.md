@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6620 | mini | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
 | J6625 | mini | open (after J6624) | – | – | 013 picture · assembly · WW2 013 Ghost Army: picture package and first cut v01 on the passed narration |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
-| J6628 | mini | open (after J6627) | – | – | WW2:012 edit · assembly · WW2 012 Liberty Ships: picture and caption repair cut v02 (F1-F6) |  |
+| J6628 | mini | claimed | claudecode | 2026-12-22T09:02Z | WW2:012 edit · assembly · WW2 012 Liberty Ships: picture and caption repair cut v02 (F1-F6) |  |
 | J6629 | mini | open (after J6628) | – | – | WW2:012 edit · qa · WW2 012 Liberty Ships: independent non-producer QA recheck of cut v02 |  |
 | J6632 | mini | blocked | codex | – | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
 | J6639 | mini | blocked | claudecode | – | review · Field Order History rules review -wX7mzNM4DY 48h |  |
