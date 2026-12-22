@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6679 | mini | blocked | codex | – | assembly · Repair queue archive interruption recovery and failing checks | J6667 |
 | J6680 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6667 via Claude Code after privacy review (19d2917c4c) |  |
 | J6682 | mini | open | – | – | chief · Chief ruling on J6681 independent review of PR #2191 queue archive (PR #2196) | J6681 |
-| J6685 | any | open | – | – | review · Correct St Nazaire retention report inference before Chief acceptance | J6062 |
+| J6685 | mini | open | – | – | review · Correct St Nazaire retention report inference before Chief acceptance | J6062 |
 
 Recently finished:
 
