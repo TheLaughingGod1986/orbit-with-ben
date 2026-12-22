@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6632 | mini | blocked | codex | – | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
 | J6638 | any | claimed | codex | 2026-12-22T08:38Z | 021 picture · for codex · review · WW2 021: independently verify the final IWM corrections after J6635 FIX | J6635 |
 | J6639 | any | open | – | – | review · Field Order History rules review -wX7mzNM4DY 48h |  |
+| J6640 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-22 |  |
 
 Recently finished:
 
