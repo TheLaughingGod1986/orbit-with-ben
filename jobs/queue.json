@@ -1,5 +1,5 @@
 {
-  "next_id": 6671,
+  "next_id": 6672,
   "jobs": [
     {
       "id": "J0001",
@@ -617515,6 +617515,38 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6671",
+      "title": "Publish J6663 voice ledger after privacy review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J6669 Chief review follow-up, codex, 22 December 2026. Publish the missing J6663 voice ledger only under the standing Claude Code privacy-review route. Original J6663 remains held until delivery verification, and independent listening stays in J6664. No narration PASS is granted here.\n\nWorktree: /Volumes/MiniWork/scratch/J6663-ledger-wt\nBranch: codex/j6663-voice-ledger\nCommit: 08cd2504e68b18401209e8042e166912780e8897\nRepository: orbit-with-ben (PUBLIC).\n\nCheck for an existing publication before doing anything. Read the whole diff against origin/main and verify the expected branch head. Exactly two J6663 rows are added in each of 04_Audio/elevenlabs_ledger.jsonl and 05_Analytics/ai_spend/ledger.jsonl. Privacy-review every field; no personal/account details, secrets, private network identifiers or payment/revenue figures. If clean, push without force and open a PR to main. Do not replay unrelated commits or duplicate ledger rows. If main has advanced, keep the two append-only additions intact and document any resolved conflict. Park the resulting PR for the elected Chief with exact head and CI results; ledgers are excluded from the automatic records-merge route. Chief then reviews the ledger PR and verifies J6663 delivery, closes J6663 as delivered without setting the film VO stage done, allowing J6664 to check both paragraphs and four joins under the existing ruling. No new recording, spend, media changes, public video operations or listening claim.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T11:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T11:01Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-check and publish the completed voice ledger branch",
+      "due": "2026-12-23T12:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Publishes the credit records for the Atlantic Wall narration fixes",
+      "mini_only": true
     }
   ],
   "focus": [
