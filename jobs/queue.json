@@ -241932,6 +241932,11 @@
           "at": "2026-12-22T17:27Z",
           "by": "relay",
           "what": "condition verification queued: J6713"
+        },
+        {
+          "at": "2026-12-22T17:55Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T00:30:00Z"
         }
       ],
       "remaining_action": "Publish the completed Chief ruling through Claude Code privacy review",
@@ -241954,9 +241959,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6670-ww2 codex/J6670-review-record",
-        "check_at": "2026-12-22T18:27:05+00:00",
-        "recheck_task": "J6713"
+        "condition": "PART MET (J6713, 22 Dec 18:0xZ): exact commit 04b4d6d pushed to ww2 codex/J6670-review-record and draft PR #579 opened (head 04b4d6d, privacy-checked, merges cleanly). UNMET: Chief merge of ww2 PR #579, then Chief reopen/done of J6670.",
+        "check_at": "2026-12-23T00:30:00Z",
+        "last_recheck": "J6713",
+        "checked_at": "2026-12-22T17:55:29+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
