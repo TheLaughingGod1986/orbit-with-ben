@@ -1,5 +1,5 @@
 {
-  "next_id": 6755,
+  "next_id": 6756,
   "jobs": [
     {
       "id": "J0886",
@@ -248829,6 +248829,37 @@
       "kind": "assembly",
       "publish_key": "hos@4e2cc483cc",
       "mini_only": true
+    },
+    {
+      "id": "J6755",
+      "title": "Watch page: put the Ghost Army film in the board's player for Ben",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 22 Dec 20:22, on the Ghost Army watch card: the film used to show and play there, no click needed. The card (J6735, WW2:013, v02) only links to iCloud Drive because the file is 1.08 GB and the board uploads by itself only up to 120 MB. Do this first; it is urgent.\n1. Source: iCloud 'WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v02.mp4', SHA-256 47cf6dac60b201ba08c75b039f706f80d398ff4f2104376696b27c70feba697d.\n2. Make a phone copy in $STUDIO_SCRATCH: 1280x720 H.264, crf 23, yuv420p, AAC 160k, -movflags +faststart, named ghost_army_v02_PHONE.mp4. Same length to the frame, same sound. The full-size file stays untouched.\n3. Upload it with: node scripts/watch_upload.mjs ww2-013-v02 <phone copy>\n4. Register it in ~/.config/studio-kanban/watch_uploads.json so the path 'WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v02.mp4' maps to ww2-013-v02, the way J5504 and J5077 did.\n5. Wait for the next board publish. Check the card for WW2:013 has a stream link that answers 302 then 206, and that the page shows the player and not the iCloud button. Post one line on the thread.\nNo YouTube change. GBP 0.",
+      "ref": "",
+      "film": "013",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-22T20:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T20:24Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Upload a phone copy so the film plays on the page",
+      "due": "2026-12-22T21:15:00Z",
+      "kind": "assembly",
+      "plain": "Makes the Ghost Army film play on Ben's review page",
+      "urgent": 1
     }
   ],
   "focus": [

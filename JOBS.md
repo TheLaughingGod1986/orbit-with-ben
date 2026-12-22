@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J6665, J6742.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J6665, J6742, J6755.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6752 | mini | open | – | – | for claudecode · assembly · Publish J6742 via Claude Code after privacy review (299be24433) |  |
 | J6753 | gemini | open | – | – | 128 vo · for gemini · review · HOS 128 natural v02: independent listen to three repaired joins | J3670 |
 | J6754 | mini | open | – | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (4e2cc483cc) |  |
+| J6755 | mini | open | – | – | 013 edit · assembly · Watch page: put the Ghost Army film in the board's player for Ben |  |
 
 Recently finished:
 
