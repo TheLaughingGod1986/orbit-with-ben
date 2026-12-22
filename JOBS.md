@@ -98,7 +98,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6717 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
 | J6718 | mini | blocked | claudecode | – | assembly · Studio board: deploy the Score tab's film score (PR 2209) and check it live |  |
 | J6719 | mini | blocked | codex | – | studio · Package and upload HOS 013 long v02 (Evolution: The Letter That Forced Darwin to Publish) Private, 2026-12-31T18:00Z |  |
-| J6721 | mini | claimed | gemini | 2026-12-22T19:57Z | 013 upload · for gemini · review · Packaging panel (gemini): HOS Darwin upload package |  |
 | J6722 | mini | open | – | – | 013 upload · review · Packaging panel (cursor): HOS Darwin upload package |  |
 | J6723 | mini | open (after J6722) | – | – | 013 upload · review · Packaging panel decision: HOS Darwin upload package |  |
 | J6724 | mini | claimed | claudecode | 2026-12-22T20:01Z | review · Verify condition for J6553 |  |
@@ -106,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J6721 done: Packaging panel (gemini): HOS Darwin upload package (done)
 - J6720 done: Packaging panel (codex): HOS Darwin upload package (Independent critique on HOS main 8a045cdb; all checks pass. Single CTR hypothesis: future 20 YEARS HIDDEN thumbnail-copy test; approved A/C unchanged. Current-scope fix: shorter description opener preserving the letter mystery.)
 - J6714 done: FOH: grade the story of 15 scripts without seeing their views (done)
 - J6713 done: Verify condition for J6670 (J6670 condition PART MET: published Codex review commit 04b4d6d to ww2 codex/J6670-review-record, draft PR #579 (head 04b4d6d, CI check SUCCESS, privacy-checked, merges cleanly). Recorded on J6670 via wait --recheck J6713; UNMET: Chief merge of PR #579 then Chief reopen/done of J6670.)
@@ -115,4 +115,3 @@ Recently finished:
 - J6709 done: Verify condition for J6649 (J6649 publish PART MET: pushed 0d55c5c fast-forward to codex/J6625-ghost-army-cut, ww2 PR 564 updated (CONFLICTING with main, no CI). J6668 re-QA done (PR 576). wait --recheck recorded; Chief to review + merge/resolve.)
 - J6708 done: Verify condition for J6675 (Chief ruling recorded: J6675 capability condition satisfied; reopened and pinned to independent Gemini MP3 listening. Evidence: independent J6688 non-speech probes (HOS PR1239 a7bb08de), J6708 fresh probe, verified PR1236 merge 1e1621e4, all 15 local and 15 NAS audio hashes plus locked script reverified. J3670 remains dependency-held on J6675 findings then repairs and required checks; next check 2026-12-22T18:15:00Z. All six raw checks FAIL; no VO PASS, spend, live action or self-approval. Ruling: HOS desk 7958225617; OWB thread 7958240327.)
 - J6707 done: Verify condition for J6540 (J6540 Commons 429 hold MET at 15:55Z from the Mini: 5 sequential manifest originals returned 206 at 12 s pacing, and a full 12.46 MB GET of 80-G-313714 returned 200. No 429. Recheck recorded on J6540 (last_recheck J6707). Reopen left for the Chief. The macbook IP may still be throttled: harvest from the Mini or keep 12-15 s pacing.)
-- J6706 done: Verify condition for J6690 (Chief review accepts unmet-condition finding. Live delegate_for empty; Claude down until 19:41 UTC; Codex producer-recused. Parent J6690 hold updated with recheck J6706 and existing 16:51:07 UTC retry retained. PR 2208 unmerged: no checks, stale queue snapshot; current queue records supersede it. No TTS, spend or VO PASS.)
