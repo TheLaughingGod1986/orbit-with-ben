@@ -605108,9 +605108,14 @@
           "at": "2026-12-22T03:08Z",
           "by": "codex",
           "what": "step 1 of 4 done: Recovered existing checkpoint eab9d12 and handoff v19; restoring the prior four-step plan and completed source-allocation step after startup reset. Existing detached float and picture render sessions will be reused."
+        },
+        {
+          "at": "2026-12-22T03:11Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Checkpoint 72af432: independently verified all 119 current archive clip hashes and input crops against allocation v16; 15,209 archive frames. Existing tmux J6538-picture-v01 still rendering after parts ok 203. No duplicate started; full-film gates, sound/captions and final master remain."
         }
       ],
-      "remaining_action": "Checking the existing Liberty Ships picture render before the sound mix",
+      "remaining_action": "Waiting for the existing Liberty Ships picture render, then checking and adding sound",
       "due": "2027-01-02T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
@@ -605120,7 +605125,7 @@
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-22T03:08Z",
+        "at": "2026-12-22T03:11Z",
         "by": "codex",
         "plan": [
           "Verify sources and fill picture timeline",
@@ -605128,7 +605133,7 @@
           "Run house checks and copy master",
           "Submit package for independent QA"
         ],
-        "note": "Recovered existing checkpoint eab9d12 and handoff v19; restoring the prior four-step plan and completed source-allocatio"
+        "note": "Checkpoint 72af432: independently verified all 119 current archive clip hashes and input crops against allocation v16; 1"
       }
     },
     {
