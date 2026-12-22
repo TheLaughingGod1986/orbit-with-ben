@@ -97,10 +97,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6629 | mini | open (after J6628) | – | – | WW2:012 edit · qa · WW2 012 Liberty Ships: independent non-producer QA recheck of cut v02 |  |
 | J6632 | mini | blocked | codex | – | 137 picture · studio · HOS 137: recover existing Lite pilot asset and reconcile its debit without Create |  |
 | J6635 | any | open | – | – | 021 picture · for codex · review · WW2 021 Atlantic Wall: independent picture review of J6578 IWM corrections | J6578 |
-| J6636 | mini | claimed | claudecode | 2026-12-22T07:47Z | review · Verify condition for J6539 |  |
 
 Recently finished:
 
+- J6636 done: Verify condition for J6539 (done)
 - J6634 done: Verify condition for J6619 (done)
 - J6633 done: J6619: privacy-review completed Chief evidence before publication (Privacy review passed: three-file diff had no addresses/secrets/device details/raw exports; commit 53c22dadc2 published unchanged as PR #2186 for Chief merge. J6619/J6632 untouched.)
 - J6631 done: WW2 013: independent check of repaired diagrams and thumbnail crops (done)
@@ -110,4 +110,3 @@ Recently finished:
 - J6623 done: WW2 012: reconcile independent QA and assign exact repairs (Chief accepts Gemini PR553 9f294651 as corrected FIX checklist and repair handoff only. Opening-only 8-second schematic cap upheld; 17:21-17:54 consecutive summary cards are blocking F5c. Read complete PR552/553, original checklist and trusted thread; allocation corroborates 203 shots, 56.85% planned archive, 11.625s max hold and 60s minimum ID gap; SRT cue207 says plates overlap. Current Gemini fresh-clip probe supports capability but is not retrospective proof of full-runtime ingestion; no listening or independent film QA claimed by Codex. J6539 hold now records completed J6627 PR555 cad0707 (DROP c02/c08/c12), J6628 picture/provenance repairs including verified archive acquisition, and J6629 independent non-producer recheck. Verification preserved at 2026-12-22T06:30:00Z. J6211 still gates final thumbnail rebuild and phone evidence. No duplicate jobs. PR539 remains unmerged; no film KEEP/PASS/UAT, spend or live actions. No PR merged in this review.)
 - J6622 done: Publish J6616 via Claude Code after privacy review (3a0af31869) (HOS PR #1233 merged by the Chief.)
 - J6621 done: Verify condition for J6616 (J6616 publish condition MET: HOS PR #1233 open at head 3a0af318 (pushed by J6622). Recheck recorded on J6616 (check_at 10:40Z). Chief: merge PR #1233, then reopen/close J6616.)
-- J6618 done: Verify condition for J6539 (Condition UNMET at 04:25Z: J6615 (gemini) still claimed, 4/5, no QA_v01.md/PR yet. J6539 kept blocked; wait recorded with --recheck J6618, next check 2026-12-22T06:30Z. Flag: J6615 logged an 18.5-min watch in ~3 min; reconciler should check its evidence. No reopen, no verdict.)
