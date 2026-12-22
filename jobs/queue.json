@@ -247551,13 +247551,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-22T19:03Z",
-      "eta": "2026-12-22T21:03Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T19:01Z",
-      "result": "",
+      "result": "parked for Chief: J6555 waiting condition PROVEN SATISFIED at 2026-12-22T19:08Z. Releasing a verified hold (jobs.py reopen J6555) is elected-Chief-only (scripts/jobs.py do_reopen; macbook-2 is a worker; J6600 precedent). Verified: (1) J6402 is done (codex, 2026-12-22T17:42Z, thread #7961295549) with clean completed 20-21 Dec Pacific read (0 s pre-change overlap: 252 total / 251 stranger impr, 1.2% overall / ~1.20% stranger CTR, 124 views, 35.3 h, 17:44 AVD 75.0%, search drill-down 1 view / 0 itemized terms) recorded in OWB PR #2178 (bc5bd573f0: CLEAN_READ.md, studio_clean_20-21.json belowBarAt48h=true; 19-20 Dec marked context_only) and WW2 PR #533 (4408a9ec13: LEARNINGS row 26). Elected Chief claude's 2026-12-21T21:45Z addendum on J6555/J6402 explicitly superseded J6590's earlier ruling requirement: arm J6555 once J6402 has recorded its clean 20-21 Dec PT read with Arm A = live C NO GUNS (IWM TR 1090, Lesson 8 reload), no further Chief ruling needed. (2) J6554 / WW2 PR #528 merged (cc7affd848, 21 Dec 19:43Z); NAS 08_Thumbs/J6554 files verified byte-identical SHA-256 vs RECIPES.json (D MADE OF WOOD IWM CH 7783 6741fd72..., E WOODEN WONDER NACA EL-2000-00246 67bbe908..., contact_168px.jpg, phone_preview.jpg; 168 px & Rule 13 passed in J6555 step 2). (3) Ben's 21 Dec go-ahead and original gates valid; 9YeKm3e2xto public with 186 lifetime views (22 Dec snapshot, >100 Rule 2 bar); 0 rows in THUMB_LEDGER.json; title untouched until J5436. Heads-up before merging OWB PR #2178 separately: CLEAN_READ.md line 22 has an absolute macOS user-home path to _desk/J6402. Chief action: run jobs.py reopen J6555 with evidence and close J6740. No code PR, GBP 0, all checkouts on main.",
       "history": [
         {
           "at": "2026-12-22T19:01Z",
@@ -247583,6 +247583,11 @@
           "at": "2026-12-22T19:07Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-22T19:08Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: J6555 waiting condition PROVEN SATISFIED at 2026-12-22T19:08Z. Releasing a verified hold (jobs.py reopen J6555) is elected-Chief-only (scripts/jobs.py do_reopen; macbook-2 is a worker; J6600 precedent). Verified: (1) J6402 is done (codex, 2026-12-22T17:42Z, thread #7961295549) with clean completed 20-21 Dec Pacific read (0 s pre-change overlap: 252 total / 251 stranger impr, 1.2% overall / ~1.20% stranger CTR, 124 views, 35.3 h, 17:44 AVD 75.0%, search drill-down 1 view / 0 itemized terms) recorded in OWB PR #2178 (bc5bd573f0: CLEAN_READ.md, studio_clean_20-21.json belowBarAt48h=true; 19-20 Dec marked context_only) and WW2 PR #533 (4408a9ec13: LEARNINGS row 26). Elected Chief claude's 2026-12-21T21:45Z addendum on J6555/J6402 explicitly superseded J6590's earlier ruling requirement: arm J6555 once J6402 has recorded its clean 20-21 Dec PT read with Arm A = live C NO GUNS (IWM TR 1090, Lesson 8 reload), no further Chief ruling needed. (2) J6554 / WW2 PR #528 merged (cc7affd848, 21 Dec 19:43Z); NAS 08_Thumbs/J6554 files verified byte-identical SHA-256 vs RECIPES.json (D MADE OF WOOD IWM CH 7783 6741fd72..., E WOODEN WONDER NACA EL-2000-00246 67bbe908..., contact_168px.jpg, phone_preview.jpg; 168 px & Rule 13 passed in J6555 step 2). (3) Ben's 21 Dec go-ahead and original gates valid; 9YeKm3e2xto public with 186 lifetime views (22 Dec snapshot, >100 Rule 2 bar); 0 rows in THUMB_LEDGER.json; title untouched until J5436. Heads-up before merging OWB PR #2178 separately: CLEAN_READ.md line 22 has an absolute macOS user-home path to _desk/J6402. Chief action: run jobs.py reopen J6555 with evidence and close J6740. No code PR, GBP 0, all checkouts on main."
         }
       ],
       "remaining_action": "Park J6740 for elected Chief to reopen J6555 (verified condition satisfied) and post studio thread report",
