@@ -81,7 +81,9 @@ CHANNEL_SPARSE = ["/STATUS.md", "/00_Brand/Channel-Setup/kanban/index.html", "/s
 STUDIO_SPARSE = ["/scripts/", "/channels/", "/jobs/", "/05_Analytics/kanban/", "/05_Analytics/ai_spend/",
                  "/05_Analytics/dashboard/data.json", "/05_Analytics/market/board.json", "/05_Analytics/scorecard/",
                  "/05_Analytics/*/studio_read.json", "/05_Analytics/*/snapshots/",  # Score tab: 48-hour reads, 28-day views
-                 "/00_Brand/Channel-Setup/social/*/UPLOADS.json"]  # tracker, market intel & social uploads registries
+                 "/00_Brand/Channel-Setup/social/*/UPLOADS.json",  # tracker, market intel & social uploads registries
+                 "/00_Brand/Channel-Setup/social/SOCIAL_ONLY.json",      # Shorts taken off YouTube on purpose:
+                 "/00_Brand/Channel-Setup/social/*/SOCIAL_ONLY.json"]    # ben_alerts raises no alarm for them
 # A channel that keeps one status file per film also has its upload results beside them (actual schedules,
 # excluding dry runs).
 FILM_STATUS_SPARSE = ["/02_Video-Projects/*/11_Upload-Package/PACKAGE_UPLOAD_RESULT*.json",
