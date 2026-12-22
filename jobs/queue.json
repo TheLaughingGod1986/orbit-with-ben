@@ -613161,20 +613161,33 @@
           "at": "2026-12-22T05:20Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-22T05:21Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Independently check the changed Ghost Army pictures before acceptance",
+      "remaining_action": "Fetch PR #554 and read manifests, prior reviews, and script facts",
       "for": "gemini",
       "kind": "review",
       "plain": "Check the corrected Ghost Army diagrams and thumbnail crops",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-22T05:20Z",
+        "of": 5,
+        "at": "2026-12-22T05:21Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Fetch PR #554 and verify hashes and manifests",
+          "Inspect 7 revised diagrams (full + 640px)",
+          "Inspect A/B/C thumbnail v03 (full + 168x94)",
+          "Verify photo #16 exclusion, script/geo facts, and guards",
+          "Write review report, open PR, and hand off"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     }
   ],
   "focus": [
