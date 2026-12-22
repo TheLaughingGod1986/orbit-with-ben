@@ -1,5 +1,5 @@
 {
-  "next_id": 6763,
+  "next_id": 6764,
   "jobs": [
     {
       "id": "J0886",
@@ -249833,6 +249833,37 @@
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "hos@654d78fa20",
+      "mini_only": true
+    },
+    {
+      "id": "J6763",
+      "title": "Board storage: prevent further over-capacity copies and prepare safe retention plan",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief Codex ruling on J6761, 22 Dec 2026. Audit accepted; storage remains unresolved. Fresh read: 397 objects, 14,281,269,723 bytes; watch/ 14,041,440,970 bytes. Raw read-only inventory at /Users/benjaminoats/_desk/J6761cc/review-live.json. No deletion, paid storage, account change or NAS removal authorised.\n\n1. Implement and test a whole-bucket capacity guard for board watch uploads (direct, automatic and phone copies). At or above 7,000,000,000 bytes, or if the capacity read fails, refuse new watch writes with a clear board-visible storage hold. Include projected object size and concurrent uploads in admission decisions; do not break existing playback or social delivery. Keep source cuts and existing signed playback links intact. Prepare code in an isolated worktree for Chief review before deployment.\n2. Verify PR 2228 in the actual board publisher checkout. Historical-gallery large copies are blocked by default big_ok=False, but approved_doc also calls ask_watch which supplies big_ok=True; therefore the claim that only open awaits_ben entries can start a large copy is not fully established. Restrict automatic phone-copy starts to currently pending watch entries and test pending, approved, completed, superseded and historical-gallery cases. Let any active copy finish normally.\n3. Produce a read-only retention manifest joining every watch object to current and historical watch registers, active awaits_ben and approved delivery cards. Preserve every currently referenced cut and pending delivery. For proposed obsolete candidates record exact key, bytes, last modified, references checked, and an existing checksum-verified recoverable local/NAS copy; an original master is not proof that the exact proxy can be restored. Objects without exact recovery proof stay protected. No downloading a bulk backup, deletion or account change in this job.\n4. Show proposed retained size and reclaimable bytes against the 7 GB target. Latest measured reduction needed is 7,281,269,723 bytes to reach 7 GB; the three unnecessary new phone copies reclaim only 453,324,047 bytes. If the target cannot be met safely, report the concrete gap and alternatives; do not authorise billing. Return code, tests, inventory and proposed exact-object action for Chief decision. No execution of cleanup until separately authorised.\n\nThis follow-up is executable immediately and must not depend on J6761 (the parent waits on this follow-up). Due 23 Dec 2026 00:00 UTC. GBP 0; no film approvals or live YouTube changes.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-22T21:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-22T21:17Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the storage guard and verify recoverable old copies",
+      "due": "2026-12-23T00:00:00Z",
+      "kind": "assembly",
+      "plain": "Stops extra dashboard video copies and checks which old copies can safely be cleared",
       "mini_only": true
     }
   ],
