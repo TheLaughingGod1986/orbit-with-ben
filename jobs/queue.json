@@ -605623,9 +605623,14 @@
           "at": "2026-12-22T08:00Z",
           "by": "relay",
           "what": "condition verification queued: J6647"
+        },
+        {
+          "at": "2026-12-22T08:06Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-22T10:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for archive image access to finish the Yamato picture pool and thumbnails",
+      "remaining_action": "Chief to reopen J6540 (Commons original retrieval restored; harvest/verify Yamato archive photos and three thumbnails)",
       "due": "2027-01-04T12:00:00Z",
       "kind": "assembly",
       "plain": "Gathers the archive photos and diagrams for the Yamato film and makes three thumbnail options",
@@ -605647,9 +605652,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Archive original retrieval is unavailable: all 59 Commons originals returned HTTP 429; NHHC exact catalogue URL returned 404 via curl and web reader could not open it. WW2 draft PR 549 preserves metadata and 12 NAS diagram drafts. Check one original after the retry time, respect Retry-After, continue only on success; captions, federal authorship, crops and three thumbnails remain unapproved.",
-        "check_at": "2026-12-22T09:00:51+00:00",
-        "recheck_task": "J6647"
+        "condition": "MET (J6647 macbook-2 22 Dec 08:03Z): Commons original retrieval restored — single GET of planned original 80-G-313714 (exact HARVEST_MANIFEST_v01 URL and OrbitStudioArchive/1.0 UA) returned HTTP/2 200, image/jpeg, 12,463,835 bytes, valid baseline JPEG 5734x4508, etag 388211614a8c8faa152f6c634b09bc7e, x-ratelimit-remaining 599999 (no 429/Retry-After). NHHC history.navy.mil still returns HTTP/2 404 (awselb/2.0, content-length 0) on both /content/history/nhhc/.../80-G-313714.html, /our-collections/.../80-G-313714.html and site root; NARA catalog.archives.gov/proxy/records/search?q=80-G-313714 returns HTTP/2 200 JSON (168 hits; exact-record lookup still needed for official captions/federal authorship). All original gates/approvals valid: NARRATION_v06 SHA-256 49f69719..., SCRIPT.md 2218d955..., ARCHIVE_PROVENANCE.md cdc995c8... match Chief lock; Chief VO PASS landed on yamato_vo_v01 (PR #546, J6626 queued after J6540); Claude 20 Dec GBP 0 auth stands; WW2 draft PR #549 and 12 NAS diagram drafts intact, archive/ empty, no superseding picture PR. Caveat: 08:05 London is outside 01:00-06:00 bulk NAS window (AGENTS.md); if reopened now, Mini assembly worker should harvest/verify on Mini scratch and pace Commons requests (harvest_pool.py uses 3 threads) with Retry-After, keeping bulk writes to /Volumes/data/studio-live for 01:00-06:00 London or /Volumes/nas-staging. Captions, federal authorship, crops and three thumbnails remain unapproved. Elected Chief to reopen J6540 (macbook-2 cannot release a verified hold).",
+        "check_at": "2026-12-22T10:00:00Z",
+        "last_recheck": "J6647",
+        "checked_at": "2026-12-22T08:06:23+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
