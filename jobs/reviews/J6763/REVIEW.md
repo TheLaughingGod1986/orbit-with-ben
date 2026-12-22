@@ -15,14 +15,14 @@ The bucket read remains **397 objects, 14,281,269,723 bytes**, including **381 w
 
 ## Actual publisher verification
 
-The actual publisher checkout was `/Users/benjaminoats/_desk/scratch/chief/board-wt/owb`, observed at `e36eef875c`. Its last snapshot implementation change was `ede6993e8dfed75f6bb02e5da3b2cbad02640538` (PR 2228, "Phone copies only for cuts waiting on Ben"). That implementation had `big_ok=False` for galleries but unconditional `big_ok=True` in `ask_watch`, also called by `approved_doc`; `ask_entries` includes done jobs. The change here closes those automatic-start paths rather than relying on the PR's stronger description. The publisher checkout was inspected only; no code was copied into it.
+The actual publisher checkout was `~/_desk/scratch/chief/board-wt/owb`, observed at `e36eef875c`. Its last snapshot implementation change was `ede6993e8dfed75f6bb02e5da3b2cbad02640538` (PR 2228, "Phone copies only for cuts waiting on Ben"). That implementation had `big_ok=False` for galleries but unconditional `big_ok=True` in `ask_watch`, also called by `approved_doc`; `ask_entries` includes done jobs. The change here closes those automatic-start paths rather than relying on the PR's stronger description. The publisher checkout was inspected only; no code was copied into it.
 
 ## Retention evidence
 
 Private raw files, deliberately kept outside the public repository:
 
-- `/Users/benjaminoats/_desk/J6763/inventory.json`: fresh read-only whole-bucket listing (GET only), matching the earlier J6761 measurement.
-- `/Users/benjaminoats/_desk/J6763/retention.json`: exact keys, bytes, last modification, current and historical register references, queue/watch/delivery references, current board references, local-path existence/size checks, recovery assessment, and protected action for each watch object.
+- `~/_desk/J6763/inventory.json`: fresh read-only whole-bucket listing (GET only), matching the earlier J6761 measurement.
+- `~/_desk/J6763/retention.json`: exact keys, bytes, last modification, current and historical register references, queue/watch/delivery references, current board references, local-path existence/size checks, recovery assessment, and protected action for each watch object.
 
 `watch_retention.py` reproduces the join without uploading, fetching media, deleting, or changing registers. It checked both current registers, **37 historical git register revisions**, the complete current plus archived queue (**6,764 jobs** at the scan), pending watch entries, approved delivery cards and the current board. There were **no reference-read failures**. Objects sharing a currently referenced watch ID all remain protected because playback resolves that ID dynamically.
 
