@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J6665, J6742, J6750.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J6665, J6742.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -96,12 +96,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6747 | mini | open | – | – | 028 sources · facts · WW2 028 B-17 Ball Turret: check the true story, sources and photographs |  |
 | J6748 | mini | open | – | – | 029 sources · facts · WW2 029 Escort Carriers: check the true story, sources and photographs |  |
 | J6749 | mini | open | – | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
-| J6750 | mini | claimed | codex | 2026-12-22T20:18Z | assembly · Studio board: put the Being made list and recent hits live |  |
 | J6751 | any | blocked | macbook | – | assembly · HOS vo_check: read spoken short-form numbers (two-forty = 240) |  |
 | J6752 | mini | open | – | – | for claudecode · assembly · Publish J6742 via Claude Code after privacy review (299be24433) |  |
 
 Recently finished:
 
+- J6750 done: Studio board: put the Being made list and recent hits live (done)
 - J6744 done: WW2 025 Hawker Typhoon: check the true story, sources and photographs (WW2 025 Hawker Typhoon pre-script source check, story brief, and 59-photo IWM Crown-copyright provenance opened in ww2-channel PR #581 (commit 008e512, parked for Chief; GBP 0 spend, no downloads/script). Verdict: CHANGE (open on Aug 1942 R7692 following Philip Lucas alone rather than May 1940 behind-cockpit P5212 split; use true multi-stage 1943-45 RAE elevator-flutter/vertical-bending arc; keep Normandy to short coda per FORMULA.md Rule 7; close 3 flags before script lock), then GO pending 24 Dec J5436 and 30 Dec J6542 vidIQ score. Fresh title hooks: 'Hawker Typhoon: The Flaw That Tore Off Its Tail' (47 chars) or 'Hawker Typhoon: How Engineers Fixed Its Tail' (44 chars).)
 - J6743 done: WW2 024 P-39: check the true story, sources and photographs (GO (with protagonist shift to Bell chief engineer Robert J. Woods). Opened ww2-channel PR #582 (pr_checks clean, parked for Chief, GBP 0): 01_Script/SOURCES.md checks all 5 leads against 9 opened HTTP 200 primary/official sources (3 OK, 2 FLAG: NACA tests debunk end-over-end tumbling in favor of 1.8 lb/g aft-CG abrupt-stall oscillatory spin; H. Doc. 78-674 p. 28 verifies 1944 credit of 48/59 for Pokryshkin with bilateral Eastern Front overclaiming caveat); 03_Picture/ARCHIVE_PROVENANCE.md logs 55 strictly verified wartime US Federal PD (35) and UK Crown-expired IWM RAF (20) photos (0 agency/private); TOPIC_REVIEW.md sets 6 April 1939 opening, 75-85% payoff, and 3 <=50-char searched-name titles (fresh unused hook: P-39 Airacobra: Built Around a 37mm Nose Cannon, 47 chars, IWM CH 3729).)
 - J6741 done: Verify condition for J6736 (J6736 reopened and sent to Gemini)
@@ -111,4 +111,3 @@ Recently finished:
 - J6734 done: Chief: resolve 033 thumbs orphan-review (Resolved 033 thumbs orphan-review under existing J2900 approval and Claude ruling 7962990401. PR 2221 merged (7522d2988b), exact-head CI run 51148948518 SUCCESS; privacy and identity checks passed. T033 stays A vs B; no live change or other hold release. Review: jobs/reviews/J6734/REVIEW.md.)
 - J6733 done: Studio board: deploy the short home screen (PR 2213) and check it live (Deployed the newest main (15e67a404a, includes PR 2213 and PR 2218) from a clean worktree: build.py then wrangler pages deploy to studio-kanban, branch main (639dacb0.studio-kanban.pages.dev). board.oppti.dev, studio-kanban.pages.dev and the deployment all serve version 202787a8144970b5, the same as the local dist/version.json. / /tracker /ai /version.json return 200 with X-Robots-Tag noindex, nofollow. The home page shows 'The studio at work'. board-data republished at 18:37:19Z with filmScore.second on 10 films. In headless Chrome the live Scores tab (Fixable filter) shows 013 Ghost Army: The film 10/10, Second opinion: 9/10. Small display issue for the Chief: the full stop and ', lower than ours' after the mark wrap onto their own line (shows as '9/10 .'). No open taps, no billing change. Screenshot ~/_desk/J6733cc/ghost.png.)
 - J6731 done: OWB 029 Betelgeuse: one thumbnail about time running out, to match its title (Chief ruling: keep TIME RUNNING OUT as the next thumbnail for Betelgeuse. The armed test (T010) stays; use this one when it finishes. PR #2219 merged)
-- J6730 done: OWB 033 Uranus: switch to thumbnail C before it airs, if no test is set (No Studio change: T033 2-arm Thumbnail-only Test & Compare is armed on oASsmqZfWU4 (Arm 1: 21-YEAR WINTER A, Arm 2: COLDER THAN NEPTUNE B, Slot 3 empty; INITIALIZED/NOT_PUBLIC until 2026-12-27T18:00:00Z). PR #2217 opened with readback report and T033 ledger note.)
