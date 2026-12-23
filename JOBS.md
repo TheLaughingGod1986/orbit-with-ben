@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6801 | mini | claimed | claudecode | 2026-12-23T04:46Z | 128 picture · for claudecode · review · HOS 128: repair picture plan v03 after J6793 FIX |  |
 | J6802 | mini | open (after J6801) | – | – | 128 picture · for gemini · review · HOS 128: independent re-check of corrected picture plan |  |
 | J6804 | mini | open (after J5229) | – | – | studio · Select approved single B thumbnails after T055 T056 T057 inconclusive results |  |
+| J6805 | mini | open (after J6804) | – | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 
 Recently finished:
 
