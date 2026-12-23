@@ -252494,9 +252494,14 @@
           "at": "2026-12-23T09:34Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-23T09:35Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Recovered completed work from history: PR 597 merged e02efd0; dry-run passed. Relay auto-unblock did not resolve J5436/J6211 release conditions."
         }
       ],
-      "remaining_action": "Build the Ghost Army listing package",
+      "remaining_action": "Wait for the release review, then upload and verify Ghost Army",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -252519,15 +252524,16 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-23T09:34Z",
+        "at": "2026-12-23T09:35Z",
         "by": "codex",
         "plan": [
-          "Build listing package",
-          "Upload approved cut",
-          "Verify schedule and records"
-        ]
+          "Build and validate package",
+          "Merge package",
+          "Upload and verify after release review"
+        ],
+        "note": "Recovered completed work from history: PR 597 merged e02efd0; dry-run passed. Relay auto-unblock did not resolve J5436/J"
       },
       "taskKeys": [
         "WW2:013"
