@@ -21890,6 +21890,11 @@
           "at": "2026-12-23T09:00Z",
           "by": "relay",
           "what": "condition verification queued: J6843"
+        },
+        {
+          "at": "2026-12-23T09:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T09:00:00Z"
         }
       ],
       "remaining_action": "Wait for seven consecutive clean daily studio_split checks (streak 3/7 as of 5 Dec; earliest 9 Dec) and a dated preceding-day notice, then stage the coordinated move",
@@ -21911,12 +21916,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6134, 16 Dec 08:5xZ): official streak (studio_split.py --streak jobs/reviews/studio_split/history.jsonl) reads 0, needs 7. history.jsonl last row is 2026-12-11 (left=0); 10-11 Dec clean, but NO daily dry-run rows for 12-16 Dec (last commit 9da788c74b, 11 Dec 07:57Z), so the daily runner appears to have stopped. Chief: the daily studio_split dry run needs restarting; seven clean days after it resumes are needed (earliest 23 Dec if it resumes 17 Dec), plus a fresh preceding-day notice. Production stays on Orbit; earlier gates (J4077/PR #1448, Ben move authorization, token probe, J3012 3/4) unchanged.",
-        "check_at": "2026-12-23T10:00:01+00:00",
-        "last_recheck": "J6134",
-        "checked_at": "2026-12-16T08:49:57+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6843"
+        "condition": "NOT MET (J6843, 23 Dec 09:02Z): studio_split.py --streak jobs/reviews/studio_split/history.jsonl reads 0, needs 7. history.jsonl last row still 2026-12-11 (left=0), last commit 9da788c74b 11 Dec 07:57Z; no daily dry-run rows 12-23 Dec. The daily studio_split dry run (J2524 cloud routine) is still stopped; Chief must restart it, then seven clean days plus a fresh preceding-day notice. Earlier gates (J4077/PR #1448, Ben move authorization, token probe, J3012 3/4) unchanged.",
+        "check_at": "2026-12-30T09:00:00Z",
+        "last_recheck": "J6843",
+        "checked_at": "2026-12-23T09:01:57+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
