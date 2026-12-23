@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6793 | mini | open (after J6792) | – | – | 128 picture · video · HOS 128 Edison and Tesla: make the stills, then the clips |  |
 | J6794 | mini | blocked | claudecode | – | for claudecode · assembly · Retire watch copies of finished films, then switch on the storage guard |  |
 | J6795 | mini | open | – | – | qa · Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) |  |
-| J6796 | any | open | – | – | HOS:011 picture · for codex · review · HOS 011 P3:08b v06 rear-gallery still: non-maker KEEP/FIX | J6046 / HOS PR 1252 |
+| J6796 | any | claimed | codex | 2026-12-23T04:09Z | HOS:011 picture · for codex · review · HOS 011 P3:08b v06 rear-gallery still: non-maker KEEP/FIX | J6046 / HOS PR 1252 |
 | J6797 | mini | blocked | claudecode | – | for claudecode · assembly · Repair PR 2234 watch_retire.py safety bugs and return for Chief merge |  |
 
 Recently finished:
