@@ -261459,21 +261459,33 @@
           "at": "2026-12-23T15:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T15:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Fix 11 diagram/card rows in diagrams_v01_j6856.py, re-render to studio-live, update sheets and manifest PR",
+      "remaining_action": "Patch the 10 fixes in the diagram tool",
       "due": "2026-12-26T18:00:00Z",
       "for": "claudecode",
       "kind": "chart",
       "plain": "Fix 10 HOS 128 diagrams and end card centring flagged in J6892",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T15:38Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Patch diagram tool",
+          "Re-render 11 rows",
+          "Sheets + manifest",
+          "PR for re-check"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J6896",
