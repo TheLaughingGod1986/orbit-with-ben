@@ -255316,9 +255316,14 @@
           "at": "2026-12-23T06:53Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J6818 independent recheck done, recommendation FIX 1 (route line runs ~10 px past arrowhead tip). Review ww2 PR #607 @ a0b368461397d58692c3b99ce8c1434d4a5be358; ruling queued as J6824"
+        },
+        {
+          "at": "2026-12-23T07:17Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-24T07:30:00Z"
         }
       ],
-      "remaining_action": "Waiting for the Chief ruling J6824",
+      "remaining_action": "Await independent review of the repaired Yamato arrow and Chief acceptance",
       "due": "2026-12-30T12:00:00Z",
       "for": "claudecode",
       "kind": "review",
@@ -255338,7 +255343,12 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Existing Chief FIX J6824 remains in force; review PR607 merged at 90287487763d9e9527c5fa466fbea2593b3930cb. Repair published in PR608 at 638332c7b891389116e37f1053ad5b32f16c2620. Await independent non-producer J6829 recommendation and ensuing elected-Chief acceptance of the inherited picture stack. J6809 and J6626 holds remain; packaging provisional for J6211.",
+        "check_at": "2026-12-24T07:30:00Z"
+      }
     },
     {
       "id": "J6819",
