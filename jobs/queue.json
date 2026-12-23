@@ -252382,13 +252382,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-23T09:34Z",
-      "eta": "2026-12-23T11:34Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T23:05Z",
-      "result": "",
+      "result": "Waiting for: J5436 24 December readout and J6211 must confirm Ghost Army title and release date per J6735 completion and exact-cut ruling. PR 597 package already merged; automatic listing-complete unblock is not a release decision. Then fresh lane/audience and all-upload slot checks before upload.",
       "history": [
         {
           "at": "2026-12-22T23:05Z",
@@ -252499,9 +252499,19 @@
           "at": "2026-12-23T09:35Z",
           "by": "codex",
           "what": "step 2 of 3 done: Recovered completed work from history: PR 597 merged e02efd0; dry-run passed. Relay auto-unblock did not resolve J5436/J6211 release conditions."
+        },
+        {
+          "at": "2026-12-23T09:35Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J5436 24 December readout and J6211 must confirm Ghost Army title and release date per J6735 completion and exact-cut ruling. PR 597 package already merged; automatic listing-complete unblock is not a release decision. Then fresh lane/audience and all-upload slot checks before upload."
+        },
+        {
+          "at": "2026-12-23T09:35Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-24T20:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the release review, then upload and verify Ghost Army",
+      "remaining_action": "Confirm the release review outcome before uploading Ghost Army",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -252537,7 +252547,12 @@
       },
       "taskKeys": [
         "WW2:013"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J5436 24 December readout and J6211 must confirm Ghost Army title and release date per J6735 completion and exact-cut ruling. PR 597 package already merged; automatic listing-complete unblock is not a release decision. Then fresh lane/audience and all-upload slot checks before upload.",
+        "check_at": "2026-12-24T20:00:00Z"
+      }
     },
     {
       "id": "J6781",
