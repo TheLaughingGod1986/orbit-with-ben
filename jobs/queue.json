@@ -259830,16 +259830,21 @@
           "at": "2026-12-23T21:22Z",
           "by": "gemini",
           "what": "step 2 of 6 done: All 5 diagram lay-ins PASS (including P5:08a v02); queued 3-clip retry chain J6922->J6923->J6924->J6925; running VO/SFX level and picture_qa preflight"
+        },
+        {
+          "at": "2026-12-23T21:26Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: HOS PR #1282 open: 5/5 diagram lay-ins PASS, VO/SFX sfx_kit PASS, picture_qa source preflight PASS (0 fail/0 warn), smoke renders polish_gate PASS; retry chain J6922->J6925 queued"
         }
       ],
-      "remaining_action": "Validating VO/SFX stems, picture_qa source preflight, and sample overlay renders",
+      "remaining_action": "Waiting on J6925 (3 FIX clip retries) before running assemble_v01_j6862.py --mode render (PR #1282)",
       "due": "2026-12-30T18:00:00Z",
       "kind": "assembly",
       "plain": "Puts the Edison and Tesla film together",
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-23T21:22Z",
+        "at": "2026-12-23T21:26Z",
         "by": "gemini",
         "plan": [
           "Read ruling and manifests",
@@ -259849,7 +259854,7 @@
           "Fix any failures and re-verify",
           "Save outputs, hashes, PR and report"
         ],
-        "note": "All 5 diagram lay-ins PASS (including P5:08a v02); queued 3-clip retry chain J6922->J6923->J6924->J6925; running VO/SFX "
+        "note": "HOS PR #1282 open: 5/5 diagram lay-ins PASS, VO/SFX sfx_kit PASS, picture_qa source preflight PASS (0 fail/0 warn), smok"
       },
       "taskKeys": [
         "HOS:128"
