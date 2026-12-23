@@ -257750,9 +257750,14 @@
           "at": "2026-12-23T09:37Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-23T09:39Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Verified Ben approved v05 at 09:31Z. Package preflight finds video/masterVersion/masterSha256 null, uploadAuthorized false and explicit do-not-upload condition; J6742 final binding and used-asset reconciliation remain open. Dry run without overrides exits 1: Provide --video or manifest.video. No YouTube changes."
         }
       ],
-      "remaining_action": "Verify the approved Liberty Ships master and upload package",
+      "remaining_action": "Wait for the final Liberty Ships master binding and asset-credit reconciliation",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -257775,16 +257780,17 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-23T09:37Z",
+        "at": "2026-12-23T09:39Z",
         "by": "codex",
         "plan": [
           "Verify approved master and package",
           "Check live schedule and upload",
           "Verify Studio finish",
           "Record delivery"
-        ]
+        ],
+        "note": "Verified Ben approved v05 at 09:31Z. Package preflight finds video/masterVersion/masterSha256 null, uploadAuthorized fal"
       },
       "taskKeys": [
         "WW2:012"
