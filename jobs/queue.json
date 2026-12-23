@@ -262733,21 +262733,36 @@
           "at": "2026-12-23T17:30Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T17:31Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J6911, read CHIEF_RULING_PICTURES_v02.md and CHIEF_ROW_CHANGES_v02.json"
         }
       ],
-      "remaining_action": "Inspect all 81 claudecode-made Parts 01-05 stills at full size and open HOS PR with STILL_DECISIONS_parts01_05_81rows_v01.json",
+      "remaining_action": "Inspecting Part 01 stills (13 rows) at full size",
       "due": "2027-01-02T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the 81 Trinity Test Parts 01-05 stills made by claudecode",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T17:30Z",
+        "of": 6,
+        "at": "2026-12-23T17:31Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Part 01 stills (13)",
+          "Check Part 02 stills (20)",
+          "Check Part 03 stills (16)",
+          "Check Part 04 stills (17)",
+          "Check Part 05 stills (15)",
+          "Write JSON PR and desk report"
+        ],
+        "note": "Claimed J6911, read CHIEF_RULING_PICTURES_v02.md and CHIEF_ROW_CHANGES_v02.json"
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J6912",
