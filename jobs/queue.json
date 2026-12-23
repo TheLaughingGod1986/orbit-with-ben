@@ -262646,6 +262646,11 @@
           "at": "2026-12-23T21:20Z",
           "by": "relay",
           "what": "condition verification queued: J6926"
+        },
+        {
+          "at": "2026-12-23T21:30Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T03:30:00Z"
         }
       ],
       "remaining_action": "After J6859 releases studio-9222.lock: recover P1:06a.4 via ~/_desk/J6897/run_stills_137.py recover, relaunch detached chain.sh for remaining 101 stills + part sheets, then status.json PR",
@@ -262671,12 +262676,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J6859 (HOS 128 clips) detached Flow run still live at 18:46Z: PIDs 55864/55869 running (part 01 of 06, 8 of ~104 clips started, 60/600 cr), ~/_desk/logs/J6859-clips.done absent; studio-9222 Flow tab in use. Resume J6897 only after J6859-clips.done exists and Flow 9222 is free",
-        "check_at": "2026-12-23T22:20:53+00:00",
-        "last_recheck": "J6918",
-        "checked_at": "2026-12-23T18:46:09+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6926"
+        "condition": "MET at 21:29Z (J6926 check by claudecode): ~/_desk/logs/J6859-clips.done = 0 written 21:01:52Z, log ends ALL PARTS 01-06 COMPLETE, PIDs 55864/55869 gone, J6859 done; no Flow driver process running, no claimed image/video job, last Flow writes J6877-take2 21:19Z and J6922-remint 21:24Z both finished (.done present); studio-9222 Flow tab idle. Gates unchanged (stills only, 0 cr, GBP 0, PR #1263 prompt set). Note: earlier J6897 stills run ended exit 11 at 18:32Z (180 s still timeout) - resume from ~/_desk/logs/J6897-stills.log and NAS 137 folder, do not remint saved rows. Chief to run: jobs.py reopen J6897 --reason \"J6926: J6859 clips finished, Flow 9222 free\"",
+        "check_at": "2026-12-24T03:30:00Z",
+        "last_recheck": "J6926",
+        "checked_at": "2026-12-23T21:30:00+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
