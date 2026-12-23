@@ -259152,10 +259152,10 @@
       "stage": "picture",
       "after": "J6793",
       "eta_min": 90,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-23T17:29Z",
+      "eta": "2026-12-23T18:59Z",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
       "result": "",
@@ -259209,6 +259209,11 @@
           "at": "2026-12-23T17:28Z",
           "by": "gemini",
           "what": "reopened: Verified J6793 done (2026-12-23T17:28Z): all 7 J6858 FIX Take-2 stills generated on Flow Nano Banana 2.1 (0 cr, bal 9980->9980, GBP 0) and verified on NAS stills_v03 (P4:05b 31b15378f37d, P4:08c e3884e5b9f0e, P4:09b 8530b6e8d0b4, P4:09c 741be058a1d3, P5:03e bced3d430e50, P6:04b 9235a16499b2, P6:04c 845761077db2; all 1376x768) plus 4 rebuilt contact sheets (make_first 19cc29beeb49, part04 b77195254754, part05 a68bc536cfe5, part06 44fdfdaf20c8; STILLS_MANIFEST_v03.json sha 626732bfa6bc, 104/104 unique). Ready for claudecode non-maker re-check of the 7 retried rows and PR #1268 STILL_DECISIONS_v01.json update."
+        },
+        {
+          "at": "2026-12-23T17:29Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Look again at the 7 retried stills",
@@ -259218,7 +259223,15 @@
       "plain": "Checks the still pictures for the Edison and Tesla film before any clips are made",
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-23T17:29Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6859",
