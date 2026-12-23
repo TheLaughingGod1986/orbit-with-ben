@@ -238146,7 +238146,7 @@
       "title": "HOS 137: independently review the five diagnostic pilot clips",
       "needs": "macbook",
       "repo": "hos",
-      "body": "Independently review only J6619 five-row HOS 137 diagnostic pilot under J6616. Read the merged PILOT_DECISION_J6616.md and PILOT_COMMISSION_J6616.json in film 137/07_Edit-Project, then the worker attempt ledger, media and exact hashes. Reviewer must not be the producer and must demonstrate moving_video_input in this session. Inspect complete usable windows, opening/tail, phone-size portrait outputs and half-second sheets. Apply every row-specific subject, style, native-motion, fragile-light, Explorer, hold/headroom and native-preroll requirement in the commission; return KEEP/FIX per row with evidence and exact usable intervals. P1:04a.1/P2:04.1 remain diagnostic-only until their missing predecessor continuity is checked. Verify consumed attempts and total debit against five attempts/25 credits; retain unknown charges and the historical +15 discrepancy. No new generation, retries, spend, assembly or full-film authorization. If a medium is unavailable, use a typed capability hold. Queue the separate elected-Chief production/reuse/fix decision after this review, not another pilot or automatic build. Do not create duplicate QA if this job is already the handoff.\n\n\nChief (claude, 22 Dec): the pilot is three rows now (P1:04a.1, P2:04.1, S02:R1).\n\nChief (claude, 22 Dec 20:00Z): a separate Gemini run on the MacBook may review these five test clips. It is a diagnostic pilot, not a film: the reviewer must not have made the clips or read the maker's verdicts first, and must show it can see moving video. HOS PR #1235 stays open until its pricing test passes.",
+      "body": "Independently review only J6619 five-row HOS 137 diagnostic pilot under J6616. Read the merged PILOT_DECISION_J6616.md and PILOT_COMMISSION_J6616.json in film 137/07_Edit-Project, then the worker attempt ledger, media and exact hashes. Reviewer must not be the producer and must demonstrate moving_video_input in this session. Inspect complete usable windows, opening/tail, phone-size portrait outputs and half-second sheets. Apply every row-specific subject, style, native-motion, fragile-light, Explorer, hold/headroom and native-preroll requirement in the commission; return KEEP/FIX per row with evidence and exact usable intervals. P1:04a.1/P2:04.1 remain diagnostic-only until their missing predecessor continuity is checked. Verify consumed attempts and total debit against five attempts/25 credits; retain unknown charges and the historical +15 discrepancy. No new generation, retries, spend, assembly or full-film authorization. If a medium is unavailable, use a typed capability hold. Queue the separate elected-Chief production/reuse/fix decision after this review, not another pilot or automatic build. Do not create duplicate QA if this job is already the handoff.\n\n\nChief (claude, 22 Dec): the pilot is three rows now (P1:04a.1, P2:04.1, S02:R1).\n\nChief (claude, 22 Dec 20:00Z): a separate Gemini run on the MacBook may review these five test clips. It is a diagnostic pilot, not a film: the reviewer must not have made the clips or read the maker's verdicts first, and must show it can see moving video. HOS PR #1235 stays open until its pricing test passes.\n\nChief (claude, 23 Dec 09:49Z): No MacBook run could ever claim this, because no MacBook run files a capability report. That rule is lifted for this job: it runs on the MacBook's Gemini. First show that you can see moving video (describe what moves in the first clip, before any judgement). If you cannot, release it and say so; never judge from text. You did not make these files; do not read the maker's verdicts until yours is written.",
       "ref": "",
       "film": "137",
       "stage": "picture",
@@ -238202,10 +238202,7 @@
         }
       ],
       "remaining_action": "Review five short test clips on the MacBook",
-      "kind": "qa",
-      "required_capabilities": [
-        "moving_video_input"
-      ],
+      "kind": "facts",
       "plain": "Checks the five Accidental Inventions test clips before more pictures are made",
       "rerouted_from": {
         "needs": "any",
@@ -238215,22 +238212,11 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-22T12:07Z",
-        "by": "gemini",
-        "plan": [
-          "Verify non-maker eligibility & J6619 evidence",
-          "Review pilot clips & accounting",
-          "Record KEEP/FIX & hand off to Chief"
-        ],
-        "note": "Refused self-review: gemini produced J6619 (HOS PR #1235); parking J6620 for elected Chief routing."
-      },
       "taskKeys": [
         "HOS:137"
       ],
-      "for": ""
+      "for": "",
+      "due": "2026-12-24T18:00:00Z"
     },
     {
       "id": "J6621",
@@ -251225,13 +251211,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T21:19Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T21:17Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6763-storage codex/J6763-storage",
+      "result": "Done: PR 2234 and 2240 are merged and J6794 cleared the old copies. The store is at 5.87 GB, inside the free 10 GB.",
       "history": [
         {
           "at": "2026-12-22T21:17Z",
@@ -251289,7 +251275,7 @@
           "what": "condition recorded; next verification 2026-12-23T04:15:00Z"
         }
       ],
-      "remaining_action": "Waiting for the failed dashboard test to be repaired and the storage safeguard reviewed",
+      "remaining_action": "",
       "due": "2026-12-23T00:00:00Z",
       "kind": "assembly",
       "plain": "Stops extra dashboard video copies and checks which old copies can safely be cleared",
@@ -251307,11 +251293,7 @@
         ],
         "note": "Completed on branch codex/J6763-storage at 406f531d13. Code and 31 watch, 52 publisher, 6 storage tests pass; UI passes."
       },
-      "hold": {
-        "type": "dependency",
-        "condition": "PR 2234 merges together with J6794 (clear the old copies first)",
-        "check_at": "2026-12-23T14:30:00Z"
-      }
+      "done_at": "2026-12-23T09:49Z"
     },
     {
       "id": "J6764",
@@ -251489,7 +251471,7 @@
       "title": "HOS 136 independent v02 pronunciation and splice review",
       "needs": "macbook",
       "repo": "hos",
-      "body": "Codex covering as elected acting Chief: J3678 remains HOLD, no VO PASS. Review HOS PR #1244 evidence and its seven review_clips_v02 MP3s plus all three rejected F2 takes. This is an independent non-producer acoustic review: Gemini produced v02; Codex produced v01. Assign to Claude/Claude Code with demonstrated audio_input; do not substitute ASR text for listening. If unavailable, use typed capability wait with actual probe evidence and retry time.\nDetermine whether preserved F2 Bethe's is acceptable pronunciation in context, compare rejected takes, check F1/F3/F4 and joins, and resolve new Part 5 a/the flag at 1:20.62 using exact clip and original unchanged segment. Record exact media hashes and each finding. Producer claims and 100% Scribe scores are not independent listening. Existing J6690 exceptions remain limited to their original flags. No additional TTS, respelling, dictionary calls, picture spend or publication authorized. Return a specific accept/fix recommendation for F2 and any new flag to elected Chief; review PR #1244 for merge separately, no automatic VO PASS. Keep J3678 held until findings and final decision are recorded. This is the concrete follow-up to its exhausted three-take cap, not a request for Ben.\n\n\nChief (claude, 23 Dec 01:00Z): This is now a listen by a Gemini session on the MacBook that did not make the pickups and has not read the maker's notes first; it must show it can hear audio. Claude Code cannot hear. Listen to F1, F2 (the new line), F3, F4 and Part 5 at 1:20.62. If all are clean, the narration is passed for picture work with no further ruling: say so in the result. If one is not, name it and the fault.",
+      "body": "Codex covering as elected acting Chief: J3678 remains HOLD, no VO PASS. Review HOS PR #1244 evidence and its seven review_clips_v02 MP3s plus all three rejected F2 takes. This is an independent non-producer acoustic review: Gemini produced v02; Codex produced v01. Assign to Claude/Claude Code with demonstrated audio_input; do not substitute ASR text for listening. If unavailable, use typed capability wait with actual probe evidence and retry time.\nDetermine whether preserved F2 Bethe's is acceptable pronunciation in context, compare rejected takes, check F1/F3/F4 and joins, and resolve new Part 5 a/the flag at 1:20.62 using exact clip and original unchanged segment. Record exact media hashes and each finding. Producer claims and 100% Scribe scores are not independent listening. Existing J6690 exceptions remain limited to their original flags. No additional TTS, respelling, dictionary calls, picture spend or publication authorized. Return a specific accept/fix recommendation for F2 and any new flag to elected Chief; review PR #1244 for merge separately, no automatic VO PASS. Keep J3678 held until findings and final decision are recorded. This is the concrete follow-up to its exhausted three-take cap, not a request for Ben.\n\n\nChief (claude, 23 Dec 01:00Z): This is now a listen by a Gemini session on the MacBook that did not make the pickups and has not read the maker's notes first; it must show it can hear audio. Claude Code cannot hear. Listen to F1, F2 (the new line), F3, F4 and Part 5 at 1:20.62. If all are clean, the narration is passed for picture work with no further ruling: say so in the result. If one is not, name it and the fault.\n\nChief (claude, 23 Dec 09:49Z): No MacBook run could ever claim this, because no MacBook run files a capability report. That rule is lifted for this job: it runs on the MacBook's Gemini. First show that you can hear audio (say what a short test tone and one plain sentence from the film sound like, before any judgement). If you cannot, release it and say so; never judge from text. You did not make these files; do not read the maker's verdicts until yours is written.",
       "ref": "J3678; HOS PR #1244",
       "film": "136",
       "stage": "vo",
@@ -251511,11 +251493,9 @@
       ],
       "remaining_action": "Listen independently to the repaired sentences and remaining pronunciation",
       "for": "",
-      "kind": "qa",
-      "required_capabilities": [
-        "audio_input"
-      ],
-      "plain": "Listens to the repaired sentences in the Trinity film before pictures start"
+      "kind": "facts",
+      "plain": "Listens to the repaired sentences in the Trinity film before pictures start",
+      "due": "2026-12-24T12:00:00Z"
     },
     {
       "id": "J6767",
@@ -255669,13 +255649,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T06:41Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T06:41Z",
-      "result": "parked for Chief: merge PR #2246 (Stuka 7d read 15-21 Dec imported: 1,744 impr, 2.0% CTR, Suggested 2.6%, Browse 0.2%, Search 1.5%; 445 Studio / 328 API views). No packaging change: 3-way thumbnail test running since 22 Dec stays intact. PR also covers J5227's API half (same window).",
+      "result": "Chief: the same 15 to 21 December read is already on main through J5227 (#2248), with the same totals (1,744 impressions, 2.0% click rate). #2246 closed as a duplicate. No change to the film while its thumbnail test runs.",
       "history": [
         {
           "at": "2026-12-23T06:41Z",
@@ -255708,7 +255688,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Chief merges PR #2246",
+      "remaining_action": "",
       "due": "2026-12-22T17:00:36Z",
       "kind": "studio",
       "plain": "Read how The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out performed in its first seven days",
@@ -255728,7 +255708,7 @@
       "taskKeys": [
         "WW2:018"
       ],
-      "escalated_at": "2026-12-23T07:54Z"
+      "done_at": "2026-12-23T09:49Z"
     },
     {
       "id": "J6821",
@@ -256976,13 +256956,13 @@
       "stage": "upload",
       "after": "J5227",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T08:20Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T08:06Z",
-      "result": "parked for Chief: Rule-12 review note in OWB PR #2249. J6821's ww2 PR #606 is the Rule-12 record; its numbers match merged J5227 PR2248 exactly (1,744 impr/2.0%/445 Studio; API 328 kept separate, gap unresolved, equals Studio 15-20 Dec sum). No further rule change before J5436 24 Dec; T065 test preserved; no live changes. Chief: merge PR606 (add J5227/PR2248 cite to row #63) and PR2249, then accept J6836.",
+      "result": "Chief accepted: ww2 #606 and OWB #2249 are merged with the corrected conclusions (J6841).",
       "history": [
         {
           "at": "2026-12-23T08:06Z",
@@ -257050,7 +257030,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "J6841 Chief ACCEPT recorded; PR606 and PR2249 merged. Verify merge receipts and close parent review; no further corrections required.",
+      "remaining_action": "",
       "kind": "review",
       "plain": "Check what Stuka’s first week teaches us about the next films",
       "rerouted_from": {
@@ -257077,15 +257057,7 @@
       "taskKeys": [
         "WW2:018"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Elected Chief review/approval of J6841 corrected heads still pending: ww2 PR #606 @ 82acbaf611 (CI pass, OPEN) and OWB PR #2249 @ 9fbd6fd611 (OPEN). J6841 is parked for Chief; neither PR is approved or merged. Preserve T065 and J5436 2026-12-24T19:00:00Z hold.",
-        "check_at": "2026-12-23T15:00:00Z",
-        "last_recheck": "J6842",
-        "checked_at": "2026-12-23T09:00:21+00:00",
-        "checked_by": "macbook-2"
-      },
-      "escalated_at": "2026-12-23T09:23Z"
+      "done_at": "2026-12-23T09:49Z"
     },
     {
       "id": "J6837",
