@@ -254907,23 +254907,28 @@
           "at": "2026-12-23T04:20Z",
           "by": "codex",
           "what": "step 2 of 3 done: Actual still reviewed: collar repaired; cheek/jaw edge remains visible and foreground figure is too large. Review written with exact image hash and KEEP/FIX checks."
+        },
+        {
+          "at": "2026-12-23T04:21Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: FIX review published in OWB PR 2245, commit b869925868; image hash matched, visual checks recorded, diff check clean. Dependent production remains held."
         }
       ],
-      "remaining_action": "Publish the FIX review and report the remaining image faults",
+      "remaining_action": "Review published; complete the review job and send the handoff",
       "for": "codex",
       "kind": "review",
       "plain": "Look at the second 011 gallery picture and say keep it or fix it",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-23T04:20Z",
+        "at": "2026-12-23T04:21Z",
         "by": "codex",
         "plan": [
           "Check brief and exact evidence",
           "Inspect still and record verdict",
           "Publish review and hand off"
         ],
-        "note": "Actual still reviewed: collar repaired; cheek/jaw edge remains visible and foreground figure is too large. Review writte"
+        "note": "FIX review published in OWB PR 2245, commit b869925868; image hash matched, visual checks recorded, diff check clean. De"
       },
       "taskKeys": [
         "HOS:011"
