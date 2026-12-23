@@ -178516,6 +178516,11 @@
           "at": "2026-12-23T18:11Z",
           "by": "relay",
           "what": "condition verification queued: J6915"
+        },
+        {
+          "at": "2026-12-23T18:27Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-06T18:05:00Z"
         }
       ],
       "remaining_action": "Once vP1BbqZ_dnM reads privacyStatus=public via authenticated YouTube Data API v3, hard-reload 13q4_EoLEN4 in Studio (CDP 9223), insert the approved Betelgeuse line with live title, verify readback, save receipts, reconcile v04/UPLOADS.json, and open worker PR",
@@ -178539,9 +178544,11 @@
       ],
       "hold": {
         "type": "public",
-        "condition": "YouTube Data API v3 (authenticated) reads BOTH 13q4_EoLEN4 (OWB sleep film) and vP1BbqZ_dnM (029 Betelgeuse long, UPLOADS.json) privacyStatus=public on UC_esArsDKd3GJvOkeO0DUog with vP1BbqZ_dnM exact live title 'Betelgeuse Supernova: How Long Does It Have Left?'. Verified 2026-12-14T21:58:07Z: 13q4_EoLEN4 public (desc 4732 chars/4852 B, SHA-256 aa282e5cda52c14578de1f3d93699d48281ea2372bd4da501025acd6906751c4, Step 1 J5937 applied live, PR #2004 open); vP1BbqZ_dnM private, publishAt 2026-12-23T18:00:00Z, exact title matches UPLOADS.json.",
-        "check_at": "2026-12-23T19:11:25+00:00",
-        "recheck_task": "J6915"
+        "condition": "YouTube Data API v3 (authenticated) reads BOTH 13q4_EoLEN4 (OWB sleep film) and vP1BbqZ_dnM (029 Betelgeuse long, UPLOADS.json) privacyStatus=public on UC_esArsDKd3GJvOkeO0DUog with vP1BbqZ_dnM exact live title 'Betelgeuse Supernova: How Long Does It Have Left?'. Verified 2026-12-23T18:26:32Z (J6915, HTTP 200): 13q4_EoLEN4 public (publishedAt 2026-12-12T21:00:13Z, desc 4732 chars/4852 B, SHA-256 aa282e5cda52c14578de1f3d93699d48281ea2372bd4da501025acd6906751c4, Step 1 J5937 v03 on main); vP1BbqZ_dnM still private, live publishAt 2027-01-06T18:00:00Z (moved by J6866, PR #2254 merged 005bc14f62), exact live title matches UPLOADS.json. Original Chief ruling J5936 (#7714860010) remains valid.",
+        "check_at": "2027-01-06T18:05:00Z",
+        "last_recheck": "J6915",
+        "checked_at": "2026-12-23T18:27:45+00:00",
+        "checked_by": "gemini"
       }
     },
     {
