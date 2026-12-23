@@ -18568,9 +18568,14 @@
           "at": "2026-12-23T01:09Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Recorded f2_bainbridge_v03_t2 (7.6s, -19.5 LUFS, 100% Scribe, post balance 21,631/128,179), spliced into ch03_v03 (-1.0 dB), assembled hos136_long_natural_v03 (603.565s) beside v02, and generated 5 short MP3 review clips."
+        },
+        {
+          "at": "2026-12-23T01:13Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: All 5 v03 vo_check_py312.sh runs done (0 F2/F3/F1/F4 flags; untouched ch03 1:44.28 shockwave clip added as clip_06 and byte-identical verified); 22/22 v01 & 91/91 v02 untouched on NAS; 43 v03 audio/pickup/clip files verified local==NAS."
         }
       ],
-      "remaining_action": "Running vo_check_py312.sh on v03, verifying listening clips, and syncing to NAS",
+      "remaining_action": "Opening HOS evidence PR, running check_all.sh, posting reports, and marking J3678 done",
       "due": "2026-12-24T18:00:00Z",
       "kind": "vo",
       "plain": "Record the 5-part long narration for HOS 136 (Trinity Test Explained) from the locked v02 script in Ben's voice",
@@ -18579,9 +18584,9 @@
       ],
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-23T01:09Z",
+        "at": "2026-12-23T01:13Z",
         "by": "gemini",
         "plan": [
           "Verify approved sentence and files",
@@ -18589,7 +18594,7 @@
           "Check narration and prepare listening clips",
           "Commit evidence and hand over"
         ],
-        "note": "Recorded f2_bainbridge_v03_t2 (7.6s, -19.5 LUFS, 100% Scribe, post balance 21,631/128,179), spliced into ch03_v03 (-1.0 "
+        "note": "All 5 v03 vo_check_py312.sh runs done (0 F2/F3/F1/F4 flags; untouched ch03 1:44.28 shockwave clip added as clip_06 and b"
       },
       "rerouted_from": {
         "needs": "mini",
