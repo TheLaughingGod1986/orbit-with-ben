@@ -259426,10 +259426,10 @@
       "stage": "picture",
       "after": "J6858",
       "eta_min": 180,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-23T20:56Z",
+      "eta": "2026-12-23T23:56Z",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
       "result": "",
@@ -259633,6 +259633,11 @@
           "at": "2026-12-23T20:54Z",
           "by": "gemini",
           "what": "released: Detached runner PID 2220 (bash PID 2223, child PID 2669 run_clips.py --part 06, NOT tmux) running cleanly on last 6 clips of Part 06 (98/104 clips done, 0 failures, 490/600 Flow credits spent, balance 9490, ETA ~20:59-21:00Z). Log: /Users/benjaminoats/_desk/logs/J6859-clips.log; done file: /Users/benjaminoats/_desk/logs/J6859-clips.done (absent while running). Next run: check .done and pgrep -fl run_all_parts.sh; never start a second Flow batch while running. Once .done exists, inspect exit code/log, handle any take-2 retry, file final HOS clip manifest/status PR, and hand off to J6860."
+        },
+        {
+          "at": "2026-12-23T20:56Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Detached runner PID 2220/2223/2669 finishing last 6 clips of Part 06; next run verifies .done and commits final HOS PR",
