@@ -261573,10 +261573,10 @@
       "stage": "picture",
       "after": "J6880",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-23T23:09Z",
+      "eta": "2026-12-24T01:09Z",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
       "result": "",
@@ -261670,6 +261670,11 @@
           "at": "2026-12-23T23:06Z",
           "by": "gemini",
           "what": "released: Detached Flow batch still running cleanly: PID 57223 (bash PID 57224 /Users/benjaminoats/_desk/J6881/run_all_parts.sh, child PID 58448 run_clips.py --part 03, NOT tmux), log /Users/benjaminoats/_desk/logs/J6881-clips.log, done file /Users/benjaminoats/_desk/logs/J6881-clips.done (absent = still running; never start a second Flow batch). At 23:06Z: 56/96 clips harvested & SHA-256 verified on NAS (P1 17/17, P2 23/23, P3 16/19 with P3:50a minting; 0 tech/hash faults, 0 refusals in P1-P3; P3-P5 prompts audited 0 issues; merged clip P3:42a visually verified clean 8.0s for 4.33s window); 280/600 Flow cr spent, live balance 9165, GBP 0, no Omni. ~40 clips left (3 in P3, 23 in P4, 14 in P5; ETA ~23:48Z). Next run: check .done and pgrep -fl run_all_parts.sh; when .done exists, read exit code + log, run any reworded take-2 retry for faulted rows, visually verify remaining merged clips (P4:57b2, P4:61b, P5:70c) and P5:67b2 (>=6.42s), commit manifest/status PR on HOS, and hand off to non-maker QA J6882."
+        },
+        {
+          "at": "2026-12-23T23:09Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Detached Flow batch PID 57223 generating Part 03-05 clips; then retries, P5:67b2 and merged-row checks, manifest PR",
