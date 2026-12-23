@@ -92,6 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6804 | mini | claimed | claudecode | 2026-12-23T05:11Z | studio · Select approved single B thumbnails after T055 T056 T057 inconclusive results |  |
 | J6805 | mini | open (after J6804) | – | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6807 | mini | blocked | codex | – | review · Verify condition for J6540 |  |
+| J6808 | mini | open | – | – | for claudecode · assembly · Publish J6807 via Claude Code after privacy review (449ace515a) |  |
 
 Recently finished:
 
