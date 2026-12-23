@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6867 | any | blocked | claudecode | – | 137 picture · for claudecode · review · HOS 137: rewrite the clip prompts after the test, with a short check |  |
 | J6874 | cloud | blocked | gemini | – | 128 thumbs · chief · HOS 128 Edison and Tesla: Chief thumbnail pick and PR #1262 merge |  |
 | J6877 | mini | open | – | – | 136 picture · image · HOS 136 Trinity: make the 97 stills |  |
-| J6878 | mini | open | – | – | 136 picture · chart · HOS 136 Trinity: draw 45 diagrams and 5 cards |  |
+| J6878 | mini | claimed | gemini | 2026-12-23T16:39Z | 136 picture · chart · HOS 136 Trinity: draw 45 diagrams and 5 cards |  |
 | J6880 | mini | open (after J6877) | – | – | 136 picture · qa · HOS 136 Trinity: non-maker check of the 97 stills |  |
 | J6881 | mini | open (after J6880) | – | – | 136 picture · video · HOS 136 Trinity: make the 96 Veo Lite clips |  |
 | J6882 | mini | open (after J6881) | – | – | 136 picture · qa · HOS 136 Trinity: non-maker check of the 96 clips |  |
