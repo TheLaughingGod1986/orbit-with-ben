@@ -1,5 +1,5 @@
 {
-  "next_id": 6801,
+  "next_id": 6802,
   "jobs": [
     {
       "id": "J0886",
@@ -253472,6 +253472,37 @@
       "for": "codex",
       "kind": "chief",
       "plain": "Merge the fix that lets the 033 Uranus jitter check job be claimed"
+    },
+    {
+      "id": "J6801",
+      "title": "HOS 128: repair picture plan v03 after J6793 FIX",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling on J6793, codex, 23 December 2026: FIX. Revise the HOS 128 picture plan without generating or spending. Use HOS PR #1253 exact head 407d1193fdeae7af03593c15103644afb1c43d3d as input, and the independent review in PR #1254 exact head 80c60f92cccfd1abf399a1134de74ada76e60e1a (07_Edit-Project/PICTURE_PLAN_v02_REVIEW_J6792.md). Keep #1253 unmerged. Deliver new v03 files and a new HOS PR, preserving v01/v02 and the locked script and passed natural_v02 narration.\n\nAddress F1-F11 and M1-M3 with a closure table and exact row evidence: cut-specific pictures matching spoken words; no chapter cards over speech; timed, sourced, <=4-word teaching labels, complete timeline and DATA/SCALE; <=6.0-second non-card shots at clean word gaps; distinct archive shots with exact rights-cleared references and named moving backdrops; moving story plates between full-frame diagrams; no text/card instructions, multi-shot edits or broken name-removal grammar in Flow prompts; complete part titles and look-reference list; actual WORD_TIMINGS file hash and passed WAV hash.\n\nTreat the review's proposed scenes as suggestions, not new factual authority: all visuals must match FACT_NOTES_v03 and the locked script. No new spoken claim or VO change. Film 128 follows the standing 4-6 second change rule, not the 008-010-only opening experiment. Represent any edit-time chapter silence explicitly in a separate edit timeline, preserving original VO timing provenance. Keep existing first-minute timing flags visible; do not declare them fixed by changing spoken words or hiding lateness.\n\nPrice the final revised cut table, including named moving backdrops and bounded fragile-light/Explorer Lite pilot, retry reserve and any proposed Omni 1.2 Flash 720p escalation. Total whole-film cap remains 600 Flow credits and GBP 0; pilot and retries count inside it, one retry per row maximum. Historical 525 credits was only a planning scenario. Do not assume current prices or authorize Omni automatically. If the full plan exceeds the cap, return a concrete within-cap shot design or scope choice; no overage/top-up. No generation in this revision.\n\nValidate against actual WORD_TIMINGS: complete word coverage, zero duplicated/in-word cuts, zero spoken words under chapter cards, all holds <=6 seconds, and per-row overlay timing. Run HOS check_all.sh and retain exact results. The independent re-check follows this job and must see the exact final commit. Do not reopen J6793. This is the immediate plan repair following the Chief review, not a second production assignment for the reviewing session.\n",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-23T02:37Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T02:37Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Repair the picture plan and show how every review finding was fixed",
+      "due": "2026-12-23T18:00:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Fixes the Edison and Tesla picture plan to match the narration"
     }
   ],
   "focus": [
