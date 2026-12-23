@@ -253900,21 +253900,35 @@
           "at": "2026-12-23T03:42Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T03:43Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Confirmed non-maker independence: PR #1255 authored on claude/J6801 branch."
         }
       ],
-      "remaining_action": "Check the repaired plan independently and record KEEP or exact fixes",
+      "remaining_action": "Inspecting HOS PR #1255, PR #1254, locked script v03, FACT_NOTES_v03, and VO timings",
       "due": "2026-12-24T06:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks that the corrected Edison and Tesla pictures match every spoken line",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T03:42Z",
+        "of": 5,
+        "at": "2026-12-23T03:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Fetch PR #1255 and audit references",
+          "Verify timings, hashes, cuts, and coverage",
+          "Check F1-F11, M1-M3, and all rows",
+          "Audit overlays, archive rights, prompts, and credits",
+          "Publish review PR and run check_all.sh"
+        ],
+        "note": "Confirmed non-maker independence: PR #1255 authored on claude/J6801 branch."
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J6803",
