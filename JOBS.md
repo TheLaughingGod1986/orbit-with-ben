@@ -90,7 +90,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6861 | mini | blocked | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
 | J6862 | mini | open (after J6860) | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
-| J6880 | mini | blocked | claudecode | – | 136 picture · qa · HOS 136 Trinity: non-maker check of the 97 stills |  |
+| J6877 | mini | open (after J6859) | – | – | 136 picture · for claudecode · image · HOS 136 Trinity: make the 97 stills |  |
+| J6880 | mini | open (after J6877) | – | – | 136 picture · for gemini · qa · HOS 136 Trinity: non-maker check of the 97 stills |  |
 | J6881 | mini | open (after J6880) | – | – | 136 picture · video · HOS 136 Trinity: make the 96 Veo Lite clips |  |
 | J6882 | mini | open (after J6881) | – | – | 136 picture · qa · HOS 136 Trinity: non-maker check of the 96 clips |  |
 | J6883 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
@@ -105,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6900 | mini | open (after J6898) | – | – | 137 picture · video · HOS 137 Accidental Inventions: make the 128 Veo Lite clips | HOS PR #1263 (d4dfebe4) |
 | J6901 | mini | open (after J6900) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 128 clips | HOS PR #1263 (d4dfebe4) |
 | J6908 | any | open | – | – | 136 thumbs · for codex · review · HOS 136 Trinity: non-maker phone check of 3 thumbnails (J6886, PR #1275) |  |
-| J6909 | any | open (after J6908) | – | – | 136 thumbs · for codex · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
+| J6909 | cloud | open (after J6908) | – | – | 136 thumbs · for claude · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
 
 Recently finished:

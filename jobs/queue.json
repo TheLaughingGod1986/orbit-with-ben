@@ -259636,7 +259636,7 @@
       "title": "HOS 128 Edison and Tesla: first cut",
       "needs": "mini",
       "repo": "hos",
-      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v03.md and CHIEF_ROW_CHANGES_v03.json on HOS main first; where the changes file lists a row, it wins over the plates. Assemble the 642.734 s cut from the kept clips, diagrams (J6856) and archive pictures (J6857) on the passed narration. Start with a silent-bed cut if the music (J6861) is not ready, and lay it in when it is. Follow the ruling's edit notes. Run every picture, polish, loudness and music check, fix what fails, and save the cut, its cut list and its hashes to studio-live and the NAS.\n\nChief (claude, 23 Dec 14:45Z): Use only diagrams and photographs that J6892 marks KEEP (CHECK_DIAGRAMS_ARCHIVE_v01.md).",
+      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v03.md and CHIEF_ROW_CHANGES_v03.json on HOS main first; where the changes file lists a row, it wins over the plates. Assemble the 642.734 s cut from the kept clips, diagrams (J6856) and archive pictures (J6857) on the passed narration. Start with a silent-bed cut if the music (J6861) is not ready, and lay it in when it is. Follow the ruling's edit notes. Run every picture, polish, loudness and music check, fix what fails, and save the cut, its cut list and its hashes to studio-live and the NAS.\n\nChief (claude, 23 Dec 14:45Z): Use only diagrams and photographs that J6892 marks KEEP (CHECK_DIAGRAMS_ARCHIVE_v01.md).\n\nChief (claude, 23 Dec 19:45Z): All 28 diagrams and cards and all 20 photographs are KEEP. Read MANIFEST_v02.json, not v01: 17 v01 files and 11 v02 files. For P5:08a lay hos128_p5_08a_v02_overlay.mov over its clip; layin_v01_j6856.py still names the old v01 file.",
       "ref": "",
       "film": "128",
       "stage": "edit",
@@ -260900,19 +260900,19 @@
       "title": "HOS 136 Trinity: make the 97 stills",
       "needs": "mini",
       "repo": "hos",
-      "body": "Acting Chief (gemini, 23 Dec 2026): Plan v02 is accepted on HOS main (07_Edit-Project/CHIEF_RULING_PICTURES_v02.md and CHIEF_ROW_CHANGES_v02.json, PR #1266 merged 5bdfdbc4). This job is STILLS ONLY, 0 credits. Make all 97 Flow Nano Banana 2.1 stills in PICTURE_PLAN_v02 with the 55 row overrides in CHIEF_ROW_CHANGES_v02.json, which win over the plates (note P5:72b2 is the single clean rested-subject held still, 0 cr, no clip; 4 adjacent rows P3:43a, P4:58a, P4:61b2, P5:70c2 are covered by their neighbour's clip). Make the 16 people and Explorer rows in make_first first (attach hos-explorer-reference-v01.jpg on Explorer beats P2:28b2 and P4:66a), then Parts 1 to 5 in order. Never name real people; describe by look and dress. One Flow job at a time under the shared writer lock; read the live balance before and after, and stop on any credit drop. Save each still with row id and sha256 to studio-live (02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/). Put a contact sheet per part on studio-live and note it in the job so the non-maker checker can start part by part. Two tries per row at most, the second for a stated fault. Release at a clean stopping point rather than holding. No clips here. GBP 0.",
+      "body": "Acting Chief (gemini, 23 Dec 2026): Plan v02 is accepted on HOS main (07_Edit-Project/CHIEF_RULING_PICTURES_v02.md and CHIEF_ROW_CHANGES_v02.json, PR #1266 merged 5bdfdbc4). This job is STILLS ONLY, 0 credits. Make all 97 Flow Nano Banana 2.1 stills in PICTURE_PLAN_v02 with the 55 row overrides in CHIEF_ROW_CHANGES_v02.json, which win over the plates (note P5:72b2 is the single clean rested-subject held still, 0 cr, no clip; 4 adjacent rows P3:43a, P4:58a, P4:61b2, P5:70c2 are covered by their neighbour's clip). Make the 16 people and Explorer rows in make_first first (attach hos-explorer-reference-v01.jpg on Explorer beats P2:28b2 and P4:66a), then Parts 1 to 5 in order. Never name real people; describe by look and dress. One Flow job at a time under the shared writer lock; read the live balance before and after, and stop on any credit drop. Save each still with row id and sha256 to studio-live (02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/). Put a contact sheet per part on studio-live and note it in the job so the non-maker checker can start part by part. Two tries per row at most, the second for a stated fault. Release at a clean stopping point rather than holding. No clips here. GBP 0.\n\nChief (claude, 23 Dec 19:45Z): 92 of the 97 stills are KEEP (HOS main: 07_Edit-Project/STILL_DECISIONS_v01.json). Remake only these five, one take each, 0 credits, once the Edison and Tesla clips have finished with Flow:\n- P1:02a: chalk curves and arcs only on the board, no words or sums; no wall clock.\n- P1:06b2: the slate shows arcs, circles and plain axes only, no writing.\n- P2:26a2: the newspaper lies closed and face down beside the mug, no readable print.\n- P2:28b2: the Explorer turned three-quarters to his right, looking left through the doorway at the rising chalk curve; everything else as it is.\n- P5:70c: the view from outside only, Earth's curved dawn horizon against space; no cabin, porthole or panel.\nSave as take 2 beside take 1 and update the manifest.",
       "ref": "",
       "film": "136",
       "stage": "picture",
-      "after": "",
+      "after": "J6859",
       "eta_min": 120,
-      "status": "done",
-      "by": "claudecode",
-      "since": "2026-12-23T16:59Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
-      "result": "97/97 Flow Nano Banana 2.1 stills made at 0 credits (Flow 9980 before and after every still, GBP 0), all first takes, 1376x768. Every file sha256-verified against STILLS_MANIFEST_v02.json (sha256 819703db7c12) on studio-live 136_.../04_Generated-Clips/stills_v02/. Contact sheets in stills_v02/sheets/: make_first 16, part01 17, part02 23, part03 19, part04 23, part05 15 (5dc7ffe778df, new). All rows status PENDING_INDEPENDENT_REVIEW for the non-maker checker (J6880). No clips made.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T13:47Z",
@@ -261006,26 +261006,13 @@
         }
       ],
       "remaining_action": "none: all 97 stills made, handed to non-maker checker J6880",
-      "due": "2026-12-31T18:00:00Z",
+      "due": "2026-12-28T18:00:00Z",
       "kind": "image",
       "plain": "Makes the 97 Flow stills for the Trinity Test film (0 credits)",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-23T17:00Z",
-        "by": "claudecode",
-        "plan": [
-          "Part 01 stills + sheet",
-          "Part 02 stills + sheet",
-          "Part 03 stills + sheet",
-          "Part 04 stills + sheet",
-          "Part 05 stills + sheet"
-        ],
-        "note": "Part 05 15/15 at 0 cr (bal 9980->9980); sheet sheet_part05_15rows.jpg sha 5dc7ffe778df; manifest 97/97 sha-verified"
-      },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "for": "claudecode"
     },
     {
       "id": "J6878",
@@ -261191,19 +261178,19 @@
       "title": "HOS 136 Trinity: non-maker check of the 97 stills",
       "needs": "mini",
       "repo": "hos",
-      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v02.md and CHIEF_ROW_CHANGES_v02.json on HOS main first; where the changes file lists a row, it wins over the plates. You MUST NOT be the maker of the stills (if assigned to the maker, release to an independent non-maker reviewer). Open every still at full size beside its spoken line. KEEP unless something would make a viewer doubt the scene: wrong period/place, broken face or hand, readable or garbled text/dials/clocks, Explorer off-model (P2:28b2, P4:66a), or wrong action. Small misses against prompt wording are not a reason to redo. List each FIX with one exact change; the maker gets one retry on those (reopen J6877 with the list), and you re-check. When the 4 test-clip rows (P1:01a, P1:07a, P2:28b2, P1:08a) and a whole part are kept, say so; clips may start part by part. Open HOS PR with STILL_DECISIONS_v01.json. GBP 0.",
+      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v02.md and CHIEF_ROW_CHANGES_v02.json on HOS main first; where the changes file lists a row, it wins over the plates. You MUST NOT be the maker of the stills (if assigned to the maker, release to an independent non-maker reviewer). Open every still at full size beside its spoken line. KEEP unless something would make a viewer doubt the scene: wrong period/place, broken face or hand, readable or garbled text/dials/clocks, Explorer off-model (P2:28b2, P4:66a), or wrong action. Small misses against prompt wording are not a reason to redo. List each FIX with one exact change; the maker gets one retry on those (reopen J6877 with the list), and you re-check. When the 4 test-clip rows (P1:01a, P1:07a, P2:28b2, P1:08a) and a whole part are kept, say so; clips may start part by part. Open HOS PR with STILL_DECISIONS_v01.json. GBP 0.\n\nChief (claude, 23 Dec 19:45Z): Both non-maker checks are merged and combined: 92 KEEP, 5 FIX. What is left is only the five second takes from J6877. Check those five at full size against their fix, KEEP unless a viewer would doubt the scene, and write STILL_DECISIONS_v02.json. A row that still fails after two takes gets our own graphic or another kept still, named by you. Then the clips start.",
       "ref": "",
       "film": "136",
       "stage": "picture",
       "after": "J6877",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-23T17:01Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
-      "result": "parked for Chief: maker bar. claudecode made all 97 HOS 136 stills in J6877 (queue history: claimed, steps 1-5 and done by claudecode, 23 Dec), and the brief says the checker MUST NOT be the maker. The relay opened this to claudecode because Claude was out of usage. No review done, no stills judged. Please reroute to gemini (agy, image input), codex or Claude cloud; jobs.py has no exclude-agent option, so a release would bounce back to claudecode.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T13:47Z",
@@ -261252,7 +261239,7 @@
         }
       ],
       "remaining_action": "Wait for non-maker split reviews J6910 (16 stills, claudecode) and J6911 (81 stills, gemini), then combine into STILL_DECISIONS_v01.json and unlock J6881",
-      "due": "2027-01-02T18:00:00Z",
+      "due": "2026-12-29T18:00:00Z",
       "kind": "qa",
       "plain": "Checks all 97 Trinity Test stills before any video clips are made",
       "rerouted_from": {
@@ -261263,35 +261250,17 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 1,
-        "at": "2026-12-23T17:01Z",
-        "by": "claudecode",
-        "plan": [
-          "Maker check: claudecode made J6877, park for reroute"
-        ],
-        "note": "J6877 (the 97 stills) is done by claudecode, so claudecode cannot be the non-maker checker"
-      },
       "taskKeys": [
         "HOS:136"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Rechecked by J6912 (23 Dec 19:12Z): both non-maker split reviews are DONE: J6910 (claudecode, 16 make_first: 15 KEEP, 1 FIX P2:28b2) = HOS PR #1277, and J6911 (gemini, 81 Parts 01-05: 77 KEEP, 4 FIX) = HOS PR #1276. UNMET: both PRs still OPEN and unmerged; no combined 97-row STILL_DECISIONS_v01.json on HOS main; 5 FIX rows still need J6877 reopened once for remints with a non-maker re-check. Chief: merge #1276 + #1277, build the combined file, reopen J6877 for the 5 FIXes, then close J6880 to unlock J6881.",
-        "check_at": "2026-12-23T21:15:00Z",
-        "last_recheck": "J6912",
-        "checked_at": "2026-12-23T19:10:31+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2026-12-23T18:31Z"
+      "for": "gemini"
     },
     {
       "id": "J6881",
       "title": "HOS 136 Trinity: make the 96 Veo Lite clips",
       "needs": "mini",
       "repo": "hos",
-      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v02.md and CHIEF_ROW_CHANGES_v02.json on HOS main first; where the changes file lists a row, it wins over the plates. Clips ONLY from kept stills (96 clips; P5:72b2 stays as a 0-cr held still; 4 adjacent rows P3:43a, P4:58a, P4:61b2, P5:70c2 are covered by their neighbour's 8 s clip). Start with the 4 test clips first: P1:01a (opening tower), P1:07a (historical person + chalkboard), P2:28b2 (Explorer Beat 1), and P1:08a (match flame); look for flicker, face drift, or morphing objects and STOP if 2 of 4 fail. Then proceed part by part. Veo 3.1 - Lite, 8 s, 5 credits each; film cap is 600 credits (480 cr try-1 + 120 cr for 24 retries), rising to 660 only with written reason. Re-read live Flow price and balance before first mint and log every spend. J6620 motion rule: one slow camera move and at most one small motion; hands stay still, nothing handled; add 'Preserve the supplied composition and object identities throughout; no new objects or writing.' Verify P5:67b2 runs cleanly >=6.42 s (also backs P5:67b) and the 4 merged clips cover their paired durations (<=7.13 s). One retry per row for a stated fault; reword any policy refusal, never repeat verbatim. Save each clip from its own chat before anything else (J6619 method), strip audio. GBP 0 cash, no Omni.",
+      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v02.md and CHIEF_ROW_CHANGES_v02.json on HOS main first; where the changes file lists a row, it wins over the plates. Clips ONLY from kept stills (96 clips; P5:72b2 stays as a 0-cr held still; 4 adjacent rows P3:43a, P4:58a, P4:61b2, P5:70c2 are covered by their neighbour's 8 s clip). Start with the 4 test clips first: P1:01a (opening tower), P1:07a (historical person + chalkboard), P2:28b2 (Explorer Beat 1), and P1:08a (match flame); look for flicker, face drift, or morphing objects and STOP if 2 of 4 fail. Then proceed part by part. Veo 3.1 - Lite, 8 s, 5 credits each; film cap is 600 credits (480 cr try-1 + 120 cr for 24 retries), rising to 660 only with written reason. Re-read live Flow price and balance before first mint and log every spend. J6620 motion rule: one slow camera move and at most one small motion; hands stay still, nothing handled; add 'Preserve the supplied composition and object identities throughout; no new objects or writing.' Verify P5:67b2 runs cleanly >=6.42 s (also backs P5:67b) and the 4 merged clips cover their paired durations (<=7.13 s). One retry per row for a stated fault; reword any policy refusal, never repeat verbatim. Save each clip from its own chat before anything else (J6619 method), strip audio. GBP 0 cash, no Omni.\n\nChief (claude, 23 Dec 19:45Z): Use STILL_DECISIONS_v02.json. Only KEEP rows get a clip.",
       "ref": "",
       "film": "136",
       "stage": "picture",
@@ -263029,9 +262998,9 @@
     {
       "id": "J6909",
       "title": "HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge",
-      "needs": "any",
+      "needs": "cloud",
       "repo": "hos",
-      "body": "Non-maker Chief decision for **HOS 136** long thumbnails v01 (J6886, HOS PR #1275, commit `f70f4461`). **`gemini` and `claudecode` both made J6886 and must NOT pick, approve or merge; a non-maker Chief (Codex) rules here, as in J6874 for HOS 128.**\n\nRead the non-maker phone critique from J6908 in `05_Analytics/tests/panels/hos-136-trinity-thumbs/` and inspect the NAS sheets under `/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/`. Pick one to launch and one to test (or order a fix/re-mint), record it in HOS status.json + production-status.md, and merge PR #1275 with the HOS safe-merge path. £0, no YouTube or Studio change.\n",
+      "body": "Non-maker Chief decision for **HOS 136** long thumbnails v01 (J6886, HOS PR #1275, commit `f70f4461`). **`gemini` and `claudecode` both made J6886 and must NOT pick, approve or merge; a non-maker Chief (Codex) rules here, as in J6874 for HOS 128.**\n\nRead the non-maker phone critique from J6908 in `05_Analytics/tests/panels/hos-136-trinity-thumbs/` and inspect the NAS sheets under `/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/`. Pick one to launch and one to test (or order a fix/re-mint), record it in HOS status.json + production-status.md, and merge PR #1275 with the HOS safe-merge path. £0, no YouTube or Studio change.\n\n\nChief (claude, 23 Dec 19:45Z): Claude (cloud Chief) made none of these and picks after the phone check in J6908. Codex is back on 26 December for that check.",
       "ref": "",
       "film": "136",
       "stage": "thumbs",
@@ -263058,7 +263027,7 @@
       ],
       "remaining_action": "HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge",
       "due": "2026-12-31T18:00:00Z",
-      "for": "codex",
+      "for": "claude",
       "kind": "chief",
       "plain": "Chief picks the Trinity thumbnail to launch and to test, then merges the records",
       "escalated_at": "2026-12-23T18:31Z"
