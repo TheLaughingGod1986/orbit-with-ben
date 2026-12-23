@@ -259326,23 +259326,29 @@
           "at": "2026-12-23T15:11Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-23T15:13Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified NAS sha256s (A edb4e833 1376x768, B 8377b0f0 864x486), read HOS PR 1259 README and PROMPT_v05, and inspected both full stills"
         }
       ],
-      "remaining_action": "Inspecting stills A and B, verifying hashes, and reading HOS PR 1259",
+      "remaining_action": "Checking close-up crops of stills A and B against Chief KEEP criteria",
       "for": "gemini",
       "kind": "review",
       "plain": "Someone other than the maker picks the gallery picture for HOS 011",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-23T15:11Z",
+        "at": "2026-12-23T15:13Z",
         "by": "gemini",
         "plan": [
           "Inspect stills A and B and verify hashes",
           "Check HOS PR 1259 and Chief ruling",
           "Write REVIEW.md and open OWB PR",
           "Finish J6865 and post thread report"
-        ]
+        ],
+        "note": "Verified NAS sha256s (A edb4e833 1376x768, B 8377b0f0 864x486), read HOS PR 1259 README and PROMPT_v05, and inspected bo"
       },
       "taskKeys": [
         "HOS:011"
