@@ -259052,20 +259052,29 @@
           "at": "2026-12-23T10:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T10:36Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "J6838 topic tool: independent review of PR 2252",
+      "remaining_action": "Inspecting PR 2252 diff, J6838 requirements, and OWB rules",
       "due": "2026-12-27T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the fixes to the free research tool before it may change any film score",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T10:36Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read PR 2252 and J6838",
+          "Audit all 7 fixes and privacy check",
+          "Run offline tests and adversarial probes",
+          "Write and push review report"
+        ]
       }
     }
   ],
