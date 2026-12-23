@@ -252831,9 +252831,14 @@
           "at": "2026-12-23T01:05Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review + merge PR 2234 (watch_retire.py, f832a48e19). Dry run: 293 copies, 8.41 GB, bucket 14.32 -> 5.91 GB; kept 74 unreleased newest cuts, 3 live asks, 3 no source. After merge, step 3 (--apply on the Mini board checkout, re-list, check waiting cards) is a worker step: reopen to claudecode. Dry-run detail ~/_desk/J6794cc/dry3.json"
+        },
+        {
+          "at": "2026-12-23T01:24Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-23T03:00:00Z"
         }
       ],
-      "remaining_action": "After Chief merges PR 2234: run watch_retire.py --apply, re-list bucket, check waiting cards play",
+      "remaining_action": "Wait for J6797 PR 2234 repair and Chief merge before running --apply",
       "due": "2026-12-23T09:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -252850,6 +252855,11 @@
           "After merge: apply until under 6 GB, check cards"
         ],
         "note": "watch_retire.py + 13 tests pushed to PR 2234 (f832a48e19); dry run 293 copies / 8.41 GB -> bucket 5.91 GB"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX on PR 2234 (f832a48e19, comment #7974830505): J6797 fixes 6 watch_retire.py/UI bugs, passes CI and clean dry run (0 unreleased retired, <6 GB), and Chief merges PR 2234 before step 3 --apply",
+        "check_at": "2026-12-23T03:00:00Z"
       }
     },
     {
