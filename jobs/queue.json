@@ -1,5 +1,5 @@
 {
-  "next_id": 6817,
+  "next_id": 6818,
   "jobs": [
     {
       "id": "J0886",
@@ -255146,6 +255146,37 @@
       "taskKeys": [
         "WW2:022"
       ]
+    },
+    {
+      "id": "J6817",
+      "title": "WW2 022 Yamato: fix reversed terminal route arrow only",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief J6816 ruling, codex, 23 Dec 2026: FIX on WW2 PR603 at 47596707a87ce1cdf656e31e0244249005806e3c, following independent review PR604 at 1f1383e0ec7cf25fb803067cbd526165272f2098. Producer repair only; do not self-approve.\nFix only CODE_15A v03 reversed sinking-end arrowhead. Existing arrow(points[-2], points[-1]) uses a ~1.9px terminal segment with default shrink. Use a sufficiently long terminal tangent or explicit zero shrink local to this diagram; check the visible arrow points toward the unchanged sinking endpoint. Do not alter the shared arrow helper in ways that change other diagrams. Keep all route coordinates, label positions, narration v06, thumbnail A v02, other 11 diagrams and thumbnails B/C unchanged.\nSave a new version beside existing NAS assets, never overwrite. Update the new manifest/hash evidence and preserve old manifests. Re-run the complete coastline/stroke check including the head; retain the bounded Kure allowance, and inspect the endpoint at full size and viewing size. Record reproducibility and unchanged hashes. Read jobs/reviews/J6813/REVIEW.md (review-only PR604); its two non-blocking data-organization notes are not scope for this repair.\nUpdate PR603 or open a main-based replacement carrying its complete unmerged content and this bounded fix, with exact head and versioned asset hashes. The independent recheck follows this job. J6809 remains held; J6626 must not finish/enter QA/UAT with rejected CODE_15A. Packaging provisional for J6211. GBP 0; no generation, narration, upload, scheduling or deletion.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/604",
+      "film": "022",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-23T06:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T06:36Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Correct the route arrow and verify the new map version",
+      "due": "2026-12-30T12:00:00Z",
+      "for": "codex",
+      "kind": "chart",
+      "plain": "Corrects the final arrow on the Yamato route map"
     }
   ],
   "focus": [
