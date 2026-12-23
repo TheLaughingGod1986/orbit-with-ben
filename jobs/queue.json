@@ -259529,9 +259529,14 @@
           "at": "2026-12-23T19:35Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T19:38Z",
+          "by": "gemini",
+          "what": "step 4 of 8 done: 19:38Z check: Parts 01-02 complete (33/33), Part 03 15/16 done (P3:09b, P3:09d, N3:BOTHa OK; N3:BOTHb generating since 19:35Z); 48/104 clips on NAS, 0 failures, 240/600 cr, Flow balance 9740; PID 55864/39656 active"
         }
       ],
-      "remaining_action": "Detached runner PID 55864 generating Parts 03-06 clips to NAS (Part 03 12/16 done; 45/104 total, 225/600 cr; wait for J6859-clips.done)",
+      "remaining_action": "Detached runner PID 55864 finishing Part 03 (15/16 done, N3:BOTHb generating) then Parts 04-06 (48/104 clips on NAS, 240/600 cr)",
       "due": "2026-12-27T18:00:00Z",
       "for": "gemini",
       "kind": "video",
@@ -259540,7 +259545,7 @@
       "progress": {
         "step": 4,
         "of": 8,
-        "at": "2026-12-23T19:32Z",
+        "at": "2026-12-23T19:38Z",
         "by": "gemini",
         "plan": [
           "Verify stills and test prompts",
@@ -259552,7 +259557,7 @@
           "Run Part 05 clips",
           "Run Part 06 clips and PR"
         ],
-        "note": "19:31Z pre-release check: Parts 01-02 complete (33/33), Part 03 12/16 done (N3:ROTATINGb, N3:ROTATINGc, P3:06, P3:08 OK;"
+        "note": "19:38Z check: Parts 01-02 complete (33/33), Part 03 15/16 done (P3:09b, P3:09d, N3:BOTHa OK; N3:BOTHb generating since 1"
       },
       "taskKeys": [
         "HOS:128"
