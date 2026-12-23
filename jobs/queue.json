@@ -1,5 +1,5 @@
 {
-  "next_id": 6933,
+  "next_id": 6934,
   "jobs": [
     {
       "id": "J0886",
@@ -261573,10 +261573,10 @@
       "stage": "picture",
       "after": "J6880",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-23T22:48Z",
-      "eta": "2026-12-24T00:48Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
       "result": "",
@@ -261660,6 +261660,16 @@
           "at": "2026-12-23T23:00Z",
           "by": "gemini",
           "what": "step 4 of 8 done: 23:01Z check: Parts 01 (17/17) & 02 (23/23) complete; Part 03 12/19 done (P3:45a,46a,47a OK; P3:48a minting; merged clip P3:42a visually verified clean 8.0s for 4.33s window); 52/96 harvested, 0 faults, 260/600 Flow cr (bal 9185), GBP 0."
+        },
+        {
+          "at": "2026-12-23T23:06Z",
+          "by": "gemini",
+          "what": "step 4 of 8 done: 23:06Z pre-release check: Parts 01 (17/17) & 02 (23/23) complete; Part 03 16/19 done (P3:50a minting); 56/96 clips harvested & SHA-256 verified on NAS (0 tech/hash faults, 0 P1-P3 refusals; merged clip P3:42a visually verified clean 8.0s for 4.33s); 280/600 Flow cr (bal 9165), GBP 0. Releasing before 20-min mark (~40 clips left, ETA ~23:48Z)."
+        },
+        {
+          "at": "2026-12-23T23:06Z",
+          "by": "gemini",
+          "what": "released: Detached Flow batch still running cleanly: PID 57223 (bash PID 57224 /Users/benjaminoats/_desk/J6881/run_all_parts.sh, child PID 58448 run_clips.py --part 03, NOT tmux), log /Users/benjaminoats/_desk/logs/J6881-clips.log, done file /Users/benjaminoats/_desk/logs/J6881-clips.done (absent = still running; never start a second Flow batch). At 23:06Z: 56/96 clips harvested & SHA-256 verified on NAS (P1 17/17, P2 23/23, P3 16/19 with P3:50a minting; 0 tech/hash faults, 0 refusals in P1-P3; P3-P5 prompts audited 0 issues; merged clip P3:42a visually verified clean 8.0s for 4.33s window); 280/600 Flow cr spent, live balance 9165, GBP 0, no Omni. ~40 clips left (3 in P3, 23 in P4, 14 in P5; ETA ~23:48Z). Next run: check .done and pgrep -fl run_all_parts.sh; when .done exists, read exit code + log, run any reworded take-2 retry for faulted rows, visually verify remaining merged clips (P4:57b2, P4:61b, P5:70c) and P5:67b2 (>=6.42s), commit manifest/status PR on HOS, and hand off to non-maker QA J6882."
         }
       ],
       "remaining_action": "Detached Flow batch PID 57223 generating Part 03-05 clips; then retries, P5:67b2 and merged-row checks, manifest PR",
@@ -261669,7 +261679,7 @@
       "progress": {
         "step": 4,
         "of": 8,
-        "at": "2026-12-23T23:00Z",
+        "at": "2026-12-23T23:06Z",
         "by": "gemini",
         "plan": [
           "Verify stills and build 96-row prompt table",
@@ -261681,7 +261691,7 @@
           "Generate Part 05 clips",
           "Final manifest, retries and HOS PR handoff"
         ],
-        "note": "23:01Z check: Parts 01 (17/17) & 02 (23/23) complete; Part 03 12/19 done (P3:45a,46a,47a OK; P3:48a minting; merged clip"
+        "note": "23:06Z pre-release check: Parts 01 (17/17) & 02 (23/23) complete; Part 03 16/19 done (P3:50a minting); 56/96 clips harve"
       },
       "taskKeys": [
         "HOS:136"
@@ -265245,6 +265255,38 @@
           "Open draft PR and report"
         ]
       }
+    },
+    {
+      "id": "J6933",
+      "title": "Burst read: who sent viewers to the Field Order History films, day by day",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude, 23 Dec): read only, GBP 0, about 10 YouTube API units. Ben is waiting on this. Nothing is played, no page is opened, no Studio visit.\n1. git fetch origin claude/youtube-channel-audit-pa4n3b, then a detached worktree of commit f28ffb8f8d127fa772a8a7fbe2f3420a17578688 (scripts/burst_read.py; I wrote it, 7 tests pass).\n2. The tool needs the analytics sign-in from the main checkout's 07_Content-Ops/.env. Load that file into the environment for this one command (never print it), then from the worktree:\n   python3 scripts/burst_read.py --channel ww2 --days 14 --out channels/ww2/05_Analytics/bursts/2026-12-23.json\n   If a read is refused, keep what it wrote and say which.\n3. Commit only that JSON file to main as a record (jobs.py's git flow or a plain records commit), under the studio role identity. Do not merge the branch.\n4. Paste the tool's printed summary in the job's note and close the job.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 12,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T23:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T23:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Burst read: who sent viewers to the Field Order History films, day by day",
+      "due": "2026-12-24T01:00:00Z",
+      "kind": "assembly",
+      "plain": "Finds out which other videos sent viewers to our three best war films, and on which days",
+      "urgent": true,
+      "mini_only": true
     }
   ],
   "focus": [
