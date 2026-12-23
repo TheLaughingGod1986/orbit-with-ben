@@ -264506,6 +264506,11 @@
           "at": "2026-12-23T22:13Z",
           "by": "relay",
           "what": "condition verification queued: J6931"
+        },
+        {
+          "at": "2026-12-23T22:15Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T06:00:00Z"
         }
       ],
       "remaining_action": "Wait for J6929 remint and J6930 non-maker check of P4_04b_t3.png, then close J6923 to unblock J6924",
@@ -264528,10 +264533,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "P4_04b_t2.png ruled FIX by non-maker acting Chief (HOS PR #1284, t2 kept untouched as fallback); waiting for J6929 (0-cr P4_04b_t3.png remint by claudecode) and J6930 (non-maker check by gemini) to keep P4_04b_t3.png before releasing J6924",
-        "check_at": "2026-12-23T23:13:45+00:00",
-        "recheck_task": "J6931"
+        "type": "input",
+        "condition": "J6929 done (P4_04b_t3.png reminted by claudecode); still waiting for J6930 (non-maker check of t3, open/unclaimed at 2026-12-23 recheck) to record KEEP on t3 or choose t2 fallback before J6923 is completed and J6924 released",
+        "check_at": "2026-12-24T06:00:00Z",
+        "last_recheck": "J6931",
+        "checked_at": "2026-12-23T22:15:26+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
