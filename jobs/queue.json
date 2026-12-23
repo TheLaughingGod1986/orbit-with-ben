@@ -259474,9 +259474,14 @@
           "at": "2026-12-23T19:01Z",
           "by": "gemini",
           "what": "step 3 of 8 done: 5-min check 19:01Z: Part 02 progressing cleanly (6/16 done: P2:09b, P2:02b, N2:SAFETYa, N2:SAFETYb, N2:INDUCTIONc, P2:03a; P2:03b underway); 23/104 clips on NAS, 0 failures, 115/600 cr, Flow balance 9865"
+        },
+        {
+          "at": "2026-12-23T19:06Z",
+          "by": "gemini",
+          "what": "step 3 of 8 done: 19:06Z check before release: Part 01 17/17 complete, Part 02 9/16 done (P2:03b, P2:04a, P2:04b OK; P2:05b underway); 26/104 clips on NAS, 0 failures, 130/600 cr, Flow balance 9850; PID 55864/98850 healthy, .done absent"
         }
       ],
-      "remaining_action": "Detached runner PID 55864 generating Parts 02-06 clips to NAS (Part 01 17/17 complete; Part 02 6/16 done; 23/104 total, 115/600 cr; wait for J6859-clips.done)",
+      "remaining_action": "Detached runner PID 55864 generating Parts 02-06 clips to NAS (Part 01 17/17 done; Part 02 9/16 done; 26/104 total, 130/600 cr; wait for J6859-clips.done)",
       "due": "2026-12-27T18:00:00Z",
       "for": "gemini",
       "kind": "video",
@@ -259485,7 +259490,7 @@
       "progress": {
         "step": 3,
         "of": 8,
-        "at": "2026-12-23T19:01Z",
+        "at": "2026-12-23T19:06Z",
         "by": "gemini",
         "plan": [
           "Verify stills and test prompts",
@@ -259497,7 +259502,7 @@
           "Run Part 05 clips",
           "Run Part 06 clips and PR"
         ],
-        "note": "5-min check 19:01Z: Part 02 progressing cleanly (6/16 done: P2:09b, P2:02b, N2:SAFETYa, N2:SAFETYb, N2:INDUCTIONc, P2:03"
+        "note": "19:06Z check before release: Part 01 17/17 complete, Part 02 9/16 done (P2:03b, P2:04a, P2:04b OK; P2:05b underway); 26/"
       },
       "taskKeys": [
         "HOS:128"
