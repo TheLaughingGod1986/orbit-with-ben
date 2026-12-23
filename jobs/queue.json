@@ -259088,17 +259088,22 @@
           "at": "2026-12-23T10:37Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Fetched PR 2252 (3a00c79dd1), read J6838 spec, full diff, topic_wave.py, topic_research.py, test_topic_wave.py"
+        },
+        {
+          "at": "2026-12-23T10:39Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Completed line-by-line code audit of topic_wave.py, topic_research.py, test_topic_wave.py, and market_track.py; found concrete write-safety, formatting, and edge-case bugs to verify with probes"
         }
       ],
-      "remaining_action": "Auditing all 7 fixes, no-descriptions check, and edge cases in PR 2252",
+      "remaining_action": "Running offline adversarial probes and checking test-failure coverage for all 7 fixes",
       "due": "2026-12-27T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the fixes to the free research tool before it may change any film score",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-23T10:37Z",
+        "at": "2026-12-23T10:39Z",
         "by": "gemini",
         "plan": [
           "Read PR 2252 and J6838",
@@ -259106,7 +259111,7 @@
           "Run offline tests and adversarial probes",
           "Write and push review report"
         ],
-        "note": "Fetched PR 2252 (3a00c79dd1), read J6838 spec, full diff, topic_wave.py, topic_research.py, test_topic_wave.py"
+        "note": "Completed line-by-line code audit of topic_wave.py, topic_research.py, test_topic_wave.py, and market_track.py; found co"
       }
     }
   ],
