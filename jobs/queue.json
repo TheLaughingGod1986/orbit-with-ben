@@ -255275,10 +255275,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-23T06:40Z",
+      "eta": "2026-12-23T08:40Z",
       "created_by": "relay",
       "created_at": "2026-12-23T06:38Z",
       "result": "",
@@ -255292,6 +255292,11 @@
           "at": "2026-12-23T06:38Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 113 min (heartbeat 2026-12-23T04:43:37Z)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-23T06:40Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Ruling recorded; await the arrow repair and independent acceptance",
@@ -255306,7 +255311,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-23T06:40Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
