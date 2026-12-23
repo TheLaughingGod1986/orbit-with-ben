@@ -1,5 +1,5 @@
 {
-  "about": "Ben's WIP limit (G, 4 Nov 2026: 'yes to E, F, G'; raised to 8 the same evening for two OWB longs a week). At most `limit` films are in production (topic to Ben's watch) at once. A film leaves `active` when it reaches Ben's watch (UAT); the first film in `next` then enters through one topic go/no-go review (AGENTS.md rule E) and its work is queued. Shorts and Studio finishing on uploaded films don't count. Per channel (5 Nov 2026, Ben: 'we've almost run out of history of science'): OWB 5 and HOS 4 places; a film that leaves is replaced from its own channel's line (`next` for OWB, `next_hos` for HOS). Before this, `next` held only OWB films, so every HOS place that freed up went to OWB. 24 Nov 2026 (Ben, in chat, on the History of Science January search-led plan: \"If we can get that one queued up and working straight away\"): HOS 5 places and 10 in all (Orbit keeps its 5), so HOS:128 (Edison vs Tesla, film 1, Rule-E GO 22 Nov) entered production the same day; the other January films (Trinity, Accidental Inventions, Wright Brothers) take the next HOS places in that order (J3495).",
+  "about": "Ben's WIP limit (G, 4 Nov 2026: 'yes to E, F, G'; raised to 8 the same evening for two OWB longs a week). At most `limit` films are in production (topic to Ben's watch) at once. A film leaves `active` when it reaches Ben's watch (UAT); the first film in `next` then enters through one topic go/no-go review (AGENTS.md rule E) and its work is queued. Shorts and Studio finishing on uploaded films don't count. Per channel (5 Nov 2026, Ben: 'we've almost run out of history of science'): OWB 5 and HOS 4 places; a film that leaves is replaced from its own channel's line (`next` for OWB, `next_hos` for HOS). Before this, `next` held only OWB films, so every HOS place that freed up went to OWB. 24 Nov 2026 (Ben, in chat, on the History of Science January search-led plan: \"If we can get that one queued up and working straight away\"): HOS 5 places and 10 in all (Orbit keeps its 5), so HOS:128 (Edison vs Tesla, film 1, Rule-E GO 22 Nov) entered production the same day; the other January films (Trinity, Accidental Inventions, Wright Brothers) take the next HOS places in that order (J3495). 23 Dec 2026 (Ben: \"let's grow FOH I think it has the best opportunity and potential atm\"): Orbit and HOS enter ONE new film a month each. The films in `active` finish on their dates; a place that frees up is NOT refilled until that channel's next monthly film is due.",
   "limit": 10,
   "active": [
     "OWB:030",
@@ -63,8 +63,8 @@
     "OWB:086",
     "OWB:087"
   ],
-  "updated": "2026-11-25T19:12:00Z",
-  "by": "gemini",
+  "updated": "2026-12-23T23:24:00Z",
+  "by": "claude",
   "entered": {
     "HOS:008": "2026-11-04",
     "HOS:009": "2026-11-04",
@@ -115,5 +115,11 @@
     "HOS:117",
     "HOS:118",
     "HOS:119"
-  ]
+  ],
+  "monthly": {
+    "OWB": 1,
+    "HOS": 1,
+    "since": "2026-12-23",
+    "note": "New long films a month. An empty place is not a reason to start one."
+  }
 }
