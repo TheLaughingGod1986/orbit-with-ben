@@ -250526,6 +250526,11 @@
           "at": "2026-12-23T00:15Z",
           "by": "relay",
           "what": "condition verification queued: J6786"
+        },
+        {
+          "at": "2026-12-23T00:16Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T04:30:00Z"
         }
       ],
       "remaining_action": "Review the storage guard and safe cleanup proposal from J6763",
@@ -250554,9 +250559,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief ruling codex 22 Dec: ACCEPT storage measurement, storage budget unresolved. Independent listing matches 397 objects / 14,281,269,723 bytes, watch 14,041,440,970; 6 new copies total 719,884,644 bytes; phone-copy lock free. PR2228 blocks historical large copies but approved_doc calls ask_watch(big_ok=True) and ask_entries includes done jobs, so open-watch-only guarantee is incomplete. J6763 must deliver tested whole-bucket write guard and recovery-verified retention manifest for Chief review before this hold is released. No deletion, paid storage or NAS removal authorised. J6763 is open, due 2026-12-23T00:00:00Z, with no dependency on this parent.",
-        "check_at": "2026-12-23T01:15:06+00:00",
-        "recheck_task": "J6786"
+        "condition": "Rechecked 00:20Z (J6786): UNMET. J6763 still blocked: its PR 2234 (whole-bucket write guard + retention manifest) is open at ccee0d03bb27, 0 reviews/0 comments, no Chief review job queued. Hold stays until an independent Chief accepts J6763's exact head. No deletion, paid storage or NAS removal authorised.",
+        "check_at": "2026-12-23T04:30:00Z",
+        "last_recheck": "J6786",
+        "checked_at": "2026-12-23T00:16:33+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-22T22:21Z"
     },
