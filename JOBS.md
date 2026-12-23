@@ -85,7 +85,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6854 | any | blocked | gemini | – | 021 edit · for gemini · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
 | J6855 | mini | blocked | gemini | – | 011 picture · image · HOS 011: start stills for P4:09a, P5:02a, P5:02b and P5:03b |  |
 | J6861 | mini | blocked | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
-| J6862 | mini | open (after J6860) | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
+| J6862 | mini | claimed | gemini | 2026-12-24T01:14Z | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
 | J6877 | mini | claimed | claudecode | 2026-12-23T23:13Z | 136 picture · for claudecode · image · HOS 136 Trinity: make the 97 stills |  |
 | J6880 | mini | open (after J6877) | – | – | 136 picture · for gemini · qa · HOS 136 Trinity: non-maker check of the 97 stills |  |
