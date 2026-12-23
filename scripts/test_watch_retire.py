@@ -3,6 +3,7 @@ import pathlib
 import sys
 import tempfile
 import unittest
+from unittest import mock
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import watch_retire as wr
 
@@ -109,6 +110,59 @@ class Rules(unittest.TestCase):
             ks.WATCH_REGISTER, ks.WATCH_LOCAL_REGISTER = old
 
     # J6797 regressions
+    def latest_snapshot_fixture(self):
+        snaps = self.icloud / 'snaps'
+        snaps.mkdir()
+        (snaps / '2026-12-21.json').write_text(json.dumps({'videos': [{'id': 'old-public', 'privacy': 'public'}]}))
+        latest = snaps / '2026-12-22.json'
+        vids = {'upload-public': {'privacyStatus': 'public'}}
+        return snaps, latest, vids
+
+    def test_latest_empty_snapshot_never_uses_older_or_upload_records(self):
+        snaps, latest, vids = self.latest_snapshot_fixture()
+        latest.write_text(json.dumps({'videos': []}))
+        self.assertEqual(wr.public_ids(snaps, vids), set())
+
+    def test_latest_invalid_json_aborts_without_fallback(self):
+        snaps, latest, vids = self.latest_snapshot_fixture()
+        latest.write_text('{invalid')
+        with self.assertRaisesRegex(SystemExit, 'Retirement aborted: latest snapshot .*2026-12-22.json'):
+            wr.public_ids(snaps, vids)
+
+    def test_latest_invalid_schema_aborts_without_fallback(self):
+        snaps, latest, vids = self.latest_snapshot_fixture()
+        for doc in [[], {}, {'videos': None}, {'videos': {}}, {'videos': 'bad'},
+                    {'videos': [None]}, {'videos': [{'id': 'x'}]},
+                    {'videos': [{'id': None, 'privacy': 'public'}]},
+                    {'videos': [{'id': '', 'privacy': 'public'}]},
+                    {'videos': [{'id': 'x', 'privacy': 'unknown'}]},
+                    {'videos': [{'id': 'valid', 'privacy': 'public'}, 'invalid']}]:
+            with self.subTest(doc=doc):
+                latest.write_text(json.dumps(doc))
+                with self.assertRaisesRegex(SystemExit, 'Retirement aborted: latest snapshot'):
+                    wr.public_ids(snaps, vids)
+
+    def test_latest_unreadable_snapshot_aborts_without_fallback(self):
+        snaps, latest, vids = self.latest_snapshot_fixture()
+        latest.write_text(json.dumps({'videos': []}))
+        def unreadable(path):
+            if path == latest:
+                raise PermissionError('fixture access denied')
+            self.fail('must not read an older snapshot')
+        with mock.patch.object(wr, 'load', side_effect=unreadable) as read:
+            with self.assertRaisesRegex(SystemExit, 'Retirement aborted: latest snapshot .*fixture access denied'):
+                wr.public_ids(snaps, vids)
+            read.assert_called_once_with(latest)
+
+    def test_no_snapshots_allows_only_explicit_public_uploads(self):
+        snaps = self.icloud / 'empty-snaps'
+        vids = {'public': {'privacyStatus': 'public'}, 'private': {'privacyStatus': 'private'},
+                'unlisted': {'privacyStatus': 'unlisted'}, 'scheduled': {'publishAt': '2020-01-01T00:00:00Z'},
+                'missing': {}, 'invalid': None}
+        self.assertEqual(wr.public_ids(snaps, vids), {'public'})
+        snaps.mkdir()
+        self.assertEqual(wr.public_ids(snaps, vids), {'public'})
+
     def test_1_public_only_from_snapshot_or_explicit_status(self):
         snaps = self.icloud / 'snaps'
         vids = {'pubA': {'kind': 'long', 'privacyStatus': 'public'},

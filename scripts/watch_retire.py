@@ -298,15 +298,22 @@ def protected(root: Path):
 
 def public_ids(snapshot_dir: Path, vids: dict) -> set:
     """Video ids that are Public now (J6797): the channel's latest analytics snapshot when it has one, else upload
-    records whose privacyStatus is explicitly "public". A past publishAt alone never makes a video Public."""
+    records whose privacyStatus is explicitly "public". Empty latest snapshots authorise nothing; invalid or unreadable
+    latest snapshots abort retirement. A past publishAt alone never makes a video Public."""
     snaps = sorted(snapshot_dir.glob('*.json')) if snapshot_dir.is_dir() else []
-    for sp in reversed(snaps):
+    if snaps:
+        sp = snaps[-1]   # select once: missing evidence never revives older Public records
         try:
-            videos = load(sp).get('videos') or []
-        except (OSError, ValueError, AttributeError):
-            continue
-        if videos:
-            return {str(v.get('id')) for v in videos if isinstance(v, dict) and v.get('privacy') == 'public'}
+            doc = load(sp)
+            if not isinstance(doc, dict) or not isinstance(doc.get('videos'), list):
+                raise ValueError('expected an object with a videos list')
+            videos = doc['videos']
+            if any(not isinstance(v, dict) or not isinstance(v.get('id'), str) or not v['id']
+                   or v.get('privacy') not in ('public', 'private', 'unlisted') for v in videos):
+                raise ValueError('expected video rows with nonempty string id and public/private/unlisted privacy')
+        except (OSError, ValueError) as exc:
+            raise SystemExit(f'Retirement aborted: latest snapshot {sp} is unavailable or invalid: {exc}') from exc
+        return {v['id'] for v in videos if v['privacy'] == 'public'}
     return {vid for vid, v in vids.items() if isinstance(v, dict) and v.get('privacyStatus') == 'public'}
 
 
