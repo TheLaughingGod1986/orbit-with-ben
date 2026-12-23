@@ -262227,13 +262227,13 @@
       "stage": "edit",
       "after": "J6903",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-23T16:24Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T16:02Z",
-      "result": "parked for Chief: chief_relay.py status switched to Chief: Codex at 16:29:05Z before protected calls; independent non-builder QA on OWB 033 Uranus v07b is COMPLETE -> RECOMMEND KEEP (SHA-256 a30e773f verified, all Orbit gates pass with row 32 ffmpeg 9.0.1 jitter 0.464px verified false positive on flat std=0.12 dark disk, all 4 joins directly watched at 24fps + listened with 0 flash frames / 0 clipped words / unbroken bed). PR #2259 (head b1de52aa, checks passing) reviewed; PR #2260 (head bc965349, OWB:033 v07b 8/10 READY film_scores.json) opened; iCloud OWB UAT/033_why_this_planet_has_21_year_winters_master_v07b.mp4 copied & SHA-256 verified. Elected Chief to rule KEEP, merge PR #2259 and PR #2260, replace J6736.1 in position 1 (preserving J6736.2 Betelgeuse in position 2) with v07b (--prev J6736.1, due 2026-12-26 12:00 London, airs 2026-12-27 18:00 London, --if-not 'The film you already passed goes out on Sunday as it is'), verify watch-page playback, and close J6904.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T16:02Z",
@@ -262264,6 +262264,11 @@
           "at": "2026-12-23T16:32Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: chief_relay.py status switched to Chief: Codex at 16:29:05Z before protected calls; independent non-builder QA on OWB 033 Uranus v07b is COMPLETE -> RECOMMEND KEEP (SHA-256 a30e773f verified, all Orbit gates pass with row 32 ffmpeg 9.0.1 jitter 0.464px verified false positive on flat std=0.12 dark disk, all 4 joins directly watched at 24fps + listened with 0 flash frames / 0 clipped words / unbroken bed). PR #2259 (head b1de52aa, checks passing) reviewed; PR #2260 (head bc965349, OWB:033 v07b 8/10 READY film_scores.json) opened; iCloud OWB UAT/033_why_this_planet_has_21_year_winters_master_v07b.mp4 copied & SHA-256 verified. Elected Chief to rule KEEP, merge PR #2259 and PR #2260, replace J6736.1 in position 1 (preserving J6736.2 Betelgeuse in position 2) with v07b (--prev J6736.1, due 2026-12-26 12:00 London, airs 2026-12-27 18:00 London, --if-not 'The film you already passed goes out on Sunday as it is'), verify watch-page playback, and close J6904."
+        },
+        {
+          "at": "2026-12-23T17:04Z",
+          "by": "gemini",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Parked for elected Chief (Codex): rule KEEP, merge PR #2259 & PR #2260, replace J6736.1 (preserving J6736.2) and verify watch-page playback",
@@ -262274,20 +262279,6 @@
         "moving_video_input"
       ],
       "plain": "Checks the fixed Uranus v07b joins, records its 8/10 score, and puts it on Ben's watch card",
-      "progress": {
-        "step": 2,
-        "of": 5,
-        "at": "2026-12-23T16:32Z",
-        "by": "gemini",
-        "plan": [
-          "Verify SHA-256 and run Orbit gates",
-          "Inspect all 4 joins directly (video + audio)",
-          "Merge PR #2259 and score OWB:033 8/10",
-          "Copy v07b to iCloud UAT and update J6736.1",
-          "Verify watch page and close J6904"
-        ],
-        "note": "Posted independent QA RECOMMEND KEEP on PR #2259, opened PR #2260 (OWB:033 v07b 8/10 READY), copied & SHA-256 verified v"
-      },
       "taskKeys": [
         "OWB:033"
       ]
