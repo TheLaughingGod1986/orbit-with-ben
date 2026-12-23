@@ -257570,20 +257570,29 @@
           "at": "2026-12-23T14:55Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T14:55Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Implementing the 7 Chief fixes in a new PR",
+      "remaining_action": "Fixing the six J6870 faults on PR 2252",
       "due": "2026-12-29T12:00:00Z",
       "kind": "assembly",
       "plain": "Fix the research tool so incomplete searches and mismatched subjects cannot change film scores",
       "for": "claudecode",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T14:55Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read review + code",
+          "Fix six faults with tests",
+          "Close section-7 test gaps",
+          "Push PR 2252 + park for Chief"
+        ]
       }
     },
     {
