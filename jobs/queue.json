@@ -261573,10 +261573,10 @@
       "stage": "picture",
       "after": "J6880",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-23T21:58Z",
+      "eta": "2026-12-23T23:58Z",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
       "result": "",
@@ -261625,6 +261625,11 @@
           "at": "2026-12-23T21:55Z",
           "by": "claudecode",
           "what": "released: Batch still running detached: PID 57223 (run_all_parts.sh), log ~/_desk/logs/J6881-clips.log, done file ~/_desk/logs/J6881-clips.done (absent = running). 8/96 harvested at 21:58Z, 40 cr. Next run: never start a second batch; when .done exists read exit code + log, one reworded retry per faulted row, verify P5:67b2 >=6.42 s and the 4 merged rows, manifest PR on HOS, hand to QA J6882."
+        },
+        {
+          "at": "2026-12-23T21:58Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Detached Flow batch (PID 57223) minting Parts 01-05; then retries, P5:67b2 + merged-row checks, manifest PR, QA handoff",
