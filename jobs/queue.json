@@ -187442,13 +187442,13 @@
       "stage": "picture",
       "after": "J6045",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-23T04:11Z",
-      "eta": "2026-12-23T06:11Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T13:33Z",
-      "result": "",
+      "result": "Waiting for: Waiting for J6814 non-maker KEEP/FIX on v06 take 2 (NAS J6046_p3_08b_v06_rear_gallery/P3_08b_start_v06_t2.png sha cc1f6f7d; HOS draft PR #1252). KEEP = accepted per Chief 23 Dec 01:00Z, J5668 starts, J5924/J6044 close. FIX = both takes used; a further take needs a new Chief decision.",
       "history": [
         {
           "at": "2026-12-15T13:33Z",
@@ -187674,9 +187674,19 @@
           "at": "2026-12-23T04:16Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: Take 2 done: one Create, 0 credits (9,980 -> 9,980), still cc1f6f7d 1376x768; NAS checksum-verified, take 1 untouched; HOS PR #1252 head d4ea3a9a; review J6814 for codex. Both takes used"
+        },
+        {
+          "at": "2026-12-23T04:16Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Waiting for J6814 non-maker KEEP/FIX on v06 take 2 (NAS J6046_p3_08b_v06_rear_gallery/P3_08b_start_v06_t2.png sha cc1f6f7d; HOS draft PR #1252). KEEP = accepted per Chief 23 Dec 01:00Z, J5668 starts, J5924/J6044 close. FIX = both takes used; a further take needs a new Chief decision."
+        },
+        {
+          "at": "2026-12-23T04:16Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T10:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for J6814 non-maker KEEP/FIX on take 2",
+      "remaining_action": "Waiting for J6814 KEEP/FIX on take 2",
       "for": "claudecode",
       "kind": "image",
       "plain": "Create the revised surgery announcement picture with the guide already loaded",
@@ -187698,6 +187708,11 @@
           "Queue non-maker review"
         ],
         "note": "Take 2 done: one Create, 0 credits (9,980 -> 9,980), still cc1f6f7d 1376x768; NAS checksum-verified, take 1 untouched; H"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Waiting for J6814 non-maker KEEP/FIX on v06 take 2 (NAS J6046_p3_08b_v06_rear_gallery/P3_08b_start_v06_t2.png sha cc1f6f7d; HOS draft PR #1252). KEEP = accepted per Chief 23 Dec 01:00Z, J5668 starts, J5924/J6044 close. FIX = both takes used; a further take needs a new Chief decision.",
+        "check_at": "2026-12-23T10:00:00Z"
       }
     },
     {
