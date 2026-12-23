@@ -79,7 +79,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6790 | mini | open (after J5436) | – | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6793 | mini | open | – | – | 128 picture · for gemini · image · HOS 128 Edison and Tesla: make the stills |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
-| J6838 | mini | open | – | – | for claudecode · assembly · J6749 corrections: bounded waves and topic-safe score writes | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229#issuecomment-7985470002 |
+| J6838 | mini | claimed | claudecode | 2026-12-23T16:55Z | for claudecode · assembly · J6749 corrections: bounded waves and topic-safe score writes | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229#issuecomment-7985470002 |
 | J6844 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6845 | mini | open (after J6211) | – | – | 022 thumbs · listing · WW2 022 Yamato: final packaging score and private watch handoff after title formula |  |
 | J6847 | mini | blocked | codex | – | 012 upload · studio · WW2 012 Liberty Ships: 48-hour pre-air lane and hook check |  |
