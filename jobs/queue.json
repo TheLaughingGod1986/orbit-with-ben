@@ -253504,9 +253504,14 @@
           "at": "2026-12-23T03:13Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Confirmed 033 v06-preview has no other jitter FAILs (next highest 0.129 px); controlled v05 slice tests confirm keyint=24 / v05 bitrate removes the 0.35031 px artifact (medium crf=18 g=24 at 4.39 Mbps -> 0.156 px PASS). No full preview re-encode or replacement needed because Ben already OK'd J6736.1 v06-preview (#7971032995) and Phase 3 trims uploaded v05 in Studio Editor."
+        },
+        {
+          "at": "2026-12-23T03:14Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Posted full findings on #99 (~/_desk/J6798/report.md and check.json); closing J6798."
         }
       ],
-      "remaining_action": "Saving J6798 check summary, posting report on #99, and finishing J6798",
+      "remaining_action": "Finished J6798 check and posted report on #99",
       "kind": "qa",
       "plain": "Check whether the one jitter flag on the Uranus trim preview is an encoding effect, and fix the preview if needed",
       "rerouted_from": {
@@ -253518,9 +253523,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-23T03:13Z",
+        "at": "2026-12-23T03:14Z",
         "by": "gemini",
         "plan": [
           "Compare row 39 jitter on v06-preview vs v05",
@@ -253528,7 +253533,7 @@
           "Test v05-bitrate preview re-encode and re-gate",
           "Report findings on #99 and finish"
         ],
-        "note": "Confirmed 033 v06-preview has no other jitter FAILs (next highest 0.129 px); controlled v05 slice tests confirm keyint=2"
+        "note": "Posted full findings on #99 (~/_desk/J6798/report.md and check.json); closing J6798."
       },
       "taskKeys": [
         "OWB:033"
