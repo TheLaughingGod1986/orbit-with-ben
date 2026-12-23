@@ -1,5 +1,5 @@
 {
-  "next_id": 6915,
+  "next_id": 6916,
   "jobs": [
     {
       "id": "J0886",
@@ -178485,6 +178485,11 @@
           "at": "2026-12-14T21:59Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-23T18:05:00Z"
+        },
+        {
+          "at": "2026-12-23T18:11Z",
+          "by": "relay",
+          "what": "condition verification queued: J6915"
         }
       ],
       "remaining_action": "Once vP1BbqZ_dnM reads privacyStatus=public via authenticated YouTube Data API v3, hard-reload 13q4_EoLEN4 in Studio (CDP 9223), insert the approved Betelgeuse line with live title, verify readback, save receipts, reconcile v04/UPLOADS.json, and open worker PR",
@@ -178509,7 +178514,8 @@
       "hold": {
         "type": "public",
         "condition": "YouTube Data API v3 (authenticated) reads BOTH 13q4_EoLEN4 (OWB sleep film) and vP1BbqZ_dnM (029 Betelgeuse long, UPLOADS.json) privacyStatus=public on UC_esArsDKd3GJvOkeO0DUog with vP1BbqZ_dnM exact live title 'Betelgeuse Supernova: How Long Does It Have Left?'. Verified 2026-12-14T21:58:07Z: 13q4_EoLEN4 public (desc 4732 chars/4852 B, SHA-256 aa282e5cda52c14578de1f3d93699d48281ea2372bd4da501025acd6906751c4, Step 1 J5937 applied live, PR #2004 open); vP1BbqZ_dnM private, publishAt 2026-12-23T18:00:00Z, exact title matches UPLOADS.json.",
-        "check_at": "2026-12-23T18:05:00Z"
+        "check_at": "2026-12-23T19:11:25+00:00",
+        "recheck_task": "J6915"
       }
     },
     {
@@ -215719,13 +215725,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-18T18:30Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-18T18:29Z",
-      "result": "Waiting for: The 7-day measurement window has arrived: 23 Dec 2026 18:05 UTC (7 days after 7WOH8YGkPgU went public on 16 Dec 2026 18:00Z)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-18T18:29Z",
@@ -215746,26 +215752,17 @@
           "at": "2026-12-18T18:30Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-23T18:05:00Z"
+        },
+        {
+          "at": "2026-12-23T18:11Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-23T18:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Run read-only 7-day Studio/Data API check on 7WOH8YGkPgU and T045 day-7 stalled-test checkpoint",
       "due": "2026-12-23T20:05:00Z",
       "kind": "studio",
-      "plain": "Check OWB 064 Solar System Explained (7WOH8YGkPgU) at day 7 and verify T045 thumbnail test state",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-18T18:30Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "The 7-day measurement window has arrived: 23 Dec 2026 18:05 UTC (7 days after 7WOH8YGkPgU went public on 16 Dec 2026 18:00Z)",
-        "check_at": "2026-12-23T18:05:00Z",
-        "release": "auto"
-      }
+      "plain": "Check OWB 064 Solar System Explained (7WOH8YGkPgU) at day 7 and verify T045 thumbnail test state"
     },
     {
       "id": "J6379",
@@ -263148,6 +263145,37 @@
       "taskKeys": [
         "OWB:064"
       ]
+    },
+    {
+      "id": "J6915",
+      "title": "Verify condition for J5938",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5938: YouTube Data API v3 (authenticated) reads BOTH 13q4_EoLEN4 (OWB sleep film) and vP1BbqZ_dnM (029 Betelgeuse long, UPLOADS.json) privacyStatus=public on UC_esArsDKd3GJvOkeO0DUog with vP1BbqZ_dnM exact live title 'Betelgeuse Supernova: How Long Does It Have Left?'. Verified 2026-12-14T21:58:07Z: 13q4_EoLEN4 public (desc 4732 chars/4852 B, SHA-256 aa282e5cda52c14578de1f3d93699d48281ea2372bd4da501025acd6906751c4, Step 1 J5937 applied live, PR #2004 open); vP1BbqZ_dnM private, publishAt 2026-12-23T18:00:00Z, exact title matches UPLOADS.json.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5938 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-23T18:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T18:11Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Once vP1BbqZ_dnM reads privacyStatus=public via authenticated YouTube Data API v3, hard-reload 13q4_EoLEN4 in Studio (CDP 9223), insert the approved Betelgeuse li",
+      "kind": "review",
+      "recheck_of": "J5938",
+      "due": "2026-12-23T19:11:25+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

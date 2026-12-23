@@ -53,7 +53,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
-| J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
+| J6378 | mini | open | – | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6909 | any | open (after J6908) | – | – | 136 thumbs · for codex · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
 | J6910 | mini | open (after J6877) | – | – | 136 picture · for claudecode · qa · HOS 136 Trinity: non-maker check of the 16 make_first stills (made by gemini) |  |
 | J6912 | mini | open | – | – | review · Verify condition for J6880 |  |
+| J6915 | mini | open | – | – | review · Verify condition for J5938 |  |
 
 Recently finished:
 
