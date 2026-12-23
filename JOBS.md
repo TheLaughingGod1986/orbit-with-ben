@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6802 | mini | open (after J6801) | – | – | 128 picture · for gemini · review · HOS 128: independent re-check of corrected picture plan |  |
 | J6805 | mini | open (after J6804) | – | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6807 | mini | blocked | codex | – | review · Verify condition for J6540 |  |
-| J6808 | mini | claimed | claudecode | 2026-12-23T03:52Z | for claudecode · assembly · Publish J6807 via Claude Code after privacy review (449ace515a) |  |
+| J6808 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6807 via Claude Code after privacy review (449ace515a) |  |
 
 Recently finished:
 
