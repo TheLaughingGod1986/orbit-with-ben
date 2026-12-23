@@ -1,5 +1,5 @@
 {
-  "next_id": 6907,
+  "next_id": 6908,
   "jobs": [
     {
       "id": "J0886",
@@ -262374,6 +262374,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6907",
+      "title": "HOS 011 J6855: non-maker KEEP/FIX review of start stills P4:09a, P5:02a, P5:02b and P5:03b",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "You did not make these four stills (gemini made them in J6855 at 0 Flow credits, balance 9980->9980, GBP 0). Open all four full-size PNGs on NAS under /Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/ (see MANIFEST.json and J6855_contact_sheet_v01.jpg): (1) P4:09a -> P4_09a_start_t2.png (sha256 5384efc3d9a7703728d6cb1ea9983f1aee5d24e543bd4159a860d17324885b03, tighter view of accepted P4:08a v05 monument f622d64899af); (2) P5:02a -> P5_02a_start_t2.png (sha256 a123d7ffa261e35b16ab88d65359b216b2e3fe0148ba5825b4c4f41b0659fa89, anchored on accepted P4:09b v02 031b750154e5); (3) P5:02b -> P5_02b_start_t1.png (sha256 fb049403b644ca6f226a0509ae91a7f9e06126b5ab60012937dea17f2abc28a6, chained from P4:09b v02 + P5:02a t2); (4) P5:03b -> P5_03b_start_t1.png (sha256 aba1d53157cc362a9b7b5a2c1dfb93b3718695ad37313dc358d5ee6e527bbf2e, anchored on P4:09b v02). Verify receipts show Nano Banana 2.1, 16:9 x1 High, 0 credits debited, no person names in prompts, and SHA256SUMS match. Decide KEEP per J6855 brief unless something would make a viewer doubt the scene (wrong monument/apparatus/person/period, broken face/hand, readable text, smoke/vapour, disconnected tube, gore). Record decisions on HOS desk #180 and in a HOS PR (no media in git). If P5:02b or P5:03b gets FIX (1 take left each), reopen J6855 with the exact fault; P4:09a and P5:02a already used both takes. GBP 0.",
+      "ref": "",
+      "film": "HOS:011",
+      "stage": "picture",
+      "after": "J6855",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T16:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T16:52Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Open all 4 full-size J6855 candidate stills on NAS beside accepted P4:08a v05 and P4:09b v02 refs and record KEEP/FIX",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Non-maker visual check of the four J6855 HOS 011 start stills (P4:09a, P5:02a, P5:02b, P5:03b) to decide KEEP or FIX"
     }
   ],
   "focus": [
