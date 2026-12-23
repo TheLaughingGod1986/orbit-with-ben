@@ -256148,13 +256148,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-23T07:18Z",
-      "eta": "2026-12-23T09:18Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T07:17Z",
-      "result": "",
+      "result": "Verified 07:21Z 23 Dec: J6818 condition unmet. Independent non-producer recheck J6829 is done (ww2 PR #609 @ 927c51f1 recommending ACCEPT of CODE_15A v05 0fafdd30), but ensuing elected-Chief acceptance/merge ruling J6831 on ww2 PR #608 (638332c7b8) + inherited PR #605 stack (974fac368b) is still open (PRs #608, #605, #609 OPEN). Existing Chief FIX J6824 (PR #607 merged at 9028748776) and J6809/J6825/J6828/J6626 holds remain; packaging provisional for J6211. J6818 kept blocked; wait --recheck J6830 recorded (commit e498a9a234), next check 2026-12-23T12:00:00Z. GBP 0; no merges or live changes.",
       "history": [
         {
           "at": "2026-12-23T07:17Z",
@@ -256190,6 +256190,11 @@
           "at": "2026-12-23T07:21Z",
           "by": "macbook-2",
           "what": "step 4 of 4 done"
+        },
+        {
+          "at": "2026-12-23T07:21Z",
+          "by": "macbook-2",
+          "what": "done: Verified 07:21Z 23 Dec: J6818 condition unmet. Independent non-producer recheck J6829 is done (ww2 PR #609 @ 927c51f1 recommending ACCEPT of CODE_15A v05 0fafdd30), but ensuing elected-Chief acceptance/merge ruling J6831 on ww2 PR #608 (638332c7b8) + inherited PR #605 stack (974fac368b) is still open (PRs #608, #605, #609 OPEN). Existing Chief FIX J6824 (PR #607 merged at 9028748776) and J6809/J6825/J6828/J6626 holds remain; packaging provisional for J6211. J6818 kept blocked; wait --recheck J6830 recorded (commit e498a9a234), next check 2026-12-23T12:00:00Z. GBP 0; no merges or live changes."
         }
       ],
       "remaining_action": "Finishing J6830 and posting studio thread report",
@@ -256216,7 +256221,8 @@
           "Update J6818 state",
           "Post report & finish J6830"
         ]
-      }
+      },
+      "done_ref": "e498a9a234"
     },
     {
       "id": "J6831",
