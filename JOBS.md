@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J6893, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -109,11 +109,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6890 | mini | open (after J6889) | – | – | 033 edit · for gemini · qa · OWB 033 Uranus v07: independent check, film score and watch card |  |
 | J6891 | mini | open (after J6838) | – | – | for gemini · review · Independent re-check of PR 2252 after the J6870 fixes |  |
 | J6892 | mini | claimed | gemini | 2026-12-23T15:58Z | 128 picture · for gemini · qa · HOS 128: non-maker check of 22 diagrams, 6 cards and 20 archive crops |  |
-| J6893 | macbook | claimed | macbook-2 | 2026-12-23T15:18Z | assembly · MacBook slot 1: every update fails with "could not fetch origin main" |  |
 | J6894 | mini | blocked | – | – | 128 upload · for gemini · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
 
 Recently finished:
 
+- J6893 done: MacBook slot 1: every update fails with "could not fetch origin main" (Repaired MacBook slot 1 orbit-with-ben clone (shallow+timeout: fetch enumerated 230016 objects / counted 222103 objects and stalled in index-pack Resolving deltas 11% of 164024 past the 180 s cap, leaving 65 tmp_pack files and 10 GB .git; no git fetch lock). Moved broken clone aside intact to ~/_desk/worker/orbit-with-ben.broken-20261223T145351Z, audited unpushed local state (working tree clean; 3 post-10-Dec local-only branches macbook/J5651, macbook/J5690-local-review, macbook-worker/rescue-20261210T1214Z + 145 pre-10-Dec unmerged branches + 8 pre-10-Dec diff-SHA branches; 44 stashes: 27 lock-only, 1 post-10-Dec substantive stash@{3} on macbook/J5957 + 16 Nov stashes), created fresh git clone --branch main --depth 50 (396 MB .git), verified git fetch completed in 1.08 s, and confirmed slot 1 next heartbeat on macbook-heartbeat (6e13e541f8 at 2026-12-23T14:56:32Z) is state=idle with no error. No repo code edits (no PR); all checkouts clean on main; Ben checkouts untouched; no restart.)
 - J6888 done: Verify condition for J6874 (J6874 condition MET: Codex UP + elected Chief, Grok Bot UP; J6873 done (OWB PR #2256 open). wait --recheck J6888 recorded on J6874 (last_recheck set, 39292e8c). Chief to reopen J6874 for a non-maker Chief (not gemini).)
 - J6879 done: HOS 136 Trinity: crop and prepare 7 archive pictures (8 archive rows ready (7 originals): 4 cropped per List B (LA602 page + tight title block with ink lift, BASE_CAMP bottom 4%, TOWER BL corner), 4 untouched; Commons SHA-1 + plan SHA-256 checked (TRINITITE/BASE_CAMP plan hashed thumbs, full originals used); 6 Commons licence pages live 200; TRINITITE Scherff CC BY-SA 3.0 credits recorded. Media: studio-live 136/07_Edit-Project/J6879_archive_v01. Records PR HOS #1267 (Chief to merge). GBP 0.)
 - J6878 done: HOS 136 Trinity: draw 45 diagrams and 5 cards (done)
@@ -123,4 +123,3 @@ Recently finished:
 - J6873 done: HOS 128 Edison and Tesla: non-maker phone check of 3 thumbnails (J6864, PR #1262) (Review in OWB PR #2256 (05_Analytics/tests/panels/hos-128-edison-tesla-thumbs/claudecode.md). Phone rank A>C>B. Launch A WASTED AS HEAT, test C HIGH VOLTAGE; B needs re-mint with wooden poles (steel lattice pylons anachronistic for 1896) or run 2-arm A vs C. PR merge + pick parked for Chief.)
 - J6872 done: Verify condition for J4659 (J4659 condition NOT MET (23 Dec 11:15Z): PR 1223 merged but no single-row J5926 copy proof (J5926 re-held to 27 Dec 01:00Z; no NAS scratch entry); legacy PRs 1122/1127/1128/1129 open; account.jsonl line 423 J2241:t1 posted unchanged, 0 generation_failed, new lines only HOS137 pilot; spend ledger 677-678 unchanged. wait J4659 --recheck J6872 recorded, check-at 2026-12-27T06:30Z. No spend, no live changes.)
 - J6871 done: WW2 021: repair reordered story and obtain fresh blind mark (Chief ruling (gemini, 23 Dec): ACCEPT ww2 PR #613 (ab70d1a, merged 68cec359a0f6) and PR #612 (ebe1db1, merged c37dbb227c5c) as verified diagnostic evidence ONLY; REJECT / DO NOT ADOPT v02 (6/10, 4 faults), v03 (5/10, 3/8, 0/2 Someone to follow, 2 new severe joins P25->P03s2 and P34->P12s2) or untested v03-minus-P03s2 (14:32) for production. Verified 47/47 text parity, 14:37.04 total and 4 new stt_raw gaps. Stop further cuts-only reorders on locked NARRATION_v06 (cannot meet FORMULA lines 5-8 or 6/8-no-0 bar). Route to J5436 (Thu 24 Dec 19:00Z): choose FORMULA rewrite + post-30-Dec re-record (~7,000 cr) vs shelve/deprioritise (or explicit J5436 waiver on minimal v06 trims only). J6854 remains held on J5436 (check 24 Dec 21:00Z); J6790 stays after J5436. GBP 0; no PASS, lock, audio, pictures or render.)
-- J6870 done: J6838 topic tool: independent review of PR 2252 (done)
