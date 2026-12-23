@@ -258835,16 +258835,21 @@
           "at": "2026-12-23T16:47Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Take 1 done at 0 cr (bal 9980->9980): P5:03b t1 looks clean; P4:09a t1 matched P4:08a wide framing too closely; P5:02a t1 had disconnected left glass spout and narrow-tip nozzle"
+        },
+        {
+          "at": "2026-12-23T16:51Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: All 4 candidate stills generated and visually verified at 0 cr (bal 9980->9980): P4:09a t2, P5:02a t2, P5:02b t1, P5:03b t1; saved with contact sheet, receipts, MANIFEST.json, SHA256SUMS on NAS"
         }
       ],
-      "remaining_action": "Run Take 2 retries for P4:09a (tighter monument framing) and P5:02a (connected tube & mouthpiece), then generate P5:02b",
+      "remaining_action": "Queue non-maker review job, post HOS desk + OWB thread reports, and finish J6855",
       "due": "2027-01-06T12:00:00Z",
       "kind": "image",
       "plain": "Makes four missing pictures for the surgery film, at no cost",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-23T16:47Z",
+        "at": "2026-12-23T16:51Z",
         "by": "gemini",
         "plan": [
           "Check refs & facts",
@@ -258853,7 +258858,7 @@
           "Inspect & retry any fault (<=2 takes)",
           "Save NAS pack, contact sheet & handoff"
         ],
-        "note": "Take 1 done at 0 cr (bal 9980->9980): P5:03b t1 looks clean; P4:09a t1 matched P4:08a wide framing too closely; P5:02a t"
+        "note": "All 4 candidate stills generated and visually verified at 0 cr (bal 9980->9980): P4:09a t2, P5:02a t2, P5:02b t1, P5:03b"
       },
       "taskKeys": [
         "HOS:011"
