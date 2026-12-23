@@ -259257,10 +259257,10 @@
       "stage": "picture",
       "after": "J6858",
       "eta_min": 180,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-23T17:40Z",
-      "eta": "2026-12-23T20:40Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
       "result": "",
@@ -259294,6 +259294,11 @@
           "at": "2026-12-23T17:53Z",
           "by": "gemini",
           "what": "step 2 of 8 done: 4/4 test clips PASS (P1:01a, P1:03a, P2:09b, P1:03b; 20 cr, 9980->9960); all 104 prompts rewritten from kept stills; detached tmux J6859-clips running Parts 01-06"
+        },
+        {
+          "at": "2026-12-23T17:54Z",
+          "by": "gemini",
+          "what": "released: PR #1268 merged (104 KEEP). 4/4 test clips PASS (P1:01a, P1:03a, P2:09b, P1:03b; 20 cr, 9980->9960). All 104 prompts rewritten from kept stills (/Users/benjaminoats/_desk/J6859/prompts_v01.json). Parts 01-06 running detached in tmux session J6859-clips; log: /Users/benjaminoats/_desk/logs/J6859-clips.log; done file: /Users/benjaminoats/_desk/logs/J6859-clips.done (missing=still running, do not start a second copy; present=read exit code and log, handle any FAILED_POLICY take-2 retries, commit final manifest/status PR, hand off to J6860)."
         }
       ],
       "remaining_action": "Running Parts 01-06 clips in detached tmux J6859-clips (100 remaining rows, 500 cr expected, cap 600 cr)",
