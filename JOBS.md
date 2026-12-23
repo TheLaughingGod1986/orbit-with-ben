@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6792 | mini | claimed | gemini | 2026-12-23T02:52Z | 128 picture · for gemini · review · HOS 128 Edison and Tesla: independent check of the re-timed picture plan |  |
 | J6793 | mini | open (after J6792) | – | – | 128 picture · video · HOS 128 Edison and Tesla: make the stills, then the clips |  |
 | J6794 | mini | blocked | claudecode | – | for claudecode · assembly · Retire watch copies of finished films, then switch on the storage guard |  |
-| J6795 | mini | open | – | – | qa · Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) |  |
+| J6795 | mini | claimed | claudecode | 2026-12-23T03:14Z | qa · Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) |  |
 | J6797 | mini | blocked | claudecode | – | for claudecode · assembly · Repair PR 2234 watch_retire.py safety bugs and return for Chief merge |  |
 
 Recently finished:
