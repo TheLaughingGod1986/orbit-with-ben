@@ -259289,18 +259289,23 @@
           "at": "2026-12-23T17:50Z",
           "by": "gemini",
           "what": "step 1 of 8 done: 3 of 4 test clips harvested (P1:01a, P1:03a PASS; inspecting P2:09b; P1:03b generating); Parts 01-04 prompts rewritten from kept stills"
+        },
+        {
+          "at": "2026-12-23T17:53Z",
+          "by": "gemini",
+          "what": "step 2 of 8 done: 4/4 test clips PASS (P1:01a, P1:03a, P2:09b, P1:03b; 20 cr, 9980->9960); all 104 prompts rewritten from kept stills; detached tmux J6859-clips running Parts 01-06"
         }
       ],
-      "remaining_action": "Finishing 4th test clip (P1:03b) and completing moving-video inspection of all 4 test clips",
+      "remaining_action": "Running Parts 01-06 clips in detached tmux J6859-clips (100 remaining rows, 500 cr expected, cap 600 cr)",
       "due": "2026-12-27T18:00:00Z",
       "for": "gemini",
       "kind": "video",
       "plain": "Makes the moving clips for the Edison and Tesla film",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 8,
-        "at": "2026-12-23T17:50Z",
+        "at": "2026-12-23T17:53Z",
         "by": "gemini",
         "plan": [
           "Verify stills and test prompts",
@@ -259312,7 +259317,7 @@
           "Run Part 05 clips",
           "Run Part 06 clips and PR"
         ],
-        "note": "3 of 4 test clips harvested (P1:01a, P1:03a PASS; inspecting P2:09b; P1:03b generating); Parts 01-04 prompts rewritten f"
+        "note": "4/4 test clips PASS (P1:01a, P1:03a, P2:09b, P1:03b; 20 cr, 9980->9960); all 104 prompts rewritten from kept stills; det"
       },
       "taskKeys": [
         "HOS:128"
