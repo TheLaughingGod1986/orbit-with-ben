@@ -84,9 +84,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6844 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6845 | mini | open (after J6211) | – | – | 022 thumbs · listing · WW2 022 Yamato: final packaging score and private watch handoff after title formula |  |
 | J6847 | mini | blocked | codex | – | 012 upload · studio · WW2 012 Liberty Ships: 48-hour pre-air lane and hook check |  |
-| J6848 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch-morning lane and listing check |  |
-| J6849 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch readback and pinned comment |  |
-| J6850 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: first 48-hour performance read |  |
+| J6848 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch-morning lane and listing check |  |
+| J6849 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch readback and pinned comment |  |
+| J6850 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: first 48-hour performance read |  |
 | J6854 | any | blocked | gemini | – | 021 edit · for gemini · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
 | J6855 | mini | open (after J6046) | – | – | 011 picture · image · HOS 011: start stills for P4:09a, P5:02a, P5:02b and P5:03b |  |
 | J6858 | mini | open (after J6793) | – | – | 128 picture · for claudecode · qa · HOS 128 Edison and Tesla: non-maker check of the stills |  |
