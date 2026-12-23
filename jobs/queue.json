@@ -260812,17 +260812,22 @@
           "at": "2026-12-23T14:25Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-23T14:32Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Joins at v05 frames 1943/2573/5233/5759/6057/14198, each on an existing picture cut inside a 0.9-1.3 s voice silence; v07 = 14178 frames (590.75 s). Mix rebuilt from stems, bed unbroken: -14.5 LUFS, -1.4 dBTP (same as v05). Encode detached: ~/_desk/logs/J6889-render.log / .done"
         }
       ],
-      "remaining_action": "Find measured silences at each join and write the v07 build script",
+      "remaining_action": "Finish the v07 picture encode, then re-time captions, chapters and end screen",
       "due": "2026-12-25T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Moves the answer in the Uranus film to near the end, so people keep watching",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-23T14:25Z",
+        "at": "2026-12-23T14:32Z",
         "by": "claudecode",
         "plan": [
           "Map cut points in silences",
@@ -260830,7 +260835,8 @@
           "Re-time captions, chapters, cards, end screen",
           "Run all gates",
           "Save to studio-live and NAS with hashes, PR"
-        ]
+        ],
+        "note": "Joins at v05 frames 1943/2573/5233/5759/6057/14198, each on an existing picture cut inside a 0.9-1.3 s voice silence; v0"
       },
       "taskKeys": [
         "OWB:033"
