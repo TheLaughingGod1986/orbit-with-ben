@@ -253519,10 +253519,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-23T11:54Z",
+      "eta": "2026-12-23T14:54Z",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
       "result": "",
@@ -253656,6 +253656,11 @@
           "at": "2026-12-23T11:51Z",
           "by": "gemini",
           "what": "released: Clean stopping point after step 3/7 (session time budget). All 16/16 Part 02 stills done (15 new + 2 retries: P2:08d t2 for garbled shop-sign lettering, P2:09b t2 Explorer row for dead-ended wire in hand; both verified clean; 0 cr, Flow bal 9980->9980, GBP 0; 42/104 total done) and saved to /Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/ with STILLS_MANIFEST_v03.json (sha 21d0e0f53634) and sheets/sheet_part02_16rows.jpg (sha ee037b125e33) ready for independent checker. Next worker resumes Parts 03-06 (62 rows left: P3 11, P4 16, P5 16, P6 19) using: python3 ~/_desk/J6793/run_stills_v03.py submit --batch part03 && python3 ~/_desk/J6793/run_stills_v03.py sheet --group part03 (then part04..part06; dedicated Flow project e8dd3bf1-2255-47e5-8b4e-f17f04fc20c1)."
+        },
+        {
+          "at": "2026-12-23T11:54Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Generate Part 03 stills (11 remaining rows) and contact sheet",
