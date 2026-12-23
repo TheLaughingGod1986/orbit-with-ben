@@ -238792,16 +238792,21 @@
           "at": "2026-12-23T03:59Z",
           "by": "claudecode",
           "what": "step 3 of 7 done: Picture v01 4d59eea8 rendered (14630 frames, exit 0); captions v01 proofed (158 cues, 'World War Two's' as spoken); gates + mix nohup (logs ~/_desk/logs/J6626-gates-v01 / -mix-v01)"
+        },
+        {
+          "at": "2026-12-23T04:08Z",
+          "by": "claudecode",
+          "what": "step 4 of 7 done: Picture v02 aabfbd85: 72 shots, 83.4% archive, holds <=11.9 s, no repeat <60 s, cap 2 met (3 swaps), first 60 s / last 20 s archive; gates: 1 raw FAIL left (K-4919 real sea horizon read as seam), 3 low-detail WARN"
         }
       ],
-      "remaining_action": "Picture gates and music mix running detached; then captions mux, house checks, NAS copy, PR",
+      "remaining_action": "Mix v02, caption mux and NAS draft copy running; then ww2 draft PR and park until the CODE_15A repair (J6812/J6813) is accepted",
       "due": "2027-01-06T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first full cut of the Yamato film",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 7,
-        "at": "2026-12-23T03:59Z",
+        "at": "2026-12-23T04:08Z",
         "by": "claudecode",
         "plan": [
           "Set up worktree on PR #600",
@@ -238812,7 +238817,7 @@
           "House checks, hashes, NAS copy, ww2 PR",
           "Queue independent QA + film score"
         ],
-        "note": "Picture v01 4d59eea8 rendered (14630 frames, exit 0); captions v01 proofed (158 cues, 'World War Two's' as spoken); gate"
+        "note": "Picture v02 aabfbd85: 72 shots, 83.4% archive, holds <=11.9 s, no repeat <60 s, cap 2 met (3 swaps), first 60 s / last 2"
       },
       "taskKeys": [
         "WW2:022"
