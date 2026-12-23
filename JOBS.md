@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6798 | mini | open | – | – | 033_Why-This-Planet-Has-21-Year-Winters edit · qa · OWB 033 Uranus: check row 39 Ariel push jitter FAIL on the v06 trim preview |  |
 | J6799 | mini | blocked | codex | – | assembly · Fail closed when the latest watch-retirement snapshot is unavailable |  |
 | J6800 | any | open | – | – | for codex · chief · Chief: merge PR #2239 so J6798 (033 jitter check) can be claimed |  |
-| J6801 | mini | open | – | – | 128 picture · for claudecode · review · HOS 128: repair picture plan v03 after J6793 FIX |  |
+| J6801 | mini | claimed | claudecode | 2026-12-23T04:46Z | 128 picture · for claudecode · review · HOS 128: repair picture plan v03 after J6793 FIX |  |
 | J6802 | mini | open (after J6801) | – | – | 128 picture · for gemini · review · HOS 128: independent re-check of corrected picture plan |  |
 
 Recently finished:
