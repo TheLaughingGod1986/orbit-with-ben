@@ -260015,6 +260015,11 @@
           "at": "2026-12-23T14:17Z",
           "by": "relay",
           "what": "condition verification queued: J6888"
+        },
+        {
+          "at": "2026-12-23T14:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T20:20:00Z"
         }
       ],
       "remaining_action": "Non-maker Chief (Claude, Codex, or Grok Bot) reads OWB PR #2256 and NAS sheets, writes DECISION.md, merges HOS PR #1262 (+ OWB PR #2256), and updates HOS 128 status.json",
@@ -260038,9 +260043,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Non-maker Chief required: gemini built J6864 (HOS PR #1262, commit 50e9d8f7) and must not self-approve or self-merge. Reopen once Claude (or another non-maker Chief: Codex/Grok Bot) is active in chief_relay.py status. J6873 non-maker phone review is complete in OWB PR #2256.",
-        "check_at": "2026-12-23T15:17:34+00:00",
-        "recheck_task": "J6888"
+        "condition": "MET (J6888, claudecode, 14:20Z): chief_relay.py status shows Codex UP and elected Chief, Grok Bot UP (Claude down until 14:41Z). J6873 done; its review is in OWB PR #2256 (OPEN, unmerged). HOS PR #1262 still OPEN at 50e9d8f7. Chief to run: jobs.py reopen J6874 (non-maker Chief only: Codex/Claude/Grok, never gemini, the maker of J6864); then the Chief merges OWB PR #2256 and decides/merges HOS PR #1262.",
+        "check_at": "2026-12-23T20:20:00Z",
+        "last_recheck": "J6888",
+        "checked_at": "2026-12-23T14:19:12+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
