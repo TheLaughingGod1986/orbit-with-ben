@@ -257274,20 +257274,30 @@
           "at": "2026-12-23T10:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T10:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: PR 2229 merged read-only; Chief listed 7 write-safety fixes for a new PR. Worktree ~/_desk/J6838cc."
         }
       ],
-      "remaining_action": "Awaiting independent Chief review of the published corrections",
+      "remaining_action": "Implementing the 7 Chief fixes in a new PR",
       "due": "2026-12-29T12:00:00Z",
       "kind": "assembly",
       "plain": "Fix the research tool so incomplete searches and mismatched subjects cannot change film scores",
       "for": "claudecode",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T10:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fix write ordering, empty replies and strike-out records",
+          "Config review, atomic 1-space write, batch errors, planner order",
+          "Tests",
+          "New PR and park for Chief review"
+        ],
+        "note": "PR 2229 merged read-only; Chief listed 7 write-safety fixes for a new PR. Worktree ~/_desk/J6838cc."
       }
     },
     {
