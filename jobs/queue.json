@@ -114498,13 +114498,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-23T08:02Z",
-      "eta": "2026-12-23T08:27Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J5227-wt codex/J5227-stuka-7d",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -114580,6 +114580,11 @@
           "at": "2026-12-23T08:06Z",
           "by": "codex",
           "what": "step 3 of 3 done: Completed at e3c3e9abe5 in /private/tmp/J5227-wt on codex/J5227-stuka-7d. Refreshed Studio read imported; matching API comparison recorded; 18 tests plus Score card assertions pass. Auto-review refused publication; relay handoff required."
+        },
+        {
+          "at": "2026-12-23T08:06Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J5227-wt codex/J5227-stuka-7d"
         }
       ],
       "remaining_action": "Publish the completed Stuka results through Claude Code, then check the deliverable",
@@ -114599,6 +114604,11 @@
           "Import and verify findings"
         ],
         "note": "Completed at e3c3e9abe5 in /private/tmp/J5227-wt on codex/J5227-stuka-7d. Refreshed Studio read imported; matching API c"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/J5227-wt codex/J5227-stuka-7d",
+        "check_at": "2026-12-23T14:06:17+00:00"
       }
     },
     {
