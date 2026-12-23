@@ -252958,15 +252958,20 @@
           "at": "2026-12-23T02:21Z",
           "by": "gemini",
           "what": "step 0 of 2 done: Claimed J6793; checking J6792 plan-check verdict and HOS PRs #1253/#1254 before any Flow work"
+        },
+        {
+          "at": "2026-12-23T02:21Z",
+          "by": "gemini",
+          "what": "step 1 of 2 done: Verified J6792 (HOS PR #1254, 80c60f92) returned FIX (11 blocking findings F1-F11 + M1-M3) on open PR #1253 (PICTURE_PLAN_v02, 407d1193); HOS main still has only pre-VO PICTURE_PLAN_v01.json; zero Flow calls or spend made"
         }
       ],
-      "remaining_action": "Verify J6792 plan-check KEEP gate before any Flow spend",
+      "remaining_action": "Park J6793 for Chief: J6792 returned FIX (PR #1254), no plan KEEP yet",
       "due": "2026-12-29T18:00:00Z",
       "kind": "video",
       "plain": "Makes the pictures for the Edison and Tesla film",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 2,
         "at": "2026-12-23T02:21Z",
         "by": "gemini",
@@ -252974,7 +252979,7 @@
           "Verify J6792 plan-check KEEP gate and HOS 128 state",
           "Await Chief ruling on J6792 FIX and re-checked picture plan KEEP"
         ],
-        "note": "Claimed J6793; checking J6792 plan-check verdict and HOS PRs #1253/#1254 before any Flow work"
+        "note": "Verified J6792 (HOS PR #1254, 80c60f92) returned FIX (11 blocking findings F1-F11 + M1-M3) on open PR #1253 (PICTURE_PLA"
       },
       "taskKeys": [
         "HOS:128"
