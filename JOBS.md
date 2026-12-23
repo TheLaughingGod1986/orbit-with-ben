@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J6933, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -102,10 +102,53 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6909 | cloud | open (after J6908) | – | – | 136 thumbs · for claude · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
 | J6920 | mini | blocked | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
-| J6933 | mini | claimed | claudecode | 2026-12-23T23:20Z | assembly · Burst read: who sent viewers to the Field Order History films, day by day |  |
 
 Recently finished:
 
+- J6933 done: Burst read: who sent viewers to the Field Order History films, day by day (Burst read committed to main as b311077a93 (channels/ww2/05_Analytics/bursts/2026-12-23.json), tool f28ffb8f8d, failures []. Summary:
+Field Order History: 2026-12-09 to 2026-12-23 (YouTube days, Pacific)
+
+The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles  17 views, best day 2026-12-20
+  12-19:5  12-20:12
+
+The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out  445 views, best day 2026-12-20
+  12-16:5  12-18:8  12-19:109  12-20:206  12-21:117
+    97 from Why P-40 Pilots Were Told to Wait for the Stukas to Dive — The Flaw Bu (Ivan's History, 2026-10-09, 127629 views) 12-19 to 12-21
+    68 from What a German Ace Said After Flying Captured Allied Fighters (History's Back Pages, 2026-11-10, 246035 views) 12-18 to 12-21
+    33 from RAF Typhoons Fired 60 lb RP-3 Rockets at Every Panzer in Normandy. Wha (British Trick Files, 2026-11-02, 277014 views) 12-20 to 12-21
+    30 from The Fighter Pilot Who Couldn't Shoot Forward (Iron Paradox, 2026-12-15, 376 views) 12-20 to 12-21
+
+De Havilland Mosquito: Why It Was Made of Wood  203 views, best day 2026-12-20
+  12-12:7  12-13:3  12-14:1  12-16:4  12-17:8  12-18:22  12-19:34  12-20:74  12-21:50
+    93 from our own The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out (Field Order History, 2026-12-15, 468 views) 12-18 to 12-21 <- carried it
+    10 from The Wooden Bomber With No Guns: How the Mosquito Outran Every Fighter (Kept Alive, 2026-12-10, 618 views) 12-20 to 12-21
+     8 from Every Nazi "Wonder Weapon" Was Awful. (Sideprojects, 2026-05-02, 1121023 views) 12-18 to 12-21
+     6 from They Asked Galland What Beat the Luftwaffe. Here's the Real 1945 Answe (History's Back Pages, 2026-11-24, 190196 views) 12-17 to 12-19
+
+Higgins Boat: How 23,000 Plywood Hulls Made D-Day  250 views, best day 2026-12-20
+  12-12:4  12-13:1  12-14:6  12-15:3  12-16:1  12-17:1  12-18:30  12-19:97  12-20:105  12-21:2
+   151 from The 1976 Nantucket Tanker Wreck That Changed Shipping (What's Going on With Shipping?, 2026-12-15, 105367 views) 12-18 to 12-20 <- carried it
+    31 from Why the Navy's PT Boats Needed a Luxury Carmaker's V12s (Full Chrome, 2026-12-05, 508604 views) 12-14 to 12-20
+     3 from Why can nobody find the biggest shipwreck of WWII? (Thornton's History Club, 2026-08-13, 692687 views) 12-18 to 12-18
+     3 from The Sea Wolves:  The Real WW2 Raid Behind the Film (The History Chap, 2026-11-26, 99495 views) 12-18 to 12-19
+
+St Nazaire Raid: Disguised as a German Warship  9 views, best day 2026-12-16
+  12-09:1  12-12:1  12-13:1  12-14:1  12-15:2  12-16:3
+
+Why 15 Torpedoes Couldn't Sink One Japanese Tanker  1 views, best day 2026-12-15
+  12-15:1
+
+B-29: Why It Cost More Than the Atomic Bomb  11 views, best day 2026-12-10
+  12-10:6  12-11:3  12-12:1  12-15:1
+     3 from Where Is the REAL B-29 Enola Gay From Hiroshima Now (Rusted Wings, 2026-11-01, 152130 views) 12-10 to 12-10
+     3 from Where Is The Enola Gay Now — and Why Its Museum Show Caused A Fight (Buried Wings, 2026-11-26, 746 views) 12-10 to 12-11
+
+Battle of the Atlantic: The Month U-Boats Lost  7 views, best day 2026-12-09
+  12-09:3  12-10:2  12-11:2
+     3 from What the Night Watch Did for 8 Hours in the Atlantic | U-Boat Night Du (Pillows of the Past, 2026-08-27, 54046 views) 12-09 to 12-11
+
+Mulberry Harbours: D-Day's Floating Ports  1 views, best day 2026-12-20
+  12-20:1)
 - J6932 done: MacBook worker: raise the alarm when the Mini stops beating (Draft PR #2267 (macbook/J6932 -> main) ready for Chief review and merge. Slot 1 checks mini-heartbeat at most every 15 min via missed_runs.last_seen/misses/post_misses (75-min window, 22-h [alarm mini] dedupe, safe recovery steps; unreadable beats and errors never post or stop jobs; slot 2 never posts). Tests: test_missed_runs 19/19 OK, MiniHeartbeatAlarm 7/7 OK, channel/email/private-network ratchets + core_sync + sync_rules OK (1 pre-existing macOS git failure in unrelated Diverged.test_a_failed_fetch_says_what_git_said_without_private_details). GBP 0.)
 - J6931 done: Verify condition for J6923 (Condition NOT met: J6929 done (t3 reminted) but J6930 non-maker check of P4_04b_t3.png still open. Re-held J6923 (type input, check-at 2026-12-24T06:00Z, last_recheck J6931). No upload, spend or schedule change.)
 - J6930 done: HOS 128 Edison and Tesla: non-maker check of reminted P4:04b t3 still (KEEP P4_04b_t3.png (SHA256 704a1ccf071dc0f559771c864d87fd1abe3f89da566ce787ad2d83f76e403ee5, 1376x768, 1268122 bytes; 0 Flow credits 9370->9370, GBP 0; t1 and t2 untouched). Direct full-size + 4x 100% crops verified zero motor cars, coherent horse-drawn carriage and separate wooden sleigh on runners, 1888 NY brick buildings, snapped blizzard wires, warm HOS palette, blank shopfronts. Acting Chief (gemini) merged receipt PR #1285 (e84c8f9f) and decision PR #1286 (a1f2fff2) via safe_pr_merge.py, updated J6924 remaining_action to use P4_04b_t3.png, and closed J6923.)
@@ -115,4 +158,3 @@ Recently finished:
 - J6926 done: Verify condition for J6897 (Condition MET: J6859-clips.done=0 at 21:01:52Z (ALL PARTS 01-06 COMPLETE), PIDs gone, J6859 done, no Flow writer running, 9222 idle. Recorded wait J6897 --recheck J6926 with MET condition; reopen is Chief-only: jobs.py reopen J6897 --reason "J6926: J6859 clips finished, Flow 9222 free". Earlier J6897 stills run ended exit 11 (timeout) at 18:32Z: resume, do not remint saved rows.)
 - J6925 done: HOS 128 Edison and Tesla: non-maker check of 3 retry clips (N6:AC_WAVEa, P5:03f, P4:04b) (3 retry clips KEEP (N6:AC_WAVEa t02 clear air, P5:03f t02 no sawdust, P4:04b t02 carriage+sleigh only, no motor cars); CLIP_DECISIONS_v02.json 104/104 KEEP in HOS PR #1288 (unmerged, for Chief); desk #694 posted so J6862 can resume)
 - J6924 done: HOS 128 Edison and Tesla: make 3 retry Veo Lite clips (N6:AC_WAVEa, P5:03f, P4:04b) (done)
-- J6923 done: HOS 128 Edison and Tesla: non-maker check of reminted P4:04b still (KEEP P4_04b_t3.png (studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t3.png, SHA256 704a1ccf071dc0f559771c864d87fd1abe3f89da566ce787ad2d83f76e403ee5). J6924 MUST use P4_04b_t3.png (NOT rejected t2 or t1) for P4:04b/P4:04c. Decision PR #1286 merged at a1f2fff2; receipt PR #1285 merged at e84c8f9f.)
