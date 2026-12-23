@@ -6,7 +6,8 @@
 // to it. Without all four R2 keys it exits 2 with an error naming them; it never uploads anywhere else. Prints the watch
 // URL. Never deletes.
 import { randomBytes } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { guardedUpload } from "./watch_storage.mjs";
+import { readFileSync, statSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
@@ -18,6 +19,14 @@ const [id, file] = process.argv.slice(2);
 const boardConfig = JSON.parse(readFileSync(new URL("../studio/board_site.json", import.meta.url), "utf8"));
 const SITE = (process.env.BOARD_SITE_URL || boardConfig.url).replace(/\/+$/, "");
 if (!/^[a-z0-9][a-z0-9_-]{0,63}$/.test(id || "") || !file) { console.error("usage: watch_upload.mjs <id> <file.mp4>"); process.exit(2); }
+
+// A copy scripts/watch_retire.py retired is never uploaded again by a script (J6794); --unretire is a deliberate hand upload.
+for (const reg of [path.join(ROOT, "05_Analytics", "kanban", "watch_uploads.json"),
+  process.env.WATCH_LOCAL_REGISTER || path.join(os.homedir(), ".config", "studio-kanban", "watch_uploads.json")]) {
+  let retired = {};
+  try { retired = JSON.parse(readFileSync(reg, "utf8")).retired || {}; } catch { /* none */ }
+  if (retired[id] && !process.argv.includes("--unretire")) { console.error(`watch copy ${id} was retired; not uploading`); process.exit(3); }
+}
 
 /** R2_* values from 07_Content-Ops/.env, without overriding the environment. Values are never printed. */
 function envFileR2(text) {
@@ -41,7 +50,15 @@ if (!r2) {
     + "there is no Vercel Blob fallback");
   process.exit(2);
 }
-const data = await readFile(file);
-const key = await putWatchFile(r2, id, path.basename(file), data, randomBytes(8).toString("hex"));
-console.error(`uploaded ${key} (${data.length} bytes) to R2`);
+let key;
+try {
+  const projected = statSync(file).size;
+  key = await guardedUpload(r2, projected, async () => {
+    const data = await readFile(file);
+    if (data.length !== projected) throw new Error("source size changed; retry capacity admission");
+    return putWatchFile(r2, id, path.basename(file), data, randomBytes(8).toString("hex"));
+  }, {probe:process.argv.includes("--check-only")});
+} catch (e) { console.error(e.message.startsWith("Storage hold:") ? e.message : "Watch upload failed; see local storage status."); process.exit(1); }
+if (process.argv.includes("--check-only")) process.exit(0);
+console.error(`uploaded ${key} to R2`);
 console.log(`${SITE}/api/watch?v=${id}`);

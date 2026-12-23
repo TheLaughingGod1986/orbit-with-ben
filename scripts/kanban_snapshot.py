@@ -906,6 +906,31 @@ def watch_register() -> dict:
     return reg
 
 
+def watch_retired() -> dict:
+    """{wid: {link, ...}} for copies scripts/watch_retire.py deleted (J6794): never uploaded again; the card links out."""
+    out = {}
+    for p in (WATCH_REGISTER, WATCH_LOCAL_REGISTER):
+        try:
+            out.update((json.loads(p.read_text()) or {}).get("retired", {}))
+        except (OSError, ValueError, AttributeError):
+            pass
+    return out
+
+
+def retired_link(wid: str, rel: str, version: str) -> dict:
+    """The card for a retired copy: its YouTube link when known, else the cut in iCloud Drive (not a dead player)."""
+    from urllib.parse import quote
+    link = str((watch_retired().get(wid) or {}).get("link") or "")
+    if link.startswith(("https://youtu.be/", "https://www.youtube.com/")):
+        return {"url": link, "version": version, "label": "", "kind": "youtube", "file": rel,
+                "source": "YouTube (watch copy retired)"}
+    if rel.startswith("/"):   # a NAS (or other absolute) path: no phone link can reach it, so name where the cut is (J6797)
+        return {"url": "", "version": version, "label": "", "kind": "files", "file": rel,
+                "source": "NAS (watch copy retired)"}
+    return {"url": "shareddocuments://" + quote(f"{PHONE_ROOT}/{rel}"), "version": version, "label": "", "kind": "files",
+            "file": rel, "source": "iCloud Drive (watch copy retired)"}
+
+
 R2_KEYS = ("R2_ACCOUNT_ID", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_PUBLIC_URL")
 WATCH_RETRY_S = 6 * 3600   # a failed upload isn't tried again for this long (not a 90 MB upload every minute)
 
@@ -996,6 +1021,15 @@ def auto_upload(wid: str, path: Path, rel: str, big_ok: bool = False) -> bool:
     if time() - float((cur.get("failed") or {}).get(wid, 0)) < WATCH_RETRY_S:
         return False
     import subprocess
+    if big:
+        # Probe before expensive encoding; the final proxy is checked again under the upload lock.
+        try:
+            check = subprocess.run(["node", str(ROOT / "scripts" / "watch_upload.mjs"), wid, str(path), "--check-only"],
+                                   capture_output=True, text=True, timeout=60)
+        except (OSError, subprocess.TimeoutExpired):
+            return False
+        if check.returncode:
+            return False
     if big:   # a full film: a phone-size copy is made and uploaded in the background, and the player shows once it's there
         start_phone_copy(wid, path, rel)
         return False
@@ -1023,9 +1057,10 @@ def auto_upload(wid: str, path: Path, rel: str, big_ok: bool = False) -> bool:
 
 def stream_link(ch: str, film: str, pick: Path, rel: str) -> dict | None:
     version = version_of(pick.name)
-    wid = watch_register().get(rel)
-    if not wid:
-        wid = watch_id(ch, film, version, pick.name)
+    wid = watch_register().get(rel) or watch_id(ch, film, version, pick.name)
+    if wid in watch_retired():
+        return retired_link(wid, rel, version)
+    if not watch_register().get(rel):
         if not auto_upload(wid, pick, rel):
             return None
     return {"url": f"{SITE_URL}/api/watch?v={wid}", "version": version, "label": "", "kind": "stream", "file": rel,
@@ -1145,7 +1180,7 @@ def watch_links(documents: dict, briefs: dict) -> dict:
     return out
 
 
-def ask_watch(e: dict) -> dict | None:
+def ask_watch(e: dict, *, pending: bool = False) -> dict | None:
     """The Play link for one awaits_ben entry (video_tracker.ask_entries): its `file` is a path in iCloud Drive
     (relative to CloudDocs, e.g. "OWB UAT/earth_sudden_air_v05/earth_sudden_air_v05.mp4"), an absolute path, or a
     repo path. Registered cuts reuse their id; others are uploaded once (auto_upload) under a per-entry id. Signed."""
@@ -1158,21 +1193,72 @@ def ask_watch(e: dict) -> dict | None:
         return None
     rel = pick.relative_to(ICLOUD).as_posix() if ICLOUD in pick.parents else str(pick)
     wid = watch_register().get(rel)
+    if wid and wid in watch_retired():   # a live ask is never retired (rule b); a closed one links out
+        return dict(retired_link(wid, rel, e.get("version") or version_of(pick.name)), label=f"Watch {e.get('version') or 'cut'}")
     if not wid:
         wid = watch_id(e.get("channel", channels.default()), e["id"], e.get("version") or version_of(pick.name), pick.name)
-        if not auto_upload(wid, pick, rel, big_ok=True):
+        if wid in watch_retired():
+            return dict(retired_link(wid, rel, e.get("version") or version_of(pick.name)), label=f"Watch {e.get('version') or 'cut'}")
+        if not pending or not auto_upload(wid, pick, rel, big_ok=True):
             return None
     return {"url": sign_watch_url(f"{SITE_URL}/api/watch?v={wid}"), "version": e.get("version") or version_of(pick.name),
             "label": f"Watch {e.get('version') or 'cut'}", "kind": "stream", "file": rel,
             "source": "Studio Kanban (plays in the browser)"}
 
 
+def pending_watch_ids(alljobs: list[dict], checks: dict) -> set[str]:
+    """Only live, undecided, non-superseded asks may create a new copy. Reuse is always allowed."""
+    from video_tracker import ask_entries, ask_check_id, approved_entries, LIVE_STATUSES
+    entries = ask_entries(alljobs)
+    approved = {(e.get("askJob"), e.get("version"), e.get("file")) for e in approved_entries(alljobs)}
+    out = set()
+    for e in entries:
+        if e.get("jobStatus") not in LIVE_STATUSES or (e.get("job"), e.get("version"), e.get("file")) in approved:
+            continue
+        cid = ask_check_id(e)
+        if any(other["id"] != e["id"] and (cid in ([other["prev"]] if isinstance(other.get("prev"), str) else other.get("prev") or [])
+               or e["id"] in (other.get("prev") or [])) for other in entries):
+            continue
+        c = checks.get(cid) or {}
+        if c.get("verdict") and (not c.get("version") or version_key(c["version"]) >= version_key(e.get("version") or "")):
+            continue
+        def rank(entry):
+            return version_key(entry.get("version") or ""), int(entry["job"][1:]), entry["id"]
+        if any(other.get("card") and other.get("card") == e.get("card")
+               and rank(other) > rank(e) for other in entries):
+            continue
+        out.add(e["id"])
+    return out
+
+
+def watch_checks() -> dict | None:
+    """Fresh checks supplied by the publisher; a missing/old read cannot authorise a new copy."""
+    import time
+    try:
+        doc = json.loads(Path(os.environ["WATCH_CHECKS_FILE"]).read_text())
+        if not 0 <= time.time() - float(doc["at"]) <= 600 or not isinstance(doc["checks"], dict):
+            return None
+        return doc["checks"]
+    except (KeyError, OSError, TypeError, ValueError):
+        return None
+
+
+def watch_storage_status() -> dict:
+    try:
+        doc = json.loads((WATCH_LOCAL_REGISTER.parent / "watch_storage.json").read_text())
+        return {k: doc[k] for k in ("held", "message", "bytes", "limit", "at") if k in doc}
+    except (OSError, ValueError, TypeError):
+        return {}
+
+
 def asks_doc(alljobs: list[dict]) -> list[dict]:
     from video_tracker import ask_entries
     out = []
+    checks = watch_checks()
+    eligible = pending_watch_ids(alljobs, checks) if checks is not None else set()
     for e in ask_entries(alljobs):
         try:
-            e["watch"] = ask_watch(e)
+            e["watch"] = ask_watch(e, pending=e["id"] in eligible)
         except (OSError, ValueError) as err:  # a missing link is flagged on the card and by board_check.py
             print(f"ask {e['id']}: no Play link ({err})", file=sys.stderr)
             e["watch"] = None
@@ -1360,7 +1446,7 @@ def main(argv: list[str] | None = None) -> int:
     asks = asks_doc(alljobs)  # jobs waiting on Ben (awaits_ben), with their Play links
     approved = approved_doc(alljobs)  # cuts Ben OK'd, on their way (approved_from), with their Play links
     (a.db_out / "briefs.json").write_text(json.dumps({"updatedAt": now, "films": briefs, "watch": watch, "asks": asks,
-                                                      "approved": approved, **links},
+                                                      "approved": approved, "watchStorage": watch_storage_status(), **links},
                                                      ensure_ascii=False))
     # Per-video five-lane tracker (Ben, 24 Oct 2026). Checks are empty here; board_publish re-derives with live ticks.
     from video_tracker import build_videos

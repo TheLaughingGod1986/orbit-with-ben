@@ -2078,3 +2078,19 @@ print(json.dumps({'jobStates': k.job_state_records(jobs), 'done': k.completed_jo
   t.setScoreCh('all');
   console.log('two scores and tidy home ok');
 }
+const storageBoard=JSON.parse(JSON.stringify(readyBoard));
+storageBoard.briefs={watchStorage:{held:true,message:'Storage hold: new copies paused <unsafe>'}};
+assert(t.renderTab('review',storageBoard,NOW).includes('Storage hold: new copies paused &lt;unsafe&gt;'));
+assert(t.uat(storageBoard,'watch-now').includes('Storage hold: new copies paused &lt;unsafe&gt;'));
+assert(!t.uat(storageBoard,'watch-now').includes('usually within half an hour'));
+console.log('storage hold is visible and escaped on review and player');
+for (const [w, want] of [[{url:'https://youtu.be/abc',kind:'youtube',version:'v05',source:'YouTube (watch copy retired)'}, 'Open v05 in YouTube'],
+                         [{url:'shareddocuments://x',kind:'files',version:'v05',source:'iCloud Drive (watch copy retired)'}, 'Open v05 in iCloud Drive'],
+                         [{url:'',kind:'files',version:'v05',file:'/Volumes/data/x/033_X_v05.mp4',source:'NAS (watch copy retired)'}, '/Volumes/data/x/033_X_v05.mp4']]) {
+  const rb=JSON.parse(JSON.stringify(readyBoard));
+  rb.tracker.videos.find(x=>x.key==='watch-now').watch=w;
+  const page=t.uat(rb,'watch-now');
+  assert(page.includes(want) && page.includes('phone copy was retired'), 'retired card explains itself: '+w.source);
+  assert(!page.includes('usually within half an hour'), 'a retired card never promises a phone copy');
+}
+console.log('retired watch copies link out with an accurate note');

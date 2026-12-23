@@ -81,7 +81,7 @@ class WatchLinks(unittest.TestCase):
                 pick.write_bytes(b"fixture")
                 rel = "OWB UAT/" + name
                 ks.stream_link("OWB", "029", pick, rel)
-                ks.ask_watch({"channel": "OWB", "id": "J0961", "version": "v04", "file": rel})
+                ks.ask_watch({"channel": "OWB", "id": "J0961", "version": "v04", "file": rel}, pending=True)
             ids = [call.args[0] for call in upload.call_args_list]
         self.assertNotEqual(ids[0], ids[2])
         self.assertNotEqual(ids[1], ids[3])
