@@ -41,14 +41,11 @@ def plan(doc, today, mode="weekly", max_pages=1):
         weekly = mode == "weekly" and (wave_at is None or (today - wave_at).days >= 7)
         if due or weekly:
             config = row.get("topicResearch") or {}
-            ready = (isinstance(config.get("phrases"), list) and bool(config["phrases"])
-                     and all(isinstance(p, str) and p.strip() for p in config["phrases"])
-                     and isinstance(config.get("pattern"), str) and bool(config["pattern"]))
-            if ready:
-                try:
-                    re.compile(config["pattern"])
-                except re.error:
-                    ready = False
+            try:
+                config = tw.load_config(row)
+                ready = True
+            except (ValueError, re.error):
+                ready = False
             pending.append({"topic": row["id"], "reason": "lane" if due else "weekly",
                             "air": air.isoformat() if air else "", "ready": bool(ready),
                             "config": config, "cost": tw.plan_cost(config["phrases"], ["medium", "long"], max_pages) if ready else None})
@@ -65,8 +62,9 @@ def execute(tasks, client, ledger, out, now):
         dest = out / (task["topic"].replace(":", "-") + ".json")
         if dest.exists() or dest.with_suffix(".md").exists():
             raise ValueError(f"refusing to overwrite saved evidence: {dest.name}; choose a new --out directory")
-        result = tw.run(client, ledger, config["phrases"], config["pattern"],
-                        config.get("gapPhrase"), set(config.get("exclude") or []), now=now)
+        config = tw.validate_config(config)
+        result = tw.bind_evidence(tw.run(client, ledger, config["phrases"], config["pattern"],
+                        config["gapPhrase"], set(config["exclude"]), now=now), task["topic"], config)
         out.mkdir(parents=True, exist_ok=True)
         dest.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
         dest.with_suffix(".md").write_text(tw.markdown(result, task["topic"]))

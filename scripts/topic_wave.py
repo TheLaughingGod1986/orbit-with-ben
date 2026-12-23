@@ -25,7 +25,7 @@ unknown (excluded from confirmed English counts); hidden subscriber counts are u
 count as small; view counts are today's totals, not views inside the window.
 
   python3 scripts/topic_wave.py --topic WW2:024 --phrase "p-39 airacobra" --pattern "p-?39|airacobra"
-  python3 scripts/topic_wave.py --topic WW2:024 --write          # phrase/pattern from the scorecard row
+  python3 scripts/topic_wave.py --topic WW2:024 --write          # reviewed topicResearch configuration from the scorecard row
   python3 scripts/topic_wave.py --topic WW2:026 --rescore read.json --pattern "japanese zero|a6m" --exclude ID
   python3 scripts/topic_wave.py --quota                           # units used today
 """
@@ -34,6 +34,7 @@ from __future__ import annotations
 import argparse
 import contextlib
 import datetime as dt
+import hashlib
 import json
 import os
 import pathlib
@@ -63,10 +64,6 @@ BIG_SUBS = 100_000
 GAP_TOP = 10
 GAP_OLD_YEARS = 3
 GAP_SMALL_SUBS = 50_000
-# search.list viewCount order is only roughly descending (J6749 two-page Zero read, 23 Dec: 19-26 local inversions per
-# page, yet page 2 held no 30k+ video in either band). A full page proves the wave complete only if its lowest result
-# sits well under the threshold: under a third of it.
-WAVE_FLOOR_PROOF = WAVE_MIN_VIEWS // 3
 
 
 class QuotaExhausted(RuntimeError):
@@ -286,14 +283,14 @@ def run(client: Client, ledger: QuotaLedger, phrases: list[str], pattern: str, g
         return {"complete": False, "stopped": f"plan needs about {need} units, {left} left today; nothing read"}
     wave_after = market_track.iso_utc(now - dt.timedelta(days=WAVE_DAYS))
     rival_after = market_track.iso_utc(now - dt.timedelta(days=RIVAL_DAYS))
-    wave_ids, rival_ids, wave_full = [], [], []
+    wave_ids, rival_ids = [], []
     cov: dict[str, list[str]] = {"wave": [], "rivals": [], "gap": []}
     try:
         for p in phrases:
             for d in wave_durations:
                 got = client.search(p, "viewCount", 50, wave_after, d)
                 if getattr(client, "search_has_more", len(got) == 50):
-                    wave_full.append((p, d, got))   # judged after metadata: see view_floor_notes()
+                    cov["wave"].append(f"wave search '{p}' ({d}) has pending continuation; observed counts are bounded")
                 wave_ids += got
             for d in wave_durations:   # medium (4-20 min) + long (20+): Shorts cannot crowd out the 50-result page
                 got = client.search(p, "date", 50, rival_after, d)
@@ -310,34 +307,15 @@ def run(client: Client, ledger: QuotaLedger, phrases: list[str], pattern: str, g
             cov["gap"].append(f"gap has only {len(gap_ids)} of {GAP_TOP} requested results")
     except QuotaExhausted as e:
         return {"complete": False, "stopped": str(e)}
-    info = []
-    for p, d, got in wave_full:
-        bounded, floor = view_floor(got, rows)
-        if bounded:
-            cov["wave"].append(f"wave search '{p}' ({d}) has bounded coverage"
-                               + (f": its lowest result still has {floor:,} views" if floor is not None else ""))
-        else:
-            info.append(f"wave search '{p}' ({d}) hit its page limit, but its lowest result has {floor:,} views"
-                        f" (under {WAVE_FLOOR_PROOF:,}), so no qualifying video lies beyond it")
     pick = lambda ids: [rows[i] for i in dict.fromkeys(ids) if i in rows]  # noqa: E731
     raw = {"wave": pick(wave_ids), "rivals": pick(rival_ids), "gap": pick(gap_ids)}
     out = summarise(raw["wave"], raw["rivals"], raw["gap"], exclude or set(), now, gap_phrase)
     coverage = {k: {"complete": not v, "notes": v} for k, v in cov.items()}
     coverage = with_uncertain_rivals(coverage, raw["rivals"], exclude or set())
     return {"complete": True, "readAt": market_track.iso_utc(now), "phrases": phrases, "pattern": pattern,
-            "gapPhrase": gap_phrase, "exclude": sorted(exclude or ()), **coverage_fields(coverage, info), **out, "raw": raw,
+            "gapPhrase": gap_phrase, "exclude": sorted(exclude or ()), **coverage_fields(coverage, []), **out, "raw": raw,
             "searchPages": getattr(client, "search_history", [])[history_start:],
             "quotaUsedToday": ledger.used(), "quotaCap": ledger.cap}
-
-
-def view_floor(ids: list[str], rows: dict[str, dict]) -> tuple[bool, int | None]:
-    """A full viewCount-ordered page is still complete for the wave if its lowest result is far under the 30k floor
-    (WAVE_FLOOR_PROOF): anything further down the order has fewer views and cannot qualify. Returns (bounded, lowest)."""
-    views = [rows[i]["views"] for i in ids if i in rows and rows[i]["views"] is not None]
-    if not views or len(views) < len(ids):
-        return True, min(views) if views else None   # unknown views: cannot prove the floor
-    low = min(views)
-    return low >= WAVE_FLOOR_PROOF, low
 
 
 UNCERTAIN = "potential rivals have unknown language, subscribers or date"
@@ -363,7 +341,18 @@ def coverage_fields(coverage: dict, info: list[str]) -> dict:
 def coverage_of(result: dict) -> dict:
     """Per-component coverage; reads saved before 23 Dec carry only the overall flag, applied to all three."""
     if isinstance(result.get("coverage"), dict):
-        return result["coverage"]
+        cov = {k: {"complete": bool(result["coverage"].get(k, {}).get("complete", False)),
+                   "notes": list(result["coverage"].get(k, {}).get("notes", []))}
+               for k in ("wave", "rivals", "gap")}
+        for search in result.get("searchPages", []):
+            component = {"viewCount": "wave", "date": "rivals"}.get(search.get("order"))
+            pages = search.get("pages") or []
+            if component and pages and pages[-1].get("hasMore"):
+                cov[component]["complete"] = False
+                note = "pending continuation in saved search provenance; observed counts are bounded"
+                if note not in cov[component]["notes"]:
+                    cov[component]["notes"].append(note)
+        return cov
     ok = bool(result.get("coverageComplete", False))
     return {k: {"complete": ok, "notes": [] if ok else ["older read: overall coverage incomplete"]}
             for k in ("wave", "rivals", "gap")}
@@ -379,9 +368,54 @@ def rescore(saved: dict, pattern: str | None = None, exclude: set[str] | None = 
     ex = set(saved.get("exclude") or ()) | set(exclude or ())
     out = summarise(raw["wave"], raw["rivals"], raw["gap"], ex, now, saved["gapPhrase"])
     coverage = with_uncertain_rivals(coverage_of(saved), raw["rivals"], ex)
-    old_info = [n for n in saved.get("notes") or [] if "so no qualifying video lies beyond it" in n]
-    return {**saved, **out, **coverage_fields(coverage, old_info), "pattern": pat.pattern, "exclude": sorted(ex),
+    return {**saved, **out, **coverage_fields(coverage, []), "pattern": pat.pattern, "exclude": sorted(ex),
             "raw": raw, "rescored": True}
+
+
+def validate_config(config: dict) -> dict:
+    """Reviewed configuration is explicit; a phrase is never expanded into word-OR matching."""
+    if not isinstance(config, dict):
+        raise ValueError("reviewed topicResearch configuration required")
+    phrases, pattern = config.get("phrases"), config.get("pattern")
+    if (not isinstance(phrases, list) or not phrases
+            or any(not isinstance(p, str) or not p.strip() for p in phrases)
+            or not isinstance(pattern, str) or not pattern.strip()):
+        raise ValueError("reviewed phrases and explicit pattern required")
+    re.compile(pattern)
+    exclude = config.get("exclude", [])
+    if not isinstance(exclude, list) or any(not isinstance(i, str) or not i for i in exclude):
+        raise ValueError("exclude must be a list of video ids")
+    gap = config.get("gapPhrase", phrases[0])
+    if not isinstance(gap, str) or not gap.strip():
+        raise ValueError("gapPhrase must be nonempty")
+    return {"phrases": phrases, "pattern": pattern, "exclude": sorted(set(exclude)), "gapPhrase": gap}
+
+
+def load_config(row: dict, configs: dict | None = None) -> dict:
+    return validate_config((configs or {}).get(row.get("id"), row.get("topicResearch")))
+
+
+def bind_evidence(result: dict, topic: str, config: dict) -> dict:
+    config = validate_config(config)
+    if result.get("topic") not in (None, topic):
+        raise ValueError("saved evidence topic does not match target")
+    if result.get("complete") and (result.get("phrases") != config["phrases"]
+                                   or result.get("gapPhrase") != config["gapPhrase"]):
+        raise ValueError("saved search phrases do not match reviewed configuration; fresh read required")
+    return {**result, "topic": topic, "topicResearch": config}
+
+
+def migrate_evidence(saved: dict, source: pathlib.Path, topic: str, config: dict, review: str) -> dict:
+    """Explicit reviewed copy of legacy evidence; caller saves to a new path, never over the source."""
+    if saved.get("topic"):
+        raise ValueError("migration is only for legacy evidence without topic identity")
+    if not review.strip():
+        raise ValueError("legacy migration requires a review reference")
+    config = validate_config(config)
+    result = bind_evidence(rescore(saved, config["pattern"], set(config["exclude"])), topic, config)
+    return {**result, "migration": {"source": source.name,
+            "sha256": hashlib.sha256(source.read_bytes()).hexdigest(), "review": review,
+            "at": market_track.iso_utc(market_track.utc_now())}}
 
 
 def lane(busy: float, big: bool, rules: dict) -> str:
@@ -398,6 +432,13 @@ def write_scores(result: dict, topic: str, path: pathlib.Path = SCORES_PATH, now
     The browser `gap` and score.gap are never touched. Returns the row with `_written` / `_skipped` lists."""
     if not result.get("complete"):
         raise ValueError("incomplete result; scorecard not written")
+    if result.get("topic") != topic:
+        raise ValueError("saved evidence topic missing or mismatched; explicit migration required")
+    config = validate_config(result.get("topicResearch"))
+    if (result.get("phrases") != config["phrases"] or result.get("pattern") != config["pattern"]
+            or result.get("gapPhrase") != config["gapPhrase"]
+            or not set(config["exclude"]).issubset(result.get("exclude") or [])):
+        raise ValueError("evidence differs from reviewed configuration")
     cov = coverage_of(result)
     if not any(c["complete"] for c in cov.values()):
         raise ValueError("coverage incomplete; scorecard not written")
@@ -456,8 +497,8 @@ def markdown(result: dict, topic: str) -> str:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--topic", help="scorecard row id, e.g. WW2:024")
-    ap.add_argument("--phrase", action="append", default=[], help="search phrase (repeat); default: the row's phrase")
-    ap.add_argument("--pattern", help="title regex for on-topic (case-insensitive); default: the phrase words")
+    ap.add_argument("--phrase", action="append", default=[], help="explicit exploratory search phrase (repeat); default: reviewed configuration")
+    ap.add_argument("--pattern", help="explicit title regex for an exploratory read; writes require reviewed configuration")
     ap.add_argument("--gap-phrase", help="title question for the page-one gap; default: first phrase")
     ap.add_argument("--exclude", action="append", default=[], help="video id struck out as off-topic (repeat)")
     ap.add_argument("--write", action="store_true", help="write wave, advisory apiGap and a lane check to scores.json")
@@ -466,6 +507,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--pages", type=int, choices=range(1, 6), default=1, help="maximum pages per wave/rival query (1-5); whole plan must fit quota")
     ap.add_argument("--quota", action="store_true", help="print units used today and stop")
     ap.add_argument("--rescore", type=pathlib.Path, help="re-apply --pattern/--exclude to a saved --out JSON (no quota)")
+    ap.add_argument("--config", type=pathlib.Path, help="topic-id to reviewed topicResearch configuration")
+    ap.add_argument("--migrate-legacy", metavar="REVIEW", help="review reference for binding a legacy read to --topic; requires --rescore and new --out")
     a = ap.parse_args(argv)
     if a.out and (a.out.exists() or a.out.with_suffix(".md").exists()):
         ap.error("--out evidence already exists; choose a new path")
@@ -475,17 +518,46 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if not a.topic:
         ap.error("--topic is required")
-    row = next((r for r in json.loads(a.scores.read_text())["items"] if r.get("id") == a.topic), {})
-    phrases = a.phrase or ([row["phrase"]] if row.get("phrase") else [])
-    if not phrases:
-        ap.error("no --phrase given and the scorecard row has none")
-    pattern = a.pattern or "|".join(re.escape(w) for w in phrases[0].split() if len(w) > 2)
-    if a.rescore:
-        result = rescore(json.loads(a.rescore.read_text()), a.pattern, set(a.exclude))
-    else:
-        client = Client(ledger)
-        client.max_search_pages = a.pages
-        result = run(client, ledger, phrases, pattern, a.gap_phrase, set(a.exclude))
+    row = next((r for r in json.loads(a.scores.read_text())["items"] if r.get("id") == a.topic), {"id": a.topic})
+    configs = json.loads(a.config.read_text()) if a.config else None
+    try:
+        try:
+            config = load_config(row, configs)
+        except ValueError:
+            if a.write or a.migrate_legacy or not (a.phrase and a.pattern):
+                raise
+            config = validate_config({"phrases": a.phrase, "pattern": a.pattern,
+                                      "gapPhrase": a.gap_phrase or a.phrase[0], "exclude": a.exclude})
+        try:
+            reviewed = config == load_config(row, configs)
+        except ValueError:
+            reviewed = False
+        if a.phrase or a.pattern or a.gap_phrase:
+            overridden = validate_config({**config, "phrases": a.phrase or config["phrases"],
+                "pattern": a.pattern or config["pattern"], "gapPhrase": a.gap_phrase or config["gapPhrase"]})
+            if a.write and overridden != config:
+                raise ValueError("write overrides require updating the reviewed configuration first")
+            config = overridden
+        config = {**config, "exclude": sorted(set(config["exclude"]) | set(a.exclude))}
+        if a.migrate_legacy and (not a.rescore or not a.out or a.write):
+            raise ValueError("legacy migration requires --rescore, new --out, and no --write")
+        if a.rescore:
+            saved = json.loads(a.rescore.read_text())
+            if a.migrate_legacy:
+                result = migrate_evidence(saved, a.rescore, a.topic, config, a.migrate_legacy)
+            else:
+                if saved.get("topic") != a.topic:
+                    raise ValueError("saved evidence topic missing or mismatched; use explicit legacy migration")
+                result = bind_evidence(rescore(saved, config["pattern"], set(config["exclude"])), a.topic, config)
+        else:
+            client = Client(ledger)
+            client.max_search_pages = a.pages
+            result = bind_evidence(run(client, ledger, config["phrases"], config["pattern"],
+                                   config["gapPhrase"], set(config["exclude"])), a.topic, config)
+        if not reviewed:
+            result.pop("topicResearch", None)  # exploratory reads cannot become operational writes
+    except (ValueError, re.error) as e:
+        ap.error(str(e))
     md = markdown(result, a.topic)
     if a.out:
         a.out.parent.mkdir(parents=True, exist_ok=True)

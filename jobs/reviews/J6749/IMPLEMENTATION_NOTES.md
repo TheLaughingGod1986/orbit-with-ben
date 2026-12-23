@@ -42,20 +42,19 @@ Coverage is now judged separately for `wave`, `rivals` and `gap` (`result.covera
 - `write_scores` writes only the components whose coverage is complete and leaves every other existing field untouched: a bounded rival page never becomes a lane check (so never a green lane), a bounded wave page never replaces `wave`, an incomplete gap read never replaces `apiGap`. Browser `gap` / `score.gap` are still never written. Nothing complete = nothing written (CLI exit 4). The CLI prints what it wrote and what it skipped and why.
 - Missing metadata is charged to the component whose search returned the id, not to all three.
 - Uncertain rivals (unknown language, hidden subscribers or date) block only the rivals component, and the note names the ids. `--rescore --exclude ID` recomputes it, so a person who strikes the uncertain one out can then write the lane.
-- Bounded-wave rule: a viewCount page that hits its limit still proves the wave complete if its lowest result is under 10,000 views (`WAVE_FLOOR_PROOF`, a third of the 30k threshold), because anything further down the order has fewer views. The margin exists because search.list's viewCount order is only roughly descending. Evidence from the saved two-page Zero read (`api_runs_2026-12-23/WW2-026-pages2.json`): page 1 has 19 local order inversions in each band, and page 2 held **no** 30k+ video (medium page 2 max 970 views, long page 2 max 3,467), so page 1 already held every qualifying video.
+- **Withdrawn by Chief FIX (J6838, 23 Dec):** the former 10,000-view completeness rule was invalid. A low fetched result cannot constrain unseen continuation pages. Every pending wave continuation stays bounded regardless of observed views; page exhaustion establishes coverage of configured API searches only, never all YouTube.
 - Saved reads from before this change carry only the overall flag; `coverage_of()` applies it to all three, which fails closed. Their component state was worked out offline below and has **not** been rewritten into them.
 
-Offline derivation for the saved 23 Dec reads (lowest views per duration band, raw wave rows):
+## J6838 corrections, 23 December
 
-| read | medium low | long low | wave under new rule | rivals |
-|---|---|---|---|---|
-| WW2-024 P-39 | 68 | 136 | complete | complete (no page limit) |
-| WW2-026 Zero (1 page) | 344 | 3,084 | complete | bounded (both date pages full) |
-| WW2-026 Zero (2 pages) | 109 | 158 | complete | complete |
-| WW2-027 Catalina | 397 | 610 | complete | complete |
+All saved 23 December wave observations remain bounded. The earlier table labelling them complete and its claim that a fresh one-page wave would be writable are withdrawn. Raw JSON and original evidence files are unchanged. Independent rival/gap guards remain; page provenance also overrides an old heuristic completeness flag when rescoring historical evidence.
 
-So under the new rule a fresh one-page read of each topic would be writable for the wave. Zero's rivals need `--pages 2`. Nothing was written to the canonical scorecard, and no API call was made in this step (ledger 2,434/3,000 today, from codex's reads).
+Both CLIs now use the same validated row/external configuration. Search phrases and explicit pattern are required; exclusions are retained and unioned with new strike-outs. The direct CLI never invents a word-OR pattern. Exploratory explicit phrase/pattern reads have no reviewed configuration and cannot write operational scores. Bound evidence records topic identity and its configuration; the writer rejects missing/mismatched identity or inconsistent evidence. Rescoring cannot change the original search phrases or gap query, and preserves the observation timestamp.
 
-Tests: 30 offline (5 new: view-floor proof, near-floor margin, bounded wave skipped while lane/apiGap are written, uncertain rival skips the lane only and rescore clears it, older-read fallback).
+Legacy JSON requires an explicit review reference and a new output path:
 
-Remaining for the Chief: review the per-component write rule and the 10k proof margin; after that, `--write` runs from fresh reads and the J4776 / lane-check rollout.
+```
+python3 scripts/topic_wave.py --topic WW2:026 --config jobs/reviews/J6749/TOPICS.json --rescore jobs/reviews/J6749/api_runs_2026-12-23/WW2-026-pages2.json --migrate-legacy 'J6838 identity/config review; independent Chief acceptance still required' --out <new-directory>/WW2-026.json
+```
+
+Migration records source basename, SHA-256, review reference and migration time, without rewriting the original or promoting incomplete coverage. It does not grant operational approval. See `jobs/reviews/J6838/HANDOFF.md` for the concrete weekly and deadline-check owners, commands and remaining acceptance work. No new API calls or canonical writes were made by J6838.

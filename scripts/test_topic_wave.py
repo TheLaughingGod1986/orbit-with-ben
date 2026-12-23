@@ -48,6 +48,11 @@ for i in range(4, 11):
 CHANNELS = {"small": 5_000, "big": 500_000, "mid": 20_000, "tiny": 400, "hidden": None}
 
 
+def bound(result):
+    return tw.bind_evidence(result, "WW2:024", {"phrases": result["phrases"], "pattern": result["pattern"],
+        "gapPhrase": result["gapPhrase"], "exclude": result["exclude"]})
+
+
 class FakeClient:
     def __init__(self, ledger):
         self.ledger, self.calls = ledger, []
@@ -221,8 +226,8 @@ class TopicWaveTest(unittest.TestCase):
             {"id": "WW2:024", "air": "2026-12-24", "score": {"at": "x"}, "laneChecks": [{"at": "2026-12-01", "lane": "green"}],
              "other": 1}, {"id": "WW2:025"}]}))
         r = tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], r"p-?39|airacobra", now=NOW)
-        tw.write_scores(r, "WW2:024", scores, now=NOW)
-        tw.write_scores(r, "WW2:024", scores, now=NOW)   # same-day rerun replaces, not duplicates
+        tw.write_scores(bound(r), "WW2:024", scores, now=NOW)
+        tw.write_scores(bound(r), "WW2:024", scores, now=NOW)   # same-day rerun replaces, not duplicates
         row = json.loads(scores.read_text())["items"][0]
         self.assertEqual(row["other"], 1)
         self.assertEqual(row["wave"]["hits"], 2)
@@ -260,7 +265,7 @@ for _ in range(20):
         self.assertTrue(r["coverage"]["rivals"]["complete"] and r["coverage"]["gap"]["complete"])
         self.assertTrue(any("metadata missing" in n for n in r["notes"]))
         scores = self._scores()
-        row = tw.write_scores(r, "WW2:024", scores, now=NOW)
+        row = tw.write_scores(bound(r), "WW2:024", scores, now=NOW)
         self.assertEqual(row["_written"], ["apiGap", "laneChecks"])
         saved = json.loads(scores.read_text())["items"][0]
         self.assertEqual(saved["wave"], {"at": "2026-11-01", "hits": 9})   # bounded wave never overwrites
@@ -286,10 +291,10 @@ for _ in range(20):
                 return [extra.get(i) or VIDEOS[i] for i in ids if i in extra or i in VIDEOS]
         return tw.run(FullFloor(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW)
 
-    def test_full_wave_page_below_view_floor_is_complete(self):
+    def test_full_wave_page_below_view_floor_stays_bounded(self):
         r = self._full_wave(5_000)
-        self.assertTrue(r["coverage"]["wave"]["complete"])
-        self.assertTrue(any("so no qualifying video lies beyond it" in n for n in r["notes"]))
+        self.assertFalse(r["coverage"]["wave"]["complete"])
+        self.assertTrue(any("pending continuation" in n for n in r["notes"]))
         self.assertEqual(r["wave"]["hits"], 49)
 
     def test_full_wave_page_near_view_floor_is_bounded(self):
@@ -299,8 +304,8 @@ for _ in range(20):
     def test_full_wave_page_above_view_floor_is_bounded(self):
         r = self._full_wave(31_000)
         self.assertFalse(r["coverage"]["wave"]["complete"])
-        self.assertTrue(any("31,000 views" in n for n in r["coverage"]["wave"]["notes"]))
-        row = tw.write_scores(r, "WW2:024", self._scores(), now=NOW)
+        self.assertTrue(any("pending continuation" in n for n in r["coverage"]["wave"]["notes"]))
+        row = tw.write_scores(bound(r), "WW2:024", self._scores(), now=NOW)
         self.assertNotIn("wave", row["_written"])
         self.assertIn("wave", row["_skipped"])
 
@@ -314,7 +319,7 @@ for _ in range(20):
         self.assertFalse(r["coverage"]["rivals"]["complete"])
         self.assertIn("r2", r["coverage"]["rivals"]["notes"][0])
         scores = self._scores()
-        row = tw.write_scores(r, "WW2:024", scores, now=NOW)
+        row = tw.write_scores(bound(r), "WW2:024", scores, now=NOW)
         self.assertEqual(row["_written"], ["wave", "apiGap"])
         self.assertEqual(json.loads(scores.read_text())["items"][0]["laneChecks"], [{"at": "2026-12-01", "lane": "green"}])
         struck = tw.rescore(r, exclude={"r2"})      # a person strikes the uncertain one out: lane can now be written
@@ -381,6 +386,122 @@ for _ in range(20):
         self.assertEqual(result[0]["status"], "quota deferred")
         self.assertEqual(result[1]["status"], "deferred behind quota stop")
         self.assertEqual(client.calls, [])
+
+    def test_low_result_cannot_bound_unseen_qualifier(self):
+        first = self._full_wave(5000)
+        self.assertEqual(first["wave"]["hits"], 49)
+        self.assertFalse(first["coverage"]["wave"]["complete"])
+        # A later search page can contain a qualifying result despite the earlier low count.
+        later = tw.video_row(vid("later", "P-39", 2, 900, 50000, "small"),
+                             {"small": 5000}, __import__("re").compile("P-39"), NOW)
+        observed = tw.summarise(first["raw"]["wave"] + [later], [], [], set(), NOW, "P-39")
+        self.assertEqual(observed["wave"]["hits"], 50)
+        row = tw.write_scores(bound(first), "WW2:024", self._scores())
+        self.assertEqual(row["wave"]["hits"], 9)
+        self.assertEqual(row["_written"], ["apiGap", "laneChecks"])
+
+    def test_topic_mismatch_and_unbound_evidence_leave_file_unchanged(self):
+        result = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW))
+        path = self._scores()
+        before = path.read_bytes()
+        for bad in ({**result, "topic": "WW2:027"}, {**result, "topic": None},
+                    {**result, "topicResearch": None}, {**result, "pattern": "japanese|zero"}):
+            with self.assertRaises(ValueError):
+                tw.write_scores(bad, "WW2:024", path)
+            self.assertEqual(path.read_bytes(), before)
+
+    def test_shared_config_validation_and_workflow_topic_binding(self):
+        config = {"phrases": ["japanese zero"], "pattern": "japanese zero|a6m", "exclude": ["r2"]}
+        row = {"id": "WW2:026", "topicResearch": config}
+        loaded = tw.load_config(row)
+        task = workflow.plan({"items": [row]}, NOW.date(), "weekly")[0]
+        self.assertEqual(task["config"], loaded)
+        workflow.execute([task], FakeClient(self.ledger), self.ledger, self.tmp / "out", NOW)
+        saved = json.loads((self.tmp / "out/WW2-026.json").read_text())
+        self.assertEqual(saved["topic"], "WW2:026")
+        self.assertEqual(saved["pattern"], config["pattern"])
+        self.assertEqual(saved["exclude"], ["r2"])
+        for invalid in ({}, {"phrases": ["japanese zero"]}, {**config, "exclude": "r2"}):
+            with self.assertRaises(ValueError):
+                tw.validate_config(invalid)
+
+    def test_cli_requires_reviewed_config_before_api_or_write(self):
+        from unittest.mock import patch
+        path = self._scores()
+        with patch.object(tw, "Client") as client, self.assertRaises(SystemExit):
+            tw.main(["--topic", "WW2:024", "--scores", str(path), "--write"])
+        client.assert_not_called()
+
+    def test_cli_direct_uses_reviewed_config_and_preserves_exclusions(self):
+        from unittest.mock import patch
+        config = {"phrases": ["p-39"], "pattern": "p-39|airacobra", "exclude": ["r2"]}
+        path = self._scores()
+        doc = json.loads(path.read_text())
+        doc["items"][0]["topicResearch"] = config
+        path.write_text(json.dumps(doc))
+        out = self.tmp / "direct.json"
+        with patch.object(tw, "QuotaLedger", return_value=self.ledger), patch.object(tw, "Client", FakeClient):
+            self.assertEqual(tw.main(["--topic", "WW2:024", "--scores", str(path), "--exclude", "w1", "--out", str(out)]), 0)
+        saved = json.loads(out.read_text())
+        self.assertEqual(saved["topic"], "WW2:024")
+        self.assertEqual(saved["exclude"], ["r2", "w1"])
+        self.assertEqual(saved["pattern"], config["pattern"])
+
+    def test_explicit_legacy_migration_preserves_original_and_timestamp(self):
+        saved = tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW)
+        # Historical heuristic claimed complete despite a continuation token.
+        saved["coverage"]["wave"] = {"complete": True, "notes": []}
+        saved["searchPages"] = [{"order": "viewCount", "pages": [{"hasMore": True}]}]
+        source = self.tmp / "legacy.json"
+        source.write_text(json.dumps(saved))
+        before = source.read_bytes()
+        migrated = tw.migrate_evidence(saved, source, "WW2:024", {
+            "phrases": ["p-39"], "pattern": "p-39", "exclude": ["r2"]}, "J6838 fixture review")
+        self.assertEqual(source.read_bytes(), before)
+        self.assertEqual(migrated["readAt"], saved["readAt"])
+        self.assertFalse(migrated["coverage"]["wave"]["complete"])
+        self.assertEqual(migrated["topic"], "WW2:024")
+        self.assertIn("sha256", migrated["migration"])
+        with self.assertRaises(ValueError):
+            tw.bind_evidence(migrated, "WW2:027", migrated["topicResearch"])
+        with self.assertRaises(ValueError):
+            tw.migrate_evidence(saved, source, "WW2:024", {"phrases": ["other"], "pattern": "other"}, "review")
+
+    def test_missing_gap_metadata_does_not_replace_advisory_gap(self):
+        class MissingGap(FakeClient):
+            def videos_by_ids(self, ids):
+                return [v for v in super().videos_by_ids(ids) if v["id"] != "g1"]
+        result = bound(tw.run(MissingGap(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW))
+        path = self._scores()
+        doc = json.loads(path.read_text())
+        doc["items"][0]["apiGap"] = {"weak": 99}
+        path.write_text(json.dumps(doc))
+        row = tw.write_scores(result, "WW2:024", path)
+        self.assertEqual(row["_written"], ["wave", "laneChecks"])
+        self.assertEqual(row["apiGap"], {"weak": 99})
+
+    def test_cli_rescore_rejects_other_topic_before_mutation(self):
+        from unittest.mock import patch
+        result = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW))
+        source = self.tmp / "bound.json"
+        source.write_text(json.dumps(result))
+        path = self._scores()
+        before = path.read_bytes()
+        config = self.tmp / "config.json"
+        config.write_text(json.dumps({"WW2:027": {"phrases": ["pby catalina"], "pattern": "catalina"}}))
+        with patch.object(tw, "Client") as client, self.assertRaises(SystemExit):
+            tw.main(["--topic", "WW2:027", "--scores", str(path), "--config", str(config),
+                     "--rescore", str(source), "--write"])
+        client.assert_not_called()
+        self.assertEqual(path.read_bytes(), before)
+
+    def test_external_config_overrides_row_consistently(self):
+        row = {"id": "WW2:026", "topicResearch": {"phrases": ["zero"], "pattern": "zero"}}
+        external = {"WW2:026": {"phrases": ["japanese zero"], "pattern": "japanese zero|a6m", "exclude": ["x"]}}
+        config = tw.load_config(row, external)
+        self.assertEqual(config["phrases"], ["japanese zero"])
+        tasks = workflow.plan({"items": [{**row, "topicResearch": external[row["id"]]}]}, NOW.date(), "weekly")
+        self.assertEqual(tasks[0]["config"], config)
 
 
 if __name__ == "__main__":
