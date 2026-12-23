@@ -259214,9 +259214,14 @@
           "at": "2026-12-23T17:29Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T17:29Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Look again at the 7 retried stills",
+      "remaining_action": "Look at the 7 retried stills full size",
       "due": "2026-12-25T18:00:00Z",
       "for": "claudecode",
       "kind": "qa",
@@ -259229,8 +259234,11 @@
         "of": 3,
         "at": "2026-12-23T17:29Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Look at the 7 retried stills",
+          "Update STILL_DECISIONS on PR #1268",
+          "Report"
+        ]
       }
     },
     {
