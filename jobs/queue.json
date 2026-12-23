@@ -1,5 +1,5 @@
 {
-  "next_id": 6875,
+  "next_id": 6876,
   "jobs": [
     {
       "id": "J0886",
@@ -259526,6 +259526,37 @@
       "due": "2026-12-29T18:00:00Z",
       "kind": "chief",
       "plain": "Non-maker Chief picks launch and test thumbnails for Edison and Tesla and merges PR #1262"
+    },
+    {
+      "id": "J6875",
+      "title": "HOS 137: non-maker check of the rewritten clip prompts (J6867)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Non-maker check of J6867 (claudecode wrote it, so not claudecode). HOS PR #1263, branch claudecode/j6867-hos137-row-changes: 07_Edit-Project/CHIEF_ROW_CHANGES_v01.json for film 137 rewrites all 132 Flow clip prompts after the J6620 test (one slow camera move, at most one small motion, nobody picks up/turns over/hands over/tears/peels/pours, no real names, resistor values only in our graphics, no dial faces, every prompt names its year and place). Check each prompt against the locked script (01_Script/accidental_inventions_script_master_v02.md, the row's spoken line in the v04 plates) and PILOT_REVIEW_J6620.md. Only faults that would waste a clip or mislead a viewer count; edit notes are listed but hold nothing. Also check the 5 rows moved to our own graphic and the count (127 clips; 795 credits at 5 each with one retry in four). Write CHECK_J6867.md on the same PR, then park for the Chief. GBP 0, nothing generated, no Flow.\n",
+      "ref": "hos PR #1263",
+      "film": "137",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-23T11:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T11:04Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "HOS 137: non-maker check of the rewritten clip prompts (J6867)",
+      "due": "2026-12-31T12:00:00Z",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Checks the rewritten picture prompts for the Accidental Inventions film before the Chief rules"
     }
   ],
   "focus": [

@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6872 | mini | open | – | – | review · Verify condition for J4659 |  |
 | J6873 | mini | open | – | – | 128 thumbs · for claudecode · review · HOS 128 Edison and Tesla: non-maker phone check of 3 thumbnails (J6864, PR #1262) |  |
 | J6874 | cloud | open (after J6873) | – | – | 128 thumbs · chief · HOS 128 Edison and Tesla: Chief thumbnail pick and PR #1262 merge |  |
+| J6875 | any | open | – | – | 137 picture · for codex · review · HOS 137: non-maker check of the rewritten clip prompts (J6867) | hos PR #1263 |
 
 Recently finished:
 
