@@ -258822,13 +258822,13 @@
       "stage": "picture",
       "after": "J6046",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-23T17:55Z",
-      "eta": "2026-12-23T19:55Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:01Z",
-      "result": "",
+      "result": "Waiting for: Edison and Tesla (J6859) clears shared Flow ledger unposted=5 (HOS:128:J6859:P1:01b:t01) and frees Flow; HOS 128 has priority whenever both want Flow",
       "history": [
         {
           "at": "2026-12-23T10:01Z",
@@ -258919,9 +258919,19 @@
           "at": "2026-12-23T17:58Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified J6907 flared-cup fault on P5_02b_start_t1.png vs hourglass mouthpiece in P4_09b_start_v02.png/P5_02a_start_t2.png; staged verified take-2 brief (~/_desk/J6855/p5_02b_take2_brief.md, sha 741e2dfb92f8, no names); stopped before Flow because J6859 (Edison and Tesla, priority on Flow) has unposted=5 (HOS:128:J6859:P1:01b:t01) after tmux J6859-clips exited 1 on NAS PermissionError"
+        },
+        {
+          "at": "2026-12-23T17:58Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Edison and Tesla (J6859) clears shared Flow ledger unposted=5 (HOS:128:J6859:P1:01b:t01) and frees Flow; HOS 128 has priority whenever both want Flow"
+        },
+        {
+          "at": "2026-12-23T17:58Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-23T19:00:00Z"
         }
       ],
-      "remaining_action": "Wait for Edison and Tesla (J6859) to finish Flow and clear unposted=5 before running P5:02b take 2",
+      "remaining_action": "Run P5:02b take 2 (hourglass mouthpiece fix) via ~/_desk/J6855/p5_02b_take2_brief.md at 0 credits once J6859 frees Flow",
       "due": "2027-01-06T12:00:00Z",
       "kind": "image",
       "plain": "Makes four missing pictures for the surgery film, at no cost",
@@ -258948,6 +258958,11 @@
           "Update manifest and queue review"
         ],
         "note": "Verified J6907 flared-cup fault on P5_02b_start_t1.png vs hourglass mouthpiece in P4_09b_start_v02.png/P5_02a_start_t2.p"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Edison and Tesla (J6859) clears shared Flow ledger unposted=5 (HOS:128:J6859:P1:01b:t01) and frees Flow; HOS 128 has priority whenever both want Flow",
+        "check_at": "2026-12-23T19:00:00Z"
       }
     },
     {
