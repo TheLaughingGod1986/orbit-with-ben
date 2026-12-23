@@ -1,5 +1,5 @@
 {
-  "next_id": 6831,
+  "next_id": 6832,
   "jobs": [
     {
       "id": "J0886",
@@ -256176,6 +256176,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6831",
+      "title": "WW2 022 Yamato: Chief accept/merge ruling on PR608 + inherited PR605 stack (after J6829)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Elected Chief: accept/merge ruling for WW2 022 Yamato picture stack, linked to J6828 and J6825 (recheck J6829).\n\nJ6829 independent non-producer recheck (claudecode, ww2 PR609, jobs/reviews/J6829/REVIEW.md) of ww2 PR608 exact head 638332c7b891389116e37f1053ad5b32f16c2620 recommends ACCEPT of CODE_15A v05 0fafdd30b7d1b3ad1a9a7286790bd58fb62b7bddd48c98cf4ac707a09cf0355e: byte-identical rebuild of all 12 diagrams vs manifest v04 and NAS; J6818 FIX 1 resolved (no gold past head, visible tip x403 vs endpoint 403.733); head west; 0 land, 0 stroke touches outside Kure, min clearance 4.37 px; 232 changed pixels in box (399,531)-(429,552); 16 preserved assets, 5 records, coordinates, narration v06, thumbnails A v02/B/C and old NAS diagram folders unchanged.\n\nRule explicitly on the inherited PR605 picture stack (a5d5f6745b J6540 pool + 12 diagrams + thumbs; 1d9aa09ed7/47596707a8 J6812 route repair + thumb A v02 shadows; 974fac368b J6817 arrow) before any merge: this recheck covers only the J6825 commit plus preservation. If accepted: merge PR608 at 638332c7b8, close PR605 as carried, merge review PR609, release J6825/J6809 and let J6626 swap S9. Until then J6825/J6809 stay held, J6626 cannot finish or enter QA/UAT, packaging provisional for J6211. No generation, spend or live actions.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/608",
+      "film": "022",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-23T07:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T07:18Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 022 Yamato: Chief accept/merge ruling on PR608 + inherited PR605 stack (after J6829)",
+      "kind": "chief",
+      "plain": "Chief decides whether the repaired Yamato route map and the picture work it builds on are accepted and merged"
     }
   ],
   "focus": [

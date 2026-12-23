@@ -95,6 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6828 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6825 via Claude Code after privacy review (638332c7b8) |  |
 | J6829 | mini | claimed | claudecode | 2026-12-23T09:14Z | 022 picture · for claudecode · review · WW2 022 Yamato: runnable independent recheck of PR608 | https://github.com/TheLaughingGod1986/ww2-channel/pull/608 |
 | J6830 | mini | claimed | macbook-2 | 2026-12-23T09:18Z | review · Verify condition for J6818 |  |
+| J6831 | any | open | – | – | 022 picture · chief · WW2 022 Yamato: Chief accept/merge ruling on PR608 + inherited PR605 stack (after J6829) | https://github.com/TheLaughingGod1986/ww2-channel/pull/608 |
 
 Recently finished:
 
