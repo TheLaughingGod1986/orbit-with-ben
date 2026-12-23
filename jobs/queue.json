@@ -215725,10 +215725,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-23T18:12Z",
+      "eta": "2026-12-23T20:12Z",
       "created_by": "gemini",
       "created_at": "2026-12-18T18:29Z",
       "result": "",
@@ -215757,12 +215757,25 @@
           "at": "2026-12-23T18:11Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-23T18:05:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-23T18:12Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Run read-only 7-day Studio/Data API check on 7WOH8YGkPgU and T045 day-7 stalled-test checkpoint",
       "due": "2026-12-23T20:05:00Z",
       "kind": "studio",
-      "plain": "Check OWB 064 Solar System Explained (7WOH8YGkPgU) at day 7 and verify T045 thumbnail test state"
+      "plain": "Check OWB 064 Solar System Explained (7WOH8YGkPgU) at day 7 and verify T045 thumbnail test state",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-23T18:12Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6379",

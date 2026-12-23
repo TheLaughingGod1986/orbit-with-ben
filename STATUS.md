@@ -84,6 +84,6 @@ A claim past its ETA counts as stalled; the Mini's watchdog posts it to the thre
 
 | Film | Stage | By | Since (UTC) | ETA (UTC) | Note |
 |---|---|---|---|---|---|
-| 064 | upload | gemini | 2026-12-18T18:30Z | 2026-12-18T20:29Z | J6378 OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint |
+| 064 | upload | gemini | 2026-12-23T18:12Z | 2026-12-23T20:11Z | J6378 OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint |
 
 Stages: topic, script, sources, vo, shots, picture, edit, thumbs, upload.
