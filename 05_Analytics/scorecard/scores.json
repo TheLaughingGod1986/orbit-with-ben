@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-23",
  "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
  "rules": {
   "searchPass": 10000,
@@ -1846,6 +1846,15 @@
      "bigChannel": true,
      "lane": "red",
      "basis": "7-day check (Chief sweep 16 Dec 14:41): vidIQ 'betelgeuse supernova', videos, newest first, saturated at 50 in 1.89 days; 10 longs over 4 min (5.3/day). English longs from 1k+ channels: 5 (2.6/day), including Cosmicus 103k '26 min, Betelgeuse is NOT a Star — It's Something Worse' (15 Dec 23:04Z) and a wave of 1-3k 'James Webb ... Betelgeuse' uploads on 16 Dec. A 100k+ channel long inside 7 days: red. Moved to Wed 30 Dec 18:00 London (J6155)."
+    },
+    {
+     "at": "2026-12-23",
+     "daysBefore": 7,
+     "busyRealPerDay": 6.6,
+     "bigChannel": true,
+     "bigChannelUntil": "2026-12-26",
+     "lane": "red",
+     "basis": "YouTube Data API (J6853, topic_wave.py Client/QuotaLedger, read-only, 406 units; 'betelgeuse' and 'betelgeuse supernova', newest first, 16-23 Dec 2026): 125 unique videos inspected (including all 55 pattern non-matches; 0 missing metadata). 20 confirmed English on-topic Betelgeuse longs (>4 min) from 1k+ channels: 12 medium (4-20 min) in 2.20 days (50-result cap reached on both medium queries = 5.46/day) + 8 long (>20 min) in 7.00 days ('betelgeuse supernova' long complete at 48 results; 'betelgeuse' long reached 5.16 days = 1.14/day) = 6.6/day window-normalized (2.86/day strict lower bound over 7 days). Three confirmed English 100k+ longs: Oo5356DWKho (Cosmicus, 104k, 19 Dec, 25.9 min), l8w2MLbYtPw (BRIGHT SIDE Series, 393k, 18 Dec, 68.2 min), JffnXZ-dggg (Fexl, 266k, 17 Dec, 27.1 min); latest leaves 7-day window 26 Dec (before 30 Dec air), though medium 16-20 Dec was truncated by the 50-result cap. Struck out 100k+ raw rows: EShN6Nsyj0w (Volkan Dağcı, 187k, 23 Dec, off-topic Yuuri song reaction), vQBbB3f5kTY (SISI TERANG, 10.4M, 21 Dec, Indonesian). Red on both rate (>6/day) and 100k+ channels; nothing moved, parked for Chief."
     }
    ],
    "score_previous": {
