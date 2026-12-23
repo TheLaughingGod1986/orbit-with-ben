@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6865 | any | open | – | – | 011 picture · for codex · review · HOS 011 P3:08b v08 gallery-only: non-maker pick (take 1 or crop) | J6046 / HOS PR 1259 |
 | J6867 | any | blocked | claudecode | – | 137 picture · for claudecode · review · HOS 137: rewrite the clip prompts after the test, with a short check |  |
 | J6874 | cloud | blocked | gemini | – | 128 thumbs · chief · HOS 128 Edison and Tesla: Chief thumbnail pick and PR #1262 merge |  |
-| J6875 | mini | open | – | – | 137 picture · for gemini · review · `gemini-agy` · HOS 137: non-maker check of the rewritten clip prompts (J6867) | hos PR #1263 |
+| J6875 | mini | claimed | gemini | 2026-12-23T15:50Z | 137 picture · for gemini · review · `gemini-agy` · HOS 137: non-maker check of the rewritten clip prompts (J6867) | hos PR #1263 |
 | J6877 | mini | open | – | – | 136 picture · image · HOS 136 Trinity: make the 97 stills |  |
 | J6878 | mini | open | – | – | 136 picture · chart · HOS 136 Trinity: draw 45 diagrams and 5 cards |  |
 | J6879 | mini | open | – | – | 136 picture · assembly · HOS 136 Trinity: crop and prepare 7 archive pictures |  |
