@@ -258909,9 +258909,14 @@
           "at": "2026-12-23T17:55Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T17:58Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed reopened J6855 (P5:02b take 2 only; P4:09a, P5:02a, P5:03b already KEEP in J6907)"
         }
       ],
-      "remaining_action": "Done; awaiting non-maker review J6907",
+      "remaining_action": "Check J6907 FIX fault and shared Flow ledger before using Flow",
       "due": "2027-01-06T12:00:00Z",
       "kind": "image",
       "plain": "Makes four missing pictures for the surgery film, at no cost",
@@ -258928,11 +258933,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T17:55Z",
+        "of": 4,
+        "at": "2026-12-23T17:58Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check J6907 fault and Flow ledger",
+          "Prepare P5:02b take-2 brief",
+          "Generate P5:02b take 2 on Flow",
+          "Update manifest and queue review"
+        ],
+        "note": "Claimed reopened J6855 (P5:02b take 2 only; P4:09a, P5:02a, P5:03b already KEEP in J6907)"
       }
     },
     {
