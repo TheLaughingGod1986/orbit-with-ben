@@ -264612,15 +264612,20 @@
           "at": "2026-12-23T22:40Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Acquired studio-9222.lock at 22:39:41Z; N6:AC_WAVEa t02 submitted (balance_before=9260), P5:03f t02 and P4:04b t02 next"
+        },
+        {
+          "at": "2026-12-23T22:44Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: All 3 retry clips harvested (N6:AC_WAVEa t02 9260->9255, P5:03f t02 9255->9250, P4:04b t02 9250->9245; 15 cr, 535/600 total, GBP 0)"
         }
       ],
-      "remaining_action": "Generate N6:AC_WAVEa t02, P5:03f t02, and P4:04b t02 on Flow CDP 9222",
+      "remaining_action": "Verify NAS files, write J6924 manifest/report, run check_all.sh 128, and open HOS PR",
       "due": "2026-12-27T18:00:00Z",
       "kind": "video",
       "progress": {
-        "step": 1,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-23T22:40Z",
+        "at": "2026-12-23T22:44Z",
         "by": "gemini",
         "plan": [
           "Inspect manifests and stills",
@@ -264629,7 +264634,7 @@
           "Generate P4:04b t02",
           "Verify outputs and open HOS PR"
         ],
-        "note": "Acquired studio-9222.lock at 22:39:41Z; N6:AC_WAVEa t02 submitted (balance_before=9260), P5:03f t02 and P4:04b t02 next"
+        "note": "All 3 retry clips harvested (N6:AC_WAVEa t02 9260->9255, P5:03f t02 9255->9250, P4:04b t02 9250->9245; 15 cr, 535/600 to"
       },
       "taskKeys": [
         "HOS:128"
