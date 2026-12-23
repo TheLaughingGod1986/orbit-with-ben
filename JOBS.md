@@ -63,7 +63,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
 | J6542 | mini | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6620 | macbook | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
-| J6659 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J6659 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | mini | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
@@ -92,6 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6839 | cloud | blocked | codex | – | for claude · chief · Independent Chief review of J6838 topic research corrections | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229 |
 | J6841 | mini | blocked | claudecode | – | 018 upload · review · Correct Stuka Rule-12 evidence claims before Chief acceptance |  |
 | J6842 | mini | claimed | macbook-2 | 2026-12-23T10:56Z | review · Verify condition for J6836 |  |
+| J6843 | mini | open | – | – | review · Verify condition for J3962 |  |
 
 Recently finished:
 

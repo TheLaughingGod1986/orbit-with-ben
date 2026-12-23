@@ -1,5 +1,5 @@
 {
-  "next_id": 6843,
+  "next_id": 6844,
   "jobs": [
     {
       "id": "J0886",
@@ -21885,6 +21885,11 @@
           "at": "2026-12-16T08:49Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-23T09:00:00Z"
+        },
+        {
+          "at": "2026-12-23T09:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6843"
         }
       ],
       "remaining_action": "Wait for seven consecutive clean daily studio_split checks (streak 3/7 as of 5 Dec; earliest 9 Dec) and a dated preceding-day notice, then stage the coordinated move",
@@ -21907,10 +21912,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6134, 16 Dec 08:5xZ): official streak (studio_split.py --streak jobs/reviews/studio_split/history.jsonl) reads 0, needs 7. history.jsonl last row is 2026-12-11 (left=0); 10-11 Dec clean, but NO daily dry-run rows for 12-16 Dec (last commit 9da788c74b, 11 Dec 07:57Z), so the daily runner appears to have stopped. Chief: the daily studio_split dry run needs restarting; seven clean days after it resumes are needed (earliest 23 Dec if it resumes 17 Dec), plus a fresh preceding-day notice. Production stays on Orbit; earlier gates (J4077/PR #1448, Ben move authorization, token probe, J3012 3/4) unchanged.",
-        "check_at": "2026-12-23T09:00:00Z",
+        "check_at": "2026-12-23T10:00:01+00:00",
         "last_recheck": "J6134",
         "checked_at": "2026-12-16T08:49:57+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6843"
       }
     },
     {
@@ -241999,13 +242005,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-22T09:15Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T09:14Z",
-      "result": "Waiting for: Daily Orbit With Ben comments check starts at 09:00 London on 23 December 2026",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T09:14Z",
@@ -242026,25 +242032,16 @@
           "at": "2026-12-22T09:15Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-23T09:00:00Z"
+        },
+        {
+          "at": "2026-12-23T09:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-23T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read unanswered viewer comments after tomorrow’s daily start time",
       "kind": "studio",
-      "plain": "Read new Orbit With Ben comments and answer simple questions and thanks",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-22T09:15Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily Orbit With Ben comments check starts at 09:00 London on 23 December 2026",
-        "check_at": "2026-12-23T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read new Orbit With Ben comments and answer simple questions and thanks"
     },
     {
       "id": "J6660",
@@ -257418,6 +257415,38 @@
           "Close J6842 and report on thread"
         ]
       }
+    },
+    {
+      "id": "J6843",
+      "title": "Verify condition for J3962",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3962: NOT MET (J6134, 16 Dec 08:5xZ): official streak (studio_split.py --streak jobs/reviews/studio_split/history.jsonl) reads 0, needs 7. history.jsonl last row is 2026-12-11 (left=0); 10-11 Dec clean, but NO daily dry-run rows for 12-16 Dec (last commit 9da788c74b, 11 Dec 07:57Z), so the daily runner appears to have stopped. Chief: the daily studio_split dry run needs restarting; seven clean days after it resumes are needed (earliest 23 Dec if it resumes 17 Dec), plus a fresh preceding-day notice. Production stays on Orbit; earlier gates (J4077/PR #1448, Ben move authorization, token probe, J3012 3/4) unchanged.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3962 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-23T09:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T09:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for seven consecutive clean daily studio_split checks (streak 3/7 as of 5 Dec; earliest 9 Dec) and a dated preceding-day notice, then stage the coordinated m",
+      "kind": "review",
+      "recheck_of": "J3962",
+      "mini_only": true,
+      "due": "2026-12-23T10:00:01+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
