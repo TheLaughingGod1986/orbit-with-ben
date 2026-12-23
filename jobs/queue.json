@@ -253858,6 +253858,11 @@
           "at": "2026-12-23T16:22Z",
           "by": "relay",
           "what": "condition verification queued: J6906"
+        },
+        {
+          "at": "2026-12-23T16:30Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T17:00:00Z"
         }
       ],
       "remaining_action": "Waiting for J6877 detached Flow batch (~/_desk/logs/J6877-stills.done) to release ~/_desk/state/flow/shared/writer.lock before running the 7 Take-2 retries (~/_desk/J6793/retry_j6858_7rows.sh)",
@@ -253883,10 +253888,12 @@
         "note": "Inspected all 7 J6858 FIX rows (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c); all 7 are at take=1; prepared e"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Wait for J6877 detached Flow batch (PID 1968/1970, ~/_desk/J6877/chain_parts.sh, 35/97 done at 15:25Z, ~62 stills / ~55 min remaining) to finish (~/_desk/logs/J6877-stills.done present and ~/_desk/state/flow/shared/writer.lock free); then run ~/_desk/J6793/retry_j6858_7rows.sh for the 7 J6858 FIX Take-2 retries (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c), visually verify all 7, rebuild make_first/part04/part05/part06 sheets, finish J6793, and unblock J6858",
-        "check_at": "2026-12-23T17:22:34+00:00",
-        "recheck_task": "J6906"
+        "type": "input",
+        "condition": "MET 16:31Z 23 Dec: ~/_desk/logs/J6877-stills.done = 0 (ALL DONE 16:18:21Z, 81 OK lines, 0 FAIL/ERR), PIDs 1968/1970 gone, ~/_desk/state/flow/shared/writer.lock free (flock acquired NB, no lsof holder). Chief to reopen J6793 so its holder runs ~/_desk/J6793/retry_j6858_7rows.sh (7 J6858 FIX Take-2 rows), verifies them, rebuilds make_first/part04-06 sheets, and unblocks J6858.",
+        "check_at": "2026-12-23T17:00:00Z",
+        "last_recheck": "J6906",
+        "checked_at": "2026-12-23T16:30:59+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
