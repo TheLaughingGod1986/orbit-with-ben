@@ -254293,13 +254293,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-23T03:42Z",
-      "eta": "2026-12-23T04:12Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T03:20Z",
-      "result": "",
+      "result": "Chief KEEP, ruling thread 7978186788. PR 2244 head 449ace515a verified merged on main as 621fe8f7dd with role identity. Whole diff privacy-clean; source JPEG decode and source/narration hashes match; 13 privacy tests and diff check pass. CI absent because jobs records excluded, narrow exception recorded. Follow-up J6807 closes as accepted verification; J6540 remains with gemini for collection, licences, diagrams, thumbnails and independent review. No production PASS.",
       "history": [
         {
           "at": "2026-12-23T03:20Z",
@@ -254345,6 +254345,11 @@
           "at": "2026-12-23T03:42Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T03:42Z",
+          "by": "codex",
+          "what": "done: Chief KEEP, ruling thread 7978186788. PR 2244 head 449ace515a verified merged on main as 621fe8f7dd with role identity. Whole diff privacy-clean; source JPEG decode and source/narration hashes match; 13 privacy tests and diff check pass. CI absent because jobs records excluded, narrow exception recorded. Follow-up J6807 closes as accepted verification; J6540 remains with gemini for collection, licences, diagrams, thumbnails and independent review. No production PASS."
         }
       ],
       "remaining_action": "Park the merge for the Chief",
@@ -254366,7 +254371,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "621fe8f7dde7c6e5a1dd8ccaac1485cf62944b53"
     },
     {
       "id": "J6809",
