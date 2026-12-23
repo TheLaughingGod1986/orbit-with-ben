@@ -253128,20 +253128,31 @@
           "at": "2026-12-23T02:09Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T02:10Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "HOS 011 P3:08b v06 rear-gallery still: non-maker KEEP/FIX",
+      "remaining_action": "Review the rear-gallery picture for the surgery film",
       "for": "codex",
       "kind": "review",
       "plain": "Look at the new 011 gallery picture and say keep it or fix it",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-23T02:09Z",
+        "at": "2026-12-23T02:10Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the picture brief",
+          "Inspect the actual still",
+          "Record and publish the verdict"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6797",
