@@ -261515,9 +261515,14 @@
           "at": "2026-12-23T21:29Z",
           "by": "gemini",
           "what": "step 2 of 4 done: All 5 J6877 take-2 stills (claudecode-made) sha256-verified against STILLS_MANIFEST_v02.json and inspected at full size: 5/5 KEEP (P1:02a, P1:06b2, P2:26a2, P2:28b2, P5:70c); film now 97/97 KEEP"
+        },
+        {
+          "at": "2026-12-23T21:31Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Opened HOS PR with STILL_DECISIONS_v02.json (97/97 KEEP) and updated status.json; local status_board + Python tests + review:script + gate:episode PASS"
         }
       ],
-      "remaining_action": "Write STILL_DECISIONS_v02.json, update status.json, run checks, and open HOS PR",
+      "remaining_action": "Wait for HOS PR checks, re-verify Acting Chief status, merge safely to HOS main, and report",
       "due": "2026-12-29T18:00:00Z",
       "kind": "qa",
       "plain": "Checks all 97 Trinity Test stills before any video clips are made",
@@ -261534,9 +261539,9 @@
       ],
       "for": "gemini",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-23T21:29Z",
+        "at": "2026-12-23T21:31Z",
         "by": "gemini",
         "plan": [
           "Verify take-2 manifest and hashes",
@@ -261544,7 +261549,7 @@
           "Write STILL_DECISIONS_v02.json and open HOS PR",
           "Merge or hand off PR and report"
         ],
-        "note": "All 5 J6877 take-2 stills (claudecode-made) sha256-verified against STILLS_MANIFEST_v02.json and inspected at full size:"
+        "note": "Opened HOS PR with STILL_DECISIONS_v02.json (97/97 KEEP) and updated status.json; local status_board + Python tests + re"
       }
     },
     {
