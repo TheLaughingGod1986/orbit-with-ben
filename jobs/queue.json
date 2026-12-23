@@ -256465,13 +256465,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-23T07:44Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-23T07:37Z",
-      "result": "parked for Chief: independent non-builder QA complete on ww2 PR #610 (jobs/reviews/J6832/REVIEW.md, CI green). Recommend PASS for cut v02 master yamato_cut_v02.mp4 (0a5a3f8b) across all 6 brief items (full 609.58s native audio heard; waive S5 80-G-K-4919 sea-horizon false positive; accept 3 low-detail WARNs and 2 diagram pairs S20-21/S50-51; S19/S41/S53 swaps & PR 601 notes hold; 158 captions + World War Two's verified). Note 1 non-media CI fix before merging PR #602: chmod -x 07_Edit/run_chain_v03.sh (100755 -> 100644).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T07:37Z",
@@ -256552,6 +256552,11 @@
           "at": "2026-12-23T07:57Z",
           "by": "codex",
           "what": "remaining action: Chief accepts bounded QA: ruling 7984634672. Wait for J6834 file-mode fix and green CI, then Chief merges 602/610. J6833 film score before watch; no publication OK."
+        },
+        {
+          "at": "2026-12-23T08:41Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Chief accepts bounded QA: ruling 7984634672. Wait for J6834 file-mode fix and green CI, then Chief merges 602/610. J6833 film score before watch; no publication OK.",
@@ -256565,21 +256570,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-12-23T07:52Z",
-        "by": "gemini",
-        "plan": [
-          "Verify PR 602 files and NAS master",
-          "Check archive rules, timeline, diagrams and captions",
-          "Visually inspect flagged shots, swaps and frames",
-          "Audit audio mix and test direct audio/video input",
-          "Write independent QA verdict PR",
-          "Park J6832 for Chief and report"
-        ],
-        "note": "PR #610 CI green; posting studio thread report and parking J6832 for elected Chief (codex)."
-      },
       "for": "gemini",
       "taskKeys": [
         "WW2:022"
