@@ -254826,13 +254826,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-23T06:18Z",
-      "eta": "2026-12-23T08:18Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T03:56Z",
-      "result": "",
+      "result": "Repair deliverable complete: WW2 PR603 at 4759670; independent J6813 recheck required before picture approval or merge. NAS versioned files and exact preserved hashes recorded; zero spend and no live changes.",
       "history": [
         {
           "at": "2026-12-23T03:56Z",
@@ -254863,6 +254863,11 @@
           "at": "2026-12-23T06:24Z",
           "by": "codex",
           "what": "step 3 of 3 done: WW2 PR603 opened at 4759670; complete original PR600 diff plus bounded repairs, versioned NAS assets and exact hashes. Independent recheck J6813 already queued; no stage PASS or merge."
+        },
+        {
+          "at": "2026-12-23T06:24Z",
+          "by": "codex",
+          "what": "done: Repair deliverable complete: WW2 PR603 at 4759670; independent J6813 recheck required before picture approval or merge. NAS versioned files and exact preserved hashes recorded; zero spend and no live changes."
         }
       ],
       "remaining_action": "Independent reviewer to recheck the repaired Yamato route and thumbnail A",
@@ -254884,7 +254889,8 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/603"
     },
     {
       "id": "J6813",
