@@ -259485,9 +259485,14 @@
           "at": "2026-12-23T11:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T11:08Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief: rule J4659 (close as superseded by J5249 or queue reviewed posted-charge reversal) after J5926 single-row copy proof lands",
+      "remaining_action": "Recheck J4659 hold condition",
       "kind": "review",
       "recheck_of": "J4659",
       "mini_only": true,
@@ -259506,9 +259511,15 @@
         "of": 3,
         "at": "2026-12-23T11:08Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4659 history",
+          "Recheck HOS PRs, NAS proof, ledgers",
+          "Record wait + finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J6873",
