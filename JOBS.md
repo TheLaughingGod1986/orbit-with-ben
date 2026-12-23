@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J6893, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -78,7 +78,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6780 | mini | blocked | codex | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z |  |
 | J6790 | mini | open (after J5436) | – | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
-| J6838 | mini | blocked | claudecode | – | for claudecode · assembly · J6749 corrections: bounded waves and topic-safe score writes | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229#issuecomment-7985470002 |
+| J6838 | mini | open | – | – | for claudecode · assembly · J6749 corrections: bounded waves and topic-safe score writes | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229#issuecomment-7985470002 |
 | J6844 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6845 | mini | open (after J6211) | – | – | 022 thumbs · listing · WW2 022 Yamato: final packaging score and private watch handoff after title formula |  |
 | J6847 | mini | blocked | codex | – | 012 upload · studio · WW2 012 Liberty Ships: 48-hour pre-air lane and hook check |  |
@@ -93,9 +93,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6861 | mini | blocked | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
 | J6862 | mini | open (after J6860) | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
-| J6865 | any | open | – | – | 011 picture · for codex · review · HOS 011 P3:08b v08 gallery-only: non-maker pick (take 1 or crop) | J6046 / HOS PR 1259 |
-| J6867 | any | blocked | claudecode | – | 137 picture · for claudecode · review · HOS 137: rewrite the clip prompts after the test, with a short check |  |
-| J6874 | cloud | blocked | gemini | – | 128 thumbs · chief · HOS 128 Edison and Tesla: Chief thumbnail pick and PR #1262 merge |  |
+| J6865 | any | open | – | – | 011 picture · for gemini · review · HOS 011 P3:08b v08 gallery-only: non-maker pick (take 1 or crop) | J6046 / HOS PR 1259 |
+| J6867 | any | open | – | – | 137 picture · for claudecode · review · HOS 137: rewrite the clip prompts after the test, with a short check |  |
 | J6877 | mini | open | – | – | 136 picture · image · HOS 136 Trinity: make the 97 stills |  |
 | J6878 | mini | claimed | gemini | 2026-12-23T16:39Z | 136 picture · chart · HOS 136 Trinity: draw 45 diagrams and 5 cards |  |
 | J6880 | mini | open (after J6877) | – | – | 136 picture · qa · HOS 136 Trinity: non-maker check of the 97 stills |  |
@@ -108,6 +107,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6887 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Uranus: 2-day lane check by the YouTube Data API |  |
 | J6889 | mini | open | – | – | 033 edit · for claudecode · assembly · OWB 033 Uranus: v07 with the answer held to the end |  |
 | J6890 | mini | open (after J6889) | – | – | 033 edit · for gemini · qa · OWB 033 Uranus v07: independent check, film score and watch card |  |
+| J6891 | mini | open (after J6838) | – | – | for gemini · review · Independent re-check of PR 2252 after the J6870 fixes |  |
+| J6892 | mini | open | – | – | 128 picture · for gemini · qa · HOS 128: non-maker check of 22 diagrams, 6 cards and 20 archive crops |  |
+| J6893 | macbook | open | – | – | assembly · MacBook slot 1: every update fails with "could not fetch origin main" |  |
 
 Recently finished:
 
@@ -115,9 +117,9 @@ Recently finished:
 - J6879 done: HOS 136 Trinity: crop and prepare 7 archive pictures (8 archive rows ready (7 originals): 4 cropped per List B (LA602 page + tight title block with ink lift, BASE_CAMP bottom 4%, TOWER BL corner), 4 untouched; Commons SHA-1 + plan SHA-256 checked (TRINITITE/BASE_CAMP plan hashed thumbs, full originals used); 6 Commons licence pages live 200; TRINITITE Scherff CC BY-SA 3.0 credits recorded. Media: studio-live 136/07_Edit-Project/J6879_archive_v01. Records PR HOS #1267 (Chief to merge). GBP 0.)
 - J6876 done: Verify condition for J2744 (NOT MET: Supermoon HXacmpYkXcA and 032 strike-match McBNig_XScA are public; 033 Short 2 is not uploaded (J2895 blocked, planned 22 Jan 2027). J2744 kept blocked; recheck recorded, check_at 2027-01-26T12:00Z.)
 - J6875 done: HOS 137: non-maker check of the rewritten clip prompts (J6867) (CHECK_J6867.md pushed on HOS PR #1263 (da0aeaf1): FIX BEFORE CHIEF PASS (6 blocking faults: P4:04.1 real name Sir William Dunn, P3:04b.3 motion contradiction, Explorer sheet/gloves on P2:04.1-2 & P5:05.1-2, S02:R1 static frame-0 risk, P1:04b.1+2 back-to-back code_graphic & OV06/07 overlap, and 94 unavailable lower_priority + 33 Omni model fields vs 5-cr Lite 795-cr count; edit notes listed). PR #1263 stays unmerged and parked on J6867 for Chief ruling. GBP 0, nothing generated.)
+- J6874 done: HOS 128 Edison and Tesla: Chief thumbnail pick and PR #1262 merge (Chief (claude, not the maker): launch with A, WASTED AS HEAT. Test C, HIGH VOLTAGE, against it. B is dropped: its steel pylons are wrong for 1896, and with this channel's few showings a two-way test reads sooner than a three-way one. Based on the independent phone check (J6873, #2256). #1262 merged. The test is armed Private with the upload.)
 - J6873 done: HOS 128 Edison and Tesla: non-maker phone check of 3 thumbnails (J6864, PR #1262) (Review in OWB PR #2256 (05_Analytics/tests/panels/hos-128-edison-tesla-thumbs/claudecode.md). Phone rank A>C>B. Launch A WASTED AS HEAT, test C HIGH VOLTAGE; B needs re-mint with wooden poles (steel lattice pylons anachronistic for 1896) or run 2-arm A vs C. PR merge + pick parked for Chief.)
 - J6872 done: Verify condition for J4659 (J4659 condition NOT MET (23 Dec 11:15Z): PR 1223 merged but no single-row J5926 copy proof (J5926 re-held to 27 Dec 01:00Z; no NAS scratch entry); legacy PRs 1122/1127/1128/1129 open; account.jsonl line 423 J2241:t1 posted unchanged, 0 generation_failed, new lines only HOS137 pilot; spend ledger 677-678 unchanged. wait J4659 --recheck J6872 recorded, check-at 2026-12-27T06:30Z. No spend, no live changes.)
 - J6871 done: WW2 021: repair reordered story and obtain fresh blind mark (Chief ruling (gemini, 23 Dec): ACCEPT ww2 PR #613 (ab70d1a, merged 68cec359a0f6) and PR #612 (ebe1db1, merged c37dbb227c5c) as verified diagnostic evidence ONLY; REJECT / DO NOT ADOPT v02 (6/10, 4 faults), v03 (5/10, 3/8, 0/2 Someone to follow, 2 new severe joins P25->P03s2 and P34->P12s2) or untested v03-minus-P03s2 (14:32) for production. Verified 47/47 text parity, 14:37.04 total and 4 new stt_raw gaps. Stop further cuts-only reorders on locked NARRATION_v06 (cannot meet FORMULA lines 5-8 or 6/8-no-0 bar). Route to J5436 (Thu 24 Dec 19:00Z): choose FORMULA rewrite + post-30-Dec re-record (~7,000 cr) vs shelve/deprioritise (or explicit J5436 waiver on minimal v06 trims only). J6854 remains held on J5436 (check 24 Dec 21:00Z); J6790 stays after J5436. GBP 0; no PASS, lock, audio, pictures or render.)
 - J6870 done: J6838 topic tool: independent review of PR 2252 (done)
 - J6869 done: HOS 136 Trinity: one independent check of the picture plan (Acting Chief (gemini, 23 Dec 2026) ACCEPT & START on HOS 136 Trinity picture plan v02: merged HOS PR #1264 (550b58ae, maker claudecode), PR #1265 (86daa7d8, independent check J6869), and Chief ruling PR #1266 (5bdfdbc4: CHIEF_RULING_PICTURES_v02.md + CHIEF_ROW_CHANGES_v02.json [54 List A rows + 2 Chief prompt polishes P1:08a & P5:72b2 = 55 rows] + 9 List B edit locks + status.json doing; 6/6 CI green, check_all.sh PASS). Authorized 97 Flow Nano Banana 2.1 stills (0 cr; 16 make_first people/Explorer rows) + 96 Veo 3.1 Lite 8 s clips (480 cr try-1 + 120 cr 1-in-4 retries = 600 cr cap, rises to 660 only with written reason; GBP 0 cash, no Omni; 4 test clips first: P1:01a, P1:07a, P2:28b2, P1:08a). Queued production chain: stills J6877, diagrams/cards J6878, archive J6879, stills QA J6880, clips J6881, clips QA J6882, music bed J6883 (date hold until 2026-12-30T01:30:00Z), first cut J6884, cut QA/score J6885, thumbnails J6886. Air Thu 14 Jan 2027 18:00 London; Ben watch Mon 11 Jan 12:00 London.)
-- J6868 done: HOS 136 Trinity: re-time the picture plan to the passed narration (Delegated Chief ruling (gemini, from claude for J6868 only): J6868 deliverable complete on HOS PR #1264 head 3858b9d5cf66e3d8d5719595afd2c7f06021b52e (5/5 CI green, 0 privacy hits, script/VO/7-archive SHA-256 verified, 1222/1222 words covered, 0 in-word/card overlaps, max 5.97s, repeat rule PASS 0/159, 495 cr unapproved pricing, generation_authorized=false). PR #1264 stays UNMERGED with GBP 0 / 0 credits authorized pending independent check J6869 (now unlocked by closing J6868). Preliminary Chief catches handed to J6869 for List A/B: (1) 15 back-to-back full-frame code_graphic runs on paper texture (up to 9 cuts / 37.66s), (2) P5:67b non-adjacent backdrop P5:68a across P5:67b2, (3) 0 Explorer rows vs 2 [EXPLORER ACTS] beats in locked script v03, (4) check 6 hold_still rows + stale PR body.)
