@@ -258204,15 +258204,20 @@
           "at": "2026-12-23T10:04Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Quota checked: 2434/3000 used today (566 left). Full topic_wave CLI run needs ~920 units (wave+rivals+gap), so querying 7-day rivals only (4 search.list + videos/channels ~408 units) via topic_wave.Client and QuotaLedger."
+        },
+        {
+          "at": "2026-12-23T10:04Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Fetched 125 unique videos via topic_wave.Client/QuotaLedger (406 units used; quota now 2840/3000, 160 remaining; 0 missing metadata)."
         }
       ],
-      "remaining_action": "Run read-only 7-day rivals query via topic_wave.py Client/QuotaLedger for betelgeuse and betelgeuse supernova",
+      "remaining_action": "Inspect all 125 raw videos (including pattern non-matches and unknown language) to count English 4+ min rivals from 1k+ channels and identify any 100k+ channels",
       "due": "2026-12-23T18:00:00Z",
       "for": "gemini",
       "kind": "studio",
       "plain": "Checks how many rival films came out this week on Betelgeuse, before ours airs",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
         "at": "2026-12-23T10:04Z",
         "by": "gemini",
@@ -258222,7 +258227,7 @@
           "Count and classify rivals (green/amber/red)",
           "Write PR evidence and scores.json laneChecks entry"
         ],
-        "note": "Quota checked: 2434/3000 used today (566 left). Full topic_wave CLI run needs ~920 units (wave+rivals+gap), so querying "
+        "note": "Fetched 125 unique videos via topic_wave.Client/QuotaLedger (406 units used; quota now 2840/3000, 160 remaining; 0 missi"
       },
       "taskKeys": [
         "OWB:029"
