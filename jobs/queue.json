@@ -259850,6 +259850,11 @@
           "at": "2026-12-23T21:26Z",
           "by": "relay",
           "what": "condition verification queued: J6927"
+        },
+        {
+          "at": "2026-12-23T21:28Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T03:30:00Z"
         }
       ],
       "remaining_action": "Run assemble_v01_j6862.py --mode render once J6925 lands CLIP_DECISIONS_v02.json (104/104 KEEP)",
@@ -259875,10 +259880,12 @@
         "HOS:128"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Wait for J6925 (non-maker KEEP on 3 retry clips N6:AC_WAVEa, P5:03f, P4:04b via J6922->J6923->J6924->J6925) before running assemble_v01_j6862.py --mode render (HOS PR #1282)",
-        "check_at": "2026-12-23T22:26:58+00:00",
-        "recheck_task": "J6927"
+        "type": "input",
+        "condition": "Wait for J6925 (non-maker KEEP on 3 retry clips N6:AC_WAVEa, P5:03f, P4:04b) before assemble_v01_j6862.py --mode render (HOS PR #1282). Checked 23 Dec ~21:3xZ: J6923 BLOCKED (parked for Chief: maker claudecode cannot check, needs reroute), J6924 (make 3 retry clips) OPEN unclaimed, J6925 OPEN, so no CLIP_DECISIONS_v02 104/104 KEEP yet",
+        "check_at": "2026-12-24T03:30:00Z",
+        "last_recheck": "J6927",
+        "checked_at": "2026-12-23T21:28:10+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
