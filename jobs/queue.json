@@ -1,5 +1,5 @@
 {
-  "next_id": 6856,
+  "next_id": 6865,
   "jobs": [
     {
       "id": "J0886",
@@ -253480,22 +253480,22 @@
     },
     {
       "id": "J6793",
-      "title": "HOS 128 Edison and Tesla: make the stills, then the clips",
+      "title": "HOS 128 Edison and Tesla: make the stills",
       "needs": "mini",
       "repo": "hos",
-      "body": "Starts on a KEEP from the plan check. Credit limit for the whole film: 600 Flow credits (about 9,970 left on 22 December), GBP 0 cash. Read the live balance first, log every spend. Work part by part: make the stills (0 credits), have a non-maker KEEP the sheet, then Veo Lite clips from those stills. One retry per row for a stated fault; a policy refusal is re-worded, never repeated. Save each video from its own chat before anything else (the J6619 method). Picture sound off. Park only a real blocker; otherwise carry on to the next part and hand the kept clips to assembly.",
+      "body": "Starts on a KEEP from the plan check. Credit limit for the whole film: 600 Flow credits (about 9,970 left on 22 December), GBP 0 cash. Read the live balance first, log every spend. Work part by part: make the stills (0 credits), have a non-maker KEEP the sheet, then Veo Lite clips from those stills. One retry per row for a stated fault; a policy refusal is re-worded, never repeated. Save each video from its own chat before anything else (the J6619 method). Picture sound off. Park only a real blocker; otherwise carry on to the next part and hand the kept clips to assembly.\n\nChief (claude, 23 Dec 10:09Z): The plan is accepted (HOS main, 07_Edit-Project/CHIEF_RULING_PICTURES_v03.md). This job is now the STILLS only, 0 credits. Make every Flow still in PICTURE_PLAN_v03 with the row changes in CHIEF_ROW_CHANGES_v03.json, which win over the plates. The twelve people rows in make_first come first, then parts 1 to 6 in order. One Flow job at a time under the shared writer lock; read the balance before and after, and stop on any change. Save each picture with its row id and hash to the film's studio-live folder. After each part, put a contact sheet there and say so in the job, so the checker can start on that part. Two tries a row at most, the second for a fault you can name. Release the job at a stopping point rather than hold it. No clips here.",
       "ref": "",
       "film": "128",
       "stage": "picture",
-      "after": "J6792",
+      "after": "",
       "eta_min": 180,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-23T02:18Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
-      "result": "parked for Chief: J6793 precondition ('Starts on a KEEP from the plan check') is unmet. J6792 (HOS PR #1254, commit 80c60f92) returned FIX with 11 blocking findings (F1-F11) plus M1-M3 on open PR #1253 (PICTURE_PLAN_v02, commit 407d1193); HOS main still has only pre-VO PICTURE_PLAN_v01.json and no Chief KEEP. Zero Flow access, zero stills/clips, 0 Flow credits and GBP 0 spent. Please review J6792/PR #1254, hold PR #1253, queue v03 picture-plan revision plus independent non-maker re-check, and re-gate J6793 on a confirmed KEEP.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T00:48Z",
@@ -253544,33 +253544,14 @@
         }
       ],
       "remaining_action": "Await corrected Edison and Tesla plan, independent KEEP and Chief cost approval before making pictures",
-      "due": "2026-12-29T18:00:00Z",
-      "kind": "video",
-      "plain": "Makes the pictures for the Edison and Tesla film",
+      "due": "2026-12-24T18:00:00Z",
+      "kind": "image",
+      "plain": "Makes the still pictures for the Edison and Tesla film",
       "mini_only": true,
-      "progress": {
-        "step": 1,
-        "of": 2,
-        "at": "2026-12-23T02:21Z",
-        "by": "gemini",
-        "plan": [
-          "Verify J6792 plan-check KEEP gate and HOS 128 state",
-          "Await Chief ruling on J6792 FIX and re-checked picture plan KEEP"
-        ],
-        "note": "Verified J6792 (HOS PR #1254, 80c60f92) returned FIX (11 blocking findings F1-F11 + M1-M3) on open PR #1253 (PICTURE_PLA"
-      },
       "taskKeys": [
         "HOS:128"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "J6803 verified 23 Dec: J6801 repair and J6802 independent review remain open; HOS PR #1253 remains OPEN at 407d1193fdeae7af03593c15103644afb1c43d3d. Still requires corrected plan, exact-head independent KEEP, Chief plan/price authorization and accepted plan landing. No generation; cap 600 Flow credits, GBP 0.",
-        "check_at": "2026-12-24T06:00:00Z",
-        "last_recheck": "J6803",
-        "checked_at": "2026-12-23T02:42:43+00:00",
-        "checked_by": "codex"
-      },
-      "escalated_at": "2026-12-23T03:36Z"
+      "for": "gemini"
     },
     {
       "id": "J6794",
@@ -258355,6 +258336,290 @@
       "due": "2027-01-06T12:00:00Z",
       "kind": "image",
       "plain": "Makes four missing pictures for the surgery film, at no cost"
+    },
+    {
+      "id": "J6856",
+      "title": "HOS 128 Edison and Tesla: draw 20 diagrams and 6 cards",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v03.md and CHIEF_ROW_CHANGES_v03.json on HOS main first; where the changes file lists a row, it wins over the plates. Draw the 20 code diagrams and 6 chapter and end cards in PICTURE_PLAN_v03, in the house diagram style (real bodies, lifted dark background, four words at most on a label, each one building with the words). No blur and no slow motion behind them: use the paper texture for the six named in the changes file, and a darkened clip for the rest, laid in when the clip exists. Numbers come from SOURCES.md. Save to the studio-live film folder with hashes, one render per row, and a sheet of stills beside the spoken line. GBP 0.",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 180,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:09Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "HOS 128 Edison and Tesla: draw 20 diagrams and 6 cards",
+      "due": "2026-12-26T12:00:00Z",
+      "for": "claudecode",
+      "kind": "chart",
+      "plain": "Draws the diagrams and title cards for the Edison and Tesla film",
+      "mini_only": false
+    },
+    {
+      "id": "J6857",
+      "title": "HOS 128 Edison and Tesla: crop and prepare 20 archive pictures",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v03.md and CHIEF_ROW_CHANGES_v03.json on HOS main first; where the changes file lists a row, it wins over the plates. Download the originals named in PICTURE_PLAN_v03 (with a polite wait between requests), check each licence page, and record file, size and sha256. Crop inside scan borders, captions and copyright strips as the ruling lists. P4:04a now uses the blizzard photograph and P4:04c no longer uses one. Correct the two wrong descriptions. Look at every picture and say in one line what it really shows. Save to the studio-live film folder. PR with the records only, no pictures in git. GBP 0.",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:09Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 128 Edison and Tesla: crop and prepare 20 archive pictures",
+      "due": "2026-12-26T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Prepares the old photographs for the Edison and Tesla film",
+      "mini_only": false
+    },
+    {
+      "id": "J6858",
+      "title": "HOS 128 Edison and Tesla: non-maker check of the stills",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v03.md and CHIEF_ROW_CHANGES_v03.json on HOS main first; where the changes file lists a row, it wins over the plates. You did not make them. Open every still at full size beside its spoken line. KEEP unless something would make a viewer doubt the scene: the wrong person or period, a broken face or hand, readable text, the wrong action. Small misses against the prompt's wording are not a reason to redo. List each FIX with one exact change; the maker gets one more try on those (reopen J6793 with the list), and you look again. When the four test-clip rows and a whole part are kept, say so; clips may start part by part. HOS PR with STILL_DECISIONS_v01.json. GBP 0.",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "J6793",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:09Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "HOS 128 Edison and Tesla: non-maker check of the stills",
+      "due": "2026-12-25T18:00:00Z",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Checks the still pictures for the Edison and Tesla film before any clips are made"
+    },
+    {
+      "id": "J6859",
+      "title": "HOS 128 Edison and Tesla: make the clips",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v03.md and CHIEF_ROW_CHANGES_v03.json on HOS main first; where the changes file lists a row, it wins over the plates. Clips only from kept stills. First the four test clips (P1:01a, P1:03a, P2:09b, P1:03b); look for flicker, a changed face, or things appearing by themselves, and stop if two of the four fail. Then part by part. Veo 3.1 Lite, 8 s, 5 credits each, limit 600 credits, 660 only with the reason written down. Slow camera movement and small natural motion; add \"Preserve the supplied composition and object identities throughout; no new objects or writing.\" One retry a row; a policy refusal is reworded, never repeated. Save each video from its own chat before anything else (the J6619 method), read the balance before and after, log every spend, strip the sound. GBP 0 cash.",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "J6858",
+      "eta_min": 180,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:09Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 128 Edison and Tesla: make the clips",
+      "due": "2026-12-27T18:00:00Z",
+      "for": "gemini",
+      "kind": "video",
+      "plain": "Makes the moving clips for the Edison and Tesla film",
+      "mini_only": true
+    },
+    {
+      "id": "J6860",
+      "title": "HOS 128 Edison and Tesla: non-maker check of the clips",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v03.md and CHIEF_ROW_CHANGES_v03.json on HOS main first; where the changes file lists a row, it wins over the plates. You did not make them. For each clip lay out a dense frame sheet of the seconds the edit uses, beside the spoken line, and look for flicker, objects that appear, changing faces, wrong actions and frozen frames. KEEP, or FIX with one exact change (one retry a row, inside the credit limit). Say which seconds to use. Count the rows kept: under about 115 of 154 on the evening of Sun 27 December, tell the Chief so the date can move. HOS PR with CLIP_DECISIONS_v01.json.",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "J6859",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:09Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "HOS 128 Edison and Tesla: non-maker check of the clips",
+      "due": "2026-12-28T18:00:00Z",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Checks the moving clips for the Edison and Tesla film"
+    },
+    {
+      "id": "J6861",
+      "title": "HOS 128 Edison and Tesla: music bed",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "One bed for the film, 642.7 seconds, by the API tool only, never the website. Write the plan first (mood by chapter, a pace line, what it must not sound like) and check it against every earlier bed. The monthly voice and music allowance renews at about 01:01Z on 30 December: read the live balance and start when it shows enough for the bed, with no overage. Run music_gate.py. No voice, no other spend.",
+      "ref": "",
+      "film": "128",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 45,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:09Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 128 Edison and Tesla: music bed",
+      "due": "2026-12-30T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Makes the music for the Edison and Tesla film",
+      "hold": {
+        "type": "date",
+        "condition": "The monthly voice and music allowance renews at about 01:01Z on 30 December",
+        "check_at": "2026-12-30T01:30:00Z",
+        "release": "auto"
+      },
+      "mini_only": true
+    },
+    {
+      "id": "J6862",
+      "title": "HOS 128 Edison and Tesla: first cut",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v03.md and CHIEF_ROW_CHANGES_v03.json on HOS main first; where the changes file lists a row, it wins over the plates. Assemble the 642.734 s cut from the kept clips, diagrams (J6856) and archive pictures (J6857) on the passed narration. Start with a silent-bed cut if the music (J6861) is not ready, and lay it in when it is. Follow the ruling's edit notes. Run every picture, polish, loudness and music check, fix what fails, and save the cut, its cut list and its hashes to studio-live and the NAS.",
+      "ref": "",
+      "film": "128",
+      "stage": "edit",
+      "after": "J6860",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:09Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 128 Edison and Tesla: first cut",
+      "due": "2026-12-30T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Puts the Edison and Tesla film together"
+    },
+    {
+      "id": "J6863",
+      "title": "HOS 128 Edison and Tesla: independent cut review and film score",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Not a builder of this cut. Look at every flagged frame and a still of every cut beside its line, check captions, credits, labels and joins, and mark the film out of 10 by orbit-with-ben 05_Analytics/scorecard/README.md, with a second opinion from a reader of the script. Under 8 or any 0: name the exact fixes and have them made and marked again. On KEEP, put the cut on Ben's watch page (it must play there), due Mon 4 January 12:00 London, and tell the Chief.",
+      "ref": "",
+      "film": "128",
+      "stage": "edit",
+      "after": "J6862",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:09Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 128 Edison and Tesla: independent cut review and film score",
+      "due": "2027-01-01T18:00:00Z",
+      "kind": "qa",
+      "plain": "Independently checks and scores the finished Edison and Tesla film"
+    },
+    {
+      "id": "J6864",
+      "title": "HOS 128 Edison and Tesla: three thumbnail options",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Work from 08_Thumbnail/THUMBNAIL_BRIEF_v01.md. Three different ideas at 1280x720, each telling the same story as the title and the first 30 seconds, readable at 168x94, no more than three words. Someone other than the maker checks each at phone size beside the channel's best performers and recommends one to launch and one to test. Save to studio-live, records by PR, park for the Chief. GBP 0.",
+      "ref": "",
+      "film": "128",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:09Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 128 Edison and Tesla: three thumbnail options",
+      "due": "2026-12-29T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Makes three thumbnail options for the Edison and Tesla film"
     }
   ],
   "focus": [
