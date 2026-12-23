@@ -259108,17 +259108,22 @@
           "at": "2026-12-23T10:39Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Completed line-by-line code audit of topic_wave.py, topic_research.py, test_topic_wave.py, and market_track.py; found concrete write-safety, formatting, and edge-case bugs to verify with probes"
+        },
+        {
+          "at": "2026-12-23T10:42Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Ran 49 unit tests (all pass via script, fails via -m unittest due to import order) and 8 offline adversarial probes; found concrete write-safety, quota-leak, duration, network-error, privacy, and test gaps (verdict: FIX)"
         }
       ],
-      "remaining_action": "Running offline adversarial probes and checking test-failure coverage for all 7 fixes",
+      "remaining_action": "Writing jobs/reviews/J6870/REVIEW.md, opening PR, and posting report",
       "due": "2026-12-27T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the fixes to the free research tool before it may change any film score",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-23T10:39Z",
+        "at": "2026-12-23T10:42Z",
         "by": "gemini",
         "plan": [
           "Read PR 2252 and J6838",
@@ -259126,7 +259131,7 @@
           "Run offline tests and adversarial probes",
           "Write and push review report"
         ],
-        "note": "Completed line-by-line code audit of topic_wave.py, topic_research.py, test_topic_wave.py, and market_track.py; found co"
+        "note": "Ran 49 unit tests (all pass via script, fails via -m unittest due to import order) and 8 offline adversarial probes; fou"
       }
     }
   ],
