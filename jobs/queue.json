@@ -252876,24 +252876,30 @@
           "at": "2026-12-23T02:08Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-23T02:09Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Fetched PR #1253 (commit 407d1193) and loaded PICTURE_PLAN_v02, notes, retime tool, script v03, FACT_NOTES_v03, and CHAPTER_TIMINGS"
         }
       ],
-      "remaining_action": "Fetch PR #1253 and read v02 picture plan, script v03, and word timings",
+      "remaining_action": "Run automated audit on timing, holds, first 30s, diagrams, names, and credit totals",
       "due": "2026-12-24T06:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the Edison and Tesla picture plan before any pictures are made",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-23T02:08Z",
+        "at": "2026-12-23T02:09Z",
         "by": "gemini",
         "plan": [
           "Load PR #1253 v02 plan, script v03, and word timings",
           "Run automated audit on timing, holds, first 30s, diagrams, names, credits",
           "Manually review all 135 cuts against locked script and rules",
           "Write review report, open HOS PR, and report"
-        ]
+        ],
+        "note": "Fetched PR #1253 (commit 407d1193) and loaded PICTURE_PLAN_v02, notes, retime tool, script v03, FACT_NOTES_v03, and CHAP"
       },
       "taskKeys": [
         "HOS:128"
