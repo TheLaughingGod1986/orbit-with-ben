@@ -263449,13 +263449,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T18:28Z",
-      "eta": "2026-12-23T20:28Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T18:23Z",
-      "result": "",
+      "result": "NOT MET 18:30Z 23 Dec: J6859 (Edison/Tesla clips) still open, runner J6859-clips exited 1 at 17:54Z (NAS PermissionError) and not restarted. Recorded wait J5668 --recheck J6917, next check 24 Dec 00:30Z. No Flow work, credit or files.",
       "history": [
         {
           "at": "2026-12-23T18:23Z",
@@ -263471,6 +263471,11 @@
           "at": "2026-12-23T18:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T18:29Z",
+          "by": "claudecode",
+          "what": "done: NOT MET 18:30Z 23 Dec: J6859 (Edison/Tesla clips) still open, runner J6859-clips exited 1 at 17:54Z (NAS PermissionError) and not restarted. Recorded wait J5668 --recheck J6917, next check 24 Dec 00:30Z. No Flow work, credit or files."
         }
       ],
       "remaining_action": "Verify readiness: Make the 27 still-backed scene clips once J6859 is done",
