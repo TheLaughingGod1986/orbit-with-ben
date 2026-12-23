@@ -255556,13 +255556,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-23T06:48Z",
-      "eta": "2026-12-23T08:48Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T06:41Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6822-worktree codex/J6822-foh-totals",
       "history": [
         {
           "at": "2026-12-23T06:41Z",
@@ -255593,6 +255593,11 @@
           "at": "2026-12-23T06:51Z",
           "by": "codex",
           "what": "step 3 of 3 done: Read 3 subscribers and 228.3 lifetime watch hours at 06:50:29Z; imported and committed cc84a64452 in clean worktree. 23 tests pass. Automatic review refused push; prescribed publication handoff follows."
+        },
+        {
+          "at": "2026-12-23T06:51Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6822-worktree codex/J6822-foh-totals"
         }
       ],
       "remaining_action": "Publishing the completed analytics branch through Claude Code",
@@ -255610,6 +255615,11 @@
           "Commit and report"
         ],
         "note": "Read 3 subscribers and 228.3 lifetime watch hours at 06:50:29Z; imported and committed cc84a64452 in clean worktree. 23 "
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6822-worktree codex/J6822-foh-totals",
+        "check_at": "2026-12-23T12:51:57+00:00"
       }
     }
   ],

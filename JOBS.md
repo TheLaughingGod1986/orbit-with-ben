@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6813 | mini | blocked | claudecode | – | 022 picture · for claudecode · review · WW2 022 Yamato: independently recheck repaired route and thumbnail A | https://github.com/TheLaughingGod1986/ww2-channel/pull/601 |
 | J6818 | mini | claimed | claudecode | 2026-12-23T08:49Z | 022 picture · for claudecode · review · WW2 022 Yamato: independently recheck corrected terminal route arrow | https://github.com/TheLaughingGod1986/ww2-channel/pull/603#issuecomment-7982468267 |
 | J6820 | mini | blocked | claudecode | – | studio · Field Order History analytics read YR4Hbvg5-iw 7d |  |
-| J6822 | mini | claimed | codex | 2026-12-23T08:48Z | studio · Field Order History channel totals read 2026-12-23 |  |
+| J6822 | mini | blocked | codex | – | studio · Field Order History channel totals read 2026-12-23 |  |
 
 Recently finished:
 
