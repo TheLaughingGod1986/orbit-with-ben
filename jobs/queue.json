@@ -254433,9 +254433,14 @@
           "at": "2026-12-23T03:44Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T03:44Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Independently review ww2 PR #600 archive pool, v02 diagrams and 3 one-ship thumbnails",
+      "remaining_action": "Checking the 49-photo archive pool",
       "due": "2026-12-30T12:00:00Z",
       "kind": "review",
       "plain": "Reviews Yamato archive pool, 12 diagrams and 3 thumbnails so the first cut can start",
@@ -254449,12 +254454,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-23T03:44Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check archive pool",
+          "Check 12 diagrams",
+          "Check 3 thumbnails",
+          "Write review",
+          "PR and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     }
   ],
   "focus": [
