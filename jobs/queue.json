@@ -259321,20 +259321,32 @@
           "at": "2026-12-23T15:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T15:11Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 011 P3:08b v08 gallery-only: non-maker pick (take 1 or crop)",
+      "remaining_action": "Inspecting stills A and B, verifying hashes, and reading HOS PR 1259",
       "for": "gemini",
       "kind": "review",
       "plain": "Someone other than the maker picks the gallery picture for HOS 011",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T15:10Z",
+        "of": 4,
+        "at": "2026-12-23T15:11Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect stills A and B and verify hashes",
+          "Check HOS PR 1259 and Chief ruling",
+          "Write REVIEW.md and open OWB PR",
+          "Finish J6865 and post thread report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6866",
