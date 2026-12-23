@@ -262245,6 +262245,11 @@
           "at": "2026-12-23T18:44Z",
           "by": "relay",
           "what": "condition verification queued: J6918"
+        },
+        {
+          "at": "2026-12-23T18:46Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T21:15:00Z"
         }
       ],
       "remaining_action": "After J6859 releases studio-9222.lock: recover P1:06a.4 via ~/_desk/J6897/run_stills_137.py recover, relaunch detached chain.sh for remaining 101 stills + part sheets, then status.json PR",
@@ -262269,10 +262274,12 @@
         "HOS:137"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J6859 (HOS 128 clips, priority 1) finishes detached Flow run (PID 55864/55869) and releases ~/_desk/locks/studio-9222.lock (~/_desk/logs/J6859-clips.done present)",
-        "check_at": "2026-12-23T19:44:31+00:00",
-        "recheck_task": "J6918"
+        "type": "input",
+        "condition": "J6859 (HOS 128 clips) detached Flow run still live at 18:46Z: PIDs 55864/55869 running (part 01 of 06, 8 of ~104 clips started, 60/600 cr), ~/_desk/logs/J6859-clips.done absent; studio-9222 Flow tab in use. Resume J6897 only after J6859-clips.done exists and Flow 9222 is free",
+        "check_at": "2026-12-23T21:15:00Z",
+        "last_recheck": "J6918",
+        "checked_at": "2026-12-23T18:46:09+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
