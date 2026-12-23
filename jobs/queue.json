@@ -264036,19 +264036,27 @@
           "at": "2026-12-23T20:49Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T20:50Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Studio board: deploy the 8 out of 10 pass marks on the Score tab",
+      "remaining_action": "Build the board page from a clean main checkout",
       "due": "2026-12-24T12:00:00Z",
       "kind": "assembly",
       "plain": "Puts the new 8 out of 10 pass marks on your dashboard",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-23T20:44Z",
+        "at": "2026-12-23T20:50Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Build page from clean main",
+          "Deploy to Cloudflare Pages",
+          "Check live routes and Score tab"
+        ]
       }
     }
   ],
