@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6883 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
 | J6884 | mini | open (after J6882) | – | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
-| J6886 | mini | open | – | – | 136 thumbs · thumb · HOS 136 Trinity: three thumbnail options |  |
+| J6886 | mini | claimed | gemini | 2026-12-23T17:45Z | 136 thumbs · thumb · HOS 136 Trinity: three thumbnail options |  |
 | J6887 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Uranus: 2-day lane check by the YouTube Data API |  |
 | J6889 | mini | open | – | – | 033 edit · for claudecode · assembly · OWB 033 Uranus: v07 with the answer held to the end |  |
 | J6890 | mini | open (after J6889) | – | – | 033 edit · for gemini · qa · OWB 033 Uranus v07: independent check, film score and watch card |  |
