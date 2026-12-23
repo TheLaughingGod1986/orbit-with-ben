@@ -264454,13 +264454,13 @@
       "stage": "picture",
       "after": "J6922",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-23T22:23Z",
-      "eta": "2026-12-24T00:23Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T21:19Z",
-      "result": "",
+      "result": "KEEP P4_04b_t3.png (studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t3.png, SHA256 704a1ccf071dc0f559771c864d87fd1abe3f89da566ce787ad2d83f76e403ee5). J6924 MUST use P4_04b_t3.png (NOT rejected t2 or t1) for P4:04b/P4:04c. Decision PR #1286 merged at a1f2fff2; receipt PR #1285 merged at e84c8f9f.",
       "history": [
         {
           "at": "2026-12-23T21:19Z",
@@ -264521,6 +264521,11 @@
           "at": "2026-12-23T22:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T22:23Z",
+          "by": "gemini",
+          "what": "done: KEEP P4_04b_t3.png (studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t3.png, SHA256 704a1ccf071dc0f559771c864d87fd1abe3f89da566ce787ad2d83f76e403ee5). J6924 MUST use P4_04b_t3.png (NOT rejected t2 or t1) for P4:04b/P4:04c. Decision PR #1286 merged at a1f2fff2; receipt PR #1285 merged at e84c8f9f."
         }
       ],
       "remaining_action": "Wait for J6929 remint and J6930 non-maker check of P4_04b_t3.png, then close J6923 to unblock J6924",
@@ -264541,7 +264546,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "a1f2fff25b3720deb5633c0e074a179b72b6751d"
     },
     {
       "id": "J6924",
