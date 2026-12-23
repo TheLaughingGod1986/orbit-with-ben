@@ -261510,9 +261510,14 @@
           "at": "2026-12-23T21:28Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-23T21:29Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: All 5 J6877 take-2 stills (claudecode-made) sha256-verified against STILLS_MANIFEST_v02.json and inspected at full size: 5/5 KEEP (P1:02a, P1:06b2, P2:26a2, P2:28b2, P5:70c); film now 97/97 KEEP"
         }
       ],
-      "remaining_action": "Verify take-2 manifest, maker independence, and hashes",
+      "remaining_action": "Write STILL_DECISIONS_v02.json, update status.json, run checks, and open HOS PR",
       "due": "2026-12-29T18:00:00Z",
       "kind": "qa",
       "plain": "Checks all 97 Trinity Test stills before any video clips are made",
@@ -261529,16 +261534,17 @@
       ],
       "for": "gemini",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-23T21:28Z",
+        "at": "2026-12-23T21:29Z",
         "by": "gemini",
         "plan": [
           "Verify take-2 manifest and hashes",
           "Inspect 5 take-2 stills at full size",
           "Write STILL_DECISIONS_v02.json and open HOS PR",
           "Merge or hand off PR and report"
-        ]
+        ],
+        "note": "All 5 J6877 take-2 stills (claudecode-made) sha256-verified against STILLS_MANIFEST_v02.json and inspected at full size:"
       }
     },
     {
