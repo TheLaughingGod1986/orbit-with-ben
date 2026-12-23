@@ -262113,9 +262113,14 @@
           "at": "2026-12-23T16:24Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T16:25Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "OWB 033 Uranus v07b: independent join re-check, film score (8/10) and J6736.1 watch card",
+      "remaining_action": "Inspecting PR #2259, v07b media, SHA-256, and running Orbit gates",
       "due": "2026-12-25T16:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -262125,12 +262130,20 @@
       "plain": "Checks the fixed Uranus v07b joins, records its 8/10 score, and puts it on Ben's watch card",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T16:24Z",
+        "of": 5,
+        "at": "2026-12-23T16:25Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify SHA-256 and run Orbit gates",
+          "Inspect all 4 joins directly (video + audio)",
+          "Merge PR #2259 and score OWB:033 8/10",
+          "Copy v07b to iCloud UAT and update J6736.1",
+          "Verify watch page and close J6904"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J6905",
