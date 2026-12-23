@@ -114498,13 +114498,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-23T08:19Z",
-      "eta": "2026-12-23T08:44Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "",
+      "result": "Accepted by Chief review J6837; PR2248 merged on main at c9ad12a575. Exact 15-21 Dec Pacific read imported and verified: 1744 impressions, 2.0% CTR; source metrics/nulls and one search term retained. Studio 445 views and API 328 views remain separately labelled with unresolved discrepancy. 23 field-order tests pass. J6836 after J5227 owns rules follow-up and must coordinate existing J6821/PR606 and J5436 24 Dec readout. No live changes; running thumbnail test preserved.",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -114600,6 +114600,11 @@
           "at": "2026-12-23T08:19Z",
           "by": "codex",
           "what": "step 3 of 3 done: All original worker steps complete at e3c3e9abe5; Chief J6837 accepted and merged PR2248 at c9ad12a575. 23 field-order tests pass."
+        },
+        {
+          "at": "2026-12-23T08:19Z",
+          "by": "codex",
+          "what": "done: Accepted by Chief review J6837; PR2248 merged on main at c9ad12a575. Exact 15-21 Dec Pacific read imported and verified: 1744 impressions, 2.0% CTR; source metrics/nulls and one search term retained. Studio 445 views and API 328 views remain separately labelled with unresolved discrepancy. 23 field-order tests pass. J6836 after J5227 owns rules follow-up and must coordinate existing J6821/PR606 and J5436 24 Dec readout. No live changes; running thumbnail test preserved."
         }
       ],
       "remaining_action": "Record accepted completion and release the linked rules review",
@@ -114619,7 +114624,8 @@
           "Import and verify findings"
         ],
         "note": "All original worker steps complete at e3c3e9abe5; Chief J6837 accepted and merged PR2248 at c9ad12a575. 23 field-order t"
-      }
+      },
+      "done_ref": "c9ad12a575075e213349cfc1f6f15883468f88be"
     },
     {
       "id": "J5228",
