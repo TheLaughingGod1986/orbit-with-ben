@@ -24,7 +24,7 @@ def day(value):
         return None
 
 
-def plan(doc, today, mode="weekly"):
+def plan(doc, today, mode="weekly", max_pages=1):
     pending = []
     for row in doc["items"]:
         air = day(row.get("air"))
@@ -51,7 +51,7 @@ def plan(doc, today, mode="weekly"):
                     ready = False
             pending.append({"topic": row["id"], "reason": "lane" if due else "weekly",
                             "air": air.isoformat() if air else "", "ready": bool(ready),
-                            "config": config, "cost": tw.plan_cost(config["phrases"], ["medium", "long"]) if ready else None})
+                            "config": config, "cost": tw.plan_cost(config["phrases"], ["medium", "long"], max_pages) if ready else None})
     return sorted(pending, key=lambda p: (p["reason"] != "lane", p["air"] or "9999", p["topic"]))
 
 
@@ -86,6 +86,7 @@ def main():
     ap.add_argument("--scores", type=pathlib.Path, default=tw.SCORES_PATH)
     ap.add_argument("--out", type=pathlib.Path)
     ap.add_argument("--config", type=pathlib.Path, help="topic-id to reviewed topicResearch configuration; keeps scores unchanged")
+    ap.add_argument("--pages", type=int, choices=range(1, 6), default=1)
     ap.add_argument("--run", action="store_true", help="otherwise list work without API requests")
     a = ap.parse_args()
     now = tw.market_track.utc_now()
@@ -94,12 +95,14 @@ def main():
         configs = json.loads(a.config.read_text())
         doc = {**doc, "items": [{**row, "topicResearch": configs.get(row["id"], row.get("topicResearch", {}))}
                                 for row in doc["items"]]}
-    tasks = plan(doc, now.date(), a.mode)
+    tasks = plan(doc, now.date(), a.mode, a.pages)
     if a.run:
         if not a.out:
             ap.error("--run requires a new --out directory")
         ledger = tw.QuotaLedger()
-        tasks = execute(tasks, tw.Client(ledger), ledger, a.out, now)
+        client = tw.Client(ledger)
+        client.max_search_pages = a.pages
+        tasks = execute(tasks, client, ledger, a.out, now)
     print(json.dumps(tasks, indent=2))
 
 

@@ -103,6 +103,56 @@ class TopicWaveTest(unittest.TestCase):
         self.assertEqual(r2["gap"]["weak"], 10)          # g2 'Bell P-39 history' now off topic
         self.assertEqual(self.ledger.used(), used)
 
+    def test_exact_window_boundaries_are_not_rounded_in(self):
+        for days, group in ((90.01, "wave"), (7.01, "rivals")):
+            v = vid("edge", "P-39", days, 600, 50000, "small")
+            row = tw.video_row(v, {"small": 5000}, __import__("re").compile("P-39"), NOW)
+            result = tw.summarise([row], [row], [], set(), NOW, "P-39")
+            self.assertEqual(result["wave"]["hits"] if group == "wave" else result["rivals"]["count"], 0)
+
+    def test_cli_preserves_existing_evidence_before_read(self):
+        from unittest.mock import patch
+        out = self.tmp / "saved.json"
+        out.with_suffix(".md").write_text("original evidence")
+        with patch.object(tw, "Client") as client, self.assertRaises(SystemExit):
+            tw.main(["--topic", "WW2:024", "--out", str(out)])
+        client.assert_not_called()
+        self.assertFalse(out.exists())
+        self.assertEqual(out.with_suffix(".md").read_text(), "original evidence")
+
+    def test_search_continuation_records_pages_and_exhaustion(self):
+        from unittest.mock import Mock
+        client = object.__new__(tw.Client)
+        client.max_search_pages = 3
+        client._get = Mock(side_effect=[
+            {"items": [{"id": {"videoId": "a"}}], "nextPageToken": "next"},
+            {"items": [{"id": {"videoId": "b"}}]}])
+        self.assertEqual(client.search("p-39", "date", 50), ["a", "b"])
+        self.assertFalse(client.search_has_more)
+        self.assertEqual(len(client.search_history[0]["pages"]), 2)
+        self.assertEqual(client._get.call_count, 2)
+
+    def test_search_page_limit_retains_incomplete_flag(self):
+        from unittest.mock import Mock
+        client = object.__new__(tw.Client)
+        client.max_search_pages = 2
+        client._get = Mock(return_value={"items": [], "nextPageToken": "next"})
+        self.assertEqual(client.search("p-39", "date", 50), [])
+        self.assertTrue(client.search_has_more)
+        self.assertEqual(client._get.call_count, 2)
+        client._get.reset_mock()
+        client.search("p-39", "relevance", 10)
+        self.assertEqual(client._get.call_count, 1)
+        self.assertFalse(client.search_has_more)
+
+    def test_multipage_plan_refused_before_any_api_call(self):
+        client = FakeClient(self.ledger)
+        client.max_search_pages = 4
+        result = tw.run(client, self.ledger, ["p-39", "p39"], "p-39", now=NOW)
+        self.assertFalse(result["complete"])
+        self.assertEqual(client.calls, [])
+        self.assertEqual(self.ledger.used(), 0)
+
     def test_plan_too_big_reads_nothing(self):
         ledger = tw.QuotaLedger(self.tmp / "q.json", cap=500, now=NOW)
         c = FakeClient(ledger)

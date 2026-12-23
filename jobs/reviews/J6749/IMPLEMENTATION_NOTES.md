@@ -27,3 +27,10 @@ Fresh P-39 medium/long read and fresh tighter Zero/Catalina reads, comparison up
 Validation: 20 offline tests cover counts, strike-outs, quota corruption and concurrency, bounded coverage, uncertainty, workflow deadline ordering and exhausted-budget deferral. Privacy regression suites and diff whitespace checks pass.
 
 Quota accounting remains conservative at 100 internal budget units per search and 1 per metadata call. Google's [current quota documentation](https://developers.google.com/youtube/data/determine_quota_cost) describes a separate 100-search daily bucket; this implementation does not infer or increase the studio project's actual entitlement from that page. At most 30 searches fit the existing internal cap, shared across these workflows. Keep the cap and existing ledger reservations until the project's quota is verified separately.
+
+
+## 23 December continuation
+
+Fresh comparisons and a two-page Zero follow-up are in COMPARISON.md. Bounded continuation is now available with `--pages 1..5` on both entry points. The default remains one page and a combined completeness guard. The planner quotes the larger worst-case budget for the requested page cap; it cannot spend beyond the shared ledger. Every fetched search page records IDs and a continuation flag. Existing evidence paths are refused by both CLIs. Exact time-window boundaries no longer use rounded ages. Total live internal quota today: 2,434/3,000.
+
+The paging read remains incomplete for waves, so rollout/score writes remain unfinished. Separate coverage per component and bounded-wave semantics need tests and review before rollout. Saved plans show what the weekly and due workflows would select; they have not run or completed the separate weekly job. No operational writes, schedule changes or film approvals.

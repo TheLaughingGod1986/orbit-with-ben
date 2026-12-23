@@ -155,14 +155,30 @@ class Client(market_track.YouTubeDataClient):
                   "relevanceLanguage": "en", "videoDuration": duration, "safeSearch": "none"}
         if published_after:
             params["publishedAfter"] = published_after
-        res = self._get("search", "search.list", params)
-        self.search_has_more = bool(res.get("nextPageToken"))
-        return [i["id"]["videoId"] for i in res.get("items") or [] if (i.get("id") or {}).get("videoId")]
+        ids = []
+        pages = []
+        # Relevance is deliberately just its top ten, never a continuation page.
+        limit = 1 if order == "relevance" else getattr(self, "max_search_pages", 1)
+        for page in range(limit):
+            res = self._get("search", "search.list", params)
+            got = [i["id"]["videoId"] for i in res.get("items") or [] if (i.get("id") or {}).get("videoId")]
+            ids.extend(got)
+            token = res.get("nextPageToken")
+            pages.append({"page": page + 1, "ids": got, "hasMore": bool(token)})
+            if not token:
+                break
+            params["pageToken"] = token
+        self.search_has_more = bool(token) and order != "relevance"
+        if not hasattr(self, "search_history"):
+            self.search_history = []
+        self.search_history.append({"phrase": q, "order": order, "duration": duration,
+                                    "publishedAfter": published_after, "pages": pages})
+        return list(dict.fromkeys(ids))
 
 
-def plan_cost(phrases: list[str], wave_durations: list[str]) -> int:
+def plan_cost(phrases: list[str], wave_durations: list[str], max_pages: int = 1) -> int:
     """Units a full run needs: searches plus a generous allowance for videos.list/channels.list batches."""
-    searches = len(phrases) * 2 * len(wave_durations) + 1
+    searches = len(phrases) * 2 * len(wave_durations) * max_pages + 1
     ids = searches * 50
     return searches * COST["search.list"] + 2 * (ids // 50 + 1)
 
@@ -181,7 +197,7 @@ def video_row(v: dict, subs: dict[str, int | None], pattern: re.Pattern, now: dt
     cid = sn.get("channelId", "")
     return {
         "id": v.get("id", ""), "title": sn.get("title", ""), "channel": sn.get("channelTitle", ""), "channelId": cid,
-        "published": market_track.iso_utc(pub) if pub else "", "ageDays": round((now - pub).total_seconds() / 86400, 1) if pub else None,
+        "published": market_track.iso_utc(pub) if pub else "", "ageDays": (now - pub).total_seconds() / 86400 if pub else None,
         "seconds": market_track.parse_iso_duration((v.get("contentDetails") or {}).get("duration")),
         "views": int(st["viewCount"]) if str(st.get("viewCount", "")).isdigit() else None,
         "subs": subs.get(cid), "lang": language(v), "onTopic": bool(pattern.search(sn.get("title", ""))),
@@ -252,10 +268,14 @@ def run(client: Client, ledger: QuotaLedger, phrases: list[str], pattern: str, g
         exclude: set[str] | None = None, wave_durations: tuple[str, ...] = ("medium", "long"),
         now: dt.datetime | None = None) -> dict:
     now = now or market_track.utc_now()
+    history_start = len(getattr(client, "search_history", []))
+    pages = getattr(client, "max_search_pages", 1)
+    if type(pages) is not int or not 1 <= pages <= 5:
+        raise ValueError("max_search_pages must be an integer from 1 to 5")
     pat = re.compile(pattern, re.I)
     gap_phrase = gap_phrase or phrases[0]
     try:
-        need, left = plan_cost(phrases, list(wave_durations)), ledger.remaining()
+        need, left = plan_cost(phrases, list(wave_durations), getattr(client, "max_search_pages", 1)), ledger.remaining()
     except QuotaExhausted as e:
         return {"complete": False, "stopped": str(e)}
     if need > left:
@@ -267,13 +287,13 @@ def run(client: Client, ledger: QuotaLedger, phrases: list[str], pattern: str, g
         for p in phrases:
             for d in wave_durations:
                 got = client.search(p, "viewCount", 50, wave_after, d)
-                if len(got) == 50 or getattr(client, "search_has_more", False):
+                if getattr(client, "search_has_more", len(got) == 50):
                     notes.append(f"wave search '{p}' ({d}) has bounded coverage")
                 wave_ids += got
             for d in wave_durations:   # medium (4-20 min) + long (20+): Shorts cannot crowd out the 50-result page
                 got = client.search(p, "date", 50, rival_after, d)
-                if len(got) == 50 or getattr(client, "search_has_more", False):
-                    notes.append(f"rivals search '{p}' ({d}) filled one 50-result page; the 7-day count may be low")
+                if getattr(client, "search_has_more", len(got) == 50):
+                    notes.append(f"rivals search '{p}' ({d}) reached its page limit; the 7-day count may be low")
                 rival_ids += got
         gap_ids = client.search(gap_phrase, "relevance", GAP_TOP)
         rows = fetch_rows(client, wave_ids + rival_ids + gap_ids, pat, now)
@@ -294,6 +314,7 @@ def run(client: Client, ledger: QuotaLedger, phrases: list[str], pattern: str, g
     out = summarise(raw["wave"], raw["rivals"], raw["gap"], exclude or set(), now, gap_phrase)
     return {"complete": True, "readAt": market_track.iso_utc(now), "phrases": phrases, "pattern": pattern,
             "gapPhrase": gap_phrase, "exclude": sorted(exclude or ()), "notes": notes, "coverageComplete": not notes, **out, "raw": raw,
+            "searchPages": getattr(client, "search_history", [])[history_start:],
             "quotaUsedToday": ledger.used(), "quotaCap": ledger.cap}
 
 
@@ -351,9 +372,9 @@ def markdown(result: dict, topic: str) -> str:
         return f"# {topic}: not read\n\n{result.get('stopped', '')}\n"
     w, rv, g = result["wave"], result["rivals"], result["gap"]
     lines = [f"# {topic}: topic research {w['at']} (YouTube Data API)", "",
-             f"- Wave: {w['hits']} videos 4 min+ with 30k+ views in 90 days, {w['views']:,} views, {w['small']} from channels under 25k"
+             f"- Observed wave: {w['hits']} videos 4 min+ with 30k+ views in 90 days, {w['views']:,} views, {w['small']} from channels under 25k"
              f" (language unset on {w['langUnknown']}, subscribers hidden on {w['subsUnknown']}).",
-             f"- Rivals: {rv['count']} English longs from 1k+ channels in 7 days = {rv['busyRealPerDay']}/day; 100k+ channel: {'yes' if rv['bigChannel'] else 'no'}.",
+             f"- Observed rivals: {rv['count']} English longs from 1k+ channels in 7 days = {rv['busyRealPerDay']}/day; 100k+ channel: {'yes' if rv['bigChannel'] else 'no'}.",
              f"- Gap: {g['weak']} of {g['of']} beatable for '{g['phrase']}' (API relevance, not browser page one).", ""]
     lines += [f"- {n}" for n in result.get("notes") or []]
     for name, rows in result["videos"].items():   # raw rows stay in the JSON only
@@ -374,9 +395,12 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--write", action="store_true", help="write wave, advisory apiGap and a lane check to scores.json")
     ap.add_argument("--scores", type=pathlib.Path, default=SCORES_PATH)
     ap.add_argument("--out", type=pathlib.Path, help="write the full JSON result here (and a .md beside it)")
+    ap.add_argument("--pages", type=int, choices=range(1, 6), default=1, help="maximum pages per wave/rival query (1-5); whole plan must fit quota")
     ap.add_argument("--quota", action="store_true", help="print units used today and stop")
     ap.add_argument("--rescore", type=pathlib.Path, help="re-apply --pattern/--exclude to a saved --out JSON (no quota)")
     a = ap.parse_args(argv)
+    if a.out and (a.out.exists() or a.out.with_suffix(".md").exists()):
+        ap.error("--out evidence already exists; choose a new path")
     ledger = QuotaLedger()
     if a.quota:
         print(json.dumps({"day": quota_day(), "used": ledger.used(), "cap": ledger.cap}))
@@ -391,7 +415,9 @@ def main(argv: list[str] | None = None) -> int:
     if a.rescore:
         result = rescore(json.loads(a.rescore.read_text()), a.pattern, set(a.exclude))
     else:
-        result = run(Client(ledger), ledger, phrases, pattern, a.gap_phrase, set(a.exclude))
+        client = Client(ledger)
+        client.max_search_pages = a.pages
+        result = run(client, ledger, phrases, pattern, a.gap_phrase, set(a.exclude))
     md = markdown(result, a.topic)
     if a.out:
         a.out.parent.mkdir(parents=True, exist_ok=True)

@@ -28,3 +28,31 @@
 ## Correction status, 22 December 2026
 
 The table above is historical output from the original implementation, before the Chief's FIX review. It is not operational evidence: the original code counted undeclared language as English and 024 had incomplete rival coverage. The corrected tool excludes unknown language, records uncertainty, refuses incomplete writes, and preserves the browser gate as separate from advisory API gap. Earlier files lack full raw rows and must not be treated as corrected by offline rescoring. Fresh bounded reads with the final duration logic and TOPICS.json exclusions remain due after 23 Dec 08:00 UTC. Exact set reconciliation against the browser aggregates is impossible because the browser report contains no video IDs. No claim is made that all differences are explained.
+
+## Fresh corrected reads, 23 December 2026
+
+Three new official-API reads are saved in `api_runs_2026-12-23/`, with all raw rows. They used **1,521/3,000** shared internal quota units after the Pacific reset. No scorecard or live state was written.
+
+| Film | Browser 22 Dec: hits / views / small | Corrected API 23 Dec: hits / views / small | Rivals/day browser → API observed | Gap browser → API |
+|---|---|---|---|---|
+| 024 P-39 | 3 / 1.0M / 3 | 3 / 623,604 / 2 | 0 → 0 | 7 → 8 |
+| 026 Zero | 6 / 1.5M / 4 | 6 / 1,098,323 / 5 | 1.1 → 0.1 | 7 → 7 |
+| 027 Catalina | 7 / 0.9M / 4 | 10 / 999,272 / 6 | 0.6 → 0.3 | 5 → 8 |
+
+Catalina's fresh initial read had 11 hits / 1,043,418 views. Title/channel inspection identified `dPm2RVZJYCE` as a War Thunder official-channel game video, not a documentary competitor. Its removal is saved separately as `WW2-027-reviewed.json`; the original is preserved. The other counted titles were inspected as title-level matches only, with no playback. Zero's twin-boom-fighter comparison is left visible as an ambiguous topic-boundary case, not silently removed.
+
+**Coverage blocks rollout.** All three reads have further wave pages. Zero also has further rival pages in both duration bands, so its observed 0.1/day is a lower bound and cannot establish a green lane. P-39 and Catalina returned no rival-page warning, but the current combined completeness guard conservatively refuses their writes too. These are API observations, not exhaustive totals. The initial P-39 any-duration rival problem is replaced by the medium/long query pair; that does not fix bounded wave coverage.
+
+The refined Zero pattern and exclusions explain much of the earlier inflated 20-hit result; Catalina removes the earlier RC/air-tanker rivals and the new gaming hit. Browser aggregates have no IDs, so exact reconciliation remains impossible. Different relevance rankings, dates and current counts remain possible causes, not proven explanations. API gap remains advisory and browser `score.gap` remains untouched.
+
+**Next implementation requirement:** bounded continuation-page retrieval with quota reservation and saved page provenance, plus separate wave/rival/gap coverage, so an incomplete wave cannot masquerade as a complete wave and does not unnecessarily prevent a genuinely complete lane check. Add offline tests for page exhaustion, page-cap/budget stops and independent write guards before more live reads. Then use reviewed configurations through the weekly/due planner and request independent review. Do not merge PR #2229 or write operational scores yet.
+
+This run also fixes exact age boundaries (rounding 90.01 or 7.01 days must not include an out-of-window video) and refuses overwriting either JSON or Markdown evidence before any API call. **22 offline tests pass.**
+
+### Bounded pagination follow-up
+
+Added `--pages 1..5` to the tool and weekly/due planner. It reserves requests through the same ledger, preflights the larger worst-case plan, preserves page-by-page video IDs and continuation flags (never credentials or tokens), and keeps relevance to ten results. A page-limit stop remains incomplete; exhausting the last page no longer fails just because an earlier page held 50 results.
+
+A two-page Zero read (`WW2-026-pages2.json`) used another 913 units, bringing today to **2,434/3,000**. It found **two** confirmed rivals (0.3/day), up from one on the first page, and exhausted both rival query streams. This directly demonstrates why the initial 0.1/day must not have been written. Wave remains bounded in both bands, so the combined write guard still rejects the result. Wave hits stayed 6 / 1,098,323 / 5 small. No further live reads this run. The comparison table's Zero rival figure is the initial one-page observation, superseded by this saved two-page evidence.
+
+Pagination now exists and has offline exhaustion, page-limit and budget-preflight tests. Remaining work is separate component coverage/write guards, complete or explicitly lower-bound wave handling, operational workflow rollout and independent review. The new saved weekly and due plans are previews, not completion of J4776 or approval of any lane. The due plan identifies OWB:029 without reviewed configuration; it was not silently given a guessed pattern. **25 offline tests pass.**
