@@ -263733,13 +263733,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T19:33Z",
-      "eta": "2026-12-23T21:33Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T19:32Z",
-      "result": "",
+      "result": "J4643 condition NOT MET at 19:35Z 23 Dec: J5668 still blocked (J6917 hold: waits on J6859 Edison/Tesla clips, runner exited 1, not restarted), J5678 blocked on it, J5669 independent acceptance not started. Recorded with wait J4643 --recheck J6919 (03424a0a); next check 24 Dec 19:30Z.",
       "history": [
         {
           "at": "2026-12-23T19:32Z",
@@ -263755,6 +263755,11 @@
           "at": "2026-12-23T19:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T19:34Z",
+          "by": "claudecode",
+          "what": "done: J4643 condition NOT MET at 19:35Z 23 Dec: J5668 still blocked (J6917 hold: waits on J6859 Edison/Tesla clips, runner exited 1, not restarted), J5678 blocked on it, J5669 independent acceptance not started. Recorded with wait J4643 --recheck J6919 (03424a0a); next check 24 Dec 19:30Z."
         }
       ],
       "remaining_action": "Verify readiness: Await repaired scenes, graphics and opening resolution, then independent acceptance",
