@@ -264651,18 +264651,27 @@
           "at": "2026-12-23T21:30Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T21:33Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
+      "remaining_action": "Fetch live metadata and verify the latest 10 public OWB videos",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-23T21:30Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-23T21:33Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fetch live metadata for last 10 public videos",
+          "Audit chapters, sources, links, end screens, Related pills",
+          "Write report and evidence, run checks",
+          "Open PR, update job status and studio thread"
+        ]
       }
     }
   ],
