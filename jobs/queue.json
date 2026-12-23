@@ -253915,17 +253915,22 @@
           "at": "2026-12-23T03:45Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified exact SHA-256 hashes (script, WORD_TIMINGS, WAV), 1272/1272 single word coverage, 0 in-word cuts, 0 card speech overlap, max cut 5.98s. Found overlay >4s issues, 5-word label on P3:05b, edit_duration_s mismatch, and 9 no-plate archive backdrops to audit."
+        },
+        {
+          "at": "2026-12-23T03:48Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Audited all 154 rows and visually inspected all 21 archive images via Commons API / USPTO."
         }
       ],
-      "remaining_action": "Auditing every row (all 154 cuts), F1-F11/M1-M3 closure, diagram spacing, overlays, and prompts",
+      "remaining_action": "Auditing archive rights/visuals, Flow prompt hygiene, credit scenarios, and synthesizing verdict",
       "due": "2026-12-24T06:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks that the corrected Edison and Tesla pictures match every spoken line",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-23T03:45Z",
+        "at": "2026-12-23T03:48Z",
         "by": "gemini",
         "plan": [
           "Fetch PR #1255 and audit references",
@@ -253934,7 +253939,7 @@
           "Audit overlays, archive rights, prompts, and credits",
           "Publish review PR and run check_all.sh"
         ],
-        "note": "Verified exact SHA-256 hashes (script, WORD_TIMINGS, WAV), 1272/1272 single word coverage, 0 in-word cuts, 0 card speech"
+        "note": "Audited all 154 rows and visually inspected all 21 archive images via Commons API / USPTO."
       },
       "taskKeys": [
         "HOS:128"
