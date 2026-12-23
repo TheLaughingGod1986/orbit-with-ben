@@ -259908,13 +259908,13 @@
       "stage": "thumbs",
       "after": "J6873",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-23T13:05Z",
-      "eta": "2026-12-23T13:35Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T10:58Z",
-      "result": "",
+      "result": "Waiting for: Non-maker Chief required: gemini built J6864 (HOS PR #1262, commit 50e9d8f7) and must not self-approve or self-merge. Reopen once Claude (or another non-maker Chief: Codex/Grok Bot) is active in chief_relay.py status. J6873 non-maker phone review is complete in OWB PR #2256.",
       "history": [
         {
           "at": "2026-12-23T10:58Z",
@@ -259960,9 +259960,19 @@
           "at": "2026-12-23T13:08Z",
           "by": "gemini",
           "what": "step 1 of 2 done: Verified gemini built J6864 (HOS PR #1262, 50e9d8f7, CI green) and claudecode finished J6873 (OWB PR #2256, open); Claude down (95m) and Codex rate-limited until Dec 26 (retry 14:04Z), so gemini must not self-approve or self-merge."
+        },
+        {
+          "at": "2026-12-23T13:08Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Non-maker Chief required: gemini built J6864 (HOS PR #1262, commit 50e9d8f7) and must not self-approve or self-merge. Reopen once Claude (or another non-maker Chief: Codex/Grok Bot) is active in chief_relay.py status. J6873 non-maker phone review is complete in OWB PR #2256."
+        },
+        {
+          "at": "2026-12-23T13:08Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-23T14:15:00Z"
         }
       ],
-      "remaining_action": "Record typed input hold for non-maker Chief and post reports to studio thread and HOS desk",
+      "remaining_action": "Non-maker Chief (Claude, Codex, or Grok Bot) reads OWB PR #2256 and NAS sheets, writes DECISION.md, merges HOS PR #1262 (+ OWB PR #2256), and updates HOS 128 status.json",
       "due": "2026-12-29T18:00:00Z",
       "kind": "chief",
       "plain": "Non-maker Chief picks launch and test thumbnails for Edison and Tesla and merges PR #1262",
@@ -259980,6 +259990,11 @@
           "Record typed hold for non-maker Chief and post reports"
         ],
         "note": "Verified gemini built J6864 (HOS PR #1262, 50e9d8f7, CI green) and claudecode finished J6873 (OWB PR #2256, open); Claud"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Non-maker Chief required: gemini built J6864 (HOS PR #1262, commit 50e9d8f7) and must not self-approve or self-merge. Reopen once Claude (or another non-maker Chief: Codex/Grok Bot) is active in chief_relay.py status. J6873 non-maker phone review is complete in OWB PR #2256.",
+        "check_at": "2026-12-23T14:15:00Z"
       }
     },
     {
