@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6899 | mini | open (after J6897) | – | – | 137 picture · chart · HOS 137 Accidental Inventions: build the 4 code graphics and overlay updates | HOS PR #1263 (d4dfebe4) |
 | J6900 | mini | open (after J6898) | – | – | 137 picture · video · HOS 137 Accidental Inventions: make the 128 Veo Lite clips | HOS PR #1263 (d4dfebe4) |
 | J6901 | mini | open (after J6900) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 128 clips | HOS PR #1263 (d4dfebe4) |
-| J6902 | mini | open (after J6895) | – | – | 128 picture · qa · HOS 128: non-maker re-check of the 11 v02 diagram/end-card fixes (J6895) | HOS PR #1272 |
+| J6902 | mini | claimed | gemini | 2026-12-23T18:18Z | 128 picture · qa · HOS 128: non-maker re-check of the 11 v02 diagram/end-card fixes (J6895) | HOS PR #1272 |
 | J6903 | mini | claimed | macbook | 2026-12-23T18:05Z | 033 edit · for claudecode · assembly · OWB 033 Uranus v07b (J6890 FIX): shift all 6 v05 splice frames -2 to remove 2-frame join flashes |  |
 | J6904 | mini | open (after J6903) | – | – | 033 edit · qa · OWB 033 Uranus v07b: independent join re-check, film score (8/10) and J6736.1 watch card |  |
 
