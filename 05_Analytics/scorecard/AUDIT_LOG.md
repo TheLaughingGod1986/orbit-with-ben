@@ -268,3 +268,28 @@ Ben, 20 Dec: *"What's this do to the score system"*. This is a note, not a chang
 - **Test 2 (Suggested-fit): not run.** It needs a vidIQ outlier search per film (about 45 credits for 9 films), and 68 credits are left until the 30 Dec renewal, kept for lane checks and Monday re-scores. First test after the renewal, with the 24 Dec readout's results.
 - **Change:** none to scorecard.py. README notes FOH's new 5/6 allowance (a rule change by Ben, not a score change).
 - **Next (Wed 23 Dec):** the 48 h reads for HOS 011, Dambusters and Uranus, once the Mini is back; Hobart's (22 Dec) at 48 h; the 24 Dec readout (J5436) rebuilds the score with the shadow Breakout Score.
+
+## 23 Dec 2026: no change; "recent hits" gets a fair test from Saturday; five records corrected
+
+- **New reads since 21 Dec:** Dambusters 48 h = 89 impressions, 3.4% click rate (17 views at 3 days). The two pilots reached 28 days: Mulberry 49 views, Atlantic 88. Hobart's 48 h read is due 24 Dec 17:00Z.
+- **Benchmark, re-derived by an independent reader with their own code (same figures):**
+
+  | Topic score against | Films | Rank correlation | One film left out |
+  |---|---|---|---|
+  | 48 h impressions | 42 | +0.43 | +0.40 to +0.50 |
+  | 7-day views | 28 | +0.39 | +0.33 to +0.47 |
+  | 28-day views | 18 | +0.13 | +0.02 to +0.28 |
+
+  By channel, 48 h: Orbit +0.55, Field Order History +0.49, History of Science -0.30 (9 films). Of the 17 films with 10 views or fewer in their first week, the 5-or-more bar would have stopped 14. It keeps 5 of the 7 best.
+- **Test 1, the independent story mark (9 Field Order History films):** adds nothing to 48 h impressions (alone -0.17) and makes the 7-day fit worse. It does better on later views and minutes watched. The 48 h figure mostly shows whether YouTube displayed the film, before anyone could judge the story. It stays in the film score, not the topic score.
+- **Test 2, recent hits (popular videos on the same subject):** fails on 48 h impressions. On later views, half a point for 1 or 2 hits and one point for 3 or more lifts the correlation a lot: 7-day views +0.62 to +0.84, views so far +0.48 to +0.73, and it holds with any one film left out.
+- **Why that is not a change yet:** a second reader tried 60 formulas on 10 outcomes. Random marks on nine films pass the same rule about one time in three. The hits were counted on 22 December, after all nine films were out, and include videos that came after ours. 897 of the nine films' 1,125 views arrived between 18 and 23 December, almost all on three films, so it may be one event for the channel rather than nine results. On views as they stood on 18 December the formula fails.
+- **The fair test, fixed now:**
+  - **Formula:** topic score, plus 0.5 for 1 or 2 hits, plus 1 for 3 or more. No other version will be tried on these films.
+  - **Count:** videos with 30,000+ views on the same subject in the 90 days before release, off-topic ones struck out by hand, recorded before the film goes public (`wave`).
+  - **Outcome:** public views 14 days after release.
+  - **Films:** Field Order History longs released from 26 December. First read after four of them, and it becomes part of the score only if it beats the topic score alone on those new films.
+  - **What it predicts so far:** Liberty Ships (5 hits), P-38 (6) and Yamato (6) gain a point; Ghost Army (0) gains nothing, so it should come last of the four for its topic score.
+- **Records corrected:** Uranus was still down as released on 20 December (it is private for 27 December). Anesthesia was still down as released on 17 December (now 11 February). Torpedoes went public on 30 November, not 1 December. Liberty Ships has its confirmed date and today's green rival check. P-38 and Evolution have their video ids. The three History of Science films for 7, 14 and 21 January were missing and are added with their November search numbers; Edison and Tesla's exact phrase has only 4,071 searches a month.
+- **Change:** none to `scorecard.py`. No dated film's verdict flipped.
+- **Next (Fri 25 Dec, or the first audit after):** Hobart's 48 h read, the 24 December readout (`J5436`), and Uranus's 2-day rival check. After the vidIQ renewal on 30 December: re-score 024 to 029 and the three January History of Science films.
