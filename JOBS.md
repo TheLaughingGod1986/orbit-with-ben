@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6886 | mini | open | – | – | 136 thumbs · thumb · HOS 136 Trinity: three thumbnail options |  |
 | J6887 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Uranus: 2-day lane check by the YouTube Data API |  |
-| J6890 | mini | open (after J6889) | – | – | 033 edit · for gemini · qa · OWB 033 Uranus v07: independent check, film score and watch card |  |
+| J6890 | mini | claimed | gemini | 2026-12-23T17:08Z | 033 edit · for gemini · qa · OWB 033 Uranus v07: independent check, film score and watch card |  |
 | J6891 | mini | open (after J6838) | – | – | for gemini · review · Independent re-check of PR 2252 after the J6870 fixes |  |
 | J6894 | mini | blocked | – | – | 128 upload · for gemini · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
 | J6897 | mini | open (after J6877) | – | – | 137 picture · image · HOS 137 Accidental Inventions: make the 128 stills | HOS PR #1263 (d4dfebe4) |
