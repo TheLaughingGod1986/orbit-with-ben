@@ -1,5 +1,5 @@
 {
-  "next_id": 6811,
+  "next_id": 6812,
   "jobs": [
     {
       "id": "J0886",
@@ -187639,6 +187639,11 @@
           "at": "2026-12-23T01:20Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-23T07:00:00Z"
+        },
+        {
+          "at": "2026-12-23T03:50Z",
+          "by": "relay",
+          "what": "condition verification queued: J6811"
         }
       ],
       "remaining_action": "Act on J6796 verdict: accept on KEEP or take 2 for the named fault",
@@ -187668,7 +187673,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J6796 non-maker KEEP/FIX on v06 take 1 (NAS J6046_p3_08b_v06_rear_gallery/P3_08b_start_v06_t1.png sha 90c84416; HOS draft PR #1252). KEEP = accepted per Chief 23 Dec 01:00Z, J5668 starts, J5924/J6044 close. FIX = take 2 (0 credits) for the named fault via ~/_desk/J6046v06/scripts/take.py submit 2 --fault '...' (fix sha256_file -> sha in helpers first).",
-        "check_at": "2026-12-23T07:00:00Z"
+        "check_at": "2026-12-23T04:50:51+00:00",
+        "recheck_task": "J6811"
       }
     },
     {
@@ -254532,6 +254538,38 @@
       ],
       "remaining_action": "WW2 022 Yamato: Chief ruling on J6809 picture review (PR #600 / #601)",
       "kind": "chief"
+    },
+    {
+      "id": "J6811",
+      "title": "Verify condition for J6046",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6046: J6796 non-maker KEEP/FIX on v06 take 1 (NAS J6046_p3_08b_v06_rear_gallery/P3_08b_start_v06_t1.png sha 90c84416; HOS draft PR #1252). KEEP = accepted per Chief 23 Dec 01:00Z, J5668 starts, J5924/J6044 close. FIX = take 2 (0 credits) for the named fault via ~/_desk/J6046v06/scripts/take.py submit 2 --fault '...' (fix sha256_file -> sha in helpers first).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6046 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-23T03:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T03:50Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Act on J6796 verdict: accept on KEEP or take 2 for the named fault",
+      "kind": "review",
+      "recheck_of": "J6046",
+      "mini_only": true,
+      "due": "2026-12-23T04:50:51+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
