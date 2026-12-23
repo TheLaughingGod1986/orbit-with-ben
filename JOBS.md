@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6862 | mini | open (after J6860) | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
 | J6865 | any | open | – | – | 011 picture · for gemini · review · HOS 011 P3:08b v08 gallery-only: non-maker pick (take 1 or crop) | J6046 / HOS PR 1259 |
-| J6867 | any | open | – | – | 137 picture · for claudecode · review · HOS 137: rewrite the clip prompts after the test, with a short check |  |
+| J6867 | any | claimed | claudecode | 2026-12-23T16:31Z | 137 picture · for claudecode · review · HOS 137: rewrite the clip prompts after the test, with a short check |  |
 | J6877 | mini | open | – | – | 136 picture · image · HOS 136 Trinity: make the 97 stills |  |
 | J6880 | mini | open (after J6877) | – | – | 136 picture · qa · HOS 136 Trinity: non-maker check of the 97 stills |  |
 | J6881 | mini | open (after J6880) | – | – | 136 picture · video · HOS 136 Trinity: make the 96 Veo Lite clips |  |
