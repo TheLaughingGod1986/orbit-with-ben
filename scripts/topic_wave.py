@@ -25,7 +25,7 @@ unknown (excluded from confirmed English counts); hidden subscriber counts are u
 count as small; view counts are today's totals, not views inside the window.
 
   python3 scripts/topic_wave.py --topic WW2:024 --phrase "p-39 airacobra" --pattern "p-?39|airacobra"
-  python3 scripts/topic_wave.py --topic WW2:024 --write          # reviewed topicResearch configuration from the scorecard row
+  python3 scripts/topic_wave.py --topic WW2:024 --out read.json --write   # reviewed topicResearch config from the row
   python3 scripts/topic_wave.py --topic WW2:026 --rescore read.json --pattern "japanese zero|a6m" --exclude ID
   python3 scripts/topic_wave.py --quota                           # units used today
 """
@@ -340,6 +340,7 @@ def run(client: Client, ledger: QuotaLedger, phrases: list[str], pattern: str, g
     out = summarise(raw["wave"], raw["rivals"], raw["gap"], exclude or set(), now, gap_phrase)
     coverage = {k: {"complete": not v, "notes": v} for k, v in cov.items()}
     coverage = with_uncertain_rivals(coverage, raw["rivals"], exclude or set())
+    coverage = with_uncertain_wave(coverage, raw["wave"], exclude or set())
     return {"complete": True, "readAt": market_track.iso_utc(now), "phrases": phrases, "pattern": pattern,
             "gapPhrase": gap_phrase, "exclude": sorted(exclude or ()), **coverage_fields(coverage, []), **out, "raw": raw,
             "searchPages": getattr(client, "search_history", [])[history_start:],
@@ -358,6 +359,21 @@ def with_uncertain_rivals(coverage: dict, rival_rows: list[dict], exclude: set[s
     if uncertain:
         notes.append(f"{len(uncertain)} {UNCERTAIN}: {', '.join(r['id'] for r in uncertain)}")
     return {**coverage, "rivals": {"complete": not notes, "notes": notes}}
+
+
+UNCERTAIN_WAVE = "potential wave hits have unknown language"
+
+
+def with_uncertain_wave(coverage: dict, wave_rows: list[dict], exclude: set[str]) -> dict:
+    """J6838: an on-topic long at the view floor inside the window with no language set may be a hit; the wave count is
+    then uncertain, never complete. Its own earlier note is removed first, so --rescore can clear it."""
+    uncertain = [r for r in wave_rows if r["id"] not in exclude and r["onTopic"] and r["lang"] == "unknown"
+                 and (r.get("seconds") or 0) >= LONG_MIN_S and (r.get("views") or 0) >= WAVE_MIN_VIEWS
+                 and r.get("ageDays") is not None and 0 <= r["ageDays"] <= WAVE_DAYS]
+    notes = [n for n in coverage["wave"]["notes"] if UNCERTAIN_WAVE not in n]
+    if uncertain:
+        notes.append(f"{len(uncertain)} {UNCERTAIN_WAVE}: {', '.join(r['id'] for r in uncertain)}")
+    return {**coverage, "wave": {"complete": not notes, "notes": notes}}
 
 
 def coverage_fields(coverage: dict, info: list[str]) -> dict:
@@ -436,6 +452,7 @@ def rescore(saved: dict, pattern: str | None = None, exclude: set[str] | None = 
     ex = set(saved.get("exclude") or ()) | set(exclude or ())
     out = summarise(raw["wave"], raw["rivals"], raw["gap"], ex, now, saved["gapPhrase"])
     coverage = with_uncertain_rivals(coverage_of(saved), raw["rivals"], ex)
+    coverage = with_uncertain_wave(coverage, raw["wave"], ex)
     return {**saved, **out, **coverage_fields(coverage, []), "pattern": pat.pattern, "exclude": sorted(ex),
             "raw": raw, "rescored": True}
 
@@ -472,6 +489,8 @@ def check_reviewed(config: dict, row: dict) -> None:
     phrase = str(row.get("phrase") or "").strip().lower()
     if not phrase or phrase not in [p.strip().lower() for p in config["phrases"]]:
         raise ValueError(f"config phrases do not include the row's own phrase {row.get('phrase')!r}")
+    if not re.search(config["pattern"], phrase, re.I):   # J6838: the pattern must match the row's own phrase too
+        raise ValueError(f"config pattern {config['pattern']!r} does not match the row's own phrase {row.get('phrase')!r}")
 
 
 def dt_or_none(value) -> dt.date | None:
@@ -612,12 +631,23 @@ def write_scores(result: dict, topic: str, path: pathlib.Path = SCORES_PATH, now
         lane_now = lane(rv["busyRealPerDay"], rv["bigChannel"], doc.get("rules") or {})
         others = sorted((c for c in prior if c.get("source") != "topic_wave" and dt_or_none(c.get("at"))),
                         key=lambda c: dt_or_none(c.get("at")))
-        if later:
+        dated = sorted((c for c in prior if dt_or_none(c.get("at"))), key=lambda c: dt_or_none(c.get("at")))
+        latest = dated[-1] if dated else {}
+        until = dt_or_none(latest.get("bigChannelUntil"))
+        air_day = dt_or_none(row.get("air"))
+        if air_day and air_day < at:   # J6838: a lane check after the film aired decides nothing
+            skipped["laneChecks"] = [f"the film aired on {air_day}; no lane check after air"]
+        elif later:
             skipped["laneChecks"] = [f"a lane check dated {later[0].get('at')} ({later[0].get('source', 'unknown source')}) "
                                      "is the same day or later; older API read refused"]
         elif lane_now == "green" and others and others[-1].get("lane") == "red":
             skipped["laneChecks"] = [f"API green would replace a red from {others[-1].get('source', 'another source')} "
                                      f"({others[-1].get('at')}); a person must confirm by hand"]
+        elif (lane_now in ("green", "amber") and latest.get("lane") == "red" and until and until >= at
+              and dt_or_none(latest.get("at")) < at):
+            # J6838: a big-channel red still running is never lifted by a newer read; a person confirms.
+            skipped["laneChecks"] = [f"API {lane_now} would replace a red from {latest.get('at')} whose big channel "
+                                     f"counts until {until}; a person must confirm by hand"]
         else:
             check = {"at": rv["at"], "busyRealPerDay": rv["busyRealPerDay"], "bigChannel": rv["bigChannel"],
                      "lane": lane_now,
@@ -698,6 +728,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--config", type=pathlib.Path, help="topic-id to reviewed topicResearch configuration")
     ap.add_argument("--migrate-legacy", metavar="REVIEW", help="review reference for binding a legacy read to --topic; requires --rescore and new --out")
     a = ap.parse_args(argv)
+    if a.write and not a.out:   # J6838: a write without saved evidence would spend units and save nothing
+        ap.error("--write needs a new --out, so the hashed evidence is this result")
     if a.out and (a.out.exists() or a.out.with_suffix(".md").exists()):
         ap.error("--out evidence already exists; choose a new path")
     ledger = QuotaLedger()
@@ -734,8 +766,6 @@ def main(argv: list[str] | None = None) -> int:
         if a.write and set(a.exclude) - set(config["exclude"]):
             raise ValueError("write refuses --exclude not in the reviewed configuration: "
                              + ", ".join(sorted(set(a.exclude) - set(config["exclude"]))))
-        if a.write and a.rescore and not a.out:
-            raise ValueError("--rescore with --write needs a new --out, so the hashed evidence is the rescored result")
         config = {**config, "exclude": sorted(set(config["exclude"]) | set(a.exclude))}
         if a.migrate_legacy and (not a.rescore or not a.out or a.write):
             raise ValueError("legacy migration requires --rescore, new --out, and no --write")

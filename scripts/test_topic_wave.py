@@ -242,7 +242,8 @@ class TopicWaveTest(unittest.TestCase):
         scores.write_text(json.dumps({"rules": {"busyPass": 3, "busyNear": 6}, "items": [
             {"id": "WW2:024", "air": "2026-12-24", "score": {"at": "x"}, "laneChecks": [{"at": "2026-12-01", "lane": "green"}],
              "other": 1}, {"id": "WW2:025"}]}))
-        r = tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], r"p-?39|airacobra", now=NOW)
+        # w5 (no language set, at the view floor) would leave the wave uncertain (J6838 fix 2): struck out here.
+        r = tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], r"p-?39|airacobra", exclude={"w5"}, now=NOW)
         write_scores(bound(r), "WW2:024", scores, now=NOW)
         write_scores(bound(r), "WW2:024", scores, now=NOW)   # same-day rerun replaces, not duplicates
         row = json.loads(scores.read_text())["items"][0]
@@ -623,19 +624,24 @@ for _ in range(20):
                 if q == "bad":
                     raise RuntimeError("search.list failed: HTTP 500")
                 return super().search(q, order, n, after, duration)
-        tasks = [{"topic": "A", "ready": True, "phrase": "bad", "config": {"phrases": ["bad"], "pattern": "p-39", **REVIEW}},
+        tasks = [{"topic": "A", "ready": True, "phrase": "bad", "config": {"phrases": ["bad"], "pattern": "p-39|bad", **REVIEW}},
                  {"topic": "B", "ready": True, "phrase": "p-39", "config": {"phrases": ["p-39"], "pattern": "p-39", **REVIEW}}]
         out = workflow.execute(tasks, Flaky(self.ledger), self.ledger, self.tmp / "batch", NOW)
         self.assertEqual([o["status"] for o in out], ["api error", "review"])
         scores = self.tmp / "s.json"
         scores.write_text(json.dumps({"items": [{"id": "WW2:024"}]}))
-        with self.assertRaises(SystemExit):
+        from unittest.mock import patch   # J6838 fix 8: never the real Client, even if the refusal regresses
+        with patch.object(tw, "Client", side_effect=AssertionError("real Client reached")) as client, \
+                patch.object(tw, "QuotaLedger", return_value=self.ledger), self.assertRaises(SystemExit):
             tw.main(["--topic", "WW2:999", "--scores", str(scores), "--phrase", "x", "--pattern", "x"])
+        client.assert_not_called()
         cfg = self.tmp / "cfg.json"
         cfg.write_text(json.dumps({"WW2:999": {"phrases": ["x"], "pattern": "x"}}))
         res = subprocess.run([sys.executable, str(pathlib.Path(__file__).with_name("topic_research.py")),
                               "--scores", str(scores), "--config", str(cfg), "--run", "--out", str(self.tmp / "o")],
-                             capture_output=True, text=True)
+                             capture_output=True, text=True, env={**{k: v for k, v in __import__("os").environ.items()
+                                 if "YOUTUBE" not in k and "GOOGLE" not in k},
+                                 "TOPIC_WAVE_QUOTA_FILE": str(self.tmp / "sub-q.json")})
         self.assertNotEqual(res.returncode, 0); self.assertIn("unknown topic", res.stderr)
 
     def test_fix7_weekly_planner_oldest_api_read_first(self):
@@ -828,7 +834,7 @@ for _ in range(20):
                     if q == "bad":
                         raise exc("boom")
                     return super().search(q, order, n, after, duration)
-            tasks = [{"topic": t, "ready": True, "phrase": ph, "config": {"phrases": [ph], "pattern": "p-39", **REVIEW}}
+            tasks = [{"topic": t, "ready": True, "phrase": ph, "config": {"phrases": [ph], "pattern": "p-39|bad", **REVIEW}}
                      for t, ph in (("T1", "p-39"), ("T2", "bad"), ("T3", "p-39"))]
             ledger = tw.QuotaLedger(self.tmp / f"q-{exc.__name__}.json", now=NOW)
             out = workflow.execute(tasks, Flaky(ledger), ledger, self.tmp / f"b-{exc.__name__}", NOW)
@@ -910,6 +916,112 @@ for _ in range(20):
         code, _, err, calls = self._main(["--topic", "WW2:999", "--scores", str(path), "--phrase", "x", "--pattern", "x"])
         self.assertEqual(code, ("exit", 2)); self.assertIn("unknown topic", err); self.assertEqual(calls, [])
         self.assertEqual(self.ledger.used(), 0)
+
+    # ---- J6838 Chief FIX, 23 Dec 19:58Z: eight changes, each with a test that fails when it is undone ----
+    def test_j6838_1_write_without_out_refused_before_any_client(self):
+        path = self._cli_scores()
+        before = path.read_bytes()
+        code, _, err, calls = self._main(["--topic", "WW2:024", "--scores", str(path), "--write"])
+        self.assertEqual(code, ("exit", 2)); self.assertIn("needs a new --out", err); self.assertEqual(calls, [])
+        first = self.tmp / "first.json"
+        self.assertEqual(self._main(["--topic", "WW2:024", "--scores", str(path), "--out", str(first)])[0], 0)
+        used = self.ledger.used()
+        code, _, err, calls = self._main(["--topic", "WW2:024", "--scores", str(path), "--rescore", str(first), "--write"])
+        self.assertEqual(code, ("exit", 2)); self.assertEqual(calls, [])
+        self.assertEqual(self.ledger.used(), used); self.assertEqual(path.read_bytes(), before)
+        self.assertIn("--topic WW2:024 --out read.json --write", tw.__doc__)
+        self.assertNotRegex(tw.__doc__, r"--topic WW2:024 --write")
+
+    def test_j6838_2_unknown_language_wave_hit_is_uncertain_and_rescore_clears_it(self):
+        # WW2:027 case: an on-topic long at the floor with no language must not leave a complete count of zero.
+        r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], r"p-?39|airacobra", now=NOW))
+        self.assertFalse(r["coverage"]["wave"]["complete"])
+        self.assertTrue(any(tw.UNCERTAIN_WAVE in n and "w5" in n for n in r["coverage"]["wave"]["notes"]))
+        path, ev = self._reviewed_write(r)
+        row = tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)
+        self.assertNotIn("wave", row["_written"]); self.assertIn("wave", row["_skipped"])
+        for pattern, ex in ((r"p-?39", set()), (r"p-?39|airacobra", {"w5"})):   # pattern or strike-out clears it
+            again = tw.rescore(json.loads(json.dumps(r)), pattern, ex)
+            self.assertTrue(again["coverage"]["wave"]["complete"], again["coverage"]["wave"]["notes"])
+            self.assertFalse(any(tw.UNCERTAIN_WAVE in n for n in again["notes"]))
+        under = tw.rescore(json.loads(json.dumps(r)), r"p-?39|airacobra")
+        self.assertFalse(under["coverage"]["wave"]["complete"])   # rescore keeps it while w5 still counts
+
+    def test_j6838_2_unknown_language_below_floor_or_short_is_not_uncertain(self):
+        cov = {"wave": {"complete": True, "notes": []}}
+        base = {"id": "u", "onTopic": True, "lang": "unknown", "seconds": 900, "views": 50_000, "ageDays": 10}
+        for change in ({"views": 29_999}, {"seconds": 239}, {"ageDays": 91}, {"onTopic": False}, {"lang": "other"}):
+            self.assertTrue(tw.with_uncertain_wave(cov, [{**base, **change}], set())["wave"]["complete"], change)
+        self.assertFalse(tw.with_uncertain_wave(cov, [base], set())["wave"]["complete"])
+        self.assertTrue(tw.with_uncertain_wave(cov, [base], {"u"})["wave"]["complete"])
+
+    def test_j6838_3_planner_last_api_counts_api_gap_and_topic_wave_lane_checks(self):
+        cfg = {"phrases": ["p"], "pattern": "p", **REVIEW}
+        doc = {"items": [
+            {"id": "A", "phrase": "p", "air": "2027-02-01", "topicResearch": cfg,
+             "wave": {"at": "2026-11-01", "source": "youtube-data-api"}, "apiGap": {"at": "2026-12-12"}},
+            {"id": "B", "phrase": "p", "air": "2027-03-01", "topicResearch": cfg,
+             "wave": {"at": "2026-11-20", "source": "youtube-data-api"},
+             "laneChecks": [{"at": "2026-12-14", "source": "topic_wave"}, {"at": "2026-12-20", "source": "vidiq"}]},
+            {"id": "C", "phrase": "p", "air": "2027-04-01", "topicResearch": cfg,
+             "wave": {"at": "2026-12-01", "source": "youtube-data-api"}}]}
+        tasks = workflow.plan(doc, NOW.date(), "weekly")
+        self.assertEqual([t["topic"] for t in tasks], ["C", "A", "B"])
+        self.assertEqual({t["topic"]: t["lastApiRead"] for t in tasks},
+                         {"A": "2026-12-12", "B": "2026-12-14", "C": "2026-12-01"})
+
+    def test_j6838_4_pattern_must_match_row_phrase(self):
+        config = {"phrases": ["akutan zero"], "pattern": "akutan", **REVIEW}
+        tw.check_reviewed(config, {"phrase": "Akutan Zero"})
+        with self.assertRaises(ValueError) as ctx:
+            tw.check_reviewed({**config, "pattern": "ball turret"}, {"phrase": "akutan zero"})
+        self.assertIn("does not match the row's own phrase", str(ctx.exception))
+        path = self._cli_scores()
+        doc = json.loads(path.read_text())
+        doc["items"][0]["topicResearch"]["pattern"] = "airacobra"
+        path.write_text(json.dumps(doc))
+        code, _, err, calls = self._main(["--topic", "WW2:024", "--scores", str(path), "--out", str(self.tmp / "o.json"),
+                                          "--write"])
+        self.assertEqual(code, ("exit", 2)); self.assertIn("does not match", err); self.assertEqual(calls, [])
+
+    def test_j6838_5_no_lane_check_after_air(self):
+        r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW))
+        path, ev = self._reviewed_write(r, {"air": "2026-12-21"})
+        row = tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)
+        self.assertNotIn("laneChecks", row["_written"]); self.assertIn("aired", row["_skipped"]["laneChecks"][0])
+        self.assertNotIn("laneChecks", json.loads(path.read_text())["items"][0])
+        path, ev = self._reviewed_write(r, {"air": "2026-12-22"}, "ev2.json")   # launch morning still checks
+        self.assertIn("laneChecks", tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)["_written"])
+
+    def test_j6838_6_running_big_channel_red_not_replaced_by_green_or_amber(self):
+        r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", exclude={"r2"}, now=NOW))
+        self.assertEqual(r["rivals"]["bigChannel"], False)
+        red = {"at": "2026-12-20", "lane": "red", "bigChannel": True, "source": "topic_wave"}
+        path, ev = self._reviewed_write(r, {"laneChecks": [{**red, "bigChannelUntil": "2026-12-25"}]})
+        before = json.loads(path.read_text())["items"][0]["laneChecks"]
+        row = tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)
+        self.assertNotIn("laneChecks", row["_written"]); self.assertIn("must confirm", row["_skipped"]["laneChecks"][0])
+        self.assertEqual(json.loads(path.read_text())["items"][0]["laneChecks"], before)
+        path, ev = self._reviewed_write(r, {"laneChecks": [{**red, "bigChannelUntil": "2026-12-21"}]}, "ev3.json")
+        row = tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)   # big channel has passed: green written
+        self.assertIn("laneChecks", row["_written"]); self.assertEqual(row["laneChecks"][-1]["lane"], "green")
+
+    def test_j6838_7_two_api_errors_in_a_row_stop_the_batch(self):
+        class Flaky(FakeClient):
+            def search(self, q, order, n, after=None, duration="any"):
+                if q.startswith("bad"):
+                    raise RuntimeError("search.list failed: HTTP 500")
+                return super().search(q, order, n, after, duration)
+
+        def tasks(*phrases):
+            return [{"topic": f"T{i}", "ready": True, "phrase": ph,
+                     "config": {"phrases": [ph], "pattern": "p-39|bad", **REVIEW}} for i, ph in enumerate(phrases)]
+        ledger = tw.QuotaLedger(self.tmp / "q7.json", now=NOW)
+        out = workflow.execute(tasks("bad1", "bad2", "p-39", "p-39"), Flaky(ledger), ledger, self.tmp / "b7", NOW)
+        self.assertEqual([o["status"] for o in out], ["api error", "api error"] + ["deferred after two api errors in a row"] * 2)
+        ledger = tw.QuotaLedger(self.tmp / "q7b.json", now=NOW)   # a good read resets the count
+        out = workflow.execute(tasks("bad1", "p-39", "bad2", "p-39"), Flaky(ledger), ledger, self.tmp / "b7b", NOW)
+        self.assertEqual([o["status"] for o in out], ["api error", "review", "api error", "review"])
 
 
 if __name__ == "__main__":

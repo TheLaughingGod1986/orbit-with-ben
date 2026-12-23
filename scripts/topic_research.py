@@ -50,8 +50,14 @@ def plan(doc, today, mode="weekly", max_pages=1):
                 ready = True
             except (ValueError, re.error) as e:
                 ready, error = False, str(e)
+            # J6838: latest API date of wave, apiGap and topic_wave lane checks; a read that writes only some
+            # components still counts, so the same films are not read every week.
             wave = row.get("wave") or {}
-            last_api = str(wave.get("at") or "") if wave.get("source") == "youtube-data-api" else ""
+            api_days = [day(wave.get("at")) if wave.get("source") == "youtube-data-api" else None,
+                        day((row.get("apiGap") or {}).get("at")),
+                        *(day(c.get("at")) for c in row.get("laneChecks", []) if c.get("source") == "topic_wave")]
+            last_api = max((d for d in api_days if d), default=None)
+            last_api = last_api.isoformat() if last_api else ""
             pending.append({"topic": row["id"], "reason": "lane" if due else "weekly", "lastApiRead": last_api,
                             "air": air.isoformat() if air else "", "ready": bool(ready),
                             "phrase": row.get("phrase", ""), **({"error": error} if error else {}),
@@ -62,8 +68,8 @@ def plan(doc, today, mode="weekly", max_pages=1):
 
 
 def execute(tasks, client, ledger, out, now):
-    outcomes = []
-    for task in tasks:
+    outcomes, errors_in_row = [], 0
+    for i, task in enumerate(tasks):
         config = task.get("config")
         error = task.get("error", "")
         if task["ready"]:
@@ -88,7 +94,13 @@ def execute(tasks, client, ledger, out, now):
                 raise
             outcomes.append({"topic": task["topic"], "status": "api error",
                              "error": str(e) if isinstance(e, (RuntimeError, ValueError)) else type(e).__name__})
+            errors_in_row += 1
+            if errors_in_row >= 2:   # J6838: two API errors in a row stop the batch; the rest wait
+                outcomes.extend({"topic": t["topic"], "status": "deferred after two api errors in a row"}
+                                for t in tasks[i + 1:])
+                break
             continue
+        errors_in_row = 0
         out.mkdir(parents=True, exist_ok=True)
         dest.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
         dest.with_suffix(".md").write_text(tw.markdown(result, task["topic"]))
