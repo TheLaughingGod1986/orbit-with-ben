@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6793 | mini | blocked | gemini | – | 128 picture · video · HOS 128 Edison and Tesla: make the stills, then the clips |  |
 | J6802 | mini | claimed | gemini | 2026-12-23T05:42Z | 128 picture · for gemini · review · HOS 128: independent re-check of corrected picture plan |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
-| J6809 | mini | open | – | – | 022 picture · review · WW2 022 Yamato: independent picture review of archive pool, v02 diagrams and three thumbnails (PR #600) | ww2 PR #600 (a5d5f67) |
+| J6809 | mini | claimed | claudecode | 2026-12-23T05:44Z | 022 picture · review · WW2 022 Yamato: independent picture review of archive pool, v02 diagrams and three thumbnails (PR #600) | ww2 PR #600 (a5d5f67) |
 
 Recently finished:
 
