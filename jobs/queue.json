@@ -252651,13 +252651,13 @@
       "stage": "",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-23T00:58Z",
-      "eta": "2026-12-23T02:28Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
-      "result": "",
+      "result": "parked for Chief: review + merge PR 2234 (watch_retire.py, f832a48e19). Dry run: 293 copies, 8.41 GB, bucket 14.32 -> 5.91 GB; kept 74 unreleased newest cuts, 3 live asks, 3 no source. After merge, step 3 (--apply on the Mini board checkout, re-list, check waiting cards) is a worker step: reopen to claudecode. Dry-run detail ~/_desk/J6794cc/dry3.json",
       "history": [
         {
           "at": "2026-12-23T00:48Z",
@@ -252678,6 +252678,11 @@
           "at": "2026-12-23T01:05Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: watch_retire.py + 13 tests pushed to PR 2234 (f832a48e19); dry run 293 copies / 8.41 GB -> bucket 5.91 GB"
+        },
+        {
+          "at": "2026-12-23T01:05Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: review + merge PR 2234 (watch_retire.py, f832a48e19). Dry run: 293 copies, 8.41 GB, bucket 14.32 -> 5.91 GB; kept 74 unreleased newest cuts, 3 live asks, 3 no source. After merge, step 3 (--apply on the Mini board checkout, re-list, check waiting cards) is a worker step: reopen to claudecode. Dry-run detail ~/_desk/J6794cc/dry3.json"
         }
       ],
       "remaining_action": "After Chief merges PR 2234: run watch_retire.py --apply, re-list bucket, check waiting cards play",
