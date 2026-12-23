@@ -1,5 +1,5 @@
 {
-  "next_id": 6799,
+  "next_id": 6800,
   "jobs": [
     {
       "id": "J0886",
@@ -253327,6 +253327,36 @@
       "remaining_action": "OWB 033 Uranus: check row 39 Ariel push jitter FAIL on the v06 trim preview",
       "kind": "qa",
       "plain": "Check whether the one jitter flag on the Uranus trim preview is an encoding effect, and fix the preview if needed"
+    },
+    {
+      "id": "J6799",
+      "title": "Fail closed when the latest watch-retirement snapshot is unavailable",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief FIX from J6797 review (Codex, 23 Dec 2026). PR 2234 was already merged at 43bcc4f116 as 97cc40f036; do not try to update that merged PR. J6794 cleanup must remain held. No --apply or deletion in this repair job.\n\nRemaining defect in scripts/watch_retire.py public_ids(): it loops backward through snapshots, skipping an empty videos list or a read/JSON error. Therefore the newest snapshot being empty or corrupt resurrects older Public records. It can also fall back to UPLOADS.json despite snapshot files existing. This violates J6797 item 1: use the latest snapshot for channels with snapshots.\n\nReproduction with temporary fixtures (no network): 2026-12-21.json contains videos=[{id: fixture-video, privacy: public}]; 2026-12-22.json contains videos=[]. public_ids returns {fixture-video}. Replacing the latest file with malformed JSON also returns {fixture-video}. Expected: no retirement authorised from older records. The same code is present in merged head 43bcc4f116 and current main.\n\nFix only this safety gap on a new branch from current main: choose the newest snapshot once. Empty snapshot yields no Public ids; unreadable, malformed or wrong-schema latest snapshot must fail closed (abort retirement with a clear diagnostic, or no Public ids), never consult older snapshots or upload records. Explicit privacyStatus fallback remains allowed only where the channel has no snapshots. Add regression tests for empty latest, invalid JSON latest, invalid schema latest, unreadable latest, and absent snapshots with explicit Public/Private records.\n\nRun watch, publisher, prelaunch, storage and studio_app tests; fresh read-only inventory/dry run; prove no protected live asks or unreleased distinct cuts selected and bucketAfter < 6 GB, or report that the target cannot safely be met. Retain the earlier six repairs. Open a new PR with green CI and return for elected-Chief review. Link J6797 and J6794. Do not apply cleanup, touch source media, change YouTube, or spend. After Chief acceptance and merge, J6797 can close and J6794 resumes its existing final worker step.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-23T02:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T02:20Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair snapshot fallback and verify a fresh cleanup preview",
+      "due": "2026-12-23T09:00:00Z",
+      "kind": "assembly",
+      "plain": "Stops old publishing records from authorising removal of video review copies"
     }
   ],
   "focus": [
