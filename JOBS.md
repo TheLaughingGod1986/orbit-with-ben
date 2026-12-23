@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6901 | mini | open (after J6900) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 128 clips | HOS PR #1263 (d4dfebe4) |
 | J6904 | mini | blocked | gemini | – | 033 edit · qa · OWB 033 Uranus v07b: independent join re-check, film score (8/10) and J6736.1 watch card |  |
 | J6906 | mini | blocked | claudecode | – | review · Verify condition for J6793 |  |
-| J6907 | mini | open (after J6855) | – | – | HOS:011 picture · for claudecode · qa · HOS 011 J6855: non-maker KEEP/FIX review of start stills P4:09a, P5:02a, P5:02b and P5:03b |  |
+| J6907 | mini | claimed | claudecode | 2026-12-23T18:54Z | HOS:011 picture · for claudecode · qa · HOS 011 J6855: non-maker KEEP/FIX review of start stills P4:09a, P5:02a, P5:02b and P5:03b |  |
 
 Recently finished:
 
