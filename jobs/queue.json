@@ -261901,20 +261901,30 @@
           "at": "2026-12-23T20:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T20:07Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6891; checking J6838 brief and setting up clean worktree on PR #2252 head 0511ba1be5b4"
         }
       ],
-      "remaining_action": "Independent re-check of PR 2252 after the J6870 fixes",
+      "remaining_action": "Inspecting J6838's 8 required changes and PR #2252 commit 0511ba1be5b4",
       "due": "2026-12-28T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the repaired research tool once more before it may change any film score",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T20:07Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR 2252 head & J6838 8 changes",
+          "Verify each of the 8 cases offline",
+          "Mutation-test each of the 8 changes & run full test suite",
+          "Write REVIEW.md, push & finish J6891"
+        ],
+        "note": "Claimed J6891; checking J6838 brief and setting up clean worktree on PR #2252 head 0511ba1be5b4"
       }
     },
     {
