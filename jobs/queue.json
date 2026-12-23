@@ -258381,9 +258381,14 @@
           "at": "2026-12-23T10:17Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: ww2 PR #612 (ebe1db1) delivers 07_Edit/REORDERED_TEXT_v02.txt and independent blind mark 07_Edit/ORDER_MARK_v02_J6854.md (6/10; Join 2 P22s1->P13 double rewind, Join 6 P34->P04 obstacle repeat, Join 8 missing Gold after P09 cut, Join 9 Lorient/St-Nazaire orphan; P20s2 comparison reported for both blind readers). Chief ruling needed before Thursday review J5436; no PASS, lock or merge by worker."
+        },
+        {
+          "at": "2026-12-23T10:44Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-24T14:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief ruling on ww2 PR #612 before Thursday review J5436",
+      "remaining_action": "Await repaired Atlantic Wall story and independent reading from J6871, then review",
       "due": "2026-12-24T15:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -258403,7 +258408,12 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX on PR 612 ebe1db1: independent 6/10 read supports revising v02, not building it. J6871 must deliver repaired order and fresh independent mark, then elected Chief rules before J5436. Keep P20s2 provisionally if its block remains; deletion alone fails. Production remains held.",
+        "check_at": "2026-12-24T14:00:00Z"
+      }
     },
     {
       "id": "J6855",
