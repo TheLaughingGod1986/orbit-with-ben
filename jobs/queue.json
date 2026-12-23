@@ -252746,10 +252746,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 90,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-23T02:00Z",
+      "eta": "2026-12-23T03:30Z",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
       "result": "",
@@ -252773,6 +252773,11 @@
           "at": "2026-12-23T01:09Z",
           "by": "claudecode",
           "what": "released: Step 1 of 4 partly done. Draft on HOS branch claude/J6791-hos128-picture-retime (no PR yet): 07_Edit-Project/tools/retime_v02_j6791.py writes PICTURE_PLAN_v02.json + parts v02 from WORD_TIMINGS (4-6 s cuts at word gaps, names stripped from prompts, Omni re-priced to Nano Banana 2.1 still 0 cr + Veo Lite 5 cr; Lower Priority absent per 137 J6232 pricing). Draft totals 130 cuts / 82 Lite = 410 cr, 515 cr with 1 retry in 4. Still to fix before PR: chapter/end-card rows must take one short cut, not a proportional share (now 18 card cuts); short tail cuts (P4 2.2 s, P6 1.2 s) must merge; map rows to script lines by spoken_under_cut, not proportion; check first-minute milestones (answer 0:05, title 0:08, promise 0:15, stakes 0:25, fact <0:45); match accepted library plates; own AC/DC diagrams as code_graphic; list reference pictures; then PR + non-maker review job."
+        },
+        {
+          "at": "2026-12-23T02:00Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Reading the v01 plan, the v02 word timings and HOS rules",
