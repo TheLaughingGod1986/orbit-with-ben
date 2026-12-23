@@ -181,6 +181,26 @@ push_with_rebase_retry() {
   return 1
 }
 
+# Flag any long film gaining 20+ public views overnight (J6935) and post start/end lines to the studio thread.
+# When a Field Order History (ww2) long is rising, also record who is sending viewers into
+# channels/ww2/05_Analytics/bursts/<date>.json (~10 API units). A failure here must never stop the tracker.
+run_rising_alarm() {
+  local repo="$1"
+  local ww2_data="${2:-channels/ww2/05_Analytics}"
+  local today="${3:-$(TZ=Europe/London date +%F)}"
+  [[ -f scripts/rising.py ]] || return 0
+
+  within 120 python3 scripts/rising.py --all --post \
+    || echo "rising-film alarm failed; continuing tracker run" >&2
+
+  if [[ -f scripts/burst_read.py ]] && within 60 python3 scripts/rising.py --channel ww2 --is-rising >/dev/null 2>&1; then
+    MARKET_ENV_FILE="$repo/07_Content-Ops/.env" within 180 python3 scripts/burst_read.py \
+      --channel ww2 --days 14 --out "$ww2_data/bursts/${today}.json" \
+      || echo "burst_read failed for ww2 on ${today}; continuing tracker run" >&2
+  fi
+  return 0
+}
+
 main() {
   local engine
   engine="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)" || return 1
@@ -209,6 +229,7 @@ main() {
     npx tsx --env-file="$repo/07_Content-Ops/.env" scripts/analytics-snapshot.ts
   )
   local code=$?
+  run_rising_alarm "$repo" "$ww2_data" "$(TZ=Europe/London date +%F)" || true
   # The existing unattended Studio worker gathers fields absent from the Analytics API.
   # Keep queue commits in the shared checkout; the tracker worktree commits only analytics data.
   (

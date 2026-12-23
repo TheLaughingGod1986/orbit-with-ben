@@ -45,6 +45,7 @@ python3 00_Brand/Channel-Setup/tools/weekly_public_audit.py
 cd 07_Content-Ops && npm run analytics:snapshot [-- --channel owb|hos]   # daily at 06:40 on the Mac (launchd/analytics-snapshot.sh, own worktree): read-only stats for every video
 cd 07_Content-Ops && npm run analytics:report    # rebuilds 05_Analytics REPORT.md + dashboard from the snapshots (no network)
 python3 00_Brand/Channel-Setup/tools/gate_upcoming.py --snapshot <owb snapshot> --uploads 00_Brand/Channel-Setup/social/UPLOADS.json --media-root <checkout> --out 05_Analytics/owb/UPCOMING_SHORTS_GATE.md --add   # runs in the 06:40 job: gates every Short scheduled in the next 14 days, report only
+python3 scripts/rising.py --all [--post]    # runs in the 06:40 job: flags longs gaining 20+ public views overnight (>2 days old) until two mornings under 10, posts start/end lines, and runs burst_read.py for ww2 when a Field Order History long rises (report only)
 cd 07_Content-Ops && npx tsx --env-file=.env scripts/youtube-auth.ts --analytics owb|hos    # Ben, once per channel: read-only YouTube Analytics sign-in
 python3 scripts/channel_check.py <checkout> | --all    # can the studio drive this channel? What a channel repo must have (must), and what is left for the three-repo layout (to do)
 python3 scripts/channel_new.py <slug> --label ABC --name "Channel Name"    # start a new channel: makes its folder from channels/_template and checks it. Makes no GitHub repo and touches no registry
