@@ -256751,15 +256751,27 @@
           "at": "2026-12-23T08:50Z",
           "by": "codex",
           "what": "reopened: Chief review verified exact mode-only fix, green role-identity merges PR602/610 and completed J6832. Reopen only to claim and record closure; J6833 remains next before watch."
+        },
+        {
+          "at": "2026-12-23T08:50Z",
+          "by": "codex",
+          "what": "rerouted to codex: Chief records closure of verified completed fix; no repeat worker work."
         }
       ],
       "remaining_action": "Park for Chief merge of PR 602 and PR 610",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "plain": "Fixes the Yamato edit record so its checks pass before review is filed",
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6835",
