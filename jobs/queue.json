@@ -259505,10 +259505,10 @@
       "stage": "picture",
       "after": "J6868",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-23T12:51Z",
+      "eta": "2026-12-23T13:51Z",
       "created_by": "claude",
       "created_at": "2026-12-23T10:12Z",
       "result": "",
@@ -259517,13 +259517,26 @@
           "at": "2026-12-23T10:12Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-23T12:51Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "HOS 136 Trinity: one independent check of the picture plan",
       "due": "2026-12-27T18:00:00Z",
       "for": "gemini",
       "kind": "review",
-      "plain": "Checks the Trinity picture plan once before any pictures are made"
+      "plain": "Checks the Trinity picture plan once before any pictures are made",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-23T12:51Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6870",

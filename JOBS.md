@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
 | J6865 | any | open | – | – | 011 picture · for codex · review · HOS 011 P3:08b v08 gallery-only: non-maker pick (take 1 or crop) | J6046 / HOS PR 1259 |
 | J6867 | any | blocked | claudecode | – | 137 picture · for claudecode · review · HOS 137: rewrite the clip prompts after the test, with a short check |  |
-| J6869 | any | open (after J6868) | – | – | 136 picture · for gemini · review · HOS 136 Trinity: one independent check of the picture plan |  |
+| J6869 | any | claimed | gemini | 2026-12-23T13:51Z | 136 picture · for gemini · review · HOS 136 Trinity: one independent check of the picture plan |  |
 | J6874 | cloud | open (after J6873) | – | – | 128 thumbs · chief · HOS 128 Edison and Tesla: Chief thumbnail pick and PR #1262 merge |  |
 | J6875 | mini | open | – | – | 137 picture · for gemini · review · `gemini-agy` · HOS 137: non-maker check of the rewritten clip prompts (J6867) | hos PR #1263 |
 
