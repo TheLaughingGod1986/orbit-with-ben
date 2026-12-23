@@ -259573,18 +259573,23 @@
           "at": "2026-12-23T20:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T20:16Z",
+          "by": "gemini",
+          "what": "step 6 of 8 done: 20:17Z check: Parts 01-04 complete (67/67 clips, 0 unresolved failures, HOS128_J6859_P04_R2 released at 20:10:48Z); Part 05 3/18 done (P5:02b, P5:02c, P5:03a OK; P5:03b underway); 70/104 silent 1280x720 8s clips on NAS, 350/600 cr spent, Flow balance 9630; detached runner PID 2220/2223/54047 healthy, .done absent"
         }
       ],
-      "remaining_action": "Detached runner PID 2220 generating Parts 04-06 clips to NAS (Part 04 3/18 done; 52/104 total, 260/600 cr; wait for J6859-clips.done)",
+      "remaining_action": "Monitor Part 05 clips (3/18 done, P5:03b underway), then Part 06 clips and PR",
       "due": "2026-12-27T18:00:00Z",
       "for": "gemini",
       "kind": "video",
       "plain": "Makes the moving clips for the Edison and Tesla film",
       "mini_only": true,
       "progress": {
-        "step": 5,
+        "step": 6,
         "of": 8,
-        "at": "2026-12-23T19:51Z",
+        "at": "2026-12-23T20:16Z",
         "by": "gemini",
         "plan": [
           "Verify stills and test prompts",
@@ -259596,7 +259601,7 @@
           "Run Part 05 clips",
           "Run Part 06 clips and PR"
         ],
-        "note": "19:51Z pre-release check: Parts 01-03 complete (49/49, N3:BOTHb t02 OK after 0-cr t01 Flow error reversal), Part 04 3/18"
+        "note": "20:17Z check: Parts 01-04 complete (67/67 clips, 0 unresolved failures, HOS128_J6859_P04_R2 released at 20:10:48Z); Part"
       },
       "taskKeys": [
         "HOS:128"
