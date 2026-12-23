@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6889 | mini | open | – | – | 033 edit · for claudecode · assembly · OWB 033 Uranus: v07 with the answer held to the end |  |
 | J6890 | mini | open (after J6889) | – | – | 033 edit · for gemini · qa · OWB 033 Uranus v07: independent check, film score and watch card |  |
 | J6891 | mini | open (after J6838) | – | – | for gemini · review · Independent re-check of PR 2252 after the J6870 fixes |  |
-| J6892 | mini | open | – | – | 128 picture · for gemini · qa · HOS 128: non-maker check of 22 diagrams, 6 cards and 20 archive crops |  |
+| J6892 | mini | claimed | gemini | 2026-12-23T15:58Z | 128 picture · for gemini · qa · HOS 128: non-maker check of 22 diagrams, 6 cards and 20 archive crops |  |
 | J6893 | macbook | claimed | macbook-2 | 2026-12-23T15:18Z | assembly · MacBook slot 1: every update fails with "could not fetch origin main" |  |
 | J6894 | mini | blocked | – | – | 128 upload · for gemini · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
 
