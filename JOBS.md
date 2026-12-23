@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6900 | mini | open (after J6898) | – | – | 137 picture · video · HOS 137 Accidental Inventions: make the 128 Veo Lite clips | HOS PR #1263 (d4dfebe4) |
 | J6901 | mini | open (after J6900) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 128 clips | HOS PR #1263 (d4dfebe4) |
 | J6902 | mini | blocked | claudecode | – | 128 picture · qa · HOS 128: non-maker re-check of the 11 v02 diagram/end-card fixes (J6895) | HOS PR #1272 |
+| J6903 | mini | open | – | – | 033 edit · for claudecode · assembly · OWB 033 Uranus v07b (J6890 FIX): shift all 6 v05 splice frames -2 to remove 2-frame join flashes |  |
 
 Recently finished:
 

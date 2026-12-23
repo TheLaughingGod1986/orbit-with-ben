@@ -1,5 +1,5 @@
 {
-  "next_id": 6903,
+  "next_id": 6904,
   "jobs": [
     {
       "id": "J0886",
@@ -261908,6 +261908,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6903",
+      "title": "OWB 033 Uranus v07b (J6890 FIX): shift all 6 v05 splice frames -2 to remove 2-frame join flashes",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "One-shot FIX from J6890 independent QA (gemini acting Chief, 23 Dec 2026). Everything in v07 passed EXCEPT a systematic +2-frame cut offset across all 6 v05 splice boundaries that left visible 2-frame flash glitches on all 4 joins:\n- Join 1 (v07 f=1941-1942): 2-frame flash of zoomed Herschel paper from the cut Bode passage.\n- Join 2 (v07 f=4601-4602, 3:11.71): 2-frame flash of the moved yellow-axis Uranus graphic (r26) between Titania and dark Uranus crescent.\n- Join 3 (v07 f=12742-12743, 8:50.92): 2-frame flash of Miranda's cliff (PIA00044) between Voyager/Webb graphic and r26.\n- Join 4 (v07 f=13268-13269, 9:12.83): 2-frame flash of the deleted 84-year orbit graphic between PIA00032 and Miranda's cliff.\nEvidence contact sheets: /Volumes/data/studio-live/scratch/J6890_qa/join{1,2,3,4}_sheet.jpg and v05_exact_6_boundaries.jpg.\n\nExact fix in ~/_desk/J6889/tools/build_v07.py:\n1. Change SEGS from [(\"A\",0,1943),(\"B\",2573,5233),(\"C\",6057,14198),(\"M\",5233,5759),(\"D\",14198,15106)] to:\n   SEGS = [(\"A\",0,1941),(\"B\",2571,5231),(\"C\",6055,14196),(\"M\",5231,5757),(\"D\",14196,15106)]\n   Every boundary is exact 2 frames earlier under setpts=N/24/TB linear decode (frame-diff verified on v05: 1941, 2571, 5231, 5757, 6055, 14196), still inside the 0.9-1.3 s measured VO silences, with identical total length (14178 frames / 590.75 s) and identical segment shifts (0, -26.25, -60.583, +312.958, -38.667 s).\n2. Rebuild BOTH audio mix (delete or version mix_v07.wav so voice+SFX 5 ms fades cut at the new frames) AND video to a new versioned file beside v07:\n   /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/09_Final-Export/033_why_this_planet_has_21_year_winters_master_v07b.mp4\n   (Never overwrite v07 or v05.)\n3. Re-run all Orbit gates on v07b (picture_qa, polish_gate, music_gate, sfx_level, clip_check, blackdetect, loudness) AND verify frame-by-frame at the 4 new join frames (1941, 4601, 12742, 13268) that diff_from_prev spikes ONLY on the exact join frame with zero 1-2 frame flash before or after. Note: captions v07 (193 cues), chapters v03 (8 chapters), description v03, and cuts_033_v07.json already match 1941/4601/12742/13268 and need no timing change.\n4. Save v07b pack (full_master_v07b_pack with stems + SHA256SUMS_v07b.txt) to studio-live and update PR #2259 (j6889-033-v07) with the clean v07b hashes and gate reports (repo-relative paths). No upload, no watch-card change, GBP 0.\n",
+      "ref": "",
+      "film": "033",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T16:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T16:02Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "OWB 033 Uranus v07b (J6890 FIX): shift all 6 v05 splice frames -2 to remove 2-frame join flashes",
+      "due": "2026-12-24T12:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Re-renders Uranus v07b two frames earlier at every join to remove the 2-frame flash glitches"
     }
   ],
   "focus": [
