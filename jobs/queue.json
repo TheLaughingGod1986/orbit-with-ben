@@ -256656,9 +256656,14 @@
           "at": "2026-12-23T08:48Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T08:49Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Mark the Yamato cut out of 10 and record its score",
+      "remaining_action": "Reading scorecard rules, WW2 rules, and locating Yamato v02 master",
       "kind": "review",
       "plain": "Scores the finished Yamato cut out of 10 and names any fixes before it goes to Ben",
       "rerouted_from": {
@@ -256671,13 +256676,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T08:43Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 5,
+        "at": "2026-12-23T08:49Z",
+        "by": "gemini",
+        "plan": [
+          "Read scorecard rules and locate v02 cut",
+          "Watch and listen to Yamato v02 cut",
+          "Score film and run film_score.py",
+          "Open PR with scorecard row",
+          "Park for Chief and post report"
+        ]
       },
-      "for": "gemini"
+      "for": "gemini",
+      "taskKeys": [
+        "WW2:022"
+      ]
     },
     {
       "id": "J6834",
