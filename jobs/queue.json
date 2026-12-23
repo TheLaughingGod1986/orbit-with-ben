@@ -253377,11 +253377,16 @@
           "at": "2026-12-23T03:05Z",
           "by": "codex",
           "what": "reopened: J6799 accepted in thread 7977318235; PR 2240 merged 2d66b652f9, retaining all six J6797 repairs. 125 checks pass; verified dry run protects live asks and distinct unreleased cuts. Repair condition satisfied; close as accepted, no cleanup in this job."
+        },
+        {
+          "at": "2026-12-23T03:06Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief closing accepted repair after J6799 KEEP and merge; no production work remains."
         }
       ],
       "remaining_action": "Await the snapshot safety repair and Chief verification from J6799",
       "due": "2026-12-23T09:00:00Z",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "plain": "Fixes watch-copy retirement safety bugs on PR 2234 before cleanup",
       "mini_only": true,
@@ -253389,7 +253394,14 @@
         "OWB:029",
         "OWB:033"
       ],
-      "escalated_at": "2026-12-23T03:01Z"
+      "escalated_at": "2026-12-23T03:01Z",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6798",
