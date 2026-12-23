@@ -18538,9 +18538,14 @@
           "at": "2026-12-23T01:00Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T01:01Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Await independent pronunciation and splice review, then decide voice approval",
+      "remaining_action": "Checking the approved replacement sentence and existing narration",
       "due": "2026-12-24T18:00:00Z",
       "kind": "vo",
       "plain": "Record the 5-part long narration for HOS 136 (Trinity Test Explained) from the locked v02 script in Ben's voice",
@@ -18551,11 +18556,15 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T01:00Z",
+        "of": 4,
+        "at": "2026-12-23T01:01Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify approved sentence and files",
+          "Record and splice replacement",
+          "Check narration and prepare listening clips",
+          "Commit evidence and hand over"
+        ]
       }
     },
     {
