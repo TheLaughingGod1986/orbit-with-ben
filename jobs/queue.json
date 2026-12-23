@@ -1,5 +1,5 @@
 {
-  "next_id": 6798,
+  "next_id": 6799,
   "jobs": [
     {
       "id": "J0886",
@@ -253270,6 +253270,35 @@
         "OWB:029",
         "OWB:033"
       ]
+    },
+    {
+      "id": "J6798",
+      "title": "OWB 033 Uranus: check row 39 Ariel push jitter FAIL on the v06 trim preview",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "From QA sweep J6795. Fix-before-watch FAIL on the 033 Uranus trim preview (J6736, master_v06-preview.mp4, on Ben's watch due 26 Dec): polish_gate and picture_qa flag row 39 (cut 78, 5:06, PIA00037 Ariel push) with push jitter 0.35 px off trend (fail at the 0.35 limit, 0 reversals). The same cut in the v05 master (cut 86, 5:44.87) measured 0.144 px and passed; the preview is a fresh encode at about 3.1 Mbps against v05's 4.3 Mbps, so this is most likely an encode effect, not a picture change.\n\nDo (no spend, no Studio change): 1) re-run polish_gate jitter on that cut of the preview and on v05 at the same span (~/_desk/J6795/run.py has the remapped cut list; outputs ~/_desk/J6795/out/033_v06-preview); 2) confirm the Phase 3 Studio Editor trim acts on the uploaded v05 encode, so the live film keeps the 0.144 px cut; 3) if the preview itself must pass, re-encode the preview from v05 at v05's bitrate with the same J6736 trim spans (1:20.958-1:47.208 and 3:59.958-4:12.375), re-gate, and note it on J6736. Do not replace the file Ben is watching without a Chief OK. Report the result on #99 and finish.\n",
+      "ref": "",
+      "film": "033_Why-This-Planet-Has-21-Year-Winters",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-23T02:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T02:15Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 033 Uranus: check row 39 Ariel push jitter FAIL on the v06 trim preview",
+      "kind": "qa",
+      "plain": "Check whether the one jitter flag on the Uranus trim preview is an encoding effect, and fix the preview if needed"
     }
   ],
   "focus": [
