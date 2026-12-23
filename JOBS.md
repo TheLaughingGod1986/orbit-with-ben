@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6886 | mini | open | – | – | 136 thumbs · thumb · HOS 136 Trinity: three thumbnail options |  |
 | J6887 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Uranus: 2-day lane check by the YouTube Data API |  |
+| J6888 | any | open | – | – | review · Verify condition for J6874 |  |
 
 Recently finished:
 
