@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6793 | mini | blocked | gemini | – | 128 picture · video · HOS 128 Edison and Tesla: make the stills, then the clips |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6809 | mini | blocked | claudecode | – | 022 picture · review · WW2 022 Yamato: independent picture review of archive pool, v02 diagrams and three thumbnails (PR #600) | ww2 PR #600 (a5d5f67) |
-| J6812 | mini | open | – | – | 022 picture · for codex · chart · WW2 022 Yamato: repair route coastline crossings and thumbnail A shadows | https://github.com/TheLaughingGod1986/ww2-channel/pull/600 |
+| J6812 | mini | claimed | codex | 2026-12-23T08:18Z | 022 picture · for codex · chart · WW2 022 Yamato: repair route coastline crossings and thumbnail A shadows | https://github.com/TheLaughingGod1986/ww2-channel/pull/600 |
 | J6813 | mini | open (after J6812) | – | – | 022 picture · for claudecode · review · WW2 022 Yamato: independently recheck repaired route and thumbnail A | https://github.com/TheLaughingGod1986/ww2-channel/pull/601 |
 
 Recently finished:
