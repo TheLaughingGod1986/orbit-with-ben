@@ -253370,13 +253370,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-23T02:23Z",
-      "eta": "2026-12-23T04:23Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T02:20Z",
-      "result": "",
+      "result": "parked for Chief: review and merge PR 2240 at 839530255a; Rules CI green; 125 checks pass; fresh dry run selects 112 copies, bucketAfter 5,869,542,145 bytes, all 3 live asks kept, zero unreleased distinct cuts selected. J6794 stays held; no cleanup applied. Evidence: ~/_desk/J6799/verification.json. After acceptance, close J6797 and resume J6794 final worker step.",
       "history": [
         {
           "at": "2026-12-23T02:20Z",
@@ -253407,6 +253407,11 @@
           "at": "2026-12-23T02:32Z",
           "by": "codex",
           "what": "step 4 of 4 done: PR 2240 head 839530255a; Rules CI 51228210009 green. 125 checks passed. Fresh dry run: 112 picks, bucketAfter 5,869,542,145 bytes; 111 Public plus one same-cut duplicate; all three live asks kept; zero unreleased distinct cuts; no cleanup applied."
+        },
+        {
+          "at": "2026-12-23T02:32Z",
+          "by": "codex",
+          "what": "blocked: parked for Chief: review and merge PR 2240 at 839530255a; Rules CI green; 125 checks pass; fresh dry run selects 112 copies, bucketAfter 5,869,542,145 bytes, all 3 live asks kept, zero unreleased distinct cuts selected. J6794 stays held; no cleanup applied. Evidence: ~/_desk/J6799/verification.json. After acceptance, close J6797 and resume J6794 final worker step."
         }
       ],
       "remaining_action": "Awaiting Chief review of the safety repair before cleanup can resume",
