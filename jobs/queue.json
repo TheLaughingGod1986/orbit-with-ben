@@ -257087,13 +257087,26 @@
           "at": "2026-12-23T08:45Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-23T08:46Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 242 min (heartbeat 2026-12-23T04:43:37Z)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Wait for seven clean daily dry runs of the move, then move the studio engine to its own repo",
       "kind": "review",
       "recheck_of": "J3012",
       "due": "2026-11-27T18:00:00+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
