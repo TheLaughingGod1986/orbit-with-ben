@@ -250155,6 +250155,11 @@
           "at": "2026-12-23T08:28Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-24T08:30:00Z"
+        },
+        {
+          "at": "2026-12-23T09:19Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Wait for J6838 research-tool corrections and independent review; preserve existing film scores",
@@ -250186,7 +250191,8 @@
         "type": "dependency",
         "condition": "Chief FIX at PR 2229 comment 7985470002; review record PR 2250. Separate-component design accepted, 10k floor proof rejected. Complete J6838 corrections (bounded-wave guard, reviewed CLI configuration and topic-bound writes, weekly/due rollout) and obtain independent Chief acceptance before J6749 can resume or close. No merge or canonical score writes. Existing 30 tests pass; offline probe reproduced cross-topic write. No new API quota used.",
         "check_at": "2026-12-24T08:30:00Z"
-      }
+      },
+      "escalated_at": "2026-12-23T09:19Z"
     },
     {
       "id": "J6750",
