@@ -7,12 +7,12 @@ accordingly").
 
 For each channel and each month from this one on, it counts the long videos airing that month and how many are
 **complete** (the edit has passed: OWB `status.json` stage `edit` done, HOS PIPELINE.json stage `edit` done).
-The target is 4 a month.
+The target is 1 a month (Ben, 23 Dec 2026: Field Order History comes first; it was 4).
 
-**Priority:** the channel whose earliest month is short of 4 complete goes first. A month with fewer than 4 films
+**Priority:** the channel whose earliest month is short of the target goes first. A month with fewer films
 planned counts as short too, because those films still have to be made (from next month on: this month's aired films
 drop out of the records). If both channels are short in the same
-month, the one further from 4 goes first; if that's equal too, the one whose next unfinished film airs sooner.
+month, the one further from the target goes first; if that's equal too, the one whose next unfinished film airs sooner.
 Every credit spend (ElevenLabs, Vertex, Flow) and every job pick follows this. The other channel's work still runs
 when the priority channel has nothing an agent can do right now, so no one sits idle."""
 from __future__ import annotations
@@ -23,7 +23,7 @@ import json
 import sys
 from pathlib import Path
 
-TARGET = 4
+TARGET = 1      # one new long a month on Orbit and on History of Science (Ben, 23 Dec 2026; was 4 from 9 Oct 2026)
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import channels  # noqa: E402
