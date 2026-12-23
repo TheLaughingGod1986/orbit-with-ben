@@ -1,5 +1,5 @@
 {
-  "next_id": 6887,
+  "next_id": 6888,
   "jobs": [
     {
       "id": "J0886",
@@ -260625,6 +260625,44 @@
       "due": "2027-01-02T18:00:00Z",
       "kind": "thumb",
       "plain": "Makes three 1280x720 thumbnail options for the Trinity Test film"
+    },
+    {
+      "id": "J6887",
+      "title": "OWB 033 Uranus: 2-day lane check by the YouTube Data API",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Read-only, GBP 0. The film (oASsmqZfWU4) airs Sun 27 December 18:00 London. Last check 20 December: amber, with one long from a 393,000-subscriber channel on 17 December that leaves the 7-day window on 24 December. Use scripts/topic_wave.py on main read-only (never --write; shared 3,000-unit daily limit, so start after 08:00Z on 24 December). Search \"uranus\" and \"uranus planet\", newest first, last 7 days. Strike out astrology, games and other languages by hand. Count English films over 4 minutes from channels with 1,000 or more subscribers, per day, and name any from a channel of 100,000 or more with id and date. Also count titles in the last 14 days that use our hook, 'knocked onto its side'. 3 a day or fewer with no big channel is green; over 3 to 6 amber; over 6 or any big channel red. Never save video descriptions: they can hold people's email addresses. PR with the list in jobs/reviews/<this job>/ and a dated laneChecks entry for OWB:033 in 05_Analytics/scorecard/scores.json. Red: move nothing, park for the Chief the same hour. Never open or play a public video.",
+      "ref": "",
+      "film": "033",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 40,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T14:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T14:03Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "OWB 033 Uranus: 2-day lane check by the YouTube Data API",
+      "due": "2026-12-24T14:00:00Z",
+      "for": "gemini",
+      "kind": "studio",
+      "plain": "Checks how many rival films came out this week on Uranus, before ours airs on Sunday",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "The YouTube Data API allowance renews at 08:00Z on 24 December",
+        "check_at": "2026-12-24T08:10:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
