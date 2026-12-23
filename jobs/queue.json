@@ -252603,9 +252603,14 @@
           "at": "2026-12-23T00:58Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T00:58Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Retire watch copies of finished films, then switch on the storage guard",
+      "remaining_action": "Writing scripts/watch_retire.py on PR 2234's branch",
       "due": "2026-12-23T09:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -252616,8 +252621,11 @@
         "of": 3,
         "at": "2026-12-23T00:58Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Write watch_retire.py + tests",
+          "Push to PR 2234, park with dry-run total",
+          "After merge: apply until under 6 GB, check cards"
+        ]
       }
     }
   ],
