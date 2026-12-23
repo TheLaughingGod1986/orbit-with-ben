@@ -256760,10 +256760,10 @@
       "stage": "upload",
       "after": "J5227",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-23T08:20Z",
+      "eta": "2026-12-23T10:20Z",
       "created_by": "codex",
       "created_at": "2026-12-23T08:06Z",
       "result": "",
@@ -256777,6 +256777,11 @@
           "at": "2026-12-23T08:06Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 201 min (heartbeat 2026-12-23T04:43:37Z)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-23T08:20Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Review Stuka’s first-week results against the current channel rules and breakout plan",
@@ -256789,7 +256794,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-23T08:20Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6837",
