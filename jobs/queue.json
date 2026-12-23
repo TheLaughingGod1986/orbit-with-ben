@@ -257921,13 +257921,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-23T09:57Z",
-      "eta": "2026-12-23T11:57Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T09:51Z",
-      "result": "",
+      "result": "Waiting for: 48-hour pre-air check is due 24 Dec 2026 17:00Z, exactly 48 hours before provisional 26 Dec 17:00Z. J5436 review date confirmed Thursday 24 Dec. Reopen then for fresh seven-day lane, fourteen-day hook and all-upload live publishAt checks; no YouTube changes made.",
       "history": [
         {
           "at": "2026-12-23T09:51Z",
@@ -257948,6 +257948,16 @@
           "at": "2026-12-23T09:58Z",
           "by": "codex",
           "what": "step 1 of 3 done: Confirmed J5436 Thursday review is 24 Dec; J6847 due 24 Dec 17:00Z is exactly 48 hours before provisional 26 Dec 17:00Z. Today is 23 Dec; fresh checks must run at due time."
+        },
+        {
+          "at": "2026-12-23T09:58Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: 48-hour pre-air check is due 24 Dec 2026 17:00Z, exactly 48 hours before provisional 26 Dec 17:00Z. J5436 review date confirmed Thursday 24 Dec. Reopen then for fresh seven-day lane, fourteen-day hook and all-upload live publishAt checks; no YouTube changes made."
+        },
+        {
+          "at": "2026-12-23T09:58Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-24T17:00:00Z"
         }
       ],
       "remaining_action": "Run fresh competitor, hook and live schedule checks on Thursday at 17:00 UTC",
@@ -257968,7 +257978,13 @@
       },
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "48-hour pre-air check is due 24 Dec 2026 17:00Z, exactly 48 hours before provisional 26 Dec 17:00Z. J5436 review date confirmed Thursday 24 Dec. Reopen then for fresh seven-day lane, fourteen-day hook and all-upload live publishAt checks; no YouTube changes made.",
+        "check_at": "2026-12-24T17:00:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J6848",
