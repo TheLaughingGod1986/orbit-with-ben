@@ -261448,10 +261448,10 @@
       "stage": "picture",
       "after": "J6877",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-23T21:28Z",
+      "eta": "2026-12-23T23:28Z",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
       "result": "",
@@ -261500,6 +261500,11 @@
           "at": "2026-12-23T19:10Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-23T21:15:00Z"
+        },
+        {
+          "at": "2026-12-23T21:28Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for non-maker split reviews J6910 (16 stills, claudecode) and J6911 (81 stills, gemini), then combine into STILL_DECISIONS_v01.json and unlock J6881",
@@ -261517,7 +261522,15 @@
       "taskKeys": [
         "HOS:136"
       ],
-      "for": "gemini"
+      "for": "gemini",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-23T21:28Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6881",
