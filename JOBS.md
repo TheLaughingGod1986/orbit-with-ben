@@ -103,11 +103,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
 | J6920 | mini | blocked | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
 | J6934 | mini | open (after J5436) | – | – | 012  · facts · Liberty Ships: written forecast and two lists of ten likely neighbour videos before release |  |
-| J6935 | any | claimed | macbook-2 | 2026-12-24T00:47Z | assembly · Rising-film alarm: flag a long that gains 20+ views overnight and record who is sending viewers |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 
 Recently finished:
 
+- J6935 done: Rising-film alarm: flag a long that gains 20+ views overnight and record who is sending viewers (Draft PR #2269 open on macbook/J6935 (Chief merges). Added scripts/rising.py (pure snapshot analysis, --all, --post with plain-word no-ID lines and dedupe state, --is-rising), wired run_rising_alarm into 07_Content-Ops/launchd/analytics-snapshot.sh (runs burst_read.py for ww2 when a Field Order History long rises; failures never stop the tracker), added one line to AGENTS.md Commands and verified sync_rules.py --check, and added tests in scripts/test_rising.py and scripts/test_analytics_snapshot_sh.py (80 tests OK, core OK, STATUS.md OK).)
 - J6933 done: Burst read: who sent viewers to the Field Order History films, day by day (Burst read committed to main as b311077a93 (channels/ww2/05_Analytics/bursts/2026-12-23.json), tool f28ffb8f8d, failures []. Summary:
 Field Order History: 2026-12-09 to 2026-12-23 (YouTube days, Pacific)
 
@@ -160,4 +160,3 @@ Mulberry Harbours: D-Day's Floating Ports  1 views, best day 2026-12-20
 - J6927 done: Verify condition for J6862 (Condition NOT met for J6862: J6923 blocked (parked for Chief: claudecode made P4:04b t2, cannot non-maker check; needs reroute to gemini/codex/cursor), J6924 (3 retry Veo Lite clips) open unclaimed, J6925 open. No 104/104 KEEP CLIP_DECISIONS_v02. J6862 kept blocked via wait --type input --recheck J6927, next check 2026-12-24T03:30Z.)
 - J6926 done: Verify condition for J6897 (Condition MET: J6859-clips.done=0 at 21:01:52Z (ALL PARTS 01-06 COMPLETE), PIDs gone, J6859 done, no Flow writer running, 9222 idle. Recorded wait J6897 --recheck J6926 with MET condition; reopen is Chief-only: jobs.py reopen J6897 --reason "J6926: J6859 clips finished, Flow 9222 free". Earlier J6897 stills run ended exit 11 (timeout) at 18:32Z: resume, do not remint saved rows.)
 - J6925 done: HOS 128 Edison and Tesla: non-maker check of 3 retry clips (N6:AC_WAVEa, P5:03f, P4:04b) (3 retry clips KEEP (N6:AC_WAVEa t02 clear air, P5:03f t02 no sawdust, P4:04b t02 carriage+sleigh only, no motor cars); CLIP_DECISIONS_v02.json 104/104 KEEP in HOS PR #1288 (unmerged, for Chief); desk #694 posted so J6862 can resume)
-- J6924 done: HOS 128 Edison and Tesla: make 3 retry Veo Lite clips (N6:AC_WAVEa, P5:03f, P4:04b) (done)
