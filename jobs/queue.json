@@ -256406,9 +256406,14 @@
           "at": "2026-12-23T07:49Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Visually inspected all 72 shots (sheet_1/sheet_2) and 14 full-res frames: S5 80-G-K-4919 split-panel FAIL is a real sea horizon false positive; S2/S43 L42-09.06.02 and S68 80-G-378525 WARNs are legible wartime haze; S9 CODE_15A v05 confirmed; S19/S41/S53 swaps clean undated general shots; PR 601 notes hold; exact frame boundaries confirmed on 10/10 sampled cuts."
+        },
+        {
+          "at": "2026-12-23T07:50Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Audio audit complete: ffmpeg loudnorm independently confirms -15.42 LUFS, -1.61 dBTP, 3.80 LU LRA. Directly listened to full 609.58s master audio via native read_file(AudioOptions): bed audible under VO, clean ducking and 5 chapter crossfades, zero masking/clipping, spoken 'World War Two's' confirmed. Recorded audio_input capability."
         }
       ],
-      "remaining_action": "Finalizing audio/loudness audit and recording demonstrated capabilities",
+      "remaining_action": "Writing independent QA review file on its own ww2 PR",
       "kind": "qa",
       "plain": "Independently checks the finished first cut of the Yamato film against the channel's picture, sound and caption rules",
       "rerouted_from": {
@@ -256420,9 +256425,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-23T07:49Z",
+        "at": "2026-12-23T07:50Z",
         "by": "gemini",
         "plan": [
           "Verify PR 602 files and NAS master",
@@ -256432,7 +256437,7 @@
           "Write independent QA verdict PR",
           "Park J6832 for Chief and report"
         ],
-        "note": "Visually inspected all 72 shots (sheet_1/sheet_2) and 14 full-res frames: S5 80-G-K-4919 split-panel FAIL is a real sea "
+        "note": "Audio audit complete: ffmpeg loudnorm independently confirms -15.42 LUFS, -1.61 dBTP, 3.80 LU LRA. Directly listened to "
       },
       "for": "gemini",
       "taskKeys": [
