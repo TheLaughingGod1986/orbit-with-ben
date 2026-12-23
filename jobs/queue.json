@@ -1,5 +1,5 @@
 {
-  "next_id": 6818,
+  "next_id": 6819,
   "jobs": [
     {
       "id": "J0886",
@@ -255182,6 +255182,37 @@
       "for": "codex",
       "kind": "chart",
       "plain": "Corrects the final arrow on the Yamato route map"
+    },
+    {
+      "id": "J6818",
+      "title": "WW2 022 Yamato: independently recheck corrected terminal route arrow",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer recheck following Chief J6816 FIX and the bounded arrow repair. Claudecode is the designated independent reviewer (not the arrow producer). Read PR604 J6813 review and the repair deliverable. Inspect exact new CODE_15A full-size and viewing-size: arrow must point into the unchanged sinking endpoint, with no reverse head, overshoot or new collision. Reproduce whole-route coastline/stroke checks including the terminal head and bounded Kure marker zone. Verify unchanged coordinates, Kyushu label, narration v06, thumbnail A v02, 11 other diagrams and B/C, and new NAS/manifest hashes with old versions retained. Record recommendation with exact head/hash and seek elected-Chief picture acceptance and exact-head merges; do not approve a cut you built. J6809 stays held and J6626 cannot finish or enter QA/UAT until accepted corrected evidence and Chief ruling. Packaging remains provisional for J6211. GBP 0; no live changes or generation.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/603#issuecomment-7982468267",
+      "film": "022",
+      "stage": "picture",
+      "after": "J6817",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-23T06:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T06:36Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Independently check the corrected arrow and preserved assets",
+      "due": "2026-12-30T12:00:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Checks that the Yamato map arrow is corrected before the film uses it"
     }
   ],
   "focus": [
