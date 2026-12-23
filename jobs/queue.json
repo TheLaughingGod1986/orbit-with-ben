@@ -265437,19 +265437,29 @@
           "at": "2026-12-23T23:47Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T23:48Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Rising-film alarm: flag a long that gains 20+ views overnight and record who is sending viewers",
+      "remaining_action": "Inspect snapshots, design rising.py and tracker hook",
       "due": "2026-12-26T15:00:00Z",
       "kind": "assembly",
       "plain": "Spots a film that starts to take off, so we record why and leave it alone",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-23T23:47Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-23T23:48Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect snapshots & tracker",
+          "Build scripts/rising.py",
+          "Wire into 06:40 tracker & AGENTS.md",
+          "Write & run tests",
+          "Push draft PR & report"
+        ]
       }
     },
     {
