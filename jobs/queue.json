@@ -263308,9 +263308,14 @@
           "at": "2026-12-23T18:26Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Starting J6915 condition verification for J5938 (13q4_EoLEN4 + vP1BbqZ_dnM)"
+        },
+        {
+          "at": "2026-12-23T18:27Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Authenticated YouTube Data API v3 at 2026-12-23T18:26:32Z (HTTP 200): 13q4_EoLEN4 public (desc 4732 chars/4852 B, SHA-256 aa282e5c); vP1BbqZ_dnM still private, publishAt 2027-01-06T18:00:00Z (moved by J6866/PR #2254), live title matches UPLOADS.json. Condition unmet."
         }
       ],
-      "remaining_action": "Querying YouTube Data API v3 and checking J5937/J6866 merge status",
+      "remaining_action": "Updating J5938 typed public hold to 2027-01-06T18:05:00Z and finishing J6915",
       "kind": "review",
       "recheck_of": "J5938",
       "due": "2026-12-23T19:11:25+00:00",
@@ -263324,9 +263329,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-23T18:26Z",
+        "at": "2026-12-23T18:27Z",
         "by": "gemini",
         "plan": [
           "Read J5938 history and approval",
@@ -263334,7 +263339,7 @@
           "Refresh J5938 hold with live publishAt",
           "Finish J6915 and post thread report"
         ],
-        "note": "Starting J6915 condition verification for J5938 (13q4_EoLEN4 + vP1BbqZ_dnM)"
+        "note": "Authenticated YouTube Data API v3 at 2026-12-23T18:26:32Z (HTTP 200): 13q4_EoLEN4 public (desc 4732 chars/4852 B, SHA-25"
       },
       "taskKeys": [
         "OWB:029"
