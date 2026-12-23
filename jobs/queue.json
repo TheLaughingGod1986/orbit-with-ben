@@ -1,5 +1,5 @@
 {
-  "next_id": 6896,
+  "next_id": 6897,
   "jobs": [
     {
       "id": "J0886",
@@ -261304,6 +261304,36 @@
       "for": "claudecode",
       "kind": "chart",
       "plain": "Fix 10 HOS 128 diagrams and end card centring flagged in J6892"
+    },
+    {
+      "id": "J6896",
+      "title": "HOS 128: fix P4:07a archive credit line from J6892 check (Internet Archive, not LoC)",
+      "needs": "macbook",
+      "repo": "hos",
+      "body": "GBP 0, 0 credits. Nothing here waits for the Flow clips.\nNon-maker check `CHECK_DIAGRAMS_ARCHIVE_v01.md` (`J6892`, HOS PR #1270, commit `e95f08f8`) kept 19 of the 20 archive rows and found one credit-line misattribution on `P4:07a` (`NY_CAPITOL`):\n\n- Image crop `J6857_archive_v01/prepared/hos128_p4_07a_ny_capitol_prep.jpg` (`1667x1198`) is clean and KEEP — do NOT re-download or re-crop it.\n- Wikimedia Commons metadata (`File:Albany_-_The_State_Capitol,_1900.jpg`) attributes this image to `Internet Archive Book Images` via Flickr (`internetarchivebookimages/14593311228`, from *Trolley Trips Through New England*, 1900, `trolleytripsthro01hart`), with no Library of Congress provenance.\n- Fix: Update `P4:07a` credit line from `New York State Capitol, Albany, 1900 (LoC / No restrictions)` to `New York State Capitol, Albany, 1900 (Internet Archive / No restrictions)` and remove `/ LoC` from its description in `07_Edit-Project/ARCHIVE_PREP_J6857_v01.md` and `07_Edit-Project/ARCHIVE_MANIFEST_J6857_v01.json` (both in git via a PR and in `/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/J6857_archive_v01/`).\n",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T15:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T15:07Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Update P4:07a credit line and description from LoC to Internet Archive in git PR and studio-live manifest",
+      "due": "2026-12-26T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fix HOS 128 P4:07a archive credit line to Internet Archive"
     }
   ],
   "focus": [
