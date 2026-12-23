@@ -253130,9 +253130,14 @@
           "at": "2026-12-23T03:09Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Applied: 112 copies deleted, 8,602,282,320 bytes, 0 errors; 108 ids marked retired in local register"
+        },
+        {
+          "at": "2026-12-23T03:10Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: Bucket re-listed 5,869,542,145 bytes; 66 protected + 67 board-linked copies all serve video"
         }
       ],
-      "remaining_action": "Re-list the bucket and check every film waiting on Ben still plays",
+      "remaining_action": "Report",
       "due": "2026-12-23T09:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -253140,16 +253145,16 @@
       "mini_only": true,
       "escalated_at": "2026-12-23T02:34Z",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-23T03:09Z",
+        "at": "2026-12-23T03:10Z",
         "by": "claudecode",
         "plan": [
           "Write watch_retire.py + tests",
           "Push to PR 2234, park with dry-run total",
           "After merge: apply until under 6 GB, check cards"
         ],
-        "note": "Applied: 112 copies deleted, 8,602,282,320 bytes, 0 errors; 108 ids marked retired in local register"
+        "note": "Bucket re-listed 5,869,542,145 bytes; 66 protected + 67 board-linked copies all serve video"
       }
     },
     {
