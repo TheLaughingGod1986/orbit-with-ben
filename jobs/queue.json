@@ -1,5 +1,5 @@
 {
-  "next_id": 6876,
+  "next_id": 6877,
   "jobs": [
     {
       "id": "J0886",
@@ -6320,6 +6320,11 @@
           "at": "2026-11-14T23:58Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-23T12:00:00Z"
+        },
+        {
+          "at": "2026-12-23T12:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6876"
         }
       ],
       "remaining_action": "Wait for the 3 J2683 Shorts (J2478, J0979, J2869/J2870) to go public + 4d YTA settlement, then run Mini retention readout (PR #941 baseline ready)",
@@ -6343,7 +6348,8 @@
       "hold": {
         "type": "public",
         "condition": "None of the three J2683 cohort Shorts has aired or been uploaded (Supermoon v04 J2478 awaits Ben watch for Thu 19 Nov 11:30Z; 032 strike-match J0979 waits behind 032 long J2477 Ben watch for Wed 25 Nov 11:30Z; 033 Short 2 v01 had FIX in J2400 and is in v02 rebuild J2869 -> J2870 for Sat 19 Dec 11:30Z). Pre-airing baseline and cut-meta provenance recorded in PR #941 (5171aeb71, jobs/reviews/J2744/PRE_AIR_BASELINE.md). Run on the Mini (needs read-only YTA sign-in + CDP 9223) 4 days after the last of the three Shorts goes public; the publishing job for the last Short updates check_at to actual publishAt + 4d.",
-        "check_at": "2026-12-23T12:00:00Z"
+        "check_at": "2026-12-23T13:00:25+00:00",
+        "recheck_task": "J6876"
       }
     },
     {
@@ -71683,13 +71689,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-20T12:01Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-04T16:20Z",
-      "result": "Waiting for: Check #3 PASS (yDwDH-MV2wc 21 Dec cleared: v6euXX2omz4 Public 19 Dec 11:30:32Z 1,221v; McBNig_XScA 48h34m mature 1,250 API / 1.2k Studio views, 472 engaged, 37.0% stayed >= 32.5%). Wait until 2026-12-23T12:00Z (48h maturity of yDwDH-MV2wc from 21 Dec 11:30Z and post-air of NVkx7oR-t_o at 23 Dec 11:30Z) before pre-air Rule 35 Check #4 (noting fZRMJoSjkhs already aired 14 Dec, 2BiLhdzZxIg now holds 25 Dec, and Titan Q-6vXGaL5TA holds 28 Dec); zero writes performed",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T16:20Z",
@@ -71820,6 +71826,11 @@
           "at": "2026-12-20T12:05Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-23T12:00:00Z"
+        },
+        {
+          "at": "2026-12-23T12:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-23T12:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "At 2026-12-23T12:00Z run Check #4: verify NVkx7oR-t_o (23 Dec) Public, live 25 Dec/28 Dec schedule (2BiLhdzZxIg / Q-6vXGaL5TA), and yDwDH-MV2wc (21 Dec) 48h stayed-to-watch",
@@ -71831,28 +71842,7 @@
         "OWB:029",
         "OWB:032",
         "OWB:033"
-      ],
-      "progress": {
-        "step": 3,
-        "of": 6,
-        "at": "2026-12-20T12:05Z",
-        "by": "gemini",
-        "plan": [
-          "Check 1 Gliese 9 Dec",
-          "Check 2 Gliese 19 Dec",
-          "Check 3 Titan 21 Dec",
-          "Check 4 Titan 25 Dec",
-          "Check 5 Betelgeuse 1 Jan",
-          "Check 6 Uranus 6 Jan"
-        ],
-        "note": "Check #3 PASS (2026-12-20T12:04Z): v6euXX2omz4 Public (2026-12-19T11:30:32Z, 1,221v), McBNig_XScA mature 48h34m (1.2k St"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Check #3 PASS (yDwDH-MV2wc 21 Dec cleared: v6euXX2omz4 Public 19 Dec 11:30:32Z 1,221v; McBNig_XScA 48h34m mature 1,250 API / 1.2k Studio views, 472 engaged, 37.0% stayed >= 32.5%). Wait until 2026-12-23T12:00Z (48h maturity of yDwDH-MV2wc from 21 Dec 11:30Z and post-air of NVkx7oR-t_o at 23 Dec 11:30Z) before pre-air Rule 35 Check #4 (noting fZRMJoSjkhs already aired 14 Dec, 2BiLhdzZxIg now holds 25 Dec, and Titan Q-6vXGaL5TA holds 28 Dec); zero writes performed",
-        "check_at": "2026-12-23T12:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4761",
@@ -259807,6 +259797,37 @@
       "for": "codex",
       "kind": "review",
       "plain": "Checks the rewritten picture prompts for the Accidental Inventions film before the Chief rules"
+    },
+    {
+      "id": "J6876",
+      "title": "Verify condition for J2744",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2744: None of the three J2683 cohort Shorts has aired or been uploaded (Supermoon v04 J2478 awaits Ben watch for Thu 19 Nov 11:30Z; 032 strike-match J0979 waits behind 032 long J2477 Ben watch for Wed 25 Nov 11:30Z; 033 Short 2 v01 had FIX in J2400 and is in v02 rebuild J2869 -> J2870 for Sat 19 Dec 11:30Z). Pre-airing baseline and cut-meta provenance recorded in PR #941 (5171aeb71, jobs/reviews/J2744/PRE_AIR_BASELINE.md). Run on the Mini (needs read-only YTA sign-in + CDP 9223) 4 days after the last of the three Shorts goes public; the publishing job for the last Short updates check_at to actual publishAt + 4d.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2744 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-23T12:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T12:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the 3 J2683 Shorts (J2478, J0979, J2869/J2870) to go public + 4d YTA settlement, then run Mini retention readout (PR #941 baseline ready)",
+      "kind": "review",
+      "recheck_of": "J2744",
+      "due": "2026-12-23T13:00:25+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
