@@ -47,7 +47,12 @@ Rules: `ww2-channel` `00_Brand/PLAYBOOK.md` §7 step 5; HOS and Orbit `studio/RU
 Ben: *"once a film is built, we can then qualify the film is correct and improve the film before the film goes live"*, and *"scoring the packaging, the title and research, and scoring the video itself ... apply it to every single channel we got."* Field Order History, History of Science and Orbit all use it.
 
 1. **Topic, title and thumbnail, out of 10:** the topic's 6 points (above), 2 for the title (says plainly what the film is about; carries a hook) and 2 for the thumbnail (reads at phone size; tells the same story as the title).
-2. **The film, out of 10:** opening, question held, someone or something to follow, planted and paid off, pictures. Ready is 8 with no 0.
+2. **The film, out of 10:** opening, question held, someone or something to follow, planted and paid off, pictures.
+
+**The cut-off is 8 out of 10 on both (Ben, 23 Dec 2026: *"Ok go with 8 out of 10 for both"*).**
+- **First score:** 8 or more, with at least 5 of the topic's 6 points, before a word is recorded. Until the thumbnail is made, mark its idea; mark the real one when it is chosen. A 5 still needs its missing point to be a near miss, and a red lane, a 100,000+ channel's film that week or a failed audience check still stops a topic. A lost title or thumbnail point is fixed, not waived.
+- **Film score:** 8 or more with no 0, before Ben's watch. Under that it goes back with its named fixes for at most two rounds; then the Chief decides whether it goes out or waits. Nobody chases a 10: no result yet shows that a 10 beats an 8.
+- **Films already recorded or dated on 23 December** keep their dates whatever their first score. The marks still say what to fix, and a cut not yet finished still has to reach its film score.
 
 - **`film_scores.json`** holds what was measured on each cut and its live title and thumbnail; **`scripts/film_score.py`** turns it into points and explains each check.
 - **When: three times as the film is built, not once at the end (Ben, 23 Dec 2026: *"it's done iteratively as we build the video"*).** Always by someone other than its builder.
@@ -56,6 +61,6 @@ Ben: *"once a film is built, we can then qualify the film is correct and improve
   3. **The finished cut,** all five checks, before Ben's watch. Below the mark, it goes back with the fixes on its row: a better-matched thumbnail, whole-sentence cuts, a reordered passage or new pictures, never new narration without the voice rules. The new cut is marked again. A row is never changed after launch.
 - **Second opinion** (`second`): an independent marker reads only the script, with no views and none of our marks, and says out of 10 how much a viewer would want to keep watching. It never changes the score. Where it is 2 or more below ours, trust the lower one and look for the fix it names.
 - **Sleep films** (`format: calm`) are not marked: they are meant to be slow.
-- **Provisional until the 24 December review (`J5436`).** Until then the marks on finished cuts advise and hold nothing. The film checks came from three films that took off and four that did not, so they are a theory under test: Stuka has the most views and its film scores 6, because its reach came from where YouTube placed it. Design and back-test: `ww2-channel` `05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md`.
+- **Still a theory under test.** The cut-off is set, but the five film checks are not proven. They came from three films that took off and four that did not: Stuka has the most views and its film scores 6, because its reach came from where YouTube placed it. Design and back-test: `ww2-channel` `05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md`.
 - **Keep improving it:** every film's 7-day and 28-day result goes beside its scores. A mark changes only when films that were not used to set it agree.
 - Plain writing is not a check: on our own films it ranks the winners last. `ww2-channel` `scripts/script_score.py` counts it as something to aim for.
