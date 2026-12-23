@@ -255120,13 +255120,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-23T06:33Z",
-      "eta": "2026-12-23T08:33Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-23T06:31Z",
-      "result": "",
+      "result": "Chief FIX ruling recorded on PR603 comment 7982468267. Review-only PR604 merged at exact head 1f1383e as b8795431 after green check and privacy/role validation. Arrow-only producer repair J6817 and independent recheck J6818 queued. J6809/J6626 remain held; J6813 awaits follow-up acceptance under its existing owner. No picture PASS, no spend or live change.",
       "history": [
         {
           "at": "2026-12-23T06:31Z",
@@ -255157,6 +255157,11 @@
           "at": "2026-12-23T06:37Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX ruling posted on PR603 comment 7982468267. PR604 merged at b8795431. Queued J6817 repair and J6818 independent recheck; refreshed J6809/J6626 holds. J6813 retains its owner and now waits on follow-up acceptance."
+        },
+        {
+          "at": "2026-12-23T06:37Z",
+          "by": "codex",
+          "what": "done: Chief FIX ruling recorded on PR603 comment 7982468267. Review-only PR604 merged at exact head 1f1383e as b8795431 after green check and privacy/role validation. Arrow-only producer repair J6817 and independent recheck J6818 queued. J6809/J6626 remain held; J6813 awaits follow-up acceptance under its existing owner. No picture PASS, no spend or live change."
         }
       ],
       "remaining_action": "Arrow repair and independent recheck are queued; picture remains held",
@@ -255175,7 +255180,8 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/603#issuecomment-7982468267"
     },
     {
       "id": "J6817",
