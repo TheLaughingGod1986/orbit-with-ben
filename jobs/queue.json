@@ -259825,16 +259825,21 @@
           "at": "2026-12-23T21:18Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Audited all 154 rows (642.734 s), merged PR #1280 (101 KEEP / 3 FIX clips: N6:AC_WAVEa, P4:04b, P5:03f); preparing all KEEP assets and queueing the 3 FIX retries"
+        },
+        {
+          "at": "2026-12-23T21:22Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: All 5 diagram lay-ins PASS (including P5:08a v02); queued 3-clip retry chain J6922->J6923->J6924->J6925; running VO/SFX level and picture_qa preflight"
         }
       ],
-      "remaining_action": "Running 5 diagram lay-ins, house SFX kit, VO edit stem, and writing assembly tool",
+      "remaining_action": "Validating VO/SFX stems, picture_qa source preflight, and sample overlay renders",
       "due": "2026-12-30T18:00:00Z",
       "kind": "assembly",
       "plain": "Puts the Edison and Tesla film together",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-23T21:18Z",
+        "at": "2026-12-23T21:22Z",
         "by": "gemini",
         "plan": [
           "Read ruling and manifests",
@@ -259844,7 +259849,7 @@
           "Fix any failures and re-verify",
           "Save outputs, hashes, PR and report"
         ],
-        "note": "Audited all 154 rows (642.734 s), merged PR #1280 (101 KEEP / 3 FIX clips: N6:AC_WAVEa, P4:04b, P5:03f); preparing all K"
+        "note": "All 5 diagram lay-ins PASS (including P5:08a v02); queued 3-clip retry chain J6922->J6923->J6924->J6925; running VO/SFX "
       },
       "taskKeys": [
         "HOS:128"
