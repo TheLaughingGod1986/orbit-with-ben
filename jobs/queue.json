@@ -230373,9 +230373,14 @@
           "at": "2026-12-23T03:22Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J6540; NH 62581 already verified in J6807-probe; testing NARA official catalog proxy API first per Chief order"
+        },
+        {
+          "at": "2026-12-23T03:27Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Photo 8/40: L42-09.06.04 HTTP 200; pool now 13/39 planned + 4 spares (NARA+Wikimedia sequential >=15s)"
         }
       ],
-      "remaining_action": "Query NARA catalog API for 80-G items and check prior manifest URLs",
+      "remaining_action": "Downloading archive pool sequentially (13/39 planned, 4 spares)",
       "due": "2026-12-30T12:00:00Z",
       "kind": "assembly",
       "plain": "Gathers the archive photos and diagrams for the Yamato film and makes three thumbnail options",
@@ -230385,7 +230390,7 @@
       "progress": {
         "step": 0,
         "of": 5,
-        "at": "2026-12-23T03:22Z",
+        "at": "2026-12-23T03:27Z",
         "by": "gemini",
         "plan": [
           "Harvest NARA/NHHC/Wikimedia archive pool",
@@ -230394,7 +230399,7 @@
           "Build & inspect 3 one-ship thumbnails",
           "Sync NAS/records, open WW2 PR & queue review"
         ],
-        "note": "Claimed J6540; NH 62581 already verified in J6807-probe; testing NARA official catalog proxy API first per Chief order"
+        "note": "Photo 8/40: L42-09.06.04 HTTP 200; pool now 13/39 planned + 4 spares (NARA+Wikimedia sequential >=15s)"
       }
     },
     {
