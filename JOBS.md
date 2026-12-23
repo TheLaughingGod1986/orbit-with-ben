@@ -95,6 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6823 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6822 via Claude Code after privacy review (cc84a64452) |  |
 | J6825 | mini | claimed | codex | 2026-12-23T08:59Z | 022 picture · for codex · chart · WW2 022 Yamato: remove terminal route overshoot | https://github.com/TheLaughingGod1986/ww2-channel/pull/607 |
 | J6826 | mini | open (after J6825) | – | – | 022 picture · for claudecode · review · WW2 022 Yamato: independent terminal overshoot recheck | https://github.com/TheLaughingGod1986/ww2-channel/pull/607 |
+| J6827 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
