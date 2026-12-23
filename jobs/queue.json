@@ -262413,20 +262413,32 @@
           "at": "2026-12-23T16:54Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T16:54Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Open all 4 full-size J6855 candidate stills on NAS beside accepted P4:08a v05 and P4:09b v02 refs and record KEEP/FIX",
+      "remaining_action": "Verify J6855 receipts and SHA256SUMS",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Non-maker visual check of the four J6855 HOS 011 start stills (P4:09a, P5:02a, P5:02b, P5:03b) to decide KEEP or FIX",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T16:54Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify receipts + hashes",
+          "Review four stills",
+          "Record on desk #180 + HOS PR",
+          "Close job"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
