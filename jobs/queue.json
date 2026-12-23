@@ -253509,10 +253509,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-23T10:18Z",
+      "eta": "2026-12-23T13:18Z",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
       "result": "",
@@ -253561,6 +253561,11 @@
           "at": "2026-12-23T03:36Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-23T10:18Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Await corrected Edison and Tesla plan, independent KEEP and Chief cost approval before making pictures",
@@ -253571,7 +253576,15 @@
       "taskKeys": [
         "HOS:128"
       ],
-      "for": "gemini"
+      "for": "gemini",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-23T10:18Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6794",
