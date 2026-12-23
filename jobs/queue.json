@@ -258184,21 +258184,33 @@
           "at": "2026-12-23T10:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T10:03Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "OWB 029 Betelgeuse: 7-day lane check by the YouTube Data API",
+      "remaining_action": "Check YouTube Data API quota and query strategy for OWB:029 7-day lane check",
       "due": "2026-12-23T18:00:00Z",
       "for": "gemini",
       "kind": "studio",
       "plain": "Checks how many rival films came out this week on Betelgeuse, before ours airs",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T10:02Z",
+        "of": 4,
+        "at": "2026-12-23T10:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check quota and API plan",
+          "Query YouTube Data API for 7-day Betelgeuse rivals",
+          "Count and classify rivals (green/amber/red)",
+          "Write PR evidence and scores.json laneChecks entry"
+        ]
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     },
     {
       "id": "J6854",
