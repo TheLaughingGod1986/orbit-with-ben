@@ -114498,10 +114498,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-23T08:02Z",
+      "eta": "2026-12-23T08:27Z",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
       "result": "",
@@ -114555,6 +114555,11 @@
           "at": "2026-12-23T08:00Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-23T08:00:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-23T08:02Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Publish the saved Studio evidence, then import it once the API includes 21 December",
@@ -114562,7 +114567,15 @@
       "kind": "studio",
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-23T08:02Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5228",
