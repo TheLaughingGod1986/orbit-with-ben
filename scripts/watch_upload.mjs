@@ -20,6 +20,14 @@ const boardConfig = JSON.parse(readFileSync(new URL("../studio/board_site.json",
 const SITE = (process.env.BOARD_SITE_URL || boardConfig.url).replace(/\/+$/, "");
 if (!/^[a-z0-9][a-z0-9_-]{0,63}$/.test(id || "") || !file) { console.error("usage: watch_upload.mjs <id> <file.mp4>"); process.exit(2); }
 
+// A copy scripts/watch_retire.py retired is never uploaded again by a script (J6794); --unretire is a deliberate hand upload.
+for (const reg of [path.join(ROOT, "05_Analytics", "kanban", "watch_uploads.json"),
+  process.env.WATCH_LOCAL_REGISTER || path.join(os.homedir(), ".config", "studio-kanban", "watch_uploads.json")]) {
+  let retired = {};
+  try { retired = JSON.parse(readFileSync(reg, "utf8")).retired || {}; } catch { /* none */ }
+  if (retired[id] && !process.argv.includes("--unretire")) { console.error(`watch copy ${id} was retired; not uploading`); process.exit(3); }
+}
+
 /** R2_* values from 07_Content-Ops/.env, without overriding the environment. Values are never printed. */
 function envFileR2(text) {
   const out = {};

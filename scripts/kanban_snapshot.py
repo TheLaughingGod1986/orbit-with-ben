@@ -906,6 +906,28 @@ def watch_register() -> dict:
     return reg
 
 
+def watch_retired() -> dict:
+    """{wid: {link, ...}} for copies scripts/watch_retire.py deleted (J6794): never uploaded again; the card links out."""
+    out = {}
+    for p in (WATCH_REGISTER, WATCH_LOCAL_REGISTER):
+        try:
+            out.update((json.loads(p.read_text()) or {}).get("retired", {}))
+        except (OSError, ValueError, AttributeError):
+            pass
+    return out
+
+
+def retired_link(wid: str, rel: str, version: str) -> dict:
+    """The card for a retired copy: its YouTube link when known, else the cut in iCloud Drive (not a dead player)."""
+    from urllib.parse import quote
+    link = str((watch_retired().get(wid) or {}).get("link") or "")
+    if link.startswith(("https://youtu.be/", "https://www.youtube.com/")):
+        return {"url": link, "version": version, "label": "", "kind": "youtube", "file": rel,
+                "source": "YouTube (watch copy retired)"}
+    return {"url": "shareddocuments://" + quote(f"{PHONE_ROOT}/{rel}"), "version": version, "label": "", "kind": "files",
+            "file": rel, "source": "iCloud Drive (watch copy retired)"}
+
+
 R2_KEYS = ("R2_ACCOUNT_ID", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_PUBLIC_URL")
 WATCH_RETRY_S = 6 * 3600   # a failed upload isn't tried again for this long (not a 90 MB upload every minute)
 
@@ -1032,9 +1054,10 @@ def auto_upload(wid: str, path: Path, rel: str, big_ok: bool = False) -> bool:
 
 def stream_link(ch: str, film: str, pick: Path, rel: str) -> dict | None:
     version = version_of(pick.name)
-    wid = watch_register().get(rel)
-    if not wid:
-        wid = watch_id(ch, film, version, pick.name)
+    wid = watch_register().get(rel) or watch_id(ch, film, version, pick.name)
+    if wid in watch_retired():
+        return retired_link(wid, rel, version)
+    if not watch_register().get(rel):
         if not auto_upload(wid, pick, rel):
             return None
     return {"url": f"{SITE_URL}/api/watch?v={wid}", "version": version, "label": "", "kind": "stream", "file": rel,
@@ -1167,8 +1190,12 @@ def ask_watch(e: dict, *, pending: bool = False) -> dict | None:
         return None
     rel = pick.relative_to(ICLOUD).as_posix() if ICLOUD in pick.parents else str(pick)
     wid = watch_register().get(rel)
+    if wid and wid in watch_retired():   # a live ask is never retired (rule b); a closed one links out
+        return dict(retired_link(wid, rel, e.get("version") or version_of(pick.name)), label=f"Watch {e.get('version') or 'cut'}")
     if not wid:
         wid = watch_id(e.get("channel", channels.default()), e["id"], e.get("version") or version_of(pick.name), pick.name)
+        if wid in watch_retired():
+            return dict(retired_link(wid, rel, e.get("version") or version_of(pick.name)), label=f"Watch {e.get('version') or 'cut'}")
         if not pending or not auto_upload(wid, pick, rel, big_ok=True):
             return None
     return {"url": sign_watch_url(f"{SITE_URL}/api/watch?v={wid}"), "version": e.get("version") or version_of(pick.name),
