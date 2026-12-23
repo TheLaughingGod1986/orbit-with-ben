@@ -252881,17 +252881,22 @@
           "at": "2026-12-23T02:09Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Fetched PR #1253 (commit 407d1193) and loaded PICTURE_PLAN_v02, notes, retime tool, script v03, FACT_NOTES_v03, and CHAPTER_TIMINGS"
+        },
+        {
+          "at": "2026-12-23T02:11Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Automated audit complete: 135 cuts, 0 missed/split words, 15 cuts >6.0s (1 >6.5s at P1:03b 6.74s), 5 chapter cards overlap speech, multi-cut code_graphics up to 29.28s, 30 multi-cut Flow groups repeat identical prompts, P3:08 prompts Flow for a teach card, P4:03 has 'bow tie's', P5:08 data truncated, timings_sha256 mismatch"
         }
       ],
-      "remaining_action": "Run automated audit on timing, holds, first 30s, diagrams, names, and credit totals",
+      "remaining_action": "Deep-check every cut against locked script v03, overlays, prompts, and credit rules",
       "due": "2026-12-24T06:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the Edison and Tesla picture plan before any pictures are made",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-23T02:09Z",
+        "at": "2026-12-23T02:11Z",
         "by": "gemini",
         "plan": [
           "Load PR #1253 v02 plan, script v03, and word timings",
@@ -252899,7 +252904,7 @@
           "Manually review all 135 cuts against locked script and rules",
           "Write review report, open HOS PR, and report"
         ],
-        "note": "Fetched PR #1253 (commit 407d1193) and loaded PICTURE_PLAN_v02, notes, retime tool, script v03, FACT_NOTES_v03, and CHAP"
+        "note": "Automated audit complete: 135 cuts, 0 missed/split words, 15 cuts >6.0s (1 >6.5s at P1:03b 6.74s), 5 chapter cards overl"
       },
       "taskKeys": [
         "HOS:128"
