@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6775 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 14-day result |  |
 | J6776 | mini | blocked | – | – | 013 upload · studio · HOS 013: public pinned question |  |
 | J6777 | mini | blocked | claudecode | – | 021 picture · assembly · WW2 021: correct J6579 picture-plan validator and production labels | J6579 |
-| J6779 | mini | open | – | – | for claudecode · studio · First-day check at 6 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
+| J6779 | mini | claimed | claudecode | 2026-12-23T01:13Z | for claudecode · studio · First-day check at 6 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
 | J6780 | mini | blocked | codex | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z |  |
 | J6788 | mini | open | – | – | 012 thumbs · for claudecode · assembly · Publish J6742 via Claude Code after privacy review |  |
 | J6789 | any | claimed | macbook | 2026-12-23T01:48Z | 021 edit · review · WW2 021 Atlantic Wall: cut and reorder plan to lift the story mark |  |
