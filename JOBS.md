@@ -92,6 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6797 | mini | blocked | claudecode | – | for claudecode · assembly · Repair PR 2234 watch_retire.py safety bugs and return for Chief merge |  |
 | J6798 | mini | open | – | – | 033_Why-This-Planet-Has-21-Year-Winters edit · qa · OWB 033 Uranus: check row 39 Ariel push jitter FAIL on the v06 trim preview |  |
 | J6799 | mini | blocked | codex | – | assembly · Fail closed when the latest watch-retirement snapshot is unavailable |  |
+| J6800 | any | open | – | – | for codex · chief · Chief: merge PR #2239 so J6798 (033 jitter check) can be claimed |  |
 
 Recently finished:
 

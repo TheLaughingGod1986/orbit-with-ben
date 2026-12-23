@@ -1,5 +1,5 @@
 {
-  "next_id": 6800,
+  "next_id": 6801,
   "jobs": [
     {
       "id": "J0886",
@@ -253437,6 +253437,36 @@
         ],
         "note": "PR 2240 head 839530255a; Rules CI 51228210009 green. 125 checks passed. Fresh dry run: 112 picks, bucketAfter 5,869,542,"
       }
+    },
+    {
+      "id": "J6800",
+      "title": "Chief: merge PR #2239 so J6798 (033 jitter check) can be claimed",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Chief: review and merge OWB PR #2239 (\"studio: film_dir accepts the full film folder name\"). CI check passes.\n\nWhy: J6798 (033 Uranus row 39 Ariel push jitter check, fix-before-watch for Ben's watch due 26 Dec) was added with the film set to the full folder name, so every claim (jobs.py next --id J6798) exits 1 with \"studio: no single film folder for '033_Why-This-Planet-Has-21-Year-Winters'\". The folder exists; studio.py film_dir only matches the bare number. Claude Code tried the dispatched claim at 02:35 UTC 23 Dec and could not take it.\n\nEither merge #2239, or re-add J6798 with --film 033 and cancel the old one. Then re-dispatch J6798.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-23T02:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T02:36Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Chief: merge PR #2239 so J6798 (033 jitter check) can be claimed",
+      "for": "codex",
+      "kind": "chief",
+      "plain": "Merge the fix that lets the 033 Uranus jitter check job be claimed"
     }
   ],
   "focus": [
