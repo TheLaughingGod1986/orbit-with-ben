@@ -253402,16 +253402,21 @@
           "at": "2026-12-23T02:28Z",
           "by": "codex",
           "what": "step 2 of 4 done: 125 requested checks passed; PR 2240 opened at 839530255a. Fresh inventory 399 objects / 14,471,824,465 bytes; read-only source scan still running."
+        },
+        {
+          "at": "2026-12-23T02:32Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: PR 2240 head 839530255a; Rules CI 51228210009 green. 125 checks passed. Fresh dry run: 112 picks, bucketAfter 5,869,542,145 bytes; 111 Public plus one same-cut duplicate; all three live asks kept; zero unreleased distinct cuts; no cleanup applied."
         }
       ],
-      "remaining_action": "Finishing the read-only retirement safety check and waiting for CI",
+      "remaining_action": "Awaiting Chief review of the safety repair before cleanup can resume",
       "due": "2026-12-23T09:00:00Z",
       "kind": "assembly",
       "plain": "Stops old publishing records from authorising removal of video review copies",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-23T02:28Z",
+        "at": "2026-12-23T02:32Z",
         "by": "codex",
         "plan": [
           "Inspect snapshot safety and prior repairs",
@@ -253419,7 +253424,7 @@
           "Run checks and read-only inventory",
           "Commit and open review"
         ],
-        "note": "125 requested checks passed; PR 2240 opened at 839530255a. Fresh inventory 399 objects / 14,471,824,465 bytes; read-only"
+        "note": "PR 2240 head 839530255a; Rules CI 51228210009 green. 125 checks passed. Fresh dry run: 112 picks, bucketAfter 5,869,542,"
       }
     }
   ],
