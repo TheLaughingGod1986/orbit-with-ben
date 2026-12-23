@@ -253578,13 +253578,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-23T15:21Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
-      "result": "Waiting for: Wait for J6877 detached Flow batch (PID 1968/1970, ~/_desk/J6877/chain_parts.sh, 35/97 done at 15:25Z, ~62 stills / ~55 min remaining) to finish (~/_desk/logs/J6877-stills.done present and ~/_desk/state/flow/shared/writer.lock free); then run ~/_desk/J6793/retry_j6858_7rows.sh for the 7 J6858 FIX Take-2 retries (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c), visually verify all 7, rebuild make_first/part04/part05/part06 sheets, finish J6793, and unblock J6858",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T00:48Z",
@@ -253880,6 +253880,11 @@
           "at": "2026-12-23T16:30Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-23T17:00:00Z"
+        },
+        {
+          "at": "2026-12-23T17:17Z",
+          "by": "gemini",
+          "what": "reopened: Acting Chief (gemini, 23 Dec 17:17Z, J6906): Condition verified MET. J6877 is done (17:00Z, 97/97 stills 0 cr; ~/_desk/logs/J6877-stills.done=0 at 16:18Z, log shows 81 [OK] / 0 FAIL / ALL DONE 16:18:21Z), PIDs 1968/1970 gone, no Flow processes running, ~/_desk/state/flow/shared/writer.lock free (NB flock acquired, 0 lsof holders). HOS 128 plan/VO/topic gates valid (CHIEF_RULING_PICTURES_v03.md), PR #1268 STILL_DECISIONS_v01.json (97 KEEP, 7 FIX) matches ~/_desk/J6793/retry_j6858_7rows.sh, and all 7 FIX rows (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c) are at take=1 in STILLS_MANIFEST_v03.json. Reopened for gemini maker to run retry_j6858_7rows.sh (0 Flow credits, GBP 0), visually verify all 7 Take-2 stills, rebuild make_first/part04-06 sheets, finish J6793, and unblock J6858."
         }
       ],
       "remaining_action": "Waiting for J6877 detached Flow batch (~/_desk/logs/J6877-stills.done) to release ~/_desk/state/flow/shared/writer.lock before running the 7 Take-2 retries (~/_desk/J6793/retry_j6858_7rows.sh)",
@@ -253890,28 +253895,7 @@
       "taskKeys": [
         "HOS:128"
       ],
-      "for": "gemini",
-      "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-12-23T15:24Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect 7 J6858 FIX rows",
-          "Retry 4 Part 04 FIX stills",
-          "Retry Part 05 and 06 FIX stills",
-          "Verify stills, rebuild sheets and unblock J6858"
-        ],
-        "note": "Inspected all 7 J6858 FIX rows (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c); all 7 are at take=1; prepared e"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET 16:31Z 23 Dec: ~/_desk/logs/J6877-stills.done = 0 (ALL DONE 16:18:21Z, 81 OK lines, 0 FAIL/ERR), PIDs 1968/1970 gone, ~/_desk/state/flow/shared/writer.lock free (flock acquired NB, no lsof holder). Chief to reopen J6793 so its holder runs ~/_desk/J6793/retry_j6858_7rows.sh (7 J6858 FIX Take-2 rows), verifies them, rebuilds make_first/part04-06 sheets, and unblocks J6858.",
-        "check_at": "2026-12-23T17:00:00Z",
-        "last_recheck": "J6906",
-        "checked_at": "2026-12-23T16:30:59+00:00",
-        "checked_by": "claudecode"
-      }
+      "for": "gemini"
     },
     {
       "id": "J6794",
