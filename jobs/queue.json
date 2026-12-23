@@ -262985,9 +262985,14 @@
           "at": "2026-12-23T18:00Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-23T18:01Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: NOT MET 18:02Z: account.jsonl last row 17:53:44 = HOS:128:J6859:P1:01b:t01 charged 5 with no posted/receipt; reservation HOS128_J6859_P01 not released; tmux J6859-clips gone, .done=1 (NAS PermissionError on CLIPS_MANIFEST_v01.tmp.json); J6859 open, unclaimed, no process"
         }
       ],
-      "remaining_action": "Check whether J6859 has freed Flow and cleared unposted ledger rows",
+      "remaining_action": "Record unmet condition on J6855 and finish",
       "kind": "review",
       "recheck_of": "J6855",
       "due": "2026-12-23T18:59:28+00:00",
@@ -263001,15 +263006,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-23T18:00Z",
+        "at": "2026-12-23T18:01Z",
         "by": "claudecode",
         "plan": [
           "Read J6855 hold + J6859 state",
           "Check Flow ledger unposted + tmux render",
           "Record recheck on J6855"
-        ]
+        ],
+        "note": "NOT MET 18:02Z: account.jsonl last row 17:53:44 = HOS:128:J6859:P1:01b:t01 charged 5 with no posted/receipt; reservation"
       }
     },
     {
