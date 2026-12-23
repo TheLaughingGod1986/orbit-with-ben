@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6833 | mini | open (after J6832) | – | – | 022 edit · review · WW2 022 Yamato: film score of first cut v02 by a non-builder |  |
 | J6834 | mini | blocked | claudecode | – | 022 edit · for claudecode · assembly · Yamato cut: fix script mode and return green PR for Chief merge |  |
 | J6836 | mini | blocked | claudecode | – | 018 upload · review · FOH 018 Stuka: Rule-12 review after seven-day read |  |
-| J6838 | mini | open | – | – | assembly · J6749 corrections: bounded waves and topic-safe score writes | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229#issuecomment-7985470002 |
+| J6838 | mini | claimed | codex | 2026-12-23T10:30Z | assembly · J6749 corrections: bounded waves and topic-safe score writes | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229#issuecomment-7985470002 |
 
 Recently finished:
 
