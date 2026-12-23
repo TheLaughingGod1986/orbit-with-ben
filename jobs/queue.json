@@ -254960,6 +254960,11 @@
           "at": "2026-12-23T06:38Z",
           "by": "relay",
           "what": "condition verification queued: J6819"
+        },
+        {
+          "at": "2026-12-23T06:40Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T12:00:00Z"
         }
       ],
       "remaining_action": "Ruling recorded; await the arrow repair and independent acceptance",
@@ -254984,10 +254989,12 @@
         "WW2:022"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief J6816 has ruled FIX and merged review PR604 at b8795431; no repeat ruling is needed. Arrow-only repair J6817 and independent recheck J6818 now own the remaining work. Close this review record with the final picture acceptance after J6818.",
-        "check_at": "2026-12-23T07:38:17+00:00",
-        "recheck_task": "J6819"
+        "type": "input",
+        "condition": "Unmet at 08:1xZ 23 Dec: arrow-only repair J6817 still claimed by codex (not done) and independent recheck J6818 still open (no acceptance recorded). Close J6813 with the final picture acceptance only after J6818 records it.",
+        "check_at": "2026-12-23T12:00:00Z",
+        "last_recheck": "J6819",
+        "checked_at": "2026-12-23T06:40:30+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
