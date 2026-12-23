@@ -252973,9 +252973,14 @@
           "at": "2026-12-23T02:21Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J6793 precondition ('Starts on a KEEP from the plan check') is unmet. J6792 (HOS PR #1254, commit 80c60f92) returned FIX with 11 blocking findings (F1-F11) plus M1-M3 on open PR #1253 (PICTURE_PLAN_v02, commit 407d1193); HOS main still has only pre-VO PICTURE_PLAN_v01.json and no Chief KEEP. Zero Flow access, zero stills/clips, 0 Flow credits and GBP 0 spent. Please review J6792/PR #1254, hold PR #1253, queue v03 picture-plan revision plus independent non-maker re-check, and re-gate J6793 on a confirmed KEEP."
+        },
+        {
+          "at": "2026-12-23T02:38Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-24T06:00:00Z"
         }
       ],
-      "remaining_action": "Park J6793 for Chief: J6792 returned FIX (PR #1254), no plan KEEP yet",
+      "remaining_action": "Await corrected Edison and Tesla plan, independent KEEP and Chief cost approval before making pictures",
       "due": "2026-12-29T18:00:00Z",
       "kind": "video",
       "plain": "Makes the pictures for the Edison and Tesla film",
@@ -252993,7 +252998,12 @@
       },
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief codex FIX upheld 23 Dec: v02 fails picture/word match, chapter silence, holds and provenance. J6801 repairs F1-F11/M1-M3; J6802 independently checks after J6801. Reopen only after exact-head KEEP, Chief plan/price authorization and accepted plan landing; review done alone is not KEEP. HOS PR #1253 stays unmerged; no generation. Cap 600 Flow credits, GBP 0.",
+        "check_at": "2026-12-24T06:00:00Z"
+      }
     },
     {
       "id": "J6794",
