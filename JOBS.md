@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6902 | mini | blocked | claudecode | – | 128 picture · qa · HOS 128: non-maker re-check of the 11 v02 diagram/end-card fixes (J6895) | HOS PR #1272 |
 | J6903 | mini | open | – | – | 033 edit · for claudecode · assembly · OWB 033 Uranus v07b (J6890 FIX): shift all 6 v05 splice frames -2 to remove 2-frame join flashes |  |
 | J6904 | mini | open (after J6903) | – | – | 033 edit · qa · OWB 033 Uranus v07b: independent join re-check, film score (8/10) and J6736.1 watch card |  |
+| J6905 | mini | open | – | – | review · Verify condition for J6046 |  |
 
 Recently finished:
 
