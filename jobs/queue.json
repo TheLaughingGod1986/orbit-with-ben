@@ -255761,13 +255761,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-23T06:59Z",
-      "eta": "2026-12-23T08:59Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T06:57Z",
-      "result": "",
+      "result": "publish via Claude Code: /Users/benjaminoats/_desk/j6825 codex/j6825",
       "history": [
         {
           "at": "2026-12-23T06:57Z",
@@ -255798,6 +255798,11 @@
           "at": "2026-12-23T07:04Z",
           "by": "codex",
           "what": "step 3 of 3 done: Repair complete at 638332c; v05 NAS evidence recorded. Push rejected by automatic review; publication handoff required. J6826 is the independent recheck."
+        },
+        {
+          "at": "2026-12-23T07:04Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/j6825 codex/j6825"
         }
       ],
       "remaining_action": "Publish completed repair through Claude Code, then independent review",
@@ -255818,7 +255823,12 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/j6825 codex/j6825",
+        "check_at": "2026-12-23T13:04:31+00:00"
+      }
     },
     {
       "id": "J6826",
