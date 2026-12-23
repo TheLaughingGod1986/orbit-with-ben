@@ -259349,7 +259349,7 @@
     {
       "id": "J6868",
       "title": "HOS 136 Trinity: re-time the picture plan to the passed narration",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "The narration is passed (hos136_long_natural_v03, 603.565 s; J6766, HOS #1257). The film airs Thu 14 January and Ben watches it by Mon 11 January. Re-time its picture plan and prompt boards to the v03 word timings as new files, using what 128 taught (07_Edit-Project/CHIEF_RULING_PICTURES_v03.md and CHIEF_ROW_CHANGES_v03.json in the 128 folder): a picture for every line, four words at most on a label, no blur or slow motion behind diagrams, no text card over 3.8 s, two cuts from one clip only when they are next to each other, every prompt names its year and place and no real person's name, every archive picture opened and looked at. From the Accidental Inventions test clips (J6620): Lite kept faces, gloves and style steady for 8 seconds, but anything handled by a person changed shape, vanished or floated. So a clip prompt asks for one slow camera move and at most one small motion. Nobody picks up, turns over, hands over, tears, peels or pours anything. If the still already shows the action, let it stay still. Treat the subject soberly: no people shown harmed. Run scripts/picture_qa.py's repeat rule on the plan. Give the credits with one retry in four. PR to HOS main.",
       "ref": "",
@@ -259357,13 +259357,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-23T11:24Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:12Z",
-      "result": "parked for Chief: HOS 136 picture plan v02 done on narration v03 (HOS PR #1264, head 3858b9d5): 159 cuts, every line its own picture, 7 archive pictures opened and looked at (Los Alamos aerial was modern, swapped for a c.1944 Tech Area photo), repeat rule PASS 0/159, credits with one retry in four in PICTURE_PLAN_v02.json pricing. Needs an independent review (not claudecode, which made it), then the Chief's price pass and merge.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T10:12Z",
@@ -259444,11 +259444,16 @@
           "at": "2026-12-23T12:42Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-23T12:48Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Delegated Chief ruling on J6868 (from claude): closing completed unmerged plan deliverable (HOS PR #1264 @ 3858b9d5) as done so waiting independent check J6869 unlocks. PR #1264 stays unmerged; no spend."
         }
       ],
       "remaining_action": "Independent review and Chief price pass (parked)",
       "due": "2026-12-26T18:00:00Z",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "review",
       "plain": "Matches the picture plan for the Trinity film to its finished narration, and prices it",
       "progress": {
@@ -259469,7 +259474,14 @@
       "taskKeys": [
         "HOS:136"
       ],
-      "escalated_at": "2026-12-23T12:42Z"
+      "escalated_at": "2026-12-23T12:42Z",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J6869",
