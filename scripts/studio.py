@@ -82,7 +82,9 @@ def film_dir(films, key):
             sys.exit(f"studio: unknown film channel '{prefix}'")
         if slug != channels.board_channel():
             sys.exit(f"studio: film channel '{prefix}' does not belong to this stage board")
-    hits = [d for d in sorted(films.iterdir()) if d.is_dir() and d.name.split("_")[0] == key]
+    # A job may also name the full folder, e.g. "033_Why-This-Planet-Has-21-Year-Winters" (23 Dec 2026: J6798 was
+    # unclaimable because only the number before the first "_" was compared).
+    hits = [d for d in sorted(films.iterdir()) if d.is_dir() and key in (d.name, d.name.split("_")[0])]
     if len(hits) != 1:
         sys.exit(f"studio: no single film folder for '{key}' under {films}")
     return hits[0]
