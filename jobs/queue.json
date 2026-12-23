@@ -262965,13 +262965,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T18:00Z",
-      "eta": "2026-12-23T20:00Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T17:59Z",
-      "result": "",
+      "result": "Condition NOT met (checked 18:02Z): shared Flow ledger still has HOS:128:J6859:P1:01b:t01 charged 5 at 17:53:44Z with no posted row/receipt and reservation HOS128_J6859_P01 open; tmux J6859-clips exited 1 at 17:54Z (NAS PermissionError writing CLIPS_MANIFEST_v01.tmp.json); J6859 open and unclaimed, no clip process running. Recorded wait on J6855 --recheck J6913, next check 2026-12-24T00:00Z. J6859 needs a worker to reconcile the P1:01b charge and resume (NAS write path) before J6855 P5:02b take 2 can use Flow.",
       "history": [
         {
           "at": "2026-12-23T17:59Z",
@@ -262997,6 +262997,11 @@
           "at": "2026-12-23T18:01Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: NOT MET 18:02Z: account.jsonl last row 17:53:44 = HOS:128:J6859:P1:01b:t01 charged 5 with no posted/receipt; reservation HOS128_J6859_P01 not released; tmux J6859-clips gone, .done=1 (NAS PermissionError on CLIPS_MANIFEST_v01.tmp.json); J6859 open, unclaimed, no process"
+        },
+        {
+          "at": "2026-12-23T18:01Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met (checked 18:02Z): shared Flow ledger still has HOS:128:J6859:P1:01b:t01 charged 5 at 17:53:44Z with no posted row/receipt and reservation HOS128_J6859_P01 open; tmux J6859-clips exited 1 at 17:54Z (NAS PermissionError writing CLIPS_MANIFEST_v01.tmp.json); J6859 open and unclaimed, no clip process running. Recorded wait on J6855 --recheck J6913, next check 2026-12-24T00:00Z. J6859 needs a worker to reconcile the P1:01b charge and resume (NAS write path) before J6855 P5:02b take 2 can use Flow."
         }
       ],
       "remaining_action": "Record unmet condition on J6855 and finish",
