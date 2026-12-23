@@ -84,6 +84,7 @@ A claim past its ETA counts as stalled; the Mini's watchdog posts it to the thre
 
 | Film | Stage | By | Since (UTC) | ETA (UTC) | Note |
 |---|---|---|---|---|---|
+| 029 | upload | gemini | 2026-12-23T10:02Z | 2026-12-23T10:41Z | J6853 OWB 029 Betelgeuse: 7-day lane check by the YouTube Data API |
 | 064 | upload | gemini | 2026-12-18T18:30Z | 2026-12-18T20:29Z | J6378 OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint |
 
 Stages: topic, script, sources, vo, shots, picture, edit, thumbs, upload.

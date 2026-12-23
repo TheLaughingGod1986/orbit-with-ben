@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6850 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: first 48-hour performance read |  |
 | J6851 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6846 via Claude Code after privacy review (7e96ce2d0e) |  |
 | J6852 | any | open (after J6620) | – | – | 137 picture · chief · HOS 137: Chief decision on J6619/J6620 diagnostic pilot results, prompt fixes, and production route | HOS PR #1258, HOS PR #1235 |
-| J6853 | mini | open | – | – | 029 upload · for gemini · studio · OWB 029 Betelgeuse: 7-day lane check by the YouTube Data API |  |
+| J6853 | mini | claimed | gemini | 2026-12-23T10:42Z | 029 upload · for gemini · studio · OWB 029 Betelgeuse: 7-day lane check by the YouTube Data API |  |
 | J6854 | any | open | – | – | 021 edit · for gemini · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
 | J6855 | mini | open (after J6046) | – | – | 011 picture · image · HOS 011: start stills for P4:09a, P5:02a, P5:02b and P5:03b |  |
 
