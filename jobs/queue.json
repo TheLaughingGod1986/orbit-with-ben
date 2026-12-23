@@ -259815,20 +259815,35 @@
           "at": "2026-12-23T21:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T21:15Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Starting J6862; checking disk space and locating HOS 128 assets"
         }
       ],
-      "remaining_action": "HOS 128 Edison and Tesla: first cut",
+      "remaining_action": "Reading Chief ruling, row changes, and asset manifests",
       "due": "2026-12-30T18:00:00Z",
       "kind": "assembly",
       "plain": "Puts the Edison and Tesla film together",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T21:14Z",
+        "of": 6,
+        "at": "2026-12-23T21:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read ruling and manifests",
+          "Audit all assets and build cut script",
+          "Render silent-bed cut on NAS",
+          "Run picture, polish, loudness checks",
+          "Fix any failures and re-verify",
+          "Save outputs, hashes, PR and report"
+        ],
+        "note": "Starting J6862; checking disk space and locating HOS 128 assets"
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J6863",
