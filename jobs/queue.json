@@ -263058,9 +263058,14 @@
           "at": "2026-12-23T18:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T18:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on 7WOH8YGkPgU, watch 3 steepest drop windows with video+audio, write 05_Analytics/owb/autopsy/7WOH8YGkPgU_7d.md",
+      "remaining_action": "Inspecting RSI, live Studio/API metrics, and funnel for 7WOH8YGkPgU",
       "due": "2026-12-24T06:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -263072,12 +263077,19 @@
       "plain": "Analyse why viewers stayed or left on \"Solar System Explained: Every Planet in 12 Minutes\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T18:01Z",
+        "of": 4,
+        "at": "2026-12-23T18:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI and live metrics",
+          "Extract and watch clips with audio",
+          "Write 7d autopsy and update LEARNINGS",
+          "Commit, verify, and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     }
   ],
   "focus": [
