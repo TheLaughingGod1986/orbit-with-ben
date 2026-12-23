@@ -255326,9 +255326,14 @@
           "at": "2026-12-23T07:17Z",
           "by": "relay",
           "what": "condition verification queued: J6830"
+        },
+        {
+          "at": "2026-12-23T07:21Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-23T12:00:00Z"
         }
       ],
-      "remaining_action": "Await independent review of the repaired Yamato arrow and Chief acceptance",
+      "remaining_action": "Await elected-Chief acceptance/merge ruling J6831 on ww2 PR #608 and inherited PR #605 picture stack",
       "due": "2026-12-30T12:00:00Z",
       "for": "claudecode",
       "kind": "review",
@@ -255350,10 +255355,12 @@
         "WW2:022"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Existing Chief FIX J6824 remains in force; review PR607 merged at 90287487763d9e9527c5fa466fbea2593b3930cb. Repair published in PR608 at 638332c7b891389116e37f1053ad5b32f16c2620. Await independent non-producer J6829 recommendation and ensuing elected-Chief acceptance of the inherited picture stack. J6809 and J6626 holds remain; packaging provisional for J6211.",
-        "check_at": "2026-12-23T08:17:50+00:00",
-        "recheck_task": "J6830"
+        "type": "input",
+        "condition": "Unmet at 07:22Z 23 Dec: independent non-producer recheck J6829 is done (ww2 PR #609 @ 927c51f1 recommending ACCEPT of CODE_15A v05 0fafdd30), but ensuing elected-Chief acceptance/merge ruling J6831 on ww2 PR #608 (638332c7b8) + inherited PR #605 stack (974fac368b) is still open (PRs #608, #605, #609 OPEN). Existing Chief FIX J6824 (PR #607 merged at 9028748776) remains in force; J6809, J6825, J6828 and J6626 holds remain; packaging provisional for J6211.",
+        "check_at": "2026-12-23T12:00:00Z",
+        "last_recheck": "J6830",
+        "checked_at": "2026-12-23T07:21:14+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
