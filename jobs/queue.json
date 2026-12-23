@@ -256781,13 +256781,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-23T08:08Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T08:07Z",
-      "result": "parked for Chief: merge PR #2248 (head e3c3e9abe51d2fc36ec579e1e212d4b7d18cb22e, privacy review clean). Exact Codex SHA pushed without force to codex/J5227-stuka-7d; paths jobs/reviews/J5227 + channels/ww2/05_Analytics only; MERGEABLE, check pending at block time. J5227 stays blocked by codex for the Chief to finish. No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T08:07Z",
@@ -256803,10 +256803,15 @@
           "at": "2026-12-23T08:09Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2248 (head e3c3e9abe51d2fc36ec579e1e212d4b7d18cb22e, privacy review clean). Exact Codex SHA pushed without force to codex/J5227-stuka-7d; paths jobs/reviews/J5227 + channels/ww2/05_Analytics only; MERGEABLE, check pending at block time. J5227 stays blocked by codex for the Chief to finish. No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-23T08:18Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief review KEEP: PR2248 merged at c9ad12a575. Taking completed publication handoff only to record ruling and close it; no production rerun."
         }
       ],
       "remaining_action": "Privacy-review and publish J5227's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@e3c3e9abe5",
       "mini_only": true,
@@ -256817,6 +256822,13 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     }
   ],
