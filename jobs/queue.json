@@ -1,5 +1,5 @@
 {
-  "next_id": 6824,
+  "next_id": 6825,
   "jobs": [
     {
       "id": "J0886",
@@ -255652,6 +255652,34 @@
       "kind": "assembly",
       "publish_key": "owb@cc84a64452",
       "mini_only": true
+    },
+    {
+      "id": "J6824",
+      "title": "WW2 022 Yamato: Chief ruling on J6818 arrow recheck (FIX 1 line overshoots head)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Chief ruling on J6818, the independent non-producer recheck of the J6817 Yamato terminal-arrow repair (ww2 PR #605 @ 974fac368b80a5413387bb75d6bf79e65f295baf). Review: ww2 PR #607 @ a0b368461397d58692c3b99ce8c1434d4a5be358, jobs/reviews/J6818/REVIEW.md. Recommendation FIX 1 (small, bounded): the head now points west into the sinking endpoint (no reversal), but the gold route line still runs ~10 px past the arrowhead tip (line to x=400, tip ~x=410; ~3 px tail at 640x360). Suggested: end ax.plot at points[:-24] so the arrow shaft carries the last leg; confirm tip lands on endpoint. Everything else verified: byte-identical rebuild e4124944...475de, 12 diagrams match manifest v03, pixel diff bounded to 29x35 px at the endpoint, 0 land and 0 stroke contact outside Kure zone (independent test), producer raster check reproduces, coordinates, narration v06, thumbnails A v02/B/C, 11 other diagrams and preserved NAS versions match. Needed: rule FIX or accept-as-is; merge PR #607 at exact head; PR #605 only after picture acceptance (#603 superseded). If FIX, queue bounded producer repair plus a short non-producer recheck. J6809 stays held; J6626 cannot finish or enter QA/UAT until accepted; packaging provisional for J6211. GBP 0.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/607",
+      "film": "022",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-23T06:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T06:53Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 022 Yamato: Chief ruling on J6818 arrow recheck (FIX 1 line overshoots head)",
+      "kind": "chief"
     }
   ],
   "focus": [
