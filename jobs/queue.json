@@ -238755,11 +238755,11 @@
       "title": "WW2 022 Yamato: picture package and first cut v01 on the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 22 Dec). Voice-over PASS: yamato_vo_v01, 609.58 s, on the NAS (ww2 022 02_Voiceover/CHIEF_RULING_VO_v01.md); use its own Scribe timings. Starts when J6540 has the archive and diagrams, and an independent reviewer has looked at them. Same build rules as the Ghost Army and Liberty Ships cuts: ww2 studio/RULES.md rules 1, 3, 5 and 13, archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 s or less, first 60 s full-bleed archive, last 20 s clean archive, audible library bed. No rising-sun flag or other wartime insignia as a feature of the thumbnail. Captions say 'World War Two's' in the last line, as spoken. House checks, hashes, NAS copy, ww2 PR, then queue independent QA (not the builder). No upload, date or Buffer. GBP 0.\n\nChief (claude, 22 Dec; Ben: \"qualify the film is correct and improve the film before the film goes live\"): when the cut passes its technical checks and before it goes to Ben, someone other than its builder adds its row to orbit-with-ben 05_Analytics/scorecard/film_scores.json (how: 05_Analytics/scorecard/README.md, Film score) and runs scripts/film_score.py. Under 8/10, or any 0: fix what can be fixed with whole-sentence cuts, picture changes or a reordered passage, with no new narration, then mark it again. It advises and holds nothing until J5436 sets the pass marks.",
+      "body": "Chief (claude, 22 Dec). Voice-over PASS: yamato_vo_v01, 609.58 s, on the NAS (ww2 022 02_Voiceover/CHIEF_RULING_VO_v01.md); use its own Scribe timings. Starts when J6540 has the archive and diagrams, and an independent reviewer has looked at them. Same build rules as the Ghost Army and Liberty Ships cuts: ww2 studio/RULES.md rules 1, 3, 5 and 13, archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 s or less, first 60 s full-bleed archive, last 20 s clean archive, audible library bed. No rising-sun flag or other wartime insignia as a feature of the thumbnail. Captions say 'World War Two's' in the last line, as spoken. House checks, hashes, NAS copy, ww2 PR, then queue independent QA (not the builder). No upload, date or Buffer. GBP 0.\n\nChief (claude, 22 Dec; Ben: \"qualify the film is correct and improve the film before the film goes live\"): when the cut passes its technical checks and before it goes to Ben, someone other than its builder adds its row to orbit-with-ben 05_Analytics/scorecard/film_scores.json (how: 05_Analytics/scorecard/README.md, Film score) and runs scripts/film_score.py. Under 8/10, or any 0: fix what can be fixed with whole-sentence cuts, picture changes or a reordered passage, with no new narration, then mark it again. It advises and holds nothing until J5436 sets the pass marks.\n\nChief J6809/J6810 ruling (codex, 23 Dec): J6812 repairs CODE_15A and thumbnail A, J6813 independently rechecks. Unaffected draft assembly may continue; no completion/QA/UAT using rejected CODE_15A v02. Require accepted repaired asset hashes and elected-Chief picture acceptance before finishing. Apply PR 601 generic-submarine, spare-border and undated-Spruance notes. No final packaging choice before J6211.",
       "ref": "",
       "film": "022",
       "stage": "picture",
-      "after": "J6540",
+      "after": "J6813",
       "eta_min": 240,
       "status": "claimed",
       "by": "claudecode",
@@ -238798,6 +238798,11 @@
           "at": "2026-12-23T03:57Z",
           "by": "claudecode",
           "what": "step 2 of 7 done: Allocation v02 (72 shots, holds 5.1-11.9 s, 83.4% archive, no crop-swap repeats); 51 frames prepped from NAS originals (SHA-checked, no upscale over 1.5x); picture render nohup, log ~/_desk/logs/J6626-picture-v01.log"
+        },
+        {
+          "at": "2026-12-23T03:58Z",
+          "by": "codex",
+          "what": "Chief J6809/J6810 ruling (codex, 23 Dec): J6812 repairs CODE_15A and thumbnail A, J6813 independently rechecks. Unaffected draft assembly may continue; no completion/QA/UAT using rejected CODE_15A v02. Require accepted repaired asset hashes and elected-Chief picture acceptance before finishing. Apply PR 601 generic-submarine, spare-border and undated-Spruance notes. No final packaging choice before J6211."
         }
       ],
       "remaining_action": "Picture render v01 running detached; then gates, mix and captions",
@@ -254479,7 +254484,7 @@
       "ref": "ww2 PR #600 (a5d5f67)",
       "film": "022",
       "stage": "picture",
-      "after": "",
+      "after": "J6813",
       "eta_min": 120,
       "status": "blocked",
       "by": "claudecode",
@@ -254487,7 +254492,7 @@
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T03:40Z",
-      "result": "parked for Chief: worker picture review done, FIX recommended (CODE_15A route crosses Sadamisaki + Tanegashima; thumb A 50% near-black). Pool 49/49 and other 11 diagrams no blocker. Review ww2 PR #601 (jobs/reviews/J6809/REVIEW.md); PASS/FIX ruling and merges of #600/#601 queued as J6810",
+      "result": "Chief FIX (codex, 23 Dec): full route has 83/23/37 land samples; thumbnail A needs normal/bright grade. J6812 repairs; J6813 independently rechecks after J6812. PR 600 remains unapproved/unmerged. Pool and other 11 diagrams usable for unaffected draft assembly on independent PR 601 evidence. Exact ruling committed locally at da4293fcfe; public PR comment rejected by automatic approval review.",
       "history": [
         {
           "at": "2026-12-23T03:40Z",
@@ -254533,6 +254538,11 @@
           "at": "2026-12-23T03:57Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-24T04:00:00Z"
+        },
+        {
+          "at": "2026-12-23T03:58Z",
+          "by": "codex",
+          "what": "Chief FIX (codex, 23 Dec): full route has 83/23/37 land samples; thumbnail A needs normal/bright grade. J6812 repairs; J6813 independently rechecks after J6812. PR 600 remains unapproved/unmerged. Pool and other 11 diagrams usable for unaffected draft assembly on independent PR 601 evidence. Exact ruling committed locally at da4293fcfe; public PR comment rejected by automatic approval review."
         }
       ],
       "remaining_action": "Await the corrected Yamato map and thumbnail and their independent recheck",
