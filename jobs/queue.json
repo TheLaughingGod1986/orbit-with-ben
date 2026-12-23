@@ -1,5 +1,5 @@
 {
-  "next_id": 6933,
+  "next_id": 6934,
   "jobs": [
     {
       "id": "J0886",
@@ -265255,6 +265255,38 @@
           "Open draft PR and report"
         ]
       }
+    },
+    {
+      "id": "J6933",
+      "title": "Burst read: who sent viewers to the Field Order History films, day by day",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude, 23 Dec): read only, GBP 0, about 10 YouTube API units. Ben is waiting on this. Nothing is played, no page is opened, no Studio visit.\n1. git fetch origin claude/youtube-channel-audit-pa4n3b, then a detached worktree of commit f28ffb8f8d127fa772a8a7fbe2f3420a17578688 (scripts/burst_read.py; I wrote it, 7 tests pass).\n2. The tool needs the analytics sign-in from the main checkout's 07_Content-Ops/.env. Load that file into the environment for this one command (never print it), then from the worktree:\n   python3 scripts/burst_read.py --channel ww2 --days 14 --out channels/ww2/05_Analytics/bursts/2026-12-23.json\n   If a read is refused, keep what it wrote and say which.\n3. Commit only that JSON file to main as a record (jobs.py's git flow or a plain records commit), under the studio role identity. Do not merge the branch.\n4. Paste the tool's printed summary in the job's note and close the job.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 12,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T23:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T23:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Burst read: who sent viewers to the Field Order History films, day by day",
+      "due": "2026-12-24T01:00:00Z",
+      "kind": "assembly",
+      "plain": "Finds out which other videos sent viewers to our three best war films, and on which days",
+      "urgent": true,
+      "mini_only": true
     }
   ],
   "focus": [
