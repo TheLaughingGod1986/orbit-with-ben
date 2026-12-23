@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6891 | mini | open (after J6838) | – | – | for gemini · review · Independent re-check of PR 2252 after the J6870 fixes |  |
 | J6892 | mini | claimed | gemini | 2026-12-23T15:58Z | 128 picture · for gemini · qa · HOS 128: non-maker check of 22 diagrams, 6 cards and 20 archive crops |  |
 | J6894 | mini | blocked | – | – | 128 upload · for gemini · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
+| J6895 | mini | open | – | – | 128 picture · for claudecode · chart · HOS 128: fix 10 diagrams and end card P6:05 from J6892 check |  |
 
 Recently finished:
 

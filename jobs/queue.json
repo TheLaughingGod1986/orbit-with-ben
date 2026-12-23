@@ -1,5 +1,5 @@
 {
-  "next_id": 6895,
+  "next_id": 6896,
   "jobs": [
     {
       "id": "J0886",
@@ -261273,6 +261273,37 @@
         "check_at": "2026-12-25T08:10:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6895",
+      "title": "HOS 128: fix 10 diagrams and end card P6:05 from J6892 check",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "GBP 0, 0 credits. Nothing here waits for the Flow clips.\nNon-maker check `CHECK_DIAGRAMS_ARCHIVE_v01.md` (`J6892`, HOS PR #1270, commit `e95f08f8`) kept 17 rows (`P1:07a`, `P1:07b`, `P2:01`, `P2:02a`, `N2:INDUCTIONa`, `N2:INDUCTIONb`, `N2:INDUCTIONd`, `P2:08b`, `P3:01`, `P3:05b`, `N3:ROTATINGa`, `P4:01`, `P5:01`, `P6:01`, `N6:AC_WAVEe`, `N6:RECTIFYa`, `N6:RECTIFYb`) and marked 11 rows FIX in `07_Edit-Project/tools/diagrams_v01_j6856.py`:\n\n1. `N1:DC_DROPa` & `N1:DC_DROPb`: In `_dc_line()`, brighten distance labels `¼ MI`, `½ MI`, `¾ MI`, `1 MI` from `INK_DIM` `(150, 118, 82)` to `CREAM` (or `GOLD_HI`) and bump font size from `34` to `38` for phone readability.\n2. `P2:02c`: In `r_p2_02c()`, brighten `BEFORE` and `AFTER` from `INK_DIM` to `CREAM`/`GOLD_HI`, and enlarge `1×` / `10×` dial readouts (e.g. `36 pt` dark ink or bright `GOLD_HI` badges beside/under each dial) so they read cleanly on mobile.\n3. `P2:02d`: In `r_p2_02d()`, brighten top title `HEAT LOST` from `INK_DIM` to `GOLD_HI` or `CREAM`.\n4. `P2:08a`: Fix collision where the golden upward arrow (`k.arrow(1000, y + 300, 1000, y + 170, ...)`) cuts straight through `STEP-UP` (`y + 164`). Separate arrow and `STEP-UP` with >=30 px clearance (e.g. put `STEP-UP` above the transformer box or place the upward arrow to the right of the box).\n5. `P2:08e`: Extend the six vertical drop wires from `y=470` down to `y=498` to close the ~28 px gap above each transformer box, and add `step_down=True` to `transformer()` swapping coil turns to `9` left / `6` right for the 500 V -> 100 V step-down basement transformers.\n6. `P2:08f`: Brighten `3,000 V PEAK` from `INK_DIM` to `CREAM`/`GOLD_HI`, and replace the uniform full-width top copper bar with a visual 30:1 comparison (e.g. full-width `3,000 V PEAK` bar paired with a 1/30th-width highlighted `100 V` bar/segment) so \"thirty times lower\" reads with the sound off.\n7. `P5:08a` (critical alpha overlay over darkened night clip `P5:07b`): Brighten `PEARL STREET, 1882` and `NIAGARA TO BUFFALO, 1896` from `INK_DIM` to `CREAM`/`GOLD_HI`; re-render both `hos128_p5_08a_v01_overlay.mov` and `hos128_p5_08a_v01_paper_preview.mp4`.\n8. `N6:AC_WAVEb`: Brighten `UK & EUROPE` from `INK_DIM` to `GOLD_HI`/`CREAM`, and fade out the `1 CYCLE` bracket/label when `50 CYCLES A SECOND` enters (`t50`) so labels do not stack.\n9. `N6:AC_WAVEc`: Brighten `UK & EUROPE` and `NORTH AMERICA` from `INK_DIM` to `GOLD_HI`/`CREAM`.\n10. `P6:05` (end card): In `card()`, when `top == \"\"`, vertically centre the two-line lockup inside the `y=250..830` cream panel (`History of Science` at `y=495`, `DISCOVERY. WONDER. PROOF.` at `y=615`).\n\nRe-render only those 11 rows to `/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/J6856_diagrams_v01/` (do not re-render the 17 KEEP rows), regenerate `STILLS_SHEET_v01_1..4.jpg` and `MANIFEST_v01.json` (and copy updated manifest/stills markdown to git), and open a PR for a quick non-maker re-check of the 11 fixed rows.\n",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T15:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T15:07Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Fix 11 diagram/card rows in diagrams_v01_j6856.py, re-render to studio-live, update sheets and manifest PR",
+      "due": "2026-12-26T18:00:00Z",
+      "for": "claudecode",
+      "kind": "chart",
+      "plain": "Fix 10 HOS 128 diagrams and end card centring flagged in J6892"
     }
   ],
   "focus": [
