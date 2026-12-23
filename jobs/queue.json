@@ -256938,9 +256938,14 @@
           "at": "2026-12-23T08:55Z",
           "by": "relay",
           "what": "condition verification queued: J6842"
+        },
+        {
+          "at": "2026-12-23T09:00Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-23T15:00:00Z"
         }
       ],
-      "remaining_action": "Correct Stuka review claims through J6841, then obtain corrected-head review",
+      "remaining_action": "Await elected Chief review and approval of J6841 corrected heads (ww2 PR #606 @ 82acbaf611 and OWB PR #2249 @ 9fbd6fd611)",
       "kind": "review",
       "plain": "Check what Stuka’s first week teaches us about the next films",
       "rerouted_from": {
@@ -256968,10 +256973,12 @@
         "WW2:018"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX: J6841 must correct PR606/PR2249: unresolved 445/328 gap, false 2x retention claim, borderline stranger CTR/row33. Neither approved. Chief reviews corrected heads; preserve T065 and J5436 24 Dec 19:00Z.",
-        "check_at": "2026-12-23T09:55:06+00:00",
-        "recheck_task": "J6842"
+        "type": "input",
+        "condition": "Elected Chief review/approval of J6841 corrected heads still pending: ww2 PR #606 @ 82acbaf611 (CI pass, OPEN) and OWB PR #2249 @ 9fbd6fd611 (OPEN). J6841 is parked for Chief; neither PR is approved or merged. Preserve T065 and J5436 2026-12-24T19:00:00Z hold.",
+        "check_at": "2026-12-23T15:00:00Z",
+        "last_recheck": "J6842",
+        "checked_at": "2026-12-23T09:00:21+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
