@@ -253031,13 +253031,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T02:14Z",
-      "eta": "2026-12-23T03:14Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-23T01:17Z",
-      "result": "",
+      "result": "Since J6474: OWB 064 short05 v01 + Quadrantids dated Short v02 gated at build, all PASS; HOS no new pack. Gated the J6736 trim previews: 029 v04-preview 3/3 PASS; 033 v06-preview music PASS, picture_qa+polish_gate FAIL 1/139 (row 39 cut 78 5:06 PIA00037 Ariel push jitter 0.35 px; v05 same cut 0.144 px, likely preview re-encode 3.1 vs 4.3 Mbps) -> fix job J6798 (no spend). Outputs ~/_desk/J6795/out.",
       "history": [
         {
           "at": "2026-12-23T01:17Z",
@@ -253083,6 +253083,11 @@
           "at": "2026-12-23T02:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T02:15Z",
+          "by": "claudecode",
+          "what": "done: Since J6474: OWB 064 short05 v01 + Quadrantids dated Short v02 gated at build, all PASS; HOS no new pack. Gated the J6736 trim previews: 029 v04-preview 3/3 PASS; 033 v06-preview music PASS, picture_qa+polish_gate FAIL 1/139 (row 39 cut 78 5:06 PIA00037 Ariel push jitter 0.35 px; v05 same cut 0.144 px, likely preview re-encode 3.1 vs 4.3 Mbps) -> fix job J6798 (no spend). Outputs ~/_desk/J6795/out."
         }
       ],
       "remaining_action": "Gate the two J6736 trim previews (033 Uranus v06-preview, 029 Betelgeuse v04-preview)",
