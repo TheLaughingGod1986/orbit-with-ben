@@ -252606,21 +252606,33 @@
           "at": "2026-12-23T01:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T01:08Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 128 Edison and Tesla: re-time the picture plan to the passed narration",
+      "remaining_action": "Reading the v01 plan, the v02 word timings and HOS rules",
       "due": "2026-12-23T18:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Matches the picture plan for the Edison and Tesla film to the finished narration, and prices it",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T01:08Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read plan, timings, rules",
+          "Re-time plan + boards v02",
+          "Price + reference list",
+          "PR to HOS main + review job"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J6792",
