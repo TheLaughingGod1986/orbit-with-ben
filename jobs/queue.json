@@ -261020,20 +261020,29 @@
           "at": "2026-12-23T14:48Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T14:49Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "MacBook slot 1: every update fails with \"could not fetch origin main\"",
+      "remaining_action": "Inspect slot 1 clone and run git fetch",
       "due": "2026-12-23T20:00:00Z",
       "kind": "assembly",
       "plain": "Gets the MacBook's first work slot running again",
       "urgent": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-23T14:47Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-23T14:49Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Diagnose slot 1 fetch error",
+          "Repair slot 1 clone",
+          "Verify fetch and heartbeat",
+          "Report and finish"
+        ]
       }
     },
     {
