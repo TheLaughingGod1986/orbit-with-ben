@@ -262418,13 +262418,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-23T16:30Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T16:22Z",
-      "result": "parked for Chief: condition MET (J6877-stills.done=0 at 16:18Z, PIDs gone, Flow writer.lock free; recheck recorded on J6793). Chief run: python3 scripts/jobs.py reopen J6793 --reason 'J6877 batch done, lock free; run retry_j6858_7rows.sh' --git",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T16:22Z",
@@ -262445,6 +262445,11 @@
           "at": "2026-12-23T16:31Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: condition MET (J6877-stills.done=0 at 16:18Z, PIDs gone, Flow writer.lock free; recheck recorded on J6793). Chief run: python3 scripts/jobs.py reopen J6793 --reason 'J6877 batch done, lock free; run retry_j6858_7rows.sh' --git"
+        },
+        {
+          "at": "2026-12-23T17:17Z",
+          "by": "gemini",
+          "what": "reopened: Acting Chief (gemini) taking parked-for-Chief verification J6906 to record ruling and close."
         }
       ],
       "remaining_action": "Verify readiness: Waiting for J6877 detached Flow batch (~/_desk/logs/J6877-stills.done) to release ~/_desk/state/flow/shared/writer.lock before running the 7 Take-2 retries (~/_de",
@@ -262460,15 +262465,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-23T16:30Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "open_claim": true
     },
     {
       "id": "J6907",
