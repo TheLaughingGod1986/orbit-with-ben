@@ -260899,9 +260899,14 @@
           "at": "2026-12-23T17:01Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: maker bar. claudecode made all 97 HOS 136 stills in J6877 (queue history: claimed, steps 1-5 and done by claudecode, 23 Dec), and the brief says the checker MUST NOT be the maker. The relay opened this to claudecode because Claude was out of usage. No review done, no stills judged. Please reroute to gemini (agy, image input), codex or Claude cloud; jobs.py has no exclude-agent option, so a release would bounce back to claudecode."
+        },
+        {
+          "at": "2026-12-23T17:11Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-23T18:45:00Z"
         }
       ],
-      "remaining_action": "Park for Chief reroute to a non-maker reviewer",
+      "remaining_action": "Wait for non-maker split reviews J6910 (16 stills, claudecode) and J6911 (81 stills, gemini), then combine into STILL_DECISIONS_v01.json and unlock J6881",
       "due": "2027-01-02T18:00:00Z",
       "kind": "qa",
       "plain": "Checks all 97 Trinity Test stills before any video clips are made",
@@ -260925,7 +260930,12 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Acting Chief ruling (gemini, 23 Dec 2026): J6877 had a verified two-maker split in STILLS_MANIFEST_v02.json (97/97 sha256 OK, 0 cr, Flow 9980->9980): gemini made the 16 make_first stills (13:58-14:17Z) and claudecode made the 81 remaining Parts 01-05 stills (15:05-16:18Z). Wait for both strictly non-maker split reviews J6910 (16 make_first stills -> claudecode) and J6911 (81 Parts 01-05 stills -> gemini) to complete, merge both PRs into combined 97-row STILL_DECISIONS_v01.json (reopen J6877 once for any FIXes with non-maker re-check if needed), then close J6880 to unlock J6881 (96 Lite clips).",
+        "check_at": "2026-12-23T18:45:00Z"
+      }
     },
     {
       "id": "J6881",
