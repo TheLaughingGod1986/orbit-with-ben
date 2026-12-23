@@ -261464,24 +261464,30 @@
           "at": "2026-12-23T15:38Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-23T15:40Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Tool patched: diagrams_v02_j6895.py with all 10 fixes; v01 files kept, fixed rows render as _v02"
         }
       ],
-      "remaining_action": "Patch the 10 fixes in the diagram tool",
+      "remaining_action": "Re-render the 11 fixed rows as v02 on the NAS",
       "due": "2026-12-26T18:00:00Z",
       "for": "claudecode",
       "kind": "chart",
       "plain": "Fix 10 HOS 128 diagrams and end card centring flagged in J6892",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-23T15:38Z",
+        "at": "2026-12-23T15:40Z",
         "by": "claudecode",
         "plan": [
           "Patch diagram tool",
           "Re-render 11 rows",
           "Sheets + manifest",
           "PR for re-check"
-        ]
+        ],
+        "note": "Tool patched: diagrams_v02_j6895.py with all 10 fixes; v01 files kept, fixed rows render as _v02"
       },
       "taskKeys": [
         "HOS:128"
