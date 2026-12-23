@@ -1,5 +1,5 @@
 {
-  "next_id": 6813,
+  "next_id": 6814,
   "jobs": [
     {
       "id": "J0886",
@@ -254683,6 +254683,37 @@
       "for": "codex",
       "kind": "chart",
       "plain": "Fixes the Yamato route map and brightens its thumbnail"
+    },
+    {
+      "id": "J6813",
+      "title": "WW2 022 Yamato: independently recheck repaired route and thumbnail A",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent recheck of the bounded Yamato picture repairs from the Chief J6809/J6810 FIX ruling. Reviewer must not be the repair producer; claudecode is preferred and may review these still assets despite building the separate first cut. GBP 0.\n\nRead ww2 PR #601 review, the Chief ruling on #600, and the repair job deliverable. Inspect the exact new route at full size and reproduce its complete-route coastline test, including departure, Sadamisaki and Tanegashima. Check Kyushu label and locked narration match. Inspect new thumbnail A at full size and 168x94 for normal/bright sea/hull detail without blown highlights; WW2 Rule 2 applies, not Orbit thresholds. Verify NAS and manifest hashes, version preservation, other 11 diagrams and B/C unchanged, and any recipe corrections. Record independent PASS recommendation or exact FIX list on the repair PR. Seek elected-Chief ruling and exact-head merge; never approve the cut you build. J6809 stays held until repair evidence and a recorded independent acceptance exist. J6626 cannot finish or enter QA/UAT using rejected CODE_15A v02; it may continue unaffected draft assembly only. Final packaging remains provisional for J6211.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/601",
+      "film": "022",
+      "stage": "picture",
+      "after": "J6812",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-23T03:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T03:56Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "After the repairs, inspect and verify the exact new map and thumbnail",
+      "due": "2026-12-30T12:00:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Checks the corrected Yamato map and thumbnail before the film uses them"
     }
   ],
   "focus": [
