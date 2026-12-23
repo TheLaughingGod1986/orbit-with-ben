@@ -1,5 +1,5 @@
 {
-  "next_id": 6810,
+  "next_id": 6811,
   "jobs": [
     {
       "id": "J0886",
@@ -254494,6 +254494,34 @@
       "taskKeys": [
         "WW2:022"
       ]
+    },
+    {
+      "id": "J6810",
+      "title": "WW2 022 Yamato: Chief ruling on J6809 picture review (PR #600 / #601)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Chief ruling on the J6809 independent picture review of WW2:022 Yamato (ww2 PR #600 @ a5d5f67, producer gemini J6540). Review: ww2 PR #601, jobs/reviews/J6809/REVIEW.md (claudecode, worker, no PASS).\n\nWorker recommendation: FIX, bounded, two items:\n1. CODE_15A_TENGO_TRACK: the route crosses land (Sadamisaki peninsula at Bungo; northern Tanegashima). This contradicts the v02 \"no land crossing\" note. Replacement waypoints that test at 0 land samples are in the review.\n2. Thumbnail Option A: 50 % near-black, mean luma 74 in the photo area. Lift the grade (Rule 2 normal/bright).\nThe pool (49/49, SHA-matched, all US Federal PD) and the other 11 diagrams have no blocker. Thumbs B and C are usable as provisional options.\n\nRule PASS or FIX on PR #600; if FIX, queue the bounded repair for a non-claudecode producer; merge #600 and #601 as you decide, so J6626 can build the first cut. GBP 0.\n",
+      "ref": "",
+      "film": "022",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-23T03:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T03:49Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 022 Yamato: Chief ruling on J6809 picture review (PR #600 / #601)",
+      "kind": "chief"
     }
   ],
   "focus": [
