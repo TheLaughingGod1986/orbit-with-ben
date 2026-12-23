@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6848 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch-morning lane and listing check |  |
 | J6849 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch readback and pinned comment |  |
 | J6850 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: first 48-hour performance read |  |
-| J6854 | any | claimed | gemini | 2026-12-23T10:49Z | 021 edit · for gemini · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
+| J6854 | any | blocked | gemini | – | 021 edit · for gemini · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
 | J6855 | mini | open (after J6046) | – | – | 011 picture · image · HOS 011: start stills for P4:09a, P5:02a, P5:02b and P5:03b |  |
 | J6856 | mini | claimed | claudecode | 2026-12-23T13:13Z | 128 picture · for claudecode · chart · HOS 128 Edison and Tesla: draw 20 diagrams and 6 cards |  |
 | J6857 | mini | claimed | macbook-2 | 2026-12-23T12:16Z | 128 picture · assembly · HOS 128 Edison and Tesla: crop and prepare 20 archive pictures |  |
