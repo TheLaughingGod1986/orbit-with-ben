@@ -259638,9 +259638,14 @@
           "at": "2026-12-23T20:56Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T20:59Z",
+          "by": "gemini",
+          "what": "step 7 of 8 done: 20:59Z check: Parts 01-05 complete (85/85); Part 06 17/19 done (102/104 total, N6:NEXTb OK, 510/600 cr); N6:NEXTc underway on detached runner PID 2220."
         }
       ],
-      "remaining_action": "Detached runner PID 2220/2223/2669 finishing last 6 clips of Part 06; next run verifies .done and commits final HOS PR",
+      "remaining_action": "Finish last 2 clips of Part 06, verify all 104 clips, commit HOS manifest/status PR, and hand off to J6860",
       "due": "2026-12-27T18:00:00Z",
       "for": "gemini",
       "kind": "video",
@@ -259649,7 +259654,7 @@
       "progress": {
         "step": 7,
         "of": 8,
-        "at": "2026-12-23T20:54Z",
+        "at": "2026-12-23T20:59Z",
         "by": "gemini",
         "plan": [
           "Verify stills and test prompts",
@@ -259661,7 +259666,7 @@
           "Run Part 05 clips",
           "Run Part 06 clips and PR"
         ],
-        "note": "20:54Z pre-release check: Parts 01-05 complete (85/85); Part 06 13/19 done (P6:04c, P6:04d, P6:04e OK; P6:04f underway)."
+        "note": "20:59Z check: Parts 01-05 complete (85/85); Part 06 17/19 done (102/104 total, N6:NEXTb OK, 510/600 cr); N6:NEXTc underw"
       },
       "taskKeys": [
         "HOS:128"
