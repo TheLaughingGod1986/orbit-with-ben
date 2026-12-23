@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6862 | mini | open (after J6860) | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
 | J6864 | mini | open | – | – | 128 thumbs · thumb · HOS 128 Edison and Tesla: three thumbnail options |  |
+| J6865 | any | open | – | – | 011 picture · for codex · review · HOS 011 P3:08b v08 gallery-only: non-maker pick (take 1 or crop) | J6046 / HOS PR 1259 |
 
 Recently finished:
 
