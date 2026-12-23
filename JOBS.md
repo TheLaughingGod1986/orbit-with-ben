@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6912 | mini | open | – | – | review · Verify condition for J6880 |  |
 | J6915 | mini | open | – | – | review · Verify condition for J5938 |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
+| J6917 | mini | open | – | – | review · Verify condition for J5668 |  |
 
 Recently finished:
 
