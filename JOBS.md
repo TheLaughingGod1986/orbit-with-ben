@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6909 | cloud | open (after J6908) | – | – | 136 thumbs · for claude · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
 | J6920 | mini | blocked | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
-| J6932 | macbook | open | – | – | assembly · MacBook worker: raise the alarm when the Mini stops beating |  |
+| J6932 | macbook | claimed | macbook | 2026-12-23T23:56Z | assembly · MacBook worker: raise the alarm when the Mini stops beating |  |
 
 Recently finished:
 
