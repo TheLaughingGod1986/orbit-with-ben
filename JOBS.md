@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6839 | cloud | blocked | codex | – | for claude · chief · Independent Chief review of J6838 topic research corrections | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229 |
 | J6844 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6845 | mini | open (after J6211) | – | – | 022 thumbs · listing · WW2 022 Yamato: final packaging score and private watch handoff after title formula |  |
-| J6846 | mini | open | – | – | studio · Upload WW2 012 long v05 (Liberty Ships: How America Built One in 4 Days) Private, 2026-12-26T17:00Z |  |
+| J6846 | mini | claimed | codex | 2026-12-23T11:36Z | studio · Upload WW2 012 long v05 (Liberty Ships: How America Built One in 4 Days) Private, 2026-12-26T17:00Z |  |
 
 Recently finished:
 
