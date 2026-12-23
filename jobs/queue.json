@@ -259114,21 +259114,34 @@
           "at": "2026-12-23T10:57Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T10:58Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Read PILOT_REVIEW_J6620; 139 rows, 132 Flow (99 Lite, 33 Omni)"
         }
       ],
-      "remaining_action": "HOS 137: rewrite the clip prompts after the test, with a short check",
+      "remaining_action": "Scan every Flow row of HOS 137 against the J6620 test rules",
       "due": "2026-12-31T12:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Rewrites the picture prompts for the Accidental Inventions film so clips come out clean",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T10:57Z",
+        "of": 4,
+        "at": "2026-12-23T10:58Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Scan 132 Flow rows against the test rules",
+          "Write changed rows file",
+          "Non-maker check",
+          "PR and park for Chief"
+        ],
+        "note": "Read PILOT_REVIEW_J6620; 139 rows, 132 Flow (99 Lite, 33 Omni)"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6868",
