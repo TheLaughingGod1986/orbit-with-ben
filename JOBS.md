@@ -91,6 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6807 | mini | blocked | codex | – | review · Verify condition for J6540 |  |
 | J6808 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6807 via Claude Code after privacy review (449ace515a) |  |
+| J6809 | mini | open | – | – | 022 picture · review · WW2 022 Yamato: independent picture review of archive pool, v02 diagrams and three thumbnails (PR #600) | ww2 PR #600 (a5d5f67) |
 
 Recently finished:
 

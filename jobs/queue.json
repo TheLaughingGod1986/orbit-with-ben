@@ -1,5 +1,5 @@
 {
-  "next_id": 6809,
+  "next_id": 6810,
   "jobs": [
     {
       "id": "J0886",
@@ -254327,6 +254327,36 @@
         ],
         "note": "Pushed codex/J6807-verify, opened PR #2244"
       }
+    },
+    {
+      "id": "J6809",
+      "title": "WW2 022 Yamato: independent picture review of archive pool, v02 diagrams and three thumbnails (PR #600)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer picture review for WW2:022 Yamato (J6540, ww2 PR #600, branch gemini/J6540-yamato-picture, head a5d5f6745b830b94a4abb70602b64a1b0ee1eae3).\n\nProducer: gemini (harvested pool, fixed 3 diagrams to v02, built 3 one-ship thumbnails; codex drafted original v01 diagrams). Reviewer must be independent (not gemini).\n\nReview scope on PR #600 and NAS (/Volumes/data/studio-live/ww2/02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go/):\n1. Archive pool (03_Picture/HARVEST_MANIFEST_v01.json + NAS 03_Picture/harvest_v01/archive/ + contact_sheets/sheet_batch1..4.jpg): verify all 39 planned IDs + 10 spares = 49 US Federal PD U.S. Navy photos (Rule 5: NARA/NHHC/NNAM only, zero agency/Japanese private/IWM, >=1200 px, subjects match official captions, 80-G-490232 cropped cleanly off beige NARA card, Rule 13 ad safety).\n2. 12 code diagrams v02 (03_Picture/DIAGRAM_MANIFEST_v01.json + NAS 03_Picture/harvest_v01/diagrams_v02/): verify all 12 against SCRIPT.md v06 (NARRATION_v06.txt SHA-256 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b) and inspect the 3 fixes (CODE_15A_TENGO_TRACK water-only route around Kyushu, CODE_05E_AA_LAYOUT '150+ 25 mm rapid-fire guns' + cleared arrow/label collision, CODE_05C_TURRET_FACE barrel layering + label pointer).\n3. 3 provisional close-crop one-ship thumbnail options (08_Thumbs/THUMBNAIL_RECIPES_v01.json + NAS 08_Thumbs/v01/): Option A L42-09.06.05 '72,000 TONS', Option B 80-G-325953 '46CM GUNS' + 1 arrow, Option C NH 62580 0-word clean control, plus 168x94 phone sheet (Rule 2 & Rule 13; provisional for J6211; no live upload).\n4. Record PASS or FIX ruling on PR #600 and merge if approved so J6626 can build the first cut. GBP 0.\n",
+      "ref": "ww2 PR #600 (a5d5f67)",
+      "film": "022",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T03:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T03:40Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently review ww2 PR #600 archive pool, v02 diagrams and 3 one-ship thumbnails",
+      "due": "2026-12-30T12:00:00Z",
+      "kind": "review",
+      "plain": "Reviews Yamato archive pool, 12 diagrams and 3 thumbnails so the first cut can start"
     }
   ],
   "focus": [
