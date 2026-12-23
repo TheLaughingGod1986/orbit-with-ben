@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6779 | mini | open | – | – | for claudecode · studio · First-day check at 6 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
 | J6780 | mini | blocked | codex | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z |  |
 | J6788 | mini | claimed | macbook-2 | 2026-12-23T01:18Z | 012 thumbs · for claudecode · assembly · Publish J6742 via Claude Code after privacy review |  |
-| J6789 | any | open | – | – | 021 edit · review · WW2 021 Atlantic Wall: cut and reorder plan to lift the story mark |  |
+| J6789 | any | claimed | macbook | 2026-12-23T01:48Z | 021 edit · review · WW2 021 Atlantic Wall: cut and reorder plan to lift the story mark |  |
 | J6790 | mini | open (after J5436) | – | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6791 | mini | open | – | – | 128 picture · for claudecode · review · HOS 128 Edison and Tesla: re-time the picture plan to the passed narration |  |
 | J6792 | mini | open (after J6791) | – | – | 128 picture · for gemini · review · HOS 128 Edison and Tesla: independent check of the re-timed picture plan |  |
