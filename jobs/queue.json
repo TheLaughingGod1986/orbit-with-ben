@@ -251742,13 +251742,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-22T23:55Z",
-      "eta": "2026-12-23T01:55Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T23:05Z",
-      "result": "",
+      "result": "Waiting for: Existing Chief decision on J6735 and exact-cut ruling retain J5436 24-Dec readout and J6211 title formula before upload. PR 597 package is merged (e02efd0); no YouTube change. Confirm release order/date and final package after that review, then fresh lane/audience and live-slot collision checks before uploading.",
       "history": [
         {
           "at": "2026-12-22T23:05Z",
@@ -251824,9 +251824,19 @@
           "at": "2026-12-23T00:00Z",
           "by": "codex",
           "what": "step 2 of 3 done: WW2 PR 597 merged to main at e02efd0 using safe_pr_merge; exact-head CI green and privacy checks clean. Package dry-run passed. Upload remains subject to existing J5436/J6211 title/date conditions; no YouTube mutation."
+        },
+        {
+          "at": "2026-12-23T00:01Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Existing Chief decision on J6735 and exact-cut ruling retain J5436 24-Dec readout and J6211 title formula before upload. PR 597 package is merged (e02efd0); no YouTube change. Confirm release order/date and final package after that review, then fresh lane/audience and live-slot collision checks before uploading."
+        },
+        {
+          "at": "2026-12-23T00:01Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-24T20:00:00Z"
         }
       ],
-      "remaining_action": "Confirm Ghost Army title and date after the December review, then upload and verify",
+      "remaining_action": "Confirm Ghost Army release after the December review, then upload the approved film",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -251862,7 +251872,12 @@
       },
       "taskKeys": [
         "WW2:013"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "Existing Chief decision on J6735 and exact-cut ruling retain J5436 24-Dec readout and J6211 title formula before upload. PR 597 package is merged (e02efd0); no YouTube change. Confirm release order/date and final package after that review, then fresh lane/audience and live-slot collision checks before uploading.",
+        "check_at": "2026-12-24T20:00:00Z"
+      }
     },
     {
       "id": "J6781",
