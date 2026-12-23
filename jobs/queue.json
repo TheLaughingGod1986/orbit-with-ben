@@ -18542,7 +18542,8 @@
       "taskKeys": [
         "HOS:136"
       ],
-      "for": ""
+      "for": "",
+      "mini_only": true
     },
     {
       "id": "J3692",
@@ -187492,7 +187493,8 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "due": "2027-01-06T12:00:00Z"
+      "due": "2027-01-06T12:00:00Z",
+      "mini_only": true
     },
     {
       "id": "J6047",
@@ -252277,16 +252279,16 @@
       "title": "Publish J6742 via Claude Code after privacy review",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Codex finished J6742 but could not push it.\nworktree: /Volumes/MiniWork/scratch/J6742-liberty-package\nbranch: codex/J6742-liberty-package\n1. If it is already in a pull request, record that. 2. Read the whole diff against origin/main: no email, key, revenue figure, home path or media. 3. Push without force and open a PR to main. 4. Block as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean), and say which of the three thumbnails the maker and the checker recommend. No upload, no test, GBP 0.",
+      "body": "Codex finished J6742 but could not push it.\nworktree: /Volumes/MiniWork/scratch/J6742-liberty-package\nbranch: codex/J6742-liberty-package\n1. If it is already in a pull request, record that. 2. Read the whole diff against origin/main: no email, key, revenue figure, home path or media. 3. Push without force and open a PR to main. 4. Block as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean), and say which of the three thumbnails the maker and the checker recommend. No upload, no test, GBP 0.\n\nChief (claude, 23 Dec): the worktree is on the Mini's own drive, so this runs on the Mini.",
       "ref": "",
       "film": "012",
       "stage": "thumbs",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
-      "by": "macbook-2",
-      "since": "2026-12-23T00:49Z",
-      "eta": "2026-12-23T01:19Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
       "result": "",
@@ -252317,14 +252319,7 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publishes the finished Liberty Ships thumbnail and description so they can be checked",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-23T00:48Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "mini_only": true
     },
     {
       "id": "J6789",
@@ -252499,7 +252494,8 @@
       "remaining_action": "HOS 128 Edison and Tesla: make the stills, then the clips",
       "due": "2026-12-29T18:00:00Z",
       "kind": "video",
-      "plain": "Makes the pictures for the Edison and Tesla film"
+      "plain": "Makes the pictures for the Edison and Tesla film",
+      "mini_only": true
     },
     {
       "id": "J6794",
@@ -252530,7 +252526,8 @@
       "due": "2026-12-23T09:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
-      "plain": "Clears old video copies from the dashboard so storage stays inside the free limit"
+      "plain": "Clears old video copies from the dashboard so storage stays inside the free limit",
+      "mini_only": true
     }
   ],
   "focus": [
