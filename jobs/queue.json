@@ -262418,13 +262418,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-23T17:17Z",
-      "eta": "2026-12-23T19:17Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T16:22Z",
-      "result": "",
+      "result": "Condition MET (Acting Chief gemini, 23 Dec 17:17Z): Verified J6877 done (17:00Z, 97/97 stills 0 cr; J6877-stills.done=0 at 16:18Z, 81 OK / 0 FAIL / ALL DONE 16:18:21Z), PIDs 1968/1970 gone, no Flow processes active, and ~/_desk/state/flow/shared/writer.lock free (NB flock acquired, 0 lsof holders). Verified HOS 128 gates (CHIEF_RULING_PICTURES_v03.md, VO PASS, topic GO), PR #1268 STILL_DECISIONS_v01.json (97 KEEP, 7 FIX) matching ~/_desk/J6793/retry_j6858_7rows.sh, and all 7 FIX rows at take=1 in STILLS_MANIFEST_v03.json. Reopened J6793 (for=gemini, preserving maker/checker split with J6858 claudecode) to run retry_j6858_7rows.sh (0 Flow credits, GBP 0), visually verify all 7 Take-2 stills, rebuild make_first/part04-06 sheets, finish J6793, and unblock J6858. No unrelated holds touched; 0 credits / GBP 0.",
       "history": [
         {
           "at": "2026-12-23T16:22Z",
@@ -262455,6 +262455,11 @@
           "at": "2026-12-23T17:17Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T17:18Z",
+          "by": "gemini",
+          "what": "done: Condition MET (Acting Chief gemini, 23 Dec 17:17Z): Verified J6877 done (17:00Z, 97/97 stills 0 cr; J6877-stills.done=0 at 16:18Z, 81 OK / 0 FAIL / ALL DONE 16:18:21Z), PIDs 1968/1970 gone, no Flow processes active, and ~/_desk/state/flow/shared/writer.lock free (NB flock acquired, 0 lsof holders). Verified HOS 128 gates (CHIEF_RULING_PICTURES_v03.md, VO PASS, topic GO), PR #1268 STILL_DECISIONS_v01.json (97 KEEP, 7 FIX) matching ~/_desk/J6793/retry_j6858_7rows.sh, and all 7 FIX rows at take=1 in STILLS_MANIFEST_v03.json. Reopened J6793 (for=gemini, preserving maker/checker split with J6858 claudecode) to run retry_j6858_7rows.sh (0 Flow credits, GBP 0), visually verify all 7 Take-2 stills, rebuild make_first/part04-06 sheets, finish J6793, and unblock J6858. No unrelated holds touched; 0 credits / GBP 0."
         }
       ],
       "remaining_action": "Verify readiness: Waiting for J6877 detached Flow batch (~/_desk/logs/J6877-stills.done) to release ~/_desk/state/flow/shared/writer.lock before running the 7 Take-2 retries (~/_de",
