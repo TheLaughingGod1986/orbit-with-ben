@@ -259623,9 +259623,14 @@
           "at": "2026-12-23T20:50Z",
           "by": "gemini",
           "what": "step 7 of 8 done: 20:50Z check: Part 06 10/19 done (P6:03c, P6:04a, P6:04b OK; P6:04c underway). Total 95/104 clips on NAS, 0 failures, 475/600 Flow credits spent (balance 9505), GBP 0. ~9 clips left, ETA ~20:59Z."
+        },
+        {
+          "at": "2026-12-23T20:54Z",
+          "by": "gemini",
+          "what": "step 7 of 8 done: 20:54Z pre-release check: Parts 01-05 complete (85/85); Part 06 13/19 done (P6:04c, P6:04d, P6:04e OK; P6:04f underway). Total 98/104 clips on NAS, 0 failures, 490/600 Flow credits spent (balance 9490), GBP 0. Releasing before 20-min mark (~5-6 min left, ETA ~20:59-21:00Z)."
         }
       ],
-      "remaining_action": "Monitor Part 06 clips in detached runner (PID 2223/2669) and commit final HOS manifest/status PR once .done appears",
+      "remaining_action": "Detached runner PID 2220/2223/2669 finishing last 6 clips of Part 06; next run verifies .done and commits final HOS PR",
       "due": "2026-12-27T18:00:00Z",
       "for": "gemini",
       "kind": "video",
@@ -259634,7 +259639,7 @@
       "progress": {
         "step": 7,
         "of": 8,
-        "at": "2026-12-23T20:50Z",
+        "at": "2026-12-23T20:54Z",
         "by": "gemini",
         "plan": [
           "Verify stills and test prompts",
@@ -259646,7 +259651,7 @@
           "Run Part 05 clips",
           "Run Part 06 clips and PR"
         ],
-        "note": "20:50Z check: Part 06 10/19 done (P6:03c, P6:04a, P6:04b OK; P6:04c underway). Total 95/104 clips on NAS, 0 failures, 47"
+        "note": "20:54Z pre-release check: Parts 01-05 complete (85/85); Part 06 13/19 done (P6:04c, P6:04d, P6:04e OK; P6:04f underway)."
       },
       "taskKeys": [
         "HOS:128"
