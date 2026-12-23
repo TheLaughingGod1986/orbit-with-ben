@@ -238797,16 +238797,21 @@
           "at": "2026-12-23T04:08Z",
           "by": "claudecode",
           "what": "step 4 of 7 done: Picture v02 aabfbd85: 72 shots, 83.4% archive, holds <=11.9 s, no repeat <60 s, cap 2 met (3 swaps), first 60 s / last 20 s archive; gates: 1 raw FAIL left (K-4919 real sea horizon read as seam), 3 low-detail WARN"
+        },
+        {
+          "at": "2026-12-23T04:10Z",
+          "by": "claudecode",
+          "what": "step 5 of 7 done: Draft cut v01 d62ddc56 on NAS 07_Edit/J6626-draft-v01 (SHA read-back), ww2 draft PR #602 (b76c2c5), handoff 07_Edit/J6626_HANDOFF_v02.md; not for QA/UAT per Chief ruling"
         }
       ],
-      "remaining_action": "Mix v02, caption mux and NAS draft copy running; then ww2 draft PR and park until the CODE_15A repair (J6812/J6813) is accepted",
+      "remaining_action": "Waiting for the repaired CODE_15A (J6812, recheck J6813) and Chief picture acceptance; then swap S9, rerender, gates, NAS copy, QA",
       "due": "2027-01-06T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first full cut of the Yamato film",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 7,
-        "at": "2026-12-23T04:08Z",
+        "at": "2026-12-23T04:10Z",
         "by": "claudecode",
         "plan": [
           "Set up worktree on PR #600",
@@ -238817,7 +238822,7 @@
           "House checks, hashes, NAS copy, ww2 PR",
           "Queue independent QA + film score"
         ],
-        "note": "Picture v02 aabfbd85: 72 shots, 83.4% archive, holds <=11.9 s, no repeat <60 s, cap 2 met (3 swaps), first 60 s / last 2"
+        "note": "Draft cut v01 d62ddc56 on NAS 07_Edit/J6626-draft-v01 (SHA read-back), ww2 draft PR #602 (b76c2c5), handoff 07_Edit/J662"
       },
       "taskKeys": [
         "WW2:022"
