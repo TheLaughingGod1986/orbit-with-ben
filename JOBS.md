@@ -90,7 +90,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6777 | mini | blocked | claudecode | – | 021 picture · assembly · WW2 021: correct J6579 picture-plan validator and production labels | J6579 |
 | J6780 | mini | blocked | codex | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z |  |
 | J6788 | mini | open | – | – | 012 thumbs · for claudecode · assembly · Publish J6742 via Claude Code after privacy review |  |
-| J6789 | any | claimed | macbook | 2026-12-23T01:48Z | 021 edit · review · WW2 021 Atlantic Wall: cut and reorder plan to lift the story mark |  |
 | J6790 | mini | open (after J5436) | – | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6791 | mini | open | – | – | 128 picture · for claudecode · review · HOS 128 Edison and Tesla: re-time the picture plan to the passed narration |  |
 | J6792 | mini | open (after J6791) | – | – | 128 picture · for gemini · review · HOS 128 Edison and Tesla: independent check of the re-timed picture plan |  |
@@ -99,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J6789 done: WW2 021 Atlantic Wall: cut and reorder plan to lift the story mark (WW2 PR #599 (macbook/J6789, a8cc722) adds 07_Edit/ORDER_PLAN_v01.md parked for Chief at the 24 Dec review (J5436). Zero new recording, GBP 0; narration, picture plan and titles untouched. 6 whole-sentence cuts (C1-C6, -87.20 s) + 2 block moves (M1-M2) on atlantic_wall_vo_v02.wav (17:24.25 -> 15:57.06) at verified -45 dB silence midpoints lift film_score.py from 5/8 story (7/10 full, FAIL on opening=0) to 7/8 story (9/10 full, READY; 10/10 if Rommel's gamble is scored all through), projected second ~8/10. 24 of 26 undrawn diagrams still needed (CODE_04C2_INLAND_STAKES and CODE_05D_MERVILLE_OUTCOME dropped); 3 v08 picture-plan follow-ups flagged.)
 - J6787 done: Verify condition for J6779 (Condition MET. FOH Studio = CDP 9222 (brief/hold named 9224, which is HOS). 9222 tab had been left on the HOS channel URL; navigating it to the FOH channel gave CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q and vmGsNriZV4g analytics loaded. Recorded on J6779 via wait --recheck J6787. Chief to reopen J6779 (and fix its brief to 9222).)
 - J6786 done: Verify condition for J6761 (UNMET at 00:20Z: J6763 still blocked; PR 2234 open at ccee0d03, 0 reviews, no Chief review queued. J6761 kept on hold (last_recheck J6786, next check 04:30Z). Nothing deleted, no spend.)
 - J6785 done: Verify condition for J6763 (J6763 condition partly met: PR 2234 exact head ccee0d03 (J6782 repair) has green Rules check 51197448007; independent Chief review of that head NOT done (0 reviews/comments, no Chief review job queued). J6763 kept held, recheck recorded (last_recheck J6785), next check 04:15Z. No reopen, merge or deploy.)
@@ -119,4 +119,3 @@ Do now
 Carry forward
   - A strong start is a lesson too: note what is different about this one.)
 - J6778 done: HOS 128: independently hear the three repaired narration edits (KEEP: independent demonstrated-audio Gemini listening on all three hos128_long_natural_v02 edits (part01_edit.mp3 KEEP, part05_edit.mp3 KEEP, part06_edit.mp3 KEEP; 1 MP3/read, 0 omitted; blind non-speech probe 1040->520 Hz no-click PASS recorded in capabilities; 18/18 local + 18/18 NAS SHA-256 hashes & locked script c389c3cf verified against PR #1246 head 582a93c445; zero clicks, zero lost/clipped syllables, clean itself. decay & fade, zero metadata bleed; native local read_file route, no egress bypass, £0 spend). Published in HOS PR #1250 (d6e5201a, check_all.sh 128 ALL CHECKS PASS) & HOS desk #7971199563. Returned to J6754 for elected Chief exact-head merge review of PR #1246 and PR #1250; no merge authority claimed; J3670 remains held until Chief records required conditions.)
-- J6769 done: HOS 013: finish existing Darwin upload and correct release records (Chief accepted 23 Dec: HOS #1249 merged. The pinned question waits for the release (J6776).)
