@@ -251511,13 +251511,13 @@
       "stage": "vo",
       "after": "J3678",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-23T09:49Z",
-      "eta": "2026-12-23T11:49Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T22:06Z",
-      "result": "",
+      "result": "ALL CLEAN — HOS 136 long narration (hos136_long_natural_v03, MP3 sha256 1ab287eb...) is PASSED for picture work with no further ruling (per Chief 23 Dec 01:00Z standing ruling). Independent blind Gemini listen on MacBook (macbook-2) demonstrated audio_input first (blind test tone 880 Hz + 2 beeps exact match + ch00 0:00-0:15 opening), then verified F1+Join3, F2 new v03 line (t2), F3, F4, Part 5 1:20.62 ('beneath a Chicago squash court', ASR false positive vs unchanged v01), Part 4 1:44.28 shockwave, Joins 1 & 4, and v02 historical F2 comparison (v02 preserved 'BET-tuhs' / 3 rejected 'Bets' cleanly superseded by v03). All NAS SHA-256 hashes matched HASHES_v02.json and HASHES_v03.json. Evidence + status.json update in HOS PR #1257 (check_all.sh PASS, checkout returned to main, £0 spend).",
       "history": [
         {
           "at": "2026-12-22T22:06Z",
@@ -251553,6 +251553,11 @@
           "at": "2026-12-23T09:54Z",
           "by": "macbook-2",
           "what": "step 5 of 5 done"
+        },
+        {
+          "at": "2026-12-23T09:56Z",
+          "by": "macbook-2",
+          "what": "done: ALL CLEAN — HOS 136 long narration (hos136_long_natural_v03, MP3 sha256 1ab287eb...) is PASSED for picture work with no further ruling (per Chief 23 Dec 01:00Z standing ruling). Independent blind Gemini listen on MacBook (macbook-2) demonstrated audio_input first (blind test tone 880 Hz + 2 beeps exact match + ch00 0:00-0:15 opening), then verified F1+Join3, F2 new v03 line (t2), F3, F4, Part 5 1:20.62 ('beneath a Chicago squash court', ASR false positive vs unchanged v01), Part 4 1:44.28 shockwave, Joins 1 & 4, and v02 historical F2 comparison (v02 preserved 'BET-tuhs' / 3 rejected 'Bets' cleanly superseded by v03). All NAS SHA-256 hashes matched HASHES_v02.json and HASHES_v03.json. Evidence + status.json update in HOS PR #1257 (check_all.sh PASS, checkout returned to main, £0 spend)."
         }
       ],
       "remaining_action": "Writing review evidence, running CI checks, opening PR, and posting thread report",
