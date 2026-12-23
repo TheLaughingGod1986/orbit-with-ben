@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6864 | mini | claimed | gemini | 2026-12-23T12:17Z | 128 thumbs · thumb · HOS 128 Edison and Tesla: three thumbnail options |  |
 | J6865 | any | open | – | – | 011 picture · for codex · review · HOS 011 P3:08b v08 gallery-only: non-maker pick (take 1 or crop) | J6046 / HOS PR 1259 |
 | J6867 | any | open | – | – | 137 picture · for claudecode · review · HOS 137: rewrite the clip prompts after the test, with a short check |  |
-| J6868 | any | open | – | – | 136 picture · for claudecode · review · HOS 136 Trinity: re-time the picture plan to the passed narration |  |
+| J6868 | any | claimed | claudecode | 2026-12-23T12:52Z | 136 picture · for claudecode · review · HOS 136 Trinity: re-time the picture plan to the passed narration |  |
 | J6869 | any | open (after J6868) | – | – | 136 picture · for gemini · review · HOS 136 Trinity: one independent check of the picture plan |  |
 | J6871 | mini | blocked | claudecode | – | 021 edit · review · WW2 021: repair reordered story and obtain fresh blind mark |  |
 | J6872 | mini | open | – | – | review · Verify condition for J4659 |  |
