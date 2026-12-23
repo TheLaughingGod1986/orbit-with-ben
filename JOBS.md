@@ -62,7 +62,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
 | J6542 | mini | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
-| J6620 | macbook | claimed | macbook | 2026-12-23T11:49Z | 137 picture · facts · HOS 137: independently review the five diagnostic pilot clips |  |
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | mini | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
