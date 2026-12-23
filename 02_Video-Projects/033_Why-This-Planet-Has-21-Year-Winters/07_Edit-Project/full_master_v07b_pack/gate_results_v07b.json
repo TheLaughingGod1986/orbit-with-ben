@@ -1,0 +1,24 @@
+{
+  "job": "J6903",
+  "fix_for": "J6890",
+  "master": "033_why_this_planet_has_21_year_winters_master_v07b.mp4",
+  "sha256": "a30e773f9436c6fd6662064f661a1a09e7b89e9effafb080577729ed8af7540f",
+  "segments_v05_frames": [
+    ["A", 0, 1941],
+    ["B", 2571, 5231],
+    ["C", 6055, 14196],
+    ["M", 5231, 5757],
+    ["D", 14196, 15106]
+  ],
+  "frames": 14178,
+  "seconds": 590.75,
+  "clip_check": 0,
+  "picture_qa": "PASS 0/137 fail (8 warn: same NASA/JPL/ESA Uranus globes/crescents as v05/v07)",
+  "polish_gate": "PASS 0/137 fail",
+  "music_gate": 0,
+  "sfx_level": 0,
+  "black_lines": 0,
+  "loudness": "-14.5 LUFS integrated, true peak -1.1 dBFS",
+  "framecheck": "PASS best_shift=0 on all 5 segments vs v05 (Seg A/B/M mean diff 0.07-0.09, over2=0)",
+  "join_verify": "PASS all 4 joins (1941, 4601, 12742, 13268): diff_from_prev spikes only on exact join frame (62.46, 41.88, 42.02, 74.29; max other <= 1.45), 0 flash frames, VO silence -80.2 to -88.4 dBFS"
+}
