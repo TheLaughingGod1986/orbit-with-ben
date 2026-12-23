@@ -251745,6 +251745,11 @@
           "at": "2026-12-23T00:46Z",
           "by": "relay",
           "what": "condition verification queued: J6787"
+        },
+        {
+          "at": "2026-12-23T00:48Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T01:20:00Z"
         }
       ],
       "remaining_action": "Restore access to the Field Order History Studio session, then read the launch results",
@@ -251769,9 +251774,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Field Order History signed-in Studio access is restored: CDP 9224 currently opens History of Science, its existing account selector has no Field Order History, and vmGsNriZV4g edit and analytics show Oops something went wrong. Need the authorised channel session to verify pinned comment and six-hour metrics; no login or channel settings changed.",
-        "check_at": "2026-12-23T01:46:15+00:00",
-        "recheck_task": "J6787"
+        "condition": "MET (J6787, 23 Dec 00:50Z): FOH Studio is CDP 9222, not 9224 (9224/9460 are HOS, 9223 OWB). The 9222 tab had been left on the HOS channel URL (Oops, no permission). Navigating it to studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q gave ytcfg CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q, the Field Order History dashboard, and vmGsNriZV4g analytics loaded (Since published: 2 views, 18 impressions, ranking 3 of 10). No login or settings changed. Chief to reopen J6779 and rerun it on 9222.",
+        "check_at": "2026-12-23T01:20:00Z",
+        "last_recheck": "J6787",
+        "checked_at": "2026-12-23T00:48:20+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
