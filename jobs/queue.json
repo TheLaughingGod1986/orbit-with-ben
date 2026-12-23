@@ -256396,9 +256396,14 @@
           "at": "2026-12-23T07:46Z",
           "by": "gemini",
           "what": "step 1 of 6 done: NAS master SHA-256 0a5a3f8b and all 8 NAS/git records match CUT_v02.json; ffprobe confirms 14,630 frames, 24 fps, 1920x1080 h264 + 48kHz stereo AAC + eng mov_text subtitles (158 frames)"
+        },
+        {
+          "at": "2026-12-23T07:47Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Timeline verified: 72 shots, 14,630 frames, 83.36% archive, holds 5.08-11.92s, first 60s/last 20s 100% archive, min repeat gap 62.42s, max uses 2. SRT 158 cues match NARRATION_v06 + World War Two's. Found PR 602 CI fail: run_chain_v03.sh has mode 100755."
         }
       ],
-      "remaining_action": "Checking archive rules, pacing, diagrams, captions, and PR 602 CI failure",
+      "remaining_action": "Visually inspecting flagged frames, v03 swaps, diagram pairs, and all-72 contact sheets",
       "kind": "qa",
       "plain": "Independently checks the finished first cut of the Yamato film against the channel's picture, sound and caption rules",
       "rerouted_from": {
@@ -256410,9 +256415,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-23T07:46Z",
+        "at": "2026-12-23T07:47Z",
         "by": "gemini",
         "plan": [
           "Verify PR 602 files and NAS master",
@@ -256422,7 +256427,7 @@
           "Write independent QA verdict PR",
           "Park J6832 for Chief and report"
         ],
-        "note": "NAS master SHA-256 0a5a3f8b and all 8 NAS/git records match CUT_v02.json; ffprobe confirms 14,630 frames, 24 fps, 1920x1"
+        "note": "Timeline verified: 72 shots, 14,630 frames, 83.36% archive, holds 5.08-11.92s, first 60s/last 20s 100% archive, min repe"
       },
       "for": "gemini",
       "taskKeys": [
