@@ -154754,13 +154754,13 @@
       "stage": "picture",
       "after": "J6793",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-23T18:21Z",
-      "eta": "2026-12-23T20:21Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "",
+      "result": "Waiting for: NOT MET 18:30Z 23 Dec (claudecode): Chief 23 Dec 10:01Z ruling starts J5668 only when the Edison and Tesla clips are done (one Flow job at a time). J6859 is still open; its detached runner J6859-clips exited 1 at 17:54Z (PermissionError writing CLIPS_MANIFEST_v01.tmp.json on the NAS clips_v01 folder, right after Create for P1:01b t01 at balance_before 9960, so that take's receipt may be missing). No J5668 Flow work, credit or files made this run. Reopen J5668 when J6859 is done.",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -154951,9 +154951,19 @@
           "at": "2026-12-23T18:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T18:22Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: NOT MET 18:30Z 23 Dec (claudecode): Chief 23 Dec 10:01Z ruling starts J5668 only when the Edison and Tesla clips are done (one Flow job at a time). J6859 is still open; its detached runner J6859-clips exited 1 at 17:54Z (PermissionError writing CLIPS_MANIFEST_v01.tmp.json on the NAS clips_v01 folder, right after Create for P1:01b t01 at balance_before 9960, so that take's receipt may be missing). No J5668 Flow work, credit or files made this run. Reopen J5668 when J6859 is done."
+        },
+        {
+          "at": "2026-12-23T18:22Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T00:30:00Z"
         }
       ],
-      "remaining_action": "Make the 32 missing scene pictures in batches of eight",
+      "remaining_action": "Make the 27 still-backed scene clips once J6859 is done",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -154974,7 +154984,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "NOT MET 18:30Z 23 Dec (claudecode): Chief 23 Dec 10:01Z ruling starts J5668 only when the Edison and Tesla clips are done (one Flow job at a time). J6859 is still open; its detached runner J6859-clips exited 1 at 17:54Z (PermissionError writing CLIPS_MANIFEST_v01.tmp.json on the NAS clips_v01 folder, right after Create for P1:01b t01 at balance_before 9960, so that take's receipt may be missing). No J5668 Flow work, credit or files made this run. Reopen J5668 when J6859 is done.",
+        "check_at": "2026-12-24T00:30:00Z"
+      }
     },
     {
       "id": "J5669",
