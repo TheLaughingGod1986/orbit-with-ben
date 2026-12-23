@@ -242345,17 +242345,22 @@
           "at": "2026-12-23T00:56Z",
           "by": "gemini",
           "what": "step 3 of 5 done: NAS 5/5 SHA-256 OK, ffprobe 26,752f exact, audio MD5 664c16af bit-for-bit identical, SRT roundtrip exact, 6/6 other seam-reviewed photos verified clean, provenance verified"
+        },
+        {
+          "at": "2026-12-23T00:59Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: KEEP on WW2 012 v05/v08: opened ww2 PR #598 (QA_v05.md) and OWB PR #2237 (film_scores.json 9/10 ready, fixes cleared)"
         }
       ],
-      "remaining_action": "Updating WW2:012 film_scores.json row to cut v05 (clearing resolved photo fix) and verifying scorecard",
+      "remaining_action": "Parked for Chief merge and Ben watch delivery",
       "due": "2026-12-23T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "plain": "Checks the four fixes to the Liberty Ships film before Ben watches it",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-23T00:56Z",
+        "at": "2026-12-23T00:59Z",
         "by": "gemini",
         "plan": [
           "Check hashes, manifests and v02->v05 diff",
@@ -242364,7 +242369,7 @@
           "Check WW2:012 film score ledger",
           "Write QA report PR and park for Chief"
         ],
-        "note": "NAS 5/5 SHA-256 OK, ffprobe 26,752f exact, audio MD5 664c16af bit-for-bit identical, SRT roundtrip exact, 6/6 other seam"
+        "note": "KEEP on WW2 012 v05/v08: opened ww2 PR #598 (QA_v05.md) and OWB PR #2237 (film_scores.json 9/10 ready, fixes cleared)"
       },
       "taskKeys": [
         "WW2:012"
