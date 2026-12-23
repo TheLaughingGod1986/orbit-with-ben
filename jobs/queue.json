@@ -1,5 +1,5 @@
 {
-  "next_id": 6833,
+  "next_id": 6834,
   "jobs": [
     {
       "id": "J0886",
@@ -256351,6 +256351,35 @@
       "remaining_action": "Check the Yamato first cut against the channel rules and write a verdict",
       "kind": "qa",
       "plain": "Independently checks the finished first cut of the Yamato film against the channel's picture, sound and caption rules"
+    },
+    {
+      "id": "J6833",
+      "title": "WW2 022 Yamato: film score of first cut v02 by a non-builder",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Film score for WW2:022 (*Yamato*) first cut v02 (J6626, built by claudecode; master and CUT_v02.json in NAS the NAS folder J6626-cut-v02 in the Yamato film's 07_Edit; ww2 PR #602).\n\n**Builder exclusion (binding):** claudecode built this cut and must not score it. If claimed by claudecode, park for Chief with no score.\n\nPer the J6626 Chief brief (22 Dec, Ben: \"qualify the film is correct and improve the film before the film goes live\"): add the film's row to orbit-with-ben 05_Analytics/scorecard/film_scores.json following 05_Analytics/scorecard/README.md (Film score), and run scripts/film_score.py. Under 8/10, or any 0: name the fixes that can be made with whole-sentence cuts, picture changes or a reordered passage, with no new narration, so a fix job can be queued. It advises and holds nothing until J5436 sets the pass marks. Open a PR with the row and park for the Chief. No upload, date, Buffer or spend.\n",
+      "ref": "",
+      "film": "022",
+      "stage": "edit",
+      "after": "J6832",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-23T07:37Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T07:37Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Mark the Yamato cut out of 10 and record its score",
+      "kind": "review",
+      "plain": "Scores the finished Yamato cut out of 10 and names any fixes before it goes to Ben"
     }
   ],
   "focus": [
