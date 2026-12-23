@@ -254528,9 +254528,14 @@
           "at": "2026-12-23T03:50Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: worker picture review done, FIX recommended (CODE_15A route crosses Sadamisaki + Tanegashima; thumb A 50% near-black). Pool 49/49 and other 11 diagrams no blocker. Review ww2 PR #601 (jobs/reviews/J6809/REVIEW.md); PASS/FIX ruling and merges of #600/#601 queued as J6810"
+        },
+        {
+          "at": "2026-12-23T03:57Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-24T04:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief ruling J6810",
+      "remaining_action": "Await the corrected Yamato map and thumbnail and their independent recheck",
       "due": "2026-12-30T12:00:00Z",
       "kind": "review",
       "plain": "Reviews Yamato archive pool, 12 diagrams and 3 thumbnails so the first cut can start",
@@ -254558,7 +254563,12 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded 23 Dec: PR 600 remains unapproved. J6812 repairs the complete CODE_15A route and thumbnail A; J6813 independently rechecks exact files after J6812. Reopen only after accepted recheck and elected-Chief ruling/merge; no automatic PASS. Independent pool/11-diagram findings support unaffected draft assembly only.",
+        "check_at": "2026-12-24T04:00:00Z"
+      }
     },
     {
       "id": "J6810",
