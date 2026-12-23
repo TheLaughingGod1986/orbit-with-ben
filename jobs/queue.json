@@ -256911,9 +256911,14 @@
           "at": "2026-12-23T08:23Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Rule-12 review note in OWB PR #2249. J6821's ww2 PR #606 is the Rule-12 record; its numbers match merged J5227 PR2248 exactly (1,744 impr/2.0%/445 Studio; API 328 kept separate, gap unresolved, equals Studio 15-20 Dec sum). No further rule change before J5436 24 Dec; T065 test preserved; no live changes. Chief: merge PR606 (add J5227/PR2248 cite to row #63) and PR2249, then accept J6836."
+        },
+        {
+          "at": "2026-12-23T08:54Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-24T18:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief: merge PR2249 + ww2 PR606",
+      "remaining_action": "Review the corrected Stuka evidence from J6841",
       "kind": "review",
       "plain": "Check what Stuka’s first week teaches us about the next films",
       "rerouted_from": {
@@ -256939,7 +256944,12 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J6841 corrects PR606 and PR2249; Chief reviews corrected heads before acceptance. J5436 remains dated 24 Dec 19:00Z.",
+        "check_at": "2026-12-24T18:00:00Z"
+      }
     },
     {
       "id": "J6837",
