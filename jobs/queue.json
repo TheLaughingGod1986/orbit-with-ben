@@ -259397,10 +259397,10 @@
       "stage": "picture",
       "after": "J6858",
       "eta_min": 180,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-23T18:30Z",
-      "eta": "2026-12-23T21:30Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
       "result": "",
@@ -259454,6 +259454,11 @@
           "at": "2026-12-23T18:37Z",
           "by": "gemini",
           "what": "step 2 of 8 done: Recovered P1:01b t01 (9960->9955, unposted=0, HOS128_J6859_P01 released) after 17:54Z tmux NAS EPERM; added startup NAS write probe and launched detached setsid PID 55864; verified P1:02a t01 OK to NAS (9955->9950, 55.8s); P1:02b underway"
+        },
+        {
+          "at": "2026-12-23T18:38Z",
+          "by": "gemini",
+          "what": "released: Detached runner PID 55864 (setsid /Users/benjaminoats/_desk/J6859/run_all_parts.sh, NOT tmux to preserve macOS NAS write access) running Parts 01-06; log=/Users/benjaminoats/_desk/logs/J6859-clips.log; done=/Users/benjaminoats/_desk/logs/J6859-clips.done. P1:01b recovered (0 extra cr, unposted=0) and P1:02a verified OK to NAS (6/104 clips, 30/600 cr, Flow 9950). Missing .done + pgrep -fl run_all_parts.sh = still running (leave it, do NOT start a second Flow job). When .done exists, read exit code/log, handle any FAILED_POLICY retries, file HOS PR, and hand off to J6860."
         }
       ],
       "remaining_action": "Detached runner PID 55864 generating Parts 01-06 clips to NAS (6/104 done, 30/600 cr, unposted=0; wait for J6859-clips.done)",
