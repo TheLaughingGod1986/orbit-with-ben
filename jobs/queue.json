@@ -257466,13 +257466,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T09:01Z",
-      "eta": "2026-12-23T11:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T09:00Z",
-      "result": "",
+      "result": "NOT MET: studio_split streak 0/7; history.jsonl last row 2026-12-11, no daily dry-run rows 12-23 Dec (J2524 cloud routine still stopped). J3962 kept held via wait --type input --recheck J6843, check-at 2026-12-30T09:00Z. Chief: restart the daily studio_split dry run; then 7 clean days + preceding-day notice. Other gates unchanged.",
       "history": [
         {
           "at": "2026-12-23T09:00Z",
@@ -257488,6 +257488,11 @@
           "at": "2026-12-23T09:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T09:02Z",
+          "by": "claudecode",
+          "what": "done: NOT MET: studio_split streak 0/7; history.jsonl last row 2026-12-11, no daily dry-run rows 12-23 Dec (J2524 cloud routine still stopped). J3962 kept held via wait --type input --recheck J6843, check-at 2026-12-30T09:00Z. Chief: restart the daily studio_split dry run; then 7 clean days + preceding-day notice. Other gates unchanged."
         }
       ],
       "remaining_action": "Verify readiness: Wait for seven consecutive clean daily studio_split checks (streak 3/7 as of 5 Dec; earliest 9 Dec) and a dated preceding-day notice, then stage the coordinated m",
