@@ -259152,7 +259152,7 @@
     {
       "id": "J6871",
       "title": "WW2 021: repair reordered story and obtain fresh blind mark",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Chief ruling by codex on J6854: FIX ORDER_PLAN_v02, not production approval. Read ww2 PR 612 at ebe1db1412f64ab8fc1272fc5454b5b6f7d206fc and its full independent mark. Make ORDER_PLAN_v03 and matching plain REORDERED_TEXT_v03 using only cuts and reordering of locked NARRATION_v06, no new words or VO. Resolve background before 1:00 and the double rewind at P22s1 to P13; consolidate repeated obstacle setup P21/P04; restore coherent Gold context before P35 and connector for Lorient/St-Nazaire or remove the orphan. Check all remaining joins, especially P28/P29. Do not simply delete P20s2: that loses the date and premise while still leaking the shortfall. If that block survives intact keep s2 provisionally; find a structure that meets FORMULA without that opening detour. Recompute boundaries and totals from existing timing records. Have an isolated fresh reader see only the revised plain text, answer the same four questions and mark it independently, preserving their actual output. If locked material cannot meet the brief, document the specific limitation rather than invent narration. Open a WW2 PR and return to elected Chief before J5436 on 24 Dec. GBP 0; no audio, pictures, rendering, lock or production start. J6854 remains held until this revision is independently reviewed. PR 612 remains open as evidence, not an accepted production order.\n",
       "ref": "",
@@ -259172,12 +259172,25 @@
           "at": "2026-12-23T10:44Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-23T10:44Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-23T11:32:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Revise the story order and independently check its joins",
       "due": "2026-12-24T14:00:00Z",
       "kind": "review",
-      "plain": "Repairs the Atlantic Wall story order and gets a fresh outside reading"
+      "plain": "Repairs the Atlantic Wall story order and gets a fresh outside reading",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
