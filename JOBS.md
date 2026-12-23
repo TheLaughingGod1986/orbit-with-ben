@@ -93,6 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6818 | mini | open (after J6817) | – | – | 022 picture · for claudecode · review · WW2 022 Yamato: independently recheck corrected terminal route arrow | https://github.com/TheLaughingGod1986/ww2-channel/pull/603#issuecomment-7982468267 |
 | J6820 | mini | open | – | – | studio · Field Order History analytics read YR4Hbvg5-iw 7d |  |
 | J6821 | any | open | – | – | review · Field Order History rules review YR4Hbvg5-iw 7d |  |
+| J6822 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-23 |  |
 
 Recently finished:
 
