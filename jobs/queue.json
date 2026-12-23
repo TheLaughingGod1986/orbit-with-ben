@@ -252905,9 +252905,14 @@
           "at": "2026-12-23T01:26Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Quadrantids dated Short v02 (20 Dec 14:57) gated at build (picture_qa, polish, music, sfx PASS). HOS 013 uploaded cut is v02, gated in J6474. Scanning NAS for any other new render."
+        },
+        {
+          "at": "2026-12-23T01:27Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Inventory: OWB Quadrantids dated Short v02 and 064 short05_jupiter_mass v01 (20 Dec) were both gated at build, with gate output newer than the render, all PASS. HOS: no new edit render since 20 Dec (013 upload package only)."
         }
       ],
-      "remaining_action": "List OWB and HOS packs rendered since 20 Dec and check for newer gate output",
+      "remaining_action": "Confirm the NAS scan finds no other new render, then post the report",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "rerouted_from": {
@@ -252919,9 +252924,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-23T01:26Z",
+        "at": "2026-12-23T01:27Z",
         "by": "claudecode",
         "plan": [
           "Inventory packs rendered since J6474 (20 Dec)",
@@ -252929,8 +252934,11 @@
           "Add fix jobs for any FAIL",
           "Post report and finish"
         ],
-        "note": "Quadrantids dated Short v02 (20 Dec 14:57) gated at build (picture_qa, polish, music, sfx PASS). HOS 013 uploaded cut is"
-      }
+        "note": "Inventory: OWB Quadrantids dated Short v02 and 064 short05_jupiter_mass v01 (20 Dec) were both gated at build, with gate"
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J6796",
