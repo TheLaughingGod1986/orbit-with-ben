@@ -1,5 +1,5 @@
 {
-  "next_id": 6866,
+  "next_id": 6871,
   "jobs": [
     {
       "id": "J0886",
@@ -257333,6 +257333,11 @@
           "New PR and park for Chief review"
         ],
         "note": "PR 2229 merged read-only; Chief listed 7 write-safety fixes for a new PR. Worktree ~/_desk/J6838cc."
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J6870 reviews PR 2252",
+        "check_at": "2026-12-27T14:00:00Z"
       }
     },
     {
@@ -257812,13 +257817,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-23T09:40Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T09:33Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6846-liberty-upload codex/J6846-liberty-upload",
+      "result": "Chief accepted: Liberty Ships (K3N5lNolnPs) is Private for Sat 26 Dec 17:00 London, with captions, end screen, playlist and thumbnail set. Lane green (0.43 a day). ww2 #611 merged. Thursday's review confirms the date.",
       "history": [
         {
           "at": "2026-12-23T09:33Z",
@@ -257896,7 +257901,7 @@
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6846-liberty-upload codex/J6846-liberty-upload"
         }
       ],
-      "remaining_action": "Publish the finished Liberty Ships records through Claude Code for Chief review",
+      "remaining_action": "",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -257929,11 +257934,7 @@
         "by": "codex",
         "note": "Delivery complete: K3N5lNolnPs processed HD, Private + provisional 26 Dec 17:00Z; Option B set, en-GB captions serving, "
       },
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6846-liberty-upload codex/J6846-liberty-upload",
-        "check_at": "2026-12-23T15:55:32+00:00"
-      }
+      "done_at": "2026-12-23T10:12Z"
     },
     {
       "id": "J6847",
@@ -258112,13 +258113,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T09:58Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T09:55Z",
-      "result": "parked for Chief: merge PR #611 (ww2, head 7e96ce2d0e8c, privacy review clean)",
+      "result": "Chief: ww2 #611 merged 23 Dec.",
       "history": [
         {
           "at": "2026-12-23T09:55Z",
@@ -258151,7 +258152,7 @@
           "what": "blocked: parked for Chief: merge PR #611 (ww2, head 7e96ce2d0e8c, privacy review clean)"
         }
       ],
-      "remaining_action": "Parked for Chief merge of ww2 PR #611",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@7e96ce2d0e",
@@ -258170,7 +258171,8 @@
       },
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "done_at": "2026-12-23T10:12Z"
     },
     {
       "id": "J6852",
@@ -258183,13 +258185,13 @@
       "stage": "picture",
       "after": "J6620",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "macbook",
       "created_at": "2026-12-23T09:59Z",
-      "result": "",
+      "result": "Chief ruling 23 Dec (#1235 and #1258 merged). 1. Veo Lite stays the route; no Omni. 2. From the Accidental Inventions test clips (J6620): Lite kept faces, gloves and style steady for 8 seconds, but anything handled by a person changed shape, vanished or floated. So a clip prompt asks for one slow camera move and at most one small motion. Nobody picks up, turns over, hands over, tears, peels or pours anything. If the still already shows the action, let it stay still. 3. No real names in any prompt, resistor values only in our own graphics, no dial faces with marks. 4. The five test clips are not used in the film. 5. The film is not started until its prompts are rewritten that way and checked; that is the new job below. Edison and Tesla (7 January) and Trinity (14 January) go first.",
       "history": [
         {
           "at": "2026-12-23T09:59Z",
@@ -258197,9 +258199,10 @@
           "what": "added"
         }
       ],
-      "remaining_action": "HOS 137: Chief decision on J6619/J6620 diagnostic pilot results, prompt fixes, and production route",
+      "remaining_action": "",
       "kind": "chief",
-      "plain": "Decide reuse, prompt fixes, and Lite vs Omni route after HOS 137 pilot review"
+      "plain": "Decide reuse, prompt fixes, and Lite vs Omni route after HOS 137 pilot review",
+      "done_at": "2026-12-23T10:12Z"
     },
     {
       "id": "J6853",
@@ -258212,13 +258215,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-23T10:02Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:01Z",
-      "result": "parked for Chief: OWB:029 Betelgeuse 7-day lane check is RED (6.6/day window-normalized; 3 confirmed English 100k+ longs: Oo5356DWKho Cosmicus 104k 19 Dec, l8w2MLbYtPw BRIGHT SIDE Series 393k 18 Dec, JffnXZ-dggg Fexl 266k 17 Dec). Evidence + hand-added scores.json laneChecks in PR #2253 (8a43639e26); nothing moved.",
+      "result": "Chief accepted: red. #2253 merged (video descriptions removed from the raw file, one held a creator's email address). The film moves a week back.",
       "history": [
         {
           "at": "2026-12-23T10:01Z",
@@ -258261,7 +258264,7 @@
           "what": "blocked: parked for Chief: OWB:029 Betelgeuse 7-day lane check is RED (6.6/day window-normalized; 3 confirmed English 100k+ longs: Oo5356DWKho Cosmicus 104k 19 Dec, l8w2MLbYtPw BRIGHT SIDE Series 393k 18 Dec, JffnXZ-dggg Fexl 266k 17 Dec). Evidence + hand-added scores.json laneChecks in PR #2253 (8a43639e26); nothing moved."
         }
       ],
-      "remaining_action": "Parked for Chief review of PR #2253 and OWB:029 schedule decision (RED lane)",
+      "remaining_action": "",
       "due": "2026-12-23T18:00:00Z",
       "for": "gemini",
       "kind": "studio",
@@ -258281,7 +258284,8 @@
       },
       "taskKeys": [
         "OWB:029"
-      ]
+      ],
+      "done_at": "2026-12-23T10:12Z"
     },
     {
       "id": "J6854",
@@ -258474,7 +258478,7 @@
       "title": "HOS 128 Edison and Tesla: make the clips",
       "needs": "mini",
       "repo": "hos",
-      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v03.md and CHIEF_ROW_CHANGES_v03.json on HOS main first; where the changes file lists a row, it wins over the plates. Clips only from kept stills. First the four test clips (P1:01a, P1:03a, P2:09b, P1:03b); look for flicker, a changed face, or things appearing by themselves, and stop if two of the four fail. Then part by part. Veo 3.1 Lite, 8 s, 5 credits each, limit 600 credits, 660 only with the reason written down. Slow camera movement and small natural motion; add \"Preserve the supplied composition and object identities throughout; no new objects or writing.\" One retry a row; a policy refusal is reworded, never repeated. Save each video from its own chat before anything else (the J6619 method), read the balance before and after, log every spend, strip the sound. GBP 0 cash.",
+      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v03.md and CHIEF_ROW_CHANGES_v03.json on HOS main first; where the changes file lists a row, it wins over the plates. Clips only from kept stills. First the four test clips (P1:01a, P1:03a, P2:09b, P1:03b); look for flicker, a changed face, or things appearing by themselves, and stop if two of the four fail. Then part by part. Veo 3.1 Lite, 8 s, 5 credits each, limit 600 credits, 660 only with the reason written down. Slow camera movement and small natural motion; add \"Preserve the supplied composition and object identities throughout; no new objects or writing.\" One retry a row; a policy refusal is reworded, never repeated. Save each video from its own chat before anything else (the J6619 method), read the balance before and after, log every spend, strip the sound. GBP 0 cash.\n\nChief (claude, 23 Dec 10:12Z): From the Accidental Inventions test clips (J6620): Lite kept faces, gloves and style steady for 8 seconds, but anything handled by a person changed shape, vanished or floated. So a clip prompt asks for one slow camera move and at most one small motion. Nobody picks up, turns over, hands over, tears, peels or pours anything. If the still already shows the action, let it stay still. Rewrite each clip prompt from its kept still that way before making it (for example, the envelope in P5:02c is already on the table and nobody slides it).",
       "ref": "",
       "film": "128",
       "stage": "picture",
@@ -258688,6 +258692,162 @@
       "for": "codex",
       "kind": "review",
       "plain": "Someone other than the maker picks the gallery picture for HOS 011"
+    },
+    {
+      "id": "J6866",
+      "title": "OWB 029 Betelgeuse: move the private schedule to Wed 6 January",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief decision on J6853 (red lane: 6.6 rival films a day and three from channels over 100,000). List every Orbit upload's live publishAt first; if Wed 6 January 18:00 London is taken, park. Reload vP1BbqZ_dnM in Studio, keep any edit Ben made, and change only its go-public time: from 2026-12-30T18:00:00Z to 2027-01-06T18:00:00Z. It stays Private. Do not touch the title, thumbnail test, captions or file. Read it back. Then update UPLOADS.json, 02_Video-Projects/029 status.json, 05_Analytics/scorecard/scores.json (air) and studio/plan.json in one PR, put the state change on the studio thread, and give the 7-day check a new date of 30 December and the 2-day check 4 January. GBP 0. Never open the public page.",
+      "ref": "",
+      "film": "029",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:12Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "OWB 029 Betelgeuse: move the private schedule to Wed 6 January",
+      "due": "2026-12-23T20:00:00Z",
+      "for": "claudecode",
+      "kind": "studio",
+      "plain": "Moves the Betelgeuse film a week later, because its subject is too crowded this week",
+      "mini_only": true
+    },
+    {
+      "id": "J6867",
+      "title": "HOS 137: rewrite the clip prompts after the test, with a short check",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Read 07_Edit-Project/PILOT_REVIEW_J6620.md and this ruling: From the Accidental Inventions test clips (J6620): Lite kept faces, gloves and style steady for 8 seconds, but anything handled by a person changed shape, vanished or floated. So a clip prompt asks for one slow camera move and at most one small motion. Nobody picks up, turns over, hands over, tears, peels or pours anything. If the still already shows the action, let it stay still. No real names in any prompt; resistor values only in our own graphics; no dial faces with marks; every prompt names its year and place, because Flow never sees the row before. Go through every Flow row in the picture plan against the locked script and write the changed rows in one file, like 128's CHIEF_ROW_CHANGES_v03.json. Move a row to our own graphic or an archive picture where the action cannot be shown with a camera move. Say how many clips that leaves and the credits at 5 each with one retry in four. Then one check by a non-maker: only faults that would waste a clip or mislead a viewer count; edit notes are listed but hold nothing. PR to HOS main, park for the Chief. GBP 0, nothing generated.",
+      "ref": "",
+      "film": "137",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:12Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "HOS 137: rewrite the clip prompts after the test, with a short check",
+      "due": "2026-12-31T12:00:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Rewrites the picture prompts for the Accidental Inventions film so clips come out clean"
+    },
+    {
+      "id": "J6868",
+      "title": "HOS 136 Trinity: re-time the picture plan to the passed narration",
+      "needs": "any",
+      "repo": "hos",
+      "body": "The narration is passed (hos136_long_natural_v03, 603.565 s; J6766, HOS #1257). The film airs Thu 14 January and Ben watches it by Mon 11 January. Re-time its picture plan and prompt boards to the v03 word timings as new files, using what 128 taught (07_Edit-Project/CHIEF_RULING_PICTURES_v03.md and CHIEF_ROW_CHANGES_v03.json in the 128 folder): a picture for every line, four words at most on a label, no blur or slow motion behind diagrams, no text card over 3.8 s, two cuts from one clip only when they are next to each other, every prompt names its year and place and no real person's name, every archive picture opened and looked at. From the Accidental Inventions test clips (J6620): Lite kept faces, gloves and style steady for 8 seconds, but anything handled by a person changed shape, vanished or floated. So a clip prompt asks for one slow camera move and at most one small motion. Nobody picks up, turns over, hands over, tears, peels or pours anything. If the still already shows the action, let it stay still. Treat the subject soberly: no people shown harmed. Run scripts/picture_qa.py's repeat rule on the plan. Give the credits with one retry in four. PR to HOS main.",
+      "ref": "",
+      "film": "136",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:12Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "HOS 136 Trinity: re-time the picture plan to the passed narration",
+      "due": "2026-12-26T18:00:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Matches the picture plan for the Trinity film to its finished narration, and prices it"
+    },
+    {
+      "id": "J6869",
+      "title": "HOS 136 Trinity: one independent check of the picture plan",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Not the maker. Check the re-timed plan against the locked script v03, its sources and the word timings. Give two lists: (A) rows where making the picture now would waste a clip or mislead a viewer, each with the exact new line; (B) everything else, as edit notes that hold nothing. Say how many rows can start. There is one round only: the Chief applies list A and starts the rest. PR to HOS main, park for the Chief. GBP 0.",
+      "ref": "",
+      "film": "136",
+      "stage": "picture",
+      "after": "J6868",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:12Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 136 Trinity: one independent check of the picture plan",
+      "due": "2026-12-27T18:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Checks the Trinity picture plan once before any pictures are made"
+    },
+    {
+      "id": "J6870",
+      "title": "J6838 topic tool: independent review of PR 2252",
+      "needs": "any",
+      "repo": "owb",
+      "body": "PR 2252 (head 3a00c79dd1) was made by claudecode, so you are the independent reader. Check each of the seven fixes listed on J6838 is really in the code and has a test that fails without it, by trying to break it offline with invented data: an older read over a newer red lane, {} and empty item lists, a video with no length, a struck-out big channel, a config under the wrong film, a one-row write to scores.json (only that row may change), an API error on the second of three topics. Run the tests with no API calls. One more point the Chief adds: saved evidence and reports must never hold video descriptions, which can carry people's email addresses. ACCEPT or FIX with exact lines, in jobs/reviews/<this job>/. No --write run, no API units, GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T10:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:12Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "J6838 topic tool: independent review of PR 2252",
+      "due": "2026-12-27T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Checks the fixes to the free research tool before it may change any film score"
     }
   ],
   "focus": [
