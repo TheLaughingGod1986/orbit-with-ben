@@ -258199,24 +258199,30 @@
           "at": "2026-12-23T10:03Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-23T10:04Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Quota checked: 2434/3000 used today (566 left). Full topic_wave CLI run needs ~920 units (wave+rivals+gap), so querying 7-day rivals only (4 search.list + videos/channels ~408 units) via topic_wave.Client and QuotaLedger."
         }
       ],
-      "remaining_action": "Check YouTube Data API quota and query strategy for OWB:029 7-day lane check",
+      "remaining_action": "Run read-only 7-day rivals query via topic_wave.py Client/QuotaLedger for betelgeuse and betelgeuse supernova",
       "due": "2026-12-23T18:00:00Z",
       "for": "gemini",
       "kind": "studio",
       "plain": "Checks how many rival films came out this week on Betelgeuse, before ours airs",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-23T10:03Z",
+        "at": "2026-12-23T10:04Z",
         "by": "gemini",
         "plan": [
           "Check quota and API plan",
           "Query YouTube Data API for 7-day Betelgeuse rivals",
           "Count and classify rivals (green/amber/red)",
           "Write PR evidence and scores.json laneChecks entry"
-        ]
+        ],
+        "note": "Quota checked: 2434/3000 used today (566 left). Full topic_wave CLI run needs ~920 units (wave+rivals+gap), so querying "
       },
       "taskKeys": [
         "OWB:029"
