@@ -264922,21 +264922,33 @@
           "at": "2026-12-23T22:15Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T22:16Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Inspect P4_04b_t3.png full-size as non-maker, choose KEEP (or t2 fallback), and close J6923 to unblock J6924",
+      "remaining_action": "Inspecting P4_04b_t3.png, 100% crops, receipt PR, and t1/t2 stills",
       "due": "2026-12-26T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the remade 1888 blizzard still before animating it",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T22:15Z",
+        "of": 4,
+        "at": "2026-12-23T22:16Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect P4_04b_t3 still, crops, receipt and hashes",
+          "Open HOS still-decision PR",
+          "Merge receipt and decision PRs as acting Chief",
+          "Complete J6923, update J6924, and post reports"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J6931",
