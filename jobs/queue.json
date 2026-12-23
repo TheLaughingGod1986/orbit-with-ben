@@ -258924,21 +258924,34 @@
           "at": "2026-12-23T14:45Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T14:48Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: 104 stills found on NAS stills_v03 with manifest; review table built"
         }
       ],
-      "remaining_action": "HOS 128 Edison and Tesla: non-maker check of the stills",
+      "remaining_action": "Checking the 104 stills against their spoken lines",
       "due": "2026-12-25T18:00:00Z",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Checks the still pictures for the Edison and Tesla film before any clips are made",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T14:45Z",
+        "of": 4,
+        "at": "2026-12-23T14:48Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read ruling and stills",
+          "Check people rows and test-clip rows",
+          "Check parts 1 to 6",
+          "Write STILL_DECISIONS and open HOS PR"
+        ],
+        "note": "104 stills found on NAS stills_v03 with manifest; review table built"
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J6859",
