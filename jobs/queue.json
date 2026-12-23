@@ -258805,6 +258805,11 @@
           "at": "2026-12-23T16:29Z",
           "by": "claudecode",
           "what": "released: Clean stop, 0 Creates, 0 credits. Kit ~/_desk/J6855: prompts/P4_09a|P5_02a|P5_02b|P5_03b_v01.txt (sha in take.py), scripts/take.py adapted from J6046v08, one hashed attachment per row (P4:08a v05 f622d648 for P4:09a; P4:09b v02 031b7501 for P5 rows), state ~/_desk/state/flow/hos011-j6855/<ROW>, NAS out 04_Generated-Clips/J6855_start_stills_v01 (copy after each take). Blocker: Playwright connect_over_cdp to 9222 hangs after ws connected (3 tries, 16:21-16:29Z) though /json works; next run: dryrun first, if still hung json/close the stuck Flow chat tab + one json/new per the frozen-tab fix"
+        },
+        {
+          "at": "2026-12-23T16:33Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Codex out of usage; next in its chain: gemini"
         }
       ],
       "remaining_action": "Run 4 guarded 0-credit takes once Playwright can attach to Chrome 9222",
@@ -258827,7 +258832,15 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J6856",
