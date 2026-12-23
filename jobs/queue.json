@@ -264507,13 +264507,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T21:27Z",
-      "eta": "2026-12-23T23:27Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T21:26Z",
-      "result": "",
+      "result": "Condition NOT met for J6862: J6923 blocked (parked for Chief: claudecode made P4:04b t2, cannot non-maker check; needs reroute to gemini/codex/cursor), J6924 (3 retry Veo Lite clips) open unclaimed, J6925 open. No 104/104 KEEP CLIP_DECISIONS_v02. J6862 kept blocked via wait --type input --recheck J6927, next check 2026-12-24T03:30Z.",
       "history": [
         {
           "at": "2026-12-23T21:26Z",
@@ -264529,6 +264529,11 @@
           "at": "2026-12-23T21:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T21:28Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met for J6862: J6923 blocked (parked for Chief: claudecode made P4:04b t2, cannot non-maker check; needs reroute to gemini/codex/cursor), J6924 (3 retry Veo Lite clips) open unclaimed, J6925 open. No 104/104 KEEP CLIP_DECISIONS_v02. J6862 kept blocked via wait --type input --recheck J6927, next check 2026-12-24T03:30Z."
         }
       ],
       "remaining_action": "Verify readiness: Run assemble_v01_j6862.py --mode render once J6925 lands CLIP_DECISIONS_v02.json (104/104 KEEP)",
