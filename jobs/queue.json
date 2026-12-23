@@ -1,5 +1,5 @@
 {
-  "next_id": 6816,
+  "next_id": 6817,
   "jobs": [
     {
       "id": "J0886",
@@ -255078,6 +255078,34 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6816",
+      "title": "WW2 022 Yamato: Chief ruling on J6813 recheck (FIX 1 reversed arrowhead)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Chief ruling on J6813, the independent recheck of the J6812 Yamato repairs (ww2 PR #603 @ 4759670). The review is ww2 PR #604, jobs/reviews/J6813/REVIEW.md, and was also posted as a comment on #603.\n\nThe worker recommends FIX, one bounded item. The CODE_15A v03 sinking-end arrowhead is reversed: arrow(points[-2], points[-1]) runs over a ~1.9 px final A* step, so the head points back NE towards Kure. Fix by starting the arrow ~25 points back, or by setting shrinkA=0 and shrinkB=0.\n\nEverything else checks out. The route is clear of land on an independent point-in-polygon and coastline-distance test (0 land samples, minimum stroke clearance 4.37 px outside the 7 px Kure marker zone). The Kyushu label is corrected. Thumbnail A v02 passes WW2 Rule 2. All 13 unchanged hashes, both manifest versions and narration v06 match.\n\nNeeded: rule FIX or accept, merge #604 at its exact head, and if FIX, queue the bounded arrow repair for the producer and a short non-producer recheck. J6809 stays held, J6626 cannot finish on CODE_15A until this is accepted, and packaging stays provisional for J6211. GBP 0.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/604",
+      "film": "022",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-23T06:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T06:31Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 022 Yamato: Chief ruling on J6813 recheck (FIX 1 reversed arrowhead)",
+      "kind": "chief"
     }
   ],
   "focus": [

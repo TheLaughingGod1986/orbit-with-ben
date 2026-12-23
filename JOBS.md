@@ -89,6 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6809 | mini | blocked | claudecode | – | 022 picture · review · WW2 022 Yamato: independent picture review of archive pool, v02 diagrams and three thumbnails (PR #600) | ww2 PR #600 (a5d5f67) |
 | J6813 | mini | claimed | claudecode | 2026-12-23T08:26Z | 022 picture · for claudecode · review · WW2 022 Yamato: independently recheck repaired route and thumbnail A | https://github.com/TheLaughingGod1986/ww2-channel/pull/601 |
+| J6816 | any | open | – | – | 022 picture · chief · WW2 022 Yamato: Chief ruling on J6813 recheck (FIX 1 reversed arrowhead) | https://github.com/TheLaughingGod1986/ww2-channel/pull/604 |
 
 Recently finished:
 
