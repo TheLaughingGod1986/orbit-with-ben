@@ -1,5 +1,5 @@
 {
-  "next_id": 6898,
+  "next_id": 6899,
   "jobs": [
     {
       "id": "J0886",
@@ -261530,6 +261530,36 @@
       "due": "2027-01-06T18:00:00Z",
       "kind": "image",
       "plain": "Generate the 128 start stills for Accidental Inventions (0 Flow credits) after Trinity stills finish"
+    },
+    {
+      "id": "J6898",
+      "title": "HOS 137 Accidental Inventions: non-maker check of the 128 stills",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-maker QA of the 128 HOS 137 Accidental Inventions Flow Nano Banana 2.1 start stills against `07_Edit-Project/CHIEF_ROW_CHANGES_v02.json` on HOS main, `01_Script/accidental_inventions_script_master_v02.md`, `01_Script/FACT_NOTES_v02.md`, and `07_Edit-Project/PILOT_REVIEW_J6620.md`. You did not generate the stills.\n\nInspect every still (using contact sheets and full-size checks for flagged rows) for: HOS 3D cartoon style lock vs `001_how_did_we_discover_germs.jpg` (16:9) / `hos_004_s01_how_small_cover_live_v06.jpg` (9:16); Explorer character-sheet match and knitted gloves on `P2:04.1`, `P2:04.2`, `P5:05.1`, `P5:05.2` (and no Explorer on any other row); no Orbit; no readable text, numbers, resistors/bands, or garbled dial/meter faces (check `P1:01`, `P1:02.1`, `P1:02.2`, `P1:04a.1` closely); hands/props positioned cleanly for zero-handled-motion Lite animation; full-bleed 9:16 framing on the 6 Short rows. Output `STILL_DECISIONS_v01.json` in a HOS PR (KEEP or FIX with exact single-change note). GBP 0, nothing generated.\n",
+      "ref": "HOS PR #1263 (d4dfebe4)",
+      "film": "137",
+      "stage": "picture",
+      "after": "J6897",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T15:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T15:34Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 137 Accidental Inventions: non-maker check of the 128 stills",
+      "due": "2027-01-07T18:00:00Z",
+      "kind": "qa",
+      "plain": "Independent check of all 128 Accidental Inventions start stills before clip generation"
     }
   ],
   "focus": [
