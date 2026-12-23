@@ -1,5 +1,5 @@
 {
-  "next_id": 6901,
+  "next_id": 6902,
   "jobs": [
     {
       "id": "J0886",
@@ -261620,6 +261620,36 @@
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)"
+    },
+    {
+      "id": "J6901",
+      "title": "HOS 137 Accidental Inventions: non-maker check of the 128 clips",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-maker moving-video QA of the 128 HOS 137 Accidental Inventions Veo 3.1 - Lite clips against `07_Edit-Project/CHIEF_ROW_CHANGES_v02.json` on HOS main, `01_Script/accidental_inventions_script_master_v02.md`, and `07_Edit-Project/PILOT_REVIEW_J6620.md`. You did not make the clips.\n\nFor each clip, inspect the moving video / dense frame sheet across the exact seconds used by the edit beside its spoken line: check for flicker (especially oscilloscope cluster and lighting-shift rows `P2:05.2`, `P3:03d.2`, `P4:03.1`, `P4:03.3`, `P4:04d.2`), morphing or floating props, face/Explorer drift, knitted-glove continuity, frozen frames, `S02:R1` first-second flutter motion, and full-bleed 9:16 framing on Shorts. Mark KEEP (with exact usable time window) or FIX with one exact repair note (within the 800-credit hard limit, 1 retry per row). Publish `CLIP_DECISIONS_v01.json` in a HOS PR and park for Chief. GBP 0, nothing generated.\n",
+      "ref": "HOS PR #1263 (d4dfebe4)",
+      "film": "137",
+      "stage": "picture",
+      "after": "J6900",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T15:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T15:35Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 137 Accidental Inventions: non-maker check of the 128 clips",
+      "due": "2027-01-11T18:00:00Z",
+      "kind": "qa",
+      "plain": "Independent moving-video check of all 128 Accidental Inventions clips before edit"
     }
   ],
   "focus": [
