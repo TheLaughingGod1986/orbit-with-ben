@@ -252,9 +252,9 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Is Titan Just a Dry Desert?](https://youtu.be/yDwDH-MV2wc) | 43 h (early) | 1078 | 31.2% | MISS | 61.5% | WATCH |
+| [Is Titan Just a Dry Desert?](https://youtu.be/yDwDH-MV2wc) | 44 h (early) | 1079 | 31.2% | MISS | 61.5% | WATCH |
 | [Is a Star Really Coming Towards Us?](https://youtu.be/v6euXX2omz4) | 3 d | 1240 | 47.6% | WATCH | 72.7% | PASS |
-| [How Would You Light a Fire on Titan?](https://youtu.be/McBNig_XScA) | 4 d | 1263 | 37.2% | MISS | 73.9% | PASS |
+| [How Would You Light a Fire on Titan?](https://youtu.be/McBNig_XScA) | 4 d | 1261 | 37.3% | MISS | 73.9% | PASS |
 | [What Happens When Gliese 710 Passes Through the Oort Cloud?](https://youtu.be/f17XCtUmN-g) | 6 d | 307 | 37.1% | MISS | 75.8% | PASS |
 | [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) | 8 d | 289 | 32.6% | MISS | 60.3% | WATCH |
 | [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 10 d | 723 | 33.0% | MISS | 62.1% | WATCH |
