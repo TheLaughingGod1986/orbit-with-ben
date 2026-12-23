@@ -1,5 +1,5 @@
 {
-  "next_id": 6925,
+  "next_id": 6926,
   "jobs": [
     {
       "id": "J0886",
@@ -264282,6 +264282,35 @@
       "remaining_action": "Make the 3 retry Veo 3.1 Lite 8 s clips (15 credits total, 535/600)",
       "due": "2026-12-27T18:00:00Z",
       "kind": "video"
+    },
+    {
+      "id": "J6925",
+      "title": "HOS 128 Edison and Tesla: non-maker check of 3 retry clips (N6:AC_WAVEa, P5:03f, P4:04b)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Non-maker check of the 3 HOS 128 retry clips from J6924 (N6:AC_WAVEa t02, P5:03f t02, P4:04b t02) using the same 8 fps frame-sheet + freeze/luma-step method as J6860. Verify N6:AC_WAVEa has clear air (no glowing dust motes), P5:03f has no sawdust burst, and P4:04b has only 1888 horse-drawn carriages/sleighs (no motor cars) across its 6.58 s span (covering P4:04b + P4:04c). Write CLIP_DECISIONS_v02.json (combining the 101 KEEP rows from CLIP_DECISIONS_v01.json with these 3 decisions, confirming 104/104 KEEP) in a small HOS PR (no media), and post on HOS desk so J6862 resumes immediately.",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "J6924",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T21:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T21:19Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Non-maker 8 fps frame-sheet check of the 3 retry clips and write CLIP_DECISIONS_v02.json",
+      "due": "2026-12-28T18:00:00Z",
+      "kind": "qa"
     }
   ],
   "focus": [
