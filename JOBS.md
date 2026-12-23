@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6871 | mini | blocked | claudecode | – | 021 edit · review · WW2 021: repair reordered story and obtain fresh blind mark |  |
 | J6872 | mini | open | – | – | review · Verify condition for J4659 |  |
 | J6873 | mini | open | – | – | 128 thumbs · for claudecode · review · HOS 128 Edison and Tesla: non-maker phone check of 3 thumbnails (J6864, PR #1262) |  |
+| J6874 | cloud | open (after J6873) | – | – | 128 thumbs · chief · HOS 128 Edison and Tesla: Chief thumbnail pick and PR #1262 merge |  |
 
 Recently finished:
 
