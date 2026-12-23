@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6780 | mini | blocked | codex | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z |  |
 | J6788 | mini | blocked | claudecode | – | 012 thumbs · for claudecode · assembly · Publish J6742 via Claude Code after privacy review |  |
 | J6790 | mini | open (after J5436) | – | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
-| J6791 | mini | open | – | – | 128 picture · for claudecode · review · HOS 128 Edison and Tesla: re-time the picture plan to the passed narration |  |
+| J6791 | mini | claimed | claudecode | 2026-12-23T02:38Z | 128 picture · for claudecode · review · HOS 128 Edison and Tesla: re-time the picture plan to the passed narration |  |
 | J6792 | mini | open (after J6791) | – | – | 128 picture · for gemini · review · HOS 128 Edison and Tesla: independent check of the re-timed picture plan |  |
 | J6793 | mini | open (after J6792) | – | – | 128 picture · video · HOS 128 Edison and Tesla: make the stills, then the clips |  |
 | J6794 | mini | blocked | claudecode | – | for claudecode · assembly · Retire watch copies of finished films, then switch on the storage guard |  |
