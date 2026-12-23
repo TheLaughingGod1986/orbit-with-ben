@@ -3,6 +3,7 @@
 import datetime as dt
 import sys
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -15,7 +16,26 @@ def f(i, air, done):
     return dict(id=i, title="", air=air, complete=done)
 
 
+class OneAMonth(unittest.TestCase):
+    def test_one_finished_long_a_month_is_enough(self):       # Ben, 23 Dec 2026
+        self.assertEqual(cb.TARGET, 1)
+        one = [f(m, f"2026-{m}-05", True) for m in ("10", "11", "12")]
+        extra = one + [f("x", "2026-11-19", False)]            # a second film that month is never a shortfall
+        self.assertIn("Both channels have 1 complete", cb.priority(one, extra, T)["why"])
+
+    def test_a_month_with_none_is_short(self):
+        one = [f(m, f"2026-{m}-05", True) for m in ("10", "11", "12")]
+        r = cb.priority(one, one[:2], T)
+        self.assertEqual((r["first"], r["channels"]["hos"]["2026-12"]["short"]), ("hos", 1))
+
+
 class Balance(unittest.TestCase):
+    """The arithmetic, at the old target of four, where a month can be part done."""
+    def setUp(self):
+        p = mock.patch.object(cb, "TARGET", 4)
+        p.start()
+        self.addCleanup(p.stop)
+
     def test_a_channel_with_its_four_done_yields_to_the_other(self):
         owb = [f(str(i), f"2026-11-0{i}", True) for i in range(1, 5)] + [f("9", "2026-12-06", True)] * 4
         hos = [f("a", "2026-11-05", True), f("b", "2026-11-12", False)] + [f("z", "2026-12-03", True)] * 4
