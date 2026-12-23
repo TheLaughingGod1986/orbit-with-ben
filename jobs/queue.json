@@ -257439,6 +257439,11 @@
           "at": "2026-12-23T09:00Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-23T09:00Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 253 min (heartbeat 2026-12-23T04:43:37Z)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Wait for seven consecutive clean daily studio_split checks (streak 3/7 as of 5 Dec; earliest 9 Dec) and a dated preceding-day notice, then stage the coordinated m",
@@ -257446,7 +257451,15 @@
       "recheck_of": "J3962",
       "mini_only": true,
       "due": "2026-12-23T10:00:01+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
