@@ -104,10 +104,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6779 | mini | blocked | codex | – | studio · First-day check at 6 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
 | J6780 | mini | blocked | codex | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z |  |
 | J6783 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021: fix J6781 archive labels on PR #594 and NARA email privacy CI on PR #572/#594 | J6579 |
-| J6786 | mini | claimed | claudecode | 2026-12-23T02:16Z | review · Verify condition for J6761 |  |
 
 Recently finished:
 
+- J6786 done: Verify condition for J6761 (UNMET at 00:20Z: J6763 still blocked; PR 2234 open at ccee0d03, 0 reviews, no Chief review queued. J6761 kept on hold (last_recheck J6786, next check 04:30Z). Nothing deleted, no spend.)
 - J6785 done: Verify condition for J6763 (J6763 condition partly met: PR 2234 exact head ccee0d03 (J6782 repair) has green Rules check 51197448007; independent Chief review of that head NOT done (0 reviews/comments, no Chief review job queued). J6763 kept held, recheck recorded (last_recheck J6785), next check 04:15Z. No reopen, merge or deploy.)
 - J6784 done: Verify condition for J6579 (J6579 condition UNMET at 23:51Z: J6783 still in progress (macbook-2); PR #572 a547fb7c and #594 da8309a8 check=FAILURE; no independent KEEP on updated heads; J6777 NAS copy check not due until 01:20Z 23 Dec. J6579 kept blocked via wait --recheck J6784, check-at 2026-12-23T01:30Z.)
 - J6782 done: Repair PR 2234 prelaunch test and return storage guard for review (PR 2234 head ccee0d03bb278e4cbdd856676441975c5f85ffa0: prelaunch test uses a real temp output dir and asserts the watch-checks handoff fails closed (empty/stale -> None, fresh -> accepted); test-only change. Rules check 51197448007 green on exact head; local prelaunch/publisher/watch/JS pass. Public review files: no home paths/secrets/bucket name; aggregate byte counts remain, left for Chief. Return to independent Chief review; no merge/deploy.)
@@ -117,4 +117,3 @@ Recently finished:
 - J6767 done: Verify condition for J3678 (Condition UNMET at 22 Dec 22:08Z: J6766 (independent acoustic review of HOS 136 v02 F2, F1/F3/F4 joins, Part 5 a/the flag) still open, no findings; HOS PR #1244 open, unmerged. J3678 kept held via wait --type input --recheck J6767, next check 2026-12-23T04:10Z (commit 49f3cc74).)
 - J6765 done: Publish J6763 via Claude Code after privacy review (406f531d13) (Chief FIX: PR 2234 Rules CI fails prelaunch fixture writing watch_checks.json. J6782 owns repair, green CI and return for independent Chief review. J6763 remains dependency-held with 2026-12-23T00:10Z recheck. No merge or deployment.)
 - J6764 done: Publish J6717 via Claude Code after privacy review (dc948dc2df) (Chief publication KEEP. PR 590 merged as 826476c5fed17508036f8204967869ab755c1319; checks and role/privacy guard clean. J6768 independent final review/watch delivery queued. J6717 held pending its ruling with 23 Dec noon recheck. No film approval or YouTube changes.)
-- J6760 done: WW2 021: Gemini change-only check of J6577 Chief-fix (PR #572 a547fb7) (done)
