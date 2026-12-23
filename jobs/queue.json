@@ -1,5 +1,5 @@
 {
-  "next_id": 6899,
+  "next_id": 6900,
   "jobs": [
     {
       "id": "J0886",
@@ -261560,6 +261560,36 @@
       "due": "2027-01-07T18:00:00Z",
       "kind": "qa",
       "plain": "Independent check of all 128 Accidental Inventions start stills before clip generation"
+    },
+    {
+      "id": "J6899",
+      "title": "HOS 137 Accidental Inventions: build the 4 code graphics and overlay updates",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Build the 4 animated house-style code graphics for HOS 137 Accidental Inventions specified in `07_Edit-Project/CHIEF_ROW_CHANGES_v02.json` (`moved` & `overlay_changes`) on HOS main, GBP 0, 0 Flow credits:\n1. `P1:04b.2` (16:9, 4.44 s): two hand-inked resistors in HOS period-paper/ink house style with exact bands (`1 MΩ` brown-black-green-gold installed, `10 kΩ` brown-black-orange-gold intended), staged on the spoken words; no static hold >4.0 s. Absorbs `P1:OV06` (dropped). Carries NO `x100` (so `P1:OV07`, moved to `41.95–43.55 s` on `P1:04c.1` before `P1:OV08` at `43.70 s`, does not double text).\n2. `P5:02c.3` (16:9, 4.80 s): animated hand-inked cross-section diagram of the adhesive strip lifting cleanly off paper fibres with microscopic spheres staying on the upper sheet and the lower page left clean; no static hold >4.0 s.\n3. `S01:R2` (full-bleed 9:16, 4.00 s): animated `10 kΩ` and `1 MΩ` resistors with exact bands, `\"10 kΩ → 1 MΩ\"` then `\"×100\"`, text strictly inside the 16:9 centre band, zero black/blurred letterbox bands, no static hold >4.0 s. Absorbs `S01:OV02` (dropped).\n4. `S02:R2` (full-bleed 9:16, 5.22 s): animated cross-section of microscopic spheres lifting cleanly off paper fibres, full-bleed 9:16 with centre-band framing and no static hold >4.0 s.\n\nAlso record the `overlay_changes` updates (`P1:OV06` dropped, `P1:OV07` moved to `41.95–43.55 s` on `P1:04c.1`, `S01:OV02` dropped) in the edit manifest / overlay timeline v05 and render per-row stills + MP4s to studio-live for non-maker QA. GBP 0, 0 Flow credits.\n",
+      "ref": "HOS PR #1263 (d4dfebe4)",
+      "film": "137",
+      "stage": "picture",
+      "after": "J6897",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T15:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T15:34Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 137 Accidental Inventions: build the 4 code graphics and overlay updates",
+      "due": "2027-01-08T18:00:00Z",
+      "kind": "chart",
+      "plain": "Build the 4 animated code graphics (resistors and microspheres) and apply overlay timing moves"
     }
   ],
   "focus": [

@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6895 | mini | open | – | – | 128 picture · for claudecode · chart · HOS 128: fix 10 diagrams and end card P6:05 from J6892 check |  |
 | J6897 | mini | open (after J6877) | – | – | 137 picture · image · HOS 137 Accidental Inventions: make the 128 stills | HOS PR #1263 (d4dfebe4) |
 | J6898 | mini | open (after J6897) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 128 stills | HOS PR #1263 (d4dfebe4) |
+| J6899 | mini | open (after J6897) | – | – | 137 picture · chart · HOS 137 Accidental Inventions: build the 4 code graphics and overlay updates | HOS PR #1263 (d4dfebe4) |
 
 Recently finished:
 
