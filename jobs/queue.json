@@ -256942,19 +256942,28 @@
           "at": "2026-12-23T08:30Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T08:30Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Fix search completeness and topic matching, then submit the corrected research tool for review",
+      "remaining_action": "Inspecting the existing research tools and Chief corrections",
       "due": "2026-12-29T12:00:00Z",
       "kind": "assembly",
       "plain": "Fix the research tool so incomplete searches and mismatched subjects cannot change film scores",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T08:30Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect current PR and ruling",
+          "Correct wave and topic guards",
+          "Test and document workflow handoff",
+          "Commit and return for independent review"
+        ]
       }
     }
   ],
