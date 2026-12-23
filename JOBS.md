@@ -85,7 +85,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6742 | mini | blocked | codex | – | 012 thumbs · thumb · WW2 012 Liberty Ships: listing package and three thumbnails |  |
 | J6749 | mini | blocked | codex | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
 | J6751 | any | blocked | codex | – | assembly · HOS vo_check: read spoken short-form numbers (two-forty = 240) |  |
-| J6753 | gemini | blocked | gemini | – | 128 vo · for gemini · review · HOS 128 natural v02: independent listen to three repaired joins | J3670 |
 | J6754 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (4e2cc483cc) |  |
 | J6756 | any | blocked | codex | – | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
 | J6761 | mini | blocked | claudecode | – | assembly · Board video store: measure its size and what tonight's automatic copies added |  |
