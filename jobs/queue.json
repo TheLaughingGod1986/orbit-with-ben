@@ -264587,19 +264587,33 @@
           "at": "2026-12-23T22:24Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T22:25Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6924; inspecting HOS 128 clip decisions, kept stills, and Flow runner"
         }
       ],
-      "remaining_action": "Make 3 retry Veo Lite clips (15 cr, 535/600); for P4:04b use kept P4_04b_t3.png (SHA256 704a1ccf071dc0f5; NOT t1/t2)",
+      "remaining_action": "Inspect CLIP_DECISIONS_v01.json, existing clip manifests, scripts, and NAS stills",
       "due": "2026-12-27T18:00:00Z",
       "kind": "video",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T22:24Z",
+        "of": 5,
+        "at": "2026-12-23T22:25Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect manifests and stills",
+          "Generate N6:AC_WAVEa t02",
+          "Generate P5:03f t02",
+          "Generate P4:04b t02",
+          "Verify outputs and open HOS PR"
+        ],
+        "note": "Claimed J6924; inspecting HOS 128 clip decisions, kept stills, and Flow runner"
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J6925",
