@@ -256401,9 +256401,14 @@
           "at": "2026-12-23T07:47Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Timeline verified: 72 shots, 14,630 frames, 83.36% archive, holds 5.08-11.92s, first 60s/last 20s 100% archive, min repeat gap 62.42s, max uses 2. SRT 158 cues match NARRATION_v06 + World War Two's. Found PR 602 CI fail: run_chain_v03.sh has mode 100755."
+        },
+        {
+          "at": "2026-12-23T07:49Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Visually inspected all 72 shots (sheet_1/sheet_2) and 14 full-res frames: S5 80-G-K-4919 split-panel FAIL is a real sea horizon false positive; S2/S43 L42-09.06.02 and S68 80-G-378525 WARNs are legible wartime haze; S9 CODE_15A v05 confirmed; S19/S41/S53 swaps clean undated general shots; PR 601 notes hold; exact frame boundaries confirmed on 10/10 sampled cuts."
         }
       ],
-      "remaining_action": "Visually inspecting flagged frames, v03 swaps, diagram pairs, and all-72 contact sheets",
+      "remaining_action": "Finalizing audio/loudness audit and recording demonstrated capabilities",
       "kind": "qa",
       "plain": "Independently checks the finished first cut of the Yamato film against the channel's picture, sound and caption rules",
       "rerouted_from": {
@@ -256415,9 +256420,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-23T07:47Z",
+        "at": "2026-12-23T07:49Z",
         "by": "gemini",
         "plan": [
           "Verify PR 602 files and NAS master",
@@ -256427,7 +256432,7 @@
           "Write independent QA verdict PR",
           "Park J6832 for Chief and report"
         ],
-        "note": "Timeline verified: 72 shots, 14,630 frames, 83.36% archive, holds 5.08-11.92s, first 60s/last 20s 100% archive, min repe"
+        "note": "Visually inspected all 72 shots (sheet_1/sheet_2) and 14 full-res frames: S5 80-G-K-4919 split-panel FAIL is a real sea "
       },
       "for": "gemini",
       "taskKeys": [
