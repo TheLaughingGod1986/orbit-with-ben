@@ -187689,6 +187689,11 @@
           "at": "2026-12-23T05:04Z",
           "by": "relay",
           "what": "condition verification queued: J6815"
+        },
+        {
+          "at": "2026-12-23T05:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T17:00:00Z"
         }
       ],
       "remaining_action": "Waiting for J6814 KEEP/FIX on take 2",
@@ -187715,10 +187720,12 @@
         "note": "Take 2 done: one Create, 0 credits (9,980 -> 9,980), still cc1f6f7d 1376x768; NAS checksum-verified, take 1 untouched; H"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Waiting for J6814 non-maker KEEP/FIX on v06 take 2 (NAS J6046_p3_08b_v06_rear_gallery/P3_08b_start_v06_t2.png sha cc1f6f7d; HOS draft PR #1252). KEEP = accepted per Chief 23 Dec 01:00Z, J5668 starts, J5924/J6044 close. FIX = both takes used; a further take needs a new Chief decision.",
-        "check_at": "2026-12-23T06:04:14+00:00",
-        "recheck_task": "J6815"
+        "type": "input",
+        "condition": "J6814 returned FIX on v06 take 2 (OWB PR #2245 head b8699258, jobs/reviews/J6046v06t2/REVIEW.md: collar fixed, but cheek/jaw edge still visible and Warren too large in frame). Both authorised takes are used; J5668 not released, J5924/J6044 not closed. Needs a new Chief decision on scope before any further take.",
+        "check_at": "2026-12-23T17:00:00Z",
+        "last_recheck": "J6815",
+        "checked_at": "2026-12-23T05:05:26+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
