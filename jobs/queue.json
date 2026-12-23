@@ -261595,16 +261595,21 @@
           "at": "2026-12-23T21:38Z",
           "by": "gemini",
           "what": "step 0 of 8 done: Claimed J6881; verifying STILL_DECISIONS_v02.json (97 KEEP, 96 clips) and adapting J6859 guarded Veo 3.1 Lite runner."
+        },
+        {
+          "at": "2026-12-23T21:40Z",
+          "by": "gemini",
+          "what": "step 1 of 8 done: Verified 96/96 kept still SHA-256s (97 KEEP minus held still P5:72b2) and built J6620 prompt table (~/_desk/J6881/prompts_v01.json); starting 4 test clips (20 cr)."
         }
       ],
-      "remaining_action": "Verify kept stills, Flow project, and build 96-row J6620 prompt table",
+      "remaining_action": "Generate and inspect 4 test clips (P1:01a, P1:07a, P2:28b2, P1:08a)",
       "due": "2027-01-04T18:00:00Z",
       "kind": "video",
       "plain": "Generates the 96 Veo 3.1 Lite clips for the Trinity Test film (600 cr cap)",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 8,
-        "at": "2026-12-23T21:38Z",
+        "at": "2026-12-23T21:40Z",
         "by": "gemini",
         "plan": [
           "Verify stills and build 96-row prompt table",
@@ -261616,7 +261621,7 @@
           "Generate Part 05 clips",
           "Final manifest, retries and HOS PR handoff"
         ],
-        "note": "Claimed J6881; verifying STILL_DECISIONS_v02.json (97 KEEP, 96 clips) and adapting J6859 guarded Veo 3.1 Lite runner."
+        "note": "Verified 96/96 kept still SHA-256s (97 KEEP minus held still P5:72b2) and built J6620 prompt table (~/_desk/J6881/prompt"
       },
       "taskKeys": [
         "HOS:136"
