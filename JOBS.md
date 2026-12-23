@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6798 | mini | claimed | gemini | 2026-12-23T05:08Z | 033_Why-This-Planet-Has-21-Year-Winters edit · qa · OWB 033 Uranus: check row 39 Ariel push jitter FAIL on the v06 trim preview |  |
 | J6801 | mini | open | – | – | 128 picture · for claudecode · review · HOS 128: repair picture plan v03 after J6793 FIX |  |
 | J6802 | mini | open (after J6801) | – | – | 128 picture · for gemini · review · HOS 128: independent re-check of corrected picture plan |  |
-| J6804 | mini | open (after J5229) | – | – | studio · Select approved single B thumbnails after T055 T056 T057 inconclusive results |  |
+| J6804 | mini | claimed | claudecode | 2026-12-23T05:11Z | studio · Select approved single B thumbnails after T055 T056 T057 inconclusive results |  |
 | J6805 | mini | open (after J6804) | – | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 
 Recently finished:
