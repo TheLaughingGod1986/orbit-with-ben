@@ -256386,9 +256386,14 @@
           "at": "2026-12-23T07:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T07:44Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Check the Yamato first cut against the channel rules and write a verdict",
+      "remaining_action": "Inspecting PR 602 records, J6626 brief, and NAS master integrity",
       "kind": "qa",
       "plain": "Independently checks the finished first cut of the Yamato film against the channel's picture, sound and caption rules",
       "rerouted_from": {
@@ -256401,13 +256406,22 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T07:39Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 6,
+        "at": "2026-12-23T07:44Z",
+        "by": "gemini",
+        "plan": [
+          "Verify PR 602 files and NAS master",
+          "Check archive rules, timeline, diagrams and captions",
+          "Visually inspect flagged shots, swaps and frames",
+          "Audit audio mix and test direct audio/video input",
+          "Write independent QA verdict PR",
+          "Park J6832 for Chief and report"
+        ]
       },
-      "for": "gemini"
+      "for": "gemini",
+      "taskKeys": [
+        "WW2:022"
+      ]
     },
     {
       "id": "J6833",
