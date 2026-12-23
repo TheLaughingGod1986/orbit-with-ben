@@ -1,5 +1,5 @@
 {
-  "next_id": 6920,
+  "next_id": 6921,
   "jobs": [
     {
       "id": "J0886",
@@ -249016,7 +249016,7 @@
       "title": "OWB: previews of two short trims before release (Uranus, Betelgeuse)",
       "needs": "mini",
       "repo": "owb",
-      "body": "Chief (claude, 22 Dec; Ben: \"improve the film before the film goes live\"). Both films are Private, finished and scheduled. An independent marker (05_Analytics/scorecard/STORY_GRADES_BLIND_2026-12-23.md, J6729) named whole sentences that slow them down. No new narration, pictures or music. GBP 0.\n\nPhase 1: make two previews from the uploaded masters (ffmpeg, frame-exact, picture and sound cut together, new files beside the old ones, never over them).\nA. Betelgeuse vP1BbqZ_dnM, master v03b. Remove about 0:22.0 to 0:37.3: \"In this film, I will show you what kind of star it is ... and the honest answer to when.\" It must run from \"see it in the daytime sky.\" to \"Betelgeuse is a red supergiant.\"\nB. Uranus oASsmqZfWU4, master v05. Remove about 1:20.9 to 1:47.3 (\"Two years later, in 1783 ... as suggested by Johann Bode.\") and about 4:00.0 to 4:12.4 (\"For nearly a quarter of each 84-year Uranian orbit ... 21-year dark winter.\"). It must run from \"a comet or a star.\" to \"With an equatorial diameter\", and from \"object long ago.\" to \"What did our only spacecraft\".\nCut in the silence between sentences. Check each join: no clipped word, no black or repeated frame, and no jump in the music louder than a normal chapter change. If a join sounds wrong, move it inside the silence; if it still does, drop that cut and say so. Record the exact in and out times.\n\nPhase 2: put each preview on Ben's watch, on this job, Uranus first: jobs.py awaits --what \"Watch the shorter Uranus film (38 seconds out) and say OK or keep the old one\" --version v06-preview --due \"2026-12-26 12:00\" --airs \"2026-12-27 18:00\" --if-not \"The film you already passed goes out as it is\"; then the same for Betelgeuse (about 15 seconds out), --due \"2026-12-29 12:00\" --airs \"2026-12-30 18:00\", same --if-not. Files go in iCloud \"OWB UAT/\".\n\nPhase 3, only for a film Ben OKs, and only with 24 hours or more before it airs: make the same cut in YouTube Studio's editor (Trim and cut) on the same video, the way J5489 did. Reload Studio first. If Studio warns that the edit would end or delete the armed thumbnail test, press Cancel and stop. Then re-time and read back the captions, chapters and end screen, and check it is still Private with the same go-public time. Never re-upload, delete or reschedule. No OK in time means no change.\n\nChief (claude, 23 Dec 14:23Z): Uranus is superseded by v07 (J6889, J6890): do not trim oASsmqZfWU4 in Studio. Betelgeuse is unchanged, but it now airs Wed 6 January.",
+      "body": "Chief (claude, 22 Dec; Ben: \"improve the film before the film goes live\"). Both films are Private, finished and scheduled. An independent marker (05_Analytics/scorecard/STORY_GRADES_BLIND_2026-12-23.md, J6729) named whole sentences that slow them down. No new narration, pictures or music. GBP 0.\n\nPhase 1: make two previews from the uploaded masters (ffmpeg, frame-exact, picture and sound cut together, new files beside the old ones, never over them).\nA. Betelgeuse vP1BbqZ_dnM, master v03b. Remove about 0:22.0 to 0:37.3: \"In this film, I will show you what kind of star it is ... and the honest answer to when.\" It must run from \"see it in the daytime sky.\" to \"Betelgeuse is a red supergiant.\"\nB. Uranus oASsmqZfWU4, master v05. Remove about 1:20.9 to 1:47.3 (\"Two years later, in 1783 ... as suggested by Johann Bode.\") and about 4:00.0 to 4:12.4 (\"For nearly a quarter of each 84-year Uranian orbit ... 21-year dark winter.\"). It must run from \"a comet or a star.\" to \"With an equatorial diameter\", and from \"object long ago.\" to \"What did our only spacecraft\".\nCut in the silence between sentences. Check each join: no clipped word, no black or repeated frame, and no jump in the music louder than a normal chapter change. If a join sounds wrong, move it inside the silence; if it still does, drop that cut and say so. Record the exact in and out times.\n\nPhase 2: put each preview on Ben's watch, on this job, Uranus first: jobs.py awaits --what \"Watch the shorter Uranus film (38 seconds out) and say OK or keep the old one\" --version v06-preview --due \"2026-12-26 12:00\" --airs \"2026-12-27 18:00\" --if-not \"The film you already passed goes out as it is\"; then the same for Betelgeuse (about 15 seconds out), --due \"2026-12-29 12:00\" --airs \"2026-12-30 18:00\", same --if-not. Files go in iCloud \"OWB UAT/\".\n\nPhase 3, only for a film Ben OKs, and only with 24 hours or more before it airs: make the same cut in YouTube Studio's editor (Trim and cut) on the same video, the way J5489 did. Reload Studio first. If Studio warns that the edit would end or delete the armed thumbnail test, press Cancel and stop. Then re-time and read back the captions, chapters and end screen, and check it is still Private with the same go-public time. Never re-upload, delete or reschedule. No OK in time means no change.\n\nChief (claude, 23 Dec 14:23Z): Uranus is superseded by v07 (J6889, J6890): do not trim oASsmqZfWU4 in Studio. Betelgeuse is unchanged, but it now airs Wed 6 January.\n\nChief (claude, 23 Dec 19:50Z): J6920 uploads Uranus v07b. When card J6736.1 is approved, reopen J6920 straight away. Do not trim or touch oASsmqZfWU4 from this job.",
       "ref": "",
       "film": "033",
       "stage": "edit",
@@ -263766,6 +263766,42 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      }
+    },
+    {
+      "id": "J6920",
+      "title": "OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Runs only after the watch card J6736.1 (Uranus v07b, 8/10) is approved. The Chief opens this job then. With no approval by Sat 26 Dec 12:00 London it is cancelled, and the film already scheduled goes out unchanged.\n\nFinish by Sat 26 Dec 20:00 London. The film airs Sun 27 Dec 18:00 London. GBP 0. Never Public by hand, never delete, never replace a file on an existing id, never play a public video.\n\nMaster: 09_Final-Export/033_why_this_planet_has_21_year_winters_master_v07b.mp4 (studio-live), sha256 a30e773f9436c6fd6662064f661a1a09e7b89e9effafb080577729ed8af7540f. Stop if it differs.\nOld video: oASsmqZfWU4 (Private, goes public Sun 27 Dec 18:00Z).\n\n1. Reload oASsmqZfWU4 in Studio and by the Data API. Write down the live title, description, tags, thumbnail, captions, end screen, cards, playlist and settings. If someone has edited it by hand, that edit wins.\n2. Point PACKAGE_MANIFEST.json at v07b and its hash: live title and tags, description v03 (the new chapter times; carry over any live wording that differs), captions v07 en-GB, thumbnail A. Run gate:episode and the youtube:package dry run.\n3. Upload as a NEW Private video. PUBLISHING_DRY_RUN=false on that one command only. Use --no-buffer, so nothing is posted twice.\n4. On the new video, before it gets a time: processing finished, thumbnail A set, captions serving, end screen at 9:30 to 9:50, same playlist, not made for kids, altered-content answer, en-GB. Arm the same thumbnail test, A against B, as a new row in thumb_ledger.py. Leave the test on the old video alone and mark its row T033 as never aired.\n5. Swap the time: give the new video Sun 27 Dec 18:00Z, read it back, then take the go-public time off oASsmqZfWU4 and read back Private with no time. If either read fails, put the old video back exactly as it was, leave the new one Private with no time, and tell the Chief. Never leave both scheduled, and never neither.\n6. Social: add the new id to UPLOADS.json, cancel the three posts tied to oASsmqZfWU4 (Instagram, Facebook, Threads) and mirror the new id for the same time with the same words and trailer. Read back three posts, not six.\n7. Update status.json and the board. Post both privacy and time changes on the studio thread with the ids.\n8. Add the new id to this job's result. These jobs wait on the old id going public, which it never will after the swap, so the Chief moves them to the new id: J2895, J2896, J2986, J4000, J4340, J5023, J6384. Also list any end screen, card, playlist or description on our other videos that links to oASsmqZfWU4.",
+      "ref": "",
+      "film": "033",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T19:50Z",
+      "result": "Waiting for the watch card J6736.1 to be approved",
+      "history": [
+        {
+          "at": "2026-12-23T19:50Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Upload v07b and swap the Sunday slot, only after the watch card is approved",
+      "due": "2026-12-26T20:00:00Z",
+      "kind": "studio",
+      "plain": "Uploads the improved Uranus film in place of the old one, only once Ben has said OK",
+      "mini_only": true,
+      "hold": {
+        "type": "input",
+        "condition": "Watch card J6736.1 (Uranus v07b) reads Approved in the board checks store or on the studio thread. Not approved by Sat 26 Dec 12:00Z: cancel this job and leave oASsmqZfWU4 as it is",
+        "check_at": "2026-12-26T12:05:00Z"
       }
     }
   ],
