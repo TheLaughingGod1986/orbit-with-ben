@@ -258777,20 +258777,34 @@
           "at": "2026-12-23T16:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T16:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Kit ~/_desk/J6855: 4 prompts (people by look, no names), driver from J6046v08 with one hashed attachment per row (P4:08a v05 f622d648 / P4:09b v02 031b7501)"
         }
       ],
-      "remaining_action": "HOS 011: start stills for P4:09a, P5:02a, P5:02b and P5:03b",
+      "remaining_action": "Dry-run the guarded 0-credit Flow driver, then one take per row",
       "due": "2027-01-06T12:00:00Z",
       "kind": "image",
       "plain": "Makes four missing pictures for the surgery film, at no cost",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T16:13Z",
+        "of": 5,
+        "at": "2026-12-23T16:15Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Prompts + guarded driver",
+          "Make P4:09a",
+          "Make P5:02a and P5:02b",
+          "Make P5:03b",
+          "Non-maker review + PR"
+        ],
+        "note": "Kit ~/_desk/J6855: 4 prompts (people by look, no names), driver from J6046v08 with one hashed attachment per row (P4:08a"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6856",
