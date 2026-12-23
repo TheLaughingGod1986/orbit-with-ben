@@ -256,9 +256,74 @@ for _ in range(20):
                 return [f"absent{i}" for i in range(50)] if order == "viewCount" else ids
         r = tw.run(Full(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW)
         self.assertFalse(r["coverageComplete"])
+        self.assertFalse(r["coverage"]["wave"]["complete"])
+        self.assertTrue(r["coverage"]["rivals"]["complete"] and r["coverage"]["gap"]["complete"])
         self.assertTrue(any("metadata missing" in n for n in r["notes"]))
-        with self.assertRaises(ValueError):
-            tw.write_scores(r, "WW2:024", self.tmp / "not-written.json")
+        scores = self._scores()
+        row = tw.write_scores(r, "WW2:024", scores, now=NOW)
+        self.assertEqual(row["_written"], ["apiGap", "laneChecks"])
+        saved = json.loads(scores.read_text())["items"][0]
+        self.assertEqual(saved["wave"], {"at": "2026-11-01", "hits": 9})   # bounded wave never overwrites
+        self.assertEqual(saved["gap"], {"weak": 1})                       # browser gap untouched
+
+    def _scores(self):
+        scores = self.tmp / "scores-partial.json"
+        scores.write_text(json.dumps({"rules": {"busyPass": 3, "busyNear": 6}, "items": [
+            {"id": "WW2:024", "air": "2026-12-24", "wave": {"at": "2026-11-01", "hits": 9}, "gap": {"weak": 1},
+             "laneChecks": [{"at": "2026-12-01", "lane": "green"}]}]}))
+        return scores
+
+    def _full_wave(self, low_views):
+        """viewCount page of 50 with nextPageToken; the lowest result has low_views."""
+        extra = {f"f{i}": vid(f"f{i}", "P-39 film", 30, 900, 100_000 if i < 49 else low_views, "small") for i in range(50)}
+        class FullFloor(FakeClient):
+            def search(self, q, order, *args):
+                ids = super().search(q, order, *args)
+                self.search_has_more = order == "viewCount"
+                return list(extra) if order == "viewCount" else ids
+            def videos_by_ids(self, ids):
+                self.ledger.consume("videos.list", 1)
+                return [extra.get(i) or VIDEOS[i] for i in ids if i in extra or i in VIDEOS]
+        return tw.run(FullFloor(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW)
+
+    def test_full_wave_page_below_view_floor_is_complete(self):
+        r = self._full_wave(5_000)
+        self.assertTrue(r["coverage"]["wave"]["complete"])
+        self.assertTrue(any("so no qualifying video lies beyond it" in n for n in r["notes"]))
+        self.assertEqual(r["wave"]["hits"], 49)
+
+    def test_full_wave_page_near_view_floor_is_bounded(self):
+        r = self._full_wave(15_000)      # under 30k but inside the order-inversion margin: not proof
+        self.assertFalse(r["coverage"]["wave"]["complete"])
+
+    def test_full_wave_page_above_view_floor_is_bounded(self):
+        r = self._full_wave(31_000)
+        self.assertFalse(r["coverage"]["wave"]["complete"])
+        self.assertTrue(any("31,000 views" in n for n in r["coverage"]["wave"]["notes"]))
+        row = tw.write_scores(r, "WW2:024", self._scores(), now=NOW)
+        self.assertNotIn("wave", row["_written"])
+        self.assertIn("wave", row["_skipped"])
+
+    def test_uncertain_rival_skips_lane_but_writes_wave_and_rescore_clears_it(self):
+        class Unknown(FakeClient):
+            def videos_by_ids(self, ids):
+                result = super().videos_by_ids(ids)
+                return [dict(v, snippet={k: val for k, val in v["snippet"].items() if k != "defaultAudioLanguage"})
+                        if v["id"] == "r2" else v for v in result]
+        r = tw.run(Unknown(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW)
+        self.assertFalse(r["coverage"]["rivals"]["complete"])
+        self.assertIn("r2", r["coverage"]["rivals"]["notes"][0])
+        scores = self._scores()
+        row = tw.write_scores(r, "WW2:024", scores, now=NOW)
+        self.assertEqual(row["_written"], ["wave", "apiGap"])
+        self.assertEqual(json.loads(scores.read_text())["items"][0]["laneChecks"], [{"at": "2026-12-01", "lane": "green"}])
+        struck = tw.rescore(r, exclude={"r2"})      # a person strikes the uncertain one out: lane can now be written
+        self.assertTrue(struck["coverage"]["rivals"]["complete"])
+        self.assertTrue(struck["coverageComplete"])
+
+    def test_older_saved_read_without_components_uses_overall_flag(self):
+        self.assertFalse(any(c["complete"] for c in tw.coverage_of({"coverageComplete": False}).values()))
+        self.assertTrue(all(c["complete"] for c in tw.coverage_of({"coverageComplete": True}).values()))
 
     def test_unknown_rival_is_not_a_green_lane(self):
         class Unknown(FakeClient):

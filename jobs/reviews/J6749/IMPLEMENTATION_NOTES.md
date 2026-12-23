@@ -34,3 +34,28 @@ Quota accounting remains conservative at 100 internal budget units per search an
 Fresh comparisons and a two-page Zero follow-up are in COMPARISON.md. Bounded continuation is now available with `--pages 1..5` on both entry points. The default remains one page and a combined completeness guard. The planner quotes the larger worst-case budget for the requested page cap; it cannot spend beyond the shared ledger. Every fetched search page records IDs and a continuation flag. Existing evidence paths are refused by both CLIs. Exact time-window boundaries no longer use rounded ages. Total live internal quota today: 2,434/3,000.
 
 The paging read remains incomplete for waves, so rollout/score writes remain unfinished. Separate coverage per component and bounded-wave semantics need tests and review before rollout. Saved plans show what the weekly and due workflows would select; they have not run or completed the separate weekly job. No operational writes, schedule changes or film approvals.
+
+## 23 December: per-component coverage (Claude Code, from codex checkpoint 671c941353)
+
+Coverage is now judged separately for `wave`, `rivals` and `gap` (`result.coverage.<name>.complete` + notes); `coverageComplete` stays as the all-three flag.
+
+- `write_scores` writes only the components whose coverage is complete and leaves every other existing field untouched: a bounded rival page never becomes a lane check (so never a green lane), a bounded wave page never replaces `wave`, an incomplete gap read never replaces `apiGap`. Browser `gap` / `score.gap` are still never written. Nothing complete = nothing written (CLI exit 4). The CLI prints what it wrote and what it skipped and why.
+- Missing metadata is charged to the component whose search returned the id, not to all three.
+- Uncertain rivals (unknown language, hidden subscribers or date) block only the rivals component, and the note names the ids. `--rescore --exclude ID` recomputes it, so a person who strikes the uncertain one out can then write the lane.
+- Bounded-wave rule: a viewCount page that hits its limit still proves the wave complete if its lowest result is under 10,000 views (`WAVE_FLOOR_PROOF`, a third of the 30k threshold), because anything further down the order has fewer views. The margin exists because search.list's viewCount order is only roughly descending. Evidence from the saved two-page Zero read (`api_runs_2026-12-23/WW2-026-pages2.json`): page 1 has 19 local order inversions in each band, and page 2 held **no** 30k+ video (medium page 2 max 970 views, long page 2 max 3,467), so page 1 already held every qualifying video.
+- Saved reads from before this change carry only the overall flag; `coverage_of()` applies it to all three, which fails closed. Their component state was worked out offline below and has **not** been rewritten into them.
+
+Offline derivation for the saved 23 Dec reads (lowest views per duration band, raw wave rows):
+
+| read | medium low | long low | wave under new rule | rivals |
+|---|---|---|---|---|
+| WW2-024 P-39 | 68 | 136 | complete | complete (no page limit) |
+| WW2-026 Zero (1 page) | 344 | 3,084 | complete | bounded (both date pages full) |
+| WW2-026 Zero (2 pages) | 109 | 158 | complete | complete |
+| WW2-027 Catalina | 397 | 610 | complete | complete |
+
+So under the new rule a fresh one-page read of each topic would be writable for the wave. Zero's rivals need `--pages 2`. Nothing was written to the canonical scorecard, and no API call was made in this step (ledger 2,434/3,000 today, from codex's reads).
+
+Tests: 30 offline (5 new: view-floor proof, near-floor margin, bounded wave skipped while lane/apiGap are written, uncertain rival skips the lane only and rescore clears it, older-read fallback).
+
+Remaining for the Chief: review the per-component write rule and the 10k proof margin; after that, `--write` runs from fresh reads and the J4776 / lane-check rollout.

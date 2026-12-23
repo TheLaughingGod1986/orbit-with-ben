@@ -71,7 +71,8 @@ def execute(tasks, client, ledger, out, now):
         dest.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
         dest.with_suffix(".md").write_text(tw.markdown(result, task["topic"]))
         outcomes.append({"topic": task["topic"], "status": "review" if result.get("complete") else "quota deferred",
-                         "coverageComplete": result.get("coverageComplete", False)})
+                         "coverageComplete": result.get("coverageComplete", False),
+                         "coverage": {k: c["complete"] for k, c in tw.coverage_of(result).items()} if result.get("complete") else {}})
         if not result.get("complete"):
             # Preserve deadline ordering: do not spend on weekly work after a due lane was deferred.
             outcomes.extend({"topic": t["topic"], "status": "deferred behind quota stop"}

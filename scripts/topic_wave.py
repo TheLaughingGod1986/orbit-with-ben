@@ -63,6 +63,10 @@ BIG_SUBS = 100_000
 GAP_TOP = 10
 GAP_OLD_YEARS = 3
 GAP_SMALL_SUBS = 50_000
+# search.list viewCount order is only roughly descending (J6749 two-page Zero read, 23 Dec: 19-26 local inversions per
+# page, yet page 2 held no 30k+ video in either band). A full page proves the wave complete only if its lowest result
+# sits well under the threshold: under a third of it.
+WAVE_FLOOR_PROOF = WAVE_MIN_VIEWS // 3
 
 
 class QuotaExhausted(RuntimeError):
@@ -282,40 +286,87 @@ def run(client: Client, ledger: QuotaLedger, phrases: list[str], pattern: str, g
         return {"complete": False, "stopped": f"plan needs about {need} units, {left} left today; nothing read"}
     wave_after = market_track.iso_utc(now - dt.timedelta(days=WAVE_DAYS))
     rival_after = market_track.iso_utc(now - dt.timedelta(days=RIVAL_DAYS))
-    wave_ids, rival_ids, notes = [], [], []
+    wave_ids, rival_ids, wave_full = [], [], []
+    cov: dict[str, list[str]] = {"wave": [], "rivals": [], "gap": []}
     try:
         for p in phrases:
             for d in wave_durations:
                 got = client.search(p, "viewCount", 50, wave_after, d)
                 if getattr(client, "search_has_more", len(got) == 50):
-                    notes.append(f"wave search '{p}' ({d}) has bounded coverage")
+                    wave_full.append((p, d, got))   # judged after metadata: see view_floor_notes()
                 wave_ids += got
             for d in wave_durations:   # medium (4-20 min) + long (20+): Shorts cannot crowd out the 50-result page
                 got = client.search(p, "date", 50, rival_after, d)
                 if getattr(client, "search_has_more", len(got) == 50):
-                    notes.append(f"rivals search '{p}' ({d}) reached its page limit; the 7-day count may be low")
+                    cov["rivals"].append(f"rivals search '{p}' ({d}) reached its page limit; the 7-day count may be low")
                 rival_ids += got
         gap_ids = client.search(gap_phrase, "relevance", GAP_TOP)
         rows = fetch_rows(client, wave_ids + rival_ids + gap_ids, pat, now)
-        missing = set(wave_ids + rival_ids + gap_ids) - rows.keys()
-        if missing:
-            notes.append(f"metadata missing for {len(missing)} videos")
+        for name, ids in (("wave", wave_ids), ("rivals", rival_ids), ("gap", gap_ids)):
+            missing = set(ids) - rows.keys()
+            if missing:
+                cov[name].append(f"{name}: metadata missing for {len(missing)} videos")
         if len(gap_ids) < GAP_TOP:
-            notes.append(f"gap has only {len(gap_ids)} of {GAP_TOP} requested results")
+            cov["gap"].append(f"gap has only {len(gap_ids)} of {GAP_TOP} requested results")
     except QuotaExhausted as e:
         return {"complete": False, "stopped": str(e)}
+    info = []
+    for p, d, got in wave_full:
+        bounded, floor = view_floor(got, rows)
+        if bounded:
+            cov["wave"].append(f"wave search '{p}' ({d}) has bounded coverage"
+                               + (f": its lowest result still has {floor:,} views" if floor is not None else ""))
+        else:
+            info.append(f"wave search '{p}' ({d}) hit its page limit, but its lowest result has {floor:,} views"
+                        f" (under {WAVE_FLOOR_PROOF:,}), so no qualifying video lies beyond it")
     pick = lambda ids: [rows[i] for i in dict.fromkeys(ids) if i in rows]  # noqa: E731
     raw = {"wave": pick(wave_ids), "rivals": pick(rival_ids), "gap": pick(gap_ids)}
-    uncertain = [r for r in raw["rivals"] if r["id"] not in (exclude or set()) and r["onTopic"]
-                 and r["seconds"] >= LONG_MIN_S and r["lang"] != "other"
-                 and (r["lang"] == "unknown" or r["subs"] is None or r["ageDays"] is None)]
-    if uncertain:
-        notes.append(f"{len(uncertain)} potential rivals have unknown language, subscribers or date")
     out = summarise(raw["wave"], raw["rivals"], raw["gap"], exclude or set(), now, gap_phrase)
+    coverage = {k: {"complete": not v, "notes": v} for k, v in cov.items()}
+    coverage = with_uncertain_rivals(coverage, raw["rivals"], exclude or set())
     return {"complete": True, "readAt": market_track.iso_utc(now), "phrases": phrases, "pattern": pattern,
-            "gapPhrase": gap_phrase, "exclude": sorted(exclude or ()), "notes": notes, "coverageComplete": not notes, **out, "raw": raw,
+            "gapPhrase": gap_phrase, "exclude": sorted(exclude or ()), **coverage_fields(coverage, info), **out, "raw": raw,
             "searchPages": getattr(client, "search_history", [])[history_start:],
             "quotaUsedToday": ledger.used(), "quotaCap": ledger.cap}
+
+
+def view_floor(ids: list[str], rows: dict[str, dict]) -> tuple[bool, int | None]:
+    """A full viewCount-ordered page is still complete for the wave if its lowest result is far under the 30k floor
+    (WAVE_FLOOR_PROOF): anything further down the order has fewer views and cannot qualify. Returns (bounded, lowest)."""
+    views = [rows[i]["views"] for i in ids if i in rows and rows[i]["views"] is not None]
+    if not views or len(views) < len(ids):
+        return True, min(views) if views else None   # unknown views: cannot prove the floor
+    low = min(views)
+    return low >= WAVE_FLOOR_PROOF, low
+
+
+UNCERTAIN = "potential rivals have unknown language, subscribers or date"
+
+
+def with_uncertain_rivals(coverage: dict, rival_rows: list[dict], exclude: set[str]) -> dict:
+    """Recompute the uncertain-rival note (it depends on pattern and strike-outs, so --rescore can clear it)."""
+    uncertain = [r for r in rival_rows if r["id"] not in exclude and r["onTopic"]
+                 and r["seconds"] >= LONG_MIN_S and r["lang"] != "other"
+                 and (r["lang"] == "unknown" or r["subs"] is None or r["ageDays"] is None)]
+    notes = [n for n in coverage["rivals"]["notes"] if UNCERTAIN not in n]
+    if uncertain:
+        notes.append(f"{len(uncertain)} {UNCERTAIN}: {', '.join(r['id'] for r in uncertain)}")
+    return {**coverage, "rivals": {"complete": not notes, "notes": notes}}
+
+
+def coverage_fields(coverage: dict, info: list[str]) -> dict:
+    notes = [n for c in coverage.values() for n in c["notes"]]
+    return {"coverage": coverage, "notes": notes + info,
+            "coverageComplete": all(c["complete"] for c in coverage.values())}
+
+
+def coverage_of(result: dict) -> dict:
+    """Per-component coverage; reads saved before 23 Dec carry only the overall flag, applied to all three."""
+    if isinstance(result.get("coverage"), dict):
+        return result["coverage"]
+    ok = bool(result.get("coverageComplete", False))
+    return {k: {"complete": ok, "notes": [] if ok else ["older read: overall coverage incomplete"]}
+            for k in ("wave", "rivals", "gap")}
 
 
 def rescore(saved: dict, pattern: str | None = None, exclude: set[str] | None = None) -> dict:
@@ -327,7 +378,10 @@ def rescore(saved: dict, pattern: str | None = None, exclude: set[str] | None = 
     now = market_track.parse_iso_utc(saved["readAt"])
     ex = set(saved.get("exclude") or ()) | set(exclude or ())
     out = summarise(raw["wave"], raw["rivals"], raw["gap"], ex, now, saved["gapPhrase"])
-    return {**saved, **out, "pattern": pat.pattern, "exclude": sorted(ex), "raw": raw, "rescored": True}
+    coverage = with_uncertain_rivals(coverage_of(saved), raw["rivals"], ex)
+    old_info = [n for n in saved.get("notes") or [] if "so no qualifying video lies beyond it" in n]
+    return {**saved, **out, **coverage_fields(coverage, old_info), "pattern": pat.pattern, "exclude": sorted(ex),
+            "raw": raw, "rescored": True}
 
 
 def lane(busy: float, big: bool, rules: dict) -> str:
@@ -337,34 +391,46 @@ def lane(busy: float, big: bool, rules: dict) -> str:
 
 
 def write_scores(result: dict, topic: str, path: pathlib.Path = SCORES_PATH, now: dt.datetime | None = None) -> dict:
-    """Put confirmed wave, advisory apiGap and lane check on the row; reject incomplete coverage."""
+    """Put each component whose coverage is complete on the row: wave, advisory apiGap, lane check.
+
+    A component with incomplete coverage is skipped and its existing scorecard field left untouched (a bounded rival
+    page never becomes a green lane; a bounded wave page never becomes a wave count). Nothing complete: nothing written.
+    The browser `gap` and score.gap are never touched. Returns the row with `_written` / `_skipped` lists."""
     if not result.get("complete"):
         raise ValueError("incomplete result; scorecard not written")
-    if not result.get("coverageComplete", False):
+    cov = coverage_of(result)
+    if not any(c["complete"] for c in cov.values()):
         raise ValueError("coverage incomplete; scorecard not written")
     doc = json.loads(path.read_text())
     row = next((r for r in doc["items"] if r.get("id") == topic), None)
     if row is None:
         raise KeyError(f"{topic} not in {path.name}")
     w, g, rv = result["wave"], result["gap"], result["rivals"]
-    row["wave"] = {k: w[k] for k in ("at", "days", "hits", "views", "small", "langUnknown", "subsUnknown")} | {"source": w["source"]}
-    flagged = [f"{r['rank']}:{'/'.join(r['weak'])}" for r in result["videos"]["gap"] if r["weak"]]
-    row["apiGap"] = {"phrase": g["phrase"], "weak": g["weak"], "at": g["at"],
-                                          "basis": f"YouTube Data API relevance top {g['of']} (topic_wave.py): {', '.join(flagged) or 'none weak'}."}
-    check = {"at": rv["at"], "busyRealPerDay": rv["busyRealPerDay"], "bigChannel": rv["bigChannel"],
-             "lane": lane(rv["busyRealPerDay"], rv["bigChannel"], doc.get("rules") or {}),
-             "basis": f"YouTube Data API (topic_wave.py): {rv['count']} English longs 4 min+ from 1k+ channels in 7 days"
-                      + (f"; a 100k+ channel posted, counts until {rv['bigChannelUntil']}" if rv["bigChannel"] else "") + "."}
-    if rv.get("bigChannelUntil"):
-        check["bigChannelUntil"] = rv["bigChannelUntil"]
-    air = market_track.parse_iso_utc(str(row.get("air") or "")[:10] + "T00:00:00Z") if row.get("air") else None
-    if air:
-        check["daysBefore"] = (air.date() - dt.date.fromisoformat(rv["at"])).days
-    checks = [c for c in row.get("laneChecks") or [] if c.get("at") != rv["at"] or c.get("source") != "topic_wave"]
-    row["laneChecks"] = checks + [check | {"source": "topic_wave"}]
+    written, skipped = [], {k: c["notes"] for k, c in cov.items() if not c["complete"]}
+    if cov["wave"]["complete"]:
+        row["wave"] = {k: w[k] for k in ("at", "days", "hits", "views", "small", "langUnknown", "subsUnknown")} | {"source": w["source"]}
+        written.append("wave")
+    if cov["gap"]["complete"]:
+        flagged = [f"{r['rank']}:{'/'.join(r['weak'])}" for r in result["videos"]["gap"] if r["weak"]]
+        row["apiGap"] = {"phrase": g["phrase"], "weak": g["weak"], "at": g["at"],
+                         "basis": f"YouTube Data API relevance top {g['of']} (topic_wave.py): {', '.join(flagged) or 'none weak'}."}
+        written.append("apiGap")
+    if cov["rivals"]["complete"]:
+        check = {"at": rv["at"], "busyRealPerDay": rv["busyRealPerDay"], "bigChannel": rv["bigChannel"],
+                 "lane": lane(rv["busyRealPerDay"], rv["bigChannel"], doc.get("rules") or {}),
+                 "basis": f"YouTube Data API (topic_wave.py): {rv['count']} English longs 4 min+ from 1k+ channels in 7 days"
+                          + (f"; a 100k+ channel posted, counts until {rv['bigChannelUntil']}" if rv["bigChannel"] else "") + "."}
+        if rv.get("bigChannelUntil"):
+            check["bigChannelUntil"] = rv["bigChannelUntil"]
+        air = market_track.parse_iso_utc(str(row.get("air") or "")[:10] + "T00:00:00Z") if row.get("air") else None
+        if air:
+            check["daysBefore"] = (air.date() - dt.date.fromisoformat(rv["at"])).days
+        checks = [c for c in row.get("laneChecks") or [] if c.get("at") != rv["at"] or c.get("source") != "topic_wave"]
+        row["laneChecks"] = checks + [check | {"source": "topic_wave"}]
+        written.append("laneChecks")
     doc["updatedAt"] = market_track.iso_utc(now or market_track.utc_now())
     path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
-    return row
+    return {**row, "_written": written, "_skipped": skipped}
 
 
 def markdown(result: dict, topic: str) -> str:
@@ -376,6 +442,8 @@ def markdown(result: dict, topic: str) -> str:
              f" (language unset on {w['langUnknown']}, subscribers hidden on {w['subsUnknown']}).",
              f"- Observed rivals: {rv['count']} English longs from 1k+ channels in 7 days = {rv['busyRealPerDay']}/day; 100k+ channel: {'yes' if rv['bigChannel'] else 'no'}.",
              f"- Gap: {g['weak']} of {g['of']} beatable for '{g['phrase']}' (API relevance, not browser page one).", ""]
+    cov = coverage_of(result)
+    lines += ["Coverage: " + ", ".join(f"{k} {'complete' if c['complete'] else 'INCOMPLETE (not written)'}" for k, c in cov.items()), ""]
     lines += [f"- {n}" for n in result.get("notes") or []]
     for name, rows in result["videos"].items():   # raw rows stay in the JSON only
         lines += ["", f"## {name} (strike off-topic ones with --exclude ID)", "", "| id | title | channel | subs | views | min | age d | lang | flags |", "|---|---|---|---|---|---|---|---|---|"]
@@ -428,8 +496,14 @@ def main(argv: list[str] | None = None) -> int:
         if not result.get("complete"):
             print("not written: incomplete read", file=sys.stderr)
             return 3
-        write_scores(result, a.topic, a.scores)
-        print(f"wrote {a.topic} to {a.scores}")
+        try:
+            row = write_scores(result, a.topic, a.scores)
+        except ValueError as e:
+            print(f"not written: {e}", file=sys.stderr)
+            return 4
+        print(f"wrote {', '.join(row['_written'])} for {a.topic} to {a.scores}")
+        for k, why in row["_skipped"].items():
+            print(f"skipped {k} (coverage incomplete): {'; '.join(why)}", file=sys.stderr)
     return 0 if result.get("complete") else 3
 
 
