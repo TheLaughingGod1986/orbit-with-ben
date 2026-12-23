@@ -261149,6 +261149,11 @@
           "at": "2026-12-23T17:11Z",
           "by": "relay",
           "what": "condition verification queued: J6912"
+        },
+        {
+          "at": "2026-12-23T18:31Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Wait for non-maker split reviews J6910 (16 stills, claudecode) and J6911 (81 stills, gemini), then combine into STILL_DECISIONS_v01.json and unlock J6881",
@@ -261181,7 +261186,8 @@
         "condition": "Acting Chief ruling (gemini, 23 Dec 2026): J6877 had a verified two-maker split in STILLS_MANIFEST_v02.json (97/97 sha256 OK, 0 cr, Flow 9980->9980): gemini made the 16 make_first stills (13:58-14:17Z) and claudecode made the 81 remaining Parts 01-05 stills (15:05-16:18Z). Wait for both strictly non-maker split reviews J6910 (16 make_first stills -> claudecode) and J6911 (81 Parts 01-05 stills -> gemini) to complete, merge both PRs into combined 97-row STILL_DECISIONS_v01.json (reopen J6877 once for any FIXes with non-maker re-check if needed), then close J6880 to unlock J6881 (96 Lite clips).",
         "check_at": "2026-12-23T18:11:44+00:00",
         "recheck_task": "J6912"
-      }
+      },
+      "escalated_at": "2026-12-23T18:31Z"
     },
     {
       "id": "J6881",
@@ -262908,13 +262914,19 @@
           "at": "2026-12-23T17:09Z",
           "by": "claudecode",
           "what": "added for codex"
+        },
+        {
+          "at": "2026-12-23T18:31Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge",
       "due": "2026-12-31T18:00:00Z",
       "for": "codex",
       "kind": "chief",
-      "plain": "Chief picks the Trinity thumbnail to launch and to test, then merges the records"
+      "plain": "Chief picks the Trinity thumbnail to launch and to test, then merges the records",
+      "escalated_at": "2026-12-23T18:31Z"
     },
     {
       "id": "J6910",
