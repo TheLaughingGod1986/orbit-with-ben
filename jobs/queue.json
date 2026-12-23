@@ -254087,9 +254087,14 @@
           "at": "2026-12-23T03:17Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read parent history and original authorization; v06 narration lock and source restrictions remain in force. Earlier nine-image receipt is distinct from latest five-image checkpoint."
+        },
+        {
+          "at": "2026-12-23T03:18Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: NH 62581 returned HTTP 200; complete 5630x4463 JPEG decoded and SHA-256 matches prior receipt. Latest MacBook-only checkpoint remains inaccessible here; collection can resume without claiming pool approval."
         }
       ],
-      "remaining_action": "Test the blocked image and reconcile the saved download records",
+      "remaining_action": "Record the source recovery and reopen unfinished Yamato collection",
       "kind": "review",
       "recheck_of": "J6540",
       "due": "2026-12-23T04:14:49+00:00",
@@ -254103,16 +254108,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-23T03:17Z",
+        "at": "2026-12-23T03:18Z",
         "by": "codex",
         "plan": [
           "Read hold and approvals",
           "Verify source and saved checkpoint",
           "Record decision and close verification"
         ],
-        "note": "Read parent history and original authorization; v06 narration lock and source restrictions remain in force. Earlier nine"
+        "note": "NH 62581 returned HTTP 200; complete 5630x4463 JPEG decoded and SHA-256 matches prior receipt. Latest MacBook-only check"
       },
       "taskKeys": [
         "WW2:022"
