@@ -264602,15 +264602,20 @@
           "at": "2026-12-23T22:33Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Heartbeat: queued on studio-9222.lock behind J6881 Part 02 (5 clips left, ~4.5 min); ready to run 3 HOS 128 retry clips immediately on lock release"
+        },
+        {
+          "at": "2026-12-23T22:37Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Heartbeat: J6881 Part 02 is on its second-to-last clip (P2:34b); studio-9222.lock handoff to J6924 expected in ~90 s"
         }
       ],
-      "remaining_action": "Wait for studio-9222.lock behind J6881 Part 02 (5 clips left), then generate N6:AC_WAVEa, P5:03f, and P4:04b t02 clips",
+      "remaining_action": "Wait for J6881 Part 02 final clip (~90 s), then generate N6:AC_WAVEa, P5:03f, and P4:04b t02 clips",
       "due": "2026-12-27T18:00:00Z",
       "kind": "video",
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-12-23T22:33Z",
+        "at": "2026-12-23T22:37Z",
         "by": "gemini",
         "plan": [
           "Inspect manifests and stills",
@@ -264619,7 +264624,7 @@
           "Generate P4:04b t02",
           "Verify outputs and open HOS PR"
         ],
-        "note": "Heartbeat: queued on studio-9222.lock behind J6881 Part 02 (5 clips left, ~4.5 min); ready to run 3 HOS 128 retry clips "
+        "note": "Heartbeat: J6881 Part 02 is on its second-to-last clip (P2:34b); studio-9222.lock handoff to J6924 expected in ~90 s"
       },
       "taskKeys": [
         "HOS:128"
