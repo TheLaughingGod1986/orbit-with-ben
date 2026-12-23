@@ -1,5 +1,5 @@
 {
-  "next_id": 6802,
+  "next_id": 6803,
   "jobs": [
     {
       "id": "J0886",
@@ -253503,6 +253503,37 @@
       "for": "claudecode",
       "kind": "review",
       "plain": "Fixes the Edison and Tesla picture plan to match the narration"
+    },
+    {
+      "id": "J6802",
+      "title": "HOS 128: independent re-check of corrected picture plan",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-maker review following the J6793 Chief FIX. Read HOS PR #1254 (80c60f92) F1-F11/M1-M3 and the new v03 repair PR, locked script v03, FACT_NOTES_v03, passed natural_v02 WORD_TIMINGS and VO ruling. You must not be the v03 maker; if routing assigns its maker, release to an independent review worker and record why.\n\nCheck every repaired row and all new rows, not merely a closure table. Verify actual timing-file hashes, all words covered exactly once, no cuts inside words, no spoken chapter-card overlap, <=6-second shots, picture/word match, diagram spacing and moving backgrounds, sourced <=4-word overlay timing, archive identities/rights, Flow prompt hygiene, and full credit accounting including pilot, retakes and proposed escalation under 600 credits / GBP 0. No generation or script/VO change. Existing first-minute timing flags remain explicit. Do not treat completion of the repair job as a KEEP.\n\nPublish a HOS PR with KEEP or exact FIX on the immutable v03 head, and check_all.sh evidence. FIX leaves J6793 blocked and names the remaining repair. KEEP goes immediately to the elected Chief for exact-head plan/price decision and bounded pilot authorization. Only a recorded independent KEEP plus elected-Chief plan/price authorization and accepted plan landing may reopen J6793; this review completing done is not sufficient. If Chief authority is not yours, post the handoff and preserve the production hold. No need to wait for a retry time when evidence is ready.\n",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "J6801",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-23T02:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T02:38Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Check the repaired plan independently and record KEEP or exact fixes",
+      "due": "2026-12-24T06:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Checks that the corrected Edison and Tesla pictures match every spoken line"
     }
   ],
   "focus": [
