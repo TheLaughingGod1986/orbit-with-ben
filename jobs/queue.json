@@ -1,5 +1,5 @@
 {
-  "next_id": 6927,
+  "next_id": 6928,
   "jobs": [
     {
       "id": "J0886",
@@ -259845,6 +259845,11 @@
           "at": "2026-12-23T21:26Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-24T01:00:00Z"
+        },
+        {
+          "at": "2026-12-23T21:26Z",
+          "by": "relay",
+          "what": "condition verification queued: J6927"
         }
       ],
       "remaining_action": "Run assemble_v01_j6862.py --mode render once J6925 lands CLIP_DECISIONS_v02.json (104/104 KEEP)",
@@ -259872,7 +259877,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Wait for J6925 (non-maker KEEP on 3 retry clips N6:AC_WAVEa, P5:03f, P4:04b via J6922->J6923->J6924->J6925) before running assemble_v01_j6862.py --mode render (HOS PR #1282)",
-        "check_at": "2026-12-24T01:00:00Z"
+        "check_at": "2026-12-23T22:26:58+00:00",
+        "recheck_task": "J6927"
       }
     },
     {
@@ -264482,6 +264488,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6927",
+      "title": "Verify condition for J6862",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6862: Wait for J6925 (non-maker KEEP on 3 retry clips N6:AC_WAVEa, P5:03f, P4:04b via J6922->J6923->J6924->J6925) before running assemble_v01_j6862.py --mode render (HOS PR #1282). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6862 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-23T21:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T21:26Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Run assemble_v01_j6862.py --mode render once J6925 lands CLIP_DECISIONS_v02.json (104/104 KEEP)",
+      "kind": "review",
+      "recheck_of": "J6862",
+      "due": "2026-12-23T22:26:58+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
