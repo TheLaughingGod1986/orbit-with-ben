@@ -260889,9 +260889,14 @@
           "at": "2026-12-23T17:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T17:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 1 done: J6877 (the 97 stills) is done by claudecode, so claudecode cannot be the non-maker checker"
         }
       ],
-      "remaining_action": "HOS 136 Trinity: non-maker check of the 97 stills",
+      "remaining_action": "Park for Chief reroute to a non-maker reviewer",
       "due": "2027-01-02T18:00:00Z",
       "kind": "qa",
       "plain": "Checks all 97 Trinity Test stills before any video clips are made",
@@ -260905,12 +260910,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 1,
         "at": "2026-12-23T17:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Maker check: claudecode made J6877, park for reroute"
+        ],
+        "note": "J6877 (the 97 stills) is done by claudecode, so claudecode cannot be the non-maker checker"
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J6881",
