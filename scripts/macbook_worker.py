@@ -832,9 +832,65 @@ def rescue_diverged(repo: pathlib.Path) -> bool:
     return True
 
 
+MINI_CHECK_MIN = 15.0
+
+
+def mini_heartbeat_check(missed_runs) -> dict:
+    """The 'mini' heartbeat check from missed_runs, pointed at this slot's studio clone with safe recovery steps."""
+    check = dict(missed_runs.CHECKS["mini"])
+    check["root"] = STUDIO
+    check["fix"] = (
+        "the Mini relay is not beating (reported by MacBook): check for a stuck restart dialog "
+        f"at the machine, then start the chief-relay job ({channels.studio_label('chief-relay')}) again"
+    )
+    return check
+
+
+def check_mini_heartbeat(now: dt.datetime | None = None, every_min: float = MINI_CHECK_MIN, thread=None) -> bool:
+    """Slot 1 only, at most once every 15 minutes: warn on the studio thread if the Mini stops beating.
+
+    Reuses missed_runs.last_seen, missed_runs.misses and missed_runs.post_misses (with its 22-hour [alarm mini]
+    dedupe) so the Mini and the MacBook share one check and never both post. An unreadable beat or any error
+    logs quietly, posts nothing, and never stops the worker taking jobs."""
+    if SLOT != 1:
+        return False
+    now = now or dt.datetime.now(dt.timezone.utc)
+    stamp = STATE / "macbook-mini-check.last"
+    try:
+        if now.timestamp() - float(stamp.read_text().strip()) < every_min * 60:
+            return False
+    except (OSError, ValueError):
+        pass
+    try:
+        STATE.mkdir(parents=True, exist_ok=True)
+        stamp.write_text(str(now.timestamp()))
+    except OSError:
+        pass
+    try:
+        import missed_runs
+        check = mini_heartbeat_check(missed_runs)
+        seen = missed_runs.last_seen(check)
+        if seen is None:
+            log("mini heartbeat check skipped: could not read mini-heartbeat")
+            return False
+        checks = {"mini": check}
+        found = missed_runs.misses(now, {"mini": seen}, checks)
+        if not found:
+            return False
+        posted = missed_runs.post_misses(found, now, checks=checks, thread=thread)
+        if posted:
+            log(f"mini heartbeat alarm posted (last {found[0][1]:.1f} h ago)")
+            return True
+        return False
+    except (Exception, SystemExit) as e:
+        log(f"mini heartbeat check failed ({e.__class__.__name__}); continuing")
+        return False
+
+
 def run_one() -> str:
     """One job: 'ran' after a job (finished or released), else 'idle', 'waiting' or 'error'."""
     problem = pull_main()
+    check_mini_heartbeat()
     if problem:
         log(problem)
         push_heartbeat("error", [problem])
