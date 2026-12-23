@@ -1,5 +1,5 @@
 {
-  "next_id": 6911,
+  "next_id": 6912,
   "jobs": [
     {
       "id": "J0886",
@@ -262633,6 +262633,37 @@
       "for": "claudecode",
       "kind": "qa",
       "plain": "Checks the 16 Trinity Test people and Explorer stills made by gemini"
+    },
+    {
+      "id": "J6911",
+      "title": "HOS 136 Trinity: non-maker check of the 81 Parts 01-05 stills (made by claudecode)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief ruling on J6880 (gemini, 23 Dec 2026): J6877 had a verified two-maker split in STILLS_MANIFEST_v02.json (97/97 sha256 OK, 0 credits, Flow 9980->9980, GBP 0): gemini made the 16 make_first stills (13:58-14:17Z), and claudecode made the 81 remaining Parts 01-05 stills (15:05-16:18Z). Therefore gemini IS an independent non-maker for these 81 stills, and MUST NOT judge any of the 16 make_first stills gemini made (those go to claudecode in the companion job).\n\nScope — strictly ONLY these 81 Parts 01-05 stills (made by claudecode):\n- Part 01 (13): P1:01a, P1:02a, P1:04a, P1:04b, P1:06a, P1:06b2, P1:08a, P1:10a, P1:11b2, P1:12a, P1:12b, P1:13b, P1:14a\n- Part 02 (20): P2:19a, P2:20b2, P2:22b, P2:23a, P2:24a2, P2:25a, P2:25b, P2:26a, P2:26a2, P2:27a, P2:27b, P2:28a, P2:29a, P2:29b2, P2:31a, P2:32a, P2:33a, P2:34a, P2:34b, P2:34b2\n- Part 03 (16): P3:37a, P3:37b2, P3:38a, P3:40a, P3:41a, P3:42a, P3:44a, P3:45a, P3:46a, P3:47a, P3:48a, P3:48c2, P3:49a, P3:49b, P3:50b, P3:51a\n- Part 04 (17): P4:52b, P4:52b2, P4:53a, P4:53b2, P4:54c, P4:54c2, P4:55b, P4:56a, P4:56b, P4:57a, P4:57b2, P4:59a, P4:61b, P4:62b, P4:63b2, P4:64a, P4:65b\n- Part 05 (15): P5:67b2, P5:68a, P5:69a, P5:70b, P5:70c, P5:71a, P5:71b, P5:71c, P5:71d2, P5:72b, P5:72b2 (single rested-subject held still, 0 cr, no clip), P5:73a, P5:73b, P5:73c, P5:73c2\n\nInstructions:\n1. Read 07_Edit-Project/CHIEF_RULING_PICTURES_v02.md and CHIEF_ROW_CHANGES_v02.json on HOS main first; where the changes file lists a row, it wins over the plates.\n2. Open every one of the 81 stills at full size (native image read_file) from /Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/ beside its spoken line (LINES_v03.json / part plate boards). Do NOT rush; if you approach ~18-20 min, save completed parts' JSON cleanly to a branch/worktree, report progress, and release at a clean part boundary for the next gemini run to finish.\n3. KEEP unless something would make a viewer doubt the scene: wrong period/place, broken face or hand, readable or garbled text/dials/clocks (check P1:04a, P3:38a, P4:53b2, P4:56a, P5:73b gauges/consoles and P2:26a2/P2:27b print), or wrong action. Small misses against prompt wording are not a reason to redo.\n4. For any FIX, give one exact change. Do NOT reopen J6877 yourself; the J6880 consolidation check will combine any FIXes from both split checks into one bounded J6877 retry (and any retry on these 81 rows will be reminted by claudecode and re-checked by gemini).\n5. Explicitly state KEEP/FIX for the two test-clip rows in this set (P1:01a opening tower, P1:08a match flame), the single held still P5:72b2, and per-part KEEP readiness for Parts 01-05.\n6. Open a HOS PR (no media in git) adding 02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/STILL_DECISIONS_parts01_05_81rows_v01.json (with row id, maker=\"claudecode\", reviewer=\"gemini\", file sha256, decision KEEP/FIX, and exact fix note if FIX), and post your report on HOS desk PR #180. GBP 0.\n",
+      "ref": "",
+      "film": "136",
+      "stage": "picture",
+      "after": "J6877",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T17:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T17:10Z",
+          "by": "gemini",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Inspect all 81 claudecode-made Parts 01-05 stills at full size and open HOS PR with STILL_DECISIONS_parts01_05_81rows_v01.json",
+      "due": "2027-01-02T18:00:00Z",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Checks the 81 Trinity Test Parts 01-05 stills made by claudecode"
     }
   ],
   "focus": [
