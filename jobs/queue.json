@@ -264560,10 +264560,10 @@
       "stage": "picture",
       "after": "J6923",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-23T22:24Z",
+      "eta": "2026-12-24T00:24Z",
       "created_by": "gemini",
       "created_at": "2026-12-23T21:19Z",
       "result": "",
@@ -264582,11 +264582,24 @@
           "at": "2026-12-23T22:20Z",
           "by": "gemini",
           "what": "remaining action: Make 3 retry Veo Lite clips (15 cr, 535/600); for P4:04b use kept P4_04b_t3.png (SHA256 704a1ccf071dc0f5; NOT t1/t2)"
+        },
+        {
+          "at": "2026-12-23T22:24Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Make 3 retry Veo Lite clips (15 cr, 535/600); for P4:04b use kept P4_04b_t3.png (SHA256 704a1ccf071dc0f5; NOT t1/t2)",
       "due": "2026-12-27T18:00:00Z",
-      "kind": "video"
+      "kind": "video",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-23T22:24Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6925",
