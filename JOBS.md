@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6867 | any | blocked | claudecode | – | 137 picture · for claudecode · review · HOS 137: rewrite the clip prompts after the test, with a short check |  |
 | J6868 | any | open | – | – | 136 picture · for claudecode · review · HOS 136 Trinity: re-time the picture plan to the passed narration |  |
 | J6869 | any | open (after J6868) | – | – | 136 picture · for gemini · review · HOS 136 Trinity: one independent check of the picture plan |  |
-| J6871 | mini | blocked | claudecode | – | 021 edit · review · WW2 021: repair reordered story and obtain fresh blind mark |  |
+| J6871 | mini | open | – | – | 021 edit · review · WW2 021: repair reordered story and obtain fresh blind mark |  |
 | J6872 | mini | open | – | – | review · Verify condition for J4659 |  |
 | J6873 | mini | claimed | claudecode | 2026-12-23T11:35Z | 128 thumbs · for claudecode · review · HOS 128 Edison and Tesla: non-maker phone check of 3 thumbnails (J6864, PR #1262) |  |
 | J6874 | cloud | open (after J6873) | – | – | 128 thumbs · chief · HOS 128 Edison and Tesla: Chief thumbnail pick and PR #1262 merge |  |
