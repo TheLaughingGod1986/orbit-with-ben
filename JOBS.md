@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6923 | mini | open (after J6922) | – | – | 128 picture · qa · HOS 128 Edison and Tesla: non-maker check of reminted P4:04b still |  |
 | J6924 | mini | open (after J6923) | – | – | 128 picture · video · HOS 128 Edison and Tesla: make 3 retry Veo Lite clips (N6:AC_WAVEa, P5:03f, P4:04b) |  |
 | J6925 | mini | open (after J6924) | – | – | 128 picture · qa · HOS 128 Edison and Tesla: non-maker check of 3 retry clips (N6:AC_WAVEa, P5:03f, P4:04b) |  |
+| J6926 | mini | open | – | – | review · Verify condition for J6897 |  |
 
 Recently finished:
 

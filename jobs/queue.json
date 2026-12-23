@@ -1,5 +1,5 @@
 {
-  "next_id": 6926,
+  "next_id": 6927,
   "jobs": [
     {
       "id": "J0886",
@@ -262575,6 +262575,11 @@
           "at": "2026-12-23T18:46Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-23T21:15:00Z"
+        },
+        {
+          "at": "2026-12-23T21:20Z",
+          "by": "relay",
+          "what": "condition verification queued: J6926"
         }
       ],
       "remaining_action": "After J6859 releases studio-9222.lock: recover P1:06a.4 via ~/_desk/J6897/run_stills_137.py recover, relaunch detached chain.sh for remaining 101 stills + part sheets, then status.json PR",
@@ -262601,10 +262606,11 @@
       "hold": {
         "type": "input",
         "condition": "J6859 (HOS 128 clips) detached Flow run still live at 18:46Z: PIDs 55864/55869 running (part 01 of 06, 8 of ~104 clips started, 60/600 cr), ~/_desk/logs/J6859-clips.done absent; studio-9222 Flow tab in use. Resume J6897 only after J6859-clips.done exists and Flow 9222 is free",
-        "check_at": "2026-12-23T21:15:00Z",
+        "check_at": "2026-12-23T22:20:53+00:00",
         "last_recheck": "J6918",
         "checked_at": "2026-12-23T18:46:09+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6926"
       }
     },
     {
@@ -264321,6 +264327,37 @@
       "remaining_action": "Non-maker 8 fps frame-sheet check of the 3 retry clips and write CLIP_DECISIONS_v02.json",
       "due": "2026-12-28T18:00:00Z",
       "kind": "qa"
+    },
+    {
+      "id": "J6926",
+      "title": "Verify condition for J6897",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6897: J6859 (HOS 128 clips) detached Flow run still live at 18:46Z: PIDs 55864/55869 running (part 01 of 06, 8 of ~104 clips started, 60/600 cr), ~/_desk/logs/J6859-clips.done absent; studio-9222 Flow tab in use. Resume J6897 only after J6859-clips.done exists and Flow 9222 is free. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6897 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-23T21:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T21:20Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After J6859 releases studio-9222.lock: recover P1:06a.4 via ~/_desk/J6897/run_stills_137.py recover, relaunch detached chain.sh for remaining 101 stills + part sh",
+      "kind": "review",
+      "recheck_of": "J6897",
+      "due": "2026-12-23T22:20:53+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
