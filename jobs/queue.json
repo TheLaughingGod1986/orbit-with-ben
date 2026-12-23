@@ -260444,10 +260444,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-23T15:53Z",
-      "eta": "2026-12-23T17:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
       "result": "",
@@ -260521,6 +260521,11 @@
           "at": "2026-12-23T16:05Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: Part 04 23/23 at 0 cr (bal 9980->9980); sheet stills_v02/sheets/sheet_part04_23rows.jpg ready for checker; Part 05 running detached (pid chain ~/_desk/J6877/chain_parts.sh)"
+        },
+        {
+          "at": "2026-12-23T16:05Z",
+          "by": "claudecode",
+          "what": "released: 82/97 stills made at 0 cr (Flow 9980 throughout, GBP 0). Sheets for make_first and parts 01-04 on studio-live stills_v02/sheets/. Part 05 (15 rows) still running detached via ~/_desk/J6877/chain_parts.sh (not tmux; pgrep run_stills_v02), log ~/_desk/logs/J6877-stills.log, exit code in ~/_desk/logs/J6877-stills.done. Next run: if .done is there, check it is 0 and the log has 'ALL DONE' + sheet_part05_15rows.jpg, then mark done. Do not start a second copy while it runs."
         }
       ],
       "remaining_action": "Part 05 stills (15 rows) + sheet, running detached; then done",
