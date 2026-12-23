@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J6665, J6742.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J6742.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -20,8 +20,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3481 | cloud | blocked | – | – | WW2:007 script · review · WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO |  |
 | J3610 | mini | blocked | gemini | – | 010 upload · studio · Schedule HOS 010 bird Short after its long is confirmed | J3511 |
 | J3611 | mini | blocked | gemini | – | 010 upload · studio · HOS 010 Short A: schedule only after actual long readiness and finish Studio checks | J3512 |
-| J3670 | mini | blocked | codex | – | HOS:128 vo · vo · HOS 128 Edison vs Tesla: long voiceover (6 parts) from locked script v03 | HOS PR #762 (84af0f7d), J3660, J3547 |
-| J3678 | mini | blocked | gemini | – | 136 vo · vo · HOS 136 Trinity Test Explained: long voiceover (5 parts) from locked script v02 | HOS PR #767 (ab25f2de), J3677, J3553 |
+| J3678 | mini | open (after J5550) | – | – | 136 vo · vo · HOS 136 Trinity Test Explained: long voiceover (5 parts) from locked script v02 | HOS PR #767 (ab25f2de), J3677, J3553 |
 | J3692 | any | blocked | gemini | – | review · AI spend: Google AI Ultra 20x vs Ultra 5x re-review before 12 Jan 2027 renewal, for Ben |  |
 | J3823 | mini | blocked | – | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
 | J3962 | mini | blocked | codex | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
@@ -47,12 +46,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5668 | mini | open (after J6046) | – | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5678 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
-| J5717 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Make seven reference-bound character anchor starts | J5713 |
 | J5741 | cloud | open | – | – | assembly · J5650 follow-up: cloud fresh-clone acknowledgement before HOS writes |  |
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5926 | mini | blocked | codex | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
-| J6046 | mini | blocked | codex | – | 011 picture · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
+| J6046 | mini | open (after J6045) | – | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
@@ -68,41 +66,37 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
 | J6540 | mini | blocked | macbook-2 | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
 | J6542 | mini | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
-| J6579 | mini | blocked | claudecode | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
 | J6620 | macbook | open (after J6619) | – | – | 137 picture · qa · HOS 137: independently review the five diagnostic pilot clips |  |
 | J6626 | mini | open (after J6540) | – | – | 022 picture · assembly · WW2 022 Yamato: picture package and first cut v01 on the passed narration |  |
 | J6659 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6665 | mini | blocked | codex | – | 012 edit · assembly · WW2 012 Liberty Ships: small repair cut v03 (four fixes) |  |
-| J6666 | mini | open (after J6665) | – | – | 012 edit · for gemini · qa · WW2 012 Liberty Ships: independent recheck of cut v03 |  |
-| J6695 | mini | blocked | macbook-2 | – | HOS:136 vo · for claudecode · assembly · HOS 136: prepare isolated short-form number checker correction | J6690; J6688; HOS PR1239 a7bb08de |
+| J6666 | mini | open | – | – | 012 edit · for gemini · qa · WW2 012 Liberty Ships: independent recheck of cut v03 |  |
 | J6702 | mini | open (after J5436) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | mini | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
 | J6717 | mini | blocked | gemini | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
-| J6719 | mini | blocked | claudecode | – | studio · Package and upload HOS 013 long v02 (Evolution: The Letter That Forced Darwin to Publish) Private, 2026-12-31T18:00Z |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6736 | mini | blocked | gemini | – | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 | J6742 | mini | blocked | codex | – | 012 thumbs · thumb · WW2 012 Liberty Ships: listing package and three thumbnails |  |
 | J6749 | mini | blocked | codex | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
-| J6751 | any | blocked | codex | – | assembly · HOS vo_check: read spoken short-form numbers (two-forty = 240) |  |
-| J6754 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J3670 via Claude Code after privacy review (4e2cc483cc) |  |
-| J6756 | any | blocked | codex | – | assembly · Repair short-hundreds parser boundaries after J6751 review |  |
-| J6761 | mini | blocked | claudecode | – | assembly · Board video store: measure its size and what tonight's automatic copies added |  |
-| J6762 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6046 via Claude Code after privacy review (654d78fa20) |  |
 | J6763 | mini | blocked | codex | – | assembly · Board storage: prevent further over-capacity copies and prepare safe retention plan |  |
-| J6766 | mini | open | – | – | 136 vo · for claudecode · qa · HOS 136 independent v02 pronunciation and splice review | J3678; HOS PR #1244 |
-| J6769 | mini | blocked | claudecode | – | 013 upload · studio · HOS 013: finish existing Darwin upload and correct release records |  |
+| J6766 | macbook | open (after J3678) | – | – | 136 vo · qa · HOS 136 independent v02 pronunciation and splice review | J3678; HOS PR #1244 |
 | J6770 | mini | blocked | – | – | 013 upload · review · HOS 013: 24 December pre-air lane check |  |
 | J6771 | mini | blocked | – | – | 013 upload · review · HOS 013: 29 December pre-air lane check |  |
 | J6772 | mini | blocked | – | – | 013 upload · review · HOS 013: 6-hour launch read |  |
 | J6773 | mini | blocked | – | – | 013 upload · review · HOS 013: 48-hour launch read |  |
-| J6774 | mini | blocked | – | – | 013 upload · studio · HOS 013: T064 post-public start confirmation |  |
-| J6775 | mini | blocked | – | – | 013 upload · studio · HOS 013: T064 14-day result |  |
+| J6774 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 post-public start confirmation |  |
+| J6775 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 14-day result |  |
 | J6776 | mini | blocked | – | – | 013 upload · studio · HOS 013: public pinned question |  |
 | J6777 | mini | blocked | claudecode | – | 021 picture · assembly · WW2 021: correct J6579 picture-plan validator and production labels | J6579 |
-| J6779 | mini | blocked | codex | – | studio · First-day check at 6 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
+| J6779 | mini | open | – | – | for claudecode · studio · First-day check at 6 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
 | J6780 | mini | blocked | codex | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z |  |
-| J6783 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021: fix J6781 archive labels on PR #594 and NARA email privacy CI on PR #572/#594 | J6579 |
+| J6788 | mini | open | – | – | 012 thumbs · for claudecode · assembly · Publish J6742 via Claude Code after privacy review |  |
+| J6789 | any | open | – | – | 021 edit · review · WW2 021 Atlantic Wall: cut and reorder plan to lift the story mark |  |
+| J6790 | mini | open (after J5436) | – | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
+| J6791 | mini | open | – | – | 128 picture · for claudecode · review · HOS 128 Edison and Tesla: re-time the picture plan to the passed narration |  |
+| J6792 | mini | open (after J6791) | – | – | 128 picture · for gemini · review · HOS 128 Edison and Tesla: independent check of the re-timed picture plan |  |
+| J6793 | mini | open (after J6792) | – | – | 128 picture · video · HOS 128 Edison and Tesla: make the stills, then the clips |  |
+| J6794 | mini | open | – | – | for claudecode · assembly · Retire watch copies of finished films, then switch on the storage guard |  |
 
 Recently finished:
 
@@ -110,9 +104,9 @@ Recently finished:
 - J6786 done: Verify condition for J6761 (UNMET at 00:20Z: J6763 still blocked; PR 2234 open at ccee0d03, 0 reviews, no Chief review queued. J6761 kept on hold (last_recheck J6786, next check 04:30Z). Nothing deleted, no spend.)
 - J6785 done: Verify condition for J6763 (J6763 condition partly met: PR 2234 exact head ccee0d03 (J6782 repair) has green Rules check 51197448007; independent Chief review of that head NOT done (0 reviews/comments, no Chief review job queued). J6763 kept held, recheck recorded (last_recheck J6785), next check 04:15Z. No reopen, merge or deploy.)
 - J6784 done: Verify condition for J6579 (J6579 condition UNMET at 23:51Z: J6783 still in progress (macbook-2); PR #572 a547fb7c and #594 da8309a8 check=FAILURE; no independent KEEP on updated heads; J6777 NAS copy check not due until 01:20Z 23 Dec. J6579 kept blocked via wait --recheck J6784, check-at 2026-12-23T01:30Z.)
+- J6783 done: WW2 021: fix J6781 archive labels on PR #594 and NARA email privacy CI on PR #572/#594 (Chief accepted: all label corrections from J6781 are in ww2 #596, merged 23 Dec. The missing splice file is on main, so the plan regenerates.)
 - J6782 done: Repair PR 2234 prelaunch test and return storage guard for review (PR 2234 head ccee0d03bb278e4cbdd856676441975c5f85ffa0: prelaunch test uses a real temp output dir and asserts the watch-checks handoff fails closed (empty/stale -> None, fresh -> accepted); test-only change. Rules check 51197448007 green on exact head; local prelaunch/publisher/watch/JS pass. Public review files: no home paths/secrets/bucket name; aggregate byte counts remain, left for Chief. Return to independent Chief review; no merge/deploy.)
 - J6781 done: WW2 021: independent change-only review of J6777 fix (PR #594 da8309a) (Independent change-only review of WW2 PR #594 da8309a recorded in WW2 PR #595 (9fde636, jobs/reviews/J6781/REVIEW.md): FIX (6 KEEP: items 1,2,3,4,5,8; 2 FIX: items 6,7). B092, B110 and all 8 explicitly tightened labels match sources, but da8309a retains untruthful beach-obstacle labels on IWM A 23995 (B042/B088, plus untouched B002), strips place/date into caveats on B043/B023, keeps 1944 on IWM CL 4157 (B054/B111) vs photo_date_v03, leaves commentary in B024, and carries forward untouched B003/B113/B118-B119. No merge, no picture-stage PASS, GBP 0; parked for elected Chief codex.)
 - J6778 done: HOS 128: independently hear the three repaired narration edits (KEEP: independent demonstrated-audio Gemini listening on all three hos128_long_natural_v02 edits (part01_edit.mp3 KEEP, part05_edit.mp3 KEEP, part06_edit.mp3 KEEP; 1 MP3/read, 0 omitted; blind non-speech probe 1040->520 Hz no-click PASS recorded in capabilities; 18/18 local + 18/18 NAS SHA-256 hashes & locked script c389c3cf verified against PR #1246 head 582a93c445; zero clicks, zero lost/clipped syllables, clean itself. decay & fade, zero metadata bleed; native local read_file route, no egress bypass, £0 spend). Published in HOS PR #1250 (d6e5201a, check_all.sh 128 ALL CHECKS PASS) & HOS desk #7971199563. Returned to J6754 for elected Chief exact-head merge review of PR #1246 and PR #1250; no merge authority claimed; J3670 remains held until Chief records required conditions.)
+- J6769 done: HOS 013: finish existing Darwin upload and correct release records (Chief accepted 23 Dec: HOS #1249 merged. The pinned question waits for the release (J6776).)
 - J6768 done: WW2 019 final fixed P-38 candidate review and watch delivery (KEEP. PR #2232 jobs/reviews/J6768/REVIEW.md (worker review, merge for Chief). All 6 NAS v02b files match NAS_MANIFEST_v02 (master ad736d50). A scene scan of the master finds one picture change per join, exactly on the join (A 564.92, B 620.60, C 915.32, D 947.44): the A/B flashes are gone. Chapter 3 'Combat Before a Cure' is embedded and fits the narration. FOH Rule 1 passes (max 12.0 s, archive 62.55%, min repeat 72.32 s). Raw Orbit picture_qa exit 1 kept (39 cap + 14 kind) and mapped. Exact master copied to WW2 UAT/019_.../p38_v02b.mp4 (SHA matched). J6717 awaits_ben set: v02b, due 27 Dec 18:00, airs 29 Dec 17:00, card WW2:019, four join times plus a v01d comparison. No YouTube change, no spend, no manual R2 watch upload.)
-- J6767 done: Verify condition for J3678 (Condition UNMET at 22 Dec 22:08Z: J6766 (independent acoustic review of HOS 136 v02 F2, F1/F3/F4 joins, Part 5 a/the flag) still open, no findings; HOS PR #1244 open, unmerged. J3678 kept held via wait --type input --recheck J6767, next check 2026-12-23T04:10Z (commit 49f3cc74).)
-- J6765 done: Publish J6763 via Claude Code after privacy review (406f531d13) (Chief FIX: PR 2234 Rules CI fails prelaunch fixture writing watch_checks.json. J6782 owns repair, green CI and return for independent Chief review. J6763 remains dependency-held with 2026-12-23T00:10Z recheck. No merge or deployment.)
