@@ -1,5 +1,5 @@
 {
-  "next_id": 6852,
+  "next_id": 6853,
   "jobs": [
     {
       "id": "J0886",
@@ -258141,6 +258141,35 @@
       "taskKeys": [
         "WW2:012"
       ]
+    },
+    {
+      "id": "J6852",
+      "title": "HOS 137: Chief decision on J6619/J6620 diagnostic pilot results, prompt fixes, and production route",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Elected Chief decision on HOS 137 diagnostic pilot results after J6620 independent moving-video review (HOS PR #1258) and J6619 execution evidence (HOS PR #1235, which stays open until its pricing test passes).\n\nRead HOS PR #1258 (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/PILOT_REVIEW_J6620.md` and `PILOT_REVIEW_J6620.json`) together with `PILOT_DECISION_J6616.md`, `PILOT_COMMISSION_J6616.json`, and PR #1235 (`PILOT_MANIFEST_J6619.json` / `PILOT_REPORT_J6619.md`).\n\nSummary of J6620 independent review (0 KEEP / 5 FIX across original 5 rows; 0 KEEP / 3 FIX on revised 3-row scope; 15 cr counted <= 20 cr revised / 25 cr original cap; -10 cr live balance 9,980->9,970; £0 cash; 100% SHA-256 match):\n- P1:01 & S01:R1: FIX (dropped by Claude 22 Dec 09:50Z ruling; start stills failed resistor colour-band facts; resistor values belong in code graphics; fragile CRT glow remains untested on Lite).\n- P1:04a.1: FIX (no video output: t01 provider-deleted, t02 blocked by Flow FAILED_POLICY prominent-person filter on \"Wilson Greatbatch\"; diagnostic-only pending P1:03.2; start still has minor faint garbled dial pseudo-text to avoid).\n- P2:04.1: FIX clip-level (positive diagnostic finding: Veo 3.1 - Lite PASSED Explorer identity, 5-finger knitted gloves, 3D cartoon style, zero flicker, and continuous push-in for 8 s; clip-level FIX for 0.00-1.00 s strip-to-belt morph and 4.17-4.67 s mid-clip rubber-strip drop/vanish/re-grip leaving no continuous 5.06 s glitch-free window; clean sub-windows 1.67-3.83 s and 4.83-7.96 s; 720p; diagnostic-only pending P2:03b.2).\n- S02:R1: FIX hard fail (2.33 s crumple/flip, drags book page, levitates unsupported 3.33-4.83 s, lands back on same left page instead of facing page, oversized water-droplet blobs on all four edges & upper face at 180x320 phone size, dead subject freeze 5.83-8.00 s, photoreal style drift; 720p).\n\nDecisions needed from elected Chief:\n1. Integration/fix of HOS PR #1235 (pricing test failure on status.json) and HOS PR #1258 (J6620 review).\n2. Prompt revisions before any wider commission (remove real proper names like \"Wilson Greatbatch\" from video prompts to avoid Lite policy refusals; keep resistor values in code graphics; revise autonomous prop-peel prompts like S02:R1 to use stylized 3D cartoon hands and clean matte paper; keep dial faces clear of pseudo-text).\n3. Production/reuse/fix and model-routing decision (Lite vs Omni 1.2 Flash, whether any fragile-light/oscilloscope test is needed, and whether/when to commission full-film picture generation). Full-film generation remains unauthorized until Chief rules.\n",
+      "ref": "HOS PR #1258, HOS PR #1235",
+      "film": "137",
+      "stage": "picture",
+      "after": "J6620",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook",
+      "created_at": "2026-12-23T09:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T09:59Z",
+          "by": "macbook",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 137: Chief decision on J6619/J6620 diagnostic pilot results, prompt fixes, and production route",
+      "kind": "chief",
+      "plain": "Decide reuse, prompt fixes, and Lite vs Omni route after HOS 137 pilot review"
     }
   ],
   "focus": [

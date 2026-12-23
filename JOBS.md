@@ -91,6 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6849 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch readback and pinned comment |  |
 | J6850 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: first 48-hour performance read |  |
 | J6851 | mini | claimed | claudecode | 2026-12-23T10:28Z | for claudecode · assembly · Publish J6846 via Claude Code after privacy review (7e96ce2d0e) |  |
+| J6852 | any | open (after J6620) | – | – | 137 picture · chief · HOS 137: Chief decision on J6619/J6620 diagnostic pilot results, prompt fixes, and production route | HOS PR #1258, HOS PR #1235 |
 
 Recently finished:
 
