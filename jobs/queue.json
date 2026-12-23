@@ -1,5 +1,5 @@
 {
-  "next_id": 6838,
+  "next_id": 6839,
   "jobs": [
     {
       "id": "J0886",
@@ -256903,6 +256903,36 @@
         "by": "claudecode"
       },
       "done_ref": "c9ad12a575075e213349cfc1f6f15883468f88be"
+    },
+    {
+      "id": "J6838",
+      "title": "J6749 corrections: bounded waves and topic-safe score writes",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Implement the elected Chief FIX ruling on J6749, recorded at https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229#issuecomment-7985470002. This is shared research-tool infrastructure, not film production. Continue the existing PR from head 8b29bcf6c4; do not rebuild it.\n1. Remove view-floor completeness promotion. Pending continuation means bounded wave; retain observations but never overwrite a complete canonical wave with them. Test low fetched views followed by an unseen qualifying result, independent component guards and missing metadata.\n2. Load reviewed configuration consistently across the direct and workflow CLIs. Operational writes must not use an implicit word-OR pattern. Preserve exclusions, bind saved evidence to its topic, and reject mismatched scorecard targets. Test configuration and topic mismatch; migrate legacy evidence explicitly without rewriting originals.\n3. Update the notes and comparison to withdraw the proof claim. Finish the weekly J4776 and 7/2-day lane workflow handoff with reviewed configurations and concrete job references. Planner execution alone does not complete weekly research.\n4. Return corrected head and regression results for independent Chief review. No merge or canonical writes before that ruling. Keep browser gap gates unchanged and API gaps advisory. GBP 0; only official read APIs; no YouTube pages or playback.\nOffline corrections can start immediately. No new API calls needed for these fixes. If later live validation cannot fit the real shared ledger, record a typed quota hold for the next Pacific reset, never bypass or reset the 3,000-unit cap. J6749 stays held until this correction and its Chief acceptance; this child does not close the parent.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229#issuecomment-7985470002",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-23T08:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T08:27Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fix search completeness and topic matching, then submit the corrected research tool for review",
+      "due": "2026-12-29T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fix the research tool so incomplete searches and mismatched subjects cannot change film scores"
     }
   ],
   "focus": [
