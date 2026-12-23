@@ -251685,9 +251685,14 @@
           "at": "2026-12-23T00:53Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T00:53Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Restore access to the Field Order History Studio session, then read the launch results",
+      "remaining_action": "Reading FOH Studio on CDP 9222 (FOH browser; 9224 is HOS)",
       "due": "2026-12-23T06:00:00Z",
       "kind": "studio",
       "launch": "vmGsNriZV4g@6",
@@ -251701,8 +251706,11 @@
         "of": 3,
         "at": "2026-12-23T00:53Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read Studio checks + numbers on 9222",
+          "Record launch_check",
+          "Judge and close"
+        ]
       }
     },
     {
