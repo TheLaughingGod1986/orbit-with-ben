@@ -114498,13 +114498,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-23T08:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "publish via Claude Code: /private/tmp/J5227-wt codex/J5227-stuka-7d",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -114585,6 +114585,11 @@
           "at": "2026-12-23T08:06Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /private/tmp/J5227-wt codex/J5227-stuka-7d"
+        },
+        {
+          "at": "2026-12-23T08:19Z",
+          "by": "codex",
+          "what": "reopened: Publication condition verified: PR2248 merged on main at c9ad12a575; Chief KEEP recorded on J6837 after complete deliverable/privacy review and 23 passing tests. Reopen only to record accepted completion; no collection or live work remains."
         }
       ],
       "remaining_action": "Publish the completed Stuka results through Claude Code, then check the deliverable",
@@ -114592,24 +114597,7 @@
       "kind": "studio",
       "taskKeys": [
         "WW2:018"
-      ],
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-23T08:06Z",
-        "by": "codex",
-        "plan": [
-          "Read existing records and claim",
-          "Read exact Studio window",
-          "Import and verify findings"
-        ],
-        "note": "Completed at e3c3e9abe5 in /private/tmp/J5227-wt on codex/J5227-stuka-7d. Refreshed Studio read imported; matching API c"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/J5227-wt codex/J5227-stuka-7d",
-        "check_at": "2026-12-23T14:06:17+00:00"
-      }
+      ]
     },
     {
       "id": "J5228",
