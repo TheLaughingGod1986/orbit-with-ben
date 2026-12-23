@@ -254043,13 +254043,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-23T03:16Z",
-      "eta": "2026-12-23T05:16Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T03:14Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6807-verify codex/J6807-verify",
       "history": [
         {
           "at": "2026-12-23T03:14Z",
@@ -254085,6 +254085,11 @@
           "at": "2026-12-23T03:19Z",
           "by": "codex",
           "what": "step 3 of 3 done: Verification complete and committed as 449ace515a; source condition satisfied and J6540 reopened. Automatic approval review rejected direct branch push; using prescribed Claude Code publication handoff."
+        },
+        {
+          "at": "2026-12-23T03:19Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6807-verify codex/J6807-verify"
         }
       ],
       "remaining_action": "Publish the finished verification through Claude Code privacy review",
@@ -254114,7 +254119,12 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6807-verify codex/J6807-verify",
+        "check_at": "2026-12-23T09:19:47+00:00"
+      }
     }
   ],
   "focus": [
