@@ -1,5 +1,5 @@
 {
-  "next_id": 6812,
+  "next_id": 6813,
   "jobs": [
     {
       "id": "J0886",
@@ -254652,6 +254652,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6812",
+      "title": "WW2 022 Yamato: repair route coastline crossings and thumbnail A shadows",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling J6809/J6810, Codex, 23 Dec 2026: FIX on WW2 PR #600 at a5d5f6745b830b94a4abb70602b64a1b0ee1eae3. Independent review is WW2 PR #601, jobs/reviews/J6809/REVIEW.md. GBP 0.\n\nRepair only CODE_15A_TENGO_TRACK and thumbnail A, on a named branch based on PR #600. Claudecode must remain the independent picture reviewer, not the repair producer.\n\n1. Route: clear all visible land crossings, including the Inland Sea departure segment (83 land samples), Sadamisaki (23) and Tanegashima (37). Use the review waypoints only as candidates: verify the complete route against the exact plotted coastline, not just the two replacement stretches. Keep the locked narration and sinking endpoint unchanged. Place Kyushu label over Kyushu. Record a reproducible full-route check and visually inspect the final stroked route for coastline overlaps at full size. If coastline resolution requires a harbour endpoint exception, document its exact bounded extent for the independent reviewer; do not silently exempt the departure segment.\n2. A: open sea/hull shadows to satisfy WW2 Rule 2 normal/bright grade while preserving smoke detail, the original archive photograph, solid text band and one-ship composition. Compare full size and 168x94. This is not the Orbit near-black percentage gate. B and C stay provisional; do not change them unless a specific defect requires it. Correct the misleading entire-hull recipe claim.\n3. New versioned files beside existing NAS files (never overwrite); update hashes, manifests, builder/recipe and build note truthfully. Record unchanged asset hashes for the other 11 diagrams and B/C. No new narration, spend, upload, schedule or deletion.\n4. Open a follow-up WW2 PR based on main carrying the complete original #600 changes plus the bounded fixes (or update #600 with the original producer). Name exact head and asset hashes. Independent recheck is queued after this repair; do not self-approve or mark the picture stage passed. #600 remains unmerged until corrected evidence passes.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/600",
+      "film": "022",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-23T03:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T03:56Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Correct the route and thumbnail, then submit exact files for independent review",
+      "due": "2026-12-30T12:00:00Z",
+      "for": "codex",
+      "kind": "chart",
+      "plain": "Fixes the Yamato route map and brightens its thumbnail"
     }
   ],
   "focus": [

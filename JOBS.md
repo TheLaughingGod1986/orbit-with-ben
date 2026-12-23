@@ -90,6 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6809 | mini | blocked | claudecode | – | 022 picture · review · WW2 022 Yamato: independent picture review of archive pool, v02 diagrams and three thumbnails (PR #600) | ww2 PR #600 (a5d5f67) |
 | J6810 | any | claimed | codex | 2026-12-23T05:55Z | 022 picture · chief · WW2 022 Yamato: Chief ruling on J6809 picture review (PR #600 / #601) |  |
 | J6811 | mini | open | – | – | review · Verify condition for J6046 |  |
+| J6812 | mini | open | – | – | 022 picture · for codex · chart · WW2 022 Yamato: repair route coastline crossings and thumbnail A shadows | https://github.com/TheLaughingGod1986/ww2-channel/pull/600 |
 
 Recently finished:
 
