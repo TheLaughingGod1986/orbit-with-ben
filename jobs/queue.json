@@ -261505,9 +261505,14 @@
           "at": "2026-12-23T21:28Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T21:28Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Wait for non-maker split reviews J6910 (16 stills, claudecode) and J6911 (81 stills, gemini), then combine into STILL_DECISIONS_v01.json and unlock J6881",
+      "remaining_action": "Verify take-2 manifest, maker independence, and hashes",
       "due": "2026-12-29T18:00:00Z",
       "kind": "qa",
       "plain": "Checks all 97 Trinity Test stills before any video clips are made",
@@ -261525,11 +261530,15 @@
       "for": "gemini",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T21:28Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify take-2 manifest and hashes",
+          "Inspect 5 take-2 stills at full size",
+          "Write STILL_DECISIONS_v02.json and open HOS PR",
+          "Merge or hand off PR and report"
+        ]
       }
     },
     {
