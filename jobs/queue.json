@@ -254930,17 +254930,22 @@
           "at": "2026-12-23T06:28Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Read PR603/601/600 ruling. Independent point-in-polygon + pixel-clearance test on all 522 waypoints (20,841 samples) vs ne_50m: 0 land samples; min stroke clearance 4.37 px outside Kure marker (half-width 3.33); Sadamisaki 6.32 px, Tanegashima 5.73 px."
+        },
+        {
+          "at": "2026-12-23T06:31Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Rebuilt route and thumbnail A, both byte-identical; 13 unchanged hashes and both manifest versions match NAS; A passes Rule 2. FIX 1: reversed arrowhead at sinking end. Review in ww2 PR 604 and comment on 603."
         }
       ],
-      "remaining_action": "Regenerating route, hashing NAS assets, inspecting thumbnail A",
+      "remaining_action": "Chief ruling on the FIX recommendation (J6816)",
       "due": "2026-12-30T12:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Checks the corrected Yamato map and thumbnail before the film uses them",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-23T06:28Z",
+        "at": "2026-12-23T06:31Z",
         "by": "claudecode",
         "plan": [
           "Read repair PR and rulings",
@@ -254948,7 +254953,7 @@
           "Inspect thumbnail A + hashes",
           "Record verdict on PR"
         ],
-        "note": "Read PR603/601/600 ruling. Independent point-in-polygon + pixel-clearance test on all 522 waypoints (20,841 samples) vs "
+        "note": "Rebuilt route and thumbnail A, both byte-identical; 13 unchanged hashes and both manifest versions match NAS; A passes R"
       },
       "taskKeys": [
         "WW2:022"
