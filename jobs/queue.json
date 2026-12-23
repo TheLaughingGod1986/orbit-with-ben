@@ -1,5 +1,5 @@
 {
-  "next_id": 6819,
+  "next_id": 6820,
   "jobs": [
     {
       "id": "J0886",
@@ -254955,6 +254955,11 @@
           "at": "2026-12-23T06:37Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-24T04:00:00Z"
+        },
+        {
+          "at": "2026-12-23T06:38Z",
+          "by": "relay",
+          "what": "condition verification queued: J6819"
         }
       ],
       "remaining_action": "Ruling recorded; await the arrow repair and independent acceptance",
@@ -254981,7 +254986,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief J6816 has ruled FIX and merged review PR604 at b8795431; no repeat ruling is needed. Arrow-only repair J6817 and independent recheck J6818 now own the remaining work. Close this review record with the final picture acceptance after J6818.",
-        "check_at": "2026-12-24T04:00:00Z"
+        "check_at": "2026-12-23T07:38:17+00:00",
+        "recheck_task": "J6819"
       }
     },
     {
@@ -255244,6 +255250,37 @@
       "for": "claudecode",
       "kind": "review",
       "plain": "Checks that the Yamato map arrow is corrected before the film uses it"
+    },
+    {
+      "id": "J6819",
+      "title": "Verify condition for J6813",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6813: Chief J6816 has ruled FIX and merged review PR604 at b8795431; no repeat ruling is needed. Arrow-only repair J6817 and independent recheck J6818 now own the remaining work. Close this review record with the final picture acceptance after J6818.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6813 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-23T06:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T06:38Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Ruling recorded; await the arrow repair and independent acceptance",
+      "kind": "review",
+      "recheck_of": "J6813",
+      "due": "2026-12-23T07:38:17+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
