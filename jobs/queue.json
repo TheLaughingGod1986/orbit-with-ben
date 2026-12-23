@@ -1,5 +1,5 @@
 {
-  "next_id": 6930,
+  "next_id": 6931,
   "jobs": [
     {
       "id": "J0886",
@@ -264804,6 +264804,37 @@
       "for": "claudecode",
       "kind": "image",
       "plain": "Remakes the 1888 blizzard street still cleanly (0 credits)"
+    },
+    {
+      "id": "J6930",
+      "title": "HOS 128 Edison and Tesla: non-maker check of reminted P4:04b t3 still",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Non-maker check of the take-3 reminted `P4:04b` blizzard still (`P4_04b_t3.png`, made by `claudecode` in the prerequisite remint job). Inspect the full-size image directly plus 100% crops of foreground vehicles and shopfronts:\n1. Verify zero motor cars or modern vehicles; distinct, coherent horse-drawn carriages (spoked wheels + horse) and wooden sleighs (curved runners only), with NO mutated carriage-sleigh fusion or riders staring into a solid cab wall.\n2. Verify 1888 New York brick buildings, dense overhead wires with snapped/falling wires in howling blizzard, warm HOS 3D cartoon palette, and blank/clean shopfronts with no readable text or prominent garbled signboards.\n3. Verify Flow receipt (Nano Banana 2.1, 16:9, x1, High, 0 credits, GBP 0) and on-disk SHA256, and confirm `P4_04b_t1.png` and `P4_04b_t2.png` remain untouched.\n\nTake 3 is the final still attempt (no take 4): record KEEP on `P4_04b_t3.png` (or, only if `t3` is clearly worse than `t2`, explicitly choose `P4_04b_t2.png` as fallback) in a small HOS PR (`07_Edit-Project/STILL_DECISION_P4_04b_t3_v01.json`, no media). If you are the elected Chief (`chief_relay.py status`), merge the receipt and decision PRs via `scripts/safe_pr_merge.py` and reopen + claim + complete `J6923` with the exact kept still filename and SHA256 so `J6924` runs immediately on the kept still (explicitly noting in `J6923` result and `J6924` remaining_action to use `P4_04b_t3.png`, or `t2` if fallback). Otherwise park Chief merge/release of `J6923` on the desk.\n",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "J6929",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T22:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T22:00Z",
+          "by": "gemini",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Inspect P4_04b_t3.png full-size as non-maker, choose KEEP (or t2 fallback), and close J6923 to unblock J6924",
+      "due": "2026-12-26T18:00:00Z",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Checks the remade 1888 blizzard still before animating it"
     }
   ],
   "focus": [
