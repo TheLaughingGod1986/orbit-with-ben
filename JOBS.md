@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6848 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch-morning lane and listing check |  |
 | J6849 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch readback and pinned comment |  |
 | J6850 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: first 48-hour performance read |  |
-| J6851 | mini | open | – | – | for claudecode · assembly · Publish J6846 via Claude Code after privacy review (7e96ce2d0e) |  |
+| J6851 | mini | claimed | claudecode | 2026-12-23T10:28Z | for claudecode · assembly · Publish J6846 via Claude Code after privacy review (7e96ce2d0e) |  |
 
 Recently finished:
 
