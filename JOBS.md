@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6910 | mini | open (after J6877) | – | – | 136 picture · for claudecode · qa · HOS 136 Trinity: non-maker check of the 16 make_first stills (made by gemini) |  |
 | J6912 | mini | open | – | – | review · Verify condition for J6880 |  |
 | J6913 | mini | claimed | claudecode | 2026-12-23T20:00Z | review · Verify condition for J6855 |  |
-| J6914 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) |  |
+| J6914 | mini | claimed | gemini | 2026-12-23T18:26Z | review · `gemini-argon` · Retention autopsy (7d): "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) |  |
 
 Recently finished:
 
