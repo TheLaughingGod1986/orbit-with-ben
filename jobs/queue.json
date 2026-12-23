@@ -262453,14 +262453,19 @@
           "at": "2026-12-23T20:04Z",
           "by": "gemini",
           "what": "step 3 of 5 done: All 4 MP4s passed visual QA polish, ffprobe (30fps CFR, silent, bt709), continuous motion (<0.77s static), and gate_shorts_open full-bleed (0 fails/0 warns)"
+        },
+        {
+          "at": "2026-12-23T20:04Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Wrote OVERLAY_TIMELINE_v05.json, ASSET_MANIFEST_v05.json, CODE_GRAPHICS_MANIFEST_v01_J6899.json, and stills index"
         }
       ],
-      "remaining_action": "Writing OVERLAY_TIMELINE_v05.json, ASSET_MANIFEST_v05.json, and J6899 code-graphics manifests/sheets",
+      "remaining_action": "Running HOS CI checks, opening draft PR for non-maker QA, posting HOS desk report, and closing J6899",
       "due": "2027-01-08T18:00:00Z",
       "kind": "chart",
       "plain": "Build the 4 animated code graphics (resistors and microspheres) and apply overlay timing moves",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
         "at": "2026-12-23T20:04Z",
         "by": "gemini",
@@ -262471,7 +262476,7 @@
           "Update edit manifests v05",
           "Commit PR & report"
         ],
-        "note": "All 4 MP4s passed visual QA polish, ffprobe (30fps CFR, silent, bt709), continuous motion (<0.77s static), and gate_shor"
+        "note": "Wrote OVERLAY_TIMELINE_v05.json, ASSET_MANIFEST_v05.json, CODE_GRAPHICS_MANIFEST_v01_J6899.json, and stills index"
       },
       "taskKeys": [
         "HOS:137"
