@@ -253387,19 +253387,28 @@
           "at": "2026-12-23T02:23Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T02:23Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Repair snapshot fallback and verify a fresh cleanup preview",
+      "remaining_action": "Checking how the latest retirement snapshot is selected",
       "due": "2026-12-23T09:00:00Z",
       "kind": "assembly",
       "plain": "Stops old publishing records from authorising removal of video review copies",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T02:23Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect snapshot safety and prior repairs",
+          "Fix and add regressions",
+          "Run checks and read-only inventory",
+          "Commit and open review"
+        ]
       }
     }
   ],
