@@ -257548,13 +257548,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-23T09:05Z",
-      "eta": "2026-12-23T11:05Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-23T09:05Z",
-      "result": "",
+      "result": "Waiting for: Daily Orbit With Ben comments check starts at 09:00 London on 24 December 2026",
       "history": [
         {
           "at": "2026-12-23T09:05Z",
@@ -257565,6 +257565,16 @@
           "at": "2026-12-23T09:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T09:06Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Daily Orbit With Ben comments check starts at 09:00 London on 24 December 2026"
+        },
+        {
+          "at": "2026-12-23T09:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T09:00:00Z"
         }
       ],
       "remaining_action": "Read unanswered viewer comments after tomorrow's daily start time",
@@ -257577,6 +257587,12 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Daily Orbit With Ben comments check starts at 09:00 London on 24 December 2026",
+        "check_at": "2026-12-24T09:00:00Z",
+        "release": "auto"
       }
     }
   ],
