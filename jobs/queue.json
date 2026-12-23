@@ -252542,17 +252542,29 @@
           "at": "2026-12-23T01:28Z",
           "by": "gemini",
           "what": "reopened"
+        },
+        {
+          "at": "2026-12-23T01:29Z",
+          "by": "gemini",
+          "what": "rerouted to gemini"
         }
       ],
       "remaining_action": "Park for Chief with thumbnail recommendation",
       "due": "2026-12-23T12:00:00Z",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "assembly",
       "plain": "Publishes the finished Liberty Ships thumbnail and description so they can be checked",
       "mini_only": true,
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6789",
