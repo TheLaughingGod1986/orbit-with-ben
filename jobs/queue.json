@@ -257160,19 +257160,27 @@
           "at": "2026-12-23T08:57Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T08:57Z",
+          "by": "codex",
+          "what": "step 0 of 2 done: Brief identifies Codex as producer and explicitly prohibits Codex acceptance; no acceptance issued."
         }
       ],
-      "remaining_action": "Review the corrected research tools, configuration and regression evidence",
+      "remaining_action": "Route the correction to an independent reviewer",
       "for": "claude",
       "kind": "chief",
       "plain": "Independently check the corrected topic research tools before they are used",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-23T08:57Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check review independence",
+          "Record review outcome or handoff"
+        ],
+        "note": "Brief identifies Codex as producer and explicitly prohibits Codex acceptance; no acceptance issued."
       }
     },
     {
