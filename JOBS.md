@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6869 | any | open (after J6868) | – | – | 136 picture · for gemini · review · HOS 136 Trinity: one independent check of the picture plan |  |
 | J6871 | mini | blocked | claudecode | – | 021 edit · review · WW2 021: repair reordered story and obtain fresh blind mark |  |
 | J6872 | mini | open | – | – | review · Verify condition for J4659 |  |
+| J6873 | mini | open | – | – | 128 thumbs · for claudecode · review · HOS 128 Edison and Tesla: non-maker phone check of 3 thumbnails (J6864, PR #1262) |  |
 
 Recently finished:
 

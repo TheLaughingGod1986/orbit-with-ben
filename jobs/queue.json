@@ -1,5 +1,5 @@
 {
-  "next_id": 6873,
+  "next_id": 6874,
   "jobs": [
     {
       "id": "J0886",
@@ -259455,6 +259455,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6873",
+      "title": "HOS 128 Edison and Tesla: non-maker phone check of 3 thumbnails (J6864, PR #1262)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Non-maker phone-size check of the three HOS 128 long thumbnail options built by `gemini` in **J6864** (HOS PR #1262, branch `gemini/J6864-hos128-thumbs`, commit `50e9d8f7`). **`gemini` made these thumbnails and must NOT claim or review this job.**\n\nOpen all three 1280×720 masters and all four verification sheets on studio-live:\n- `/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01.jpg`\n- `/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_B_22_miles_away_v01.jpg`\n- `/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_C_high_voltage_v01.jpg`\n- `.../Selected/hos_128_thumbs_v01_preview_ABC.jpg` (`168×94` + `360×202`)\n- `.../Selected/hos_128_thumbs_v01_family_ABC.jpg` (beside live HOS 001–004)\n- `.../Selected/hos_128_thumbs_v01_badge_1035_168_ABC.jpg` (`10:35` badge check)\n- `.../Selected/hos_128_thumbs_v01_vs_best_performers_168.jpg` (`168×94` + `360×202` beside `002` 162v, `004` 38v, `008` 24v, `001` ref)\n\nCompare against:\n- Title A: *Why Do We Use AC Instead of DC? (Edison vs Tesla)* / Title B: *Edison vs Tesla: Why Alternating Current Beat DC*\n- First 30 seconds of `01_Script/edison_tesla_ac_dc_script_master_v03.md`\n- `THUMBNAIL_AND_TITLE_RULES.md` §2 & §2.B (HOOK / BAND / PHONE, ≤3 words, zero title repetition, Explorer scale, zero AI text, `10:35` badge clearance)\n\nWrite your independent review to `05_Analytics/tests/panels/hos-128-edison-tesla-thumbs/<your-agent>.md` in `orbit-with-ben` (commit via clean worktree), clearly scoring A, B, and C at `168×94` beside the channel's best performers and recommending **one to launch** and **one to test** (plus any fix if needed before Chief pick). £0 spend, no YouTube/Studio change.\n",
+      "ref": "",
+      "film": "128",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T10:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T10:58Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "HOS 128 Edison and Tesla: non-maker phone check of 3 thumbnails (J6864, PR #1262)",
+      "due": "2026-12-29T18:00:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Checks the three Edison and Tesla thumbnails at phone size beside top performers and recommends launch and test arms"
     }
   ],
   "focus": [
