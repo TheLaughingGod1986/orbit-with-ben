@@ -256703,13 +256703,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-23T07:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T07:57Z",
-      "result": "parked for Chief: ww2 PR 602 now green at head d6eff3eee696 (only change: run_chain_v03.sh mode 100755->100644, blob 3f6a5aa unchanged; no media/JSON/SRT bytes touched; CI check SUCCESS; local pr_checks 53 files privacy clean). PR 610 head still 8a984787ab56, OPEN. Chief to role-identity merge PR 602 and PR 610 and close J6832. J6833 score still before Ben watch.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T07:57Z",
@@ -256740,24 +256740,17 @@
           "at": "2026-12-23T08:00Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: ww2 PR 602 now green at head d6eff3eee696 (only change: run_chain_v03.sh mode 100755->100644, blob 3f6a5aa unchanged; no media/JSON/SRT bytes touched; CI check SUCCESS; local pr_checks 53 files privacy clean). PR 610 head still 8a984787ab56, OPEN. Chief to role-identity merge PR 602 and PR 610 and close J6832. J6833 score still before Ben watch."
+        },
+        {
+          "at": "2026-12-23T08:50Z",
+          "by": "codex",
+          "what": "reopened: Chief review verified exact mode-only fix, green role-identity merges PR602/610 and completed J6832. Reopen only to claim and record closure; J6833 remains next before watch."
         }
       ],
       "remaining_action": "Park for Chief merge of PR 602 and PR 610",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes the Yamato edit record so its checks pass before review is filed",
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-23T08:00Z",
-        "by": "claudecode",
-        "plan": [
-          "Drop exec bit on run_chain_v03.sh",
-          "Push and get green check",
-          "Park for Chief merge"
-        ],
-        "note": "PR 602 head d6eff3e check SUCCESS"
-      },
       "taskKeys": [
         "WW2:022"
       ]
