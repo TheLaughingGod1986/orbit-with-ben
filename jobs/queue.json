@@ -258869,10 +258869,10 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-23T10:45Z",
-      "eta": "2026-12-23T12:15Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
       "result": "",
@@ -258886,6 +258886,11 @@
           "at": "2026-12-23T10:45Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T10:46Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Codex out of usage; next in its chain: gemini"
         }
       ],
       "remaining_action": "HOS 128 Edison and Tesla: three thumbnail options",
@@ -258899,7 +258904,15 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "claimed",
+        "by": "codex"
+      },
+      "open_claim": true
     },
     {
       "id": "J6865",
