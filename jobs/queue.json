@@ -264617,15 +264617,20 @@
           "at": "2026-12-23T22:44Z",
           "by": "gemini",
           "what": "step 4 of 5 done: All 3 retry clips harvested (N6:AC_WAVEa t02 9260->9255, P5:03f t02 9255->9250, P4:04b t02 9250->9245; 15 cr, 535/600 total, GBP 0)"
+        },
+        {
+          "at": "2026-12-23T22:45Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: 3 retry clips harvested (9260->9245, 15 cr, 535/600 total, GBP 0), check_all.sh PASS, HOS PR #1287 opened, desk & thread posted"
         }
       ],
-      "remaining_action": "Verify NAS files, write J6924 manifest/report, run check_all.sh 128, and open HOS PR",
+      "remaining_action": "Complete (handed to non-maker QA J6925)",
       "due": "2026-12-27T18:00:00Z",
       "kind": "video",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-23T22:44Z",
+        "at": "2026-12-23T22:45Z",
         "by": "gemini",
         "plan": [
           "Inspect manifests and stills",
@@ -264634,7 +264639,7 @@
           "Generate P4:04b t02",
           "Verify outputs and open HOS PR"
         ],
-        "note": "All 3 retry clips harvested (N6:AC_WAVEa t02 9260->9255, P5:03f t02 9255->9250, P4:04b t02 9250->9245; 15 cr, 535/600 to"
+        "note": "3 retry clips harvested (9260->9245, 15 cr, 535/600 total, GBP 0), check_all.sh PASS, HOS PR #1287 opened, desk & thread"
       },
       "taskKeys": [
         "HOS:128"
