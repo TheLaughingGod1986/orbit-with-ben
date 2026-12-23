@@ -1,5 +1,5 @@
 {
-  "next_id": 6825,
+  "next_id": 6826,
   "jobs": [
     {
       "id": "J0886",
@@ -255739,6 +255739,36 @@
       "taskKeys": [
         "WW2:022"
       ]
+    },
+    {
+      "id": "J6825",
+      "title": "WW2 022 Yamato: remove terminal route overshoot",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling J6824: FIX the CODE_15A terminal overshoot reported in merged ww2 PR607 (J6818). Start from PR605 exact head 974fac368b80a5413387bb75d6bf79e65f295baf. Bound changes to terminal route stroke and arrow placement: stop plotted route at arrow start (points[:-24] suggested), ensure the head tip reaches the sinking endpoint within about 1 pixel and no gold line extends past it. Preserve coordinates, labels, all 11 other diagrams, narration v06, thumbnails A v02/B/C and old NAS versions. Write a new version beside old assets, update manifest/hash and status evidence. Rebuild and run verify_arrow.py; show full map, 640x360 view and endpoint crop; verify bounded diff and unchanged assets. No generation/spend/live changes. Independent non-producer recheck follows; no producer PASS. J6809 remains held; J6626 cannot finish or enter QA/UAT until independent review and Chief acceptance. Packaging provisional for J6211. PR605 only after picture acceptance; PR603 superseded. GBP 0.",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/607",
+      "film": "022",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-23T06:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T06:57Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Repair the terminal arrow and provide exact-version evidence",
+      "for": "codex",
+      "kind": "chart",
+      "plain": "Remove the small line extending beyond the Yamato map arrow"
     }
   ],
   "focus": [

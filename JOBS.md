@@ -94,6 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6822 | mini | blocked | codex | – | studio · Field Order History channel totals read 2026-12-23 |  |
 | J6823 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6822 via Claude Code after privacy review (cc84a64452) |  |
 | J6824 | any | claimed | codex | 2026-12-23T08:55Z | 022 picture · chief · WW2 022 Yamato: Chief ruling on J6818 arrow recheck (FIX 1 line overshoots head) | https://github.com/TheLaughingGod1986/ww2-channel/pull/607 |
+| J6825 | mini | open | – | – | 022 picture · for codex · chart · WW2 022 Yamato: remove terminal route overshoot | https://github.com/TheLaughingGod1986/ww2-channel/pull/607 |
 
 Recently finished:
 
