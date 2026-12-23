@@ -242330,21 +242330,35 @@
           "at": "2026-12-23T00:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T00:52Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6666; identified PR #560 head 760d1d0 delivering J6665 cut v05 (picture v08)"
         }
       ],
-      "remaining_action": "After J6665, independently check new v04 exact hash, four replacement shots and earlier fixes per merged J6665 ruling; Gemini only, no producer self-review.",
+      "remaining_action": "Reading J6665 PR #560 head (760d1d0) handoff, manifests, and NAS v05 files",
       "due": "2026-12-23T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "plain": "Checks the four fixes to the Liberty Ships film before Ben watches it",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T00:50Z",
+        "of": 5,
+        "at": "2026-12-23T00:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check hashes, manifests and v02->v05 diff",
+          "Verify FIX-1..4 and Chief rulings visually & in motion",
+          "Verify gates, provenance and audio/caption parity",
+          "Check WW2:012 film score ledger",
+          "Write QA report PR and park for Chief"
+        ],
+        "note": "Claimed J6666; identified PR #560 head 760d1d0 delivering J6665 cut v05 (picture v08)"
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J6667",
