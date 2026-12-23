@@ -90,6 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6832 | mini | blocked | gemini | – | 022 edit · for gemini · qa · WW2 022 Yamato: independent non-builder QA of first cut v02 |  |
 | J6833 | mini | open (after J6832) | – | – | 022 edit · review · WW2 022 Yamato: film score of first cut v02 by a non-builder |  |
 | J6834 | mini | blocked | claudecode | – | 022 edit · for claudecode · assembly · Yamato cut: fix script mode and return green PR for Chief merge |  |
+| J6836 | any | open (after J5227) | – | – | 018 upload · review · FOH 018 Stuka: Rule-12 review after seven-day read |  |
 
 Recently finished:
 
