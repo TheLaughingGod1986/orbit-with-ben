@@ -114560,9 +114560,14 @@
           "at": "2026-12-23T08:02Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T08:02Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Publish the saved Studio evidence, then import it once the API includes 21 December",
+      "remaining_action": "Read Stuka’s seven-day results from Studio and record them",
       "due": "2026-12-23T12:00:00Z",
       "kind": "studio",
       "taskKeys": [
@@ -114573,8 +114578,11 @@
         "of": 3,
         "at": "2026-12-23T08:02Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read existing records and claim",
+          "Read exact Studio window",
+          "Import and verify findings"
+        ]
       }
     },
     {
