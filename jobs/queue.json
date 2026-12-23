@@ -114714,20 +114714,32 @@
           "at": "2026-12-23T02:06Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T02:07Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Read back finished Studio reports for T055, T056 and T057, update THUMB_LEDGER.json, and report to studio thread",
+      "remaining_action": "Read the three current thumbnail tests in Studio",
       "due": "2026-12-23T12:00:00Z",
       "kind": "studio",
       "plain": "Read back 14-day Studio thumbnail tests T055, T056 and T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-23T02:06Z",
+        "at": "2026-12-23T02:07Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read current Studio tests",
+          "Record finished results",
+          "Publish readback"
+        ]
+      },
+      "taskKeys": [
+        "OWB:004",
+        "OWB:007"
+      ]
     },
     {
       "id": "J5230",
