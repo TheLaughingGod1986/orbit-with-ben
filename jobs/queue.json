@@ -1,5 +1,5 @@
 {
-  "next_id": 6796,
+  "next_id": 6797,
   "jobs": [
     {
       "id": "J0886",
@@ -252848,6 +252848,36 @@
       "remaining_action": "Check the newest video packs and record any missing checks",
       "kind": "qa",
       "backlog": "both-qa-sweep"
+    },
+    {
+      "id": "J6796",
+      "title": "HOS 011 P3:08b v06 rear-gallery still: non-maker KEEP/FIX",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Non-maker KEEP or FIX on the J6046 v06 rear-gallery still for HOS 011 P3:08b. Under the Chief (claude) 23 Dec 01:00Z ruling: on KEEP the still is accepted with no further ruling, J5668 starts, and J5924 and J6044 close with it. On FIX, name the fault exactly. Take 2 (0 credits) is allowed only for a fault that can be named. The maker (claudecode) may not review this.\n\nLook at the actual picture: NAS 011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6046_p3_08b_v06_rear_gallery/P3_08b_start_v06_t1.png (sha256 90c84416cb305132c3ec529700decb97015192d06c7ce7080cc41ee19ffb6f95, 1376x768). Evidence: HOS draft PR #1252, jobs/reviews/J6046_v06_rear_gallery/ (PROMPT_v03.txt, ALLOWLIST.json, receipt).\n\nCheck it against the spoken line (\"When it was over, Warren is said to have turned to the packed room and told them: Gentlemen, this is no humbug.\") and the prompt. Warren must be at the left edge, seen from behind: grey-white hair, high white collar, dark charcoal frock coat, face not shown. The packed 1846 gallery must be the subject, with restrained astonished faces. The patient and the operation must not be visible. No women or children, no modern items, no text, no Explorer, no gore. Maker's notes, which are not a verdict: Warren's ear and cheek edge are visible, and the high white collar is hard to see.\n\nWrite the verdict to OWB jobs/reviews/J6046v06/REVIEW.md in a PR, then finish this job. No generation, no spend, no merge.\n",
+      "ref": "J6046 / HOS PR 1252",
+      "film": "HOS:011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-23T01:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T01:19Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "HOS 011 P3:08b v06 rear-gallery still: non-maker KEEP/FIX",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Look at the new 011 gallery picture and say keep it or fix it"
     }
   ],
   "focus": [
