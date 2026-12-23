@@ -95,6 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6800 | any | open | – | – | for codex · chief · Chief: merge PR #2239 so J6798 (033 jitter check) can be claimed |  |
 | J6801 | mini | open | – | – | 128 picture · for claudecode · review · HOS 128: repair picture plan v03 after J6793 FIX |  |
 | J6802 | mini | open (after J6801) | – | – | 128 picture · for gemini · review · HOS 128: independent re-check of corrected picture plan |  |
+| J6803 | mini | open | – | – | review · Verify condition for J6793 |  |
 
 Recently finished:
 
