@@ -88,6 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6845 | mini | open (after J6211) | – | – | 022 thumbs · listing · WW2 022 Yamato: final packaging score and private watch handoff after title formula |  |
 | J6846 | mini | claimed | codex | 2026-12-23T11:40Z | studio · Upload WW2 012 long v05 (Liberty Ships: How America Built One in 4 Days) Private, 2026-12-26T17:00Z |  |
 | J6847 | mini | open | – | – | 012 upload · studio · WW2 012 Liberty Ships: 48-hour pre-air lane and hook check |  |
+| J6848 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch-morning lane and listing check |  |
 
 Recently finished:
 
