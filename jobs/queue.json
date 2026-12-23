@@ -187442,13 +187442,13 @@
       "stage": "picture",
       "after": "J6045",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-23T01:11Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T13:33Z",
-      "result": "Waiting for: J6796 non-maker KEEP/FIX on v06 take 1 (NAS J6046_p3_08b_v06_rear_gallery/P3_08b_start_v06_t1.png sha 90c84416; HOS draft PR #1252). KEEP = accepted per Chief 23 Dec 01:00Z, J5668 starts, J5924/J6044 close. FIX = take 2 (0 credits) for the named fault via ~/_desk/J6046v06/scripts/take.py submit 2 --fault '...' (fix sha256_file -> sha in helpers first).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T13:33Z",
@@ -187644,6 +187644,11 @@
           "at": "2026-12-23T03:50Z",
           "by": "relay",
           "what": "condition verification queued: J6811"
+        },
+        {
+          "at": "2026-12-23T04:04Z",
+          "by": "codex",
+          "what": "reopened: J6811 verified J6796 done and owner-authored PR 2238 head 4b9e37011474d968212660d5dcbd788f22ce4649 directly via gh: FIX for visible cheek/profile and insufficient high white collar. Existing Chief 23 Dec 01:00Z scope permits take 2 at zero credits for named faults. Two-reference guards and independent review remain mandatory; correct helper sha name before use. No KEEP; downstream holds unchanged."
         }
       ],
       "remaining_action": "Act on J6796 verdict: accept on KEEP or take 2 for the named fault",
@@ -187654,28 +187659,7 @@
         "HOS:011"
       ],
       "due": "2027-01-06T12:00:00Z",
-      "mini_only": true,
-      "progress": {
-        "step": 5,
-        "of": 6,
-        "at": "2026-12-23T01:20Z",
-        "by": "claudecode",
-        "plan": [
-          "Check earlier attempts",
-          "Write two-image prompt + allow-list",
-          "Probe Flow chat image tool (no Create)",
-          "Build + dry-run guarded driver",
-          "One 0-credit take",
-          "NAS copy + review request"
-        ],
-        "note": "Take 1 done: one Create, 0 credits (9,980 -> 9,980), still 90c84416 1376x768; NAS J6046_p3_08b_v06_rear_gallery checksum"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "J6796 non-maker KEEP/FIX on v06 take 1 (NAS J6046_p3_08b_v06_rear_gallery/P3_08b_start_v06_t1.png sha 90c84416; HOS draft PR #1252). KEEP = accepted per Chief 23 Dec 01:00Z, J5668 starts, J5924/J6044 close. FIX = take 2 (0 credits) for the named fault via ~/_desk/J6046v06/scripts/take.py submit 2 --fault '...' (fix sha256_file -> sha in helpers first).",
-        "check_at": "2026-12-23T04:50:51+00:00",
-        "recheck_task": "J6811"
-      }
+      "mini_only": true
     },
     {
       "id": "J6047",
