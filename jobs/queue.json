@@ -254596,13 +254596,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-23T03:55Z",
-      "eta": "2026-12-23T05:55Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-23T03:49Z",
-      "result": "",
+      "result": "FIX recorded on PR 600 comment 7978640143. Evidence PR 601 merged at 6a209eb6. J6812 repairs route/thumbnail A; independent J6813 follows. J6809 remains held after J6813 with 24 Dec 04:00Z condition check; J6626 may continue unaffected draft work but cannot finish on rejected route. No spend or video changes.",
       "history": [
         {
           "at": "2026-12-23T03:49Z",
@@ -254623,6 +254623,11 @@
           "at": "2026-12-23T03:59Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX posted on PR 600 comment 7978640143; evidence PR 601 merged 6a209eb6. J6809 held after J6813 with 24 Dec 04:00Z check; J6812 repairs and J6813 independent recheck queued. J6626 constrained behind accepted repairs."
+        },
+        {
+          "at": "2026-12-23T03:59Z",
+          "by": "codex",
+          "what": "done: FIX recorded on PR 600 comment 7978640143. Evidence PR 601 merged at 6a209eb6. J6812 repairs route/thumbnail A; independent J6813 follows. J6809 remains held after J6813 with 24 Dec 04:00Z condition check; J6626 may continue unaffected draft work but cannot finish on rejected route. No spend or video changes."
         }
       ],
       "remaining_action": "Chief ruling recorded; repairs and independent recheck are queued",
@@ -254641,7 +254646,8 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/600#issuecomment-7978640143"
     },
     {
       "id": "J6811",
