@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6909 | cloud | open (after J6908) | – | – | 136 thumbs · for claude · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
 | J6920 | mini | blocked | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
-| J6922 | mini | open | – | – | 128 picture · image · HOS 128 Edison and Tesla: remint P4:04b blizzard still (no motor cars) |  |
+| J6922 | mini | claimed | claudecode | 2026-12-23T23:21Z | 128 picture · image · HOS 128 Edison and Tesla: remint P4:04b blizzard still (no motor cars) |  |
 | J6923 | mini | open (after J6922) | – | – | 128 picture · qa · HOS 128 Edison and Tesla: non-maker check of reminted P4:04b still |  |
 | J6924 | mini | open (after J6923) | – | – | 128 picture · video · HOS 128 Edison and Tesla: make 3 retry Veo Lite clips (N6:AC_WAVEa, P5:03f, P4:04b) |  |
 | J6925 | mini | open (after J6924) | – | – | 128 picture · qa · HOS 128 Edison and Tesla: non-maker check of 3 retry clips (N6:AC_WAVEa, P5:03f, P4:04b) |  |
