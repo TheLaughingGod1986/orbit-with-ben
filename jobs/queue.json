@@ -257143,13 +257143,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-23T08:57Z",
-      "eta": "2026-12-23T10:57Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T08:37Z",
-      "result": "",
+      "result": "Independent reviewer required: J6839 explicitly identifies Codex as J6838 producer and forbids producer acceptance. Route to a non-producer reviewer; Codex issued no PASS, FIX, merge or rollout approval.",
       "history": [
         {
           "at": "2026-12-23T08:37Z",
@@ -257165,6 +257165,11 @@
           "at": "2026-12-23T08:57Z",
           "by": "codex",
           "what": "step 0 of 2 done: Brief identifies Codex as producer and explicitly prohibits Codex acceptance; no acceptance issued."
+        },
+        {
+          "at": "2026-12-23T08:57Z",
+          "by": "codex",
+          "what": "blocked: Independent reviewer required: J6839 explicitly identifies Codex as J6838 producer and forbids producer acceptance. Route to a non-producer reviewer; Codex issued no PASS, FIX, merge or rollout approval."
         }
       ],
       "remaining_action": "Route the correction to an independent reviewer",
@@ -257181,6 +257186,11 @@
           "Record review outcome or handoff"
         ],
         "note": "Brief identifies Codex as producer and explicitly prohibits Codex acceptance; no acceptance issued."
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Independent reviewer required: J6839 explicitly identifies Codex as J6838 producer and forbids producer acceptance. Route to a non-producer reviewer; Codex issued no PASS, FIX, merge or rollout approval.",
+        "check_at": "2026-12-23T14:57:59+00:00"
       }
     },
     {
