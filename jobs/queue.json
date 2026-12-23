@@ -259504,21 +259504,33 @@
           "at": "2026-12-23T11:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T11:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 128 Edison and Tesla: non-maker phone check of 3 thumbnails (J6864, PR #1262)",
+      "remaining_action": "Reading thumbnail rules and script opening",
       "due": "2026-12-29T18:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Checks the three Edison and Tesla thumbnails at phone size beside top performers and recommends launch and test arms",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T11:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules + script",
+          "View masters + sheets",
+          "Write review",
+          "Commit PR + finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J6874",
