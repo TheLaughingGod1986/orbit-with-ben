@@ -256925,13 +256925,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-23T08:30Z",
-      "eta": "2026-12-23T10:30Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T08:27Z",
-      "result": "",
+      "result": "parked for independent Chief review: J6839 checks PR 2229 at 35a0243082ca931f017e6630491774aa6e78d6d3; implementation and tests complete, producer cannot self-approve. J6749 remains held; no merge or canonical writes.",
       "history": [
         {
           "at": "2026-12-23T08:27Z",
@@ -256967,6 +256967,11 @@
           "at": "2026-12-23T08:37Z",
           "by": "codex",
           "what": "step 4 of 4 done: Published exact head 35a0243082 to existing PR 2229; 39 research and 13 privacy tests pass. Independent non-producer Chief review queued as J6839. No merge or canonical writes; J6749 stays held."
+        },
+        {
+          "at": "2026-12-23T08:37Z",
+          "by": "codex",
+          "what": "blocked: parked for independent Chief review: J6839 checks PR 2229 at 35a0243082ca931f017e6630491774aa6e78d6d3; implementation and tests complete, producer cannot self-approve. J6749 remains held; no merge or canonical writes."
         }
       ],
       "remaining_action": "Awaiting independent Chief review of the published corrections",
@@ -256985,6 +256990,11 @@
           "Commit and return for independent review"
         ],
         "note": "Published exact head 35a0243082 to existing PR 2229; 39 research and 13 privacy tests pass. Independent non-producer Chi"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "parked for independent Chief review: J6839 checks PR 2229 at 35a0243082ca931f017e6630491774aa6e78d6d3; implementation and tests complete, producer cannot self-approve. J6749 remains held; no merge or canonical writes.",
+        "check_at": "2026-12-23T14:37:55+00:00"
       }
     },
     {
