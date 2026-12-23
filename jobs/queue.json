@@ -260193,10 +260193,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-23T13:58Z",
-      "eta": "2026-12-23T15:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
       "result": "",
@@ -260230,6 +260230,11 @@
           "at": "2026-12-23T14:17Z",
           "by": "gemini",
           "what": "step 1 of 6 done: make_first 16/16 complete at 0 cr (Flow 9980->9980, GBP 0, Explorer beats P2:28b2 & P4:66a faithful); sheet ready for J6880 non-maker check: studio-live/.../136_.../04_Generated-Clips/stills_v02/sheets/sheet_make_first_16rows.jpg (sha256 95ddb4ed6ce4); manifest sha256 fc3bcfcee60c"
+        },
+        {
+          "at": "2026-12-23T14:17Z",
+          "by": "gemini",
+          "what": "released: Clean stopping point: make_first 16/16 done (16/97 total, 0 cr, Flow balance 9980->9980, GBP 0). Contact sheet ready for J6880 non-maker check: /Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/sheets/sheet_make_first_16rows.jpg (sha256 95ddb4ed6ce43a4c9d50b60a7e034f8b841c7f2e016025ae4202164f7e26f250). Manifest: STILLS_MANIFEST_v02.json (sha256 fc3bcfcee60c4d23d7be13c87089a4863230e26e161e04ecd609e6a27afa3a66). Next run continues Part 01 (13 left) via: python3 ~/_desk/J6877/run_stills_v02.py submit --batch part01 && python3 ~/_desk/J6877/run_stills_v02.py sheet --group part01"
         }
       ],
       "remaining_action": "Generate remaining 13 Part 01 stills and build sheet_part01_17rows.jpg, then Parts 02-05 (81/97 left)",
