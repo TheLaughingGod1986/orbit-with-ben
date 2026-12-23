@@ -255301,21 +255301,33 @@
           "at": "2026-12-23T06:49Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T06:49Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Independently check the corrected arrow and preserved assets",
+      "remaining_action": "Reading the J6817 arrow repair",
       "due": "2026-12-30T12:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Checks that the Yamato map arrow is corrected before the film uses it",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T06:49Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J6817 repair and J6813 review",
+          "Inspect arrow full and viewing size",
+          "Rerun route, hash and unchanged-asset checks",
+          "Write review PR and queue Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     },
     {
       "id": "J6819",
