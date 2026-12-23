@@ -253540,10 +253540,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-23T13:11Z",
-      "eta": "2026-12-23T16:11Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
       "result": "",
@@ -253767,6 +253767,11 @@
           "at": "2026-12-23T13:28Z",
           "by": "gemini",
           "what": "step 6 of 7 done: Part 05 18/18 complete + sheets/sheet_part05_18rows.jpg (sha b357912afcc1) ready for checker; Part 06 5/19 done (5 new verified clean: N6:AC_WAVEa, N6:AC_WAVEd, P6:02a, P6:02b, P6:02c; all 1376x768, 0 cr, Flow bal 9980->9980, GBP 0; 90/104 total done; STILLS_MANIFEST_v03.json sha ef30ee50e969)."
+        },
+        {
+          "at": "2026-12-23T13:28Z",
+          "by": "gemini",
+          "what": "released: Clean stopping point after step 6/7 + 5 Part 06 rows (session time budget). Part 05 18/18 complete (10 new + 2 retries: P5:07a t2 and P5:08b t2 to remove coal smokestacks on Niagara hydroelectric powerhouse; P5:04b Explorer clean on t1) with sheets/sheet_part05_18rows.jpg (sha b357912afcc1) ready for independent checker. Part 06 now 5/19 done (5 new verified clean: N6:AC_WAVEa, N6:AC_WAVEd, P6:02a, P6:02b, P6:02c). All 17 generations this run 1376x768 on Flow Nano Banana 2.1, 0 cr, Flow bal 9980->9980, GBP 0; 90/104 total done, STILLS_MANIFEST_v03.json sha ef30ee50e969 in /Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/. Next worker finishes the final 14 Part 06 rows + contact sheet via: python3 ~/_desk/J6793/run_stills_v03.py submit --batch part06 && python3 ~/_desk/J6793/run_stills_v03.py sheet --group part06 (dedicated Flow project e8dd3bf1-2255-47e5-8b4e-f17f04fc20c1)."
         }
       ],
       "remaining_action": "Finish remaining 14 Part 06 stills + inspect + build Part 06 contact sheet",
