@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "provisional": true,
   "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views.",
   "channels": [
@@ -170,10 +170,10 @@
     },
     {
       "id": "WW2:012",
-      "cut": "v03",
+      "cut": "v05",
       "seconds": 1115,
-      "markedAt": "2026-12-22",
-      "markedBy": "claude",
+      "markedAt": "2026-12-23",
+      "markedBy": "gemini",
       "knewResult": false,
       "measured": {
         "storyStarts": 0,
@@ -194,9 +194,7 @@
         "payoff": "Two: the rivets and the four-day ship",
         "pictures": "Longest picture 11.6 seconds"
       },
-      "fixes": [
-        "Replace the two photos whose rights are not clear. This is under way."
-      ],
+      "fixes": [],
       "packaging": {
         "title": "Liberty Ships: How America Built One in 4 Days",
         "titlePlain": true,
