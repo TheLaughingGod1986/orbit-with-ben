@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6894 | mini | blocked | – | – | 128 upload · for gemini · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
 | J6897 | mini | blocked | gemini | – | 137 picture · image · HOS 137 Accidental Inventions: make the 128 stills | HOS PR #1263 (d4dfebe4) |
 | J6898 | mini | open (after J6897) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 128 stills | HOS PR #1263 (d4dfebe4) |
-| J6899 | mini | open | – | – | 137 picture · chart · HOS 137 Accidental Inventions: build the 4 code graphics and overlay updates | HOS PR #1263 (d4dfebe4) |
+| J6899 | mini | claimed | gemini | 2026-12-23T21:53Z | 137 picture · chart · HOS 137 Accidental Inventions: build the 4 code graphics and overlay updates | HOS PR #1263 (d4dfebe4) |
 | J6900 | mini | open (after J6898) | – | – | 137 picture · video · HOS 137 Accidental Inventions: make the 128 Veo Lite clips | HOS PR #1263 (d4dfebe4) |
 | J6901 | mini | open (after J6900) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 128 clips | HOS PR #1263 (d4dfebe4) |
 | J6908 | any | open | – | – | 136 thumbs · for codex · review · HOS 136 Trinity: non-maker phone check of 3 thumbnails (J6886, PR #1275) |  |
