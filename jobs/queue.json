@@ -261680,16 +261680,21 @@
           "at": "2026-12-23T23:11Z",
           "by": "gemini",
           "what": "step 5 of 8 done: 23:12Z check: Parts 01 (17/17), 02 (23/23) & 03 (19/19) complete! 59/96 clips harvested & SHA-256 verified on NAS (0 tech/hash faults, 0 P1-P3 refusals); Part 04 started at 23:10Z (P4:52b minting, PID 31677). 295/600 Flow cr harvested (bal 9150 pre-P4:52b), GBP 0."
+        },
+        {
+          "at": "2026-12-23T23:17Z",
+          "by": "gemini",
+          "what": "step 5 of 8 done: 23:17Z check: Parts 01 (17/17), 02 (23/23), 03 (19/19) complete; Part 04 3/23 harvested (P4:52b, 52b2, 53a OK & SHA-256 verified; P4:53b t01 0-cr prominent-person policy refusal -> queued for reworded t02 after batch; P4:53b2 minting). 62/96 clips harvested, 310/600 Flow cr (bal 9135), GBP 0."
         }
       ],
-      "remaining_action": "Detached Flow batch PID 57223 generating Part 04-05 clips (Part 04 in progress); then retries, P5:67b2 and merged-row checks, manifest PR",
+      "remaining_action": "Detached Flow batch PID 57223 generating Part 04-05 clips (P4:53b t01 policy refusal queued for retry); then retries, P5:67b2 and merged-row checks, manifest PR",
       "due": "2027-01-04T18:00:00Z",
       "kind": "video",
       "plain": "Generates the 96 Veo 3.1 Lite clips for the Trinity Test film (600 cr cap)",
       "progress": {
         "step": 5,
         "of": 8,
-        "at": "2026-12-23T23:11Z",
+        "at": "2026-12-23T23:17Z",
         "by": "gemini",
         "plan": [
           "Verify stills and build 96-row prompt table",
@@ -261701,7 +261706,7 @@
           "Generate Part 05 clips",
           "Final manifest, retries and HOS PR handoff"
         ],
-        "note": "23:12Z check: Parts 01 (17/17), 02 (23/23) & 03 (19/19) complete! 59/96 clips harvested & SHA-256 verified on NAS (0 tec"
+        "note": "23:17Z check: Parts 01 (17/17), 02 (23/23), 03 (19/19) complete; Part 04 3/23 harvested (P4:52b, 52b2, 53a OK & SHA-256 "
       },
       "taskKeys": [
         "HOS:136"
