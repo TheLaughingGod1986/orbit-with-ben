@@ -264932,17 +264932,22 @@
           "at": "2026-12-23T22:17Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected P4_04b_t3.png full-size + 4x 100% crops vs t2, verified Flow Nano Banana 2.1 0-credit receipt (9370->9370, GBP 0) and SHA256 704a1ccf...; t1 & t2 untouched; decision: KEEP P4_04b_t3.png"
+        },
+        {
+          "at": "2026-12-23T22:19Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Merged J6929 receipt PR #1285 at e84c8f9f; opened HOS decision PR #1286 (KEEP P4_04b_t3.png, sha256 704a1ccf...)"
         }
       ],
-      "remaining_action": "Opening HOS decision PR (STILL_DECISION_P4_04b_t3_v01.json)",
+      "remaining_action": "Waiting for PR #1286 CI checks, then merging via safe_pr_merge.py",
       "due": "2026-12-26T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the remade 1888 blizzard still before animating it",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-23T22:17Z",
+        "at": "2026-12-23T22:19Z",
         "by": "gemini",
         "plan": [
           "Inspect P4_04b_t3 still, crops, receipt and hashes",
@@ -264950,7 +264955,7 @@
           "Merge receipt and decision PRs as acting Chief",
           "Complete J6923, update J6924, and post reports"
         ],
-        "note": "Inspected P4_04b_t3.png full-size + 4x 100% crops vs t2, verified Flow Nano Banana 2.1 0-credit receipt (9370->9370, GBP"
+        "note": "Merged J6929 receipt PR #1285 at e84c8f9f; opened HOS decision PR #1286 (KEEP P4_04b_t3.png, sha256 704a1ccf...)"
       },
       "taskKeys": [
         "HOS:128"
