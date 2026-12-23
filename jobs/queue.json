@@ -260797,21 +260797,34 @@
           "at": "2026-12-23T14:24Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T14:25Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "OWB 033 Uranus: v07 with the answer held to the end",
+      "remaining_action": "Find measured silences at each join and write the v07 build script",
       "due": "2026-12-25T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Moves the answer in the Uranus film to near the end, so people keep watching",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T14:24Z",
+        "of": 5,
+        "at": "2026-12-23T14:25Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Map cut points in silences",
+          "Build v07 picture and sound",
+          "Re-time captions, chapters, cards, end screen",
+          "Run all gates",
+          "Save to studio-live and NAS with hashes, PR"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J6890",
