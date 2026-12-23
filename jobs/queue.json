@@ -259449,9 +259449,14 @@
           "at": "2026-12-23T18:35Z",
           "by": "gemini",
           "what": "step 2 of 8 done: Recovered P1:01b t01 from exact Flow chat c9c49b1f (1280x720 8s silent, 9960->9955, unposted=0, HOS128_J6859_P01 released) after 17:54Z tmux NAS EPERM; added startup NAS write check and relaunched Parts 01-06 via detached nohup/setsid (PID 55864, log ~/_desk/logs/J6859-clips.log, done ~/_desk/logs/J6859-clips.done)"
+        },
+        {
+          "at": "2026-12-23T18:37Z",
+          "by": "gemini",
+          "what": "step 2 of 8 done: Recovered P1:01b t01 (9960->9955, unposted=0, HOS128_J6859_P01 released) after 17:54Z tmux NAS EPERM; added startup NAS write probe and launched detached setsid PID 55864; verified P1:02a t01 OK to NAS (9955->9950, 55.8s); P1:02b underway"
         }
       ],
-      "remaining_action": "Recovered P1:01b t01 (25/600 cr, unposted=0); detached nohup runner (PID 55864) generating Parts 01-06 clips to NAS",
+      "remaining_action": "Detached runner PID 55864 generating Parts 01-06 clips to NAS (6/104 done, 30/600 cr, unposted=0; wait for J6859-clips.done)",
       "due": "2026-12-27T18:00:00Z",
       "for": "gemini",
       "kind": "video",
@@ -259460,7 +259465,7 @@
       "progress": {
         "step": 2,
         "of": 8,
-        "at": "2026-12-23T18:35Z",
+        "at": "2026-12-23T18:37Z",
         "by": "gemini",
         "plan": [
           "Verify stills and test prompts",
@@ -259472,7 +259477,7 @@
           "Run Part 05 clips",
           "Run Part 06 clips and PR"
         ],
-        "note": "Recovered P1:01b t01 from exact Flow chat c9c49b1f (1280x720 8s silent, 9960->9955, unposted=0, HOS128_J6859_P01 release"
+        "note": "Recovered P1:01b t01 (9960->9955, unposted=0, HOS128_J6859_P01 released) after 17:54Z tmux NAS EPERM; added startup NAS "
       },
       "taskKeys": [
         "HOS:128"
