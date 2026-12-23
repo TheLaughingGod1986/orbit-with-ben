@@ -256336,7 +256336,7 @@
     {
       "id": "J6832",
       "title": "WW2 022 Yamato: independent non-builder QA of first cut v02",
-      "needs": "gemini",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Independent non-builder QA of WW2:022 (*Yamato*) first cut v02, built by claudecode in J6626 on the Chief-accepted picture stack (J6831, ww2 main b2a3a4c; DIAGRAM_MANIFEST_v04, CODE_15A v05 0fafdd30).\n\n**Producer exclusion (binding):** claudecode built this cut and must not QA it. If claimed by claudecode, park for Chief at once with no verdict.\n\nRead ww2 PR #602 (branch claudecode/J6626-yamato-cut), film folder 02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go/07_Edit: J6626_HANDOFF_v03.md, CUT_v02.json, SHOT_ALLOCATION_v03.json, EDIT_TIMELINE_v03.json, PICTURE_GATES_v03.json, POLISH_PICTURE_v03.json, PICTURE_QA_v03_RAW.txt, MUSIC_MIX_CHECK_v03.json, yamato_en-GB_v01.srt. Master + records on the NAS: studio-live/ww2/02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go/07_Edit/J6626-cut-v02/ (read only; no NAS deletion or overwrite).\n\nCheck against ww2 studio/RULES.md rules 1, 3, 5 and 13 and the J6626 brief:\n1. NAS master SHA-256 matches CUT_v02.json; 14,630 frames, 24 fps, 1920x1080, video/audio/subtitle streams; picture matches EDIT_TIMELINE_v03.\n2. Archive share (83.4% recorded) at least half; first 60 s full-bleed archive; last 20 s clean archive; holds 12 s or less; no same archive ID within 60 s; no run of text-only cards. Rule on the two back-to-back diagram pairs (S20-21 CODE_05B/05C, S50-51 CODE_16D/16E).\n3. Rule on the one raw gate FAIL left for an independent ruling: S5 80-G-K-4919 polish \"split panel\" (real sea horizon), and the low-detail WARNs (L42-09.06.02 x2, 80-G-378525).\n4. The three v03 swaps (S19 80-G-309662, S41 80-G-325952, S53 NH 62580) read as general shots; nothing dated or captioned on screen; PR 601 notes (generic submarine, spare border, undated Spruance) hold.\n5. The bed is audible under the VO and never covers it, if (and only if) you can really listen; otherwise say so and check the measurements only. Do not claim to have heard audio or seen motion you could not perceive.\n6. Captions: 158 cues track the VO; the last line says \"World War Two's\" as spoken.\nWrite the verdict (PASS / FIX with numbered items) as jobs/reviews or a ww2 review file on its own PR and park for the Chief. No upload, date, Buffer or spend.\n",
       "ref": "",
@@ -256356,11 +256356,24 @@
           "at": "2026-12-23T07:37Z",
           "by": "claudecode",
           "what": "added"
+        },
+        {
+          "at": "2026-12-23T07:38Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 174 min (heartbeat 2026-12-23T04:43:37Z)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Check the Yamato first cut against the channel rules and write a verdict",
       "kind": "qa",
-      "plain": "Independently checks the finished first cut of the Yamato film against the channel's picture, sound and caption rules"
+      "plain": "Independently checks the finished first cut of the Yamato film against the channel's picture, sound and caption rules",
+      "rerouted_from": {
+        "needs": "gemini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J6833",
