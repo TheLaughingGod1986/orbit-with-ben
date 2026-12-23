@@ -249894,13 +249894,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-22T23:26Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T19:38Z",
-      "result": "Waiting for: Verify shared YouTube research quota after Pacific reset; previous usage 2941/3000 and existing Chief ruling forbids fresh reads before 2026-12-23T08:00:00Z. Continue corrected P-39 and tighter Zero/Catalina comparisons from PR 2229 b17a0f86af, then rollout and independent review. No operational writes before corrected evidence is reviewed.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T19:38Z",
@@ -250031,25 +250031,17 @@
           "at": "2026-12-23T08:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-23T08:06:00Z"
+        },
+        {
+          "at": "2026-12-23T08:06Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-23T08:06:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Waiting for the daily research allowance before checking the corrected results",
       "due": "2026-12-29T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds a free tool that spots which subjects are getting popular on YouTube",
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-22T23:33Z",
-        "by": "codex",
-        "plan": [
-          "Read existing research and data formats",
-          "Build API research and quota guard",
-          "Test and compare recorded research",
-          "Publish for Chief review"
-        ],
-        "note": "Published corrections b17a0f86af to PR #2229. Twenty offline tests plus privacy regression suites pass. Due-lane/weekly "
-      },
       "taskKeys": [
         "WW2:024",
         "WW2:025",
@@ -250057,16 +250049,7 @@
         "WW2:027",
         "WW2:028",
         "WW2:029"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "MET (J6835, 08:02Z 23 Dec): Pacific quota day is now 2026-12-23 (00:02 PT); ~/_desk/state/youtube_quota/topic_wave.json holds only 2026-12-22 used=2941, so 0/3000 units used today and the Chief no-reads-before-08:00Z ruling has passed. Resume corrected P-39 and tighter Zero/Catalina comparisons from PR 2229 b17a0f86af (still OPEN, unmerged), then rollout and independent review. No operational writes (scores.json --write) before the corrected evidence is reviewed.",
-        "check_at": "2026-12-23T08:06:00Z",
-        "release": "auto",
-        "last_recheck": "J6835",
-        "checked_at": "2026-12-23T08:02:53+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6750",
