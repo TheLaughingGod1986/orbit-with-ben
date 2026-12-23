@@ -253911,19 +253911,33 @@
           "at": "2026-12-23T03:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T03:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Select and verify the three approved single thumbnails",
+      "remaining_action": "Hash-checking the three approved B files and reading Studio state",
       "kind": "studio",
       "plain": "Set the approved thumbnails on the Webb, space lifetime and neutron star films",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T03:11Z",
+        "of": 5,
+        "at": "2026-12-23T03:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Hash-check B files + read live state",
+          "Save 7-day baseline",
+          "Set Arm 2 on each video",
+          "Reload and verify",
+          "Records PR + report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:004",
+        "OWB:007"
+      ]
     },
     {
       "id": "J6805",
