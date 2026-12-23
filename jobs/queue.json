@@ -253458,13 +253458,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-23T03:05Z",
-      "eta": "2026-12-23T05:05Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T02:20Z",
-      "result": "",
+      "result": "Chief KEEP: thread 7977318235. PR 2240 head 839530255a merged as 2d66b652f9; 125 checks passed, latest snapshot fails closed, evidence hashes verified, 112 safe picks project 5,869,542,145 bytes with all 3 live asks kept. J6797 may close; J6794 resumes final cleanup with fresh inventory and waiting-card checks. No cleanup applied in review.",
       "history": [
         {
           "at": "2026-12-23T02:20Z",
@@ -253510,6 +253510,11 @@
           "at": "2026-12-23T03:05Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T03:05Z",
+          "by": "codex",
+          "what": "done: Chief KEEP: thread 7977318235. PR 2240 head 839530255a merged as 2d66b652f9; 125 checks passed, latest snapshot fails closed, evidence hashes verified, 112 safe picks project 5,869,542,145 bytes with all 3 live asks kept. J6797 may close; J6794 resumes final cleanup with fresh inventory and waiting-card checks. No cleanup applied in review."
         }
       ],
       "remaining_action": "Awaiting Chief review of the safety repair before cleanup can resume",
@@ -253523,7 +253528,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "2d66b652f97a943e56c19e73e5ff96c4b626db9c"
     },
     {
       "id": "J6800",
