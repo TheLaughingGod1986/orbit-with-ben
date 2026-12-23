@@ -259426,10 +259426,10 @@
       "stage": "picture",
       "after": "J6858",
       "eta_min": 180,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-23T20:14Z",
-      "eta": "2026-12-23T23:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
       "result": "",
@@ -259593,6 +259593,11 @@
           "at": "2026-12-23T20:31Z",
           "by": "gemini",
           "what": "step 6 of 8 done: 20:31Z pre-release check: Parts 01-04 complete (67/67); Part 05 14/18 done (P5:06c, P5:06d, P5:06f OK; P5:07a underway); 81/104 silent 1280x720 8s clips on NAS, 0 unresolved failures, 405/600 cr spent, Flow balance 9575; PID 2220/2223/54047 healthy, .done absent"
+        },
+        {
+          "at": "2026-12-23T20:32Z",
+          "by": "gemini",
+          "what": "released: Detached runner PID 2220 (start_new_session /Users/benjaminoats/_desk/J6859/run_all_parts.sh, bash PID 2223, child PID 54047 on Part 05, NOT tmux to preserve macOS NAS write access) running cleanly; log=/Users/benjaminoats/_desk/logs/J6859-clips.log; done=/Users/benjaminoats/_desk/logs/J6859-clips.done. Parts 01-04 complete (67/67, step 6/8, HOS128_J6859_P04_R2 released at 20:10:48Z); Part 05 14/18 done (P5:07a underway); 81/104 clips on NAS, 0 unresolved failures, 405/600 cr, Flow balance 9575 (~23 clips / ~23 min remaining, ETA ~20:54Z). Missing .done + pgrep -fl run_all_parts.sh = still running (leave it, do NOT start a second Flow job). When .done exists, read exit code/log, handle any take-2 retries, file HOS PR, and hand off to J6860."
         }
       ],
       "remaining_action": "Finish remaining 4 clips of Part 05 (14/18 done) and 19 clips of Part 06, then PR",
