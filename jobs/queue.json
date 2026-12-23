@@ -258535,13 +258535,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-23T10:37Z",
-      "eta": "2026-12-23T12:37Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
-      "result": "",
+      "result": "HOS PR #1261 (records only, f7d65d83, check_all.sh PASS). Downloaded all 20 active archive originals (per CHIEF_ROW_CHANGES_v03.json: P4:04a uses BLIZZARD_1888, NYC_WIRES_1880S dropped, P4:04c covered by P4:04b), verified all 20 licence pages live (19 PD + 1 No restrictions, 19/19 Commons SHA-1 matched), corrected both wrong descriptions (P1:04a interior dynamo room engraving; P5:02a 1892 Charles S. Graham colour print), visually inspected all 20 originals and all 13 crops (11 ruling crops + P3:09a/P5:04c clean trims) with one-line descriptions, and saved all 44 files (20 raw, 20 prepared, 2 contact sheets, 2 records) to studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/J6857_archive_v01/ with SHA-256 readback verified. GBP 0.",
       "history": [
         {
           "at": "2026-12-23T10:09Z",
@@ -258637,6 +258637,11 @@
           "at": "2026-12-23T10:46Z",
           "by": "macbook-2",
           "what": "step 5 of 6 done"
+        },
+        {
+          "at": "2026-12-23T10:47Z",
+          "by": "macbook-2",
+          "what": "done: HOS PR #1261 (records only, f7d65d83, check_all.sh PASS). Downloaded all 20 active archive originals (per CHIEF_ROW_CHANGES_v03.json: P4:04a uses BLIZZARD_1888, NYC_WIRES_1880S dropped, P4:04c covered by P4:04b), verified all 20 licence pages live (19 PD + 1 No restrictions, 19/19 Commons SHA-1 matched), corrected both wrong descriptions (P1:04a interior dynamo room engraving; P5:02a 1892 Charles S. Graham colour print), visually inspected all 20 originals and all 13 crops (11 ruling crops + P3:09a/P5:04c clean trims) with one-line descriptions, and saved all 44 files (20 raw, 20 prepared, 2 contact sheets, 2 records) to studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/J6857_archive_v01/ with SHA-256 readback verified. GBP 0."
         }
       ],
       "remaining_action": "Run CI checks, commit records-only PR, switch back to main, mark done, and post report",
