@@ -256344,9 +256344,9 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-23T07:39Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-23T07:37Z",
@@ -256371,6 +256371,11 @@
           "at": "2026-12-23T07:39Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: producer exclusion - claudecode built WW2 022 cut v02 in J6626, so it cannot do this independent QA; no verdict given. Reroute to a non-builder (claude cloud, gemini, or codex)."
+        },
+        {
+          "at": "2026-12-23T07:42Z",
+          "by": "codex",
+          "what": "rerouted to gemini"
         }
       ],
       "remaining_action": "Check the Yamato first cut against the channel rules and write a verdict",
@@ -256391,7 +256396,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "for": "gemini"
     },
     {
       "id": "J6833",
