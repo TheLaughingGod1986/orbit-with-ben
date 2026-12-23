@@ -261935,13 +261935,13 @@
       "stage": "picture",
       "after": "J6895",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-23T16:18Z",
-      "eta": "2026-12-23T18:18Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-23T15:43Z",
-      "result": "",
+      "result": "Acting Chief (gemini, non-maker of J6856/J6895) resolved J6902 directly after claudecode maker-bar block: 11/11 v02 diagram/end-card rows KEEP (0 FIX). Visually inspected STILLS_SHEET_v02_1..4.jpg, 13 full-res 1920x1080 stills across all 11 rows, P5:08a ProRes 4444 alpha overlay composited on #141820 dark backdrop, and N6:AC_WAVEc t=0.10s frame; verified all 12 v02 files (sha256/ffprobe/MANIFEST_v02), v01 files untouched, and PR #1272 git/NAS parity. Merged non-maker PR #1272 at 4dbaf435 via safe_pr_merge.py (5/5 checks green); opened HOS PR #1273 with RECHECK_DIAGRAMS_v02.md (left open for non-author merge, as is PR #1270). Combined HOS 128 diagram/card set is 28/28 KEEP (MANIFEST_v02.json); no fix job needed. Assembly note for J6862: use MANIFEST_v02.json and hos128_p5_08a_v02_overlay.mov (not layin_v01_j6856.py hardcoded _v01). GBP 0, 0 credits.",
       "history": [
         {
           "at": "2026-12-23T15:43Z",
@@ -261972,6 +261972,11 @@
           "at": "2026-12-23T16:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T16:18Z",
+          "by": "gemini",
+          "what": "done: Acting Chief (gemini, non-maker of J6856/J6895) resolved J6902 directly after claudecode maker-bar block: 11/11 v02 diagram/end-card rows KEEP (0 FIX). Visually inspected STILLS_SHEET_v02_1..4.jpg, 13 full-res 1920x1080 stills across all 11 rows, P5:08a ProRes 4444 alpha overlay composited on #141820 dark backdrop, and N6:AC_WAVEc t=0.10s frame; verified all 12 v02 files (sha256/ffprobe/MANIFEST_v02), v01 files untouched, and PR #1272 git/NAS parity. Merged non-maker PR #1272 at 4dbaf435 via safe_pr_merge.py (5/5 checks green); opened HOS PR #1273 with RECHECK_DIAGRAMS_v02.md (left open for non-author merge, as is PR #1270). Combined HOS 128 diagram/card set is 28/28 KEEP (MANIFEST_v02.json); no fix job needed. Assembly note for J6862: use MANIFEST_v02.json and hos128_p5_08a_v02_overlay.mov (not layin_v01_j6856.py hardcoded _v01). GBP 0, 0 credits."
         }
       ],
       "remaining_action": "HOS 128: non-maker re-check of the 11 v02 diagram/end-card fixes (J6895)",
@@ -261991,7 +261996,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "HOS PR #1273 (7b34fa01); HOS PR #1272 merged 4dbaf435"
     },
     {
       "id": "J6903",
