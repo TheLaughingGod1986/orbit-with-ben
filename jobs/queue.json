@@ -261343,19 +261343,28 @@
           "at": "2026-12-23T15:09Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T15:09Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Update P4:07a credit line and description from LoC to Internet Archive in git PR and studio-live manifest",
+      "remaining_action": "Inspecting P4:07a credit lines in git and NAS",
       "due": "2026-12-26T18:00:00Z",
       "kind": "assembly",
       "plain": "Fix HOS 128 P4:07a archive credit line to Internet Archive",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2026-12-23T15:09Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect git and NAS files",
+          "Update P4:07a credit in git and NAS",
+          "Run checks and open PR",
+          "Report done and post thread"
+        ]
       }
     }
   ],
