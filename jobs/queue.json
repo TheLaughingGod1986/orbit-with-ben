@@ -261245,21 +261245,34 @@
           "at": "2026-12-23T15:53Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T15:54Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "OWB 033 Uranus v07: independent check, film score and watch card",
+      "remaining_action": "Inspecting J6889 v07 deliverables, joins, captions, chapters, and QA reports",
       "due": "2026-12-25T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks and scores the improved Uranus film, then puts it on your watch page",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T15:53Z",
+        "of": 5,
+        "at": "2026-12-23T15:54Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect v07 artifacts and gates",
+          "Verify audio/video joins, captions, chapters, flagged frames",
+          "Mark v07 film score in film_scores.json",
+          "Update J6736 watch card and check playback",
+          "Commit, push, and post report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J6891",
