@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6820 | mini | blocked | claudecode | – | studio · Field Order History analytics read YR4Hbvg5-iw 7d |  |
 | J6825 | mini | blocked | codex | – | 022 picture · for codex · chart · WW2 022 Yamato: remove terminal route overshoot | https://github.com/TheLaughingGod1986/ww2-channel/pull/607 |
 | J6828 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6825 via Claude Code after privacy review (638332c7b8) |  |
-| J6829 | mini | open | – | – | 022 picture · for claudecode · review · WW2 022 Yamato: runnable independent recheck of PR608 | https://github.com/TheLaughingGod1986/ww2-channel/pull/608 |
+| J6829 | mini | claimed | claudecode | 2026-12-23T09:14Z | 022 picture · for claudecode · review · WW2 022 Yamato: runnable independent recheck of PR608 | https://github.com/TheLaughingGod1986/ww2-channel/pull/608 |
 
 Recently finished:
 
