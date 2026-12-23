@@ -249895,13 +249895,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-23T08:16Z",
-      "eta": "2026-12-23T10:16Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T19:38Z",
-      "result": "",
+      "result": "parked for Chief: PR #2229 at 8b29bcf6c4 adds per-component coverage (wave/rivals/gap). write_scores writes only the complete components and leaves the rest untouched; bounded rivals never make a lane check. Bounded wave pages count as complete only if the lowest result is under 10k views (two-page Zero evidence: page 2 had no 30k+ video). Uncertain rivals block only the lane, and rescore --exclude can clear them. 30 offline tests pass. No API reads this run (ledger 2434/3000) and no scorecard writes. Chief calls: approve the per-component write rule and the 10k proof margin; then fresh --write reads and the J4776/lane-check rollout. Worktree /Volumes/MiniWork/scratch/J6749-reset-validation.",
       "history": [
         {
           "at": "2026-12-22T19:38Z",
@@ -250077,6 +250077,11 @@
           "at": "2026-12-23T08:18Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Per-component coverage (wave/rivals/gap) + view-floor wave proof built; 30 offline tests pass; no API reads"
+        },
+        {
+          "at": "2026-12-23T08:19Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: PR #2229 at 8b29bcf6c4 adds per-component coverage (wave/rivals/gap). write_scores writes only the complete components and leaves the rest untouched; bounded rivals never make a lane check. Bounded wave pages count as complete only if the lowest result is under 10k views (two-page Zero evidence: page 2 had no 30k+ video). Uncertain rivals block only the lane, and rescore --exclude can clear them. 30 offline tests pass. No API reads this run (ledger 2434/3000) and no scorecard writes. Chief calls: approve the per-component write rule and the 10k proof margin; then fresh --write reads and the J4776/lane-check rollout. Worktree /Volumes/MiniWork/scratch/J6749-reset-validation."
         }
       ],
       "remaining_action": "Write coverage evidence, push to PR 2229, park for Chief review",
