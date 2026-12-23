@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6861 | mini | blocked | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
 | J6862 | mini | blocked | gemini | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
-| J6881 | mini | open (after J6880) | – | – | 136 picture · video · HOS 136 Trinity: make the 96 Veo Lite clips |  |
+| J6881 | mini | claimed | gemini | 2026-12-24T01:53Z | 136 picture · video · HOS 136 Trinity: make the 96 Veo Lite clips |  |
 | J6882 | mini | open (after J6881) | – | – | 136 picture · qa · HOS 136 Trinity: non-maker check of the 96 clips |  |
 | J6883 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
 | J6884 | mini | open (after J6882) | – | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
