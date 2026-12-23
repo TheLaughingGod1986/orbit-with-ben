@@ -593,6 +593,43 @@ class Diverged(unittest.TestCase):
             self.assertEqual(g("rev-parse", "main", cwd=t / "b"), g("rev-parse", "main", cwd=t / "a"))
             self.assertEqual((t / "b" / "f").read_text(), "2")
 
+    def test_a_fetch_that_runs_out_of_time_gets_one_long_try(self):
+        """23 Dec 2026, slot 1: 222,000 objects to bring, cut off at 180 s on every run for five hours."""
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(mw, "log"):
+            t = pathlib.Path(t)
+            g = self._behind_clone(t)
+            real, fetches = mw.sh, []
+
+            def slow_first(cmd, cwd=None, timeout=300):
+                if "fetch" in cmd:
+                    fetches.append(timeout)
+                    if len(fetches) == 1:
+                        return subprocess.CompletedProcess(cmd, 1, "", "TimeoutExpired: Command 'git' timed out")
+                return real(cmd, cwd=cwd, timeout=timeout)
+            pack = t / "b" / ".git" / "objects" / "pack"
+            pack.mkdir(parents=True, exist_ok=True)
+            dead, live, good = pack / "tmp_pack_dead", pack / "tmp_pack_live", pack / "pack-1.keepme"
+            for f in (dead, live, good):
+                f.write_text("x")
+            old = time.time() - mw.PARTIAL_PACK_S - 60
+            os.utime(dead, (old, old)); os.utime(good, (old, old))
+            with mock.patch.object(mw, "WORKER_DIR", t), mock.patch.object(mw, "STUDIO", t / "b"), \
+                    mock.patch.object(mw, "OTHERS", [t / "none"]), mock.patch.object(mw, "sh", slow_first):
+                self.assertEqual(mw.pull_main(), "")
+            self.assertEqual(fetches[:2], [mw.FETCH_S, mw.FETCH_LONG_S])
+            self.assertEqual(g("rev-parse", "main", cwd=t / "b"), g("rev-parse", "main", cwd=t / "a"))
+            self.assertFalse(dead.exists())   # an old half-made download goes
+            self.assertTrue(live.exists())    # one that may still be running stays
+            self.assertTrue(good.exists())    # nothing else is touched
+
+    def test_a_fetch_that_fails_for_another_reason_is_not_repeated(self):
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(mw, "log"):
+            calls = []
+            with mock.patch.object(mw, "sh", lambda cmd, cwd=None, timeout=300: calls.append(timeout) or
+                                   subprocess.CompletedProcess(cmd, 128, "", "fatal: could not read")):
+                self.assertEqual(mw.fetch_main(pathlib.Path(t)).returncode, 128)
+            self.assertEqual(calls, [mw.FETCH_S])
+
     def test_a_stale_fetch_lock_does_not_stop_the_pull(self):
         """23 Dec 2026, slot 1: every run said only 'could not fetch origin main'. A fetch takes more locks than the index."""
         for name in ("refs/remotes/origin/main.lock", "shallow.lock"):

@@ -650,6 +650,30 @@ def push_heartbeat(state: str, why: list, job: str = "") -> None:
 MAIN_REF = "+refs/heads/main:refs/remotes/origin/main"
 
 
+FETCH_S = 180
+FETCH_LONG_S = 900      # the second try, when the first ran out of time
+PARTIAL_PACK_S = 3600   # a download file git left unfinished this long ago is dead
+
+
+def fetch_main(repo: pathlib.Path) -> subprocess.CompletedProcess:
+    """Fetch GitHub's main into the worker's own clone. 23 Dec 2026, slot 1: the Chief merged pull requests from
+    November, whose history is older than this shallow clone holds, so the next fetch had 222,000 objects to bring.
+    It was cut off at 180 s on every run for five hours, and each try left its half-made file behind (65 files, 10 GB).
+    A fetch that runs out of time now gets one long try, and unfinished files over an hour old are cleared first."""
+    for part in (repo / ".git" / "objects" / "pack").glob("tmp_pack_*"):
+        try:
+            if time.time() - part.stat().st_mtime > PARTIAL_PACK_S:
+                part.unlink()
+        except OSError:
+            continue
+    cmd = ["git", "-C", str(repo), "fetch", "-q", "origin", MAIN_REF]
+    r = sh(cmd, timeout=FETCH_S)
+    if r.returncode and (r.stderr or "").startswith("TimeoutExpired"):
+        log(f"{repo.name}: fetch ran past {FETCH_S} s, one long try")
+        r = sh(cmd, timeout=FETCH_LONG_S)
+    return r
+
+
 def ff_main(repo: pathlib.Path, own: bool = True) -> subprocess.CompletedProcess:
     """Bring `repo`'s main up to GitHub's, fast-forward only. In the worker's own clone this names the exact ref both
     ways (fetch refs/heads/main into refs/remotes/origin/main, then merge that), so nothing depends on the clone's
@@ -658,7 +682,7 @@ def ff_main(repo: pathlib.Path, own: bool = True) -> subprocess.CompletedProcess
     git = ["git", "-C", str(repo)]
     if not own:
         return sh(git + ["pull", "-q", "--ff-only", "origin", "main"], timeout=180)
-    r = sh(git + ["fetch", "-q", "origin", MAIN_REF], timeout=180)
+    r = fetch_main(repo)
     if r.returncode:
         return r
     return sh(git + ["merge", "-q", "--ff-only", "refs/remotes/origin/main"], timeout=120)
@@ -771,7 +795,7 @@ def rescue_diverged(repo: pathlib.Path) -> bool:
     global RESCUE_WHY
     RESCUE_WHY = ""
     git = ["git", "-C", str(repo)]
-    r = sh(git + ["fetch", "-q", "origin", MAIN_REF], timeout=180)   # the exact ref: origin/main is never stale
+    r = fetch_main(repo)   # the exact ref: origin/main is never stale
     if r.returncode:
         RESCUE_WHY = f"could not fetch origin main: {git_error(r)}"
         return False
