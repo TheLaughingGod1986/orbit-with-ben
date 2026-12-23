@@ -256241,9 +256241,14 @@
           "at": "2026-12-23T07:21Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T07:21Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "WW2 022 Yamato: Chief accept/merge ruling on PR608 + inherited PR605 stack (after J6829)",
+      "remaining_action": "Check Yamato picture evidence and inherited changes before ruling",
       "kind": "chief",
       "plain": "Chief decides whether the repaired Yamato route map and the picture work it builds on are accepted and merged",
       "progress": {
@@ -256251,9 +256256,15 @@
         "of": 3,
         "at": "2026-12-23T07:21Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check evidence and inherited work",
+          "Rule and merge accepted changes",
+          "Update holds and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     }
   ],
   "focus": [
