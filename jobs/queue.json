@@ -6325,6 +6325,11 @@
           "at": "2026-12-23T12:00Z",
           "by": "relay",
           "what": "condition verification queued: J6876"
+        },
+        {
+          "at": "2026-12-23T12:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-26T12:00:00Z"
         }
       ],
       "remaining_action": "Wait for the 3 J2683 Shorts (J2478, J0979, J2869/J2870) to go public + 4d YTA settlement, then run Mini retention readout (PR #941 baseline ready)",
@@ -6346,10 +6351,12 @@
         "by": "macbook"
       },
       "hold": {
-        "type": "public",
-        "condition": "None of the three J2683 cohort Shorts has aired or been uploaded (Supermoon v04 J2478 awaits Ben watch for Thu 19 Nov 11:30Z; 032 strike-match J0979 waits behind 032 long J2477 Ben watch for Wed 25 Nov 11:30Z; 033 Short 2 v01 had FIX in J2400 and is in v02 rebuild J2869 -> J2870 for Sat 19 Dec 11:30Z). Pre-airing baseline and cut-meta provenance recorded in PR #941 (5171aeb71, jobs/reviews/J2744/PRE_AIR_BASELINE.md). Run on the Mini (needs read-only YTA sign-in + CDP 9223) 4 days after the last of the three Shorts goes public; the publishing job for the last Short updates check_at to actual publishAt + 4d.",
-        "check_at": "2026-12-23T13:00:25+00:00",
-        "recheck_task": "J6876"
+        "type": "input",
+        "condition": "Recheck J6876 (23 Dec 2026 12:05Z): 2 of 3 J2683 cohort Shorts are public (oEmbed 200): Supermoon v04 HXacmpYkXcA (publishAt 19 Nov 11:30Z) and 032 strike-match McBNig_XScA (publishAt 18 Dec 11:30Z). 033 Short 2 (ice_giant_surface v02) is NOT uploaded: it is not in social/UPLOADS.json, and its upload job J2895 is still blocked, PLANNED Fri 22 Jan 2027 11:30 London. Run this readout on the Mini (read-only YTA sign-in + CDP 9223) 4 days after 033 Short 2 goes public; the J2895 publishing job should move check_at to the actual publishAt + 4d. Baseline: PR #941 (jobs/reviews/J2744/PRE_AIR_BASELINE.md).",
+        "check_at": "2027-01-26T12:00:00Z",
+        "last_recheck": "J6876",
+        "checked_at": "2026-12-23T12:04:14+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
