@@ -89,7 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6802 | mini | claimed | gemini | 2026-12-23T05:42Z | 128 picture · for gemini · review · HOS 128: independent re-check of corrected picture plan |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6807 | mini | blocked | codex | – | review · Verify condition for J6540 |  |
-| J6808 | mini | open | – | – | for codex · assembly · Publish J6807 via Claude Code after privacy review (449ace515a) |  |
+| J6808 | mini | claimed | codex | 2026-12-23T04:12Z | for codex · assembly · Publish J6807 via Claude Code after privacy review (449ace515a) |  |
 | J6809 | mini | open | – | – | 022 picture · review · WW2 022 Yamato: independent picture review of archive pool, v02 diagrams and three thumbnails (PR #600) | ww2 PR #600 (a5d5f67) |
 
 Recently finished:
