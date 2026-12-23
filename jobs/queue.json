@@ -261600,16 +261600,21 @@
           "at": "2026-12-23T21:40Z",
           "by": "gemini",
           "what": "step 1 of 8 done: Verified 96/96 kept still SHA-256s (97 KEEP minus held still P5:72b2) and built J6620 prompt table (~/_desk/J6881/prompts_v01.json); starting 4 test clips (20 cr)."
+        },
+        {
+          "at": "2026-12-23T21:50Z",
+          "by": "gemini",
+          "what": "step 2 of 8 done: 4/4 test clips PASS on visual moving-video inspection (P1:01a t01, P1:08a t01, P1:07a t02, P2:28b2 t02; 20 cr spent, balance 9460->9440; t01 P1:07a & P2:28b2 0-cr policy refusals fixed via J6859 motion-only prompts). Sanitized remaining 92 prompts and launched detached Parts 01-05 runner PID 57223."
         }
       ],
-      "remaining_action": "Generate and inspect 4 test clips (P1:01a, P1:07a, P2:28b2, P1:08a)",
+      "remaining_action": "Detached Parts 01-05 clip runner (PID 57223) generating remaining 92 Veo 3.1 Lite clips",
       "due": "2027-01-04T18:00:00Z",
       "kind": "video",
       "plain": "Generates the 96 Veo 3.1 Lite clips for the Trinity Test film (600 cr cap)",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 8,
-        "at": "2026-12-23T21:40Z",
+        "at": "2026-12-23T21:50Z",
         "by": "gemini",
         "plan": [
           "Verify stills and build 96-row prompt table",
@@ -261621,7 +261626,7 @@
           "Generate Part 05 clips",
           "Final manifest, retries and HOS PR handoff"
         ],
-        "note": "Verified 96/96 kept still SHA-256s (97 KEEP minus held still P5:72b2) and built J6620 prompt table (~/_desk/J6881/prompt"
+        "note": "4/4 test clips PASS on visual moving-video inspection (P1:01a t01, P1:08a t01, P1:07a t02, P2:28b2 t02; 20 cr spent, bal"
       },
       "taskKeys": [
         "HOS:136"
