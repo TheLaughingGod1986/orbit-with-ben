@@ -9,7 +9,7 @@ A copy under watch/ may go only when ALL of these hold:
 
 Dry run (default) lists every watch object, its size and the rule that lets it go (or why it is kept).
 --apply deletes allowed copies oldest first until the bucket is under --target-bytes, through scripts/watch_delete.mjs,
-and marks each one in the register's "retired" map so no script uploads it again and its card links to YouTube or iCloud.
+and marks each one in the local register's (--local-register) "retired" map so no script uploads it again and its card links to YouTube or iCloud.
 Never touches the NAS, iCloud or YouTube: they are only read (stat).
 """
 import argparse
@@ -34,6 +34,25 @@ def load(p):
     return json.loads(Path(p).read_text())
 
 
+SHORT_RE = re.compile(r'short|(?:^|[_/-])s\d+(?=[_./-]|$)|(?:^|[_/-])sa_|social_|(?:^|[_/-])(?:mon|tue|wed|thu|fri|sat|sun)\d+'
+                      r'(?=[_./-])|(?:^|/)10_shorts/|(?:^|/)shorts/', re.I)
+MIN_MP4 = 10_000   # r2sign.newestWatchUrl serves .mp4 only; a smaller object is a stub, never a real cut
+
+
+def is_short(path: str) -> bool:
+    """A Short or social clip (J6797): 'short', _sNN, _sa_, social_, weekday prefixes (fri06_), 10_Shorts/, /Shorts/."""
+    return bool(SHORT_RE.search(path))
+
+
+def cut_slug(path: str) -> str:
+    """The cut's name with version, _PHONE and _uat_proxy stripped: 'x/031_short04_global_auroras_v05_PHONE.mp4' ->
+    '031_short04_global_auroras'."""
+    stem = Path(path).stem.lower()
+    stem = re.sub(r'_(?:phone|uat_proxy)(?=_|$)', '', stem)
+    stem = re.sub(r'_v\d+[a-z]*(?=_|$)', '', stem)
+    return re.sub(r'__+', '_', stem).strip('_-')
+
+
 def film_of(path: str, wid: str = ''):
     """(channel, film number, version, short) from a register path, e.g. 'OWB UAT/024_LightSpeed_v05b_PHONE.mp4'.
     Absolute paths take the channel from the watch id's prefix (owb-/hos-/ww2-)."""
@@ -43,8 +62,18 @@ def film_of(path: str, wid: str = ''):
     m = re.search(r'(?:^|[_/-])(\d{3})(?=[_-])', path.split('/', 1)[-1])
     vs = re.findall(r'_v(\d+)([a-z]*)(?=[_.]|$)', Path(name).stem, flags=re.I)
     ver = (int(vs[-1][0]), vs[-1][1].lower()) if vs else (-1, '')
-    short = 'short' in path.lower()
-    return ch, (m.group(1) if m else ''), ver, short
+    return ch, (m.group(1) if m else ''), ver, is_short(path)
+
+
+def cut_key(path: str, wid: str = '', short_slugs=frozenset()):
+    """The specific cut a copy belongs to (J6797): a film's long is one lineage, keyed by film number (or by its name
+    when the film has no 3-digit number, e.g. the sleep film or J01); every Short is its own cut, keyed by its name.
+    `short_slugs` are names the channel's upload records call Shorts (catches Shorts with no marker in the path)."""
+    ch, film, ver, short = film_of(path, wid)
+    slug = cut_slug(path)
+    if short or slug in short_slugs:
+        return ('short', ch, film, slug), ver
+    return ('long', ch, film or slug), ver
 
 
 def registers(root: Path, local: Path, git_history=True):
@@ -129,25 +158,29 @@ def object_name(key: str) -> str:
     return re.sub(r'^[0-9a-f]{16}-', '', tail)
 
 
-def plan(inventory, regs, current, retired, protected_ids, board, public, icloud, nas_roots=(), name_index=None):
-    """Rows for every watch/ object with action RETIRE or KEEP and the rule. `public` maps (ch, film, short) -> link."""
+def real_mp4(o) -> bool:
+    return o['key'].lower().endswith('.mp4') and int(o.get('size') or 0) >= MIN_MP4
+
+
+def plan(inventory, regs, current, retired, protected_ids, board, public, icloud, nas_roots=(), name_index=None,
+         short_slugs=frozenset()):
+    """Rows for every watch/ object with action RETIRE or KEEP and the rule. `public` maps cut_key -> YouTube link."""
     name_index = name_index if name_index is not None else {}
     on_board = board_ids(board)
-    # newest version per (channel, film, short) among currently registered cuts whose copy is in the bucket
-    in_bucket = {o['key'].split('/')[1] for o in inventory['objects'] if o['key'].startswith('watch/')}
-    newest = {}
-    for f, w in current.items():
-        ch, film, ver, short = film_of(f, w)
-        if film and w in in_bucket:
-            k = (ch, film, short)
-            newest[k] = max(newest.get(k, (-1, '')), ver)
-    # /api/watch?v=<id> serves only the newest object under watch/<id>/ (r2sign.newestWatchUrl): older ones are dead copies
+    objs = [o for o in inventory['objects'] if o['key'].startswith('watch/')]
+    # /api/watch?v=<id> serves only the newest real .mp4 under watch/<id>/ (r2sign.newestWatchUrl): older ones are dead
     newest_obj = {}
-    for o in inventory['objects']:
-        if o['key'].startswith('watch/'):
+    for o in objs:
+        if real_mp4(o):
             w = o['key'].split('/')[1]
             if w not in newest_obj or (o.get('mod', ''), o['key']) > (newest_obj[w].get('mod', ''), newest_obj[w]['key']):
                 newest_obj[w] = o
+    # newest version per specific cut among currently registered cuts whose real copy is in the bucket
+    newest = {}
+    for f, w in current.items():
+        k, ver = cut_key(f, w, short_slugs)
+        if w in newest_obj and (k[0] == 'short' or k[2]):
+            newest[k] = max(newest.get(k, (-1, '')), ver)
     rows = []
     for o in inventory['objects']:
         key = o['key']
@@ -156,10 +189,20 @@ def plan(inventory, regs, current, retired, protected_ids, board, public, icloud
         wid = key.split('/')[1]
         files = set(regs.get(wid, set()))
         row = dict(key=key, watchId=wid, bytes=o['size'], lastModified=o.get('mod', ''), files=sorted(files))
+        if not real_mp4(o):
+            rows.append(dict(row, action='KEEP', rule='a: not a real .mp4 copy (sidecar or stub): never a replacement, left alone'))
+            continue
         if newest_obj[wid] is not o:
-            # d: the newest copy under the same id is the same cut and stays, so this one can be made again from it
-            rows.append(dict(row, action='RETIRE', rule='c: a newer upload of the same watch id replaced it (player never serves it)',
-                             source=newest_obj[wid]['key'], link='', duplicate=True))
+            if cut_slug(object_name(key)) == cut_slug(object_name(newest_obj[wid]['key'])):
+                # d: the newest real .mp4 under the same id is the same cut and stays, so this one can be made from it
+                rows.append(dict(row, action='RETIRE', source=newest_obj[wid]['key'], link='', duplicate=True,
+                                 rule='c: a newer upload of the same watch id replaced it (player never serves it)'))
+                continue
+            # a different cut shared this id (old id scheme): the player never serves it, but its own source must exist
+            src = source_exists({object_name(key)}, icloud, nas_roots, name_index)
+            rows.append(dict(row, action='RETIRE', source=src, link='', duplicate=True,
+                             rule='c: a newer upload of the same watch id replaced it (a different cut; player never serves it)')
+                        if src else dict(row, action='KEEP', rule='d: a different cut under a reused watch id has no source'))
             continue
         if wid in protected_ids:
             rows.append(dict(row, action='KEEP', rule='b: a live job waiting on Ben names it'))
@@ -170,15 +213,15 @@ def plan(inventory, regs, current, retired, protected_ids, board, public, icloud
             files = {object_name(key)}
             why = 'c: nothing points to it (no register, no board card)' if wid not in on_board else None
         else:
-            for f in sorted(files):
-                ch, film, ver, short = film_of(f, wid)
-                k = (ch, film, short)
-                if k in public:
-                    why, link = f'c: {ch} {film}{" Short" if short else ""} is Public on YouTube', public[k]
-                    break
-                if film and k in newest and ver < newest[k]:
-                    why = f'c: a newer cut of {ch} {film} replaced it'
-                    break
+            keys = [cut_key(f, wid, short_slugs) for f in sorted(files)]
+            pub = [k for k, _v in keys if k in public]
+            if pub and len({k for k, _v in keys}) == 1:   # every registered path is that same Public cut
+                k = pub[0]
+                label = f"{k[1]} {k[2] or k[-1]}" + (f" Short {k[3]}" if k[0] == 'short' else '')
+                why, link = f'c: {label} is Public on YouTube', public[k]
+            elif all(k in newest and ver < newest[k] for k, ver in keys):
+                k = keys[0][0]
+                why = f"c: a newer cut of {k[1]} {k[2]}{' Short ' + k[3] if k[0] == 'short' else ''} replaced it"
             if why is None and not cur and wid not in on_board:
                 why = 'c: nothing points to it now (only an old register revision)'
         if why is None:
@@ -197,9 +240,15 @@ def plan(inventory, regs, current, retired, protected_ids, board, public, icloud
 
 
 def choose(rows, total, target):
-    """Oldest-first retire list that brings the bucket under target (all allowed if target is 0)."""
+    """Retire list that brings the bucket under target (all allowed if target is 0), oldest first within tiers (J6797):
+    Public cuts and same-cut duplicates, then dead/orphan copies, and only then older cuts a newer cut replaced."""
     out = []
-    for r in sorted((r for r in rows if r['action'] == 'RETIRE'), key=lambda r: r['lastModified']):
+    def tier(r):
+        rule = r.get('rule', '')
+        if 'Public on YouTube' in rule or (r.get('duplicate') and 'different cut' not in rule):
+            return 0   # the cut is live on YouTube, or the same cut still plays from a newer copy
+        return 2 if 'newer cut' in rule else 1
+    for r in sorted((r for r in rows if r['action'] == 'RETIRE'), key=lambda r: (tier(r), r['lastModified'])):
         if target and total < target:
             break
         out.append(r)
@@ -247,37 +296,68 @@ def protected(root: Path):
     return out
 
 
+def public_ids(snapshot_dir: Path, vids: dict) -> set:
+    """Video ids that are Public now (J6797): the channel's latest analytics snapshot when it has one, else upload
+    records whose privacyStatus is explicitly "public". A past publishAt alone never makes a video Public."""
+    snaps = sorted(snapshot_dir.glob('*.json')) if snapshot_dir.is_dir() else []
+    for sp in reversed(snaps):
+        try:
+            videos = load(sp).get('videos') or []
+        except (OSError, ValueError, AttributeError):
+            continue
+        if videos:
+            return {str(v.get('id')) for v in videos if isinstance(v, dict) and v.get('privacy') == 'public'}
+    return {vid for vid, v in vids.items() if isinstance(v, dict) and v.get('privacyStatus') == 'public'}
+
+
+def channel_public(label: str, vids: dict, public: set, release=None, wid_prefix='') -> tuple[dict, set]:
+    """(cut_key -> link, Short names) for one channel. Only ids in `public` (public_ids()) count: a scheduled publishAt
+    or a release receipt alone never makes a cut Public."""
+    out, shorts = {}, set()
+    for vid, v in vids.items():
+        if isinstance(v, dict) and v.get('kind') == 'short' and v.get('file'):
+            shorts.add(cut_slug(str(v['file'])))
+    for vid, v in vids.items():
+        if not isinstance(v, dict) or vid not in public:   # public_ids() is the authority (latest snapshot wins)
+            continue
+        f = str(v.get('file') or '')
+        if not f:
+            continue
+        k, _ver = cut_key(f, wid_prefix, shorts if v.get('kind') == 'short' else frozenset())
+        if v.get('kind') == 'short' and k[0] != 'short':
+            k = ('short', k[1], k[2] if len(k) > 2 else '', cut_slug(f))
+        if v.get('kind') != 'short' and k[0] == 'short':
+            continue   # a long record whose file looks like a Short: don't guess
+        k = (k[0], label) + k[2:]
+        out.setdefault(k, f'https://youtu.be/{vid}')
+    for film, rec in (release or {}).items():
+        if rec and rec.get('videoId') in public:
+            out.setdefault(('long', label, film), f"https://youtu.be/{rec['videoId']}")
+    return out, shorts
+
+
 def public_films(root: Path):
-    """(channel, film, short) -> YouTube link for films whose long upload record says live (or publishAt passed)."""
+    """(cut_key -> YouTube link, Short names) for cuts that are Public now (authoritative, J6797)."""
     import channels
     import kanban_snapshot as ks
-    out = {}
-    now = dt.datetime.now(dt.timezone.utc).isoformat()
+    out, shorts = {}, set()
     for slug in channels.slugs():
         label = channels.label(slug).upper()
         try:
             repo = channels.repo_path(slug)
         except Exception:
             continue
-        for d in sorted((repo / '02_Video-Projects').glob('[0-9][0-9][0-9]_*')):
-            rec = ks.release_record(d.name[:3], repo)
-            if rec and (rec['state'] == 'live' or (rec['state'] == 'scheduled' and rec['publishAt'] and rec['publishAt'] < now)):
-                out[(label, d.name[:3], False)] = f"https://youtu.be/{rec['videoId']}"
-        # the channel's UPLOADS.json: a long or Short that is public, or whose publishAt has passed
         try:
             vids = json.loads(ks.uploads_path(slug).read_text()).get('videos', {})
         except (OSError, ValueError, AttributeError, TypeError):
             vids = {}
-        for vid, v in vids.items():
-            if not isinstance(v, dict) or v.get('privacyStatus') not in (None, 'public'):
-                continue
-            if v.get('privacyStatus') != 'public' and not (v.get('publishAt') and str(v['publishAt']) < now):
-                continue
-            m = re.search(r'(?:^|/)(\d{3})_', str(v.get('packageDir') or v.get('file') or ''))
-            film = str(v.get('film') or (m.group(1) if m else ''))
-            if re.fullmatch(r'\d{3}', film):
-                out.setdefault((label, film, v.get('kind') == 'short'), f'https://youtu.be/{vid}')
-    return out
+        pub = public_ids(root / '05_Analytics' / slug / 'snapshots', vids)
+        release = {d.name[:3]: ks.release_record(d.name[:3], repo)
+                   for d in sorted((repo / '02_Video-Projects').glob('[0-9][0-9][0-9]_*'))}
+        o, s = channel_public(label, vids, pub, release, label.lower() + '-')
+        out.update(o)
+        shorts |= s
+    return out, frozenset(shorts)
 
 
 def main():
@@ -287,6 +367,8 @@ def main():
     p.add_argument('--board', type=Path, help='published board.json (cards that still play a copy)')
     p.add_argument('--local-register', type=Path,
                    default=Path.home() / '.config/studio-kanban/watch_uploads.json')
+    p.add_argument('--tracked-register', type=Path,
+                   help='also record retired ids in this tracked register (commit it from a clean worktree yourself)')
     p.add_argument('--nas', type=Path, action='append', default=[], help='NAS folder to look for sources (read only)')
     p.add_argument('--target-bytes', type=int, default=TARGET)
     p.add_argument('--apply', action='store_true')
@@ -297,8 +379,9 @@ def main():
     regs, current, retired = registers(a.root, a.local_register)
     board = load(a.board) if a.board else {}
     roots = [r for r in ks.ICLOUD.glob('* UAT') if r.is_dir()] + [r for r in a.nas if r.is_dir()]
-    rows = plan(inv, regs, current, retired, protected(a.root), board, public_films(a.root), ks.ICLOUD,
-                a.nas, index_names(roots))
+    public, short_slugs = public_films(a.root)
+    rows = plan(inv, regs, current, retired, protected(a.root), board, public, ks.ICLOUD,
+                a.nas, index_names(roots), short_slugs)
     total = sum(o['size'] for o in inv['objects'])
     picked, after = choose(rows, total, a.target_bytes)
     summary = dict(bucketBytes=total, watchObjects=len(rows), retireAllowed=sum(r['action'] == 'RETIRE' for r in rows),
@@ -310,11 +393,14 @@ def main():
     if a.apply and picked:
         keys = '\n'.join(r['key'] for r in picked) + '\n'
         res = subprocess.run(['node', str(a.root / 'scripts/watch_delete.mjs')], input=keys, text=True, capture_output=True)
-        done = set(res.stdout.split())
+        done = {ln.strip() for ln in res.stdout.splitlines() if ln.strip()}
         gone = [r for r in picked if r['key'] in done]
         mark = whole_ids(gone, rows)
         if mark:
-            mark_retired(a.root / REL, mark)
+            # the local register outlives board_publish.py's reset of its worktree; kanban_snapshot and watch_upload read it
+            mark_retired(a.local_register, mark)
+            if a.tracked_register:
+                mark_retired(a.tracked_register, mark)
         summary.update(applied=True, deleted=len(gone), deletedBytes=sum(r['bytes'] for r in gone),
                        deleteErrors=res.stderr.strip()[-300:])
     if a.out:

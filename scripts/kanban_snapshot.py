@@ -924,6 +924,9 @@ def retired_link(wid: str, rel: str, version: str) -> dict:
     if link.startswith(("https://youtu.be/", "https://www.youtube.com/")):
         return {"url": link, "version": version, "label": "", "kind": "youtube", "file": rel,
                 "source": "YouTube (watch copy retired)"}
+    if rel.startswith("/"):   # a NAS (or other absolute) path: no phone link can reach it, so name where the cut is (J6797)
+        return {"url": "", "version": version, "label": "", "kind": "files", "file": rel,
+                "source": "NAS (watch copy retired)"}
     return {"url": "shareddocuments://" + quote(f"{PHONE_ROOT}/{rel}"), "version": version, "label": "", "kind": "files",
             "file": rel, "source": "iCloud Drive (watch copy retired)"}
 
