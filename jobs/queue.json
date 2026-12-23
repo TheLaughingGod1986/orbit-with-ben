@@ -187387,13 +187387,13 @@
       "stage": "picture",
       "after": "J6045",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-23T01:11Z",
-      "eta": "2026-12-23T03:11Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T13:33Z",
-      "result": "",
+      "result": "Waiting for: J6796 non-maker KEEP/FIX on v06 take 1 (NAS J6046_p3_08b_v06_rear_gallery/P3_08b_start_v06_t1.png sha 90c84416; HOS draft PR #1252). KEEP = accepted per Chief 23 Dec 01:00Z, J5668 starts, J5924/J6044 close. FIX = take 2 (0 credits) for the named fault via ~/_desk/J6046v06/scripts/take.py submit 2 --fault '...' (fix sha256_file -> sha in helpers first).",
       "history": [
         {
           "at": "2026-12-15T13:33Z",
@@ -187574,9 +187574,19 @@
           "at": "2026-12-23T01:20Z",
           "by": "claudecode",
           "what": "step 5 of 6 done: Take 1 done: one Create, 0 credits (9,980 -> 9,980), still 90c84416 1376x768; NAS J6046_p3_08b_v06_rear_gallery checksum-verified; HOS draft PR #1252; review J6796 for codex; take 2 unused"
+        },
+        {
+          "at": "2026-12-23T01:20Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: J6796 non-maker KEEP/FIX on v06 take 1 (NAS J6046_p3_08b_v06_rear_gallery/P3_08b_start_v06_t1.png sha 90c84416; HOS draft PR #1252). KEEP = accepted per Chief 23 Dec 01:00Z, J5668 starts, J5924/J6044 close. FIX = take 2 (0 credits) for the named fault via ~/_desk/J6046v06/scripts/take.py submit 2 --fault '...' (fix sha256_file -> sha in helpers first)."
+        },
+        {
+          "at": "2026-12-23T01:20Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T07:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for the non-maker KEEP/FIX on take 1 (J6796)",
+      "remaining_action": "Act on J6796 verdict: accept on KEEP or take 2 for the named fault",
       "for": "claudecode",
       "kind": "image",
       "plain": "Create the revised surgery announcement picture with the guide already loaded",
@@ -187599,6 +187609,11 @@
           "NAS copy + review request"
         ],
         "note": "Take 1 done: one Create, 0 credits (9,980 -> 9,980), still 90c84416 1376x768; NAS J6046_p3_08b_v06_rear_gallery checksum"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J6796 non-maker KEEP/FIX on v06 take 1 (NAS J6046_p3_08b_v06_rear_gallery/P3_08b_start_v06_t1.png sha 90c84416; HOS draft PR #1252). KEEP = accepted per Chief 23 Dec 01:00Z, J5668 starts, J5924/J6044 close. FIX = take 2 (0 credits) for the named fault via ~/_desk/J6046v06/scripts/take.py submit 2 --fault '...' (fix sha256_file -> sha in helpers first).",
+        "check_at": "2026-12-23T07:00:00Z"
       }
     },
     {
