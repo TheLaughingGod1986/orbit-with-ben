@@ -262419,20 +262419,34 @@
           "at": "2026-12-23T19:53Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T19:54Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6899; inspecting HOS 137 specs and timings"
         }
       ],
-      "remaining_action": "HOS 137 Accidental Inventions: build the 4 code graphics and overlay updates",
+      "remaining_action": "Reading CHIEF_ROW_CHANGES_v02.json, word timings, and v04 edit manifests",
       "due": "2027-01-08T18:00:00Z",
       "kind": "chart",
       "plain": "Build the 4 animated code graphics (resistors and microspheres) and apply overlay timing moves",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T19:53Z",
+        "of": 5,
+        "at": "2026-12-23T19:54Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read spec & timings",
+          "Build 4 code graphics",
+          "QA stills & motion",
+          "Update edit manifests v05",
+          "Commit PR & report"
+        ],
+        "note": "Claimed J6899; inspecting HOS 137 specs and timings"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6900",
