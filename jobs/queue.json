@@ -1,5 +1,5 @@
 {
-  "next_id": 6908,
+  "next_id": 6909,
   "jobs": [
     {
       "id": "J0886",
@@ -262530,6 +262530,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6908",
+      "title": "HOS 136 Trinity: non-maker phone check of 3 thumbnails (J6886, PR #1275)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Non-maker phone-size check of the three HOS 136 long thumbnail options built in **J6886** (HOS PR #1275, branch `gemini/J6886-hos136-thumbs`, commit `f70f4461`). **`gemini` (set-up) and `claudecode` (mint + compose) are both makers and must NOT claim or review this job.**\n\nOpen the three 1280×720 masters and four verification sheets on studio-live:\n- `/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_A_air_on_fire_v01.jpg` (AIR ON / FIRE?)\n- `/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_B_measured_by_paper_v01.jpg` (MEASURED BY / PAPER)\n- `/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/Selected/hos_136_thumb_C_zero_chance_v01.jpg` (ZERO / CHANCE?)\n- `.../Selected/hos_136_thumbs_v01_preview_ABC.jpg` (168×94 + 360×202)\n- `.../Selected/hos_136_thumbs_v01_family_ABC.jpg` (beside live HOS longs)\n- `.../Selected/hos_136_thumbs_v01_badge_1011_168_ABC.jpg` (10:11 badge check)\n- `.../Selected/hos_136_thumbs_v01_vs_best_performers_168.jpg` (beside 002, 004, 008, 001 ref)\n\nCompare against the title *Trinity Test Explained: Could It Ignite the Sky?*, the first 30 seconds of the locked script in 01_Script/, and THUMBNAIL_AND_TITLE_RULES.md §2 and §2.B (≤3 words, no title repetition, Explorer small lower left, no AI text, no war imagery, badge clearance). The maker's known nits are in HOS 08_Thumbnail/README.md on the PR branch.\n\nWrite your independent review to `05_Analytics/tests/panels/hos-136-trinity-thumbs/<your-agent>.md` in orbit-with-ben (from a clean worktree, by PR). Score A, B and C at 168×94 beside the best performers and recommend **one to launch** and **one to test**, plus any fix needed before the Chief pick. £0, no YouTube or Studio change.\n",
+      "ref": "",
+      "film": "136",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-23T17:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T17:09Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "HOS 136 Trinity: non-maker phone check of 3 thumbnails (J6886, PR #1275)",
+      "due": "2026-12-30T18:00:00Z",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Checks the three Trinity thumbnails at phone size beside top performers and recommends one to launch and one to test"
     }
   ],
   "focus": [

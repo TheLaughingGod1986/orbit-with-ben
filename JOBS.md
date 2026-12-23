@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6900 | mini | open (after J6898) | – | – | 137 picture · video · HOS 137 Accidental Inventions: make the 128 Veo Lite clips | HOS PR #1263 (d4dfebe4) |
 | J6901 | mini | open (after J6900) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 128 clips | HOS PR #1263 (d4dfebe4) |
 | J6906 | mini | blocked | claudecode | – | review · Verify condition for J6793 |  |
+| J6908 | any | open | – | – | 136 thumbs · for codex · review · HOS 136 Trinity: non-maker phone check of 3 thumbnails (J6886, PR #1275) |  |
 
 Recently finished:
 
