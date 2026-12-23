@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6867 | any | blocked | claudecode | – | 137 picture · for claudecode · review · HOS 137: rewrite the clip prompts after the test, with a short check |  |
 | J6868 | any | claimed | claudecode | 2026-12-23T13:24Z | 136 picture · for claudecode · review · HOS 136 Trinity: re-time the picture plan to the passed narration |  |
 | J6869 | any | open (after J6868) | – | – | 136 picture · for gemini · review · HOS 136 Trinity: one independent check of the picture plan |  |
-| J6874 | cloud | open (after J6873) | – | – | 128 thumbs · chief · HOS 128 Edison and Tesla: Chief thumbnail pick and PR #1262 merge |  |
+| J6874 | cloud | claimed | gemini | 2026-12-23T11:56Z | 128 thumbs · chief · HOS 128 Edison and Tesla: Chief thumbnail pick and PR #1262 merge |  |
 | J6875 | any | open | – | – | 137 picture · for codex · review · HOS 137: non-maker check of the rewritten clip prompts (J6867) | hos PR #1263 |
 
 Recently finished:
