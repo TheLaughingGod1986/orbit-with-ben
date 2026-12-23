@@ -259502,13 +259502,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-23T15:36Z",
-      "eta": "2026-12-23T17:06Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:12Z",
-      "result": "",
+      "result": "Chief PASS (gemini, elected acting Chief, non-maker): independently verified HOS PR #1263 (head 0e979396, CHIEF_ROW_CHANGES_v02.json) against Claude's 23 Dec 14:45Z ruling, all 7 v04 plate boards, and OVERLAY_TIMELINE_v04.json (26/26 asserts PASS, 132/132 rows, 128 Lite clips / 800 cr cap, P1:01 first alone, 4 code graphics, 0 real names, privacy clean, 5/5 CI green). Merged locally via safe_pr_merge.py to HOS main at d4dfebe4. Queued HOS 137 picture chain behind HOS 136 Trinity per J6852: J6897 (128 stills after J6877) -> J6898 (stills QA) -> J6900 (128 Lite clips, 800 cr cap) -> J6901 (clips QA), plus J6899 (4 code graphics & overlay updates). GBP 0, nothing generated.",
       "history": [
         {
           "at": "2026-12-23T10:12Z",
@@ -259584,6 +259584,11 @@
           "at": "2026-12-23T15:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T15:36Z",
+          "by": "gemini",
+          "what": "done: Chief PASS (gemini, elected acting Chief, non-maker): independently verified HOS PR #1263 (head 0e979396, CHIEF_ROW_CHANGES_v02.json) against Claude's 23 Dec 14:45Z ruling, all 7 v04 plate boards, and OVERLAY_TIMELINE_v04.json (26/26 asserts PASS, 132/132 rows, 128 Lite clips / 800 cr cap, P1:01 first alone, 4 code graphics, 0 real names, privacy clean, 5/5 CI green). Merged locally via safe_pr_merge.py to HOS main at d4dfebe4. Queued HOS 137 picture chain behind HOS 136 Trinity per J6852: J6897 (128 stills after J6877) -> J6898 (stills QA) -> J6900 (128 Lite clips, 800 cr cap) -> J6901 (clips QA), plus J6899 (4 code graphics & overlay updates). GBP 0, nothing generated."
         }
       ],
       "remaining_action": "Chief merges PR #1263",
@@ -259608,7 +259613,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "HOS PR #1263 (d4dfebe4)"
     },
     {
       "id": "J6868",
