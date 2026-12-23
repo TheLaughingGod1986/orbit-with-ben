@@ -262448,16 +262448,21 @@
           "at": "2026-12-23T20:01Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Rendered all 4 MP4s (133f/144f/120f/157f), 16 stills, and 2 contact sheets to studio-live"
+        },
+        {
+          "at": "2026-12-23T20:04Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: All 4 MP4s passed visual QA polish, ffprobe (30fps CFR, silent, bt709), continuous motion (<0.77s static), and gate_shorts_open full-bleed (0 fails/0 warns)"
         }
       ],
-      "remaining_action": "Inspecting rendered stills, contact sheets, ffprobe metadata, and Shorts full-bleed gate",
+      "remaining_action": "Writing OVERLAY_TIMELINE_v05.json, ASSET_MANIFEST_v05.json, and J6899 code-graphics manifests/sheets",
       "due": "2027-01-08T18:00:00Z",
       "kind": "chart",
       "plain": "Build the 4 animated code graphics (resistors and microspheres) and apply overlay timing moves",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-23T20:01Z",
+        "at": "2026-12-23T20:04Z",
         "by": "gemini",
         "plan": [
           "Read spec & timings",
@@ -262466,7 +262471,7 @@
           "Update edit manifests v05",
           "Commit PR & report"
         ],
-        "note": "Rendered all 4 MP4s (133f/144f/120f/157f), 16 stills, and 2 contact sheets to studio-live"
+        "note": "All 4 MP4s passed visual QA polish, ffprobe (30fps CFR, silent, bt709), continuous motion (<0.77s static), and gate_shor"
       },
       "taskKeys": [
         "HOS:137"
