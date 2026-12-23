@@ -253038,6 +253038,11 @@
           "at": "2026-12-23T01:24Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-23T03:00:00Z"
+        },
+        {
+          "at": "2026-12-23T02:34Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Wait for J6797 PR 2234 repair and Chief merge before running --apply",
@@ -253062,7 +253067,8 @@
         "type": "dependency",
         "condition": "Chief FIX on PR 2234 (f832a48e19, comment #7974830505): J6797 fixes 6 watch_retire.py/UI bugs, passes CI and clean dry run (0 unreleased retired, <6 GB), and Chief merges PR 2234 before step 3 --apply",
         "check_at": "2026-12-23T03:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-23T02:34Z"
     },
     {
       "id": "J6795",
