@@ -263298,9 +263298,14 @@
           "at": "2026-12-23T18:25Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T18:26Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Starting J6915 condition verification for J5938 (13q4_EoLEN4 + vP1BbqZ_dnM)"
         }
       ],
-      "remaining_action": "Verify readiness: Once vP1BbqZ_dnM reads privacyStatus=public via authenticated YouTube Data API v3, hard-reload 13q4_EoLEN4 in Studio (CDP 9223), insert the approved Betelgeuse li",
+      "remaining_action": "Querying YouTube Data API v3 and checking J5937/J6866 merge status",
       "kind": "review",
       "recheck_of": "J5938",
       "due": "2026-12-23T19:11:25+00:00",
@@ -263315,12 +263320,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T18:25Z",
+        "of": 4,
+        "at": "2026-12-23T18:26Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J5938 history and approval",
+          "Query authenticated YouTube Data API v3",
+          "Refresh J5938 hold with live publishAt",
+          "Finish J6915 and post thread report"
+        ],
+        "note": "Starting J6915 condition verification for J5938 (13q4_EoLEN4 + vP1BbqZ_dnM)"
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     },
     {
       "id": "J6916",
