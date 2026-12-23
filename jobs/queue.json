@@ -253361,6 +253361,11 @@
           "at": "2026-12-23T02:20Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-23T05:00:00Z"
+        },
+        {
+          "at": "2026-12-23T03:01Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await the snapshot safety repair and Chief verification from J6799",
@@ -253391,7 +253396,8 @@
         "type": "dependency",
         "condition": "Chief FIX: public_ids at merged 43bcc4f116 falls back to stale Public data for empty or malformed latest snapshots; both reproduced. J6799 must fix this, pass regression tests and fresh read-only dry run, and obtain Chief acceptance and merge before this repair review closes. PR 2234 is already merged as 97cc40f036; its earlier PASS does not clear this new finding.",
         "check_at": "2026-12-23T05:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-23T03:01Z"
     },
     {
       "id": "J6798",
