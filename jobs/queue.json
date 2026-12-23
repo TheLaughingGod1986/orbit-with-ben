@@ -264454,13 +264454,13 @@
       "stage": "picture",
       "after": "J6922",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-23T21:26Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T21:19Z",
-      "result": "parked for Chief: non-maker check, but the maker of P4_04b_t02.png (J6922) was claudecode, so claudecode cannot check it. Reroute to gemini/codex/cursor (or claude chat if it is a distinct non-maker).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T21:19Z",
@@ -264481,6 +264481,11 @@
           "at": "2026-12-23T21:26Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: non-maker check, but the maker of P4_04b_t02.png (J6922) was claudecode, so claudecode cannot check it. Reroute to gemini/codex/cursor (or claude chat if it is a distinct non-maker)."
+        },
+        {
+          "at": "2026-12-23T22:00Z",
+          "by": "gemini",
+          "what": "reopened: Acting Chief (gemini) non-maker check of P4_04b_t2.png: FIX (PR #1281 merged at 462168db; decision recorded in HOS PR #1284). Moving J6923 to structured dependency wait on J6929 (0-cr t3 remint) and J6930 (non-maker check) so J6924 waits for a kept still."
         }
       ],
       "remaining_action": "Non-maker full-size inspection of reminted P4_04b_t02.png still",
@@ -264493,15 +264498,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-23T21:26Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "open_claim": true
     },
     {
       "id": "J6924",
