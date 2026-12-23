@@ -85,7 +85,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6793 | mini | blocked | gemini | – | 128 picture · video · HOS 128 Edison and Tesla: make the stills, then the clips |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6820 | mini | blocked | claudecode | – | studio · Field Order History analytics read YR4Hbvg5-iw 7d |  |
-| J6833 | mini | open (after J6832) | – | – | 022 edit · for codex · review · WW2 022 Yamato: film score of first cut v02 by a non-builder |  |
+| J6833 | mini | claimed | codex | 2026-12-23T11:14Z | 022 edit · for codex · review · WW2 022 Yamato: film score of first cut v02 by a non-builder |  |
 | J6836 | mini | blocked | claudecode | – | 018 upload · review · FOH 018 Stuka: Rule-12 review after seven-day read |  |
 | J6838 | mini | blocked | codex | – | assembly · J6749 corrections: bounded waves and topic-safe score writes | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229#issuecomment-7985470002 |
 | J6839 | cloud | blocked | codex | – | for claude · chief · Independent Chief review of J6838 topic research corrections | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229 |
