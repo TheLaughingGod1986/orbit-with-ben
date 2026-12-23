@@ -259407,10 +259407,10 @@
       "stage": "picture",
       "after": "J6858",
       "eta_min": 180,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-23T19:35Z",
+      "eta": "2026-12-23T22:35Z",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
       "result": "",
@@ -259524,6 +259524,11 @@
           "at": "2026-12-23T19:32Z",
           "by": "gemini",
           "what": "released: Detached runner PID 55864 (setsid /Users/benjaminoats/_desk/J6859/run_all_parts.sh, child PID 39656 on Part 03) running cleanly; log=/Users/benjaminoats/_desk/logs/J6859-clips.log; done=/Users/benjaminoats/_desk/logs/J6859-clips.done. Parts 01-02 complete (33/33, step 4/8, HOS128_J6859_P02_R2 released); Part 03 12/16 done (P3:09b underway); 45/104 clips on NAS, 0 failures, 225/600 cr, Flow balance 9755 (~55 min remaining, ETA ~20:27Z). Missing .done + pgrep -fl run_all_parts.sh = still running (leave it, do NOT start a second Flow job). When .done exists, read exit code/log, handle any FAILED_POLICY retries, file HOS PR, and hand off to J6860."
+        },
+        {
+          "at": "2026-12-23T19:35Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Detached runner PID 55864 generating Parts 03-06 clips to NAS (Part 03 12/16 done; 45/104 total, 225/600 cr; wait for J6859-clips.done)",
