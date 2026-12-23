@@ -1,5 +1,5 @@
 {
-  "next_id": 6924,
+  "next_id": 6925,
   "jobs": [
     {
       "id": "J0886",
@@ -264253,6 +264253,35 @@
       "remaining_action": "Non-maker full-size inspection of reminted P4_04b_t02.png still",
       "due": "2026-12-26T18:00:00Z",
       "kind": "qa"
+    },
+    {
+      "id": "J6924",
+      "title": "HOS 128 Edison and Tesla: make 3 retry Veo Lite clips (N6:AC_WAVEa, P5:03f, P4:04b)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Per CLIP_DECISIONS_v01.json (J6860, PR #1280 merged at e9cf1bdd) and kept P4_04b_t02.png (J6923): make the 3 retry Veo 3.1 Lite 8 s clips (5 credits each = 15 credits, bringing HOS 128 to 535/600, GBP 0 cash; strip sound; save as _t02_raw.mp4 and _t02_silent.mp4 in studio-live/.../04_Generated-Clips/clips_v01/, leaving t01 untouched; read Flow credit balance before and after):\n1) N6:AC_WAVEa: retry from existing kept still, adding \"No dust motes, specks or floating particles; the air stays clear.\"\n2) P5:03f: retry from existing kept still, adding \"No dust, sawdust or particles; the mould and bench stay completely still.\"\n3) P4:04b (also covers P4:04c, use_s 6.58 s): from newly kept P4_04b_t02.png with the same camera prompt (\"Preserve the supplied composition and object identities throughout; no new objects or writing.\").\nOpen a small HOS PR with updated manifest/receipts (no media).",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "J6923",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T21:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T21:19Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Make the 3 retry Veo 3.1 Lite 8 s clips (15 credits total, 535/600)",
+      "due": "2026-12-27T18:00:00Z",
+      "kind": "video"
     }
   ],
   "focus": [
