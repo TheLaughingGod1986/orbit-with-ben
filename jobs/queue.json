@@ -253999,13 +253999,13 @@
       "stage": "",
       "after": "J6804",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-23T03:24Z",
-      "eta": "2026-12-23T05:24Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T02:49Z",
-      "result": "",
+      "result": "Waiting for: Seven complete post-change Pacific days needed for ziKBPJ6FY0U, m09jUdwC5hk, Yk1tLh23rko. J6804 B saves: T055 03:17:15Z, T057 03:18:25Z, T056 03:19:36Z on 23 Dec UTC = 22 Dec PT (change day, excluded). Missing: all of 23-29 Dec 2026 PT (last day ends 2026-12-30T08:00Z). Pre window = 15-21 Dec PT. Brief's first check 2027-01-01T12:00Z; at that check verify Studio shows data through 29 Dec PT for each video, else re-wait with the missing dates.",
       "history": [
         {
           "at": "2026-12-23T02:49Z",
@@ -254021,9 +254021,19 @@
           "at": "2026-12-23T03:25Z",
           "by": "claudecode",
           "what": "step 0 of 3 done: J6804 saves verified 03:17:15Z/03:18:25Z/03:19:36Z 23 Dec UTC = 22 Dec PT change day; post window 23-29 Dec PT not yet started/complete"
+        },
+        {
+          "at": "2026-12-23T03:25Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Seven complete post-change Pacific days needed for ziKBPJ6FY0U, m09jUdwC5hk, Yk1tLh23rko. J6804 B saves: T055 03:17:15Z, T057 03:18:25Z, T056 03:19:36Z on 23 Dec UTC = 22 Dec PT (change day, excluded). Missing: all of 23-29 Dec 2026 PT (last day ends 2026-12-30T08:00Z). Pre window = 15-21 Dec PT. Brief's first check 2027-01-01T12:00Z; at that check verify Studio shows data through 29 Dec PT for each video, else re-wait with the missing dates."
+        },
+        {
+          "at": "2026-12-23T03:25Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-01T12:00:00Z"
         }
       ],
-      "remaining_action": "Waiting until 1 Jan 2027 12:00 UTC for seven complete post-change Pacific days (23-29 Dec PT)",
+      "remaining_action": "Read 23-29 Dec PT vs 15-21 Dec PT impressions/CTR/views/traffic sources after reloading Studio state",
       "kind": "studio",
       "plain": "Check whether the new Webb, space lifetime and neutron star thumbnails helped",
       "progress": {
@@ -254041,7 +254051,13 @@
       "taskKeys": [
         "OWB:004",
         "OWB:007"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "Seven complete post-change Pacific days needed for ziKBPJ6FY0U, m09jUdwC5hk, Yk1tLh23rko. J6804 B saves: T055 03:17:15Z, T057 03:18:25Z, T056 03:19:36Z on 23 Dec UTC = 22 Dec PT (change day, excluded). Missing: all of 23-29 Dec 2026 PT (last day ends 2026-12-30T08:00Z). Pre window = 15-21 Dec PT. Brief's first check 2027-01-01T12:00Z; at that check verify Studio shows data through 29 Dec PT for each video, else re-wait with the missing dates.",
+        "check_at": "2027-01-01T12:00:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J6806",
