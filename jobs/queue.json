@@ -253272,9 +253272,14 @@
           "at": "2026-12-23T01:57Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR #2234 head 43bcc4f116 fixes all 6 J6797 items, Rules CI green (run 51222870970); dry run ~/_desk/J6794cc/dry4.json: 112 picked (111 Public, 1 same-cut duplicate of OWB 033 master v01), bucketAfter 5.72 GB, 0 non-Public links, 3 live asks kept. Needs Chief review + merge; no --apply run, nothing deleted."
+        },
+        {
+          "at": "2026-12-23T02:20Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T05:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief review + merge",
+      "remaining_action": "Await the snapshot safety repair and Chief verification from J6799",
       "due": "2026-12-23T09:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -253297,7 +253302,12 @@
       "taskKeys": [
         "OWB:029",
         "OWB:033"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX: public_ids at merged 43bcc4f116 falls back to stale Public data for empty or malformed latest snapshots; both reproduced. J6799 must fix this, pass regression tests and fresh read-only dry run, and obtain Chief acceptance and merge before this repair review closes. PR 2234 is already merged as 97cc40f036; its earlier PASS does not clear this new finding.",
+        "check_at": "2026-12-23T05:00:00Z"
+      }
     },
     {
       "id": "J6798",
