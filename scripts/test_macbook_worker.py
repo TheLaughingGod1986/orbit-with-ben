@@ -593,6 +593,40 @@ class Diverged(unittest.TestCase):
             self.assertEqual(g("rev-parse", "main", cwd=t / "b"), g("rev-parse", "main", cwd=t / "a"))
             self.assertEqual((t / "b" / "f").read_text(), "2")
 
+    def test_a_stale_fetch_lock_does_not_stop_the_pull(self):
+        """23 Dec 2026, slot 1: every run said only 'could not fetch origin main'. A fetch takes more locks than the index."""
+        for name in ("refs/remotes/origin/main.lock", "shallow.lock"):
+            with self.subTest(name), tempfile.TemporaryDirectory() as t, mock.patch.object(mw, "log"):
+                t = pathlib.Path(t)
+                g = self._behind_clone(t)
+                lock = t / "b" / ".git" / name
+                lock.write_text("")
+                old = time.time() - mw.STALE_LOCK_S - 60
+                os.utime(lock, (old, old))
+                with mock.patch.object(mw, "WORKER_DIR", t), mock.patch.object(mw, "STUDIO", t / "b"), \
+                        mock.patch.object(mw, "OTHERS", [t / "none"]):
+                    self.assertEqual(mw.pull_main(), "")
+                self.assertFalse(lock.exists())
+                self.assertTrue(list((t / "b" / ".git").glob(name.replace("/", "_") + ".stale-*")))  # kept, outside refs/
+                self.assertEqual(g("rev-parse", "main", cwd=t / "b"), g("rev-parse", "main", cwd=t / "a"))
+
+    def test_a_failed_fetch_says_what_git_said_without_private_details(self):
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(mw, "log"):
+            t = pathlib.Path(t)
+            self._behind_clone(t)
+            (t / "b" / ".git" / "refs" / "remotes" / "origin" / "main.lock").write_text("")   # fresh: left alone
+            with mock.patch.object(mw, "WORKER_DIR", t), mock.patch.object(mw, "STUDIO", t / "b"), \
+                    mock.patch.object(mw, "OTHERS", [t / "none"]):
+                why = mw.pull_main()
+            self.assertIn("could not fetch origin main: ", why)
+            self.assertIn("lock", why)
+        r = subprocess.CompletedProcess([], 1, "", "fatal: unable to access 'https://x-token:SECRET@github.com/a/b/': "
+                                                   "see /Users/" + "someone/_desk/worker/a/.git")
+        said = mw.git_error(r)
+        self.assertNotIn("SECRET", said)
+        self.assertNotIn("someone", said)
+        self.assertIn("github.com/a/b", said)
+
     def test_a_fresh_index_lock_is_left_alone_and_the_pull_says_why(self):
         with tempfile.TemporaryDirectory() as t, mock.patch.object(mw, "log"):
             t = pathlib.Path(t)

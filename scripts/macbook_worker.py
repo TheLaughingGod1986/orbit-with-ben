@@ -726,19 +726,39 @@ STALE_LOCK_S = 600
 RESCUE_WHY = ""   # why the last rescue_diverged could not finish; pull_main adds it to the heartbeat's reason
 
 
+# Every lock a killed git can leave in a clone. 23 Dec 2026, slot 1: `git fetch` failed on every run for hours. The
+# worker's clones are shallow, so a fetch also takes shallow.lock and the ref's own lock, and only index.lock was looked at.
+GIT_LOCKS = ("index.lock", "shallow.lock", "packed-refs.lock", "HEAD.lock", "config.lock", "FETCH_HEAD.lock",
+             "refs/remotes/origin/main.lock", "refs/heads/main.lock")
+
+
+def git_error(r: subprocess.CompletedProcess) -> str:
+    """What git said, from its first error line (the end is general advice), safe for the heartbeat (a public branch):
+    no sign-in inside a URL, no home path."""
+    text = " ".join((r.stderr or r.stdout or "").split())
+    text = re.sub(r"(https?://)[^/@\s]+@", r"\1", text)
+    text = re.sub(r"/(?:Users|home)/[^/\s'\"]+", "~", text)
+    first = re.search(r"\b(?:error|fatal): ", text)
+    return (text[first.start():] if first else text)[:200] or f"git exit {r.returncode}"
+
+
 def clear_stale_index_lock(repo: pathlib.Path, now: float | None = None) -> bool:
-    """A git killed mid-write (the run cap kills the whole process group) leaves .git/index.lock behind, and every
-    later reset, checkout and stash in that clone then fails. In the worker's own clone a lock untouched for
-    STALE_LOCK_S is moved aside, never deleted (no git step here holds the index for ten minutes). True when moved."""
-    lock = repo / ".git" / "index.lock"
-    try:
-        if not lock.exists() or (now or time.time()) - lock.stat().st_mtime < STALE_LOCK_S:
-            return False
-        lock.rename(lock.with_name("index.lock.stale-" + time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())))
-    except OSError:
-        return False
-    log(f"{repo.name}: moved a stale .git/index.lock aside")
-    return True
+    """A git killed mid-write (the run cap kills the whole process group) leaves its .lock files behind, and every
+    later fetch, reset, checkout and stash in that clone then fails. In the worker's own clone a lock untouched for
+    STALE_LOCK_S is moved aside, never deleted (no git step here holds one for ten minutes). It goes to the top of
+    .git, out of refs/, where git would read it as a broken ref. True when any was moved."""
+    moved = False
+    for name in GIT_LOCKS:
+        lock = repo / ".git" / name
+        try:
+            if not lock.exists() or (now or time.time()) - lock.stat().st_mtime < STALE_LOCK_S:
+                continue
+            lock.rename(repo / ".git" / (name.replace("/", "_") + ".stale-" + time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())))
+        except OSError:
+            continue
+        log(f"{repo.name}: moved a stale .git/{name} aside")
+        moved = True
+    return moved
 
 
 def rescue_diverged(repo: pathlib.Path) -> bool:
@@ -751,8 +771,9 @@ def rescue_diverged(repo: pathlib.Path) -> bool:
     global RESCUE_WHY
     RESCUE_WHY = ""
     git = ["git", "-C", str(repo)]
-    if sh(git + ["fetch", "-q", "origin", MAIN_REF], timeout=180).returncode:   # the exact ref: origin/main is never stale
-        RESCUE_WHY = "could not fetch origin main"
+    r = sh(git + ["fetch", "-q", "origin", MAIN_REF], timeout=180)   # the exact ref: origin/main is never stale
+    if r.returncode:
+        RESCUE_WHY = f"could not fetch origin main: {git_error(r)}"
         return False
     ahead = sh(git + ["rev-list", "--count", "origin/main..main"]).stdout.strip()
     if not ahead or ahead == "0":
