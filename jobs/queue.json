@@ -264847,17 +264847,22 @@
           "at": "2026-12-23T22:04Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Waiter queued on studio-9222.lock; J6881 part 01 at clip 11/17, gap expected about 22:11Z"
+        },
+        {
+          "at": "2026-12-23T22:10Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: t3 made, 0 credits, sha 704a1ccf; receipt HOS PR #1285"
         }
       ],
-      "remaining_action": "Make the 0-credit t3 still once the J6881 clip batch frees the Flow lock",
+      "remaining_action": "Finished: non-maker check next",
       "due": "2026-12-25T18:00:00Z",
       "for": "claudecode",
       "kind": "image",
       "plain": "Remakes the 1888 blizzard street still cleanly (0 credits)",
       "progress": {
-        "step": 1,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-23T22:04Z",
+        "at": "2026-12-23T22:10Z",
         "by": "claudecode",
         "plan": [
           "Patch runner for take 3",
@@ -264865,7 +264870,7 @@
           "Check hashes + NAS copy",
           "Receipt PR"
         ],
-        "note": "Waiter queued on studio-9222.lock; J6881 part 01 at clip 11/17, gap expected about 22:11Z"
+        "note": "t3 made, 0 credits, sha 704a1ccf; receipt HOS PR #1285"
       },
       "taskKeys": [
         "HOS:128"
