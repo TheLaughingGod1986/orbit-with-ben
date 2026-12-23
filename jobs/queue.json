@@ -18563,9 +18563,14 @@
           "at": "2026-12-23T01:08Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified v03 script SHA 0e4702c4..., live EL balance 21,686/128,179 (11,686 above 10k reserve), dry-run passed; codex t1 had abrupt -30.8 dB tail at 7.20s so taking authorized take 2 of 2 to compare."
+        },
+        {
+          "at": "2026-12-23T01:09Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Recorded f2_bainbridge_v03_t2 (7.6s, -19.5 LUFS, 100% Scribe, post balance 21,631/128,179), spliced into ch03_v03 (-1.0 dB), assembled hos136_long_natural_v03 (603.565s) beside v02, and generated 5 short MP3 review clips."
         }
       ],
-      "remaining_action": "Recording take 2 of 2 (f2_bainbridge_v03_t2) and splicing cleaner F2 into v03",
+      "remaining_action": "Running vo_check_py312.sh on v03, verifying listening clips, and syncing to NAS",
       "due": "2026-12-24T18:00:00Z",
       "kind": "vo",
       "plain": "Record the 5-part long narration for HOS 136 (Trinity Test Explained) from the locked v02 script in Ben's voice",
@@ -18574,9 +18579,9 @@
       ],
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-23T01:08Z",
+        "at": "2026-12-23T01:09Z",
         "by": "gemini",
         "plan": [
           "Verify approved sentence and files",
@@ -18584,7 +18589,7 @@
           "Check narration and prepare listening clips",
           "Commit evidence and hand over"
         ],
-        "note": "Verified v03 script SHA 0e4702c4..., live EL balance 21,686/128,179 (11,686 above 10k reserve), dry-run passed; codex t1"
+        "note": "Recorded f2_bainbridge_v03_t2 (7.6s, -19.5 LUFS, 100% Scribe, post balance 21,631/128,179), spliced into ch03_v03 (-1.0 "
       },
       "rerouted_from": {
         "needs": "mini",
