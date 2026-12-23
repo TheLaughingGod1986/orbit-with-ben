@@ -257723,13 +257723,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-23T09:36Z",
-      "eta": "2026-12-23T11:36Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T09:33Z",
-      "result": "",
+      "result": "parked for Chief: Waiting for: J6742 must bind the independently approved v05 master path, SHA-256 and bytes and complete final used-asset provenance/credit reconciliation in PACKAGE_MANIFEST.json. Current manifest has null video/masterVersion/masterSha256, PENDING_J6665_FINAL_GATED_CUT_AND_CHIEF_REVIEW, uploadAuthorized false; STUDIO_FINISH_PLAN and independent review explicitly forbid uploading it unbound. Ben approval is present on J6846; no further Ben approval requested. Resume after package completion, then perform fresh lane and all-upload live schedule checks before upload/scheduling. (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)",
       "history": [
         {
           "at": "2026-12-23T09:33Z",
@@ -257755,9 +257755,19 @@
           "at": "2026-12-23T09:39Z",
           "by": "codex",
           "what": "step 1 of 4 done: Verified Ben approved v05 at 09:31Z. Package preflight finds video/masterVersion/masterSha256 null, uploadAuthorized false and explicit do-not-upload condition; J6742 final binding and used-asset reconciliation remain open. Dry run without overrides exits 1: Provide --video or manifest.video. No YouTube changes."
+        },
+        {
+          "at": "2026-12-23T09:39Z",
+          "by": "codex",
+          "what": "blocked: parked for Chief: Waiting for: J6742 must bind the independently approved v05 master path, SHA-256 and bytes and complete final used-asset provenance/credit reconciliation in PACKAGE_MANIFEST.json. Current manifest has null video/masterVersion/masterSha256, PENDING_J6665_FINAL_GATED_CUT_AND_CHIEF_REVIEW, uploadAuthorized false; STUDIO_FINISH_PLAN and independent review explicitly forbid uploading it unbound. Ben approval is present on J6846; no further Ben approval requested. Resume after package completion, then perform fresh lane and all-upload live schedule checks before upload/scheduling. (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)"
+        },
+        {
+          "at": "2026-12-23T09:39Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T14:45:00Z"
         }
       ],
-      "remaining_action": "Wait for the final Liberty Ships master binding and asset-credit reconciliation",
+      "remaining_action": "Wait for the completed Liberty Ships upload package, then check the live schedule and upload",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -257795,7 +257805,12 @@
       "taskKeys": [
         "WW2:012"
       ],
-      "plain": "Uploads the approved Liberty Ships film privately and sets its release date"
+      "plain": "Uploads the approved Liberty Ships film privately and sets its release date",
+      "hold": {
+        "type": "dependency",
+        "condition": "J6742 must bind the independently approved v05 master path, SHA-256 and bytes and complete final used-asset provenance/credit reconciliation in PACKAGE_MANIFEST.json. Current manifest has null video/masterVersion/masterSha256, PENDING_J6665_FINAL_GATED_CUT_AND_CHIEF_REVIEW, uploadAuthorized false; STUDIO_FINISH_PLAN and independent review explicitly forbid uploading it unbound. Ben approval is present on J6846; no further Ben approval requested. Resume after package completion, then perform fresh lane and all-upload live schedule checks before upload/scheduling.",
+        "check_at": "2026-12-23T14:45:00Z"
+      }
     }
   ],
   "focus": [
