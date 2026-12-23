@@ -262980,9 +262980,14 @@
           "at": "2026-12-23T18:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T18:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Run P5:02b take 2 (hourglass mouthpiece fix) via ~/_desk/J6855/p5_02b_take2_brief.md at 0 credits once J6859 frees Flow",
+      "remaining_action": "Check whether J6859 has freed Flow and cleared unposted ledger rows",
       "kind": "review",
       "recheck_of": "J6855",
       "due": "2026-12-23T18:59:28+00:00",
@@ -263000,8 +263005,11 @@
         "of": 3,
         "at": "2026-12-23T18:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J6855 hold + J6859 state",
+          "Check Flow ledger unposted + tmux render",
+          "Record recheck on J6855"
+        ]
       }
     },
     {
