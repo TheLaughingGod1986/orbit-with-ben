@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6833 | mini | open (after J6832) | – | – | 022 edit · review · WW2 022 Yamato: film score of first cut v02 by a non-builder |  |
 | J6834 | mini | blocked | claudecode | – | 022 edit · for claudecode · assembly · Yamato cut: fix script mode and return green PR for Chief merge |  |
 | J6836 | mini | open (after J5227) | – | – | 018 upload · review · FOH 018 Stuka: Rule-12 review after seven-day read |  |
-| J6837 | mini | open | – | – | for claudecode · assembly · Publish J5227 via Claude Code after privacy review (e3c3e9abe5) |  |
+| J6837 | mini | claimed | claudecode | 2026-12-23T08:38Z | for claudecode · assembly · Publish J5227 via Claude Code after privacy review (e3c3e9abe5) |  |
 
 Recently finished:
 
