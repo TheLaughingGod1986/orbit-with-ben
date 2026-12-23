@@ -255293,13 +255293,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T06:40Z",
-      "eta": "2026-12-23T08:40Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T06:38Z",
-      "result": "",
+      "result": "Verified 06:40Z: J6813 condition unmet (J6817 arrow repair still claimed by codex; J6818 recheck still open, no acceptance). J6813 kept blocked; wait --recheck J6819 recorded, next check 2026-12-23T12:00Z.",
       "history": [
         {
           "at": "2026-12-23T06:38Z",
@@ -255315,6 +255315,11 @@
           "at": "2026-12-23T06:40Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T06:40Z",
+          "by": "claudecode",
+          "what": "done: Verified 06:40Z: J6813 condition unmet (J6817 arrow repair still claimed by codex; J6818 recheck still open, no acceptance). J6813 kept blocked; wait --recheck J6819 recorded, next check 2026-12-23T12:00Z."
         }
       ],
       "remaining_action": "Verify readiness: Ruling recorded; await the arrow repair and independent acceptance",
