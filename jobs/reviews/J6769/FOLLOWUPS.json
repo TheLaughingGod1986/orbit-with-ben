@@ -1,0 +1,69 @@
+[
+  {
+    "id": "J6770",
+    "title": "HOS 013: 24 December pre-air lane check",
+    "hold": {
+      "type": "date",
+      "condition": "Time reached for 24 December pre-air lane check",
+      "check_at": "2026-12-24T09:00:00Z",
+      "release": "auto"
+    }
+  },
+  {
+    "id": "J6771",
+    "title": "HOS 013: 29 December pre-air lane check",
+    "hold": {
+      "type": "date",
+      "condition": "Time reached for 29 December pre-air lane check",
+      "check_at": "2026-12-29T09:00:00Z",
+      "release": "auto"
+    }
+  },
+  {
+    "id": "J6772",
+    "title": "HOS 013: 6-hour launch read",
+    "hold": {
+      "type": "date",
+      "condition": "Time reached for 6-hour launch read",
+      "check_at": "2027-01-01T00:10:00Z",
+      "release": "auto"
+    }
+  },
+  {
+    "id": "J6773",
+    "title": "HOS 013: 48-hour launch read",
+    "hold": {
+      "type": "date",
+      "condition": "Time reached for 48-hour launch read",
+      "check_at": "2027-01-02T18:10:00Z",
+      "release": "auto"
+    }
+  },
+  {
+    "id": "J6774",
+    "title": "HOS 013: T066 post-public start confirmation",
+    "hold": {
+      "type": "public",
+      "condition": "Observe bJkyjRru668 Public AND experiment 1 STARTED in fresh Studio readback. Only then set T066 started from observed evidence, preserving exact arms. Update 14-day read to actual start; do not restart the test.",
+      "check_at": "2026-12-31T18:10:00Z"
+    }
+  },
+  {
+    "id": "J6775",
+    "title": "HOS 013: T066 14-day result",
+    "hold": {
+      "type": "test",
+      "condition": "Observe actual T066 STARTED timestamp, then wait until 14 days after that observed start (or Studio finishes). Read actual watch-time shares/winner and verdict; no invented start/results. The check time is provisional, not an actual start.",
+      "check_at": "2027-01-14T18:10:00Z"
+    }
+  },
+  {
+    "id": "J6776",
+    "title": "HOS 013: public pinned question",
+    "hold": {
+      "type": "public",
+      "condition": "Observe bJkyjRru668 Public before posting the exact question as the channel and pinning it: Would you have published early, or waited until you had more evidence? Reuse an existing identical channel comment; no duplicate. No early API workaround.",
+      "check_at": "2026-12-31T18:10:00Z"
+    }
+  }
+]
