@@ -89,7 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6836 | mini | blocked | claudecode | – | 018 upload · review · FOH 018 Stuka: Rule-12 review after seven-day read |  |
 | J6838 | mini | blocked | codex | – | assembly · J6749 corrections: bounded waves and topic-safe score writes | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229#issuecomment-7985470002 |
 | J6839 | cloud | blocked | codex | – | for claude · chief · Independent Chief review of J6838 topic research corrections | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2229 |
-| J6841 | mini | blocked | claudecode | – | 018 upload · review · Correct Stuka Rule-12 evidence claims before Chief acceptance |  |
+| J6841 | mini | open | – | – | 018 upload · review · Correct Stuka Rule-12 evidence claims before Chief acceptance |  |
 | J6844 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
