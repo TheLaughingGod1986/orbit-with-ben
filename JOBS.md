@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6909 | any | open (after J6908) | – | – | 136 thumbs · for codex · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
 | J6912 | mini | open | – | – | review · Verify condition for J6880 |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
-| J6918 | mini | open | – | – | review · Verify condition for J6897 |  |
+| J6918 | mini | claimed | claudecode | 2026-12-23T20:45Z | review · Verify condition for J6897 |  |
 
 Recently finished:
 
