@@ -264597,15 +264597,20 @@
           "at": "2026-12-23T22:28Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified kept stills (N6:AC_WAVEa t1, P5:03f t1, J6930-KEEP P4:04b t3) and wrote guarded J6924 retry prompts and runner; queuing behind active J6881 Part 02 on studio-9222.lock"
+        },
+        {
+          "at": "2026-12-23T22:33Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Heartbeat: queued on studio-9222.lock behind J6881 Part 02 (5 clips left, ~4.5 min); ready to run 3 HOS 128 retry clips immediately on lock release"
         }
       ],
-      "remaining_action": "Wait for studio-9222.lock behind J6881 Part 02, then generate N6:AC_WAVEa, P5:03f, and P4:04b t02 clips",
+      "remaining_action": "Wait for studio-9222.lock behind J6881 Part 02 (5 clips left), then generate N6:AC_WAVEa, P5:03f, and P4:04b t02 clips",
       "due": "2026-12-27T18:00:00Z",
       "kind": "video",
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-12-23T22:28Z",
+        "at": "2026-12-23T22:33Z",
         "by": "gemini",
         "plan": [
           "Inspect manifests and stills",
@@ -264614,7 +264619,7 @@
           "Generate P4:04b t02",
           "Verify outputs and open HOS PR"
         ],
-        "note": "Verified kept stills (N6:AC_WAVEa t1, P5:03f t1, J6930-KEEP P4:04b t3) and wrote guarded J6924 retry prompts and runner;"
+        "note": "Heartbeat: queued on studio-9222.lock behind J6881 Part 02 (5 clips left, ~4.5 min); ready to run 3 HOS 128 retry clips "
       },
       "taskKeys": [
         "HOS:128"
