@@ -256391,9 +256391,14 @@
           "at": "2026-12-23T07:44Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-23T07:46Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: NAS master SHA-256 0a5a3f8b and all 8 NAS/git records match CUT_v02.json; ffprobe confirms 14,630 frames, 24 fps, 1920x1080 h264 + 48kHz stereo AAC + eng mov_text subtitles (158 frames)"
         }
       ],
-      "remaining_action": "Inspecting PR 602 records, J6626 brief, and NAS master integrity",
+      "remaining_action": "Checking archive rules, pacing, diagrams, captions, and PR 602 CI failure",
       "kind": "qa",
       "plain": "Independently checks the finished first cut of the Yamato film against the channel's picture, sound and caption rules",
       "rerouted_from": {
@@ -256405,9 +256410,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-23T07:44Z",
+        "at": "2026-12-23T07:46Z",
         "by": "gemini",
         "plan": [
           "Verify PR 602 files and NAS master",
@@ -256416,7 +256421,8 @@
           "Audit audio mix and test direct audio/video input",
           "Write independent QA verdict PR",
           "Park J6832 for Chief and report"
-        ]
+        ],
+        "note": "NAS master SHA-256 0a5a3f8b and all 8 NAS/git records match CUT_v02.json; ffprobe confirms 14,630 frames, 24 fps, 1920x1"
       },
       "for": "gemini",
       "taskKeys": [
