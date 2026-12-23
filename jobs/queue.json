@@ -1,5 +1,5 @@
 {
-  "next_id": 6897,
+  "next_id": 6898,
   "jobs": [
     {
       "id": "J0886",
@@ -261500,6 +261500,36 @@
           "Report done and post thread"
         ]
       }
+    },
+    {
+      "id": "J6897",
+      "title": "HOS 137 Accidental Inventions: make the 128 stills",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief (gemini, 23 Dec 2026): HOS 137 Accidental Inventions rewritten prompt set is accepted on HOS main (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/CHIEF_ROW_CHANGES_v02.json`, PR #1263 merged). Chained after HOS 136 Trinity stills (`J6877`) per J6852 priority order (128 and 136 go first).\n\nThis job is STILLS ONLY, 0 Flow credits, £0 cash. Make all 128 Flow Nano Banana 2.1 start stills listed in `CHIEF_ROW_CHANGES_v02.json` (which wins over the v04 plate boards for every Flow row; 4 rows `P1:04b.2`, `P5:02c.3`, `S01:R2`, `S02:R2` are code graphics, not Flow stills). Make `P1:01` and the 4 Explorer rows (`P2:04.1`, `P2:04.2`, `P5:05.1`, `P5:05.2`, attaching `01_Character/hos-explorer-reference-v01.jpg` and keeping knitted gloves on all four) first, then Parts 01–05 and Shorts S01–S02 (vertical 9:16 full-bleed on `S01:R1/R3/R4` and `S02:R1/R3/R4`). Attach house style refs (`001_how_did_we_discover_germs.jpg` for 16:9, `hos_004_s01_how_small_cover_live_v06.jpg` for 9:16).\n\nHard rules from J6620/J6867: never name real people or institutions; no resistors or colour bands; keep all bench instruments, dials, meters and clocks clean of marks or pseudo-text (recall `P1:04a.1` pilot note). One Flow job at a time under the shared writer lock; read live Flow balance before and after and stop immediately on any credit drop. Save each still with row id and sha256 to `/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/`. Write a contact sheet per part on studio-live and note it in the job so non-maker stills QA can start part by part. Two tries per row at most, the second for a stated fault. Update `status.json` via PR while preserving all `tests/test_hos137_flow_pricing.py` required tokens (run `check_all.sh`). Release at a clean stopping point rather than holding. No video clips here. GBP 0.\n",
+      "ref": "HOS PR #1263 (d4dfebe4)",
+      "film": "137",
+      "stage": "picture",
+      "after": "J6877",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T15:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T15:34Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 137 Accidental Inventions: make the 128 stills",
+      "due": "2027-01-06T18:00:00Z",
+      "kind": "image",
+      "plain": "Generate the 128 start stills for Accidental Inventions (0 Flow credits) after Trinity stills finish"
     }
   ],
   "focus": [
