@@ -253890,9 +253890,14 @@
           "at": "2026-12-23T17:19Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T17:20Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed reopened J6793; confirmed J6877 finished (exit 0) and writer.lock free; starting 7 Take-2 retries via ~/_desk/J6793/retry_j6858_7rows.sh"
         }
       ],
-      "remaining_action": "Waiting for J6877 detached Flow batch (~/_desk/logs/J6877-stills.done) to release ~/_desk/state/flow/shared/writer.lock before running the 7 Take-2 retries (~/_desk/J6793/retry_j6858_7rows.sh)",
+      "remaining_action": "Running 7 J6858 FIX Take-2 Flow stills (0 credits, GBP 0) under shared writer lock",
       "due": "2026-12-24T18:00:00Z",
       "kind": "image",
       "plain": "Makes the still pictures for the Edison and Tesla film",
@@ -253903,11 +253908,16 @@
       "for": "gemini",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T17:19Z",
+        "of": 4,
+        "at": "2026-12-23T17:20Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Run 7 Take-2 retries on Flow",
+          "Visually inspect all 7 Take-2 stills",
+          "Verify rebuilt contact sheets & manifest",
+          "Finish J6793, unblock J6858, post reports"
+        ],
+        "note": "Claimed reopened J6793; confirmed J6877 finished (exit 0) and writer.lock free; starting 7 Take-2 retries via ~/_desk/J6"
       }
     },
     {
