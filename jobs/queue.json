@@ -257723,13 +257723,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-23T09:36Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T09:33Z",
-      "result": "parked for Chief: Waiting for: J6742 must bind the independently approved v05 master path, SHA-256 and bytes and complete final used-asset provenance/credit reconciliation in PACKAGE_MANIFEST.json. Current manifest has null video/masterVersion/masterSha256, PENDING_J6665_FINAL_GATED_CUT_AND_CHIEF_REVIEW, uploadAuthorized false; STUDIO_FINISH_PLAN and independent review explicitly forbid uploading it unbound. Ben approval is present on J6846; no further Ben approval requested. Resume after package completion, then perform fresh lane and all-upload live schedule checks before upload/scheduling. (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T09:33Z",
@@ -257765,6 +257765,11 @@
           "at": "2026-12-23T09:39Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-23T14:45:00Z"
+        },
+        {
+          "at": "2026-12-23T09:40Z",
+          "by": "codex",
+          "what": "reopened: Verified current queue body now includes Chief 23 Dec 09:37Z instruction to perform final binding within J6846, so the dependency is authorized work in this job. Independently hashed NAS master: 1080791270 bytes, ceeb94d80616d9008096d31dbeccb97fe5dfbf71b601ed74f42810e5b1c8769a; thumbnail d9311a8c matches. Resume preflight and binding, not an assertion that credits are already complete."
         }
       ],
       "remaining_action": "Wait for the completed Liberty Ships upload package, then check the live schedule and upload",
@@ -257789,28 +257794,10 @@
         "version": "v05",
         "handled": true
       },
-      "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-12-23T09:39Z",
-        "by": "codex",
-        "plan": [
-          "Verify approved master and package",
-          "Check live schedule and upload",
-          "Verify Studio finish",
-          "Record delivery"
-        ],
-        "note": "Verified Ben approved v05 at 09:31Z. Package preflight finds video/masterVersion/masterSha256 null, uploadAuthorized fal"
-      },
       "taskKeys": [
         "WW2:012"
       ],
-      "plain": "Uploads the approved Liberty Ships film privately and sets its release date",
-      "hold": {
-        "type": "dependency",
-        "condition": "J6742 must bind the independently approved v05 master path, SHA-256 and bytes and complete final used-asset provenance/credit reconciliation in PACKAGE_MANIFEST.json. Current manifest has null video/masterVersion/masterSha256, PENDING_J6665_FINAL_GATED_CUT_AND_CHIEF_REVIEW, uploadAuthorized false; STUDIO_FINISH_PLAN and independent review explicitly forbid uploading it unbound. Ben approval is present on J6846; no further Ben approval requested. Resume after package completion, then perform fresh lane and all-upload live schedule checks before upload/scheduling.",
-        "check_at": "2026-12-23T14:45:00Z"
-      }
+      "plain": "Uploads the approved Liberty Ships film privately and sets its release date"
     }
   ],
   "focus": [
