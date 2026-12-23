@@ -256540,20 +256540,31 @@
           "at": "2026-12-23T07:58Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T07:59Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Yamato cut: fix script mode and return green PR for Chief merge",
+      "remaining_action": "Drop exec bit on run_chain_v03.sh in PR 602",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes the Yamato edit record so its checks pass before review is filed",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-23T07:58Z",
+        "at": "2026-12-23T07:59Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Drop exec bit on run_chain_v03.sh",
+          "Push and get green check",
+          "Park for Chief merge"
+        ]
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     }
   ],
   "focus": [
