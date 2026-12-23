@@ -253540,10 +253540,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-23T12:22Z",
+      "eta": "2026-12-23T15:22Z",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
       "result": "",
@@ -253712,6 +253712,11 @@
           "at": "2026-12-23T12:14Z",
           "by": "gemini",
           "what": "released: Clean stopping point after step 4/7 + 6 Part 04 rows (session time budget). Part 03 16/16 complete (11 new + 1 retry P3:02c t2 for foreground meter scale text, verified clean) with sheets/sheet_part03_16rows.jpg (sha 478190abf3fa) ready for independent checker. Part 04 now 8/18 done (6 new: P4:03a, P4:03b, P4:02b, P4:04b, P4:04d t2 for readable WARNING text/hazard triangles verified clean, P4:06a). All 19 generations this run 1376x768 on Flow Nano Banana 2.1, 0 cr, Flow bal 9980->9980, GBP 0; 59/104 total done, STILLS_MANIFEST_v03.json sha 6a6593865214 in /Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/. Next worker resumes Parts 04-06 (45 rows left: P4 10, P5 16, P6 19) using: python3 ~/_desk/J6793/run_stills_v03.py submit --batch part04 && python3 ~/_desk/J6793/run_stills_v03.py sheet --group part04 (then part05..part06; dedicated Flow project e8dd3bf1-2255-47e5-8b4e-f17f04fc20c1)."
+        },
+        {
+          "at": "2026-12-23T12:22Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Finish Part 04 stills (10 remaining rows) and contact sheet, then Parts 05-06",
