@@ -89,7 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6820 | mini | blocked | claudecode | – | studio · Field Order History analytics read YR4Hbvg5-iw 7d |  |
 | J6832 | mini | blocked | gemini | – | 022 edit · for gemini · qa · WW2 022 Yamato: independent non-builder QA of first cut v02 |  |
 | J6833 | mini | open (after J6832) | – | – | 022 edit · review · WW2 022 Yamato: film score of first cut v02 by a non-builder |  |
-| J6834 | mini | open | – | – | 022 edit · for claudecode · assembly · Yamato cut: fix script mode and return green PR for Chief merge |  |
+| J6834 | mini | claimed | claudecode | 2026-12-23T09:58Z | 022 edit · for claudecode · assembly · Yamato cut: fix script mode and return green PR for Chief merge |  |
 
 Recently finished:
 
