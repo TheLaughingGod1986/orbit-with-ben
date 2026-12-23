@@ -1,5 +1,5 @@
 {
-  "next_id": 6904,
+  "next_id": 6905,
   "jobs": [
     {
       "id": "J0886",
@@ -261939,6 +261939,40 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Re-renders Uranus v07b two frames earlier at every join to remove the 2-frame flash glitches"
+    },
+    {
+      "id": "J6904",
+      "title": "OWB 033 Uranus v07b: independent join re-check, film score (8/10) and J6736.1 watch card",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Not the builder (claudecode). Follow-up to J6890 after the one-shot -2-frame join fix on OWB 033 Uranus v07b.\n1. Independently inspect v07b (033_why_this_planet_has_21_year_winters_master_v07b.mp4): verify SHA-256, all Orbit gates (picture_qa, polish_gate, music_gate, sfx_level, clip_check, blackdetect, loudness), and directly listen + watch frame-by-frame across all 4 joins (1:20.88 f=1941, 3:11.71 f=4601, 8:50.92 f=12742, 9:12.83 f=13268) to confirm zero 2-frame flash glitches, zero clipped words, and unbroken music bed. Captions v07, chapters v03, description v03, and the 8 flagged NASA/JPL/ESA Uranus frames already passed J6890 (spot-check unchanged).\n2. On KEEP:\n   - Merge PR #2259 (updated for v07b).\n   - Mark OWB:033 v07b in 05_Analytics/scorecard/film_scores.json (via clean worktree + PR/merge): seconds 591, storyStarts 15, answerGivenAway false, questionAsked true, answeredAt 552 (9:12 = 93.4% of film / 96.3% of VO), followed \"partly\", payoffs [\"The 21-year night, 0:08 and 5:00\"], longestPicture 6.5 -> 8/10 READY (no 0s). Keep existing packaging & second fields.\n   - Copy v07b to iCloud \"OWB UAT/033_why_this_planet_has_21_year_winters_master_v07b.mp4\" with verified SHA-256, and replace the Uranus entry on J6736 in the same position (J6736.1) with v07b, --prev J6736.1, due Sat 26 December 12:00 London, airs Sun 27 December 18:00 London, --if-not \"The film you already passed goes out on Sunday as it is\", and check it plays on the watch page.\n3. If not ready by Friday 25 December 18:00 London, leave the old film (oASsmqZfWU4) as it is and tell the Chief.\n4. Only on Ben's OK, and by Saturday 26 December 20:00: a separate job uploads v07b as a new Private video with the live title, description v03, tags, thumbnails, captions v07, end screen (9:30-9:50) and playlist, sets it for Sun 27 Dec 18:00, then takes the go-public time off oASsmqZfWU4, which stays Private. Move the social posts to the new id. Never leave both scheduled.\n",
+      "ref": "",
+      "film": "033",
+      "stage": "edit",
+      "after": "J6903",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T16:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T16:02Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 033 Uranus v07b: independent join re-check, film score (8/10) and J6736.1 watch card",
+      "due": "2026-12-25T16:00:00Z",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "plain": "Checks the fixed Uranus v07b joins, records its 8/10 score, and puts it on Ben's watch card"
     }
   ],
   "focus": [
