@@ -253587,13 +253587,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-23T02:40Z",
-      "eta": "2026-12-23T04:40Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T02:39Z",
-      "result": "",
+      "result": "Condition not satisfied. J6801 and J6802 remain open; HOS PR 1253 OPEN at 407d1193 and review PR 1254 OPEN at 80c60f92 explicitly returns FIX F1-F11/M1-M3. J6793 remains blocked pending corrected plan, exact-head independent KEEP, Chief plan/price authorization and accepted plan landing; recheck recorded for 2026-12-24T06:00:00Z. No generation or spend.",
       "history": [
         {
           "at": "2026-12-23T02:39Z",
@@ -253624,6 +253624,11 @@
           "at": "2026-12-23T02:43Z",
           "by": "codex",
           "what": "step 2 of 2 done: Preserved J6793 hold with recheck J6803; restored original 24 Dec 06:00Z verification date. No generation or spend."
+        },
+        {
+          "at": "2026-12-23T02:43Z",
+          "by": "codex",
+          "what": "done: Condition not satisfied. J6801 and J6802 remain open; HOS PR 1253 OPEN at 407d1193 and review PR 1254 OPEN at 80c60f92 explicitly returns FIX F1-F11/M1-M3. J6793 remains blocked pending corrected plan, exact-head independent KEEP, Chief plan/price authorization and accepted plan landing; recheck recorded for 2026-12-24T06:00:00Z. No generation or spend."
         }
       ],
       "remaining_action": "Verification complete; production awaits repaired plan and approvals",

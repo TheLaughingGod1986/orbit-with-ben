@@ -95,10 +95,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6800 | any | open | – | – | for codex · chief · Chief: merge PR #2239 so J6798 (033 jitter check) can be claimed |  |
 | J6801 | mini | open | – | – | 128 picture · for claudecode · review · HOS 128: repair picture plan v03 after J6793 FIX |  |
 | J6802 | mini | open (after J6801) | – | – | 128 picture · for gemini · review · HOS 128: independent re-check of corrected picture plan |  |
-| J6803 | mini | claimed | codex | 2026-12-23T04:40Z | review · Verify condition for J6793 |  |
 
 Recently finished:
 
+- J6803 done: Verify condition for J6793 (Condition not satisfied. J6801 and J6802 remain open; HOS PR 1253 OPEN at 407d1193 and review PR 1254 OPEN at 80c60f92 explicitly returns FIX F1-F11/M1-M3. J6793 remains blocked pending corrected plan, exact-head independent KEEP, Chief plan/price authorization and accepted plan landing; recheck recorded for 2026-12-24T06:00:00Z. No generation or spend.)
 - J6796 done: HOS 011 P3:08b v06 rear-gallery still: non-maker KEEP/FIX (FIX: visible cheek/profile and insufficiently high white collar. Independent actual-still review in OWB PR 2238; take 2 remains under existing zero-credit scope. No generation, spend or merge.)
 - J6795 done: Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) (Since J6474: OWB 064 short05 v01 + Quadrantids dated Short v02 gated at build, all PASS; HOS no new pack. Gated the J6736 trim previews: 029 v04-preview 3/3 PASS; 033 v06-preview music PASS, picture_qa+polish_gate FAIL 1/139 (row 39 cut 78 5:06 PIA00037 Ariel push jitter 0.35 px; v05 same cut 0.144 px, likely preview re-encode 3.1 vs 4.3 Mbps) -> fix job J6798 (no spend). Outputs ~/_desk/J6795/out.)
 - J6792 done: HOS 128 Edison and Tesla: independent check of the re-timed picture plan (done)
@@ -108,4 +108,3 @@ Recently finished:
 - J6787 done: Verify condition for J6779 (Condition MET. FOH Studio = CDP 9222 (brief/hold named 9224, which is HOS). 9222 tab had been left on the HOS channel URL; navigating it to the FOH channel gave CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q and vmGsNriZV4g analytics loaded. Recorded on J6779 via wait --recheck J6787. Chief to reopen J6779 (and fix its brief to 9222).)
 - J6786 done: Verify condition for J6761 (UNMET at 00:20Z: J6763 still blocked; PR 2234 open at ccee0d03, 0 reviews, no Chief review queued. J6761 kept on hold (last_recheck J6786, next check 04:30Z). Nothing deleted, no spend.)
 - J6785 done: Verify condition for J6763 (J6763 condition partly met: PR 2234 exact head ccee0d03 (J6782 repair) has green Rules check 51197448007; independent Chief review of that head NOT done (0 reviews/comments, no Chief review job queued). J6763 kept held, recheck recorded (last_recheck J6785), next check 04:15Z. No reopen, merge or deploy.)
-- J6784 done: Verify condition for J6579 (J6579 condition UNMET at 23:51Z: J6783 still in progress (macbook-2); PR #572 a547fb7c and #594 da8309a8 check=FAILURE; no independent KEEP on updated heads; J6777 NAS copy check not due until 01:20Z 23 Dec. J6579 kept blocked via wait --recheck J6784, check-at 2026-12-23T01:30Z.)
