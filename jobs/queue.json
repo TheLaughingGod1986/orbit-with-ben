@@ -253607,9 +253607,14 @@
           "at": "2026-12-23T02:41Z",
           "by": "codex",
           "what": "step 0 of 2 done"
+        },
+        {
+          "at": "2026-12-23T02:42Z",
+          "by": "codex",
+          "what": "step 1 of 2 done: J6801 and J6802 remain open; HOS PR 1253 is OPEN at 407d1193fdeae7af03593c15103644afb1c43d3d, not merged. No accepted corrected plan or independent KEEP is recorded."
         }
       ],
-      "remaining_action": "Check whether the corrected picture plan has been accepted",
+      "remaining_action": "Record the unmet picture-plan approval condition",
       "kind": "review",
       "recheck_of": "J6793",
       "mini_only": true,
@@ -253624,14 +253629,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 2,
-        "at": "2026-12-23T02:41Z",
+        "at": "2026-12-23T02:42Z",
         "by": "codex",
         "plan": [
           "Verify repair and approval evidence",
           "Record production hold and finish verification"
-        ]
+        ],
+        "note": "J6801 and J6802 remain open; HOS PR 1253 is OPEN at 407d1193fdeae7af03593c15103644afb1c43d3d, not merged. No accepted co"
       },
       "taskKeys": [
         "HOS:128"
