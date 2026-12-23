@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6869 | any | open (after J6868) | – | – | 136 picture · for gemini · review · HOS 136 Trinity: one independent check of the picture plan |  |
 | J6874 | cloud | open (after J6873) | – | – | 128 thumbs · chief · HOS 128 Edison and Tesla: Chief thumbnail pick and PR #1262 merge |  |
 | J6875 | any | open | – | – | 137 picture · for codex · review · HOS 137: non-maker check of the rewritten clip prompts (J6867) | hos PR #1263 |
-| J6876 | mini | open | – | – | review · Verify condition for J2744 |  |
+| J6876 | mini | claimed | claudecode | 2026-12-23T14:03Z | review · Verify condition for J2744 |  |
 
 Recently finished:
 
