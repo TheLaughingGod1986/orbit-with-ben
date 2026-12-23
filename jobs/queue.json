@@ -257222,13 +257222,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-23T10:03Z",
-      "eta": "2026-12-23T12:03Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T08:27Z",
-      "result": "",
+      "result": "parked for Chief: PR #2252 (head 3a00c79dd1) does the 7 fixes from the 23 Dec 10:01Z ruling, each with a test; 49 tests pass. Made by claudecode, so someone else must review it. Not merged, no --write and no API calls. TOPICS configs have no reviewedBy/reviewedAt, so they stay write-blocked. The Akutan Zero and ball turret patterns are still not accepted.",
       "history": [
         {
           "at": "2026-12-23T08:27Z",
@@ -257279,6 +257279,11 @@
           "at": "2026-12-23T10:03Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: PR 2229 merged read-only; Chief listed 7 write-safety fixes for a new PR. Worktree ~/_desk/J6838cc."
+        },
+        {
+          "at": "2026-12-23T10:06Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: PR #2252 (head 3a00c79dd1) does the 7 fixes from the 23 Dec 10:01Z ruling, each with a test; 49 tests pass. Made by claudecode, so someone else must review it. Not merged, no --write and no API calls. TOPICS configs have no reviewedBy/reviewedAt, so they stay write-blocked. The Akutan Zero and ball turret patterns are still not accepted."
         }
       ],
       "remaining_action": "Implementing the 7 Chief fixes in a new PR",
