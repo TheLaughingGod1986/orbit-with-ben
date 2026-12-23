@@ -1,5 +1,5 @@
 {
-  "next_id": 6906,
+  "next_id": 6907,
   "jobs": [
     {
       "id": "J0886",
@@ -253853,6 +253853,11 @@
           "at": "2026-12-23T15:25Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-23T16:20:00Z"
+        },
+        {
+          "at": "2026-12-23T16:22Z",
+          "by": "relay",
+          "what": "condition verification queued: J6906"
         }
       ],
       "remaining_action": "Waiting for J6877 detached Flow batch (~/_desk/logs/J6877-stills.done) to release ~/_desk/state/flow/shared/writer.lock before running the 7 Take-2 retries (~/_desk/J6793/retry_j6858_7rows.sh)",
@@ -253880,7 +253885,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Wait for J6877 detached Flow batch (PID 1968/1970, ~/_desk/J6877/chain_parts.sh, 35/97 done at 15:25Z, ~62 stills / ~55 min remaining) to finish (~/_desk/logs/J6877-stills.done present and ~/_desk/state/flow/shared/writer.lock free); then run ~/_desk/J6793/retry_j6858_7rows.sh for the 7 J6858 FIX Take-2 retries (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c), visually verify all 7, rebuild make_first/part04/part05/part06 sheets, finish J6793, and unblock J6858",
-        "check_at": "2026-12-23T16:20:00Z"
+        "check_at": "2026-12-23T17:22:34+00:00",
+        "recheck_task": "J6906"
       }
     },
     {
@@ -262198,6 +262204,38 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6906",
+      "title": "Verify condition for J6793",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6793: Wait for J6877 detached Flow batch (PID 1968/1970, ~/_desk/J6877/chain_parts.sh, 35/97 done at 15:25Z, ~62 stills / ~55 min remaining) to finish (~/_desk/logs/J6877-stills.done present and ~/_desk/state/flow/shared/writer.lock free); then run ~/_desk/J6793/retry_j6858_7rows.sh for the 7 J6858 FIX Take-2 retries (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c), visually verify all 7, rebuild make_first/part04/part05/part06 sheets, finish J6793, and unblock J6858. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6793 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-23T16:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T16:22Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for J6877 detached Flow batch (~/_desk/logs/J6877-stills.done) to release ~/_desk/state/flow/shared/writer.lock before running the 7 Take-2 retries (~/_de",
+      "kind": "review",
+      "recheck_of": "J6793",
+      "mini_only": true,
+      "due": "2026-12-23T17:22:34+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
