@@ -253540,13 +253540,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-23T15:21Z",
-      "eta": "2026-12-23T18:21Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
-      "result": "",
+      "result": "Waiting for: Wait for J6877 detached Flow batch (PID 1968/1970, ~/_desk/J6877/chain_parts.sh, 35/97 done at 15:25Z, ~62 stills / ~55 min remaining) to finish (~/_desk/logs/J6877-stills.done present and ~/_desk/state/flow/shared/writer.lock free); then run ~/_desk/J6793/retry_j6858_7rows.sh for the 7 J6858 FIX Take-2 retries (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c), visually verify all 7, rebuild make_first/part04/part05/part06 sheets, finish J6793, and unblock J6858",
       "history": [
         {
           "at": "2026-12-23T00:48Z",
@@ -253822,9 +253822,19 @@
           "at": "2026-12-23T15:24Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected all 7 J6858 FIX rows (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c); all 7 are at take=1; prepared exact Take 2 prompt fixes per STILL_DECISIONS_v01.json"
+        },
+        {
+          "at": "2026-12-23T15:25Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Wait for J6877 detached Flow batch (PID 1968/1970, ~/_desk/J6877/chain_parts.sh, 35/97 done at 15:25Z, ~62 stills / ~55 min remaining) to finish (~/_desk/logs/J6877-stills.done present and ~/_desk/state/flow/shared/writer.lock free); then run ~/_desk/J6793/retry_j6858_7rows.sh for the 7 J6858 FIX Take-2 retries (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c), visually verify all 7, rebuild make_first/part04/part05/part06 sheets, finish J6793, and unblock J6858"
+        },
+        {
+          "at": "2026-12-23T15:25Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-23T16:20:00Z"
         }
       ],
-      "remaining_action": "Regenerating 4 Part 04 FIX stills (P4:05b, P4:08c, P4:09b, P4:09c) as Take 2 on Flow Nano Banana 2.1 (0 cr)",
+      "remaining_action": "Waiting for J6877 detached Flow batch (~/_desk/logs/J6877-stills.done) to release ~/_desk/state/flow/shared/writer.lock before running the 7 Take-2 retries (~/_desk/J6793/retry_j6858_7rows.sh)",
       "due": "2026-12-24T18:00:00Z",
       "kind": "image",
       "plain": "Makes the still pictures for the Edison and Tesla film",
@@ -253845,6 +253855,11 @@
           "Verify stills, rebuild sheets and unblock J6858"
         ],
         "note": "Inspected all 7 J6858 FIX rows (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c); all 7 are at take=1; prepared e"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Wait for J6877 detached Flow batch (PID 1968/1970, ~/_desk/J6877/chain_parts.sh, 35/97 done at 15:25Z, ~62 stills / ~55 min remaining) to finish (~/_desk/logs/J6877-stills.done present and ~/_desk/state/flow/shared/writer.lock free); then run ~/_desk/J6793/retry_j6858_7rows.sh for the 7 J6858 FIX Take-2 retries (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c), visually verify all 7, rebuild make_first/part04/part05/part06 sheets, finish J6793, and unblock J6858",
+        "check_at": "2026-12-23T16:20:00Z"
       }
     },
     {
