@@ -253397,16 +253397,21 @@
           "at": "2026-12-23T02:25Z",
           "by": "codex",
           "what": "step 2 of 4 done: Latest snapshot selected once; empty list returns no Public ids; invalid schema/read/JSON aborts. Added five regression cases; watch tests 61 passed; storage and studio app 7 passed."
+        },
+        {
+          "at": "2026-12-23T02:28Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: 125 requested checks passed; PR 2240 opened at 839530255a. Fresh inventory 399 objects / 14,471,824,465 bytes; read-only source scan still running."
         }
       ],
-      "remaining_action": "Running publisher checks and refreshing the read-only retirement inventory",
+      "remaining_action": "Finishing the read-only retirement safety check and waiting for CI",
       "due": "2026-12-23T09:00:00Z",
       "kind": "assembly",
       "plain": "Stops old publishing records from authorising removal of video review copies",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-23T02:25Z",
+        "at": "2026-12-23T02:28Z",
         "by": "codex",
         "plan": [
           "Inspect snapshot safety and prior repairs",
@@ -253414,7 +253419,7 @@
           "Run checks and read-only inventory",
           "Commit and open review"
         ],
-        "note": "Latest snapshot selected once; empty list returns no Public ids; invalid schema/read/JSON aborts. Added five regression "
+        "note": "125 requested checks passed; PR 2240 opened at 839530255a. Fresh inventory 399 objects / 14,471,824,465 bytes; read-only"
       }
     }
   ],
