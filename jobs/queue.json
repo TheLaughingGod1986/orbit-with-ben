@@ -187654,9 +187654,14 @@
           "at": "2026-12-23T04:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T04:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed 04:11Z; take 2 allowed for named FIX faults (cheek/profile visible, collar too low)"
         }
       ],
-      "remaining_action": "Act on J6796 verdict: accept on KEEP or take 2 for the named fault",
+      "remaining_action": "Reading J6796 FIX and preparing take 2",
       "for": "claudecode",
       "kind": "image",
       "plain": "Create the revised surgery announcement picture with the guide already loaded",
@@ -187667,11 +187672,17 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T04:11Z",
+        "of": 5,
+        "at": "2026-12-23T04:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read FIX + fix helper",
+          "Prompt fix + dry run",
+          "Take 2 (0 credits)",
+          "NAS copy + HOS PR",
+          "Queue non-maker review"
+        ],
+        "note": "Claimed 04:11Z; take 2 allowed for named FIX faults (cheek/profile visible, collar too low)"
       }
     },
     {
