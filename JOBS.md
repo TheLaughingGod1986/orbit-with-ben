@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6867 | any | open | – | – | 137 picture · for claudecode · review · HOS 137: rewrite the clip prompts after the test, with a short check |  |
 | J6868 | any | open | – | – | 136 picture · for claudecode · review · HOS 136 Trinity: re-time the picture plan to the passed narration |  |
 | J6869 | any | open (after J6868) | – | – | 136 picture · for gemini · review · HOS 136 Trinity: one independent check of the picture plan |  |
-| J6870 | any | open | – | – | for gemini · review · J6838 topic tool: independent review of PR 2252 |  |
+| J6870 | any | claimed | gemini | 2026-12-23T11:36Z | for gemini · review · J6838 topic tool: independent review of PR 2252 |  |
 
 Recently finished:
 
