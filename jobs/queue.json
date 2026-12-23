@@ -242500,6 +242500,11 @@
           "at": "2026-12-23T01:58Z",
           "by": "gemini",
           "what": "done: Chief PASS for Ben's watch (gemini, acting Chief, 23 Dec 2026): independent non-producer QA KEEP accepted on WW2 012 Liberty Ships cut v05 / picture v08 (SHA-256 ceeb94d80616d9008096d31dbeccb97fe5dfbf71b601ed74f42810e5b1c8769a, 197 shots, 26752f / 1114.6667s, 5/5 NAS SHA-256 OK, POLISH_PICTURE_v08 & PICTURE_QA_v08 exit 0). Merged ww2 PR #598 (0f3c3e8a), ww2 PR #560 with status.json resolved + CHIEF_RULING_CUT_v05.md (194aa844; PR #539 auto-merged), and OWB PR #2237 (6c570bfc, film_scores.json v05 9/10 ready, fixes cleared). Copied exact v05 master to iCloud WW2 UAT/012_Liberty-Ships-Built-In-Four-Days/liberty_cut_captions_v05.mp4 (SHA-256 matched) and registered awaits_ben (WW2:012, v05, due 2026-12-27 18:00 London; no manual R2 upload while J6763/J6794 storage work is open). Follow-up: Ben watches v05; J6742 remains held (recheck 2026-12-23T14:30:00Z) to bind final v05 master hash and asset credits into PACKAGE_MANIFEST.json; no YouTube upload, schedule change, P-38 change or spend (GBP 0)."
+        },
+        {
+          "at": "2026-12-23T01:58Z",
+          "by": "gemini",
+          "what": "waits on Ben: Watch the Liberty Ships film (cut v05) and say OK or what to change (by 2026-12-27 18:00 London)"
         }
       ],
       "remaining_action": "Parked for Chief merge and Ben watch delivery",
@@ -242526,6 +242531,15 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "awaits_ben": {
+        "what": "Watch the Liberty Ships film (cut v05) and say OK or what to change",
+        "file": "WW2 UAT/012_Liberty-Ships-Built-In-Four-Days/liberty_cut_captions_v05.mp4",
+        "version": "v05",
+        "due": "2026-12-27T18:00Z",
+        "ifNot": "It stays off YouTube until you have watched it; the 24 December review sets its air date",
+        "card": "WW2:012",
+        "type": "long"
       }
     },
     {
