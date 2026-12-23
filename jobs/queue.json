@@ -1,5 +1,5 @@
 {
-  "next_id": 6916,
+  "next_id": 6917,
   "jobs": [
     {
       "id": "J0886",
@@ -263231,6 +263231,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6916",
+      "title": "OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Read-only 14-day T045 readback and December Every-Planet format-test readout for OWB 064: \"Solar System Explained: Every Planet in 12 Minutes\" (`7WOH8YGkPgU`), Orbit With Ben long. Went live Wed 16 Dec 2026 18:00:05Z; T045 started 2026-12-16T18:00:10Z (14-day window ends ~2026-12-30T18:00:10Z). Commissioned by Acting Chief (gemini) on J6378. £0. About 15 minutes.\n\nRun at or after 2026-12-30T18:05:00Z (14 days post-publish). Read-only: change nothing in YouTube Studio.\n\nMethod guards (mandatory):\n- Use signed-in Orbit Studio (CDP 9223, single reused `studio.youtube.com` tab via `scripts/cdp_tabs.py`) and authenticated YouTube Data API v3 only.\n- NEVER open or request the public watch page, call `youtubei/v1/next`, or play the public video (AGENTS.md 24 Nov 2026; J6222/J6225/J6378 Chief rulings).\n- NEVER press Continue, Set this option, or edit title, thumbnail, description, tags, visibility, schedule, or T045 during this read. Never delete anything. £0 spend.\n\nSteps:\n1. Read T045 (`experimentId: 1`, 3-way thumbnail-only Test & Compare: A `8 EXTREME WORLDS`, B `464°C / -224°C`, C `REAL NASA PHOTOS`):\n   - Record exact state (`CREATOR_EXPERIMENT_STATE_*`, `finishedReason`, `resultState`, `winnerArm`, `selectedArm`, `resultsDisplayed`, per-arm watch-time shares if any) and save a screenshot of the finished report if finished.\n   - If T045 is still running (e.g. \"The test will finish soon\"), do not record a premature result; re-check after it finishes.\n   - If T045 has finished, update `05_Analytics/tests/THUMB_LEDGER.json` (`scripts/thumb_ledger.py result`) in a clean worktree and check `scripts/thumb_ledger.py verdict`.\n2. Read 14-day Analytics (`Since published`) in Studio + authenticated Data API:\n   - Views (total, engaged, unique), impressions (top card + funnel), CTR, watch time, average view duration / average % viewed, audience retention status, likes, comments, subscribers, and Advanced mode -> Traffic source breakdown (Suggested, Search, Browse, Channel pages, Direct/unknown).\n3. Score OWB 064 against `studio/plan.json` / `Rule 34`'s 14-day December format-test bar (**500+ views = keep format; 230–499 = one more film; <230 = drop or change**), showing impressions and CTR beside views, alongside `J01` Journey and `_sleep_video_01` Sleep.\n4. Save dated read-only evidence under `jobs/reviews/<this_job_id>/` in a clean worktree and open a PR against `main`.\n5. Park for Chief ruling (or rule if elected Acting Chief) on the December Every-Planet format-test verdict (`studio/plan.json`) and any post-readout follow-up (e.g., playlist position in `PLdoEpeiktw_Y`, social distribution of finished 064 Shorts via `SOCIAL_ONLY.json`). Do not make any live Studio change in this job.\n",
+      "ref": "J6378",
+      "film": "064",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T18:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T18:20Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait until 14 days post-publish (2026-12-30T18:05:00Z), then run read-only T045 readback and 14-day format-test readout",
+      "due": "2026-12-30T20:05:00Z",
+      "kind": "studio",
+      "plain": "Read back finished thumbnail test T045 and score OWB 064's 14-day December format-test result"
     }
   ],
   "focus": [
