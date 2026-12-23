@@ -253817,9 +253817,14 @@
           "at": "2026-12-23T15:23Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed reopened J6793; all 7 J6858 FIX rows are at take=1 so Take 2 retries stay within the 2-try limit"
+        },
+        {
+          "at": "2026-12-23T15:24Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Inspected all 7 J6858 FIX rows (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c); all 7 are at take=1; prepared exact Take 2 prompt fixes per STILL_DECISIONS_v01.json"
         }
       ],
-      "remaining_action": "Inspecting the 7 J6858 FIX rows (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c) before Take 2 retries",
+      "remaining_action": "Regenerating 4 Part 04 FIX stills (P4:05b, P4:08c, P4:09b, P4:09c) as Take 2 on Flow Nano Banana 2.1 (0 cr)",
       "due": "2026-12-24T18:00:00Z",
       "kind": "image",
       "plain": "Makes the still pictures for the Edison and Tesla film",
@@ -253829,9 +253834,9 @@
       ],
       "for": "gemini",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-23T15:23Z",
+        "at": "2026-12-23T15:24Z",
         "by": "gemini",
         "plan": [
           "Inspect 7 J6858 FIX rows",
@@ -253839,7 +253844,7 @@
           "Retry Part 05 and 06 FIX stills",
           "Verify stills, rebuild sheets and unblock J6858"
         ],
-        "note": "Claimed reopened J6793; all 7 J6858 FIX rows are at take=1 so Take 2 retries stay within the 2-try limit"
+        "note": "Inspected all 7 J6858 FIX rows (P4:05b, P4:08c, P4:09b, P4:09c, P5:03e, P6:04b, P6:04c); all 7 are at take=1; prepared e"
       }
     },
     {
