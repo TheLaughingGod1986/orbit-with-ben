@@ -9994,6 +9994,11 @@
           "at": "2026-12-23T08:45Z",
           "by": "relay",
           "what": "condition verification queued: J6840"
+        },
+        {
+          "at": "2026-12-23T08:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T09:00:00Z"
         }
       ],
       "remaining_action": "Wait for seven clean daily dry runs of the move, then move the studio engine to its own repo",
@@ -10029,12 +10034,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6133, claudecode, 16 Dec 08:5xZ): official streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) reads 0, needs 7. Cause: the daily dry run has recorded NO day since 11 Dec. history.jsonl last rows are 10 Dec (left 0, commit 1bd1acb9dd) and 11 Dec (left 0, commit 5f95086cd4, history commit 9da788c74b); nothing for 12-16 Dec, and a missed day ends the streak. So the PR #1833 fix held for the two days that ran, but the 16 Dec move window is lost. Chief: find out why the daily studio_split --git run (Claude-authored commits \"dry run of the move: N left on <day>\") stopped after 11 Dec and restart it. Earliest seventh clean day is 7 days after it resumes (23 Dec if it runs 17-23 Dec). J3962 still owns the live move and proof; parent stays 3/4; move authorization and token probe remain valid; the day-before notice must be re-set for the new window.",
-        "check_at": "2026-12-23T09:45:54+00:00",
-        "last_recheck": "J6133",
-        "checked_at": "2026-12-16T08:47:14+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6840"
+        "condition": "NOT MET (J6840, claudecode, 23 Dec 08:50Z): official streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) still reads 0, needs 7. history.jsonl last row is still 11 Dec (left 0, commit 5f95086cd4; last history commit 9da788c74b, Claude, 11 Dec 07:57Z); nothing for 12-23 Dec. The daily run is the cloud routine (docs/MULTI_CHANNEL_PLAN.md: J2524, cloud), not a Mini launchd job (Mini LaunchAgents hold only buffer-check and analytics-snapshot), so a Mini worker cannot restart it. Chief: restart the daily studio_split --git cloud routine; earliest seventh clean day is 7 days after its first new row. J3962 still owns the live move and proof; parent stays 3/4; move authorization and token probe remain valid; the day-before notice must be re-set for the new window.",
+        "check_at": "2026-12-24T09:00:00Z",
+        "last_recheck": "J6840",
+        "checked_at": "2026-12-23T08:47:13+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
