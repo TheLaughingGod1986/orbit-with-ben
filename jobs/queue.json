@@ -252871,21 +252871,33 @@
           "at": "2026-12-23T02:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T02:08Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 128 Edison and Tesla: independent check of the re-timed picture plan",
+      "remaining_action": "Fetch PR #1253 and read v02 picture plan, script v03, and word timings",
       "due": "2026-12-24T06:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the Edison and Tesla picture plan before any pictures are made",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T02:07Z",
+        "of": 4,
+        "at": "2026-12-23T02:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Load PR #1253 v02 plan, script v03, and word timings",
+          "Run automated audit on timing, holds, first 30s, diagrams, names, credits",
+          "Manually review all 135 cuts against locked script and rules",
+          "Write review report, open HOS PR, and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J6793",
