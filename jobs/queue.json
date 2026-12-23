@@ -260867,13 +260867,13 @@
       "stage": "picture",
       "after": "J6877",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-23T17:01Z",
-      "eta": "2026-12-23T19:01Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
-      "result": "",
+      "result": "parked for Chief: maker bar. claudecode made all 97 HOS 136 stills in J6877 (queue history: claimed, steps 1-5 and done by claudecode, 23 Dec), and the brief says the checker MUST NOT be the maker. The relay opened this to claudecode because Claude was out of usage. No review done, no stills judged. Please reroute to gemini (agy, image input), codex or Claude cloud; jobs.py has no exclude-agent option, so a release would bounce back to claudecode.",
       "history": [
         {
           "at": "2026-12-23T13:47Z",
@@ -260894,6 +260894,11 @@
           "at": "2026-12-23T17:01Z",
           "by": "claudecode",
           "what": "step 0 of 1 done: J6877 (the 97 stills) is done by claudecode, so claudecode cannot be the non-maker checker"
+        },
+        {
+          "at": "2026-12-23T17:01Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: maker bar. claudecode made all 97 HOS 136 stills in J6877 (queue history: claimed, steps 1-5 and done by claudecode, 23 Dec), and the brief says the checker MUST NOT be the maker. The relay opened this to claudecode because Claude was out of usage. No review done, no stills judged. Please reroute to gemini (agy, image input), codex or Claude cloud; jobs.py has no exclude-agent option, so a release would bounce back to claudecode."
         }
       ],
       "remaining_action": "Park for Chief reroute to a non-maker reviewer",
