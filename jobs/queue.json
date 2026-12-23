@@ -264683,9 +264683,14 @@
           "at": "2026-12-23T22:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T22:47Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Non-maker 8 fps frame-sheet check of the 3 retry clips and write CLIP_DECISIONS_v02.json",
+      "remaining_action": "Making 8 fps frame sheets for the 3 retry clips",
       "due": "2026-12-28T18:00:00Z",
       "kind": "qa",
       "rerouted_from": {
@@ -264698,12 +264703,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T22:46Z",
+        "of": 4,
+        "at": "2026-12-23T22:47Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Frame sheets + metrics for 3 clips",
+          "Inspect sheets, decide",
+          "Write CLIP_DECISIONS_v02 + PR",
+          "Post HOS desk"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J6926",
