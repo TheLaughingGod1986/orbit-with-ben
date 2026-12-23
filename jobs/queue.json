@@ -261097,17 +261097,22 @@
           "at": "2026-12-23T15:23Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Gates finished: clip_check, sfx level and black frames pass; picture_qa, polish, music gate and join check fail. Checking which failures are new in v07 and which v05 already had."
+        },
+        {
+          "at": "2026-12-23T15:29Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: First v07 render was wrong: the v05 master has out-of-order timestamps and a stream change at 8:17, and the old decode dropped 48 frames in the long middle part, so from about 7:20 the picture ran 2 s ahead of the voice (picture_qa push-jitter and polish fails at 8:22-8:41 came from this). Fixed the decode (index-exact, checked 0.0 difference on a test segment) and re-rendering detached; broken files kept in broken_v07_drop48. Music gate fail was a wrong folder argument, fixed."
         }
       ],
-      "remaining_action": "Read the gate results and fix what v07 broke",
+      "remaining_action": "Re-render v07 picture with the frame-exact decode, then rerun every gate",
       "due": "2026-12-25T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Moves the answer in the Uranus film to near the end, so people keep watching",
       "progress": {
-        "step": 3,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-23T15:23Z",
+        "at": "2026-12-23T15:29Z",
         "by": "claudecode",
         "plan": [
           "Map cut points in silences",
@@ -261116,7 +261121,7 @@
           "Run all gates",
           "Save to studio-live and NAS with hashes, PR"
         ],
-        "note": "Gates finished: clip_check, sfx level and black frames pass; picture_qa, polish, music gate and join check fail. Checkin"
+        "note": "First v07 render was wrong: the v05 master has out-of-order timestamps and a stream change at 8:17, and the old decode d"
       },
       "taskKeys": [
         "OWB:033"
