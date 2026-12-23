@@ -251819,9 +251819,14 @@
           "at": "2026-12-22T23:59Z",
           "by": "codex",
           "what": "step 1 of 3 done: Built complete package; approved master and thumbnail rehashed; all three thumbnail options inspected at 168px; shared package dry-run and consistency checks passed. Existing J5436/J6211 release hold retained."
+        },
+        {
+          "at": "2026-12-23T00:00Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: WW2 PR 597 merged to main at e02efd0 using safe_pr_merge; exact-head CI green and privacy checks clean. Package dry-run passed. Upload remains subject to existing J5436/J6211 title/date conditions; no YouTube mutation."
         }
       ],
-      "remaining_action": "Merge the prepared Ghost Army package, then wait for the December release review",
+      "remaining_action": "Confirm Ghost Army title and date after the December review, then upload and verify",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -251844,16 +251849,16 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-22T23:59Z",
+        "at": "2026-12-23T00:00Z",
         "by": "codex",
         "plan": [
           "Build listing package",
           "Verify and merge package",
           "Upload and verify schedule"
         ],
-        "note": "Built complete package; approved master and thumbnail rehashed; all three thumbnail options inspected at 168px; shared p"
+        "note": "WW2 PR 597 merged to main at e02efd0 using safe_pr_merge; exact-head CI green and privacy checks clean. Package dry-run "
       },
       "taskKeys": [
         "WW2:013"
