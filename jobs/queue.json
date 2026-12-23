@@ -261615,17 +261615,22 @@
           "at": "2026-12-23T21:54Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T21:55Z",
+          "by": "claudecode",
+          "what": "step 2 of 8 done: 21:58Z: batch alive, 8/96 clips harvested (4 tests + P1:02a,04a,04b,05a), 40/600 cr spent, balance 9425, no faults in log"
         }
       ],
-      "remaining_action": "Detached Parts 01-05 clip runner (PID 57223) generating remaining 92 Veo 3.1 Lite clips",
+      "remaining_action": "Detached Flow batch (PID 57223) minting Parts 01-05; then retries, P5:67b2 + merged-row checks, manifest PR, QA handoff",
       "due": "2027-01-04T18:00:00Z",
       "kind": "video",
       "plain": "Generates the 96 Veo 3.1 Lite clips for the Trinity Test film (600 cr cap)",
       "progress": {
         "step": 2,
         "of": 8,
-        "at": "2026-12-23T21:50Z",
-        "by": "gemini",
+        "at": "2026-12-23T21:55Z",
+        "by": "claudecode",
         "plan": [
           "Verify stills and build 96-row prompt table",
           "Generate and check 4 test clips",
@@ -261636,7 +261641,7 @@
           "Generate Part 05 clips",
           "Final manifest, retries and HOS PR handoff"
         ],
-        "note": "4/4 test clips PASS on visual moving-video inspection (P1:01a t01, P1:08a t01, P1:07a t02, P2:28b2 t02; 20 cr spent, bal"
+        "note": "21:58Z: batch alive, 8/96 clips harvested (4 tests + P1:02a,04a,04b,05a), 40/600 cr spent, balance 9425, no faults in lo"
       },
       "taskKeys": [
         "HOS:136"
