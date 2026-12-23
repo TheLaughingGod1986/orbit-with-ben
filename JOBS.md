@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6820 | mini | blocked | claudecode | – | studio · Field Order History analytics read YR4Hbvg5-iw 7d |  |
 | J6832 | mini | open | – | – | 022 edit · qa · WW2 022 Yamato: independent non-builder QA of first cut v02 |  |
-| J6833 | any | open (after J6832) | – | – | 022 edit · review · WW2 022 Yamato: film score of first cut v02 by a non-builder |  |
+| J6833 | mini | open (after J6832) | – | – | 022 edit · review · WW2 022 Yamato: film score of first cut v02 by a non-builder |  |
 
 Recently finished:
 
