@@ -265284,9 +265284,14 @@
           "at": "2026-12-23T23:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T23:08Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Burst read: who sent viewers to the Field Order History films, day by day",
+      "remaining_action": "Run the 14-day burst read for the Field Order History films",
       "due": "2026-12-24T01:00:00Z",
       "kind": "assembly",
       "plain": "Finds out which other videos sent viewers to our three best war films, and on which days",
@@ -265297,8 +265302,11 @@
         "of": 3,
         "at": "2026-12-23T23:08Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Run burst read",
+          "Commit JSON record",
+          "Close job"
+        ]
       }
     }
   ],
