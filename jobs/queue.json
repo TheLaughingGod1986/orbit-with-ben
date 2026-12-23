@@ -251606,13 +251606,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T01:21Z",
-      "eta": "2026-12-23T03:21Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T22:52Z",
-      "result": "",
+      "result": "NAS checksum copy (J6579 sync_at_window.sh, single run, no duplicate) exit 0 at 01:02Z: 26/26 US archive files OK (SHA256SUMS_J6579_used.txt f9e0441a7584e2bc7140ca20ec33697250741efd3a9f61ab8eb83da5dd72a8b9, NAS copy identical) and 12/12 code_maps_v02 OK (SHA256SUMS.txt b11683647d45a3b441426924af40f1b9df05c926e23c681ede60bbbf76838516); verify logs ~/_desk/J6579/nas/verify_us.txt d1f89228..., verify_maps.txt 4ffe98f5.... Validator/label fix PR #594 da8309a was independently reviewed (J6781 gemini, FIX on 6-7), and the follow-up label fix J6783 PR #596 was merged; Chief has already accepted J6579. No picture-stage PASS claimed here. GBP 0.",
       "history": [
         {
           "at": "2026-12-22T22:52Z",
@@ -251658,6 +251658,11 @@
           "at": "2026-12-23T01:22Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: NAS copy exit 0: 26/26 US + 12/12 maps OK"
+        },
+        {
+          "at": "2026-12-23T01:22Z",
+          "by": "claudecode",
+          "what": "done: NAS checksum copy (J6579 sync_at_window.sh, single run, no duplicate) exit 0 at 01:02Z: 26/26 US archive files OK (SHA256SUMS_J6579_used.txt f9e0441a7584e2bc7140ca20ec33697250741efd3a9f61ab8eb83da5dd72a8b9, NAS copy identical) and 12/12 code_maps_v02 OK (SHA256SUMS.txt b11683647d45a3b441426924af40f1b9df05c926e23c681ede60bbbf76838516); verify logs ~/_desk/J6579/nas/verify_us.txt d1f89228..., verify_maps.txt 4ffe98f5.... Validator/label fix PR #594 da8309a was independently reviewed (J6781 gemini, FIX on 6-7), and the follow-up label fix J6783 PR #596 was merged; Chief has already accepted J6579. No picture-stage PASS claimed here. GBP 0."
         }
       ],
       "remaining_action": "Close job",
