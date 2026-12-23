@@ -262016,13 +262016,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-23T16:05Z",
-      "eta": "2026-12-23T18:05Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T16:02Z",
-      "result": "",
+      "result": "Rebuilt OWB 033 Uranus master v07b with all 6 v05 splice boundaries shifted -2 frames (1941, 2571, 5231, 5757, 6055, 14196; 14178 frames / 590.75 s) plus fresh audio mix/stems. All 4 joins verified frame-by-frame and visually (diff spikes solely on 1941/4601/12742/13268, 0 flash frames, VO silence -80.2 to -88.4 dBFS). All Orbit gates PASS (picture_qa 0/137, polish_gate 0/137, music_gate, sfx_level, clip_check, blackdetect 0 lines, loudness -14.5 LUFS / -1.1 dBFS, framecheck best_shift=0). Saved master (sha256 a30e773f9436c6fd6662064f661a1a09e7b89e9effafb080577729ed8af7540f) and full_master_v07b_pack + SHA256SUMS_v07b.txt to studio-live (31 files SHA-256 verified) and updated PR #2259 (j6889-033-v07, commit b1de52aa) with repo-relative reports. No upload, no watch-card change, GBP 0.",
       "history": [
         {
           "at": "2026-12-23T16:02Z",
@@ -262058,6 +262058,11 @@
           "at": "2026-12-23T16:21Z",
           "by": "macbook",
           "what": "step 5 of 6 done"
+        },
+        {
+          "at": "2026-12-23T16:23Z",
+          "by": "macbook",
+          "what": "done: Rebuilt OWB 033 Uranus master v07b with all 6 v05 splice boundaries shifted -2 frames (1941, 2571, 5231, 5757, 6055, 14196; 14178 frames / 590.75 s) plus fresh audio mix/stems. All 4 joins verified frame-by-frame and visually (diff spikes solely on 1941/4601/12742/13268, 0 flash frames, VO silence -80.2 to -88.4 dBFS). All Orbit gates PASS (picture_qa 0/137, polish_gate 0/137, music_gate, sfx_level, clip_check, blackdetect 0 lines, loudness -14.5 LUFS / -1.1 dBFS, framecheck best_shift=0). Saved master (sha256 a30e773f9436c6fd6662064f661a1a09e7b89e9effafb080577729ed8af7540f) and full_master_v07b_pack + SHA256SUMS_v07b.txt to studio-live (31 files SHA-256 verified) and updated PR #2259 (j6889-033-v07, commit b1de52aa) with repo-relative reports. No upload, no watch-card change, GBP 0."
         }
       ],
       "remaining_action": "Copying v07b master and full_master_v07b_pack to studio-live with SHA-256 verification",
