@@ -1,5 +1,5 @@
 {
-  "next_id": 6900,
+  "next_id": 6901,
   "jobs": [
     {
       "id": "J0886",
@@ -261590,6 +261590,36 @@
       "due": "2027-01-08T18:00:00Z",
       "kind": "chart",
       "plain": "Build the 4 animated code graphics (resistors and microspheres) and apply overlay timing moves"
+    },
+    {
+      "id": "J6900",
+      "title": "HOS 137 Accidental Inventions: make the 128 Veo Lite clips",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Read `07_Edit-Project/CHIEF_ROW_CHANGES_v02.json` on HOS main first; where it lists a row, it wins over the v04 plate boards. Clips ONLY from kept stills (128 clips; 4 rows `P1:04b.2`, `P5:02c.3`, `S01:R2`, `S02:R2` are code graphics). Confirm HOS 128 (`J6859`) and HOS 136 Trinity (`J6881`) clips have finished or are not contending for Flow per J6852 priority order.\n\n**Mandatory first clip (`order.first`):** Make `P1:01` FIRST, ALONE, to prove the oscilloscope glow on Veo 3.1 - Lite. If `P1:01` fails twice, STOP the entire 12-row `oscilloscope_cluster` (`P1:01`, `P1:02.1`, `P1:02.2`, `P1:04b.1`, `P1:04c.1`, `P1:04c.2`, `P1:04.1`, `P1:04.2`, `P1:04.3`, `P1:04d`, `S01:R1`, `S01:R3`) and park it for the Chief while other non-oscilloscope parts may proceed only if clean.\n\nModel & budget lock (Claude 23 Dec 14:45Z / J6867 Chief ruling): `flow_veo_3_1_lite` ONLY (no Omni), 8 s, 5 credits each. Total cap: 800 Flow credits hard limit (`128 × 5 = 640` cr first try + `32 × 5 = 160` cr retries at 1 in 4). Re-read live Flow price and balance before first mint and log every spend in `05_Analytics/ai_spend/ledger.jsonl`. One Flow job at a time under the shared writer lock. J6620 motion rule: one slow camera move and at most one small motion; hands stay still, nothing handled; append `\"Preserve the supplied composition and object identities throughout; no new objects or writing.\"` One retry per row for a stated fault; reword any policy refusal, never repeat verbatim. Save each clip from its own chat before anything else (J6619 method), strip audio, verify SHA-256 on studio-live. GBP 0 cash.\n",
+      "ref": "HOS PR #1263 (d4dfebe4)",
+      "film": "137",
+      "stage": "picture",
+      "after": "J6898",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T15:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T15:35Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 137 Accidental Inventions: make the 128 Veo Lite clips",
+      "due": "2027-01-09T18:00:00Z",
+      "kind": "video",
+      "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)"
     }
   ],
   "focus": [
