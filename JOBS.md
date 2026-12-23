@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6791 | mini | open | – | – | 128 picture · for claudecode · review · HOS 128 Edison and Tesla: re-time the picture plan to the passed narration |  |
 | J6792 | mini | open (after J6791) | – | – | 128 picture · for gemini · review · HOS 128 Edison and Tesla: independent check of the re-timed picture plan |  |
 | J6793 | mini | open (after J6792) | – | – | 128 picture · video · HOS 128 Edison and Tesla: make the stills, then the clips |  |
-| J6794 | mini | open | – | – | for claudecode · assembly · Retire watch copies of finished films, then switch on the storage guard |  |
+| J6794 | mini | claimed | claudecode | 2026-12-23T02:28Z | for claudecode · assembly · Retire watch copies of finished films, then switch on the storage guard |  |
 
 Recently finished:
 
