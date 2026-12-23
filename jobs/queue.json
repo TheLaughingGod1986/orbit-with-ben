@@ -230056,13 +230056,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 150,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-22T21:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
-      "result": "Five originals saved with SHA-256 at /Users/ben/_desk/J6540-pool; sixth NH 62581 returned 429. Resume at least one hour after receipt. Partial checkpoint committed on macbook/J6540 in /Users/ben/_desk/worker/slot2/ww2-channel, commit 2a4e8a8. Push rejected by J5567 identity guard for two commits; publish via Claude Code after identity/privacy review. No PR opened. Pool/licence checks and three thumbnails unfinished; no independent approval queued. Checkout restored to main.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-20T23:39Z",
@@ -230358,6 +230358,11 @@
           "at": "2026-12-23T03:14Z",
           "by": "relay",
           "what": "condition verification queued: J6807"
+        },
+        {
+          "at": "2026-12-23T03:19Z",
+          "by": "codex",
+          "what": "reopened: J6807 verified 23 Dec 03:18Z: exact blocked NH 62581 original returned HTTP 200, 8035751 bytes, decoded 5630x4463; SHA-256 5ef8ea67f5a8200e240beb7029b649471cc1058ba11ac97ff950fe409a01ff08 matches earlier receipt. One-hour cooldown elapsed. v06 narration lock hash unchanged. Resume unfinished collection under original GBP 0 source/licence and sequential-request rules; stop one hour on a new 429. Reconcile MacBook-only five-file checkpoint and earlier nine-image receipts; local Mini lacks those files and commit 2a4e8a8. Checkpoint publication failure does not block continuing unfinished work. Pool, thumbnails and independent review remain incomplete; no production PASS. Evidence committed in codex/J6807-verify 449ace515a, awaiting prescribed Claude Code publication."
         }
       ],
       "remaining_action": "Save five download receipts and release for rate-limit cooldown",
@@ -230366,24 +230371,7 @@
       "plain": "Gathers the archive photos and diagrams for the Yamato film and makes three thumbnail options",
       "taskKeys": [
         "WW2:022"
-      ],
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-22T21:12Z",
-        "by": "macbook-2",
-        "plan": [
-          "Check existing pool",
-          "Gather missing pictures",
-          "Prepare review handoff"
-        ]
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Five originals saved with SHA-256 at /Users/ben/_desk/J6540-pool; sixth NH 62581 returned 429. Resume at least one hour after receipt. Partial checkpoint committed on macbook/J6540 in /Users/ben/_desk/worker/slot2/ww2-channel, commit 2a4e8a8. Push rejected by J5567 identity guard for two commits; publish via Claude Code after identity/privacy review. No PR opened. Pool/licence checks and three thumbnails unfinished; no independent approval queued. Checkout restored to main.",
-        "check_at": "2026-12-23T04:14:49+00:00",
-        "recheck_task": "J6807"
-      }
+      ]
     },
     {
       "id": "J6541",
