@@ -253021,10 +253021,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-23T01:48Z",
+      "eta": "2026-12-23T03:48Z",
       "created_by": "gemini",
       "created_at": "2026-12-23T01:24Z",
       "result": "",
@@ -253033,6 +253033,11 @@
           "at": "2026-12-23T01:24Z",
           "by": "gemini",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-23T01:48Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Fix 6 watch_retire.py/UI bugs on PR 2234 (comment #7974830505), add tests, rerun read-only dry run (0 unreleased retired, <6 GB), and park for Chief merge",
@@ -253040,7 +253045,15 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes watch-copy retirement safety bugs on PR 2234 before cleanup",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-23T01:48Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
