@@ -254199,13 +254199,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-23T03:42Z",
-      "eta": "2026-12-23T05:42Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T03:14Z",
-      "result": "",
+      "result": "Accepted by Chief review J6808, ruling thread 7978186788. PR 2244 verified MERGED to main at 621fe8f7dd; publication hold satisfied. Source JPEG decoded and source/narration hashes reverified; privacy checks pass. Verification complete only. J6540 remains claimed by gemini for unfinished archive/licence checks, diagrams, three thumbnails and independent review; original gates unchanged.",
       "history": [
         {
           "at": "2026-12-23T03:14Z",
@@ -254256,6 +254256,11 @@
           "at": "2026-12-23T03:42Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T03:42Z",
+          "by": "codex",
+          "what": "done: Accepted by Chief review J6808, ruling thread 7978186788. PR 2244 verified MERGED to main at 621fe8f7dd; publication hold satisfied. Source JPEG decoded and source/narration hashes reverified; privacy checks pass. Verification complete only. J6540 remains claimed by gemini for unfinished archive/licence checks, diagrams, three thumbnails and independent review; original gates unchanged."
         }
       ],
       "remaining_action": "Publish the finished verification through Claude Code privacy review",
@@ -254281,7 +254286,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "621fe8f7dde7c6e5a1dd8ccaac1485cf62944b53"
     },
     {
       "id": "J6808",
