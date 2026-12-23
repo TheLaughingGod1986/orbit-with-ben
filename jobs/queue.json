@@ -238810,15 +238810,15 @@
       "ref": "",
       "film": "022",
       "stage": "picture",
-      "after": "J6813",
+      "after": "J6829",
       "eta_min": 240,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-23T03:51Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T04:48Z",
-      "result": "Waiting for: Chief J6809/J6810 ruling: no completion/QA/UAT with rejected CODE_15A v02. Resume when J6813 accepts the J6812 repaired CODE_15A (hash) and the elected Chief accepts the picture; then follow ww2 PR #602 07_Edit/J6626_HANDOFF_v02.md 'To finish' (swap S9, rerender ~3 min, gates, mix, finish to a new NAS folder, queue independent QA + film score)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T04:48Z",
@@ -238884,12 +238884,25 @@
           "at": "2026-12-23T06:37Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-23T10:00:00Z"
+        },
+        {
+          "at": "2026-12-23T07:25Z",
+          "by": "codex",
+          "what": "reopened: J6831 acceptance landed on ww2 main b2a3a4c; PR608/609 merged. Use manifest v04, CODE_15A v05 0fafdd30; resume PR602 handoff at step 5/7, swap S9, rerender/check/mix, then independent non-builder QA and film score. No cut PASS or UAT granted."
+        },
+        {
+          "at": "2026-12-23T07:25Z",
+          "by": "codex",
+          "what": "Preserved prior 5/7 progress and plan; dependency now completed J6829, with landed Chief acceptance J6831."
         }
       ],
-      "remaining_action": "Wait for the corrected map arrow to pass its independent check before finishing the cut",
+      "remaining_action": "Swap in the accepted Yamato route map, finish cut checks and arrange independent review",
       "due": "2027-01-06T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first full cut of the Yamato film",
+      "taskKeys": [
+        "WW2:022"
+      ],
       "progress": {
         "step": 5,
         "of": 7,
@@ -238905,14 +238918,6 @@
           "Queue independent QA + film score"
         ],
         "note": "Draft cut v01 d62ddc56 on NAS 07_Edit/J6626-draft-v01 (SHA read-back), ww2 draft PR #602 (b76c2c5), handoff 07_Edit/J662"
-      },
-      "taskKeys": [
-        "WW2:022"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J6816 FIX: no completion/QA/UAT with CODE_15A v03 reversed arrow. Require J6817 repair, J6818 independent acceptance and elected-Chief picture ruling/merge; then follow PR602 handoff to swap S9, rerender, check and queue independent cut QA/film score.",
-        "check_at": "2026-12-23T10:00:00Z"
       }
     },
     {
@@ -254572,13 +254577,13 @@
       "stage": "picture",
       "after": "J6813",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T03:44Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T03:40Z",
-      "result": "Chief FIX recorded: https://github.com/TheLaughingGod1986/ww2-channel/pull/600#issuecomment-7978640143. Complete route crossings and thumbnail A grade require J6812 repair then J6813 independent recheck. PR 601 review evidence merged at 6a209eb6; PR 600 remains unapproved. Held after J6813, check 24 Dec 04:00Z. Unaffected draft assembly only; no picture PASS.",
+      "result": "J6831 Chief acceptance landed at ww2 main b2a3a4c; PR608 and PR609 merged, PR605 carried. Complete picture stack accepted on independent reviews; final CODE_15A v05 0fafdd30 supersedes earlier rejected arrows. Finished-cut QA and packaging J6211 remain.",
       "history": [
         {
           "at": "2026-12-23T03:40Z",
@@ -254639,6 +254644,11 @@
           "at": "2026-12-23T06:37Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-24T04:00:00Z"
+        },
+        {
+          "at": "2026-12-23T07:25Z",
+          "by": "codex",
+          "what": "closed by elected Chief under J6831 after verified acceptance/merge: J6831 Chief acceptance landed at ww2 main b2a3a4c; PR608 and PR609 merged, PR605 carried. Complete picture stack accepted on independent reviews; final CODE_15A v05 0fafdd30 supersedes earlier rejected arrows. Finished-cut QA and packaging J6211 remain."
         }
       ],
       "remaining_action": "Await the corrected route arrow and its independent acceptance",
@@ -254670,11 +254680,7 @@
       "taskKeys": [
         "WW2:022"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J6816 FIX: PR604 evidence merged at b8795431. Require J6817 arrow-only repair, J6818 independent acceptance of exact corrected CODE_15A, and elected-Chief picture ruling/merge. PR600/603 remain unapproved; packaging provisional for J6211.",
-        "check_at": "2026-12-24T04:00:00Z"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/blob/b2a3a4c0a214573db9188ba196b0b7c93efc2ca9/jobs/reviews/J6831/RULING.md"
     },
     {
       "id": "J6810",
@@ -254913,13 +254919,13 @@
       "stage": "picture",
       "after": "J6812",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T06:26Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T03:56Z",
-      "result": "parked for Chief: independent recheck recorded in ww2 PR #604 (comment on #603). Recommendation FIX 1: CODE_15A v03 arrowhead reversed (~1.9 px last segment). Route land-clear, Kyushu label fixed, A passes Rule 2, all hashes verified. Ruling + exact-head merge queued as J6816.",
+      "result": "J6831 Chief acceptance landed at ww2 main b2a3a4c; PR608 and PR609 merged, PR605 carried. Complete picture stack accepted on independent reviews; final CODE_15A v05 0fafdd30 supersedes earlier rejected arrows. Finished-cut QA and packaging J6211 remain.",
       "history": [
         {
           "at": "2026-12-23T03:56Z",
@@ -254965,6 +254971,11 @@
           "at": "2026-12-23T06:40Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-23T12:00:00Z"
+        },
+        {
+          "at": "2026-12-23T07:25Z",
+          "by": "codex",
+          "what": "closed by elected Chief under J6831 after verified acceptance/merge: J6831 Chief acceptance landed at ww2 main b2a3a4c; PR608 and PR609 merged, PR605 carried. Complete picture stack accepted on independent reviews; final CODE_15A v05 0fafdd30 supersedes earlier rejected arrows. Finished-cut QA and packaging J6211 remain."
         }
       ],
       "remaining_action": "Ruling recorded; await the arrow repair and independent acceptance",
@@ -254988,14 +254999,7 @@
       "taskKeys": [
         "WW2:022"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Unmet at 08:1xZ 23 Dec: arrow-only repair J6817 still claimed by codex (not done) and independent recheck J6818 still open (no acceptance recorded). Close J6813 with the final picture acceptance only after J6818 records it.",
-        "check_at": "2026-12-23T12:00:00Z",
-        "last_recheck": "J6819",
-        "checked_at": "2026-12-23T06:40:30+00:00",
-        "checked_by": "claudecode"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/blob/b2a3a4c0a214573db9188ba196b0b7c93efc2ca9/jobs/reviews/J6831/RULING.md"
     },
     {
       "id": "J6814",
@@ -255284,13 +255288,13 @@
       "stage": "picture",
       "after": "J6817",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T06:49Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T06:36Z",
-      "result": "parked for Chief: J6818 independent recheck done, recommendation FIX 1 (route line runs ~10 px past arrowhead tip). Review ww2 PR #607 @ a0b368461397d58692c3b99ce8c1434d4a5be358; ruling queued as J6824",
+      "result": "J6831 Chief acceptance landed at ww2 main b2a3a4c; PR608 and PR609 merged, PR605 carried. Complete picture stack accepted on independent reviews; final CODE_15A v05 0fafdd30 supersedes earlier rejected arrows. Finished-cut QA and packaging J6211 remain.",
       "history": [
         {
           "at": "2026-12-23T06:36Z",
@@ -255331,6 +255335,11 @@
           "at": "2026-12-23T07:21Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-23T12:00:00Z"
+        },
+        {
+          "at": "2026-12-23T07:25Z",
+          "by": "codex",
+          "what": "closed by elected Chief under J6831 after verified acceptance/merge: J6831 Chief acceptance landed at ww2 main b2a3a4c; PR608 and PR609 merged, PR605 carried. Complete picture stack accepted on independent reviews; final CODE_15A v05 0fafdd30 supersedes earlier rejected arrows. Finished-cut QA and packaging J6211 remain."
         }
       ],
       "remaining_action": "Await elected-Chief acceptance/merge ruling J6831 on ww2 PR #608 and inherited PR #605 picture stack",
@@ -255354,14 +255363,7 @@
       "taskKeys": [
         "WW2:022"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Unmet at 07:22Z 23 Dec: independent non-producer recheck J6829 is done (ww2 PR #609 @ 927c51f1 recommending ACCEPT of CODE_15A v05 0fafdd30), but ensuing elected-Chief acceptance/merge ruling J6831 on ww2 PR #608 (638332c7b8) + inherited PR #605 stack (974fac368b) is still open (PRs #608, #605, #609 OPEN). Existing Chief FIX J6824 (PR #607 merged at 9028748776) remains in force; J6809, J6825, J6828 and J6626 holds remain; packaging provisional for J6211.",
-        "check_at": "2026-12-23T12:00:00Z",
-        "last_recheck": "J6830",
-        "checked_at": "2026-12-23T07:21:14+00:00",
-        "checked_by": "macbook-2"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/blob/b2a3a4c0a214573db9188ba196b0b7c93efc2ca9/jobs/reviews/J6831/RULING.md"
     },
     {
       "id": "J6819",
@@ -255817,13 +255819,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-23T06:59Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-23T06:57Z",
-      "result": "publish via Claude Code: /Users/benjaminoats/_desk/j6825 codex/j6825",
+      "result": "J6831 Chief acceptance landed at ww2 main b2a3a4c; PR608 and PR609 merged, PR605 carried. Complete picture stack accepted on independent reviews; final CODE_15A v05 0fafdd30 supersedes earlier rejected arrows. Finished-cut QA and packaging J6211 remain.",
       "history": [
         {
           "at": "2026-12-23T06:57Z",
@@ -255864,6 +255866,11 @@
           "at": "2026-12-23T07:13Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-24T07:30:00Z"
+        },
+        {
+          "at": "2026-12-23T07:25Z",
+          "by": "codex",
+          "what": "closed by elected Chief under J6831 after verified acceptance/merge: J6831 Chief acceptance landed at ww2 main b2a3a4c; PR608 and PR609 merged, PR605 carried. Complete picture stack accepted on independent reviews; final CODE_15A v05 0fafdd30 supersedes earlier rejected arrows. Finished-cut QA and packaging J6211 remain."
         }
       ],
       "remaining_action": "Await independent map-arrow review and Chief acceptance",
@@ -255885,11 +255892,7 @@
       "taskKeys": [
         "WW2:022"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Publication verified at PR608 head 638332c7b891389116e37f1053ad5b32f16c2620. J6829 independent non-producer recheck and ensuing elected-Chief acceptance required. Producer remains held; J6809 and J6626 QA/UAT holds unchanged.",
-        "check_at": "2026-12-24T07:30:00Z"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/blob/b2a3a4c0a214573db9188ba196b0b7c93efc2ca9/jobs/reviews/J6831/RULING.md"
     },
     {
       "id": "J6826",
@@ -256000,13 +256003,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-23T07:07Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-23T07:05Z",
-      "result": "parked for Chief: merge PR #608 (head 638332c7b891389116e37f1053ad5b32f16c2620, privacy review clean). Stacked on open PR #605 (head 974fac3). No ruling, no generation, no spend, no live video change.",
+      "result": "J6831 Chief acceptance landed at ww2 main b2a3a4c; PR608 and PR609 merged, PR605 carried. Complete picture stack accepted on independent reviews; final CODE_15A v05 0fafdd30 supersedes earlier rejected arrows. Finished-cut QA and packaging J6211 remain.",
       "history": [
         {
           "at": "2026-12-23T07:05Z",
@@ -256032,6 +256035,11 @@
           "at": "2026-12-23T07:13Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-24T07:30:00Z"
+        },
+        {
+          "at": "2026-12-23T07:25Z",
+          "by": "codex",
+          "what": "closed by elected Chief under J6831 after verified acceptance/merge: J6831 Chief acceptance landed at ww2 main b2a3a4c; PR608 and PR609 merged, PR605 carried. Complete picture stack accepted on independent reviews; final CODE_15A v05 0fafdd30 supersedes earlier rejected arrows. Finished-cut QA and packaging J6211 remain."
         }
       ],
       "remaining_action": "Await independent review before deciding the picture-stack merge",
@@ -256054,11 +256062,7 @@
       "taskKeys": [
         "WW2:022"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling: no merge yet. PR608 contains unapproved PR605; require J6829 independent exact-head recheck then elected-Chief picture acceptance and role-identity merge. Publication verified; J6826 superseded to remove deadlock. Review next by 24 Dec 07:30Z.",
-        "check_at": "2026-12-24T07:30:00Z"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/blob/b2a3a4c0a214573db9188ba196b0b7c93efc2ca9/jobs/reviews/J6831/RULING.md"
     },
     {
       "id": "J6829",
