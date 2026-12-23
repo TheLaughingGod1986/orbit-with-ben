@@ -258934,6 +258934,11 @@
           "at": "2026-12-23T17:59Z",
           "by": "relay",
           "what": "condition verification queued: J6913"
+        },
+        {
+          "at": "2026-12-23T18:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T00:00:00Z"
         }
       ],
       "remaining_action": "Run P5:02b take 2 (hourglass mouthpiece fix) via ~/_desk/J6855/p5_02b_take2_brief.md at 0 credits once J6859 frees Flow",
@@ -258965,10 +258970,12 @@
         "note": "Verified J6907 flared-cup fault on P5_02b_start_t1.png vs hourglass mouthpiece in P4_09b_start_v02.png/P5_02a_start_t2.p"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Edison and Tesla (J6859) clears shared Flow ledger unposted=5 (HOS:128:J6859:P1:01b:t01) and frees Flow; HOS 128 has priority whenever both want Flow",
-        "check_at": "2026-12-23T18:59:28+00:00",
-        "recheck_task": "J6913"
+        "type": "input",
+        "condition": "Edison and Tesla (J6859) must clear shared Flow ledger: HOS:128:J6859:P1:01b:t01 charged 5 at 17:53:44Z still unposted (no receipt; reservation HOS128_J6859_P01 open) after tmux J6859-clips exited 1 at 17:54Z on NAS PermissionError (CLIPS_MANIFEST_v01.tmp.json). J6859 is open/unclaimed, nothing running (checked 18:02Z). HOS 128 keeps Flow priority; P5:02b take 2 waits until J6859 posts that charge and frees Flow",
+        "check_at": "2026-12-24T00:00:00Z",
+        "last_recheck": "J6913",
+        "checked_at": "2026-12-23T18:01:32+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
