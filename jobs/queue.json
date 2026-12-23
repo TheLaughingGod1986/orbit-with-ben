@@ -250041,9 +250041,14 @@
           "at": "2026-12-23T08:08Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T08:09Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: Claimed existing PR 2229 continuation; locating published corrections and quota evidence."
         }
       ],
-      "remaining_action": "Waiting for the daily research allowance before checking the corrected results",
+      "remaining_action": "Check corrected topic research after the daily allowance reset",
       "due": "2026-12-29T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds a free tool that spots which subjects are getting popular on YouTube",
@@ -250057,11 +250062,16 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T08:08Z",
+        "of": 4,
+        "at": "2026-12-23T08:09Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect implementation",
+          "Harden and test",
+          "Verify live comparisons",
+          "Integrate and submit review"
+        ],
+        "note": "Claimed existing PR 2229 continuation; locating published corrections and quota evidence."
       }
     },
     {
