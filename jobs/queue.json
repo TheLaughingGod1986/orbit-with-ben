@@ -256004,9 +256004,14 @@
           "at": "2026-12-23T07:08Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #608 (head 638332c7b891389116e37f1053ad5b32f16c2620, privacy review clean). Stacked on open PR #605 (head 974fac3). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-23T07:13Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-24T07:30:00Z"
         }
       ],
-      "remaining_action": "Check branch head and read the whole diff",
+      "remaining_action": "Await independent review before deciding the picture-stack merge",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@638332c7b8",
@@ -256025,7 +256030,12 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: no merge yet. PR608 contains unapproved PR605; require J6829 independent exact-head recheck then elected-Chief picture acceptance and role-identity merge. Publication verified; J6826 superseded to remove deadlock. Review next by 24 Dec 07:30Z.",
+        "check_at": "2026-12-24T07:30:00Z"
+      }
     },
     {
       "id": "J6829",
