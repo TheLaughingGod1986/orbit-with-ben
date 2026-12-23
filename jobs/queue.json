@@ -261228,13 +261228,13 @@
       "stage": "edit",
       "after": "J6889",
       "eta_min": 75,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-23T15:53Z",
-      "eta": "2026-12-23T17:08Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T14:23Z",
-      "result": "",
+      "result": "FIX (send back once): v07 audio/captions/chapters/description/8 flagged frames and 8/10 film score structure (answer 9:12 = 93.4%) all pass, but all 4 joins have visible 2-frame flash glitches from a +2-frame cut offset on all 6 v05 splice points (1943/2573/5233/5759/6057/14198 vs real linear cuts 1941/2571/5231/5757/6055/14196). Commented exact 1-line fix on PR #2259 (held unmerged), queued J6903 (claudecode v07b rebuild) -> J6904 (independent re-check, film_scores.json 8/10, J6736.1 watch card). J6736.1 and oASsmqZfWU4 untouched.",
       "history": [
         {
           "at": "2026-12-23T14:23Z",
@@ -261265,6 +261265,11 @@
           "at": "2026-12-23T16:03Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Posted PR #2259 FIX review (comment #7999397059), queued J6903 (v07b -2-frame join fix for claudecode) and chained J6904 (independent re-check, 8/10 score, J6736.1 watch card); left PR #2259 unmerged and J6736.1/YouTube untouched"
+        },
+        {
+          "at": "2026-12-23T16:03Z",
+          "by": "gemini",
+          "what": "done: FIX (send back once): v07 audio/captions/chapters/description/8 flagged frames and 8/10 film score structure (answer 9:12 = 93.4%) all pass, but all 4 joins have visible 2-frame flash glitches from a +2-frame cut offset on all 6 v05 splice points (1943/2573/5233/5759/6057/14198 vs real linear cuts 1941/2571/5231/5757/6055/14196). Commented exact 1-line fix on PR #2259 (held unmerged), queued J6903 (claudecode v07b rebuild) -> J6904 (independent re-check, film_scores.json 8/10, J6736.1 watch card). J6736.1 and oASsmqZfWU4 untouched."
         }
       ],
       "remaining_action": "Finishing J6890 and posting thread report",
