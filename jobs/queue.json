@@ -259455,9 +259455,14 @@
           "at": "2026-12-23T15:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T15:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Chief ruling on CHECK_J6867 picked up; fixing on PR #1263"
         }
       ],
-      "remaining_action": "Run non-maker check J6875 (gemini/gemini-agy) on HOS PR #1263, fix any blocking prompt faults, then Chief rules and merges.",
+      "remaining_action": "Apply the six Chief fixes to CHIEF_ROW_CHANGES",
       "due": "2026-12-31T12:00:00Z",
       "for": "claudecode",
       "kind": "review",
@@ -259467,11 +259472,16 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T15:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Apply the six Chief fixes",
+          "Clean up branch files",
+          "Run the assert script",
+          "Push PR and park for Chief"
+        ],
+        "note": "Chief ruling on CHECK_J6867 picked up; fixing on PR #1263"
       }
     },
     {
