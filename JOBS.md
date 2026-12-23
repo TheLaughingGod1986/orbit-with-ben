@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6910 | mini | open (after J6877) | – | – | 136 picture · for claudecode · qa · HOS 136 Trinity: non-maker check of the 16 make_first stills (made by gemini) |  |
 | J6912 | mini | open | – | – | review · Verify condition for J6880 |  |
 | J6915 | mini | open | – | – | review · Verify condition for J5938 |  |
-| J6916 | mini | claimed | gemini | 2026-12-23T18:51Z | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
+| J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
 
 Recently finished:
 
