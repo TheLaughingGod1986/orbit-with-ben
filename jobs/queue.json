@@ -114498,10 +114498,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-23T08:19Z",
+      "eta": "2026-12-23T08:44Z",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
       "result": "",
@@ -114590,6 +114590,11 @@
           "at": "2026-12-23T08:19Z",
           "by": "codex",
           "what": "reopened: Publication condition verified: PR2248 merged on main at c9ad12a575; Chief KEEP recorded on J6837 after complete deliverable/privacy review and 23 passing tests. Reopen only to record accepted completion; no collection or live work remains."
+        },
+        {
+          "at": "2026-12-23T08:19Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Publish the completed Stuka results through Claude Code, then check the deliverable",
@@ -114597,7 +114602,15 @@
       "kind": "studio",
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-23T08:19Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5228",
