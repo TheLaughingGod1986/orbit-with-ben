@@ -259426,13 +259426,13 @@
       "stage": "picture",
       "after": "J6858",
       "eta_min": 180,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-23T20:56Z",
-      "eta": "2026-12-23T23:56Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
-      "result": "",
+      "result": "All 104/104 silent 1280x720 8s Veo 3.1 Lite clips harvested and SHA-256 verified on NAS (clips_v01/CLIPS_MANIFEST_v01.json; 520/600 Flow credits, 9980->9460, 80 cr headroom, GBP 0; all reservations released). HOS PR #1279 (commit 58e31b82, check_all.sh 128 ALL CHECKS PASS) open for non-maker QA J6860; no clip KEEP or picture PASS claimed.",
       "history": [
         {
           "at": "2026-12-23T10:09Z",
@@ -259648,6 +259648,11 @@
           "at": "2026-12-23T21:06Z",
           "by": "gemini",
           "what": "step 8 of 8 done: 21:05Z done: all 104/104 silent 1280x720 8s clips verified on NAS (520/600 Flow cr, 9980->9460, GBP 0); HOS PR #1279 open (check_all.sh 128 PASS); handing off to non-maker QA J6860."
+        },
+        {
+          "at": "2026-12-23T21:06Z",
+          "by": "gemini",
+          "what": "done: All 104/104 silent 1280x720 8s Veo 3.1 Lite clips harvested and SHA-256 verified on NAS (clips_v01/CLIPS_MANIFEST_v01.json; 520/600 Flow credits, 9980->9460, 80 cr headroom, GBP 0; all reservations released). HOS PR #1279 (commit 58e31b82, check_all.sh 128 ALL CHECKS PASS) open for non-maker QA J6860; no clip KEEP or picture PASS claimed."
         }
       ],
       "remaining_action": "Complete",
@@ -259675,7 +259680,8 @@
       },
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1279"
     },
     {
       "id": "J6860",
