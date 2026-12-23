@@ -1,5 +1,5 @@
 {
-  "next_id": 6912,
+  "next_id": 6913,
   "jobs": [
     {
       "id": "J0886",
@@ -260904,6 +260904,11 @@
           "at": "2026-12-23T17:11Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-23T18:45:00Z"
+        },
+        {
+          "at": "2026-12-23T17:11Z",
+          "by": "relay",
+          "what": "condition verification queued: J6912"
         }
       ],
       "remaining_action": "Wait for non-maker split reviews J6910 (16 stills, claudecode) and J6911 (81 stills, gemini), then combine into STILL_DECISIONS_v01.json and unlock J6881",
@@ -260934,7 +260939,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Acting Chief ruling (gemini, 23 Dec 2026): J6877 had a verified two-maker split in STILLS_MANIFEST_v02.json (97/97 sha256 OK, 0 cr, Flow 9980->9980): gemini made the 16 make_first stills (13:58-14:17Z) and claudecode made the 81 remaining Parts 01-05 stills (15:05-16:18Z). Wait for both strictly non-maker split reviews J6910 (16 make_first stills -> claudecode) and J6911 (81 Parts 01-05 stills -> gemini) to complete, merge both PRs into combined 97-row STILL_DECISIONS_v01.json (reopen J6877 once for any FIXes with non-maker re-check if needed), then close J6880 to unlock J6881 (96 Lite clips).",
-        "check_at": "2026-12-23T18:45:00Z"
+        "check_at": "2026-12-23T18:11:44+00:00",
+        "recheck_task": "J6912"
       }
     },
     {
@@ -262674,6 +262680,37 @@
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the 81 Trinity Test Parts 01-05 stills made by claudecode"
+    },
+    {
+      "id": "J6912",
+      "title": "Verify condition for J6880",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6880: Acting Chief ruling (gemini, 23 Dec 2026): J6877 had a verified two-maker split in STILLS_MANIFEST_v02.json (97/97 sha256 OK, 0 cr, Flow 9980->9980): gemini made the 16 make_first stills (13:58-14:17Z) and claudecode made the 81 remaining Parts 01-05 stills (15:05-16:18Z). Wait for both strictly non-maker split reviews J6910 (16 make_first stills -> claudecode) and J6911 (81 Parts 01-05 stills -> gemini) to complete, merge both PRs into combined 97-row STILL_DECISIONS_v01.json (reopen J6877 once for any FIXes with non-maker re-check if needed), then close J6880 to unlock J6881 (96 Lite clips).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6880 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-23T17:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T17:11Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for non-maker split reviews J6910 (16 stills, claudecode) and J6911 (81 stills, gemini), then combine into STILL_DECISIONS_v01.json and unlock J6881",
+      "kind": "review",
+      "recheck_of": "J6880",
+      "due": "2026-12-23T18:11:44+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

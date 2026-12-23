@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6909 | any | open (after J6908) | – | – | 136 thumbs · for codex · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
 | J6910 | mini | open (after J6877) | – | – | 136 picture · for claudecode · qa · HOS 136 Trinity: non-maker check of the 16 make_first stills (made by gemini) |  |
 | J6911 | mini | open (after J6877) | – | – | 136 picture · for gemini · qa · HOS 136 Trinity: non-maker check of the 81 Parts 01-05 stills (made by claudecode) |  |
+| J6912 | mini | open | – | – | review · Verify condition for J6880 |  |
 
 Recently finished:
 
