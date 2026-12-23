@@ -253785,27 +253785,32 @@
           "at": "2026-12-23T03:26Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T03:26Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: PR #1255 head b4fd7d6a carries v03; resuming archive checks"
         }
       ],
-      "remaining_action": "Find or replace the last 5 archive picture files, then finish and hand to the re-check",
+      "remaining_action": "Verify the last 5 archive picture references (Stanley, Tesla patent, West Orange lab, Niagara 1890s, Buffalo lit)",
       "due": "2026-12-23T18:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Fixes the Edison and Tesla picture plan to match the narration",
       "progress": {
-        "step": 5,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-23T03:03Z",
+        "at": "2026-12-23T03:26Z",
         "by": "claudecode",
         "plan": [
-          "Read the review and set up a branch",
-          "Retime cuts: 6 s ceiling, cards off speech, new splits",
-          "Write a picture prompt for every cut",
-          "Fix labels, part titles and file hashes",
-          "Price the plan and run every check",
-          "Open the pull request and hand to the re-check"
+          "Read inputs",
+          "Build v03 plan",
+          "Validate + price",
+          "check_all + PR",
+          "Verify last 5 archive refs",
+          "Re-check + close"
         ],
-        "note": "Step 5 done: HOS PR 1255 (head b4fd7d6a) has v03: 154 cuts, 525 cr try-1, all scenarios at or under 600; check_all ALL P"
+        "note": "PR #1255 head b4fd7d6a carries v03; resuming archive checks"
       },
       "taskKeys": [
         "HOS:128"
