@@ -257372,9 +257372,14 @@
           "at": "2026-12-23T08:56Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T08:58Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Correct Stuka review claims through J6841, then obtain corrected-head review",
+      "remaining_action": "Verifying J6841 completion and PR606/PR2249 heads against Chief FIX condition",
       "kind": "review",
       "recheck_of": "J6836",
       "due": "2026-12-23T09:55:06+00:00",
@@ -257388,12 +257393,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-23T08:56Z",
+        "at": "2026-12-23T08:58Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J6836, J6841, PR606, PR2249 and thread",
+          "Verify condition and update J6836 hold or reopen",
+          "Close J6842 and report on thread"
+        ]
       }
     }
   ],
