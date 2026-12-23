@@ -250000,6 +250000,11 @@
           "at": "2026-12-23T08:00Z",
           "by": "relay",
           "what": "condition verification queued: J6835"
+        },
+        {
+          "at": "2026-12-23T08:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T08:06:00Z"
         }
       ],
       "remaining_action": "Waiting for the daily research allowance before checking the corrected results",
@@ -250028,10 +250033,13 @@
         "WW2:029"
       ],
       "hold": {
-        "type": "credits",
-        "condition": "Verify shared YouTube research quota after Pacific reset; previous usage 2941/3000 and existing Chief ruling forbids fresh reads before 2026-12-23T08:00:00Z. Continue corrected P-39 and tighter Zero/Catalina comparisons from PR 2229 b17a0f86af, then rollout and independent review. No operational writes before corrected evidence is reviewed.",
-        "check_at": "2026-12-23T09:00:31+00:00",
-        "recheck_task": "J6835"
+        "type": "date",
+        "condition": "MET (J6835, 08:02Z 23 Dec): Pacific quota day is now 2026-12-23 (00:02 PT); ~/_desk/state/youtube_quota/topic_wave.json holds only 2026-12-22 used=2941, so 0/3000 units used today and the Chief no-reads-before-08:00Z ruling has passed. Resume corrected P-39 and tighter Zero/Catalina comparisons from PR 2229 b17a0f86af (still OPEN, unmerged), then rollout and independent review. No operational writes (scores.json --write) before the corrected evidence is reviewed.",
+        "check_at": "2026-12-23T08:06:00Z",
+        "release": "auto",
+        "last_recheck": "J6835",
+        "checked_at": "2026-12-23T08:02:53+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
