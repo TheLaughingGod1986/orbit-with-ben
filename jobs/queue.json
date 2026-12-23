@@ -261911,17 +261911,22 @@
           "at": "2026-12-23T20:08Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Step 1 done: fetched PR #2252 head 0511ba1be5b4 into clean worktree, read J6838 8-change brief and full diff; 73/73 tests pass via unittest and direct script"
+        },
+        {
+          "at": "2026-12-23T20:09Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Step 2 done: verified all 8 J6838 cases offline (including amber vs red bigChannelUntil, air-day boundary, real scores.json check); all 8 probes passed"
         }
       ],
-      "remaining_action": "Verifying each of the 8 J6838 changes offline against PR #2252 head 0511ba1be5b4",
+      "remaining_action": "Mutation-testing each of the 8 J6838 changes offline and running full test suite",
       "due": "2026-12-28T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the repaired research tool once more before it may change any film score",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-23T20:08Z",
+        "at": "2026-12-23T20:09Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 2252 head & J6838 8 changes",
@@ -261929,7 +261934,7 @@
           "Mutation-test each of the 8 changes & run full test suite",
           "Write REVIEW.md, push & finish J6891"
         ],
-        "note": "Step 1 done: fetched PR #2252 head 0511ba1be5b4 into clean worktree, read J6838 8-change brief and full diff; 73/73 test"
+        "note": "Step 2 done: verified all 8 J6838 cases offline (including amber vs red bigChannelUntil, air-day boundary, real scores.j"
       }
     },
     {
