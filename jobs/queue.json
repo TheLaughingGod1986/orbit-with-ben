@@ -254950,9 +254950,14 @@
           "at": "2026-12-23T06:31Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independent recheck recorded in ww2 PR #604 (comment on #603). Recommendation FIX 1: CODE_15A v03 arrowhead reversed (~1.9 px last segment). Route land-clear, Kyushu label fixed, A passes Rule 2, all hashes verified. Ruling + exact-head merge queued as J6816."
+        },
+        {
+          "at": "2026-12-23T06:37Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-24T04:00:00Z"
         }
       ],
-      "remaining_action": "Chief ruling on the FIX recommendation (J6816)",
+      "remaining_action": "Ruling recorded; await the arrow repair and independent acceptance",
       "due": "2026-12-30T12:00:00Z",
       "for": "claudecode",
       "kind": "review",
@@ -254972,7 +254977,12 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief J6816 has ruled FIX and merged review PR604 at b8795431; no repeat ruling is needed. Arrow-only repair J6817 and independent recheck J6818 now own the remaining work. Close this review record with the final picture acceptance after J6818.",
+        "check_at": "2026-12-24T04:00:00Z"
+      }
     },
     {
       "id": "J6814",
