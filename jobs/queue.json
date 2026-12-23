@@ -261072,17 +261072,22 @@
           "at": "2026-12-23T15:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T15:23Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Gates finished: clip_check, sfx level and black frames pass; picture_qa, polish, music gate and join check fail. Checking which failures are new in v07 and which v05 already had."
         }
       ],
-      "remaining_action": "Read the gate results, then save v07 to studio-live and the NAS with hashes and open the PR",
+      "remaining_action": "Read the gate results and fix what v07 broke",
       "due": "2026-12-25T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Moves the answer in the Uranus film to near the end, so people keep watching",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-23T14:44Z",
+        "at": "2026-12-23T15:23Z",
         "by": "claudecode",
         "plan": [
           "Map cut points in silences",
@@ -261091,7 +261096,7 @@
           "Run all gates",
           "Save to studio-live and NAS with hashes, PR"
         ],
-        "note": "v07 master rendered 14178 frames (590.75 s), sha256 05e3a07553aa..., in /Volumes/MiniWork/scratch/J6889_work. Captions ("
+        "note": "Gates finished: clip_check, sfx level and black frames pass; picture_qa, polish, music gate and join check fail. Checkin"
       },
       "taskKeys": [
         "OWB:033"
