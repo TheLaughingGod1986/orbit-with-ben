@@ -259539,9 +259539,14 @@
           "at": "2026-12-23T19:45Z",
           "by": "gemini",
           "what": "step 5 of 8 done: Part 03 complete (16/16): reversed 0-cr Flow provider error on N3:BOTHb t01 (unposted=0, HOS128_J6859_P03_R2 released), patched run_clips.py to handle provider errors and reverse_policy_refusal, minted N3:BOTHb t02 OK (1280x720 8.0s silent, 9740->9735); 49/104 clips on NAS, 245/600 cr; Parts 04-06 detached runner started"
+        },
+        {
+          "at": "2026-12-23T19:51Z",
+          "by": "gemini",
+          "what": "step 5 of 8 done: 19:51Z pre-release check: Parts 01-03 complete (49/49, N3:BOTHb t02 OK after 0-cr t01 Flow error reversal), Part 04 3/18 done (P4:03a, P4:03b, P4:02b OK; P4:04b underway); 52/104 clips on NAS, 0 unresolved failures, 260/600 cr, Flow balance 9720; PID 2220/2367 healthy, .done absent"
         }
       ],
-      "remaining_action": "Detached runner generating Parts 04-06 clips to NAS (Parts 01-03 complete 49/49; 49/104 total, 245/600 cr)",
+      "remaining_action": "Detached runner PID 2220 generating Parts 04-06 clips to NAS (Part 04 3/18 done; 52/104 total, 260/600 cr; wait for J6859-clips.done)",
       "due": "2026-12-27T18:00:00Z",
       "for": "gemini",
       "kind": "video",
@@ -259550,7 +259555,7 @@
       "progress": {
         "step": 5,
         "of": 8,
-        "at": "2026-12-23T19:45Z",
+        "at": "2026-12-23T19:51Z",
         "by": "gemini",
         "plan": [
           "Verify stills and test prompts",
@@ -259562,7 +259567,7 @@
           "Run Part 05 clips",
           "Run Part 06 clips and PR"
         ],
-        "note": "Part 03 complete (16/16): reversed 0-cr Flow provider error on N3:BOTHb t01 (unposted=0, HOS128_J6859_P03_R2 released), "
+        "note": "19:51Z pre-release check: Parts 01-03 complete (49/49, N3:BOTHb t02 OK after 0-cr t01 Flow error reversal), Part 04 3/18"
       },
       "taskKeys": [
         "HOS:128"
