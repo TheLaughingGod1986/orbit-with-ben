@@ -90,6 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6847 | mini | open | – | – | 012 upload · studio · WW2 012 Liberty Ships: 48-hour pre-air lane and hook check |  |
 | J6848 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch-morning lane and listing check |  |
 | J6849 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch readback and pinned comment |  |
+| J6850 | mini | open (after J6847) | – | – | 012 upload · studio · WW2 012 Liberty Ships: first 48-hour performance read |  |
 
 Recently finished:
 
