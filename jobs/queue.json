@@ -249394,13 +249394,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-22T19:38Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T19:25Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6742-liberty-package codex/J6742-liberty-package",
+      "result": "Chief: package accepted with Option B (ww2 #592, merged). Binding the approved v05 cut is step 1 of J6846.",
       "history": [
         {
           "at": "2026-12-22T19:25Z",
@@ -249463,7 +249463,7 @@
           "what": "condition recorded; next verification 2026-12-23T14:30:00Z"
         }
       ],
-      "remaining_action": "Bind final merged J6666/PR #560 master hash and reconcile final used-asset provenance/credits into 11_Upload-Package/PACKAGE_MANIFEST.json (Option B approved; no upload/test)",
+      "remaining_action": "",
       "due": "2026-12-26T12:00:00Z",
       "kind": "thumb",
       "plain": "Makes the thumbnail and description for the Liberty Ships film",
@@ -249484,11 +249484,7 @@
       "taskKeys": [
         "WW2:012"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief (gemini) approved Option B (liberty_J6742_B_v01.jpg, sha256 d9311a8c...) as single launch thumbnail after PR #592 (fe34ef12) verification; now awaiting J6666 Chief review/merge of cut v05 (ww2 PR #560) to bind final master hash/bytes and reconcile final used-asset provenance/credits (incl. cph/ds/Lot LoC items) in PACKAGE_MANIFEST.json. Retain SS Zebulon B. Vance disclosure; Ben watch, fresh lane check, live FOH schedule check and separate Chief upload/swap approval still required; P-38 ccoolnATNbw stays on 29 Dec; no upload, no test, GBP 0.",
-        "check_at": "2026-12-23T14:30:00Z"
-      }
+      "done_at": "2026-12-23T09:37Z"
     },
     {
       "id": "J6743",
@@ -257721,7 +257717,7 @@
       "title": "Upload WW2 012 long v05 (Liberty Ships: How America Built One in 4 Days) Private, 2026-12-26T17:00Z",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Upload to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations. Listing package is complete (title, thumbnail, description, tags).\nApproved board card: WW2:012; cut: v05.\nApproval/watch job: J6666.\nWatch file: WW2 UAT/012_Liberty-Ships-Built-In-Four-Days/liberty_cut_captions_v05.mp4.\nListing package: .",
+      "body": "Upload to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations. Listing package is complete (title, thumbnail, description, tags).\nApproved board card: WW2:012; cut: v05.\nApproval/watch job: J6666.\nWatch file: WW2 UAT/012_Liberty-Ships-Built-In-Four-Days/liberty_cut_captions_v05.mp4.\nListing package: .\n\nChief (claude, 23 Dec 09:37Z): Ben approved cut v05 at 09:31Z. The date is Sat 26 December 17:00 London, the earliest empty slot (rule 6, first ready, first out). It is provisional: Thursday's review confirms it, and it can move until it airs. In order:\n1. Bind the exact v05 master (sha256 ceeb94d80616d9008096d31dbeccb97fe5dfbf71b601ed74f42810e5b1c8769a) in PACKAGE_MANIFEST.json, with captions, chapters and picture credits read again against the v05 cut. This finishes J6742.\n2. Lane check by the YouTube Data API: English films over 4 minutes about Liberty ships in the last 7 days, from channels with 1,000 or more subscribers. Three a day or fewer, and none from a channel of 100,000 or more, is green. Write the count and the date in the result. If it is not green, still upload Private but set no date, and park for the Chief.\n3. List every Field Order History upload's live publishAt first. If 26 December is taken, park.\n4. Upload Private with publishAt 2026-12-26T17:00:00Z, single thumbnail Option B, no Test & Compare. Read it back. Then the Studio finishing in STUDIO_FINISH_PLAN.md, record it in UPLOADS, and put the state change on the studio thread.\nP-38 (ccoolnATNbw) keeps 29 December until Thursday's review. GBP 0.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -257792,7 +257788,8 @@
       },
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "plain": "Uploads the approved Liberty Ships film privately and sets its release date"
     }
   ],
   "focus": [
