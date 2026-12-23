@@ -250694,6 +250694,11 @@
           "at": "2026-12-23T00:11Z",
           "by": "relay",
           "what": "condition verification queued: J6785"
+        },
+        {
+          "at": "2026-12-23T00:12Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T04:15:00Z"
         }
       ],
       "remaining_action": "Waiting for the failed dashboard test to be repaired and the storage safeguard reviewed",
@@ -250715,10 +250720,12 @@
         "note": "Completed on branch codex/J6763-storage at 406f531d13. Code and 31 watch, 52 publisher, 6 storage tests pass; UI passes."
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J6782 repairs PR 2234 CI; independent Chief must review corrected exact head before acceptance or deployment. J6765 ruling FIX, no merge.",
-        "check_at": "2026-12-23T01:11:05+00:00",
-        "recheck_task": "J6785"
+        "type": "input",
+        "condition": "Partly met 00:12Z: J6782 done, PR 2234 open at exact head ccee0d03bb278e4cbdd856676441975c5f85ffa0 (23:26Z), Rules check run 51197448007 pass on that head. UNMET: no independent Chief review of ccee0d03 yet (PR has 0 reviews/0 comments; no Chief review job in queue). Hold stays until an independent Chief accepts that exact head; no merge or deploy.",
+        "check_at": "2026-12-23T04:15:00Z",
+        "last_recheck": "J6785",
+        "checked_at": "2026-12-23T00:12:39+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
