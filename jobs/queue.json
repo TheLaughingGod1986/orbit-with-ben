@@ -256661,9 +256661,14 @@
           "at": "2026-12-23T08:49Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-23T08:50Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read scorecard rules, WW2 rules, Yamato CUT_v02.json, SRT, SHOT_ALLOCATION_v03.json, PACKAGING.md, THUMBNAIL_RECIPES_v02.json; verified NAS SHA-256 (0a5a3f8b) and demonstrated native audio_input+moving_video_input on opening probe"
         }
       ],
-      "remaining_action": "Reading scorecard rules, WW2 rules, and locating Yamato v02 master",
+      "remaining_action": "Watching/verifying Yamato v02 cut, captions, timeline, and thumbnails to score all five film checks and packaging",
       "kind": "review",
       "plain": "Scores the finished Yamato cut out of 10 and names any fixes before it goes to Ben",
       "rerouted_from": {
@@ -256675,9 +256680,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-23T08:49Z",
+        "at": "2026-12-23T08:50Z",
         "by": "gemini",
         "plan": [
           "Read scorecard rules and locate v02 cut",
@@ -256685,7 +256690,8 @@
           "Score film and run film_score.py",
           "Open PR with scorecard row",
           "Park for Chief and post report"
-        ]
+        ],
+        "note": "Read scorecard rules, WW2 rules, Yamato CUT_v02.json, SRT, SHOT_ALLOCATION_v03.json, PACKAGING.md, THUMBNAIL_RECIPES_v02"
       },
       "for": "gemini",
       "taskKeys": [
