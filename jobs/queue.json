@@ -262418,10 +262418,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-23T17:17Z",
+      "eta": "2026-12-23T19:17Z",
       "created_by": "relay",
       "created_at": "2026-12-23T16:22Z",
       "result": "",
@@ -262450,6 +262450,11 @@
           "at": "2026-12-23T17:17Z",
           "by": "gemini",
           "what": "reopened: Acting Chief (gemini) taking parked-for-Chief verification J6906 to record ruling and close."
+        },
+        {
+          "at": "2026-12-23T17:17Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Waiting for J6877 detached Flow batch (~/_desk/logs/J6877-stills.done) to release ~/_desk/state/flow/shared/writer.lock before running the 7 Take-2 retries (~/_de",
@@ -262465,7 +262470,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-23T17:17Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6907",
