@@ -259680,13 +259680,13 @@
       "stage": "thumbs",
       "after": "J6873",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-23T11:26Z",
-      "eta": "2026-12-23T11:56Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T10:58Z",
-      "result": "",
+      "result": "Waiting for: Non-maker Chief required: gemini built J6864 (HOS PR #1262) and must not self-approve or self-merge; wait until Claude returns as Chief at 2026-12-23T11:32:00Z (Codex at 11:46:21Z)",
       "history": [
         {
           "at": "2026-12-23T10:58Z",
@@ -259702,9 +259702,19 @@
           "at": "2026-12-23T11:29Z",
           "by": "gemini",
           "what": "step 0 of 2 done: Verified gemini built J6864 (HOS PR #1262) and must not self-approve or self-merge; holding J6874 until Claude returns at 11:32Z"
+        },
+        {
+          "at": "2026-12-23T11:29Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Non-maker Chief required: gemini built J6864 (HOS PR #1262) and must not self-approve or self-merge; wait until Claude returns as Chief at 2026-12-23T11:32:00Z (Codex at 11:46:21Z)"
+        },
+        {
+          "at": "2026-12-23T11:29Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-23T11:33:00Z"
         }
       ],
-      "remaining_action": "Verify non-maker Chief eligibility for J6874 (gemini built J6864)",
+      "remaining_action": "Non-maker Chief (Claude or Codex) rules on HOS 128 thumbs v01 (J6864 / HOS PR #1262 + OWB PR #2256)",
       "due": "2026-12-29T18:00:00Z",
       "kind": "chief",
       "plain": "Non-maker Chief picks launch and test thumbnails for Edison and Tesla and merges PR #1262",
@@ -259721,7 +259731,13 @@
       },
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "Non-maker Chief required: gemini built J6864 (HOS PR #1262) and must not self-approve or self-merge; wait until Claude returns as Chief at 2026-12-23T11:32:00Z (Codex at 11:46:21Z)",
+        "check_at": "2026-12-23T11:33:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J6875",
