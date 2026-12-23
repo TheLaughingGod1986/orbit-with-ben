@@ -14,7 +14,7 @@
 - **Tooling:** Official YouTube Data API (`search.list`, `videos.list`, `channels.list`) via `scripts/topic_wave.py` `Client` and `QuotaLedger` on `main`.
 - **Quota:** Before run `2,434 / 3,000` (566 remaining for quota day `2026-12-23` Pacific). Because a full `topic_wave.py` CLI run (wave + rivals + gap for 2 phrases) requires ~920 units, this job ran the 7-day rivals queries only (`order=date`, `publishedAfter=2026-12-16T10:05:37Z`, `medium` + `long` for `"betelgeuse"` and `"betelgeuse supernova"`): **406 units spent** (4 × 100 `search.list` + 3 `videos.list` + 3 `channels.list`), bringing the shared ledger to **`2,840 / 3,000`** (160 units remaining).
 - **Read timestamp:** `2026-12-23T10:04:27Z` (window start `2026-12-16T10:04:27Z`).
-- **Raw evidence file:** `jobs/reviews/J6853/raw_youtube_data_api_2026-12-23.json` (`sha256`: `838757a666341f7f71905480132502a90a428b6bd2bb23746d6e92125d00245b`).
+- **Raw evidence file:** `jobs/reviews/J6853/raw_youtube_data_api_2026-12-23.json` (`sha256`: `c10fb0660bd788dcb8acec726a5520450f232795fcf592a96d891cdff01fb1ff`).
 - **Title pattern used for tagging (`onTopic`):** `\b(?:betelgeuse|alpha\s+orionis)\b` (same as `jobs/reviews/J6838/TOPICS.json`). **All 125 raw videos**, including all 55 pattern non-matches, were inspected by hand.
 - **Data completeness:** 125 unique videos fetched, **0 missing metadata**, **0 unknown language**, **0 hidden subscriber counts**.
 
@@ -274,3 +274,5 @@ Inspected in full per brief: **0** of these 55 rows are English 1,000+ Betelgeus
 | 123 | 2026-12-16T12:45:13Z | `_AJK_LsGeOI` | Тайны Вселенной | 6,230 | 37:13 | 1,921 | `other` (``/`ru`) | N | EXCLUDED (non-EN) | Что бы НА САМОМ ДЕЛЕ произошло, если бы вы попытались долететь до Бетельгейзе? |
 | 124 | 2026-12-16T10:27:28Z | `b75oz9gdftY` | El Universo Oculto | 22,900 | 24:40 | 6 | `other` (`es`/`es`) | Y | EXCLUDED (non-EN) | Betelgeuse va a estallar: la supernova que verás a simple vista #Betelgeuse #Supernova |
 | 125 | 2026-12-16T10:05:30Z | `EnMTFDhexxI` | 本音で語る宇宙博士 | 5,680 | 38:44 | 75,712 | `other` (`ja`/`ja`) | N | EXCLUDED (non-EN) | 【異常】ベテルギウスはいつ爆発する？最新観測で覆った100年の誤解 |
+
+**Privacy note (Chief, 23 Dec):** video descriptions were removed from the raw file, because one held a creator's email address. Nothing in the count uses them. The sha256 above is the cleaned file's.
