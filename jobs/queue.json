@@ -242340,17 +242340,22 @@
           "at": "2026-12-23T00:55Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified 184/184 unchanged shots exact match, inspected 14 full-res stills and watched+heard all 8 proxy clips covering FIX-1..4 and Chief 18:50Z/19:35Z rulings"
+        },
+        {
+          "at": "2026-12-23T00:56Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: NAS 5/5 SHA-256 OK, ffprobe 26,752f exact, audio MD5 664c16af bit-for-bit identical, SRT roundtrip exact, 6/6 other seam-reviewed photos verified clean, provenance verified"
         }
       ],
-      "remaining_action": "Completing NAS hash/audio/caption parity, seam-reviewed spot-check, and provenance verification",
+      "remaining_action": "Updating WW2:012 film_scores.json row to cut v05 (clearing resolved photo fix) and verifying scorecard",
       "due": "2026-12-23T18:00:00Z",
       "kind": "qa",
       "for": "gemini",
       "plain": "Checks the four fixes to the Liberty Ships film before Ben watches it",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-23T00:55Z",
+        "at": "2026-12-23T00:56Z",
         "by": "gemini",
         "plan": [
           "Check hashes, manifests and v02->v05 diff",
@@ -242359,7 +242364,7 @@
           "Check WW2:012 film score ledger",
           "Write QA report PR and park for Chief"
         ],
-        "note": "Verified 184/184 unchanged shots exact match, inspected 14 full-res stills and watched+heard all 8 proxy clips covering "
+        "note": "NAS 5/5 SHA-256 OK, ffprobe 26,752f exact, audio MD5 664c16af bit-for-bit identical, SRT roundtrip exact, 6/6 other seam"
       },
       "taskKeys": [
         "WW2:012"
