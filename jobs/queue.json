@@ -253592,9 +253592,14 @@
           "at": "2026-12-23T02:40Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T02:41Z",
+          "by": "codex",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await corrected Edison and Tesla plan, independent KEEP and Chief cost approval before making pictures",
+      "remaining_action": "Check whether the corrected picture plan has been accepted",
       "kind": "review",
       "recheck_of": "J6793",
       "mini_only": true,
@@ -253610,12 +253615,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T02:40Z",
+        "of": 2,
+        "at": "2026-12-23T02:41Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify repair and approval evidence",
+          "Record production hold and finish verification"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     }
   ],
   "focus": [
