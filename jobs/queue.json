@@ -253043,18 +253043,23 @@
           "at": "2026-12-23T01:49Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-23T01:51Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: All 6 fixes coded; 11 new regression tests pass"
         }
       ],
-      "remaining_action": "Fixing watch_retire.py safety bugs",
+      "remaining_action": "Running full test suites and the read-only dry run",
       "due": "2026-12-23T09:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes watch-copy retirement safety bugs on PR 2234 before cleanup",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-23T01:49Z",
+        "at": "2026-12-23T01:51Z",
         "by": "claudecode",
         "plan": [
           "Fix watch_retire.py public + cut identity",
@@ -253062,8 +253067,13 @@
           "Tests",
           "Push + CI",
           "Dry run + park"
-        ]
-      }
+        ],
+        "note": "All 6 fixes coded; 11 new regression tests pass"
+      },
+      "taskKeys": [
+        "OWB:029",
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
