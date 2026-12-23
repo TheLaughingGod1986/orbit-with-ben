@@ -1,5 +1,5 @@
 {
-  "next_id": 6894,
+  "next_id": 6895,
   "jobs": [
     {
       "id": "J0886",
@@ -261016,6 +261016,44 @@
         "by": "macbook-2",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      }
+    },
+    {
+      "id": "J6894",
+      "title": "HOS 128, 136 and 137: first lane checks by the YouTube Data API",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Read-only, GBP 0. Films: HOS:128 Edison and Tesla (7 January), HOS:136 Trinity test (14 January), HOS:137 Accidental inventions (21 January); search phrases are in their rows of 05_Analytics/scorecard/scores.json. None has a lane check yet, so none has a full topic score. Use scripts/topic_wave.py on main read-only (never --write; shared 3,000-unit daily limit; do 128 first and stop at the limit). Newest first, last 7 days. Strike out other subjects and other languages by hand. Count English films over 4 minutes from channels with 1,000 or more subscribers, per day, and name any from a channel of 100,000 or more with its id and date. 3 a day or fewer with no big channel is green; over 3 to 6 amber; over 6 or any big channel red. Add a dated laneChecks entry and busyRealPerDay to each row by hand and run scripts/test_scorecard.py. Never save video descriptions: they can hold people's email addresses. PR with the lists in jobs/reviews/<this job>/. Red: move nothing, tell the Chief. Never open or play a public video.",
+      "ref": "",
+      "film": "128",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 60,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-23T14:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T14:48Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 128, 136 and 137: first lane checks by the YouTube Data API",
+      "due": "2026-12-26T12:00:00Z",
+      "for": "gemini",
+      "kind": "studio",
+      "plain": "Counts the rival films out this week for the next three History of Science films",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "The YouTube Data API allowance renews at 08:00Z on 25 December, after the Uranus, Darwin and Liberty Ships checks on the 24th",
+        "check_at": "2026-12-25T08:10:00Z",
+        "release": "auto"
       }
     }
   ],

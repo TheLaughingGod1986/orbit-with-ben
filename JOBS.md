@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6891 | mini | open (after J6838) | – | – | for gemini · review · Independent re-check of PR 2252 after the J6870 fixes |  |
 | J6892 | mini | open | – | – | 128 picture · for gemini · qa · HOS 128: non-maker check of 22 diagrams, 6 cards and 20 archive crops |  |
 | J6893 | macbook | open | – | – | assembly · MacBook slot 1: every update fails with "could not fetch origin main" |  |
+| J6894 | mini | blocked | – | – | 128 upload · for gemini · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
 
 Recently finished:
 
