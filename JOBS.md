@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6790 | mini | open (after J5436) | – | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6793 | mini | blocked | gemini | – | 128 picture · video · HOS 128 Edison and Tesla: make the stills, then the clips |  |
 | J6794 | mini | blocked | claudecode | – | for claudecode · assembly · Retire watch copies of finished films, then switch on the storage guard |  |
-| J6797 | mini | open | – | – | for codex · assembly · Repair PR 2234 watch_retire.py safety bugs and return for Chief merge |  |
+| J6797 | mini | claimed | codex | 2026-12-23T05:06Z | for codex · assembly · Repair PR 2234 watch_retire.py safety bugs and return for Chief merge |  |
 | J6798 | mini | open | – | – | 033_Why-This-Planet-Has-21-Year-Winters edit · qa · OWB 033 Uranus: check row 39 Ariel push jitter FAIL on the v06 trim preview |  |
 | J6801 | mini | open | – | – | 128 picture · for claudecode · review · HOS 128: repair picture plan v03 after J6793 FIX |  |
 | J6802 | mini | open (after J6801) | – | – | 128 picture · for gemini · review · HOS 128: independent re-check of corrected picture plan |  |
