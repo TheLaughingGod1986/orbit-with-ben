@@ -259522,21 +259522,34 @@
           "at": "2026-12-23T12:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T12:52Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 136 Trinity: one independent check of the picture plan",
+      "remaining_action": "Reading locked script v03, sources, HOS 128 rulings and PR #1264 files",
       "due": "2026-12-27T18:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the Trinity picture plan once before any pictures are made",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-23T12:51Z",
+        "of": 5,
+        "at": "2026-12-23T12:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read locked v03 script, sources & rules",
+          "Audit PR #1264 plan, boards & timings",
+          "Inspect archive plates, Flow prompts & Explorer",
+          "Write List A & List B review with startable count",
+          "Open HOS PR, post desk report & park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J6870",
