@@ -258214,17 +258214,22 @@
           "at": "2026-12-23T10:04Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Fetched 125 unique videos via topic_wave.Client/QuotaLedger (406 units used; quota now 2840/3000, 160 remaining; 0 missing metadata)."
+        },
+        {
+          "at": "2026-12-23T10:06Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: RED lane confirmed: 20 confirmed English 1k+ Betelgeuse longs (12 medium in 2.20d = 5.46/d + 8 long in 7.00d = 1.14/d = 6.6/d window-normalized); 3 confirmed 100k+ longs (Cosmicus 104k 19 Dec, BRIGHT SIDE Series 393k 18 Dec, Fexl 266k 17 Dec); all 55 pattern non-matches checked (0 missed English 1k+)."
         }
       ],
-      "remaining_action": "Inspect all 125 raw videos (including pattern non-matches and unknown language) to count English 4+ min rivals from 1k+ channels and identify any 100k+ channels",
+      "remaining_action": "Write jobs/reviews/J6853/ evidence and hand-added OWB:029 laneChecks entry in clean worktree, run scorecard tests, and open PR",
       "due": "2026-12-23T18:00:00Z",
       "for": "gemini",
       "kind": "studio",
       "plain": "Checks how many rival films came out this week on Betelgeuse, before ours airs",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-23T10:04Z",
+        "at": "2026-12-23T10:06Z",
         "by": "gemini",
         "plan": [
           "Check quota and API plan",
@@ -258232,7 +258237,7 @@
           "Count and classify rivals (green/amber/red)",
           "Write PR evidence and scores.json laneChecks entry"
         ],
-        "note": "Fetched 125 unique videos via topic_wave.Client/QuotaLedger (406 units used; quota now 2840/3000, 160 remaining; 0 missi"
+        "note": "RED lane confirmed: 20 confirmed English 1k+ Betelgeuse longs (12 medium in 2.20d = 5.46/d + 8 long in 7.00d = 1.14/d = "
       },
       "taskKeys": [
         "OWB:029"
