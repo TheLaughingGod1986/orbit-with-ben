@@ -260070,9 +260070,14 @@
           "at": "2026-12-23T13:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T13:50Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 137: non-maker check of the rewritten clip prompts (J6867)",
+      "remaining_action": "Fetching HOS PR #1263 branch and reading film 137 source docs",
       "due": "2026-12-31T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -260087,12 +260092,19 @@
       "model": "gemini-agy",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-23T13:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR #1263, script, v04 plates and J6620 pilot review",
+          "Audit all 132 rows, 5 graphic moves and credit count",
+          "Write and push CHECK_J6867.md on PR #1263",
+          "Hand off and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6876",
