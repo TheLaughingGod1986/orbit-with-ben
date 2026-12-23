@@ -238879,9 +238879,14 @@
           "at": "2026-12-23T04:10Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-23T10:00:00Z"
+        },
+        {
+          "at": "2026-12-23T06:37Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-23T10:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for the repaired CODE_15A (J6812, recheck J6813) and Chief picture acceptance; then swap S9, rerender, gates, NAS copy, QA",
+      "remaining_action": "Wait for the corrected map arrow to pass its independent check before finishing the cut",
       "due": "2027-01-06T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first full cut of the Yamato film",
@@ -238906,7 +238911,7 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief J6809/J6810 ruling: no completion/QA/UAT with rejected CODE_15A v02. Resume when J6813 accepts the J6812 repaired CODE_15A (hash) and the elected Chief accepts the picture; then follow ww2 PR #602 07_Edit/J6626_HANDOFF_v02.md 'To finish' (swap S9, rerender ~3 min, gates, mix, finish to a new NAS folder, queue independent QA + film score)",
+        "condition": "J6816 FIX: no completion/QA/UAT with CODE_15A v03 reversed arrow. Require J6817 repair, J6818 independent acceptance and elected-Chief picture ruling/merge; then follow PR602 handoff to swap S9, rerender, check and queue independent cut QA/film score.",
         "check_at": "2026-12-23T10:00:00Z"
       }
     },
