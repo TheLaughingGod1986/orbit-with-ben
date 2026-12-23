@@ -252938,9 +252938,14 @@
           "at": "2026-12-23T01:27Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Inventory: OWB Quadrantids dated Short v02 and 064 short05_jupiter_mass v01 (20 Dec) were both gated at build, with gate output newer than the render, all PASS. HOS: no new edit render since 20 Dec (013 upload package only)."
+        },
+        {
+          "at": "2026-12-23T01:41Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Found two ungated renders: J6736 trim previews (22 Dec 20:06), now on Ben's watch. Running music_gate, picture_qa and polish_gate on them with the v05/v03b cut lists remapped through Gemini's recorded trim spans (tmux J6795-gates, log ~/_desk/logs/J6795-gates.log)."
         }
       ],
-      "remaining_action": "Confirm the NAS scan finds no other new render, then post the report",
+      "remaining_action": "Gate the two J6736 trim previews (033 Uranus v06-preview, 029 Betelgeuse v04-preview)",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "rerouted_from": {
@@ -252954,7 +252959,7 @@
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-23T01:27Z",
+        "at": "2026-12-23T01:41Z",
         "by": "claudecode",
         "plan": [
           "Inventory packs rendered since J6474 (20 Dec)",
@@ -252962,10 +252967,12 @@
           "Add fix jobs for any FAIL",
           "Post report and finish"
         ],
-        "note": "Inventory: OWB Quadrantids dated Short v02 and 064 short05_jupiter_mass v01 (20 Dec) were both gated at build, with gate"
+        "note": "Found two ungated renders: J6736 trim previews (22 Dec 20:06), now on Ben's watch. Running music_gate, picture_qa and po"
       },
       "taskKeys": [
-        "OWB:064"
+        "OWB:064",
+        "OWB:033",
+        "OWB:029"
       ]
     },
     {
