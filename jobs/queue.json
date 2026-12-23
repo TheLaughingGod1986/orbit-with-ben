@@ -1,5 +1,5 @@
 {
-  "next_id": 6929,
+  "next_id": 6930,
   "jobs": [
     {
       "id": "J0886",
@@ -264773,6 +264773,37 @@
           "Open PR, update job status and studio thread"
         ]
       }
+    },
+    {
+      "id": "J6929",
+      "title": "HOS 128 Edison and Tesla: remint P4:04b blizzard still t3 (clean carriages/sleighs, blank shopfronts)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Per J6923 non-maker acting Chief ruling (`STILL_DECISION_P4_04b_J6923_v01.json`, HOS PR #1284): `P4_04b_t2.png` (from J6922, PR #1281 merged at `462168db`) removed motor cars and nailed the warm 1888 blizzard palette + snapped wires, but was ruled FIX (kept untouched on disk as fallback) due to two defects:\n1. Front-right foreground mutated carriage-sleigh fusion: a closed black horseless coach with three spoked wheels stacked along its left side is fused into a red wooden sleigh on curved runners with two riders sitting inside facing the solid black rear wall of the coach.\n2. Front-left shopfront carries three prominent patches of thick AI pseudo-lettering (tilted overhead fascia board and both arched glass windows).\n\nRemint take 3 on Flow Nano Banana 2.1 (16:9, x1, High, 0 credits, GBP 0; read Flow balance before and after) using the `CHIEF_ROW_CHANGES_v03.json` `P4:04b` core verbatim, adding:\n- distinct, separate horse-drawn carriages and wooden sleighs half-buried in snow (every wheeled carriage has a horse harnessed in front and spoked wooden wheels only; every sleigh sits cleanly on curved runners only; never fuse a coach with a sleigh; zero motor cars or modern vehicles);\n- plain 1888 brick shopfronts with completely blank wooden fascia boards and clear snow-frosted windows (no signboards, no lettering or pseudo-text anywhere).\n\nSave to `/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/P4_04b_t3.png`. Leave BOTH `P4_04b_t1.png` and `P4_04b_t2.png` completely untouched (`t2` is the fallback). Log receipt (0 credits, GBP 0) and SHA256 in a small HOS PR (`07_Edit-Project/STILL_REMINT_P4_04b_J6926_v01.json`, no media). Do not review your own still (non-maker check follows immediately).\n",
+      "ref": "",
+      "film": "128",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T21:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T21:59Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Mint P4_04b_t3.png on Flow Nano Banana 2.1 (0 cr) fixing front-right carriage-sleigh hybrid and left shopfront lettering",
+      "due": "2026-12-25T18:00:00Z",
+      "for": "claudecode",
+      "kind": "image",
+      "plain": "Remakes the 1888 blizzard street still cleanly (0 credits)"
     }
   ],
   "focus": [
