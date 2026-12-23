@@ -261573,10 +261573,10 @@
       "stage": "picture",
       "after": "J6880",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-23T21:37Z",
-      "eta": "2026-12-23T23:37Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
       "result": "",
@@ -261605,6 +261605,11 @@
           "at": "2026-12-23T21:50Z",
           "by": "gemini",
           "what": "step 2 of 8 done: 4/4 test clips PASS on visual moving-video inspection (P1:01a t01, P1:08a t01, P1:07a t02, P2:28b2 t02; 20 cr spent, balance 9460->9440; t01 P1:07a & P2:28b2 0-cr policy refusals fixed via J6859 motion-only prompts). Sanitized remaining 92 prompts and launched detached Parts 01-05 runner PID 57223."
+        },
+        {
+          "at": "2026-12-23T21:51Z",
+          "by": "gemini",
+          "what": "released: 4/4 test clips PASS (P1:01a t01, P1:08a t01, P1:07a t02, P2:28b2 t02; 20/600 cr spent, bal 9460->9440, GBP 0). Remaining 92 prompts sanitized to J6859 motion-only phrasing. Detached Parts 01-05 runner live: PID 57223 (PPID 1, /Users/benjaminoats/_desk/J6881/run_all_parts.sh), log /Users/benjaminoats/_desk/logs/J6881-clips.log, done file /Users/benjaminoats/_desk/logs/J6881-clips.done (missing = still running, do not start a second Flow batch)."
         }
       ],
       "remaining_action": "Detached Parts 01-05 clip runner (PID 57223) generating remaining 92 Veo 3.1 Lite clips",
