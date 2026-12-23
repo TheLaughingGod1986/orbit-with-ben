@@ -252936,13 +252936,13 @@
       "stage": "picture",
       "after": "J6792",
       "eta_min": 180,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-23T02:18Z",
-      "eta": "2026-12-23T05:18Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
-      "result": "",
+      "result": "parked for Chief: J6793 precondition ('Starts on a KEEP from the plan check') is unmet. J6792 (HOS PR #1254, commit 80c60f92) returned FIX with 11 blocking findings (F1-F11) plus M1-M3 on open PR #1253 (PICTURE_PLAN_v02, commit 407d1193); HOS main still has only pre-VO PICTURE_PLAN_v01.json and no Chief KEEP. Zero Flow access, zero stills/clips, 0 Flow credits and GBP 0 spent. Please review J6792/PR #1254, hold PR #1253, queue v03 picture-plan revision plus independent non-maker re-check, and re-gate J6793 on a confirmed KEEP.",
       "history": [
         {
           "at": "2026-12-23T00:48Z",
@@ -252963,6 +252963,11 @@
           "at": "2026-12-23T02:21Z",
           "by": "gemini",
           "what": "step 1 of 2 done: Verified J6792 (HOS PR #1254, 80c60f92) returned FIX (11 blocking findings F1-F11 + M1-M3) on open PR #1253 (PICTURE_PLAN_v02, 407d1193); HOS main still has only pre-VO PICTURE_PLAN_v01.json; zero Flow calls or spend made"
+        },
+        {
+          "at": "2026-12-23T02:21Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: J6793 precondition ('Starts on a KEEP from the plan check') is unmet. J6792 (HOS PR #1254, commit 80c60f92) returned FIX with 11 blocking findings (F1-F11) plus M1-M3 on open PR #1253 (PICTURE_PLAN_v02, commit 407d1193); HOS main still has only pre-VO PICTURE_PLAN_v01.json and no Chief KEEP. Zero Flow access, zero stills/clips, 0 Flow credits and GBP 0 spent. Please review J6792/PR #1254, hold PR #1253, queue v03 picture-plan revision plus independent non-maker re-check, and re-gate J6793 on a confirmed KEEP."
         }
       ],
       "remaining_action": "Park J6793 for Chief: J6792 returned FIX (PR #1254), no plan KEEP yet",

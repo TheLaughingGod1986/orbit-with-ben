@@ -87,7 +87,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6776 | mini | blocked | – | – | 013 upload · studio · HOS 013: public pinned question |  |
 | J6780 | mini | blocked | codex | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z |  |
 | J6790 | mini | open (after J5436) | – | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
-| J6793 | mini | claimed | gemini | 2026-12-23T05:18Z | 128 picture · video · HOS 128 Edison and Tesla: make the stills, then the clips |  |
+| J6793 | mini | blocked | gemini | – | 128 picture · video · HOS 128 Edison and Tesla: make the stills, then the clips |  |
 | J6794 | mini | blocked | claudecode | – | for claudecode · assembly · Retire watch copies of finished films, then switch on the storage guard |  |
 | J6797 | mini | blocked | claudecode | – | for claudecode · assembly · Repair PR 2234 watch_retire.py safety bugs and return for Chief merge |  |
 | J6798 | mini | open | – | – | 033_Why-This-Planet-Has-21-Year-Winters edit · qa · OWB 033 Uranus: check row 39 Ariel push jitter FAIL on the v06 trim preview |  |
