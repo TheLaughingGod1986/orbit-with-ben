@@ -254077,9 +254077,14 @@
           "at": "2026-12-23T03:16Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-23T03:17Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Save five download receipts and release for rate-limit cooldown",
+      "remaining_action": "Check whether Yamato photo collection can resume",
       "kind": "review",
       "recheck_of": "J6540",
       "due": "2026-12-23T04:14:49+00:00",
@@ -254095,11 +254100,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-23T03:16Z",
+        "at": "2026-12-23T03:17Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read hold and approvals",
+          "Verify source and saved checkpoint",
+          "Record decision and close verification"
+        ]
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     }
   ],
   "focus": [
