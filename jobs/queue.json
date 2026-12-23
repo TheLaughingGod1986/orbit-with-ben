@@ -1,5 +1,5 @@
 {
-  "next_id": 6797,
+  "next_id": 6798,
   "jobs": [
     {
       "id": "J0886",
@@ -252945,6 +252945,38 @@
       "for": "codex",
       "kind": "review",
       "plain": "Look at the new 011 gallery picture and say keep it or fix it"
+    },
+    {
+      "id": "J6797",
+      "title": "Repair PR 2234 watch_retire.py safety bugs and return for Chief merge",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief FIX on PR #2234 (head f832a48e19, J6794). Full example list from ~/_desk/J6794cc/dry3.json is in PR #2234 comment #7974830505. Do NOT run --apply or delete any R2 objects in this job; PR #2234 is NOT merged yet.\n\nWhat already PASSED Chief review (do not rework):\n- J6763 commits (406f531d13, d8dd5330a3, ccee0d03bb): scripts/watch_storage.mjs, scripts/watch_upload.mjs, scripts/board_publish.py, scripts/kanban_snapshot.py pending-only checks, scripts/test_prelaunch_board.py, and jobs/reviews/J6763/{REVIEW.md,EVIDENCE_HASHES.json} privacy review.\n\nFix these 6 defects on branch codex/J6763-storage (PR #2234) in a clean worktree:\n1. Authoritative Public check (scripts/watch_retire.py public_films()): Stop inferring Public from stale PACKAGE_UPLOAD_RESULT publishAt < now or UPLOADS.json entries with privacyStatus=None and past publishAt. That misclassified rescheduled Private longs as Public and picked 9 unreleased copies (including a newest unreleased cut) for deletion. Use authoritative Public status (latest 05_Analytics/<ch>/snapshots/*.json privacy == \"public\" for channels with snapshots, and UPLOADS.json explicit privacyStatus == \"public\" for channels without snapshots); never override an explicit private status. Also recognise genuinely Public non-3-digit longs (sleep/journey films and snapshot-public longs) so < 6 GB is easily reached safely.\n2. Specific cut identity for Shorts (scripts/watch_retire.py film_of()/plan()/public_films()): Never collapse distinct Shorts of a film into (channel, film, is_short). That retired an unreleased Private Short with a different Short's URL, retired a standalone Short stored in another film's UAT folder, and retired unreleased newest cuts of distinct Shorts as \"replaced by a newer cut\" solely because another Short of the same film had a higher version number. Key version comparison by specific cut identity (channel + film + normalized cut slug with version/_PHONE/_uat_proxy stripped, long separate from Shorts). Mark a Short Public only by matching that specific Short's public record.\n3. Short/social clip detection without the word \"short\" in path (scripts/watch_retire.py film_of()): Detect _s\\d+, _sa_, social_, weekday Short prefixes (mon|tue|wed|thu|fri|sat|sun\\d+), 10_Shorts, /Shorts/ so Shorts/social clips are never matched against their parent Long's Public status.\n4. Match r2sign.newestWatchUrl .mp4 filter + non-stub check (scripts/watch_retire.py plan()): Compute newest_obj over real .mp4 objects only (never let a non-.mp4 sidecar like .srt or a tiny < 10 KB stub shadow a real .mp4 as a duplicate bypassing rules b & d).\n5. Persist retired map across board_publish.py worktree resets + safe stdout parsing (scripts/watch_retire.py): board_publish.py force-resets ~/_desk/scratch/chief/board-wt/owb to origin/main every cycle. On --apply, write retired to --local-register (~/.config/studio-kanban/watch_uploads.json) so it survives resets immediately, and keep optional tracked-register updates separate (never rely on dirtying board-wt/owb). Use res.stdout.splitlines() instead of res.stdout.split().\n6. Retired-card UI copy & absolute path links (05_Analytics/kanban/board_site/studio_app.js, scripts/kanban_snapshot.py): Update studio_app.js so retired cards (kind === \"youtube\" or retired files) show an accurate retired-copy note instead of \"usually within half an hour\" (add assertion in scripts/test_studio_app.cjs). In kanban_snapshot.py retired_link(), do not prepend PHONE_ROOT to absolute /Volumes/... paths into a broken shareddocuments:// URL.\n\nVerification before parking for Chief:\n- Add unit tests covering all 6 fixes; run all watch, prelaunch, publisher, and studio_app tests locally.\n- Push to codex/J6763-storage (PR #2234) and verify Rules CI is green on the exact new head.\n- Run a fresh read-only dry run (saving detail under ~/_desk/J6794cc/) and explicitly verify: 0 unreleased longs or Shorts in picked, all live asks kept, bucketAfter < 6 GB.\n- Post the new head + dry-run summary on PR #2234 and park this job for Chief review + merge. Do NOT run --apply or delete anything. GBP 0.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T01:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T01:24Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Fix 6 watch_retire.py/UI bugs on PR 2234 (comment #7974830505), add tests, rerun read-only dry run (0 unreleased retired, <6 GB), and park for Chief merge",
+      "due": "2026-12-23T09:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Fixes watch-copy retirement safety bugs on PR 2234 before cleanup",
+      "mini_only": true
     }
   ],
   "focus": [
