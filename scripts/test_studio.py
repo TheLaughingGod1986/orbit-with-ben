@@ -26,6 +26,18 @@ class FilmDir(unittest.TestCase):
             self.assertEqual(studio.film_dir(films, "OWB:026").name, "026_How-Far-Is-The-Nearest-Star")
             self.assertEqual(studio.film_dir(films, "026").name, "026_How-Far-Is-The-Nearest-Star")
 
+    def test_the_full_folder_name_finds_the_folder(self):
+        # 23 Dec 2026: J6798 named its film by the full folder name and could not be claimed.
+        with tempfile.TemporaryDirectory() as t:
+            films = pathlib.Path(t)
+            (films / "033_Why-This-Planet-Has-21-Year-Winters").mkdir()
+            (films / "034_Why-Plutos-Frozen-Heart").mkdir()
+            name = "033_Why-This-Planet-Has-21-Year-Winters"
+            self.assertEqual(studio.film_dir(films, name).name, name)
+            self.assertEqual(studio.film_dir(films, "OWB:" + name).name, name)
+            with self.assertRaises(SystemExit):
+                studio.film_dir(films, "033_Wrong-Name")
+
     def test_foreign_or_unknown_prefix_cannot_select_same_number(self):
         with tempfile.TemporaryDirectory() as t:
             films = pathlib.Path(t)
