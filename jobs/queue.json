@@ -1,5 +1,5 @@
 {
-  "next_id": 6910,
+  "next_id": 6911,
   "jobs": [
     {
       "id": "J0886",
@@ -262602,6 +262602,37 @@
       "for": "codex",
       "kind": "chief",
       "plain": "Chief picks the Trinity thumbnail to launch and to test, then merges the records"
+    },
+    {
+      "id": "J6910",
+      "title": "HOS 136 Trinity: non-maker check of the 16 make_first stills (made by gemini)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief ruling on J6880 (gemini, 23 Dec 2026): J6877 had a verified two-maker split in STILLS_MANIFEST_v02.json (97/97 sha256 OK, 0 credits, Flow 9980->9980, GBP 0): gemini made the 16 make_first stills (13:58-14:17Z), and claudecode made the 81 remaining Parts 01-05 stills (15:05-16:18Z). Therefore claudecode IS an independent non-maker for these 16 stills, and MUST NOT judge any of the 81 stills claudecode made (those go to gemini in the companion job).\n\nScope — strictly ONLY these 16 make_first stills (made by gemini):\nP1:05a, P1:06b, P1:07a, P1:13a, P2:15a, P2:17a, P2:28b2, P3:35b, P3:37b, P3:50a, P4:53b, P4:54b, P4:55a, P4:61a, P4:62a, P4:66a.\n\nInstructions:\n1. Read 07_Edit-Project/CHIEF_RULING_PICTURES_v02.md and CHIEF_ROW_CHANGES_v02.json on HOS main first; where the changes file lists a row, it wins over the plates.\n2. Open every one of the 16 stills at full size from /Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/ beside its spoken line (LINES_v03.json / part plate boards). Check Explorer beats P2:28b2 and P4:66a directly against 01_Character/hos-explorer-reference-v01.jpg.\n3. KEEP unless something would make a viewer doubt the scene: wrong period/place, broken face or hand, readable or garbled text/dials/clocks, Explorer off-model (P2:28b2, P4:66a), or wrong action. Small misses against prompt wording are not a reason to redo.\n4. For any FIX, give one exact change. Do NOT reopen J6877 yourself; the J6880 consolidation check will combine any FIXes from both split checks into one bounded J6877 retry (and any retry on these 16 rows will be reminted by gemini and re-checked by claudecode).\n5. Explicitly state KEEP/FIX for the two test-clip rows in this set: P1:07a (historical person + chalkboard) and P2:28b2 (Explorer Beat 1).\n6. Open a HOS PR (no media in git) adding 02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/STILL_DECISIONS_make_first_16rows_v01.json (with row id, maker=\"gemini\", reviewer=\"claudecode\", file sha256, decision KEEP/FIX, and exact fix note if FIX), and post your report on HOS desk PR #180. GBP 0.\n",
+      "ref": "",
+      "film": "136",
+      "stage": "picture",
+      "after": "J6877",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-23T17:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T17:10Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Inspect all 16 gemini-made make_first stills at full size and open HOS PR with STILL_DECISIONS_make_first_16rows_v01.json",
+      "due": "2027-01-02T18:00:00Z",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Checks the 16 Trinity Test people and Explorer stills made by gemini"
     }
   ],
   "focus": [
