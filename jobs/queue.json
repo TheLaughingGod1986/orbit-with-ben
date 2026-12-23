@@ -1,5 +1,5 @@
 {
-  "next_id": 6785,
+  "next_id": 6786,
   "jobs": [
     {
       "id": "J0886",
@@ -250689,6 +250689,11 @@
           "at": "2026-12-22T23:23Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-23T00:10:00Z"
+        },
+        {
+          "at": "2026-12-23T00:11Z",
+          "by": "relay",
+          "what": "condition verification queued: J6785"
         }
       ],
       "remaining_action": "Waiting for the failed dashboard test to be repaired and the storage safeguard reviewed",
@@ -250712,7 +250717,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J6782 repairs PR 2234 CI; independent Chief must review corrected exact head before acceptance or deployment. J6765 ruling FIX, no merge.",
-        "check_at": "2026-12-23T00:10:00Z"
+        "check_at": "2026-12-23T01:11:05+00:00",
+        "recheck_task": "J6785"
       }
     },
     {
@@ -252155,6 +252161,38 @@
       "taskKeys": [
         "WW2:021"
       ]
+    },
+    {
+      "id": "J6785",
+      "title": "Verify condition for J6763",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6763: J6782 repairs PR 2234 CI; independent Chief must review corrected exact head before acceptance or deployment. J6765 ruling FIX, no merge.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6763 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-23T00:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T00:11Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for the failed dashboard test to be repaired and the storage safeguard reviewed",
+      "kind": "review",
+      "recheck_of": "J6763",
+      "mini_only": true,
+      "due": "2026-12-23T00:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

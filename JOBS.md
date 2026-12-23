@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6779 | mini | blocked | codex | – | studio · First-day check at 6 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
 | J6780 | mini | blocked | codex | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z |  |
 | J6783 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021: fix J6781 archive labels on PR #594 and NARA email privacy CI on PR #572/#594 | J6579 |
+| J6785 | mini | open | – | – | review · Verify condition for J6763 |  |
 
 Recently finished:
 
