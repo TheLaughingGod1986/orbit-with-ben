@@ -253058,13 +253058,13 @@
       "stage": "",
       "after": "",
       "eta_min": 90,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-23T00:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
-      "result": "parked for Chief: review + merge PR 2234 (watch_retire.py, f832a48e19). Dry run: 293 copies, 8.41 GB, bucket 14.32 -> 5.91 GB; kept 74 unreleased newest cuts, 3 live asks, 3 no source. After merge, step 3 (--apply on the Mini board checkout, re-list, check waiting cards) is a worker step: reopen to claudecode. Dry-run detail ~/_desk/J6794cc/dry3.json",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T00:48Z",
@@ -253105,6 +253105,11 @@
           "at": "2026-12-23T03:01Z",
           "by": "relay",
           "what": "condition verification queued: J6806"
+        },
+        {
+          "at": "2026-12-23T03:06Z",
+          "by": "codex",
+          "what": "reopened: Chief condition verified in J6799, thread 7977318235: PR 2240 merged 2d66b652f9 after 125 passing checks; current Public links and all 3 protected asks verified; projected 5,869,542,145 bytes. Resume ONLY existing final worker step as claudecode: update board checkout; fresh inventory/dry-run; retire only still-eligible watch copies; persist retired map; re-list below 6 GB and check all waiting cards play. No NAS/iCloud/YouTube changes or spend."
         }
       ],
       "remaining_action": "Wait for J6797 PR 2234 repair and Chief merge before running --apply",
@@ -253113,24 +253118,6 @@
       "kind": "assembly",
       "plain": "Clears old video copies from the dashboard so storage stays inside the free limit",
       "mini_only": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-23T01:05Z",
-        "by": "claudecode",
-        "plan": [
-          "Write watch_retire.py + tests",
-          "Push to PR 2234, park with dry-run total",
-          "After merge: apply until under 6 GB, check cards"
-        ],
-        "note": "watch_retire.py + 13 tests pushed to PR 2234 (f832a48e19); dry run 293 copies / 8.41 GB -> bucket 5.91 GB"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX on PR 2234 (f832a48e19, comment #7974830505): J6797 fixes 6 watch_retire.py/UI bugs, passes CI and clean dry run (0 unreleased retired, <6 GB), and Chief merges PR 2234 before step 3 --apply",
-        "check_at": "2026-12-23T04:01:19+00:00",
-        "recheck_task": "J6806"
-      },
       "escalated_at": "2026-12-23T02:34Z"
     },
     {
