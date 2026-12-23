@@ -264837,24 +264837,30 @@
           "at": "2026-12-23T22:01Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-23T22:03Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Runner patched for take 3 (~/_desk/J6929/run_stills_v03_t3.py). First try stopped before Create: the J6881 HOS 136 clip batch holds the shared Flow writer lock. A detached waiter (nohup, ~/_desk/J6929/wait_and_run.py) takes studio-9222.lock in the gap between J6881 parts, then runs remint.sh. Log ~/_desk/logs/J6929-still.log, .done file ~/_desk/logs/J6929-still.done"
         }
       ],
-      "remaining_action": "Patch the J6793 runner to allow take 3, then make the still",
+      "remaining_action": "Make the 0-credit t3 still once the J6881 clip batch frees the Flow lock",
       "due": "2026-12-25T18:00:00Z",
       "for": "claudecode",
       "kind": "image",
       "plain": "Remakes the 1888 blizzard street still cleanly (0 credits)",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-23T22:01Z",
+        "at": "2026-12-23T22:03Z",
         "by": "claudecode",
         "plan": [
           "Patch runner for take 3",
           "Dry run + Create t3",
           "Check hashes + NAS copy",
           "Receipt PR"
-        ]
+        ],
+        "note": "Runner patched for take 3 (~/_desk/J6929/run_stills_v03_t3.py). First try stopped before Create: the J6881 HOS 136 clip "
       },
       "taskKeys": [
         "HOS:128"
