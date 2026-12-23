@@ -40,6 +40,7 @@ import os
 import pathlib
 import re
 import sys
+import http.client
 import urllib.error
 from typing import Any
 from zoneinfo import ZoneInfo
@@ -149,6 +150,8 @@ class Client(market_track.YouTubeDataClient):
             raise RuntimeError(f"{endpoint_name} failed: HTTP {e.code} {reason}".strip()) from None
         except urllib.error.URLError as e:
             raise RuntimeError(f"{endpoint_name} failed: network error {type(e.reason).__name__}") from None
+        except (TimeoutError, OSError, http.client.HTTPException) as e:   # J6870: socket timeouts, resets, bad replies
+            raise RuntimeError(f"{endpoint_name} failed: network error {type(e).__name__}") from None
 
     def search(self, q: str, order: str, max_results: int, published_after: str | None = None,
                duration: str = "any") -> list[str]:
@@ -166,8 +169,8 @@ class Client(market_track.YouTubeDataClient):
             got = [i["id"]["videoId"] for i in items or [] if (i.get("id") or {}).get("videoId")]
             ids.extend(got)
             token = res.get("nextPageToken") if isinstance(res, dict) else None
-            # J6838: {} or an empty items list is an uncertain reply, never a finished search with zero results.
-            pages.append({"page": page + 1, "ids": got, "hasMore": bool(token), "empty": not items})
+            # J6838/J6870: {}, an empty items list or items without usable ids is an uncertain reply, never zero.
+            pages.append({"page": page + 1, "ids": got, "hasMore": bool(token), "empty": not got})
             if not token:
                 break
             params["pageToken"] = token
@@ -198,12 +201,15 @@ def video_row(v: dict, subs: dict[str, int | None], pattern: re.Pattern, now: dt
     sn, st = v.get("snippet") or {}, v.get("statistics") or {}
     pub = market_track.parse_iso_utc(sn.get("publishedAt"))
     cid = sn.get("channelId", "")
-    missing = [k for k, ok in (("length", bool((v.get("contentDetails") or {}).get("duration"))),
+    duration = (v.get("contentDetails") or {}).get("duration")
+    seconds = market_track.parse_iso_duration(duration if isinstance(duration, str) else None)
+    # J6870: a zero or unreadable length (P0D, PT0S, a live stream, junk) is missing, never a 0-second video.
+    missing = [k for k, ok in (("length", isinstance(seconds, int) and seconds > 0),
                                ("title", bool(sn.get("title"))), ("published", bool(pub))) if not ok]
     return {"missing": missing,
         "id": v.get("id", ""), "title": sn.get("title", ""), "channel": sn.get("channelTitle", ""), "channelId": cid,
         "published": market_track.iso_utc(pub) if pub else "", "ageDays": (now - pub).total_seconds() / 86400 if pub else None,
-        "seconds": market_track.parse_iso_duration((v.get("contentDetails") or {}).get("duration")),
+        "seconds": seconds if isinstance(seconds, int) and seconds > 0 else 0,
         "views": int(st["viewCount"]) if str(st.get("viewCount", "")).isdigit() else None,
         "subs": subs.get(cid), "lang": language(v), "onTopic": bool(pattern.search(sn.get("title", ""))),
     }
@@ -394,12 +400,38 @@ def coverage_of(result: dict) -> dict:
             for k in ("wave", "rivals", "gap")}
 
 
+ROW_KEYS = ("missing", "id", "title", "channel", "channelId", "published", "ageDays", "seconds", "views", "subs",
+            "lang", "onTopic")
+RESULT_KEYS = ("complete", "stopped", "readAt", "phrases", "pattern", "gapPhrase", "exclude", "coverage", "notes",
+               "coverageComplete", "wave", "rivals", "gap", "videos", "raw", "searchPages", "quotaUsedToday", "quotaCap",
+               "topic", "topicResearch", "migration", "rescored")
+SEARCH_KEYS = ("phrase", "order", "duration", "publishedAfter", "pages")
+PAGE_KEYS = ("page", "ids", "hasMore", "empty")
+
+
+def known_row(r: dict) -> dict:
+    """J6870: only the fields video_row makes; a description (or anything else) in saved JSON is never carried on."""
+    return {k: r[k] for k in ROW_KEYS if k in r}
+
+
+def known_fields(saved: dict) -> dict:
+    out = {k: saved[k] for k in RESULT_KEYS if k in saved}
+    if isinstance(out.get("searchPages"), list):
+        out["searchPages"] = [{**{k: h[k] for k in SEARCH_KEYS if k in h and k != "pages"},
+                               **({"pages": [{k: pg[k] for k in PAGE_KEYS if k in pg} for pg in h["pages"]
+                                             if isinstance(pg, dict)]} if isinstance(h.get("pages"), list) else {})}
+                              for h in out["searchPages"] if isinstance(h, dict)]
+    return out
+
+
 def rescore(saved: dict, pattern: str | None = None, exclude: set[str] | None = None) -> dict:
     """Re-apply a tighter title pattern or strike-outs to a saved read: no API call, no quota."""
     if not saved.get("complete") or "raw" not in saved:
         raise ValueError("saved read is incomplete or has no raw rows")
+    saved = known_fields(saved)
     pat = re.compile(pattern or saved["pattern"], re.I)
-    raw = {k: [{**r, "onTopic": bool(pat.search(r["title"]))} for r in rows] for k, rows in saved["raw"].items()}
+    raw = {k: [{**known_row(r), "onTopic": bool(pat.search(r["title"]))} for r in rows]
+           for k, rows in saved["raw"].items() if k in ("wave", "rivals", "gap")}
     now = market_track.parse_iso_utc(saved["readAt"])
     ex = set(saved.get("exclude") or ()) | set(exclude or ())
     out = summarise(raw["wave"], raw["rivals"], raw["gap"], ex, now, saved["gapPhrase"])
@@ -471,7 +503,7 @@ def migrate_evidence(saved: dict, source: pathlib.Path, topic: str, config: dict
         raise ValueError("legacy migration requires a review reference")
     config = validate_config(config)
     result = bind_evidence(rescore(saved, config["pattern"], set(config["exclude"])), topic, config)
-    return {**result, "migration": {"source": source.name,
+    return {**result, "migration": {"source": evidence_ref(source),
             "sha256": hashlib.sha256(source.read_bytes()).hexdigest(), "review": review,
             "at": market_track.iso_utc(market_track.utc_now())}}
 
@@ -482,9 +514,18 @@ def lane(busy: float, big: bool, rules: dict) -> str:
     return "green" if busy <= rules.get("busyPass", 3) else "amber"
 
 
+def evidence_ref(evidence: pathlib.Path) -> str:
+    """J6870: a repo-relative POSIX path (absolute outside the repo), never just a file name."""
+    full = evidence.resolve()
+    try:
+        return full.relative_to(BASE.resolve()).as_posix()
+    except ValueError:
+        return full.as_posix()
+
+
 def strike_outs(result: dict, evidence: pathlib.Path) -> list[dict]:
     """Every struck-out video seen in the read, with the evidence file, its sha256, the pattern and the read date."""
-    sha = hashlib.sha256(evidence.read_bytes()).hexdigest()
+    sha, ref = hashlib.sha256(evidence.read_bytes()).hexdigest(), evidence_ref(evidence)
     seen: dict[str, dict] = {}
     for rows in (result.get("raw") or {}).values():
         for r in rows:
@@ -493,7 +534,7 @@ def strike_outs(result: dict, evidence: pathlib.Path) -> list[dict]:
     for vid_id in result.get("exclude") or []:
         r = seen.get(vid_id, {})
         out.append({"id": vid_id, "title": r.get("title", ""), "channel": r.get("channel", ""), "subs": r.get("subs"),
-                    "evidence": evidence.name, "sha256": sha, "pattern": result.get("pattern"),
+                    "evidence": ref, "sha256": sha, "pattern": result.get("pattern"),
                     "readAt": str(result.get("readAt", ""))[:10]})
     return out
 
@@ -527,8 +568,16 @@ def write_scores(result: dict, topic: str, path: pathlib.Path = SCORES_PATH, now
     config = validate_config(result.get("topicResearch"))
     if (result.get("phrases") != config["phrases"] or result.get("pattern") != config["pattern"]
             or result.get("gapPhrase") != config["gapPhrase"]
-            or not set(config["exclude"]).issubset(result.get("exclude") or [])):
+            or sorted(set(result.get("exclude") or [])) != config["exclude"]):
+        # J6870: strike-outs must be exactly the reviewed ones; an unreviewed --exclude can never flip a lane.
         raise ValueError("evidence differs from reviewed configuration")
+    try:
+        on_disk = json.loads(evidence.read_text())
+    except (OSError, ValueError):
+        on_disk = None
+    if on_disk != json.loads(json.dumps(result)):
+        # J6870: the hashed file must be this result, never an older file it was rescored from.
+        raise ValueError("evidence file does not hold this result; save it with a new --out first")
     cov = coverage_of(result)
     if not any(c["complete"] for c in cov.values()):
         raise ValueError("coverage incomplete; scorecard not written")
@@ -585,8 +634,12 @@ def write_scores(result: dict, topic: str, path: pathlib.Path = SCORES_PATH, now
             written.append("laneChecks")
     strikes = strike_outs(result, evidence)
     if written:
-        kept = [s for s in row.get("strikeOuts") or [] if s.get("evidence") != evidence.name]
-        row["strikeOuts"] = kept + strikes
+        ref = evidence_ref(evidence)
+        kept = [s for s in row.get("strikeOuts") or [] if s.get("evidence") != ref]
+        if kept or strikes:
+            row["strikeOuts"] = kept + strikes
+        else:
+            row.pop("strikeOuts", None)   # J6870: no empty strikeOuts list
         doc["updatedAt"] = (now or market_track.utc_now()).date().isoformat()
         dump_scores(doc, path)
     big = [s for s in strikes if (s.get("subs") or 0) >= BIG_SUBS]
@@ -660,23 +713,29 @@ def main(argv: list[str] | None = None) -> int:
     if configs is not None and (not isinstance(configs, dict) or a.topic not in configs):
         ap.error(f"--config has no entry for {a.topic}")
     try:
+        # J6870: a config from the row or --config must name the row's own phrase and carry its review before any
+        # API call; only an explicit --phrase + --pattern read (never written) may go without one.
         try:
-            config = load_config(row, configs)
+            base = load_config(row, configs)
+            check_reviewed(base, row)
         except ValueError:
+            base = None
             if a.write or a.migrate_legacy or not (a.phrase and a.pattern):
                 raise
-            config = validate_config({"phrases": a.phrase, "pattern": a.pattern,
-                                      "gapPhrase": a.gap_phrase or a.phrase[0], "exclude": a.exclude})
-        try:
-            reviewed = config == load_config(row, configs)
-        except ValueError:
-            reviewed = False
+        config = base or validate_config({"phrases": a.phrase, "pattern": a.pattern,
+                                          "gapPhrase": a.gap_phrase or a.phrase[0], "exclude": a.exclude})
         if a.phrase or a.pattern or a.gap_phrase:
             overridden = validate_config({**config, "phrases": a.phrase or config["phrases"],
                 "pattern": a.pattern or config["pattern"], "gapPhrase": a.gap_phrase or config["gapPhrase"]})
             if a.write and overridden != config:
                 raise ValueError("write overrides require updating the reviewed configuration first")
             config = overridden
+        reviewed = base is not None and config == base
+        if a.write and set(a.exclude) - set(config["exclude"]):
+            raise ValueError("write refuses --exclude not in the reviewed configuration: "
+                             + ", ".join(sorted(set(a.exclude) - set(config["exclude"]))))
+        if a.write and a.rescore and not a.out:
+            raise ValueError("--rescore with --write needs a new --out, so the hashed evidence is the rescored result")
         config = {**config, "exclude": sorted(set(config["exclude"]) | set(a.exclude))}
         if a.migrate_legacy and (not a.rescore or not a.out or a.write):
             raise ValueError("legacy migration requires --rescore, new --out, and no --write")
@@ -687,12 +746,13 @@ def main(argv: list[str] | None = None) -> int:
             else:
                 if saved.get("topic") != a.topic:
                     raise ValueError("saved evidence topic missing or mismatched; use explicit legacy migration")
-                result = bind_evidence(rescore(saved, config["pattern"], set(config["exclude"])), a.topic, config)
+                result = bind_evidence(rescore(saved, config["pattern"], set(config["exclude"])), a.topic,
+                                       base if reviewed else config)
         else:
             client = Client(ledger)
             client.max_search_pages = a.pages
             result = bind_evidence(run(client, ledger, config["phrases"], config["pattern"],
-                                   config["gapPhrase"], set(config["exclude"])), a.topic, config)
+                                   config["gapPhrase"], set(config["exclude"])), a.topic, base if reviewed else config)
         if not reviewed:
             result.pop("topicResearch", None)  # exploratory reads cannot become operational writes
     except (ValueError, re.error) as e:
@@ -708,7 +768,7 @@ def main(argv: list[str] | None = None) -> int:
             print("not written: incomplete read", file=sys.stderr)
             return 3
         try:
-            row = write_scores(result, a.topic, a.scores, evidence=a.out or a.rescore)
+            row = write_scores(result, a.topic, a.scores, evidence=a.out)
         except ValueError as e:
             print(f"not written: {e}", file=sys.stderr)
             return 4

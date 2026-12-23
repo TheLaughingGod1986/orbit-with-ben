@@ -10,9 +10,9 @@ import tempfile
 import unittest
 import subprocess
 import concurrent.futures
-import topic_research as workflow
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import topic_research as workflow  # noqa: E402
 import topic_wave as tw  # noqa: E402
 
 NOW = dt.datetime(2026, 12, 22, 20, 0, tzinfo=dt.timezone.utc)
@@ -374,8 +374,8 @@ for _ in range(20):
         out = self.tmp / "out"
         out.mkdir()
         (out / "WW2-024.json").write_text("original")
-        tasks = workflow.plan({"items": [{"id": "WW2:024", "topicResearch": {
-            "phrases": ["p-39"], "pattern": "p-39"}}]}, NOW.date(), "weekly")
+        tasks = workflow.plan({"items": [{"id": "WW2:024", "phrase": "p-39", "topicResearch": {
+            "phrases": ["p-39"], "pattern": "p-39", **REVIEW}}]}, NOW.date(), "weekly")
         client = FakeClient(self.ledger)
         with self.assertRaises(ValueError):
             workflow.execute(tasks, client, self.ledger, out, NOW)
@@ -394,9 +394,9 @@ for _ in range(20):
         self.assertEqual([t["topic"] for t in workflow.plan(doc, NOW.date(), "due")], ["two", "seven"])
 
     def test_workflow_budget_defers_without_score_changes(self):
-        config = {"phrases": ["p-39"], "pattern": "p-39"}
-        tasks = workflow.plan({"items": [{"id": "lane", "air": "2026-12-24", "topicResearch": config},
-                                        {"id": "weekly", "topicResearch": config}]}, NOW.date(), "weekly")
+        config = {"phrases": ["p-39"], "pattern": "p-39", **REVIEW}
+        tasks = workflow.plan({"items": [{"id": "lane", "phrase": "p-39", "air": "2026-12-24", "topicResearch": config},
+                                        {"id": "weekly", "phrase": "p-39", "topicResearch": config}]}, NOW.date(), "weekly")
         ledger = tw.QuotaLedger(self.tmp / "small-budget.json", cap=500, now=NOW)
         client = FakeClient(ledger)
         result = workflow.execute(tasks, client, ledger, self.tmp / "out", NOW)
@@ -428,8 +428,8 @@ for _ in range(20):
             self.assertEqual(path.read_bytes(), before)
 
     def test_shared_config_validation_and_workflow_topic_binding(self):
-        config = {"phrases": ["japanese zero"], "pattern": "japanese zero|a6m", "exclude": ["r2"]}
-        row = {"id": "WW2:026", "topicResearch": config}
+        config = {"phrases": ["japanese zero"], "pattern": "japanese zero|a6m", "exclude": ["r2"], **REVIEW}
+        row = {"id": "WW2:026", "phrase": "japanese zero", "topicResearch": config}
         loaded = tw.load_config(row)
         task = workflow.plan({"items": [row]}, NOW.date(), "weekly")[0]
         self.assertEqual(task["config"], loaded)
@@ -451,10 +451,11 @@ for _ in range(20):
 
     def test_cli_direct_uses_reviewed_config_and_preserves_exclusions(self):
         from unittest.mock import patch
-        config = {"phrases": ["p-39"], "pattern": "p-39|airacobra", "exclude": ["r2"]}
+        config = {"phrases": ["p-39"], "pattern": "p-39|airacobra", "exclude": ["r2"], **REVIEW}
         path = self._scores()
         doc = json.loads(path.read_text())
         doc["items"][0]["topicResearch"] = config
+        doc["items"][0]["phrase"] = "p-39"
         path.write_text(json.dumps(doc))
         out = self.tmp / "direct.json"
         with patch.object(tw, "QuotaLedger", return_value=self.ledger), patch.object(tw, "Client", FakeClient):
@@ -590,7 +591,7 @@ for _ in range(20):
         saved = json.loads(path.read_text())["items"][0]["strikeOuts"]
         self.assertEqual({s["id"] for s in saved}, {"g2", "w1"})
         import hashlib
-        self.assertTrue(all(s["sha256"] == hashlib.sha256(ev.read_bytes()).hexdigest() and s["evidence"] == ev.name
+        self.assertTrue(all(s["sha256"] == hashlib.sha256(ev.read_bytes()).hexdigest() and s["evidence"] == tw.evidence_ref(ev)
                             and s["pattern"] == "p-39" and s["readAt"] == "2026-12-22" for s in saved))
         self.assertEqual([s["id"] for s in row["_bigStrikes"]], ["g2"])
 
@@ -622,8 +623,8 @@ for _ in range(20):
                 if q == "bad":
                     raise RuntimeError("search.list failed: HTTP 500")
                 return super().search(q, order, n, after, duration)
-        tasks = [{"topic": "A", "ready": True, "config": {"phrases": ["bad"], "pattern": "p-39"}},
-                 {"topic": "B", "ready": True, "config": {"phrases": ["p-39"], "pattern": "p-39"}}]
+        tasks = [{"topic": "A", "ready": True, "phrase": "bad", "config": {"phrases": ["bad"], "pattern": "p-39", **REVIEW}},
+                 {"topic": "B", "ready": True, "phrase": "p-39", "config": {"phrases": ["p-39"], "pattern": "p-39", **REVIEW}}]
         out = workflow.execute(tasks, Flaky(self.ledger), self.ledger, self.tmp / "batch", NOW)
         self.assertEqual([o["status"] for o in out], ["api error", "review"])
         scores = self.tmp / "s.json"
@@ -650,6 +651,265 @@ for _ in range(20):
         r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39|airacobra", now=NOW))
         md = tw.markdown(r, "WW2:024")
         self.assertIn("did not match", md); self.assertIn("w6 | Spitfire story", md)
+
+
+    # ---- J6870 independent review: six faults + section-7 gaps (23 Dec) ----
+    def _cli_scores(self, exclude=(), phrase="p-39", review=True, extra_rows=()):
+        cfg = {"phrases": ["p-39"], "pattern": "p-39", "exclude": list(exclude), **(REVIEW if review else {})}
+        path = self.tmp / "cli-scores.json"
+        rows = [{"id": "WW2:024", "phrase": phrase, "air": "2026-12-30", "topicResearch": cfg}, *extra_rows]
+        path.write_text(json.dumps({"updatedAt": "2026-12-01", "rules": {"busyPass": 3, "busyNear": 6}, "items": rows},
+                                   indent=1) + "\n")
+        return path
+
+    def _main(self, argv, client_cls=None):
+        import contextlib, io
+        from unittest.mock import patch
+        out, err = io.StringIO(), io.StringIO()
+        calls = []
+        cls = client_cls or FakeClient
+
+        def make(ledger):
+            calls.append(ledger)
+            return cls(self.ledger)
+        code = None
+        with patch.object(tw, "QuotaLedger", return_value=self.ledger), patch.object(tw, "Client", side_effect=make), \
+                contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+            try:
+                code = tw.main(argv)
+            except SystemExit as e:
+                code = ("exit", e.code)
+        return code, out.getvalue(), err.getvalue(), calls
+
+    def test_j6870_1_write_refuses_unreviewed_exclude_before_api(self):
+        path = self._cli_scores()
+        before = path.read_bytes()
+        code, _, err, calls = self._main(["--topic", "WW2:024", "--scores", str(path), "--exclude", "r2",
+                                          "--out", str(self.tmp / "x.json"), "--write"])
+        self.assertEqual(code, ("exit", 2)); self.assertIn("--exclude not in the reviewed", err)
+        self.assertEqual(calls, []); self.assertEqual(path.read_bytes(), before)
+
+    def test_j6870_1_read_only_exclude_cannot_reach_a_write_via_rescore(self):
+        path = self._cli_scores()
+        first = self.tmp / "read.json"
+        code, *_ = self._main(["--topic", "WW2:024", "--scores", str(path), "--exclude", "r2", "--out", str(first)])
+        self.assertEqual(code, 0)
+        before = path.read_bytes()
+        code, _, err, calls = self._main(["--topic", "WW2:024", "--scores", str(path), "--rescore", str(first),
+                                          "--out", str(self.tmp / "re.json"), "--write"])
+        self.assertEqual(code, 4); self.assertIn("differs from reviewed", err)
+        self.assertEqual(calls, []); self.assertEqual(path.read_bytes(), before)
+
+    def test_j6870_1_rescore_write_never_hashes_an_older_file(self):
+        path = self._cli_scores()
+        first = self.tmp / "read.json"
+        self.assertEqual(self._main(["--topic", "WW2:024", "--scores", str(path), "--out", str(first)])[0], 0)
+        before = path.read_bytes()
+        code, _, err, _ = self._main(["--topic", "WW2:024", "--scores", str(path), "--rescore", str(first), "--write"])
+        self.assertEqual(code, ("exit", 2)); self.assertIn("needs a new --out", err)
+        self.assertEqual(path.read_bytes(), before)
+        result = json.loads(first.read_text())
+        stale = self.tmp / "stale.json"
+        stale.write_text(json.dumps({**result, "readAt": "2026-12-01T00:00:00Z"}))
+        with self.assertRaises(ValueError):
+            tw.write_scores(result, "WW2:024", path, now=NOW, evidence=stale)
+        self.assertEqual(path.read_bytes(), before)
+
+    def test_j6870_2_strike_outs_keep_path_and_survive_a_later_week(self):
+        r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", exclude={"g2"}, now=NOW))
+        path, _ = self._reviewed_write(r)
+        refs = []
+        for week in ("week1", "week2"):
+            (self.tmp / week).mkdir()
+            ev = self.tmp / week / "WW2-024.json"
+            ev.write_text(json.dumps(r))
+            doc = json.loads(path.read_text()); doc["items"][0].pop("laneChecks", None); doc["items"][0].pop("wave", None)
+            doc["items"][0].pop("apiGap", None); path.write_text(json.dumps(doc))
+            tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)
+            refs.append(tw.evidence_ref(ev))
+        saved = json.loads(path.read_text())["items"][0]["strikeOuts"]
+        self.assertEqual([s["evidence"] for s in saved], refs)
+        self.assertTrue(all("/" in s["evidence"] and s["evidence"].endswith("/WW2-024.json") for s in saved))
+        self.assertNotEqual(refs[0], refs[1])
+        inside = tw.BASE / "jobs" / "x" / "ev.json"
+        self.assertEqual(tw.evidence_ref(inside), "jobs/x/ev.json")
+
+    def test_j6870_2_no_empty_strike_outs_list(self):
+        r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW))
+        path, ev = self._reviewed_write(r)
+        row = tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)
+        self.assertTrue(row["_written"])
+        self.assertNotIn("strikeOuts", json.loads(path.read_text())["items"][0])
+
+    def test_j6870_3_wrong_film_or_unreviewed_config_refused_before_api(self):
+        for kw in ({"phrase": "hawker typhoon"}, {"review": False}):
+            path = self._cli_scores(**kw)
+            for extra in ([], ["--write"]):
+                code, _, err, calls = self._main(["--topic", "WW2:024", "--scores", str(path),
+                                                  "--out", str(self.tmp / f"o-{len(kw)}-{len(extra)}-{kw.get('phrase', 'x')[:3]}.json")] + extra)
+                self.assertEqual(code, ("exit", 2), (kw, extra)); self.assertEqual(calls, [], (kw, extra))
+                self.assertEqual(self.ledger.used(), 0)
+        # --config naming another film's phrases, same refusal
+        path = self._cli_scores()
+        cfg = self.tmp / "wrong.json"
+        cfg.write_text(json.dumps({"WW2:024": {"phrases": ["hawker typhoon"], "pattern": "typhoon", **REVIEW}}))
+        code, _, err, calls = self._main(["--topic", "WW2:024", "--scores", str(path), "--config", str(cfg),
+                                          "--out", str(self.tmp / "w.json"), "--write"])
+        self.assertEqual(code, ("exit", 2)); self.assertEqual(calls, []); self.assertIn("own phrase", err)
+
+    def test_j6870_3_workflow_refuses_wrong_film_and_unreviewed_before_api(self):
+        rows = [{"id": "WW2:024", "phrase": "p-39 airacobra",
+                 "topicResearch": {"phrases": ["hawker typhoon"], "pattern": "typhoon", **REVIEW}},
+                {"id": "WW2:025", "phrase": "p-39", "topicResearch": {"phrases": ["p-39"], "pattern": "p-39"}}]
+        tasks = workflow.plan({"items": rows}, NOW.date(), "weekly")
+        self.assertEqual([t["ready"] for t in tasks], [False, False])
+        self.assertIn("own phrase", tasks[0]["error"]); self.assertIn("reviewedBy", tasks[1]["error"])
+        forged = [{**tasks[0], "ready": True}]
+        client = FakeClient(self.ledger)
+        out = workflow.execute(forged, client, self.ledger, self.tmp / "o", NOW)
+        self.assertEqual(out[0]["status"], "needs reviewed phrases/pattern")
+        self.assertEqual(client.calls, []); self.assertEqual(self.ledger.used(), 0)
+
+    def test_j6870_4_zero_or_unreadable_length_is_missing_everywhere(self):
+        pat = __import__("re").compile("P-39")
+        for dur in ("P0D", "PT0S", "BAD", "", None, 600):
+            v = vid("z", "P-39 live", 2, 600, 50000, "small")
+            if dur is None:
+                v.pop("contentDetails")
+            else:
+                v["contentDetails"]["duration"] = dur
+            row = tw.video_row(v, {"small": 5000}, pat, NOW)
+            self.assertEqual(row["missing"], ["length"], dur); self.assertEqual(row["seconds"], 0)
+
+        class ZeroLen(FakeClient):
+            def videos_by_ids(self, ids):
+                out = [json.loads(json.dumps(v)) for v in super().videos_by_ids(ids)]
+                for v in out:
+                    if v["id"] == "w1":
+                        v["contentDetails"]["duration"] = "P0D"
+                return out
+        r = bound(tw.run(ZeroLen(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW))
+        self.assertFalse(r["coverage"]["wave"]["complete"])
+        self.assertEqual(r["coverage"]["wave"]["complete"], tw.coverage_of(r)["wave"]["complete"])
+        path, ev = self._reviewed_write(r, {"wave": {"at": "2026-11-01", "hits": 9}})
+        row = tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)
+        self.assertNotIn("wave", row["_written"]); self.assertEqual(row["wave"]["hits"], 9)
+
+    def test_j6870_4_saved_row_missing_only_length_is_uncertain(self):
+        row = tw.video_row(vid("m", "P-39", 2, 600, 50000, "small"), {"small": 5000}, __import__("re").compile("P"), NOW)
+        saved = {"coverage": {k: {"complete": True, "notes": []} for k in ("wave", "rivals", "gap")},
+                 "raw": {"wave": [{**row, "seconds": 0}], "rivals": [], "gap": []}}
+        self.assertFalse(tw.coverage_of(saved)["wave"]["complete"])
+
+    def test_j6870_4_items_without_ids_are_empty(self):
+        from unittest.mock import Mock
+        client = tw.Client(self.ledger)
+        for reply in ({"items": [{"id": {}}]}, {"items": [{}]}, {"items": None}, []):
+            client._get = Mock(return_value=reply)
+            self.assertEqual(client.search("x", "viewCount", 50), [])
+            self.assertTrue(client.search_history[-1]["pages"][0]["empty"], reply)
+
+    def test_j6870_5_network_errors_become_clean_topic_errors(self):
+        import http.client
+        from unittest.mock import patch
+        client = tw.Client(self.ledger)
+        for exc in (TimeoutError("timed out"), ConnectionResetError(54, "reset"), OSError("x"),
+                    http.client.IncompleteRead(b""), http.client.RemoteDisconnected("gone")):
+            with patch.object(tw.market_track.YouTubeDataClient, "_get", side_effect=exc):
+                with self.assertRaises(RuntimeError) as ctx:
+                    client._get("search", "search.list", {"key": "SECRET"})
+            self.assertNotIn("SECRET", str(ctx.exception)); self.assertIn("network error", str(ctx.exception))
+            self.assertNotIsInstance(ctx.exception, tw.QuotaExhausted)
+
+    def test_j6870_5_batch_carries_on_after_timeout_on_topic_two_of_three(self):
+        for exc in (TimeoutError, ConnectionResetError, __import__("http.client").client.RemoteDisconnected):
+            class Flaky(FakeClient):
+                def search(self, q, order, n, after=None, duration="any"):
+                    if q == "bad":
+                        raise exc("boom")
+                    return super().search(q, order, n, after, duration)
+            tasks = [{"topic": t, "ready": True, "phrase": ph, "config": {"phrases": [ph], "pattern": "p-39", **REVIEW}}
+                     for t, ph in (("T1", "p-39"), ("T2", "bad"), ("T3", "p-39"))]
+            ledger = tw.QuotaLedger(self.tmp / f"q-{exc.__name__}.json", now=NOW)
+            out = workflow.execute(tasks, Flaky(ledger), ledger, self.tmp / f"b-{exc.__name__}", NOW)
+            self.assertEqual([o["status"] for o in out], ["review", "api error", "review"], exc)
+
+    def test_j6870_6_rescore_and_migrate_drop_descriptions(self):
+        addr = "made-up.sponsor@example.invalid"
+
+        class Described(FakeClient):
+            def videos_by_ids(self, ids):
+                out = [json.loads(json.dumps(v)) for v in super().videos_by_ids(ids)]
+                for v in out:
+                    v["snippet"]["description"] = f"Contact {addr}"
+                return out
+
+            def channels_by_ids(self, ids):
+                return [{**c, "snippet": {"description": addr}} for c in super().channels_by_ids(ids)]
+        live = tw.run(Described(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW)
+        self.assertNotIn(addr, json.dumps(live) + tw.markdown({**live, "complete": True}, "WW2:024"))
+        legacy = json.loads(json.dumps(live))
+        legacy["description"] = addr
+        legacy["sponsorNote"] = addr
+        for rows in legacy["raw"].values():
+            for r in rows:
+                r["description"] = f"Contact {addr}"
+        legacy["searchPages"] = [{"phrase": "p-39", "order": "viewCount", "description": addr,
+                                  "pages": [{"page": 1, "ids": ["w1"], "hasMore": False, "empty": False, "description": addr}]}]
+        source = self.tmp / "legacy-desc.json"
+        source.write_text(json.dumps(legacy))
+        cfg = {"phrases": ["p-39"], "pattern": "p-39", **REVIEW}
+        for out in (tw.rescore(legacy, "p-39"), tw.migrate_evidence(legacy, source, "WW2:024", cfg, "J6870 fixture")):
+            text = json.dumps(out) + tw.markdown(out, "WW2:024")
+            self.assertNotIn(addr, text); self.assertNotIn('"description"', text)
+            self.assertEqual(set(out["raw"]["wave"][0]), set(tw.ROW_KEYS))
+        self.assertIn(addr, source.read_text())   # original never rewritten
+
+    def test_j6870_7_cli_prints_big_channel_strike_out(self):
+        path = self._cli_scores(exclude=["g2"])
+        code, out, err, calls = self._main(["--topic", "WW2:024", "--scores", str(path),
+                                            "--out", str(self.tmp / "big.json"), "--write"])
+        self.assertEqual(code, 0, err)
+        self.assertIn("struck out from a 100k+ channel: g2 big (500,000 subs)", out)
+        self.assertEqual(json.loads(path.read_text())["items"][0]["strikeOuts"][0]["id"], "g2")
+
+    def test_j6870_7_one_row_write_leaves_sibling_rows_byte_identical_and_swaps(self):
+        import os
+        from unittest.mock import patch
+        sib = {"id": "WW2:025", "phrase": "hawker typhoon", "note": "caf\u00e9 \u2014 untouched", "laneChecks": [{"at": "2026-12-01"}]}
+        path = self._cli_scores(extra_rows=[sib])
+        before = json.loads(path.read_text())
+        r = tw.bind_evidence(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW), "WW2:024",
+                             before["items"][0]["topicResearch"])
+        ev = self.tmp / "ev-multi.json"
+        ev.write_text(json.dumps(r))
+        swaps, writes = [], []
+        real_replace, real_write = os.replace, pathlib.Path.write_text
+
+        def spy_replace(src, dst):
+            swaps.append((pathlib.Path(src).name, pathlib.Path(dst)))
+            return real_replace(src, dst)
+
+        def spy_write(target, *a, **k):
+            writes.append(pathlib.Path(target))
+            return real_write(target, *a, **k)
+        with patch.object(tw.os, "replace", side_effect=spy_replace), \
+                patch.object(pathlib.Path, "write_text", autospec=True, side_effect=spy_write):
+            tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)
+        self.assertNotIn(path, writes)   # never written in place, only swapped in
+        self.assertEqual(len(swaps), 1); self.assertEqual(swaps[0][1], path); self.assertTrue(swaps[0][0].endswith(".tmp"))
+        after = json.loads(path.read_text())
+        self.assertEqual(after["items"][1], before["items"][1])
+        self.assertEqual(json.dumps(after["items"][1], indent=1, ensure_ascii=False),
+                         json.dumps(before["items"][1], indent=1, ensure_ascii=False))
+        self.assertIn("caf\u00e9 \u2014 untouched", path.read_text())
+        self.assertEqual(set(after) - {"items"}, set(before) - {"items"}); self.assertEqual(after["rules"], before["rules"])
+
+    def test_j6870_7_unknown_topic_refused_with_zero_api_calls(self):
+        path = self._cli_scores()
+        code, _, err, calls = self._main(["--topic", "WW2:999", "--scores", str(path), "--phrase", "x", "--pattern", "x"])
+        self.assertEqual(code, ("exit", 2)); self.assertIn("unknown topic", err); self.assertEqual(calls, [])
+        self.assertEqual(self.ledger.used(), 0)
 
 
 if __name__ == "__main__":
