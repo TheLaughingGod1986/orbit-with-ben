@@ -238745,13 +238745,13 @@
       "stage": "picture",
       "after": "J6813",
       "eta_min": 240,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-23T03:51Z",
-      "eta": "2026-12-23T07:51Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T04:48Z",
-      "result": "",
+      "result": "Waiting for: Chief J6809/J6810 ruling: no completion/QA/UAT with rejected CODE_15A v02. Resume when J6813 accepts the J6812 repaired CODE_15A (hash) and the elected Chief accepts the picture; then follow ww2 PR #602 07_Edit/J6626_HANDOFF_v02.md 'To finish' (swap S9, rerender ~3 min, gates, mix, finish to a new NAS folder, queue independent QA + film score)",
       "history": [
         {
           "at": "2026-12-22T04:48Z",
@@ -238802,6 +238802,16 @@
           "at": "2026-12-23T04:10Z",
           "by": "claudecode",
           "what": "step 5 of 7 done: Draft cut v01 d62ddc56 on NAS 07_Edit/J6626-draft-v01 (SHA read-back), ww2 draft PR #602 (b76c2c5), handoff 07_Edit/J6626_HANDOFF_v02.md; not for QA/UAT per Chief ruling"
+        },
+        {
+          "at": "2026-12-23T04:10Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Chief J6809/J6810 ruling: no completion/QA/UAT with rejected CODE_15A v02. Resume when J6813 accepts the J6812 repaired CODE_15A (hash) and the elected Chief accepts the picture; then follow ww2 PR #602 07_Edit/J6626_HANDOFF_v02.md 'To finish' (swap S9, rerender ~3 min, gates, mix, finish to a new NAS folder, queue independent QA + film score)"
+        },
+        {
+          "at": "2026-12-23T04:10Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T10:00:00Z"
         }
       ],
       "remaining_action": "Waiting for the repaired CODE_15A (J6812, recheck J6813) and Chief picture acceptance; then swap S9, rerender, gates, NAS copy, QA",
@@ -238826,7 +238836,12 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief J6809/J6810 ruling: no completion/QA/UAT with rejected CODE_15A v02. Resume when J6813 accepts the J6812 repaired CODE_15A (hash) and the elected Chief accepts the picture; then follow ww2 PR #602 07_Edit/J6626_HANDOFF_v02.md 'To finish' (swap S9, rerender ~3 min, gates, mix, finish to a new NAS folder, queue independent QA + film score)",
+        "check_at": "2026-12-23T10:00:00Z"
+      }
     },
     {
       "id": "J6627",
