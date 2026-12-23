@@ -46,10 +46,14 @@ def plan(doc, today, mode="weekly", max_pages=1):
                 ready = True
             except (ValueError, re.error):
                 ready = False
-            pending.append({"topic": row["id"], "reason": "lane" if due else "weekly",
+            wave = row.get("wave") or {}
+            last_api = str(wave.get("at") or "") if wave.get("source") == "youtube-data-api" else ""
+            pending.append({"topic": row["id"], "reason": "lane" if due else "weekly", "lastApiRead": last_api,
                             "air": air.isoformat() if air else "", "ready": bool(ready),
                             "config": config, "cost": tw.plan_cost(config["phrases"], ["medium", "long"], max_pages) if ready else None})
-    return sorted(pending, key=lambda p: (p["reason"] != "lane", p["air"] or "9999", p["topic"]))
+    # Due lanes first by air date; weekly work oldest API read first (never read = first) so later rows are not starved.
+    return sorted(pending, key=lambda p: (0, p["air"] or "9999", p["topic"]) if p["reason"] == "lane"
+                  else (1, p["lastApiRead"], p["air"] or "9999", p["topic"]))
 
 
 def execute(tasks, client, ledger, out, now):
@@ -63,8 +67,14 @@ def execute(tasks, client, ledger, out, now):
         if dest.exists() or dest.with_suffix(".md").exists():
             raise ValueError(f"refusing to overwrite saved evidence: {dest.name}; choose a new --out directory")
         config = tw.validate_config(config)
-        result = tw.bind_evidence(tw.run(client, ledger, config["phrases"], config["pattern"],
-                        config["gapPhrase"], set(config["exclude"]), now=now), task["topic"], config)
+        try:
+            result = tw.bind_evidence(tw.run(client, ledger, config["phrases"], config["pattern"],
+                            config["gapPhrase"], set(config["exclude"]), now=now), task["topic"], config)
+        except (RuntimeError, ValueError) as e:   # J6838: one topic's API error does not end the batch
+            if isinstance(e, tw.QuotaExhausted):
+                raise
+            outcomes.append({"topic": task["topic"], "status": "api error", "error": str(e)})
+            continue
         out.mkdir(parents=True, exist_ok=True)
         dest.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
         dest.with_suffix(".md").write_text(tw.markdown(result, task["topic"]))
@@ -92,6 +102,10 @@ def main():
     doc = json.loads(a.scores.read_text())
     if a.config:
         configs = json.loads(a.config.read_text())
+        known = {row["id"] for row in doc["items"]}
+        unknown = sorted(set(configs) - known)
+        if unknown:   # J6838: refused before any API call
+            ap.error(f"--config names unknown topic ids: {', '.join(unknown)}")
         doc = {**doc, "items": [{**row, "topicResearch": configs.get(row["id"], row.get("topicResearch", {}))}
                                 for row in doc["items"]]}
     tasks = plan(doc, now.date(), a.mode, a.pages)

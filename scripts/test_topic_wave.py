@@ -48,9 +48,26 @@ for i in range(4, 11):
 CHANNELS = {"small": 5_000, "big": 500_000, "mid": 20_000, "tiny": 400, "hidden": None}
 
 
+REVIEW = {"reviewedBy": "tester", "reviewedAt": "2026-12-22"}
+
+
 def bound(result):
     return tw.bind_evidence(result, "WW2:024", {"phrases": result["phrases"], "pattern": result["pattern"],
-        "gapPhrase": result["gapPhrase"], "exclude": result["exclude"]})
+        "gapPhrase": result["gapPhrase"], "exclude": result["exclude"], **REVIEW})
+
+
+def write_scores(result, topic, path, now=None, evidence=None):
+    """Legacy fixtures: give rows their phrase and the read an evidence file, as a reviewed write needs."""
+    if path.exists() and result.get("topic") == topic and result.get("topicResearch"):
+        doc = json.loads(path.read_text())
+        for row in doc.get("items", []):
+            if row.get("id") == topic and "phrase" not in row and result.get("phrases"):
+                row["phrase"] = result["phrases"][0]
+        path.write_text(json.dumps(doc))
+    if evidence is None:
+        evidence = path.with_name("evidence.json")
+        evidence.write_text(json.dumps(result))
+    return tw.write_scores(result, topic, path, now=now, evidence=evidence)
 
 
 class FakeClient:
@@ -182,7 +199,7 @@ class TopicWaveTest(unittest.TestCase):
         self.assertFalse(r["complete"])
         self.assertLessEqual(ledger.used(), tw.DAILY_CAP)
         with self.assertRaises(ValueError):
-            tw.write_scores(r, "WW2:024", self.tmp / "none.json")
+            write_scores(r, "WW2:024", self.tmp / "none.json")
 
     def test_cap_never_above_3000_and_search_only_listed_endpoints(self):
         self.assertEqual(tw.QuotaLedger(self.tmp / "x.json", cap=9999).cap, 3000)
@@ -214,7 +231,7 @@ class TopicWaveTest(unittest.TestCase):
         scores = self.tmp / "scores.json"
         scores.write_text('{"items": []}')
         with self.assertRaises(ValueError):
-            tw.write_scores({"complete": True, "coverageComplete": False}, "WW2:024", scores)
+            write_scores({"complete": True, "coverageComplete": False}, "WW2:024", scores)
         self.assertEqual(scores.read_text(), '{"items": []}')
 
     def test_quota_day_is_pacific(self):
@@ -226,8 +243,8 @@ class TopicWaveTest(unittest.TestCase):
             {"id": "WW2:024", "air": "2026-12-24", "score": {"at": "x"}, "laneChecks": [{"at": "2026-12-01", "lane": "green"}],
              "other": 1}, {"id": "WW2:025"}]}))
         r = tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], r"p-?39|airacobra", now=NOW)
-        tw.write_scores(bound(r), "WW2:024", scores, now=NOW)
-        tw.write_scores(bound(r), "WW2:024", scores, now=NOW)   # same-day rerun replaces, not duplicates
+        write_scores(bound(r), "WW2:024", scores, now=NOW)
+        write_scores(bound(r), "WW2:024", scores, now=NOW)   # same-day rerun replaces, not duplicates
         row = json.loads(scores.read_text())["items"][0]
         self.assertEqual(row["other"], 1)
         self.assertEqual(row["wave"]["hits"], 2)
@@ -265,7 +282,7 @@ for _ in range(20):
         self.assertTrue(r["coverage"]["rivals"]["complete"] and r["coverage"]["gap"]["complete"])
         self.assertTrue(any("metadata missing" in n for n in r["notes"]))
         scores = self._scores()
-        row = tw.write_scores(bound(r), "WW2:024", scores, now=NOW)
+        row = write_scores(bound(r), "WW2:024", scores, now=NOW)
         self.assertEqual(row["_written"], ["apiGap", "laneChecks"])
         saved = json.loads(scores.read_text())["items"][0]
         self.assertEqual(saved["wave"], {"at": "2026-11-01", "hits": 9})   # bounded wave never overwrites
@@ -305,7 +322,7 @@ for _ in range(20):
         r = self._full_wave(31_000)
         self.assertFalse(r["coverage"]["wave"]["complete"])
         self.assertTrue(any("pending continuation" in n for n in r["coverage"]["wave"]["notes"]))
-        row = tw.write_scores(bound(r), "WW2:024", self._scores(), now=NOW)
+        row = write_scores(bound(r), "WW2:024", self._scores(), now=NOW)
         self.assertNotIn("wave", row["_written"])
         self.assertIn("wave", row["_skipped"])
 
@@ -319,7 +336,7 @@ for _ in range(20):
         self.assertFalse(r["coverage"]["rivals"]["complete"])
         self.assertIn("r2", r["coverage"]["rivals"]["notes"][0])
         scores = self._scores()
-        row = tw.write_scores(bound(r), "WW2:024", scores, now=NOW)
+        row = write_scores(bound(r), "WW2:024", scores, now=NOW)
         self.assertEqual(row["_written"], ["wave", "apiGap"])
         self.assertEqual(json.loads(scores.read_text())["items"][0]["laneChecks"], [{"at": "2026-12-01", "lane": "green"}])
         struck = tw.rescore(r, exclude={"r2"})      # a person strikes the uncertain one out: lane can now be written
@@ -396,7 +413,7 @@ for _ in range(20):
                              {"small": 5000}, __import__("re").compile("P-39"), NOW)
         observed = tw.summarise(first["raw"]["wave"] + [later], [], [], set(), NOW, "P-39")
         self.assertEqual(observed["wave"]["hits"], 50)
-        row = tw.write_scores(bound(first), "WW2:024", self._scores())
+        row = write_scores(bound(first), "WW2:024", self._scores())
         self.assertEqual(row["wave"]["hits"], 9)
         self.assertEqual(row["_written"], ["apiGap", "laneChecks"])
 
@@ -407,7 +424,7 @@ for _ in range(20):
         for bad in ({**result, "topic": "WW2:027"}, {**result, "topic": None},
                     {**result, "topicResearch": None}, {**result, "pattern": "japanese|zero"}):
             with self.assertRaises(ValueError):
-                tw.write_scores(bad, "WW2:024", path)
+                tw.write_scores(bad, "WW2:024", path, evidence=path)
             self.assertEqual(path.read_bytes(), before)
 
     def test_shared_config_validation_and_workflow_topic_binding(self):
@@ -476,7 +493,7 @@ for _ in range(20):
         doc = json.loads(path.read_text())
         doc["items"][0]["apiGap"] = {"weak": 99}
         path.write_text(json.dumps(doc))
-        row = tw.write_scores(result, "WW2:024", path)
+        row = write_scores(result, "WW2:024", path)
         self.assertEqual(row["_written"], ["wave", "laneChecks"])
         self.assertEqual(row["apiGap"], {"weak": 99})
 
@@ -502,6 +519,137 @@ for _ in range(20):
         self.assertEqual(config["phrases"], ["japanese zero"])
         tasks = workflow.plan({"items": [{**row, "topicResearch": external[row["id"]]}]}, NOW.date(), "weekly")
         self.assertEqual(tasks[0]["config"], config)
+
+
+
+    # ---- J6838 Chief fixes (PR 2229 merged read-only, 23 Dec) ----
+    def _reviewed_write(self, result, rows_extra=None, evidence_name="ev.json"):
+        path = self.tmp / "s6838.json"
+        row = {"id": "WW2:024", "phrase": "p-39", "air": "2026-12-30", **(rows_extra or {})}
+        path.write_text(json.dumps({"updatedAt": "2026-12-01", "rules": {"busyPass": 3, "busyNear": 6}, "items": [row]}))
+        ev = self.tmp / evidence_name
+        ev.write_text(json.dumps(result))
+        return path, ev
+
+    def test_fix1_older_read_never_replaces_newer(self):
+        r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW))
+        path, ev = self._reviewed_write(r, {"wave": {"at": "2026-12-23", "hits": 9}, "apiGap": {"at": "2026-12-23"},
+            "laneChecks": [{"at": "2026-12-23", "lane": "red", "source": "vidiq"}, {"at": "2026-12-01", "lane": "green"}]})
+        before = path.read_bytes()
+        row = tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)
+        self.assertEqual(row["_written"], [])
+        self.assertIn("wave", row["_skipped"]); self.assertIn("apiGap", row["_skipped"]); self.assertIn("laneChecks", row["_skipped"])
+        self.assertEqual(path.read_bytes(), before)
+
+    def test_fix1_same_day_other_source_refused_and_checks_in_date_order(self):
+        r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW))
+        path, ev = self._reviewed_write(r, {"laneChecks": [{"at": "2026-12-22", "lane": "amber", "source": "vidiq"}]})
+        self.assertIn("laneChecks", tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)["_skipped"])
+        path, ev = self._reviewed_write(r, {"laneChecks": [{"at": "2026-12-20", "lane": "amber", "source": "vidiq"},
+                                                           {"at": "2026-12-01", "lane": "green", "source": "vidiq"}]})
+        tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)
+        ats = [c["at"] for c in json.loads(path.read_text())["items"][0]["laneChecks"]]
+        self.assertEqual(ats, sorted(ats)); self.assertEqual(ats[-1], "2026-12-22")
+
+    def test_fix1_api_green_never_replaces_other_red(self):
+        r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW))
+        r["rivals"] = {**r["rivals"], "busyRealPerDay": 0.1, "bigChannel": False, "count": 1}
+        r["rivals"].pop("bigChannelUntil", None)
+        path, ev = self._reviewed_write(r, {"laneChecks": [{"at": "2026-12-20", "lane": "red", "source": "vidiq"}]})
+        row = tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)
+        self.assertNotIn("laneChecks", row["_written"]); self.assertIn("confirm", row["_skipped"]["laneChecks"][0])
+
+    def test_fix2_empty_reply_and_missing_fields_are_uncertain(self):
+        class Empty(FakeClient):
+            def search(self, q, order, n, after=None, duration="any"):
+                self.search_history = getattr(self, "search_history", [])
+                self.search_history.append({"phrase": q, "order": order, "duration": duration,
+                                            "pages": [{"page": 1, "ids": [], "hasMore": False, "empty": True}]})
+                self.search_has_more = False
+                return []
+        r = tw.run(Empty(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW)
+        cov = tw.coverage_of(r)
+        self.assertFalse(any(c["complete"] for c in cov.values()))
+        client = tw.Client(self.ledger)
+        from unittest.mock import Mock
+        for reply in ({}, {"items": []}):
+            client._get = Mock(return_value=reply)
+            client.search("x", "viewCount", 50)
+            self.assertTrue(client.search_history[-1]["pages"][0]["empty"])
+        row = tw.video_row({"id": "m", "snippet": {"channelId": "c"}}, {}, __import__("re").compile("x"), NOW)
+        self.assertEqual(row["missing"], ["length", "title", "published"])
+        self.assertEqual(tw.missing_fields([row]), ["m"])
+        saved = {"coverage": {k: {"complete": True, "notes": []} for k in ("wave", "rivals", "gap")},
+                 "raw": {"wave": [{**row, "missing": []}], "rivals": [], "gap": []}}
+        self.assertFalse(tw.coverage_of(saved)["wave"]["complete"])
+
+    def test_fix3_strike_outs_recorded_with_evidence_and_big_printed(self):
+        r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", exclude={"g2", "w1"}, now=NOW))
+        path, ev = self._reviewed_write(r)
+        row = tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)
+        saved = json.loads(path.read_text())["items"][0]["strikeOuts"]
+        self.assertEqual({s["id"] for s in saved}, {"g2", "w1"})
+        import hashlib
+        self.assertTrue(all(s["sha256"] == hashlib.sha256(ev.read_bytes()).hexdigest() and s["evidence"] == ev.name
+                            and s["pattern"] == "p-39" and s["readAt"] == "2026-12-22" for s in saved))
+        self.assertEqual([s["id"] for s in row["_bigStrikes"]], ["g2"])
+
+    def test_fix4_config_must_match_row_phrase_and_carry_review(self):
+        r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW))
+        path, ev = self._reviewed_write(r, {"phrase": "bell airacobra"})
+        with self.assertRaises(ValueError):
+            tw.write_scores(r, "WW2:024", path, evidence=ev)
+        for drop in ("reviewedBy", "reviewedAt"):
+            cfg = dict(r["topicResearch"]); cfg.pop(drop)
+            path, ev = self._reviewed_write(r)
+            before = path.read_bytes()
+            with self.assertRaises(ValueError):
+                tw.write_scores({**r, "topicResearch": cfg}, "WW2:024", path, evidence=ev)
+            self.assertEqual(path.read_bytes(), before)
+
+    def test_fix5_one_space_layout_date_format_atomic(self):
+        r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39", now=NOW))
+        path, ev = self._reviewed_write(r)
+        tw.write_scores(r, "WW2:024", path, now=NOW, evidence=ev)
+        text = path.read_text()
+        self.assertTrue(text.startswith('{\n "updatedAt": "2026-12-22",'))
+        self.assertEqual(text, json.dumps(json.loads(text), indent=1, ensure_ascii=False) + "\n")
+        self.assertEqual([p.name for p in path.parent.iterdir() if p.name.endswith(".tmp")], [])
+
+    def test_fix6_api_error_does_not_end_batch_and_unknown_topic_refused(self):
+        class Flaky(FakeClient):
+            def search(self, q, order, n, after=None, duration="any"):
+                if q == "bad":
+                    raise RuntimeError("search.list failed: HTTP 500")
+                return super().search(q, order, n, after, duration)
+        tasks = [{"topic": "A", "ready": True, "config": {"phrases": ["bad"], "pattern": "p-39"}},
+                 {"topic": "B", "ready": True, "config": {"phrases": ["p-39"], "pattern": "p-39"}}]
+        out = workflow.execute(tasks, Flaky(self.ledger), self.ledger, self.tmp / "batch", NOW)
+        self.assertEqual([o["status"] for o in out], ["api error", "review"])
+        scores = self.tmp / "s.json"
+        scores.write_text(json.dumps({"items": [{"id": "WW2:024"}]}))
+        with self.assertRaises(SystemExit):
+            tw.main(["--topic", "WW2:999", "--scores", str(scores), "--phrase", "x", "--pattern", "x"])
+        cfg = self.tmp / "cfg.json"
+        cfg.write_text(json.dumps({"WW2:999": {"phrases": ["x"], "pattern": "x"}}))
+        res = subprocess.run([sys.executable, str(pathlib.Path(__file__).with_name("topic_research.py")),
+                              "--scores", str(scores), "--config", str(cfg), "--run", "--out", str(self.tmp / "o")],
+                             capture_output=True, text=True)
+        self.assertNotEqual(res.returncode, 0); self.assertIn("unknown topic", res.stderr)
+
+    def test_fix7_weekly_planner_oldest_api_read_first(self):
+        cfg = {"phrases": ["p"], "pattern": "p"}
+        doc = {"items": [{"id": "A", "air": "2027-02-01", "topicResearch": cfg,
+                          "wave": {"at": "2026-12-10", "source": "youtube-data-api"}},
+                         {"id": "Z", "air": "2027-03-01", "topicResearch": cfg,
+                          "wave": {"at": "2026-11-01", "source": "youtube-data-api"}},
+                         {"id": "N", "air": "2027-04-01", "topicResearch": cfg}]}
+        self.assertEqual([t["topic"] for t in workflow.plan(doc, NOW.date(), "weekly")], ["N", "Z", "A"])
+
+    def test_report_lists_in_window_unmatched(self):
+        r = bound(tw.run(FakeClient(self.ledger), self.ledger, ["p-39"], "p-39|airacobra", now=NOW))
+        md = tw.markdown(r, "WW2:024")
+        self.assertIn("did not match", md); self.assertIn("w6 | Spitfire story", md)
 
 
 if __name__ == "__main__":

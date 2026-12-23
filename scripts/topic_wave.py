@@ -162,10 +162,12 @@ class Client(market_track.YouTubeDataClient):
         limit = 1 if order == "relevance" else getattr(self, "max_search_pages", 1)
         for page in range(limit):
             res = self._get("search", "search.list", params)
-            got = [i["id"]["videoId"] for i in res.get("items") or [] if (i.get("id") or {}).get("videoId")]
+            items = res.get("items") if isinstance(res, dict) else None
+            got = [i["id"]["videoId"] for i in items or [] if (i.get("id") or {}).get("videoId")]
             ids.extend(got)
-            token = res.get("nextPageToken")
-            pages.append({"page": page + 1, "ids": got, "hasMore": bool(token)})
+            token = res.get("nextPageToken") if isinstance(res, dict) else None
+            # J6838: {} or an empty items list is an uncertain reply, never a finished search with zero results.
+            pages.append({"page": page + 1, "ids": got, "hasMore": bool(token), "empty": not items})
             if not token:
                 break
             params["pageToken"] = token
@@ -196,7 +198,9 @@ def video_row(v: dict, subs: dict[str, int | None], pattern: re.Pattern, now: dt
     sn, st = v.get("snippet") or {}, v.get("statistics") or {}
     pub = market_track.parse_iso_utc(sn.get("publishedAt"))
     cid = sn.get("channelId", "")
-    return {
+    missing = [k for k, ok in (("length", bool((v.get("contentDetails") or {}).get("duration"))),
+                               ("title", bool(sn.get("title"))), ("published", bool(pub))) if not ok]
+    return {"missing": missing,
         "id": v.get("id", ""), "title": sn.get("title", ""), "channel": sn.get("channelTitle", ""), "channelId": cid,
         "published": market_track.iso_utc(pub) if pub else "", "ageDays": (now - pub).total_seconds() / 86400 if pub else None,
         "seconds": market_track.parse_iso_duration((v.get("contentDetails") or {}).get("duration")),
@@ -219,6 +223,16 @@ def fetch_rows(client: Client, ids: list[str], pattern: re.Pattern, now: dt.date
     vids = client.videos_by_ids(ids)
     subs = subscriber_map(client.channels_by_ids([(v.get("snippet") or {}).get("channelId", "") for v in vids]))
     return {v["id"]: video_row(v, subs, pattern, now) for v in vids if v.get("id")}
+
+
+def missing_fields(rows: list[dict]) -> list[str]:
+    """Ids whose length, title or publish date is absent: uncertain, never counted as zero or short."""
+    return [r["id"] for r in rows if r.get("missing")]
+
+
+def empty_searches(history: list[dict], order: str) -> list[str]:
+    return [f"'{h.get('phrase')}' ({h.get('duration')})" for h in history
+            if h.get("order") == order and any(pg.get("empty") for pg in h.get("pages") or [])]
 
 
 def english(r: dict) -> bool:
@@ -309,6 +323,14 @@ def run(client: Client, ledger: QuotaLedger, phrases: list[str], pattern: str, g
         return {"complete": False, "stopped": str(e)}
     pick = lambda ids: [rows[i] for i in dict.fromkeys(ids) if i in rows]  # noqa: E731
     raw = {"wave": pick(wave_ids), "rivals": pick(rival_ids), "gap": pick(gap_ids)}
+    history = getattr(client, "search_history", [])[history_start:]
+    for name, order in (("wave", "viewCount"), ("rivals", "date"), ("gap", "relevance")):
+        empty = empty_searches(history, order)
+        if empty:
+            cov[name].append(f"{name}: empty API reply for {', '.join(empty)}; uncertain, not zero")
+        gaps = missing_fields(raw[name])
+        if gaps:
+            cov[name].append(f"{name}: length, title or publish date missing for {', '.join(gaps)}; uncertain")
     out = summarise(raw["wave"], raw["rivals"], raw["gap"], exclude or set(), now, gap_phrase)
     coverage = {k: {"complete": not v, "notes": v} for k, v in cov.items()}
     coverage = with_uncertain_rivals(coverage, raw["rivals"], exclude or set())
@@ -352,6 +374,20 @@ def coverage_of(result: dict) -> dict:
                 note = "pending continuation in saved search provenance; observed counts are bounded"
                 if note not in cov[component]["notes"]:
                     cov[component]["notes"].append(note)
+            component = {"viewCount": "wave", "date": "rivals", "relevance": "gap"}.get(search.get("order"))
+            if component and (not pages or any(pg.get("empty") for pg in pages)):
+                cov[component]["complete"] = False
+                note = "empty API reply in saved search provenance; uncertain, not zero"
+                if note not in cov[component]["notes"]:
+                    cov[component]["notes"].append(note)
+        for name in ("wave", "rivals", "gap"):
+            rows = (result.get("raw") or {}).get(name) or []
+            if any(r.get("missing") or not r.get("title") or not r.get("published") or not r.get("seconds")
+                   for r in rows):
+                cov[name]["complete"] = False
+                note = "length, title or publish date missing in saved rows; uncertain"
+                if note not in cov[name]["notes"]:
+                    cov[name]["notes"].append(note)
         return cov
     ok = bool(result.get("coverageComplete", False))
     return {k: {"complete": ok, "notes": [] if ok else ["older read: overall coverage incomplete"]}
@@ -388,7 +424,29 @@ def validate_config(config: dict) -> dict:
     gap = config.get("gapPhrase", phrases[0])
     if not isinstance(gap, str) or not gap.strip():
         raise ValueError("gapPhrase must be nonempty")
-    return {"phrases": phrases, "pattern": pattern, "exclude": sorted(set(exclude)), "gapPhrase": gap}
+    out = {"phrases": phrases, "pattern": pattern, "exclude": sorted(set(exclude)), "gapPhrase": gap}
+    for k in ("reviewedBy", "reviewedAt"):
+        if k in config:
+            out[k] = config[k]
+    return out
+
+
+def check_reviewed(config: dict, row: dict) -> None:
+    """J6838: a write config must name the row's own phrase and carry who reviewed it and when."""
+    if not str(config.get("reviewedBy") or "").strip() or not str(config.get("reviewedAt") or "").strip():
+        raise ValueError("config lacks reviewedBy/reviewedAt; a person must review it before any write")
+    if dt_or_none(config["reviewedAt"]) is None:
+        raise ValueError("config reviewedAt is not a date")
+    phrase = str(row.get("phrase") or "").strip().lower()
+    if not phrase or phrase not in [p.strip().lower() for p in config["phrases"]]:
+        raise ValueError(f"config phrases do not include the row's own phrase {row.get('phrase')!r}")
+
+
+def dt_or_none(value) -> dt.date | None:
+    try:
+        return dt.date.fromisoformat(str(value)[:10])
+    except ValueError:
+        return None
 
 
 def load_config(row: dict, configs: dict | None = None) -> dict:
@@ -424,16 +482,48 @@ def lane(busy: float, big: bool, rules: dict) -> str:
     return "green" if busy <= rules.get("busyPass", 3) else "amber"
 
 
-def write_scores(result: dict, topic: str, path: pathlib.Path = SCORES_PATH, now: dt.datetime | None = None) -> dict:
+def strike_outs(result: dict, evidence: pathlib.Path) -> list[dict]:
+    """Every struck-out video seen in the read, with the evidence file, its sha256, the pattern and the read date."""
+    sha = hashlib.sha256(evidence.read_bytes()).hexdigest()
+    seen: dict[str, dict] = {}
+    for rows in (result.get("raw") or {}).values():
+        for r in rows:
+            seen.setdefault(r["id"], r)
+    out = []
+    for vid_id in result.get("exclude") or []:
+        r = seen.get(vid_id, {})
+        out.append({"id": vid_id, "title": r.get("title", ""), "channel": r.get("channel", ""), "subs": r.get("subs"),
+                    "evidence": evidence.name, "sha256": sha, "pattern": result.get("pattern"),
+                    "readAt": str(result.get("readAt", ""))[:10]})
+    return out
+
+
+def dump_scores(doc: dict, path: pathlib.Path) -> None:
+    """scores.json keeps its 1-space layout; write a temporary file beside it, then swap."""
+    tmp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+    try:
+        tmp.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n")
+        os.replace(tmp, path)
+    finally:
+        with contextlib.suppress(FileNotFoundError):
+            tmp.unlink()
+
+
+def write_scores(result: dict, topic: str, path: pathlib.Path = SCORES_PATH, now: dt.datetime | None = None,
+                 evidence: pathlib.Path | None = None) -> dict:
     """Put each component whose coverage is complete on the row: wave, advisory apiGap, lane check.
 
     A component with incomplete coverage is skipped and its existing scorecard field left untouched (a bounded rival
     page never becomes a green lane; a bounded wave page never becomes a wave count). Nothing complete: nothing written.
-    The browser `gap` and score.gap are never touched. Returns the row with `_written` / `_skipped` lists."""
+    An older read never replaces a newer one; an API lane check is refused when another source checked the same day or
+    later, and an API green never replaces another source's red (a person confirms that by hand).
+    The browser `gap` and score.gap are never touched. Returns the row with `_written` / `_skipped` / `_bigStrikes`."""
     if not result.get("complete"):
         raise ValueError("incomplete result; scorecard not written")
     if result.get("topic") != topic:
         raise ValueError("saved evidence topic missing or mismatched; explicit migration required")
+    if evidence is None or not evidence.is_file():
+        raise ValueError("write needs the saved evidence file (--out or --rescore) for the strike-out record")
     config = validate_config(result.get("topicResearch"))
     if (result.get("phrases") != config["phrases"] or result.get("pattern") != config["pattern"]
             or result.get("gapPhrase") != config["gapPhrase"]
@@ -446,32 +536,73 @@ def write_scores(result: dict, topic: str, path: pathlib.Path = SCORES_PATH, now
     row = next((r for r in doc["items"] if r.get("id") == topic), None)
     if row is None:
         raise KeyError(f"{topic} not in {path.name}")
+    check_reviewed(config, row)
     w, g, rv = result["wave"], result["gap"], result["rivals"]
     written, skipped = [], {k: c["notes"] for k, c in cov.items() if not c["complete"]}
-    if cov["wave"]["complete"]:
+
+    def newer(field: str, at: str) -> bool:
+        held = dt_or_none((row.get(field) or {}).get("at"))
+        if held and held > dt.date.fromisoformat(at):
+            skipped[field] = [f"row holds a newer read ({held}) than this one ({at})"]
+            return True
+        return False
+
+    if cov["wave"]["complete"] and not newer("wave", w["at"]):
         row["wave"] = {k: w[k] for k in ("at", "days", "hits", "views", "small", "langUnknown", "subsUnknown")} | {"source": w["source"]}
         written.append("wave")
-    if cov["gap"]["complete"]:
+    if cov["gap"]["complete"] and not newer("apiGap", g["at"]):
         flagged = [f"{r['rank']}:{'/'.join(r['weak'])}" for r in result["videos"]["gap"] if r["weak"]]
         row["apiGap"] = {"phrase": g["phrase"], "weak": g["weak"], "at": g["at"],
                          "basis": f"YouTube Data API relevance top {g['of']} (topic_wave.py): {', '.join(flagged) or 'none weak'}."}
         written.append("apiGap")
     if cov["rivals"]["complete"]:
-        check = {"at": rv["at"], "busyRealPerDay": rv["busyRealPerDay"], "bigChannel": rv["bigChannel"],
-                 "lane": lane(rv["busyRealPerDay"], rv["bigChannel"], doc.get("rules") or {}),
-                 "basis": f"YouTube Data API (topic_wave.py): {rv['count']} English longs 4 min+ from 1k+ channels in 7 days"
-                          + (f"; a 100k+ channel posted, counts until {rv['bigChannelUntil']}" if rv["bigChannel"] else "") + "."}
-        if rv.get("bigChannelUntil"):
-            check["bigChannelUntil"] = rv["bigChannelUntil"]
-        air = market_track.parse_iso_utc(str(row.get("air") or "")[:10] + "T00:00:00Z") if row.get("air") else None
-        if air:
-            check["daysBefore"] = (air.date() - dt.date.fromisoformat(rv["at"])).days
-        checks = [c for c in row.get("laneChecks") or [] if c.get("at") != rv["at"] or c.get("source") != "topic_wave"]
-        row["laneChecks"] = checks + [check | {"source": "topic_wave"}]
-        written.append("laneChecks")
-    doc["updatedAt"] = market_track.iso_utc(now or market_track.utc_now())
-    path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
-    return {**row, "_written": written, "_skipped": skipped}
+        at = dt.date.fromisoformat(rv["at"])
+        prior = row.get("laneChecks") or []
+        later = [c for c in prior if (dt_or_none(c.get("at")) or dt.date.min) > at
+                 or (c.get("source") != "topic_wave" and dt_or_none(c.get("at")) == at)]
+        lane_now = lane(rv["busyRealPerDay"], rv["bigChannel"], doc.get("rules") or {})
+        others = sorted((c for c in prior if c.get("source") != "topic_wave" and dt_or_none(c.get("at"))),
+                        key=lambda c: dt_or_none(c.get("at")))
+        if later:
+            skipped["laneChecks"] = [f"a lane check dated {later[0].get('at')} ({later[0].get('source', 'unknown source')}) "
+                                     "is the same day or later; older API read refused"]
+        elif lane_now == "green" and others and others[-1].get("lane") == "red":
+            skipped["laneChecks"] = [f"API green would replace a red from {others[-1].get('source', 'another source')} "
+                                     f"({others[-1].get('at')}); a person must confirm by hand"]
+        else:
+            check = {"at": rv["at"], "busyRealPerDay": rv["busyRealPerDay"], "bigChannel": rv["bigChannel"],
+                     "lane": lane_now,
+                     "basis": f"YouTube Data API (topic_wave.py): {rv['count']} English longs 4 min+ from 1k+ channels in 7 days"
+                              + (f"; a 100k+ channel posted, counts until {rv['bigChannelUntil']}" if rv["bigChannel"] else "") + "."}
+            if rv.get("bigChannelUntil"):
+                check["bigChannelUntil"] = rv["bigChannelUntil"]
+            air = market_track.parse_iso_utc(str(row.get("air") or "")[:10] + "T00:00:00Z") if row.get("air") else None
+            if air:
+                check["daysBefore"] = (air.date() - at).days
+            checks = [c for c in prior if c.get("at") != rv["at"] or c.get("source") != "topic_wave"]
+            checks.append(check | {"source": "topic_wave"})
+            row["laneChecks"] = sorted(checks, key=lambda c: str(c.get("at") or ""))
+            written.append("laneChecks")
+    strikes = strike_outs(result, evidence)
+    if written:
+        kept = [s for s in row.get("strikeOuts") or [] if s.get("evidence") != evidence.name]
+        row["strikeOuts"] = kept + strikes
+        doc["updatedAt"] = (now or market_track.utc_now()).date().isoformat()
+        dump_scores(doc, path)
+    big = [s for s in strikes if (s.get("subs") or 0) >= BIG_SUBS]
+    return {**row, "_written": written, "_skipped": skipped, "_bigStrikes": big}
+
+
+def unmatched_in_window(result: dict) -> list[dict]:
+    """Wave/rival rows inside their window and 4 min+ that the title pattern missed, for a person to check."""
+    out, seen = [], set()
+    for name, days in (("wave", WAVE_DAYS), ("rivals", RIVAL_DAYS)):
+        for r in (result.get("raw") or {}).get(name) or []:
+            if (not r.get("onTopic") and r["id"] not in seen and r.get("ageDays") is not None
+                    and 0 <= r["ageDays"] <= days and (r.get("seconds") or 0) >= LONG_MIN_S):
+                seen.add(r["id"])
+                out.append(r)
+    return out
 
 
 def markdown(result: dict, topic: str) -> str:
@@ -486,6 +617,10 @@ def markdown(result: dict, topic: str) -> str:
     cov = coverage_of(result)
     lines += ["Coverage: " + ", ".join(f"{k} {'complete' if c['complete'] else 'INCOMPLETE (not written)'}" for k, c in cov.items()), ""]
     lines += [f"- {n}" for n in result.get("notes") or []]
+    unmatched = unmatched_in_window(result)
+    lines += ["", "## in-window videos the pattern did not match (check for misses)", ""]
+    lines += [f"- {r['id']} | {r['title'].replace('|', '/')} | {r['channel'].replace('|', '/')} | {r['views']} views"
+              for r in unmatched] or ["- none"]
     for name, rows in result["videos"].items():   # raw rows stay in the JSON only
         lines += ["", f"## {name} (strike off-topic ones with --exclude ID)", "", "| id | title | channel | subs | views | min | age d | lang | flags |", "|---|---|---|---|---|---|---|---|---|"]
         for r in rows:
@@ -518,8 +653,12 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if not a.topic:
         ap.error("--topic is required")
-    row = next((r for r in json.loads(a.scores.read_text())["items"] if r.get("id") == a.topic), {"id": a.topic})
+    row = next((r for r in json.loads(a.scores.read_text())["items"] if r.get("id") == a.topic), None)
+    if row is None:   # J6838: refused before any API call
+        ap.error(f"unknown topic {a.topic}: not a row in {a.scores.name}")
     configs = json.loads(a.config.read_text()) if a.config else None
+    if configs is not None and (not isinstance(configs, dict) or a.topic not in configs):
+        ap.error(f"--config has no entry for {a.topic}")
     try:
         try:
             config = load_config(row, configs)
@@ -569,11 +708,13 @@ def main(argv: list[str] | None = None) -> int:
             print("not written: incomplete read", file=sys.stderr)
             return 3
         try:
-            row = write_scores(result, a.topic, a.scores)
+            row = write_scores(result, a.topic, a.scores, evidence=a.out or a.rescore)
         except ValueError as e:
             print(f"not written: {e}", file=sys.stderr)
             return 4
-        print(f"wrote {', '.join(row['_written'])} for {a.topic} to {a.scores}")
+        print(f"wrote {', '.join(row['_written']) or 'nothing'} for {a.topic} to {a.scores}")
+        for s in row["_bigStrikes"]:
+            print(f"struck out from a 100k+ channel: {s['id']} {s['channel']} ({s['subs']:,} subs) '{s['title']}'")
         for k, why in row["_skipped"].items():
             print(f"skipped {k} (coverage incomplete): {'; '.join(why)}", file=sys.stderr)
     return 0 if result.get("complete") else 3
