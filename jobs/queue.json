@@ -1,5 +1,5 @@
 {
-  "next_id": 6845,
+  "next_id": 6846,
   "jobs": [
     {
       "id": "J0886",
@@ -257614,6 +257614,35 @@
         "check_at": "2026-12-24T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6845",
+      "title": "WW2 022 Yamato: final packaging score and private watch handoff after title formula",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief follow-up from J6833, 23 December 2026. Finish the existing Yamato first-cut handoff once J6211 selects the channel title formula. Do not select a final title or thumbnail before that dependency.\n\n1. Read the J6833 recorded ruling and latest WW2:022 film_scores.json row, including the blind script second opinion. Preserve the accepted v02 master SHA-256 0a5a3f8b3a5469ddd37d2e0baba8c3ce8970efc5f5b7e730871204b682e5bf42 and J6832 bounded independent QA. This is not authority to re-render or generate narration.\n2. Apply the J6211-approved title direction to Yamato; choose the existing thumbnail only after verifying it at 168 px and checking that title, thumbnail and the actual first 30 seconds promise the same story. Record the exact second the promise starts. Update the existing scorecard packaging fields and full topic/title/thumbnail score; never turn unknown into zero or a pass. Recheck any final title change against the opening. Keep current topic/lane readings dated; this job sets no air date.\n3. Bring the exact final pair, scorecard and private cut handoff to the elected Chief. After Chief acceptance, put this exact already-QA-reviewed cut on the existing board UAT route with a working private Play link for Ben. Read back that it is the correct WW2:022 v02 card and avoid duplicate cards. Record any real missing input as a typed hold with a concrete retry; do not ask Ben to decide packaging.\nNo upload, scheduling, privacy change, Buffer, spend or new VO. No score-only trim to gain a point. Any substantive fix goes to its own bounded cut job and independent recheck. The score remains advisory until J5436 establishes the marks; retain all other release gates.\n",
+      "ref": "",
+      "film": "022",
+      "stage": "thumbs",
+      "after": "J6211",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-23T09:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T09:11Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Finish Yamato packaging and its private watch handoff after the title formula is chosen",
+      "kind": "listing",
+      "plain": "Checks the Yamato title and thumbnail, then prepares the film for Ben to watch"
     }
   ],
   "focus": [
