@@ -253001,6 +253001,11 @@
           "at": "2026-12-23T02:39Z",
           "by": "relay",
           "what": "condition verification queued: J6803"
+        },
+        {
+          "at": "2026-12-23T02:42Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-24T06:00:00Z"
         }
       ],
       "remaining_action": "Await corrected Edison and Tesla plan, independent KEEP and Chief cost approval before making pictures",
@@ -253023,10 +253028,12 @@
         "HOS:128"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief codex FIX upheld 23 Dec: v02 fails picture/word match, chapter silence, holds and provenance. J6801 repairs F1-F11/M1-M3; J6802 independently checks after J6801. Reopen only after exact-head KEEP, Chief plan/price authorization and accepted plan landing; review done alone is not KEEP. HOS PR #1253 stays unmerged; no generation. Cap 600 Flow credits, GBP 0.",
-        "check_at": "2026-12-23T03:39:53+00:00",
-        "recheck_task": "J6803"
+        "type": "input",
+        "condition": "J6803 verified 23 Dec: J6801 repair and J6802 independent review remain open; HOS PR #1253 remains OPEN at 407d1193fdeae7af03593c15103644afb1c43d3d. Still requires corrected plan, exact-head independent KEEP, Chief plan/price authorization and accepted plan landing. No generation; cap 600 Flow credits, GBP 0.",
+        "check_at": "2026-12-24T06:00:00Z",
+        "last_recheck": "J6803",
+        "checked_at": "2026-12-23T02:42:43+00:00",
+        "checked_by": "codex"
       }
     },
     {
