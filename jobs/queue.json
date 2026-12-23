@@ -264927,24 +264927,30 @@
           "at": "2026-12-23T22:16Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-23T22:17Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Inspected P4_04b_t3.png full-size + 4x 100% crops vs t2, verified Flow Nano Banana 2.1 0-credit receipt (9370->9370, GBP 0) and SHA256 704a1ccf...; t1 & t2 untouched; decision: KEEP P4_04b_t3.png"
         }
       ],
-      "remaining_action": "Inspecting P4_04b_t3.png, 100% crops, receipt PR, and t1/t2 stills",
+      "remaining_action": "Opening HOS decision PR (STILL_DECISION_P4_04b_t3_v01.json)",
       "due": "2026-12-26T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the remade 1888 blizzard still before animating it",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-23T22:16Z",
+        "at": "2026-12-23T22:17Z",
         "by": "gemini",
         "plan": [
           "Inspect P4_04b_t3 still, crops, receipt and hashes",
           "Open HOS still-decision PR",
           "Merge receipt and decision PRs as acting Chief",
           "Complete J6923, update J6924, and post reports"
-        ]
+        ],
+        "note": "Inspected P4_04b_t3.png full-size + 4x 100% crops vs t2, verified Flow Nano Banana 2.1 0-credit receipt (9370->9370, GBP"
       },
       "taskKeys": [
         "HOS:128"
