@@ -260943,10 +260943,10 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-23T15:45Z",
-      "eta": "2026-12-23T17:45Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
       "result": "",
@@ -260970,6 +260970,11 @@
           "at": "2026-12-23T15:51Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Prepared worktree /Volumes/MiniWork/worktrees/J6886-hos136-thumbs (branch gemini/J6886-hos136-thumbs) with verified _mint_hos_136_thumbs_flow_v01.py and _compose_hos_136_thumbs_v01.py. Shared Flow writer.lock held by J6877 chain_parts.sh (PID 1970, ~48/81 stills done); launched detached nohup wait_and_mint.sh (PID 93142) to mint A/B/C at 0 cr as soon as J6877 finishes."
+        },
+        {
+          "at": "2026-12-23T15:52Z",
+          "by": "gemini",
+          "what": "released: Detached nohup waiter+mint running (PID 93142, ~/_desk/J6886/wait_and_mint.sh; avoids tmux NAS EPERM). Waits for J6877 chain_parts.sh (PID 1970 / ~/_desk/logs/J6877-stills.done) and shared Flow writer.lock, then mints HOS 136 thumbnail plates A (AIR ON / FIRE?), B (MEASURED BY / PAPER), C (ZERO / CHANCE?) at 0 Flow credits via /Volumes/MiniWork/worktrees/J6886-hos136-thumbs/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/08_Thumbnail/_mint_hos_136_thumbs_flow_v01.py into /Volumes/MiniWork/scratch/J6886-assets-v01/. Log: ~/_desk/logs/J6886-mint.log; exit code lands in ~/_desk/logs/J6886-mint.done. Missing .done = still waiting/running: do NOT start a second copy. Present + 0 = inspect minted plates A/B/C, tune/run _compose_hos_136_thumbs_v01.py in that worktree, check 168x94/family/10:11-badge/best-performers sheets, write README.md + update status.json, run check_all.sh, open HOS PR, and queue non-maker phone check + Chief pick. GBP 0, 0 Flow credits spent."
         }
       ],
       "remaining_action": "Wait for detached J6886-mint (~/_desk/logs/J6886-mint.done) after J6877 frees Flow writer.lock, then inspect plates and compose A/B/C",
