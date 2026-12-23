@@ -2725,8 +2725,8 @@
 
   // Two scores out of 10 on every channel (Ben, 22 Dec 2026: "scoring the packaging, the title and research, and scoring
   // the video itself"): the topic with its title and thumbnail, then the finished cut, with what to fix while it still can be.
-  const topicClears = it => it.total != null && it.total >= scoreBar(it);
-  const firstScoreOk = it => !it.firstScore || it.firstScore.total == null ? null : topicClears(it) && it.firstScore.total >= 8;
+  // Both scores need 8 of 10, the first with 5 of its 6 topic points (Ben, 23 Dec 2026). scripts/film_score.py decides.
+  const firstScoreOk = it => (it.firstScore || {}).ready ?? null;
   function filmScoreBlock(it, meta) {
     const f = it.filmScore;
     const covered = ((meta || {}).channels || []).includes(it.channel);
@@ -2740,7 +2740,7 @@
       return `<p class="meta"><b>${n}. ${label}: <span class="${cls}">${total != null ? esc(total) : "?"}/${esc(outOf)}</span></b> <span class="tag ${cls}">${esc(state)}</span></p>`;
     };
     const first = it.firstScore;
-    const topicOk = topicClears(it), firstOk = firstScoreOk(it);
+    const topicOk = it.total != null && it.total >= ((first || {}).topicMark || 5), firstOk = firstScoreOk(it);
     const firstState = firstOk == null ? "Not fully marked" : firstOk ? "Strong" : topicOk ? "Title or thumbnail to fix" : "Topic below its mark";
     const filmState = f.ready == null ? "Not fully marked" : f.ready ? (live ? "Well made" : "Ready to go live") : live ? "Below the mark" : "Fix before it goes live";
     const fixes = live ? [] : [...((pack || {}).fixes || []), ...(f.fixes || [])];
@@ -2764,9 +2764,9 @@
       <p class="meta">Field Order History. A film that beats one sets the new mark.</p></div></section>`;
   }
 
-  // The bar a dated film must clear to keep its date (Ben, 2 Dec): Field Order History 6/6; Orbit and HOS keep a
-  // finished film at 4/6 or better. New topics need 6/6 everywhere.
-  const scoreBar = it => it.channel === "ww2" ? 6 : 4;
+  // The bar a dated film must clear to keep its date (Ben, 2 Dec): Orbit and HOS keep a finished
+  // film at 4/6 or better. Field Order History needs 5/6 (Ben, 21 Dec: "Ok to 5/6"), and so does every new topic.
+  const scoreBar = it => it.channel === "ww2" ? 5 : 4;
 
   // Recent popular videos on the same subject. Shown, never scored, until films we have not tested yet agree (22 Dec).
   function waveLine(it) {
@@ -2979,7 +2979,7 @@
       ${scoreCh === "all" || scoreCh === "ww2" ? filmRecords(sc.filmScores) : ""}
       ${scoreCalibration(sc.calibration)}`;
     return `<div class="top"><h1>Score</h1></div>
-      <p class="meta"><b>Two scores out of 10, on every channel.</b> The first marks the topic, the title and the thumbnail. The second marks the finished film. Anything weak is listed on the card, so it can be fixed before the film goes live.${(sc.filmScores || {}).provisional ? " The pass marks are still being tested." : ""}</p>
+      <p class="meta"><b>Two scores out of 10, on every channel.</b> The first marks the topic, the title and the thumbnail. The second marks the finished film. Each needs 8. Anything weak is listed on the card, so it can be fixed before the film goes live.${(sc.filmScores || {}).provisional ? " The pass marks are still being tested." : ""}</p>
       <details class="score-numbers" data-disclosure="score-how"><summary>How a topic is scored</summary><p class="meta"><b class="green">Pass 6/6</b> goes ahead. <b class="amber">Amber</b> is one point short and can often be fixed. <b class="red">Fail</b> is shelved. New topics need 6/6 on every channel; Orbit and History of Science keep a finished film's date at 4/6 or better. Scores are re-checked every Monday, and 7 days, 2 days and on the morning before air.</p></details>
       <div class="chips mkt-chips" role="group" aria-label="Filter by channel">${chips}</div>
       <div class="chips mkt-chips" role="group" aria-label="View">${viewChips}</div>

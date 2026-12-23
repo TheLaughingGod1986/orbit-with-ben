@@ -575,7 +575,7 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | 
     for it in items:
         it["filmScore"] = films["films"].get(it["id"])
         if it["filmScore"]:
-            it["firstScore"] = film_score.first_score(it["total"], it["filmScore"]["packaging"])
+            it["firstScore"] = film_score.first_score(it["total"], it["filmScore"]["packaging"], films["rules"])
     return {"schemaVersion": 1, "updatedAt": ledger.get("updatedAt", ""), "rules": rules, "items": items,
             "calibration": calibration(items), "expect": EXPECT, "published": pub,
             "filmScores": {k: films[k] for k in ("updatedAt", "provisional", "rules", "channels", "records")}}

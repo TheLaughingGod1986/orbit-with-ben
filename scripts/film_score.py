@@ -21,8 +21,9 @@ into points, so nobody types a score by hand:
   payoff    details planted early that come back late: two or more (2), one (1), none (0)
   pictures  the longest any picture is held: 12 seconds or less (2), 19 (1), longer (0)
 
-A film is ready at 8 or more with no 0. Below that it goes back for the fixes listed on its row. The marks are
-provisional until the 24 December 2026 review (J5436); until then the score advises and holds nothing.
+Both scores need 8 out of 10 (Ben, 23 Dec 2026: "Ok go with 8 out of 10 for both"). The first also needs at least 5 of
+the topic's 6 points, so a strong title and thumbnail cannot carry a weak topic. The second needs no 0. Below that the
+film goes back for the fixes listed on its row, for at most two rounds; then the Chief decides.
 
 Ledger: 05_Analytics/scorecard/film_scores.json. `python3 scripts/film_score.py` prints the table.
 """
@@ -34,7 +35,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LEDGER = "05_Analytics/scorecard/film_scores.json"
-RULES = {"passMark": 8, "openFull": 40, "openHalf": 70, "heldFull": 0.75, "heldHalf": 0.5,
+RULES = {"passMark": 8, "firstMark": 8, "topicMark": 5, "openFull": 40, "openHalf": 70, "heldFull": 0.75, "heldHalf": 0.5,
          "pictureFull": 12, "pictureHalf": 19}
 CHECKS = (("opening", "Opening"), ("question", "Question held"), ("people", "Someone to follow"),
           ("payoff", "Planted and paid off"), ("pictures", "Pictures"))
@@ -82,12 +83,14 @@ def packaging(film: dict) -> dict | None:
             "fixes": [f for f in film.get("packFixes") or [] if isinstance(f, str)]}
 
 
-def first_score(topic: int | None, pack: dict | None) -> dict | None:
+def first_score(topic: int | None, pack: dict | None, rules: dict = RULES) -> dict | None:
     """Score 1 out of 10: the topic's points (out of 6) plus the packaging's (out of 4). Unknown while either is."""
     if pack is None:
         return None
     known = isinstance(topic, int) and pack["total"] is not None
-    return {"total": topic + pack["total"] if known else None, "outOf": 10}
+    total = topic + pack["total"] if known else None
+    return {"total": total, "outOf": 10, "passMark": rules["firstMark"], "topicMark": rules["topicMark"],
+            "ready": total >= rules["firstMark"] and topic >= rules["topicMark"] if known else None}
 
 
 def second(film: dict) -> dict | None:

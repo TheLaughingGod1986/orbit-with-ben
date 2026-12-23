@@ -1954,7 +1954,9 @@ console.log('simpler board ok');
   assert(at(up, '006') > -1 && at(up, '006') < at(up, '015') && at(up, '015') < at(up, '009'), 'Coming up: next film first, then by date');
   assert((up.match(/Next · /g) || []).length === 1 && /Next · Airs 5 Dec/.test(up), 'only the next film is marked Next');
   assert(at(up, '001') === -1 && at(up, '018') === -1 && at(up, '016') === -1, 'aired, idea and shelved films stay off Coming up');
-  assert(up.includes('Dated, but the topic is below the mark') && up.includes('Topic below the mark (needs 6/6)'), 'a dated FOH film under 6/6 sits under review');
+  assert(up.includes('Dated, but the topic is below the mark') && up.includes('Topic below the mark (needs 5/6)'), 'a dated FOH film under 5/6 sits under review');
+  const five = t.scoreTab({scorecard: {items: [mk('021', 'ww2', '2026-12-29', 5, 'amber', 'upcoming')], published: [], calibration: {n: 0}}}, NOW3);
+  assert(five.includes('Coming up 1') && !five.includes('below the mark'), 'a dated FOH film at 5/6 goes out (Ben, 21 Dec)');
   assert(up.indexOf('Dated, but the topic') > at(up, '015') && up.indexOf('Dated, but the topic') < at(up, '009'), 'films going out come first; under review below');
   assert(up.includes('Coming up 2'), 'Coming up counts only films going out');
   assert(up.includes('Score checked 3 Dec (today)') && up.includes('Still valid'), 'each card says when its score was checked');
@@ -2040,7 +2042,7 @@ print(json.dumps({'jobStates': k.job_state_records(jobs), 'done': k.completed_jo
   const NOWT = Date.parse('2026-12-22T18:00:00Z');
   const checks = pts => [['opening', 'Opening'], ['question', 'Question held']].map(([key, label], i) => ({key, label, points: pts[i], why: `why <${key}>`}));
   const mk = (id, over = {}) => ({id, channel: 'ww2', channelName: 'Field Order History', film: id.slice(4), title: `Film ${id}`, stage: 'upcoming', air: '2026-12-29', total: 6, verdict: 'pass', points: {}, laneChecks: [],
-    firstScore: {total: 9, outOf: 10}, filmScore: {total: 7, outOf: 10, ready: false, passMark: 8, checks: checks([2, 1]), fixes: ['Cut the <middle>.'], packaging: {total: 3, fixes: ['New thumbnail.'], checks: []}, markedAt: '2026-12-22'}, ...over});
+    firstScore: {total: 9, outOf: 10, passMark: 8, topicMark: 5, ready: true}, filmScore: {total: 7, outOf: 10, ready: false, passMark: 8, checks: checks([2, 1]), fixes: ['Cut the <middle>.'], packaging: {total: 3, fixes: ['New thumbnail.'], checks: []}, markedAt: '2026-12-22'}, ...over});
   const bd = items => ({tracker: {videos: []}, scorecard: {items, published: [], calibration: {n: 0}, filmScores: {channels: ['ww2', 'owb', 'hos'], records: [{name: 'Views in 7 days', mark: '445', film: 'Stuka'}]}},
     fieldOrder: {name: 'Field Order History', targets: [{name: 'Subscribers', current: 3, target: 1000, asOf: '2026-12-22T06:45Z'}, {name: 'Public watch hours (estimate)', current: 189, target: 4000}, {name: 'Public watch hours (estimate)', current: 189, target: 8000}]}});
   t.setScoreCh('all'); t.setScoreView('upcoming');
@@ -2063,8 +2065,10 @@ print(json.dumps({'jobStates': k.job_state_records(jobs), 'done': k.completed_jo
   const opinion = m => { const f = mk('WW2:006'); f.filmScore.second = {mark: m, outOf: 10}; return t.scoreTab(bd([f]), NOWT); };
   assert(opinion(5).includes('Second opinion: 5/10') && opinion(5).includes('Trust the lower one'), 'a much lower second opinion is pointed out');
   assert(opinion(6).includes('Second opinion: 6/10') && !opinion(6).includes('Trust the lower one') && !tab.includes('Second opinion'), 'a close one is only shown, and none is invented');
-  const weak = t.scoreTab(bd([mk('WW2:003', {total: 4, verdict: 'fail', firstScore: {total: 8, outOf: 10}})]), NOWT);
-  assert(weak.includes('Topic below its mark'), 'good packaging never hides a weak topic');
+  const weak = t.scoreTab(bd([mk('WW2:003', {total: 4, verdict: 'fail', firstScore: {total: 8, outOf: 10, passMark: 8, topicMark: 5, ready: false}})]), NOWT);
+  assert(weak.includes('Topic below its mark') && !weak.includes('Strong</span>'), 'good packaging never hides a weak topic');
+  const seven = t.scoreTab(bd([mk('OWB:003', {channel: 'owb', total: 5, firstScore: {total: 7, outOf: 10, passMark: 8, topicMark: 5, ready: false}})]), NOWT);
+  assert(seven.includes('Title or thumbnail to fix'), 'under 8 with a good topic points at the title or thumbnail (Ben, 23 Dec)');
   const blank = t.scoreTab(bd([mk('OWB:004', {channel: 'owb', filmScore: null, firstScore: null})]), NOWT);
   assert(blank.includes('not marked yet'), 'an unmarked film on any channel says so');
   const calm = t.scoreTab(bd([mk('OWB:005', {channel: 'owb', filmScore: {calm: true}})]), NOWT);

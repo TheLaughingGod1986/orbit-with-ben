@@ -54,9 +54,19 @@ class FilmScore(unittest.TestCase):
         self.assertIsNone(film_score.packaging({"packaging": {**full, "thumbReads": None}})["total"])
         self.assertIsNone(film_score.packaging({}))
 
+    def test_first_score_needs_8_and_5_topic_points(self):
+        """Ben, 23 Dec 2026: "Ok go with 8 out of 10 for both"."""
+        ready = lambda topic, pack: film_score.first_score(topic, {"total": pack})["ready"]  # noqa: E731
+        self.assertTrue(ready(5, 3))
+        self.assertFalse(ready(5, 2))    # 7 of 10
+        self.assertFalse(ready(4, 4))    # 8 of 10, but the topic is weak
+        self.assertIsNone(ready(None, 4))
+        self.assertIsNone(ready(6, None))
+
     def test_first_score_adds_the_topic_and_is_unknown_while_either_half_is(self):
         pack = {"total": 3}
-        self.assertEqual(film_score.first_score(6, pack), {"total": 9, "outOf": 10})
+        first = film_score.first_score(6, pack)
+        self.assertEqual((first["total"], first["outOf"], first["ready"]), (9, 10, True))
         self.assertIsNone(film_score.first_score(None, pack)["total"])
         self.assertIsNone(film_score.first_score(6, {"total": None})["total"])
         self.assertIsNone(film_score.first_score(6, None))
