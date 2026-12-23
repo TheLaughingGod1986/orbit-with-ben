@@ -1,5 +1,5 @@
 {
-  "next_id": 6840,
+  "next_id": 6841,
   "jobs": [
     {
       "id": "J0886",
@@ -9989,6 +9989,11 @@
           "at": "2026-12-16T08:47Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-23T08:45:00Z"
+        },
+        {
+          "at": "2026-12-23T08:45Z",
+          "by": "relay",
+          "what": "condition verification queued: J6840"
         }
       ],
       "remaining_action": "Wait for seven clean daily dry runs of the move, then move the studio engine to its own repo",
@@ -10025,10 +10030,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6133, claudecode, 16 Dec 08:5xZ): official streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) reads 0, needs 7. Cause: the daily dry run has recorded NO day since 11 Dec. history.jsonl last rows are 10 Dec (left 0, commit 1bd1acb9dd) and 11 Dec (left 0, commit 5f95086cd4, history commit 9da788c74b); nothing for 12-16 Dec, and a missed day ends the streak. So the PR #1833 fix held for the two days that ran, but the 16 Dec move window is lost. Chief: find out why the daily studio_split --git run (Claude-authored commits \"dry run of the move: N left on <day>\") stopped after 11 Dec and restart it. Earliest seventh clean day is 7 days after it resumes (23 Dec if it runs 17-23 Dec). J3962 still owns the live move and proof; parent stays 3/4; move authorization and token probe remain valid; the day-before notice must be re-set for the new window.",
-        "check_at": "2026-12-23T08:45:00Z",
+        "check_at": "2026-12-23T09:45:54+00:00",
         "last_recheck": "J6133",
         "checked_at": "2026-12-16T08:47:14+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6840"
       }
     },
     {
@@ -257057,6 +257063,37 @@
       "for": "claude",
       "kind": "chief",
       "plain": "Independently check the corrected topic research tools before they are used"
+    },
+    {
+      "id": "J6840",
+      "title": "Verify condition for J3012",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3012: NOT MET (J6133, claudecode, 16 Dec 08:5xZ): official streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) reads 0, needs 7. Cause: the daily dry run has recorded NO day since 11 Dec. history.jsonl last rows are 10 Dec (left 0, commit 1bd1acb9dd) and 11 Dec (left 0, commit 5f95086cd4, history commit 9da788c74b); nothing for 12-16 Dec, and a missed day ends the streak. So the PR #1833 fix held for the two days that ran, but the 16 Dec move window is lost. Chief: find out why the daily studio_split --git run (Claude-authored commits \"dry run of the move: N left on <day>\") stopped after 11 Dec and restart it. Earliest seventh clean day is 7 days after it resumes (23 Dec if it runs 17-23 Dec). J3962 still owns the live move and proof; parent stays 3/4; move authorization and token probe remain valid; the day-before notice must be re-set for the new window.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3012 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-23T08:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-23T08:45Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for seven clean daily dry runs of the move, then move the studio engine to its own repo",
+      "kind": "review",
+      "recheck_of": "J3012",
+      "due": "2026-11-27T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
