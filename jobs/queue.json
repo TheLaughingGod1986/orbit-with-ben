@@ -253489,9 +253489,14 @@
           "at": "2026-12-23T03:09Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J6798; starting inspection of J6795 logs and v05/v06-preview files"
+        },
+        {
+          "at": "2026-12-23T03:11Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Re-ran polish_gate jitter on both cuts: exact 84-frame match (shift=0, MAD 0.64/255). v05 cut 86 (343.100-346.630s, 4.34 Mbps) PASSES at 0.144 px (0.14354); v06-preview cut 78 (304.433-307.963s, 3.14 Mbps) FAILS at 0.35031 px at step 10 (0.00031 px over 0.35 limit, 0 reversals)."
         }
       ],
-      "remaining_action": "Inspecting J6795 logs and comparing row 39 Ariel push jitter on v06-preview and v05",
+      "remaining_action": "Confirming Phase 3 Studio Editor trim uses the uploaded v05 encode and checking v05 vs v06-preview encoding settings",
       "kind": "qa",
       "plain": "Check whether the one jitter flag on the Uranus trim preview is an encoding effect, and fix the preview if needed",
       "rerouted_from": {
@@ -253503,9 +253508,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-23T03:09Z",
+        "at": "2026-12-23T03:11Z",
         "by": "gemini",
         "plan": [
           "Compare row 39 jitter on v06-preview vs v05",
@@ -253513,7 +253518,7 @@
           "Test v05-bitrate preview re-encode and re-gate",
           "Report findings on #99 and finish"
         ],
-        "note": "Claimed J6798; starting inspection of J6795 logs and v05/v06-preview files"
+        "note": "Re-ran polish_gate jitter on both cuts: exact 84-frame match (shift=0, MAD 0.64/255). v05 cut 86 (343.100-346.630s, 4.34"
       },
       "taskKeys": [
         "OWB:033"
