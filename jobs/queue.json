@@ -253462,13 +253462,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-23T03:08Z",
-      "eta": "2026-12-23T05:08Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-23T02:15Z",
-      "result": "",
+      "result": "Confirmed row 39 Ariel push jitter FAIL on 033 v06-preview (0.35031 px vs 0.35 limit, 0 reversals) is purely a 2nd-gen keyint=250 (3.14 Mbps) re-encode artifact on the exact same 84 frames as v05 (0.144 px PASS, keyint=24, 4.34 Mbps; controlled v05 slice re-encode at medium crf=18 g=24 4.39 Mbps -> 0.156 px PASS). Confirmed Phase 3 Studio Editor trims uploaded v05 (oASsmqZfWU4, SHA-256 1bb4a006 verified) in-place and never uploads the preview. Ben already OK'd J6736.1 v06-preview (#7971032995, 22 Dec 23:00Z); preview untouched. Reported on #99; ~/_desk/J6798/check.json.",
       "history": [
         {
           "at": "2026-12-23T02:15Z",
@@ -253509,6 +253509,11 @@
           "at": "2026-12-23T03:14Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Posted full findings on #99 (~/_desk/J6798/report.md and check.json); closing J6798."
+        },
+        {
+          "at": "2026-12-23T03:14Z",
+          "by": "gemini",
+          "what": "done: Confirmed row 39 Ariel push jitter FAIL on 033 v06-preview (0.35031 px vs 0.35 limit, 0 reversals) is purely a 2nd-gen keyint=250 (3.14 Mbps) re-encode artifact on the exact same 84 frames as v05 (0.144 px PASS, keyint=24, 4.34 Mbps; controlled v05 slice re-encode at medium crf=18 g=24 4.39 Mbps -> 0.156 px PASS). Confirmed Phase 3 Studio Editor trims uploaded v05 (oASsmqZfWU4, SHA-256 1bb4a006 verified) in-place and never uploads the preview. Ben already OK'd J6736.1 v06-preview (#7971032995, 22 Dec 23:00Z); preview untouched. Reported on #99; ~/_desk/J6798/check.json."
         }
       ],
       "remaining_action": "Finished J6798 check and posted report on #99",
