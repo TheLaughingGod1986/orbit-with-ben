@@ -253540,10 +253540,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-23T13:11Z",
+      "eta": "2026-12-23T16:11Z",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
       "result": "",
@@ -253742,6 +253742,11 @@
           "at": "2026-12-23T12:40Z",
           "by": "gemini",
           "what": "released: Clean stopping point after step 5/7 + 6 Part 05 rows (session time budget). Part 04 18/18 complete (10 new + 2 retries: P4:08a t2 for medieval castle battlements, N4:FACEOFFb t2 for medieval Tudor village; both verified clean) with sheets/sheet_part04_18rows.jpg (sha eea7b72596d4) ready for independent checker. Part 05 now 8/18 done (6 new verified clean: P5:02b, P5:03a, P5:03b, P5:03c, P5:03d, P5:03e). All 18 generations this run 1376x768 on Flow Nano Banana 2.1, 0 cr, Flow bal 9980->9980, GBP 0; 75/104 total done, STILLS_MANIFEST_v03.json sha 2a9869907b1d in /Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/04_Generated-Clips/stills_v03/. Next worker resumes Parts 05-06 (29 rows left: P5 10, P6 19) using: python3 ~/_desk/J6793/run_stills_v03.py submit --batch part05 && python3 ~/_desk/J6793/run_stills_v03.py sheet --group part05 (then part06; dedicated Flow project e8dd3bf1-2255-47e5-8b4e-f17f04fc20c1)."
+        },
+        {
+          "at": "2026-12-23T13:11Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Finish remaining 10 Part 05 stills + sheet, then 19 Part 06 stills + sheet",
