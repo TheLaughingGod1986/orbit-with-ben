@@ -261916,17 +261916,22 @@
           "at": "2026-12-23T20:09Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Step 2 done: verified all 8 J6838 cases offline (including amber vs red bigChannelUntil, air-day boundary, real scores.json check); all 8 probes passed"
+        },
+        {
+          "at": "2026-12-23T20:11Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Step 3 done: all 13 mutations across the 8 J6838 changes caught by their tests (100%); full 73/73 test suite, 8/8 email ratchet and 5/5 private-network tests pass offline; PR #2252 CI green"
         }
       ],
-      "remaining_action": "Mutation-testing each of the 8 J6838 changes offline and running full test suite",
+      "remaining_action": "Writing jobs/reviews/J6891/REVIEW.md (KEEP), pushing cleanly, closing J6891 and posting thread report",
       "due": "2026-12-28T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the repaired research tool once more before it may change any film score",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-23T20:09Z",
+        "at": "2026-12-23T20:11Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 2252 head & J6838 8 changes",
@@ -261934,7 +261939,7 @@
           "Mutation-test each of the 8 changes & run full test suite",
           "Write REVIEW.md, push & finish J6891"
         ],
-        "note": "Step 2 done: verified all 8 J6838 cases offline (including amber vs red bigChannelUntil, air-day boundary, real scores.j"
+        "note": "Step 3 done: all 13 mutations across the 8 J6838 changes caught by their tests (100%); full 73/73 test suite, 8/8 email "
       }
     },
     {
