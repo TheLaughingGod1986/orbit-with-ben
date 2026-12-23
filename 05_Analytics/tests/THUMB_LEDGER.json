@@ -3208,6 +3208,38 @@
       },
       "evidence": "ww2-channel/02_Video-Projects/018_Ju-87-Stuka-Automatic-Dive-Pull-Out/11_Upload-Package/J6553_THUMBNAIL_TEST_READBACK.json",
       "note": "J6553 (claudecode, GBP 0): FOH 018 Stuka (YR4Hbvg5-iw) 3-way Thumbnail-only Test & Compare via Studio Experiments > A/B test on FOH Studio 9222. Lesson 8 reload 20:44:02Z: title unchanged, Public, live = 6-G DIVE (NARA 205002000, maxres unchanged before/after), no experiment present. Armed 20:48:42Z (experimentId 1, STARTED, 3 arms, hasTitles false): Arm 1 live 6-G DIVE, Arm 2 B PILOT BLACKOUT (NARA 342-FH-3A28592-A23276AC), Arm 3 C AUTO PULL-OUT (NARA 342-FH-3A28607-C23444AC). Pre-arm 168 px + Rule 13 check passed (claudecode; C's cowling badge is the StG 3 unit emblem, no national or Nazi insignia). Description Thumbnail: credit sentence updated to name all three (DESCRIPTION_v03, 20:49:25Z); experiment re-read intact afterwards. Baseline: J5227 Studio 15-21 Dec Pacific, 1,749 impressions, 1.9% CTR (suggested 2.6%, browse 0.2%). Stacked on OWB PR #2226 (T064)."
+    },
+    {
+      "id": "T066",
+      "status": "armed",
+      "started": "",
+      "channel": "hos",
+      "video": "bJkyjRru668",
+      "title": "Evolution: The Letter That Forced Darwin to Publish",
+      "job": "J6719",
+      "a": {
+        "maker": "claudecode",
+        "file": "02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_A_break_the_seal_v02.jpg",
+        "sha256": "008d49fd3dad0a1bd184f4917776bd8d9c6ad51cc70721b016cfa86960c2c53b",
+        "text": "BREAK THE SEAL?"
+      },
+      "b": {
+        "maker": "claudecode",
+        "file": "02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/Selected/hos_013_thumb_C_dont_open_it_v02.jpg",
+        "sha256": "8a2f60eaf5b46f3a7604c4433d9ab2b4c8f5bd54a9fc153ba6a44ae40842b344",
+        "text": "DON'T OPEN IT"
+      },
+      "result": null,
+      "film": "013",
+      "test_type": "thumbnail_only",
+      "experiment_id": 1,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
+      "arm_count": 2,
+      "armed_at_utc": "2026-12-22T22:02:35Z",
+      "note": "J6769 correction of PR #2230: armed/planned only. Hard reload 2026-12-22T22:35:47Z shows experiment 1 INITIALIZED, NOT_PUBLIC, two thumbnail arms and no title arms. Actual start remains empty until observed STARTED after Public. Both J6390 hashes and claudecode attribution retained. No Studio experiment replacement or restart.",
+      "planned_start_date": "2026-12-31",
+      "planned_publish_at_utc": "2026-12-31T18:00:00Z",
+      "evidence": "jobs/reviews/J6769/THUMB_TEST_READBACK.json"
     }
   ]
 }
