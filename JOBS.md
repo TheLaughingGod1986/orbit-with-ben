@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7016 | mini | blocked | claudecode | – | 011 picture · image · HOS 011 J5678: make 7 missing Part 01 opening plates as kept-still slow pushes (Route B) | a1989b69dd |
 | J7019 | mini | claimed | gemini | 2026-12-24T20:33Z | 011 picture · chief · HOS 011 J7016: reopen after J7018 ruling and close J7018 | J7018 |
 | J7020 | mini | open | – | – | 011 picture · for gemini · qa · HOS 011 J7016: non-maker check of t2 start stills P1:09 + P1:11 | J7016; HOS PR #1341 |
-| J7023 | mini | claimed | macbook | 2026-12-24T21:34Z | review · Verify condition for J6535 |  |
+| J7023 | mini | open | – | – | review · Verify condition for J6535 |  |
 | J7024 | mini | open | – | – | review · Verify condition for J6790 |  |
 
 Recently finished:
