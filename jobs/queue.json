@@ -269010,13 +269010,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T08:33Z",
-      "eta": "2026-12-24T10:33Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T08:32Z",
-      "result": "",
+      "result": "Condition NOT met at 08:34Z: J6900 batch still running (run_all_kept.sh PID 22619, group 05 of 7; runner PID 92749 holds studio-9222.lock per lsof; J6900-clips.done absent). J6964 kept blocked: jobs.py wait --type input --recheck J6967, check-at 2026-12-24T10:30Z. No reopen, no Studio touch.",
       "history": [
         {
           "at": "2026-12-24T08:32Z",
@@ -269032,6 +269032,11 @@
           "at": "2026-12-24T08:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T08:34Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met at 08:34Z: J6900 batch still running (run_all_kept.sh PID 22619, group 05 of 7; runner PID 92749 holds studio-9222.lock per lsof; J6900-clips.done absent). J6964 kept blocked: jobs.py wait --type input --recheck J6967, check-at 2026-12-24T10:30Z. No reopen, no Studio touch."
         }
       ],
       "remaining_action": "Verify readiness: Read Field Order History Lifetime totals on CDP port 9222 once studio-9222.lock is free, then import and commit analytics",
