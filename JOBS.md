@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7041 | mini | open (after J7040) | – | – | 026 thumbs · thumb · WW2 026 Akutan Zero: three thumbnails and one title each, before the script |  |
 | J7042 | mini | open | – | – | for codex · assembly · Relay: read stated reset times; missed-run alarm says when it could not check |  |
 | J7045 | mini | blocked | – | – | 010 upload · assembly · WW2 010: import the 48-hour Studio read into the tracker |  |
-| J7047 | mini | open | – | – | review · Verify condition for J6790 |  |
+| J7047 | mini | claimed | macbook-2 | 2026-12-24T22:40Z | review · Verify condition for J6790 |  |
 | J7048 | mini | open | – | – | review · Verify condition for J7016 |  |
 
 Recently finished:
