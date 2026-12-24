@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7026, J7027, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -39,16 +39,16 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5926 | mini | blocked | codex | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J6211 | mini | blocked | claudecode | – | listing · FOH plan part two: put one title formula on the next six films |  |
-| J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
-| J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
-| J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
+| J6212 | any | blocked | – | – | review · FOH plan part two: read the formula films and report to Ben |  |
+| J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: post and pin the comment once Public (Sat 2 January 17:00Z) |  |
+| J6218 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: 48-hour Studio read |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload the Uranus Short about the Miranda cliff (v05) Private, social only, Mon 18 Jan 2027 |  |
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
-| J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
+| J6535 | mini | open (after J5436) | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
 | J6542 | cloud | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6702 | mini | blocked | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | cloud | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
@@ -63,21 +63,21 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6774 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 post-public start confirmation |  |
 | J6775 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 14-day result |  |
 | J6776 | mini | blocked | – | – | 013 upload · studio · HOS 013: public pinned question |  |
-| J6780 | mini | blocked | codex | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, date from the 24 December review |  |
+| J6780 | mini | blocked | – | – | 013 upload · studio · Package and upload WW2 013 Ghost Army (The Rubber Tanks Built to Fool Germany) Private for 29 December 17:00 |  |
 | J6790 | mini | blocked | claudecode | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
-| J6845 | mini | open (after J6211) | – | – | 022 thumbs · listing · WW2 022 Yamato: final packaging score and private watch handoff after title formula |  |
+| J6845 | mini | open | – | – | 022 thumbs · listing · WW2 022 Yamato: final packaging score and private watch handoff after title formula |  |
 | J6848 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch-morning lane and listing check |  |
 | J6849 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch readback and pinned comment |  |
 | J6850 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: first 48-hour performance read |  |
-| J6854 | any | blocked | gemini | – | 021 edit · for gemini · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
+| J6854 | any | blocked | gemini | – | 021 edit · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
 | J6861 | mini | blocked | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
 | J6862 | mini | blocked | gemini | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
 | J6883 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
 | J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
-| J6894 | mini | blocked | – | – | 128 upload · for gemini · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
+| J6894 | mini | blocked | – | – | 128 upload · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
 | J6908 | any | open | – | – | 136 thumbs · for codex · review · HOS 136 Trinity: non-maker phone check of 3 thumbnails (J6886, PR #1275) |  |
 | J6909 | cloud | open (after J6908) | – | – | 136 thumbs · for claude · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6963 | mini | open | – | – | 136 edit · for codex · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 | J6974 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6978 | mini | blocked | – | – | for gemini · studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
+| J6978 | mini | blocked | – | – | studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
 | J6980 | mini | blocked | gemini | – | 012 upload · listing · WW2 012 Liberty Ships: Facebook link post, Sat 26 December 18:00Z |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
@@ -97,10 +97,27 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7006 | mini | open | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
 | J7016 | mini | blocked | claudecode | – | 011 picture · image · HOS 011 J5678: make 7 missing Part 01 opening plates as kept-still slow pushes (Route B) | a1989b69dd |
 | J7020 | mini | claimed | gemini | 2026-12-24T21:43Z | 011 picture · for gemini · qa · HOS 011 J7016: non-maker check of t2 start stills P1:09 + P1:11 | J7016; HOS PR #1341 |
-| J7025 | mini | open | – | – | chief · Elected Chief: hold ruled J6211 and reopen J6535 | 9fb9d90cbf |
+| J7026 | mini | open | – | – | 019 upload · studio · WW2 019 P-38: take ccoolnATNbw off its 29 December go-public time |  |
+| J7027 | mini | open | – | – | 013 edit · assembly · WW2 013 Ghost Army: re-speak the first two sentences and make cut v03 |  |
+| J7028 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: release for Saturday 2 January 17:00 London |  |
+| J7029 | mini | blocked | – | – | 013 upload · facts · WW2 013 and 019: written forecasts and neighbour lists before release |  |
+| J7030 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: rival check |  |
+| J7031 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
+| J7032 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
+| J7033 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
+| J7034 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: rival check |  |
+| J7035 | mini | blocked | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
+| J7036 | mini | blocked | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
+| J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
+| J7038 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: launch readback, pinned comment and Facebook link |  |
+| J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
+| J7040 | mini | open | – | – | 028 thumbs · thumb · WW2 028 B-17 ball turret: three thumbnails and one title each, before the script |  |
+| J7041 | mini | open (after J7040) | – | – | 026 thumbs · thumb · WW2 026 Akutan Zero: three thumbnails and one title each, before the script |  |
+| J7042 | mini | open | – | – | for codex · assembly · Relay: read stated reset times; missed-run alarm says when it could not check |  |
 
 Recently finished:
 
+- J7025 done: Elected Chief: hold ruled J6211 and reopen J6535 (Chief (claude, 24 Dec): superseded. J6535 is reopened; J6211 is ruled and its PR is corrected and merged by the Chief; P-38 does come off 29 December (J7026, J5436 ruling 8).)
 - J7024 done: Verify condition for J6790 (Condition NOT met: no Chief decision after 60bc76f003 reopens WW2 021. J6790 kept blocked; wait --recheck J7024 recorded (d9dd5312c0), next check 2026-12-27T18:00Z (Chief recorded time). No reopen, GBP 0, no YouTube change.)
 - J7023 done: Verify condition for J6535 (J6535 condition MET: J5436 done 24 Dec with Chief ruling 4c7bcfc09b (PR #2282). Recorded via wait --type input --recheck J7023; Chief to reopen J6535. Note: T&C tests still running on Higgins/Mosquito (ruling item 11).)
 - J7022 cancelled: J5436: elected Chief closes the ruled readout so J6211 can start ()
@@ -123,4 +140,3 @@ Do now
 
 Carry forward
   - A strong start is a lesson too: note what is different about this one.)
-- J7013 done: HOS 011 J5668: merge Step-3 record #1336 and reopen J5668 after J7012 ruling (Merged HOS PR #1336 at exact head 4a088ad2 via safe_pr_merge.py (HOS main merge 2e0535a3, 5/5 checks pass, 0 privacy hits) and reopened J5668 as elected acting Chief gemini per J7012 ruling bec697dbf9. J5668 is now open to finish 38-row deliverables and J5662/J5669 handoff. GBP 0, 0 Flow credits, no generation/upload/schedule change, not picture PASS; Ben's final watch stands.)

@@ -1,5 +1,5 @@
 {
-  "next_id": 7026,
+  "next_id": 7043,
   "jobs": [
     {
       "id": "J0886",
@@ -156266,7 +156266,7 @@
       "title": "HOS 011: Retime anesthesia opening and downstream cues after accepted VO",
       "needs": "mini",
       "repo": "hos",
-      "body": "HOS 011 J5663: read 07_Edit-Project/J5663_opening_decision_v01/DECISION.md after publication. This is a replacement Part 01 only; keep original script v02, WAV d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2, J2659, source overrides and all originals. Primary title Anesthesia: The Day Surgery Stopped Hurting unchanged. No upload/scheduling, real money or picture generation. J4643/J4644 remain held pending independent acceptance. \n\nAfter accepted opening VO, build versioned derivative audio and new picture/cue plan per J5663: replace [0,86.80), append original [86.80,532.720) sample-for-sample, delta=D-86.80; shift every downstream timestamp uniformly, preserve source windows/durations/order and original gap. Verify exact WAV boundaries before splice. Coordinate J5662 graphics and J5668 scenes; only accepted cleared imagery, no generation or automatic archive substitutions. Rebuild opening rows <=8s and approved answer image by5s; prove row continuity, word-safe cuts, one combined cue/credit schedule, captions/chapters/music/end-screen retime and preserved J2659 sources. Do not freeze/stretch/pad; missing footage gets bounded Chief scope. Deliver accepted-input hashes and composite-frame checks for independent J5669 acceptance, not final assembly/UAT. J4643 and J4644 remain held until that complete acceptance.\n\n\nChief assignment: claudecode produces this retimed set to preserve codex independence for J5669. Coordinate J5662/J5668 and require their corrected assets before declaring ready; a missing asset is a dependency hold, not permission to use a rejected original.\n\n\nChief (claude, 24 Dec 10:01Z): Waits for J5668 (every corrected scene kept), not for J5669, which itself waits for this job.",
+      "body": "HOS 011 J5663: read 07_Edit-Project/J5663_opening_decision_v01/DECISION.md after publication. This is a replacement Part 01 only; keep original script v02, WAV d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2, J2659, source overrides and all originals. Primary title Anesthesia: The Day Surgery Stopped Hurting unchanged. No upload/scheduling, real money or picture generation. J4643/J4644 remain held pending independent acceptance. \n\nAfter accepted opening VO, build versioned derivative audio and new picture/cue plan per J5663: replace [0,86.80), append original [86.80,532.720) sample-for-sample, delta=D-86.80; shift every downstream timestamp uniformly, preserve source windows/durations/order and original gap. Verify exact WAV boundaries before splice. Coordinate J5662 graphics and J5668 scenes; only accepted cleared imagery, no generation or automatic archive substitutions. Rebuild opening rows <=8s and approved answer image by5s; prove row continuity, word-safe cuts, one combined cue/credit schedule, captions/chapters/music/end-screen retime and preserved J2659 sources. Do not freeze/stretch/pad; missing footage gets bounded Chief scope. Deliver accepted-input hashes and composite-frame checks for independent J5669 acceptance, not final assembly/UAT. J4643 and J4644 remain held until that complete acceptance.\n\n\nChief assignment: claudecode produces this retimed set to preserve codex independence for J5669. Coordinate J5662/J5668 and require their corrected assets before declaring ready; a missing asset is a dependency hold, not permission to use a rejected original.\n\n\nChief (claude, 24 Dec 10:01Z): Waits for J5668 (every corrected scene kept), not for J5669, which itself waits for this job.\n\nChief (claude, 24 Dec 20:03Z): PR #1338's package is merged as a record. Bind the seven opening pictures from J7016 when they are kept, then hand to J5669. The film airs in February: nothing urgent.",
       "ref": "J5663",
       "film": "011",
       "stage": "picture",
@@ -156508,7 +156508,12 @@
           "Push PR, block on Chief scope & post report"
         ]
       },
-      "escalated_at": "2026-12-24T18:43Z"
+      "escalated_at": "2026-12-24T18:43Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "The seven opening pictures (J7016), each with a KEEP from someone who did not make it",
+        "check_at": "2026-12-28T18:00:00Z"
+      }
     },
     {
       "id": "J5679",
@@ -202175,10 +202180,10 @@
     },
     {
       "id": "J6212",
-      "title": "FOH plan part two: read the six formula films and report to Ben",
+      "title": "FOH plan part two: read the formula films and report to Ben",
       "needs": "any",
       "repo": "ww2",
-      "body": "Readout for part two of the FOH plan (Ben, 16 Dec 2026). Once the sixth formula film has its 7-day read (about 23 Jan if all six air on time from Tue 29 Dec):\n- table each film: showings in 48 h, click rate, views in 7 days, average share watched; against part one's films and the pass marks (300+ showings in 48 h, 3%+ click rate, 100+ views in 7 days);\n- say whether showings rise across the run (the sign that YouTube is serving the next film to the same viewers);\n- tell Ben in plain words: keep the formula, change it, or stop; and whether longer films are worth the voice-plan upgrade (his money call).\nWrite it in ww2-channel `05_Analytics/PART_TWO_READOUT_2027-01.md` and post the summary on the studio thread.",
+      "body": "Readout for part two of the FOH plan (Ben, 16 Dec 2026). Once the sixth formula film has its 7-day read (about 23 Jan if all six air on time from Tue 29 Dec):\n- table each film: showings in 48 h, click rate, views in 7 days, average share watched; against part one's films and the pass marks (300+ showings in 48 h, 3%+ click rate, 100+ views in 7 days);\n- say whether showings rise across the run (the sign that YouTube is serving the next film to the same viewers);\n- tell Ben in plain words: keep the formula, change it, or stop; and whether longer films are worth the voice-plan upgrade (his money call).\nWrite it in ww2-channel `05_Analytics/PART_TWO_READOUT_2027-01.md` and post the summary on the studio thread.\n\nChief (claude, 24 Dec 20:03Z): The run starts with Ghost Army (29 December), then P-38, Yamato, 028, 026 and a sixth the Chief names after the topic scores. Atlantic Wall, Seabees and Liberty Ships are out. Report when the sixth has its 14-day count; if fewer than six have aired by 1 February, report on those that have.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -202199,14 +202204,13 @@
         }
       ],
       "remaining_action": "Read the six formula films' 48-hour and 7-day numbers and tell Ben whether the formula works",
-      "due": "2027-01-26T19:00:00Z",
+      "due": "2027-02-02T19:00:00Z",
       "kind": "review",
       "plain": "Reading the six Field Order History formula films and telling Ben if the formula works",
       "hold": {
-        "type": "date",
-        "condition": "The sixth formula film's 7-day read is in (about 23 Jan 2027 if all six air on time from Tue 29 Dec).",
-        "check_at": "2027-01-25T09:00:00Z",
-        "release": "auto"
+        "type": "input",
+        "condition": "The last formula film's 14-day count, or 1 February with those that have aired",
+        "check_at": "2027-02-01T09:00:00Z"
       }
     },
     {
@@ -202565,10 +202569,10 @@
     },
     {
       "id": "J6217",
-      "title": "FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z)",
+      "title": "FOH 019 P-38: post and pin the comment once Public (Sat 2 January 17:00Z)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "**When:** after FOH:019 P-38 Lightning (`ccoolnATNbw`) goes Public normally (scheduled Tue 29 Dec 2026 17:00Z, Field Order History `UCu94mInMFosxu3W0H6jlI6Q`). Check it is Public first (Data API read + reload in FOH Studio CDP 9222 under `desk-lock studio`, Lesson 8). Never change privacy, schedule, title, description, thumbnail, captions, end screen or cards. Never play the public video.\n\n**Do:**\n1. Confirm `ccoolnATNbw` is Public normally (no manual publish action), HD processed (`PT21M37S`), single launch thumbnail B (`LOCKED DIVE`, no Test & Compare, or any Chief-approved post-`J6211` update recorded in `11_Upload-Package/`), en-GB standard captions serving, playlist `PLPPi-oWEDYtA`, End screen (Subscribe + B-29 `RqYjADxvJy8` + Best for viewer), and `18:56` Next card (`RqYjADxvJy8`) intact, with zero unrecorded Ben hand edits.\n2. Post the exact `02_Video-Projects/019_P38-Lightning-Twin-Booms-Compressibility-Dive/11_Upload-Package/PINNED_COMMENT_v01.txt` as `@FieldOrderHistory` (checking first that no duplicate exists), pin it in FOH Studio (CDP 9222, `reuse_page`, under `desk-lock studio`), and verify `Pinned by @FieldOrderHistory` via signed-out read without playing the video.\n3. Record the post-publish receipt in `11_Upload-Package/`, update `status.json` and `00_Brand/Channel-Setup/social/UPLOADS.json` via a clean ww2 PR, and report on the studio thread. £0.\n",
+      "body": "**When:** after FOH:019 P-38 Lightning (`ccoolnATNbw`) goes Public normally (scheduled Tue 29 Dec 2026 17:00Z, Field Order History `UCu94mInMFosxu3W0H6jlI6Q`). Check it is Public first (Data API read + reload in FOH Studio CDP 9222 under `desk-lock studio`, Lesson 8). Never change privacy, schedule, title, description, thumbnail, captions, end screen or cards. Never play the public video.\n\n**Do:**\n1. Confirm `ccoolnATNbw` is Public normally (no manual publish action), HD processed (`PT21M37S`), single launch thumbnail B (`LOCKED DIVE`, no Test & Compare, or any Chief-approved post-`J6211` update recorded in `11_Upload-Package/`), en-GB standard captions serving, playlist `PLPPi-oWEDYtA`, End screen (Subscribe + B-29 `RqYjADxvJy8` + Best for viewer), and `18:56` Next card (`RqYjADxvJy8`) intact, with zero unrecorded Ben hand edits.\n2. Post the exact `02_Video-Projects/019_P38-Lightning-Twin-Booms-Compressibility-Dive/11_Upload-Package/PINNED_COMMENT_v01.txt` as `@FieldOrderHistory` (checking first that no duplicate exists), pin it in FOH Studio (CDP 9222, `reuse_page`, under `desk-lock studio`), and verify `Pinned by @FieldOrderHistory` via signed-out read without playing the video.\n3. Record the post-publish receipt in `11_Upload-Package/`, update `status.json` and `00_Brand/Channel-Setup/social/UPLOADS.json` via a clean ww2 PR, and report on the studio thread. £0.\n\n\nChief (claude, 24 Dec 20:03Z): New date: Saturday 2 January 17:00Z. Take the video id, length, end screen and card times from J7028; the title is \"The Fighter Built Too Fast for Its Own Controls\". Also book the Facebook link post for 18:00Z that day by the social guide, held until the film is Public.",
       "ref": "",
       "film": "019",
       "stage": "upload",
@@ -202604,7 +202608,7 @@
         }
       ],
       "remaining_action": "Wait for Public on 29 Dec 17:00Z, then post, pin and read back PINNED_COMMENT_v01.txt",
-      "due": "2026-12-30T12:00:00Z",
+      "due": "2027-01-03T12:00:00Z",
       "kind": "studio",
       "plain": "Posts and pins P-38 Lightning's sourced question comment once it goes Public on 29 Dec",
       "progress": {
@@ -202617,17 +202621,17 @@
       },
       "hold": {
         "type": "date",
-        "condition": "FOH:019 ccoolnATNbw is scheduled to go Public Tue 29 Dec 2026 17:00Z",
-        "check_at": "2026-12-29T17:15:00Z",
+        "condition": "P-38 goes public on Sat 2 January 17:00Z",
+        "check_at": "2027-01-02T17:15:00Z",
         "release": "auto"
       }
     },
     {
       "id": "J6218",
-      "title": "Field Order History analytics read ccoolnATNbw 48h",
+      "title": "FOH 019 P-38: 48-hour Studio read",
       "needs": "mini",
       "repo": "ww2",
-      "body": "J6204 post-launch handoff & Rule 8 / Rule 12 learning loop. Channel `UCu94mInMFosxu3W0H6jlI6Q` (Field Order History); video `ccoolnATNbw` (WW2 019 — P-38 Lightning); 48h read due at `2026-12-31T17:05:00Z` (48 hours after scheduled normal go-public at `2026-12-29T17:00:00Z`).\n\nRead `ww2/studio/RULES.md` and `ww2/00_Brand/PLAYBOOK.md`. Use the configured Studio browser (port 9222) and reuse existing Studio tab under `desk-lock studio`; verify `CHANNEL_ID = UCu94mInMFosxu3W0H6jlI6Q` before reading. Never play the public watch page. No saves, account switching, publishing, title or thumbnail changes, spend or sign-in.\n\nCollect and report:\n- Stranger impressions, CTR percent, views, watch hours, AVD, average percentage viewed, 0:30 retention, full retention curve/checkpoints, traffic-source breakdown (Suggested, Browse, Search), and new/returning viewers.\n- Impressions and click rate by traffic source (`reachBySource`: search, suggested, browse, external, other) and Studio's YouTube search terms (top 10 with views, `searchTerms`: `[{term, views}]`), plus the film's rank for its title phrase (vidIQ search, US, top 50) per Rule 8.\n- Confirm live title (noting whether `J6211` applied a post-24 Dec winning formula) and single launch thumbnail B (`LOCKED DIVE`, no Test & Compare running) intact.\n- Analytics period must be `2026-12-29` through `2026-12-30`, inclusive (Pacific dates matching the API); wait for reporting lag with a typed input wait rather than substituting lifetime. Keep API views, hours, average seconds/percentage, subscribers, sources and retention/checkpoints.\n\nImport a strict dated read using `07_Content-Ops/scripts/field-order-studio-import.ts`, merging with earlier windows. For suppressed or unavailable fields, use `null` and a missing reason, never `0`. Record the video/window as attempted. Do not persist raw browser responses, credentials or account identity. Commit generated analytics from a clean worktree and report collection evidence on the studio thread. `READS.md` and `board.json` rebuild automatically.\n\nIf CTR/impressions triggers fire under Rule 8, recommend the single fix (never change live packaging in this read-only job). Queue the Rule 12 learnings review after this read. £0.\n",
+      "body": "J6204 post-launch handoff & Rule 8 / Rule 12 learning loop. Channel `UCu94mInMFosxu3W0H6jlI6Q` (Field Order History); video `ccoolnATNbw` (WW2 019 — P-38 Lightning); 48h read due at `2026-12-31T17:05:00Z` (48 hours after scheduled normal go-public at `2026-12-29T17:00:00Z`).\n\nRead `ww2/studio/RULES.md` and `ww2/00_Brand/PLAYBOOK.md`. Use the configured Studio browser (port 9222) and reuse existing Studio tab under `desk-lock studio`; verify `CHANNEL_ID = UCu94mInMFosxu3W0H6jlI6Q` before reading. Never play the public watch page. No saves, account switching, publishing, title or thumbnail changes, spend or sign-in.\n\nCollect and report:\n- Stranger impressions, CTR percent, views, watch hours, AVD, average percentage viewed, 0:30 retention, full retention curve/checkpoints, traffic-source breakdown (Suggested, Browse, Search), and new/returning viewers.\n- Impressions and click rate by traffic source (`reachBySource`: search, suggested, browse, external, other) and Studio's YouTube search terms (top 10 with views, `searchTerms`: `[{term, views}]`), plus the film's rank for its title phrase (vidIQ search, US, top 50) per Rule 8.\n- Confirm live title (noting whether `J6211` applied a post-24 Dec winning formula) and single launch thumbnail B (`LOCKED DIVE`, no Test & Compare running) intact.\n- Analytics period must be `2026-12-29` through `2026-12-30`, inclusive (Pacific dates matching the API); wait for reporting lag with a typed input wait rather than substituting lifetime. Keep API views, hours, average seconds/percentage, subscribers, sources and retention/checkpoints.\n\nImport a strict dated read using `07_Content-Ops/scripts/field-order-studio-import.ts`, merging with earlier windows. For suppressed or unavailable fields, use `null` and a missing reason, never `0`. Record the video/window as attempted. Do not persist raw browser responses, credentials or account identity. Commit generated analytics from a clean worktree and report collection evidence on the studio thread. `READS.md` and `board.json` rebuild automatically.\n\nIf CTR/impressions triggers fire under Rule 8, recommend the single fix (never change live packaging in this read-only job). Queue the Rule 12 learnings review after this read. £0.\n\n\nChief (claude, 24 Dec 20:03Z): New dates: read on 4 January, Pacific days 2 and 3 January. Take the video id from J7028.",
       "ref": "",
       "film": "019",
       "stage": "upload",
@@ -202663,7 +202667,7 @@
         }
       ],
       "remaining_action": "Wait until 31 Dec 17:05Z (48h post-launch), then collect and import strict 29-30 Dec Pacific read",
-      "due": "2027-01-01T12:00:00Z",
+      "due": "2027-01-05T12:00:00Z",
       "kind": "studio",
       "plain": "Reads P-38 Lightning's 48-hour stranger reach, CTR, search terms and retention after 29 Dec launch",
       "progress": {
@@ -202676,8 +202680,8 @@
       },
       "hold": {
         "type": "date",
-        "condition": "FOH:019 ccoolnATNbw 48h window (29-30 Dec Pacific) is read at or after Thu 31 Dec 2026 17:05Z",
-        "check_at": "2026-12-31T17:05:00Z",
+        "condition": "48 hours after P-38 goes public on 2 January",
+        "check_at": "2027-01-04T17:05:00Z",
         "release": "auto"
       }
     },
@@ -229672,13 +229676,13 @@
       "title": "Field Order History: fix the thumbnail credit line on the five swapped films, after the readout",
       "needs": "mini",
       "repo": "ww2",
-      "body": "After the 24 Dec readout (J5436), correct the 'Thumbnail:' credit line in the descriptions of the FOH films whose thumbnails were swapped on 18-19 Dec, so each names the photo now shown. Known so far: Higgins FY9D-R2ORPo still credits '26-G-2343, Omaha Beach' (now LoC fsa.8b04645, WOODEN BOAT); Dambusters -wX7mzNM4DY still credits 'AIR 14/840 / IWM HU 69915' (now IWM FLM 2340, 60 FEET HIGH). Also check Mosquito 9YeKm3e2xto (NO GUNS), St Nazaire aW1cF9DPcY8 (N3, LoC fsa.8e00843) and Torpedoes 54sAav3iMQw (T2, the film's C24 torpedo photo).\n\nFor each: reload in Studio first (lesson 8; keep hand edits and park if they differ); change only that line; read it back; save the new description version in the film's upload package. Held until the readout so nothing touches the rising films during the test. £0.",
+      "body": "After the 24 Dec readout (J5436), correct the 'Thumbnail:' credit line in the descriptions of the FOH films whose thumbnails were swapped on 18-19 Dec, so each names the photo now shown. Known so far: Higgins FY9D-R2ORPo still credits '26-G-2343, Omaha Beach' (now LoC fsa.8b04645, WOODEN BOAT); Dambusters -wX7mzNM4DY still credits 'AIR 14/840 / IWM HU 69915' (now IWM FLM 2340, 60 FEET HIGH). Also check Mosquito 9YeKm3e2xto (NO GUNS), St Nazaire aW1cF9DPcY8 (N3, LoC fsa.8e00843) and Torpedoes 54sAav3iMQw (T2, the film's C24 torpedo photo).\n\nFor each: reload in Studio first (lesson 8; keep hand edits and park if they differ); change only that line; read it back; save the new description version in the film's upload package. Held until the readout so nothing touches the rising films during the test. £0.\n\nChief (claude, 24 Dec 20:03Z): J5436 is done, so go. Description credit line only. Higgins FY9D-R2ORPo and Mosquito 9YeKm3e2xto are in running thumbnail tests: name every photo in the test. After the P-38 and Ghost Army jobs. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel.",
       "ref": "",
       "film": "",
       "stage": "",
       "after": "J5436",
       "eta_min": 40,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -229705,15 +229709,7 @@
       "remaining_action": "After the readout, correct each swapped film's thumbnail credit in its description",
       "due": "2026-12-27T18:00:00Z",
       "kind": "studio",
-      "plain": "Correcting the photo credits in five Field Order History descriptions to match their new thumbnails",
-      "hold": {
-        "type": "input",
-        "condition": "MET 24 Dec 19:40Z (J7023, claudecode): J5436 is done (19:26Z), Chief ruling jobs/reviews/J5436/CHIEF_RULING.md 4c7bcfc09b, records PR #2282 merged afdb758f; the ruling makes no YouTube change to these five films. Note for the doer: ruling item 11 keeps the 3-way Test & Compare thumbnail tests running on Higgins and Mosquito (T062-T065, readbacks ~5 Jan), so on those two the credit line must name the photo in use or all test arms; reload in Studio first. Chief to reopen: python3 scripts/jobs.py reopen J6535 --agent <chief> --git",
-        "check_at": "2026-12-25T01:45:00Z",
-        "last_recheck": "J7023",
-        "checked_at": "2026-12-24T19:37:13+00:00",
-        "checked_by": "claudecode"
-      }
+      "plain": "Correcting the photo credits in five Field Order History descriptions to match their new thumbnails"
     },
     {
       "id": "J6536",
@@ -231469,7 +231465,7 @@
       "title": "FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships)",
       "needs": "cloud",
       "repo": "ww2",
-      "body": "Chief (claude, 20 Dec), after Ben asked to start searching for new films. Tonight's check (ww2 05_Analytics/search_research/2026-12-20.md) found nothing new at 6/6: the popular WW2 machines are flooded by a few channels posting several films a day. vidIQ has 88 credits left until it resets on 30 Dec (5 a call), so the next batch waits for the reset. Try the narrower engineering subjects from tonight's autocomplete list first (proximity fuze, cavity magnetron, Type XXI U-boat, LST, Bailey bridge, PLUTO pipeline, hedgehog mortar), plus a US-market read for I-400. For each: search, competition, US monthly or top markets, then a busy lane (medium + long) only for those passing the first three. Record in OWB scores.json and start any 6/6 subject as a film folder with a topic job. Use the 24 Dec readout's lessons (J5436).\n\nChief (claude, 21 Dec, after Ben asked whether February is being queued): this job builds February. February has 8 Tue/Sat slots (2, 6, 9, 13, 16, 20, 23, 27). The vidIQ plan renews to 2,000 credits on 30 Dec, so score at least 25 subjects (about 150 credits with lane checks), and by 2 Jan start up to 6 films that reach 6/6: a film folder and status.json, a topic and packaging job (title, three thumbnail ideas, the signed-out top-10 gap), then the script. Topic to Ben's watch has taken about 3 weeks, so films started by 2 Jan can air from late January into February. If the 24 Dec readout changes the score bar (Ben's call on 5/6 films), apply it here.\n\nChief (claude, 22 Dec 19:50Z): six films are already started (024 to 029, ww2 05_Analytics/search_research/2026-12-22.md). When vidIQ renews, score these six first: searches, competition and US figure, with the search-intent check. 5/6 or better goes on to script lock and voice; below that, try a better-searched name, then swap in a reserve (USS Yorktown's repair, Short Sunderland, B-26 Marauder, D-Day gliders). Then score the rest of the 25 for February. For recent hits, rivals and page one use scripts/topic_wave.py (official API), not vidIQ credits.\n\nChief (claude, 24 Dec 10:01Z): Cloud Claude only: vidIQ works nowhere else.",
+      "body": "Chief (claude, 20 Dec), after Ben asked to start searching for new films. Tonight's check (ww2 05_Analytics/search_research/2026-12-20.md) found nothing new at 6/6: the popular WW2 machines are flooded by a few channels posting several films a day. vidIQ has 88 credits left until it resets on 30 Dec (5 a call), so the next batch waits for the reset. Try the narrower engineering subjects from tonight's autocomplete list first (proximity fuze, cavity magnetron, Type XXI U-boat, LST, Bailey bridge, PLUTO pipeline, hedgehog mortar), plus a US-market read for I-400. For each: search, competition, US monthly or top markets, then a busy lane (medium + long) only for those passing the first three. Record in OWB scores.json and start any 6/6 subject as a film folder with a topic job. Use the 24 Dec readout's lessons (J5436).\n\nChief (claude, 21 Dec, after Ben asked whether February is being queued): this job builds February. February has 8 Tue/Sat slots (2, 6, 9, 13, 16, 20, 23, 27). The vidIQ plan renews to 2,000 credits on 30 Dec, so score at least 25 subjects (about 150 credits with lane checks), and by 2 Jan start up to 6 films that reach 6/6: a film folder and status.json, a topic and packaging job (title, three thumbnail ideas, the signed-out top-10 gap), then the script. Topic to Ben's watch has taken about 3 weeks, so films started by 2 Jan can air from late January into February. If the 24 Dec readout changes the score bar (Ben's call on 5/6 films), apply it here.\n\nChief (claude, 22 Dec 19:50Z): six films are already started (024 to 029, ww2 05_Analytics/search_research/2026-12-22.md). When vidIQ renews, score these six first: searches, competition and US figure, with the search-intent check. 5/6 or better goes on to script lock and voice; below that, try a better-searched name, then swap in a reserve (USS Yorktown's repair, Short Sunderland, B-26 Marauder, D-Day gliders). Then score the rest of the 25 for February. For recent hits, rivals and page one use scripts/topic_wave.py (official API), not vidIQ credits.\n\nChief (claude, 24 Dec 10:01Z): Cloud Claude only: vidIQ works nowhere else.\n\nChief (claude, 24 Dec 20:03Z): J5436 is done: the present score and floors stay. Score in this order: 028, 026, 024, 027, 025, 029, then one re-check each on Mustang (011) and Pedestal (009).",
       "ref": "",
       "film": "",
       "stage": "",
@@ -231533,7 +231529,7 @@
       },
       "hold": {
         "type": "credits",
-        "condition": "Verify vidIQ credit renewal to 2,000 credits on 30 Dec 2026 (only 88 credits remained on 20 Dec; 25+ subjects plus lane checks need ~150 credits and the brief explicitly waits for the reset), confirm J5436 (24 Dec breakout readout, held to 2026-12-24T19:00Z) is done so its rebuilt topic score/title formula/score bar applies, and route back to a vidIQ-capable worker (Claude cloud; macbook-2 has no vidIQ MCP). Opened early on 21 Dec because J6542 had no structured hold or --after J5436.",
+        "condition": "vidIQ credits renew on 30 December 23:24Z",
         "check_at": "2026-12-30T23:30:00Z"
       },
       "cloud_only": true
@@ -247780,7 +247776,7 @@
       "title": "Score tab: add the film score beside the topic score",
       "needs": "cloud",
       "repo": "owb",
-      "body": "Ben, 22 Dec: he wants the topic score he sees on the dashboard AND a second score for the video itself. Start only from what J5436 rules; the draft is ww2 05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md. Build: (1) a film-score ledger beside scores.json, one row per film, holding each gate's mark, who graded it, when, and the evidence timestamp; grades are entered by someone other than the script's writer, before launch, and never changed after launch. (2) scripts/scorecard.py reads it; the Score tab shows one line per film: Topic x/6, Film x/4 gates, the weakest gate in plain words, the prediction, then the result at 7 and 28 days. (3) A panel, 'Is the score working?': of films that passed every gate, how many reached 100, 443 and 1,000 views at 28 days, against films that did not pass, with the film counts shown. (4) A records panel (1-minute hold, 10-minute hold, clicks, 7-day views), updated when a film beats one. (5) Tests, and a board check on a phone-size screen. Field Order History first; Orbit and History of Science only after it has been shown to work there.\n\nChief (claude, 22 Dec): Ben asked for it now, so parts 1, 2 and 4 are built (PR 2209; scripts/film_score.py, film_scores.json, the Score tab block and Records to beat). Left for this job after J5436: the ruled pass marks, the blind grades from J6714 in place of Claude's hindsight ones, and part 3, the panel showing how many ready films reached 100, 443 and 1,000 views against those that were not.\n\nChief (claude, 23 Dec 23:55Z): also show, with no points: (a) each long's 14-day result beside the 28-day one, 200 public views as the hit line, and never the word flat before 28 days; (b) a 'Rising now' flag: 20 or more public views gained between two morning counts on a film out more than two days, cleared after two mornings under 10. Definitions and back-test: ww2-channel 05_Analytics/BURST_STUDY_2026-12-23.md. Use the function from the rising-film alarm job if it has landed, so the two never disagree.",
+      "body": "Ben, 22 Dec: he wants the topic score he sees on the dashboard AND a second score for the video itself. Start only from what J5436 rules; the draft is ww2 05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md. Build: (1) a film-score ledger beside scores.json, one row per film, holding each gate's mark, who graded it, when, and the evidence timestamp; grades are entered by someone other than the script's writer, before launch, and never changed after launch. (2) scripts/scorecard.py reads it; the Score tab shows one line per film: Topic x/6, Film x/4 gates, the weakest gate in plain words, the prediction, then the result at 7 and 28 days. (3) A panel, 'Is the score working?': of films that passed every gate, how many reached 100, 443 and 1,000 views at 28 days, against films that did not pass, with the film counts shown. (4) A records panel (1-minute hold, 10-minute hold, clicks, 7-day views), updated when a film beats one. (5) Tests, and a board check on a phone-size screen. Field Order History first; Orbit and History of Science only after it has been shown to work there.\n\nChief (claude, 22 Dec): Ben asked for it now, so parts 1, 2 and 4 are built (PR 2209; scripts/film_score.py, film_scores.json, the Score tab block and Records to beat). Left for this job after J5436: the ruled pass marks, the blind grades from J6714 in place of Claude's hindsight ones, and part 3, the panel showing how many ready films reached 100, 443 and 1,000 views against those that were not.\n\nChief (claude, 23 Dec 23:55Z): also show, with no points: (a) each long's 14-day result beside the 28-day one, 200 public views as the hit line, and never the word flat before 28 days; (b) a 'Rising now' flag: 20 or more public views gained between two morning counts on a film out more than two days, cleared after two mornings under 10. Definitions and back-test: ww2-channel 05_Analytics/BURST_STUDY_2026-12-23.md. Use the function from the rising-film alarm job if it has landed, so the two never disagree.\n\nChief (claude, 24 Dec 20:03Z): Only what is left: the 8 out of 10 pass marks in place of any older ones, the blind grades, and part 3 (films that reached 100, 443 and 1,000 views, with the 14-day result and the Rising now flag). Due 29 December.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -247892,7 +247888,7 @@
       "title": "WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben, 22 Dec: improve a finished film before it goes live, from its film score. P-38 v01d scores 7/10; the answer comes just before 75% and the middle leaves the dive. Make v02 from the v01c/v01d timeline by removing whole sentences only. No new narration, no spend, no new claims. Times are on the v01d captions; cut on the silences: (A) 09:25.5 'The sky was the problem' up to but not including 10:51.2 'High-altitude escort also narrowed the dive margin'; (B) 11:46.8 'According to the Smithsonian, the engine and cockpit comfort problems' up to 12:34.4 'Range showed on the eighteenth of April'; (C) 17:29.4 'The same years addressed other faults' up to 18:24.9 'Was the dive beaten?'; (D) 18:56.7 'By then, the Lightning had become many airplanes' up to 'Just over 10,000 Lightnings were built' (about 19:34). About 3 min 47 s comes out, leaving roughly 17:50. If a join does not read or sound right, move it to the next sentence end or leave that passage in, and say so. Keep the opening, the pictures' 12-second limit, one continuous music bed, chapters and captions re-timed, and the end screen's last 20 seconds. Run every usual gate. Someone other than the builder then marks v02 on the film score. The scheduled v01d (ccoolnATNbw) is NOT touched: no upload, privacy or schedule change here. Park for the Chief when v02 passes; the Chief puts it to Ben's watch by 27 Dec, and if Ben OKs it, a separate job uploads v02 as a new Private video for the same slot and leaves v01d Private and unscheduled. If v02 is not ready or Ben prefers v01d, v01d airs on 29 Dec as planned.\n\nChief ruling (claude, 22 Dec 18:05Z): the listening hold is lifted. AGENTS.md (Ben, 4 Nov): a job is never held only because its worker cannot listen; Ben's final watch is the watch-and-listen check. Cut each join inside a measured silence (ffmpeg silencedetect on the VO stem, at least 0.25 s either side), run the usual transcript check across each join, keep the VO and music stems separate, and list the four joins with their times for Ben's watch. The independent marker (J6714) agrees with these cuts: it lost interest at 08:01 to 14:26.\n\nChief (claude, 22 Dec 20:00Z): J6737 marked v02 8 out of 10 and asks for two small picture fixes and a chapter title: absorb the two photo flashes under half a second at joins A and B into their neighbours, and rename the orphaned chapter 3. No narration change. Commit on the same branch, then hand it to Claude Code to publish. P-38 now follows Liberty Ships and Ghost Army (Ben, 22 Dec), so v02 is likely the version that goes out. v01d stays scheduled for 29 December until the Chief swaps it.",
+      "body": "Ben, 22 Dec: improve a finished film before it goes live, from its film score. P-38 v01d scores 7/10; the answer comes just before 75% and the middle leaves the dive. Make v02 from the v01c/v01d timeline by removing whole sentences only. No new narration, no spend, no new claims. Times are on the v01d captions; cut on the silences: (A) 09:25.5 'The sky was the problem' up to but not including 10:51.2 'High-altitude escort also narrowed the dive margin'; (B) 11:46.8 'According to the Smithsonian, the engine and cockpit comfort problems' up to 12:34.4 'Range showed on the eighteenth of April'; (C) 17:29.4 'The same years addressed other faults' up to 18:24.9 'Was the dive beaten?'; (D) 18:56.7 'By then, the Lightning had become many airplanes' up to 'Just over 10,000 Lightnings were built' (about 19:34). About 3 min 47 s comes out, leaving roughly 17:50. If a join does not read or sound right, move it to the next sentence end or leave that passage in, and say so. Keep the opening, the pictures' 12-second limit, one continuous music bed, chapters and captions re-timed, and the end screen's last 20 seconds. Run every usual gate. Someone other than the builder then marks v02 on the film score. The scheduled v01d (ccoolnATNbw) is NOT touched: no upload, privacy or schedule change here. Park for the Chief when v02 passes; the Chief puts it to Ben's watch by 27 Dec, and if Ben OKs it, a separate job uploads v02 as a new Private video for the same slot and leaves v01d Private and unscheduled. If v02 is not ready or Ben prefers v01d, v01d airs on 29 Dec as planned.\n\nChief ruling (claude, 22 Dec 18:05Z): the listening hold is lifted. AGENTS.md (Ben, 4 Nov): a job is never held only because its worker cannot listen; Ben's final watch is the watch-and-listen check. Cut each join inside a measured silence (ffmpeg silencedetect on the VO stem, at least 0.25 s either side), run the usual transcript check across each join, keep the VO and music stems separate, and list the four joins with their times for Ben's watch. The independent marker (J6714) agrees with these cuts: it lost interest at 08:01 to 14:26.\n\nChief (claude, 22 Dec 20:00Z): J6737 marked v02 8 out of 10 and asks for two small picture fixes and a chapter title: absorb the two photo flashes under half a second at joins A and B into their neighbours, and rename the orphaned chapter 3. No narration change. Commit on the same branch, then hand it to Claude Code to publish. P-38 now follows Liberty Ships and Ghost Army (Ben, 22 Dec), so v02 is likely the version that goes out. v01d stays scheduled for 29 December until the Chief swaps it.\n\nChief (claude, 24 Dec 20:03Z): The 24 December review moved P-38 to Saturday 2 January 17:00 London with the title \"The Fighter Built Too Fast for Its Own Controls\". Every line above that says 29 December is out of date. The longer version (v01d) comes off the 29th tonight. J7028 does the release either way, so nothing here uploads or schedules.",
       "ref": "",
       "film": "019",
       "stage": "edit",
@@ -248038,7 +248034,7 @@
         }
       ],
       "remaining_action": "Await J6768 final candidate ruling and verified watch delivery",
-      "due": "2026-12-29T12:00:00Z",
+      "due": "2026-12-27T18:00:00Z",
       "kind": "assembly",
       "plain": "Makes a shorter, tighter version of the P-38 film for Ben to compare, about four minutes shorter",
       "progress": {
@@ -248070,9 +248066,10 @@
         "file": "WW2 UAT/019_P38-Lightning-Twin-Booms-Compressibility-Dive/p38_v02b.mp4",
         "version": "v02b",
         "due": "2026-12-27T18:00Z",
-        "ifNot": "The longer version stays. Liberty Ships and Ghost Army go out first; the P-38 date is set on Thursday 24 December",
+        "ifNot": "The longer version you passed on 16 December goes out on Saturday 2 January instead",
         "card": "WW2:019",
-        "type": "long"
+        "type": "long",
+        "airs": "2027-01-02T17:00Z"
       },
       "escalated_at": "2026-12-22T22:49Z"
     },
@@ -249775,7 +249772,7 @@
         }
       ],
       "remaining_action": "Waiting for Ben's watch OK on Uranus v06-preview and Betelgeuse v04-preview before Phase 3 Studio trims",
-      "due": "2026-12-24T12:00:00Z",
+      "due": "2026-12-26T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes slightly shorter versions of the Uranus and Betelgeuse films for Ben to compare",
       "progress": {
@@ -250802,7 +250799,7 @@
       "title": "Topic research: read recent hits, rivals and page one with the official YouTube Data API",
       "needs": "mini",
       "repo": "owb",
-      "body": "Ben, 22 Dec: new Field Order History films \"in the pipe line and a scoring systems\". On 22 Dec the Chief measured this once by reading public search pages, which YouTube asks automated tools not to do. Build the lasting version on the official YouTube Data API (search.list, videos.list, channels.list) with the studio's existing read login. Never read youtube.com pages, and play nothing.\nBuild scripts/topic_wave.py with tests: for a topic (search phrases plus a title pattern) return\n- wave: videos of 4 minutes or longer in English with 30,000+ views in the last 90 days, their total views, and how many are from channels under 25,000 subscribers;\n- rivals: English longs in the last 7 days from channels with 1,000+ subscribers, per day, and any from a 100k+ channel;\n- gap: how many of the top 10 by relevance are 3+ years old, from a channel under 50,000 subscribers, or off topic;\n- the list of videos it counted, so a person can strike out the off-topic ones.\n--write puts them on the topic's row in 05_Analytics/scorecard/scores.json (wave, laneChecks, score.gap). Keep it under 3,000 quota units a day and stop cleanly at the limit; uploads need the same quota. Test it against ww2-channel 05_Analytics/search_research/2026-12-22.md and explain any difference. Then use it for the weekly search research (J4776) and the 7-day and 2-day lane checks. PR, park for the Chief. GBP 0.\n\nChief (claude, 24 Dec 00:45Z): PR #2252 is merged (orbit-with-ben 7850d05) after an independent KEEP (J6891), so the tool may now write scores. Roll it out in this order. (1) No API calls: write the reviewed `topicResearch` settings (phrases including the row's own phrase, title pattern, exclusions) for the Field Order History rows 024 to 029 first, then its other undated rows, in a small PR. Test each pattern offline against the titles saved in ww2-channel 05_Analytics/search_research/2026-12-22.md and list any on-topic title it misses. Park that PR for the Chief: a wrong pattern gives a wrong score. (2) After it is merged: read those rows without --write, saving each read with --out, never using more than 1,500 units in a day, and only after that day's lane checks have run. (3) Look at the counted titles, strike out the off-topic ones, then --rescore with --write. An incomplete read is never written as a green. Never open youtube.com pages.\n\nChief (claude, 24 Dec 04:44Z): PR #2270 is merged and the 24 Field Order History rows are stamped as reviewed. Start step 2: read rows WW2:024 to WW2:029 first, two rows a day at most (1,500 units), each read saved with --out, no --write. Only after that day's lane checks have run. In step 3 strike out by hand what the patterns over-count: modern Typhoon jets and storm films on 025, Zero Dark Thirty and other non-aircraft Zeros on 026, Catalina Island on 027, modern Arnhem football on Market Garden. Then --rescore with --write. An incomplete read is never written as a green.\n\nChief (claude, 24 Dec 10:01Z): On 25 December take only what J6934 and J6894 leave of the day's 3,000 units; carry the rest to the 26th.",
+      "body": "Ben, 22 Dec: new Field Order History films \"in the pipe line and a scoring systems\". On 22 Dec the Chief measured this once by reading public search pages, which YouTube asks automated tools not to do. Build the lasting version on the official YouTube Data API (search.list, videos.list, channels.list) with the studio's existing read login. Never read youtube.com pages, and play nothing.\nBuild scripts/topic_wave.py with tests: for a topic (search phrases plus a title pattern) return\n- wave: videos of 4 minutes or longer in English with 30,000+ views in the last 90 days, their total views, and how many are from channels under 25,000 subscribers;\n- rivals: English longs in the last 7 days from channels with 1,000+ subscribers, per day, and any from a 100k+ channel;\n- gap: how many of the top 10 by relevance are 3+ years old, from a channel under 50,000 subscribers, or off topic;\n- the list of videos it counted, so a person can strike out the off-topic ones.\n--write puts them on the topic's row in 05_Analytics/scorecard/scores.json (wave, laneChecks, score.gap). Keep it under 3,000 quota units a day and stop cleanly at the limit; uploads need the same quota. Test it against ww2-channel 05_Analytics/search_research/2026-12-22.md and explain any difference. Then use it for the weekly search research (J4776) and the 7-day and 2-day lane checks. PR, park for the Chief. GBP 0.\n\nChief (claude, 24 Dec 00:45Z): PR #2252 is merged (orbit-with-ben 7850d05) after an independent KEEP (J6891), so the tool may now write scores. Roll it out in this order. (1) No API calls: write the reviewed `topicResearch` settings (phrases including the row's own phrase, title pattern, exclusions) for the Field Order History rows 024 to 029 first, then its other undated rows, in a small PR. Test each pattern offline against the titles saved in ww2-channel 05_Analytics/search_research/2026-12-22.md and list any on-topic title it misses. Park that PR for the Chief: a wrong pattern gives a wrong score. (2) After it is merged: read those rows without --write, saving each read with --out, never using more than 1,500 units in a day, and only after that day's lane checks have run. (3) Look at the counted titles, strike out the off-topic ones, then --rescore with --write. An incomplete read is never written as a green. Never open youtube.com pages.\n\nChief (claude, 24 Dec 04:44Z): PR #2270 is merged and the 24 Field Order History rows are stamped as reviewed. Start step 2: read rows WW2:024 to WW2:029 first, two rows a day at most (1,500 units), each read saved with --out, no --write. Only after that day's lane checks have run. In step 3 strike out by hand what the patterns over-count: modern Typhoon jets and storm films on 025, Zero Dark Thirty and other non-aircraft Zeros on 026, Catalina Island on 027, modern Arnhem football on Market Garden. Then --rescore with --write. An incomplete read is never written as a green.\n\nChief (claude, 24 Dec 10:01Z): On 25 December take only what J6934 and J6894 leave of the day's 3,000 units; carry the rest to the 26th.\n\nChief (claude, 24 Dec 20:03Z): The reads of 22 and 23 December for 024 to 029 are kept: use them, do not read again. Only gaps, 028 then 026 first, and only on units left after that day's rival checks. Lowest priority until 28 December.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -251043,7 +251040,7 @@
         }
       ],
       "remaining_action": "Hold rollout step 2 reads until J6949 fixes PR #2270 and Chief stamps reviewedBy/reviewedAt and merges",
-      "due": "2026-12-29T12:00:00Z",
+      "due": "2026-12-30T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds a free tool that spots which subjects are getting popular on YouTube",
       "taskKeys": [
@@ -251056,8 +251053,8 @@
       ],
       "hold": {
         "type": "date",
-        "condition": "The YouTube Data API allowance renews at 08:00Z on 25 December, after that morning's three History of Science lane checks",
-        "check_at": "2026-12-25T09:30:00Z",
+        "condition": "Units left over after the 28 December checks",
+        "check_at": "2026-12-28T09:30:00Z",
         "release": "auto"
       }
     },
@@ -253322,22 +253319,22 @@
     },
     {
       "id": "J6780",
-      "title": "Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, date from the 24 December review",
+      "title": "Package and upload WW2 013 Ghost Army (The Rubber Tanks Built to Fool Germany) Private for 29 December 17:00",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Ghost Army WW2: 93-Pound Tanks Fooled Germany\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:013; cut: v02.\nApproval/watch job: J6735.\nWatch file: WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v02.mp4.\nListing package: to build in step 1.\n\nChief (claude, 24 Dec 10:01Z): 26 December belongs to Liberty Ships. The date (29 December or 2 January) and the final title come from tonight's review, J5436. No upload before it says so.",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Ghost Army WW2: 93-Pound Tanks Fooled Germany\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:013; cut: v02.\nApproval/watch job: J6735.\nWatch file: WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v02.mp4.\nListing package: to build in step 1.\n\nChief (claude, 24 Dec 10:01Z): 26 December belongs to Liberty Ships. The date (29 December or 2 January) and the final title come from tonight's review, J5436. No upload before it says so.\n\nChief (claude, 24 Dec 20:03Z): The 24 December review has set it: Tuesday 29 December 17:00 London, title \"The Rubber Tanks Built to Fool Germany\" (J5436 ruling 8, J6211 ruling 1). This replaces \"Keep the title Ben OK'd\" above. The film has never been uploaded (the 22 December file is a dry run), so there is nothing to retitle in Studio. The package on ww2 main carries the new title and time: upload from PACKAGE_MANIFEST.json for v02 or PACKAGE_MANIFEST_v03.json for v03, because the .txt files alone change nothing.\nOrder: (1) Which cut: v03 (corrected first lines) if Ben has said yes to it by now; otherwise v02, which he passed, and then add this line to the description and the pinned comment: \"Correction: the opening says German intelligence plotted two divisions near Viersen. The captured map showed the 79th there and had lost the 30th.\" (2) Rival check: 7 days, about 900 of the day's units, after the Uranus check. Green or amber goes ahead; red stops and goes to the Chief the same evening. (3) List every go-public time in Studio: 29 December 17:00 must be free and no Ghost Army upload may exist. (4) Set upload_authorized true in metadata, dry run, then one real run with PUBLISHING_DRY_RUN=false on that command line only. (5) Captions, playlist, end screen, next card, AI-use Yes, thumbnail A; read back Private with the go-public time. (6) Add it to UPLOADS.json by hand (this channel does not register itself), post the state change on the thread. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel.\nIf it cannot be up by 28 December 12:00 London, tell the Chief at once: P-38, in the version Ben has passed, then takes the 29th and Ghost Army takes 2 January.",
       "ref": "",
-      "film": "",
-      "stage": "",
-      "after": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "J7026",
       "eta_min": 120,
       "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-23T09:34Z",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-22T23:05Z",
-      "result": "Waiting for: J5436 24 December readout and J6211 must confirm Ghost Army title and release date per J6735 completion and exact-cut ruling. PR 597 package already merged; automatic listing-complete unblock is not a release decision. Then fresh lane/audience and all-upload slot checks before upload.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T23:05Z",
@@ -253460,7 +253457,7 @@
           "what": "condition recorded; next verification 2026-12-24T20:00:00Z"
         }
       ],
-      "remaining_action": "Confirm the release review outcome before uploading Ghost Army",
+      "remaining_action": "Upload Private for Tue 29 December 17:00 London",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -253482,25 +253479,16 @@
         "version": "v02",
         "handled": true
       },
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-23T09:35Z",
-        "by": "codex",
-        "plan": [
-          "Build and validate package",
-          "Merge package",
-          "Upload and verify after release review"
-        ],
-        "note": "Recovered completed work from history: PR 597 merged e02efd0; dry-run passed. Relay auto-unblock did not resolve J5436/J"
-      },
       "taskKeys": [
         "WW2:013"
       ],
+      "due": "2026-12-28T12:00:00Z",
+      "mini_only": true,
       "hold": {
-        "type": "dependency",
-        "condition": "J5436 24 December readout and J6211 must confirm Ghost Army title and release date per J6735 completion and exact-cut ruling. PR 597 package already merged; automatic listing-complete unblock is not a release decision. Then fresh lane/audience and all-upload slot checks before upload.",
-        "check_at": "2026-12-24T21:30:00Z"
+        "type": "date",
+        "condition": "Ben's answer on the corrected opening is due 27 December 17:00 London; upload either way after that",
+        "check_at": "2026-12-27T17:05:00Z",
+        "release": "auto"
       }
     },
     {
@@ -254199,7 +254187,6 @@
         }
       ],
       "remaining_action": "Waiting for a Chief ruling on which 021 order (if any) is kept",
-      "due": "2027-01-06T18:00:00Z",
       "kind": "chart",
       "plain": "Draws the maps and diagrams the Atlantic Wall film still needs",
       "progress": {
@@ -254219,11 +254206,8 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Not met at 19:40Z 24 Dec: no Chief decision after 60bc76f003 (J6790 CHIEF_RULING.md, deprioritise WW2 021) reopens 021; OWB and ww2 logs since 19:30Z show no new ruling. Stay blocked until a later Chief decision reopens 021.",
-        "check_at": "2026-12-27T18:00:00Z",
-        "last_recheck": "J7024",
-        "checked_at": "2026-12-24T19:38:30+00:00",
-        "checked_by": "claudecode"
+        "condition": "Atlantic Wall is set aside (jobs/reviews/J6790/CHIEF_RULING.md, 24 December). It stays so until a later Chief decision reopens it; look again at the end of January.",
+        "check_at": "2027-01-31T18:00:00Z"
       }
     },
     {
@@ -259047,11 +259031,11 @@
       "title": "WW2 022 Yamato: final packaging score and private watch handoff after title formula",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief follow-up from J6833, 23 December 2026. Finish the existing Yamato first-cut handoff once J6211 selects the channel title formula. Do not select a final title or thumbnail before that dependency.\n\n1. Read the J6833 recorded ruling and latest WW2:022 film_scores.json row, including the blind script second opinion. Preserve the accepted v02 master SHA-256 0a5a3f8b3a5469ddd37d2e0baba8c3ce8970efc5f5b7e730871204b682e5bf42 and J6832 bounded independent QA. This is not authority to re-render or generate narration.\n2. Apply the J6211-approved title direction to Yamato; choose the existing thumbnail only after verifying it at 168 px and checking that title, thumbnail and the actual first 30 seconds promise the same story. Record the exact second the promise starts. Update the existing scorecard packaging fields and full topic/title/thumbnail score; never turn unknown into zero or a pass. Recheck any final title change against the opening. Keep current topic/lane readings dated; this job sets no air date.\n3. Bring the exact final pair, scorecard and private cut handoff to the elected Chief. After Chief acceptance, put this exact already-QA-reviewed cut on the existing board UAT route with a working private Play link for Ben. Read back that it is the correct WW2:022 v02 card and avoid duplicate cards. Record any real missing input as a typed hold with a concrete retry; do not ask Ben to decide packaging.\nNo upload, scheduling, privacy change, Buffer, spend or new VO. No score-only trim to gain a point. Any substantive fix goes to its own bounded cut job and independent recheck. The score remains advisory until J5436 establishes the marks; retain all other release gates.\n",
+      "body": "Chief follow-up from J6833, 23 December 2026. Finish the existing Yamato first-cut handoff once J6211 selects the channel title formula. Do not select a final title or thumbnail before that dependency.\n\n1. Read the J6833 recorded ruling and latest WW2:022 film_scores.json row, including the blind script second opinion. Preserve the accepted v02 master SHA-256 0a5a3f8b3a5469ddd37d2e0baba8c3ce8970efc5f5b7e730871204b682e5bf42 and J6832 bounded independent QA. This is not authority to re-render or generate narration.\n2. Apply the J6211-approved title direction to Yamato; choose the existing thumbnail only after verifying it at 168 px and checking that title, thumbnail and the actual first 30 seconds promise the same story. Record the exact second the promise starts. Update the existing scorecard packaging fields and full topic/title/thumbnail score; never turn unknown into zero or a pass. Recheck any final title change against the opening. Keep current topic/lane readings dated; this job sets no air date.\n3. Bring the exact final pair, scorecard and private cut handoff to the elected Chief. After Chief acceptance, put this exact already-QA-reviewed cut on the existing board UAT route with a working private Play link for Ben. Read back that it is the correct WW2:022 v02 card and avoid duplicate cards. Record any real missing input as a typed hold with a concrete retry; do not ask Ben to decide packaging.\nNo upload, scheduling, privacy change, Buffer, spend or new VO. No score-only trim to gain a point. Any substantive fix goes to its own bounded cut job and independent recheck. The score remains advisory until J5436 establishes the marks; retain all other release gates.\n\n\nChief (claude, 24 Dec 20:03Z): No longer waits for J6211. Title ruled: \"The Battleship Built to Win a Gun Battle\", provisional until Ben has watched (J6211 ruling 3; its promise is at 0:20.5). Step 3 above is out: the cut is accepted (J6832, J6833), so it goes straight to Ben. First put v02 (sha256 0a5a3f8b...) on his watch, card WW2:022, version v02, due 2027-01-02 12:00, airs 2027-01-05 17:00 (always give a date, or the board may hand it P-38's day), if-not \"It waits; nothing goes out\". Then the thumbnail from the three that exist, 46CM GUNS first, checked at 168 px; it does not hold the watch. The first sentence of the description must contain \"Yamato battleship\"; Watch next uses the live title \"Why 15 Torpedoes Couldn't Sink One Japanese Tanker\".",
       "ref": "",
       "film": "022",
       "stage": "thumbs",
-      "after": "J6211",
+      "after": "",
       "eta_min": 120,
       "status": "open",
       "by": "",
@@ -259072,7 +259056,7 @@
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 269 min (heartbeat 2026-12-23T04:43:37Z)); next in its chain: claudecode on its default"
         }
       ],
-      "remaining_action": "Finish Yamato packaging and its private watch handoff after the title formula is chosen",
+      "remaining_action": "Put Yamato v02 on Ben's watch, then finish its package",
       "kind": "listing",
       "plain": "Checks the Yamato title and thumbnail, then prepares the film for Ben to watch",
       "rerouted_from": {
@@ -259082,7 +259066,8 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "due": "2026-12-28T18:00:00Z"
     },
     {
       "id": "J6846",
@@ -259631,7 +259616,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:01Z",
-      "result": "parked for Chief: ww2 PR #612 (ebe1db1) delivers 07_Edit/REORDERED_TEXT_v02.txt and independent blind mark 07_Edit/ORDER_MARK_v02_J6854.md (6/10; Join 2 P22s1->P13 double rewind, Join 6 P34->P04 obstacle repeat, Join 8 missing Gold after P09 cut, Join 9 Lorient/St-Nazaire orphan; P20s2 comparison reported for both blind readers). Chief ruling needed before Thursday review J5436; no PASS, lock or merge by worker.",
+      "result": "Marks delivered and merged (ww2 #612: 6/10). Film set aside.",
       "history": [
         {
           "at": "2026-12-23T10:01Z",
@@ -259685,8 +259670,6 @@
         }
       ],
       "remaining_action": "After J5436 rules on WW2 021 (rewrite vs shelve/waive), close J6854 or queue approved path",
-      "due": "2026-12-24T15:00:00Z",
-      "for": "gemini",
       "kind": "review",
       "plain": "Gets an outside opinion on the new order of the Atlantic Wall story before Thursday",
       "progress": {
@@ -259707,8 +259690,8 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief ruling on J6871 (gemini, 23 Dec): PR #612 (v02 blind mark 6/10, merge c37dbb227c5c) and PR #613 (v03 plan + blind mark 5/10, 3/8, merge 68cec359a0f6) merged as diagnostic evidence only. v02, v03 and untested v03-minus-P03s2 are REJECTED for production; cuts-only reorders on locked NARRATION_v06 are stopped. Production remains held until J5436 (Thu 24 Dec 19:00Z) chooses between FORMULA.md rewrite + post-30-Dec re-record (~7,000 credits) vs shelving/deprioritising 021 (or explicit J5436 waiver with minimal targeted v06 trims only).",
-        "check_at": "2026-12-24T21:00:00Z"
+        "condition": "Atlantic Wall is set aside (jobs/reviews/J6790/CHIEF_RULING.md, 24 December). It stays so until a later Chief decision reopens it; look again at the end of January.",
+        "check_at": "2027-01-31T18:00:00Z"
       },
       "escalated_at": "2026-12-23T11:23Z"
     },
@@ -263783,7 +263766,7 @@
       "title": "HOS 128, 136 and 137: first lane checks by the YouTube Data API",
       "needs": "mini",
       "repo": "hos",
-      "body": "Read-only, GBP 0. Films: HOS:128 Edison and Tesla (7 January), HOS:136 Trinity test (14 January), HOS:137 Accidental inventions (21 January); search phrases are in their rows of 05_Analytics/scorecard/scores.json. None has a lane check yet, so none has a full topic score. Use scripts/topic_wave.py on main read-only (never --write; shared 3,000-unit daily limit; do 128 first and stop at the limit). Newest first, last 7 days. Strike out other subjects and other languages by hand. Count English films over 4 minutes from channels with 1,000 or more subscribers, per day, and name any from a channel of 100,000 or more with its id and date. 3 a day or fewer with no big channel is green; over 3 to 6 amber; over 6 or any big channel red. Add a dated laneChecks entry and busyRealPerDay to each row by hand and run scripts/test_scorecard.py. Never save video descriptions: they can hold people's email addresses. PR with the lists in jobs/reviews/<this job>/. Red: move nothing, tell the Chief. Never open or play a public video.\n\nChief (claude, 23 Dec 19:58Z): Reading the lane from topic_wave.py (read only, never --write): a read marked incomplete can still be red. If it already shows a film from a 100,000+ channel in the last 7 days, or more than 6 a day, call it red. More results can only make it busier. If it is incomplete and shows less than that, say unknown, not green. Check that the title pattern matches the film's own phrase, and look through the list of unmatched titles before trusting a zero.",
+      "body": "Read-only, GBP 0. Films: HOS:128 Edison and Tesla (7 January), HOS:136 Trinity test (14 January), HOS:137 Accidental inventions (21 January); search phrases are in their rows of 05_Analytics/scorecard/scores.json. None has a lane check yet, so none has a full topic score. Use scripts/topic_wave.py on main read-only (never --write; shared 3,000-unit daily limit; do 128 first and stop at the limit). Newest first, last 7 days. Strike out other subjects and other languages by hand. Count English films over 4 minutes from channels with 1,000 or more subscribers, per day, and name any from a channel of 100,000 or more with its id and date. 3 a day or fewer with no big channel is green; over 3 to 6 amber; over 6 or any big channel red. Add a dated laneChecks entry and busyRealPerDay to each row by hand and run scripts/test_scorecard.py. Never save video descriptions: they can hold people's email addresses. PR with the lists in jobs/reviews/<this job>/. Red: move nothing, tell the Chief. Never open or play a public video.\n\nChief (claude, 23 Dec 19:58Z): Reading the lane from topic_wave.py (read only, never --write): a read marked incomplete can still be red. If it already shows a film from a 100,000+ channel in the last 7 days, or more than 6 a day, call it red. More results can only make it busier. If it is incomplete and shows less than that, say unknown, not green. Check that the title pattern matches the film's own phrase, and look through the list of unmatched titles before trusting a zero.\n\nChief (claude, 24 Dec 20:03Z): Any Mini worker may take this.",
       "ref": "",
       "film": "128",
       "stage": "upload",
@@ -263805,7 +263788,6 @@
       ],
       "remaining_action": "HOS 128, 136 and 137: first lane checks by the YouTube Data API",
       "due": "2026-12-26T12:00:00Z",
-      "for": "gemini",
       "kind": "studio",
       "plain": "Counts the rival films out this week for the next three History of Science films",
       "mini_only": true,
@@ -267198,7 +267180,7 @@
       "title": "Liberty Ships: written forecast and two lists of ten likely neighbour videos before release",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 23 Dec). Read only, GBP 0, no vidIQ, nothing played, no search pages opened. Method and limits: ww2-channel 05_Analytics/BURST_STUDY_2026-12-23.md, 'What we do' 1. File it BEFORE 17:00Z on 26 December, or close the job as missed: a forecast written after release is worthless.\n1. With the official YouTube Data API through orbit-with-ben scripts/topic_wave.py's client and quota ledger (never --write, stay inside its daily cap), find two lists of ten public English long videos for the Liberty Ships film K3N5lNolnPs. List one: published in the last 90 days, 10 to 26 minutes, question-style title (why, what, how, who), ships or wartime shipbuilding. List two: ordinary videos on Liberty ships and wartime shipping, any age. No video in both.\n2. Write ww2-channel 05_Analytics/forecasts/LIBERTY_SHIPS.md: the title it goes out with; the expected views (about a 1 in 4 chance of 200 in 14 days); both lists with video id, title, channel, date, views and channel size, and the time they were read. State that list one is a guess made after the last rise.\n3. The same file says how it is judged: public views at the first morning count after 14 and 28 full days, and from scripts/burst_read.py which listed video sent 10 or more viewers. Under 50 suggested views is no result.\n4. Commit to ww2-channel main as a record and close. Do the same for whichever film the 24 December review puts on 29 December if its date is set: 05_Analytics/forecasts/<FILM>.md, before its release. For P-38 write both opposite forecasts from the study.\n\nChief (claude, 24 Dec 10:01Z): Liberty Ships first and on its own, 600 units at most, before J6894 starts. The second film named in this brief waits for tonight's review (J5436): do it as a second step, or leave it for the Chief to queue.",
+      "body": "Chief (claude, 23 Dec). Read only, GBP 0, no vidIQ, nothing played, no search pages opened. Method and limits: ww2-channel 05_Analytics/BURST_STUDY_2026-12-23.md, 'What we do' 1. File it BEFORE 17:00Z on 26 December, or close the job as missed: a forecast written after release is worthless.\n1. With the official YouTube Data API through orbit-with-ben scripts/topic_wave.py's client and quota ledger (never --write, stay inside its daily cap), find two lists of ten public English long videos for the Liberty Ships film K3N5lNolnPs. List one: published in the last 90 days, 10 to 26 minutes, question-style title (why, what, how, who), ships or wartime shipbuilding. List two: ordinary videos on Liberty ships and wartime shipping, any age. No video in both.\n2. Write ww2-channel 05_Analytics/forecasts/LIBERTY_SHIPS.md: the title it goes out with; the expected views (about a 1 in 4 chance of 200 in 14 days); both lists with video id, title, channel, date, views and channel size, and the time they were read. State that list one is a guess made after the last rise.\n3. The same file says how it is judged: public views at the first morning count after 14 and 28 full days, and from scripts/burst_read.py which listed video sent 10 or more viewers. Under 50 suggested views is no result.\n4. Commit to ww2-channel main as a record and close. Do the same for whichever film the 24 December review puts on 29 December if its date is set: 05_Analytics/forecasts/<FILM>.md, before its release. For P-38 write both opposite forecasts from the study.\n\nChief (claude, 24 Dec 10:01Z): Liberty Ships first and on its own, 600 units at most, before J6894 starts. The second film named in this brief waits for tonight's review (J5436): do it as a second step, or leave it for the Chief to queue.\n\nChief (claude, 24 Dec 20:03Z): Liberty Ships only. The forecasts for Ghost Army and P-38 now have their own job.",
       "ref": "",
       "film": "012",
       "stage": "",
@@ -270487,7 +270469,7 @@
       "title": "Uranus long: launch-morning rival check, Sunday 27 December",
       "needs": "mini",
       "repo": "owb",
-      "body": "Chief (claude, 24 Dec). Film OWB:033, whichever Uranus video is scheduled for Sunday 27 December 18:00 London (oASsmqZfWU4, or its replacement if Ben approves the improved cut and J6920 has run). J6887 read the lane as unknown on 24 December: 2 rivals seen in about 2.5 days, and the only big-channel film (ATK1qeG6HSY, 17 December) leaves the 7-day window at 23:00Z tonight.\nRead-only, GBP 0: scripts/topic_wave.py, or its Client for the searches alone. Newest first, last 7 days, \"uranus\" and \"uranus planet\", medium and long. Ask for more pages until the 7 days are covered or 1,500 units are used. Strike out games, astrology, jokes and other languages by hand. 3 a day or fewer and no 100,000+ channel is green; over 3 to 6 amber; over 6, or any new big-channel film since 17 December, is red. Red: change nothing, park it for the Chief at once. The film has already moved once. Add a dated laneChecks entry by hand, PR in jobs/reviews/<this job>/. Never open or play a public video.",
+      "body": "Chief (claude, 24 Dec). Film OWB:033, whichever Uranus video is scheduled for Sunday 27 December 18:00 London (oASsmqZfWU4, or its replacement if Ben approves the improved cut and J6920 has run). J6887 read the lane as unknown on 24 December: 2 rivals seen in about 2.5 days, and the only big-channel film (ATK1qeG6HSY, 17 December) leaves the 7-day window at 23:00Z tonight.\nRead-only, GBP 0: scripts/topic_wave.py, or its Client for the searches alone. Newest first, last 7 days, \"uranus\" and \"uranus planet\", medium and long. Ask for more pages until the 7 days are covered or 1,500 units are used. Strike out games, astrology, jokes and other languages by hand. 3 a day or fewer and no 100,000+ channel is green; over 3 to 6 amber; over 6, or any new big-channel film since 17 December, is red. Red: change nothing, park it for the Chief at once. The film has already moved once. Add a dated laneChecks entry by hand, PR in jobs/reviews/<this job>/. Never open or play a public video.\n\nChief (claude, 24 Dec 20:03Z): Any Mini worker may take this.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -270509,7 +270491,6 @@
       ],
       "remaining_action": "Uranus long: launch-morning rival check, Sunday 27 December",
       "due": "2026-12-27T12:00:00Z",
-      "for": "gemini",
       "kind": "studio",
       "plain": "Counts the rival films out this week on Uranus on the morning ours goes out",
       "mini_only": true,
@@ -274093,13 +274074,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "chief",
       "created_at": "2026-12-24T19:41Z",
-      "result": "",
+      "result": "Chief (claude, 24 Dec): superseded. J6535 is reopened; J6211 is ruled and its PR is corrected and merged by the Chief; P-38 does come off 29 December (J7026, J5436 ruling 8).",
       "history": [
         {
           "at": "2026-12-24T19:41Z",
@@ -274107,8 +274088,607 @@
           "what": "added"
         }
       ],
-      "remaining_action": "Elected Chief: hold ruled J6211 and reopen J6535",
-      "kind": "chief"
+      "remaining_action": "",
+      "kind": "chief",
+      "done_at": "2026-12-24T20:03Z"
+    },
+    {
+      "id": "J7026",
+      "title": "WW2 019 P-38: take ccoolnATNbw off its 29 December go-public time",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ordered by the 24 December review (jobs/reviews/J5436/CHIEF_RULING.md, ruling 8). GBP 0. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel.\n1. Reload Studio and list every upload that has a go-public time.\n2. On ccoolnATNbw remove the go-public time only. It stays Private. Leave its title, thumbnail, description, file, end screen and captions alone. Do not touch K3N5lNolnPs (Liberty Ships, 26 December).\n3. Reload and read back: Private, no go-public time. Then list the go-public times again: only Liberty Ships should be left.\n4. ww2 UPLOADS.json row ccoolnATNbw: publishAt null, unscheduledAt, previousPublishAt 2026-12-29T17:00:00Z (the pattern already used for l7P2DdGCr-A). Film 019 status.json: air 2027-01-02, provisional. If a Buffer post exists for it, cancel it. PR to ww2 main.\n5. Post the change on the studio thread: id, old state, new state, and that the Chief ordered it (J5436 ruling 8).\nIf Studio is signed out or anything reads differently, stop and park for the Chief today: without this the old cut goes public by itself on 29 December.",
+      "ref": "",
+      "film": "019",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Remove the go-public time only, read it back, record it",
+      "due": "2026-12-25T12:00:00Z",
+      "kind": "studio",
+      "plain": "Take the P-38 film off 29 December so the Ghost Army film can have that day",
+      "mini_only": true,
+      "urgent": true
+    },
+    {
+      "id": "J7027",
+      "title": "WW2 013 Ghost Army: re-speak the first two sentences and make cut v03",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Why: the film opens with \"German intelligence plotted two American divisions massing near Viersen\". The unit's own history says the captured German map \"had the 79th placed approximately where the 23rd had portrayed it and had lost the 30th altogether\" (https://ghostarmy.org/thearchive/official-history-of-the-23rd-operation-viersen). The film's own chapter 5 says only the 79th. The same page says nothing about German shells landing on the dummy tanks at Viersen. A file cannot be swapped after upload, so it is fixed now.\n1. One API take with vo_take.py (Ben Orbit Narrator, same preset as the film; about 270 characters; 21,631 left on 24 December, keep the 10,000 reserve, read the balance first) of exactly this: \"In March 1945, on the western bank of the Rhine, German intelligence plotted an American division massing near Viersen—hundreds of Sherman tanks and heavy guns packed behind the trees. Yet if a German shell hit one of those tanks, it would not burn. It would deflate.\" One retake at most.\n2. Put it in place of 0:00.14 to 0:20.26. Match the loudness of the take around it. Pad or trim only silence so the next line (\"Four soldiers could walk out\") still starts at 0:21.14 and nothing after it moves by one sample. Music and picture stay as they are.\n3. New file ghost_army_v03.mp4 beside v02 (v02, sha256 47cf6dac..., stays untouched). New captions ww2_013_en-GB_v03.srt: only the first cues change. Check: transcript of the first 30 seconds matches, audio after 0:21 identical to v02, length unchanged, loudness, full decode.\n4. Put it on Ben's watch, card WW2:013: what = \"Ghost Army: the first 20 seconds are re-spoken to fix one wrong fact. Nothing else changed. Watch the first half minute and say OK\"; version v03; due 2026-12-27 17:00; airs 2026-12-29 17:00; if-not = \"The version you already passed goes out, with the correction written underneath\". Check the card plays and shows once.\n5. Facts: correct rows C01 and C25 in SOURCES.md with the quote and link above. Find a quoted source for shells falling around the dummies at 9:28 and at 15:34. If there is none, tell the Chief before the 27th; do not change those lines.\n6. Write PACKAGE_MANIFEST_v03.json: a copy of PACKAGE_MANIFEST.json (new title and time already in it) with the v03 file, its sha256 and the v03 captions. Do not upload: J6780 does that. No thumbnail, title or music work here.",
+      "ref": "",
+      "film": "013",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Pickup of the opening lines, splice, cut v03, then Ben's watch card",
+      "due": "2026-12-26T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fix one wrong fact in the first lines of the Ghost Army film and send the new opening to Ben",
+      "urgent": true
+    },
+    {
+      "id": "J7028",
+      "title": "WW2 019 P-38: release for Saturday 2 January 17:00 London",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "GBP 0. Title in both cases: \"The Fighter Built Too Fast for Its Own Controls\" (J6211 ruling 2). Go-public time 2027-01-02T17:00:00Z. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel.\nCase A, only if Ben has said yes to v02b (card J6717): fill the title, time and approval in PACKAGE_MANIFEST_v02b.json and metadata_v02.json, upload it as a new video with that manifest, and finish captions, playlist, end screen, next card, AI-use Yes. ccoolnATNbw stays Private with no go-public time, for good.\nCase B, he prefers the longer one or has not answered: reload ccoolnATNbw, keep any hand edit of Ben's, change the title and set the go-public time. If he says yes later, up to 31 December 12:00 London, tell the Chief: Case A can still replace it.\nNever upload v02b without his yes. Never edit PACKAGE_MANIFEST.json of the uploaded longer version. Both cases: check nothing else holds 2 January, read back after a reload, update UPLOADS.json and status.json, post the state change on the thread, and write the final video id and length into J6217 and J6218 (use J6983_PACKAGE_REVIEW_v02b.md section 5).",
+      "ref": "",
+      "film": "019",
+      "stage": "upload",
+      "after": "J7026",
+      "eta_min": 60,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Schedule the version Ben chose for Sat 2 January",
+      "due": "2026-12-30T17:00:00Z",
+      "kind": "studio",
+      "plain": "Put the P-38 film in for Saturday 2 January, in whichever version Ben chooses",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "Ben's watch of the shorter P-38 film is due 27 December 18:00 London",
+        "check_at": "2026-12-27T18:05:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7029",
+      "title": "WW2 013 and 019: written forecasts and neighbour lists before release",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Same method and layout as J6934 (Liberty Ships). 05_Analytics/forecasts/013 for Ghost Army before its release on 29 December 17:00Z: chances, and two lists of ten likely neighbour videos; 600 API units at most. Then for P-38 both opposite forecasts from BURST_STUDY_2026-12-23.md, before 2 January. PR to ww2 main as a record. GBP 0.",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 45,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Forecast files for both films before 29 December 17:00",
+      "due": "2026-12-29T12:00:00Z",
+      "kind": "facts",
+      "plain": "Write down what we expect from the Ghost Army and P-38 films before they go out",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "Fresh daily search allowance on 28 December",
+        "check_at": "2026-12-28T08:05:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7030",
+      "title": "WW2 013 Ghost Army: rival check",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Launch morning for the 29 December 17:00Z release. Also reload Studio and confirm title, thumbnail, go-public time, captions and end screen. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel. Method as in J6848: scripts/topic_wave.py, read only, newest first, 7 days, medium and long, about 900 units. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Strike off-topic titles by hand. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, park for the Chief at once. Never open or play a public video. GBP 0.",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the last 7 days of rival uploads",
+      "due": "2026-12-29T12:00:00Z",
+      "kind": "studio",
+      "plain": "Check whether big channels have just posted on the same subject as Ghost Army",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "The day's search allowance, after 08:00Z",
+        "check_at": "2026-12-29T08:05:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7031",
+      "title": "WW2 019 P-38: rival check",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "First full 7-day read (the 22 December one was partial) for the 2 January release. Run it after J6848, the Liberty Ships check, which has first call on the day's units. Method as in J6848: scripts/topic_wave.py, read only, newest first, 7 days, medium and long, about 900 units. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Strike off-topic titles by hand. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, park for the Chief at once. Never open or play a public video. GBP 0.",
+      "ref": "",
+      "film": "019",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the last 7 days of rival uploads",
+      "due": "2026-12-27T12:00:00Z",
+      "kind": "studio",
+      "plain": "Check whether big channels have just posted on the same subject as P-38",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "The day's search allowance, after 08:00Z",
+        "check_at": "2026-12-26T08:30:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7032",
+      "title": "WW2 019 P-38: rival check",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "48-hour read for the 2 January 17:00Z release. Method as in J6848: scripts/topic_wave.py, read only, newest first, 7 days, medium and long, about 900 units. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Strike off-topic titles by hand. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, park for the Chief at once. Never open or play a public video. GBP 0.",
+      "ref": "",
+      "film": "019",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the last 7 days of rival uploads",
+      "due": "2026-12-31T14:00:00Z",
+      "kind": "studio",
+      "plain": "Check whether big channels have just posted on the same subject as P-38",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "The day's search allowance, after 08:00Z",
+        "check_at": "2026-12-31T08:10:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7033",
+      "title": "WW2 019 P-38: rival check",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Launch morning for the 2 January 17:00Z release. Also reload Studio and confirm title, thumbnail, go-public time, captions and end screen. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel. Method as in J6848: scripts/topic_wave.py, read only, newest first, 7 days, medium and long, about 900 units. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Strike off-topic titles by hand. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, park for the Chief at once. Never open or play a public video. GBP 0.",
+      "ref": "",
+      "film": "019",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the last 7 days of rival uploads",
+      "due": "2027-01-02T12:00:00Z",
+      "kind": "studio",
+      "plain": "Check whether big channels have just posted on the same subject as P-38",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "The day's search allowance, after 08:00Z",
+        "check_at": "2027-01-02T08:05:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7034",
+      "title": "WW2 022 Yamato: rival check",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "7-day read for a possible 5 January 17:00Z release. Share the day's units with the Betelgeuse check. Method as in J6848: scripts/topic_wave.py, read only, newest first, 7 days, medium and long, about 900 units. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Strike off-topic titles by hand. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, park for the Chief at once. Never open or play a public video. GBP 0.",
+      "ref": "",
+      "film": "022",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the last 7 days of rival uploads",
+      "due": "2026-12-30T16:00:00Z",
+      "kind": "studio",
+      "plain": "Check whether big channels have just posted on the same subject as Yamato",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "The day's search allowance, after 08:00Z",
+        "check_at": "2026-12-30T08:40:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7035",
+      "title": "OWB 029 Betelgeuse: rival check",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "7-day read for vP1BbqZ_dnM, Wednesday 6 January 18:00 London. Method as in J6848: scripts/topic_wave.py, read only, newest first, 7 days, medium and long, about 900 units. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Strike off-topic titles by hand. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, park for the Chief at once. Never open or play a public video. GBP 0.",
+      "ref": "",
+      "film": "029",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the last 7 days of rival uploads",
+      "due": "2026-12-30T14:00:00Z",
+      "kind": "studio",
+      "plain": "Check whether big channels have just posted on the same subject as Betelgeuse",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "The day's search allowance, after 08:00Z",
+        "check_at": "2026-12-30T08:10:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7036",
+      "title": "OWB 029 Betelgeuse: rival check",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "48-hour read for vP1BbqZ_dnM, Wednesday 6 January 18:00 London. Method as in J6848: scripts/topic_wave.py, read only, newest first, 7 days, medium and long, about 900 units. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Strike off-topic titles by hand. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, park for the Chief at once. Never open or play a public video. GBP 0.",
+      "ref": "",
+      "film": "029",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the last 7 days of rival uploads",
+      "due": "2027-01-04T14:00:00Z",
+      "kind": "studio",
+      "plain": "Check whether big channels have just posted on the same subject as Betelgeuse",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "The day's search allowance, after 08:00Z",
+        "check_at": "2027-01-04T08:10:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7037",
+      "title": "HOS 128 Edison and Tesla: rival check",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "48-hour read for Thursday 7 January 18:00 London. Compare with J6894's first read. Method as in J6848: scripts/topic_wave.py, read only, newest first, 7 days, medium and long, about 900 units. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Strike off-topic titles by hand. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, park for the Chief at once. Never open or play a public video. GBP 0.",
+      "ref": "",
+      "film": "128",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the last 7 days of rival uploads",
+      "due": "2027-01-05T14:00:00Z",
+      "kind": "studio",
+      "plain": "Check whether big channels have just posted on the same subject as Edison and Tesla",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "The day's search allowance, after 08:00Z",
+        "check_at": "2027-01-05T08:10:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7038",
+      "title": "WW2 013 Ghost Army: launch readback, pinned comment and Facebook link",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Same steps as J6849 and J6980 did for Liberty Ships. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel. Reload Studio, confirm it is Public with the right title, thumbnail, captions, playlist and end screen; post and pin the film's pinned comment (with the correction line if v02 went out); add it to PINNED_COMMENTS.json; Facebook link post for 18:00Z by SOCIAL_PLAYBOOK.md. If it is not Public, never force it: typed wait and tell the Chief. Never play the video. GBP 0.",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 40,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read back Public, pin the comment, book the link post",
+      "due": "2026-12-29T18:30:00Z",
+      "kind": "studio",
+      "plain": "Check the Ghost Army film went live correctly and pin its comment",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "Ghost Army goes public on 29 December 17:00Z",
+        "check_at": "2026-12-29T17:05:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7039",
+      "title": "WW2 013 Ghost Army: 48-hour Studio read",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Same read as J6850. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel. Record showings, click rate, views, engaged views, time watched, sources, search terms, and the views each neighbour video sent, against the written forecast. Judge at 14 and 28 days. Fewer than 100 showings is no verdict. GBP 0.",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 40,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record showings, clicks, engaged views and sources",
+      "due": "2027-01-01T12:00:00Z",
+      "kind": "studio",
+      "plain": "Read the Ghost Army film's first two days of numbers",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "48 hours after Ghost Army goes public",
+        "check_at": "2026-12-31T17:05:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7040",
+      "title": "WW2 028 B-17 ball turret: three thumbnails and one title each, before the script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J5436 rulings 6 and 14: this is the film meant to beat hundreds of views, and its thumbnail and title come before its script. They may be made now; the topic score after 30 December decides only whether it is recorded. GBP 0, no generated pictures.\nStart from the pairings in the film's TOPIC_REVIEW.md and logged photos (NARA 204843302, NARA 204905354, IWM FRE 5663, the Memphis Belle turret). Three 1280x720 candidates: one photo each, three words at most in a clear band, readable at 168 px, the full-size file as source, rights recorded. With each, one title in the shape \"The [machine] Built to [astonishing act]\" or \"What it was like inside a ...\", 50 characters or fewer, true, no fear words, not a copy of a public video, and with a line saying what the first 30 seconds must then deliver. Do not give away whether the gunner lives. Look for more close-ups and log them (id, link, size, terms); no bulk download yet. PR to ww2 main, park for the Chief.",
+      "ref": "",
+      "film": "028",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Three thumbnail and title pairs, checked at phone size",
+      "due": "2026-12-28T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Design the thumbnail and title for the film about a gunner inside a B-17's ball turret"
+    },
+    {
+      "id": "J7041",
+      "title": "WW2 026 Akutan Zero: three thumbnails and one title each, before the script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Same brief as J7040, for film 026. Logged photos: NH 82481, the captured A6M2, NASA EL-1997-00167 and EL-2000-00223. Tie the title to the 10 July 1942 opening. Leave out any promise about controls locking, which P-38 has just used. PR to ww2 main, park for the Chief. GBP 0.",
+      "ref": "",
+      "film": "026",
+      "stage": "thumbs",
+      "after": "J7040",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Three thumbnail and title pairs, checked at phone size",
+      "due": "2026-12-31T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Design the thumbnail and title for the film about the captured Japanese Zero fighter"
+    },
+    {
+      "id": "J7042",
+      "title": "Relay: read stated reset times; missed-run alarm says when it could not check",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "1. chief_relay.stated_reset() returns None for \"Resets in 48h41m20s\" and \"try again at Dec 26th, 2026 10:06 PM\", so an agent that is out for two days is retried every hour. Read both forms, with tests on those exact lines (24 December, thread 8044025713).\n2. missed_runs.py raised \"tracker missed: no record available in 14 days (or Git read/fetch failed)\" at 19:24Z on 24 December although that day's snapshot was on main. Retry a failed read once, and if it still fails say \"could not check\" instead of \"missed\". Tests. PR to orbit-with-ben main, park for the Chief. No restart of any machine. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:03Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Two fixes with tests",
+      "due": "2026-12-30T18:00:00Z",
+      "for": "codex",
+      "kind": "assembly",
+      "plain": "Two small repairs: read agents' own reset times, and stop a false alarm"
     }
   ],
   "focus": [
