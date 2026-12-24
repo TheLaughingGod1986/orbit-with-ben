@@ -1,5 +1,5 @@
 {
-  "next_id": 6998,
+  "next_id": 7000,
   "jobs": [
     {
       "id": "J0886",
@@ -155284,6 +155284,11 @@
           "at": "2026-12-24T12:34Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-24T13:10:00Z"
+        },
+        {
+          "at": "2026-12-24T12:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J6998"
         }
       ],
       "remaining_action": "Run Step-2 Veo 3.1 Lite Batch A (7 rows, 35 cr) after J6997 accepts the 4 Step-1 stills",
@@ -155311,7 +155316,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Waiting for independent non-maker check J6997 (claudecode) of the 4 Step-1 recovery stills (P3:04b, P4:05b, P5:04b, P5:15a; HOS PR #1325) before starting Step-2 Veo 3.1 Lite Batch A (7 rows, 35 cr) per CHIEF_RULING_RECOVERY_v01.md",
-        "check_at": "2026-12-24T13:10:00Z"
+        "check_at": "2026-12-24T13:35:06+00:00",
+        "recheck_task": "J6998"
       }
     },
     {
@@ -269099,6 +269105,11 @@
           "at": "2026-12-24T10:33Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T11:00:00Z"
+        },
+        {
+          "at": "2026-12-24T12:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J6999"
         }
       ],
       "remaining_action": "Read Field Order History Lifetime totals on CDP port 9222 once studio-9222.lock is free, then import and commit analytics",
@@ -269121,10 +269132,11 @@
       "hold": {
         "type": "input",
         "condition": "MET 10:33Z (J6988): ~/_desk/logs/J6900-clips.done = 0 (08:54Z, ALL KEPT GROUPS COMPLETE); final-b1/b2 top-ups finished 10:06Z; ~/_desk/locks/studio-9222.lock absent; no run_all_kept/driver process; 9222 tabs idle. Chief to reopen J6964 for the FOH channel totals read.",
-        "check_at": "2026-12-24T11:00:00Z",
+        "check_at": "2026-12-24T13:35:06+00:00",
         "last_recheck": "J6988",
         "checked_at": "2026-12-24T10:33:12+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6999"
       }
     },
     {
@@ -271430,6 +271442,68 @@
       "for": "claudecode",
       "kind": "qa",
       "plain": "Check the 4 new recovery start stills beside their originals before Veo Lite retries"
+    },
+    {
+      "id": "J6998",
+      "title": "Verify condition for J5668",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5668: Waiting for independent non-maker check J6997 (claudecode) of the 4 Step-1 recovery stills (P3:04b, P4:05b, P5:04b, P5:15a; HOS PR #1325) before starting Step-2 Veo 3.1 Lite Batch A (7 rows, 35 cr) per CHIEF_RULING_RECOVERY_v01.md. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5668 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T12:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T12:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Run Step-2 Veo 3.1 Lite Batch A (7 rows, 35 cr) after J6997 accepts the 4 Step-1 stills",
+      "kind": "review",
+      "recheck_of": "J5668",
+      "due": "2026-12-24T13:35:06+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6999",
+      "title": "Verify condition for J6964",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6964: MET 10:33Z (J6988): ~/_desk/logs/J6900-clips.done = 0 (08:54Z, ALL KEPT GROUPS COMPLETE); final-b1/b2 top-ups finished 10:06Z; ~/_desk/locks/studio-9222.lock absent; no run_all_kept/driver process; 9222 tabs idle. Chief to reopen J6964 for the FOH channel totals read.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6964 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T12:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T12:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Read Field Order History Lifetime totals on CDP port 9222 once studio-9222.lock is free, then import and commit analytics",
+      "kind": "review",
+      "recheck_of": "J6964",
+      "due": "2026-12-24T06:41:19+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

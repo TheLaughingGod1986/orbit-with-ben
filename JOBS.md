@@ -100,6 +100,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6995 | mini | open | – | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J6997 | mini | open | – | – | 011 picture · for claudecode · qa · HOS 011 J5668 Step 1: non-maker check of 4 recovery stills (P3:04b, P4:05b, P5:04b, P5:15a) | HOS PR #1325 (d950862e) |
+| J6998 | mini | open | – | – | review · Verify condition for J5668 |  |
+| J6999 | mini | open | – | – | review · Verify condition for J6964 |  |
 
 Recently finished:
 
