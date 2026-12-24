@@ -1,5 +1,5 @@
 {
-  "next_id": 7004,
+  "next_id": 7005,
   "jobs": [
     {
       "id": "J0886",
@@ -272026,6 +272026,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7004",
+      "title": "HOS 011 J5668 Step 2: non-maker check of Veo Lite Batch A (6 rows, P3:04b excluded)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent **non-maker** check of **HOS 011 `J5668` / `J7003` Recovery Step-2 Veo 3.1 Lite Batch A (6 rows, 30 Flow credits, `P3:04b` excluded)** made by `gemini` per Chief ruling on `J7002` (`orbit-with-ben:jobs/reviews/J7002/CHIEF_RULING.md`) and `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5668_clips_v01/CHIEF_RULING_RECOVERY_v01.md`.\n\n### Rules\n- **Must be a non-maker:** `gemini` made all 6 Batch A clips in `J7003` and may NOT claim or judge them.\n- **No spend:** GBP 0, 0 Flow credits, no generation, no upload.\n- **Step-2 Batch B waits for this check** (`P5:02a`, `P5:02b`, `P5:03b`, `P5:04b`, `P5:07b`, `P5:09a`, `P5:15a`, max 35 cr).\n- **`P3:04b` excluded (verified 0 takes / 0 cr):** per `J7002` Chief ruling, `P3:04b` has no Step-2 take and will use `P3_04b_start_rec_t2.png` (`sha 0e86d531...`) with our own slow push in Step 3.\n- **Step-3 clean-window rule (`CHIEF_RULING_RECOVERY_v01.md`):** a row whose `used_window` seconds are clean is finished (KEEP), even if the unused tail is not. Record exact clean seconds and KEEP/FIX verdict per row.\n- **Perception honesty:** all 6 clips are silent (`0` audio streams). Inspect via dense sampled frames, contact sheets, full-res key frames, targeted zoom crops and 24-fps pixel-diff/luma metrics; state honestly that sampled frames/metrics were inspected and do not claim native moving-video or audio playback.\n\n### Clips & Receipts to Verify\n- **NAS dir:** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/`\n- **NAS checksums:** `SHA256SUMS_STEP2_BATCH_A.txt` (`12/12 OK`)\n- **Record PR:** HOS PR `#1330` (`a5fc9ae6`, `STEP2_BATCH_A_SUMMARY_v01.json`, `STEP2_BATCH_A_REPORT_v01.md`, `STEP2_BATCH_A_RUN_LOG.txt`, `run_recovery_batch_a.py`)\n- **Receipts:** `6/6` harvested at `5` cr each (`8010 -> 7980`, `30` cr Batch A, `30/70` Step 2, `180/400` J5668 cumulative, GBP 0), all `1280x720`, `24/1 fps`, `192` frames (`8.00 s`), `0` audio streams, `decode_ok=True`:\n  1. `P2:08a` (`t02`, locked-off, used `0.00–7.60 s`, silent sha `8d30a99890cb0e39cafda885e256cf3b74322767eab7cfa4706339c4c20d01a5`) — check sleeping patient eyes stay closed, cloth/hand stays fixed (no extra hand morph), zero wisps/snow, unlabelled amber bottle.\n  2. `P3:03b` (`t02`, very slow push in, used `0.00–4.58 s`, silent sha `3fa565c748259adecff924a6ce6e569a23fcb7e84324d1c581379047695bbc4c`) — check zero indoor snowstorm, standing man stays upright (no head dip), single metal instrument, steady seated expression, blank bottles.\n  3. `P3:06b` (`t02`, locked-off, used `0.00–7.08 s`, silent sha `3348358825dd077127c36fb690f26a406acfea36a62054aacbe145662207920a`) — check zero visible smoke/vapour plumes from glass sphere, zero snowstorm, Morton/Abbott identities and golden sponges hold solid.\n  4. `P3:07a` (`t02`, very slow push in, used `0.00–5.11 s`, silent sha `a105b6d2ac79101a68ca89cc83aca2f6ba16e3b3f61a97c554f0967fa9164bc7`) — check adult Abbott stays deeply asleep with eyes shut throughout `0.00–5.11 s` (no waking up), Explorer holds watch cleanly.\n  5. `P4:03b` (`t02`, locked-off, used `0.00–6.92 s`, silent sha `aae111a39747779692fcb349896567d188d23135fa3155065b5ca04c460cd431`) — check zero duplicate cork in bottle, zero smoke/vapour plume, neither man turns to stare into camera, clean unlabelled trolley bottles.\n  6. `P4:05b` (`t02`, very slow push in, used `0.00–7.44 s`, start still `P4_05b_start_rec_t1.png` sha `c256eb29c629`, silent sha `06e3d4cf000f75adb2a60142cf388d21109790ae75b418b5aa5033309eb07d50`) — check Jackson keeps head down and mouth closed (no startled gasp), open book stays blank, props solid.\n\n### Deliverables\n- Save QA contact sheets/crops/metrics on NAS under `04_Generated-Clips/J5668_clips_v01/_qa_<job_id>/` (never commit media to git).\n- Open a HOS record PR with `STEP2_BATCH_A_CLIP_DECISIONS_v01.json` and `STEP2_BATCH_A_REVIEW_<job_id>.md` (non-maker verdicts, clean seconds, receipt verification, honest perception statement).\n- Report on HOS desk and OWB thread; do NOT start Batch B directly without Chief clearance/record handoff per workflow.\n",
+      "ref": "J7003; J7002 Chief ruling; HOS PR #1330 (a5fc9ae6)",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T14:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T14:19Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Inspect all 6 Batch A clips on NAS against receipts/faults, open HOS review PR, and report KEEP/FIX per row",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Independent non-maker QA of HOS 011 Step-2 Veo Lite Batch A (6 rows, 30 cr, P3:04b excluded) before Batch B starts"
     }
   ],
   "focus": [
