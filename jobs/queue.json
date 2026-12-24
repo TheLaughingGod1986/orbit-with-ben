@@ -261826,9 +261826,14 @@
           "at": "2026-12-24T00:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T00:11Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Not the maker (gemini minted J6881; claudecode only monitored). 95 frame sheets (4 fps over used window) + 24 fps diff metrics built in ~/_desk/J6882cc"
         }
       ],
-      "remaining_action": "HOS 136 Trinity: non-maker check of the 96 clips",
+      "remaining_action": "Inspect 95 clip frame sheets against spoken lines",
       "due": "2027-01-05T18:00:00Z",
       "kind": "qa",
       "plain": "Checks all 96 Trinity Test video clips before assembly",
@@ -261841,13 +261846,21 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-24T00:09Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-24T00:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build frame sheets and motion metrics",
+          "Inspect 95 clip sheets",
+          "Write CLIP_DECISIONS_v01.json",
+          "Open HOS PR and report"
+        ],
+        "note": "Not the maker (gemini minted J6881; claudecode only monitored). 95 frame sheets (4 fps over used window) + 24 fps diff m"
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J6883",
