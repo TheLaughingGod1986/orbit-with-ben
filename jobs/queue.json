@@ -155151,9 +155151,14 @@
           "at": "2026-12-24T03:30Z",
           "by": "relay",
           "what": "condition verification queued: J6958"
+        },
+        {
+          "at": "2026-12-24T03:34Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-24T08:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for the non-maker look J6957 at batch 3 before batch 4",
+      "remaining_action": "Waiting for the non-maker look J6957 at batch 3 before batch 4 and the one authorised P3:04b reword",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155174,10 +155179,12 @@
         "note": "Batch 3 done: 8/8 harvested, 40 cr (8850->8810), 115/450 used; receipts HOS PR #1308; look queued as J6957"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Batch 4 (and the one authorised P3:04b reword) may start only after the non-maker look J6957 at batch 3 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec + J6956). Batch 3 receipts: HOS PR #1308",
-        "check_at": "2026-12-24T04:30:35+00:00",
-        "recheck_task": "J6958"
+        "type": "input",
+        "condition": "Batch 4 (and the one authorised P3:04b reword) may start only after the non-maker look J6957 at batch 3 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec + J6956). Checked 2026-12-24T03:35Z: J6957 is still open (unclaimed, no QA verdict); HOS PR #1308 remains open (PENDING_NON_MAKER_BATCH3_LOOK).",
+        "check_at": "2026-12-24T08:00:00Z",
+        "last_recheck": "J6958",
+        "checked_at": "2026-12-24T03:34:57+00:00",
+        "checked_by": "gemini"
       }
     },
     {
