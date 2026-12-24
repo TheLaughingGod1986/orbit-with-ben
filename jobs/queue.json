@@ -261804,13 +261804,13 @@
       "stage": "picture",
       "after": "J6881",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T00:09Z",
-      "eta": "2026-12-24T02:09Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
-      "result": "",
+      "result": "Non-maker clip QA (clips minted by gemini, J6881) using 4 fps frame sheets plus 24 fps diff metrics; still frames only, no playback. 95 clips: 88 KEEP (use 0-use_s), 7 FIX with one exact change each, 35 cr retry (P2:19a smoke from papers, P2:25b spark re-flares, P3:46a floating chalk rings, P3:48a ray wisps, P4:63b2 phantom smoke, P4:64a dust/smoke swirl, P5:68a dust puffs+flare+saguaro), P4:53b pending via J6938-J6940. P5:67b2 clean 0-6.5 s (>=6.42); P3:42a/P4:57b2/P4:61b/P5:70c hold full windows; no Explorer drift P2:28b2/P4:66a; 0 frozen, 0 flicker. Credits after retries 520/600, GBP 0. No air-date alert: 92/101 clip-backed rows kept. HOS PR #1291 (25dc934c) parked for Chief merge + retry job.",
       "history": [
         {
           "at": "2026-12-23T13:47Z",
@@ -261841,6 +261841,11 @@
           "at": "2026-12-24T00:15Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: CLIP_DECISIONS_v01.json: 88 KEEP / 7 FIX / 1 pending; HOS PR #1291"
+        },
+        {
+          "at": "2026-12-24T00:15Z",
+          "by": "claudecode",
+          "what": "done: Non-maker clip QA (clips minted by gemini, J6881) using 4 fps frame sheets plus 24 fps diff metrics; still frames only, no playback. 95 clips: 88 KEEP (use 0-use_s), 7 FIX with one exact change each, 35 cr retry (P2:19a smoke from papers, P2:25b spark re-flares, P3:46a floating chalk rings, P3:48a ray wisps, P4:63b2 phantom smoke, P4:64a dust/smoke swirl, P5:68a dust puffs+flare+saguaro), P4:53b pending via J6938-J6940. P5:67b2 clean 0-6.5 s (>=6.42); P3:42a/P4:57b2/P4:61b/P5:70c hold full windows; no Explorer drift P2:28b2/P4:66a; 0 frozen, 0 flicker. Credits after retries 520/600, GBP 0. No air-date alert: 92/101 clip-backed rows kept. HOS PR #1291 (25dc934c) parked for Chief merge + retry job."
         }
       ],
       "remaining_action": "Report to the Chief and close the job",
