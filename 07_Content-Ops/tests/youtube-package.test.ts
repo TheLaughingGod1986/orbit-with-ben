@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import crypto from "crypto";
 import fs from "fs";
 import os from "os";
 import path from "path";
@@ -186,5 +187,72 @@ describe("shared metadata fallback compatibility", () => {
       expect(pkg.description).toContain("Watch next:");
       expect(pkg.description).toContain("Sources:\nNASA Science (2024)");
     } finally { fs.rmSync(root, { recursive: true, force: true }); }
+  });
+
+  it("refuses a mismatched video when manifest declares masterSha256 and accepts the matching file", () => {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "yt-sha-"));
+    try {
+      const oldVideo = path.join(root, "v01d.mp4");
+      const newVideo = path.join(root, "v02b.mp4");
+      fs.writeFileSync(oldVideo, "v01d-bytes");
+      fs.writeFileSync(newVideo, "v02b-bytes");
+      const oldSha = crypto.createHash("sha256").update("v01d-bytes").digest("hex");
+      const newSha = crypto.createHash("sha256").update("v02b-bytes").digest("hex");
+
+      fs.writeFileSync(
+        path.join(root, "PACKAGE_MANIFEST.json"),
+        JSON.stringify({
+          format: "longform",
+          title: "Old v01d title",
+          description: "Old v01d description",
+          video: oldVideo,
+          masterSha256: oldSha,
+        }),
+      );
+      const v02bManifest = path.join(root, "PACKAGE_MANIFEST_v02b.json");
+      fs.writeFileSync(
+        v02bManifest,
+        JSON.stringify({
+          format: "longform",
+          title: "New v02b title",
+          description: "New v02b description",
+          video: newVideo,
+          masterSha256: newSha,
+        }),
+      );
+
+      // Default manifest (v01d) must refuse v02b video
+      expect(() =>
+        loadYouTubePackage({ packageDir: root, videoPath: newVideo }),
+      ).toThrow(/Refusing upload: video SHA-256 .* does not match manifest masterSha256/);
+
+      // Matching --manifest (v02b) accepts v02b video and records verified sha256
+      const pkg = loadYouTubePackage({
+        packageDir: root,
+        manifestPath: v02bManifest,
+        videoPath: newVideo,
+      });
+      expect(pkg.title).toBe("New v02b title");
+      expect(pkg.masterSha256).toBe(newSha);
+      expect(pkg.sources.videoSha256).toBe(newSha);
+
+      // Malformed masterSha256 is refused
+      const badManifest = path.join(root, "PACKAGE_MANIFEST_bad.json");
+      fs.writeFileSync(
+        badManifest,
+        JSON.stringify({
+          format: "longform",
+          title: "Bad hash",
+          description: "Bad hash desc",
+          video: newVideo,
+          masterSha256: "not-a-sha",
+        }),
+      );
+      expect(() =>
+        loadYouTubePackage({ packageDir: root, manifestPath: badManifest, videoPath: newVideo }),
+      ).toThrow(/Invalid manifest masterSha256/);
+    } finally {
+      fs.rmSync(root, { recursive: true, force: true });
+    }
   });
 });
