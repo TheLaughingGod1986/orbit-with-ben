@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6969 | mini | claimed | claudecode | 2026-12-24T10:18Z | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 11 reminted stills | J6900 / J6968 |
 | J6972 | mini | open | – | – | review · Verify condition for J5668 |  |
 | J6974 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J6975 | mini | open | – | – | 013 upload · studio · HOS 013: 24 December pre-air lane check by the YouTube Data API |  |
 
 Recently finished:
 

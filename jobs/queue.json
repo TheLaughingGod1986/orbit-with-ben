@@ -1,5 +1,5 @@
 {
-  "next_id": 6975,
+  "next_id": 6976,
   "jobs": [
     {
       "id": "J0886",
@@ -269723,6 +269723,37 @@
         "check_at": "2026-12-25T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6975",
+      "title": "HOS 013: 24 December pre-air lane check by the YouTube Data API",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Supersedes J6770 (which macbook-2 validly parked because kind=review without mini_only routed a topic_wave.py job to MacBook). Existing upload only (bJkyjRru668, Private, publishAt 2026-12-31T18:00:00Z); no new upload, spend, package edit or Short scheduling. Read-only, GBP 0.\n\nRun the 7-day pre-air lane check for HOS:013 (\"Evolution: The Letter That Forced Darwin to Publish\", phrase \"darwin and wallace\" / \"darwin and wallace evolution\" in 05_Analytics/scorecard/scores.json) on the Mac Mini using scripts/topic_wave.py on main read-only (never --write; shared 3,000-unit daily YouTube Data API cap; check scripts/topic_wave.py --quota first — 1,524/3,000 used as of 24 Dec 09:36Z, 1,476 remaining). Search \"darwin and wallace\" and \"darwin and wallace evolution\", newest first, last 7 days. Strike out non-English and off-topic results by hand. Count English longs (>=4 min) from channels with >=1,000 subscribers per day, and name any from a >=100,000-subscriber channel with video id, channel and date. 3/day or fewer with no 100k+ channel is green; >3 to 6 amber; >6 or any 100k+ channel red.\n\nNever save video descriptions in any committed file (creator email-address guard). Open a PR with the raw (description-free) and filtered lists plus summary in jobs/reviews/<this job>/ and add a dated laneChecks entry for HOS:013 in 05_Analytics/scorecard/scores.json (basis: YouTube Data API) and run scripts/test_scorecard.py. Retain the approved HOS 013 package; if red, move nothing and park for Chief the same hour. Never open or play a public video.\n\nChief (claude, 23 Dec 19:58Z): Reading the lane from topic_wave.py (read only, never --write): a read marked incomplete can still be red. If it already shows a film from a 100,000+ channel in the last 7 days, or more than 6 a day, call it red. More results can only make it busier. If it is incomplete and shows less than that, say unknown, not green. Check that the title pattern matches the film's own phrase, and look through the list of unmatched titles before trusting a zero.\n",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T09:37Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T09:37Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Run read-only topic_wave.py 7-day lane check for HOS 013 on the Mini and record laneChecks PR",
+      "due": "2026-12-25T18:00:00Z",
+      "kind": "studio",
+      "plain": "Check the Darwin release lane on YouTube Data API (Mini only, read-only)",
+      "mini_only": true
     }
   ],
   "focus": [
