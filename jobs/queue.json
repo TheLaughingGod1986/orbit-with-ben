@@ -263836,16 +263836,21 @@
           "at": "2026-12-24T06:19Z",
           "by": "gemini",
           "what": "step 2 of 8 done: 06:20Z check: detached run_all_kept.sh (PID 22618/22619, child 22629) alive on Part 01 (12/118 KEEP clips harvested, 60/800 cr, bal 8715, P1:05a minting; disk steady at 4.5 GiB). Direct 0-8s moving-video inspection: ALL 12/12 landed Part 01 clips incl. all 9 landed oscilloscope_cluster rows (P1:01, P1:02.1, P1:02.2, P1:04b.1, P1:04c.1, P1:04c.2, P1:04.1, P1:04.3, P1:04d) CLEAN (zero flicker/morphing/retries needed so far)."
+        },
+        {
+          "at": "2026-12-24T06:25Z",
+          "by": "gemini",
+          "what": "step 2 of 8 done: 06:25Z pre-release check: 16/118 KEEP clips harvested & bit-for-bit NAS SHA-256 verified (raw 16/16, silent 16/16, bad=0; 80/800 Flow cr, bal 8775->8695, GBP 0, no Omni; disk steady 4.4 GiB). Direct 0-8s moving-video inspection: all 16/16 landed Part 01 clips incl. 9/9 landed oscilloscope_cluster rows CLEAN (0 retries flagged). Releasing before 20-min mark while PID 22618/22619 runs P1:06.2."
         }
       ],
-      "remaining_action": "Monitor detached Flow Veo Lite batch (PID 22618/22619) through Part 01-02 and spot-check landed clips",
+      "remaining_action": "Monitor detached Flow Veo Lite batch (PID 22618/22619) through Parts 01-05 & Shorts (16/118 harvested, P1:06.2 minting)",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
         "step": 2,
         "of": 8,
-        "at": "2026-12-24T06:19Z",
+        "at": "2026-12-24T06:25Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -263857,7 +263862,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "06:20Z check: detached run_all_kept.sh (PID 22618/22619, child 22629) alive on Part 01 (12/118 KEEP clips harvested, 60/"
+        "note": "06:25Z pre-release check: 16/118 KEEP clips harvested & bit-for-bit NAS SHA-256 verified (raw 16/16, silent 16/16, bad=0"
       },
       "taskKeys": [
         "HOS:137"
