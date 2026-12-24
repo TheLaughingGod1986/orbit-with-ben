@@ -1,5 +1,5 @@
 {
-  "next_id": 6969,
+  "next_id": 6970,
   "jobs": [
     {
       "id": "J0886",
@@ -269140,6 +269140,36 @@
       "due": "2027-01-09T18:00:00Z",
       "kind": "image",
       "plain": "Remint the 9 FIX stills plus reworded P1:06a.4 and empty-courtyard P2:05.3 on Flow Nano Banana 2.1 (0 credits)"
+    },
+    {
+      "id": "J6969",
+      "title": "HOS 137 Accidental Inventions: non-maker check of the 11 reminted stills",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent **non-maker** QA check of the **11 reminted stills** for HOS 137 Accidental Inventions (`P1:03.2`, `P1:04.2`, `P1:06a.4`, `P2:05.3`, `P4:02c.3`, `P4:03.1`, `P4:03.3`, `P5:03a.1`, `P5:03b.2`, `P5:03d.1`, `S02:R3`).\n\n### Rules\n- **Must be a non-maker:** do NOT claim if you ran the 11-still remint job (same rule as `J6898`).\n- Inspect the labelled 11-up contact sheet (`stills_v02/sheets/sheet_remint_11rows.jpg`) **AND** every one of the 11 full-resolution PNGs on NAS `/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/stills_v02/`.\n- Verify against `/Users/benjaminoats/_desk/J6897/remint_11_spec_v01.json` and `07_Edit-Project/STILL_DECISIONS_v01.json`:\n  1. HOS premium 3D cartoon style lock & warm period palette; no Orbit, no Explorer.\n  2. **Zero readable text/letters/numbers/pseudo-text** on `P1:03.2`, `P4:02c.3`, `P4:03.1`, `P4:03.3`, `P5:03a.1`, `P5:03b.2`, `P5:03d.1`, `S02:R3` (plain unlettered covers/spines/pages/glass; blank staves only on `P5:03b.2`).\n  3. `P1:04.2`: engineer's hands lifted clear in the air above the circuit board, touching nothing.\n  4. `P1:06a.4` & `P2:05.3`: **zero people/workers/figures** anywhere in frame, matching the Acting Chief rewords in `remint_11_spec_v01.json`.\n  5. `S02:R3`: full-bleed `768x1376` `9:16` vertical, no letterbox/bars.\n  6. Receipts show `0` Flow credits debited (`balance_before == balance_after`), SHA-256 matches `STILLS_MANIFEST_v02.json`.\n- Write `07_Edit-Project/STILL_DECISIONS_v02.json` (merging the 117 unchanged KEEPs from `STILL_DECISIONS_v01.json` with the 11 new `KEEP`/`FIX` decisions -> 128/128 rows; include full SHA-256 and file path for every kept still) in a clean HOS worktree PR (no media in git), run `check_all.sh 02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`, and post to HOS desk #180 + OWB thread. If all 11 are `KEEP`, note that `J6900` is unblocked to mint the final 11 Veo Lite clips (`55 cr -> 675/800 cr`).\n",
+      "ref": "J6900 / J6968",
+      "film": "137",
+      "stage": "picture",
+      "after": "J6968",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T09:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T09:14Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 137 Accidental Inventions: non-maker check of the 11 reminted stills",
+      "due": "2027-01-09T18:00:00Z",
+      "kind": "qa",
+      "plain": "Independent non-maker QA of the 11 reminted Accidental Inventions stills and commit STILL_DECISIONS_v02.json"
     }
   ],
   "focus": [
