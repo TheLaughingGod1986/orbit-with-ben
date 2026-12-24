@@ -267983,16 +267983,21 @@
           "at": "2026-12-24T04:27Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-24T04:28Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read PR #1309/#1310 receipts, J6957 rules, and SCENE_REPAIR_SCOPE used_windows"
         }
       ],
-      "remaining_action": "Reading batch 4 prompts, PR #1309/#1310, and SCENE_REPAIR_SCOPE.json",
+      "remaining_action": "Verify hashes/specs and generate 4fps sheets and 24fps frame-diff metrics for all 7 clips",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the fourth batch of remade Surgery scene clips before more are made",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-24T04:27Z",
+        "at": "2026-12-24T04:28Z",
         "by": "gemini",
         "plan": [
           "Read batch 4 brief and scope",
@@ -268000,7 +268005,8 @@
           "Inspect all 7 clips for KEEP/FIX",
           "Open HOS PR with QA verdicts",
           "Post desk and thread reports"
-        ]
+        ],
+        "note": "Read PR #1309/#1310 receipts, J6957 rules, and SCENE_REPAIR_SCOPE used_windows"
       },
       "taskKeys": [
         "HOS:011"
