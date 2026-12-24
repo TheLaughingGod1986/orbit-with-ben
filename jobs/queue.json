@@ -262078,9 +262078,14 @@
           "at": "2026-12-24T01:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T01:19Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: Step 2 done: cut list ~/_desk/J6884/CUT_LIST_v01.json, 159 segments, 610.765 s exact, 0 problems, 154 files hash-match. P5:67b2 clean 6.5 s (lock 1 OK). P4:63b2 needs 0.04 s end hold."
         }
       ],
-      "remaining_action": "Port the HOS 128 assembler to 136 and build the cut list",
+      "remaining_action": "Port the HOS 128 render to read the cut list, then start the silent-bed render",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Assembles the 610.765 s first cut of the Trinity Test film",
@@ -262088,9 +262093,9 @@
         "HOS:136"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-24T01:17Z",
+        "at": "2026-12-24T01:19Z",
         "by": "claudecode",
         "plan": [
           "Check inputs and ruling",
@@ -262100,7 +262105,7 @@
           "Run gates and fix",
           "Save cut to studio-live and NAS"
         ],
-        "note": "Step 1 done: inputs all present. J6948 CLIP_DECISIONS_v02 (PR #1298, open): 94 KEEP + 2 FIX with clean pieces (P2:25b t0"
+        "note": "Step 2 done: cut list ~/_desk/J6884/CUT_LIST_v01.json, 159 segments, 610.765 s exact, 0 problems, 154 files hash-match. "
       }
     },
     {
