@@ -39,7 +39,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
-| J5668 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
+| J5668 | mini | open (after J6947) | – | – | 011 picture · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5678 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
 | J5741 | cloud | open | – | – | assembly · J5650 follow-up: cloud fresh-clone acknowledgement before HOS writes |  |
@@ -65,7 +65,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6717 | mini | blocked | gemini | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6736 | mini | blocked | gemini | – | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
-| J6749 | mini | blocked | claudecode | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
+| J6749 | mini | open | – | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
 | J6770 | mini | blocked | – | – | 013 upload · review · HOS 013: 24 December pre-air lane check |  |
 | J6771 | mini | blocked | – | – | 013 upload · review · HOS 013: 29 December pre-air lane check |  |
 | J6772 | mini | blocked | – | – | 013 upload · review · HOS 013: 6-hour launch read |  |
@@ -84,10 +84,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6850 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: first 48-hour performance read |  |
 | J6854 | any | blocked | gemini | – | 021 edit · for gemini · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
 | J6861 | mini | blocked | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
-| J6862 | mini | blocked | gemini | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
+| J6862 | mini | open (after J6860) | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
 | J6883 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
-| J6884 | mini | blocked | claudecode | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
+| J6884 | mini | open (after J6948) | – | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6887 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Uranus: 2-day lane check by the YouTube Data API |  |
 | J6894 | mini | blocked | – | – | 128 upload · for gemini · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
@@ -101,18 +101,22 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6920 | mini | blocked | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
 | J6934 | mini | open (after J5436) | – | – | 012  · facts · Liberty Ships: written forecast and two lists of ten likely neighbour videos before release |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
-| J6943 | mini | blocked | claudecode | – | HOS:011 picture · for claudecode · qa · HOS 011: non-maker check of P5:02b take 2 start still (J6855) |  |
+| J6945 | mini | open | – | – | 011 picture · for gemini · image · HOS 011 P5:02b: take 3 (and 4 if needed) of the start still, mouthpiece matched to the kept close-up |  |
+| J6946 | mini | open (after J6945) | – | – | 011 picture · for claudecode · qa · HOS 011 P5:02b: non-maker check of the new take beside the kept close-up |  |
+| J6947 | mini | open | – | – | 136 picture · video · HOS 136 Trinity: 7 retry Veo Lite clips (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a) |  |
+| J6948 | mini | open (after J6947) | – | – | 136 picture · for claudecode · qa · HOS 136 Trinity: non-maker check of the 7 retry clips and the final clip list |  |
 
 Recently finished:
 
 - J6944 done: HOS 136 Trinity: non-maker QA of P4:53b t03 Veo Lite clip (J6940, PR #1294) (KEEP P4:53b t03 (use 0-3.28 s). SHA-256 of clip/still/NAS manifest match; 0 frozen runs, 0 flicker spikes; spoken window consistent with P4_53b_t2.png (10 unmarked switches, no text, hands fine). Tail >5 s reveals lamp+canister not in still: do not extend past 5.0 s. Stills+metrics only, no motion perceived. HOS PR #1295 (check_all PASS) awaits Chief merge. GBP 0.)
+- J6943 done: HOS 011: non-maker check of P5:02b take 2 start still (J6855) (Chief (claude, 24 Dec) accepts the check: take 2 is FIX, take 1 is not used. Option 1 chosen: up to two more 0-credit takes edited from take 2 with a tight crop of the kept P4:09b mouthpiece as the only new reference; if both miss, the hand covers the mouthpiece. HOS PR #1293 merged.)
 - J6942 done: Verify condition for J6884 (UNMET as of 2026-12-24T00:26Z. Verified live GitHub PRs, queue.json, and NAS studio-live clips_v01: (1) HOS PR #1291 (J6882 CLIP_DECISIONS_v01.json, commit 25dc934c: 88 KEEP / 7 FIX / 1 pending) is still OPEN (along with PR #1289 J6881 manifest, PR #1290 J6938 t2 still, and PR #1292 J6939 KEEP); (2) no retry job is queued yet for the 7 FIX rows (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a; 35 cr) and NAS clips_v01 still has only t01 clips for all 7 rows; (3) P4:53b clip J6940 is open (unblocked after J6939 KEEP done at 00:23Z; no P4_53b clip on NAS yet, needs mint + non-maker QA). Non-clip inputs ready (J6766 VO v03 PASS; J6878 PR #1269 & J6879 PR #1267 MERGED; music J6883 blocked to 30 Dec but silent bed allowed). Kept J6884 blocked and recorded --type input wait --recheck J6942 with next check 2026-12-24T06:30:00Z. No repo edits/PR needed, £0 spent.)
 - J6941 done: Verify condition for J2040 (NOT MET (24 Dec 00:30Z). Codex config/rules hashes unchanged, PR490 still open draft f521bcd3f1 (0 reviews, updated 17 Nov), no Ben confirmation or fresh-session acceptance evidence in OWB/HOS comments, git logs or 458 Codex rollouts since 22 Dec. J2040 hold renewed with --recheck J6941, next check 2026-12-26T00:30Z.)
 - J6940 done: HOS 136 Trinity: make final P4:53b Veo Lite clip from kept t2 still (5 cr) (Minted final HOS 136 P4:53b Veo 3.1 - Lite 8s clip t03 from J6939-kept P4_53b_t2.png (5 cr, balance 8965->8960, HOS 136 total 485/600 cr, 115 cr headroom, GBP 0, no Omni; silent sha 11d88ea8a62b98e0..., 1280x720 8.0s audio=0 decode=True), updated NAS CLIPS_MANIFEST_v01.json (96/96), logged in SharedFlowAccounting + ledger.jsonl (f99f992f6d), opened HOS PR #1294 (ALL CHECKS PASS), queued non-maker QA J6944, and posted desk/thread reports.)
 - J6939 done: HOS 136 Trinity: non-maker check of P4:53b take-2 still (KEEP: P4_53b_t2.png SHA dde8defc matches J6938 receipt; style/palette, no famous likeness (rear-side view), zero text/dials on console, hands still all PASS. STILL_DECISION_P4_53b_t2_v01.json in HOS PR #1292 (check_all PASS), needs Chief merge with receipt PR #1290. J6940 animates from t2. GBP 0.)
 - J6938 done: HOS 136 Trinity: remint P4:53b still t2 (0 cr, non-actor face for Veo) (done)
 - J6937 done: Verify condition for J6855 (Acting Chief (gemini) verified J6855 waiting condition MET: SharedFlowAccounting().snapshot() unposted=0, pending=false; account.jsonl confirms HOS:128:J6859:P1:01b:t01 posted (9960->9955) and HOS128_J6859_P01 released at 2026-12-23T18:34:37Z; J6859 done (21:06Z, J6859-clips.done=0), J6924/J6925 done (104/104 KEEP), no active HOS 128 Flow jobs; J6881/J6938 done, shared writer.lock free, no Flow runner running. Original gates valid (J6046 done, J6907 PR #1274 merged, P5_02b_t1.receipt.json present and t2 absent, 0 cr / GBP 0). Reopened J6855 for P5:02b take 2.)
-- J6935 done: Rising-film alarm: flag a long that gains 20+ views overnight and record who is sending viewers (Draft PR #2269 open on macbook/J6935 (Chief merges). Added scripts/rising.py (pure snapshot analysis, --all, --post with plain-word no-ID lines and dedupe state, --is-rising), wired run_rising_alarm into 07_Content-Ops/launchd/analytics-snapshot.sh (runs burst_read.py for ww2 when a Field Order History long rises; failures never stop the tracker), added one line to AGENTS.md Commands and verified sync_rules.py --check, and added tests in scripts/test_rising.py and scripts/test_analytics_snapshot_sh.py (80 tests OK, core OK, STATUS.md OK).)
+- J6935 done: Rising-film alarm: flag a long that gains 20+ views overnight and record who is sending viewers (Draft PR #2269 open on macbook/J6935 (Chief merges). Added scripts/rising.py (pure snapshot analysis, --all, --post with plain-word no-ID lines and dedupe state, --is-rising), wired run_rising_alarm into 07_Content-Ops/launchd/analytics-snapshot.sh (runs burst_read.py for ww2 when a Field Order History long rises; failures never stop the tracker), added one line to AGENTS.md Commands and verified sync_rules.py --check, and added tests in scripts/test_rising.py and scripts/test_analytics_snapshot_sh.py (80 tests OK, core OK, STATUS.md OK). | Chief (claude, 24 Dec): checked against the 17-23 December counts (flags Higgins, Stuka and Mosquito on the 20th, ends Higgins on the 23rd) and merged as orbit-with-ben 661e95a.)
 - J6933 done: Burst read: who sent viewers to the Field Order History films, day by day (Burst read committed to main as b311077a93 (channels/ww2/05_Analytics/bursts/2026-12-23.json), tool f28ffb8f8d, failures []. Summary:
 Field Order History: 2026-12-09 to 2026-12-23 (YouTube days, Pacific)
 
@@ -157,4 +161,3 @@ Battle of the Atlantic: The Month U-Boats Lost  7 views, best day 2026-12-09
 
 Mulberry Harbours: D-Day's Floating Ports  1 views, best day 2026-12-20
   12-20:1)
-- J6932 done: MacBook worker: raise the alarm when the Mini stops beating (Draft PR #2267 (macbook/J6932 -> main) ready for Chief review and merge. Slot 1 checks mini-heartbeat at most every 15 min via missed_runs.last_seen/misses/post_misses (75-min window, 22-h [alarm mini] dedupe, safe recovery steps; unreadable beats and errors never post or stop jobs; slot 2 never posts). Tests: test_missed_runs 19/19 OK, MiniHeartbeatAlarm 7/7 OK, channel/email/private-network ratchets + core_sync + sync_rules OK (1 pre-existing macOS git failure in unrelated Diverged.test_a_failed_fetch_says_what_git_said_without_private_details). GBP 0.)
