@@ -266422,16 +266422,21 @@
           "at": "2026-12-24T00:58Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Harvested 6/6 retry clips so far (latest P4:64a: HARVESTED, bal=8930)"
+        },
+        {
+          "at": "2026-12-24T01:00Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Harvested 7/7 retry Veo 3.1 - Lite 8s clips on first attempt (8960->8925, 35 cr; film 485->520/600; reservation released)"
         }
       ],
-      "remaining_action": "Minting remaining retry Veo Lite clips (7..7 of 7)",
+      "remaining_action": "Verifying all 7 t02 silent clips, untouched t01 clips, NAS CLIPS_MANIFEST_v01.json, and ai_spend ledger",
       "due": "2026-12-29T18:00:00Z",
       "kind": "video",
       "plain": "Makes seven short Trinity Test clips again, each with one fault fixed",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-24T00:58Z",
+        "at": "2026-12-24T01:00Z",
         "by": "gemini",
         "plan": [
           "Prepare 7 retry prompts & pre-checks",
@@ -266440,7 +266445,7 @@
           "Open HOS PR & run repo checks",
           "Post desk/thread reports & finish"
         ],
-        "note": "Harvested 6/6 retry clips so far (latest P4:64a: HARVESTED, bal=8930)"
+        "note": "Harvested 7/7 retry Veo 3.1 - Lite 8s clips on first attempt (8960->8925, 35 cr; film 485->520/600; reservation released"
       },
       "taskKeys": [
         "HOS:136"
