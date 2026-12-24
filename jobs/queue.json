@@ -274043,13 +274043,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T22:03Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-24T18:51Z",
-      "result": "parked for Chief: maker bar. Brief says the maker is claudecode, so claudecode may not review; J7016 history confirms claudecode minted both t2 stills (e16b9166, 182a1d31). Please reroute to cursor or Claude cloud (or gemini after its reset). Gemini already finished steps 0-2 of 4 at 19:47Z: hashes 16/16 OK, crops in NAS _qa_J7016t2/, findings P1:09 t2 KEEP and P1:11 t2 KEEP. Left to do: decisions JSON + review .md in a HOS records PR, then done. claudecode did not open, judge or write any of it.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T18:51Z",
@@ -274090,24 +274090,16 @@
           "at": "2026-12-24T22:04Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: maker bar. Brief says the maker is claudecode, so claudecode may not review; J7016 history confirms claudecode minted both t2 stills (e16b9166, 182a1d31). Please reroute to cursor or Claude cloud (or gemini after its reset). Gemini already finished steps 0-2 of 4 at 19:47Z: hashes 16/16 OK, crops in NAS _qa_J7016t2/, findings P1:09 t2 KEEP and P1:11 t2 KEEP. Left to do: decisions JSON + review .md in a HOS records PR, then done. claudecode did not open, judge or write any of it."
+        },
+        {
+          "at": "2026-12-24T22:13Z",
+          "by": "chief",
+          "what": "reopened: Chief ruling 2ca58347d3: PASS, P1:09 t2 KEEP and P1:11 t2 KEEP; HOS PR #1342 merged 3dd38852ef94. Closing after the ruling."
         }
       ],
       "remaining_action": "Writing T2 decisions JSON and review MD in a clean HOS worktree and opening records PR",
       "kind": "qa",
       "plain": "Check the two corrected opening stills for HOS 011 (closed mouths; no writing)",
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-24T19:47Z",
-        "by": "gemini",
-        "plan": [
-          "Verify t2 hashes and build zoom crops",
-          "Inspect P1:09 and P1:11 zoom crops",
-          "Open HOS records PR with decisions and review",
-          "Post desk report and finish J7020"
-        ],
-        "note": "Zoomed crop inspection complete (17/17 QA crops verified): P1:09 t2 KEEP (25/25 mouths closed, uncrowded, no notebooks/t"
-      },
       "taskKeys": [
         "HOS:011"
       ],
