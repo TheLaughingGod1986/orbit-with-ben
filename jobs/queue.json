@@ -270802,9 +270802,14 @@
           "at": "2026-12-24T11:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T11:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Non-maker QA of the 4 reminted stills -> STILL_DECISIONS_v03.json",
+      "remaining_action": "Find the 4 reminted stills and receipts",
       "due": "2027-01-11T18:00:00Z",
       "kind": "qa",
       "rerouted_from": {
@@ -270817,12 +270822,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-24T11:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Find remint outputs",
+          "Inspect 4 stills + verify hashes/receipts",
+          "Write STILL_DECISIONS_v03 + PR",
+          "Park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6991",
