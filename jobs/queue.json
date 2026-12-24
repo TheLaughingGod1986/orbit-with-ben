@@ -154774,10 +154774,10 @@
       "stage": "picture",
       "after": "J6947",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-24T03:15Z",
+      "eta": "2026-12-24T05:15Z",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
       "result": "",
@@ -155121,6 +155121,11 @@
           "at": "2026-12-24T03:12Z",
           "by": "gemini",
           "what": "reopened: Verified 2026-12-24T03:09Z: non-maker QA J6956 complete and Acting Chief (gemini) ruling posted in HOS PR #1307 (e2f482ab) and HOS desk #8018689474. Verdicts: 4 KEEP (P4:08a, P4:09a, P3:05a, P3:08b), 3 FIX (P5:07b, P5:09a, P5:15a), 1 Flow policy refusal (P3:04b) -> 4/8 lost (>2/8 STOP on old prompt pattern). Batch 3 cleared ONLY after applying the 4 mandatory prompt changes in BATCH2_REVIEW_J6956.md (delete CLEAR/smoke/steam/mist/vapour, no lateral pans, calm P3:05a/P3:08b human formula, dry-run forbidden-token assert; max 40 cr Lite). 1 authorized Lite reword on P3:04b (0-5 cr; stop if refused again). Hold all 5 Batch 1-2 FIX rows (no blind retries)."
+        },
+        {
+          "at": "2026-12-24T03:15Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for the non-maker look at batch 2, then run batch 3",
@@ -155130,7 +155135,15 @@
       "plain": "Fix the surgery scenes while preserving the narration and timing",
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-24T03:15Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5669",
