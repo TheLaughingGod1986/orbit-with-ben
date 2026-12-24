@@ -264181,16 +264181,21 @@
           "at": "2026-12-24T08:50Z",
           "by": "gemini",
           "what": "step 4 of 8 done: 08:50Z: Group 05 FINISHED (22/22 kept clips; HOS137_J6900_P05_B2 released 08:47:38Z); Group S01 running (PID 77030, S01:R1 720x1280 OK via context_menu_720p_original, S01:R3 minting); 112/118 kept clips harvested (560/800 cr, bal 8215, GBP 0, no Omni; disk 6.4 GiB). Direct 0-8s inspection of P5:05.1, P5:05.2 (Explorer Beat 2) and P5:05a.1 all CLEAN."
+        },
+        {
+          "at": "2026-12-24T08:56Z",
+          "by": "gemini",
+          "what": "step 5 of 8 done: 08:55Z: Step 5/8 DONE — ALL 118 kept rows finished (run_kept_tail.sh DONE_RC=0 at 08:54:32Z). 116/118 harvested + 2 FAILED_POLICY (P2:05.3, P4:02a.1, 0 cr), 580/800 cr (bal 8775->8195, GBP 0, no Omni). 116/116 NAS SHA-256 verified (bad=0, spec_bad=0) & 116/116 inspected on 0-8s moving video (P5:02d.1..P5:05a.3 & S01/S02: 19/21 CLEAN incl. recovered P5:04a 720p, Explorer Beat 2 P5:05.1/2, S01:R1/R3 oscilloscope; flagged P5:03a.2 & S02:R1 -> 9 total retries ready in prompts_t02_v01.json). Flow lock FREE; disk 6.3 GiB."
         }
       ],
-      "remaining_action": "Finishing final 4 kept Shorts clips (S01:R3, S01:R4, S02:R1, S02:R4) and inspecting newly landed clips",
+      "remaining_action": "Run 9 take-2 retries (prompts_t02_v01.json, 45 cr), remint+QA 10 non-KEEP stills, mint final 10 clips, commit PR & hand off to J6901",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 8,
-        "at": "2026-12-24T08:50Z",
+        "at": "2026-12-24T08:56Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -264202,7 +264207,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "08:50Z: Group 05 FINISHED (22/22 kept clips; HOS137_J6900_P05_B2 released 08:47:38Z); Group S01 running (PID 77030, S01:"
+        "note": "08:55Z: Step 5/8 DONE — ALL 118 kept rows finished (run_kept_tail.sh DONE_RC=0 at 08:54:32Z). 116/118 harvested + 2 FAIL"
       },
       "taskKeys": [
         "HOS:137"
