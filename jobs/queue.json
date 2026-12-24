@@ -271990,14 +271990,19 @@
           "at": "2026-12-24T14:07Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Merged HOS PR #1328 (2d3df7bd) and PR #1329 (a3656301) via safe_pr_merge.py under J7002 Chief ruling"
+        },
+        {
+          "at": "2026-12-24T14:09Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: DRY RUN OK: all 6 start stills SHA-verified (incl. P4:05b kept Step-1 closed-mouth still c256eb29), zero forbidden tokens, P3:04b excluded, caps verified (150+30=180/400)"
         }
       ],
-      "remaining_action": "Verify 6 Step-2 Batch A start stills and dry-run prompt guards",
+      "remaining_action": "Generate Step-2 Batch A Veo 3.1 Lite clips (6 rows: P2:08a, P3:03b, P3:06b, P3:07a, P4:03b, P4:05b; max 30 cr; P3:04b excluded)",
       "kind": "video",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-24T14:07Z",
+        "at": "2026-12-24T14:09Z",
         "by": "gemini",
         "plan": [
           "Merge record PRs #1328 and #1329",
@@ -272006,7 +272011,7 @@
           "Verify clips, open record PR, and queue non-maker QA",
           "Update J5668 hold, post reports, and finish J7003"
         ],
-        "note": "Merged HOS PR #1328 (2d3df7bd) and PR #1329 (a3656301) via safe_pr_merge.py under J7002 Chief ruling"
+        "note": "DRY RUN OK: all 6 start stills SHA-verified (incl. P4:05b kept Step-1 closed-mouth still c256eb29), zero forbidden token"
       },
       "taskKeys": [
         "HOS:011"
