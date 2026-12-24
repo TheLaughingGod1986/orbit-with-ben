@@ -272298,15 +272298,27 @@
           "at": "2026-12-24T15:33Z",
           "by": "gemini",
           "what": "reopened: Closing stale blocked queue row: Chief of Staff non-maker ruling already recorded at 15:05Z in jobs/reviews/J7007/CHIEF_RULING.md (commit a8de941c27, KEEP 0 / FIX 7, Step-3 12-row plan); HOS PR #1332 (3bb47694) & #1333 (80144241) merged and Step 3 executed in J7008 (done 15:21Z, PR #1334); NAS SHA256SUMS_STEP2_BATCH_B.txt 14/14 OK; no maker re-judgment by gemini."
+        },
+        {
+          "at": "2026-12-24T15:33Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Acting Chief administrative closure of already-ruled J7007 (non-maker QA by claudecode in PR #1333; Chief of Staff ruling in a8de941c27; follow-up J7008 done)"
         }
       ],
       "remaining_action": "Waiting for Chief ruling",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "qa",
       "plain": "Independent non-maker review of the 7 Step-2 Veo Lite Batch B clips for HOS 011",
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J7008",
