@@ -228,7 +228,7 @@ MINI_HARD = re.compile(
     r"/Users/|_desk/|/Volumes/|\.(?:mp4|mov|wav|m4a|mp3|png|jpe?g|webp)\b|youtube studio|\bstudio (?:read|sign|"
     r"checklist|finish)\b|\bupload(?:ed|s|ing)? (?:to|the|a)\b|(?-i:\bFlow\b)|\bflow (?:veo|nano|credits?|browser)\b|"
     r"\bchrome\b|\bmint\b|\bffmpeg\b|\brender(?:s|ed|ing)?\b|\bwhisper\b|\bASR\b|\blaunchd\b|\bollama\b|\bredis\b|"
-    r"\btailscale\b|\ballow-?list\b|\bhos desk\b|\bicloud\b", re.I)
+    r"\btailscale\b|\ballow-?list\b|\bhos desk\b|\bicloud\b|\btopic_wave(?:\.py)?\b", re.I)
 # Soft Mini signs: service names that often appear in "do not change Buffer / never touch the NAS" instructions.
 # Matched only after prohibition clauses are stripped (6 Nov 2026: those false positives parked the MacBook).
 # Bare "YouTube" stays out: briefs often say "before YouTube changes" while the work is a git text review;
@@ -243,7 +243,7 @@ MINI_ONLY = re.compile(
     r"\bNAS\b|/Users/|_desk/|/Volumes/|\.(?:mp4|mov|wav|m4a|mp3|png|jpe?g|webp)\b|youtube studio|\bstudio (?:read|sign|"
     r"checklist|finish)\b|\bupload(?:ed|s|ing)? (?:to|the|a)\b|(?-i:\bFlow\b)|\bflow (?:veo|nano|credits?|browser)\b|"
     r"\bchrome\b|\bmint\b|\bffmpeg\b|\brender(?:s|ed|ing)?\b|\bwhisper\b|\bASR\b|\blaunchd\b|\bollama\b|\bredis\b|"
-    r"\btailscale\b|\ballow-?list\b|\bhos desk\b|\bicloud\b|\bbuffer\b|\bplaylists?\b|\bend screens?\b", re.I)
+    r"\btailscale\b|\ballow-?list\b|\bhos desk\b|\bicloud\b|\btopic_wave(?:\.py)?\b|\bbuffer\b|\bplaylists?\b|\bend screens?\b", re.I)
 # In the title: work that looks at or makes media. Text jobs with these words stay Mini-only unless they qualify as
 # shared media work with reachable studio-live (or local) media.
 # `cuts?` must not match hyphenated English like "cut-over" (6 Nov 2026).
@@ -275,6 +275,7 @@ STUDIO_WORK = re.compile(r"youtube studio|\bstudio\b|\bend screens?\b|\bpinned c
 STUDIO_BLOCK = re.compile(r"\bupload(?:ing)?\s+(?:it|the|a|an|to)\b|\bre-?upload|youtube:package|\bbuffer\b|"
                           r"(?-i:\bFlow\b)|\bflow (?:veo|nano|credits?)\b|\bmint\b|\bffmpeg\b|\brender(?:s|ed|ing)?\b|"
                           r"/Users/|_desk/|/Volumes/|\.(?:mp4|mov|wav|m4a|mp3)\b|\bhos desk\b|\bicloud\b|"
+                          r"\btopic_wave(?:\.py)?\b|"
                           r"\bwrangler\b|\bcloudflare pages\b|\bpages (?:deploy|secret)\b|\bvercel env\b|"
                           r"\bboard_publish\b|/api/checks|\bpages\.dev\b|"
                           r"\b(?:change|set|move|make)\b[^.\n]{0,24}\b(?:privacy|schedule|publishAt|public)\b|\bgo public\b", re.I)
