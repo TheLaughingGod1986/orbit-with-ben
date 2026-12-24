@@ -267672,20 +267672,34 @@
           "at": "2026-12-24T03:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T03:37Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6957; checked PRs #1307/#1308 and NAS clips"
         }
       ],
-      "remaining_action": "HOS 011 J5668 batch 3: non-maker look at the 8 new scene clips",
+      "remaining_action": "Verifying Batch 3 receipts, hashes, used windows, and 24-fps metrics",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the third batch of remade Surgery scene clips before more are made",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T03:36Z",
+        "of": 5,
+        "at": "2026-12-24T03:37Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify Batch 3 receipts and metrics",
+          "Build 4-fps sheets and P3:06a native strip",
+          "Inspect all 8 clips visually",
+          "Write decisions and open HOS PR",
+          "Post desk and thread reports"
+        ],
+        "note": "Claimed J6957; checked PRs #1307/#1308 and NAS clips"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6958",
