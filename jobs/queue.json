@@ -271360,26 +271360,30 @@
           "at": "2026-12-24T12:41Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T12:42Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Port the HOS 128 renderer to read the 137 cut list and render cut_v01",
+      "remaining_action": "Inspecting locked HOS 137 inputs, manifests, VO, clips, code graphics, and overlays",
       "due": "2027-01-13T18:00:00Z",
       "kind": "assembly",
       "plain": "Assemble silent-bed first cut of HOS 137 long + 2 Shorts from 128 cleared clips & 4 code graphics, then lay in music bed",
       "progress": {
-        "step": 1,
+        "step": 0,
         "of": 6,
-        "at": "2026-12-24T12:28Z",
-        "by": "claudecode",
+        "at": "2026-12-24T12:42Z",
+        "by": "gemini",
         "plan": [
-          "Port HOS 128 assembler to 137",
-          "Render cut_v01 long + 2 Shorts (silent bed)",
-          "Run gates and fix fails",
-          "Store renders, hashes, HOS PR",
-          "Wait for music bed",
-          "Render cut_v02 with music + music_gate"
-        ],
-        "note": "Cut list v01 PASS: 139 rows resolved, 132 media SHAs verified, Chief windows honoured (HOS PR #1324)"
+          "Inspect locked inputs & stems",
+          "Generate house SFX kit",
+          "Build & render cut_v01 long + 2 Shorts",
+          "Run QA, polish, SFX & Shorts gates",
+          "Fix any real gate fails & re-verify",
+          "Archive NAS copies, open PR & park on music bed"
+        ]
       },
       "taskKeys": [
         "HOS:137"
