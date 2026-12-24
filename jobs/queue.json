@@ -1,5 +1,5 @@
 {
-  "next_id": 6957,
+  "next_id": 6958,
   "jobs": [
     {
       "id": "J0886",
@@ -267600,6 +267600,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6957",
+      "title": "HOS 011 J5668 batch 3: non-maker look at the 8 new scene clips",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS 011 J5668 batch 3. Chief rulings of 22, 23 and 24 Dec plus the gemini acting-Chief J6956 ruling (HOS PR #1307): someone other than the maker looks at each batch of eight before the next one starts. If more than two of eight are lost, stop and change the shots, not the retries. The maker is claudecode, so claudecode may not judge these.\n\nThe 8 clips are 8 s, 1280x720, 24 fps, 192 frames each (counted), Veo 3.1 Lite, one take each, silent (0 audio streams). They cost 40 credits (balance 8850 -> 8810, every debit exactly 5; J5668 total 115/450). Prompts followed the J6956 rules (no smoke/steam/mist/vapour words, push-in only, calm-human formula; a dry-run guard barred those words). They are on the NAS at studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/<row>_lite8s_t01_silent.mp4 for P3:03a and P3:03b (two men and the golden pouch in the wallpapered office), P3:06a (bearded man in the doorway holding the glass globe), P3:06b (globe held beside the seated young man, audience behind), P3:07a (boy with the pocket watch at the rail, young man asleep in the chair), P3:08a (white-haired man beside the sleeping young man), P4:04a (man writing at the desk; pen must not write by itself) and P4:05a (gloved hand on papers beside the globe). Prompts, start-still hashes and receipts: HOS PR #1308 BATCH3_NOTE.md and BATCH3_SUMMARY_v01.json, and CLIPS_MANIFEST_v01.json beside the clips. Used windows: 07_Edit-Project/J5661_scene_scope_v01/SCENE_REPAIR_SCOPE.json used_window. For P3:06a, also give consecutive native-frame evidence around 2.605 s (J5668 brief).\n\nUse the same method as J6956/J6953: sheets at 4 frames a second plus frame-difference numbers. Record honestly whether motion was perceived or only stills were seen. For each row mark KEEP if the used seconds are clean (nothing appears, nothing moves by itself, nothing morphs, no writing, faces and hands clean); otherwise FIX with the reason and the clean seconds. Write the decisions to an HOS PR (no media). GBP 0, no generation. Batch 4 of J5668 and the one authorised P3:04b reword start only after this is done.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-24T03:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T03:30Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 011 J5668 batch 3: non-maker look at the 8 new scene clips",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Checks the third batch of remade Surgery scene clips before more are made"
     }
   ],
   "focus": [

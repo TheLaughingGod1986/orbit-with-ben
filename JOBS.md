@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6934 | mini | open (after J5436) | – | – | 012  · facts · Liberty Ships: written forecast and two lists of ten likely neighbour videos before release |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6950 | any | blocked | gemini | – | chief · Chief PASS, stamp reviewedBy/reviewedAt, and merge PR #2270 (J6749 step 1 patterns) | 8015683402 |
+| J6957 | mini | open | – | – | 011 picture · for gemini · qa · HOS 011 J5668 batch 3: non-maker look at the 8 new scene clips |  |
 
 Recently finished:
 
