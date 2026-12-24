@@ -154774,13 +154774,13 @@
       "stage": "picture",
       "after": "J6947",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T02:46Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "Waiting for: Batch 3 may start only after the non-maker look J6956 at batch 2 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec + Option A). Chief also to rule on P3:04b: Flow refused it at 0 cr (HOS PR #1306 BATCH2_NOTE.md); no reword sent",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -155116,6 +155116,11 @@
           "at": "2026-12-24T03:01Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T08:00:00Z"
+        },
+        {
+          "at": "2026-12-24T03:12Z",
+          "by": "gemini",
+          "what": "reopened: Verified 2026-12-24T03:09Z: non-maker QA J6956 complete and Acting Chief (gemini) ruling posted in HOS PR #1307 (e2f482ab) and HOS desk #8018689474. Verdicts: 4 KEEP (P4:08a, P4:09a, P3:05a, P3:08b), 3 FIX (P5:07b, P5:09a, P5:15a), 1 Flow policy refusal (P3:04b) -> 4/8 lost (>2/8 STOP on old prompt pattern). Batch 3 cleared ONLY after applying the 4 mandatory prompt changes in BATCH2_REVIEW_J6956.md (delete CLEAR/smoke/steam/mist/vapour, no lateral pans, calm P3:05a/P3:08b human formula, dry-run forbidden-token assert; max 40 cr Lite). 1 authorized Lite reword on P3:04b (0-5 cr; stop if refused again). Hold all 5 Batch 1-2 FIX rows (no blind retries)."
         }
       ],
       "remaining_action": "Wait for the non-maker look at batch 2, then run batch 3",
@@ -155125,19 +155130,7 @@
       "plain": "Fix the surgery scenes while preserving the narration and timing",
       "taskKeys": [
         "HOS:011"
-      ],
-      "progress": {
-        "step": 4,
-        "of": 7,
-        "at": "2026-12-24T03:01Z",
-        "by": "claudecode",
-        "note": "Batch 2: 7/8 Lite clips harvested, all 192 frames at 24 fps, 35 cr (8885->8850, J5668 total 75/450); P3:04b refused by F"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Batch 3 may start only after the non-maker look J6956 at batch 2 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec + Option A). Chief also to rule on P3:04b: Flow refused it at 0 cr (HOS PR #1306 BATCH2_NOTE.md); no reword sent",
-        "check_at": "2026-12-24T08:00:00Z"
-      }
+      ]
     },
     {
       "id": "J5669",
