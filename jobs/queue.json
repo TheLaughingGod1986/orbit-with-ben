@@ -264238,9 +264238,14 @@
           "at": "2026-12-24T10:06Z",
           "by": "gemini",
           "what": "step 2 of 5 done: All 11 final clips harvested cleanly (128/128 rows, 675/800 cr, bal 8155->8100, Flow lock free)"
+        },
+        {
+          "at": "2026-12-24T10:07Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: All 128/128 clips bit-for-bit SHA-256 verified PASS on NAS (675/800 cr, bal 8775->8100, pending=false, unposted=0)"
         }
       ],
-      "remaining_action": "Verify all 128 clips bit-for-bit on NAS and package manifest",
+      "remaining_action": "Open HOS PR with CLIPS_MANIFEST_v01.json, CLIPS_PROMPTS_v01.json, report, and status.json",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
@@ -264248,9 +264253,9 @@
         "HOS:137"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-24T10:06Z",
+        "at": "2026-12-24T10:07Z",
         "by": "gemini",
         "plan": [
           "Verify 11 stills and build prompts",
@@ -264259,7 +264264,7 @@
           "Open HOS PR with manifest and status",
           "Hand over to J6901 and report"
         ],
-        "note": "All 11 final clips harvested cleanly (128/128 rows, 675/800 cr, bal 8155->8100, Flow lock free)"
+        "note": "All 128/128 clips bit-for-bit SHA-256 verified PASS on NAS (675/800 cr, bal 8775->8100, pending=false, unposted=0)"
       }
     },
     {
