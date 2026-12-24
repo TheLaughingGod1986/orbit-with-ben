@@ -270291,9 +270291,14 @@
           "at": "2026-12-24T10:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T10:19Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "WW2 019 P-38: listing package for cut v02b (captions, chapters, description)",
+      "remaining_action": "Inspecting v02b master, existing 019 package, and upload script",
       "due": "2026-12-26T18:00:00Z",
       "kind": "listing",
       "plain": "Prepares the listing for the shorter P-38 film, so it can go up as soon as Ben approves it",
@@ -270307,12 +270312,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T10:18Z",
+        "of": 6,
+        "at": "2026-12-24T10:19Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect v02b cut and package",
+          "Verify captions and chapters from v02b",
+          "Draft description, manifest, and J6217/J6218 notes",
+          "Test upload script dry-run guard",
+          "Open clean ww2 PR and run checks",
+          "Report on thread and finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J6984",
