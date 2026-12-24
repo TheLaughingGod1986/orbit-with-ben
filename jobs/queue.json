@@ -155304,9 +155304,14 @@
           "at": "2026-12-24T13:42Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T17:45:00Z"
+        },
+        {
+          "at": "2026-12-24T14:19Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-24T15:15:00Z"
         }
       ],
-      "remaining_action": "Run Step-2 Veo 3.1 Lite Batch A (7 rows, 35 cr) after J6997 accepts the 4 Step-1 stills and PRs merge",
+      "remaining_action": "Start Step-2 Batch B (7 rows, max 35 cr) after non-maker Batch A check J7004 completes",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155329,12 +155334,9 @@
         "note": "Step 1 complete: minted 4/4 recovery start stills (P3:04b, P4:05b, P5:04b, P5:15a) on Flow Nano Banana 2.1 at 0 cr (bal "
       },
       "hold": {
-        "type": "input",
-        "condition": "J6997 non-maker check is done (24 Dec): P4:05b, P5:04b, P5:15a KEEP; P3:04b FIX (open mouths, standing upper tiers, hands on rails; 1 take left). Unmet: Chief merge of HOS PR #1325 (stills manifest) and PR #1326 (review), both OPEN at 13:43Z; Chief order for P3:04b take 2; then Step-2 Veo Lite Batch A per CHIEF_RULING_RECOVERY_v01.md.",
-        "check_at": "2026-12-24T17:45:00Z",
-        "last_recheck": "J7000",
-        "checked_at": "2026-12-24T13:42:23+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "Waiting for non-maker check J7004 (claudecode) of HOS 011 Step-2 Veo 3.1 Lite Batch A (6 rows: P2:08a, P3:03b, P3:06b, P3:07a, P4:03b, P4:05b; P3:04b excluded per J7002 Chief ruling; HOS PR #1330) before starting Step-2 Batch B (Part 5: 7 rows, max 35 cr)",
+        "check_at": "2026-12-24T15:15:00Z"
       }
     },
     {
