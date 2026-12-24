@@ -273231,6 +273231,11 @@
           "at": "2026-12-24T18:25Z",
           "by": "relay",
           "what": "condition verification queued: J7018"
+        },
+        {
+          "at": "2026-12-24T18:26Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T19:30:00Z"
         }
       ],
       "remaining_action": "After J7017 records KEEP/FIX for the 7 start stills, handle any FIX retry (max 1) or fallback, build the 7 kept-still 2-cut slow pushes on NAS with SHA256SUMS, and open the final HOS records PR",
@@ -273253,10 +273258,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J7017 (claudecode) independent non-maker check of all 7 HOS 011 Part 01 opening start stills (HOS PR #1339) completed with KEEP/FIX decisions",
-        "check_at": "2026-12-24T19:25:11+00:00",
-        "recheck_task": "J7018"
+        "type": "input",
+        "condition": "MET 18:27Z by J7018: J7017 done (claudecode, 18:14Z) with KEEP/FIX for all 7 stills in HOS PR #1340 (99bd2cf9, open, parked for Chief merge): 5 KEEP (P1:07a,07b,08,10,13), 2 FIX (P1:09 open mouths; P1:11 pseudo-writing). Chief to reopen J7016 for one t2 retry of P1:09 + P1:11 per ruling a1989b69dd.",
+        "check_at": "2026-12-24T19:30:00Z",
+        "last_recheck": "J7018",
+        "checked_at": "2026-12-24T18:26:36+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
