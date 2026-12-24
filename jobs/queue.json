@@ -262312,6 +262312,11 @@
           "at": "2026-12-24T02:21Z",
           "by": "relay",
           "what": "condition verification queued: J6955"
+        },
+        {
+          "at": "2026-12-24T02:22Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T03:00:00Z"
         }
       ],
       "remaining_action": "Lay in J6883 music bed (cut_v03) with Chief-approved REVIEWED_OK_CUT_J6884_v01 and run music_gate.py after 30 Dec renewal",
@@ -262337,10 +262342,12 @@
         "note": "cut_v02 silent-bed (610.765s, sha256 66a788a7...) rendered: all 4 near-black clips & all framed archive plates pass raw;"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Wait for (1) elected Chief approval of REVIEWED_OK_CUT_J6884_v01_PROPOSAL.json (8 visually verified house-design hits on HOS PR #1303, 0 near-black waivers) and merge of HOS PRs #1297, #1298, #1303; and (2) J6883 music bed after 30 Dec 01:01Z ElevenLabs renewal, then run assemble_v01_j6884.py --mode render --tag v03 --music <bed> --reuse-segs --reviewed-ok <approved-json>, run music_gate.py + ebur128, archive cut_v03, and close J6884 for J6885",
-        "check_at": "2026-12-24T03:21:36+00:00",
-        "recheck_task": "J6955"
+        "type": "input",
+        "condition": "Unmet at 24 Dec 02:22Z: HOS PRs #1297, #1298, #1303 still OPEN (no Chief approval/merge of REVIEWED_OK_CUT_J6884_v01_PROPOSAL.json seen); J6883 music bed still blocked pending 30 Dec 01:01Z ElevenLabs renewal. Then render v03 with --music --reuse-segs --reviewed-ok, music_gate + ebur128, archive cut_v03, close for J6885.",
+        "check_at": "2026-12-30T03:00:00Z",
+        "last_recheck": "J6955",
+        "checked_at": "2026-12-24T02:22:58+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
