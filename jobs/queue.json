@@ -259893,10 +259893,10 @@
       "stage": "edit",
       "after": "J6860",
       "eta_min": 240,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-24T01:27Z",
+      "eta": "2026-12-24T05:27Z",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
       "result": "",
@@ -259970,6 +259970,11 @@
           "at": "2026-12-24T01:10Z",
           "by": "claudecode",
           "what": "released: Render try 1 (00:53Z) rendered 152/152 segments, then failed at the audio mux: the filtergraph read [0:a], the video-only input. Fix = HOS PR #1296 (2 lines, [1:a][2:a], music [3:a]); not merged, Chief's call. Try 2 is running detached under nohup from worktree /Volumes/MiniWork/scratch/J6862cc-hos (branch claudecode/J6862-mux-fix) via ~/_desk/J6862cc/run_render.sh. Log ~/_desk/logs/J6862-render.log, exit code in ~/_desk/logs/J6862-render.done (try-1 files are *-try1.*). At 01:10Z: 152/152 segments re-rendered, mux running; full picture_qa + polish_gate follow, then SHA256SUMS.txt in studio-live cut_v01/. Next run: read .done. If 0, save the cut, cut list and hashes to the NAS + PR. The assembler does not run ebur128 itself, so run loudness by hand. Never start a second copy while .done is missing."
+        },
+        {
+          "at": "2026-12-24T01:27Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read ~/_desk/logs/J6862-render.done; if 0 run loudness, save cut + cut list + hashes to NAS, PR",
