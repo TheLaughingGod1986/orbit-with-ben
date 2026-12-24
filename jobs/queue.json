@@ -273804,9 +273804,14 @@
           "at": "2026-12-24T22:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T22:17Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: All 7 stills KEEP (5 t1 via J7017, P1:09 + P1:11 t2 via J7020); reusing the J5668 Step-3 still-push builder"
         }
       ],
-      "remaining_action": "Build the 7 kept-still slow-push plates after J7020",
+      "remaining_action": "Pick framings and render the 7 kept-still slow pushes",
       "kind": "image",
       "plain": "Make the seven missing opening pictures for the anesthesia film as slow pushes on stills",
       "taskKeys": [
@@ -273814,11 +273819,16 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T22:16Z",
+        "of": 4,
+        "at": "2026-12-24T22:17Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Pick framings for the 7 kept stills",
+          "Render 7 slow pushes on NAS",
+          "Check frames + SHA256SUMS",
+          "HOS records PR and park for Chief"
+        ],
+        "note": "All 7 stills KEEP (5 t1 via J7017, P1:09 + P1:11 t2 via J7020); reusing the J5668 Step-3 still-push builder"
       }
     },
     {
