@@ -269110,6 +269110,11 @@
           "at": "2026-12-24T12:35Z",
           "by": "relay",
           "what": "condition verification queued: J6999"
+        },
+        {
+          "at": "2026-12-24T12:37Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T18:30:00Z"
         }
       ],
       "remaining_action": "Read Field Order History Lifetime totals on CDP port 9222 once studio-9222.lock is free, then import and commit analytics",
@@ -269131,12 +269136,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "MET 10:33Z (J6988): ~/_desk/logs/J6900-clips.done = 0 (08:54Z, ALL KEPT GROUPS COMPLETE); final-b1/b2 top-ups finished 10:06Z; ~/_desk/locks/studio-9222.lock absent; no run_all_kept/driver process; 9222 tabs idle. Chief to reopen J6964 for the FOH channel totals read.",
-        "check_at": "2026-12-24T13:35:06+00:00",
-        "last_recheck": "J6988",
-        "checked_at": "2026-12-24T10:33:12+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6999"
+        "condition": "STILL MET 12:40Z (J6999): ~/_desk/logs/J6900-clips.done = 0 and J6900 done; no Flow/run_all_kept/driver python process; ~/_desk/locks/studio-9222.lock exists (0 bytes, mtime 12:28Z, left by gemini J5668 Step-1 stills) but lsof shows no holder and J5668 is blocked on J6997; 9222 tabs idle (Flow project page + Studio editor tab, no driver attached). Note J5668 Step-2 Veo Batch A will take 9222 after J6997 passes, so reopen soon. Chief to reopen J6964 for the FOH channel totals read.",
+        "check_at": "2026-12-24T18:30:00Z",
+        "last_recheck": "J6999",
+        "checked_at": "2026-12-24T12:37:07+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
