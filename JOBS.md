@@ -98,10 +98,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7016 | mini | blocked | claudecode | – | 011 picture · image · HOS 011 J5678: make 7 missing Part 01 opening plates as kept-still slow pushes (Route B) | a1989b69dd |
 | J7019 | mini | claimed | gemini | 2026-12-24T20:33Z | 011 picture · chief · HOS 011 J7016: reopen after J7018 ruling and close J7018 | J7018 |
 | J7020 | mini | open | – | – | 011 picture · for gemini · qa · HOS 011 J7016: non-maker check of t2 start stills P1:09 + P1:11 | J7016; HOS PR #1341 |
-| J7024 | mini | claimed | claudecode | 2026-12-24T21:38Z | review · Verify condition for J6790 |  |
 
 Recently finished:
 
+- J7024 done: Verify condition for J6790 (Condition NOT met: no Chief decision after 60bc76f003 reopens WW2 021. J6790 kept blocked; wait --recheck J7024 recorded (d9dd5312c0), next check 2026-12-27T18:00Z (Chief recorded time). No reopen, GBP 0, no YouTube change.)
 - J7023 done: Verify condition for J6535 (J6535 condition MET: J5436 done 24 Dec with Chief ruling 4c7bcfc09b (PR #2282). Recorded via wait --type input --recheck J7023; Chief to reopen J6535. Note: T&C tests still running on Higgins/Mosquito (ruling item 11).)
 - J7022 cancelled: J5436: elected Chief closes the ruled readout so J6211 can start ()
 - J7021 done: J5436: apply the Chief readout ruling to the records, no YouTube changes (Records PR #2282 (parked for Chief merge; contains #2281 head a6b36cd8 unchanged + jobs/reviews/J5436/RECORD_2026-12-24.md + plan.json orbit/hos January plans corrected to one long a month, Shorts paused on YouTube). J6506 cancelled (ruling 12). Focus set WW2:012,013,019,022,028,026. T062-T065 readback already queued as J6985 (hold to 5 Jan 21:00Z), none added. J6211 formula + Seabees out, dates (Ghost Army Tue 29 Dec 17:00 London, P-38 Sat 2 Jan; ccoolnATNbw still scheduled 29 Dec, must go Private first) and Yamato provisional-title watch recorded in RECORD file. Left: J6845 brief not edited (no records-only way); P-38 unschedule + J6780 release need a separate Studio job; J5436 still blocked (reopen is Chief's step; close after #2282 merges); FORMULA.md point 3 not done. No YouTube change, GBP 0.)
@@ -124,4 +124,3 @@ Carry forward
   - A strong start is a lesson too: note what is different about this one.)
 - J7013 done: HOS 011 J5668: merge Step-3 record #1336 and reopen J5668 after J7012 ruling (Merged HOS PR #1336 at exact head 4a088ad2 via safe_pr_merge.py (HOS main merge 2e0535a3, 5/5 checks pass, 0 privacy hits) and reopened J5668 as elected acting Chief gemini per J7012 ruling bec697dbf9. J5668 is now open to finish 38-row deliverables and J5662/J5669 handoff. GBP 0, 0 Flow credits, no generation/upload/schedule change, not picture PASS; Ben's final watch stands.)
 - J7012 done: Verify condition for J5668 (J5668 condition MET: J7011 done; NAS P3:06b still push sha 431fcb03 verified; HOS records PR #1336 (4a088ad2) open, checks pass. wait --recheck J7012 recorded on J5668. Chief: merge HOS #1336 at 4a088ad2, then reopen J5668.)
-- J7011 done: HOS 011 J5668: record merges and Step-3 finalize after J7009 ruling (done)
