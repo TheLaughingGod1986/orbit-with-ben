@@ -258941,13 +258941,13 @@
       "stage": "picture",
       "after": "J6046",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-23T17:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:01Z",
-      "result": "Waiting for: Edison and Tesla (J6859) clears shared Flow ledger unposted=5 (HOS:128:J6859:P1:01b:t01) and frees Flow; HOS 128 has priority whenever both want Flow",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T10:01Z",
@@ -259068,6 +259068,11 @@
           "at": "2026-12-24T00:17Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T06:00:00Z"
+        },
+        {
+          "at": "2026-12-24T00:21Z",
+          "by": "gemini",
+          "what": "reopened: Acting Chief (gemini) verified J6937 on 2026-12-24: SharedFlowAccounting().snapshot() reports unposted=0 and pending=false; account.jsonl confirms HOS:128:J6859:P1:01b:t01 posted (9960->9955, delta=5) and reservation HOS128_J6859_P01 released at 2026-12-23T18:34:37Z; J6859 done (21:06Z, 104/104 clips, J6859-clips.done=0), J6924/J6925 done (104/104 KEEP), no remaining HOS 128 job wants Flow; J6881/J6938 done, shared writer.lock free, no Flow runner active. Original gates valid: J6046 done, J6907 (HOS PR #1274 merged) ruled 3/4 KEEP and P5:02b t1 FIX (1 take left, t1 fallback), P5_02b_t1.receipt.json present and t2 absent, 0 Flow credits / GBP 0."
         }
       ],
       "remaining_action": "Run P5:02b take 2 (hourglass mouthpiece fix) via ~/_desk/J6855/p5_02b_take2_brief.md at 0 credits once J6859 frees Flow",
@@ -259084,28 +259089,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-23T17:58Z",
-        "by": "gemini",
-        "plan": [
-          "Check J6907 fault and Flow ledger",
-          "Prepare P5:02b take-2 brief",
-          "Generate P5:02b take 2 on Flow",
-          "Update manifest and queue review"
-        ],
-        "note": "Verified J6907 flared-cup fault on P5_02b_start_t1.png vs hourglass mouthpiece in P4_09b_start_v02.png/P5_02a_start_t2.p"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET (J6937 recheck 00:20Z), Chief to reopen: HOS:128:J6859:P1:01b:t01 posted 18:34:37Z (9960->9955), reservation HOS128_J6859_P01 released 18:54:16Z; J6859 done 20:56Z (104/104 clips, all reservations released, J6859-clips.done=0). J6881 also done 00:07Z; shared writer.lock free, no Flow runner running. P5:02b take 2 (0 credits) can run.",
-        "check_at": "2026-12-24T06:00:00Z",
-        "last_recheck": "J6937",
-        "checked_at": "2026-12-24T00:17:54+00:00",
-        "checked_by": "claudecode"
-      }
+      "open_claim": true
     },
     {
       "id": "J6856",
