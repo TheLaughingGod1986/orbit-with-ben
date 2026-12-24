@@ -271395,17 +271395,22 @@
           "at": "2026-12-24T13:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T13:06Z",
+          "by": "claudecode",
+          "what": "step 3 of 6 done: Resumed: prior run's /tmp mux is complete (605.38 s); NAS copy was truncated at 559 MB, re-copying and running long gates now"
         }
       ],
-      "remaining_action": "Running long cut_v01 QA gates (picture_qa, polish_gate, ebur128), fixing any real fails, archiving NAS copies, opening PR and parking on J6994",
+      "remaining_action": "Run long cut_v01 QA gates (picture_qa, polish_gate, ebur128), fix real fails, archive to NAS, open PR, park on J6994",
       "due": "2027-01-13T18:00:00Z",
       "kind": "assembly",
       "plain": "Assemble silent-bed first cut of HOS 137 long + 2 Shorts from 128 cleared clips & 4 code graphics, then lay in music bed",
       "progress": {
         "step": 3,
         "of": 6,
-        "at": "2026-12-24T13:02Z",
-        "by": "gemini",
+        "at": "2026-12-24T13:06Z",
+        "by": "claudecode",
         "plan": [
           "Inspect locked inputs & stems",
           "Generate house SFX kit",
@@ -271414,7 +271419,7 @@
           "Fix any real gate fails & re-verify",
           "Archive NAS copies, open PR & park on music bed"
         ],
-        "note": "Rendered all 129/129 long segments + both Shorts (S01/S02 gate_shorts_open PASS 0 fails/0 warns, sfx_kit PASS); committe"
+        "note": "Resumed: prior run's /tmp mux is complete (605.38 s); NAS copy was truncated at 559 MB, re-copying and running long gate"
       },
       "taskKeys": [
         "HOS:137"
