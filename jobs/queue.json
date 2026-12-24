@@ -270919,10 +270919,10 @@
       "stage": "picture",
       "after": "J6990",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-24T11:26Z",
-      "eta": "2026-12-24T13:26Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T10:44Z",
       "result": "",
@@ -270961,6 +270961,11 @@
           "at": "2026-12-24T11:44Z",
           "by": "gemini",
           "what": "step 1 of 4 done: 9/18 harvested cleanly (P1:06.3, P3:03d.2, P4:04d.2, P5:05a.3, P1:04a.1, P1:04c.2, P1:04d, P1:06.2, P2:01b t02; 5 cr each, 8100->8055, 720/800 cr); P2:04.2 running; releasing cleanly before 25-min cap"
+        },
+        {
+          "at": "2026-12-24T11:44Z",
+          "by": "gemini",
+          "what": "released: Detached J6991 Flow batch running cleanly (start_new_session pid=36172 in ~/_desk/logs/J6991-clips.pid; log ~/_desk/logs/J6991-clips.log; done marker ~/_desk/logs/J6991-clips.done; 9/18 harvested at 11:44Z, balance 8100->8055, 720/800 cr, ETA ~11:56Z). Next run: check .done first — if missing and pid=36172 is alive, do NOT start a second copy; once .done=0, run /Users/benjaminoats/_desk/J6991/verify_and_pack_j6991.py, write CLIPS_REPORT_v02.md, open clean HOS PR (no media in git), and close J6991."
         }
       ],
       "remaining_action": "Wait for detached J6991 Flow batch (~/_desk/logs/J6991-clips.done, pid=36172, 9/18 harvested, ETA ~11:56Z), then verify & publish CLIPS_MANIFEST_v02 PR",
