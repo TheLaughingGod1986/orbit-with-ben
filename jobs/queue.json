@@ -155201,9 +155201,14 @@
           "at": "2026-12-24T06:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T06:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Recovery ruling v01 read. Flow busy with J6900 part 01 run (PID 22629, started 06:03Z), so no Flow use by J5668 now."
         }
       ],
-      "remaining_action": "Waiting for the non-maker look J6960 at batch 4, then P5:02b and the recovery pass",
+      "remaining_action": "Wait for Flow: J6900 Accidental Inventions clip run holds it; prepare the four still prompts meanwhile",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155213,11 +155218,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-24T06:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Four stills at 0 credits",
+          "Non-maker check of stills",
+          "Lite batch A (7 rows)",
+          "Lite batch B (7 rows)",
+          "Finish leftovers (Omni max 3, rest still+push)"
+        ],
+        "note": "Recovery ruling v01 read. Flow busy with J6900 part 01 run (PID 22629, started 06:03Z), so no Flow use by J5668 now."
       }
     },
     {
