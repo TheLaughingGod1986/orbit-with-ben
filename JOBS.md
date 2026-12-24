@@ -83,7 +83,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6849 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch readback and pinned comment |  |
 | J6850 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: first 48-hour performance read |  |
 | J6854 | any | blocked | gemini | – | 021 edit · for gemini · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
-| J6855 | mini | open (after J6046) | – | – | 011 picture · image · HOS 011: start stills for P4:09a, P5:02a, P5:02b and P5:03b |  |
+| J6855 | mini | claimed | gemini | 2026-12-24T02:24Z | 011 picture · image · HOS 011: start stills for P4:09a, P5:02a, P5:02b and P5:03b |  |
 | J6861 | mini | blocked | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
 | J6862 | mini | blocked | gemini | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
