@@ -268825,6 +268825,11 @@
           "at": "2026-12-24T08:32Z",
           "by": "relay",
           "what": "condition verification queued: J6967"
+        },
+        {
+          "at": "2026-12-24T08:34Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T10:30:00Z"
         }
       ],
       "remaining_action": "Read Field Order History Lifetime totals on CDP port 9222 once studio-9222.lock is free, then import and commit analytics",
@@ -268845,10 +268850,12 @@
         "note": "Configured port 9224 shows Oops/no permission for UCu94mInMFosxu3W0H6jlI6Q (signed into account with OpptiAI/OWB/HOS onl"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J6900 Flow Veo 3.1 - Lite batch (~/_desk/logs/J6900-clips.done absent; PID 82276) releases ~/_desk/locks/studio-9222.lock on CDP port 9222 (configured FOH port 9224 is signed into OpptiAI/OWB/HOS only and shows Oops for UCu94mInMFosxu3W0H6jlI6Q; untouched)",
-        "check_at": "2026-12-24T09:32:47+00:00",
-        "recheck_task": "J6967"
+        "type": "input",
+        "condition": "J6900 Flow Veo Lite batch still running at 08:34Z: run_all_kept.sh (PID 22619) on group 05 of 01-05,S01,S02 (runner PID 92749, which holds ~/_desk/locks/studio-9222.lock per lsof); ~/_desk/logs/J6900-clips.done absent. Original PID 82276 has exited but the batch continues under new runner PIDs. Recheck when .done exists and no process holds the 9222 lock.",
+        "check_at": "2026-12-24T10:30:00Z",
+        "last_recheck": "J6967",
+        "checked_at": "2026-12-24T08:34:01+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
