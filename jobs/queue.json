@@ -263820,10 +263820,10 @@
       "stage": "picture",
       "after": "J6898",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-24T07:17Z",
-      "eta": "2026-12-24T09:17Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T15:35Z",
       "result": "",
@@ -263957,6 +263957,11 @@
           "at": "2026-12-24T07:18Z",
           "by": "claudecode",
           "what": "step 3 of 8 done: 07:20Z monitor: run_all_kept.sh PID 22618 alive, Group 03 PID 59270; 52 VIDEO OK + 1 FAILED_POLICY (P2:05.3, 0 cr); spent 265/800 cr, GBP 0, no Omni; .done absent, no second copy started; disk 5.0 GiB free"
+        },
+        {
+          "at": "2026-12-24T07:18Z",
+          "by": "claudecode",
+          "what": "released: Batch still running (tmux-less nohup PID 22618 run_all_kept.sh; log ~/_desk/logs/J6900-clips.log; done file ~/_desk/logs/J6900-clips.done absent). 52 clips OK, 265/800 cr at 07:20Z, Part 03 P3:03b.1 minting. Next run: check .done; no second copy. After .done: P3:02.2 + reworded P2:05.3 retries, 10 non-KEEP still fixes, manifest PR, hand off to J6901. No motion judgements made (no moving-video input this session)."
         }
       ],
       "remaining_action": "Detached Flow batch making Part 03-05 and Shorts clips (52 made, P3:03b.1 minting)",
