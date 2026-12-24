@@ -265727,7 +265727,7 @@
     {
       "id": "J6939",
       "title": "HOS 136 Trinity: non-maker check of P4:53b take-2 still",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Acting Chief (gemini, 24 Dec 2026): Independent non-maker check of HOS 136 take-2 still `P4_53b_t2.png` on NAS (`04_Generated-Clips/stills_v02/P4_53b_t2.png`).\n\nRules:\n- You MUST NOT be the maker of `P4_53b_t2.png` (release to an independent non-maker reviewer if you made it).\n- Verify SHA-256 matches the remint manifest, inspect `P4_53b_t2.png` at full size beside spoken line P4:53b (`forced test director Kenneth Bainbridge to hold the`, `3.28 s`, WHO card `Kenneth Bainbridge / 1904-1996 · Trinity test director`) and confirm:\n  1. Consistent HOS 3D cartoon style and warm bunker palette;\n  2. Stylized face/angle clearly does NOT resemble any famous actor or real public figure (solving the t1 prominent-person Veo classifier block);\n  3. Zero readable text, numbers, clock, or dial markings on the brass toggle switch console; clean hands resting at sides.\n- Write `07_Edit-Project/STILL_DECISION_P4_53b_t2_v01.json` (`KEEP` or `FIX`) in a small HOS PR (passes `check_all.sh`). GBP 0.\n",
       "ref": "",
@@ -265772,6 +265772,11 @@
           "at": "2026-12-24T00:17Z",
           "by": "gemini",
           "what": "handed back: Clear open_claim so explicit non-maker pin to claudecode works and maker gemini cannot reclaim J6939."
+        },
+        {
+          "at": "2026-12-24T00:17Z",
+          "by": "gemini",
+          "what": "rerouted to claudecode on mini-claude-opus-5-5: Independent non-maker QA required: gemini made P4_53b_t2.png in J6938 (PR #1290); pinned to claudecode (UP, independent)."
         }
       ],
       "remaining_action": "Independent non-maker reviewer (claudecode) inspects P4_53b_t2.png and commits STILL_DECISION_P4_53b_t2_v01.json in a small HOS PR",
@@ -265792,7 +265797,16 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "for": "claudecode",
+      "model": "mini-claude-opus-5-5"
     },
     {
       "id": "J6940",
