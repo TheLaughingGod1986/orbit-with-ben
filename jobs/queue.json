@@ -1,5 +1,5 @@
 {
-  "next_id": 6938,
+  "next_id": 6939,
   "jobs": [
     {
       "id": "J0886",
@@ -265578,6 +265578,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6938",
+      "title": "HOS 136 Trinity: remint P4:53b still t2 (0 cr, non-actor face for Veo)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief (gemini, 24 Dec 2026): Remint ONLY row P4:53b as take-2 still (P4_53b_t2.png, 0 Flow credits, Flow Nano Banana 2.1) for HOS 136 (Trinity Test Explained).\n\nWhy: Both Veo 3.1 - Lite attempts on P4:53b from P4_53b_t1.png (t01 and reworded generic motion-only t02) hit 0-cr FAILED_POLICY (\"may include a prominent person\") because the stylized face in P4_53b_t1.png resembles actor Cillian Murphy.\n\nRequirements:\n- 0 credits only (Nano Banana 2.1 on Flow under shared writer lock ~/_desk/locks/studio-9222.lock; read live balance before and after, stop on any credit drop).\n- Save to NAS `/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/stills_v02/P4_53b_t2.png` beside t1 (never overwrite t1), record SHA-256 in `STILLS_MANIFEST_v02.json`, and open a small HOS PR with `STILL_REMINT_P4_53b_v01.json`.\n- Prompt guidance (never name any real person; avoid any resemblance to modern actors): Premium 3D cartoon in the HOS warm period palette. Inside a 1945 timber-and-earth desert control shelter at night: a broad-shouldered, rounder-faced animated engineer in his mid-forties with tousled sandy-brown hair and tortoiseshell glasses, in a khaki field shirt, seen in a three-quarter rear-side view looking toward a small dark rain-streaked window beside a plain wooden desk of unmarked brass toggle switches (zero dials, zero gauges, zero clock, zero writing or numbers), hands resting calmly at his sides. Stable warm tungsten light. No Explorer. No Orbit.\n- One take (or at most two if garbled text/dials appear). GBP 0 cash. Do NOT generate the Veo clip in this job; non-maker QA checks P4_53b_t2.png next.\n",
+      "ref": "",
+      "film": "136",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T00:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T00:07Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Generate P4_53b_t2.png in Flow Nano Banana 2.1 (0 cr) with distinct stylized 3D face/angle, update STILLS_MANIFEST_v02.json, open small HOS PR",
+      "due": "2027-01-04T12:00:00Z",
+      "kind": "image",
+      "plain": "Remake one Trinity Test scene still so it passes video safety checks"
     }
   ],
   "focus": [

@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6934 | mini | open (after J5436) | – | – | 012  · facts · Liberty Ships: written forecast and two lists of ten likely neighbour videos before release |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6937 | mini | open | – | – | review · Verify condition for J6855 |  |
+| J6938 | mini | open | – | – | 136 picture · image · HOS 136 Trinity: remint P4:53b still t2 (0 cr, non-actor face for Veo) |  |
 
 Recently finished:
 
