@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6963 | mini | open | – | – | 136 edit · for codex · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 | J6964 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-24 |  |
-| J6965 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J6965 | mini | claimed | gemini | 2026-12-24T07:59Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
