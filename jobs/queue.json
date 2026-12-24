@@ -154996,9 +154996,14 @@
           "at": "2026-12-24T01:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T01:24Z",
+          "by": "claudecode",
+          "what": "step 1 of 7 done: 31/31 kept start stills located on NAS and SHA-verified against their KEEP records (~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json); P5:02b waits on J6945/J6946"
         }
       ],
-      "remaining_action": "Make the 27 still-backed scene clips once J6859 is done",
+      "remaining_action": "Write batch-1 prompts and adapt the J6947 Flow runner",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155007,12 +155012,20 @@
         "HOS:011"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-24T01:20Z",
+        "step": 1,
+        "of": 7,
+        "at": "2026-12-24T01:24Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inventory kept start stills",
+          "Batch 1 prompts + runner",
+          "Batch 1 Flow (8 clips)",
+          "Batch 2",
+          "Batch 3",
+          "Batch 4 + P5:02b",
+          "Deliverables + J5662 handoff"
+        ],
+        "note": "31/31 kept start stills located on NAS and SHA-verified against their KEEP records (~/_desk/J5668/KEPT_STILLS_INVENTORY_"
       }
     },
     {
