@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6994 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: music bed | HOS PR #1323 (f72be428) |
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
-| J7002 | mini | open | – | – | 011 picture · for claudecode · qa · HOS 011 J5668 Step 1: non-maker check of P3:04b recovery still take 2 (last take) | J7001; HOS PR #1328 (d175b945) |
+| J7002 | mini | claimed | claudecode | 2026-12-24T15:55Z | 011 picture · for claudecode · qa · HOS 011 J5668 Step 1: non-maker check of P3:04b recovery still take 2 (last take) | J7001; HOS PR #1328 (d175b945) |
 
 Recently finished:
 
