@@ -269952,9 +269952,14 @@
           "at": "2026-12-24T09:53Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: nas_offload PID 44863 still moving (last NAS write 09:03Z, works on MiniWork only, left running). Removed 40 clean pushed worktrees of done jobs: 6.2 -> 25 GB free"
+        },
+        {
+          "at": "2026-12-24T09:54Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: 45 clean done-job worktrees removed; J6889 fullcheck + J6431 dl2 moved sha-matched to MiniWork scratch: 6.2 -> 29 GB free"
         }
       ],
-      "remaining_action": "Freeing NAS-matched film renders and finding the rest of the 30 GB",
+      "remaining_action": "Naming scripts that write renders to the internal disk; then report",
       "due": "2026-12-24T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -269962,9 +269967,9 @@
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-24T09:53Z",
+        "at": "2026-12-24T09:54Z",
         "by": "claudecode",
         "plan": [
           "Check nas_offload",
@@ -269973,7 +269978,7 @@
           "Free NAS-matched renders",
           "Report and path fixes"
         ],
-        "note": "nas_offload PID 44863 still moving (last NAS write 09:03Z, works on MiniWork only, left running). Removed 40 clean pushe"
+        "note": "45 clean done-job worktrees removed; J6889 fullcheck + J6431 dl2 moved sha-matched to MiniWork scratch: 6.2 -> 29 GB fre"
       }
     },
     {
