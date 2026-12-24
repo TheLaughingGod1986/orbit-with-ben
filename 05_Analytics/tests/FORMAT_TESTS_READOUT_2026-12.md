@@ -21,15 +21,15 @@ Fill each column on its date. Views: that day's `05_Analytics/owb/snapshots/<dat
 | Length | 58 min | 1 h 48 min | about 10 min | matches winning format (or best-scoring under-230 format) |
 | Goes public | Tue 8 Dec, 18:00 | Sat 12 Dec, 21:00 | Wed 16 Dec, 18:00 | Sun 10 Jan 2027, 18:00 (`orbit-search-2027-01` step `first`) |
 | **Read on** | **Tue 22 Dec** | **Sat 26 Dec** | **Wed 30 Dec** | **Sun 24 Jan 2027** |
-| Video id | `ileYnHpLLCU` | `13q4_EoLEN4` | *(TBD at upload)* | *(TBD at upload)* |
-| Views at 14 days | | | | |
-| Showings (impressions) | | | | |
-| Click rate | | | | |
-| Average view duration | | | | |
-| Share of the film watched | | | | |
-| Where the views came from (search, browse, suggested) | | | | |
-| **Result (keep / one more / drop)** | | | | |
-| Read at (UTC) and by | | | | |
+| Video id | `ileYnHpLLCU` | `13q4_EoLEN4` | `7WOH8YGkPgU` | *(TBD at upload)* |
+| Views at 14 days | 23 (22 Dec snapshot) | | | |
+| Showings (impressions) | 213 (lifetime, 24 Dec) | | | |
+| Click rate | 2.4% | | | |
+| Average view duration | 39 seconds | | | |
+| Share of the film watched | 1.1% | | | |
+| Where the views came from (search, browse, suggested) | Browse 74%, direct or unknown 22%, search 4% (7-day read, 15 Dec) | | | |
+| **Result (keep / one more / drop)** | **Drop** (23 against 230) | | | |
+| Read at (UTC) and by | 24 Dec 2026 10:05Z, Chief (claude), two days late | | | |
 
 **Reading the other numbers.** Views decide the result. The others say why:
 - Few showings (under about 1,300, our best long's total): YouTube did not offer it. That is a packaging and search question, not proof the format fails.
