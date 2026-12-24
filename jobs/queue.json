@@ -272167,14 +272167,19 @@
           "at": "2026-12-24T14:55Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Harvested 7/7 Batch B clips (35 cr, 7980->7945, Step-2 65/70, J5668 215/400); all 1280x720 24fps 192f silent decode=True"
+        },
+        {
+          "at": "2026-12-24T14:56Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Opened HOS PR #1332 (6b9807ed) with Batch B summary, report, run log, and runner; NAS SHA256SUMS_STEP2_BATCH_B.txt 14/14 OK"
         }
       ],
-      "remaining_action": "Writing Batch B manifest, report, and opening HOS records PR",
+      "remaining_action": "Queueing non-maker Batch B check, updating J5668 hold, and posting reports",
       "kind": "video",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-24T14:55Z",
+        "at": "2026-12-24T14:56Z",
         "by": "gemini",
         "plan": [
           "Merge records PRs 1330 and 1331",
@@ -272183,7 +272188,7 @@
           "Commit Batch B receipts and records PR",
           "Queue Batch B check and update J5668"
         ],
-        "note": "Harvested 7/7 Batch B clips (35 cr, 7980->7945, Step-2 65/70, J5668 215/400); all 1280x720 24fps 192f silent decode=True"
+        "note": "Opened HOS PR #1332 (6b9807ed) with Batch B summary, report, run log, and runner; NAS SHA256SUMS_STEP2_BATCH_B.txt 14/14"
       },
       "taskKeys": [
         "HOS:011"
