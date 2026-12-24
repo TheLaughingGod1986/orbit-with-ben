@@ -270936,19 +270936,32 @@
           "at": "2026-12-24T11:26Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T11:27Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6991; confirmed STILL_DECISIONS_v03.json is on HOS main and Flow lock is free"
         }
       ],
-      "remaining_action": "Mint 18 retry Veo 3.1 - Lite clips (90 cr -> 765/800) and open HOS PR",
+      "remaining_action": "Inspect J6900 Flow runner, verify STILL_DECISIONS_v03 paths and build 18-row retry prompt manifest",
       "due": "2027-01-11T18:00:00Z",
       "kind": "video",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T11:26Z",
+        "of": 4,
+        "at": "2026-12-24T11:27Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Prepare 18 retry prompts & verify 4 kept stills",
+          "Mint 18 Veo Lite retry clips on Flow (90 cr)",
+          "Verify MP4 specs, SHA256SUMS & spend ledger",
+          "Publish CLIPS_MANIFEST_v02 PR & desk report"
+        ],
+        "note": "Claimed J6991; confirmed STILL_DECISIONS_v03.json is on HOS main and Flow lock is free"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6992",
