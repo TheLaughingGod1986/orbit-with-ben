@@ -267547,16 +267547,21 @@
           "at": "2026-12-24T03:07Z",
           "by": "gemini",
           "what": "step 3 of 5 done: All 7 clips inspected (4-fps sheets, full-res key frames, onset/zoom strips, 3-fps VideoOptions): 4 KEEP (P4:08a, P4:09a, P3:05a, P3:08b), 3 FIX (P5:07b, P5:09a, P5:15a), 1 Flow policy refusal (P3:04b)"
+        },
+        {
+          "at": "2026-12-24T03:09Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Acting Chief ruling ready: 4 KEEP, 3 FIX, 1 policy refusal (4/8 lost > 2/8 -> STOP old prompt pattern); binding 4-rule prompt fix for Batch 3 + 1-take P3:04b reword + no blind retries on FIX rows"
         }
       ],
-      "remaining_action": "Ruling on P3:04b refusal, 2-of-8 stop gate, shot/prompt changes, and Batch 3 hold",
+      "remaining_action": "Writing Batch 2 decisions JSON + Acting Chief ruling MD to HOS PR, running checks, posting reports, and closing J6956",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the second batch of remade Surgery scene clips before more are made",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-24T03:07Z",
+        "at": "2026-12-24T03:09Z",
         "by": "gemini",
         "plan": [
           "Read batch 2 context and precedents",
@@ -267565,7 +267570,7 @@
           "Rule on P3:04b, 2-of-8 gate, and Batch 3",
           "Open HOS PR, report, and close job"
         ],
-        "note": "All 7 clips inspected (4-fps sheets, full-res key frames, onset/zoom strips, 3-fps VideoOptions): 4 KEEP (P4:08a, P4:09a"
+        "note": "Acting Chief ruling ready: 4 KEEP, 3 FIX, 1 policy refusal (4/8 lost > 2/8 -> STOP old prompt pattern); binding 4-rule p"
       },
       "taskKeys": [
         "HOS:011"
