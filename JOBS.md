@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7006 | mini | open | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
 | J7013 | mini | claimed | gemini | 2026-12-24T19:00Z | 011 picture · chief · HOS 011 J5668: merge Step-3 record #1336 and reopen J5668 after J7012 ruling | bec697dbf9 |
-| J7014 | mini | open | – | – | studio · First-day check at 48 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
+| J7014 | mini | claimed | claudecode | 2026-12-24T17:21Z | studio · First-day check at 48 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
 | J7015 | mini | open (after J7014) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Britain Forced Out Its Best Tank General. Then It Needed Him for" (vmGsNriZV4g) |  |
 
 Recently finished:
