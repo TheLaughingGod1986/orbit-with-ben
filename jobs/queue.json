@@ -274616,6 +274616,11 @@
           "at": "2026-12-24T21:08Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: Full 1.08 GB v03 would pass the 7 GB watch limit (bucket 5.96 GB), so a 720p phone copy (scripts/watch_phone_copy.py, id ww2-013-v03) is encoding under nohup: log ~/_desk/logs/J7027-phone.log, exit code in ~/_desk/logs/J7027-phone.done"
+        },
+        {
+          "at": "2026-12-24T21:09Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Ghost Army: the first 20 seconds are re-spoken to fix one wrong fact. Nothing else changed. Watch the first half minute and say OK (by 2026-12-27 17:00 London)"
         }
       ],
       "remaining_action": "Finish the 720p phone copy of v03 for Ben's watch card, add the card, and look for a source for the shells lines",
@@ -274640,7 +274645,23 @@
       },
       "taskKeys": [
         "WW2:013"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Ghost Army: the first 20 seconds are re-spoken to fix one wrong fact. Nothing else changed. Watch the first half minute and say OK",
+        "file": "WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v03.mp4",
+        "version": "v03",
+        "due": "2026-12-27T17:00Z",
+        "airs": "2026-12-29T17:00Z",
+        "ifNot": "The version you already passed goes out, with the correction written underneath",
+        "card": "WW2:013",
+        "type": "long",
+        "prev": [
+          "WW2-013"
+        ],
+        "fixed": [
+          "Opening re-spoken: German intelligence plotted one American division near Viersen, not two; a shell hit is now 'if', not 'when'"
+        ]
+      }
     },
     {
       "id": "J7028",
