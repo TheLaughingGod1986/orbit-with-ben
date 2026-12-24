@@ -263534,9 +263534,14 @@
           "at": "2026-12-24T05:39Z",
           "by": "gemini",
           "what": "step 3 of 5 done: 05:39Z check: Part 05 COMPLETE (25/25, 0 failures, sheet_part05_25rows.jpg sha 09156fc5b451); 121/128 PNGs + P1:06a.4 FAILED_POLICY total, 0 cr, bal 8775->8775; S01 now running"
+        },
+        {
+          "at": "2026-12-24T05:44Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Step 4/5 done: chain.sh exited 0 at 05:44:02Z. Bit-for-bit NAS verify: 127/128 PNGs SHA-256 verified (bad=0, missing=0, dim_errors=0, ref_errors=0, credits_debited=0, bal 9955->9955 / 8775->8775, GBP 0) + 1 FAILED_POLICY (P1:06a.4 t2, 2 tries used -> Chief reword); all 8 contact sheets ready (incl. part05 09156fc5b451, S01 9775cd99adba, S02 7b0980168106)"
         }
       ],
-      "remaining_action": "Monitor detached chain.sh through final 6 Short rows (S01 3, S02 3; ETA ~05:43Z), then verify all 128 hashes/sheets and open status.json PR",
+      "remaining_action": "Update HOS 137 status.json via clean worktree PR (check_all.sh PASS), post HOS desk + OWB thread reports, and close J6897",
       "due": "2027-01-06T18:00:00Z",
       "kind": "image",
       "plain": "Generate the 128 start stills for Accidental Inventions (0 Flow credits) after Trinity stills finish",
@@ -263544,9 +263549,9 @@
         "HOS:137"
       ],
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-24T05:39Z",
+        "at": "2026-12-24T05:44Z",
         "by": "gemini",
         "plan": [
           "Verify 27 existing stills and make_first sheet",
@@ -263555,7 +263560,7 @@
           "Generate Parts 04-05 and Shorts S01-S02 stills + sheets",
           "Verify all 128 stills/sheets and open status.json PR"
         ],
-        "note": "05:39Z check: Part 05 COMPLETE (25/25, 0 failures, sheet_part05_25rows.jpg sha 09156fc5b451); 121/128 PNGs + P1:06a.4 FA"
+        "note": "Step 4/5 done: chain.sh exited 0 at 05:44:02Z. Bit-for-bit NAS verify: 127/128 PNGs SHA-256 verified (bad=0, missing=0, "
       }
     },
     {
