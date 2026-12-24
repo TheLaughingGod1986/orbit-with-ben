@@ -261952,13 +261952,13 @@
       "stage": "edit",
       "after": "J6882",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T00:18Z",
-      "eta": "2026-12-24T02:18Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
-      "result": "",
+      "result": "Waiting for: First cut needs the final clip set: HOS PR #1291 (J6882 CLIP_DECISIONS_v01.json, 88 KEEP / 7 FIX / 1 pending) merged; the 7 FIX retries done and re-checked by a non-maker (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a; 35 cr, no retry job queued yet - Chief to queue); P4:53b clip J6940 made and checked. Music J6883 may still lag (silent bed allowed). Cut due Thu 7 Jan 18:00.",
       "history": [
         {
           "at": "2026-12-23T13:47Z",
@@ -261974,9 +261974,19 @@
           "at": "2026-12-24T00:19Z",
           "by": "claudecode",
           "what": "step 0 of 1 done: Inputs not ready at 00:25Z 24 Dec: clip QA J6882 is HOS PR #1291 (unmerged) with 7 FIX rows and no retry job queued; P4:53b clip J6940 open; music J6883 on date hold to 30 Dec"
+        },
+        {
+          "at": "2026-12-24T00:19Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: First cut needs the final clip set: HOS PR #1291 (J6882 CLIP_DECISIONS_v01.json, 88 KEEP / 7 FIX / 1 pending) merged; the 7 FIX retries done and re-checked by a non-maker (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a; 35 cr, no retry job queued yet - Chief to queue); P4:53b clip J6940 made and checked. Music J6883 may still lag (silent bed allowed). Cut due Thu 7 Jan 18:00."
+        },
+        {
+          "at": "2026-12-24T00:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-28T18:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for final clips before assembly",
+      "remaining_action": "Assemble 610.765 s cut once clips are final",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Assembles the 610.765 s first cut of the Trinity Test film",
@@ -261992,7 +262002,12 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "First cut needs the final clip set: HOS PR #1291 (J6882 CLIP_DECISIONS_v01.json, 88 KEEP / 7 FIX / 1 pending) merged; the 7 FIX retries done and re-checked by a non-maker (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a; 35 cr, no retry job queued yet - Chief to queue); P4:53b clip J6940 made and checked. Music J6883 may still lag (silent bed allowed). Cut due Thu 7 Jan 18:00.",
+        "check_at": "2026-12-28T18:00:00Z"
+      }
     },
     {
       "id": "J6885",
