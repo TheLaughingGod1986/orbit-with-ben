@@ -267247,20 +267247,32 @@
           "at": "2026-12-24T02:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T02:23Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 011 J5668 batch 1: non-maker look at the 8 new scene clips",
+      "remaining_action": "Reading CLIPS_MANIFEST_v01.json, SCENE_REPAIR_SCOPE.json, and J6948/J6882 precedent",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the first eight remade Surgery scene clips before more are made",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-24T02:23Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check manifest and J6948 method",
+          "Inspect 8 clips (4fps sheets + diffs)",
+          "Decide KEEP/FIX per row",
+          "Open HOS PR and post report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6954",
