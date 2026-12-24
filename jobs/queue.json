@@ -267226,13 +267226,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T02:19Z",
-      "eta": "2026-12-24T04:19Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T02:18Z",
-      "result": "",
+      "result": "NOT MET: J6953 (non-maker look at J5668 batch 1) still open, no verdict. J5668 kept blocked; wait --type input --recheck J6954 recorded (commit 38cac1d347), check_at 2026-12-24T10:00Z. Batch 2 must not start.",
       "history": [
         {
           "at": "2026-12-24T02:18Z",
@@ -267248,6 +267248,11 @@
           "at": "2026-12-24T02:19Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T02:20Z",
+          "by": "claudecode",
+          "what": "done: NOT MET: J6953 (non-maker look at J5668 batch 1) still open, no verdict. J5668 kept blocked; wait --type input --recheck J6954 recorded (commit 38cac1d347), check_at 2026-12-24T10:00Z. Batch 2 must not start."
         }
       ],
       "remaining_action": "Verify readiness: After J6953: read the displayed Omni price, then batch 2 of 8 with ~/_desk/J5668/tools/run_batch1.py as the template (run under nohup, not tmux: tmux gets NAS EPE",
