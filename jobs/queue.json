@@ -252402,13 +252402,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-24T09:17Z",
-      "eta": "2026-12-24T11:17Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T22:40Z",
-      "result": "",
+      "result": "parked for Chief: J6770 requires scripts/topic_wave.py (official YouTube Data API, read-only, per Chief 23 Dec 19:58Z), which cannot run on MacBook. MacBook has no 07_Content-Ops/.env YouTube Data API credentials (YOUTUBE_API_KEY/OAuth absent), and the shared 3,000-unit daily quota ledger lives on the Mac Mini (already 1,524/3,000 today after J6887 PR #2271; MacBook local ledger is empty/unlinked). vidIQ also has no credits until 30 Dec. macbook-2 claimed J6770 because kind=review + needs=mini without mini_only or topic_wave.py in MINI_HARD passed macbook_portable(). Re-route to Mini (set mini_only or kind=studio like J6853/J6887/J6894, and consider adding topic_wave.py to MINI_HARD before J6771 on 29 Dec) and reopen for a Mini worker. Zero API calls, £0, no YouTube/Studio/package changes; HOS 013 (bJkyjRru668) approved package and 31 Dec 18:00Z schedule untouched.",
       "history": [
         {
           "at": "2026-12-22T22:40Z",
@@ -252439,6 +252439,11 @@
           "at": "2026-12-24T09:17Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T09:27Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: J6770 requires scripts/topic_wave.py (official YouTube Data API, read-only, per Chief 23 Dec 19:58Z), which cannot run on MacBook. MacBook has no 07_Content-Ops/.env YouTube Data API credentials (YOUTUBE_API_KEY/OAuth absent), and the shared 3,000-unit daily quota ledger lives on the Mac Mini (already 1,524/3,000 today after J6887 PR #2271; MacBook local ledger is empty/unlinked). vidIQ also has no credits until 30 Dec. macbook-2 claimed J6770 because kind=review + needs=mini without mini_only or topic_wave.py in MINI_HARD passed macbook_portable(). Re-route to Mini (set mini_only or kind=studio like J6853/J6887/J6894, and consider adding topic_wave.py to MINI_HARD before J6771 on 29 Dec) and reopen for a Mini worker. Zero API calls, £0, no YouTube/Studio/package changes; HOS 013 (bJkyjRru668) approved package and 31 Dec 18:00Z schedule untouched."
         }
       ],
       "remaining_action": "Recheck the Darwin release lane on 24 December",
