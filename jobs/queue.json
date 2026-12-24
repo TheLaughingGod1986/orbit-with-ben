@@ -263539,9 +263539,14 @@
           "at": "2026-12-24T05:44Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Step 4/5 done: chain.sh exited 0 at 05:44:02Z. Bit-for-bit NAS verify: 127/128 PNGs SHA-256 verified (bad=0, missing=0, dim_errors=0, ref_errors=0, credits_debited=0, bal 9955->9955 / 8775->8775, GBP 0) + 1 FAILED_POLICY (P1:06a.4 t2, 2 tries used -> Chief reword); all 8 contact sheets ready (incl. part05 09156fc5b451, S01 9775cd99adba, S02 7b0980168106)"
+        },
+        {
+          "at": "2026-12-24T05:47Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Step 5/5 complete: 127/128 PNGs SHA-256 verified on studio-live (0 cr, bal 9955->9955 / 8775->8775, GBP 0) + 1 FAILED_POLICY (P1:06a.4 t2, 2/2 tries used -> Chief reword); all 8 contact sheets verified; HOS PR #1313 opened (check_all.sh ALL CHECKS PASS, test_hos137_flow_pricing 16/16 PASS); HOS desk & OWB thread reports posted"
         }
       ],
-      "remaining_action": "Update HOS 137 status.json via clean worktree PR (check_all.sh PASS), post HOS desk + OWB thread reports, and close J6897",
+      "remaining_action": "Complete — ready for J6898 non-maker stills QA and Chief reword of P1:06a.4",
       "due": "2027-01-06T18:00:00Z",
       "kind": "image",
       "plain": "Generate the 128 start stills for Accidental Inventions (0 Flow credits) after Trinity stills finish",
@@ -263549,9 +263554,9 @@
         "HOS:137"
       ],
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-24T05:44Z",
+        "at": "2026-12-24T05:47Z",
         "by": "gemini",
         "plan": [
           "Verify 27 existing stills and make_first sheet",
@@ -263560,7 +263565,7 @@
           "Generate Parts 04-05 and Shorts S01-S02 stills + sheets",
           "Verify all 128 stills/sheets and open status.json PR"
         ],
-        "note": "Step 4/5 done: chain.sh exited 0 at 05:44:02Z. Bit-for-bit NAS verify: 127/128 PNGs SHA-256 verified (bad=0, missing=0, "
+        "note": "Step 5/5 complete: 127/128 PNGs SHA-256 verified on studio-live (0 cr, bal 9955->9955 / 8775->8775, GBP 0) + 1 FAILED_PO"
       }
     },
     {
