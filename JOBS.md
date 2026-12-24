@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6972 | mini | open | – | – | review · Verify condition for J5668 |  |
 | J6974 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6975 | mini | open | – | – | 013 upload · studio · HOS 013: 24 December pre-air lane check by the YouTube Data API |  |
+| J6976 | mini | open | – | – | assembly · jobs.py: keep topic_wave.py jobs Mini-only in MINI_HARD and STUDIO_BLOCK |  |
 
 Recently finished:
 

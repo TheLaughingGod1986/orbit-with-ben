@@ -1,5 +1,5 @@
 {
-  "next_id": 6976,
+  "next_id": 6977,
   "jobs": [
     {
       "id": "J0886",
@@ -269764,6 +269764,36 @@
       "kind": "studio",
       "plain": "Check the Darwin release lane on YouTube Data API (Mini only, read-only)",
       "mini_only": true
+    },
+    {
+      "id": "J6976",
+      "title": "jobs.py: keep topic_wave.py jobs Mini-only in MINI_HARD and STUDIO_BLOCK",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Follow-up from Chief review of J6770 (24 Dec 2026): macbook-2 claimed J6770 (a pre-air lane check) because kind=review + needs=mini without mini_only passed macbook_portable(), even though the brief requires scripts/topic_wave.py (official YouTube Data API credentials in 07_Content-Ops/.env and shared 3,000-unit daily quota ledger on the Mac Mini). J6771 (the 29 Dec pre-air lane check, auto-reopening 2026-12-29T09:00:00Z) has the same routing gap (macbook_portable=True).\n\nIn a clean worktree off origin/main:\n1. Add `\\btopic_wave(?:\\.py)?\\b` to MINI_HARD, MINI_ONLY and STUDIO_BLOCK in scripts/jobs.py so any job referencing topic_wave / topic_wave.py stays Mini-only regardless of kind (review or studio) or MACBOOK_CDP.\n2. Add regression tests in scripts/test_jobs.py verifying macbook_portable() returns False for kind=review and kind=studio jobs referencing topic_wave.py (even when MACBOOK_CDP is set for the channel).\n3. Run the relevant unit tests (python3 -m unittest scripts/test_jobs.py) and open a PR for Chief merge before J6771 reopens on 29 Dec 09:00Z. Do not touch J6771's date hold. GBP 0.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T09:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T09:38Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Add topic_wave regex to MINI_HARD, MINI_ONLY and STUDIO_BLOCK in scripts/jobs.py with tests and open PR",
+      "due": "2026-12-28T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Pin topic_wave.py lane checks to the Mini so MacBook does not claim J6771"
     }
   ],
   "focus": [
