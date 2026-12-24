@@ -270319,9 +270319,14 @@
           "at": "2026-12-24T10:19Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-24T10:21Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified v02b SHA-256 ad736d50a12e2ce3bd2a0e4dcfde990095dafd9063be1d7913da32b2ac7d17a2 (1068.84s), extracted audio and embedded captions, confirmed existing v01d package and upload script lack masterSha256 guard"
         }
       ],
-      "remaining_action": "Inspecting v02b master, existing 019 package, and upload script",
+      "remaining_action": "Verifying British English captions and chapter times directly against v02b audio and ffprobe",
       "due": "2026-12-26T18:00:00Z",
       "kind": "listing",
       "plain": "Prepares the listing for the shorter P-38 film, so it can go up as soon as Ben approves it",
@@ -270334,9 +270339,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-24T10:19Z",
+        "at": "2026-12-24T10:21Z",
         "by": "gemini",
         "plan": [
           "Inspect v02b cut and package",
@@ -270345,7 +270350,8 @@
           "Test upload script dry-run guard",
           "Open clean ww2 PR and run checks",
           "Report on thread and finish"
-        ]
+        ],
+        "note": "Verified v02b SHA-256 ad736d50a12e2ce3bd2a0e4dcfde990095dafd9063be1d7913da32b2ac7d17a2 (1068.84s), extracted audio and e"
       },
       "taskKeys": [
         "WW2:019"
