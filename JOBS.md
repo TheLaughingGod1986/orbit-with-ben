@@ -88,7 +88,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6934 | mini | blocked | – | – | 012  · facts · Liberty Ships: written forecast and two lists of ten likely neighbour videos before release |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6963 | mini | open | – | – | 136 edit · for codex · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
-| J6964 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-24 |  |
 | J6974 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6978 | mini | blocked | – | – | for gemini · studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
 | J6980 | mini | blocked | gemini | – | 012 upload · listing · WW2 012 Liberty Ships: Facebook link post, Sat 26 December 18:00Z |  |
@@ -100,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7005 | mini | claimed | gemini | 2026-12-24T16:40Z | 011 picture · video · HOS 011 J5668: record merges and Step-2 Veo Lite Batch B after J7004 ruling | J7004 Chief ruling; HOS PR #1330 and #1331 |
+| J7006 | mini | open | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
 
 Recently finished:
 

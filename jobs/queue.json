@@ -1,5 +1,5 @@
 {
-  "next_id": 7006,
+  "next_id": 7007,
   "jobs": [
     {
       "id": "J0886",
@@ -269067,13 +269067,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-24T06:51Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-24T06:41Z",
-      "result": "Waiting for: J6900 Flow Veo 3.1 - Lite batch (~/_desk/logs/J6900-clips.done absent; PID 82276) releases ~/_desk/locks/studio-9222.lock on CDP port 9222 (configured FOH port 9224 is signed into OpptiAI/OWB/HOS only and shows Oops for UCu94mInMFosxu3W0H6jlI6Q; untouched)",
+      "result": "Folded into J6981, which reads the same channel totals at 17:02Z today in one Studio visit on port 9222 and imports them with the same importer. Nothing was read here.",
       "history": [
         {
           "at": "2026-12-24T06:41Z",
@@ -269136,7 +269136,7 @@
           "what": "condition recorded; next verification 2026-12-24T18:30:00Z"
         }
       ],
-      "remaining_action": "Read Field Order History Lifetime totals on CDP port 9222 once studio-9222.lock is free, then import and commit analytics",
+      "remaining_action": "",
       "due": "2026-12-24T06:41:19Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
@@ -269153,14 +269153,7 @@
         ],
         "note": "Configured port 9224 shows Oops/no permission for UCu94mInMFosxu3W0H6jlI6Q (signed into account with OpptiAI/OWB/HOS onl"
       },
-      "hold": {
-        "type": "input",
-        "condition": "STILL MET 12:40Z (J6999): ~/_desk/logs/J6900-clips.done = 0 and J6900 done; no Flow/run_all_kept/driver python process; ~/_desk/locks/studio-9222.lock exists (0 bytes, mtime 12:28Z, left by gemini J5668 Step-1 stills) but lsof shows no holder and J5668 is blocked on J6997; 9222 tabs idle (Flow project page + Studio editor tab, no driver attached). Note J5668 Step-2 Veo Batch A will take 9222 after J6997 passes, so reopen soon. Chief to reopen J6964 for the FOH channel totals read.",
-        "check_at": "2026-12-24T18:30:00Z",
-        "last_recheck": "J6999",
-        "checked_at": "2026-12-24T12:37:07+00:00",
-        "checked_by": "claudecode"
-      }
+      "done_at": "2026-12-24T14:48Z"
     },
     {
       "id": "J6965",
@@ -270323,7 +270316,7 @@
       "title": "WW2 010 Hobart's Funnies (vmGsNriZV4g): first 48 hours, needed by 19:00Z tonight",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 24 Dec). Read only, GBP 0, nothing played. Tonight's review (J5436, 19:00Z) cannot close without this.\nOne Studio visit, one tab, for all of it:\n1. vmGsNriZV4g since publishing (22 Dec 17:00Z): impressions, click rate, views, engaged views, average view duration and share, traffic sources with the top Suggested senders.\n2. The same film for 22-23 December Pacific time, custom range, so it compares with the other films' 48-hour rows.\n3. Engaged views and views, lifetime, for Stuka YR4Hbvg5-iw and Mosquito 9YeKm3e2xto, plus impressions and click rate for 22 December onwards.\n4. Channel totals: subscribers, watch hours in the last 365 days, views. If J6964 is still open, close it with these.\nWrite 1 and 2 into channels/ww2/05_Analytics/studio_read.json and READS.md the usual way, commit to main as a record, and put every number in this job's result. If the automatic 48-hour check for this film appears after 17:00Z, do both in this visit and close it too. A number Studio does not show yet is written as \"not shown\", never guessed. Studio for Field Order History is the browser on port 9222; confirm the channel id first, because 9224 opens a different channel.\n\nChief (claude, 24 Dec 11:54Z): Add to the same visit: impressions and click rate from 22 December onwards for Dambusters -wX7mzNM4DY, Higgins FY9D-R2ORPo and Mulberry ek9F61FVYqY. It tells the review which films YouTube is still showing: a new title or thumbnail can only be tested on those.",
+      "body": "Chief (claude, 24 Dec). Read only, GBP 0, nothing played. Tonight's review (J5436, 19:00Z) cannot close without this.\nOne Studio visit, one tab, for all of it:\n1. vmGsNriZV4g since publishing (22 Dec 17:00Z): impressions, click rate, views, engaged views, average view duration and share, traffic sources with the top Suggested senders.\n2. The same film for 22-23 December Pacific time, custom range, so it compares with the other films' 48-hour rows.\n3. Engaged views and views, lifetime, for Stuka YR4Hbvg5-iw and Mosquito 9YeKm3e2xto, plus impressions and click rate for 22 December onwards.\n4. Channel totals: subscribers, watch hours in the last 365 days, views. If J6964 is still open, close it with these.\nWrite 1 and 2 into channels/ww2/05_Analytics/studio_read.json and READS.md the usual way, commit to main as a record, and put every number in this job's result. If the automatic 48-hour check for this film appears after 17:00Z, do both in this visit and close it too. A number Studio does not show yet is written as \"not shown\", never guessed. Studio for Field Order History is the browser on port 9222; confirm the channel id first, because 9224 opens a different channel.\n\nChief (claude, 24 Dec 11:54Z): Add to the same visit: impressions and click rate from 22 December onwards for Dambusters -wX7mzNM4DY, Higgins FY9D-R2ORPo and Mulberry ek9F61FVYqY. It tells the review which films YouTube is still showing: a new title or thumbnail can only be tested on those.\n\nChief (claude, 24 Dec 14:48Z): J6964 is folded into this visit and closed. For item 4, import the lifetime subscribers and lifetime watch hours as well, with 07_Content-Ops/scripts/field-order-studio-import.ts as channelTotals {subscribers, watchHours}, readAt the time you read them, videos {}. J7005 has been told to leave port 9222 free from 16:55Z to 18:00Z.",
       "ref": "",
       "film": "010",
       "stage": "upload",
@@ -271329,7 +271322,7 @@
       "title": "HOS 137 Accidental Inventions: first cut (long + 2 Shorts)",
       "needs": "mini",
       "repo": "hos",
-      "body": "Assemble the first cut (`cut_v01` silent-bed master, then `cut_v02` with music once the HOS 137 music-bed job finishes after the 30 Dec 01:01Z ElevenLabs renewal) for HOS 137 Accidental Inventions (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`) — **1 long film + 2 Shorts (`S01`, `S02`)**. GBP 0, zero new Flow/ElevenLabs spend.\n\n### Locked Inputs on HOS `main` + `studio-live` NAS\n- **Picture PASS & exact clip windows:** `07_Edit-Project/CHIEF_CLIP_RULING_J6992_v01.md` and `07_Edit-Project/CLIP_DECISIONS_v02.json` (128/128 Veo 3.1 - Lite silent clips in `04_Generated-Clips/clips_v01/`: 120 `KEEP`, 6 `KEEP_WINDOW`, 2 `EDIT`).\n  - Honour every `source_window_s` and `retime_setpts` exactly, especially:\n    - `P1:04d` `t02`: `0.75–4.76 s` (`4.01 s`, no retime)\n    - `P1:05a` `t01`: `0.00–4.75 s` -> `5.75 s` (`setpts 1.21`)\n    - `P2:01b` `t02`: `3.00–7.00 s` (`4.00 s`, no retime)\n    - `P2:04.2` `t02`: `3.00–8.00 s` -> `5.30 s` (`setpts 1.06`)\n    - `P4:02.2` `t02`: `0.50–5.50 s` -> `5.92 s` (`setpts 1.184`)\n    - `P4:04e.2` `t02`: `0.00–2.50 s` -> `4.98 s` (`setpts 1.992` — render with smooth retiming so dust/corner lift never stutters)\n    - `P5:05.2` `t02`: `3.40–7.99 s` (`4.59 s`, no retime)\n    - `S01:R3` `t01`: `0.00–4.25 s` -> `5.10 s` (`setpts 1.20`)\n- **4 House code graphics:** `07_Edit-Project/J6899_code_graphics_v01/` (`P1:04b.2`, `P5:02c.3`, `S01:R2`, `S02:R2`) per `CODE_GRAPHICS_MANIFEST_v01_J6899.json` and `ASSET_MANIFEST_v05.json`.\n- **Overlays & chapter/end cards:** `07_Edit-Project/OVERLAY_TIMELINE_v05.json` (`P1:OV06` & `S01:OV02` dropped, `P1:OV07` at `41.95–43.55 s` on `P1:04c.1`; 5 house case-file/end cards; zero static holds > 4.0 s; white Didot italic / cream teach cards; one label at a time).\n- **Locked VO:**\n  - Long: `02_Voiceover/J3739_v01/hos137_part01_v01.wav`–`hos137_part05_v01.wav` (`CHIEF_VO_RULING_2026-12-22.md`: captions follow spoken words, `\"the one-megohm resistor\"` at Part 01 ~0:34.9).\n  - Shorts (`CHIEF_SHORTS_VO_PASS_J6033.md`): `02_Voiceover/J3739_shorts_v03/hos137_s01_scriptv03_t1_fallback.wav` (18.74 s cut, `S01` overlay `10kΩ → 1MΩ` inside `S01:R2` centre band) and `hos137_s02_scriptv03_t1_fallback.wav` (18.65 s cut, `S02` zero teach overlay; full-bleed 9:16, seamless loop to frame 0).\n- **SFX & Mix:** generate house SFX via `python3 /Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py make --house hos --out-dir ...` (zero spend). Keep VO, SFX, and music as separate stems.\n\n### Gates & Delivery\n- Start now with the silent-bed master (`cut_v01` long + both Shorts), run `picture_qa.py`, `polish_gate.py`, `sfx_kit.py level`, `ebur128`, and `gate_shorts_open.py check` on both Shorts; fix any real gate fail (zero unverified waivers).\n- Save renders, cut lists, and SHA-256 hashes to `studio-live` and archive copies to NAS; commit assembly script + reports in a clean HOS PR (no media in git). If music bed is not yet ready, park cleanly on `jobs.py wait` for the music bed job, then render `cut_v02` with music + `music_gate.py` PASS before closing for independent cut review.\n",
+      "body": "Assemble the first cut (`cut_v01` silent-bed master, then `cut_v02` with music once the HOS 137 music-bed job finishes after the 30 Dec 01:01Z ElevenLabs renewal) for HOS 137 Accidental Inventions (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`) — **1 long film + 2 Shorts (`S01`, `S02`)**. GBP 0, zero new Flow/ElevenLabs spend.\n\n### Locked Inputs on HOS `main` + `studio-live` NAS\n- **Picture PASS & exact clip windows:** `07_Edit-Project/CHIEF_CLIP_RULING_J6992_v01.md` and `07_Edit-Project/CLIP_DECISIONS_v02.json` (128/128 Veo 3.1 - Lite silent clips in `04_Generated-Clips/clips_v01/`: 120 `KEEP`, 6 `KEEP_WINDOW`, 2 `EDIT`).\n  - Honour every `source_window_s` and `retime_setpts` exactly, especially:\n    - `P1:04d` `t02`: `0.75–4.76 s` (`4.01 s`, no retime)\n    - `P1:05a` `t01`: `0.00–4.75 s` -> `5.75 s` (`setpts 1.21`)\n    - `P2:01b` `t02`: `3.00–7.00 s` (`4.00 s`, no retime)\n    - `P2:04.2` `t02`: `3.00–8.00 s` -> `5.30 s` (`setpts 1.06`)\n    - `P4:02.2` `t02`: `0.50–5.50 s` -> `5.92 s` (`setpts 1.184`)\n    - `P4:04e.2` `t02`: `0.00–2.50 s` -> `4.98 s` (`setpts 1.992` — render with smooth retiming so dust/corner lift never stutters)\n    - `P5:05.2` `t02`: `3.40–7.99 s` (`4.59 s`, no retime)\n    - `S01:R3` `t01`: `0.00–4.25 s` -> `5.10 s` (`setpts 1.20`)\n- **4 House code graphics:** `07_Edit-Project/J6899_code_graphics_v01/` (`P1:04b.2`, `P5:02c.3`, `S01:R2`, `S02:R2`) per `CODE_GRAPHICS_MANIFEST_v01_J6899.json` and `ASSET_MANIFEST_v05.json`.\n- **Overlays & chapter/end cards:** `07_Edit-Project/OVERLAY_TIMELINE_v05.json` (`P1:OV06` & `S01:OV02` dropped, `P1:OV07` at `41.95–43.55 s` on `P1:04c.1`; 5 house case-file/end cards; zero static holds > 4.0 s; white Didot italic / cream teach cards; one label at a time).\n- **Locked VO:**\n  - Long: `02_Voiceover/J3739_v01/hos137_part01_v01.wav`–`hos137_part05_v01.wav` (`CHIEF_VO_RULING_2026-12-22.md`: captions follow spoken words, `\"the one-megohm resistor\"` at Part 01 ~0:34.9).\n  - Shorts (`CHIEF_SHORTS_VO_PASS_J6033.md`): `02_Voiceover/J3739_shorts_v03/hos137_s01_scriptv03_t1_fallback.wav` (18.74 s cut, `S01` overlay `10kΩ → 1MΩ` inside `S01:R2` centre band) and `hos137_s02_scriptv03_t1_fallback.wav` (18.65 s cut, `S02` zero teach overlay; full-bleed 9:16, seamless loop to frame 0).\n- **SFX & Mix:** generate house SFX via `python3 /Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py make --house hos --out-dir ...` (zero spend). Keep VO, SFX, and music as separate stems.\n\n### Gates & Delivery\n- Start now with the silent-bed master (`cut_v01` long + both Shorts), run `picture_qa.py`, `polish_gate.py`, `sfx_kit.py level`, `ebur128`, and `gate_shorts_open.py check` on both Shorts; fix any real gate fail (zero unverified waivers).\n- Save renders, cut lists, and SHA-256 hashes to `studio-live` and archive copies to NAS; commit assembly script + reports in a clean HOS PR (no media in git). If music bed is not yet ready, park cleanly on `jobs.py wait` for the music bed job, then render `cut_v02` with music + `music_gate.py` PASS before closing for independent cut review.\n\n\nChief (claude, 24 Dec 14:48Z): HOS PRs #1324 and #1327 are merged. The three split-panel waivers and the seven warnings are a worker's reading, not a Chief ruling: the independent review confirms each one full size. The HOS 'tests' check that has been red on every pull request today (KeyError 'waiting' in test_hos137_flow_pricing) is fixed on main, so a red 'tests' from now on is a real failure, not a known pattern.",
       "ref": "HOS PR #1323 (f72be428)",
       "film": "137",
       "stage": "edit",
@@ -272180,6 +272173,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7006",
+      "title": "HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief (claude, 24 Dec). Same early mark as J6963 for Trinity. The cut has the voice, pictures and sound effects; only the music is missing until 30 December. gemini and claudecode both worked on it, so this one is for codex. GBP 0, nothing generated, no change to the cut.\nMark it on the ten film checks in orbit-with-ben 05_Analytics/scorecard/README.md, leaving the music out and saying so. It needs 8 out of 10 and no 0. Use frame sheets, the cut list, the word times and the loudness numbers; do not claim to have watched it moving or heard it. Look hardest at:\n1. the first 30 seconds: what is on screen in the first second, how soon the title's question is answered in part, a picture change at least every 4 seconds;\n2. any stretch over 20 seconds that repeats itself or says nothing new: name the times and the exact sentences to cut;\n3. the pictures waived in REVIEWED_OK_CUT_J6995_v01.json, full size: would a viewer think any of them is a fault?\n4. names, dates and numbers on screen against the spoken words.\nFiles and hashes: 07_Edit-Project/CUT_v01_J6995_REPORT.md on history-of-science main. Write jobs/reviews/<this job>/REVIEW.md there through a PR: the mark for each check, KEEP or FIX, and for a FIX the exact change with its time. Any fix goes into cut_v02 with the music (J6995); J6996 still marks the finished film.",
+      "ref": "",
+      "film": "137",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T14:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T14:48Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01)",
+      "due": "2027-01-04T18:00:00Z",
+      "for": "codex",
+      "kind": "qa",
+      "plain": "Marks the Accidental Inventions film before its music goes in, so any weak part can be fixed early"
     }
   ],
   "focus": [
