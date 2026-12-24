@@ -788,6 +788,15 @@ class Relay(unittest.TestCase):
         self.assertEqual(cr.stated_reset("Weekly usage limit reached", T), T + dt.timedelta(hours=12))
         self.assertIsNone(cr.stated_reset("You have hit your usage limit", T))
         self.assertEqual(cr.stated_reset("resets in 30 days", T), T + cr.RESET_MAX)  # capped
+        # 24 Dec 2026 (thread 8044025713, J7042): both lines gave None, so an agent out for two days was retried hourly.
+        X = dt.datetime(2026, 12, 24, 19, 0, tzinfo=dt.timezone.utc)
+        self.assertEqual(cr.stated_reset("Resets in 48h41m20s", X), X + dt.timedelta(hours=48, minutes=41, seconds=20))
+        self.assertEqual(cr.stated_reset("You've hit your usage limit. try again at Dec 26th, 2026 10:06 PM.", X),
+                         dt.datetime(2026, 12, 26, 22, 6).astimezone())  # the CLI's local clock
+        self.assertEqual(cr.stated_reset("try again at Dec 26th, 2026 10:06 PM UTC", X),
+                         dt.datetime(2026, 12, 26, 22, 6, tzinfo=dt.timezone.utc))
+        self.assertEqual(cr.stated_reset("try again at Dec 1st, 2026 9:00 AM", X), None)  # already past
+        self.assertIsNone(cr.stated_reset("resets in 2 months", X))
         q = self.claude_setup('{"jobs": [{"id": "J0311", "kind": "chart", "status": "open", "needs": "mini"}]}')
         self.fake("codex", 'echo "ActionRequiredError: Weekly usage limit reached. It resets in 2 days."; exit 1')
         cr.seen("chief", T0 - 10 * MIN)
