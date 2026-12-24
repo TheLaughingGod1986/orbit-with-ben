@@ -270362,9 +270362,14 @@
           "at": "2026-12-24T10:24Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Verified v02b audio directly (audio_input + faster-whisper across 289 cues, median 0.048s, 0 drift across Joins A-D), found US spellings to convert to en-GB, read 7 chapters directly from v02b (last chapter 15:47), reconciled 24 active archive photos"
+        },
+        {
+          "at": "2026-12-24T10:27Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Drafted ww2_019_en-GB_v02b.srt, CHAPTERS_v02b.txt, DESCRIPTION_v02b.txt, PACKAGE_MANIFEST_v02b.json; added masterSha256 guard in youtube-package.ts (361/361 tests + typecheck + lint pass); verified dry-run refuses old v01d manifest for v02b (exit 1) and accepts v02b manifest"
         }
       ],
-      "remaining_action": "Drafting _v02b package files and checking upload script masterSha256 guard",
+      "remaining_action": "Opening OWB PR for sha256 guard and WW2 PR for _v02b package with J6217/J6218 change list",
       "due": "2026-12-26T18:00:00Z",
       "kind": "listing",
       "plain": "Prepares the listing for the shorter P-38 film, so it can go up as soon as Ben approves it",
@@ -270377,9 +270382,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-24T10:24Z",
+        "at": "2026-12-24T10:27Z",
         "by": "gemini",
         "plan": [
           "Inspect v02b cut and package",
@@ -270389,7 +270394,7 @@
           "Open clean ww2 PR and run checks",
           "Report on thread and finish"
         ],
-        "note": "Verified v02b audio directly (audio_input + faster-whisper across 289 cues, median 0.048s, 0 drift across Joins A-D), fo"
+        "note": "Drafted ww2_019_en-GB_v02b.srt, CHAPTERS_v02b.txt, DESCRIPTION_v02b.txt, PACKAGE_MANIFEST_v02b.json; added masterSha256 "
       },
       "taskKeys": [
         "WW2:019"
