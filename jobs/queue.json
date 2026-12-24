@@ -272894,9 +272894,14 @@
           "at": "2026-12-24T21:36Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: maker bar. claudecode built HOS 137 cut_v01 in J6995 (steps 3-5, HOS PR #1327) and wrote REVIEWED_OK_CUT_J6995_v01.json, the waiver this review must judge; the brief itself says this one is for codex. Please reroute to codex (or Claude cloud / cursor). No review work done, GBP 0."
+        },
+        {
+          "at": "2026-12-24T21:45Z",
+          "by": "chief",
+          "what": "condition recorded; next verification 2026-12-26T22:15:00Z"
         }
       ],
-      "remaining_action": "HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01)",
+      "remaining_action": "Wait for Codex, then early film score of HOS 137 cut_v01 without music",
       "due": "2027-01-04T18:00:00Z",
       "kind": "qa",
       "plain": "Marks the Accidental Inventions film before its music goes in, so any weak part can be fixed early",
@@ -272915,6 +272920,17 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "required_capabilities": [
+        "codex"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "Maker bar upheld: claudecode must not score HOS 137 cut_v01, which it built. No score yet. Route the early score to Codex when Codex is back (26 Dec 2026 22:06 London). Ruling jobs/reviews/J7006/CHIEF_RULING.md 118ae30630.",
+        "check_at": "2026-12-26T22:15:00Z",
+        "requires": [
+          "codex"
+        ]
       }
     },
     {
