@@ -254133,20 +254133,32 @@
           "at": "2026-12-24T19:29Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T19:30Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Precondition not met: J5436 CHIEF_RULING.md (24 Dec) has no ruling on 021 or ORDER_PLAN_v01; J6871 ruling (23 Dec) rejected cuts-only reorders and held 021 production for J5436"
         }
       ],
-      "remaining_action": "WW2 021 Atlantic Wall: draw the remaining code diagrams",
+      "remaining_action": "Waiting for a Chief ruling on which 021 order (if any) is kept",
       "due": "2027-01-06T18:00:00Z",
       "kind": "chart",
       "plain": "Draws the maps and diagrams the Atlantic Wall film still needs",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-24T19:29Z",
+        "at": "2026-12-24T19:30Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check the order ruling",
+          "Draw kept diagrams and fix B043/B006/B002/B042/B088",
+          "Regenerate plan, test, park"
+        ],
+        "note": "Precondition not met: J5436 CHIEF_RULING.md (24 Dec) has no ruling on 021 or ORDER_PLAN_v01; J6871 ruling (23 Dec) rejec"
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J6791",
