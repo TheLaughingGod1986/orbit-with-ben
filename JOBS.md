@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7040 | mini | blocked | claudecode | – | 028 thumbs · thumb · WW2 028 B-17 ball turret: three thumbnails and one title each, before the script |  |
 | J7041 | mini | open (after J7040) | – | – | 026 thumbs · thumb · WW2 026 Akutan Zero: three thumbnails and one title each, before the script |  |
 | J7042 | mini | open | – | – | for codex · assembly · Relay: read stated reset times; missed-run alarm says when it could not check |  |
-| J7044 | mini | open | – | – | assembly · Board: redeploy the site so Ben's taps post to studio thread #2283 |  |
+| J7044 | mini | claimed | claudecode | 2026-12-24T20:42Z | assembly · Board: redeploy the site so Ben's taps post to studio thread #2283 |  |
 | J7045 | mini | blocked | – | – | 010 upload · assembly · WW2 010: import the 48-hour Studio read into the tracker |  |
 | J7046 | mini | open | – | – | review · Verify condition for J5678 |  |
 
