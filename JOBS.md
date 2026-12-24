@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7006 | mini | open | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
 | J7007 | mini | blocked | claudecode | – | 011 picture · for claudecode · qa · HOS 011 J5668 Step 2: non-maker check of Veo Lite Batch B (7 Part 5 rows) | J7005; J7004 Chief ruling; HOS PR #1332 (6b9807ed) |
-| J7008 | mini | open | – | – | 011 picture · video · HOS 011 J5668: record merges and Step 3 after J7007 ruling | J7007 Chief ruling; HOS PR #1332 and #1333 |
+| J7008 | mini | claimed | gemini | 2026-12-24T17:08Z | 011 picture · video · HOS 011 J5668: record merges and Step 3 after J7007 ruling | J7007 Chief ruling; HOS PR #1332 and #1333 |
 
 Recently finished:
 
