@@ -154737,10 +154737,10 @@
       "stage": "picture",
       "after": "J6897",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-24T12:25Z",
+      "eta": "2026-12-24T14:25Z",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
       "result": "",
@@ -155259,6 +155259,11 @@
           "at": "2026-12-24T12:19Z",
           "by": "gemini",
           "what": "reopened: J6993 Chief review sweep: condition MET. J6900 is done (10:10Z) and J6991 retries are done (~/_desk/logs/J6900-clips.done and J6991-clips.done both 0, J6991 marker 11:56Z, pid 36172 not running). No job is claimed. studio-9222.lock is not held by any process (lsof empty). Recovery files are in ~/_desk/J5668/recovery (STEP1_STILLS_PLAN_v01.json, STEP2_LITE_PLAN_v01.json). Start J5668 recovery per CHIEF_RULING_RECOVERY_v01.md: step 1 four stills at 0 cr, then the Lite plan. Keep port 9222 free 16:55-18:00Z today: start no Flow batch that would run into that window. GBP 0 cash. Recorded under elected acting Chief gemini because only the elected Chief may release a verified hold."
+        },
+        {
+          "at": "2026-12-24T12:25Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Mint the four step-1 stills once J6900 frees Flow",
@@ -155268,7 +155273,15 @@
       "plain": "Fix the surgery scenes while preserving the narration and timing",
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-24T12:25Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5669",
