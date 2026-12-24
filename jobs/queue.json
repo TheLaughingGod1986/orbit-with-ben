@@ -229695,6 +229695,11 @@
           "at": "2026-12-24T19:27Z",
           "by": "relay",
           "what": "condition verification queued: J7023"
+        },
+        {
+          "at": "2026-12-24T19:37Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-25T01:45:00Z"
         }
       ],
       "remaining_action": "After the readout, correct each swapped film's thumbnail credit in its description",
@@ -229702,10 +229707,12 @@
       "kind": "studio",
       "plain": "Correcting the photo credits in five Field Order History descriptions to match their new thumbnails",
       "hold": {
-        "type": "dependency",
-        "condition": "J5436 (24 Dec readout) done",
-        "check_at": "2026-12-24T20:27:09+00:00",
-        "recheck_task": "J7023"
+        "type": "input",
+        "condition": "MET 24 Dec 19:40Z (J7023, claudecode): J5436 is done (19:26Z), Chief ruling jobs/reviews/J5436/CHIEF_RULING.md 4c7bcfc09b, records PR #2282 merged afdb758f; the ruling makes no YouTube change to these five films. Note for the doer: ruling item 11 keeps the 3-way Test & Compare thumbnail tests running on Higgins and Mosquito (T062-T065, readbacks ~5 Jan), so on those two the credit line must name the photo in use or all test arms; reload in Studio first. Chief to reopen: python3 scripts/jobs.py reopen J6535 --agent <chief> --git",
+        "check_at": "2026-12-25T01:45:00Z",
+        "last_recheck": "J7023",
+        "checked_at": "2026-12-24T19:37:13+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
