@@ -155309,9 +155309,14 @@
           "at": "2026-12-24T14:19Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-24T15:15:00Z"
+        },
+        {
+          "at": "2026-12-24T14:57Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-24T16:00:00Z"
         }
       ],
-      "remaining_action": "Start Step-2 Batch B (7 rows, max 35 cr) after non-maker Batch A check J7004 completes",
+      "remaining_action": "Wait for J7007 non-maker Batch B check and Chief Step-3 ruling (Step-2 65/70 cr, J5668 215/400 cr)",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155335,8 +155340,8 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Waiting for non-maker check J7004 (claudecode) of HOS 011 Step-2 Veo 3.1 Lite Batch A (6 rows: P2:08a, P3:03b, P3:06b, P3:07a, P4:03b, P4:05b; P3:04b excluded per J7002 Chief ruling; HOS PR #1330) before starting Step-2 Batch B (Part 5: 7 rows, max 35 cr)",
-        "check_at": "2026-12-24T15:15:00Z"
+        "condition": "Waiting on J7007 (non-maker check of HOS 011 Step-2 Veo Lite Batch B, HOS PR #1332) and Chief Step-3 ruling",
+        "check_at": "2026-12-24T16:00:00Z"
       }
     },
     {
