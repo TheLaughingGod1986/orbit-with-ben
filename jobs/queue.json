@@ -1,5 +1,5 @@
 {
-  "next_id": 6993,
+  "next_id": 6994,
   "jobs": [
     {
       "id": "J0886",
@@ -155244,6 +155244,11 @@
           "at": "2026-12-24T09:44Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T12:00:00Z"
+        },
+        {
+          "at": "2026-12-24T12:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6993"
         }
       ],
       "remaining_action": "Mint the four step-1 stills once J6900 frees Flow",
@@ -155272,10 +155277,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 09:45Z 24 Dec: ~/_desk/logs/J6900-clips.done exists (exit 0, 08:54Z, all kept groups 01-05/S01-S02), but Accidental Inventions is not finished on Flow: J6900 is in its own wait for the final 11 Veo Lite clips (55 cr); its blockers J6968 remint + J6969 QA are now done and 137 STILL_DECISIONS_v02.json is on HOS main, so those 11 clips go to Flow next (ruling: one Flow job at a time, Accidental Inventions first). Start J5668 recovery (~/_desk/J5668/recovery step 1 stills, step 2 Lite plan) only when J6900 is done and no Flow writer is active.",
-        "check_at": "2026-12-24T12:00:00Z",
+        "check_at": "2026-12-24T13:00:29+00:00",
         "last_recheck": "J6972",
         "checked_at": "2026-12-24T09:44:11+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6993"
       }
     },
     {
@@ -271064,6 +271070,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6993",
+      "title": "Verify condition for J5668",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5668: NOT MET at 09:45Z 24 Dec: ~/_desk/logs/J6900-clips.done exists (exit 0, 08:54Z, all kept groups 01-05/S01-S02), but Accidental Inventions is not finished on Flow: J6900 is in its own wait for the final 11 Veo Lite clips (55 cr); its blockers J6968 remint + J6969 QA are now done and 137 STILL_DECISIONS_v02.json is on HOS main, so those 11 clips go to Flow next (ruling: one Flow job at a time, Accidental Inventions first). Start J5668 recovery (~/_desk/J5668/recovery step 1 stills, step 2 Lite plan) only when J6900 is done and no Flow writer is active.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5668 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T12:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T12:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Mint the four step-1 stills once J6900 frees Flow",
+      "kind": "review",
+      "recheck_of": "J5668",
+      "due": "2026-12-24T13:00:29+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
