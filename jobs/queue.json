@@ -262248,9 +262248,14 @@
           "at": "2026-12-24T02:10Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Inspected all 12 cut_v01 fails full-res (4 near-black clips to lift, 5 house diagrams + 3 architectural lines verified) and ear-synced 8 rms_scan words (P3:50a clean; fixed P5:67a->67b mid-word clip from 527.150s to 527.310s)"
+        },
+        {
+          "at": "2026-12-24T02:14Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: All 155 segments rendered (10 updated segments rebuilt cleanly), sfx_kit level PASS (VO -19.7 / SFX -48.4 LUFS); mux/QA gates running"
         }
       ],
-      "remaining_action": "Re-rendering 10 updated segments (4 near-black lifts, framed archive clearance, P5:67a->67b ear-sync fix) into cut_v02 and verifying all gates",
+      "remaining_action": "Finishing cut_v02 mux and raw picture_qa/polish_gate/ebur128 verification",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Assembles the 610.765 s first cut of the Trinity Test film",
@@ -262260,7 +262265,7 @@
       "progress": {
         "step": 4,
         "of": 6,
-        "at": "2026-12-24T02:10Z",
+        "at": "2026-12-24T02:14Z",
         "by": "gemini",
         "plan": [
           "Verify ruling, clips, diagrams, archive & VO",
@@ -262270,7 +262275,7 @@
           "Re-render clean cut & pass all gates",
           "Archive to studio-live/NAS, update status & open PR"
         ],
-        "note": "Inspected all 12 cut_v01 fails full-res (4 near-black clips to lift, 5 house diagrams + 3 architectural lines verified) "
+        "note": "All 155 segments rendered (10 updated segments rebuilt cleanly), sfx_kit level PASS (VO -19.7 / SFX -48.4 LUFS); mux/QA "
       }
     },
     {
