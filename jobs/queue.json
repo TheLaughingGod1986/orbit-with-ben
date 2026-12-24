@@ -271522,9 +271522,14 @@
           "at": "2026-12-24T12:39Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Verified UNMET: J6997 (claudecode) is still open (created 12:34Z), HOS PR #1325 still open, no review PR or STEP1_STILLS_DECISIONS_v01.json yet"
+        },
+        {
+          "at": "2026-12-24T12:39Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Updated J5668 hold to type=input, check_at=2026-12-24T13:30:00Z, recheck=J6998 (fixes dependency-vs-done-J6897 early trigger)"
         }
       ],
-      "remaining_action": "Record updated input hold on J5668 with --recheck J6998",
+      "remaining_action": "Post studio thread report and close J6998",
       "kind": "review",
       "recheck_of": "J5668",
       "due": "2026-12-24T13:35:06+00:00",
@@ -271538,7 +271543,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-12-24T12:39Z",
         "by": "gemini",
@@ -271547,7 +271552,7 @@
           "Update J5668 wait hold with recheck J6998",
           "Close J6998 and post thread report"
         ],
-        "note": "Verified UNMET: J6997 (claudecode) is still open (created 12:34Z), HOS PR #1325 still open, no review PR or STEP1_STILLS"
+        "note": "Updated J5668 hold to type=input, check_at=2026-12-24T13:30:00Z, recheck=J6998 (fixes dependency-vs-done-J6897 early tri"
       },
       "taskKeys": [
         "HOS:011"
