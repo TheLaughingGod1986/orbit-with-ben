@@ -270956,15 +270956,20 @@
           "at": "2026-12-24T11:39Z",
           "by": "gemini",
           "what": "step 1 of 4 done: 6/18 harvested cleanly on Flow (all 4 new-still rows P1:06.3, P3:03d.2, P4:04d.2, P5:05a.3 + P1:04a.1, P1:04c.2 t02; 1280x720 8.0s silent decode=True, 5 cr each, balance 8100->8070, 705/800 cr); P1:04d running (pid=36172)"
+        },
+        {
+          "at": "2026-12-24T11:44Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: 9/18 harvested cleanly (P1:06.3, P3:03d.2, P4:04d.2, P5:05a.3, P1:04a.1, P1:04c.2, P1:04d, P1:06.2, P2:01b t02; 5 cr each, 8100->8055, 720/800 cr); P2:04.2 running; releasing cleanly before 25-min cap"
         }
       ],
-      "remaining_action": "Mint 18 Veo 3.1 - Lite retry clips on Flow (6/18 harvested, 12 remaining)",
+      "remaining_action": "Wait for detached J6991 Flow batch (~/_desk/logs/J6991-clips.done, pid=36172, 9/18 harvested, ETA ~11:56Z), then verify & publish CLIPS_MANIFEST_v02 PR",
       "due": "2027-01-11T18:00:00Z",
       "kind": "video",
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-24T11:39Z",
+        "at": "2026-12-24T11:44Z",
         "by": "gemini",
         "plan": [
           "Prepare 18 retry prompts & verify 4 kept stills",
@@ -270972,7 +270977,7 @@
           "Verify MP4 specs, SHA256SUMS & spend ledger",
           "Publish CLIPS_MANIFEST_v02 PR & desk report"
         ],
-        "note": "6/18 harvested cleanly on Flow (all 4 new-still rows P1:06.3, P3:03d.2, P4:04d.2, P5:05a.3 + P1:04a.1, P1:04c.2 t02; 128"
+        "note": "9/18 harvested cleanly (P1:06.3, P3:03d.2, P4:04d.2, P5:05a.3, P1:04a.1, P1:04c.2, P1:04d, P1:06.2, P2:01b t02; 5 cr eac"
       },
       "taskKeys": [
         "HOS:137"
