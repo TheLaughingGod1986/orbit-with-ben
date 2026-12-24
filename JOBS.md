@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6994 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: music bed | HOS PR #1323 (f72be428) |
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
-| J7004 | mini | open | – | – | 011 picture · for claudecode · qa · HOS 011 J5668 Step 2: non-maker check of Veo Lite Batch A (6 rows, P3:04b excluded) | J7003; J7002 Chief ruling; HOS PR #1330 (a5fc9ae6) |
+| J7004 | mini | claimed | claudecode | 2026-12-24T16:21Z | 011 picture · for claudecode · qa · HOS 011 J5668 Step 2: non-maker check of Veo Lite Batch A (6 rows, P3:04b excluded) | J7003; J7002 Chief ruling; HOS PR #1330 (a5fc9ae6) |
 
 Recently finished:
 
