@@ -267735,13 +267735,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T03:31Z",
-      "eta": "2026-12-24T05:31Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T03:30Z",
-      "result": "",
+      "result": "parked for Chief: J6897 condition MET again at 03:35Z (no Flow driver running, studio-9222.lock free, 9222 Flow tab idle, J5668-b3 done 03:29Z and J5668 now waits on review J6957, J6947 done; gates unchanged: stills only, 0 cr, GBP 0, PR #1263). Recheck recorded on J6897 (wait --recheck J6959). reopen refused for workers. Chief run: jobs.py reopen J6897 --reason \"J6959: Flow 9222 free at 03:35Z\", then finish J6959. Keep one Flow job at a time vs J5668 batch 4.",
       "history": [
         {
           "at": "2026-12-24T03:30Z",
@@ -267762,6 +267762,11 @@
           "at": "2026-12-24T03:31Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-24T03:32Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J6897 condition MET again at 03:35Z (no Flow driver running, studio-9222.lock free, 9222 Flow tab idle, J5668-b3 done 03:29Z and J5668 now waits on review J6957, J6947 done; gates unchanged: stills only, 0 cr, GBP 0, PR #1263). Recheck recorded on J6897 (wait --recheck J6959). reopen refused for workers. Chief run: jobs.py reopen J6897 --reason \"J6959: Flow 9222 free at 03:35Z\", then finish J6959. Keep one Flow job at a time vs J5668 batch 4."
         }
       ],
       "remaining_action": "re-checking Flow 9222 and running Flow jobs",
