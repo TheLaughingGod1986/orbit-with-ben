@@ -154774,13 +154774,13 @@
       "stage": "picture",
       "after": "J6947",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T02:46Z",
-      "eta": "2026-12-24T04:46Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "",
+      "result": "Waiting for: Batch 3 may start only after the non-maker look J6956 at batch 2 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec + Option A). Chief also to rule on P3:04b: Flow refused it at 0 cr (HOS PR #1306 BATCH2_NOTE.md); no reword sent",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -155106,6 +155106,16 @@
           "at": "2026-12-24T03:01Z",
           "by": "claudecode",
           "what": "step 4 of 7 done: Batch 2: 7/8 Lite clips harvested, all 192 frames at 24 fps, 35 cr (8885->8850, J5668 total 75/450); P3:04b refused by Flow at 0 cr, parked for Chief; receipts HOS PR #1306; non-maker look J6956 queued for gemini"
+        },
+        {
+          "at": "2026-12-24T03:01Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Batch 3 may start only after the non-maker look J6956 at batch 2 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec + Option A). Chief also to rule on P3:04b: Flow refused it at 0 cr (HOS PR #1306 BATCH2_NOTE.md); no reword sent"
+        },
+        {
+          "at": "2026-12-24T03:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T08:00:00Z"
         }
       ],
       "remaining_action": "Wait for the non-maker look at batch 2, then run batch 3",
@@ -155122,6 +155132,11 @@
         "at": "2026-12-24T03:01Z",
         "by": "claudecode",
         "note": "Batch 2: 7/8 Lite clips harvested, all 192 frames at 24 fps, 35 cr (8885->8850, J5668 total 75/450); P3:04b refused by F"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Batch 3 may start only after the non-maker look J6956 at batch 2 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec + Option A). Chief also to rule on P3:04b: Flow refused it at 0 cr (HOS PR #1306 BATCH2_NOTE.md); no reword sent",
+        "check_at": "2026-12-24T08:00:00Z"
       }
     },
     {
