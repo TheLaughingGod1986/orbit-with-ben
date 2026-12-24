@@ -155264,9 +155264,14 @@
           "at": "2026-12-24T12:25Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T12:26Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Flow free (J6900/J6991 done, writer.lock/studio-9222.lock free); 4 reference hashes verified; starting Step 1 of CHIEF_RULING_RECOVERY_v01.md"
         }
       ],
-      "remaining_action": "Mint the four step-1 stills once J6900 frees Flow",
+      "remaining_action": "Verify guarded Flow still driver and mint the 4 step-1 stills (P3:04b, P4:05b, P5:04b, P5:15a) at 0 credits",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155276,11 +155281,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T12:25Z",
+        "of": 5,
+        "at": "2026-12-24T12:26Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Mint 4 step-1 stills (0 cr)",
+          "Non-maker check of step-1 stills",
+          "Step-2 Lite Batch A (7 clips) and check",
+          "Step-2 Lite Batch B (7 clips) and check",
+          "Step-3 finish and final handoff"
+        ],
+        "note": "Flow free (J6900/J6991 done, writer.lock/studio-9222.lock free); 4 reference hashes verified; starting Step 1 of CHIEF_R"
       }
     },
     {
