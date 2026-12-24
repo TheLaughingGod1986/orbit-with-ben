@@ -1,5 +1,5 @@
 {
-  "next_id": 6990,
+  "next_id": 6991,
   "jobs": [
     {
       "id": "J0886",
@@ -270721,6 +270721,35 @@
       "remaining_action": "Remint 4 FIX stills (0 cr) on Flow Nano Banana 2.1 and open HOS PR",
       "due": "2027-01-11T18:00:00Z",
       "kind": "image"
+    },
+    {
+      "id": "J6990",
+      "title": "HOS 137 Accidental Inventions: non-maker check of the 4 reminted stills",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent **non-maker** QA check of the **4 reminted HOS 137 stills** (`P1:06.3`, `P3:03d.2`, `P4:04d.2`, `P5:05a.3`) produced by the preceding still-remint job per `07_Edit-Project/CHIEF_CLIP_RULING_J6901_v01.md`.\n\n### Rules\n- **Must be a non-maker:** do NOT claim if you ran the 4-still remint job.\n- Inspect the 4-up contact sheet (`stills_v02/sheets/sheet_remint_4rows_j6901.jpg`) **AND** all 4 full-resolution PNGs on NAS `/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/stills_v02/` (`P3:03d.2` checked side-by-side against kept `P3_03d_1_t1.png`).\n- Verify every requirement:\n  1. `P1:06.3`: plain glass indicator bulb is **warmly LIT** on frame 0; no text/dials.\n  2. `P3:03d.2`: **round** spiderweb-cracked globe flask + blank tag matching `P3:03d.1`; thin dust only, **zero cobwebs**, not conical.\n  3. `P4:04d.2`: **exactly ONE** constable's helmet total.\n  4. `P5:05a.3`: chocolate bar clearly **soft, drooping, and melted** inside plain unlettered wrapper; zero logos/text.\n  5. HOS 3D cartoon style lock, `1376x768`, no Orbit/Explorer, SHA-256 matches manifest + `SHA256SUMS.txt`, receipts show `0` Flow credits (`balance_before == balance_after`, GBP 0).\n- Publish `07_Edit-Project/STILL_DECISIONS_v03.json` (124 unchanged KEEPs from `STILL_DECISIONS_v02.json` + 4 new verdicts -> 128/128 rows with full SHA-256 and NAS paths) in a clean HOS PR (no media in git), run `status_board.py --check` / `check_all.sh`, and park for Chief merge. GBP 0, nothing generated.\n",
+      "ref": "HOS PR #1317 (ba96043b)",
+      "film": "137",
+      "stage": "picture",
+      "after": "J6989",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T10:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T10:44Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Non-maker QA of the 4 reminted stills -> STILL_DECISIONS_v03.json",
+      "due": "2027-01-11T18:00:00Z",
+      "kind": "qa"
     }
   ],
   "focus": [
