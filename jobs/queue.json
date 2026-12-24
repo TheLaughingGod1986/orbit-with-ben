@@ -270721,19 +270721,32 @@
           "at": "2026-12-24T10:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T10:51Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Remint 4 FIX stills (0 cr) on Flow Nano Banana 2.1 and open HOS PR",
+      "remaining_action": "Inspect J6901 ruling, prior stills, and Flow still minting tooling",
       "due": "2027-01-11T18:00:00Z",
       "kind": "image",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T10:50Z",
+        "of": 5,
+        "at": "2026-12-24T10:51Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J6901 ruling & prior stills",
+          "Remint 4 FIX stills via Flow (0 cr)",
+          "Verify hashes, dims & build 4-up sheet",
+          "Update manifests & open HOS PR",
+          "Report & hand off to non-maker QA"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6990",
