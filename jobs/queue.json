@@ -260035,6 +260035,11 @@
           "at": "2026-12-24T01:58Z",
           "by": "relay",
           "what": "condition verification queued: J6951"
+        },
+        {
+          "at": "2026-12-24T02:02Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-30T12:30:00Z"
         }
       ],
       "remaining_action": "Lay in J6861 music bed (cut_v04) and run music_gate.py after 30 Dec renewal",
@@ -260059,10 +260064,12 @@
         "note": "cut_v03 silent-bed master (642.734 s, sha256 707a3ef4d57b...) PASSES picture_qa (0/152 fail with Chief REVIEWED_OK_CUT_J"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Wait for J6861 (HOS 128 music bed after 30 Dec 01:01Z ElevenLabs renewal) to complete and pass music_gate.py, then run assemble_v01_j6862.py --mode render --tag v04 --music <bed> --reuse-segs ... --reviewed-ok REVIEWED_OK_CUT_J6862_v01.json, run music_gate.py + ebur128, archive cut_v04, and close J6862 for J6863",
-        "check_at": "2026-12-24T02:58:43+00:00",
-        "recheck_task": "J6951"
+        "type": "input",
+        "condition": "Wait for J6861 (HOS 128 music bed; blocked until 2026-12-30T01:30:00Z for 2026-12-30T01:01:43Z ElevenLabs renewal; live balance 21,631/128,179 remaining; no 05_Music bed) to complete and pass music_gate.py, then run assemble_v01_j6862.py --mode render --tag v04 --music <bed> --reuse-segs ... --reviewed-ok REVIEWED_OK_CUT_J6862_v01.json, run music_gate.py + ebur128, archive cut_v04, and close J6862 for J6863",
+        "check_at": "2026-12-30T12:30:00Z",
+        "last_recheck": "J6951",
+        "checked_at": "2026-12-24T02:02:13+00:00",
+        "checked_by": "gemini"
       }
     },
     {
