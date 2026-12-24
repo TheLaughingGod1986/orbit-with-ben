@@ -271184,13 +271184,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T12:21Z",
-      "eta": "2026-12-24T14:21Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:20Z",
-      "result": "",
+      "result": "Waiting for: The monthly voice and music allowance renews at about 01:01Z on 30 December",
       "history": [
         {
           "at": "2026-12-24T12:20Z",
@@ -271206,9 +271206,19 @@
           "at": "2026-12-24T12:23Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Live ElevenLabs read 24 Dec 12:22Z: creator tier, 106,548 of 128,179 used, 21,631 left, extension off, resets 2026-12-30 01:01:43Z. generate_music_bed.py --generate refuses today: hos009_score_flight.ACTIVATION_AUTHORIZED = False. cut_v01 not assembled yet (J6995 open), so exact long length unknown. Siblings J6861 (128) and J6883 (136) hold for the same reset."
+        },
+        {
+          "at": "2026-12-24T12:23Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: The monthly voice and music allowance renews at about 01:01Z on 30 December"
+        },
+        {
+          "at": "2026-12-24T12:23Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T01:30:00Z"
         }
       ],
-      "remaining_action": "Waiting for the 30 Dec allowance reset before any music spend",
+      "remaining_action": "After the 30 Dec reset: re-read balance, write 05_Music plan, generate the bed at cut_v01 length + 3 s (J6995) with both Shorts extracts, ledger, music_gate. Music generate also needs the closed score flight (hos009_score_flight ACTIVATION_AUTHORIZED=False) opened by Chief, as for J6861/J6883.",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate",
@@ -271227,7 +271237,13 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "The monthly voice and music allowance renews at about 01:01Z on 30 December",
+        "check_at": "2026-12-30T01:30:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J6995",
