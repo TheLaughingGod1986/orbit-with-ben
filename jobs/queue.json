@@ -270991,15 +270991,20 @@
           "at": "2026-12-24T11:57Z",
           "by": "gemini",
           "what": "step 3 of 4 done: verify_and_pack_j6991.py PASS: 128/128 active clips bit-for-bit verified (ok_raw=128, ok_sil=128, bad=0, spec_bad=0, still_mismatch=0, retry_missing=0); 90 cr J6991 -> 765/800 total (8100->8010), 36/36 ledger rows logged, accounting clean"
+        },
+        {
+          "at": "2026-12-24T12:00Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Published HOS PR #1321 (f322c795, no media in git): CLIPS_MANIFEST_v02.json + CLIPS_PROMPTS_v02.json + CLIPS_REPORT_v02.md + status.json; check_all.sh ALL CHECKS PASS; handed off to J6992"
         }
       ],
-      "remaining_action": "Write CLIPS_REPORT_v02.md, update HOS 137 status.json, run check_all.sh & status_board.py --check, open clean HOS PR, and post desk/thread handoff to J6992",
+      "remaining_action": "None (complete; handed off to non-maker QA J6992)",
       "due": "2027-01-11T18:00:00Z",
       "kind": "video",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-24T11:57Z",
+        "at": "2026-12-24T12:00Z",
         "by": "gemini",
         "plan": [
           "Prepare 18 retry prompts & verify 4 kept stills",
@@ -271007,7 +271012,7 @@
           "Verify MP4 specs, SHA256SUMS & spend ledger",
           "Publish CLIPS_MANIFEST_v02 PR & desk report"
         ],
-        "note": "verify_and_pack_j6991.py PASS: 128/128 active clips bit-for-bit verified (ok_raw=128, ok_sil=128, bad=0, spec_bad=0, sti"
+        "note": "Published HOS PR #1321 (f322c795, no media in git): CLIPS_MANIFEST_v02.json + CLIPS_PROMPTS_v02.json + CLIPS_REPORT_v02."
       },
       "taskKeys": [
         "HOS:137"
