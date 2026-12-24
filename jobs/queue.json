@@ -264075,16 +264075,21 @@
           "at": "2026-12-24T08:14Z",
           "by": "gemini",
           "what": "step 4 of 8 done: 08:15Z monitor: Group 04 FINISHED (21/22 harvested + P4:02a.1 FAILED_POLICY 0 cr); Group 05 running (PID 92749, HOS137_J6900_P05, P5:02a.2 minting); 91 VIDEO OK (455/800 cr, bal 8320, GBP 0, no Omni); inspected P4:04d.3..P4:04e.1 (P4:04d.4 & P4:04e.1 CLEAN; flagged P4:04d.3 for t02 retry: wooden crate with garbled stencil lettering spawns mid-tray at 00:03.5-00:06.0 inside hold_s=5.66); inspecting P4:04e.2, P5:02, P5:02a.1; disk 6.0 GiB free (nas_offload active)"
+        },
+        {
+          "at": "2026-12-24T08:21Z",
+          "by": "gemini",
+          "what": "step 4 of 8 done: 08:21Z monitor: run_all_kept.sh PID 22618 alive, Group 04 FINISHED (08:10Z), Group 05 PID 92749 (HOS137_J6900_P05, P5:02d.1 minting); 95/95 NAS SHA-256 verified (bad=0, specs_bad=0), 475/800 cr (bal 8300, GBP 0, no Omni); inspected all 14 new clips P4:04c.1..P4:04e.2 & P5:02..P5:02c.2 (12/14 CLEAN; flagged P4:04c.2 & P4:04d.3 for t02 retry); disk 5.5 GiB free (nas_offload active)"
         }
       ],
-      "remaining_action": "Detached Flow batch running Group 05 & Shorts (91/118 harvested, Group 04 finished 08:10Z, P5:02a.2 minting; NAS SHA-256 & 0-8s spot-checks ongoing)",
+      "remaining_action": "Detached Flow batch running Group 05 & Shorts (95/118 harvested, Group 04 finished, P5:02d.1 minting; Parts 01-04 + P5:02..P5:02c.2 100% SHA-256 & 0-8s inspected)",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
         "step": 4,
         "of": 8,
-        "at": "2026-12-24T08:14Z",
+        "at": "2026-12-24T08:21Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -264096,7 +264101,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "08:15Z monitor: Group 04 FINISHED (21/22 harvested + P4:02a.1 FAILED_POLICY 0 cr); Group 05 running (PID 92749, HOS137_J"
+        "note": "08:21Z monitor: run_all_kept.sh PID 22618 alive, Group 04 FINISHED (08:10Z), Group 05 PID 92749 (HOS137_J6900_P05, P5:02"
       },
       "taskKeys": [
         "HOS:137"
