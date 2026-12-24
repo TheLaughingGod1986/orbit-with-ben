@@ -273653,6 +273653,11 @@
           "at": "2026-12-24T20:40Z",
           "by": "relay",
           "what": "condition verification queued: J7048"
+        },
+        {
+          "at": "2026-12-24T21:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T22:15:00Z"
         }
       ],
       "remaining_action": "Build the 7 kept-still slow-push plates after J7020",
@@ -273677,10 +273682,12 @@
         "note": "P1:11 t2 minted (sha 182a1d31, 0 credits); t2 records in HOS PR #1341 (NAS SHA256SUMS_t2 16/16 OK, v01 45/45 OK); J7020 "
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J7020 (gemini, non-maker) gives KEEP/FIX on the t2 stills for P1:09 and P1:11; then build the 7 slow pushes (a failed t2 uses the nearest cleared kept still of the same subject)",
-        "check_at": "2026-12-24T21:40:14+00:00",
-        "recheck_task": "J7048"
+        "type": "input",
+        "condition": "J7020 (gemini, non-maker) verdict is written but not closed: HOS PR #1342 (OPEN, CI green) records P1:09 KEEP and P1:11 KEEP (7/7 with J7017 PR #1340), but J7020 itself is still claimed by gemini until 21:43Z and not done, and #1342 is unmerged. Recheck: J7020 done + #1342 merged, then Chief reopens J7016 to build the 7 slow pushes (no t2 fallback needed).",
+        "check_at": "2026-12-24T22:15:00Z",
+        "last_recheck": "J7048",
+        "checked_at": "2026-12-24T21:04:41+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
