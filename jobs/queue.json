@@ -263444,9 +263444,14 @@
           "at": "2026-12-24T04:12Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Resumed J6897 after J6959 verified Flow lock free and SharedFlowAccounting unposted=0 (27/128 already on NAS, 0 cr)"
+        },
+        {
+          "at": "2026-12-24T04:13Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified all 27 existing NAS stills (0 bad SHA-256, 0 cr) and make_first sheet 01d533390dd5"
         }
       ],
-      "remaining_action": "Verify 27 existing NAS stills, recover P1:06a.4, and resume detached Flow generation for remaining 101 stills",
+      "remaining_action": "Recover P1:06a.4, generate P1:06b, build Part 01 sheet, and launch detached Flow generation for Parts 02-05 and Shorts S01-S02",
       "due": "2027-01-06T18:00:00Z",
       "kind": "image",
       "plain": "Generate the 128 start stills for Accidental Inventions (0 Flow credits) after Trinity stills finish",
@@ -263454,9 +263459,9 @@
         "HOS:137"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-24T04:12Z",
+        "at": "2026-12-24T04:13Z",
         "by": "gemini",
         "plan": [
           "Verify 27 existing stills and make_first sheet",
@@ -263465,7 +263470,7 @@
           "Generate Parts 04-05 and Shorts S01-S02 stills + sheets",
           "Verify all 128 stills/sheets and open status.json PR"
         ],
-        "note": "Resumed J6897 after J6959 verified Flow lock free and SharedFlowAccounting unposted=0 (27/128 already on NAS, 0 cr)"
+        "note": "Verified all 27 existing NAS stills (0 bad SHA-256, 0 cr) and make_first sheet 01d533390dd5"
       }
     },
     {
