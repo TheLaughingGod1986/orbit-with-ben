@@ -274043,13 +274043,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T22:03Z",
-      "eta": "2026-12-25T00:03Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-24T18:51Z",
-      "result": "",
+      "result": "parked for Chief: maker bar. Brief says the maker is claudecode, so claudecode may not review; J7016 history confirms claudecode minted both t2 stills (e16b9166, 182a1d31). Please reroute to cursor or Claude cloud (or gemini after its reset). Gemini already finished steps 0-2 of 4 at 19:47Z: hashes 16/16 OK, crops in NAS _qa_J7016t2/, findings P1:09 t2 KEEP and P1:11 t2 KEEP. Left to do: decisions JSON + review .md in a HOS records PR, then done. claudecode did not open, judge or write any of it.",
       "history": [
         {
           "at": "2026-12-24T18:51Z",
@@ -274085,6 +274085,11 @@
           "at": "2026-12-24T22:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T22:04Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: maker bar. Brief says the maker is claudecode, so claudecode may not review; J7016 history confirms claudecode minted both t2 stills (e16b9166, 182a1d31). Please reroute to cursor or Claude cloud (or gemini after its reset). Gemini already finished steps 0-2 of 4 at 19:47Z: hashes 16/16 OK, crops in NAS _qa_J7016t2/, findings P1:09 t2 KEEP and P1:11 t2 KEEP. Left to do: decisions JSON + review .md in a HOS records PR, then done. claudecode did not open, judge or write any of it."
         }
       ],
       "remaining_action": "Writing T2 decisions JSON and review MD in a clean HOS worktree and opening records PR",
