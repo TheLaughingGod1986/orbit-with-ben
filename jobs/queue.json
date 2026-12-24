@@ -155299,6 +155299,11 @@
           "at": "2026-12-24T13:41Z",
           "by": "relay",
           "what": "condition verification queued: J7000"
+        },
+        {
+          "at": "2026-12-24T13:42Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T17:45:00Z"
         }
       ],
       "remaining_action": "Run Step-2 Veo 3.1 Lite Batch A (7 rows, 35 cr) after J6997 accepts the 4 Step-1 stills and PRs merge",
@@ -155325,12 +155330,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Waiting for independent non-maker check J6997 (claudecode, currently open) of the 4 Step-1 recovery stills (P3:04b, P4:05b, P5:04b, P5:15a; HOS PR #1325) and Chief merge before starting Step-2 Veo 3.1 Lite Batch A (7 rows, 35 cr) per CHIEF_RULING_RECOVERY_v01.md",
-        "check_at": "2026-12-24T14:41:07+00:00",
-        "last_recheck": "J6998",
-        "checked_at": "2026-12-24T12:39:51+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J7000"
+        "condition": "J6997 non-maker check is done (24 Dec): P4:05b, P5:04b, P5:15a KEEP; P3:04b FIX (open mouths, standing upper tiers, hands on rails; 1 take left). Unmet: Chief merge of HOS PR #1325 (stills manifest) and PR #1326 (review), both OPEN at 13:43Z; Chief order for P3:04b take 2; then Step-2 Veo Lite Batch A per CHIEF_RULING_RECOVERY_v01.md.",
+        "check_at": "2026-12-24T17:45:00Z",
+        "last_recheck": "J7000",
+        "checked_at": "2026-12-24T13:42:23+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
