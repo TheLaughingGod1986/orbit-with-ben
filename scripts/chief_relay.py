@@ -1940,22 +1940,48 @@ def run_cli(agent: str, prompt: str, cap_s: int, model: str = "") -> tuple:
 # How long a worker says it is out (Ben, 24 Nov 2026: Cursor printed "Weekly usage limit reached. It resets in 2 days"
 # and was retried every hour, so the board and the forecast kept counting it as up and 10 jobs waited behind it).
 _RESET_UNITS = {"d": 1440, "day": 1440, "days": 1440, "h": 60, "hr": 60, "hrs": 60, "hour": 60, "hours": 60,
-                "m": 1, "min": 1, "mins": 1, "minute": 1, "minutes": 1}
+                "m": 1, "min": 1, "mins": 1, "minute": 1, "minutes": 1,
+                "s": 1 / 60, "sec": 1 / 60, "secs": 1 / 60, "second": 1 / 60, "seconds": 1 / 60}
+# A unit ends at a non-letter, not a word boundary: "Resets in 48h41m20s" runs its units together (J7042).
+_RESET_UNIT = r"(?:days?|d|hours?|hrs?|h|minutes?|mins?|m|seconds?|secs?|s)(?![a-z])"
 RESET_IN_RE = re.compile(r"(?:resets?|try again|retry|available again|back)\s+(?:in|after)\s+(?:about\s+|~)?"
-                         r"((?:\d+(?:\.\d+)?\s*(?:days?|d|hours?|hrs?|h|minutes?|mins?|m)\b[\s,]*(?:and\s+)?)+)", re.I)
+                         r"((?:\d+(?:\.\d+)?\s*" + _RESET_UNIT + r"[\s,]*(?:and\s+)?)+)", re.I)
 RESET_AT_RE = re.compile(r"(?:resets?|try again|until|available)\s+(?:at\s+|on\s+)?"
                          r"(\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})?)", re.I)
 RESET_MAX = dt.timedelta(days=8)
+# "try again at Dec 26th, 2026 10:06 PM": a month-name date with a 12- or 24-hour clock and no zone, which the CLI
+# printed in the machine's local time (J7042, 24 Dec 2026).
+RESET_AT_WORDS_RE = re.compile(r"(?:resets?|try again|until|available)\s+(?:at\s+|on\s+)?"
+                               r"([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4}),?\s+(?:at\s+)?"
+                               r"(\d{1,2}):(\d{2})(?::(\d{2}))?\s*([AaPp]\.?[Mm]\.?)?(?:\s*(UTC|GMT|Z)\b)?")
+
+
+def _reset_at_words(m):
+    try:
+        month = dt.datetime.strptime(m.group(1)[:3].title(), "%b").month
+    except ValueError:
+        return None
+    hour, minute, sec = int(m.group(4)), int(m.group(5)), int(m.group(6) or 0)
+    ampm = (m.group(7) or "").replace(".", "").upper()
+    if ampm:
+        if not 1 <= hour <= 12:
+            return None
+        hour = hour % 12 + (12 if ampm == "PM" else 0)
+    try:
+        when = dt.datetime(int(m.group(3)), month, int(m.group(2)), hour, minute, sec)
+    except ValueError:
+        return None
+    return when.replace(tzinfo=dt.timezone.utc) if m.group(8) else when.astimezone()
 
 
 def stated_reset(text: str, at: dt.datetime):
-    """The reset time a CLI printed with its limit error ("resets in 2 days", "try again in 3h 20m", "resets at
-    2026-11-26T09:00Z"), capped at RESET_MAX, or None when it gave none. A weekly limit with no time counts 12 h."""
+    """The reset time a CLI printed with its limit error ("resets in 2 days", "try again in 3h 20m", "Resets in
+    48h41m20s", "resets at 2026-11-26T09:00Z", "try again at Dec 26th, 2026 10:06 PM" in local time), capped at RESET_MAX, or None when it gave none. A weekly limit with no time counts 12 h."""
     text = text or ""
     m = RESET_IN_RE.search(text)
     if m:
         mins = sum(float(n) * _RESET_UNITS[u.lower()] for n, u in
-                   re.findall(r"(\d+(?:\.\d+)?)\s*(days?|d|hours?|hrs?|h|minutes?|mins?|m)\b", m.group(1), re.I))
+                   re.findall(r"(\d+(?:\.\d+)?)\s*(" + _RESET_UNIT + ")", m.group(1), re.I))
         if mins > 0:
             return at + min(dt.timedelta(minutes=mins), RESET_MAX)
     m = RESET_AT_RE.search(text)
@@ -1964,6 +1990,11 @@ def stated_reset(text: str, at: dt.datetime):
             when = parse(m.group(1).replace(" ", "T"))
         except (ValueError, TypeError):
             when = None
+        if when and when > at:
+            return min(when, at + RESET_MAX)
+    m = RESET_AT_WORDS_RE.search(text)
+    if m:
+        when = _reset_at_words(m)
         if when and when > at:
             return min(when, at + RESET_MAX)
     if re.search(r"\bweekly\b.{0,40}\blimit|\blimit\b.{0,40}\bweekly\b", text, re.I):

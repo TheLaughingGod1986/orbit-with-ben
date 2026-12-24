@@ -870,7 +870,7 @@ def check_mini_heartbeat(now: dt.datetime | None = None, every_min: float = MINI
         import missed_runs
         check = mini_heartbeat_check(missed_runs)
         seen = missed_runs.last_seen(check)
-        if seen is None:
+        if seen is None or seen is getattr(missed_runs, "UNCHECKED", None):
             log("mini heartbeat check skipped: could not read mini-heartbeat")
             return False
         checks = {"mini": check}

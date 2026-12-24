@@ -139,9 +139,40 @@ class DetachedRecords(unittest.TestCase):
             git.assert_not_called()
 
     def test_failed_fetch_does_not_use_stale_remote_tracking_ref(self):
-        with patch.object(m, 'git', return_value=None) as git:
+        with patch.object(m, 'git', return_value=None) as git, patch.object(m, 'RETRY_PAUSE_S', 0):
+            self.assertIs(m.last_seen({'kind': 'commit', 'grep': '^Channel tracker'}), m.UNCHECKED)
+            self.assertEqual(git.call_count, 2)  # one fetch, one retry; never a log of the stale ref
+
+    def test_failed_read_retries_once_and_uses_the_second_read(self):
+        """J7042: 19:24Z on 24 Dec 2026 said "tracker missed" although that day's snapshot was on main."""
+        stamp = "2026-12-24T06:41:00+00:00"
+        with patch.object(m, 'git', side_effect=[None, "", stamp]) as git, patch.object(m, 'RETRY_PAUSE_S', 0):
+            self.assertEqual(m.last_seen({'kind': 'commit', 'grep': '^Channel tracker'}), m.parse(stamp))
+            self.assertEqual(git.call_count, 3)
+
+    def test_failed_log_read_is_could_not_check_not_missed(self):
+        with patch.object(m, 'git', side_effect=["", None, "", None]), patch.object(m, 'RETRY_PAUSE_S', 0):
+            seen = m.last_seen({'kind': 'commit', 'grep': '^Channel tracker'})
+        self.assertIs(seen, m.UNCHECKED)
+        s = fresh(); s["tracker"] = seen
+        miss = m.misses(NOW, s)
+        self.assertEqual([x[0] for x in miss], ["tracker"])
+        text = m.line(*miss[0])
+        self.assertTrue(text.startswith("[alarm tracker] tracker could not check"))
+        self.assertNotIn("missed", text)
+
+    def test_a_clean_read_with_no_mark_is_still_missed_without_retry(self):
+        with patch.object(m, 'git', side_effect=["", ""]) as git, patch.object(m, 'RETRY_PAUSE_S', 0):
             self.assertIsNone(m.last_seen({'kind': 'commit', 'grep': '^Channel tracker'}))
-            self.assertEqual(git.call_count, 1)
+            self.assertEqual(git.call_count, 2)
+        s = fresh(); s["tracker"] = None
+        self.assertIn("tracker missed: no record available in 14 days.", m.line(*m.misses(NOW, s)[0]))
+
+    def test_exit_code_two_when_only_could_not_check(self):
+        with patch.object(engine_guard, 'refusal', return_value=None), \
+                patch.object(m, 'configured_checks', return_value={"tracker": dict(m.CHECKS["tracker"])}), \
+                patch.object(m, 'last_seen', return_value=m.UNCHECKED):
+            self.assertEqual(m.main(['--no-fetch']), 2)
 
     def test_git_timeout_and_nonzero_are_unavailable_without_diagnostics(self):
         import subprocess
@@ -248,9 +279,9 @@ class PostMissesAndBeatFetch(unittest.TestCase):
             # Failed fetch returns None even when an older remote-tracking ref exists.
             push_beat(json.dumps({"at": "2026-11-04T09:00:00Z"}) + "\n")
             self.assertIsNotNone(m.last_seen(check, fetch=True))
-            with patch.object(m, 'git', return_value=None) as g:
-                self.assertIsNone(m.last_seen(check, fetch=True))
-                self.assertEqual(g.call_count, 1)
+            with patch.object(m, 'git', return_value=None) as g, patch.object(m, 'RETRY_PAUSE_S', 0):
+                self.assertIs(m.last_seen(check, fetch=True), m.UNCHECKED)
+                self.assertEqual(g.call_count, 2)
 
 
 if __name__ == "__main__":
