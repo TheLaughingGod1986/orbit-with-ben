@@ -267252,23 +267252,29 @@
           "at": "2026-12-24T02:23Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-24T02:25Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified SHA-256 matches, 192 frames/24fps/720p/silent specs, and 24fps diff metrics for all 8 clips (0 frozen runs, max luma jump 0.83). Built 4fps sheets and extracted full-res key frames on NAS."
         }
       ],
-      "remaining_action": "Reading CLIPS_MANIFEST_v01.json, SCENE_REPAIR_SCOPE.json, and J6948/J6882 precedent",
+      "remaining_action": "Inspecting all 8 clips via VideoOptions frames, 4fps sheets, full-res key frames, and 24fps diff metrics",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the first eight remade Surgery scene clips before more are made",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-24T02:23Z",
+        "at": "2026-12-24T02:25Z",
         "by": "gemini",
         "plan": [
           "Check manifest and J6948 method",
           "Inspect 8 clips (4fps sheets + diffs)",
           "Decide KEEP/FIX per row",
           "Open HOS PR and post report"
-        ]
+        ],
+        "note": "Verified SHA-256 matches, 192 frames/24fps/720p/silent specs, and 24fps diff metrics for all 8 clips (0 frozen runs, max"
       },
       "taskKeys": [
         "HOS:011"
