@@ -154737,13 +154737,13 @@
       "stage": "picture",
       "after": "J6897",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-24T12:25Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "Waiting for: Waiting for independent non-maker check J6997 (claudecode) of the 4 Step-1 recovery stills (P3:04b, P4:05b, P5:04b, P5:15a; HOS PR #1325) before starting Step-2 Veo 3.1 Lite Batch A (7 rows, 35 cr) per CHIEF_RULING_RECOVERY_v01.md",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -155334,6 +155334,11 @@
           "at": "2026-12-24T15:46Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T19:45:00Z"
+        },
+        {
+          "at": "2026-12-24T15:52Z",
+          "by": "gemini",
+          "what": "reopened: J7010 condition MET (acting Chief gemini, executing Chief of Staff non-maker ruling 52f91f912a): HOS PR #1334 (0d234920) and #1335 (47c1d6d2) merged to HOS main; NAS SHA256SUMS 6/6 Omni + 9/9 still pushes OK. Step-3 ruling: P3:06b FIX -> build 2-cut (<=4.00 s each) silent slow push from kept still P3_06b_start_v02.png covering 0.00-7.08 s; P5:02a KEEP (P5_02a_omni12_5s_omni_t01_silent.mp4, 0.00-3.77 s); P5:09a KEEP (P5_09a_omni12_8s_omni_t01_silent.mp4, 0.00-6.70 s); 9 Step-3 kept-still slow pushes accepted. Finalize Step-3 rows and all 38-row J5668 deliverables (0 Flow credits, GBP 0, no further takes, no generation, no upload), then hand off to J5669 for independent acceptance. Not picture PASS or assembly release; Ben's final watch stands."
         }
       ],
       "remaining_action": "Wait for non-maker Chief ruling on J7009 before finalizing Step-3 fallbacks and J5668 deliverables",
@@ -155343,29 +155348,7 @@
       "plain": "Fix the surgery scenes while preserving the narration and timing",
       "taskKeys": [
         "HOS:011"
-      ],
-      "progress": {
-        "step": 1,
-        "of": 5,
-        "at": "2026-12-24T12:34Z",
-        "by": "gemini",
-        "plan": [
-          "Mint 4 step-1 stills (0 cr)",
-          "Non-maker check of step-1 stills",
-          "Step-2 Lite Batch A (7 clips) and check",
-          "Step-2 Lite Batch B (7 clips) and check",
-          "Step-3 finish and final handoff"
-        ],
-        "note": "Step 1 complete: minted 4/4 recovery start stills (P3:04b, P4:05b, P5:04b, P5:15a) on Flow Nano Banana 2.1 at 0 cr (bal "
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET (J7010 claudecode, 15:55Z): non-maker Chief ruling on J7009 is on OWB main 52f91f912a jobs/reviews/J7009/CHIEF_RULING.md (P3:06b FIX -> kept-still push; P5:02a and P5:09a KEEP; 9 still pushes accepted; 0 credits; J5668 may finalize Step-3 rows then hand to J5669; not picture PASS). No gemini/codex session on the Mini wrote it (gemini recused 15:39Z). HOS PR 1334 fd14ae75 and 1335 39dc11ea open+mergeable at the ruled heads; ruling item 5 asks the Chief to merge them. Chief to reopen J5668.",
-        "check_at": "2026-12-24T19:45:00Z",
-        "last_recheck": "J7010",
-        "checked_at": "2026-12-24T15:46:22+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5669",
