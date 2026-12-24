@@ -254191,6 +254191,11 @@
           "at": "2026-12-24T19:34Z",
           "by": "relay",
           "what": "condition verification queued: J7024"
+        },
+        {
+          "at": "2026-12-24T19:38Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-27T18:00:00Z"
         }
       ],
       "remaining_action": "Waiting for a Chief ruling on which 021 order (if any) is kept",
@@ -254214,9 +254219,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief ruled 24 Dec 19:33Z (jobs/reviews/J6790/CHIEF_RULING.md, 60bc76f003): deprioritise WW2 021. Do not draw the remaining diagrams and do not approve ORDER_PLAN_v01. Stay blocked until a later Chief decision reopens 021.",
-        "check_at": "2026-12-24T20:34:05+00:00",
-        "recheck_task": "J7024"
+        "condition": "Not met at 19:40Z 24 Dec: no Chief decision after 60bc76f003 (J6790 CHIEF_RULING.md, deprioritise WW2 021) reopens 021; OWB and ww2 logs since 19:30Z show no new ruling. Stay blocked until a later Chief decision reopens 021.",
+        "check_at": "2026-12-27T18:00:00Z",
+        "last_recheck": "J7024",
+        "checked_at": "2026-12-24T19:38:30+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
