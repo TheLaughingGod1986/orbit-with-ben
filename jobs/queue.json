@@ -266251,7 +266251,7 @@
     {
       "id": "J6944",
       "title": "HOS 136 Trinity: non-maker QA of P4:53b t03 Veo Lite clip (J6940, PR #1294)",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Independent non-maker clip QA of the final HOS 136 Veo 3.1 - Lite clip `P4:53b` `t03` (made by `gemini` in `J6940`, HOS PR `#1294`, `5 cr`, bringing HOS 136 clips to `96/96` harvested at `485/600` Flow credits).\n\nRules:\n- You MUST NOT be the maker (`gemini`): release to an independent non-maker reviewer if you are `gemini`.\n- Verify NAS file SHA-256 against HOS PR `#1294` (`07_Edit-Project/CLIP_P4_53b_t03_MANIFEST_J6940_v01.json`) and NAS `CLIPS_MANIFEST_v01.json` (`sha256 42b76acbc1c1b011e952053a69404ac5a89aa84017bedf1a0ea0789c83188b5d`):\n  - Silent clip: `/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/04_Generated-Clips/clips_v01/P4_53b_lite8s_t03_silent.mp4` (`2,015,708 B`, `sha256 11d88ea8a62b98e07b717ff8b0f067cbb426407ad847de33699abfb01bd1d623`, `1280x720`, `24 fps`, `8.0 s`, `audio=0`, `decode_ok=True`)\n  - Kept start frame: `stills_v02/P4_53b_t2.png` (`sha256 dde8defc53f07f8a79e753f7e654f7161d9897f00c5b7c2858a45ebee4e4f5ca`, `J6939` KEEP PR `#1292`)\n- Inspect dense extracted frame sheets (4 fps over `0.00–3.28 s` spoken window + tail `3.28–8.00 s`) and 24 fps frame-difference/luma metrics beside spoken line `P4:53b` (`forced test director Kenneth Bainbridge to hold the`, `3.28 s`, WHO card `Kenneth Bainbridge / 1904-1996 · Trinity test director`):\n  1. Smooth continuous camera push-in and rain on window; zero frozen stretches `>0.5 s` and zero luma flicker spikes;\n  2. Composition, stylized rear-side figure, khaki shirt, glasses, and unmarked 10-switch brass toggle console stay consistent with `P4_53b_t2.png` (zero invented text, dials, clocks, or malformed hands);\n  3. Disclose exact inspection method honestly (do not claim live 24-fps video perception unless demonstrated).\n- Commit `02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/CLIP_DECISION_P4_53b_t03_v01.json` (`KEEP` or `FIX` with one exact change / note on pre-authorized `P4:53b2` 0-cr fallback) in a small non-conflicting HOS PR (passes `check_all.sh`). GBP 0.\n",
       "ref": "",
@@ -266271,12 +266271,25 @@
           "at": "2026-12-24T00:38Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-24T00:39Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-24T00:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Independently inspect P4_53b_lite8s_t03_silent.mp4 (non-maker, not gemini) and commit CLIP_DECISION_P4_53b_t03_v01.json in a small HOS PR",
       "due": "2027-01-04T15:00:00Z",
       "kind": "qa",
-      "plain": "Check the final Trinity Test moving clip before picture sign-off"
+      "plain": "Check the final Trinity Test moving clip before picture sign-off",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
