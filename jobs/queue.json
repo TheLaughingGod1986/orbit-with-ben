@@ -271806,10 +271806,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-24T13:45Z",
+      "eta": "2026-12-24T15:45Z",
       "created_by": "chief",
       "created_at": "2026-12-24T13:45Z",
       "result": "",
@@ -271818,10 +271818,23 @@
           "at": "2026-12-24T13:45Z",
           "by": "chief",
           "what": "added"
+        },
+        {
+          "at": "2026-12-24T13:45Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "HOS 011 P3:04b: recovery start still take 2 (last take, 0 credits) after J6997 FIX",
-      "kind": "image"
+      "kind": "image",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-24T13:45Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
