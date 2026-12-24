@@ -259975,9 +259975,14 @@
           "at": "2026-12-24T01:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T01:29Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Silent-bed render done (600 MB, 642.734 s, 152 segments). Full-cut picture_qa: 9 FAIL / 8 WARN. Loudness -19.1 LUFS, TP -3.3 dBFS, LRA 5.0. Polish gate running."
         }
       ],
-      "remaining_action": "Read ~/_desk/logs/J6862-render.done; if 0 run loudness, save cut + cut list + hashes to NAS, PR",
+      "remaining_action": "Sort the 9 picture-check fails into real faults vs design hits; fix real ones; re-render",
       "due": "2026-12-30T18:00:00Z",
       "kind": "assembly",
       "plain": "Puts the Edison and Tesla film together",
@@ -259986,16 +259991,17 @@
       ],
       "progress": {
         "step": 1,
-        "of": 4,
-        "at": "2026-12-24T01:10Z",
+        "of": 5,
+        "at": "2026-12-24T01:29Z",
         "by": "claudecode",
         "plan": [
-          "Start silent-bed render",
-          "Read render log and gates",
-          "Save cut, cut list, hashes to NAS + PR",
+          "Render silent-bed cut",
+          "Picture, polish, loudness checks",
+          "Fix real picture faults, re-render",
+          "Save cut, cut list, hashes to NAS",
           "Lay in music after J6861"
         ],
-        "note": "Render try 1 (00:53Z) rendered 152/152 segments, then failed at the audio mux: the filtergraph read [0:a], the video-onl"
+        "note": "Silent-bed render done (600 MB, 642.734 s, 152 segments). Full-cut picture_qa: 9 FAIL / 8 WARN. Loudness -19.1 LUFS, TP "
       }
     },
     {
