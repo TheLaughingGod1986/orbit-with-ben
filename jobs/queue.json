@@ -267009,9 +267009,14 @@
           "at": "2026-12-24T02:00Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T02:00Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Lay in J6861 music bed (cut_v04) and run music_gate.py after 30 Dec renewal",
+      "remaining_action": "Inspecting J6862, J6861, HOS 128 music/edit state and approval history",
       "kind": "review",
       "recheck_of": "J6862",
       "due": "2026-12-24T02:58:43+00:00",
@@ -267029,9 +267034,15 @@
         "of": 3,
         "at": "2026-12-24T02:00Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J6862, J6861, HOS 128 evidence and ElevenLabs balance",
+          "Verify waiting condition and update J6862 wait/reopen",
+          "Complete J6951 and post report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     }
   ],
   "focus": [
