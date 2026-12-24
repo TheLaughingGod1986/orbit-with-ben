@@ -274294,10 +274294,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-24T20:25Z",
-      "eta": "2026-12-24T22:25Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-24T20:03Z",
       "result": "",
@@ -274401,6 +274401,11 @@
           "at": "2026-12-24T20:39Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: Done: take ghost_army_opening_v04 (267 chars, Scribe match apart from the em dash); mix bytes and AAC packets identical to v02 after 20.99 s; v03 on NAS sha 2ade7175; v03 captions; SOURCES C01/C25; PACKAGE_MANIFEST_v03 (ww2 PR #623, ledger OWB PR #2286)"
+        },
+        {
+          "at": "2026-12-24T20:39Z",
+          "by": "claudecode",
+          "what": "released: Stopping at the 25-minute cap. Done: steps 1, 2, 3, 6 and the SOURCES half of 5. ww2 PR #623 (branch j7027-cut-v03) has the take record, splice and caption scripts, receipts, v03 captions, SOURCES C01/C25 and PACKAGE_MANIFEST_v03.json. OWB PR #2286 has the ElevenLabs ledger lines. Cut v03: NAS 07_Edit/J6649-master-v02/ghost_army_v03.mp4, sha 2ade7175d1fd8b75aa4c34c810b011167f92d7ede33fe2b6c4f74aa8584593ff, 1082532480 bytes. v02 rechecked unchanged (47cf6dac). Copy is also in iCloud WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v03.mp4 and in /Volumes/MiniWork/scratch/J7027. Left: (4) watch card. node scripts/watch_upload.mjs ww2-013-v03 <file> exited 1 with \"Watch upload failed; see local storage status\" and watch_storage.json was not updated (last read 23 Dec: 5.95 GB of the 7 GB limit, so the 1.08 GB v03 would go over). Needs a Chief call on which watch copy to retire (e.g. ww2-013-v02), then upload, add it to watch_uploads.json, run jobs.py awaits with --card WW2:013 --version v03 --prev WW2-013 and the brief's what/due/airs/if-not text, and run board_check. (5) Still to do: find a quoted source for the shells falling around the dummies at VO 9:28 and 15:34; C25 now marks that clause as open, and the VO is unchanged. Tell the Chief before 27 Dec if there is none. No retake used."
         }
       ],
       "remaining_action": "Put v03 on Ben's watch (R2 upload failed; storage near the 7 GB limit) and find a source for the shells lines",
