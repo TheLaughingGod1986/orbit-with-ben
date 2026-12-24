@@ -266457,21 +266457,35 @@
           "at": "2026-12-24T01:28Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T01:29Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6945; inspecting existing takes and Flow still route"
         }
       ],
-      "remaining_action": "HOS 011 P5:02b: take 3 (and 4 if needed) of the start still, mouthpiece matched to the kept close-up",
+      "remaining_action": "Inspecting J6855 receipts, refs, and Flow Nano Banana 2.1 tool",
       "due": "2027-01-08T18:00:00Z",
       "for": "gemini",
       "kind": "image",
       "plain": "Remakes one surgery scene picture so the inhaler's mouthpiece has the right shape",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T01:28Z",
+        "of": 5,
+        "at": "2026-12-24T01:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect refs and crop mouthpiece",
+          "Generate take 3 (and 4/fallback if needed) in Flow",
+          "Visually verify result against refs",
+          "Write receipts and update SHA256SUMS",
+          "Open HOS PR and post handoff"
+        ],
+        "note": "Claimed J6945; inspecting existing takes and Flow still route"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6946",
