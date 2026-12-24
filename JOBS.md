@@ -64,7 +64,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6775 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 14-day result |  |
 | J6776 | mini | blocked | – | – | 013 upload · studio · HOS 013: public pinned question |  |
 | J6780 | mini | blocked | codex | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, date from the 24 December review |  |
-| J6790 | mini | open (after J5436) | – | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
+| J6790 | mini | claimed | claudecode | 2026-12-24T21:29Z | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6845 | mini | open (after J6211) | – | – | 022 thumbs · listing · WW2 022 Yamato: final packaging score and private watch handoff after title formula |  |
 | J6848 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch-morning lane and listing check |  |
