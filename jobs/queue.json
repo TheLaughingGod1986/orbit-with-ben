@@ -270946,15 +270946,20 @@
           "at": "2026-12-24T11:30Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Dry-run validated all 18 rows against STILL_DECISIONS_v03.json (675/800 cr spent, 0/90 J6991 cr); launched detached Flow runner (~/_desk/logs/J6991-clips.log)"
+        },
+        {
+          "at": "2026-12-24T11:34Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: 3/18 harvested cleanly on Flow (P1:06.3, P3:03d.2, P4:04d.2 t02, 1280x720 8.0s silent decode=True, 5 cr each, balance 8100->8085, 690/800 cr); P5:05a.3 running (pid=36172)"
         }
       ],
-      "remaining_action": "Mint 18 Veo 3.1 - Lite retry clips on Flow (90 cr -> 765/800)",
+      "remaining_action": "Mint 18 Veo 3.1 - Lite retry clips on Flow (3/18 harvested, 15 remaining)",
       "due": "2027-01-11T18:00:00Z",
       "kind": "video",
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-24T11:30Z",
+        "at": "2026-12-24T11:34Z",
         "by": "gemini",
         "plan": [
           "Prepare 18 retry prompts & verify 4 kept stills",
@@ -270962,7 +270967,7 @@
           "Verify MP4 specs, SHA256SUMS & spend ledger",
           "Publish CLIPS_MANIFEST_v02 PR & desk report"
         ],
-        "note": "Dry-run validated all 18 rows against STILL_DECISIONS_v03.json (675/800 cr spent, 0/90 J6991 cr); launched detached Flow"
+        "note": "3/18 harvested cleanly on Flow (P1:06.3, P3:03d.2, P4:04d.2 t02, 1280x720 8.0s silent decode=True, 5 cr each, balance 81"
       },
       "taskKeys": [
         "HOS:137"
