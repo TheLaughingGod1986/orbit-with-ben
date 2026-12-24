@@ -271995,14 +271995,19 @@
           "at": "2026-12-24T14:09Z",
           "by": "gemini",
           "what": "step 2 of 5 done: DRY RUN OK: all 6 start stills SHA-verified (incl. P4:05b kept Step-1 closed-mouth still c256eb29), zero forbidden tokens, P3:04b excluded, caps verified (150+30=180/400)"
+        },
+        {
+          "at": "2026-12-24T14:14Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: 3/6 harvested cleanly (P2:08a 8010->8005, P3:03b 8005->8000, P3:06b 8000->7995; all 1280x720 24fps 192f silent); P3:07a now running"
         }
       ],
-      "remaining_action": "Generate Step-2 Batch A Veo 3.1 Lite clips (6 rows: P2:08a, P3:03b, P3:06b, P3:07a, P4:03b, P4:05b; max 30 cr; P3:04b excluded)",
+      "remaining_action": "Generate Step-2 Batch A Veo 3.1 Lite clips (3/6 done: P2:08a, P3:03b, P3:06b; running P3:07a, then P4:03b, P4:05b)",
       "kind": "video",
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-24T14:09Z",
+        "at": "2026-12-24T14:14Z",
         "by": "gemini",
         "plan": [
           "Merge record PRs #1328 and #1329",
@@ -272011,7 +272016,7 @@
           "Verify clips, open record PR, and queue non-maker QA",
           "Update J5668 hold, post reports, and finish J7003"
         ],
-        "note": "DRY RUN OK: all 6 start stills SHA-verified (incl. P4:05b kept Step-1 closed-mouth still c256eb29), zero forbidden token"
+        "note": "3/6 harvested cleanly (P2:08a 8010->8005, P3:03b 8005->8000, P3:06b 8000->7995; all 1280x720 24fps 192f silent); P3:07a "
       },
       "taskKeys": [
         "HOS:011"
