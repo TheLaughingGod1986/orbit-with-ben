@@ -266259,13 +266259,13 @@
       "stage": "picture",
       "after": "J6940",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T00:40Z",
-      "eta": "2026-12-24T02:40Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T00:38Z",
-      "result": "",
+      "result": "KEEP P4:53b t03 (use 0-3.28 s). SHA-256 of clip/still/NAS manifest match; 0 frozen runs, 0 flicker spikes; spoken window consistent with P4_53b_t2.png (10 unmarked switches, no text, hands fine). Tail >5 s reveals lamp+canister not in still: do not extend past 5.0 s. Stills+metrics only, no motion perceived. HOS PR #1295 (check_all PASS) awaits Chief merge. GBP 0.",
       "history": [
         {
           "at": "2026-12-24T00:38Z",
@@ -266296,6 +266296,11 @@
           "at": "2026-12-24T00:43Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: KEEP committed in HOS PR #1295, check_all PASS"
+        },
+        {
+          "at": "2026-12-24T00:43Z",
+          "by": "claudecode",
+          "what": "done: KEEP P4:53b t03 (use 0-3.28 s). SHA-256 of clip/still/NAS manifest match; 0 frozen runs, 0 flicker spikes; spoken window consistent with P4_53b_t2.png (10 unmarked switches, no text, hands fine). Tail >5 s reveals lamp+canister not in still: do not extend past 5.0 s. Stills+metrics only, no motion perceived. HOS PR #1295 (check_all PASS) awaits Chief merge. GBP 0."
         }
       ],
       "remaining_action": "None: PR #1295 awaits Chief merge",
