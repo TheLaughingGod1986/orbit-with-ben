@@ -154774,10 +154774,10 @@
       "stage": "picture",
       "after": "J6897",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-24T06:29Z",
-      "eta": "2026-12-24T08:29Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
       "result": "",
@@ -155231,6 +155231,11 @@
           "at": "2026-12-24T06:31Z",
           "by": "claudecode",
           "what": "step 0 of 6 done: Step 2 Lite prompts drafted for all 14 rows at ~/_desk/J5668/recovery/STEP2_LITE_PLAN_v01.json (word check clean: no smoke/mist/blink/float/mask/air/sunlit/pan words). 0 credits."
+        },
+        {
+          "at": "2026-12-24T06:31Z",
+          "by": "claudecode",
+          "what": "released: released 06:31Z: Flow still held by J6900 run_clips.py part 01 (PID 22629, running 27 min, now on P1:06b, log ~/_desk/logs/J6900-clips.log); one Flow job at a time, so no J5668 Flow use and 0 credits this run (J5668 stays 150/450). Ready: step 1 stills plan ~/_desk/J5668/recovery/STEP1_STILLS_PLAN_v01.json (4 stills, 0 cr, J6046v08 driver) and NEW step 2 Lite prompts for all 14 rows ~/_desk/J5668/recovery/STEP2_LITE_PLAN_v01.json (+ .py generator, word check clean; batch A = 7 rows on existing stills, batch B = 4 step-1 stills + P5:07b, P5:09a, P5:02b; P5:02b prompt still to write from J6946 still). Next run: start step 1 once PID 22629 has exited and no other Flow writer is live."
         }
       ],
       "remaining_action": "Wait for J6900 to free Flow, then mint the four step-1 stills",
