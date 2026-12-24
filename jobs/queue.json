@@ -133713,9 +133713,14 @@
           "at": "2026-12-24T19:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T19:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "At 24 Dec 19:00Z readout use J6841 accepted Stuka evidence: 100+ views PASS, 105/300 impressions FAIL, 2.0/3% CTR FAIL; 445/328 unresolved. Preserve T065.",
+      "remaining_action": "Gathering the latest reads (Hobart's 48 h)",
       "due": "2026-12-24T21:00:00Z",
       "kind": "review",
       "plain": "Collects the first results of the new title and format tests across all three channels and reports them to Ben",
@@ -133729,12 +133734,22 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T19:00Z",
+        "of": 4,
+        "at": "2026-12-24T19:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Gather latest reads",
+          "Fill results table",
+          "Write readout draft",
+          "PR and park rulings for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:018",
+        "WW2:014",
+        "WW2:010",
+        "WW2:006"
+      ]
     },
     {
       "id": "J5437",
