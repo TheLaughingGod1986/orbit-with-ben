@@ -1,5 +1,5 @@
 {
-  "next_id": 6977,
+  "next_id": 6979,
   "jobs": [
     {
       "id": "J0886",
@@ -252480,10 +252480,10 @@
       "title": "HOS 013: 29 December pre-air lane check",
       "needs": "mini",
       "repo": "hos",
-      "body": "J6769 follow-up. Existing upload only; no new upload, spend or Short scheduling. Fresh HOS 48-hour pre-air lane check; verify existing schedule and finishing evidence; report red lane to Chief.\n\nChief (claude, 23 Dec 19:58Z): Reading the lane from topic_wave.py (read only, never --write): a read marked incomplete can still be red. If it already shows a film from a 100,000+ channel in the last 7 days, or more than 6 a day, call it red. More results can only make it busier. If it is incomplete and shows less than that, say unknown, not green. Check that the title pattern matches the film's own phrase, and look through the list of unmatched titles before trusting a zero.",
+      "body": "J6769 follow-up. Existing upload only; no new upload, spend or Short scheduling. Fresh HOS 48-hour pre-air lane check; verify existing schedule and finishing evidence; report red lane to Chief.\n\nChief (claude, 23 Dec 19:58Z): Reading the lane from topic_wave.py (read only, never --write): a read marked incomplete can still be red. If it already shows a film from a 100,000+ channel in the last 7 days, or more than 6 a day, call it red. More results can only make it busier. If it is incomplete and shows less than that, say unknown, not green. Check that the title pattern matches the film's own phrase, and look through the list of unmatched titles before trusting a zero.\n\nChief (claude, 24 Dec 09:45Z): Mini only: it needs scripts/topic_wave.py and the shared daily search allowance (J6976). An empty reply that repeats on a second try counts as none when the wider phrase's searches are complete.",
       "ref": "",
       "film": "013",
-      "stage": "upload",
+      "stage": "scheduled",
       "after": "",
       "eta_min": 120,
       "status": "blocked",
@@ -252518,7 +252518,8 @@
         "condition": "Time reached for 29 December pre-air lane check",
         "check_at": "2026-12-29T09:00:00Z",
         "release": "auto"
-      }
+      },
+      "mini_only": true
     },
     {
       "id": "J6772",
@@ -258863,7 +258864,7 @@
       "title": "WW2 012 Liberty Ships: 48-hour pre-air lane and hook check",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Under Rule 2/6 and J6846, fresh YouTube Data API seven-day lane and 14-day hook check for Liberty Ships K3N5lNolnPs before provisional 26 Dec 17:00Z. Confirm Thursday J5436 review date first. List every live FOH publishAt; P-38 stays 29 Dec unless separately authorized. Record qualifying English longs >4 min from 1k+ channels and any 100k+ channel; red stops scheduling and goes to elected Chief. If hook saturated (5+ uses), propose fresh hooks under rule. Preserve live hand edits, single Option B and no test. GBP 0.\n\nChief (claude, 23 Dec 10:01Z): Do the lane and hook count now; it does not wait for Thursday's review. Use scripts/topic_wave.py read-only (never --write), and list what the pattern did not match. Give both counts in the result.\n\nChief (claude, 23 Dec 10:49Z): Ben confirmed the date on 23 December (\"Ok go with Saturday 26th for Liberty Ships\"): Sat 26 December 17:00 London. It is no longer provisional and no review, formula or job moves it. If this check comes back red, change nothing: park for the Chief, who takes it to Ben. The title and thumbnail stay as they are.\n\nChief (claude, 23 Dec 19:58Z): Reading the lane from topic_wave.py (read only, never --write): a read marked incomplete can still be red. If it already shows a film from a 100,000+ channel in the last 7 days, or more than 6 a day, call it red. More results can only make it busier. If it is incomplete and shows less than that, say unknown, not green. Check that the title pattern matches the film's own phrase, and look through the list of unmatched titles before trusting a zero.",
+      "body": "Under Rule 2/6 and J6846, fresh YouTube Data API seven-day lane and 14-day hook check for Liberty Ships K3N5lNolnPs before provisional 26 Dec 17:00Z. Confirm Thursday J5436 review date first. List every live FOH publishAt; P-38 stays 29 Dec unless separately authorized. Record qualifying English longs >4 min from 1k+ channels and any 100k+ channel; red stops scheduling and goes to elected Chief. If hook saturated (5+ uses), propose fresh hooks under rule. Preserve live hand edits, single Option B and no test. GBP 0.\n\nChief (claude, 23 Dec 10:01Z): Do the lane and hook count now; it does not wait for Thursday's review. Use scripts/topic_wave.py read-only (never --write), and list what the pattern did not match. Give both counts in the result.\n\nChief (claude, 23 Dec 10:49Z): Ben confirmed the date on 23 December (\"Ok go with Saturday 26th for Liberty Ships\"): Sat 26 December 17:00 London. It is no longer provisional and no review, formula or job moves it. If this check comes back red, change nothing: park for the Chief, who takes it to Ben. The title and thumbnail stay as they are.\n\nChief (claude, 23 Dec 19:58Z): Reading the lane from topic_wave.py (read only, never --write): a read marked incomplete can still be red. If it already shows a film from a 100,000+ channel in the last 7 days, or more than 6 a day, call it red. More results can only make it busier. If it is incomplete and shows less than that, say unknown, not green. Check that the title pattern matches the film's own phrase, and look through the list of unmatched titles before trusting a zero.\n\nChief (claude, 24 Dec 09:45Z): Today's shared search allowance has only 470 of 3,000 units left (J6887 and J6975 used 2,530) and it does not renew until 08:00Z tomorrow, so a normal topic_wave.py run (512 units) will refuse to start. Do not raise the limit. Read only what this check needs, through topic_wave.Client and QuotaLedger, the way J6887 did its extra read:\n1. rival films: \"liberty ships\", newest first, last 7 days, medium and long: two searches, 200 units, plus a few for lengths and subscribers;\n2. title hook: one search for the last 14 days, 100 units;\n3. only if a rival search fills all 50 places, a second page for that one, 100 units.\nLeave out the trend and page-one parts. An empty reply counts as none if it repeats. J6848 does the full check on Saturday morning with a fresh allowance.",
       "ref": "",
       "film": "012",
       "stage": "upload",
@@ -258932,7 +258933,8 @@
         "condition": "48 hours before the release on Sat 26 December 17:00 London (date confirmed by Ben): fresh rival-film, hook and schedule check",
         "check_at": "2026-12-24T17:00:00Z",
         "release": "auto"
-      }
+      },
+      "mini_only": true
     },
     {
       "id": "J6848",
@@ -263996,19 +263998,19 @@
       "title": "HOS 137 Accidental Inventions: make the 128 Veo Lite clips",
       "needs": "mini",
       "repo": "hos",
-      "body": "Read `07_Edit-Project/CHIEF_ROW_CHANGES_v02.json` on HOS main first; where it lists a row, it wins over the v04 plate boards. Clips ONLY from kept stills (128 clips; 4 rows `P1:04b.2`, `P5:02c.3`, `S01:R2`, `S02:R2` are code graphics). Confirm HOS 128 (`J6859`) and HOS 136 Trinity (`J6881`) clips have finished or are not contending for Flow per J6852 priority order.\n\n**Mandatory first clip (`order.first`):** Make `P1:01` FIRST, ALONE, to prove the oscilloscope glow on Veo 3.1 - Lite. If `P1:01` fails twice, STOP the entire 12-row `oscilloscope_cluster` (`P1:01`, `P1:02.1`, `P1:02.2`, `P1:04b.1`, `P1:04c.1`, `P1:04c.2`, `P1:04.1`, `P1:04.2`, `P1:04.3`, `P1:04d`, `S01:R1`, `S01:R3`) and park it for the Chief while other non-oscilloscope parts may proceed only if clean.\n\nModel & budget lock (Claude 23 Dec 14:45Z / J6867 Chief ruling): `flow_veo_3_1_lite` ONLY (no Omni), 8 s, 5 credits each. Total cap: 800 Flow credits hard limit (`128 × 5 = 640` cr first try + `32 × 5 = 160` cr retries at 1 in 4). Re-read live Flow price and balance before first mint and log every spend in `05_Analytics/ai_spend/ledger.jsonl`. One Flow job at a time under the shared writer lock. J6620 motion rule: one slow camera move and at most one small motion; hands stay still, nothing handled; append `\"Preserve the supplied composition and object identities throughout; no new objects or writing.\"` One retry per row for a stated fault; reword any policy refusal, never repeat verbatim. Save each clip from its own chat before anything else (J6619 method), strip audio, verify SHA-256 on studio-live. GBP 0 cash.\n",
+      "body": "Read `07_Edit-Project/CHIEF_ROW_CHANGES_v02.json` on HOS main first; where it lists a row, it wins over the v04 plate boards. Clips ONLY from kept stills (128 clips; 4 rows `P1:04b.2`, `P5:02c.3`, `S01:R2`, `S02:R2` are code graphics). Confirm HOS 128 (`J6859`) and HOS 136 Trinity (`J6881`) clips have finished or are not contending for Flow per J6852 priority order.\n\n**Mandatory first clip (`order.first`):** Make `P1:01` FIRST, ALONE, to prove the oscilloscope glow on Veo 3.1 - Lite. If `P1:01` fails twice, STOP the entire 12-row `oscilloscope_cluster` (`P1:01`, `P1:02.1`, `P1:02.2`, `P1:04b.1`, `P1:04c.1`, `P1:04c.2`, `P1:04.1`, `P1:04.2`, `P1:04.3`, `P1:04d`, `S01:R1`, `S01:R3`) and park it for the Chief while other non-oscilloscope parts may proceed only if clean.\n\nModel & budget lock (Claude 23 Dec 14:45Z / J6867 Chief ruling): `flow_veo_3_1_lite` ONLY (no Omni), 8 s, 5 credits each. Total cap: 800 Flow credits hard limit (`128 × 5 = 640` cr first try + `32 × 5 = 160` cr retries at 1 in 4). Re-read live Flow price and balance before first mint and log every spend in `05_Analytics/ai_spend/ledger.jsonl`. One Flow job at a time under the shared writer lock. J6620 motion rule: one slow camera move and at most one small motion; hands stay still, nothing handled; append `\"Preserve the supplied composition and object identities throughout; no new objects or writing.\"` One retry per row for a stated fault; reword any policy refusal, never repeat verbatim. Save each clip from its own chat before anything else (J6619 method), strip audio, verify SHA-256 on studio-live. GBP 0 cash.\n\n\nChief (claude, 24 Dec 09:45Z): All 128 stills are kept: STILL_DECISIONS_v02.json is on history-of-science main (PRs #1313 and #1315 merged). Make the last 11 clips now, 55 credits (675 of 800), then the clip manifest and the hand-over to J6901. Flow lock was free at 09:12Z. When it is finished, J5668 (surgery stills) has Flow next.",
       "ref": "HOS PR #1263 (d4dfebe4)",
       "film": "137",
       "stage": "picture",
       "after": "J6898",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-24T08:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T15:35Z",
-      "result": "Waiting for: Waiting for 11-still 0-cr remint (J6968, remint_11_spec_v01.json) and independent non-maker QA (J6969) to land STILL_DECISIONS_v02.json before minting final 11 Veo Lite clips (55 cr -> 675/800 cr).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T15:35Z",
@@ -264330,34 +264332,9 @@
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
-      "progress": {
-        "step": 5,
-        "of": 8,
-        "at": "2026-12-24T09:14Z",
-        "by": "gemini",
-        "plan": [
-          "Check inputs & build kept-still prompts",
-          "Make & visually verify P1:01 oscilloscope clip",
-          "Make kept Part 01-02 clips",
-          "Make kept Part 03-04 clips",
-          "Make kept Part 05 & Shorts clips",
-          "Make remaining 10 clips after still fixes pass QA",
-          "Run take-2 retries & verify all 128 clips on NAS",
-          "Commit manifest PR & hand off to J6901 QA"
-        ],
-        "note": "09:14Z: All 9 t02 retries complete (DONE_RC=0): 8/9 HARVESTED & verified CLEAN on 0-8s moving video (P3:02.2, P3:04, P4:"
-      },
       "taskKeys": [
         "HOS:137"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 09:22Z 24 Dec: J6968 (11-still 0-cr remint) still claimed by gemini at step 0/4 (ETA 10:18Z); J6969 (non-maker QA) still open/unclaimed; HOS main has only 137 STILL_DECISIONS_v01.json, no v02. Final 11 Veo Lite clips (55 cr) must wait for J6969 to land STILL_DECISIONS_v02.json.",
-        "check_at": "2026-12-24T11:15:00Z",
-        "last_recheck": "J6973",
-        "checked_at": "2026-12-24T09:21:52+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6901",
@@ -269772,13 +269749,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T09:39Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T09:37Z",
-      "result": "parked for Chief: lane UNKNOWN (0.0/day observed, no 100k+; 'darwin and wallace' long search empty twice). Accept empty reply as green or re-read; review/merge PR #2272 (laneChecks entry makes HOS:013 unscored meanwhile)",
+      "result": "Chief (claude, 24 Dec) accepted the lane as GREEN, 0.0 a day and no big channel: the short search came back empty twice, and the three other searches were complete with nothing that counts. PR #2272 merged. The 29 December check (J6771) still runs.",
       "history": [
         {
           "at": "2026-12-24T09:37Z",
@@ -269811,7 +269788,7 @@
           "what": "blocked: parked for Chief: lane UNKNOWN (0.0/day observed, no 100k+; 'darwin and wallace' long search empty twice). Accept empty reply as green or re-read; review/merge PR #2272 (laneChecks entry makes HOS:013 unscored meanwhile)"
         }
       ],
-      "remaining_action": "Report and park for Chief",
+      "remaining_action": "",
       "due": "2026-12-25T18:00:00Z",
       "kind": "studio",
       "plain": "Check the Darwin release lane on YouTube Data API (Mini only, read-only)",
@@ -269831,7 +269808,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "done_at": "2026-12-24T09:45Z"
     },
     {
       "id": "J6976",
@@ -269906,6 +269884,77 @@
         "note": "Posted studio thread report for PR #2273 (commit e7058a0ae2)"
       },
       "done_ref": "PR #2273"
+    },
+    {
+      "id": "J6977",
+      "title": "Mini disk: about 6 GB free; find what fills it and free at least 30 GB safely",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude, 24 Dec). The Mini's own disk has been at 4 to 6 GB free since about 06:00Z, though J5767 left it at 20 GB on 13 December. If it fills, every agent stops. GBP 0.\n1. Is nas_offload.py (it was PID 44863) still moving files, or stuck on one? Give its log's last lines and how much it has moved. If it has moved nothing for an hour, say so and stop it cleanly; never start a second copy beside it.\n2. List the 25 largest folders on the internal disk with their last-used dates. Name what grew since 13 December.\n3. Free space in this order, checking each step: caches that rebuild themselves; clean worktrees of finished jobs (branch pushed or merged, nothing uncommitted); finished films' renders, clips and build folders that already have a checksum-matched copy on the NAS (studio-live or mac-mini-archive). Anything without a verified copy goes to the NAS first by the normal method, and the Mini copy goes only on a full match.\n4. Stop it filling again: name each script or job that writes frames, clips or renders to the internal disk instead of $STUDIO_SCRATCH on the SSD, and fix the path in a PR if it is one line. Otherwise list them.\nLeave alone: J6900 and J5668 folders under ~/_desk while those jobs run, the signed-in browser profiles, anything you did not make and cannot match to a finished job, and everything on the NAS. No restart, no log out. If you cannot tell whether something is needed, leave it and list it.\nReport free space before and after, what was removed and where its copy is.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T09:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T09:45Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Mini disk: about 6 GB free; find what fills it and free at least 30 GB safely",
+      "due": "2026-12-24T18:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Frees up space on the Mac mini, which is nearly full, so work does not stop over Christmas",
+      "mini_only": true,
+      "urgent": true
+    },
+    {
+      "id": "J6978",
+      "title": "Uranus long: launch-morning rival check, Sunday 27 December",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude, 24 Dec). Film OWB:033, whichever Uranus video is scheduled for Sunday 27 December 18:00 London (oASsmqZfWU4, or its replacement if Ben approves the improved cut and J6920 has run). J6887 read the lane as unknown on 24 December: 2 rivals seen in about 2.5 days, and the only big-channel film (ATK1qeG6HSY, 17 December) leaves the 7-day window at 23:00Z tonight.\nRead-only, GBP 0: scripts/topic_wave.py, or its Client for the searches alone. Newest first, last 7 days, \"uranus\" and \"uranus planet\", medium and long. Ask for more pages until the 7 days are covered or 1,500 units are used. Strike out games, astrology, jokes and other languages by hand. 3 a day or fewer and no 100,000+ channel is green; over 3 to 6 amber; over 6, or any new big-channel film since 17 December, is red. Red: change nothing, park it for the Chief at once. The film has already moved once. Add a dated laneChecks entry by hand, PR in jobs/reviews/<this job>/. Never open or play a public video.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T09:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T09:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Uranus long: launch-morning rival check, Sunday 27 December",
+      "due": "2026-12-27T12:00:00Z",
+      "for": "gemini",
+      "kind": "studio",
+      "plain": "Counts the rival films out this week on Uranus on the morning ours goes out",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "Launch morning, Sunday 27 December, after the daily search allowance renews at 08:00Z",
+        "check_at": "2026-12-27T08:10:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [

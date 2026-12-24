@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J6977, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6736 | mini | blocked | gemini | – | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 | J6749 | mini | blocked | – | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
-| J6771 | mini | blocked | – | – | 013 upload · review · HOS 013: 29 December pre-air lane check |  |
+| J6771 | mini | blocked | – | – | 013 scheduled · review · HOS 013: 29 December pre-air lane check |  |
 | J6772 | mini | blocked | – | – | 013 upload · review · HOS 013: 6-hour launch read |  |
 | J6773 | mini | blocked | – | – | 013 upload · review · HOS 013: 48-hour launch read |  |
 | J6774 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 post-public start confirmation |  |
@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6894 | mini | blocked | – | – | 128 upload · for gemini · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
-| J6900 | mini | blocked | gemini | – | 137 picture · video · HOS 137 Accidental Inventions: make the 128 Veo Lite clips | HOS PR #1263 (d4dfebe4) |
+| J6900 | mini | open (after J6898) | – | – | 137 picture · video · HOS 137 Accidental Inventions: make the 128 Veo Lite clips | HOS PR #1263 (d4dfebe4) |
 | J6901 | mini | open (after J6900) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 128 clips | HOS PR #1263 (d4dfebe4) |
 | J6908 | any | open | – | – | 136 thumbs · for codex · review · HOS 136 Trinity: non-maker phone check of 3 thumbnails (J6886, PR #1275) |  |
 | J6909 | cloud | open (after J6908) | – | – | 136 thumbs · for claude · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
@@ -99,11 +99,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6963 | mini | open | – | – | 136 edit · for codex · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 | J6964 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-24 |  |
 | J6974 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6975 | mini | blocked | claudecode | – | 013 upload · studio · HOS 013: 24 December pre-air lane check by the YouTube Data API |  |
+| J6977 | mini | open | – | – | for claudecode · assembly · Mini disk: about 6 GB free; find what fills it and free at least 30 GB safely |  |
+| J6978 | mini | blocked | – | – | for gemini · studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
 
 Recently finished:
 
 - J6976 done: jobs.py: keep topic_wave.py jobs Mini-only in MINI_HARD and STUDIO_BLOCK (Opened PR #2273 (commit e7058a0ae2, branch j6976-topic-wave-mini-only) adding \btopic_wave(?:\.py)?\b to MINI_HARD, MINI_ONLY and STUDIO_BLOCK in scripts/jobs.py plus regression tests in scripts/test_jobs.py (78/78 test_jobs.py and 197/197 suite PASS; live J6771 verified macbook_portable=False). Ready for Chief merge before J6771 reopens 2026-12-29T09:00:00Z; J6771 hold untouched. GBP 0.)
+- J6975 done: HOS 013: 24 December pre-air lane check by the YouTube Data API (Chief (claude, 24 Dec) accepted the lane as GREEN, 0.0 a day and no big channel: the short search came back empty twice, and the three other searches were complete with nothing that counts. PR #2272 merged. The 29 December check (J6771) still runs.)
 - J6973 done: Verify condition for J6900 (Condition for J6900 NOT MET at 09:22Z: J6968 remint claimed by gemini step 0/4 (ETA 10:18Z), J6969 QA open, no 137 STILL_DECISIONS_v02.json on HOS main. Re-armed J6900 hold (--type input --recheck J6973), next check 11:15Z. No spend, no upload.)
 - J6972 done: Verify condition for J5668 (Condition NOT MET in substance at 09:45Z: J6900-clips.done exists (exit 0, 08:54Z), but J6900 still has its final 11 Accidental Inventions Veo Lite clips (55 cr) to make; J6968 + J6969 are done and STILL_DECISIONS_v02.json is on HOS main, so those go to Flow first (one Flow job at a time, Accidental Inventions first). J5668 wait refreshed with --recheck J6972, next check 12:00Z.)
 - J6971 done: Verify condition for J4089 (Condition NOT met: J4089 stays blocked on typed input wait (--recheck J6971, next check 2026-12-28T09:00:00Z). Verified 2026-12-24 09:22Z via Mini daily snapshots 2026-12-24.json (06:40:10Z, through 2026-12-22), channel_daily.json (populated through 2026-12-21), studio_ctr.json (07:17:33Z), and 2026-12-21..23.json (no live YTA API .env or Studio CDP 9223 on MacBook): iyvWYFP_ETA 23 Nov anomaly persists unchanged in lifetime (1,080v / 147m / 1 sub / 17s AVD / 67.49% APV; studio_ctr 1,080v / 38.9% stayed / 18s / 67.5%); 23 Nov rolled out of last28 after 2026-12-22.json (which still showed 6v / 9m / 294s / 1,131.09%), leaving last28 1v / 0m / 5s / 19.42% (11 Dec view only) and last7 absent. channel_daily 2026-11-23 remains 61v / 16m. Watch-minute gaps persist with 0 view gap: last7 (2026-12-16..2026-12-21, 27 videos) 3,971v match, 653m daily sum vs 648m per-video (5m gap); last28 (2026-11-25..2026-12-21, 54 videos) 14,136v match, 2,116m daily sum vs 2,106m per-video (10m gap). No independent Chief reconciliation ruling found since J4276 (1 Dec); unchanged across 8 reads over 24 days. Quarantine intact; no rule promotion; GBP0 spend; queue-only changes (no PR).)
@@ -112,4 +114,3 @@ Recently finished:
 - J6968 done: HOS 137 Accidental Inventions: remint 11 non-KEEP/policy stills (0 cr) (done)
 - J6967 done: Verify condition for J6964 (Condition NOT met at 08:34Z: J6900 batch still running (run_all_kept.sh PID 22619, group 05 of 7; runner PID 92749 holds studio-9222.lock per lsof; J6900-clips.done absent). J6964 kept blocked: jobs.py wait --type input --recheck J6967, check-at 2026-12-24T10:30Z. No reopen, no Studio touch.)
 - J6966 done: Verify condition for J5668 (Condition NOT met at 07:21Z: J6900 HOS 137 clip batch still running (pid 59270 alive, log at 56 Creates / 54 VIDEO OK of ~118, J6900-clips.done absent). J5668 kept waiting (type input, last_recheck J6966, check_at 09:00Z, ~62 Creates left at ~1 min each).)
-- J6965 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (25 OWB + 10 HOS longs (112 OWB + 46 HOS Shorts; HOS 0-view Short OhdDVA9kWBk omitted); CTR hits vs 4%: OWB 5/25 (7WOH8YGkPgU 7.1%, h8HGfyShEHI 5.2%, 6bbbvfCx6zY 5.0%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 9.5%, VbPubYd6Fbs 7.6%, uAomPaOBrM8 6.7%, YqCWYlv_LCY 6.7%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.1%); studio_reach morning no-op (24 Dec); commit 654ccdfec2; board published; £0)
