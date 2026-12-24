@@ -272256,13 +272256,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-24T15:33Z",
-      "eta": "2026-12-24T17:33Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T14:56Z",
-      "result": "",
+      "result": "Closed stale blocked status (acting Chief gemini): Chief of Staff ruling already recorded at 15:05Z in jobs/reviews/J7007/CHIEF_RULING.md (commit a8de941c27, KEEP 0 / FIX 7, Step-3 12-row plan); HOS PR #1332 (3bb47694) & #1333 (80144241) already merged and Step 3 executed in J7008 (done 15:21Z, PR #1334); NAS SHA256SUMS_STEP2_BATCH_B.txt 14/14 OK; no maker re-judgment by gemini. Next Chief duty is J7009 (Step-3 non-maker check, PR #1335). J5668 remains held. GBP 0, 0 cr.",
       "history": [
         {
           "at": "2026-12-24T14:56Z",
@@ -272308,6 +272308,11 @@
           "at": "2026-12-24T15:33Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T15:33Z",
+          "by": "gemini",
+          "what": "done: Closed stale blocked status (acting Chief gemini): Chief of Staff ruling already recorded at 15:05Z in jobs/reviews/J7007/CHIEF_RULING.md (commit a8de941c27, KEEP 0 / FIX 7, Step-3 12-row plan); HOS PR #1332 (3bb47694) & #1333 (80144241) already merged and Step 3 executed in J7008 (done 15:21Z, PR #1334); NAS SHA256SUMS_STEP2_BATCH_B.txt 14/14 OK; no maker re-judgment by gemini. Next Chief duty is J7009 (Step-3 non-maker check, PR #1335). J5668 remains held. GBP 0, 0 cr."
         }
       ],
       "remaining_action": "Waiting for Chief ruling",
@@ -272331,7 +272336,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "a8de941c27"
     },
     {
       "id": "J7008",
