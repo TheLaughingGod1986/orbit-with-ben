@@ -271101,13 +271101,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T12:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T12:00Z",
-      "result": "parked for Chief: J5668 condition MET at 12:20Z 24 Dec. J6900 done 10:10Z (manifest HOS PR #1316, QA J6901 PR #1318); J6991 retries done (.done=0, 11:56Z); no Flow writer claimed or open (J6992 is 0-cr QA; 137 rows have used their one retry). Recheck recorded on J5668 (last_recheck J6993). Chief run: python3 scripts/jobs.py reopen J5668 --reason 'J6993: J6900 + J6991 done, Flow free; start recovery per CHIEF_RULING_RECOVERY_v01.md; keep 9222 free 16:55-18:00Z' --git",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T12:00Z",
@@ -271128,6 +271128,11 @@
           "at": "2026-12-24T12:10Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J5668 condition MET at 12:20Z 24 Dec. J6900 done 10:10Z (manifest HOS PR #1316, QA J6901 PR #1318); J6991 retries done (.done=0, 11:56Z); no Flow writer claimed or open (J6992 is 0-cr QA; 137 rows have used their one retry). Recheck recorded on J5668 (last_recheck J6993). Chief run: python3 scripts/jobs.py reopen J5668 --reason 'J6993: J6900 + J6991 done, Flow free; start recovery per CHIEF_RULING_RECOVERY_v01.md; keep 9222 free 16:55-18:00Z' --git"
+        },
+        {
+          "at": "2026-12-24T12:19Z",
+          "by": "chief",
+          "what": "reopened: Chief review sweep PASS: J5668 condition MET and J5668 reopened. J6900 done 10:10Z and J6991 done 11:56Z (both .done markers 0; J6991 pid 36172 not running). No job claimed; studio-9222.lock not held. Recovery plans present in ~/_desk/J5668/recovery. J5668 reopened to start recovery per CHIEF_RULING_RECOVERY_v01.md, keeping port 9222 free 16:55-18:00Z. Close this verification. GBP 0."
         }
       ],
       "remaining_action": "Verify readiness: Mint the four step-1 stills once J6900 frees Flow",
@@ -271142,15 +271147,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-24T12:09Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "open_claim": true
     }
   ],
   "focus": [
