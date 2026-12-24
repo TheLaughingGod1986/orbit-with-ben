@@ -6351,9 +6351,14 @@
           "at": "2026-12-24T11:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T11:08Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Reviewed PR #2275 POST_AIR_PREP.md and PRE_AIR_BASELINE.md; verified 07_Content-Ops/.env and CDP 9223 active on Mini"
         }
       ],
-      "remaining_action": "Mini only: pull YTA curves (07_Content-Ops/.env) + YouTube Studio read (9223) for HXacmpYkXcA & McBNig_XScA (prep PR #2275), write REVIEW.md",
+      "remaining_action": "Pulling YTA 100-row retention curves and matched-window YouTube Studio metrics (CDP 9223) for HXacmpYkXcA and McBNig_XScA",
       "kind": "review",
       "plain": "Checking whether three new Shorts held viewers better through seconds four to six after small changes to the second shot, the number and the ending",
       "rerouted_from": {
@@ -6368,16 +6373,21 @@
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-24T10:11Z",
-        "by": "macbook-2",
+        "at": "2026-12-24T11:08Z",
+        "by": "gemini",
         "plan": [
           "Gather cut meta and 033 status",
           "Pull Studio retention and metrics",
           "Compute 4-6 s drops vs baseline",
           "Write readout and open PR",
           "Post thread report and close"
-        ]
-      }
+        ],
+        "note": "Reviewed PR #2275 POST_AIR_PREP.md and PRE_AIR_BASELINE.md; verified 07_Content-Ops/.env and CDP 9223 active on Mini"
+      },
+      "taskKeys": [
+        "OWB:032",
+        "OWB:033"
+      ]
     },
     {
       "id": "J2813",
