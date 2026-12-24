@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6963 | mini | open | – | – | 136 edit · for codex · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 | J6964 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-24 |  |
 | J6974 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6977 | mini | open | – | – | for claudecode · assembly · Mini disk: about 6 GB free; find what fills it and free at least 30 GB safely |  |
+| J6977 | mini | claimed | claudecode | 2026-12-24T10:46Z | for claudecode · assembly · Mini disk: about 6 GB free; find what fills it and free at least 30 GB safely |  |
 | J6978 | mini | blocked | – | – | for gemini · studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
 
 Recently finished:
