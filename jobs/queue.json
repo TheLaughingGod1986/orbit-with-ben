@@ -264005,16 +264005,21 @@
           "at": "2026-12-24T07:26Z",
           "by": "gemini",
           "what": "step 3 of 8 done: 07:26Z monitor: run_all_kept.sh PID 22618 alive, Group 03 PID 59270; 58 VIDEO OK (P1 22/22, P2 25/26 + P2:05.3 FAILED_POLICY 0 cr, P3 11/21) + 290/800 cr, GBP 0, no Omni; .done absent; disk 5.0 GiB free (nas_offload PID 44863 active)"
+        },
+        {
+          "at": "2026-12-24T07:31Z",
+          "by": "gemini",
+          "what": "step 3 of 8 done: 07:32Z monitor: run_all_kept.sh PID 22618 alive, Group 03 PID 59270; 62 VIDEO OK (P1 22/22, P2 25/26 + P2:05.3 FAILED_POLICY 0 cr, P3 15/21) + 310/800 cr (bal 8465, GBP 0, no Omni); inspected P3:02.3-P3:03e.2 (11/11 CLEAN on 0-8s moving video); disk 4.9 GiB free"
         }
       ],
-      "remaining_action": "Monitoring detached Flow batch on Part 03-05 & Shorts; SHA-256 verifying & 0-8s moving-video inspecting Part 03 clips (58 made)",
+      "remaining_action": "Monitoring detached Flow batch on Part 03-05 & Shorts; inspecting Part 03 clips (62 made, P3:04b.1 minting)",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
         "step": 3,
         "of": 8,
-        "at": "2026-12-24T07:26Z",
+        "at": "2026-12-24T07:31Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -264026,7 +264031,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "07:26Z monitor: run_all_kept.sh PID 22618 alive, Group 03 PID 59270; 58 VIDEO OK (P1 22/22, P2 25/26 + P2:05.3 FAILED_PO"
+        "note": "07:32Z monitor: run_all_kept.sh PID 22618 alive, Group 03 PID 59270; 62 VIDEO OK (P1 22/22, P2 25/26 + P2:05.3 FAILED_PO"
       },
       "taskKeys": [
         "HOS:137"
