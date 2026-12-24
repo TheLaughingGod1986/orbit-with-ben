@@ -154737,13 +154737,13 @@
       "stage": "picture",
       "after": "J6897",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T17:14Z",
-      "eta": "2026-12-24T19:14Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "",
+      "result": "parked for Chief: all 38 rows done (32 corrected deliverables verified on NAS, sha+frames+silent+coverage 0 problems; 6 Part01 rows no-change, superseded by J5663). Records PR HOS #1337 head 6c0eba55 (FINAL_38ROW_DELIVERABLES_v01.json + report + builder), check_all PASS. Chief: merge #1337, then close J5668 so J5678 then J5669 can start. Flag for J5669: P4:07a speck f128-f129 at its 5.35 s out-point. GBP 0, 0 credits, no generation/upload; not picture PASS.",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -155389,6 +155389,11 @@
           "at": "2026-12-24T17:18Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: 38/38 rows settled: 32 corrected files verified on NAS (0 problems), 6 Part01 rows superseded by J5663. Records PR HOS #1337 (6c0eba55), check_all PASS. Flag for J5669: P4:07a 2-frame speck at its out-point."
+        },
+        {
+          "at": "2026-12-24T17:18Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: all 38 rows done (32 corrected deliverables verified on NAS, sha+frames+silent+coverage 0 problems; 6 Part01 rows no-change, superseded by J5663). Records PR HOS #1337 head 6c0eba55 (FINAL_38ROW_DELIVERABLES_v01.json + report + builder), check_all PASS. Chief: merge #1337, then close J5668 so J5678 then J5669 can start. Flag for J5669: P4:07a speck f128-f129 at its 5.35 s out-point. GBP 0, 0 credits, no generation/upload; not picture PASS."
         }
       ],
       "remaining_action": "Waiting for the Chief to merge HOS PR #1337 and close the job",
