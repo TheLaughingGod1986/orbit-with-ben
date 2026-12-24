@@ -271127,13 +271127,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T12:09Z",
-      "eta": "2026-12-24T14:09Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T12:00Z",
-      "result": "",
+      "result": "parked for Chief: J5668 condition MET at 12:20Z 24 Dec. J6900 done 10:10Z (manifest HOS PR #1316, QA J6901 PR #1318); J6991 retries done (.done=0, 11:56Z); no Flow writer claimed or open (J6992 is 0-cr QA; 137 rows have used their one retry). Recheck recorded on J5668 (last_recheck J6993). Chief run: python3 scripts/jobs.py reopen J5668 --reason 'J6993: J6900 + J6991 done, Flow free; start recovery per CHIEF_RULING_RECOVERY_v01.md; keep 9222 free 16:55-18:00Z' --git",
       "history": [
         {
           "at": "2026-12-24T12:00Z",
@@ -271149,6 +271149,11 @@
           "at": "2026-12-24T12:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T12:10Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J5668 condition MET at 12:20Z 24 Dec. J6900 done 10:10Z (manifest HOS PR #1316, QA J6901 PR #1318); J6991 retries done (.done=0, 11:56Z); no Flow writer claimed or open (J6992 is 0-cr QA; 137 rows have used their one retry). Recheck recorded on J5668 (last_recheck J6993). Chief run: python3 scripts/jobs.py reopen J5668 --reason 'J6993: J6900 + J6991 done, Flow free; start recovery per CHIEF_RULING_RECOVERY_v01.md; keep 9222 free 16:55-18:00Z' --git"
         }
       ],
       "remaining_action": "Verify readiness: Mint the four step-1 stills once J6900 frees Flow",
