@@ -262155,9 +262155,14 @@
           "at": "2026-12-24T01:35Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T01:41Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: Assembler ported (~/_desk/J6884/tools/assemble_v01_j6884.py); 10-row smoke render looked right; VO stem 610.765 s with the 4 card joins in pure silence; sfx_kit level PASS (VO -19.7, SFX -48.4 LUFS); full render 20/155 segments"
         }
       ],
-      "remaining_action": "Port the HOS 128 render to read the cut list, then start the silent-bed render",
+      "remaining_action": "Silent-bed render running (nohup, ~/_desk/logs/J6884-render.log); then picture_qa, polish_gate, loudness",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Assembles the 610.765 s first cut of the Trinity Test film",
@@ -262167,17 +262172,17 @@
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-24T01:19Z",
+        "at": "2026-12-24T01:41Z",
         "by": "claudecode",
         "plan": [
-          "Check inputs and ruling",
+          "Check inputs",
           "Build cut list",
-          "Silent-bed picture render",
-          "VO+SFX stems and mix",
+          "Port assembler + render silent-bed cut",
           "Run gates and fix",
-          "Save cut to studio-live and NAS"
+          "Ear-sync 8 word edges",
+          "Save cut, list, hashes + hand off"
         ],
-        "note": "Step 2 done: cut list ~/_desk/J6884/CUT_LIST_v01.json, 159 segments, 610.765 s exact, 0 problems, 154 files hash-match. "
+        "note": "Assembler ported (~/_desk/J6884/tools/assemble_v01_j6884.py); 10-row smoke render looked right; VO stem 610.765 s with t"
       }
     },
     {
