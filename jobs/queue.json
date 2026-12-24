@@ -269930,13 +269930,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T09:46Z",
-      "eta": "2026-12-24T10:46Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-24T09:45Z",
-      "result": "",
+      "result": "Mini internal disk 6.2 -> 29 GB free (23 GB, short of 30). nas_offload 44863 alive (last NAS write 09:03Z), left running. Removed 45 clean pushed worktrees of done jobs in ~/_desk (list ~/_desk/J6977cc/removed*.json; non-cache ignored files kept in J6977cc/kept). Moved J6889/fullcheck + J6431/dl2 sha-matched to /Volumes/MiniWork/scratch/J6977-from-desk-*. Remaining 20.5 GB = Chrome code_sign_clone held by running Chrome (needs restart: Chief/Ben). Cause: ~/_desk job worktrees on internal disk; mini_repair only cleans /tmp worktrees; not one-line, no PR, listed for Chief. Report on #99.",
       "history": [
         {
           "at": "2026-12-24T09:45Z",
@@ -269962,6 +269962,11 @@
           "at": "2026-12-24T09:54Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: 45 clean done-job worktrees removed; J6889 fullcheck + J6431 dl2 moved sha-matched to MiniWork scratch: 6.2 -> 29 GB free"
+        },
+        {
+          "at": "2026-12-24T09:55Z",
+          "by": "claudecode",
+          "what": "done: Mini internal disk 6.2 -> 29 GB free (23 GB, short of 30). nas_offload 44863 alive (last NAS write 09:03Z), left running. Removed 45 clean pushed worktrees of done jobs in ~/_desk (list ~/_desk/J6977cc/removed*.json; non-cache ignored files kept in J6977cc/kept). Moved J6889/fullcheck + J6431/dl2 sha-matched to /Volumes/MiniWork/scratch/J6977-from-desk-*. Remaining 20.5 GB = Chrome code_sign_clone held by running Chrome (needs restart: Chief/Ben). Cause: ~/_desk job worktrees on internal disk; mini_repair only cleans /tmp worktrees; not one-line, no PR, listed for Chief. Report on #99."
         }
       ],
       "remaining_action": "Naming scripts that write renders to the internal disk; then report",

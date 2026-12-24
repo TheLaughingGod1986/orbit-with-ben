@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:021.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J6977, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -99,11 +99,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6963 | mini | open | – | – | 136 edit · for codex · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 | J6964 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-24 |  |
 | J6974 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6977 | mini | claimed | claudecode | 2026-12-24T10:46Z | for claudecode · assembly · Mini disk: about 6 GB free; find what fills it and free at least 30 GB safely |  |
 | J6978 | mini | blocked | – | – | for gemini · studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
 
 Recently finished:
 
+- J6977 done: Mini disk: about 6 GB free; find what fills it and free at least 30 GB safely (Mini internal disk 6.2 -> 29 GB free (23 GB, short of 30). nas_offload 44863 alive (last NAS write 09:03Z), left running. Removed 45 clean pushed worktrees of done jobs in ~/_desk (list ~/_desk/J6977cc/removed*.json; non-cache ignored files kept in J6977cc/kept). Moved J6889/fullcheck + J6431/dl2 sha-matched to /Volumes/MiniWork/scratch/J6977-from-desk-*. Remaining 20.5 GB = Chrome code_sign_clone held by running Chrome (needs restart: Chief/Ben). Cause: ~/_desk job worktrees on internal disk; mini_repair only cleans /tmp worktrees; not one-line, no PR, listed for Chief. Report on #99.)
 - J6976 done: jobs.py: keep topic_wave.py jobs Mini-only in MINI_HARD and STUDIO_BLOCK (Opened PR #2273 (commit e7058a0ae2, branch j6976-topic-wave-mini-only) adding \btopic_wave(?:\.py)?\b to MINI_HARD, MINI_ONLY and STUDIO_BLOCK in scripts/jobs.py plus regression tests in scripts/test_jobs.py (78/78 test_jobs.py and 197/197 suite PASS; live J6771 verified macbook_portable=False). Ready for Chief merge before J6771 reopens 2026-12-29T09:00:00Z; J6771 hold untouched. GBP 0.)
 - J6975 done: HOS 013: 24 December pre-air lane check by the YouTube Data API (Chief (claude, 24 Dec) accepted the lane as GREEN, 0.0 a day and no big channel: the short search came back empty twice, and the three other searches were complete with nothing that counts. PR #2272 merged. The 29 December check (J6771) still runs.)
 - J6973 done: Verify condition for J6900 (Condition for J6900 NOT MET at 09:22Z: J6968 remint claimed by gemini step 0/4 (ETA 10:18Z), J6969 QA open, no 137 STILL_DECISIONS_v02.json on HOS main. Re-armed J6900 hold (--type input --recheck J6973), next check 11:15Z. No spend, no upload.)
@@ -113,4 +113,3 @@ Recently finished:
 - J6969 done: HOS 137 Accidental Inventions: non-maker check of the 11 reminted stills (Non-maker QA (claudecode; maker gemini): all 11 J6968 reminted HOS 137 stills KEEP after full-res + zoom-crop checks. No text on the 8 text rows (P5:03b.2 blank staves only), P1:04.2 hands clear, P1:06a.4/P2:05.3 zero people, S02:R3 768x1376 full-bleed, HOS style, no Orbit/Explorer. 11/11 SHA-256 match STILLS_MANIFEST_v02 + SHA256SUMS; receipts 8155->8155, 0 cr, GBP 0. STILL_DECISIONS_v02.json 128/128 KEEP (117 carried + 11) in HOS PR #1315 (check_all ALL CHECKS PASS), parked for Chief merge. J6900 unblocked for final 11 Veo Lite clips (55 cr -> 675/800).)
 - J6968 done: HOS 137 Accidental Inventions: remint 11 non-KEEP/policy stills (0 cr) (done)
 - J6967 done: Verify condition for J6964 (Condition NOT met at 08:34Z: J6900 batch still running (run_all_kept.sh PID 22619, group 05 of 7; runner PID 92749 holds studio-9222.lock per lsof; J6900-clips.done absent). J6964 kept blocked: jobs.py wait --type input --recheck J6967, check-at 2026-12-24T10:30Z. No reopen, no Studio touch.)
-- J6966 done: Verify condition for J5668 (Condition NOT met at 07:21Z: J6900 HOS 137 clip batch still running (pid 59270 alive, log at 56 Creates / 54 VIDEO OK of ~118, J6900-clips.done absent). J5668 kept waiting (type input, last_recheck J6966, check_at 09:00Z, ~62 Creates left at ~1 min each).)
