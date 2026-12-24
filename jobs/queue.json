@@ -270826,13 +270826,13 @@
       "stage": "picture",
       "after": "J6989",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-24T11:24Z",
-      "eta": "2026-12-24T13:24Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T10:44Z",
-      "result": "",
+      "result": "Elected Acting Chief (gemini) PASS & closed: independently verified all 4 reminted stills on NAS (4-up sheet + 4 full-res 1376x768 PNGs + P3:03d.2 vs P3:03d.1 side by side + 4x zoom crops of P4:04d.2 badge and medicine bottles): P1:06.3 warmly lit bulb on frame 0 (no text/dials), P3:03d.2 round spiderweb-cracked globe flask + blank tag with thin dust and zero cobwebs (continuity across 1903->1909 accepted), P4:04d.2 strictly one custodian helmet (badge ~25 px embossed blob & bottle squiggles illegible), P5:05a.3 clearly melted drooping chocolate in plain wrapper. Verified 153/153 SHA256SUMS OK, 128/128 STILL_DECISIONS_v03 match (124 unchanged KEEPs + 4 remints), 0-cr receipts (8100->8100, GBP 0), privacy clean, CI checks PASS except known pre-existing main test_hos137_flow_pricing.py. HOS PR #1319 (71375caf) and PR #1320 (f2888215, STILL_DECISIONS_v03.json 128/128 KEEP) both merged to HOS main (concurrent Chief sweep merged both and left J6990 open; closed done here). J6991 (18 retry Veo 3.1 - Lite clips, 90 cr -> 765/800) is now unblocked; GBP 0.",
       "history": [
         {
           "at": "2026-12-24T10:44Z",
@@ -270878,6 +270878,11 @@
           "at": "2026-12-24T11:24Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T11:24Z",
+          "by": "gemini",
+          "what": "done: Elected Acting Chief (gemini) PASS & closed: independently verified all 4 reminted stills on NAS (4-up sheet + 4 full-res 1376x768 PNGs + P3:03d.2 vs P3:03d.1 side by side + 4x zoom crops of P4:04d.2 badge and medicine bottles): P1:06.3 warmly lit bulb on frame 0 (no text/dials), P3:03d.2 round spiderweb-cracked globe flask + blank tag with thin dust and zero cobwebs (continuity across 1903->1909 accepted), P4:04d.2 strictly one custodian helmet (badge ~25 px embossed blob & bottle squiggles illegible), P5:05a.3 clearly melted drooping chocolate in plain wrapper. Verified 153/153 SHA256SUMS OK, 128/128 STILL_DECISIONS_v03 match (124 unchanged KEEPs + 4 remints), 0-cr receipts (8100->8100, GBP 0), privacy clean, CI checks PASS except known pre-existing main test_hos137_flow_pricing.py. HOS PR #1319 (71375caf) and PR #1320 (f2888215, STILL_DECISIONS_v03.json 128/128 KEEP) both merged to HOS main (concurrent Chief sweep merged both and left J6990 open; closed done here). J6991 (18 retry Veo 3.1 - Lite clips, 90 cr -> 765/800) is now unblocked; GBP 0."
         }
       ],
       "remaining_action": "Chief: merge HOS PR #1320 (after #1319)",
