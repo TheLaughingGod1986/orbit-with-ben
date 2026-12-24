@@ -269635,9 +269635,14 @@
           "at": "2026-12-24T21:30Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: the brief says gemini and claudecode both worked on hos136_cut_v02, so claudecode is not independent and can't mark it. The relay opened it to claudecode because the Codex pin is out until 26 Dec 22:06Z. Please reroute to cursor or Claude cloud, or wait for codex. No work done, GBP 0."
+        },
+        {
+          "at": "2026-12-24T21:45Z",
+          "by": "chief",
+          "what": "condition recorded; next verification 2026-12-26T22:15:00Z"
         }
       ],
-      "remaining_action": "HOS 136 Trinity: early film score on the cut without music (cut_v02)",
+      "remaining_action": "Wait for Codex, then early film score of HOS 136 cut_v02 without music",
       "due": "2026-12-29T18:00:00Z",
       "kind": "qa",
       "plain": "Marks the Trinity Test film early, before its music is added, so weak parts can be fixed in time",
@@ -269656,6 +269661,17 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "required_capabilities": [
+        "codex"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "Maker bar upheld: claudecode and gemini must not score hos136_cut_v02. No score yet. Route the early score to Codex when Codex is back (26 Dec 2026 22:06 London). Ruling jobs/reviews/J6963/CHIEF_RULING.md 118ae30630.",
+        "check_at": "2026-12-26T22:15:00Z",
+        "requires": [
+          "codex"
+        ]
       }
     },
     {
