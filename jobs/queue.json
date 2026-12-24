@@ -264166,17 +264166,22 @@
           "at": "2026-12-24T08:35Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T08:38Z",
+          "by": "gemini",
+          "what": "step 4 of 8 done: 08:38Z: Recovered P5:04a t01 1280x720 original from open Flow chat at 0 extra cr (sha 8ad725943df6d71d, bal 8250->8245, released HOS137_J6900_P05) after 08:35Z 640x360 video-tile fallback guard stop; patched run_clips.py Download->720p submenu retry; 106/118 kept clips harvested (530/800 cr)."
         }
       ],
-      "remaining_action": "Detached Flow batch running Group 05 & Shorts (98/118 VIDEO OK, P5:03b.1 minting); after .done: take-2 retries, still fixes, manifest PR, J6901 handoff",
+      "remaining_action": "Resuming final 10 kept clips (P5:05.1..P5:05a.3 & Shorts S01/S02) and inspecting newly landed Part 05 clips",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
         "step": 4,
         "of": 8,
-        "at": "2026-12-24T08:23Z",
-        "by": "claudecode",
+        "at": "2026-12-24T08:38Z",
+        "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
           "Make & visually verify P1:01 oscilloscope clip",
@@ -264187,7 +264192,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "08:25Z monitor: run_all_kept.sh PID 22618/22619 alive, child 92749; .done absent so no second copy; 98 VIDEO OK + 2 FAIL"
+        "note": "08:38Z: Recovered P5:04a t01 1280x720 original from open Flow chat at 0 extra cr (sha 8ad725943df6d71d, bal 8250->8245, "
       },
       "taskKeys": [
         "HOS:137"
