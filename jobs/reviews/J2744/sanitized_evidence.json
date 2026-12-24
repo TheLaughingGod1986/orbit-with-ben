@@ -1,0 +1,7650 @@
+{
+  "generatedAtUtc": "2026-12-24T11:14:30.163391Z",
+  "job": "J2744",
+  "reference": "6829905842",
+  "agent": "gemini",
+  "channel": "owb",
+  "channelId": "UC_esArsDKd3GJvOkeO0DUog",
+  "calculationMethod": {
+    "bucketTimeMapping": "t(r) = r * D where r in {0.01..1.00} is elapsedVideoTimeRatio and D is exact ffprobe MP4 duration in seconds",
+    "fixed4to6sInterpolated": "Linear interpolation of audienceWatchRatio*100 at r4 = 4.00/D and r6 = 6.00/D between bracketing 0.01 buckets; delta = W(6.00s) - W(4.00s); rate_pp_per_s = delta / 2.0",
+    "fixed4to6sNearestBuckets": "W(round(6.00/D, 2)) - W(round(4.00/D, 2))",
+    "steepest5BucketDrop": "min_{k in 1..95} (W((k+5)/100) - W(k/100)) over span 0.05*D seconds; also reported restricted to t >= 2.0s to isolate the 4-6s cliff from 0-1.5s loop replay drop",
+    "scoringThreshold": ">= 100 views in observation window; < 100 views is descriptive only and unscored"
+  },
+  "snapshotsReferenced": {
+    "2026-12-24.json": {
+      "path": "05_Analytics/owb/snapshots/2026-12-24.json",
+      "sha256": "f14ffd1d3421960f36a9da41561271b7a57aa8fa635da4385898fb33a22b7b70"
+    },
+    "studio_ctr.json": {
+      "path": "05_Analytics/owb/studio_ctr.json",
+      "sha256": "d92cc64931b4e7f660d7316d75ee29fbb8a8f6dddbc17f35168d05d803f3da82"
+    },
+    "J2741_sanitized_evidence.json": {
+      "path": "jobs/reviews/J2741/sanitized_evidence.json",
+      "sha256": "48014e84a2d07c24ff0c04db5b5aab00db50324eea99b59fad86ebe3b0f695ee"
+    }
+  },
+  "cutProvenance": {
+    "HXacmpYkXcA": {
+      "mp4": {
+        "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-11-24_supermoon/ending_v04_delivery_20261112/06_Final-Exports/owb_dated_2026_11_24_supermoon_v04.mp4",
+        "bytes": 45513970,
+        "sha256": "85eba87339b45a3ec4df6e0396fcbec435c8f0482d84c9e2c39eb665bccc0e68",
+        "ffprobeDurationSec": 18.367
+      },
+      "meta": {
+        "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-11-24_supermoon/ending_v04_delivery_20261112/06_Final-Exports/owb_dated_2026_11_24_supermoon_v04_meta.json",
+        "bytes": 956,
+        "sha256": "05600229f4aee12b4b36e6481147149c11c6ce05bd62df9f93df78caa56fa1c7"
+      },
+      "cuts": {
+        "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-11-24_supermoon/ending_v04_delivery_20261112/07_Edit-Project/assembly_j2478_v04/cuts.json",
+        "bytes": 1789,
+        "sha256": "056e8f01dce70e599b37b07c3a52d095ba7bfd48f061c1c91adecb59549ad76c"
+      },
+      "words": {
+        "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2026-11-24_supermoon/ending_v04_delivery_20261112/02_Voiceover/supermoon_2026_11_24_vo_v02e_words.json",
+        "bytes": 2354,
+        "sha256": "ec9b032f5cd46f5e80221ab62357c6f38b7da0e5c1c18c7675d97f74ce1873dd"
+      }
+    },
+    "McBNig_XScA": {
+      "mp4": {
+        "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/strike_match_fire/06_Final-Exports/032_short_strike_match_fire_v01.mp4",
+        "bytes": 28794750,
+        "sha256": "494f092b857df509e419b2b04967c337acde9af88d362725cd2e94e34acf2386",
+        "ffprobeDurationSec": 24.9
+      },
+      "meta": {
+        "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/strike_match_fire/06_Final-Exports/032_short_strike_match_fire_v01_meta.json",
+        "bytes": 1987,
+        "sha256": "19d9eb8db50f7120ef67bf1bdc3e25920eb3e4185b925384228c874750e0f005"
+      },
+      "cuts": {
+        "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/strike_match_fire/06_Final-Exports/032_short_strike_match_fire_v01_cuts.json",
+        "bytes": 2623,
+        "sha256": "d637ff7f3e88df8d0eaa64429dab0399545162ffdf03241da8fd6c221b18ebb0"
+      },
+      "words": {
+        "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/strike_match_fire/06_Final-Exports/032_short_strike_match_fire_v01_words.json",
+        "bytes": 8588,
+        "sha256": "7c92312d7f58dd558fa04cad6206156fce9dffa97c6c1f1ae62c7ba27930b280"
+      },
+      "summary": {
+        "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/strike_match_fire/06_Final-Exports/032_short_strike_match_fire_v01_summary.json",
+        "bytes": 3078,
+        "sha256": "4c160ca37d9a901f5b53f7bb9be16f09e18eda54f3e4ed60a3736fc7b5c03eca"
+      }
+    },
+    "033_short02_unaired": {
+      "mp4": {
+        "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/10_Shorts/033_short02_ice_giant_surface_v02.mp4",
+        "bytes": 25844387,
+        "sha256": "279c9531f2c89d16fb37e285b6ef981e8db7bf8d2dd1c297b2940bf07daf5468",
+        "ffprobeDurationSec": 27.48
+      },
+      "meta": {
+        "path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/10_Shorts/033_short02_ice_giant_surface_v02_meta.json",
+        "bytes": 1432,
+        "sha256": "20ea423f8f283675367e440a1ffc099c65760ab7b7293b3f1490a5c44a14ffce"
+      }
+    }
+  },
+  "cohortStatus": {
+    "HXacmpYkXcA": {
+      "filmKey": "_dated_shorts/2026-11-24_supermoon-two-earths-closer",
+      "title": "How Close Will the Supermoon Get on November 24?",
+      "publishedAtUtc": "2026-11-19T11:30:24Z",
+      "labelledChange": "Loop tail (1.000 s forward-loop pre-roll 17.367-18.367 s; 1.61 s post-word tail; no run-on line)",
+      "scoringStatus": "descriptive_only_under_100_views"
+    },
+    "McBNig_XScA": {
+      "filmKey": "032",
+      "title": "How Would You Light a Fire on Titan?",
+      "publishedAtUtc": "2026-12-18T11:30:34Z",
+      "labelledChange": "Visibly different second shot (S02_sea 1.767-4.300 s wide Cassini radar sea vs S01_open close-up Dragonfly drill, followed by S03_airmix 4.300-7.167 s animated 9:16 code graphic)",
+      "scoringStatus": "scored_ge_100_views"
+    },
+    "033_short02_unaired": {
+      "filmKey": "033",
+      "file": "033_short02_ice_giant_surface_v02.mp4",
+      "publishedAtUtc": null,
+      "labelledChange": "Count/scale answer after sentence one (first number '80%' at ~12 s)",
+      "scoringStatus": "did_not_air_on_youtube",
+      "nonAiringReason": "Ben paused YouTube Shorts on OWB/HOS on 2026-12-22; J2895 updated by claude (2026-12-22T18:04Z) to Private, social only (Fri 22 Jan 2027). No substitution per J2744 brief and Chief (2026-12-24T10:01Z)."
+    }
+  },
+  "ytaSettlementCheck": {
+    "retrievedAtUtc": "2026-12-24T11:09:28.664314Z",
+    "latestSettledChannelDay": "2026-12-21",
+    "channelDailyRecent": {
+      "retrievedAtUtc": "2026-12-24T11:09:28.846334Z",
+      "params": {
+        "ids": "channel==MINE",
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-24",
+        "dimensions": "day",
+        "sort": "day",
+        "metrics": "views,estimatedMinutesWatched"
+      },
+      "columnHeaders": [
+        {
+          "name": "day",
+          "columnType": "DIMENSION",
+          "dataType": "STRING"
+        },
+        {
+          "name": "views",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "estimatedMinutesWatched",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        }
+      ],
+      "rows": [
+        [
+          "2026-12-17",
+          98,
+          12
+        ],
+        [
+          "2026-12-18",
+          1204,
+          270
+        ],
+        [
+          "2026-12-19",
+          1311,
+          210
+        ],
+        [
+          "2026-12-20",
+          28,
+          4
+        ],
+        [
+          "2026-12-21",
+          1118,
+          134
+        ]
+      ]
+    },
+    "videoDaily": {
+      "McBNig_XScA": {
+        "retrievedAtUtc": "2026-12-24T11:09:29.009382Z",
+        "params": {
+          "ids": "channel==MINE",
+          "startDate": "2026-12-18",
+          "endDate": "2026-12-24",
+          "dimensions": "day",
+          "sort": "day",
+          "filters": "video==McBNig_XScA",
+          "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained"
+        },
+        "columnHeaders": [
+          {
+            "name": "day",
+            "columnType": "DIMENSION",
+            "dataType": "STRING"
+          },
+          {
+            "name": "views",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "estimatedMinutesWatched",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "averageViewDuration",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "averageViewPercentage",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "subscribersGained",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          }
+        ],
+        "rows": [
+          [
+            "2026-12-18",
+            1174,
+            157,
+            18,
+            74.17,
+            0
+          ],
+          [
+            "2026-12-19",
+            77,
+            9,
+            17,
+            70.71,
+            0
+          ],
+          [
+            "2026-12-20",
+            3,
+            0,
+            12,
+            51.13999999999999,
+            0
+          ],
+          [
+            "2026-12-21",
+            7,
+            1,
+            18,
+            72.07,
+            0
+          ]
+        ]
+      },
+      "HXacmpYkXcA": {
+        "retrievedAtUtc": "2026-12-24T11:09:29.195719Z",
+        "params": {
+          "ids": "channel==MINE",
+          "startDate": "2026-11-19",
+          "endDate": "2026-12-24",
+          "dimensions": "day",
+          "sort": "day",
+          "filters": "video==HXacmpYkXcA",
+          "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained"
+        },
+        "columnHeaders": [
+          {
+            "name": "day",
+            "columnType": "DIMENSION",
+            "dataType": "STRING"
+          },
+          {
+            "name": "views",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "estimatedMinutesWatched",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "averageViewDuration",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "averageViewPercentage",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "subscribersGained",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          }
+        ],
+        "rows": [
+          [
+            "2026-11-19",
+            43,
+            2,
+            9,
+            50.66,
+            0
+          ],
+          [
+            "2026-11-20",
+            18,
+            2,
+            13,
+            70.65,
+            0
+          ],
+          [
+            "2026-11-21",
+            6,
+            0,
+            13,
+            71.79,
+            0
+          ],
+          [
+            "2026-11-22",
+            2,
+            0,
+            11,
+            62.029999999999994,
+            0
+          ],
+          [
+            "2026-11-23",
+            8,
+            0,
+            21,
+            111.68,
+            0
+          ],
+          [
+            "2026-11-24",
+            16,
+            1,
+            19,
+            102.61,
+            1
+          ],
+          [
+            "2026-11-25",
+            5,
+            0,
+            16,
+            87.21,
+            0
+          ],
+          [
+            "2026-11-26",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-11-27",
+            1,
+            0,
+            18,
+            96.74,
+            0
+          ],
+          [
+            "2026-11-28",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-11-29",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-11-30",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-01",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-02",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-03",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-04",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-05",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-06",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-07",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-08",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-09",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-10",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-11",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-12",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-13",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-14",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-15",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-16",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-17",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-18",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-19",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-20",
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "2026-12-21",
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "matchedSettledWindowRule": "Longest settled window shared by both aired Shorts from publish date = 4 full settled reporting days (day 0..day 3: 2026-11-19..2026-11-22 vs 2026-12-18..2026-12-21); 5-day calendar span (..23 vs ..22), 7-day (HXacmpYkXcA), and lifetime also retained."
+  },
+  "ytaRawWindows": {
+    "McBNig_XScA": {
+      "matched_4d": {
+        "summary": {
+          "retrievedAtUtc": "2026-12-24T11:09:29.351479Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-12-18",
+            "endDate": "2026-12-21",
+            "filters": "video==McBNig_XScA",
+            "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained"
+          },
+          "columnHeaders": [
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewDuration",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewPercentage",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "subscribersGained",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              1261,
+              169,
+              18,
+              73.91,
+              0
+            ]
+          ]
+        },
+        "trafficSources": {
+          "retrievedAtUtc": "2026-12-24T11:09:29.514032Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-12-18",
+            "endDate": "2026-12-21",
+            "dimensions": "insightTrafficSourceType",
+            "sort": "-views",
+            "filters": "video==McBNig_XScA",
+            "metrics": "views,estimatedMinutesWatched"
+          },
+          "columnHeaders": [
+            {
+              "name": "insightTrafficSourceType",
+              "columnType": "DIMENSION",
+              "dataType": "STRING"
+            },
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              "SHORTS",
+              1208,
+              161
+            ],
+            [
+              "YT_OTHER_PAGE",
+              31,
+              4
+            ],
+            [
+              "YT_SEARCH",
+              20,
+              2
+            ],
+            [
+              "SUBSCRIBER",
+              2,
+              0
+            ],
+            [
+              "NO_LINK_OTHER",
+              0,
+              0
+            ],
+            [
+              "YT_CHANNEL",
+              0,
+              0
+            ]
+          ]
+        },
+        "retention": {
+          "retrievedAtUtc": "2026-12-24T11:09:29.685214Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-12-18",
+            "endDate": "2026-12-21",
+            "dimensions": "elapsedVideoTimeRatio",
+            "sort": "elapsedVideoTimeRatio",
+            "filters": "video==McBNig_XScA",
+            "metrics": "audienceWatchRatio,relativeRetentionPerformance"
+          },
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              1.4653,
+              0.6018
+            ],
+            [
+              0.02,
+              1.4484000000000001,
+              0.58295
+            ],
+            [
+              0.03,
+              1.3788999999999998,
+              0.56395
+            ],
+            [
+              0.04,
+              1.3074000000000001,
+              0.5453
+            ],
+            [
+              0.05,
+              1.2526000000000002,
+              0.5276
+            ],
+            [
+              0.06,
+              1.2316,
+              0.51125
+            ],
+            [
+              0.07,
+              1.2168,
+              0.4964
+            ],
+            [
+              0.08,
+              1.2084000000000001,
+              0.48315
+            ],
+            [
+              0.09,
+              1.1979,
+              0.47155
+            ],
+            [
+              0.1,
+              1.1853,
+              0.46135
+            ],
+            [
+              0.11,
+              1.1789,
+              0.45245
+            ],
+            [
+              0.12,
+              1.1747,
+              0.4446
+            ],
+            [
+              0.13,
+              1.1704999999999999,
+              0.43775
+            ],
+            [
+              0.14,
+              1.1663,
+              0.4317
+            ],
+            [
+              0.15,
+              1.1621,
+              0.4264
+            ],
+            [
+              0.16,
+              1.1558,
+              0.42175
+            ],
+            [
+              0.17,
+              1.1495,
+              0.4177
+            ],
+            [
+              0.18,
+              1.0989,
+              0.4143
+            ],
+            [
+              0.19,
+              1.0632,
+              0.4115
+            ],
+            [
+              0.2,
+              1.0379,
+              0.40925
+            ],
+            [
+              0.21,
+              1.0168000000000001,
+              0.40755
+            ],
+            [
+              0.22,
+              1.0021,
+              0.40635
+            ],
+            [
+              0.23,
+              0.9684,
+              0.4056
+            ],
+            [
+              0.24,
+              0.9431999999999999,
+              0.40535
+            ],
+            [
+              0.25,
+              0.9137000000000001,
+              0.40545
+            ],
+            [
+              0.26,
+              0.8989,
+              0.4059
+            ],
+            [
+              0.27,
+              0.88,
+              0.4067
+            ],
+            [
+              0.28,
+              0.8611,
+              0.40775
+            ],
+            [
+              0.29,
+              0.8504999999999999,
+              0.4091
+            ],
+            [
+              0.3,
+              0.8253,
+              0.41065
+            ],
+            [
+              0.31,
+              0.8105,
+              0.41245
+            ],
+            [
+              0.32,
+              0.8020999999999999,
+              0.41445
+            ],
+            [
+              0.33,
+              0.7831999999999999,
+              0.4167
+            ],
+            [
+              0.34,
+              0.7746999999999999,
+              0.4192
+            ],
+            [
+              0.35,
+              0.7684000000000001,
+              0.42195
+            ],
+            [
+              0.36,
+              0.7558,
+              0.42505
+            ],
+            [
+              0.37,
+              0.7389,
+              0.42845
+            ],
+            [
+              0.38,
+              0.7284,
+              0.43220000000000003
+            ],
+            [
+              0.39,
+              0.7221,
+              0.4364
+            ],
+            [
+              0.4,
+              0.7116,
+              0.4411
+            ],
+            [
+              0.41,
+              0.7011,
+              0.44625
+            ],
+            [
+              0.42,
+              0.6947,
+              0.452
+            ],
+            [
+              0.43,
+              0.6862999999999999,
+              0.4583
+            ],
+            [
+              0.44,
+              0.6779000000000001,
+              0.46525
+            ],
+            [
+              0.45,
+              0.6695,
+              0.47285
+            ],
+            [
+              0.46,
+              0.6653,
+              0.48109999999999997
+            ],
+            [
+              0.47,
+              0.6631999999999999,
+              0.49
+            ],
+            [
+              0.48,
+              0.6526000000000001,
+              0.49955
+            ],
+            [
+              0.49,
+              0.6463,
+              0.50965
+            ],
+            [
+              0.5,
+              0.64,
+              0.5203
+            ],
+            [
+              0.51,
+              0.6358,
+              0.53145
+            ],
+            [
+              0.52,
+              0.6336999999999999,
+              0.5429
+            ],
+            [
+              0.53,
+              0.6274000000000001,
+              0.55465
+            ],
+            [
+              0.54,
+              0.6253,
+              0.56655
+            ],
+            [
+              0.55,
+              0.6147,
+              0.5785
+            ],
+            [
+              0.56,
+              0.6042000000000001,
+              0.5904
+            ],
+            [
+              0.57,
+              0.5979,
+              0.60215
+            ],
+            [
+              0.58,
+              0.5916,
+              0.61365
+            ],
+            [
+              0.59,
+              0.5853,
+              0.62485
+            ],
+            [
+              0.6,
+              0.5853,
+              0.63575
+            ],
+            [
+              0.61,
+              0.5768,
+              0.64625
+            ],
+            [
+              0.62,
+              0.5768,
+              0.65635
+            ],
+            [
+              0.63,
+              0.5768,
+              0.666
+            ],
+            [
+              0.64,
+              0.5747,
+              0.6753
+            ],
+            [
+              0.65,
+              0.5726,
+              0.6842
+            ],
+            [
+              0.66,
+              0.5705,
+              0.69275
+            ],
+            [
+              0.67,
+              0.5705,
+              0.7010000000000001
+            ],
+            [
+              0.68,
+              0.5684,
+              0.70885
+            ],
+            [
+              0.69,
+              0.5642,
+              0.7165
+            ],
+            [
+              0.7,
+              0.56,
+              0.7238
+            ],
+            [
+              0.71,
+              0.56,
+              0.7309
+            ],
+            [
+              0.72,
+              0.5579,
+              0.73775
+            ],
+            [
+              0.73,
+              0.5495,
+              0.7444
+            ],
+            [
+              0.74,
+              0.5474,
+              0.75085
+            ],
+            [
+              0.75,
+              0.5453,
+              0.75715
+            ],
+            [
+              0.76,
+              0.5432,
+              0.7633
+            ],
+            [
+              0.77,
+              0.5367999999999999,
+              0.76935
+            ],
+            [
+              0.78,
+              0.5367999999999999,
+              0.7753
+            ],
+            [
+              0.79,
+              0.5367999999999999,
+              0.7812
+            ],
+            [
+              0.8,
+              0.5367999999999999,
+              0.78705
+            ],
+            [
+              0.81,
+              0.5367999999999999,
+              0.7928999999999999
+            ],
+            [
+              0.82,
+              0.5347,
+              0.7988
+            ],
+            [
+              0.83,
+              0.5326,
+              0.8048
+            ],
+            [
+              0.84,
+              0.5326,
+              0.8108500000000001
+            ],
+            [
+              0.85,
+              0.5305,
+              0.8170999999999999
+            ],
+            [
+              0.86,
+              0.5305,
+              0.82345
+            ],
+            [
+              0.87,
+              0.5263,
+              0.8299000000000001
+            ],
+            [
+              0.88,
+              0.5242,
+              0.83655
+            ],
+            [
+              0.89,
+              0.5221,
+              0.8432999999999999
+            ],
+            [
+              0.9,
+              0.52,
+              0.8501
+            ],
+            [
+              0.91,
+              0.5179,
+              0.8569
+            ],
+            [
+              0.92,
+              0.5158,
+              0.8636999999999999
+            ],
+            [
+              0.93,
+              0.5115999999999999,
+              0.8703000000000001
+            ],
+            [
+              0.94,
+              0.5095000000000001,
+              0.8767
+            ],
+            [
+              0.95,
+              0.5074000000000001,
+              0.8828
+            ],
+            [
+              0.96,
+              0.5032,
+              0.8885000000000001
+            ],
+            [
+              0.97,
+              0.5011,
+              0.8936999999999999
+            ],
+            [
+              0.98,
+              0.5011,
+              0.8984000000000001
+            ],
+            [
+              0.99,
+              0.5011,
+              0.9025000000000001
+            ],
+            [
+              1,
+              0.5011,
+              0.906
+            ]
+          ]
+        }
+      },
+      "matched_5d": {
+        "summary": {
+          "retrievedAtUtc": "2026-12-24T11:09:29.849540Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-12-18",
+            "endDate": "2026-12-22",
+            "filters": "video==McBNig_XScA",
+            "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained"
+          },
+          "columnHeaders": [
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewDuration",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewPercentage",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "subscribersGained",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              1261,
+              169,
+              18,
+              73.91,
+              0
+            ]
+          ]
+        },
+        "trafficSources": {
+          "retrievedAtUtc": "2026-12-24T11:09:29.996947Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-12-18",
+            "endDate": "2026-12-22",
+            "dimensions": "insightTrafficSourceType",
+            "sort": "-views",
+            "filters": "video==McBNig_XScA",
+            "metrics": "views,estimatedMinutesWatched"
+          },
+          "columnHeaders": [
+            {
+              "name": "insightTrafficSourceType",
+              "columnType": "DIMENSION",
+              "dataType": "STRING"
+            },
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              "SHORTS",
+              1208,
+              161
+            ],
+            [
+              "YT_OTHER_PAGE",
+              31,
+              4
+            ],
+            [
+              "YT_SEARCH",
+              20,
+              2
+            ],
+            [
+              "SUBSCRIBER",
+              2,
+              0
+            ],
+            [
+              "NO_LINK_OTHER",
+              0,
+              0
+            ],
+            [
+              "YT_CHANNEL",
+              0,
+              0
+            ]
+          ]
+        },
+        "retention": {
+          "retrievedAtUtc": "2026-12-24T11:09:30.189379Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-12-18",
+            "endDate": "2026-12-22",
+            "dimensions": "elapsedVideoTimeRatio",
+            "sort": "elapsedVideoTimeRatio",
+            "filters": "video==McBNig_XScA",
+            "metrics": "audienceWatchRatio,relativeRetentionPerformance"
+          },
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              1.4653,
+              0.6018
+            ],
+            [
+              0.02,
+              1.4484000000000001,
+              0.58295
+            ],
+            [
+              0.03,
+              1.3788999999999998,
+              0.56395
+            ],
+            [
+              0.04,
+              1.3074000000000001,
+              0.5453
+            ],
+            [
+              0.05,
+              1.2526000000000002,
+              0.5276
+            ],
+            [
+              0.06,
+              1.2316,
+              0.51125
+            ],
+            [
+              0.07,
+              1.2168,
+              0.4964
+            ],
+            [
+              0.08,
+              1.2084000000000001,
+              0.48315
+            ],
+            [
+              0.09,
+              1.1979,
+              0.47155
+            ],
+            [
+              0.1,
+              1.1853,
+              0.46135
+            ],
+            [
+              0.11,
+              1.1789,
+              0.45245
+            ],
+            [
+              0.12,
+              1.1747,
+              0.4446
+            ],
+            [
+              0.13,
+              1.1704999999999999,
+              0.43775
+            ],
+            [
+              0.14,
+              1.1663,
+              0.4317
+            ],
+            [
+              0.15,
+              1.1621,
+              0.4264
+            ],
+            [
+              0.16,
+              1.1558,
+              0.42175
+            ],
+            [
+              0.17,
+              1.1495,
+              0.4177
+            ],
+            [
+              0.18,
+              1.0989,
+              0.4143
+            ],
+            [
+              0.19,
+              1.0632,
+              0.4115
+            ],
+            [
+              0.2,
+              1.0379,
+              0.40925
+            ],
+            [
+              0.21,
+              1.0168000000000001,
+              0.40755
+            ],
+            [
+              0.22,
+              1.0021,
+              0.40635
+            ],
+            [
+              0.23,
+              0.9684,
+              0.4056
+            ],
+            [
+              0.24,
+              0.9431999999999999,
+              0.40535
+            ],
+            [
+              0.25,
+              0.9137000000000001,
+              0.40545
+            ],
+            [
+              0.26,
+              0.8989,
+              0.4059
+            ],
+            [
+              0.27,
+              0.88,
+              0.4067
+            ],
+            [
+              0.28,
+              0.8611,
+              0.40775
+            ],
+            [
+              0.29,
+              0.8504999999999999,
+              0.4091
+            ],
+            [
+              0.3,
+              0.8253,
+              0.41065
+            ],
+            [
+              0.31,
+              0.8105,
+              0.41245
+            ],
+            [
+              0.32,
+              0.8020999999999999,
+              0.41445
+            ],
+            [
+              0.33,
+              0.7831999999999999,
+              0.4167
+            ],
+            [
+              0.34,
+              0.7746999999999999,
+              0.4192
+            ],
+            [
+              0.35,
+              0.7684000000000001,
+              0.42195
+            ],
+            [
+              0.36,
+              0.7558,
+              0.42505
+            ],
+            [
+              0.37,
+              0.7389,
+              0.42845
+            ],
+            [
+              0.38,
+              0.7284,
+              0.43220000000000003
+            ],
+            [
+              0.39,
+              0.7221,
+              0.4364
+            ],
+            [
+              0.4,
+              0.7116,
+              0.4411
+            ],
+            [
+              0.41,
+              0.7011,
+              0.44625
+            ],
+            [
+              0.42,
+              0.6947,
+              0.452
+            ],
+            [
+              0.43,
+              0.6862999999999999,
+              0.4583
+            ],
+            [
+              0.44,
+              0.6779000000000001,
+              0.46525
+            ],
+            [
+              0.45,
+              0.6695,
+              0.47285
+            ],
+            [
+              0.46,
+              0.6653,
+              0.48109999999999997
+            ],
+            [
+              0.47,
+              0.6631999999999999,
+              0.49
+            ],
+            [
+              0.48,
+              0.6526000000000001,
+              0.49955
+            ],
+            [
+              0.49,
+              0.6463,
+              0.50965
+            ],
+            [
+              0.5,
+              0.64,
+              0.5203
+            ],
+            [
+              0.51,
+              0.6358,
+              0.53145
+            ],
+            [
+              0.52,
+              0.6336999999999999,
+              0.5429
+            ],
+            [
+              0.53,
+              0.6274000000000001,
+              0.55465
+            ],
+            [
+              0.54,
+              0.6253,
+              0.56655
+            ],
+            [
+              0.55,
+              0.6147,
+              0.5785
+            ],
+            [
+              0.56,
+              0.6042000000000001,
+              0.5904
+            ],
+            [
+              0.57,
+              0.5979,
+              0.60215
+            ],
+            [
+              0.58,
+              0.5916,
+              0.61365
+            ],
+            [
+              0.59,
+              0.5853,
+              0.62485
+            ],
+            [
+              0.6,
+              0.5853,
+              0.63575
+            ],
+            [
+              0.61,
+              0.5768,
+              0.64625
+            ],
+            [
+              0.62,
+              0.5768,
+              0.65635
+            ],
+            [
+              0.63,
+              0.5768,
+              0.666
+            ],
+            [
+              0.64,
+              0.5747,
+              0.6753
+            ],
+            [
+              0.65,
+              0.5726,
+              0.6842
+            ],
+            [
+              0.66,
+              0.5705,
+              0.69275
+            ],
+            [
+              0.67,
+              0.5705,
+              0.7010000000000001
+            ],
+            [
+              0.68,
+              0.5684,
+              0.70885
+            ],
+            [
+              0.69,
+              0.5642,
+              0.7165
+            ],
+            [
+              0.7,
+              0.56,
+              0.7238
+            ],
+            [
+              0.71,
+              0.56,
+              0.7309
+            ],
+            [
+              0.72,
+              0.5579,
+              0.73775
+            ],
+            [
+              0.73,
+              0.5495,
+              0.7444
+            ],
+            [
+              0.74,
+              0.5474,
+              0.75085
+            ],
+            [
+              0.75,
+              0.5453,
+              0.75715
+            ],
+            [
+              0.76,
+              0.5432,
+              0.7633
+            ],
+            [
+              0.77,
+              0.5367999999999999,
+              0.76935
+            ],
+            [
+              0.78,
+              0.5367999999999999,
+              0.7753
+            ],
+            [
+              0.79,
+              0.5367999999999999,
+              0.7812
+            ],
+            [
+              0.8,
+              0.5367999999999999,
+              0.78705
+            ],
+            [
+              0.81,
+              0.5367999999999999,
+              0.7928999999999999
+            ],
+            [
+              0.82,
+              0.5347,
+              0.7988
+            ],
+            [
+              0.83,
+              0.5326,
+              0.8048
+            ],
+            [
+              0.84,
+              0.5326,
+              0.8108500000000001
+            ],
+            [
+              0.85,
+              0.5305,
+              0.8170999999999999
+            ],
+            [
+              0.86,
+              0.5305,
+              0.82345
+            ],
+            [
+              0.87,
+              0.5263,
+              0.8299000000000001
+            ],
+            [
+              0.88,
+              0.5242,
+              0.83655
+            ],
+            [
+              0.89,
+              0.5221,
+              0.8432999999999999
+            ],
+            [
+              0.9,
+              0.52,
+              0.8501
+            ],
+            [
+              0.91,
+              0.5179,
+              0.8569
+            ],
+            [
+              0.92,
+              0.5158,
+              0.8636999999999999
+            ],
+            [
+              0.93,
+              0.5115999999999999,
+              0.8703000000000001
+            ],
+            [
+              0.94,
+              0.5095000000000001,
+              0.8767
+            ],
+            [
+              0.95,
+              0.5074000000000001,
+              0.8828
+            ],
+            [
+              0.96,
+              0.5032,
+              0.8885000000000001
+            ],
+            [
+              0.97,
+              0.5011,
+              0.8936999999999999
+            ],
+            [
+              0.98,
+              0.5011,
+              0.8984000000000001
+            ],
+            [
+              0.99,
+              0.5011,
+              0.9025000000000001
+            ],
+            [
+              1,
+              0.5011,
+              0.906
+            ]
+          ]
+        }
+      },
+      "lifetime": {
+        "summary": {
+          "retrievedAtUtc": "2026-12-24T11:09:30.373288Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-01-01",
+            "endDate": "2026-12-21",
+            "filters": "video==McBNig_XScA",
+            "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained"
+          },
+          "columnHeaders": [
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewDuration",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewPercentage",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "subscribersGained",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              1261,
+              169,
+              18,
+              73.91,
+              0
+            ]
+          ]
+        },
+        "trafficSources": {
+          "retrievedAtUtc": "2026-12-24T11:09:30.588928Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-01-01",
+            "endDate": "2026-12-21",
+            "dimensions": "insightTrafficSourceType",
+            "sort": "-views",
+            "filters": "video==McBNig_XScA",
+            "metrics": "views,estimatedMinutesWatched"
+          },
+          "columnHeaders": [
+            {
+              "name": "insightTrafficSourceType",
+              "columnType": "DIMENSION",
+              "dataType": "STRING"
+            },
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              "SHORTS",
+              1208,
+              161
+            ],
+            [
+              "YT_OTHER_PAGE",
+              31,
+              4
+            ],
+            [
+              "YT_SEARCH",
+              20,
+              2
+            ],
+            [
+              "SUBSCRIBER",
+              2,
+              0
+            ],
+            [
+              "NO_LINK_OTHER",
+              0,
+              0
+            ],
+            [
+              "YT_CHANNEL",
+              0,
+              0
+            ]
+          ]
+        },
+        "retention": {
+          "retrievedAtUtc": "2026-12-24T11:09:30.784123Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-01-01",
+            "endDate": "2026-12-21",
+            "dimensions": "elapsedVideoTimeRatio",
+            "sort": "elapsedVideoTimeRatio",
+            "filters": "video==McBNig_XScA",
+            "metrics": "audienceWatchRatio,relativeRetentionPerformance"
+          },
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              1.4653,
+              0.6018
+            ],
+            [
+              0.02,
+              1.4484000000000001,
+              0.58295
+            ],
+            [
+              0.03,
+              1.3788999999999998,
+              0.56395
+            ],
+            [
+              0.04,
+              1.3074000000000001,
+              0.5453
+            ],
+            [
+              0.05,
+              1.2526000000000002,
+              0.5276
+            ],
+            [
+              0.06,
+              1.2316,
+              0.51125
+            ],
+            [
+              0.07,
+              1.2168,
+              0.4964
+            ],
+            [
+              0.08,
+              1.2084000000000001,
+              0.48315
+            ],
+            [
+              0.09,
+              1.1979,
+              0.47155
+            ],
+            [
+              0.1,
+              1.1853,
+              0.46135
+            ],
+            [
+              0.11,
+              1.1789,
+              0.45245
+            ],
+            [
+              0.12,
+              1.1747,
+              0.4446
+            ],
+            [
+              0.13,
+              1.1704999999999999,
+              0.43775
+            ],
+            [
+              0.14,
+              1.1663,
+              0.4317
+            ],
+            [
+              0.15,
+              1.1621,
+              0.4264
+            ],
+            [
+              0.16,
+              1.1558,
+              0.42175
+            ],
+            [
+              0.17,
+              1.1495,
+              0.4177
+            ],
+            [
+              0.18,
+              1.0989,
+              0.4143
+            ],
+            [
+              0.19,
+              1.0632,
+              0.4115
+            ],
+            [
+              0.2,
+              1.0379,
+              0.40925
+            ],
+            [
+              0.21,
+              1.0168000000000001,
+              0.40755
+            ],
+            [
+              0.22,
+              1.0021,
+              0.40635
+            ],
+            [
+              0.23,
+              0.9684,
+              0.4056
+            ],
+            [
+              0.24,
+              0.9431999999999999,
+              0.40535
+            ],
+            [
+              0.25,
+              0.9137000000000001,
+              0.40545
+            ],
+            [
+              0.26,
+              0.8989,
+              0.4059
+            ],
+            [
+              0.27,
+              0.88,
+              0.4067
+            ],
+            [
+              0.28,
+              0.8611,
+              0.40775
+            ],
+            [
+              0.29,
+              0.8504999999999999,
+              0.4091
+            ],
+            [
+              0.3,
+              0.8253,
+              0.41065
+            ],
+            [
+              0.31,
+              0.8105,
+              0.41245
+            ],
+            [
+              0.32,
+              0.8020999999999999,
+              0.41445
+            ],
+            [
+              0.33,
+              0.7831999999999999,
+              0.4167
+            ],
+            [
+              0.34,
+              0.7746999999999999,
+              0.4192
+            ],
+            [
+              0.35,
+              0.7684000000000001,
+              0.42195
+            ],
+            [
+              0.36,
+              0.7558,
+              0.42505
+            ],
+            [
+              0.37,
+              0.7389,
+              0.42845
+            ],
+            [
+              0.38,
+              0.7284,
+              0.43220000000000003
+            ],
+            [
+              0.39,
+              0.7221,
+              0.4364
+            ],
+            [
+              0.4,
+              0.7116,
+              0.4411
+            ],
+            [
+              0.41,
+              0.7011,
+              0.44625
+            ],
+            [
+              0.42,
+              0.6947,
+              0.452
+            ],
+            [
+              0.43,
+              0.6862999999999999,
+              0.4583
+            ],
+            [
+              0.44,
+              0.6779000000000001,
+              0.46525
+            ],
+            [
+              0.45,
+              0.6695,
+              0.47285
+            ],
+            [
+              0.46,
+              0.6653,
+              0.48109999999999997
+            ],
+            [
+              0.47,
+              0.6631999999999999,
+              0.49
+            ],
+            [
+              0.48,
+              0.6526000000000001,
+              0.49955
+            ],
+            [
+              0.49,
+              0.6463,
+              0.50965
+            ],
+            [
+              0.5,
+              0.64,
+              0.5203
+            ],
+            [
+              0.51,
+              0.6358,
+              0.53145
+            ],
+            [
+              0.52,
+              0.6336999999999999,
+              0.5429
+            ],
+            [
+              0.53,
+              0.6274000000000001,
+              0.55465
+            ],
+            [
+              0.54,
+              0.6253,
+              0.56655
+            ],
+            [
+              0.55,
+              0.6147,
+              0.5785
+            ],
+            [
+              0.56,
+              0.6042000000000001,
+              0.5904
+            ],
+            [
+              0.57,
+              0.5979,
+              0.60215
+            ],
+            [
+              0.58,
+              0.5916,
+              0.61365
+            ],
+            [
+              0.59,
+              0.5853,
+              0.62485
+            ],
+            [
+              0.6,
+              0.5853,
+              0.63575
+            ],
+            [
+              0.61,
+              0.5768,
+              0.64625
+            ],
+            [
+              0.62,
+              0.5768,
+              0.65635
+            ],
+            [
+              0.63,
+              0.5768,
+              0.666
+            ],
+            [
+              0.64,
+              0.5747,
+              0.6753
+            ],
+            [
+              0.65,
+              0.5726,
+              0.6842
+            ],
+            [
+              0.66,
+              0.5705,
+              0.69275
+            ],
+            [
+              0.67,
+              0.5705,
+              0.7010000000000001
+            ],
+            [
+              0.68,
+              0.5684,
+              0.70885
+            ],
+            [
+              0.69,
+              0.5642,
+              0.7165
+            ],
+            [
+              0.7,
+              0.56,
+              0.7238
+            ],
+            [
+              0.71,
+              0.56,
+              0.7309
+            ],
+            [
+              0.72,
+              0.5579,
+              0.73775
+            ],
+            [
+              0.73,
+              0.5495,
+              0.7444
+            ],
+            [
+              0.74,
+              0.5474,
+              0.75085
+            ],
+            [
+              0.75,
+              0.5453,
+              0.75715
+            ],
+            [
+              0.76,
+              0.5432,
+              0.7633
+            ],
+            [
+              0.77,
+              0.5367999999999999,
+              0.76935
+            ],
+            [
+              0.78,
+              0.5367999999999999,
+              0.7753
+            ],
+            [
+              0.79,
+              0.5367999999999999,
+              0.7812
+            ],
+            [
+              0.8,
+              0.5367999999999999,
+              0.78705
+            ],
+            [
+              0.81,
+              0.5367999999999999,
+              0.7928999999999999
+            ],
+            [
+              0.82,
+              0.5347,
+              0.7988
+            ],
+            [
+              0.83,
+              0.5326,
+              0.8048
+            ],
+            [
+              0.84,
+              0.5326,
+              0.8108500000000001
+            ],
+            [
+              0.85,
+              0.5305,
+              0.8170999999999999
+            ],
+            [
+              0.86,
+              0.5305,
+              0.82345
+            ],
+            [
+              0.87,
+              0.5263,
+              0.8299000000000001
+            ],
+            [
+              0.88,
+              0.5242,
+              0.83655
+            ],
+            [
+              0.89,
+              0.5221,
+              0.8432999999999999
+            ],
+            [
+              0.9,
+              0.52,
+              0.8501
+            ],
+            [
+              0.91,
+              0.5179,
+              0.8569
+            ],
+            [
+              0.92,
+              0.5158,
+              0.8636999999999999
+            ],
+            [
+              0.93,
+              0.5115999999999999,
+              0.8703000000000001
+            ],
+            [
+              0.94,
+              0.5095000000000001,
+              0.8767
+            ],
+            [
+              0.95,
+              0.5074000000000001,
+              0.8828
+            ],
+            [
+              0.96,
+              0.5032,
+              0.8885000000000001
+            ],
+            [
+              0.97,
+              0.5011,
+              0.8936999999999999
+            ],
+            [
+              0.98,
+              0.5011,
+              0.8984000000000001
+            ],
+            [
+              0.99,
+              0.5011,
+              0.9025000000000001
+            ],
+            [
+              1,
+              0.5011,
+              0.906
+            ]
+          ]
+        }
+      }
+    },
+    "HXacmpYkXcA": {
+      "matched_4d": {
+        "summary": {
+          "retrievedAtUtc": "2026-12-24T11:09:31.059716Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-22",
+            "filters": "video==HXacmpYkXcA",
+            "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained"
+          },
+          "columnHeaders": [
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewDuration",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewPercentage",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "subscribersGained",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              69,
+              5,
+              11,
+              58.5,
+              0
+            ]
+          ]
+        },
+        "trafficSources": {
+          "retrievedAtUtc": "2026-12-24T11:09:31.187477Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-22",
+            "dimensions": "insightTrafficSourceType",
+            "sort": "-views",
+            "filters": "video==HXacmpYkXcA",
+            "metrics": "views,estimatedMinutesWatched"
+          },
+          "columnHeaders": [
+            {
+              "name": "insightTrafficSourceType",
+              "columnType": "DIMENSION",
+              "dataType": "STRING"
+            },
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              "YT_SEARCH",
+              42,
+              3
+            ],
+            [
+              "SHORTS",
+              25,
+              1
+            ],
+            [
+              "YT_OTHER_PAGE",
+              1,
+              0
+            ],
+            [
+              "EXT_URL",
+              1,
+              0
+            ],
+            [
+              "NO_LINK_OTHER",
+              0,
+              0
+            ]
+          ]
+        },
+        "retention": {
+          "retrievedAtUtc": "2026-12-24T11:09:31.423041Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-22",
+            "dimensions": "elapsedVideoTimeRatio",
+            "sort": "elapsedVideoTimeRatio",
+            "filters": "video==HXacmpYkXcA",
+            "metrics": "audienceWatchRatio,relativeRetentionPerformance"
+          },
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              1.381,
+              0.5766
+            ],
+            [
+              0.02,
+              1.3333000000000002,
+              0.56915
+            ],
+            [
+              0.03,
+              1.3333000000000002,
+              0.56135
+            ],
+            [
+              0.04,
+              1.2856999999999998,
+              0.55335
+            ],
+            [
+              0.05,
+              1.2856999999999998,
+              0.5451
+            ],
+            [
+              0.06,
+              1.2856999999999998,
+              0.5367
+            ],
+            [
+              0.07,
+              1.2381,
+              0.5281
+            ],
+            [
+              0.08,
+              1.2381,
+              0.5194
+            ],
+            [
+              0.09,
+              1.1905,
+              0.51055
+            ],
+            [
+              0.1,
+              1.1429,
+              0.50165
+            ],
+            [
+              0.11,
+              1.0952,
+              0.49265
+            ],
+            [
+              0.12,
+              1.0952,
+              0.48365
+            ],
+            [
+              0.13,
+              1.0952,
+              0.47455
+            ],
+            [
+              0.14,
+              1.0952,
+              0.46545000000000003
+            ],
+            [
+              0.15,
+              1.0952,
+              0.45635
+            ],
+            [
+              0.16,
+              1.0476,
+              0.4472
+            ],
+            [
+              0.17,
+              1.0476,
+              0.43805
+            ],
+            [
+              0.18,
+              1,
+              0.42895
+            ],
+            [
+              0.19,
+              1,
+              0.41985
+            ],
+            [
+              0.2,
+              1,
+              0.41075
+            ],
+            [
+              0.21,
+              1,
+              0.40175
+            ],
+            [
+              0.22,
+              1,
+              0.3928
+            ],
+            [
+              0.23,
+              0.9523999999999999,
+              0.3839
+            ],
+            [
+              0.24,
+              0.9048,
+              0.37515
+            ],
+            [
+              0.25,
+              0.9048,
+              0.3665
+            ],
+            [
+              0.26,
+              0.9048,
+              0.358
+            ],
+            [
+              0.27,
+              0.8095,
+              0.34965
+            ],
+            [
+              0.28,
+              0.8095,
+              0.3415
+            ],
+            [
+              0.29,
+              0.7619,
+              0.3336
+            ],
+            [
+              0.3,
+              0.7619,
+              0.32594999999999996
+            ],
+            [
+              0.31,
+              0.7143,
+              0.3185
+            ],
+            [
+              0.32,
+              0.6667000000000001,
+              0.3114
+            ],
+            [
+              0.33,
+              0.6667000000000001,
+              0.30455
+            ],
+            [
+              0.34,
+              0.6667000000000001,
+              0.29805000000000004
+            ],
+            [
+              0.35,
+              0.6667000000000001,
+              0.29185
+            ],
+            [
+              0.36,
+              0.6667000000000001,
+              0.28595
+            ],
+            [
+              0.37,
+              0.619,
+              0.28045
+            ],
+            [
+              0.38,
+              0.5714,
+              0.27525
+            ],
+            [
+              0.39,
+              0.5714,
+              0.27035
+            ],
+            [
+              0.4,
+              0.5714,
+              0.2658
+            ],
+            [
+              0.41,
+              0.5714,
+              0.26155
+            ],
+            [
+              0.42,
+              0.5714,
+              0.25760000000000005
+            ],
+            [
+              0.43,
+              0.5714,
+              0.254
+            ],
+            [
+              0.44,
+              0.5714,
+              0.2506
+            ],
+            [
+              0.45,
+              0.5714,
+              0.2475
+            ],
+            [
+              0.46,
+              0.5714,
+              0.24464999999999998
+            ],
+            [
+              0.47,
+              0.5714,
+              0.24205
+            ],
+            [
+              0.48,
+              0.5714,
+              0.23964999999999997
+            ],
+            [
+              0.49,
+              0.5714,
+              0.23745
+            ],
+            [
+              0.5,
+              0.5714,
+              0.2354
+            ],
+            [
+              0.51,
+              0.5714,
+              0.23359999999999997
+            ],
+            [
+              0.52,
+              0.5714,
+              0.2319
+            ],
+            [
+              0.53,
+              0.5714,
+              0.23035
+            ],
+            [
+              0.54,
+              0.5714,
+              0.22895
+            ],
+            [
+              0.55,
+              0.5714,
+              0.22765000000000002
+            ],
+            [
+              0.56,
+              0.5714,
+              0.22649999999999998
+            ],
+            [
+              0.57,
+              0.5714,
+              0.22545000000000004
+            ],
+            [
+              0.58,
+              0.5714,
+              0.22449999999999998
+            ],
+            [
+              0.59,
+              0.5238,
+              0.22364999999999996
+            ],
+            [
+              0.6,
+              0.47619999999999996,
+              0.22285
+            ],
+            [
+              0.61,
+              0.47619999999999996,
+              0.2222
+            ],
+            [
+              0.62,
+              0.47619999999999996,
+              0.22160000000000002
+            ],
+            [
+              0.63,
+              0.47619999999999996,
+              0.22105000000000002
+            ],
+            [
+              0.64,
+              0.4286,
+              0.22059999999999996
+            ],
+            [
+              0.65,
+              0.4286,
+              0.2202
+            ],
+            [
+              0.66,
+              0.381,
+              0.21989999999999998
+            ],
+            [
+              0.67,
+              0.381,
+              0.21965
+            ],
+            [
+              0.68,
+              0.381,
+              0.21940000000000004
+            ],
+            [
+              0.69,
+              0.381,
+              0.21925
+            ],
+            [
+              0.7,
+              0.381,
+              0.21915
+            ],
+            [
+              0.71,
+              0.381,
+              0.21905000000000002
+            ],
+            [
+              0.72,
+              0.381,
+              0.21905000000000002
+            ],
+            [
+              0.73,
+              0.3333,
+              0.21905000000000002
+            ],
+            [
+              0.74,
+              0.3333,
+              0.21905000000000002
+            ],
+            [
+              0.75,
+              0.3333,
+              0.21910000000000002
+            ],
+            [
+              0.76,
+              0.3333,
+              0.2192
+            ],
+            [
+              0.77,
+              0.3333,
+              0.2193
+            ],
+            [
+              0.78,
+              0.3333,
+              0.21940000000000004
+            ],
+            [
+              0.79,
+              0.3333,
+              0.21954999999999997
+            ],
+            [
+              0.8,
+              0.3333,
+              0.21965
+            ],
+            [
+              0.81,
+              0.3333,
+              0.2198
+            ],
+            [
+              0.82,
+              0.3333,
+              0.21995000000000003
+            ],
+            [
+              0.83,
+              0.2857,
+              0.22010000000000002
+            ],
+            [
+              0.84,
+              0.2857,
+              0.22025
+            ],
+            [
+              0.85,
+              0.2857,
+              0.22045000000000003
+            ],
+            [
+              0.86,
+              0.2857,
+              0.22059999999999996
+            ],
+            [
+              0.87,
+              0.2857,
+              0.22075
+            ],
+            [
+              0.88,
+              0.2857,
+              0.22085
+            ],
+            [
+              0.89,
+              0.2857,
+              0.22100000000000003
+            ],
+            [
+              0.9,
+              0.2857,
+              0.22114999999999996
+            ],
+            [
+              0.91,
+              0.2857,
+              0.22125
+            ],
+            [
+              0.92,
+              0.2857,
+              0.22139999999999999
+            ],
+            [
+              0.93,
+              0.2857,
+              0.22149999999999997
+            ],
+            [
+              0.94,
+              0.2857,
+              0.22160000000000002
+            ],
+            [
+              0.95,
+              0.2857,
+              0.2217
+            ],
+            [
+              0.96,
+              0.2857,
+              0.22175
+            ],
+            [
+              0.97,
+              0.2857,
+              0.22185
+            ],
+            [
+              0.98,
+              0.2857,
+              0.2219
+            ],
+            [
+              0.99,
+              0.2857,
+              0.22199999999999998
+            ],
+            [
+              1,
+              0.2857,
+              0.22204999999999997
+            ]
+          ]
+        }
+      },
+      "matched_5d": {
+        "summary": {
+          "retrievedAtUtc": "2026-12-24T11:09:31.585637Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-23",
+            "filters": "video==HXacmpYkXcA",
+            "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained"
+          },
+          "columnHeaders": [
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewDuration",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewPercentage",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "subscribersGained",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              77,
+              6,
+              11,
+              62.93,
+              0
+            ]
+          ]
+        },
+        "trafficSources": {
+          "retrievedAtUtc": "2026-12-24T11:09:31.740682Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-23",
+            "dimensions": "insightTrafficSourceType",
+            "sort": "-views",
+            "filters": "video==HXacmpYkXcA",
+            "metrics": "views,estimatedMinutesWatched"
+          },
+          "columnHeaders": [
+            {
+              "name": "insightTrafficSourceType",
+              "columnType": "DIMENSION",
+              "dataType": "STRING"
+            },
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              "YT_SEARCH",
+              50,
+              4
+            ],
+            [
+              "SHORTS",
+              25,
+              1
+            ],
+            [
+              "YT_OTHER_PAGE",
+              1,
+              0
+            ],
+            [
+              "EXT_URL",
+              1,
+              0
+            ],
+            [
+              "NO_LINK_OTHER",
+              0,
+              0
+            ]
+          ]
+        },
+        "retention": {
+          "retrievedAtUtc": "2026-12-24T11:09:31.946929Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-23",
+            "dimensions": "elapsedVideoTimeRatio",
+            "sort": "elapsedVideoTimeRatio",
+            "filters": "video==HXacmpYkXcA",
+            "metrics": "audienceWatchRatio,relativeRetentionPerformance"
+          },
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              1.4347999999999999,
+              0.6226
+            ],
+            [
+              0.02,
+              1.3913,
+              0.61715
+            ],
+            [
+              0.03,
+              1.3913,
+              0.6113999999999999
+            ],
+            [
+              0.04,
+              1.3478,
+              0.6053999999999999
+            ],
+            [
+              0.05,
+              1.3478,
+              0.59905
+            ],
+            [
+              0.06,
+              1.3478,
+              0.5925
+            ],
+            [
+              0.07,
+              1.3043,
+              0.5857
+            ],
+            [
+              0.08,
+              1.3043,
+              0.57865
+            ],
+            [
+              0.09,
+              1.2609000000000001,
+              0.57135
+            ],
+            [
+              0.1,
+              1.2174,
+              0.56385
+            ],
+            [
+              0.11,
+              1.1739,
+              0.55615
+            ],
+            [
+              0.12,
+              1.1739,
+              0.54825
+            ],
+            [
+              0.13,
+              1.1304,
+              0.5401
+            ],
+            [
+              0.14,
+              1.1304,
+              0.53185
+            ],
+            [
+              0.15,
+              1.1304,
+              0.52335
+            ],
+            [
+              0.16,
+              1.087,
+              0.5147
+            ],
+            [
+              0.17,
+              1.087,
+              0.5059
+            ],
+            [
+              0.18,
+              1.0434999999999999,
+              0.49695
+            ],
+            [
+              0.19,
+              1.0434999999999999,
+              0.4879
+            ],
+            [
+              0.2,
+              1.0434999999999999,
+              0.4787
+            ],
+            [
+              0.21,
+              1.0434999999999999,
+              0.46945
+            ],
+            [
+              0.22,
+              1.0434999999999999,
+              0.46015
+            ],
+            [
+              0.23,
+              0.9565,
+              0.45075
+            ],
+            [
+              0.24,
+              0.9129999999999999,
+              0.4414
+            ],
+            [
+              0.25,
+              0.9129999999999999,
+              0.43205
+            ],
+            [
+              0.26,
+              0.9129999999999999,
+              0.4228
+            ],
+            [
+              0.27,
+              0.8261,
+              0.41359999999999997
+            ],
+            [
+              0.28,
+              0.8261,
+              0.4046
+            ],
+            [
+              0.29,
+              0.7826000000000001,
+              0.3957
+            ],
+            [
+              0.3,
+              0.7826000000000001,
+              0.38705
+            ],
+            [
+              0.31,
+              0.7391,
+              0.3786
+            ],
+            [
+              0.32,
+              0.6957,
+              0.37039999999999995
+            ],
+            [
+              0.33,
+              0.6957,
+              0.3625
+            ],
+            [
+              0.34,
+              0.6957,
+              0.35495
+            ],
+            [
+              0.35,
+              0.6957,
+              0.3477
+            ],
+            [
+              0.36,
+              0.6957,
+              0.3408
+            ],
+            [
+              0.37,
+              0.6522,
+              0.33425000000000005
+            ],
+            [
+              0.38,
+              0.6087,
+              0.32809999999999995
+            ],
+            [
+              0.39,
+              0.6087,
+              0.32230000000000003
+            ],
+            [
+              0.4,
+              0.6087,
+              0.31684999999999997
+            ],
+            [
+              0.41,
+              0.6087,
+              0.31179999999999997
+            ],
+            [
+              0.42,
+              0.6087,
+              0.30710000000000004
+            ],
+            [
+              0.43,
+              0.6087,
+              0.30269999999999997
+            ],
+            [
+              0.44,
+              0.6087,
+              0.2987
+            ],
+            [
+              0.45,
+              0.6087,
+              0.29495000000000005
+            ],
+            [
+              0.46,
+              0.6087,
+              0.29155
+            ],
+            [
+              0.47,
+              0.6087,
+              0.2884
+            ],
+            [
+              0.48,
+              0.6087,
+              0.28554999999999997
+            ],
+            [
+              0.49,
+              0.6087,
+              0.28295000000000003
+            ],
+            [
+              0.5,
+              0.6087,
+              0.28054999999999997
+            ],
+            [
+              0.51,
+              0.6087,
+              0.2784
+            ],
+            [
+              0.52,
+              0.6087,
+              0.27645
+            ],
+            [
+              0.53,
+              0.6087,
+              0.27465
+            ],
+            [
+              0.54,
+              0.6087,
+              0.27305
+            ],
+            [
+              0.55,
+              0.6087,
+              0.2716
+            ],
+            [
+              0.56,
+              0.6087,
+              0.2703
+            ],
+            [
+              0.57,
+              0.6087,
+              0.2691
+            ],
+            [
+              0.58,
+              0.6087,
+              0.26805
+            ],
+            [
+              0.59,
+              0.5652,
+              0.26715
+            ],
+            [
+              0.6,
+              0.5217,
+              0.2663
+            ],
+            [
+              0.61,
+              0.5217,
+              0.26559999999999995
+            ],
+            [
+              0.62,
+              0.5217,
+              0.26495
+            ],
+            [
+              0.63,
+              0.5217,
+              0.26444999999999996
+            ],
+            [
+              0.64,
+              0.4783,
+              0.264
+            ],
+            [
+              0.65,
+              0.4783,
+              0.2636
+            ],
+            [
+              0.66,
+              0.43479999999999996,
+              0.2633
+            ],
+            [
+              0.67,
+              0.43479999999999996,
+              0.26305
+            ],
+            [
+              0.68,
+              0.43479999999999996,
+              0.2629
+            ],
+            [
+              0.69,
+              0.43479999999999996,
+              0.26275
+            ],
+            [
+              0.7,
+              0.43479999999999996,
+              0.2627
+            ],
+            [
+              0.71,
+              0.43479999999999996,
+              0.26265
+            ],
+            [
+              0.72,
+              0.43479999999999996,
+              0.2627
+            ],
+            [
+              0.73,
+              0.39130000000000004,
+              0.26275
+            ],
+            [
+              0.74,
+              0.39130000000000004,
+              0.26285000000000003
+            ],
+            [
+              0.75,
+              0.39130000000000004,
+              0.26295
+            ],
+            [
+              0.76,
+              0.39130000000000004,
+              0.2631
+            ],
+            [
+              0.77,
+              0.39130000000000004,
+              0.26325
+            ],
+            [
+              0.78,
+              0.39130000000000004,
+              0.26344999999999996
+            ],
+            [
+              0.79,
+              0.39130000000000004,
+              0.26365
+            ],
+            [
+              0.8,
+              0.39130000000000004,
+              0.26385000000000003
+            ],
+            [
+              0.81,
+              0.39130000000000004,
+              0.2641
+            ],
+            [
+              0.82,
+              0.39130000000000004,
+              0.26435
+            ],
+            [
+              0.83,
+              0.3478,
+              0.26454999999999995
+            ],
+            [
+              0.84,
+              0.3478,
+              0.26480000000000004
+            ],
+            [
+              0.85,
+              0.3478,
+              0.26505
+            ],
+            [
+              0.86,
+              0.3478,
+              0.2653
+            ],
+            [
+              0.87,
+              0.3478,
+              0.26555
+            ],
+            [
+              0.88,
+              0.3478,
+              0.26575
+            ],
+            [
+              0.89,
+              0.3478,
+              0.266
+            ],
+            [
+              0.9,
+              0.3478,
+              0.2662
+            ],
+            [
+              0.91,
+              0.3478,
+              0.26644999999999996
+            ],
+            [
+              0.92,
+              0.3478,
+              0.26665
+            ],
+            [
+              0.93,
+              0.3478,
+              0.26685
+            ],
+            [
+              0.94,
+              0.3478,
+              0.267
+            ],
+            [
+              0.95,
+              0.3478,
+              0.2672
+            ],
+            [
+              0.96,
+              0.3478,
+              0.26735
+            ],
+            [
+              0.97,
+              0.3478,
+              0.26749999999999996
+            ],
+            [
+              0.98,
+              0.3478,
+              0.26765
+            ],
+            [
+              0.99,
+              0.3478,
+              0.26780000000000004
+            ],
+            [
+              1,
+              0.3478,
+              0.2679
+            ]
+          ]
+        }
+      },
+      "first_7d": {
+        "summary": {
+          "retrievedAtUtc": "2026-12-24T11:09:32.095127Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-25",
+            "filters": "video==HXacmpYkXcA",
+            "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained"
+          },
+          "columnHeaders": [
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewDuration",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewPercentage",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "subscribersGained",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              98,
+              8,
+              13,
+              70.9,
+              1
+            ]
+          ]
+        },
+        "trafficSources": {
+          "retrievedAtUtc": "2026-12-24T11:09:32.243123Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-25",
+            "dimensions": "insightTrafficSourceType",
+            "sort": "-views",
+            "filters": "video==HXacmpYkXcA",
+            "metrics": "views,estimatedMinutesWatched"
+          },
+          "columnHeaders": [
+            {
+              "name": "insightTrafficSourceType",
+              "columnType": "DIMENSION",
+              "dataType": "STRING"
+            },
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              "YT_SEARCH",
+              68,
+              6
+            ],
+            [
+              "SHORTS",
+              28,
+              2
+            ],
+            [
+              "YT_OTHER_PAGE",
+              1,
+              0
+            ],
+            [
+              "EXT_URL",
+              1,
+              0
+            ],
+            [
+              "NO_LINK_OTHER",
+              0,
+              0
+            ]
+          ]
+        },
+        "retention": {
+          "retrievedAtUtc": "2026-12-24T11:09:32.473055Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-25",
+            "dimensions": "elapsedVideoTimeRatio",
+            "sort": "elapsedVideoTimeRatio",
+            "filters": "video==HXacmpYkXcA",
+            "metrics": "audienceWatchRatio,relativeRetentionPerformance"
+          },
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              1.4667,
+              0.66195
+            ],
+            [
+              0.02,
+              1.4333,
+              0.6591
+            ],
+            [
+              0.03,
+              1.4333,
+              0.65605
+            ],
+            [
+              0.04,
+              1.4,
+              0.65285
+            ],
+            [
+              0.05,
+              1.4,
+              0.64945
+            ],
+            [
+              0.06,
+              1.4,
+              0.6459
+            ],
+            [
+              0.07,
+              1.3666999999999998,
+              0.6422
+            ],
+            [
+              0.08,
+              1.3666999999999998,
+              0.63835
+            ],
+            [
+              0.09,
+              1.3333000000000002,
+              0.63435
+            ],
+            [
+              0.1,
+              1.3,
+              0.63025
+            ],
+            [
+              0.11,
+              1.2667,
+              0.626
+            ],
+            [
+              0.12,
+              1.2667,
+              0.6216
+            ],
+            [
+              0.13,
+              1.2333,
+              0.61715
+            ],
+            [
+              0.14,
+              1.2333,
+              0.6126
+            ],
+            [
+              0.15,
+              1.2,
+              0.6079
+            ],
+            [
+              0.16,
+              1.1333,
+              0.6032
+            ],
+            [
+              0.17,
+              1.1333,
+              0.5984
+            ],
+            [
+              0.18,
+              1.1,
+              0.59355
+            ],
+            [
+              0.19,
+              1.1,
+              0.58865
+            ],
+            [
+              0.2,
+              1.1,
+              0.5837
+            ],
+            [
+              0.21,
+              1.1,
+              0.5788
+            ],
+            [
+              0.22,
+              1.1,
+              0.57385
+            ],
+            [
+              0.23,
+              1.0332999999999999,
+              0.5689
+            ],
+            [
+              0.24,
+              1,
+              0.5640000000000001
+            ],
+            [
+              0.25,
+              1,
+              0.55915
+            ],
+            [
+              0.26,
+              1,
+              0.55435
+            ],
+            [
+              0.27,
+              0.9333,
+              0.5496
+            ],
+            [
+              0.28,
+              0.9,
+              0.54495
+            ],
+            [
+              0.29,
+              0.8,
+              0.54035
+            ],
+            [
+              0.3,
+              0.8,
+              0.5359
+            ],
+            [
+              0.31,
+              0.7667,
+              0.53155
+            ],
+            [
+              0.32,
+              0.7667,
+              0.52735
+            ],
+            [
+              0.33,
+              0.7667,
+              0.52325
+            ],
+            [
+              0.34,
+              0.7667,
+              0.5193
+            ],
+            [
+              0.35,
+              0.7667,
+              0.5155
+            ],
+            [
+              0.36,
+              0.7667,
+              0.5119
+            ],
+            [
+              0.37,
+              0.7333,
+              0.5084
+            ],
+            [
+              0.38,
+              0.7,
+              0.5051
+            ],
+            [
+              0.39,
+              0.7,
+              0.50195
+            ],
+            [
+              0.4,
+              0.7,
+              0.49895
+            ],
+            [
+              0.41,
+              0.7,
+              0.49615
+            ],
+            [
+              0.42,
+              0.7,
+              0.49345
+            ],
+            [
+              0.43,
+              0.7,
+              0.49095
+            ],
+            [
+              0.44,
+              0.7,
+              0.4886
+            ],
+            [
+              0.45,
+              0.7,
+              0.48635
+            ],
+            [
+              0.46,
+              0.7,
+              0.48425
+            ],
+            [
+              0.47,
+              0.7,
+              0.48225
+            ],
+            [
+              0.48,
+              0.7,
+              0.4804
+            ],
+            [
+              0.49,
+              0.7,
+              0.4786
+            ],
+            [
+              0.5,
+              0.7,
+              0.47695
+            ],
+            [
+              0.51,
+              0.7,
+              0.47535
+            ],
+            [
+              0.52,
+              0.7,
+              0.4738
+            ],
+            [
+              0.53,
+              0.7,
+              0.4723
+            ],
+            [
+              0.54,
+              0.7,
+              0.47085
+            ],
+            [
+              0.55,
+              0.7,
+              0.46945
+            ],
+            [
+              0.56,
+              0.7,
+              0.4681
+            ],
+            [
+              0.57,
+              0.7,
+              0.4667
+            ],
+            [
+              0.58,
+              0.7,
+              0.46535
+            ],
+            [
+              0.59,
+              0.6667000000000001,
+              0.46399999999999997
+            ],
+            [
+              0.6,
+              0.6333,
+              0.46265
+            ],
+            [
+              0.61,
+              0.6333,
+              0.4613
+            ],
+            [
+              0.62,
+              0.6333,
+              0.4599
+            ],
+            [
+              0.63,
+              0.6333,
+              0.4585
+            ],
+            [
+              0.64,
+              0.6,
+              0.4571
+            ],
+            [
+              0.65,
+              0.6,
+              0.45565
+            ],
+            [
+              0.66,
+              0.5667,
+              0.4542
+            ],
+            [
+              0.67,
+              0.5667,
+              0.45275
+            ],
+            [
+              0.68,
+              0.5667,
+              0.45125
+            ],
+            [
+              0.69,
+              0.5667,
+              0.44975
+            ],
+            [
+              0.7,
+              0.5667,
+              0.44825
+            ],
+            [
+              0.71,
+              0.5,
+              0.44675
+            ],
+            [
+              0.72,
+              0.5,
+              0.4452
+            ],
+            [
+              0.73,
+              0.4667,
+              0.4437
+            ],
+            [
+              0.74,
+              0.4667,
+              0.4422
+            ],
+            [
+              0.75,
+              0.4667,
+              0.4407
+            ],
+            [
+              0.76,
+              0.4667,
+              0.43925000000000003
+            ],
+            [
+              0.77,
+              0.4667,
+              0.4378
+            ],
+            [
+              0.78,
+              0.4667,
+              0.4364
+            ],
+            [
+              0.79,
+              0.4667,
+              0.435
+            ],
+            [
+              0.8,
+              0.4667,
+              0.43365
+            ],
+            [
+              0.81,
+              0.4667,
+              0.4324
+            ],
+            [
+              0.82,
+              0.4667,
+              0.43115000000000003
+            ],
+            [
+              0.83,
+              0.43329999999999996,
+              0.42995
+            ],
+            [
+              0.84,
+              0.43329999999999996,
+              0.4288
+            ],
+            [
+              0.85,
+              0.43329999999999996,
+              0.42775
+            ],
+            [
+              0.86,
+              0.43329999999999996,
+              0.42675
+            ],
+            [
+              0.87,
+              0.43329999999999996,
+              0.4258
+            ],
+            [
+              0.88,
+              0.43329999999999996,
+              0.42495
+            ],
+            [
+              0.89,
+              0.43329999999999996,
+              0.42410000000000003
+            ],
+            [
+              0.9,
+              0.43329999999999996,
+              0.42335
+            ],
+            [
+              0.91,
+              0.43329999999999996,
+              0.42269999999999996
+            ],
+            [
+              0.92,
+              0.43329999999999996,
+              0.42205
+            ],
+            [
+              0.93,
+              0.43329999999999996,
+              0.4215
+            ],
+            [
+              0.94,
+              0.43329999999999996,
+              0.421
+            ],
+            [
+              0.95,
+              0.4,
+              0.42055
+            ],
+            [
+              0.96,
+              0.4,
+              0.42015
+            ],
+            [
+              0.97,
+              0.4,
+              0.4198
+            ],
+            [
+              0.98,
+              0.4,
+              0.4195
+            ],
+            [
+              0.99,
+              0.4,
+              0.41925
+            ],
+            [
+              1,
+              0.4,
+              0.41905
+            ]
+          ]
+        }
+      },
+      "lifetime": {
+        "summary": {
+          "retrievedAtUtc": "2026-12-24T11:09:32.731994Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-01-01",
+            "endDate": "2026-12-21",
+            "filters": "video==HXacmpYkXcA",
+            "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained"
+          },
+          "columnHeaders": [
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewDuration",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "averageViewPercentage",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "subscribersGained",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              99,
+              9,
+              13,
+              71.7,
+              1
+            ]
+          ]
+        },
+        "trafficSources": {
+          "retrievedAtUtc": "2026-12-24T11:09:33.193527Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-01-01",
+            "endDate": "2026-12-21",
+            "dimensions": "insightTrafficSourceType",
+            "sort": "-views",
+            "filters": "video==HXacmpYkXcA",
+            "metrics": "views,estimatedMinutesWatched"
+          },
+          "columnHeaders": [
+            {
+              "name": "insightTrafficSourceType",
+              "columnType": "DIMENSION",
+              "dataType": "STRING"
+            },
+            {
+              "name": "views",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            },
+            {
+              "name": "estimatedMinutesWatched",
+              "columnType": "METRIC",
+              "dataType": "INTEGER"
+            }
+          ],
+          "rows": [
+            [
+              "YT_SEARCH",
+              69,
+              6
+            ],
+            [
+              "SHORTS",
+              28,
+              2
+            ],
+            [
+              "YT_OTHER_PAGE",
+              1,
+              0
+            ],
+            [
+              "EXT_URL",
+              1,
+              0
+            ],
+            [
+              "NO_LINK_OTHER",
+              0,
+              0
+            ]
+          ]
+        },
+        "retention": {
+          "retrievedAtUtc": "2026-12-24T11:09:33.716356Z",
+          "params": {
+            "ids": "channel==MINE",
+            "startDate": "2026-01-01",
+            "endDate": "2026-12-21",
+            "dimensions": "elapsedVideoTimeRatio",
+            "sort": "elapsedVideoTimeRatio",
+            "filters": "video==HXacmpYkXcA",
+            "metrics": "audienceWatchRatio,relativeRetentionPerformance"
+          },
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              1.4516,
+              0.66455
+            ],
+            [
+              0.02,
+              1.4194,
+              0.6622
+            ],
+            [
+              0.03,
+              1.4194,
+              0.6597
+            ],
+            [
+              0.04,
+              1.3871,
+              0.65695
+            ],
+            [
+              0.05,
+              1.3871,
+              0.65405
+            ],
+            [
+              0.06,
+              1.3871,
+              0.65095
+            ],
+            [
+              0.07,
+              1.3548,
+              0.6476500000000001
+            ],
+            [
+              0.08,
+              1.3548,
+              0.6442
+            ],
+            [
+              0.09,
+              1.3226,
+              0.64055
+            ],
+            [
+              0.1,
+              1.2903,
+              0.63675
+            ],
+            [
+              0.11,
+              1.2581,
+              0.63275
+            ],
+            [
+              0.12,
+              1.2581,
+              0.6286
+            ],
+            [
+              0.13,
+              1.2258,
+              0.62435
+            ],
+            [
+              0.14,
+              1.2258,
+              0.6199
+            ],
+            [
+              0.15,
+              1.1935,
+              0.6154
+            ],
+            [
+              0.16,
+              1.129,
+              0.61075
+            ],
+            [
+              0.17,
+              1.129,
+              0.606
+            ],
+            [
+              0.18,
+              1.0968,
+              0.60115
+            ],
+            [
+              0.19,
+              1.0968,
+              0.59625
+            ],
+            [
+              0.2,
+              1.0968,
+              0.59135
+            ],
+            [
+              0.21,
+              1.0968,
+              0.58635
+            ],
+            [
+              0.22,
+              1.0968,
+              0.58135
+            ],
+            [
+              0.23,
+              1.0323,
+              0.57635
+            ],
+            [
+              0.24,
+              1,
+              0.57135
+            ],
+            [
+              0.25,
+              1,
+              0.5664
+            ],
+            [
+              0.26,
+              1,
+              0.56145
+            ],
+            [
+              0.27,
+              0.9355,
+              0.5566
+            ],
+            [
+              0.28,
+              0.9031999999999999,
+              0.55185
+            ],
+            [
+              0.29,
+              0.8065000000000001,
+              0.54715
+            ],
+            [
+              0.3,
+              0.8065000000000001,
+              0.54255
+            ],
+            [
+              0.31,
+              0.7742,
+              0.5381
+            ],
+            [
+              0.32,
+              0.7742,
+              0.53375
+            ],
+            [
+              0.33,
+              0.7742,
+              0.52955
+            ],
+            [
+              0.34,
+              0.7742,
+              0.5255
+            ],
+            [
+              0.35,
+              0.7742,
+              0.5216
+            ],
+            [
+              0.36,
+              0.7742,
+              0.5179
+            ],
+            [
+              0.37,
+              0.7419,
+              0.51435
+            ],
+            [
+              0.38,
+              0.7097,
+              0.51095
+            ],
+            [
+              0.39,
+              0.7097,
+              0.50775
+            ],
+            [
+              0.4,
+              0.7097,
+              0.5047
+            ],
+            [
+              0.41,
+              0.7097,
+              0.50185
+            ],
+            [
+              0.42,
+              0.7097,
+              0.49915
+            ],
+            [
+              0.43,
+              0.7097,
+              0.4966
+            ],
+            [
+              0.44,
+              0.7097,
+              0.4942
+            ],
+            [
+              0.45,
+              0.7097,
+              0.492
+            ],
+            [
+              0.46,
+              0.7097,
+              0.4899
+            ],
+            [
+              0.47,
+              0.7097,
+              0.4879
+            ],
+            [
+              0.48,
+              0.7097,
+              0.4861
+            ],
+            [
+              0.49,
+              0.7097,
+              0.48435
+            ],
+            [
+              0.5,
+              0.7097,
+              0.4827
+            ],
+            [
+              0.51,
+              0.7097,
+              0.48115
+            ],
+            [
+              0.52,
+              0.7097,
+              0.47965
+            ],
+            [
+              0.53,
+              0.7097,
+              0.47825
+            ],
+            [
+              0.54,
+              0.7097,
+              0.4769
+            ],
+            [
+              0.55,
+              0.7097,
+              0.47555000000000003
+            ],
+            [
+              0.56,
+              0.7097,
+              0.47425
+            ],
+            [
+              0.57,
+              0.7097,
+              0.473
+            ],
+            [
+              0.58,
+              0.7097,
+              0.4717
+            ],
+            [
+              0.59,
+              0.6774,
+              0.47045
+            ],
+            [
+              0.6,
+              0.6452,
+              0.4692
+            ],
+            [
+              0.61,
+              0.6452,
+              0.46795
+            ],
+            [
+              0.62,
+              0.6452,
+              0.46665
+            ],
+            [
+              0.63,
+              0.6452,
+              0.4654
+            ],
+            [
+              0.64,
+              0.6129,
+              0.4641
+            ],
+            [
+              0.65,
+              0.6129,
+              0.46275
+            ],
+            [
+              0.66,
+              0.5806,
+              0.46140000000000003
+            ],
+            [
+              0.67,
+              0.5806,
+              0.46005
+            ],
+            [
+              0.68,
+              0.5806,
+              0.4587
+            ],
+            [
+              0.69,
+              0.5806,
+              0.45735000000000003
+            ],
+            [
+              0.7,
+              0.5806,
+              0.45594999999999997
+            ],
+            [
+              0.71,
+              0.5161,
+              0.45455
+            ],
+            [
+              0.72,
+              0.5161,
+              0.45315
+            ],
+            [
+              0.73,
+              0.4839,
+              0.45175
+            ],
+            [
+              0.74,
+              0.4839,
+              0.45035000000000003
+            ],
+            [
+              0.75,
+              0.4839,
+              0.449
+            ],
+            [
+              0.76,
+              0.4839,
+              0.44765
+            ],
+            [
+              0.77,
+              0.4839,
+              0.44630000000000003
+            ],
+            [
+              0.78,
+              0.4839,
+              0.445
+            ],
+            [
+              0.79,
+              0.4839,
+              0.44375
+            ],
+            [
+              0.8,
+              0.4839,
+              0.44255
+            ],
+            [
+              0.81,
+              0.4839,
+              0.44135
+            ],
+            [
+              0.82,
+              0.4839,
+              0.4402
+            ],
+            [
+              0.83,
+              0.45159999999999995,
+              0.43915
+            ],
+            [
+              0.84,
+              0.45159999999999995,
+              0.4381
+            ],
+            [
+              0.85,
+              0.45159999999999995,
+              0.43715
+            ],
+            [
+              0.86,
+              0.45159999999999995,
+              0.43625
+            ],
+            [
+              0.87,
+              0.45159999999999995,
+              0.4354
+            ],
+            [
+              0.88,
+              0.45159999999999995,
+              0.4346
+            ],
+            [
+              0.89,
+              0.45159999999999995,
+              0.43385
+            ],
+            [
+              0.9,
+              0.45159999999999995,
+              0.43320000000000003
+            ],
+            [
+              0.91,
+              0.45159999999999995,
+              0.4326
+            ],
+            [
+              0.92,
+              0.45159999999999995,
+              0.43205
+            ],
+            [
+              0.93,
+              0.45159999999999995,
+              0.43155
+            ],
+            [
+              0.94,
+              0.45159999999999995,
+              0.43115000000000003
+            ],
+            [
+              0.95,
+              0.4194,
+              0.43075
+            ],
+            [
+              0.96,
+              0.4194,
+              0.4304
+            ],
+            [
+              0.97,
+              0.4194,
+              0.43015
+            ],
+            [
+              0.98,
+              0.4194,
+              0.4299
+            ],
+            [
+              0.99,
+              0.4194,
+              0.42965
+            ],
+            [
+              1,
+              0.4194,
+              0.4295
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "studioCdp9223Reads": {
+    "channel": "owb",
+    "channelId": "UC_esArsDKd3GJvOkeO0DUog",
+    "templateMode": "join",
+    "reads": {
+      "McBNig_XScA": {
+        "matched_4d": {
+          "retrievedAtUtc": "2026-12-24T11:11:14.326066Z",
+          "dateRange": {
+            "start": "2026-12-18",
+            "endInclusive": "2026-12-21",
+            "inclusiveStart": 20261218,
+            "exclusiveEnd": 20261222
+          },
+          "metrics": {
+            "EXTERNAL_VIEWS": 1261,
+            "SHORTS_FEED_IMPRESSIONS_VTR": 37.26,
+            "AVERAGE_WATCH_PERCENTAGE": 73.91,
+            "AVERAGE_WATCH_TIME": 18477
+          }
+        },
+        "matched_5d": {
+          "retrievedAtUtc": "2026-12-24T11:11:14.461394Z",
+          "dateRange": {
+            "start": "2026-12-18",
+            "endInclusive": "2026-12-22",
+            "inclusiveStart": 20261218,
+            "exclusiveEnd": 20261223
+          },
+          "metrics": {
+            "EXTERNAL_VIEWS": 1261,
+            "SHORTS_FEED_IMPRESSIONS_VTR": 37.26,
+            "AVERAGE_WATCH_PERCENTAGE": 73.91,
+            "AVERAGE_WATCH_TIME": 18477
+          }
+        },
+        "lifetime": {
+          "retrievedAtUtc": "2026-12-24T11:11:14.753176Z",
+          "dateRange": {
+            "start": "2026-12-18",
+            "endInclusive": "2026-12-24",
+            "inclusiveStart": 20261218,
+            "exclusiveEnd": 20261225
+          },
+          "metrics": {
+            "EXTERNAL_VIEWS": 1270,
+            "SHORTS_FEED_IMPRESSIONS_VTR": 37.41,
+            "AVERAGE_WATCH_PERCENTAGE": 93.79,
+            "AVERAGE_WATCH_TIME": 23447
+          }
+        }
+      },
+      "HXacmpYkXcA": {
+        "matched_4d": {
+          "retrievedAtUtc": "2026-12-24T11:11:14.881992Z",
+          "dateRange": {
+            "start": "2026-11-19",
+            "endInclusive": "2026-11-22",
+            "inclusiveStart": 20261119,
+            "exclusiveEnd": 20261123
+          },
+          "metrics": {
+            "EXTERNAL_VIEWS": 69,
+            "SHORTS_FEED_IMPRESSIONS_VTR": 35.09,
+            "AVERAGE_WATCH_PERCENTAGE": 58.5,
+            "AVERAGE_WATCH_TIME": 11115
+          }
+        },
+        "matched_5d": {
+          "retrievedAtUtc": "2026-12-24T11:11:15.088322Z",
+          "dateRange": {
+            "start": "2026-11-19",
+            "endInclusive": "2026-11-23",
+            "inclusiveStart": 20261119,
+            "exclusiveEnd": 20261124
+          },
+          "metrics": {
+            "EXTERNAL_VIEWS": 77,
+            "SHORTS_FEED_IMPRESSIONS_VTR": 36.07,
+            "AVERAGE_WATCH_PERCENTAGE": 62.93,
+            "AVERAGE_WATCH_TIME": 11957
+          }
+        },
+        "first_7d": {
+          "retrievedAtUtc": "2026-12-24T11:11:15.235737Z",
+          "dateRange": {
+            "start": "2026-11-19",
+            "endInclusive": "2026-11-25",
+            "inclusiveStart": 20261119,
+            "exclusiveEnd": 20261126
+          },
+          "metrics": {
+            "EXTERNAL_VIEWS": 98,
+            "SHORTS_FEED_IMPRESSIONS_VTR": 40.85,
+            "AVERAGE_WATCH_PERCENTAGE": 70.9,
+            "AVERAGE_WATCH_TIME": 13470
+          }
+        },
+        "lifetime": {
+          "retrievedAtUtc": "2026-12-24T11:11:15.457992Z",
+          "dateRange": {
+            "start": "2026-11-19",
+            "endInclusive": "2026-12-24",
+            "inclusiveStart": 20261119,
+            "exclusiveEnd": 20261225
+          },
+          "metrics": {
+            "EXTERNAL_VIEWS": 99,
+            "SHORTS_FEED_IMPRESSIONS_VTR": 40.85,
+            "AVERAGE_WATCH_PERCENTAGE": 71.7,
+            "AVERAGE_WATCH_TIME": 13624
+          }
+        }
+      }
+    }
+  },
+  "computedMetrics": {
+    "McBNig_XScA": {
+      "matched_4d": {
+        "summary": [
+          [
+            1261,
+            169,
+            18,
+            73.91,
+            0
+          ]
+        ],
+        "trafficSources": [
+          [
+            "SHORTS",
+            1208,
+            161
+          ],
+          [
+            "YT_OTHER_PAGE",
+            31,
+            4
+          ],
+          [
+            "YT_SEARCH",
+            20,
+            2
+          ],
+          [
+            "SUBSCRIBER",
+            2,
+            0
+          ],
+          [
+            "NO_LINK_OTHER",
+            0,
+            0
+          ],
+          [
+            "YT_CHANNEL",
+            0,
+            0
+          ]
+        ],
+        "curve": {
+          "rowCount": 100,
+          "duration_s": 24.9,
+          "bucket_s": 0.249,
+          "five_bucket_span_s": 1.245,
+          "max_single_bucket_drops_top5": [
+            {
+              "from_bucket": 0.03,
+              "to_bucket": 0.04,
+              "from_s": 0.747,
+              "to_s": 0.996,
+              "from_pct": 137.89,
+              "to_pct": 130.74,
+              "delta_pp": -7.15
+            },
+            {
+              "from_bucket": 0.02,
+              "to_bucket": 0.03,
+              "from_s": 0.498,
+              "to_s": 0.747,
+              "from_pct": 144.84,
+              "to_pct": 137.89,
+              "delta_pp": -6.95
+            },
+            {
+              "from_bucket": 0.04,
+              "to_bucket": 0.05,
+              "from_s": 0.996,
+              "to_s": 1.245,
+              "from_pct": 130.74,
+              "to_pct": 125.26,
+              "delta_pp": -5.48
+            },
+            {
+              "from_bucket": 0.17,
+              "to_bucket": 0.18,
+              "from_s": 4.233,
+              "to_s": 4.482,
+              "from_pct": 114.95,
+              "to_pct": 109.89,
+              "delta_pp": -5.06
+            },
+            {
+              "from_bucket": 0.18,
+              "to_bucket": 0.19,
+              "from_s": 4.482,
+              "to_s": 4.731,
+              "from_pct": 109.89,
+              "to_pct": 106.32,
+              "delta_pp": -3.57
+            }
+          ],
+          "max_five_bucket_drops_top5": [
+            {
+              "from_bucket": 0.01,
+              "to_bucket": 0.06,
+              "from_s": 0.249,
+              "to_s": 1.494,
+              "span_s": 1.245,
+              "from_pct": 146.53,
+              "to_pct": 123.16,
+              "delta_pp": -23.37,
+              "rate_pp_per_s": -18.7711
+            },
+            {
+              "from_bucket": 0.02,
+              "to_bucket": 0.07,
+              "from_s": 0.498,
+              "to_s": 1.743,
+              "span_s": 1.245,
+              "from_pct": 144.84,
+              "to_pct": 121.68,
+              "delta_pp": -23.16,
+              "rate_pp_per_s": -18.6024
+            },
+            {
+              "from_bucket": 0.03,
+              "to_bucket": 0.08,
+              "from_s": 0.747,
+              "to_s": 1.992,
+              "span_s": 1.245,
+              "from_pct": 137.89,
+              "to_pct": 120.84,
+              "delta_pp": -17.05,
+              "rate_pp_per_s": -13.6948
+            },
+            {
+              "from_bucket": 0.17,
+              "to_bucket": 0.22,
+              "from_s": 4.233,
+              "to_s": 5.478,
+              "span_s": 1.245,
+              "from_pct": 114.95,
+              "to_pct": 100.21,
+              "delta_pp": -14.74,
+              "rate_pp_per_s": -11.8394
+            },
+            {
+              "from_bucket": 0.16,
+              "to_bucket": 0.21,
+              "from_s": 3.984,
+              "to_s": 5.229,
+              "span_s": 1.245,
+              "from_pct": 115.58,
+              "to_pct": 101.68,
+              "delta_pp": -13.9,
+              "rate_pp_per_s": -11.1647
+            }
+          ],
+          "fixed_4_to_6s": {
+            "at_4s": {
+              "target_s": 4.0,
+              "exact_ratio": 0.160643,
+              "bracket_buckets": [
+                0.16,
+                0.17
+              ],
+              "bracket_pct": [
+                115.58,
+                114.95
+              ],
+              "interp_pct": 115.5395
+            },
+            "at_6s": {
+              "target_s": 6.0,
+              "exact_ratio": 0.240964,
+              "bracket_buckets": [
+                0.24,
+                0.25
+              ],
+              "bracket_pct": [
+                94.32,
+                91.37
+              ],
+              "interp_pct": 94.0357
+            },
+            "interp_delta_pp": -21.5038,
+            "interp_rate_pp_per_s": -10.7519,
+            "nearest_buckets": {
+              "from_bucket": 0.16,
+              "to_bucket": 0.24,
+              "from_s": 3.984,
+              "to_s": 5.976,
+              "from_pct": 115.58,
+              "to_pct": 94.32,
+              "delta_pp": -21.26
+            }
+          },
+          "milestones": {
+            "0.01": {
+              "t_s": 0.249,
+              "watch_pct": 146.53,
+              "rel": 0.6018
+            },
+            "0.05": {
+              "t_s": 1.245,
+              "watch_pct": 125.26,
+              "rel": 0.5276
+            },
+            "0.10": {
+              "t_s": 2.49,
+              "watch_pct": 118.53,
+              "rel": 0.4613
+            },
+            "0.15": {
+              "t_s": 3.735,
+              "watch_pct": 116.21,
+              "rel": 0.4264
+            },
+            "0.16": {
+              "t_s": 3.984,
+              "watch_pct": 115.58,
+              "rel": 0.4218
+            },
+            "0.17": {
+              "t_s": 4.233,
+              "watch_pct": 114.95,
+              "rel": 0.4177
+            },
+            "0.18": {
+              "t_s": 4.482,
+              "watch_pct": 109.89,
+              "rel": 0.4143
+            },
+            "0.19": {
+              "t_s": 4.731,
+              "watch_pct": 106.32,
+              "rel": 0.4115
+            },
+            "0.20": {
+              "t_s": 4.98,
+              "watch_pct": 103.79,
+              "rel": 0.4093
+            },
+            "0.21": {
+              "t_s": 5.229,
+              "watch_pct": 101.68,
+              "rel": 0.4076
+            },
+            "0.22": {
+              "t_s": 5.478,
+              "watch_pct": 100.21,
+              "rel": 0.4063
+            },
+            "0.23": {
+              "t_s": 5.727,
+              "watch_pct": 96.84,
+              "rel": 0.4056
+            },
+            "0.24": {
+              "t_s": 5.976,
+              "watch_pct": 94.32,
+              "rel": 0.4053
+            },
+            "0.25": {
+              "t_s": 6.225,
+              "watch_pct": 91.37,
+              "rel": 0.4054
+            },
+            "0.26": {
+              "t_s": 6.474,
+              "watch_pct": 89.89,
+              "rel": 0.4059
+            },
+            "0.27": {
+              "t_s": 6.723,
+              "watch_pct": 88.0,
+              "rel": 0.4067
+            },
+            "0.28": {
+              "t_s": 6.972,
+              "watch_pct": 86.11,
+              "rel": 0.4078
+            },
+            "0.29": {
+              "t_s": 7.221,
+              "watch_pct": 85.05,
+              "rel": 0.4091
+            },
+            "0.30": {
+              "t_s": 7.47,
+              "watch_pct": 82.53,
+              "rel": 0.4107
+            },
+            "0.31": {
+              "t_s": 7.719,
+              "watch_pct": 81.05,
+              "rel": 0.4124
+            },
+            "0.32": {
+              "t_s": 7.968,
+              "watch_pct": 80.21,
+              "rel": 0.4144
+            },
+            "0.33": {
+              "t_s": 8.217,
+              "watch_pct": 78.32,
+              "rel": 0.4167
+            },
+            "0.34": {
+              "t_s": 8.466,
+              "watch_pct": 77.47,
+              "rel": 0.4192
+            },
+            "0.35": {
+              "t_s": 8.715,
+              "watch_pct": 76.84,
+              "rel": 0.4219
+            },
+            "0.50": {
+              "t_s": 12.45,
+              "watch_pct": 64.0,
+              "rel": 0.5203
+            },
+            "0.75": {
+              "t_s": 18.675,
+              "watch_pct": 54.53,
+              "rel": 0.7571
+            },
+            "0.90": {
+              "t_s": 22.41,
+              "watch_pct": 52.0,
+              "rel": 0.8501
+            },
+            "0.95": {
+              "t_s": 23.655,
+              "watch_pct": 50.74,
+              "rel": 0.8828
+            },
+            "0.96": {
+              "t_s": 23.904,
+              "watch_pct": 50.32,
+              "rel": 0.8885
+            },
+            "0.97": {
+              "t_s": 24.153,
+              "watch_pct": 50.11,
+              "rel": 0.8937
+            },
+            "0.98": {
+              "t_s": 24.402,
+              "watch_pct": 50.11,
+              "rel": 0.8984
+            },
+            "0.99": {
+              "t_s": 24.651,
+              "watch_pct": 50.11,
+              "rel": 0.9025
+            },
+            "1.00": {
+              "t_s": 24.9,
+              "watch_pct": 50.11,
+              "rel": 0.906
+            }
+          }
+        }
+      },
+      "matched_5d": {
+        "summary": [
+          [
+            1261,
+            169,
+            18,
+            73.91,
+            0
+          ]
+        ],
+        "trafficSources": [
+          [
+            "SHORTS",
+            1208,
+            161
+          ],
+          [
+            "YT_OTHER_PAGE",
+            31,
+            4
+          ],
+          [
+            "YT_SEARCH",
+            20,
+            2
+          ],
+          [
+            "SUBSCRIBER",
+            2,
+            0
+          ],
+          [
+            "NO_LINK_OTHER",
+            0,
+            0
+          ],
+          [
+            "YT_CHANNEL",
+            0,
+            0
+          ]
+        ],
+        "curve": {
+          "rowCount": 100,
+          "duration_s": 24.9,
+          "bucket_s": 0.249,
+          "five_bucket_span_s": 1.245,
+          "max_single_bucket_drops_top5": [
+            {
+              "from_bucket": 0.03,
+              "to_bucket": 0.04,
+              "from_s": 0.747,
+              "to_s": 0.996,
+              "from_pct": 137.89,
+              "to_pct": 130.74,
+              "delta_pp": -7.15
+            },
+            {
+              "from_bucket": 0.02,
+              "to_bucket": 0.03,
+              "from_s": 0.498,
+              "to_s": 0.747,
+              "from_pct": 144.84,
+              "to_pct": 137.89,
+              "delta_pp": -6.95
+            },
+            {
+              "from_bucket": 0.04,
+              "to_bucket": 0.05,
+              "from_s": 0.996,
+              "to_s": 1.245,
+              "from_pct": 130.74,
+              "to_pct": 125.26,
+              "delta_pp": -5.48
+            },
+            {
+              "from_bucket": 0.17,
+              "to_bucket": 0.18,
+              "from_s": 4.233,
+              "to_s": 4.482,
+              "from_pct": 114.95,
+              "to_pct": 109.89,
+              "delta_pp": -5.06
+            },
+            {
+              "from_bucket": 0.18,
+              "to_bucket": 0.19,
+              "from_s": 4.482,
+              "to_s": 4.731,
+              "from_pct": 109.89,
+              "to_pct": 106.32,
+              "delta_pp": -3.57
+            }
+          ],
+          "max_five_bucket_drops_top5": [
+            {
+              "from_bucket": 0.01,
+              "to_bucket": 0.06,
+              "from_s": 0.249,
+              "to_s": 1.494,
+              "span_s": 1.245,
+              "from_pct": 146.53,
+              "to_pct": 123.16,
+              "delta_pp": -23.37,
+              "rate_pp_per_s": -18.7711
+            },
+            {
+              "from_bucket": 0.02,
+              "to_bucket": 0.07,
+              "from_s": 0.498,
+              "to_s": 1.743,
+              "span_s": 1.245,
+              "from_pct": 144.84,
+              "to_pct": 121.68,
+              "delta_pp": -23.16,
+              "rate_pp_per_s": -18.6024
+            },
+            {
+              "from_bucket": 0.03,
+              "to_bucket": 0.08,
+              "from_s": 0.747,
+              "to_s": 1.992,
+              "span_s": 1.245,
+              "from_pct": 137.89,
+              "to_pct": 120.84,
+              "delta_pp": -17.05,
+              "rate_pp_per_s": -13.6948
+            },
+            {
+              "from_bucket": 0.17,
+              "to_bucket": 0.22,
+              "from_s": 4.233,
+              "to_s": 5.478,
+              "span_s": 1.245,
+              "from_pct": 114.95,
+              "to_pct": 100.21,
+              "delta_pp": -14.74,
+              "rate_pp_per_s": -11.8394
+            },
+            {
+              "from_bucket": 0.16,
+              "to_bucket": 0.21,
+              "from_s": 3.984,
+              "to_s": 5.229,
+              "span_s": 1.245,
+              "from_pct": 115.58,
+              "to_pct": 101.68,
+              "delta_pp": -13.9,
+              "rate_pp_per_s": -11.1647
+            }
+          ],
+          "fixed_4_to_6s": {
+            "at_4s": {
+              "target_s": 4.0,
+              "exact_ratio": 0.160643,
+              "bracket_buckets": [
+                0.16,
+                0.17
+              ],
+              "bracket_pct": [
+                115.58,
+                114.95
+              ],
+              "interp_pct": 115.5395
+            },
+            "at_6s": {
+              "target_s": 6.0,
+              "exact_ratio": 0.240964,
+              "bracket_buckets": [
+                0.24,
+                0.25
+              ],
+              "bracket_pct": [
+                94.32,
+                91.37
+              ],
+              "interp_pct": 94.0357
+            },
+            "interp_delta_pp": -21.5038,
+            "interp_rate_pp_per_s": -10.7519,
+            "nearest_buckets": {
+              "from_bucket": 0.16,
+              "to_bucket": 0.24,
+              "from_s": 3.984,
+              "to_s": 5.976,
+              "from_pct": 115.58,
+              "to_pct": 94.32,
+              "delta_pp": -21.26
+            }
+          },
+          "milestones": {
+            "0.01": {
+              "t_s": 0.249,
+              "watch_pct": 146.53,
+              "rel": 0.6018
+            },
+            "0.05": {
+              "t_s": 1.245,
+              "watch_pct": 125.26,
+              "rel": 0.5276
+            },
+            "0.10": {
+              "t_s": 2.49,
+              "watch_pct": 118.53,
+              "rel": 0.4613
+            },
+            "0.15": {
+              "t_s": 3.735,
+              "watch_pct": 116.21,
+              "rel": 0.4264
+            },
+            "0.16": {
+              "t_s": 3.984,
+              "watch_pct": 115.58,
+              "rel": 0.4218
+            },
+            "0.17": {
+              "t_s": 4.233,
+              "watch_pct": 114.95,
+              "rel": 0.4177
+            },
+            "0.18": {
+              "t_s": 4.482,
+              "watch_pct": 109.89,
+              "rel": 0.4143
+            },
+            "0.19": {
+              "t_s": 4.731,
+              "watch_pct": 106.32,
+              "rel": 0.4115
+            },
+            "0.20": {
+              "t_s": 4.98,
+              "watch_pct": 103.79,
+              "rel": 0.4093
+            },
+            "0.21": {
+              "t_s": 5.229,
+              "watch_pct": 101.68,
+              "rel": 0.4076
+            },
+            "0.22": {
+              "t_s": 5.478,
+              "watch_pct": 100.21,
+              "rel": 0.4063
+            },
+            "0.23": {
+              "t_s": 5.727,
+              "watch_pct": 96.84,
+              "rel": 0.4056
+            },
+            "0.24": {
+              "t_s": 5.976,
+              "watch_pct": 94.32,
+              "rel": 0.4053
+            },
+            "0.25": {
+              "t_s": 6.225,
+              "watch_pct": 91.37,
+              "rel": 0.4054
+            },
+            "0.26": {
+              "t_s": 6.474,
+              "watch_pct": 89.89,
+              "rel": 0.4059
+            },
+            "0.27": {
+              "t_s": 6.723,
+              "watch_pct": 88.0,
+              "rel": 0.4067
+            },
+            "0.28": {
+              "t_s": 6.972,
+              "watch_pct": 86.11,
+              "rel": 0.4078
+            },
+            "0.29": {
+              "t_s": 7.221,
+              "watch_pct": 85.05,
+              "rel": 0.4091
+            },
+            "0.30": {
+              "t_s": 7.47,
+              "watch_pct": 82.53,
+              "rel": 0.4107
+            },
+            "0.31": {
+              "t_s": 7.719,
+              "watch_pct": 81.05,
+              "rel": 0.4124
+            },
+            "0.32": {
+              "t_s": 7.968,
+              "watch_pct": 80.21,
+              "rel": 0.4144
+            },
+            "0.33": {
+              "t_s": 8.217,
+              "watch_pct": 78.32,
+              "rel": 0.4167
+            },
+            "0.34": {
+              "t_s": 8.466,
+              "watch_pct": 77.47,
+              "rel": 0.4192
+            },
+            "0.35": {
+              "t_s": 8.715,
+              "watch_pct": 76.84,
+              "rel": 0.4219
+            },
+            "0.50": {
+              "t_s": 12.45,
+              "watch_pct": 64.0,
+              "rel": 0.5203
+            },
+            "0.75": {
+              "t_s": 18.675,
+              "watch_pct": 54.53,
+              "rel": 0.7571
+            },
+            "0.90": {
+              "t_s": 22.41,
+              "watch_pct": 52.0,
+              "rel": 0.8501
+            },
+            "0.95": {
+              "t_s": 23.655,
+              "watch_pct": 50.74,
+              "rel": 0.8828
+            },
+            "0.96": {
+              "t_s": 23.904,
+              "watch_pct": 50.32,
+              "rel": 0.8885
+            },
+            "0.97": {
+              "t_s": 24.153,
+              "watch_pct": 50.11,
+              "rel": 0.8937
+            },
+            "0.98": {
+              "t_s": 24.402,
+              "watch_pct": 50.11,
+              "rel": 0.8984
+            },
+            "0.99": {
+              "t_s": 24.651,
+              "watch_pct": 50.11,
+              "rel": 0.9025
+            },
+            "1.00": {
+              "t_s": 24.9,
+              "watch_pct": 50.11,
+              "rel": 0.906
+            }
+          }
+        }
+      },
+      "lifetime": {
+        "summary": [
+          [
+            1261,
+            169,
+            18,
+            73.91,
+            0
+          ]
+        ],
+        "trafficSources": [
+          [
+            "SHORTS",
+            1208,
+            161
+          ],
+          [
+            "YT_OTHER_PAGE",
+            31,
+            4
+          ],
+          [
+            "YT_SEARCH",
+            20,
+            2
+          ],
+          [
+            "SUBSCRIBER",
+            2,
+            0
+          ],
+          [
+            "NO_LINK_OTHER",
+            0,
+            0
+          ],
+          [
+            "YT_CHANNEL",
+            0,
+            0
+          ]
+        ],
+        "curve": {
+          "rowCount": 100,
+          "duration_s": 24.9,
+          "bucket_s": 0.249,
+          "five_bucket_span_s": 1.245,
+          "max_single_bucket_drops_top5": [
+            {
+              "from_bucket": 0.03,
+              "to_bucket": 0.04,
+              "from_s": 0.747,
+              "to_s": 0.996,
+              "from_pct": 137.89,
+              "to_pct": 130.74,
+              "delta_pp": -7.15
+            },
+            {
+              "from_bucket": 0.02,
+              "to_bucket": 0.03,
+              "from_s": 0.498,
+              "to_s": 0.747,
+              "from_pct": 144.84,
+              "to_pct": 137.89,
+              "delta_pp": -6.95
+            },
+            {
+              "from_bucket": 0.04,
+              "to_bucket": 0.05,
+              "from_s": 0.996,
+              "to_s": 1.245,
+              "from_pct": 130.74,
+              "to_pct": 125.26,
+              "delta_pp": -5.48
+            },
+            {
+              "from_bucket": 0.17,
+              "to_bucket": 0.18,
+              "from_s": 4.233,
+              "to_s": 4.482,
+              "from_pct": 114.95,
+              "to_pct": 109.89,
+              "delta_pp": -5.06
+            },
+            {
+              "from_bucket": 0.18,
+              "to_bucket": 0.19,
+              "from_s": 4.482,
+              "to_s": 4.731,
+              "from_pct": 109.89,
+              "to_pct": 106.32,
+              "delta_pp": -3.57
+            }
+          ],
+          "max_five_bucket_drops_top5": [
+            {
+              "from_bucket": 0.01,
+              "to_bucket": 0.06,
+              "from_s": 0.249,
+              "to_s": 1.494,
+              "span_s": 1.245,
+              "from_pct": 146.53,
+              "to_pct": 123.16,
+              "delta_pp": -23.37,
+              "rate_pp_per_s": -18.7711
+            },
+            {
+              "from_bucket": 0.02,
+              "to_bucket": 0.07,
+              "from_s": 0.498,
+              "to_s": 1.743,
+              "span_s": 1.245,
+              "from_pct": 144.84,
+              "to_pct": 121.68,
+              "delta_pp": -23.16,
+              "rate_pp_per_s": -18.6024
+            },
+            {
+              "from_bucket": 0.03,
+              "to_bucket": 0.08,
+              "from_s": 0.747,
+              "to_s": 1.992,
+              "span_s": 1.245,
+              "from_pct": 137.89,
+              "to_pct": 120.84,
+              "delta_pp": -17.05,
+              "rate_pp_per_s": -13.6948
+            },
+            {
+              "from_bucket": 0.17,
+              "to_bucket": 0.22,
+              "from_s": 4.233,
+              "to_s": 5.478,
+              "span_s": 1.245,
+              "from_pct": 114.95,
+              "to_pct": 100.21,
+              "delta_pp": -14.74,
+              "rate_pp_per_s": -11.8394
+            },
+            {
+              "from_bucket": 0.16,
+              "to_bucket": 0.21,
+              "from_s": 3.984,
+              "to_s": 5.229,
+              "span_s": 1.245,
+              "from_pct": 115.58,
+              "to_pct": 101.68,
+              "delta_pp": -13.9,
+              "rate_pp_per_s": -11.1647
+            }
+          ],
+          "fixed_4_to_6s": {
+            "at_4s": {
+              "target_s": 4.0,
+              "exact_ratio": 0.160643,
+              "bracket_buckets": [
+                0.16,
+                0.17
+              ],
+              "bracket_pct": [
+                115.58,
+                114.95
+              ],
+              "interp_pct": 115.5395
+            },
+            "at_6s": {
+              "target_s": 6.0,
+              "exact_ratio": 0.240964,
+              "bracket_buckets": [
+                0.24,
+                0.25
+              ],
+              "bracket_pct": [
+                94.32,
+                91.37
+              ],
+              "interp_pct": 94.0357
+            },
+            "interp_delta_pp": -21.5038,
+            "interp_rate_pp_per_s": -10.7519,
+            "nearest_buckets": {
+              "from_bucket": 0.16,
+              "to_bucket": 0.24,
+              "from_s": 3.984,
+              "to_s": 5.976,
+              "from_pct": 115.58,
+              "to_pct": 94.32,
+              "delta_pp": -21.26
+            }
+          },
+          "milestones": {
+            "0.01": {
+              "t_s": 0.249,
+              "watch_pct": 146.53,
+              "rel": 0.6018
+            },
+            "0.05": {
+              "t_s": 1.245,
+              "watch_pct": 125.26,
+              "rel": 0.5276
+            },
+            "0.10": {
+              "t_s": 2.49,
+              "watch_pct": 118.53,
+              "rel": 0.4613
+            },
+            "0.15": {
+              "t_s": 3.735,
+              "watch_pct": 116.21,
+              "rel": 0.4264
+            },
+            "0.16": {
+              "t_s": 3.984,
+              "watch_pct": 115.58,
+              "rel": 0.4218
+            },
+            "0.17": {
+              "t_s": 4.233,
+              "watch_pct": 114.95,
+              "rel": 0.4177
+            },
+            "0.18": {
+              "t_s": 4.482,
+              "watch_pct": 109.89,
+              "rel": 0.4143
+            },
+            "0.19": {
+              "t_s": 4.731,
+              "watch_pct": 106.32,
+              "rel": 0.4115
+            },
+            "0.20": {
+              "t_s": 4.98,
+              "watch_pct": 103.79,
+              "rel": 0.4093
+            },
+            "0.21": {
+              "t_s": 5.229,
+              "watch_pct": 101.68,
+              "rel": 0.4076
+            },
+            "0.22": {
+              "t_s": 5.478,
+              "watch_pct": 100.21,
+              "rel": 0.4063
+            },
+            "0.23": {
+              "t_s": 5.727,
+              "watch_pct": 96.84,
+              "rel": 0.4056
+            },
+            "0.24": {
+              "t_s": 5.976,
+              "watch_pct": 94.32,
+              "rel": 0.4053
+            },
+            "0.25": {
+              "t_s": 6.225,
+              "watch_pct": 91.37,
+              "rel": 0.4054
+            },
+            "0.26": {
+              "t_s": 6.474,
+              "watch_pct": 89.89,
+              "rel": 0.4059
+            },
+            "0.27": {
+              "t_s": 6.723,
+              "watch_pct": 88.0,
+              "rel": 0.4067
+            },
+            "0.28": {
+              "t_s": 6.972,
+              "watch_pct": 86.11,
+              "rel": 0.4078
+            },
+            "0.29": {
+              "t_s": 7.221,
+              "watch_pct": 85.05,
+              "rel": 0.4091
+            },
+            "0.30": {
+              "t_s": 7.47,
+              "watch_pct": 82.53,
+              "rel": 0.4107
+            },
+            "0.31": {
+              "t_s": 7.719,
+              "watch_pct": 81.05,
+              "rel": 0.4124
+            },
+            "0.32": {
+              "t_s": 7.968,
+              "watch_pct": 80.21,
+              "rel": 0.4144
+            },
+            "0.33": {
+              "t_s": 8.217,
+              "watch_pct": 78.32,
+              "rel": 0.4167
+            },
+            "0.34": {
+              "t_s": 8.466,
+              "watch_pct": 77.47,
+              "rel": 0.4192
+            },
+            "0.35": {
+              "t_s": 8.715,
+              "watch_pct": 76.84,
+              "rel": 0.4219
+            },
+            "0.50": {
+              "t_s": 12.45,
+              "watch_pct": 64.0,
+              "rel": 0.5203
+            },
+            "0.75": {
+              "t_s": 18.675,
+              "watch_pct": 54.53,
+              "rel": 0.7571
+            },
+            "0.90": {
+              "t_s": 22.41,
+              "watch_pct": 52.0,
+              "rel": 0.8501
+            },
+            "0.95": {
+              "t_s": 23.655,
+              "watch_pct": 50.74,
+              "rel": 0.8828
+            },
+            "0.96": {
+              "t_s": 23.904,
+              "watch_pct": 50.32,
+              "rel": 0.8885
+            },
+            "0.97": {
+              "t_s": 24.153,
+              "watch_pct": 50.11,
+              "rel": 0.8937
+            },
+            "0.98": {
+              "t_s": 24.402,
+              "watch_pct": 50.11,
+              "rel": 0.8984
+            },
+            "0.99": {
+              "t_s": 24.651,
+              "watch_pct": 50.11,
+              "rel": 0.9025
+            },
+            "1.00": {
+              "t_s": 24.9,
+              "watch_pct": 50.11,
+              "rel": 0.906
+            }
+          }
+        }
+      }
+    },
+    "HXacmpYkXcA": {
+      "matched_4d": {
+        "summary": [
+          [
+            69,
+            5,
+            11,
+            58.5,
+            0
+          ]
+        ],
+        "trafficSources": [
+          [
+            "YT_SEARCH",
+            42,
+            3
+          ],
+          [
+            "SHORTS",
+            25,
+            1
+          ],
+          [
+            "YT_OTHER_PAGE",
+            1,
+            0
+          ],
+          [
+            "EXT_URL",
+            1,
+            0
+          ],
+          [
+            "NO_LINK_OTHER",
+            0,
+            0
+          ]
+        ],
+        "curve": {
+          "rowCount": 100,
+          "duration_s": 18.367,
+          "bucket_s": 0.1837,
+          "five_bucket_span_s": 0.9184,
+          "max_single_bucket_drops_top5": [
+            {
+              "from_bucket": 0.26,
+              "to_bucket": 0.27,
+              "from_s": 4.7754,
+              "to_s": 4.9591,
+              "from_pct": 90.48,
+              "to_pct": 80.95,
+              "delta_pp": -9.53
+            },
+            {
+              "from_bucket": 0.01,
+              "to_bucket": 0.02,
+              "from_s": 0.1837,
+              "to_s": 0.3673,
+              "from_pct": 138.1,
+              "to_pct": 133.33,
+              "delta_pp": -4.77
+            },
+            {
+              "from_bucket": 0.1,
+              "to_bucket": 0.11,
+              "from_s": 1.8367,
+              "to_s": 2.0204,
+              "from_pct": 114.29,
+              "to_pct": 109.52,
+              "delta_pp": -4.77
+            },
+            {
+              "from_bucket": 0.36,
+              "to_bucket": 0.37,
+              "from_s": 6.6121,
+              "to_s": 6.7958,
+              "from_pct": 66.67,
+              "to_pct": 61.9,
+              "delta_pp": -4.77
+            },
+            {
+              "from_bucket": 0.72,
+              "to_bucket": 0.73,
+              "from_s": 13.2242,
+              "to_s": 13.4079,
+              "from_pct": 38.1,
+              "to_pct": 33.33,
+              "delta_pp": -4.77
+            }
+          ],
+          "max_five_bucket_drops_top5": [
+            {
+              "from_bucket": 0.06,
+              "to_bucket": 0.11,
+              "from_s": 1.102,
+              "to_s": 2.0204,
+              "span_s": 0.9184,
+              "from_pct": 128.57,
+              "to_pct": 109.52,
+              "delta_pp": -19.05,
+              "rate_pp_per_s": -20.7437
+            },
+            {
+              "from_bucket": 0.22,
+              "to_bucket": 0.27,
+              "from_s": 4.0407,
+              "to_s": 4.9591,
+              "span_s": 0.9184,
+              "from_pct": 100.0,
+              "to_pct": 80.95,
+              "delta_pp": -19.05,
+              "rate_pp_per_s": -20.7437
+            },
+            {
+              "from_bucket": 0.26,
+              "to_bucket": 0.31,
+              "from_s": 4.7754,
+              "to_s": 5.6938,
+              "span_s": 0.9184,
+              "from_pct": 90.48,
+              "to_pct": 71.43,
+              "delta_pp": -19.05,
+              "rate_pp_per_s": -20.7437
+            },
+            {
+              "from_bucket": 0.07,
+              "to_bucket": 0.12,
+              "from_s": 1.2857,
+              "to_s": 2.204,
+              "span_s": 0.9184,
+              "from_pct": 123.81,
+              "to_pct": 109.52,
+              "delta_pp": -14.29,
+              "rate_pp_per_s": -15.5605
+            },
+            {
+              "from_bucket": 0.08,
+              "to_bucket": 0.13,
+              "from_s": 1.4694,
+              "to_s": 2.3877,
+              "span_s": 0.9184,
+              "from_pct": 123.81,
+              "to_pct": 109.52,
+              "delta_pp": -14.29,
+              "rate_pp_per_s": -15.5605
+            }
+          ],
+          "fixed_4_to_6s": {
+            "at_4s": {
+              "target_s": 4.0,
+              "exact_ratio": 0.217782,
+              "bracket_buckets": [
+                0.21,
+                0.22
+              ],
+              "bracket_pct": [
+                100.0,
+                100.0
+              ],
+              "interp_pct": 100.0
+            },
+            "at_6s": {
+              "target_s": 6.0,
+              "exact_ratio": 0.326673,
+              "bracket_buckets": [
+                0.32,
+                0.33
+              ],
+              "bracket_pct": [
+                66.67,
+                66.67
+              ],
+              "interp_pct": 66.67
+            },
+            "interp_delta_pp": -33.33,
+            "interp_rate_pp_per_s": -16.665,
+            "nearest_buckets": {
+              "from_bucket": 0.22,
+              "to_bucket": 0.33,
+              "from_s": 4.0407,
+              "to_s": 6.0611,
+              "from_pct": 100.0,
+              "to_pct": 66.67,
+              "delta_pp": -33.33
+            }
+          },
+          "milestones": {
+            "0.01": {
+              "t_s": 0.184,
+              "watch_pct": 138.1,
+              "rel": 0.5766
+            },
+            "0.05": {
+              "t_s": 0.918,
+              "watch_pct": 128.57,
+              "rel": 0.5451
+            },
+            "0.10": {
+              "t_s": 1.837,
+              "watch_pct": 114.29,
+              "rel": 0.5017
+            },
+            "0.15": {
+              "t_s": 2.755,
+              "watch_pct": 109.52,
+              "rel": 0.4563
+            },
+            "0.16": {
+              "t_s": 2.939,
+              "watch_pct": 104.76,
+              "rel": 0.4472
+            },
+            "0.17": {
+              "t_s": 3.122,
+              "watch_pct": 104.76,
+              "rel": 0.438
+            },
+            "0.18": {
+              "t_s": 3.306,
+              "watch_pct": 100.0,
+              "rel": 0.4289
+            },
+            "0.19": {
+              "t_s": 3.49,
+              "watch_pct": 100.0,
+              "rel": 0.4199
+            },
+            "0.20": {
+              "t_s": 3.673,
+              "watch_pct": 100.0,
+              "rel": 0.4108
+            },
+            "0.21": {
+              "t_s": 3.857,
+              "watch_pct": 100.0,
+              "rel": 0.4017
+            },
+            "0.22": {
+              "t_s": 4.041,
+              "watch_pct": 100.0,
+              "rel": 0.3928
+            },
+            "0.23": {
+              "t_s": 4.224,
+              "watch_pct": 95.24,
+              "rel": 0.3839
+            },
+            "0.24": {
+              "t_s": 4.408,
+              "watch_pct": 90.48,
+              "rel": 0.3751
+            },
+            "0.25": {
+              "t_s": 4.592,
+              "watch_pct": 90.48,
+              "rel": 0.3665
+            },
+            "0.26": {
+              "t_s": 4.775,
+              "watch_pct": 90.48,
+              "rel": 0.358
+            },
+            "0.27": {
+              "t_s": 4.959,
+              "watch_pct": 80.95,
+              "rel": 0.3497
+            },
+            "0.28": {
+              "t_s": 5.143,
+              "watch_pct": 80.95,
+              "rel": 0.3415
+            },
+            "0.29": {
+              "t_s": 5.326,
+              "watch_pct": 76.19,
+              "rel": 0.3336
+            },
+            "0.30": {
+              "t_s": 5.51,
+              "watch_pct": 76.19,
+              "rel": 0.3259
+            },
+            "0.31": {
+              "t_s": 5.694,
+              "watch_pct": 71.43,
+              "rel": 0.3185
+            },
+            "0.32": {
+              "t_s": 5.877,
+              "watch_pct": 66.67,
+              "rel": 0.3114
+            },
+            "0.33": {
+              "t_s": 6.061,
+              "watch_pct": 66.67,
+              "rel": 0.3045
+            },
+            "0.34": {
+              "t_s": 6.245,
+              "watch_pct": 66.67,
+              "rel": 0.2981
+            },
+            "0.35": {
+              "t_s": 6.428,
+              "watch_pct": 66.67,
+              "rel": 0.2918
+            },
+            "0.50": {
+              "t_s": 9.184,
+              "watch_pct": 57.14,
+              "rel": 0.2354
+            },
+            "0.75": {
+              "t_s": 13.775,
+              "watch_pct": 33.33,
+              "rel": 0.2191
+            },
+            "0.90": {
+              "t_s": 16.53,
+              "watch_pct": 28.57,
+              "rel": 0.2211
+            },
+            "0.95": {
+              "t_s": 17.449,
+              "watch_pct": 28.57,
+              "rel": 0.2217
+            },
+            "0.96": {
+              "t_s": 17.632,
+              "watch_pct": 28.57,
+              "rel": 0.2218
+            },
+            "0.97": {
+              "t_s": 17.816,
+              "watch_pct": 28.57,
+              "rel": 0.2218
+            },
+            "0.98": {
+              "t_s": 18.0,
+              "watch_pct": 28.57,
+              "rel": 0.2219
+            },
+            "0.99": {
+              "t_s": 18.183,
+              "watch_pct": 28.57,
+              "rel": 0.222
+            },
+            "1.00": {
+              "t_s": 18.367,
+              "watch_pct": 28.57,
+              "rel": 0.222
+            }
+          }
+        }
+      },
+      "matched_5d": {
+        "summary": [
+          [
+            77,
+            6,
+            11,
+            62.93,
+            0
+          ]
+        ],
+        "trafficSources": [
+          [
+            "YT_SEARCH",
+            50,
+            4
+          ],
+          [
+            "SHORTS",
+            25,
+            1
+          ],
+          [
+            "YT_OTHER_PAGE",
+            1,
+            0
+          ],
+          [
+            "EXT_URL",
+            1,
+            0
+          ],
+          [
+            "NO_LINK_OTHER",
+            0,
+            0
+          ]
+        ],
+        "curve": {
+          "rowCount": 100,
+          "duration_s": 18.367,
+          "bucket_s": 0.1837,
+          "five_bucket_span_s": 0.9184,
+          "max_single_bucket_drops_top5": [
+            {
+              "from_bucket": 0.22,
+              "to_bucket": 0.23,
+              "from_s": 4.0407,
+              "to_s": 4.2244,
+              "from_pct": 104.35,
+              "to_pct": 95.65,
+              "delta_pp": -8.7
+            },
+            {
+              "from_bucket": 0.26,
+              "to_bucket": 0.27,
+              "from_s": 4.7754,
+              "to_s": 4.9591,
+              "from_pct": 91.3,
+              "to_pct": 82.61,
+              "delta_pp": -8.69
+            },
+            {
+              "from_bucket": 0.01,
+              "to_bucket": 0.02,
+              "from_s": 0.1837,
+              "to_s": 0.3673,
+              "from_pct": 143.48,
+              "to_pct": 139.13,
+              "delta_pp": -4.35
+            },
+            {
+              "from_bucket": 0.03,
+              "to_bucket": 0.04,
+              "from_s": 0.551,
+              "to_s": 0.7347,
+              "from_pct": 139.13,
+              "to_pct": 134.78,
+              "delta_pp": -4.35
+            },
+            {
+              "from_bucket": 0.06,
+              "to_bucket": 0.07,
+              "from_s": 1.102,
+              "to_s": 1.2857,
+              "from_pct": 134.78,
+              "to_pct": 130.43,
+              "delta_pp": -4.35
+            }
+          ],
+          "max_five_bucket_drops_top5": [
+            {
+              "from_bucket": 0.22,
+              "to_bucket": 0.27,
+              "from_s": 4.0407,
+              "to_s": 4.9591,
+              "span_s": 0.9184,
+              "from_pct": 104.35,
+              "to_pct": 82.61,
+              "delta_pp": -21.74,
+              "rate_pp_per_s": -23.6729
+            },
+            {
+              "from_bucket": 0.06,
+              "to_bucket": 0.11,
+              "from_s": 1.102,
+              "to_s": 2.0204,
+              "span_s": 0.9184,
+              "from_pct": 134.78,
+              "to_pct": 117.39,
+              "delta_pp": -17.39,
+              "rate_pp_per_s": -18.9361
+            },
+            {
+              "from_bucket": 0.08,
+              "to_bucket": 0.13,
+              "from_s": 1.4694,
+              "to_s": 2.3877,
+              "span_s": 0.9184,
+              "from_pct": 130.43,
+              "to_pct": 113.04,
+              "delta_pp": -17.39,
+              "rate_pp_per_s": -18.9361
+            },
+            {
+              "from_bucket": 0.26,
+              "to_bucket": 0.31,
+              "from_s": 4.7754,
+              "to_s": 5.6938,
+              "span_s": 0.9184,
+              "from_pct": 91.3,
+              "to_pct": 73.91,
+              "delta_pp": -17.39,
+              "rate_pp_per_s": -18.9361
+            },
+            {
+              "from_bucket": 0.09,
+              "to_bucket": 0.14,
+              "from_s": 1.653,
+              "to_s": 2.5714,
+              "span_s": 0.9184,
+              "from_pct": 126.09,
+              "to_pct": 113.04,
+              "delta_pp": -13.05,
+              "rate_pp_per_s": -14.2103
+            }
+          ],
+          "fixed_4_to_6s": {
+            "at_4s": {
+              "target_s": 4.0,
+              "exact_ratio": 0.217782,
+              "bracket_buckets": [
+                0.21,
+                0.22
+              ],
+              "bracket_pct": [
+                104.35,
+                104.35
+              ],
+              "interp_pct": 104.35
+            },
+            "at_6s": {
+              "target_s": 6.0,
+              "exact_ratio": 0.326673,
+              "bracket_buckets": [
+                0.32,
+                0.33
+              ],
+              "bracket_pct": [
+                69.57,
+                69.57
+              ],
+              "interp_pct": 69.57
+            },
+            "interp_delta_pp": -34.78,
+            "interp_rate_pp_per_s": -17.39,
+            "nearest_buckets": {
+              "from_bucket": 0.22,
+              "to_bucket": 0.33,
+              "from_s": 4.0407,
+              "to_s": 6.0611,
+              "from_pct": 104.35,
+              "to_pct": 69.57,
+              "delta_pp": -34.78
+            }
+          },
+          "milestones": {
+            "0.01": {
+              "t_s": 0.184,
+              "watch_pct": 143.48,
+              "rel": 0.6226
+            },
+            "0.05": {
+              "t_s": 0.918,
+              "watch_pct": 134.78,
+              "rel": 0.599
+            },
+            "0.10": {
+              "t_s": 1.837,
+              "watch_pct": 121.74,
+              "rel": 0.5638
+            },
+            "0.15": {
+              "t_s": 2.755,
+              "watch_pct": 113.04,
+              "rel": 0.5233
+            },
+            "0.16": {
+              "t_s": 2.939,
+              "watch_pct": 108.7,
+              "rel": 0.5147
+            },
+            "0.17": {
+              "t_s": 3.122,
+              "watch_pct": 108.7,
+              "rel": 0.5059
+            },
+            "0.18": {
+              "t_s": 3.306,
+              "watch_pct": 104.35,
+              "rel": 0.497
+            },
+            "0.19": {
+              "t_s": 3.49,
+              "watch_pct": 104.35,
+              "rel": 0.4879
+            },
+            "0.20": {
+              "t_s": 3.673,
+              "watch_pct": 104.35,
+              "rel": 0.4787
+            },
+            "0.21": {
+              "t_s": 3.857,
+              "watch_pct": 104.35,
+              "rel": 0.4694
+            },
+            "0.22": {
+              "t_s": 4.041,
+              "watch_pct": 104.35,
+              "rel": 0.4602
+            },
+            "0.23": {
+              "t_s": 4.224,
+              "watch_pct": 95.65,
+              "rel": 0.4507
+            },
+            "0.24": {
+              "t_s": 4.408,
+              "watch_pct": 91.3,
+              "rel": 0.4414
+            },
+            "0.25": {
+              "t_s": 4.592,
+              "watch_pct": 91.3,
+              "rel": 0.432
+            },
+            "0.26": {
+              "t_s": 4.775,
+              "watch_pct": 91.3,
+              "rel": 0.4228
+            },
+            "0.27": {
+              "t_s": 4.959,
+              "watch_pct": 82.61,
+              "rel": 0.4136
+            },
+            "0.28": {
+              "t_s": 5.143,
+              "watch_pct": 82.61,
+              "rel": 0.4046
+            },
+            "0.29": {
+              "t_s": 5.326,
+              "watch_pct": 78.26,
+              "rel": 0.3957
+            },
+            "0.30": {
+              "t_s": 5.51,
+              "watch_pct": 78.26,
+              "rel": 0.3871
+            },
+            "0.31": {
+              "t_s": 5.694,
+              "watch_pct": 73.91,
+              "rel": 0.3786
+            },
+            "0.32": {
+              "t_s": 5.877,
+              "watch_pct": 69.57,
+              "rel": 0.3704
+            },
+            "0.33": {
+              "t_s": 6.061,
+              "watch_pct": 69.57,
+              "rel": 0.3625
+            },
+            "0.34": {
+              "t_s": 6.245,
+              "watch_pct": 69.57,
+              "rel": 0.3549
+            },
+            "0.35": {
+              "t_s": 6.428,
+              "watch_pct": 69.57,
+              "rel": 0.3477
+            },
+            "0.50": {
+              "t_s": 9.184,
+              "watch_pct": 60.87,
+              "rel": 0.2805
+            },
+            "0.75": {
+              "t_s": 13.775,
+              "watch_pct": 39.13,
+              "rel": 0.263
+            },
+            "0.90": {
+              "t_s": 16.53,
+              "watch_pct": 34.78,
+              "rel": 0.2662
+            },
+            "0.95": {
+              "t_s": 17.449,
+              "watch_pct": 34.78,
+              "rel": 0.2672
+            },
+            "0.96": {
+              "t_s": 17.632,
+              "watch_pct": 34.78,
+              "rel": 0.2673
+            },
+            "0.97": {
+              "t_s": 17.816,
+              "watch_pct": 34.78,
+              "rel": 0.2675
+            },
+            "0.98": {
+              "t_s": 18.0,
+              "watch_pct": 34.78,
+              "rel": 0.2676
+            },
+            "0.99": {
+              "t_s": 18.183,
+              "watch_pct": 34.78,
+              "rel": 0.2678
+            },
+            "1.00": {
+              "t_s": 18.367,
+              "watch_pct": 34.78,
+              "rel": 0.2679
+            }
+          }
+        }
+      },
+      "first_7d": {
+        "summary": [
+          [
+            98,
+            8,
+            13,
+            70.9,
+            1
+          ]
+        ],
+        "trafficSources": [
+          [
+            "YT_SEARCH",
+            68,
+            6
+          ],
+          [
+            "SHORTS",
+            28,
+            2
+          ],
+          [
+            "YT_OTHER_PAGE",
+            1,
+            0
+          ],
+          [
+            "EXT_URL",
+            1,
+            0
+          ],
+          [
+            "NO_LINK_OTHER",
+            0,
+            0
+          ]
+        ],
+        "curve": {
+          "rowCount": 100,
+          "duration_s": 18.367,
+          "bucket_s": 0.1837,
+          "five_bucket_span_s": 0.9184,
+          "max_single_bucket_drops_top5": [
+            {
+              "from_bucket": 0.28,
+              "to_bucket": 0.29,
+              "from_s": 5.1428,
+              "to_s": 5.3264,
+              "from_pct": 90.0,
+              "to_pct": 80.0,
+              "delta_pp": -10.0
+            },
+            {
+              "from_bucket": 0.15,
+              "to_bucket": 0.16,
+              "from_s": 2.7551,
+              "to_s": 2.9387,
+              "from_pct": 120.0,
+              "to_pct": 113.33,
+              "delta_pp": -6.67
+            },
+            {
+              "from_bucket": 0.22,
+              "to_bucket": 0.23,
+              "from_s": 4.0407,
+              "to_s": 4.2244,
+              "from_pct": 110.0,
+              "to_pct": 103.33,
+              "delta_pp": -6.67
+            },
+            {
+              "from_bucket": 0.26,
+              "to_bucket": 0.27,
+              "from_s": 4.7754,
+              "to_s": 4.9591,
+              "from_pct": 100.0,
+              "to_pct": 93.33,
+              "delta_pp": -6.67
+            },
+            {
+              "from_bucket": 0.7,
+              "to_bucket": 0.71,
+              "from_s": 12.8569,
+              "to_s": 13.0406,
+              "from_pct": 56.67,
+              "to_pct": 50.0,
+              "delta_pp": -6.67
+            }
+          ],
+          "max_five_bucket_drops_top5": [
+            {
+              "from_bucket": 0.26,
+              "to_bucket": 0.31,
+              "from_s": 4.7754,
+              "to_s": 5.6938,
+              "span_s": 0.9184,
+              "from_pct": 100.0,
+              "to_pct": 76.67,
+              "delta_pp": -23.33,
+              "rate_pp_per_s": -25.4043
+            },
+            {
+              "from_bucket": 0.24,
+              "to_bucket": 0.29,
+              "from_s": 4.4081,
+              "to_s": 5.3264,
+              "span_s": 0.9184,
+              "from_pct": 100.0,
+              "to_pct": 80.0,
+              "delta_pp": -20.0,
+              "rate_pp_per_s": -21.7782
+            },
+            {
+              "from_bucket": 0.25,
+              "to_bucket": 0.3,
+              "from_s": 4.5918,
+              "to_s": 5.5101,
+              "span_s": 0.9184,
+              "from_pct": 100.0,
+              "to_pct": 80.0,
+              "delta_pp": -20.0,
+              "rate_pp_per_s": -21.7782
+            },
+            {
+              "from_bucket": 0.22,
+              "to_bucket": 0.27,
+              "from_s": 4.0407,
+              "to_s": 4.9591,
+              "span_s": 0.9184,
+              "from_pct": 110.0,
+              "to_pct": 93.33,
+              "delta_pp": -16.67,
+              "rate_pp_per_s": -18.1521
+            },
+            {
+              "from_bucket": 0.27,
+              "to_bucket": 0.32,
+              "from_s": 4.9591,
+              "to_s": 5.8774,
+              "span_s": 0.9184,
+              "from_pct": 93.33,
+              "to_pct": 76.67,
+              "delta_pp": -16.66,
+              "rate_pp_per_s": -18.1412
+            }
+          ],
+          "fixed_4_to_6s": {
+            "at_4s": {
+              "target_s": 4.0,
+              "exact_ratio": 0.217782,
+              "bracket_buckets": [
+                0.21,
+                0.22
+              ],
+              "bracket_pct": [
+                110.0,
+                110.0
+              ],
+              "interp_pct": 110.0
+            },
+            "at_6s": {
+              "target_s": 6.0,
+              "exact_ratio": 0.326673,
+              "bracket_buckets": [
+                0.32,
+                0.33
+              ],
+              "bracket_pct": [
+                76.67,
+                76.67
+              ],
+              "interp_pct": 76.67
+            },
+            "interp_delta_pp": -33.33,
+            "interp_rate_pp_per_s": -16.665,
+            "nearest_buckets": {
+              "from_bucket": 0.22,
+              "to_bucket": 0.33,
+              "from_s": 4.0407,
+              "to_s": 6.0611,
+              "from_pct": 110.0,
+              "to_pct": 76.67,
+              "delta_pp": -33.33
+            }
+          },
+          "milestones": {
+            "0.01": {
+              "t_s": 0.184,
+              "watch_pct": 146.67,
+              "rel": 0.662
+            },
+            "0.05": {
+              "t_s": 0.918,
+              "watch_pct": 140.0,
+              "rel": 0.6494
+            },
+            "0.10": {
+              "t_s": 1.837,
+              "watch_pct": 130.0,
+              "rel": 0.6302
+            },
+            "0.15": {
+              "t_s": 2.755,
+              "watch_pct": 120.0,
+              "rel": 0.6079
+            },
+            "0.16": {
+              "t_s": 2.939,
+              "watch_pct": 113.33,
+              "rel": 0.6032
+            },
+            "0.17": {
+              "t_s": 3.122,
+              "watch_pct": 113.33,
+              "rel": 0.5984
+            },
+            "0.18": {
+              "t_s": 3.306,
+              "watch_pct": 110.0,
+              "rel": 0.5936
+            },
+            "0.19": {
+              "t_s": 3.49,
+              "watch_pct": 110.0,
+              "rel": 0.5887
+            },
+            "0.20": {
+              "t_s": 3.673,
+              "watch_pct": 110.0,
+              "rel": 0.5837
+            },
+            "0.21": {
+              "t_s": 3.857,
+              "watch_pct": 110.0,
+              "rel": 0.5788
+            },
+            "0.22": {
+              "t_s": 4.041,
+              "watch_pct": 110.0,
+              "rel": 0.5738
+            },
+            "0.23": {
+              "t_s": 4.224,
+              "watch_pct": 103.33,
+              "rel": 0.5689
+            },
+            "0.24": {
+              "t_s": 4.408,
+              "watch_pct": 100.0,
+              "rel": 0.564
+            },
+            "0.25": {
+              "t_s": 4.592,
+              "watch_pct": 100.0,
+              "rel": 0.5592
+            },
+            "0.26": {
+              "t_s": 4.775,
+              "watch_pct": 100.0,
+              "rel": 0.5544
+            },
+            "0.27": {
+              "t_s": 4.959,
+              "watch_pct": 93.33,
+              "rel": 0.5496
+            },
+            "0.28": {
+              "t_s": 5.143,
+              "watch_pct": 90.0,
+              "rel": 0.545
+            },
+            "0.29": {
+              "t_s": 5.326,
+              "watch_pct": 80.0,
+              "rel": 0.5403
+            },
+            "0.30": {
+              "t_s": 5.51,
+              "watch_pct": 80.0,
+              "rel": 0.5359
+            },
+            "0.31": {
+              "t_s": 5.694,
+              "watch_pct": 76.67,
+              "rel": 0.5315
+            },
+            "0.32": {
+              "t_s": 5.877,
+              "watch_pct": 76.67,
+              "rel": 0.5273
+            },
+            "0.33": {
+              "t_s": 6.061,
+              "watch_pct": 76.67,
+              "rel": 0.5232
+            },
+            "0.34": {
+              "t_s": 6.245,
+              "watch_pct": 76.67,
+              "rel": 0.5193
+            },
+            "0.35": {
+              "t_s": 6.428,
+              "watch_pct": 76.67,
+              "rel": 0.5155
+            },
+            "0.50": {
+              "t_s": 9.184,
+              "watch_pct": 70.0,
+              "rel": 0.4769
+            },
+            "0.75": {
+              "t_s": 13.775,
+              "watch_pct": 46.67,
+              "rel": 0.4407
+            },
+            "0.90": {
+              "t_s": 16.53,
+              "watch_pct": 43.33,
+              "rel": 0.4234
+            },
+            "0.95": {
+              "t_s": 17.449,
+              "watch_pct": 40.0,
+              "rel": 0.4205
+            },
+            "0.96": {
+              "t_s": 17.632,
+              "watch_pct": 40.0,
+              "rel": 0.4202
+            },
+            "0.97": {
+              "t_s": 17.816,
+              "watch_pct": 40.0,
+              "rel": 0.4198
+            },
+            "0.98": {
+              "t_s": 18.0,
+              "watch_pct": 40.0,
+              "rel": 0.4195
+            },
+            "0.99": {
+              "t_s": 18.183,
+              "watch_pct": 40.0,
+              "rel": 0.4193
+            },
+            "1.00": {
+              "t_s": 18.367,
+              "watch_pct": 40.0,
+              "rel": 0.419
+            }
+          }
+        }
+      },
+      "lifetime": {
+        "summary": [
+          [
+            99,
+            9,
+            13,
+            71.7,
+            1
+          ]
+        ],
+        "trafficSources": [
+          [
+            "YT_SEARCH",
+            69,
+            6
+          ],
+          [
+            "SHORTS",
+            28,
+            2
+          ],
+          [
+            "YT_OTHER_PAGE",
+            1,
+            0
+          ],
+          [
+            "EXT_URL",
+            1,
+            0
+          ],
+          [
+            "NO_LINK_OTHER",
+            0,
+            0
+          ]
+        ],
+        "curve": {
+          "rowCount": 100,
+          "duration_s": 18.367,
+          "bucket_s": 0.1837,
+          "five_bucket_span_s": 0.9184,
+          "max_single_bucket_drops_top5": [
+            {
+              "from_bucket": 0.28,
+              "to_bucket": 0.29,
+              "from_s": 5.1428,
+              "to_s": 5.3264,
+              "from_pct": 90.32,
+              "to_pct": 80.65,
+              "delta_pp": -9.67
+            },
+            {
+              "from_bucket": 0.15,
+              "to_bucket": 0.16,
+              "from_s": 2.7551,
+              "to_s": 2.9387,
+              "from_pct": 119.35,
+              "to_pct": 112.9,
+              "delta_pp": -6.45
+            },
+            {
+              "from_bucket": 0.22,
+              "to_bucket": 0.23,
+              "from_s": 4.0407,
+              "to_s": 4.2244,
+              "from_pct": 109.68,
+              "to_pct": 103.23,
+              "delta_pp": -6.45
+            },
+            {
+              "from_bucket": 0.26,
+              "to_bucket": 0.27,
+              "from_s": 4.7754,
+              "to_s": 4.9591,
+              "from_pct": 100.0,
+              "to_pct": 93.55,
+              "delta_pp": -6.45
+            },
+            {
+              "from_bucket": 0.7,
+              "to_bucket": 0.71,
+              "from_s": 12.8569,
+              "to_s": 13.0406,
+              "from_pct": 58.06,
+              "to_pct": 51.61,
+              "delta_pp": -6.45
+            }
+          ],
+          "max_five_bucket_drops_top5": [
+            {
+              "from_bucket": 0.26,
+              "to_bucket": 0.31,
+              "from_s": 4.7754,
+              "to_s": 5.6938,
+              "span_s": 0.9184,
+              "from_pct": 100.0,
+              "to_pct": 77.42,
+              "delta_pp": -22.58,
+              "rate_pp_per_s": -24.5876
+            },
+            {
+              "from_bucket": 0.24,
+              "to_bucket": 0.29,
+              "from_s": 4.4081,
+              "to_s": 5.3264,
+              "span_s": 0.9184,
+              "from_pct": 100.0,
+              "to_pct": 80.65,
+              "delta_pp": -19.35,
+              "rate_pp_per_s": -21.0704
+            },
+            {
+              "from_bucket": 0.25,
+              "to_bucket": 0.3,
+              "from_s": 4.5918,
+              "to_s": 5.5101,
+              "span_s": 0.9184,
+              "from_pct": 100.0,
+              "to_pct": 80.65,
+              "delta_pp": -19.35,
+              "rate_pp_per_s": -21.0704
+            },
+            {
+              "from_bucket": 0.22,
+              "to_bucket": 0.27,
+              "from_s": 4.0407,
+              "to_s": 4.9591,
+              "span_s": 0.9184,
+              "from_pct": 109.68,
+              "to_pct": 93.55,
+              "delta_pp": -16.13,
+              "rate_pp_per_s": -17.5641
+            },
+            {
+              "from_bucket": 0.27,
+              "to_bucket": 0.32,
+              "from_s": 4.9591,
+              "to_s": 5.8774,
+              "span_s": 0.9184,
+              "from_pct": 93.55,
+              "to_pct": 77.42,
+              "delta_pp": -16.13,
+              "rate_pp_per_s": -17.5641
+            }
+          ],
+          "fixed_4_to_6s": {
+            "at_4s": {
+              "target_s": 4.0,
+              "exact_ratio": 0.217782,
+              "bracket_buckets": [
+                0.21,
+                0.22
+              ],
+              "bracket_pct": [
+                109.68,
+                109.68
+              ],
+              "interp_pct": 109.68
+            },
+            "at_6s": {
+              "target_s": 6.0,
+              "exact_ratio": 0.326673,
+              "bracket_buckets": [
+                0.32,
+                0.33
+              ],
+              "bracket_pct": [
+                77.42,
+                77.42
+              ],
+              "interp_pct": 77.42
+            },
+            "interp_delta_pp": -32.26,
+            "interp_rate_pp_per_s": -16.13,
+            "nearest_buckets": {
+              "from_bucket": 0.22,
+              "to_bucket": 0.33,
+              "from_s": 4.0407,
+              "to_s": 6.0611,
+              "from_pct": 109.68,
+              "to_pct": 77.42,
+              "delta_pp": -32.26
+            }
+          },
+          "milestones": {
+            "0.01": {
+              "t_s": 0.184,
+              "watch_pct": 145.16,
+              "rel": 0.6645
+            },
+            "0.05": {
+              "t_s": 0.918,
+              "watch_pct": 138.71,
+              "rel": 0.6541
+            },
+            "0.10": {
+              "t_s": 1.837,
+              "watch_pct": 129.03,
+              "rel": 0.6368
+            },
+            "0.15": {
+              "t_s": 2.755,
+              "watch_pct": 119.35,
+              "rel": 0.6154
+            },
+            "0.16": {
+              "t_s": 2.939,
+              "watch_pct": 112.9,
+              "rel": 0.6108
+            },
+            "0.17": {
+              "t_s": 3.122,
+              "watch_pct": 112.9,
+              "rel": 0.606
+            },
+            "0.18": {
+              "t_s": 3.306,
+              "watch_pct": 109.68,
+              "rel": 0.6011
+            },
+            "0.19": {
+              "t_s": 3.49,
+              "watch_pct": 109.68,
+              "rel": 0.5962
+            },
+            "0.20": {
+              "t_s": 3.673,
+              "watch_pct": 109.68,
+              "rel": 0.5914
+            },
+            "0.21": {
+              "t_s": 3.857,
+              "watch_pct": 109.68,
+              "rel": 0.5864
+            },
+            "0.22": {
+              "t_s": 4.041,
+              "watch_pct": 109.68,
+              "rel": 0.5814
+            },
+            "0.23": {
+              "t_s": 4.224,
+              "watch_pct": 103.23,
+              "rel": 0.5764
+            },
+            "0.24": {
+              "t_s": 4.408,
+              "watch_pct": 100.0,
+              "rel": 0.5714
+            },
+            "0.25": {
+              "t_s": 4.592,
+              "watch_pct": 100.0,
+              "rel": 0.5664
+            },
+            "0.26": {
+              "t_s": 4.775,
+              "watch_pct": 100.0,
+              "rel": 0.5615
+            },
+            "0.27": {
+              "t_s": 4.959,
+              "watch_pct": 93.55,
+              "rel": 0.5566
+            },
+            "0.28": {
+              "t_s": 5.143,
+              "watch_pct": 90.32,
+              "rel": 0.5518
+            },
+            "0.29": {
+              "t_s": 5.326,
+              "watch_pct": 80.65,
+              "rel": 0.5472
+            },
+            "0.30": {
+              "t_s": 5.51,
+              "watch_pct": 80.65,
+              "rel": 0.5425
+            },
+            "0.31": {
+              "t_s": 5.694,
+              "watch_pct": 77.42,
+              "rel": 0.5381
+            },
+            "0.32": {
+              "t_s": 5.877,
+              "watch_pct": 77.42,
+              "rel": 0.5337
+            },
+            "0.33": {
+              "t_s": 6.061,
+              "watch_pct": 77.42,
+              "rel": 0.5295
+            },
+            "0.34": {
+              "t_s": 6.245,
+              "watch_pct": 77.42,
+              "rel": 0.5255
+            },
+            "0.35": {
+              "t_s": 6.428,
+              "watch_pct": 77.42,
+              "rel": 0.5216
+            },
+            "0.50": {
+              "t_s": 9.184,
+              "watch_pct": 70.97,
+              "rel": 0.4827
+            },
+            "0.75": {
+              "t_s": 13.775,
+              "watch_pct": 48.39,
+              "rel": 0.449
+            },
+            "0.90": {
+              "t_s": 16.53,
+              "watch_pct": 45.16,
+              "rel": 0.4332
+            },
+            "0.95": {
+              "t_s": 17.449,
+              "watch_pct": 41.94,
+              "rel": 0.4308
+            },
+            "0.96": {
+              "t_s": 17.632,
+              "watch_pct": 41.94,
+              "rel": 0.4304
+            },
+            "0.97": {
+              "t_s": 17.816,
+              "watch_pct": 41.94,
+              "rel": 0.4301
+            },
+            "0.98": {
+              "t_s": 18.0,
+              "watch_pct": 41.94,
+              "rel": 0.4299
+            },
+            "0.99": {
+              "t_s": 18.183,
+              "watch_pct": 41.94,
+              "rel": 0.4296
+            },
+            "1.00": {
+              "t_s": 18.367,
+              "watch_pct": 41.94,
+              "rel": 0.4295
+            }
+          }
+        }
+      }
+    }
+  }
+}
