@@ -265601,13 +265601,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T00:17Z",
-      "eta": "2026-12-24T02:17Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T00:00Z",
-      "result": "",
+      "result": "parked for Chief: J6855 condition MET (J6859 P1:01b t01 charge posted 18:34:37Z, HOS128_J6859_P01 released, J6859 done, J6881 done 00:07Z, Flow writer.lock free); worker reopen refused ('Only the elected Chief may release a verified hold'); recheck recorded on J6855 (last_recheck J6937, commit 4deb347e0e). Chief run: python3 scripts/jobs.py reopen J6855 --agent <chief> --reason 'J6859 cleared Flow ledger, verified J6937' --git then done J6937",
       "history": [
         {
           "at": "2026-12-24T00:00Z",
@@ -265623,6 +265623,11 @@
           "at": "2026-12-24T00:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T00:18Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J6855 condition MET (J6859 P1:01b t01 charge posted 18:34:37Z, HOS128_J6859_P01 released, J6859 done, J6881 done 00:07Z, Flow writer.lock free); worker reopen refused ('Only the elected Chief may release a verified hold'); recheck recorded on J6855 (last_recheck J6937, commit 4deb347e0e). Chief run: python3 scripts/jobs.py reopen J6855 --agent <chief> --reason 'J6859 cleared Flow ledger, verified J6937' --git then done J6937"
         }
       ],
       "remaining_action": "Verify readiness: Run P5:02b take 2 (hourglass mouthpiece fix) via ~/_desk/J6855/p5_02b_take2_brief.md at 0 credits once J6859 frees Flow",
