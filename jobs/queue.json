@@ -1,5 +1,5 @@
 {
-  "next_id": 7008,
+  "next_id": 7009,
   "jobs": [
     {
       "id": "J0886",
@@ -272311,6 +272311,34 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7008",
+      "title": "HOS 011 J5668: record merges and Step 3 after J7007 ruling",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling on J7007, 24 Dec 2026 (jobs/reviews/J7007/CHIEF_RULING.md):\n\nHOS 011 J5668 Step-2 Batch B. All seven rows are FIX: P5:02a, P5:02b, P5:03b, P5:04b, P5:07b, P5:09a and P5:15a. No further Veo Lite take.\n\nDo this:\n1. If HOS PR #1332 (6b9807ed) and HOS PR #1333 (f7cbd249) are still open, merge them as records. They are owner-authored, same-repo, records only. tests, check, no-media, no-desk-close and atempo pass on both.\n2. Step 3 holds 12 rows: P3:04b, P3:06b, P3:07a, P4:03b, P4:05b, P5:02a, P5:02b, P5:03b, P5:04b, P5:07b, P5:09a and P5:15a.\n3. Make at most one Omni 1.2 Flash take each of P3:06b, P5:02a and P5:09a. Read the price before each Create. Up to 60 credits each, 180 for the three. If a price is above 60, or would take J5668 over 400 (215 used), do not start that take and use the kept still instead. Subscription credits only. GBP 0.\n4. The other nine rows use a kept still with our own slow push. If the line lasts more than 4 seconds, cut to a second, closer framing of the same still. A still appears at most twice in the film. P3:04b uses P3_04b_start_rec_t2.png, sha 0e86d53178741d1b01ad18354da779025f451486dc779d41ea0e40bd0e291057, not the original and not take 1. P5:15a stays the idle apparatus with no spray. Prepare those nine still pushes. Do not generate them.\n5. One Flow job at a time. If a stills job for the 21 January film is waiting on Flow, let it go first. Camera locked off or a very slow push in, never a pan. No smoke, steam, mist, vapour, mask, float or blink words in any prompt, not even as a prohibition. Read the balance before and after every Create and stop on any change you cannot explain. Keep port 9222 free from 16:55Z to 18:00Z today. If that window starts before the Omni takes are finished, stop before a new Create and leave the rest. No top-up, no upload.\n6. Queue a non-maker check of the Omni takes. The maker may not judge them. If an Omni take's used seconds are not clean, that row uses its kept still with our own slow push. Then stop.\n7. Update the J5668 hold. Do not close J5668. This is not picture PASS or assembly release.\n",
+      "ref": "J7007 Chief ruling; HOS PR #1332 and #1333",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-24T15:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T15:05Z",
+          "by": "chief",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 J5668: record merges and Step 3 after J7007 ruling",
+      "kind": "video"
     }
   ],
   "focus": [
