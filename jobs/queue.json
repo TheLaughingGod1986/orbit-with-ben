@@ -1,5 +1,5 @@
 {
-  "next_id": 6970,
+  "next_id": 6974,
   "jobs": [
     {
       "id": "J0886",
@@ -10022,6 +10022,11 @@
           "at": "2026-12-23T08:47Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T09:00:00Z"
+        },
+        {
+          "at": "2026-12-24T09:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J6970"
         }
       ],
       "remaining_action": "Wait for seven clean daily dry runs of the move, then move the studio engine to its own repo",
@@ -10058,10 +10063,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6840, claudecode, 23 Dec 08:50Z): official streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) still reads 0, needs 7. history.jsonl last row is still 11 Dec (left 0, commit 5f95086cd4; last history commit 9da788c74b, Claude, 11 Dec 07:57Z); nothing for 12-23 Dec. The daily run is the cloud routine (docs/MULTI_CHANNEL_PLAN.md: J2524, cloud), not a Mini launchd job (Mini LaunchAgents hold only buffer-check and analytics-snapshot), so a Mini worker cannot restart it. Chief: restart the daily studio_split --git cloud routine; earliest seventh clean day is 7 days after its first new row. J3962 still owns the live move and proof; parent stays 3/4; move authorization and token probe remain valid; the day-before notice must be re-set for the new window.",
-        "check_at": "2026-12-24T09:00:00Z",
+        "check_at": "2026-12-24T10:16:18+00:00",
         "last_recheck": "J6840",
         "checked_at": "2026-12-23T08:47:13+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6970"
       }
     },
     {
@@ -23994,6 +24000,11 @@
           "at": "2026-12-21T18:06Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T09:00:00Z"
+        },
+        {
+          "at": "2026-12-24T09:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J6971"
         }
       ],
       "remaining_action": "Independent Chief permanent-quarantine/reconciliation ruling on iyvWYFP_ETA 23 Nov anomaly and channel watch-minute gaps (unchanged across 4 reads: 1, 3, 7, 10 Dec; next input check 2026-12-14 09:00Z)",
@@ -24030,10 +24041,11 @@
       "hold": {
         "type": "input",
         "condition": "Observed 2026-12-21 18:1xZ (J6559, Mini read-only YTA API, data populated through 2026-12-18): iyvWYFP_ETA 23 Nov anomaly persists unchanged - single day 2026-11-23 = 5v / 1 engaged / 9m / 583s AVD / 2,242.75% APV; lifetime 2026-11-01..12-20 = 1,080v / 442 engaged / 147m / 17s / 67.49% APV (no new views since 11 Dec). Channel 23 Nov = 61v / 20 eng / 16m (daily sum 16m) vs per-video sum 13m (3m gap, 0 view gap). Channel total vs daily-sum vs per-video watch-minute gaps persist with 0 view and 0 engaged-view gap: last7 12-13..12-19 (data to 12-18) 355 / 352 / 348m on 1,964v; last28 11-22..12-19 (data to 12-18) 1,803 / 1,789 / 1,780m on 11,799v. Across 7 reads over 21 days settled 23 Nov figures have not moved. No Chief reconciliation ruling found (no new jobs/reviews/J4089 file or queue job since 1 Dec); un-quarantine or closeout needs an independent Chief reconciliation ruling (J4276 kept the quarantine but did not rule on reconciliation). Quarantine intact; no rule promotion; GBP0 spend.",
-        "check_at": "2026-12-24T09:00:00Z",
+        "check_at": "2026-12-24T10:16:18+00:00",
         "last_recheck": "J6559",
         "checked_at": "2026-12-21T18:06:34+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6971"
       }
     },
     {
@@ -155271,6 +155283,11 @@
           "at": "2026-12-24T07:21Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T09:00:00Z"
+        },
+        {
+          "at": "2026-12-24T09:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J6972"
         }
       ],
       "remaining_action": "Mint the four step-1 stills once J6900 frees Flow",
@@ -155299,10 +155316,11 @@
       "hold": {
         "type": "input",
         "condition": "Flow is held by the detached J6900 HOS 137 clip batch (pid 59270 alive at 07:23Z, ~/_desk/logs/J6900-clips.log: 56 Creates / 54 VIDEO OK of ~118, ~1 min each, ~/_desk/logs/J6900-clips.done absent). Recovery ruling: one Flow job at a time, Accidental Inventions first. Step 1 (4 stills, 0 cr) and step 2 Lite plan are ready in ~/_desk/J5668/recovery; start when ~/_desk/logs/J6900-clips.done exists.",
-        "check_at": "2026-12-24T09:00:00Z",
+        "check_at": "2026-12-24T10:16:18+00:00",
         "last_recheck": "J6966",
         "checked_at": "2026-12-24T07:21:32+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6972"
       }
     },
     {
@@ -252376,7 +252394,7 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -252398,17 +252416,16 @@
           "at": "2026-12-22T22:40Z",
           "by": "codex",
           "what": "created as a future-condition follow-up for J6769; not claimed"
+        },
+        {
+          "at": "2026-12-24T09:16Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-24T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Recheck the Darwin release lane on 24 December",
       "kind": "review",
-      "plain": "Recheck the Darwin release lane on 24 December",
-      "hold": {
-        "type": "date",
-        "condition": "Time reached for 24 December pre-air lane check",
-        "check_at": "2026-12-24T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Recheck the Darwin release lane on 24 December"
     },
     {
       "id": "J6771",
@@ -258551,13 +258568,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-23T09:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-23T09:05Z",
-      "result": "Waiting for: Daily Orbit With Ben comments check starts at 09:00 London on 24 December 2026",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T09:05Z",
@@ -258578,25 +258595,16 @@
           "at": "2026-12-23T09:06Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T09:00:00Z"
+        },
+        {
+          "at": "2026-12-24T09:16Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-24T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read unanswered viewer comments after tomorrow's daily start time",
       "kind": "studio",
-      "plain": "Read new Orbit With Ben comments and answer simple questions and thanks",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-23T09:05Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily Orbit With Ben comments check starts at 09:00 London on 24 December 2026",
-        "check_at": "2026-12-24T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read new Orbit With Ben comments and answer simple questions and thanks"
     },
     {
       "id": "J6845",
@@ -264226,6 +264234,11 @@
           "at": "2026-12-24T09:14Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-24T10:15:00Z"
+        },
+        {
+          "at": "2026-12-24T09:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J6973"
         }
       ],
       "remaining_action": "Mint final 11 Veo Lite clips after J6969 lands STILL_DECISIONS_v02.json, commit manifest PR & hand off to J6901",
@@ -264255,7 +264268,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Waiting for 11-still 0-cr remint (J6968, remint_11_spec_v01.json) and independent non-maker QA (J6969) to land STILL_DECISIONS_v02.json before minting final 11 Veo Lite clips (55 cr -> 675/800 cr).",
-        "check_at": "2026-12-24T10:15:00Z"
+        "check_at": "2026-12-24T10:16:18+00:00",
+        "recheck_task": "J6973"
       }
     },
     {
@@ -269190,6 +269204,130 @@
       "due": "2027-01-09T18:00:00Z",
       "kind": "qa",
       "plain": "Independent non-maker QA of the 11 reminted Accidental Inventions stills and commit STILL_DECISIONS_v02.json"
+    },
+    {
+      "id": "J6970",
+      "title": "Verify condition for J3012",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3012: NOT MET (J6840, claudecode, 23 Dec 08:50Z): official streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) still reads 0, needs 7. history.jsonl last row is still 11 Dec (left 0, commit 5f95086cd4; last history commit 9da788c74b, Claude, 11 Dec 07:57Z); nothing for 12-23 Dec. The daily run is the cloud routine (docs/MULTI_CHANNEL_PLAN.md: J2524, cloud), not a Mini launchd job (Mini LaunchAgents hold only buffer-check and analytics-snapshot), so a Mini worker cannot restart it. Chief: restart the daily studio_split --git cloud routine; earliest seventh clean day is 7 days after its first new row. J3962 still owns the live move and proof; parent stays 3/4; move authorization and token probe remain valid; the day-before notice must be re-set for the new window.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3012 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T09:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T09:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for seven clean daily dry runs of the move, then move the studio engine to its own repo",
+      "kind": "review",
+      "recheck_of": "J3012",
+      "due": "2026-11-27T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6971",
+      "title": "Verify condition for J4089",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4089: Observed 2026-12-21 18:1xZ (J6559, Mini read-only YTA API, data populated through 2026-12-18): iyvWYFP_ETA 23 Nov anomaly persists unchanged - single day 2026-11-23 = 5v / 1 engaged / 9m / 583s AVD / 2,242.75% APV; lifetime 2026-11-01..12-20 = 1,080v / 442 engaged / 147m / 17s / 67.49% APV (no new views since 11 Dec). Channel 23 Nov = 61v / 20 eng / 16m (daily sum 16m) vs per-video sum 13m (3m gap, 0 view gap). Channel total vs daily-sum vs per-video watch-minute gaps persist with 0 view and 0 engaged-view gap: last7 12-13..12-19 (data to 12-18) 355 / 352 / 348m on 1,964v; last28 11-22..12-19 (data to 12-18) 1,803 / 1,789 / 1,780m on 11,799v. Across 7 reads over 21 days settled 23 Nov figures have not moved. No Chief reconciliation ruling found (no new jobs/reviews/J4089 file or queue job since 1 Dec); un-quarantine or closeout needs an independent Chief reconciliation ruling (J4276 kept the quarantine but did not rule on reconciliation). Quarantine intact; no rule promotion; GBP0 spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4089 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T09:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T09:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Independent Chief permanent-quarantine/reconciliation ruling on iyvWYFP_ETA 23 Nov anomaly and channel watch-minute gaps (unchanged across 4 reads: 1, 3, 7, 10 De",
+      "kind": "review",
+      "recheck_of": "J4089",
+      "due": "2026-12-01T09:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6972",
+      "title": "Verify condition for J5668",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5668: Flow is held by the detached J6900 HOS 137 clip batch (pid 59270 alive at 07:23Z, ~/_desk/logs/J6900-clips.log: 56 Creates / 54 VIDEO OK of ~118, ~1 min each, ~/_desk/logs/J6900-clips.done absent). Recovery ruling: one Flow job at a time, Accidental Inventions first. Step 1 (4 stills, 0 cr) and step 2 Lite plan are ready in ~/_desk/J5668/recovery; start when ~/_desk/logs/J6900-clips.done exists.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5668 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T09:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T09:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Mint the four step-1 stills once J6900 frees Flow",
+      "kind": "review",
+      "recheck_of": "J5668",
+      "due": "2026-12-24T10:16:18+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6973",
+      "title": "Verify condition for J6900",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6900: Waiting for 11-still 0-cr remint (J6968, remint_11_spec_v01.json) and independent non-maker QA (J6969) to land STILL_DECISIONS_v02.json before minting final 11 Veo Lite clips (55 cr -> 675/800 cr).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6900 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T09:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T09:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Mint final 11 Veo Lite clips after J6969 lands STILL_DECISIONS_v02.json, commit manifest PR & hand off to J6901",
+      "kind": "review",
+      "recheck_of": "J6900",
+      "due": "2026-12-24T10:16:18+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

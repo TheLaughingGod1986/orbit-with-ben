@@ -66,7 +66,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6736 | mini | blocked | gemini | – | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 | J6749 | mini | blocked | – | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
-| J6770 | mini | blocked | – | – | 013 upload · review · HOS 013: 24 December pre-air lane check |  |
+| J6770 | mini | open | – | – | 013 upload · review · HOS 013: 24 December pre-air lane check |  |
 | J6771 | mini | blocked | – | – | 013 upload · review · HOS 013: 29 December pre-air lane check |  |
 | J6772 | mini | blocked | – | – | 013 upload · review · HOS 013: 6-hour launch read |  |
 | J6773 | mini | blocked | – | – | 013 upload · review · HOS 013: 48-hour launch read |  |
@@ -76,7 +76,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6780 | mini | blocked | codex | – | studio · Package and upload WW2 013 long v02 (Ghost Army WW2: 93-Pound Tanks Fooled Germany) Private, 2026-12-26T17:00Z |  |
 | J6790 | mini | open (after J5436) | – | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
-| J6844 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J6844 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6845 | mini | open (after J6211) | – | – | 022 thumbs · listing · WW2 022 Yamato: final packaging score and private watch handoff after title formula |  |
 | J6847 | mini | blocked | codex | – | 012 upload · studio · WW2 012 Liberty Ships: 48-hour pre-air lane and hook check |  |
 | J6848 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch-morning lane and listing check |  |
@@ -102,6 +102,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6964 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-24 |  |
 | J6968 | mini | open | – | – | 137 picture · image · HOS 137 Accidental Inventions: remint 11 non-KEEP/policy stills (0 cr) | J6900 / STILL_DECISIONS_v01.json |
 | J6969 | mini | open (after J6968) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 11 reminted stills | J6900 / J6968 |
+| J6970 | mini | open | – | – | review · Verify condition for J3012 |  |
+| J6971 | mini | open | – | – | review · Verify condition for J4089 |  |
+| J6972 | mini | open | – | – | review · Verify condition for J5668 |  |
+| J6973 | mini | open | – | – | review · Verify condition for J6900 |  |
 
 Recently finished:
 
