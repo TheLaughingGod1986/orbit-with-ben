@@ -269947,9 +269947,14 @@
           "at": "2026-12-24T09:47Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-24T09:53Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: nas_offload PID 44863 still moving (last NAS write 09:03Z, works on MiniWork only, left running). Removed 40 clean pushed worktrees of done jobs: 6.2 -> 25 GB free"
         }
       ],
-      "remaining_action": "Checking whether nas_offload is still moving files",
+      "remaining_action": "Freeing NAS-matched film renders and finding the rest of the 30 GB",
       "due": "2026-12-24T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -269957,9 +269962,9 @@
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-24T09:47Z",
+        "at": "2026-12-24T09:53Z",
         "by": "claudecode",
         "plan": [
           "Check nas_offload",
@@ -269967,7 +269972,8 @@
           "Free caches and clean worktrees",
           "Free NAS-matched renders",
           "Report and path fixes"
-        ]
+        ],
+        "note": "nas_offload PID 44863 still moving (last NAS write 09:03Z, works on MiniWork only, left running). Removed 40 clean pushe"
       }
     },
     {
