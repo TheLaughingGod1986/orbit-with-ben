@@ -268061,13 +268061,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T04:37Z",
-      "eta": "2026-12-24T06:37Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T04:36Z",
-      "result": "",
+      "result": "parked for Chief: condition MET. J6960 done (gemini non-maker look, HOS PR #1311: 3 KEEP, 4 FIX, P3:04b refused, 5/8 lost -> STOP) and elected Chief Gemini ruled in PR #1311: 0-cr unified 14-row recovery plan (P5:02b + new P3:04b still + 12 held FIX rows, inside 300 remaining cr) for Chief sign-off before any clip spend. Worker reopen refused ('Only the elected Chief may release a verified hold'); last_recheck J6961 set on J5668 (3c418e1cdd). Chief run: python3 scripts/jobs.py reopen J5668 --agent <chief> --reason 'J6961: J6960 done + Chief ruling PR #1311; 0-cr recovery planning only, no generation until plan signed' --git ; then done J6961.",
       "history": [
         {
           "at": "2026-12-24T04:36Z",
@@ -268083,6 +268083,11 @@
           "at": "2026-12-24T04:37Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T04:38Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: condition MET. J6960 done (gemini non-maker look, HOS PR #1311: 3 KEEP, 4 FIX, P3:04b refused, 5/8 lost -> STOP) and elected Chief Gemini ruled in PR #1311: 0-cr unified 14-row recovery plan (P5:02b + new P3:04b still + 12 held FIX rows, inside 300 remaining cr) for Chief sign-off before any clip spend. Worker reopen refused ('Only the elected Chief may release a verified hold'); last_recheck J6961 set on J5668 (3c418e1cdd). Chief run: python3 scripts/jobs.py reopen J5668 --agent <chief> --reason 'J6961: J6960 done + Chief ruling PR #1311; 0-cr recovery planning only, no generation until plan signed' --git ; then done J6961."
         }
       ],
       "remaining_action": "Verify readiness: Waiting for the non-maker look J6960 at batch 4, then P5:02b and the recovery pass",
