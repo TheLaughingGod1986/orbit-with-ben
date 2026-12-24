@@ -48,7 +48,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload the Uranus Short about the Miranda cliff (v05) Private, social only, Mon 18 Jan 2027 |  |
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
-| J6535 | mini | open (after J5436) | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
+| J6535 | mini | claimed | claudecode | 2026-12-24T20:51Z | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
 | J6542 | cloud | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6702 | mini | blocked | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | cloud | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
