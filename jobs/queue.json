@@ -262744,18 +262744,23 @@
           "at": "2026-12-24T08:24Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Quota verified 0/3000 today (2026-12-24 Pacific); OWB:033 scores.json and topic_wave.py reviewed"
+        },
+        {
+          "at": "2026-12-24T08:26Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: topic_wave.py read-only run completed (913/3000 quota): rivals incomplete (all 4 date queries hit 50-result page cap, covering 21-24 Dec); 2 on-topic English 1k+ rivals observed in that slice"
         }
       ],
-      "remaining_action": "Running read-only scripts/topic_wave.py for 'uranus' and 'uranus planet'",
+      "remaining_action": "Running read-only 14-day hook check ('knocked onto its side') and 7-day viewCount big-channel check via QuotaLedger",
       "due": "2026-12-24T14:00:00Z",
       "for": "gemini",
       "kind": "studio",
       "plain": "Checks how many rival films came out this week on Uranus, before ours airs on Sunday",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-24T08:24Z",
+        "at": "2026-12-24T08:26Z",
         "by": "gemini",
         "plan": [
           "Check setup & quota",
@@ -262764,7 +262769,7 @@
           "Write review & scores.json PR",
           "Merge/park & report"
         ],
-        "note": "Quota verified 0/3000 today (2026-12-24 Pacific); OWB:033 scores.json and topic_wave.py reviewed"
+        "note": "topic_wave.py read-only run completed (913/3000 quota): rivals incomplete (all 4 date queries hit 50-result page cap, co"
       },
       "taskKeys": [
         "OWB:033"
