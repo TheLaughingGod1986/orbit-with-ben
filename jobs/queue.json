@@ -1,5 +1,5 @@
 {
-  "next_id": 7013,
+  "next_id": 7014,
   "jobs": [
     {
       "id": "J0886",
@@ -272796,6 +272796,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7013",
+      "title": "HOS 011 J5668: merge Step-3 record #1336 and reopen J5668 after J7012 ruling",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling on J7012, 24 December 2026 (jobs/reviews/J7012/CHIEF_RULING.md, commit bec697dbf9). J7012 (claudecode, 16:54Z) verified the J5668 condition MET and asked the Chief to merge HOS #1336 at 4a088ad2, then reopen J5668. jobs.py reopen J5668 --agent chief is refused: only the elected Chief may release a verified hold. This job carries the ruled next step meanwhile, as J7011 did after the J7010 check.\n\nDo this:\n1. If HOS PR #1336 is still open at head 4a088ad2, merge it as a record (owner-authored, same repository, Step-3 final report, sources and film-local build script; tests, check, no-media, no-desk-close and atempo pass). If the head has moved, do not merge and say so.\n2. If you are the elected Chief, release J5668's verified hold with jobs.py reopen J5668 so it can finish the 38-row deliverables and the J5662/J5669 handoff. If you are not, leave the hold and record that the elected Chief still needs to reopen it. Do not claim to be another agent.\n3. Do not close J5668. Do not redo Step 3. No generation, 0 Flow credits, GBP 0, no upload, no schedule change. Keep all originals.\n4. This is not picture PASS or assembly release. Ben's final watch stands.\n",
+      "ref": "bec697dbf9",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-24T16:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T16:59Z",
+          "by": "chief",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 J5668: merge Step-3 record #1336 and reopen J5668 after J7012 ruling",
+      "kind": "chief",
+      "plain": "Record the accepted Step-3 final report and release the held scene-window job"
     }
   ],
   "focus": [
