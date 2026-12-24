@@ -259078,9 +259078,14 @@
           "at": "2026-12-24T00:24Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T00:25Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6855 for P5:02b take 2 (mouthpiece hourglass fix); inspected P4:09b v02, P5:02a t2, and P5:02b t1; SharedFlowAccounting unposted=0, pending=False"
         }
       ],
-      "remaining_action": "Run P5:02b take 2 (hourglass mouthpiece fix) via ~/_desk/J6855/p5_02b_take2_brief.md at 0 credits once J6859 frees Flow",
+      "remaining_action": "Verify Flow gates and run guarded dryrun for P5:02b take 2",
       "due": "2027-01-06T12:00:00Z",
       "kind": "image",
       "plain": "Makes four missing pictures for the surgery film, at no cost",
@@ -259097,11 +259102,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T00:24Z",
+        "of": 4,
+        "at": "2026-12-24T00:25Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check Flow gates & run dryrun",
+          "Submit P5:02b take 2 (0 cr)",
+          "Inspect still & update NAS manifest",
+          "Queue non-maker review & report"
+        ],
+        "note": "Claimed J6855 for P5:02b take 2 (mouthpiece hourglass fix); inspected P4:09b v02, P5:02a t2, and P5:02b t1; SharedFlowAc"
       }
     },
     {
