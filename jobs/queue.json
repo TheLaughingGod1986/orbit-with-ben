@@ -267993,16 +267993,21 @@
           "at": "2026-12-24T04:29Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified 7/7 hashes/specs/192f/0-audio/0-forbidden-tokens and built 4fps sheets + 24fps metrics in _qa_J6960"
+        },
+        {
+          "at": "2026-12-24T04:32Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Completed visual QA of all 7 clips (4fps sheets, 3fps VideoOptions, full-res keyframes, 1:1 zooms): 3 KEEP (P4:09b, P5:05a, P5:05b), 4 FIX (P4:05b, P5:02a, P5:03b, P5:04b), 1 policy refusal (P3:04b) -> 5/8 lost, two-of-eight stop triggered"
         }
       ],
-      "remaining_action": "Inspecting all 7 4fps sheets, full-res keyframes, and 1:1 detail zooms for KEEP/FIX verdicts",
+      "remaining_action": "Writing BATCH4_CLIP_DECISIONS_v01.json and BATCH4_REVIEW_J6960.md to a clean HOS PR",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the fourth batch of remade Surgery scene clips before more are made",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-24T04:29Z",
+        "at": "2026-12-24T04:32Z",
         "by": "gemini",
         "plan": [
           "Read batch 4 brief and scope",
@@ -268011,7 +268016,7 @@
           "Open HOS PR with QA verdicts",
           "Post desk and thread reports"
         ],
-        "note": "Verified 7/7 hashes/specs/192f/0-audio/0-forbidden-tokens and built 4fps sheets + 24fps metrics in _qa_J6960"
+        "note": "Completed visual QA of all 7 clips (4fps sheets, 3fps VideoOptions, full-res keyframes, 1:1 zooms): 3 KEEP (P4:09b, P5:0"
       },
       "taskKeys": [
         "HOS:011"
