@@ -154737,13 +154737,13 @@
       "stage": "picture",
       "after": "J6897",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-24T15:54Z",
-      "eta": "2026-12-24T17:54Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "",
+      "result": "Waiting for: Waiting on J7011 (Step-3 finalize per Chief of Staff non-maker ruling 52f91f912a: build P3:06b 2-cut kept-still slow push from P3_06b_start_v02.png + Step-3 final record PR; HOS PR #1334 0d234920 and #1335 47c1d6d2 already merged) before completing J5668 38-row final deliverables and J5662/J5669 handoff",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -155344,9 +155344,19 @@
           "at": "2026-12-24T15:54Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T15:54Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Waiting on J7011 (Step-3 finalize per Chief of Staff non-maker ruling 52f91f912a: build P3:06b 2-cut kept-still slow push from P3_06b_start_v02.png + Step-3 final record PR; HOS PR #1334 0d234920 and #1335 47c1d6d2 already merged) before completing J5668 38-row final deliverables and J5662/J5669 handoff"
+        },
+        {
+          "at": "2026-12-24T15:54Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-24T16:40:00Z"
         }
       ],
-      "remaining_action": "Wait for non-maker Chief ruling on J7009 before finalizing Step-3 fallbacks and J5668 deliverables",
+      "remaining_action": "Complete J5668 38-row final deliverables and J5662/J5669 handoff after J7011 finishes",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155361,6 +155371,11 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Waiting on J7011 (Step-3 finalize per Chief of Staff non-maker ruling 52f91f912a: build P3:06b 2-cut kept-still slow push from P3_06b_start_v02.png + Step-3 final record PR; HOS PR #1334 0d234920 and #1335 47c1d6d2 already merged) before completing J5668 38-row final deliverables and J5662/J5669 handoff",
+        "check_at": "2026-12-24T16:40:00Z"
       }
     },
     {
