@@ -155249,6 +155249,11 @@
           "at": "2026-12-24T12:00Z",
           "by": "relay",
           "what": "condition verification queued: J6993"
+        },
+        {
+          "at": "2026-12-24T12:10Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T12:45:00Z"
         }
       ],
       "remaining_action": "Mint the four step-1 stills once J6900 frees Flow",
@@ -155276,12 +155281,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 09:45Z 24 Dec: ~/_desk/logs/J6900-clips.done exists (exit 0, 08:54Z, all kept groups 01-05/S01-S02), but Accidental Inventions is not finished on Flow: J6900 is in its own wait for the final 11 Veo Lite clips (55 cr); its blockers J6968 remint + J6969 QA are now done and 137 STILL_DECISIONS_v02.json is on HOS main, so those 11 clips go to Flow next (ruling: one Flow job at a time, Accidental Inventions first). Start J5668 recovery (~/_desk/J5668/recovery step 1 stills, step 2 Lite plan) only when J6900 is done and no Flow writer is active.",
-        "check_at": "2026-12-24T13:00:29+00:00",
-        "last_recheck": "J6972",
-        "checked_at": "2026-12-24T09:44:11+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6993"
+        "condition": "MET at 12:20Z 24 Dec (J6993, Chief to reopen): J6900 is done (gemini, 10:10Z; 128-clip manifest PR #1316 on HOS main, QA J6901 done PR #1318) and its 18 retry clips J6991 are done too (~/_desk/logs/J6991-clips.done = 0 at 11:56Z, last spend 11:55Z). No Flow video/stills job is claimed or open; J6992 is a 0-credit QA, not a Flow writer, and each 137 row has used its one retry, so 137 has no further Flow work queued. Start J5668 recovery per 07_Edit-Project/J5668_clips_v01/CHIEF_RULING_RECOVERY_v01.md (~/_desk/J5668/recovery step 1 four stills at 0 cr, then the Lite plan, 400 of 450 cr cap). Keep port 9222 free 16:55-18:00Z today (Chief, 10:01Z): start no Flow batch that would run into that window.",
+        "check_at": "2026-12-24T12:45:00Z",
+        "last_recheck": "J6993",
+        "checked_at": "2026-12-24T12:10:14+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
