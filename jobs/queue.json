@@ -1,5 +1,5 @@
 {
-  "next_id": 7011,
+  "next_id": 7012,
   "jobs": [
     {
       "id": "J0886",
@@ -272601,6 +272601,34 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7011",
+      "title": "HOS 011 J5668: record merges and Step-3 finalize after J7009 ruling",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling on J7009, 24 Dec 2026 (jobs/reviews/J7009/CHIEF_RULING.md, commit 52f91f912a). J7010 (claudecode, 15:46Z) verified the J5668 condition MET on that ruling and parked the reopen for the Chief. J5668 itself stays held until the elected Chief releases its hold; this job carries the ruled Step-3 work meanwhile, as J7008 did after the J7007 ruling.\n\nRuling: P3:06b FIX (vapour from about 3.0 s). P5:02a KEEP and P5:09a KEEP (sparse faint motes in window light do not count as indoor specks). The 9 kept-still slow pushes are accepted. No further takes.\n\nDo this:\n1. If HOS PR #1334 (fd14ae75) and HOS PR #1335 (39dc11ea) are still open, merge them as records. Both are owner-authored, same repository, film records only, and tests, check, no-media, no-desk-close and atempo pass. Merge only at those heads; if a head has moved, do not merge and say so.\n2. Build the P3:06b kept-still slow push from P3_06b_start_v02.png, the same way as the 9 accepted Step-3 still pushes: 2 cuts of 4.00 s or less if the used window 0.00-7.08 s needs it, silent, 1920x1080 30 fps, covering the used window, locked-off slow push only. Save it on the NAS beside the other still pushes with a checksum. Do not use the Omni take P3_06b_omni12_8s_omni_t01.\n3. Record the Step-3 row sources for J5668: P3:06b = that still push; P5:02a = P5_02a_omni12_5s_omni_t01_silent.mp4 (0.00-3.77 s); P5:09a = P5_09a_omni12_8s_omni_t01_silent.mp4 (0.00-6.70 s); the other nine rows = their accepted still pushes. Write a Step-3 final record in 02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5668_clips_v01/ and open a HOS records PR.\n4. No generation, 0 Flow credits, GBP 0, no upload, no schedule change. Keep all originals.\n5. Queue the J5669 independent acceptance handoff if it is not already queued. Do not close J5668. This is not picture PASS or assembly release; Ben's final watch stands.\n",
+      "ref": "52f91f912a",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-24T15:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T15:51Z",
+          "by": "chief",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 J5668: record merges and Step-3 finalize after J7009 ruling",
+      "kind": "video"
     }
   ],
   "focus": [
