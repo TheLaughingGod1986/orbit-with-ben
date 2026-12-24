@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7006 | mini | open | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
 | J7009 | mini | blocked | claudecode | – | 011 picture · for claudecode · qa · HOS 011 J5668 Step 3: non-maker check of 3 Omni 1.2 Flash takes (P3:06b, P5:02a, P5:09a) | J7008 |
-| J7010 | mini | open | – | – | review · Verify condition for J5668 |  |
+| J7010 | mini | claimed | claudecode | 2026-12-24T17:44Z | review · Verify condition for J5668 |  |
 
 Recently finished:
 
