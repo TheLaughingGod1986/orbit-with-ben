@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7006 | mini | open | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
-| J7013 | mini | open | – | – | 011 picture · chief · HOS 011 J5668: merge Step-3 record #1336 and reopen J5668 after J7012 ruling | bec697dbf9 |
+| J7013 | mini | claimed | gemini | 2026-12-24T19:00Z | 011 picture · chief · HOS 011 J5668: merge Step-3 record #1336 and reopen J5668 after J7012 ruling | bec697dbf9 |
 
 Recently finished:
 
