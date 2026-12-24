@@ -263504,9 +263504,14 @@
           "at": "2026-12-24T05:18Z",
           "by": "gemini",
           "what": "step 3 of 5 done: 05:18Z check: detached chain.sh PID 12680 on final row of Part 04 (24/25 done, P4:04e.1 OK sha 3411fb40c039, P4:04e.2 minting; 97/128 PNGs + P1:06a.4 FAILED_POLICY total, 0 cr, bal 8775->8775)"
+        },
+        {
+          "at": "2026-12-24T05:24Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: 05:24Z check: Part 04 COMPLETE (25/25, 0 failures, sheet_part04_25rows.jpg sha 8bcca32470db); Part 05 underway (7/25, child PID 30683). Bit-for-bit NAS verify: 103/128 PNGs OK (bad=0, missing=0, credits_debited=0, bal 8775->8775) + P1:06a.4 FAILED_POLICY"
         }
       ],
-      "remaining_action": "Monitor detached chain.sh through Parts 04-05 and Shorts S01-S02 (30 rows left, 0 cr), then verify all 128 hashes/sheets and open status.json PR",
+      "remaining_action": "Monitor detached chain.sh through final 24 rows (Part 05 18, S01 3, S02 3; ETA ~05:37Z), then verify all 128 hashes/sheets and open status.json PR",
       "due": "2027-01-06T18:00:00Z",
       "kind": "image",
       "plain": "Generate the 128 start stills for Accidental Inventions (0 Flow credits) after Trinity stills finish",
@@ -263516,7 +263521,7 @@
       "progress": {
         "step": 3,
         "of": 5,
-        "at": "2026-12-24T05:18Z",
+        "at": "2026-12-24T05:24Z",
         "by": "gemini",
         "plan": [
           "Verify 27 existing stills and make_first sheet",
@@ -263525,7 +263530,7 @@
           "Generate Parts 04-05 and Shorts S01-S02 stills + sheets",
           "Verify all 128 stills/sheets and open status.json PR"
         ],
-        "note": "05:18Z check: detached chain.sh PID 12680 on final row of Part 04 (24/25 done, P4:04e.1 OK sha 3411fb40c039, P4:04e.2 mi"
+        "note": "05:24Z check: Part 04 COMPLETE (25/25, 0 failures, sheet_part04_25rows.jpg sha 8bcca32470db); Part 05 underway (7/25, ch"
       }
     },
     {
