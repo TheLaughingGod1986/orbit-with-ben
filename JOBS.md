@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6992 | mini | open (after J6991) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 18 retry clips and final clip list | HOS PR #1317 (ba96043b) |
 | J6994 | mini | claimed | claudecode | 2026-12-24T14:21Z | 137 edit · assembly · HOS 137 Accidental Inventions: music bed | HOS PR #1323 (f72be428) |
 | J6995 | mini | open | – | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
+| J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 
 Recently finished:
 
