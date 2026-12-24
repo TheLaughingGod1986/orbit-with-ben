@@ -270726,15 +270726,20 @@
           "at": "2026-12-24T10:51Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-24T10:53Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Inspected J6901 ruling (PR #1318), 5 prior stills, and STILLS_MANIFEST_v02; authored remint_4_j6901_spec_v01.json and updated run_stills_137.py"
         }
       ],
-      "remaining_action": "Inspect J6901 ruling, prior stills, and Flow still minting tooling",
+      "remaining_action": "Remint 4 FIX stills via Google Flow Nano Banana 2.1 (0 cr) under studio-9222.lock",
       "due": "2027-01-11T18:00:00Z",
       "kind": "image",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-24T10:51Z",
+        "at": "2026-12-24T10:53Z",
         "by": "gemini",
         "plan": [
           "Inspect J6901 ruling & prior stills",
@@ -270742,7 +270747,8 @@
           "Verify hashes, dims & build 4-up sheet",
           "Update manifests & open HOS PR",
           "Report & hand off to non-maker QA"
-        ]
+        ],
+        "note": "Inspected J6901 ruling (PR #1318), 5 prior stills, and STILLS_MANIFEST_v02; authored remint_4_j6901_spec_v01.json and up"
       },
       "taskKeys": [
         "HOS:137"
