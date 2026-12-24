@@ -155319,9 +155319,14 @@
           "at": "2026-12-24T15:21Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-24T17:00:00Z"
+        },
+        {
+          "at": "2026-12-24T15:39Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-24T19:50:00Z"
         }
       ],
-      "remaining_action": "Wait for J7009 non-maker check of 3 Omni takes and Chief ruling",
+      "remaining_action": "Wait for non-maker Chief ruling on J7009 before finalizing Step-3 fallbacks and J5668 deliverables",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155345,8 +155350,8 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Waiting on J7009 (non-maker check of Step-3 Omni 1.2 Flash takes from J7008 / HOS PR #1334) and Chief ruling before finalizing any Omni-to-still-push fallback and completing J5668 deliverables",
-        "check_at": "2026-12-24T17:00:00Z"
+        "condition": "Waiting on non-maker Chief ruling on J7009 (maker gemini recused until non-maker Chief claude returns 2026-12-24T19:41:00Z, J7009 check-at 19:45:00Z; HOS PR #1334 and #1335 open/green) before finalizing any Omni-to-still-push fallbacks and completing J5668 deliverables",
+        "check_at": "2026-12-24T19:50:00Z"
       }
     },
     {
