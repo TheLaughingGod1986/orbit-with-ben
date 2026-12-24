@@ -272360,14 +272360,19 @@
           "at": "2026-12-24T15:19Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Harvested 3/3 Omni 1.2 Flash takes (P3:06b 8s 24cr, P5:02a 5s 15cr, P5:09a 8s 24cr; total 63/180 cr, balance 7945->7882, J5668 278/400, GBP 0, all 1280x720 24fps silent decode_ok)"
+        },
+        {
+          "at": "2026-12-24T15:20Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Opened HOS PR #1334 (fd14ae75) with Step-3 Omni + 9 still-push records; local check_all.sh ALL CHECKS PASS; NAS SHA256SUMS 6/6 Omni + 9/9 still-pushes OK"
         }
       ],
-      "remaining_action": "Writing Step 3 records PR in clean HOS worktree and running check_all.sh",
+      "remaining_action": "Queueing non-maker QA job for 3 Omni takes, updating J5668 hold, and posting desk/thread reports",
       "kind": "video",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-24T15:19Z",
+        "at": "2026-12-24T15:20Z",
         "by": "gemini",
         "plan": [
           "Merge PR #1332 and #1333 and verify inputs",
@@ -272376,7 +272381,7 @@
           "Open Step 3 records PR and verify NAS receipts",
           "Queue non-maker check and update J5668 hold"
         ],
-        "note": "Harvested 3/3 Omni 1.2 Flash takes (P3:06b 8s 24cr, P5:02a 5s 15cr, P5:09a 8s 24cr; total 63/180 cr, balance 7945->7882,"
+        "note": "Opened HOS PR #1334 (fd14ae75) with Step-3 Omni + 9 still-push records; local check_all.sh ALL CHECKS PASS; NAS SHA256SU"
       },
       "taskKeys": [
         "HOS:011"
