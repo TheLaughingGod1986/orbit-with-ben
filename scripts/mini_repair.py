@@ -9,10 +9,13 @@ day, the 06:40 analytics snapshot didn't run, and the relay itself (run from the
 
 Safe by design. It only:
   1. clears caches that rebuild themselves (Homebrew, npm, pip, uv) and prunes stale git worktree records;
-     and deletes Gemini's own session records once nothing in them has changed for 7 days (Ben, 3 Dec 2026: "Yes, add
+     deletes Gemini's own session records once nothing in them has changed for 7 days (Ben, 3 Dec 2026: "Yes, add
      it"): the saved conversation, and the transcript and copies of viewed files Gemini keeps in .system_generated.
      What Gemini made or was given (scratch/, uploads, generated pictures) stays, and so does every session that a
      tracked file in a channel checkout names (reviews cite them as evidence);
+     and removes finished git worktrees under ~/_desk (J6987, 24 Dec 2026) only when the worktree's job is done,
+     its tree is clean, its branch is merged or pushed, nothing in it is open or git-ignored apart from known
+     caches, and nothing in it has changed for 48 hours (otherwise lists it; never uses --force);
   2. removes temporary worktrees under /tmp or /private/tmp that are clean and hold nothing that isn't pushed;
   3. unblocks each shared checkout's pull: untracked files that main also has move to ~/_desk/rescue/<date>/<repo>/
      (same paths, kept); edits to tracked files go into a named `git stash` (kept, not dropped); local commits that
@@ -23,8 +26,9 @@ Safe by design. It only:
      or deletes film media or render scratch itself (Gemini's .system_generated copies above are the only media it
      deletes) and never touches the NAS.
 
-  python3 scripts/mini_repair.py            # dry run: what it would do
-  python3 scripts/mini_repair.py --apply    # do it
+  python3 scripts/mini_repair.py                 # dry run: what it would do
+  python3 scripts/mini_repair.py --caches-only   # dry run of weekly clean (caches, sessions, ~/_desk worktrees)
+  python3 scripts/mini_repair.py --apply         # do it
   # with the checkout itself stuck, fetch it without git:
   curl -fsSL https://raw.githubusercontent.com/TheLaughingGod1986/orbit-with-ben/main/scripts/mini_repair.py | python3 - --apply
 
@@ -46,11 +50,33 @@ import time
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import channels  # noqa: E402
+import queue_store  # noqa: E402
 
 HOME = pathlib.Path.home()
 # Every channel's shared checkout, in channel order (the registry decides which; a third channel is covered too).
 REPOS = tuple(channels.repo_path(s, HOME) for s in channels.slugs())
 TMP_ROOTS = ("/tmp/", "/private/tmp/")
+DESK_WORKTREE_KEEP_HOURS = 48
+JOB_ID = re.compile(r"(?<![A-Za-z0-9])J(\d{4,})(?!\d)", re.I)
+# Only rebuildable tool caches and OS Finder metadata may be discarded with a finished ~/_desk worktree.
+# Logs, screenshots, crops, media, .env files, databases, and nested repos are never known caches.
+KNOWN_CACHE_DIRS = frozenset({
+    "__pycache__",
+    ".pytest_cache",
+    ".mypy_cache",
+    ".ruff_cache",
+    "node_modules",
+    ".next",
+    ".wrangler",
+    ".turbo",
+    ".vite",
+})
+KNOWN_CACHE_FILES = frozenset({".DS_Store"})
+KNOWN_CACHE_SUFFIXES = (".pyc", ".pyo")
+MEDIA_SUFFIXES = frozenset({
+    ".mp4", ".mov", ".m4v", ".webm",
+    ".wav", ".mp3", ".m4a", ".aac", ".aif", ".aiff", ".flac",
+})
 
 
 def free_mb(path: pathlib.Path = HOME) -> int:
@@ -64,8 +90,9 @@ def run(cmd: list, cwd=None, timeout: int = 600) -> subprocess.CompletedProcess:
         return subprocess.CompletedProcess(cmd, 127, "", str(e))
 
 
-def git(repo: pathlib.Path, *args: str, timeout: int = 300) -> subprocess.CompletedProcess:
-    return run(["git", "-C", str(repo), *args], timeout=timeout)
+def git(repo: pathlib.Path, *args: str, timeout: int = 300, no_locks: bool = False) -> subprocess.CompletedProcess:
+    cmd = ["git", *(["--no-optional-locks"] if no_locks else []), "-C", str(repo), *args]
+    return run(cmd, timeout=timeout)
 
 
 # ---- 1. caches ----
@@ -184,11 +211,11 @@ def prune_sessions(apply: bool, base: pathlib.Path | None = None, repos=None) ->
             f"({mb:,.0f} MB), kept {len(kept)} that the records cite" + (f", {failed} failed" if failed else "")]
 
 
-# ---- 2. temporary worktrees ----
+# ---- 2. temporary and ~/_desk worktrees ----
 
 def worktrees(repo: pathlib.Path) -> list:
-    """[{path, head, branch}] from `git worktree list --porcelain`, the main checkout excluded."""
-    r = git(repo, "worktree", "list", "--porcelain")
+    """[{path, head, branch, locked}] from `git worktree list --porcelain`, the main checkout excluded."""
+    r = git(repo, "worktree", "list", "--porcelain", no_locks=True)
     if r.returncode != 0:
         return []
     out, cur = [], {}
@@ -201,7 +228,8 @@ def worktrees(repo: pathlib.Path) -> list:
         k, _, v = line.partition(" ")
         cur[k] = v or True
     main = str(repo.resolve())
-    return [{"path": w["worktree"], "head": w.get("HEAD", ""), "branch": w.get("branch", "")}
+    return [{"path": w["worktree"], "head": w.get("HEAD", ""), "branch": w.get("branch", ""),
+             "locked": bool(w.get("locked"))}
             for w in out if w.get("worktree") and str(pathlib.Path(w["worktree"]).resolve()) != main]
 
 
@@ -222,6 +250,247 @@ def removable(repo: pathlib.Path, wt: dict) -> tuple:
         if on_remote.returncode != 0 or not on_remote.stdout.strip():
             return False, "has commits that aren't on origin"
     return True, "clean, everything pushed"
+
+
+def _desk_relative(raw: pathlib.Path, desk: pathlib.Path) -> tuple[pathlib.Path | None, str | None]:
+    """Return (relative path under desk, None) if `raw` sits inside `desk` without traversing a symlink,
+    (None, reason) if `desk` or a component inside it is a symlink, or (None, None) if outside `desk`."""
+    if desk.is_symlink():
+        return None, "~/_desk is a symlink: left alone"
+    desk_real = desk.resolve()
+    base = None
+    if raw.is_relative_to(desk_real):
+        base, rel = desk_real, raw.relative_to(desk_real)
+    elif raw.is_relative_to(desk):
+        base, rel = desk, raw.relative_to(desk)
+    else:
+        return None, None
+    if not rel.parts:
+        return None, None
+    cur = base
+    for part in rel.parts:
+        cur = cur / part
+        if cur.is_symlink():
+            return None, "worktree path is a symlink"
+    return rel, None
+
+
+def _worktree_gitdir(repo: pathlib.Path, wt_path: pathlib.Path) -> pathlib.Path | None:
+    """Private gitdir inside `<repo>/.git/worktrees/`, or None if `.git` is missing, linked, or points elsewhere."""
+    dotgit = wt_path / ".git"
+    if dotgit.is_symlink() or not dotgit.is_file():
+        return None
+    try:
+        text = dotgit.read_text().strip()
+    except OSError:
+        return None
+    if not text.startswith("gitdir:"):
+        return None
+    raw_target = pathlib.Path(text.split(":", 1)[1].strip())
+    target = raw_target.resolve() if raw_target.is_absolute() else (wt_path / raw_target).resolve()
+    expected_parent = (repo / ".git" / "worktrees").resolve()
+    if not target.is_dir() or target.parent != expected_parent:
+        return None
+    return target
+
+
+def _default_queue_path(repos) -> pathlib.Path | None:
+    for r in repos:
+        p = pathlib.Path(r) / "jobs" / "queue.json"
+        if p.is_file():
+            return p
+    if tuple(repos) == REPOS:
+        p = channels.ROOT / "jobs" / "queue.json"
+        if p.is_file():
+            return p
+    return None
+
+
+def load_job_statuses(queue_path: pathlib.Path | None) -> dict[str, str] | None:
+    """{JOB_ID: status} across active and archived queue records, or None on any error (fail closed)."""
+    if queue_path is None or not queue_path.is_file():
+        return None
+    try:
+        data = queue_store.load(queue_path)
+        return {str(j["id"]).upper(): str(j.get("status") or "")
+                for j in data.get("jobs", []) if isinstance(j, dict) and j.get("id")}
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
+def job_ids_for_worktree(rel: pathlib.Path, branch: str) -> list[str]:
+    """Distinct `JNNNN` ids named in the worktree's path under ~/_desk or its checked-out branch."""
+    branch_short = branch.removeprefix("refs/heads/") if isinstance(branch, str) else ""
+    found = set()
+    for text in (rel.as_posix(), branch_short):
+        if text:
+            for m in JOB_ID.finditer(text):
+                found.add(f"J{m.group(1)}")
+    return sorted(found)
+
+
+def is_known_cache(rel_posix: str) -> bool:
+    """True only for rebuildable tool caches and `.DS_Store`; never media, logs, evidence, secrets, or nested repos."""
+    if not rel_posix or rel_posix.endswith("/"):
+        return False
+    parts = pathlib.PurePosixPath(rel_posix).parts
+    if not parts:
+        return False
+    name = parts[-1]
+    if pathlib.PurePosixPath(name).suffix.lower() in MEDIA_SUFFIXES:
+        return False
+    if any(p in KNOWN_CACHE_DIRS for p in parts[:-1]):
+        return True
+    if name in KNOWN_CACHE_FILES or name.lower().endswith(KNOWN_CACHE_SUFFIXES):
+        return True
+    return False
+
+
+def open_in(path: pathlib.Path) -> tuple[bool | None, str]:
+    """(False, '') when nothing holds an open file or cwd inside `path`; (True, who) if open; (None, why) if unknown."""
+    target = path.resolve()
+    if shutil.which("lsof"):
+        r = run(["lsof", "-w", "-F", "pcn", "+D", str(target)], timeout=60)
+        if r.returncode not in (0, 1):
+            return None, f"lsof failed (exit {r.returncode})"
+        pid = cmd = ""
+        for line in r.stdout.splitlines():
+            if line.startswith("p") and not pid:
+                pid = line[1:]
+            elif line.startswith("c") and not cmd:
+                cmd = line[1:]
+        if pid:
+            who = f"{cmd} pid {pid}".strip() if cmd else f"pid {pid}"
+            return True, who
+        if r.stderr.strip():
+            return None, "lsof error: " + r.stderr.strip().splitlines()[0][:120]
+        return False, ""
+    if pathlib.Path("/proc").is_dir():
+        target_s = str(target)
+        prefix = target_s + os.sep
+        try:
+            entries = list(os.scandir("/proc"))
+        except OSError as e:
+            return None, f"cannot scan /proc ({e})"
+        for ent in entries:
+            if not ent.name.isdigit():
+                continue
+            pid = ent.name
+            candidates = [pathlib.Path(ent.path) / "cwd"]
+            fd_dir = pathlib.Path(ent.path) / "fd"
+            try:
+                candidates.extend(pathlib.Path(f.path) for f in os.scandir(fd_dir))
+            except (PermissionError, FileNotFoundError, ProcessLookupError, NotADirectoryError):
+                pass
+            except OSError as e:
+                return None, f"cannot inspect /proc/{pid}/fd ({e})"
+            for link in candidates:
+                try:
+                    dest = os.readlink(link)
+                except OSError:
+                    continue
+                if dest == target_s or dest.startswith(prefix):
+                    return True, f"pid {pid}"
+        return False, ""
+    return None, "lsof unavailable"
+
+
+def desk_removable(repo: pathlib.Path, wt: dict, jobs: dict[str, str] | None, *,
+                   desk: pathlib.Path | None = None, now: float | None = None,
+                   keep_hours: float = DESK_WORKTREE_KEEP_HOURS) -> tuple[bool, str]:
+    """(ok, why): a worktree under ~/_desk goes only when its job is done, its tree is clean, its branch is merged
+    or pushed, nothing in it is open or git-ignored apart from known caches, and it is older than 48 h."""
+    desk = desk or (HOME / "_desk")
+    raw = pathlib.Path(wt["path"])
+    rel, link_err = _desk_relative(raw, desk)
+    if link_err:
+        return False, link_err
+    if rel is None:
+        return False, "not under ~/_desk"
+    if not raw.exists():
+        return False, "folder missing (stale record)"
+    if not raw.is_dir():
+        return False, "not a directory"
+    if wt.get("locked"):
+        return False, "worktree is locked"
+    if wt.get("branch") == "refs/heads/main":
+        return False, "checked out on main"
+    gitdir = _worktree_gitdir(repo, raw)
+    if gitdir is None:
+        return False, "invalid worktree gitdir"
+    ids = job_ids_for_worktree(rel, wt.get("branch", ""))
+    if not ids:
+        return False, "no job id in path or branch"
+    if len(ids) > 1:
+        return False, f"ambiguous job ids: {', '.join(ids)}"
+    jid = ids[0]
+    if jobs is None:
+        return False, "cannot read job queue"
+    status = jobs.get(jid)
+    if status is None:
+        return False, f"job {jid} not found in queue"
+    if status != "done":
+        return False, f"job {jid} is {status}, not done"
+    ts_now = time.time() if now is None else now
+    cutoff = ts_now - keep_hours * 3600
+    newest = _newest([raw, gitdir])
+    if newest >= cutoff:
+        age_h = max(0.0, (ts_now - newest) / 3600)
+        return False, f"newer than {int(keep_hours)} h (touched {age_h:.1f} h ago)"
+    st = git(raw, "status", "--porcelain", "--untracked-files=all", no_locks=True)
+    if st.returncode != 0:
+        return False, "git status failed (broken checkout: left for a person)"
+    if st.stdout.strip():
+        return False, "has uncommitted changes"
+    head_r = git(raw, "rev-parse", "--verify", "HEAD", no_locks=True)
+    if head_r.returncode != 0 or not head_r.stdout.strip():
+        return False, "no HEAD commit"
+    head = head_r.stdout.strip()
+    on_remote = git(repo, "branch", "-r", "--contains", head, no_locks=True)
+    if on_remote.returncode != 0:
+        return False, "cannot check remote branches"
+    pushed = bool(on_remote.stdout.strip())
+    merged = False
+    if not pushed:
+        for ref in ("main", "origin/main"):
+            if git(repo, "rev-parse", "--verify", "--quiet", ref, no_locks=True).returncode == 0:
+                if git(repo, "merge-base", "--is-ancestor", head, ref, no_locks=True).returncode == 0:
+                    merged = True
+                    break
+    if not pushed and not merged:
+        return False, "branch is not merged or pushed"
+    ign = git(raw, "ls-files", "--others", "--ignored", "--exclude-standard", "-z", no_locks=True)
+    if ign.returncode != 0:
+        return False, "cannot list git-ignored files"
+    extra = [p for p in ign.stdout.split("\0") if p and not is_known_cache(p)]
+    if extra:
+        sample = ", ".join(extra[:3]) + (f" (+{len(extra) - 3} more)" if len(extra) > 3 else "")
+        return False, f"has git-ignored file(s) outside known caches: {sample}"
+    is_open, detail = open_in(raw)
+    if is_open is None:
+        return False, f"cannot check open files ({detail})"
+    if is_open:
+        return False, f"has open files or processes ({detail})"
+    via = "pushed" if pushed else "merged"
+    return True, f"{jid} done, clean, {via}, older than {int(keep_hours)} h"
+
+
+def _remove_desk_worktree(repo: pathlib.Path, wt_path: pathlib.Path,
+                          keep_hours: float = DESK_WORKTREE_KEEP_HOURS) -> tuple[bool, str | None]:
+    """Re-verify age and open handles right before removing, without --force so git also refuses dirty trees."""
+    gitdir = _worktree_gitdir(repo, wt_path)
+    if gitdir is None:
+        return False, "invalid worktree gitdir"
+    if _newest([wt_path, gitdir]) >= time.time() - keep_hours * 3600:
+        return False, f"touched again within {int(keep_hours)} h"
+    is_open, detail = open_in(wt_path)
+    if is_open is not False:
+        return False, f"has open files or processes ({detail})" if is_open else f"cannot check open files ({detail})"
+    r = git(repo, "worktree", "remove", str(wt_path))
+    if r.returncode != 0:
+        err = (r.stderr.strip().splitlines() or ["?"])[-1][:120]
+        return False, f"remove failed: {err}"
+    return True, None
 
 
 # ---- 3. unblock the shared checkout's pull ----
@@ -327,7 +596,58 @@ def biggest(roots=("/private/tmp", str(HOME)), n: int = 12) -> list:
     return sorted(rows, reverse=True)[:n]
 
 
-def repair(apply: bool, repos=None, do_caches: bool = True, scan: bool = True) -> dict:
+def prune_worktrees(apply: bool, repos, *, include_tmp: bool = True,
+                    queue_path: pathlib.Path | None = None, desk: pathlib.Path | None = None) -> list[str]:
+    """Check registered worktrees for `repos`: /tmp ones (when `include_tmp`) and ~/_desk ones (always).
+    Never uses --force on ~/_desk worktrees; lists every kept worktree with its refusal reason."""
+    if not repos:
+        return []
+    desk = desk or (HOME / "_desk")
+    desk_is_link = desk.is_symlink()
+    lines = []
+    if desk_is_link:
+        lines.append(f"{desk}: keep (~/_desk is a symlink: left alone)")
+    jobs_loaded = False
+    jobs = None
+    for repo in repos:
+        if not (repo / ".git").exists():
+            continue
+        if include_tmp and apply:
+            git(repo, "worktree", "prune")
+        for wt in worktrees(repo):
+            path_str = wt["path"]
+            raw = pathlib.Path(path_str)
+            if any(path_str.startswith(r) for r in TMP_ROOTS):
+                if not include_tmp:
+                    continue
+                ok, why = removable(repo, wt)
+                if ok and apply:
+                    r = git(repo, "worktree", "remove", "--force", path_str)
+                    if r.returncode != 0:
+                        ok, why = False, "remove failed"
+                verb = ("remove" if apply else "would remove") if ok else "keep"
+                lines.append(f"{path_str}: {verb} ({why})")
+                continue
+            rel, link_err = (None, None) if desk_is_link else _desk_relative(raw, desk)
+            if rel is not None or link_err is not None:
+                if not jobs_loaded:
+                    qpath = pathlib.Path(queue_path) if queue_path is not None else _default_queue_path(repos)
+                    jobs = load_job_statuses(qpath)
+                    jobs_loaded = True
+                ok, why = desk_removable(repo, wt, jobs, desk=desk)
+                if ok and apply:
+                    done, err = _remove_desk_worktree(repo, raw)
+                    if not done:
+                        ok, why = False, err or "remove failed"
+                verb = ("remove" if apply else "would remove") if ok else "keep"
+                lines.append(f"{path_str}: {verb} ({why})")
+            elif include_tmp:
+                lines.append(f"{path_str}: keep (not under /tmp or ~/_desk)")
+    return lines
+
+
+def repair(apply: bool, repos=None, do_caches: bool = True, scan: bool = True,
+           do_checkouts: bool = True, queue_path: pathlib.Path | None = None) -> dict:
     today = dt.date.today().isoformat()
     report = {"before_mb": free_mb(), "caches": [], "sessions": [], "worktrees": [], "checkouts": [], "biggest": []}
     if do_caches:
@@ -342,21 +662,15 @@ def repair(apply: bool, repos=None, do_caches: bool = True, scan: bool = True) -
             report["sessions"] = prune_sessions(apply)
         except Exception as e:  # never let it stop the checkout repair below
             report["sessions"] = [f"Gemini sessions: failed ({e.__class__.__name__}: {e})"]
-    repos = REPOS if repos is None else repos  # [] = caches only (the weekly clean, Ben 9 Nov 2026)
-    for repo in repos:
-        if not (repo / ".git").exists():
-            continue
-        if apply:
-            git(repo, "worktree", "prune")
-        for wt in worktrees(repo):
-            ok, why = removable(repo, wt)
-            if ok and apply:
-                r = git(repo, "worktree", "remove", "--force", wt["path"])
-                why = why if r.returncode == 0 else "remove failed"
-            report["worktrees"].append(f"{wt['path']}: {'remove' if ok else 'keep'} ({why})")
-    for repo in repos:
-        if (repo / ".git").exists():
-            report["checkouts"].append(unblock(repo, apply, today))
+    repos = REPOS if repos is None else repos
+    try:
+        report["worktrees"] = prune_worktrees(apply, repos, include_tmp=do_checkouts, queue_path=queue_path)
+    except Exception as e:  # never let it stop the checkout repair below
+        report["worktrees"] = [f"worktrees: failed ({e.__class__.__name__}: {e})"]
+    if do_checkouts:
+        for repo in repos:
+            if (repo / ".git").exists():
+                report["checkouts"].append(unblock(repo, apply, today))
     if scan:
         report["biggest"] = [f"{mb:>8,} MB  {p}" for mb, p in biggest()]
     report["after_mb"] = free_mb()
@@ -368,10 +682,10 @@ def main(argv=None) -> int:
     ap.add_argument("--apply", action="store_true", help="do it (default: dry run)")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--caches-only", action="store_true",
-                    help="only clear caches that rebuild themselves and Gemini's old session records (the relay's "
-                         "weekly clean); checkouts untouched")
+                    help="only clear caches that rebuild themselves, Gemini's old session records, and finished "
+                         "pushed worktrees under ~/_desk (the relay's weekly clean); checkouts untouched")
     a = ap.parse_args(argv)
-    rep = repair(a.apply, repos=[], scan=False) if a.caches_only else repair(a.apply)
+    rep = repair(a.apply, do_checkouts=False, scan=False) if a.caches_only else repair(a.apply)
     if a.json:
         print(json.dumps(rep, indent=1))
         return 0
