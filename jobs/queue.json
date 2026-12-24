@@ -1,5 +1,5 @@
 {
-  "next_id": 6989,
+  "next_id": 6990,
   "jobs": [
     {
       "id": "J0886",
@@ -270692,6 +270692,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6989",
+      "title": "HOS 137 Accidental Inventions: remint 4 FIX stills (P1:06.3, P3:03d.2, P4:04d.2, P5:05a.3; 0 cr)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Remint the **4 FIX start stills** ordered by the Acting Chief `J6901` clip QA ruling (`07_Edit-Project/CHIEF_CLIP_RULING_J6901_v01.md` on HOS `main`) using Google Flow `Nano Banana 2.1` (`16:9`, `x1`, `High`, `\"Generating will use 0 credits\"`, `GBP 0`, live balance before == after on every still; stop immediately on any non-zero debit).\n\n### Scope (4 stills, 0 Flow credits)\nAttach HOS 16:9 house style ref (`001_how_did_we_discover_germs.jpg`) on all 4 rows. Attach **NO Explorer ref** (none of these 4 is an Explorer row). No real person names, no readable words/numbers anywhere.\n\n1. **`P1:06.3` (`P1_06_3_t2.png`)**: 1958, Swedish hospital surgical tray in warm period light: compact round epoxy pacemaker beside a flat copper induction coil and a small plain glass indicator bulb **warmly LIT with a bright golden filament glow on frame 0** (previous `t1` started unlit/dark). Clean glass, no dials/text, ready to dim smoothly to dark in video.\n2. **`P3:03d.2` (`P3_03d_2_t2.png`)**: 1903–1909, high wooden shelf in a Paris laboratory: the **exact same round globe glass flask covered in crisp spiderweb cracks with a plain blank paper tag** as `P3:03d.1` (`P3_03d_1_t1.png`), under a thin film of settled dust in warm afternoon light turning cool. **Strictly NO cobwebs, NO conical/Erlenmeyer flask** (previous `t1` swapped to a conical cobwebbed flask).\n3. **`P4:04d.2` (`P4_04d_2_t2.png`)**: February 1941, Oxford hospital ward in morning light: **ONE single** British police constable's dark navy custodian helmet resting on the seat of a wooden chair beside a bed of crisp white linen and a glass medicine tray. **Strictly ONE helmet total** (previous `t1` duplicated two helmets, on both chair back and seat).\n4. **`P5:05a.3` (`P5_05a_3_t2.png`)**: 1945, American radar laboratory: engineer in a grey overcoat and tie holding a **visibly soft, melted, drooping chocolate bar** smeared inside its peeled-back plain silver-foil and blank paper wrapper (zero logos/text) beside a brass-and-tube radar assembly. The chocolate must already be clearly melted/softened in frame 0 (previous `t1` showed rigid crisp unmelted squares).\n\n### Guardrails & Deliverables\n- Obey `~/_desk/locks/studio-9222.lock` (one Flow job at a time; yield if `J5668` holds Flow). Keep port `9222` free during Claude's blackout windows: **24 Dec 16:55–18:00Z**, **Sat 26 Dec 07:45–09:30Z**, and **Sat 26 Dec 16:45–18:30Z**.\n- Save new PNGs (`1376x768`) into `/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/stills_v02/`, update `STILLS_MANIFEST_v02.json` and `SHA256SUMS.txt`, build a labelled 4-up contact sheet (`stills_v02/sheets/sheet_remint_4rows_j6901.jpg`), and verify all 4 hashes, dims, and 0-cr receipts.\n- Open a clean HOS PR with manifest/report updates (no media in git). Do NOT mint any video clips; hand off to non-maker QA. GBP 0 cash, 0 Flow credits.\n",
+      "ref": "HOS PR #1317 (ba96043b)",
+      "film": "137",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T10:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T10:44Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Remint 4 FIX stills (0 cr) on Flow Nano Banana 2.1 and open HOS PR",
+      "due": "2027-01-11T18:00:00Z",
+      "kind": "image"
     }
   ],
   "focus": [
