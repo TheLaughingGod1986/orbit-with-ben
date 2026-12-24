@@ -267532,16 +267532,21 @@
           "at": "2026-12-24T03:03Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J6956 as acting Chief (gemini)"
+        },
+        {
+          "at": "2026-12-24T03:04Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read CLIPS_MANIFEST_v01.json, SCENE_REPAIR_SCOPE.json, PR #1304 (J6953), PR #1305 (Option A), PR #1306 (BATCH2_NOTE)"
         }
       ],
-      "remaining_action": "Reading batch 2 manifest, used windows, HOS PRs #1305/#1306, and J6953 precedent",
+      "remaining_action": "Generating 4-fps contact sheets, full-res key frames, and 24-fps frame-diff metrics for all 7 batch-2 clips on NAS",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the second batch of remade Surgery scene clips before more are made",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-24T03:03Z",
+        "at": "2026-12-24T03:04Z",
         "by": "gemini",
         "plan": [
           "Read batch 2 context and precedents",
@@ -267550,7 +267555,7 @@
           "Rule on P3:04b, 2-of-8 gate, and Batch 3",
           "Open HOS PR, report, and close job"
         ],
-        "note": "Claimed J6956 as acting Chief (gemini)"
+        "note": "Read CLIPS_MANIFEST_v01.json, SCENE_REPAIR_SCOPE.json, PR #1304 (J6953), PR #1305 (Option A), PR #1306 (BATCH2_NOTE)"
       },
       "taskKeys": [
         "HOS:011"
