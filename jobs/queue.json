@@ -154774,13 +154774,13 @@
       "stage": "picture",
       "after": "J6947",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T03:15Z",
-      "eta": "2026-12-24T05:15Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "",
+      "result": "Waiting for: Batch 4 (and the one authorised P3:04b reword) may start only after the non-maker look J6957 at batch 3 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec + J6956). Batch 3 receipts: HOS PR #1308",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -155136,6 +155136,16 @@
           "at": "2026-12-24T03:30Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Batch 3 done: 8/8 harvested, 40 cr (8850->8810), 115/450 used; receipts HOS PR #1308; look queued as J6957"
+        },
+        {
+          "at": "2026-12-24T03:30Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Batch 4 (and the one authorised P3:04b reword) may start only after the non-maker look J6957 at batch 3 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec + J6956). Batch 3 receipts: HOS PR #1308"
+        },
+        {
+          "at": "2026-12-24T03:30Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T08:00:00Z"
         }
       ],
       "remaining_action": "Waiting for the non-maker look J6957 at batch 3 before batch 4",
@@ -155157,6 +155167,11 @@
           "Batch 4 + P3:04b reword + recovery pass"
         ],
         "note": "Batch 3 done: 8/8 harvested, 40 cr (8850->8810), 115/450 used; receipts HOS PR #1308; look queued as J6957"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Batch 4 (and the one authorised P3:04b reword) may start only after the non-maker look J6957 at batch 3 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec + J6956). Batch 3 receipts: HOS PR #1308",
+        "check_at": "2026-12-24T08:00:00Z"
       }
     },
     {
