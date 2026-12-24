@@ -1,5 +1,5 @@
 {
-  "next_id": 7007,
+  "next_id": 7008,
   "jobs": [
     {
       "id": "J0886",
@@ -272224,6 +272224,36 @@
       "for": "codex",
       "kind": "qa",
       "plain": "Marks the Accidental Inventions film before its music goes in, so any weak part can be fixed early"
+    },
+    {
+      "id": "J7007",
+      "title": "HOS 011 J5668 Step 2: non-maker check of Veo Lite Batch B (7 Part 5 rows)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent **non-maker** check of **HOS 011 `J5668` / `J7005` Recovery Step-2 Veo 3.1 Lite Batch B (7 Part 5 rows, 35 Flow credits, `P3:04b` excluded)** made by `gemini` per Chief ruling on `J7004` (`orbit-with-ben:jobs/reviews/J7004/CHIEF_RULING.md`) and `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5668_clips_v01/CHIEF_RULING_RECOVERY_v01.md`.\n\n### Rules\n- **Must be a non-maker:** `gemini` made all 7 Batch B clips in `J7005` and may NOT claim or judge them.\n- **No spend:** GBP 0, 0 Flow credits, no generation, no upload.\n- **Step 3 waits for this check and Chief ruling:** do NOT choose Omni 1.2 Flash slots or start Step 3 directly here.\n- **`P3:04b` excluded (verified 0 takes / 0 cr):** per `J7002` and `J7004` Chief rulings, `P3:04b` has no Step-2 take and will use `P3_04b_start_rec_t2.png` (`sha 0e86d531...`) with our own slow push in Step 3.\n- **Step-3 clean-window rule (`CHIEF_RULING_RECOVERY_v01.md`):** a row whose `used_window` seconds are clean is finished (KEEP), even if the unused tail is not. Record exact clean seconds and KEEP/FIX verdict per row.\n- **Perception honesty:** all 7 clips are silent (`0` audio streams). Inspect via dense sampled frames, contact sheets, full-res key frames, targeted zoom crops and 24-fps pixel-diff/luma metrics; state honestly that sampled frames/metrics were inspected and do not claim native moving-video or audio playback.\n\n### Clips & Receipts to Verify\n- **NAS dir:** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/`\n- **NAS checksums:** `SHA256SUMS_STEP2_BATCH_B.txt` (`14/14 OK`)\n- **Record PR:** HOS PR `#1332` (`6b9807ed`, `STEP2_BATCH_B_SUMMARY_v01.json`, `STEP2_BATCH_B_REPORT_v01.md`, `STEP2_BATCH_B_RUN_LOG.txt`, `run_recovery_batch_b.py`)\n- **Receipts:** `7/7` harvested at `5` cr each (`7980 -> 7945`, `35` cr Batch B, `65/70` Step 2, `215/400` J5668 cumulative, GBP 0), all `1280x720`, `24/1 fps`, `192` frames (`8.00 s`), `0` audio streams, `decode_ok=True`:\n  1. `P5:02a` (`t02`, locked-off, used `0.00–3.77 s`, start still `P5_02a_start_t2.png` `a123d7ffa261`, silent sha `4b3c382d5fde46d2a04dbe0e7ea59f7257502caec01c48b562cbca81e54a1d42`) — check sleeping patient eyes stay tightly shut, walnut spool and hands stay fixed, and especially check inside the upper glass chamber (no golden sponge morphing/disintegrating into falling blocks), zero snow/wisps.\n  2. `P5:02b` (`t01`, locked-off, used `0.00–5.04 s`, start still `P5_02b_start_t3.png` `d2ebcf13f634`, silent sha `ee19518b7a6a83aa48b24546e4be64d993de4704d32446d551b563f98420e82c`) — first Lite take; check awake patient stays calm with closed-mouth smile, walnut hourglass spool held cleanly, continuous tube, glass vessel interior solid (no sponge morph), no snow/wisps, no talking.\n  3. `P5:03b` (`t02`, locked-off, used `0.00–7.40 s`, start still `P5_03b_start_t1.png` `aba1d53157cc`, silent sha `ea94fba1ad84b58785f6019d3c7900f516e20792745b6b9723f2fa9850b77246`) — check zero indoor snowstorm, zero white wisps around glass apparatus/stopper, Liston's expression steady without talking/jaw-flapping or wrist rotation, solid glass apparatus and tools.\n  4. `P5:04b` (`t02`, locked-off, used `0.00–7.54 s`, start still `P5_04b_start_rec_t1.png` `350389b341d3` J6997 KEEP, silent sha `a9d9b312f415006bbb053bd6e95a5cabacca65fbff72b5defb3f4a737b6572bd`) — check bare polished wooden tabletop stays bare with only the steady brass oil lamp (no foreground bokeh blobs or invented glassware/cylinders), Simpson's mouth closed and hand/small patterned bottle steady, zero snow/wisps.\n  5. `P5:07b` (`t02`, very slow push in, used `0.00–6.54 s`, start still `P5_07b_still_v04.png` `5f9d1ba7ad0c`, silent sha `843d6352ac26c3a756d36d23c41cae35ef40c5a5098ddccf14517e5aeadcd240`) — check exactly 3 silver cylinders, 3 lids, 3 green braided cords/cones (no 4th/5th canisters or modern surgical masks), zero smoke/wisps from cylinders, blank rear shelf bottles.\n  6. `P5:09a` (`t02`, very slow push in, used `0.00–6.70 s`, start still `P5_09a_start_v02.png` `1291d63baf9b`, silent sha `a6d1ee9047b238b698e82eeee4fb9fa7879ff17ca5e1d7f7b781e8d20b2a7ae9`) — check gauge beads stay still with zero duplicate/phantom balls inside the tubes, zero smoke/vapour cloud behind blue/white hoses, zero indoor snow flecks, dials/notepad/tray solid.\n  7. `P5:15a` (`t02`, very slow push in, used `0.00–7.70 s`, start still `P5_15a_start_rec_t1.png` `a71a5f5ee127` J6997 KEEP, silent sha `3a496a0486a28c23c0d21715553237928b35e63e4522eee919e4de2ea56a7979`) — check idle brass apparatus stays idle (zero spray jet, zero haze/mist burst, zero snowstorm), brass cylinder/handle, clear bottle, white enamel tray/instruments, brass microscope and rear blank bottles stay solid.\n\n### Deliverables\n- Save QA contact sheets/crops/metrics on NAS under `04_Generated-Clips/J5668_clips_v01/_qa_<job_id>/` (never commit media to git).\n- Open a HOS record PR with `STEP2_BATCH_B_CLIP_DECISIONS_v01.json` and `STEP2_BATCH_B_REVIEW_<job_id>.md` (non-maker verdicts, clean seconds, receipt verification, honest perception statement).\n- Report on HOS desk and OWB thread; park for Chief ruling on Batch B + Step 3 plan.\n",
+      "ref": "J7005; J7004 Chief ruling; HOS PR #1332 (6b9807ed)",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T14:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T14:56Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "HOS 011 J5668 Step 2: non-maker check of Veo Lite Batch B (7 Part 5 rows)",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Independent non-maker review of the 7 Step-2 Veo Lite Batch B clips for HOS 011"
     }
   ],
   "focus": [
