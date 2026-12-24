@@ -270075,9 +270075,14 @@
           "at": "2026-12-24T10:14Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Drafted FACEBOOK_LINK_POST_v01.txt from SOURCES.md + SOCIAL_PLAYBOOK.md; dry-run passed all caption checks (19-min match, 3 tags, link, question) and Buffer WW2 auth (org 6b102449bf9362181366e7c9, Page Field Order History 6b1025bd8541f09ecb1ce711); sole dry-run error is K3N5lNolnPs must be public before scheduling a link post"
+        },
+        {
+          "at": "2026-12-24T10:17Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Merged ww2 PR #614 (5ae81ee): 11_Upload-Package/FACEBOOK_LINK_POST_v01.txt (sha256 dcc714af...); dry-run passed all caption checks and Buffer WW2 auth; sole gate is Long K3N5lNolnPs must be public before scheduling a link post"
         }
       ],
-      "remaining_action": "Committing verified FACEBOOK_LINK_POST_v01.txt to ww2 repo via PR",
+      "remaining_action": "Waiting for K3N5lNolnPs to go Public at 2026-12-26T17:00:00Z, then dry-run and schedule Facebook link post in Buffer for 18:00:00Z",
       "due": "2026-12-26T12:00:00Z",
       "kind": "listing",
       "plain": "Writes the Facebook post that links to Liberty Ships an hour after it goes out",
@@ -270091,9 +270096,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-24T10:14Z",
+        "at": "2026-12-24T10:17Z",
         "by": "gemini",
         "plan": [
           "Draft and verify Facebook link post caption",
@@ -270101,7 +270106,7 @@
           "Dry-run and schedule Facebook link post in Buffer",
           "Read back from Buffer and update records"
         ],
-        "note": "Drafted FACEBOOK_LINK_POST_v01.txt from SOURCES.md + SOCIAL_PLAYBOOK.md; dry-run passed all caption checks (19-min match"
+        "note": "Merged ww2 PR #614 (5ae81ee): 11_Upload-Package/FACEBOOK_LINK_POST_v01.txt (sha256 dcc714af...); dry-run passed all capt"
       },
       "taskKeys": [
         "WW2:012"
