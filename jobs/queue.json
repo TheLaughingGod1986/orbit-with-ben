@@ -267677,16 +267677,21 @@
           "at": "2026-12-24T03:37Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J6957; checked PRs #1307/#1308 and NAS clips"
+        },
+        {
+          "at": "2026-12-24T03:40Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Verified 8/8 receipts/SHA-256/192f/40cr (8850->8810), 0 forbidden tokens, 0 frozen runs; built 4-fps sheets and P3:06a 2.605s strip"
         }
       ],
-      "remaining_action": "Verifying Batch 3 receipts, hashes, used windows, and 24-fps metrics",
+      "remaining_action": "Inspecting all 8 clips via 4-fps sheets, full-res key frames, and zoom crops",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the third batch of remade Surgery scene clips before more are made",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-24T03:37Z",
+        "at": "2026-12-24T03:40Z",
         "by": "gemini",
         "plan": [
           "Verify Batch 3 receipts and metrics",
@@ -267695,7 +267700,7 @@
           "Write decisions and open HOS PR",
           "Post desk and thread reports"
         ],
-        "note": "Claimed J6957; checked PRs #1307/#1308 and NAS clips"
+        "note": "Verified 8/8 receipts/SHA-256/192f/40cr (8850->8810), 0 forbidden tokens, 0 frozen runs; built 4-fps sheets and P3:06a 2"
       },
       "taskKeys": [
         "HOS:011"
