@@ -617,17 +617,7 @@ def prune_worktrees(apply: bool, repos, *, include_tmp: bool = True,
         for wt in worktrees(repo):
             path_str = wt["path"]
             raw = pathlib.Path(path_str)
-            if any(path_str.startswith(r) for r in TMP_ROOTS):
-                if not include_tmp:
-                    continue
-                ok, why = removable(repo, wt)
-                if ok and apply:
-                    r = git(repo, "worktree", "remove", "--force", path_str)
-                    if r.returncode != 0:
-                        ok, why = False, "remove failed"
-                verb = ("remove" if apply else "would remove") if ok else "keep"
-                lines.append(f"{path_str}: {verb} ({why})")
-                continue
+            # ~/_desk first: a worktree there must never reach the /tmp branch below, which removes with --force.
             rel, link_err = (None, None) if desk_is_link else _desk_relative(raw, desk)
             if rel is not None or link_err is not None:
                 if not jobs_loaded:
@@ -639,6 +629,17 @@ def prune_worktrees(apply: bool, repos, *, include_tmp: bool = True,
                     done, err = _remove_desk_worktree(repo, raw)
                     if not done:
                         ok, why = False, err or "remove failed"
+                verb = ("remove" if apply else "would remove") if ok else "keep"
+                lines.append(f"{path_str}: {verb} ({why})")
+                continue
+            if any(path_str.startswith(r) for r in TMP_ROOTS):
+                if not include_tmp:
+                    continue
+                ok, why = removable(repo, wt)
+                if ok and apply:
+                    r = git(repo, "worktree", "remove", "--force", path_str)
+                    if r.returncode != 0:
+                        ok, why = False, "remove failed"
                 verb = ("remove" if apply else "would remove") if ok else "keep"
                 lines.append(f"{path_str}: {verb} ({why})")
             elif include_tmp:
