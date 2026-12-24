@@ -262749,18 +262749,23 @@
           "at": "2026-12-24T08:26Z",
           "by": "gemini",
           "what": "step 2 of 5 done: topic_wave.py read-only run completed (913/3000 quota): rivals incomplete (all 4 date queries hit 50-result page cap, covering 21-24 Dec); 2 on-topic English 1k+ rivals observed in that slice"
+        },
+        {
+          "at": "2026-12-24T08:29Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: 14d hook check (1 exact/near 'knocked onto its side' title, 5 knock+side variants) and 7d viewCount big-channel sweep completed (1,524/3,000 quota): ATK1qeG6HSY (BRIGHT SIDE Series 393k, 17 Dec 23:00Z, expires 24 Dec 23:00Z) confirmed; 0 new English 100k+ Uranus longs on 18-24 Dec"
         }
       ],
-      "remaining_action": "Running read-only 14-day hook check ('knocked onto its side') and 7-day viewCount big-channel check via QuotaLedger",
+      "remaining_action": "Writing filtered rescore, REVIEW.md, and scores.json laneChecks/hookChecks update in clean worktree",
       "due": "2026-12-24T14:00:00Z",
       "for": "gemini",
       "kind": "studio",
       "plain": "Checks how many rival films came out this week on Uranus, before ours airs on Sunday",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-24T08:26Z",
+        "at": "2026-12-24T08:29Z",
         "by": "gemini",
         "plan": [
           "Check setup & quota",
@@ -262769,7 +262774,7 @@
           "Write review & scores.json PR",
           "Merge/park & report"
         ],
-        "note": "topic_wave.py read-only run completed (913/3000 quota): rivals incomplete (all 4 date queries hit 50-result page cap, co"
+        "note": "14d hook check (1 exact/near 'knocked onto its side' title, 5 knock+side variants) and 7d viewCount big-channel sweep co"
       },
       "taskKeys": [
         "OWB:033"
