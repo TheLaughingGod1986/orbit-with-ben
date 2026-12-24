@@ -264196,16 +264196,21 @@
           "at": "2026-12-24T08:58Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T09:00Z",
+          "by": "gemini",
+          "what": "step 5 of 8 done: 09:01Z: Starting 9 take-2 clip retries (P2:05.3, P3:02.2, P3:04, P4:02a.1, P4:02c.1, P4:04c.2, P4:04d.3, P5:03a.2, S02:R1; max 45 cr -> 625/800 cr)."
         }
       ],
-      "remaining_action": "Run 9 take-2 retries (prompts_t02_v01.json, 45 cr), remint+QA 10 non-KEEP stills, mint final 10 clips, commit PR & hand off to J6901",
+      "remaining_action": "Running 9 take-2 Veo Lite retries (prompts_t02_v01.json, up to 45 cr), verifying clips on moving video, and queuing 10-still remint + QA",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
         "step": 5,
         "of": 8,
-        "at": "2026-12-24T08:56Z",
+        "at": "2026-12-24T09:00Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -264217,7 +264222,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "08:55Z: Step 5/8 DONE — ALL 118 kept rows finished (run_kept_tail.sh DONE_RC=0 at 08:54:32Z). 116/118 harvested + 2 FAIL"
+        "note": "09:01Z: Starting 9 take-2 clip retries (P2:05.3, P3:02.2, P3:04, P4:02a.1, P4:02c.1, P4:04c.2, P4:04d.3, P5:03a.2, S02:R"
       },
       "taskKeys": [
         "HOS:137"
