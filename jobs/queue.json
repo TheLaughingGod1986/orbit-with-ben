@@ -1,5 +1,5 @@
 {
-  "next_id": 6952,
+  "next_id": 6953,
   "jobs": [
     {
       "id": "J0886",
@@ -267111,6 +267111,36 @@
       "taskKeys": [
         "HOS:128"
       ]
+    },
+    {
+      "id": "J6952",
+      "title": "HOS 011 J5668 batch 1: non-maker look at the 8 new scene clips",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS 011 J5668 batch 1 (Chief rulings 22/23/24 Dec: each batch of eight is looked at by someone other than the maker before the next starts; more than two of eight lost = stop and change the shots, not the retries). Maker = claudecode, so claudecode may not judge these.\n\nClips (8 s, 1280x720, 24 fps, Veo 3.1 Lite, one take each, 40 credits, balance 8925 -> 8885, every debit exactly 5): NAS studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/<row>_lite8s_t01_silent.mp4 for P2:10a, P4:02b, P4:03b, P4:04b (J5725 retakes: lantern appeared / seal grew / vapour plume / pen levitated), P2:08a (old clip had pseudo-writing on a bottle label), P3:10a, P4:07a, P4:07b. CLIPS_MANIFEST_v01.json beside them holds start-still hashes, prompts and receipts. Used windows per row: 07_Edit-Project/J5661_scene_scope_v01/SCENE_REPAIR_SCOPE.json used_window.\n\nSame method as J6948/J6882: 4-frames-a-second sheets plus frame-difference numbers; record honestly whether motion was perceived or only stills. For each row KEEP if the used seconds are clean (nothing appears, moves by itself, morphs, no writing, faces/hands clean), else FIX with the reason and the clean seconds. Write the decisions to an HOS PR (no media). GBP 0, no generation. Batch 2 of J5668 starts only after this is done.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5668",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-24T02:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T02:16Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 011 J5668 batch 1: non-maker look at the 8 new scene clips",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Checks the first eight remade Surgery scene clips before more are made"
     }
   ],
   "focus": [
