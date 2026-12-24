@@ -273697,13 +273697,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "chief",
       "since": "2026-12-24T22:26Z",
-      "eta": "2026-12-25T00:26Z",
+      "eta": "",
       "created_by": "chief",
       "created_at": "2026-12-24T17:50Z",
-      "result": "",
+      "result": "Chief PASS: 7 Route B opening plates KEEP (P1:07a,07b,08,09,10 v02,11,13). HOS PR #1343 merged as a record at 720398f343704c638314fc1bfd1ca0672fcb9a36, head ac001fff. Ruling jobs/reviews/J7016/CHIEF_RULING.md a8a11d43e4. J5678 may bind these hashes into PICTURE_PLAN v06b and hand to J5669. Not picture PASS.",
       "history": [
         {
           "at": "2026-12-24T17:50Z",
@@ -273834,6 +273834,11 @@
           "at": "2026-12-24T22:26Z",
           "by": "chief",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T22:26Z",
+          "by": "chief",
+          "what": "done: Chief PASS: 7 Route B opening plates KEEP (P1:07a,07b,08,09,10 v02,11,13). HOS PR #1343 merged as a record at 720398f343704c638314fc1bfd1ca0672fcb9a36, head ac001fff. Ruling jobs/reviews/J7016/CHIEF_RULING.md a8a11d43e4. J5678 may bind these hashes into PICTURE_PLAN v06b and hand to J5669. Not picture PASS."
         }
       ],
       "remaining_action": "Chief: review HOS PR #1343, then J5678 binds the 7 plates",
@@ -273849,7 +273854,8 @@
         "by": "chief",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "a8a11d43e4"
     },
     {
       "id": "J7017",
