@@ -267542,16 +267542,21 @@
           "at": "2026-12-24T03:04Z",
           "by": "gemini",
           "what": "step 2 of 5 done: 7/7 SHA-256 verified, 1280x720 24fps 192f silent, 0 frozen runs, max luma jump 0.675; 4-fps sheets and key frames saved on NAS _qa_J6956"
+        },
+        {
+          "at": "2026-12-24T03:07Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: All 7 clips inspected (4-fps sheets, full-res key frames, onset/zoom strips, 3-fps VideoOptions): 4 KEEP (P4:08a, P4:09a, P3:05a, P3:08b), 3 FIX (P5:07b, P5:09a, P5:15a), 1 Flow policy refusal (P3:04b)"
         }
       ],
-      "remaining_action": "Inspecting 4-fps contact sheets, full-res key frames, start stills, and VideoOptions frames for all 7 clips",
+      "remaining_action": "Ruling on P3:04b refusal, 2-of-8 stop gate, shot/prompt changes, and Batch 3 hold",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the second batch of remade Surgery scene clips before more are made",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-24T03:04Z",
+        "at": "2026-12-24T03:07Z",
         "by": "gemini",
         "plan": [
           "Read batch 2 context and precedents",
@@ -267560,7 +267565,7 @@
           "Rule on P3:04b, 2-of-8 gate, and Batch 3",
           "Open HOS PR, report, and close job"
         ],
-        "note": "7/7 SHA-256 verified, 1280x720 24fps 192f silent, 0 frozen runs, max luma jump 0.675; 4-fps sheets and key frames saved "
+        "note": "All 7 clips inspected (4-fps sheets, full-res key frames, onset/zoom strips, 3-fps VideoOptions): 4 KEEP (P4:08a, P4:09a"
       },
       "taskKeys": [
         "HOS:011"
