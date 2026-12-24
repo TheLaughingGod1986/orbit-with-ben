@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6945 | mini | open | – | – | 011 picture · for gemini · image · HOS 011 P5:02b: take 3 (and 4 if needed) of the start still, mouthpiece matched to the kept close-up |  |
 | J6946 | mini | open (after J6945) | – | – | 011 picture · for claudecode · qa · HOS 011 P5:02b: non-maker check of the new take beside the kept close-up |  |
-| J6947 | mini | open | – | – | 136 picture · video · HOS 136 Trinity: 7 retry Veo Lite clips (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a) |  |
+| J6947 | mini | claimed | gemini | 2026-12-24T01:47Z | 136 picture · video · HOS 136 Trinity: 7 retry Veo Lite clips (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a) |  |
 | J6948 | mini | open (after J6947) | – | – | 136 picture · for claudecode · qa · HOS 136 Trinity: non-maker check of the 7 retry clips and the final clip list |  |
 
 Recently finished:
