@@ -270363,7 +270363,7 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -270375,6 +270375,11 @@
           "at": "2026-12-24T10:01Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-24T17:04Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-24T17:02:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "WW2 010 Hobart's Funnies (vmGsNriZV4g): first 48 hours, needed by 19:00Z tonight",
@@ -270382,13 +270387,7 @@
       "kind": "studio",
       "plain": "Reads how the tank general film did in its first two days, for tonight's review",
       "mini_only": true,
-      "urgent": true,
-      "hold": {
-        "type": "date",
-        "condition": "48 hours after the film went public (22 December 17:00Z)",
-        "check_at": "2026-12-24T17:02:00Z",
-        "release": "auto"
-      }
+      "urgent": true
     },
     {
       "id": "J6982",
