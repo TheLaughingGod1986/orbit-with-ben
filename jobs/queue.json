@@ -269259,13 +269259,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T09:17Z",
-      "eta": "2026-12-24T11:17Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T09:16Z",
-      "result": "",
+      "result": "NOT MET: studio_split --streak reads 0 (needs 7); history.jsonl last row 11 Dec, none for 12-24 Dec. J3012 kept blocked; wait --recheck J6970 recorded (check 25 Dec 10:00Z, commit 2a00c64942). Chief: restart the J2524 daily studio_split --git cloud routine; a Mini worker cannot.",
       "history": [
         {
           "at": "2026-12-24T09:16Z",
@@ -269286,6 +269286,11 @@
           "at": "2026-12-24T09:17Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-24T09:18Z",
+          "by": "claudecode",
+          "what": "done: NOT MET: studio_split --streak reads 0 (needs 7); history.jsonl last row 11 Dec, none for 12-24 Dec. J3012 kept blocked; wait --recheck J6970 recorded (check 25 Dec 10:00Z, commit 2a00c64942). Chief: restart the J2524 daily studio_split --git cloud routine; a Mini worker cannot."
         }
       ],
       "remaining_action": "Checking the studio_split streak",
