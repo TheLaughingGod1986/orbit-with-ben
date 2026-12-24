@@ -156276,13 +156276,13 @@
       "stage": "picture",
       "after": "J5668",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-24T17:26Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T23:02Z",
-      "result": "parked for Chief: HOS PR #1338 (head 39d49608, supersedes #1050) delivered full retimed v02 package (VO v02 verified abb6d94b 518.80 s delta -13.92 s; 75/75 downstream + 7/14 opening rows live-verified; rebuilt P1:02_cg_promise 86287fa3 £0/0 cr; unified cue/credit schedule v05 0 overlaps; captions 186 cues; description v04; music/end-screen retime; 9/9 composite checks PASS; check_all.sh + 4/4 tests PASS); dependency hold on 7 missing Part 01 opening plates (P1:07a, P1:07b, P1:08, P1:09, P1:10, P1:11, P1:13) — bounded Chief scope in MISSING_OPENING_FOOTAGE_SCOPE_v01.md; J5669/J4643/J4644 remain held",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T23:02Z",
@@ -156503,6 +156503,11 @@
           "at": "2026-12-24T20:24Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T22:00:00Z"
+        },
+        {
+          "at": "2026-12-24T22:26Z",
+          "by": "chief",
+          "what": "reopened: Chief review sweep 24 Dec 22:26Z, elected Chief. Hold condition MET: J7016 done, 7 Route B opening plates KEEP by Chief non-maker review, HOS PR #1343 merged 720398f343704c638314fc1bfd1ca0672fcb9a36, ruling a8a11d43e4. Bind the exact plate hashes into PICTURE_PLAN v06b (P1:10 is v02 928e15ed, not v01) and hand off to J5669. P1:01 and P1:06 stay bound. J5669, J4643 and J4644 stay held. Not picture PASS. No upload or schedule change."
         }
       ],
       "remaining_action": "Block J5678 on Chief missing-footage scope (HOS PR #1338) and post studio thread report",
@@ -156513,29 +156518,7 @@
         "HOS:011"
       ],
       "due": "2027-01-18T12:00:00Z",
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-12-24T17:43Z",
-        "by": "macbook-2",
-        "plan": [
-          "Verify VO & downstream inputs",
-          "Build opening graphic & retimed plan",
-          "Build unified cue/credit schedule & captions",
-          "Run composite checks & unit tests",
-          "Write missing-footage Chief scope",
-          "Push PR, block on Chief scope & post report"
-        ]
-      },
-      "escalated_at": "2026-12-24T18:43Z",
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J7046, 20:25Z): J7016 blocked; 5/7 opening stills KEEP by non-maker J7017 (P1:07a, P1:07b, P1:08, P1:10, P1:13); P1:09 + P1:11 t2 stills (HOS PR #1341) await J7020 gemini non-maker KEEP/FIX, J7020 still claimed; 7 kept-still slow pushes not built yet. Needs: all 7 opening pictures with a non-maker KEEP (J7016 done)",
-        "check_at": "2026-12-24T22:00:00Z",
-        "last_recheck": "J7046",
-        "checked_at": "2026-12-24T20:24:51+00:00",
-        "checked_by": "claudecode"
-      }
+      "escalated_at": "2026-12-24T18:43Z"
     },
     {
       "id": "J5679",
