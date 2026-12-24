@@ -155384,9 +155384,14 @@
           "at": "2026-12-24T17:15Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: All records gathered: 32 scene rows have a kept file (20 Lite KEEP, 2 Omni KEEP, 10 kept-still pushes); 6 Part01 rows are superseded by the J5663 replacement opening."
+        },
+        {
+          "at": "2026-12-24T17:18Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: 38/38 rows settled: 32 corrected files verified on NAS (0 problems), 6 Part01 rows superseded by J5663. Records PR HOS #1337 (6c0eba55), check_all PASS. Flag for J5669: P4:07a 2-frame speck at its out-point."
         }
       ],
-      "remaining_action": "Building the 38-row deliverables manifest and checking every file on the NAS",
+      "remaining_action": "Waiting for the Chief to merge HOS PR #1337 and close the job",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155395,9 +155400,9 @@
         "HOS:011"
       ],
       "progress": {
-        "step": 1,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-24T17:15Z",
+        "at": "2026-12-24T17:18Z",
         "by": "claudecode",
         "plan": [
           "Gather all row records",
@@ -155405,7 +155410,7 @@
           "Verify hashes on NAS",
           "Records PR + J5669 handoff"
         ],
-        "note": "All records gathered: 32 scene rows have a kept file (20 Lite KEEP, 2 Omni KEEP, 10 kept-still pushes); 6 Part01 rows ar"
+        "note": "38/38 rows settled: 32 corrected files verified on NAS (0 problems), 6 Part01 rows superseded by J5663. Records PR HOS #"
       }
     },
     {
