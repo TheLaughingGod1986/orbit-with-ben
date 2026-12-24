@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6994 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: music bed | HOS PR #1323 (f72be428) |
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
-| J7006 | mini | open | – | – | 137 edit · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
+| J7006 | mini | claimed | claudecode | 2026-12-24T22:21Z | 137 edit · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
 | J7016 | mini | blocked | claudecode | – | 011 picture · image · HOS 011 J5678: make 7 missing Part 01 opening plates as kept-still slow pushes (Route B) | a1989b69dd |
 | J7020 | mini | claimed | gemini | 2026-12-24T21:43Z | 011 picture · for gemini · qa · HOS 011 J7016: non-maker check of t2 start stills P1:09 + P1:11 | J7016; HOS PR #1341 |
 | J7027 | mini | blocked | claudecode | – | 013 edit · assembly · WW2 013 Ghost Army: re-speak the first two sentences and make cut v03 |  |
