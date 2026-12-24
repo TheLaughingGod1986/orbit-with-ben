@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6978 | mini | blocked | – | – | for gemini · studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
 | J6980 | mini | blocked | gemini | – | 012 upload · listing · WW2 012 Liberty Ships: Facebook link post, Sat 26 December 18:00Z |  |
 | J6981 | mini | blocked | – | – | 010 upload · studio · WW2 010 Hobart's Funnies (vmGsNriZV4g): first 48 hours, needed by 19:00Z tonight |  |
-| J6982 | mini | open | – | – | 013 upload · listing · WW2 013 Ghost Army: pinned question, end-screen and card plan, thumbnail marks |  |
+| J6982 | mini | claimed | gemini | 2026-12-24T11:18Z | 013 upload · listing · WW2 013 Ghost Army: pinned question, end-screen and card plan, thumbnail marks |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
 | J6986 | cloud | blocked | – | – | review · Orbit sleep film 13q4_EoLEN4: 14-day result in the format-test sheet |  |
