@@ -269208,23 +269208,29 @@
           "at": "2026-12-24T09:19Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-24T09:21Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Adapted run_stills_137.py for remint_11_spec_v01.json (take 3 + full_prompt_override + 11-up sheet + SHA256SUMS)"
         }
       ],
-      "remaining_action": "Inspecting J6968 spec, Flow browser & runner script",
+      "remaining_action": "Reminting batch 1/2 (6 of 11 stills) on Google Flow Nano Banana 2.1 (0 cr)",
       "due": "2027-01-09T18:00:00Z",
       "kind": "image",
       "plain": "Remint the 9 FIX stills plus reworded P1:06a.4 and empty-courtyard P2:05.3 on Flow Nano Banana 2.1 (0 credits)",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-24T09:19Z",
+        "at": "2026-12-24T09:21Z",
         "by": "gemini",
         "plan": [
           "Inspect spec & adapt runner",
           "Remint 11 stills on Flow (0 cr)",
           "Update manifest, SHA256 & 11-up sheet",
           "Verify outputs, report & hand off"
-        ]
+        ],
+        "note": "Adapted run_stills_137.py for remint_11_spec_v01.json (take 3 + full_prompt_override + 11-up sheet + SHA256SUMS)"
       },
       "taskKeys": [
         "HOS:137"
