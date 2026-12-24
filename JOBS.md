@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7026, J7027, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7027, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -97,7 +97,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7006 | mini | open | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
 | J7016 | mini | blocked | claudecode | – | 011 picture · image · HOS 011 J5678: make 7 missing Part 01 opening plates as kept-still slow pushes (Route B) | a1989b69dd |
 | J7020 | mini | claimed | gemini | 2026-12-24T21:43Z | 011 picture · for gemini · qa · HOS 011 J7016: non-maker check of t2 start stills P1:09 + P1:11 | J7016; HOS PR #1341 |
-| J7026 | mini | claimed | claudecode | 2026-12-24T20:29Z | 019 upload · studio · WW2 019 P-38: take ccoolnATNbw off its 29 December go-public time |  |
 | J7027 | mini | open | – | – | 013 edit · assembly · WW2 013 Ghost Army: re-speak the first two sentences and make cut v03 |  |
 | J7028 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: release for Saturday 2 January 17:00 London |  |
 | J7029 | mini | blocked | – | – | 013 upload · facts · WW2 013 and 019: written forecasts and neighbour lists before release |  |
@@ -117,6 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J7026 done: WW2 019 P-38: take ccoolnATNbw off its 29 December go-public time (ccoolnATNbw unscheduled 2026-12-24T20:06Z by Data API part=status: Private, no publishAt (old 2026-12-29T17:00:00Z); API + FOH Studio 9222 reload read back (Altered content Yes, not MFK, listing untouched). Only K3N5lNolnPs 26 Dec still scheduled. No Buffer post existed. Records: ww2-channel PR #620 (UPLOADS.json unscheduled row, 019 status air 2 Jan provisional), data-only, open for Chief merge. Thread: issues/2029#issuecomment-8044993818. Evidence ~/_desk/J7026cc.)
 - J7025 done: Elected Chief: hold ruled J6211 and reopen J6535 (Chief (claude, 24 Dec): superseded. J6535 is reopened; J6211 is ruled and its PR is corrected and merged by the Chief; P-38 does come off 29 December (J7026, J5436 ruling 8).)
 - J7024 done: Verify condition for J6790 (Condition NOT met: no Chief decision after 60bc76f003 reopens WW2 021. J6790 kept blocked; wait --recheck J7024 recorded (d9dd5312c0), next check 2026-12-27T18:00Z (Chief recorded time). No reopen, GBP 0, no YouTube change.)
 - J7023 done: Verify condition for J6535 (J6535 condition MET: J5436 done 24 Dec with Chief ruling 4c7bcfc09b (PR #2282). Recorded via wait --type input --recheck J7023; Chief to reopen J6535. Note: T&C tests still running on Higgins/Mosquito (ruling item 11).)
@@ -126,17 +126,3 @@ Recently finished:
 - J7018 cancelled: Verify condition for J7016 (parked for Chief: condition MET. J7017 done 18:14Z with KEEP/FIX for all 7 J7016 stills (HOS PR #1340 99bd2cf9, open, awaiting Chief merge): 5 KEEP, 2 FIX (P1:09 open mouths; P1:11 pseudo-writing). last_recheck=J7018 recorded on J7016. Worker reopen refused. Chief run: python3 scripts/jobs.py reopen J7016 --reason 'J7018: J7017 KEEP/FIX recorded (HOS PR #1340); do one t2 for P1:09 + P1:11, then build 7 pushes' --git)
 - J7017 done: HOS 011 J7016: non-maker check of 7 Part 01 opening start stills (Route B Step 1) (Non-maker check of 7 J7016 stills: 5 KEEP (P1:07a,07b,08,10,13), 2 FIX (P1:09 open mouths; P1:11 pseudo-writing on notebook + wall note). SHA 45/45 OK, 0 cr, 1376x768. Records HOS PR #1340 (check_all PASS), parked for Chief merge. Crops NAS _qa_J7017/. J7016/J5678 not closed.)
 - J7015 done: Retention autopsy (48h): "Britain Forced Out Its Best Tank General. Then It Needed Him for" (vmGsNriZV4g) (48h retention autopsy complete for WW2:010 (vmGsNriZV4g, £0, read-only). OWB PR #2280 (9ddd5b0acf, channels/ww2/05_Analytics/autopsy/vmGsNriZV4g_48h.md) + WW2 PR #618 (04ebf7b, studio/LEARNINGS.md Row #65) opened from clean worktrees for Chief merge (Codex returned UP at 17:08Z). RSI: Showings 48→/0↓↓ · CTR —/0↓↓ · Views 64↑/1↓↓ · Avg% 90↑↑/67↑ · 0:30 —/— · Subs/1k —/—. Metrics (J7014): 55 impr, 0.0% CTR, 9 views (rank 5/10), 71.0% avg viewed (~16:46), 0 faults; strict 22-23 Dec PT breakdown pending concurrent J6981; API retention suppressed. Direct Gemini 4 Neon watch (video+audio, capability recorded) of four 1:1 40s clips from verified v03 master (SHA ab762316...) + live thumb B caught: zero tanks/Hobart in 0:00-0:44.8 (incl. RAF Boston bomber IWM_CH_6541 over shingle/tank-track VO at 0:16), title-vs-thumb split (thumbSameStory: false), strong 85.7%/74-asset/max-2x archive variety with one 9.56s diagram repeat (010_diag_crocodile_flame rows 86->88), sinking destroyer IWM_A_11242 at 23:18, 12.64s left-aligned static endcards colliding with live end-screen tiles, and zero spoken bridge. Trim: none (fails (a) 9 views/55 impr and (b) curve suppressed).)
-- J7014 done: First-day check at 48 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) (48 h first-day check read 2026-12-24T17:03Z on FOH Studio CDP 9222 (channel UCu94mInMFosxu3W0H6jlI6Q confirmed; brief's 9224 is HOS). Step 1: Public; Restrictions none; SD/HD/4K complete; description matches 11_Upload-Package/DESCRIPTION_v02.txt (every line present); long, no Related field; pinned question UgziOMnwn0PCN5Wsja14AaABAg verified signed-out ('Pinned by @FieldOrderHistory', text present). No faults. No 'than usual' line in Studio, so --typical omitted; avg viewed from Overview 'Average view duration 16:52 (71%)'; likes 0 from Engagement tab. judge output:
-"Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) · Field Order History · long · went live Tue 22 Dec 17:00 London
-At 48 h: views 9 · Studio rank 5 of 10 · impressions 55 · click rate 0.0% · pinned question there · average viewed 71.0%
-
-Verdict: AHEAD
-  - 9 views at 48 h; the last 9 checked at the same age had 5 (median).
-  - Studio ranks it 5 of 10 against our latest videos at the same age.
-  - By the next morning it had 2 views; the 9 before it had 3 (median).
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.)
