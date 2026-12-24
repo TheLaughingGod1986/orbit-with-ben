@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7040 | mini | open | – | – | 028 thumbs · thumb · WW2 028 B-17 ball turret: three thumbnails and one title each, before the script |  |
 | J7041 | mini | open (after J7040) | – | – | 026 thumbs · thumb · WW2 026 Akutan Zero: three thumbnails and one title each, before the script |  |
 | J7042 | mini | open | – | – | for codex · assembly · Relay: read stated reset times; missed-run alarm says when it could not check |  |
-| J7043 | mini | claimed | macbook-2 | 2026-12-24T22:13Z | review · Verify condition for J5678 |  |
+| J7043 | mini | open | – | – | review · Verify condition for J5678 |  |
 
 Recently finished:
 
