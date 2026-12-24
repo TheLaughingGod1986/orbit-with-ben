@@ -266363,20 +266363,34 @@
           "at": "2026-12-24T00:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T00:48Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6947; inspecting J6881/J6940 guarded Flow runner and 7 FIX rows"
         }
       ],
-      "remaining_action": "HOS 136 Trinity: 7 retry Veo Lite clips (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a)",
+      "remaining_action": "Preparing 7 retry prompts from CLIP_DECISIONS_v01.json and verifying kept stills on NAS",
       "due": "2026-12-29T18:00:00Z",
       "kind": "video",
       "plain": "Makes seven short Trinity Test clips again, each with one fault fixed",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T00:47Z",
+        "of": 5,
+        "at": "2026-12-24T00:48Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Prepare 7 retry prompts & pre-checks",
+          "Mint 7 Veo Lite retry clips (t02)",
+          "Verify clips, NAS manifest & ledger",
+          "Open HOS PR & run repo checks",
+          "Post desk/thread reports & finish"
+        ],
+        "note": "Claimed J6947; inspecting J6881/J6940 guarded Flow runner and 7 FIX rows"
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J6948",
