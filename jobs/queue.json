@@ -1,5 +1,5 @@
 {
-  "next_id": 7009,
+  "next_id": 7010,
   "jobs": [
     {
       "id": "J0886",
@@ -272386,6 +272386,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7009",
+      "title": "HOS 011 J5668 Step 3: non-maker check of 3 Omni 1.2 Flash takes (P3:06b, P5:02a, P5:09a)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent **non-maker** check of **HOS 011 `J5668` / `J7008` Recovery Step-3 Omni 1.2 Flash apparatus takes (3 rows, 63 Flow credits) + Step-3 receipts** made by `gemini` per Chief ruling on `J7007` (`orbit-with-ben:jobs/reviews/J7007/CHIEF_RULING.md`) and `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5668_clips_v01/CHIEF_RULING_RECOVERY_v01.md`.\n\n### Rules\n- **Must be a non-maker:** `gemini` made all 3 Omni 1.2 Flash takes and all 9 kept-still slow-push clips in `J7008` and may NOT claim or judge them.\n- **No spend:** GBP 0, 0 Flow credits, no generation, no upload.\n- **Clean-window rule (`J7007` Chief ruling):** a row whose `used_window` seconds are clean is KEEP, even if the unused tail is not. If an Omni take's `used_window` seconds are not clean (FIX), that row uses its kept still with our own slow push. Then stop — no further takes, whatever the result.\n- **Perception honesty:** all 3 Omni clips are silent (`0` audio streams). Inspect via dense sampled frames (every 0.5 s), contact sheets, full-res key frames, targeted zoom crops and pixel-diff/luma metrics; state honestly that sampled frames/metrics were inspected and do not claim native moving-video or audio playback.\n\n### Step-3 Omni 1.2 Flash Clips & Receipts to Verify\n- **NAS dir:** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/`\n- **NAS checksums:** `SHA256SUMS_STEP3_OMNI.txt` (`6/6 OK`)\n- **Record PR:** HOS PR `#1334` (`fd14ae75`, `STEP3_REPORT_v01.md`, `STEP3_OMNI_SUMMARY_v01.json`, `STEP3_OMNI_RUN_LOG.txt`, `STEP3_STILL_PUSHES_MANIFEST_v01.json`, `run_step3_omni.py`, `build_step3_still_pushes.py`)\n- **Spend receipts:** `3/3` harvested (`7945 -> 7882`, `63/180` cr Step 3, `278/400` cr J5668 cumulative, GBP 0, subscription credits only), all `1280x720`, `24/1 fps`, `0` audio streams, `decode_ok=True`:\n  1. **`P3:06b`** (`omni_t01`, locked-off, `8 s` / `192 f`, used `0.00–7.08 s`, `24 cr` `7945->7921`, start still `P3_06b_start_v02.png` `8133e3fb5440`, silent file `P3_06b_omni12_8s_omni_t01_silent.mp4`, silent sha `dcca50a7f26d7b2b6cb360a1bb968a261ef831633fe9920f041475c231d4f3ba`, raw sha `2af55dc6c5a7446180101c0c555d5b78c4f95e914500c5c0bbb4b3e55b8f93e1`) — check especially that the short glass tube stays rigidly fused to the glass globe at Abbott's closed lips across the full `0.00–7.08 s` window (previous Veo Lite take detached ~3.5 s), golden contents stay intact, hands/faces steady with closed mouths, zero snow/wisps/smoke.\n  2. **`P5:02a`** (`omni_t01`, locked-off, `5 s` / `120 f`, used `0.00–3.77 s`, `15 cr` `7921->7906`, start still `P5_02a_start_t2.png` `a123d7ffa261`, silent file `P5_02a_omni12_5s_omni_t01_silent.mp4`, silent sha `643af5610c572d87eb3294e5fd5872294bd205526a322453ab4a123a7ce2949a`, raw sha `078b2072192d4fdcb2eb98b44dc7de9f923a92b47d46f556b9f0de5b5771eba6`) — check especially inside the upper glass chamber across `0.00–3.77 s` (golden organic mass must stay solid and NOT morph into stacked wooden discs as in Step 2), continuous tube & hourglass cup fixed, sleeping patient eyes tightly shut, closed mouths, zero snow/wisps.\n  3. **`P5:09a`** (`omni_t01`, very slow push in, `8 s` / `192 f`, used `0.00–6.70 s`, `24 cr` `7906->7882`, start still `P5_09a_start_v02.png` `1291d63baf9b`, silent file `P5_09a_omni12_8s_omni_t01_silent.mp4`, silent sha `0b1f390ca6f5665b2d2fbfd0621f7ebf30c56bac4c6fb73c67ffd84ffbb83a3b`, raw sha `c7277a6311ca368dc29c2b62a67b5609bd70a39ec99464ec753fd4107275622f`) — check especially the three vertical glass gauge tubes across `0.00–6.70 s` (one stationary sphere per tube — green, blue, silver — must NOT jump, bounce or duplicate), dials/knobs/hoses/tray solid, zero indoor specks/snow/wisps.\n\n### Also Cross-Check Step-3 Kept-Still Slow-Push Receipts (9 rows, 0 cr)\n- **NAS dir:** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_step3_still_pushes_v01/`\n- **Checksums:** `SHA256SUMS_STEP3_STILL_PUSHES.txt` (`9/9 OK`), `STEP3_STILL_PUSHES_MANIFEST_v01.json`, `framing_checks/*_stillpush_framing.jpg`.\n- Confirm `P3:04b` uses `P3_04b_start_rec_t2.png` (`sha 0e86d53178741d1b01ad18354da779025f451486dc779d41ea0e40bd0e291057`), `P5:15a` uses idle apparatus `P5_15a_start_rec_t1.png` (`sha a71a5f5ee127759ee24f42d31437fbb2b5b040f6855d5b4ecf42732b572a904d`), all 9 are 2-cut (`<= 4.00 s` per cut), silent, `1920x1080 30fps`, `>= used_window`, and clean framing.\n\n### Deliverables\n- Save QA contact sheets/crops/metrics on NAS under `04_Generated-Clips/J5668_clips_v01/_qa_<job_id>/` (never commit media to git).\n- Open a HOS record PR with `STEP3_OMNI_CLIP_DECISIONS_v01.json` and `STEP3_OMNI_REVIEW_<job_id>.md` (non-maker verdicts, clean seconds, receipt verification, honest perception statement).\n- Report on HOS desk and OWB thread; park for Chief ruling on Step 3 (and record merges of `#1334` + the QA PR). Do not close `J5668`.\n",
+      "ref": "J7008",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T15:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T15:20Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Check 3 Omni 1.2 Flash takes and 9 still-push receipts (non-maker) and park for Chief ruling",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Independent non-maker check of the 3 Step-3 Omni 1.2 Flash takes and 9 still-push receipts for HOS 011"
     }
   ],
   "focus": [
