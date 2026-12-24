@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7042 | mini | open | – | – | for codex · assembly · Relay: read stated reset times; missed-run alarm says when it could not check |  |
 | J7044 | mini | open | – | – | assembly · Board: redeploy the site so Ben's taps post to studio thread #2283 |  |
 | J7045 | mini | blocked | – | – | 010 upload · assembly · WW2 010: import the 48-hour Studio read into the tracker |  |
+| J7046 | mini | open | – | – | review · Verify condition for J5678 |  |
 
 Recently finished:
 
