@@ -250484,6 +250484,11 @@
           "at": "2026-12-24T01:13Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-25T12:00:00Z"
+        },
+        {
+          "at": "2026-12-24T02:22Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Hold rollout step 2 reads until J6949 fixes PR #2270 and Chief stamps reviewedBy/reviewedAt and merges",
@@ -250515,7 +250520,8 @@
         "type": "dependency",
         "condition": "Chief FIX on PR #2270 (comment #8015683402): waiting on J6949 to fix pattern misses/false positives, pass saved-API-title offline checks, and get Chief PASS + reviewedBy/reviewedAt stamp + merge before rollout step 2 reads",
         "check_at": "2026-12-25T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-24T02:22Z"
     },
     {
       "id": "J6750",
