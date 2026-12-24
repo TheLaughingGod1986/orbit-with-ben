@@ -269256,16 +269256,21 @@
           "at": "2026-12-24T09:21Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Adapted run_stills_137.py for remint_11_spec_v01.json (take 3 + full_prompt_override + 11-up sheet + SHA256SUMS)"
+        },
+        {
+          "at": "2026-12-24T09:26Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Batch 1/2 complete: 6/11 OK on NAS (P1:03.2 t2, P1:04.2 t2, P1:06a.4 t3, P2:05.3 t2, P4:02c.3 t2, P4:03.1 t2), all 1376x768, bal 8155->8155 (0 cr)"
         }
       ],
-      "remaining_action": "Reminting batch 1/2 (6 of 11 stills) on Google Flow Nano Banana 2.1 (0 cr)",
+      "remaining_action": "Reminting batch 2/2 (remaining 5 of 11 stills) on Google Flow Nano Banana 2.1 (0 cr)",
       "due": "2027-01-09T18:00:00Z",
       "kind": "image",
       "plain": "Remint the 9 FIX stills plus reworded P1:06a.4 and empty-courtyard P2:05.3 on Flow Nano Banana 2.1 (0 credits)",
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-24T09:21Z",
+        "at": "2026-12-24T09:26Z",
         "by": "gemini",
         "plan": [
           "Inspect spec & adapt runner",
@@ -269273,7 +269278,7 @@
           "Update manifest, SHA256 & 11-up sheet",
           "Verify outputs, report & hand off"
         ],
-        "note": "Adapted run_stills_137.py for remint_11_spec_v01.json (take 3 + full_prompt_override + 11-up sheet + SHA256SUMS)"
+        "note": "Batch 1/2 complete: 6/11 OK on NAS (P1:03.2 t2, P1:04.2 t2, P1:06a.4 t3, P2:05.3 t2, P4:02c.3 t2, P4:03.1 t2), all 1376x"
       },
       "taskKeys": [
         "HOS:137"
