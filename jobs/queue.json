@@ -261992,6 +261992,11 @@
           "at": "2026-12-24T00:20Z",
           "by": "relay",
           "what": "condition verification queued: J6942"
+        },
+        {
+          "at": "2026-12-24T00:24Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-24T06:30:00Z"
         }
       ],
       "remaining_action": "Assemble 610.765 s cut once clips are final",
@@ -262012,10 +262017,12 @@
         "HOS:136"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "First cut needs the final clip set: HOS PR #1291 (J6882 CLIP_DECISIONS_v01.json, 88 KEEP / 7 FIX / 1 pending) merged; the 7 FIX retries done and re-checked by a non-maker (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a; 35 cr, no retry job queued yet - Chief to queue); P4:53b clip J6940 made and checked. Music J6883 may still lag (silent bed allowed). Cut due Thu 7 Jan 18:00.",
-        "check_at": "2026-12-24T01:20:23+00:00",
-        "recheck_task": "J6942"
+        "type": "input",
+        "condition": "Final clip set not ready: HOS PR #1291 (J6882 CLIP_DECISIONS_v01.json: 88 KEEP / 7 FIX / 1 pending) still OPEN (also PRs #1289/#1290/#1292); no retry job queued yet for the 7 FIX rows (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a; 35 cr; NAS clips_v01 has t01 only) + non-maker QA; P4:53b clip J6940 is open (J6939 KEEP done; needs mint + non-maker QA). Music J6883 lags to 30 Dec (silent bed allowed). Cut due Thu 7 Jan 18:00.",
+        "check_at": "2026-12-24T06:30:00Z",
+        "last_recheck": "J6942",
+        "checked_at": "2026-12-24T00:24:51+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
