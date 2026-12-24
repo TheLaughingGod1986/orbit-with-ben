@@ -263878,10 +263878,10 @@
       "stage": "picture",
       "after": "J6898",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-24T08:23Z",
-      "eta": "2026-12-24T10:23Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T15:35Z",
       "result": "",
@@ -264120,6 +264120,11 @@
           "at": "2026-12-24T08:23Z",
           "by": "claudecode",
           "what": "step 4 of 8 done: 08:25Z monitor: run_all_kept.sh PID 22618/22619 alive, child 92749; .done absent so no second copy; 98 VIDEO OK + 2 FAILED_POLICY (P2:05.3, P4:02a.1, 0 cr); 490/800 cr (8285 bal), GBP 0, no Omni; disk 5.5 GiB free, nas_offload PID 44863 still running. No motion judgement made (no moving-video input this session); spot-checks from P5:02d.1 stay with Gemini."
+        },
+        {
+          "at": "2026-12-24T08:23Z",
+          "by": "claudecode",
+          "what": "released: Batch healthy at 08:25Z (98/118 OK, 490/800 cr). Check ~/_desk/logs/J6900-clips.done next run; never start a second copy. Motion spot-checks from P5:02d.1 on stay with Gemini."
         }
       ],
       "remaining_action": "Detached Flow batch running Group 05 & Shorts (98/118 VIDEO OK, P5:03b.1 minting); after .done: take-2 retries, still fixes, manifest PR, J6901 handoff",
