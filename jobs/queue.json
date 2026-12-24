@@ -154737,13 +154737,13 @@
       "stage": "picture",
       "after": "J6897",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T17:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "parked for Chief: all 38 rows done (32 corrected deliverables verified on NAS, sha+frames+silent+coverage 0 problems; 6 Part01 rows no-change, superseded by J5663). Records PR HOS #1337 head 6c0eba55 (FINAL_38ROW_DELIVERABLES_v01.json + report + builder), check_all PASS. Chief: merge #1337, then close J5668 so J5678 then J5669 can start. Flag for J5669: P4:07a speck f128-f129 at its 5.35 s out-point. GBP 0, 0 credits, no generation/upload; not picture PASS.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -155394,6 +155394,11 @@
           "at": "2026-12-24T17:18Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: all 38 rows done (32 corrected deliverables verified on NAS, sha+frames+silent+coverage 0 problems; 6 Part01 rows no-change, superseded by J5663). Records PR HOS #1337 head 6c0eba55 (FINAL_38ROW_DELIVERABLES_v01.json + report + builder), check_all PASS. Chief: merge #1337, then close J5668 so J5678 then J5669 can start. Flag for J5669: P4:07a speck f128-f129 at its 5.35 s out-point. GBP 0, 0 credits, no generation/upload; not picture PASS."
+        },
+        {
+          "at": "2026-12-24T17:24Z",
+          "by": "gemini",
+          "what": "reopened: Acting Chief gemini closing J5668 per CHIEF_RULING.md (39e6e84845): HOS PR #1337 independently verified (38/38 originals untouched, 32/32 deliverables verified on NAS, 6 Part01 rows superseded by J5663, 14 J5662 v03 cue overlaps, 0 errors) and merged at 2ae62a25."
         }
       ],
       "remaining_action": "Waiting for the Chief to merge HOS PR #1337 and close the job",
@@ -155403,20 +155408,7 @@
       "plain": "Fix the surgery scenes while preserving the narration and timing",
       "taskKeys": [
         "HOS:011"
-      ],
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-24T17:18Z",
-        "by": "claudecode",
-        "plan": [
-          "Gather all row records",
-          "Build 38-row deliverables manifest",
-          "Verify hashes on NAS",
-          "Records PR + J5669 handoff"
-        ],
-        "note": "38/38 rows settled: 32 corrected files verified on NAS (0 problems), 6 Part01 rows superseded by J5663. Records PR HOS #"
-      }
+      ]
     },
     {
       "id": "J5669",
