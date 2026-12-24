@@ -155076,9 +155076,14 @@
           "at": "2026-12-24T02:44Z",
           "by": "gemini",
           "what": "reopened: Chief (gemini acting Chief, 24 Dec 2026) ruling on HOS PR #1305 (merged c2fdc7f9): Option A approved — all 24 remaining HOS 011 scenes on Flow Veo 3.1 - Lite (16:9, 8s, x1, 'Generating will use 5 credits' asserted, 1 take each; 120 cr across 3 batches of 8; 160/450 cr cumulative, 290 cr headroom). Factual correction: ffprobe -count_frames on all 8 Batch 1 Lite clips (raw+silent) and 10 HOS 136 Lite clips proves current Veo 3.1 - Lite 8s outputs 192 native frames at 24 fps (8.000 s), natively covering P3:04b (7.96 s) and P3:05a (8.00 s) for 10 cr instead of 120 cr on Omni (190 frames was old hybrid_v01; Omni at 60 cr has no duration control). Hard harvest assert: nb_frames>=192, 24 fps, 8.00 s, 1280x720, silent; stop if <192 or any unexplained balance/price change. Batches of 8 (40 cr/batch, non-maker QA after each batch, >2/8 FIX = stop and change shots): Batch 2 (HOS011_J5668_B2_8): P4:08a, P4:09a, P5:07b, P5:09a, P5:15a, P3:04b, P3:05a, P3:08b (P3:08b uses 23 Dec prompt verbatim: slow push-in on first bench, mouths closed, nobody speaking or entering); Batch 3 (HOS011_J5668_B3_8, after B2 QA PASS): P3:03a, P3:03b, P3:06a, P3:06b, P3:07a, P3:08a, P4:04a, P4:05a; Batch 4 (HOS011_J5668_B4_8, after B3 QA PASS): P4:05b, P4:09b (contains Liston beside inhaler), P5:02a, P5:03b, P5:04b, P5:05a, P5:05b, P5:02b (P5_02b_start_t3.png d2ebcf13f634 kept via J6945/J6946 joins last). Prompt hardening from J6953: slow camera move + blinking/breathing only; explicitly freeze hands, cloths, bottles, inhalers, tubes and props in starting positions; clear-air/no-smoke/blank-labels line on ether/chloroform/bottle/inhaler rows (P5:15a preserves only existing subtle carbolic spray); verbatim 'Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.' Do NOT retry Batch 1 FIXes (P2:08a, P4:03b) inside Batches 2-4; bring consolidated FIX list to Chief after Batch 4 QA with ~290 cr headroom."
+        },
+        {
+          "at": "2026-12-24T02:44Z",
+          "by": "gemini",
+          "what": "remaining action: Run J5668 Batch 2 (8 Veo 3.1 Lite clips, 40 cr: P4:08a, P4:09a, P5:07b, P5:09a, P5:15a, P3:04b, P3:05a, P3:08b), assert 192 frames, then queue non-maker QA"
         }
       ],
-      "remaining_action": "Chief to choose batch 2 routes after Omni price rose to 60 credits",
+      "remaining_action": "Run J5668 Batch 2 (8 Veo 3.1 Lite clips, 40 cr: P4:08a, P4:09a, P5:07b, P5:09a, P5:15a, P3:04b, P3:05a, P3:08b), assert 192 frames, then queue non-maker QA",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
