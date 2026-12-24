@@ -251,6 +251,7 @@ class PostAndCliTest(unittest.TestCase):
             self.assertEqual(len(posted_bodies), 2)
             self.assertIn("Higgins Boat", lines_23[0])
             self.assertIn("Rise ended", lines_23[0])
+            self.assertIn("300 or more showings a day", lines_23[0])   # when a title test may be considered (rule 57)
             self.assertNotIn(HIGGINS, lines_23[0])
 
             # Re-running on 23 Dec posts nothing.

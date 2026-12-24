@@ -35,6 +35,8 @@ START_GAIN = 20.0
 MIN_AGE_DAYS = 2.0
 END_GAIN = 10.0
 END_MORNINGS = 2
+# LEARNINGS rule 57 (Ben, 24 Dec 2026): the end of a rise is when a title test may first be considered.
+AFTER_RISE = "If it still averages 300 or more showings a day in Studio, it qualifies for a title test (rule 57)."
 DEFAULT_MORNING_TIME = "06:40:00+00:00"
 DEFAULT_STATE_NAME = "rising_state.json"
 
@@ -292,11 +294,11 @@ def format_event_line(channel_name: str, ev: dict[str, Any]) -> str:
         return (
             f"Rise ended ({channel_name}): {title} gained under 10 views a day on two mornings running "
             f"(averaged {rate} a day across a {days}-day gap, {missing} missing {morn}; "
-            f"{views} total, rising since {since})."
+            f"{views} total, rising since {since}). {AFTER_RISE}"
         )
     return (
         f"Rise ended ({channel_name}): {title} gained under 10 views on two mornings running "
-        f"({gain} overnight, {views} total, rising since {since})."
+        f"({gain} overnight, {views} total, rising since {since}). {AFTER_RISE}"
     )
 
 
