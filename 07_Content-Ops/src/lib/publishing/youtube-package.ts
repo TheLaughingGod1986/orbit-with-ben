@@ -1,3 +1,4 @@
+import crypto from "crypto";
 import fs from "fs";
 import path from "path";
 import { redactSummary } from "@/lib/publishing/errors";
@@ -22,6 +23,8 @@ export type SocialCopy = {
 export type YouTubePackageManifest = {
   format?: "longform" | "shorts";
   video?: string;
+  /** Expected 64-hex SHA-256 of the master video file; refuses upload/dry-run on mismatch. */
+  masterSha256?: string;
   title?: string;
   /** Prefer A/B/C letter from Titles/*abc* when title omitted. Default A. */
   titleVariant?: "A" | "B" | "C";
@@ -56,6 +59,7 @@ export type ResolvedYouTubePackage = {
   packageDir: string;
   format: "longform" | "shorts";
   videoPath: string;
+  masterSha256: string | null;
   title: string;
   titleAbc: string[];
   description: string;
@@ -92,6 +96,22 @@ export type StudioFinishChecklist = {
 
 function readText(filePath: string): string {
   return fs.readFileSync(filePath, "utf8").replace(/^\uFEFF/, "").trim();
+}
+
+function sha256FileSync(filePath: string): string {
+  const hash = crypto.createHash("sha256");
+  const fd = fs.openSync(filePath, "r");
+  const buf = Buffer.allocUnsafe(1024 * 1024);
+  try {
+    for (;;) {
+      const n = fs.readSync(fd, buf, 0, buf.length, null);
+      if (n <= 0) break;
+      hash.update(n === buf.length ? buf : buf.subarray(0, n));
+    }
+  } finally {
+    fs.closeSync(fd);
+  }
+  return hash.digest("hex");
 }
 
 function firstExisting(dir: string, predicates: ((name: string) => boolean)[]): string | null {
@@ -487,6 +507,24 @@ export function loadYouTubePackage(input: {
   }
   sources.video = videoPath;
 
+  const expectedSha256 = merged.masterSha256?.trim().toLowerCase() || null;
+  let verifiedSha256: string | null = null;
+  if (expectedSha256) {
+    if (!/^[a-f0-9]{64}$/.test(expectedSha256)) {
+      throw new Error(
+        `Invalid manifest masterSha256 (${merged.masterSha256}) in ${manifestPath ?? "manifest"}`,
+      );
+    }
+    const actualSha256 = sha256FileSync(videoPath);
+    if (actualSha256 !== expectedSha256) {
+      throw new Error(
+        `Refusing upload: video SHA-256 (${actualSha256}) does not match manifest masterSha256 (${expectedSha256}) in ${manifestPath ?? "manifest"}. Pass the matching --manifest for this video file.`,
+      );
+    }
+    verifiedSha256 = actualSha256;
+    sources.videoSha256 = actualSha256;
+  }
+
   let thumbnailPath: string | null = null;
   const thumbRel = thumbnailRel(merged.thumbnail);
   if (thumbRel) {
@@ -524,6 +562,7 @@ export function loadYouTubePackage(input: {
     packageDir,
     format,
     videoPath,
+    masterSha256: verifiedSha256,
     title,
     titleAbc,
     description,
