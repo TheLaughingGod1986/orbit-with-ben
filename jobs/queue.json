@@ -1,5 +1,5 @@
 {
-  "next_id": 6995,
+  "next_id": 6996,
   "jobs": [
     {
       "id": "J0886",
@@ -271178,6 +271178,36 @@
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate"
+    },
+    {
+      "id": "J6995",
+      "title": "HOS 137 Accidental Inventions: first cut (long + 2 Shorts)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Assemble the first cut (`cut_v01` silent-bed master, then `cut_v02` with music once the HOS 137 music-bed job finishes after the 30 Dec 01:01Z ElevenLabs renewal) for HOS 137 Accidental Inventions (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`) — **1 long film + 2 Shorts (`S01`, `S02`)**. GBP 0, zero new Flow/ElevenLabs spend.\n\n### Locked Inputs on HOS `main` + `studio-live` NAS\n- **Picture PASS & exact clip windows:** `07_Edit-Project/CHIEF_CLIP_RULING_J6992_v01.md` and `07_Edit-Project/CLIP_DECISIONS_v02.json` (128/128 Veo 3.1 - Lite silent clips in `04_Generated-Clips/clips_v01/`: 120 `KEEP`, 6 `KEEP_WINDOW`, 2 `EDIT`).\n  - Honour every `source_window_s` and `retime_setpts` exactly, especially:\n    - `P1:04d` `t02`: `0.75–4.76 s` (`4.01 s`, no retime)\n    - `P1:05a` `t01`: `0.00–4.75 s` -> `5.75 s` (`setpts 1.21`)\n    - `P2:01b` `t02`: `3.00–7.00 s` (`4.00 s`, no retime)\n    - `P2:04.2` `t02`: `3.00–8.00 s` -> `5.30 s` (`setpts 1.06`)\n    - `P4:02.2` `t02`: `0.50–5.50 s` -> `5.92 s` (`setpts 1.184`)\n    - `P4:04e.2` `t02`: `0.00–2.50 s` -> `4.98 s` (`setpts 1.992` — render with smooth retiming so dust/corner lift never stutters)\n    - `P5:05.2` `t02`: `3.40–7.99 s` (`4.59 s`, no retime)\n    - `S01:R3` `t01`: `0.00–4.25 s` -> `5.10 s` (`setpts 1.20`)\n- **4 House code graphics:** `07_Edit-Project/J6899_code_graphics_v01/` (`P1:04b.2`, `P5:02c.3`, `S01:R2`, `S02:R2`) per `CODE_GRAPHICS_MANIFEST_v01_J6899.json` and `ASSET_MANIFEST_v05.json`.\n- **Overlays & chapter/end cards:** `07_Edit-Project/OVERLAY_TIMELINE_v05.json` (`P1:OV06` & `S01:OV02` dropped, `P1:OV07` at `41.95–43.55 s` on `P1:04c.1`; 5 house case-file/end cards; zero static holds > 4.0 s; white Didot italic / cream teach cards; one label at a time).\n- **Locked VO:**\n  - Long: `02_Voiceover/J3739_v01/hos137_part01_v01.wav`–`hos137_part05_v01.wav` (`CHIEF_VO_RULING_2026-12-22.md`: captions follow spoken words, `\"the one-megohm resistor\"` at Part 01 ~0:34.9).\n  - Shorts (`CHIEF_SHORTS_VO_PASS_J6033.md`): `02_Voiceover/J3739_shorts_v03/hos137_s01_scriptv03_t1_fallback.wav` (18.74 s cut, `S01` overlay `10kΩ → 1MΩ` inside `S01:R2` centre band) and `hos137_s02_scriptv03_t1_fallback.wav` (18.65 s cut, `S02` zero teach overlay; full-bleed 9:16, seamless loop to frame 0).\n- **SFX & Mix:** generate house SFX via `python3 /Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py make --house hos --out-dir ...` (zero spend). Keep VO, SFX, and music as separate stems.\n\n### Gates & Delivery\n- Start now with the silent-bed master (`cut_v01` long + both Shorts), run `picture_qa.py`, `polish_gate.py`, `sfx_kit.py level`, `ebur128`, and `gate_shorts_open.py check` on both Shorts; fix any real gate fail (zero unverified waivers).\n- Save renders, cut lists, and SHA-256 hashes to `studio-live` and archive copies to NAS; commit assembly script + reports in a clean HOS PR (no media in git). If music bed is not yet ready, park cleanly on `jobs.py wait` for the music bed job, then render `cut_v02` with music + `music_gate.py` PASS before closing for independent cut review.\n",
+      "ref": "HOS PR #1323 (f72be428)",
+      "film": "137",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T12:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T12:20Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 137 Accidental Inventions: first cut (long + 2 Shorts)",
+      "due": "2027-01-13T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Assemble silent-bed first cut of HOS 137 long + 2 Shorts from 128 cleared clips & 4 code graphics, then lay in music bed"
     }
   ],
   "focus": [
