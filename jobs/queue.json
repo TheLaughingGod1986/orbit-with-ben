@@ -262083,10 +262083,10 @@
       "stage": "edit",
       "after": "J6948",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-24T01:35Z",
-      "eta": "2026-12-24T03:35Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
       "result": "",
@@ -262175,6 +262175,11 @@
           "at": "2026-12-24T01:55Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: Silent-bed cut v01 rendered 610.765 s on studio-live cut_v01; sfx level PASS; picture_qa FAIL (5 low-detail diagrams, 4 near-black clips, 3 split-panel hits), polish_gate 12/155 rows fail; see ~/_desk/J6884/HANDOFF.md"
+        },
+        {
+          "at": "2026-12-24T01:55Z",
+          "by": "claudecode",
+          "what": "released: Step 3/6 done: silent-bed cut v01 rendered (studio-live 136 07_Edit-Project/cut_v01). Next: fix picture_qa/polish_gate fails, loudness, ear-sync. Kit + plan in ~/_desk/J6884/HANDOFF.md; rerun ~/_desk/J6884/run_render.sh under nohup (tmux EPERM on NAS); no render running."
         }
       ],
       "remaining_action": "Fix picture_qa + polish_gate fails (12 rows), loudness, ear-sync 8 word edges",
