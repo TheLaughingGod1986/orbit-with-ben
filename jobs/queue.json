@@ -1,5 +1,5 @@
 {
-  "next_id": 7012,
+  "next_id": 7013,
   "jobs": [
     {
       "id": "J0886",
@@ -155354,6 +155354,11 @@
           "at": "2026-12-24T15:54Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-24T16:40:00Z"
+        },
+        {
+          "at": "2026-12-24T16:53Z",
+          "by": "relay",
+          "what": "condition verification queued: J7012"
         }
       ],
       "remaining_action": "Complete J5668 38-row final deliverables and J5662/J5669 handoff after J7011 finishes",
@@ -155375,7 +155380,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Waiting on J7011 (Step-3 finalize per Chief of Staff non-maker ruling 52f91f912a: build P3:06b 2-cut kept-still slow push from P3_06b_start_v02.png + Step-3 final record PR; HOS PR #1334 0d234920 and #1335 47c1d6d2 already merged) before completing J5668 38-row final deliverables and J5662/J5669 handoff",
-        "check_at": "2026-12-24T16:40:00Z"
+        "check_at": "2026-12-24T17:53:09+00:00",
+        "recheck_task": "J7012"
       }
     },
     {
@@ -272721,6 +272727,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7012",
+      "title": "Verify condition for J5668",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5668: Waiting on J7011 (Step-3 finalize per Chief of Staff non-maker ruling 52f91f912a: build P3:06b 2-cut kept-still slow push from P3_06b_start_v02.png + Step-3 final record PR; HOS PR #1334 0d234920 and #1335 47c1d6d2 already merged) before completing J5668 38-row final deliverables and J5662/J5669 handoff. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5668 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T16:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T16:53Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete J5668 38-row final deliverables and J5662/J5669 handoff after J7011 finishes",
+      "kind": "review",
+      "recheck_of": "J5668",
+      "due": "2026-12-24T17:53:09+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
