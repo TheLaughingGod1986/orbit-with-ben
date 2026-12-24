@@ -271072,9 +271072,14 @@
           "at": "2026-12-24T12:03Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: 18/18 t02 SHA-256 raw+silent match, audio=0, 1280x720, decode clean, start stills match, 90 cr -> 765/800"
+        },
+        {
+          "at": "2026-12-24T12:07Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: CLIP_DECISIONS_v02 128/128 in HOS PR #1322 (ddf12dff): 118 KEEP, 4 KEEP_WINDOW, 2 EDIT, 4 CHIEF_CALL"
         }
       ],
-      "remaining_action": "review frame sheets of the 18 retries",
+      "remaining_action": "park PR #1322 for Chief picture PASS",
       "due": "2027-01-11T18:00:00Z",
       "kind": "qa",
       "rerouted_from": {
@@ -271086,9 +271091,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-24T12:03Z",
+        "at": "2026-12-24T12:07Z",
         "by": "claudecode",
         "plan": [
           "Verify hashes, specs and credits",
@@ -271096,7 +271101,7 @@
           "Build CLIP_DECISIONS_v02",
           "PR and park for Chief"
         ],
-        "note": "18/18 t02 SHA-256 raw+silent match, audio=0, 1280x720, decode clean, start stills match, 90 cr -> 765/800"
+        "note": "CLIP_DECISIONS_v02 128/128 in HOS PR #1322 (ddf12dff): 118 KEEP, 4 KEEP_WINDOW, 2 EDIT, 4 CHIEF_CALL"
       },
       "taskKeys": [
         "HOS:137"
