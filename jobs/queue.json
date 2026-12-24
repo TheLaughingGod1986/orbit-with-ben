@@ -267537,14 +267537,19 @@
           "at": "2026-12-24T03:04Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read CLIPS_MANIFEST_v01.json, SCENE_REPAIR_SCOPE.json, PR #1304 (J6953), PR #1305 (Option A), PR #1306 (BATCH2_NOTE)"
+        },
+        {
+          "at": "2026-12-24T03:04Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: 7/7 SHA-256 verified, 1280x720 24fps 192f silent, 0 frozen runs, max luma jump 0.675; 4-fps sheets and key frames saved on NAS _qa_J6956"
         }
       ],
-      "remaining_action": "Generating 4-fps contact sheets, full-res key frames, and 24-fps frame-diff metrics for all 7 batch-2 clips on NAS",
+      "remaining_action": "Inspecting 4-fps contact sheets, full-res key frames, start stills, and VideoOptions frames for all 7 clips",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the second batch of remade Surgery scene clips before more are made",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
         "at": "2026-12-24T03:04Z",
         "by": "gemini",
@@ -267555,7 +267560,7 @@
           "Rule on P3:04b, 2-of-8 gate, and Batch 3",
           "Open HOS PR, report, and close job"
         ],
-        "note": "Read CLIPS_MANIFEST_v01.json, SCENE_REPAIR_SCOPE.json, PR #1304 (J6953), PR #1305 (Option A), PR #1306 (BATCH2_NOTE)"
+        "note": "7/7 SHA-256 verified, 1280x720 24fps 192f silent, 0 frozen runs, max luma jump 0.675; 4-fps sheets and key frames saved "
       },
       "taskKeys": [
         "HOS:011"
