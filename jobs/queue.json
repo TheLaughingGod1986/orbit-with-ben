@@ -274043,10 +274043,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-24T19:43Z",
-      "eta": "2026-12-24T21:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-24T18:51Z",
       "result": "",
@@ -274075,10 +274075,14 @@
           "at": "2026-12-24T19:47Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Zoomed crop inspection complete (17/17 QA crops verified): P1:09 t2 KEEP (25/25 mouths closed, uncrowded, no notebooks/text/Explorer), P1:11 t2 KEEP (open notebook and wall-note writing removed, matte oiled-silk bag, clear glass, no labels/vapour/text)"
+        },
+        {
+          "at": "2026-12-24T22:03Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred cursor): Gemini out of usage; next in its chain: cursor"
         }
       ],
       "remaining_action": "Writing T2 decisions JSON and review MD in a clean HOS worktree and opening records PR",
-      "for": "gemini",
       "kind": "qa",
       "plain": "Check the two corrected opening stills for HOS 011 (closed mouths; no writing)",
       "progress": {
@@ -274096,7 +274100,15 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "gemini",
+        "model": "",
+        "status": "claimed",
+        "by": "gemini"
+      },
+      "open_claim": true
     },
     {
       "id": "J7021",
