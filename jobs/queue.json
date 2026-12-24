@@ -266509,21 +266509,34 @@
           "at": "2026-12-24T01:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T01:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 136 Trinity: non-maker check of the 7 retry clips and the final clip list",
+      "remaining_action": "Building 4 fps sheets for the 7 t02 clips",
       "due": "2026-12-30T18:00:00Z",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Checks the seven remade Trinity Test clips before the film is put together",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T01:11Z",
+        "of": 5,
+        "at": "2026-12-24T01:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify inputs",
+          "Sheets and metrics",
+          "Judge 7 clips",
+          "Write v02 + HOS PR",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     }
   ],
   "focus": [
