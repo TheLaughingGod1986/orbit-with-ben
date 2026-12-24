@@ -24009,9 +24009,14 @@
           "at": "2026-12-24T09:16Z",
           "by": "relay",
           "what": "condition verification queued: J6971"
+        },
+        {
+          "at": "2026-12-24T09:23Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-28T09:00:00Z"
         }
       ],
-      "remaining_action": "Independent Chief permanent-quarantine/reconciliation ruling on iyvWYFP_ETA 23 Nov anomaly and channel watch-minute gaps (unchanged across 4 reads: 1, 3, 7, 10 Dec; next input check 2026-12-14 09:00Z)",
+      "remaining_action": "Independent Chief permanent-quarantine/reconciliation ruling on iyvWYFP_ETA 23 Nov anomaly and channel watch-minute gaps (unchanged across 8 reads: 1, 3, 7, 10, 14, 17, 21, 24 Dec; next input check 2026-12-28 09:00Z)",
       "due": "2026-12-01T09:00:00Z",
       "kind": "review",
       "plain": "Check the three dated space Shorts and recheck unusual Mars viewing figures",
@@ -24044,12 +24049,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Observed 2026-12-21 18:1xZ (J6559, Mini read-only YTA API, data populated through 2026-12-18): iyvWYFP_ETA 23 Nov anomaly persists unchanged - single day 2026-11-23 = 5v / 1 engaged / 9m / 583s AVD / 2,242.75% APV; lifetime 2026-11-01..12-20 = 1,080v / 442 engaged / 147m / 17s / 67.49% APV (no new views since 11 Dec). Channel 23 Nov = 61v / 20 eng / 16m (daily sum 16m) vs per-video sum 13m (3m gap, 0 view gap). Channel total vs daily-sum vs per-video watch-minute gaps persist with 0 view and 0 engaged-view gap: last7 12-13..12-19 (data to 12-18) 355 / 352 / 348m on 1,964v; last28 11-22..12-19 (data to 12-18) 1,803 / 1,789 / 1,780m on 11,799v. Across 7 reads over 21 days settled 23 Nov figures have not moved. No Chief reconciliation ruling found (no new jobs/reviews/J4089 file or queue job since 1 Dec); un-quarantine or closeout needs an independent Chief reconciliation ruling (J4276 kept the quarantine but did not rule on reconciliation). Quarantine intact; no rule promotion; GBP0 spend.",
-        "check_at": "2026-12-24T10:16:18+00:00",
-        "last_recheck": "J6559",
-        "checked_at": "2026-12-21T18:06:34+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6971"
+        "condition": "Observed 2026-12-24 09:22Z (J6971, MacBook read of Mini daily YTA snapshot 2026-12-24.json taken 06:40:10Z through 2026-12-22 / channel_daily.json populated through 2026-12-21 + studio_ctr.json 07:17:33Z; no live YTA API .env or Studio CDP 9223 on MacBook): iyvWYFP_ETA 23 Nov anomaly persists unchanged in lifetime - 1,080v / 147m / 1 sub / 17s AVD / 67.49% APV (studio_ctr 1,080v / 38.9% stayed / 18s / 67.5%); 23 Nov rolled out of rolling last28 after 2026-12-22.json (which still showed 6v / 9m / 294s / 1,131.09% APV), leaving last28 at 1v / 0m / 5s / 19.42% APV (11 Dec view only) and last7 absent (0 views). channel_daily 2026-11-23 remains 61v / 16m. Channel daily-sum vs per-video watch-minute gaps persist with 0 view gap: last7 (2026-12-16..2026-12-21, 6 populated days, 27 videos) 3,971v match, 653m daily sum vs 648m per-video (5m gap); last28 (2026-11-25..2026-12-21, 27 populated days, 54 videos) 14,136v match, 2,116m daily sum vs 2,106m per-video (10m gap). Direct single-day 2026-11-23 per-video/engagedViews/channel-agg YTA query requires Mini. Across 8 reads over 24 days (1, 3, 7, 10, 14, 17, 21, 24 Dec) settled 23 Nov figures have not moved. No Chief reconciliation ruling found (no new jobs/reviews/J4089 file, PR, queue job, or thread ruling since J4276 on 1 Dec); un-quarantine or closeout needs an independent Chief reconciliation ruling. Quarantine intact; no rule promotion; GBP0 spend.",
+        "check_at": "2026-12-28T09:00:00Z",
+        "last_recheck": "J6971",
+        "checked_at": "2026-12-24T09:23:23+00:00",
+        "checked_by": "macbook"
       }
     },
     {
