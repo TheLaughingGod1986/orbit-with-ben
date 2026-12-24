@@ -267262,16 +267262,21 @@
           "at": "2026-12-24T02:28Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Inspected all 8 clips via VideoOptions frames, 4fps sheets, full-res key frames, and targeted zoom strips. Caught clear faults on P4:03b (second cork materializes at 0.17s + vapour plume 3.50-8.00s) and P2:08a (hand morphs out of cloth edge 3.00-4.00s + smoke wisps/lint smudges 3.25-7.60s). Verifying final chroma/full-res checks on remaining 6 clips."
+        },
+        {
+          "at": "2026-12-24T02:29Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Locked verdicts for all 8 batch-1 clips: 6 KEEP (P2:10a, P3:10a, P4:02b, P4:04b, P4:07a, P4:07b) and 2 FIX (P2:08a clean 0-2.75s, P4:03b clean 0-0.12s). 2 of 8 lost <= 2: Batch 2 gate PASS."
         }
       ],
-      "remaining_action": "Finalizing KEEP/FIX verdicts and clean windows for all 8 rows after full-res and zoom verification",
+      "remaining_action": "Writing BATCH1_CLIP_DECISIONS_v01.json and BATCH1_REVIEW_J6953.md, running HOS checks, opening PR, and posting reports",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the first eight remade Surgery scene clips before more are made",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-24T02:28Z",
+        "at": "2026-12-24T02:29Z",
         "by": "gemini",
         "plan": [
           "Check manifest and J6948 method",
@@ -267279,7 +267284,7 @@
           "Decide KEEP/FIX per row",
           "Open HOS PR and post report"
         ],
-        "note": "Inspected all 8 clips via VideoOptions frames, 4fps sheets, full-res key frames, and targeted zoom strips. Caught clear "
+        "note": "Locked verdicts for all 8 batch-1 clips: 6 KEEP (P2:10a, P3:10a, P4:02b, P4:04b, P4:07a, P4:07b) and 2 FIX (P2:08a clean"
       },
       "taskKeys": [
         "HOS:011"
