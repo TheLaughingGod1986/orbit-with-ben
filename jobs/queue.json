@@ -273751,23 +273751,29 @@
           "at": "2026-12-24T19:44Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-24T19:45Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: SHA256SUMS_t2.txt 16/16 OK; both t2 PNGs 1376x768 match PR #1341 hashes; 14 zoomed QA crops generated in _qa_J7016t2/"
         }
       ],
-      "remaining_action": "Verifying t2 SHA-256 receipts and generating zoomed QA crops in _qa_J7016t2/",
+      "remaining_action": "Inspecting zoomed crops of P1:09 (all 25 faces and benches) and P1:11 (all surfaces, wall, bottles, bag, glass)",
       "for": "gemini",
       "kind": "qa",
       "plain": "Check the two corrected opening stills for HOS 011 (closed mouths; no writing)",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-24T19:44Z",
+        "at": "2026-12-24T19:45Z",
         "by": "gemini",
         "plan": [
           "Verify t2 hashes and build zoom crops",
           "Inspect P1:09 and P1:11 zoom crops",
           "Open HOS records PR with decisions and review",
           "Post desk report and finish J7020"
-        ]
+        ],
+        "note": "SHA256SUMS_t2.txt 16/16 OK; both t2 PNGs 1376x768 match PR #1341 hashes; 14 zoomed QA crops generated in _qa_J7016t2/"
       },
       "taskKeys": [
         "HOS:011"
