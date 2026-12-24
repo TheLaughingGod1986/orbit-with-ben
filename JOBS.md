@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6945 | mini | open | – | – | 011 picture · for gemini · image · HOS 011 P5:02b: take 3 (and 4 if needed) of the start still, mouthpiece matched to the kept close-up |  |
 | J6946 | mini | open (after J6945) | – | – | 011 picture · for claudecode · qa · HOS 011 P5:02b: non-maker check of the new take beside the kept close-up |  |
 | J6948 | mini | claimed | claudecode | 2026-12-24T01:41Z | 136 picture · for claudecode · qa · HOS 136 Trinity: non-maker check of the 7 retry clips and the final clip list |  |
-| J6949 | mini | open | – | – | assembly · J6749 step 1 fixes: tighten undated FOH topicResearch patterns on PR #2270 | 8015683402 |
+| J6949 | mini | claimed | gemini | 2026-12-24T03:14Z | assembly · J6749 step 1 fixes: tighten undated FOH topicResearch patterns on PR #2270 | 8015683402 |
 
 Recently finished:
 
