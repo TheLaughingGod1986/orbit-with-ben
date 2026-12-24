@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
 | J7038 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: launch readback, pinned comment and Facebook link |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
-| J7041 | mini | claimed | claudecode | 2026-12-24T22:11Z | 026 thumbs · thumb · WW2 026 Akutan Zero: three thumbnails and one title each, before the script |  |
+| J7041 | mini | blocked | claudecode | – | 026 thumbs · thumb · WW2 026 Akutan Zero: three thumbnails and one title each, before the script |  |
 | J7042 | mini | open | – | – | for codex · assembly · Relay: read stated reset times; missed-run alarm says when it could not check |  |
 | J7045 | mini | blocked | – | – | 010 upload · assembly · WW2 010: import the 48-hour Studio read into the tracker |  |
 | J7047 | mini | open | – | – | review · Verify condition for J6790 |  |
