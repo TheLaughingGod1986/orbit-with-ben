@@ -65,7 +65,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6717 | mini | blocked | gemini | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6736 | mini | blocked | gemini | – | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
-| J6749 | mini | claimed | claudecode | 2026-12-24T02:46Z | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
+| J6749 | mini | blocked | claudecode | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
 | J6770 | mini | blocked | – | – | 013 upload · review · HOS 013: 24 December pre-air lane check |  |
 | J6771 | mini | blocked | – | – | 013 upload · review · HOS 013: 29 December pre-air lane check |  |
 | J6772 | mini | blocked | – | – | 013 upload · review · HOS 013: 6-hour launch read |  |
