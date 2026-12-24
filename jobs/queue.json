@@ -264351,9 +264351,14 @@
           "at": "2026-12-24T10:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T10:22Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: 128/128 clips from J6900 PR #1316 manifest found on NAS; 4 fps frame sheets + 24 fps diff/luma metrics built (~/_desk/J6901cc). Still frames only, no playback."
         }
       ],
-      "remaining_action": "HOS 137 Accidental Inventions: non-maker check of the 128 clips",
+      "remaining_action": "Reviewing 128 clip frame sheets against the Chief row changes",
       "due": "2027-01-11T18:00:00Z",
       "kind": "qa",
       "plain": "Independent moving-video check of all 128 Accidental Inventions clips before edit",
@@ -264366,13 +264371,21 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-24T10:20Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-24T10:22Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build frame sheets + metrics",
+          "Review 128 clips",
+          "Write CLIP_DECISIONS_v01.json + HOS PR",
+          "Park for Chief"
+        ],
+        "note": "128/128 clips from J6900 PR #1316 manifest found on NAS; 4 fps frame sheets + 24 fps diff/luma metrics built (~/_desk/J6"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6902",
