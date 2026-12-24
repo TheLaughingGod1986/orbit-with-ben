@@ -273661,13 +273661,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-24T18:33Z",
-      "eta": "2026-12-24T20:33Z",
+      "eta": "",
       "created_by": "chief",
       "created_at": "2026-12-24T18:32Z",
-      "result": "",
+      "result": "Verified no-op / already superseded (Chief: Gemini): J7017 done (18:14Z) and HOS main 8b8adc49 (HEAD 42271499) holds J7016_OPENING_STILLS_DECISIONS_v01.json (5 KEEP; 2 FIX: P1:09 open mouths, P1:11 pseudo-writing). At 18:46Z chief already executed J7018 ruling c0dbc06089 (reopened J7016, cancelled J7018); claudecode then minted P1:09 t2 (e16b9166) and P1:11 t2 (182a1d31) at 0 cr, opened HOS PR #1341, queued J7020 (gemini non-maker check), and set a new J7016 hold waiting for J7020 (check_at 20:30Z). Did NOT reopen J7016 (active J7020 hold preserved); J7018 (cancelled), J5678, J5669, J4643, J4644, J7020 untouched. HOS PR #1339 was already merged by TheLaughingGod1986 at 18:32:24Z (42271499) prior to this run; untouched here. 0 Flow cr, GBP 0, no upload/schedule change; not picture PASS or assembly release; Ben's final watch stands.",
       "history": [
         {
           "at": "2026-12-24T18:32Z",
@@ -273693,6 +273693,11 @@
           "at": "2026-12-24T19:38Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Posted HOS desk and OWB studio thread reports"
+        },
+        {
+          "at": "2026-12-24T19:38Z",
+          "by": "gemini",
+          "what": "done: Verified no-op / already superseded (Chief: Gemini): J7017 done (18:14Z) and HOS main 8b8adc49 (HEAD 42271499) holds J7016_OPENING_STILLS_DECISIONS_v01.json (5 KEEP; 2 FIX: P1:09 open mouths, P1:11 pseudo-writing). At 18:46Z chief already executed J7018 ruling c0dbc06089 (reopened J7016, cancelled J7018); claudecode then minted P1:09 t2 (e16b9166) and P1:11 t2 (182a1d31) at 0 cr, opened HOS PR #1341, queued J7020 (gemini non-maker check), and set a new J7016 hold waiting for J7020 (check_at 20:30Z). Did NOT reopen J7016 (active J7020 hold preserved); J7018 (cancelled), J5678, J5669, J4643, J4644, J7020 untouched. HOS PR #1339 was already merged by TheLaughingGod1986 at 18:32:24Z (42271499) prior to this run; untouched here. 0 Flow cr, GBP 0, no upload/schedule change; not picture PASS or assembly release; Ben's final watch stands."
         }
       ],
       "remaining_action": "Close J7019",
