@@ -259980,9 +259980,14 @@
           "at": "2026-12-24T01:29Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Silent-bed render done (600 MB, 642.734 s, 152 segments). Full-cut picture_qa: 9 FAIL / 8 WARN. Loudness -19.1 LUFS, TP -3.3 dBFS, LRA 5.0. Polish gate running."
+        },
+        {
+          "at": "2026-12-24T01:31Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: v01 checks: 9 picture FAIL, polish gate the same 9; loudness -19.1 LUFS / TP -3.3. Real faults fixed in the assembler (PR #1296 commit 367147d6): Didot has no en dash, so name cards showed '1857   1944' (now drawn in Bodoni); tall archive plates ran under the name/timeline pills (Brown, Tesla patent). The other 8 look like design hits; waiver proposal for the Chief at ~/_desk/J6862cc/reviewed_ok_PROPOSED_for_chief.json"
         }
       ],
-      "remaining_action": "Sort the 9 picture-check fails into real faults vs design hits; fix real ones; re-render",
+      "remaining_action": "v02 render running detached; then read the picture check, park design hits for a Chief ruling, save the cut + hashes",
       "due": "2026-12-30T18:00:00Z",
       "kind": "assembly",
       "plain": "Puts the Edison and Tesla film together",
@@ -259990,9 +259995,9 @@
         "HOS:128"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-24T01:29Z",
+        "at": "2026-12-24T01:31Z",
         "by": "claudecode",
         "plan": [
           "Render silent-bed cut",
@@ -260001,7 +260006,7 @@
           "Save cut, cut list, hashes to NAS",
           "Lay in music after J6861"
         ],
-        "note": "Silent-bed render done (600 MB, 642.734 s, 152 segments). Full-cut picture_qa: 9 FAIL / 8 WARN. Loudness -19.1 LUFS, TP "
+        "note": "v01 checks: 9 picture FAIL, polish gate the same 9; loudness -19.1 LUFS / TP -3.3. Real faults fixed in the assembler (P"
       }
     },
     {
