@@ -1,5 +1,5 @@
 {
-  "next_id": 6994,
+  "next_id": 6995,
   "jobs": [
     {
       "id": "J0886",
@@ -271148,6 +271148,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6994",
+      "title": "HOS 137 Accidental Inventions: music bed",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Generate one original score bed for HOS 137 Accidental Inventions (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`), covering the full long runtime (~510–530 s; match exact assembled `cut_v01` long duration + 3 s tail) and both 16–19 s Shorts (R8: single bed per Short, extracted cleanly from the same original film bed), via the API tool only (`generate_music_bed.py` / `el_client.py`; never the ElevenLabs website).\n\n### Rules & Plan\n- Write the film's music plan first in `05_Music/` with mood by part (warm, curious discovery/wonder under Parts 1, 2, 4, 5 and crisp light period rhythmic pulse under \"how it works\" teach beats), a `Pace: NN-NN BPM` line, and a `NOT` list against every earlier HOS bed (including 001–013, 128, and 136).\n- **Credit lock:** The monthly ElevenLabs allowance renews at about `01:01Z` on `30 December 2026`. Read the live balance first and start only when it shows enough credit for the bed with **zero overage** and **GBP 0 cash**. No voice, no other spend.\n- Save the bed to `studio-live` (`05_Music/`), log spend in `elevenlabs_ledger.jsonl`, run `music_gate.py` against the bed/plan (and confirm readiness for the `cut_v02` music lay-in), and commit only records/plan in a clean HOS PR (no media in git).\n",
+      "ref": "HOS PR #1323 (f72be428)",
+      "film": "137",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T12:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T12:20Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 137 Accidental Inventions: music bed",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate"
     }
   ],
   "focus": [
