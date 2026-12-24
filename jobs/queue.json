@@ -264211,16 +264211,21 @@
           "at": "2026-12-24T09:09Z",
           "by": "gemini",
           "what": "step 5 of 8 done: 09:09Z: 6/9 t02 retries done: P3:02.2 & P3:04 inspected CLEAN; P4:02a.1 (reworded), P4:02c.1, P4:04c.2 harvested 1280x720 (605/800 cr, bal 8170); P4:04d.3 minting."
+        },
+        {
+          "at": "2026-12-24T09:14Z",
+          "by": "gemini",
+          "what": "step 5 of 8 done: 09:14Z: All 9 t02 retries complete (DONE_RC=0): 8/9 HARVESTED & verified CLEAN on 0-8s moving video (P3:02.2, P3:04, P4:02a.1, P4:02c.1, P4:04c.2, P4:04d.3, P5:03a.2, S02:R1 [trim >=1.6s]; 40 cr -> 620/800 cr, bal 8155, 124/124 raw+silent NAS SHA-256 bad=0); P2:05.3 refused 2/2 (0 cr, boy-like worker in t1 still -> added to 11-still remint). 117/128 unique rows ready; queued J6968 (0-cr remint) -> J6969 (non-maker QA); Flow lock FREE."
         }
       ],
-      "remaining_action": "Finishing last 3 of 9 take-2 clip retries (P4:04d.3, P5:03a.2, S02:R1), verifying all 8 harvested t02 clips on moving video, and queuing 11-still remint + QA",
+      "remaining_action": "Waiting for 11-still remint (J6968) & non-maker QA (J6969) to land STILL_DECISIONS_v02.json, then mint final 11 clips (55 cr -> 675/800 cr), commit PR & hand off to J6901",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
         "step": 5,
         "of": 8,
-        "at": "2026-12-24T09:09Z",
+        "at": "2026-12-24T09:14Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -264232,7 +264237,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "09:09Z: 6/9 t02 retries done: P3:02.2 & P3:04 inspected CLEAN; P4:02a.1 (reworded), P4:02c.1, P4:04c.2 harvested 1280x72"
+        "note": "09:14Z: All 9 t02 retries complete (DONE_RC=0): 8/9 HARVESTED & verified CLEAN on 0-8s moving video (P3:02.2, P3:04, P4:"
       },
       "taskKeys": [
         "HOS:137"
