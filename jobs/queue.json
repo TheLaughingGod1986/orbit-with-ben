@@ -271380,16 +271380,21 @@
           "at": "2026-12-24T12:52Z",
           "by": "gemini",
           "what": "step 2 of 6 done: In-progress heartbeat: long render and Shorts S01/S02 renders + gates running in parallel"
+        },
+        {
+          "at": "2026-12-24T13:02Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Rendered all 129/129 long segments + both Shorts (S01/S02 gate_shorts_open PASS 0 fails/0 warns, sfx_kit PASS); committed assemble_v01_j6995.py in wt_hos137_j6995 (2e9d0268); running faststart mux + long QA gates"
         }
       ],
-      "remaining_action": "Rendering cut_v01 long (129 segments) and Shorts S01/S02 on NAS",
+      "remaining_action": "Running long cut_v01 QA gates (picture_qa, polish_gate, ebur128), fixing any real fails, archiving NAS copies, opening PR and parking on J6994",
       "due": "2027-01-13T18:00:00Z",
       "kind": "assembly",
       "plain": "Assemble silent-bed first cut of HOS 137 long + 2 Shorts from 128 cleared clips & 4 code graphics, then lay in music bed",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-24T12:52Z",
+        "at": "2026-12-24T13:02Z",
         "by": "gemini",
         "plan": [
           "Inspect locked inputs & stems",
@@ -271399,7 +271404,7 @@
           "Fix any real gate fails & re-verify",
           "Archive NAS copies, open PR & park on music bed"
         ],
-        "note": "In-progress heartbeat: long render and Shorts S01/S02 renders + gates running in parallel"
+        "note": "Rendered all 129/129 long segments + both Shorts (S01/S02 gate_shorts_open PASS 0 fails/0 warns, sfx_kit PASS); committe"
       },
       "taskKeys": [
         "HOS:137"
