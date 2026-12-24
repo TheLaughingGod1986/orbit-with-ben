@@ -270617,13 +270617,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T10:32Z",
-      "eta": "2026-12-24T12:32Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T10:31Z",
-      "result": "",
+      "result": "Condition for J6964 MET at 10:33Z: J6900-clips.done = 0 (all kept groups complete 08:54Z), final top-ups ended 10:06Z, studio-9222.lock absent, no Flow runner process, 9222 idle. Recorded via wait --recheck J6988 (last_recheck set). J6964 stays blocked for the Chief to reopen.",
       "history": [
         {
           "at": "2026-12-24T10:31Z",
@@ -270639,6 +270639,11 @@
           "at": "2026-12-24T10:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T10:33Z",
+          "by": "claudecode",
+          "what": "done: Condition for J6964 MET at 10:33Z: J6900-clips.done = 0 (all kept groups complete 08:54Z), final top-ups ended 10:06Z, studio-9222.lock absent, no Flow runner process, 9222 idle. Recorded via wait --recheck J6988 (last_recheck set). J6964 stays blocked for the Chief to reopen."
         }
       ],
       "remaining_action": "Verify readiness: Read Field Order History Lifetime totals on CDP port 9222 once studio-9222.lock is free, then import and commit analytics",
