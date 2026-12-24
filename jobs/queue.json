@@ -272825,9 +272825,14 @@
           "at": "2026-12-24T17:00Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T17:00Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "HOS 011 J5668: merge Step-3 record #1336 and reopen J5668 after J7012 ruling",
+      "remaining_action": "Inspecting J7012 ruling, HOS PR #1336, and J5668 status",
       "kind": "chief",
       "plain": "Record the accepted Step-3 final report and release the held scene-window job",
       "progress": {
@@ -272835,9 +272840,15 @@
         "of": 3,
         "at": "2026-12-24T17:00Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR #1336 and J5668",
+          "Merge HOS PR #1336 record",
+          "Reopen J5668 and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J7014",
