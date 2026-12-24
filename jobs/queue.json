@@ -273190,10 +273190,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-24T18:46Z",
+      "eta": "2026-12-24T20:46Z",
       "created_by": "chief",
       "created_at": "2026-12-24T17:50Z",
       "result": "",
@@ -273247,6 +273247,11 @@
           "at": "2026-12-24T18:46Z",
           "by": "chief",
           "what": "reopened: Chief review sweep, elected Chief Grok Bot, executing J7018 ruling c0dbc06089: J7018 PASS, J7016 condition MET. J7017 (claudecode, 18:14Z) recorded 5 KEEP (P1:07a, P1:07b, P1:08, P1:10, P1:13) and 2 FIX (P1:09 open observer mouths; P1:11 pseudo-writing on notebook and wall note). HOS PR #1340 merged as a record at 8b8adc49. Next: one corrected t2 start still each for P1:09 and P1:11 only, 0 Flow credits, GBP 0. Keep the 5 KEEP stills and all t1 originals. Park the t2 stills for a non-maker check by an agent other than the maker. If a t2 also fails, use the nearest cleared kept still of the same subject. Build the 7 kept-still slow pushes only after all 7 stills are KEEP, then HOS records PR and park for Chief. J5678 stays held. Not picture PASS."
+        },
+        {
+          "at": "2026-12-24T18:46Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "After J7017 records KEEP/FIX for the 7 start stills, handle any FIX retry (max 1) or fallback, build the 7 kept-still 2-cut slow pushes on NAS with SHA256SUMS, and open the final HOS records PR",
@@ -273254,7 +273259,15 @@
       "plain": "Make the seven missing opening pictures for the anesthesia film as slow pushes on stills",
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-24T18:46Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7017",
