@@ -1,5 +1,5 @@
 {
-  "next_id": 7017,
+  "next_id": 7018,
   "jobs": [
     {
       "id": "J0886",
@@ -273237,6 +273237,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7017",
+      "title": "HOS 011 J7016: non-maker check of 7 Part 01 opening start stills (Route B Step 1)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent **non-maker** check of the **7 HOS 011 `J7016` / `J5678` Route B Part 01 opening start stills** (`P1:07a`, `P1:07b`, `P1:08`, `P1:09`, `P1:10`, `P1:11`, `P1:13`) minted by `gemini` at `0` Flow credits per Chief ruling on `J5678` (`orbit-with-ben:jobs/reviews/J5678/CHIEF_RULING.md`, commit `a1989b69dd`, 24 Dec 2026) and `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_retime_v02/MISSING_OPENING_FOOTAGE_SCOPE_v01.md`.\n\n### Rules\n- **Must be a non-maker:** `gemini` made all 7 stills and may NOT claim or judge them.\n- Inspect all 7 full-resolution PNGs (`1376x768`) AND comparison/overview sheets on NAS:\n  `/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/`\n  - `sheets/sheet_j7016_7stills_t1.jpg` (sha `3698a7d5d81bd4aed225385db51856aaf5b94fc38e4f43e6340755af33d05a81`)\n  - `P1_07a_start_t1.png` (sha `198c133ad4337e5cba93550c5cb90430af60353d2b28363f975d53c50d397dd7`) + `sheets/compare_P1_07a_ref_vs_t1.jpg`\n  - `P1_07b_start_t1.png` (sha `b2a544860520a6adc85ad7e15efb0a825d991f14ab07b2d21015334aa4d1db61`) + `sheets/compare_P1_07b_ref_vs_t1.jpg`\n  - `P1_08_start_t1.png` (sha `0859504e93f3a75a0d25e29f9fd61a072a8f66d422fb03df39263de54c8a8fa3`) + `sheets/compare_P1_08_ref_vs_t1.jpg`\n  - `P1_09_start_t1.png` (sha `66d063e8d064a1f7110c3547dd3a484605ceae71df74256593043463693cf0a2`) + `sheets/compare_P1_09_ref_vs_t1.jpg`\n  - `P1_10_start_t1.png` (sha `1f9accc027f33e7ab915ac59970979fcad777090817747cbc5b4a0cc89d06bb3`) + `sheets/compare_P1_10_ref_vs_t1.jpg`\n  - `P1_11_start_t1.png` (sha `1ed78527a05a6142b81b2ccaf5156e142e309538ce8c89bfdd1f56137b4277a0`) + `sheets/compare_P1_11_ref_vs_t1.jpg`\n  - `P1_13_start_t1.png` (sha `037b7d0ef0f9d0d19696ec4b92e5cd7e6049aeb10a8850446e7aa1e673039746`) + `sheets/compare_P1_13_ref_vs_t1.jpg`\n- Receipts and manifest: HOS PR `#1339` (`2bf7694d175e0477a65cd21b3de1936c8d94e9df`, `07_Edit-Project/J7016_opening_plates_v01/J7016_OPENING_STILLS_MANIFEST_v01.json` and `J7016_OPENING_STILLS_REPORT_v01.md`) and NAS `SHA256SUMS.txt` (`45/45 OK`).\n\n### Checks (per `MISSING_OPENING_FOOTAGE_SCOPE_v01.md` & `J5678` Chief ruling)\n1. **`P1:07a` (`30.28–34.30 s`):** wide shot of tiered wooden Boston operating theatre under domed skylight; doctors/observers seated quietly (not Rice 1859 \"packed\" crowd), mouths closed; warm daylight; no text/plaques, no Explorer.\n2. **`P1:07b` (`34.30–38.67 s`):** medium shot in Boston theatre: dentist holds J5667 two-necked glass ether globe (amber sponges inside, valved mouthpiece, NO third neck, NO visible vapour, NO text) to seated young man's mouth; character/house-style continuity with HOS 011.\n3. **`P1:08` (`38.67–43.68 s`):** white-haired senior surgeon in dark 1846 frock coat begins initial neck-procedure beat beside seated calm adult patient without flinching; no gore/injury/wound, no implied full-operation deep sleep, no text.\n4. **`P1:09` (`43.68–50.36 s`):** tiered wooden benches of Boston operating theatre showing period doctors/observers watching intently in daylight (non-packed, mouths closed, no notebook text, no Explorer). **Zoom-check observer mouths in front/middle rows closely** — maker flagged a couple of faces that may show slightly parted lips.\n5. **`P1:10` (`50.36–56.81 s`):** three framed period portraits side by side on dark wood-panelled wall, faces in shadow, single candle flickering below; strictly zero text or plaques.\n6. **`P1:11` (`56.81–63.32 s`):** candlelit 1800 laboratory table with period green oiled-silk gas bag and wooden/brass mouthpiece beside glass pneumatic flask (no modern rubber balloon, no visible vapour, no generated writing). **Zoom-check the small open notebook edge behind the bag and blurred wall note behind the shelf** for any pseudo-writing/text.\n7. **`P1:13` (`66.80–72.88 s`):** goose-quill pen resting on closed or blank-cream-page leather-bound 1800 notebook beside brass candlestick in warm candlelight; strictly zero handwriting or printed letters.\n8. **Receipts & hashes:** verify `SHA256SUMS.txt` `45/45 OK`, all 7 rows `0` Flow credits (`7932 -> 7932`), GBP 0, `16:9` `1376x768`, zero Explorer in any Part 01 frame. Save any zoomed QA crops on NAS `_qa_<job>/` (never in git).\n\n### Deliverables & Outcome Rule\n- Record **KEEP** or **FIX** (with exact concrete fault for any FIX) for all 7 rows in:\n  - `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7016_opening_plates_v01/J7016_OPENING_STILLS_DECISIONS_v01.json`\n  - `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7016_opening_plates_v01/J7016_OPENING_STILLS_REVIEW_v01.md`\n- Open a clean HOS records PR (no media in git), run `check_all.sh` + `status_board.py --check`, and post on HOS desk + OWB studio thread.\n- Per `J7016` / `J5678` Chief ruling:\n  - Any `FIX` still gets at most one corrected take (`t2`, 0 cr, followed by non-maker check), or falls back to the nearest cleared kept still of the same subject if take 2 also fails.\n  - Once all 7 stills are KEEP, `J7016` builds the 7 kept-still 2-cut slow pushes on NAS (`1920x1080`, `30 fps`, silent, `<= 4.00 s` per cut where row `> 4 s`) and records them in a HOS records PR for Chief.\n- Do not close `J7016` or `J5678`. This is not picture PASS or assembly release. GBP 0, nothing generated.\n",
+      "ref": "J7016; HOS PR #1339 (2bf7694d)",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T18:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T18:09Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Inspect all 7 full-res start stills and comparison sheets on NAS and record KEEP/FIX in a HOS PR",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Independent non-maker visual check of 7 new HOS 011 opening start stills"
     }
   ],
   "focus": [

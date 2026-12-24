@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7006 | mini | open | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
 | J7016 | mini | claimed | gemini | 2026-12-24T19:51Z | 011 picture · image · HOS 011 J5678: make 7 missing Part 01 opening plates as kept-still slow pushes (Route B) | a1989b69dd |
+| J7017 | mini | open | – | – | 011 picture · for claudecode · qa · HOS 011 J7016: non-maker check of 7 Part 01 opening start stills (Route B Step 1) | J7016; HOS PR #1339 (2bf7694d) |
 
 Recently finished:
 
