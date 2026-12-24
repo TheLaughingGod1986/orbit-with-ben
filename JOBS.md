@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6950 | any | blocked | gemini | – | chief · Chief PASS, stamp reviewedBy/reviewedAt, and merge PR #2270 (J6749 step 1 patterns) | 8015683402 |
 | J6953 | mini | open | – | – | 011 picture · for gemini · qa · HOS 011 J5668 batch 1: non-maker look at the 8 new scene clips | J5668 |
-| J6954 | mini | open | – | – | review · Verify condition for J5668 |  |
+| J6954 | mini | claimed | claudecode | 2026-12-24T04:19Z | review · Verify condition for J5668 |  |
 
 Recently finished:
 
