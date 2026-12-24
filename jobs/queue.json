@@ -155046,6 +155046,11 @@
           "at": "2026-12-24T02:18Z",
           "by": "relay",
           "what": "condition verification queued: J6954"
+        },
+        {
+          "at": "2026-12-24T02:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T10:00:00Z"
         }
       ],
       "remaining_action": "After J6953: read the displayed Omni price, then batch 2 of 8 with ~/_desk/J5668/tools/run_batch1.py as the template (run under nohup, not tmux: tmux gets NAS EPERM)",
@@ -155073,10 +155078,12 @@
         "note": "Batch 1 done: 8/8 Veo Lite clips harvested (P2:10a, P4:02b, P4:03b, P4:04b, P2:08a, P3:10a, P4:07a, P4:07b), 40 credits,"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Batch 2 may start only after the non-maker look J6953 at batch 1 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec)",
-        "check_at": "2026-12-24T03:18:04+00:00",
-        "recheck_task": "J6954"
+        "type": "input",
+        "condition": "NOT MET (J6954 check 24 Dec): batch 2 waits for the non-maker look J6953 at J5668 batch 1 (8 clips, 40 credits) to be done with no more than two of eight lost. J6953 is still open/unclaimed, no verdict recorded. Do not start batch 2 or spend more Flow credit until J6953 is done and its KEEP/FIX count is <=2 lost; >2 lost = stop and change the shots (Chief rulings 22/23/24 Dec).",
+        "check_at": "2026-12-24T10:00:00Z",
+        "last_recheck": "J6954",
+        "checked_at": "2026-12-24T02:19:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
