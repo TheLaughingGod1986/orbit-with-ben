@@ -263902,17 +263902,22 @@
           "at": "2026-12-24T06:53Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T06:53Z",
+          "by": "claudecode",
+          "what": "step 2 of 8 done: 06:55Z: batch PID 22618/22619 alive (child 82276, Part 02, P2:03.2 minting), 185/800 cr, bal 8590; local disk 4.0 GiB free"
         }
       ],
-      "remaining_action": "Monitor detached Flow Veo Lite batch (PID 22618/22619) through Parts 02-05 & Shorts (32/118 harvested; Part 01 22/22 done, Part 02 10/26, P2:03b.2 minting)",
+      "remaining_action": "Monitor detached Veo Lite batch through Parts 02-05 and Shorts (36/118 harvested)",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
         "step": 2,
         "of": 8,
-        "at": "2026-12-24T06:50Z",
-        "by": "gemini",
+        "at": "2026-12-24T06:53Z",
+        "by": "claudecode",
         "plan": [
           "Check inputs & build kept-still prompts",
           "Make & visually verify P1:01 oscilloscope clip",
@@ -263923,7 +263928,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "06:48Z pre-release check: 32/118 KEEP clips harvested & bit-for-bit NAS SHA-256 verified (raw=32/32, silent=32/32, bad=0"
+        "note": "06:55Z: batch PID 22618/22619 alive (child 82276, Part 02, P2:03.2 minting), 185/800 cr, bal 8590; local disk 4.0 GiB fr"
       },
       "taskKeys": [
         "HOS:137"
