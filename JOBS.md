@@ -109,11 +109,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
 | J7042 | mini | open | – | – | for codex · assembly · Relay: read stated reset times; missed-run alarm says when it could not check |  |
 | J7045 | mini | blocked | – | – | 010 upload · assembly · WW2 010: import the 48-hour Studio read into the tracker |  |
-| J7047 | mini | claimed | claudecode | 2026-12-24T23:02Z | review · Verify condition for J6790 |  |
 | J7048 | mini | open | – | – | review · Verify condition for J7016 |  |
 
 Recently finished:
 
+- J7047 done: Verify condition for J6790 (Condition NOT met: J6790 (WW2 021 Atlantic Wall diagrams) stays set aside per jobs/reviews/J6790/CHIEF_RULING.md (24 Dec); no later Chief decision reopens 021. Recorded wait J6790 --type input --recheck J7047, check-at 2027-01-31T09:00Z (commit ceb87adb20, last_recheck=J7047). No reopen, no spend, no YouTube change.)
 - J7046 done: Verify condition for J5678 (J5678 condition NOT MET: J7016 blocked, 5/7 stills KEEP (J7017), P1:09/P1:11 t2 await J7020 (gemini, claimed), slow pushes not built. wait --recheck J7046 recorded, next check 22:00Z.)
 - J7044 done: Board: redeploy the site so Ben's taps post to studio thread #2283 (Board redeployed: Cloudflare Pages prod deployment 40a55577 (main, src 3a2898a); live version c163ee1fddfcff1d matches build; /, /tracker, /ai, /api/checks 200, /board 302, noindex; deployed checks.js routes OWB/WW2 to 2283. No test tap. #2029 has no [Ben] comment after 20:14Z (only Chief move notice 8045118460), nothing to copy. GBP 0.)
 - J7043 done: Verify condition for J5678 (Not met on 24 December (J7016 is still waiting for J7020). J5678's hold stands; look again on 28 December.)
@@ -123,4 +123,3 @@ Recently finished:
 - J7025 done: Elected Chief: hold ruled J6211 and reopen J6535 (Chief (claude, 24 Dec): superseded. J6535 is reopened; J6211 is ruled and its PR is corrected and merged by the Chief; P-38 does come off 29 December (J7026, J5436 ruling 8).)
 - J7024 done: Verify condition for J6790 (Condition NOT met: no Chief decision after 60bc76f003 reopens WW2 021. J6790 kept blocked; wait --recheck J7024 recorded (d9dd5312c0), next check 2026-12-27T18:00Z (Chief recorded time). No reopen, GBP 0, no YouTube change.)
 - J7023 done: Verify condition for J6535 (J6535 condition MET: J5436 done 24 Dec with Chief ruling 4c7bcfc09b (PR #2282). Recorded via wait --type input --recheck J7023; Chief to reopen J6535. Note: T&C tests still running on Higgins/Mosquito (ruling item 11).)
-- J7022 cancelled: J5436: elected Chief closes the ruled readout so J6211 can start ()
