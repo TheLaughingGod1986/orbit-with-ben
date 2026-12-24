@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6974 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6978 | mini | blocked | – | – | for gemini · studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
 | J6979 | mini | claimed | claudecode | 2026-12-24T10:30Z | 012 upload · studio · WW2 012 Liberty Ships: Next card and one description sentence |  |
-| J6980 | mini | open | – | – | 012 upload · listing · WW2 012 Liberty Ships: Facebook link post, Sat 26 December 18:00Z |  |
+| J6980 | mini | claimed | gemini | 2026-12-24T10:41Z | 012 upload · listing · WW2 012 Liberty Ships: Facebook link post, Sat 26 December 18:00Z |  |
 | J6981 | mini | blocked | – | – | 010 upload · studio · WW2 010 Hobart's Funnies (vmGsNriZV4g): first 48 hours, needed by 19:00Z tonight |  |
 | J6982 | mini | open | – | – | 013 upload · listing · WW2 013 Ghost Army: pinned question, end-screen and card plan, thumbnail marks |  |
 | J6983 | mini | open | – | – | 019 upload · listing · WW2 019 P-38: listing package for cut v02b (captions, chapters, description) |  |
