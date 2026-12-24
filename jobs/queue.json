@@ -271273,20 +271273,35 @@
           "at": "2026-12-24T12:24Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T12:24Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Fresh job (no prior history); reusing HOS 128 J6862 assemble_v01 tool"
         }
       ],
-      "remaining_action": "HOS 137 Accidental Inventions: first cut (long + 2 Shorts)",
+      "remaining_action": "Porting the HOS 128 J6862 assembler to 137 inputs",
       "due": "2027-01-13T18:00:00Z",
       "kind": "assembly",
       "plain": "Assemble silent-bed first cut of HOS 137 long + 2 Shorts from 128 cleared clips & 4 code graphics, then lay in music bed",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-24T12:24Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Port HOS 128 assembler to 137",
+          "Render cut_v01 long + 2 Shorts (silent bed)",
+          "Run gates and fix fails",
+          "Store renders, hashes, HOS PR",
+          "Wait for music bed",
+          "Render cut_v02 with music + music_gate"
+        ],
+        "note": "Fresh job (no prior history); reusing HOS 128 J6862 assemble_v01 tool"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6996",
