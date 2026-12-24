@@ -272340,18 +272340,31 @@
           "at": "2026-12-24T15:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T15:08Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 011 J5668: record merges and Step 3 after J7007 ruling",
+      "remaining_action": "Inspecting HOS 011 Step 2 records, NAS files, and Flow state before merging #1332/#1333",
       "kind": "video",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-24T15:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Merge PR #1332 and #1333 and verify inputs",
+          "Prepare 9 kept-still slow-push clips",
+          "Generate 3 Omni 1.2 Flash takes on Flow",
+          "Open Step 3 records PR and verify NAS receipts",
+          "Queue non-maker check and update J5668 hold"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
