@@ -271044,13 +271044,13 @@
       "stage": "picture",
       "after": "J6991",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T12:01Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T10:44Z",
-      "result": "parked for Chief: HOS PR #1322 (ddf12dff) CLIP_DECISIONS_v02 128/128. 18 J6991 retries all pass tech (SHA raw+silent, audio 0, 1280x720, decode, stills; 90 cr -> 765/800, GBP 0, no Omni). Frame sheets + metrics only, no moving video. 10 KEEP full, 4 KEEP_WINDOW (P2:01b 3.00-7.00; P2:04.2 3.00-8.00 x1.06; P4:02.2 0.50-5.50 x1.184; P5:05.2 3.25-7.84), 4 CHIEF_CALL with recommended windows: P1:04d (heart still turns anatomical + smoke; rec 0.75-4.76), P4:03.3 (swirl wisps; rec accept 0-4.01), P4:04e.2 (note curls again; rec 0-2.50 x1.992), P4:04.1 (hand gesture, no touching; rec 0-4.49). Chief: picture PASS, rule on 4 rows, merge, edit kickoff. check_all 137 PASS.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T10:44Z",
@@ -271086,6 +271086,11 @@
           "at": "2026-12-24T12:07Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS PR #1322 (ddf12dff) CLIP_DECISIONS_v02 128/128. 18 J6991 retries all pass tech (SHA raw+silent, audio 0, 1280x720, decode, stills; 90 cr -> 765/800, GBP 0, no Omni). Frame sheets + metrics only, no moving video. 10 KEEP full, 4 KEEP_WINDOW (P2:01b 3.00-7.00; P2:04.2 3.00-8.00 x1.06; P4:02.2 0.50-5.50 x1.184; P5:05.2 3.25-7.84), 4 CHIEF_CALL with recommended windows: P1:04d (heart still turns anatomical + smoke; rec 0.75-4.76), P4:03.3 (swirl wisps; rec accept 0-4.01), P4:04e.2 (note curls again; rec 0-2.50 x1.992), P4:04.1 (hand gesture, no touching; rec 0-4.49). Chief: picture PASS, rule on 4 rows, merge, edit kickoff. check_all 137 PASS."
+        },
+        {
+          "at": "2026-12-24T12:18Z",
+          "by": "chief",
+          "what": "reopened: Chief review sweep FIX, do not merge HOS PR #1322 (ddf12dff) yet. Inspected the 18 t02 frame sheets in ~/_desk/J6992cc/sheets and the four approved start stills (SHA-256 matches STILL_DECISIONS_v03). Frame sheets only, not moving video.\n\nPASS as filed: the 10 KEEP retries and the 4 KEEP_WINDOW rows (P2:01b 3.00-7.00; P2:04.2 3.00-8.00 setpts 1.06; P4:02.2 0.50-5.50 setpts 1.184; P5:05.2 3.25-7.84). P4:04.1 CHIEF_CALL accepted as KEEP t02 0.00-4.49: the approved start still P4_04_1_t1.png already has the grey-haired scientist's hand raised, nobody touches the glassware, and all three scientists stay in frame.\n\nChange these three CHIEF_CALL rows to a 0-credit slow push on the approved start still. No new generation:\n- P1:04d: do not use t02 0.75-4.76. That window is an anatomical heart, and J6901 requires the simple stylised heart, never anatomical. Approved still P1_04d_t1.png is the stylised valentine. Slow push for 4.01 s.\n- P4:03.3: do not accept t02 0.00-4.01. Swirling wisps are visible in the light shaft, against J6901 plain dust motes only and no swirling wisps. Approved still P4_03_3_t2.png has dust only. Slow push for 4.01 s.\n- P4:04e.2: do not use t02 0.00-2.50 retimed setpts 1.992. The hanging note flutters and later curls, and 1.992x is far beyond the 1.21x edit retime already used on this film. Approved still P4_04e_2_t1.png shows the note hanging from the desk edge. Slow push for 4.98 s.\n\nUpdate CLIP_DECISIONS_v02.json on PR #1322 with those three still-push rows and P4:04.1 as KEEP, then park again for Chief picture PASS. 0 credits, GBP 0. The tests failure on #1322 is the pre-existing main pricing check."
         }
       ],
       "remaining_action": "park PR #1322 for Chief picture PASS",
@@ -271099,19 +271104,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-24T12:07Z",
-        "by": "claudecode",
-        "plan": [
-          "Verify hashes, specs and credits",
-          "Frame-sheet review of 18 retries",
-          "Build CLIP_DECISIONS_v02",
-          "PR and park for Chief"
-        ],
-        "note": "CLIP_DECISIONS_v02 128/128 in HOS PR #1322 (ddf12dff): 118 KEEP, 4 KEEP_WINDOW, 2 EDIT, 4 CHIEF_CALL"
-      },
       "taskKeys": [
         "HOS:137"
       ]
