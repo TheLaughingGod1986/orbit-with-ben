@@ -264331,9 +264331,14 @@
           "at": "2026-12-24T09:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T09:49Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Starting J6900 final 11 clips (117/128 already harvested, 620/800 cr spent, Flow lock free)"
         }
       ],
-      "remaining_action": "Mint final 11 Veo Lite clips after J6969 lands STILL_DECISIONS_v02.json, commit manifest PR & hand off to J6901",
+      "remaining_action": "Verify the 11 newly kept stills from STILL_DECISIONS_v02.json and build prompts_final11_v02.json",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
@@ -264342,11 +264347,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T09:47Z",
+        "of": 5,
+        "at": "2026-12-24T09:49Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify 11 stills and build prompts",
+          "Generate final 11 Veo Lite clips",
+          "Verify all 128 clips on NAS",
+          "Open HOS PR with manifest and status",
+          "Hand over to J6901 and report"
+        ],
+        "note": "Starting J6900 final 11 clips (117/128 already harvested, 620/800 cr spent, Flow lock free)"
       }
     },
     {
