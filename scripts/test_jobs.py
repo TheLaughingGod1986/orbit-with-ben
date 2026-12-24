@@ -582,6 +582,38 @@ class MacBookTakesTextJobs(unittest.TestCase):
         with mock.patch.dict(os.environ, {"MACBOOK_CDP": "9223,9222"}):
             self.assertEqual([jobs.macbook_portable(j, d) for j in d["jobs"]], [False, True])
 
+    def test_topic_wave_jobs_stay_on_the_mini_for_review_and_studio_even_when_cdp_is_up(self):
+        # J6976 (24 Dec 2026): pre-air lane checks (J6770/J6771) require scripts/topic_wave.py (YouTube Data API
+        # credentials in 07_Content-Ops/.env and shared 3,000-unit daily quota ledger on the Mac Mini).
+        d = queue(
+            ("mini", "HOS 013: 29 December pre-air lane check",
+             {"kind": "review", "repo": "hos", "film": "013", "stage": "upload"}),
+            ("mini", "HOS 013: pre-air Studio check with topic_wave.py",
+             {"kind": "studio", "repo": "hos", "film": "013", "stage": "upload"}),
+            ("mini", "HOS 013: Studio schedule and topic_wave review",
+             {"kind": "review", "repo": "hos", "film": "013", "stage": "upload"}),
+            ("mini", "WW2 019: pre-air lane check via topic_wave",
+             {"kind": "review", "repo": "ww2", "film": "019", "stage": "upload"}),
+            ("mini", "Nearest Star long: add end screen in Studio (do not run topic_wave.py)",
+             {"kind": "studio"}),
+        )
+        d["jobs"][0]["body"] = "Reading the lane from topic_wave.py (read only, never --write)."
+        d["jobs"][1]["body"] = "Verify schedule in Studio and run scripts/topic_wave.py --topic HOS:013."
+        d["jobs"][2]["body"] = "Check YouTube Studio schedule and run scripts/topic_wave.py."
+        d["jobs"][3]["body"] = "Run topic_wave for the 48-hour lane check."
+        d["jobs"][4]["body"] = "Add end screen in Studio; do not run topic_wave.py."
+        for cdp in ("", "9223,9222"):
+            with mock.patch.dict(os.environ, {"MACBOOK_CDP": cdp}):
+                self.assertFalse(jobs.macbook_portable(d["jobs"][0], d), f"review topic_wave.py CDP={cdp}")
+                self.assertFalse(jobs.macbook_portable(d["jobs"][1], d), f"studio topic_wave.py CDP={cdp}")
+                self.assertFalse(jobs.macbook_portable(d["jobs"][2], d), f"review+Studio topic_wave.py CDP={cdp}")
+                self.assertFalse(jobs.macbook_portable(d["jobs"][3], d), f"review topic_wave CDP={cdp}")
+                self.assertEqual(jobs.macbook_portable(d["jobs"][4], d), bool(cdp), f"prohibition CDP={cdp}")
+        for pat in (jobs.MINI_HARD, jobs.MINI_ONLY, jobs.STUDIO_BLOCK):
+            self.assertTrue(pat.search("scripts/topic_wave.py"))
+            self.assertTrue(pat.search("run topic_wave"))
+            self.assertFalse(pat.search("topic_wave_helper"))
+
     def test_the_macbook_claims_a_portable_mini_job_and_the_mini_still_can(self):
         d = queue(("mini", "Journey film 01: plan and linking script", {"kind": "script", "for_agent": "gemini"}))
         j = d["jobs"][0]
