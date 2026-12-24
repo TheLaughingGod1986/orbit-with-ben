@@ -275396,9 +275396,14 @@
           "at": "2026-12-24T21:33Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: stated_reset reads both 24 Dec lines; missed_runs retries once, says could not check; tests pass"
+        },
+        {
+          "at": "2026-12-24T21:35Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: PR #2287 open, tests pass"
         }
       ],
-      "remaining_action": "Open the PR and park for the Chief",
+      "remaining_action": "Chief review and merge of PR #2287",
       "due": "2026-12-30T18:00:00Z",
       "kind": "assembly",
       "plain": "Two small repairs: read agents' own reset times, and stop a false alarm",
@@ -275411,9 +275416,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-24T21:33Z",
+        "at": "2026-12-24T21:35Z",
         "by": "claudecode",
         "plan": [
           "Fix reset-time parsing",
@@ -275421,7 +275426,7 @@
           "Tests",
           "PR and park for Chief"
         ],
-        "note": "stated_reset reads both 24 Dec lines; missed_runs retries once, says could not check; tests pass"
+        "note": "PR #2287 open, tests pass"
       }
     },
     {
