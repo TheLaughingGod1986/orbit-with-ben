@@ -265574,9 +265574,14 @@
           "at": "2026-12-24T21:30Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: brief bars claudecode (maker of J6886 mint + compose) and gemini (set-up) from this non-maker review; dispatch handed it to claudecode anyway. Reroute to a non-maker (claude primary, codex or cursor). No review written."
+        },
+        {
+          "at": "2026-12-24T21:45Z",
+          "by": "chief",
+          "what": "condition recorded; next verification 2026-12-25T09:00:00Z"
         }
       ],
-      "remaining_action": "HOS 136 Trinity: non-maker phone check of 3 thumbnails (J6886, PR #1275)",
+      "remaining_action": "Close J6908 after the Chief phone check so J6909 can pick",
       "due": "2026-12-30T18:00:00Z",
       "kind": "review",
       "plain": "Checks the three Trinity thumbnails at phone size beside top performers and recommends one to launch and one to test",
@@ -265595,6 +265600,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Chief non-maker phone check is written: 05_Analytics/tests/panels/hos-136-trinity-thumbs/chief.md. Recommend launch A AIR ON FIRE?, test B MEASURED BY PAPER. J6908 is not closed yet because jobs.py next will not let chief claim it while the open reroute hides chief from the lane. Do not give it back to claudecode or gemini. PR #1275 stays open for J6909.",
+        "check_at": "2026-12-25T09:00:00Z"
       }
     },
     {
