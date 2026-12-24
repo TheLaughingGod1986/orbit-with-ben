@@ -272144,18 +272144,31 @@
           "at": "2026-12-24T14:40Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T14:41Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Merge record PRs #1330 and #1331, run Step-2 Batch B, and queue its non-maker check",
+      "remaining_action": "Checking J7004 ruling, PRs 1330 and 1331, and Batch A runner",
       "kind": "video",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T14:40Z",
+        "of": 5,
+        "at": "2026-12-24T14:41Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Merge records PRs 1330 and 1331",
+          "Verify Batch B stills and clean prompts",
+          "Run Flow Veo Lite Batch B (7 rows)",
+          "Commit Batch B receipts and records PR",
+          "Queue Batch B check and update J5668"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
