@@ -269750,10 +269750,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-24T09:39Z",
+      "eta": "2026-12-24T11:39Z",
       "created_by": "gemini",
       "created_at": "2026-12-24T09:37Z",
       "result": "",
@@ -269762,13 +269762,26 @@
           "at": "2026-12-24T09:37Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-24T09:39Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Run read-only topic_wave.py 7-day lane check for HOS 013 on the Mini and record laneChecks PR",
       "due": "2026-12-25T18:00:00Z",
       "kind": "studio",
       "plain": "Check the Darwin release lane on YouTube Data API (Mini only, read-only)",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-24T09:39Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6976",
