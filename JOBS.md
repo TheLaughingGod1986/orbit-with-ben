@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6963 | mini | open | – | – | 136 edit · for codex · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 | J6964 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-24 |  |
-| J6968 | mini | open | – | – | 137 picture · image · HOS 137 Accidental Inventions: remint 11 non-KEEP/policy stills (0 cr) | J6900 / STILL_DECISIONS_v01.json |
+| J6968 | mini | claimed | gemini | 2026-12-24T10:18Z | 137 picture · image · HOS 137 Accidental Inventions: remint 11 non-KEEP/policy stills (0 cr) | J6900 / STILL_DECISIONS_v01.json |
 | J6969 | mini | open (after J6968) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 11 reminted stills | J6900 / J6968 |
 | J6971 | mini | open | – | – | review · Verify condition for J4089 |  |
 | J6972 | mini | open | – | – | review · Verify condition for J5668 |  |
