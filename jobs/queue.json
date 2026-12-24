@@ -263952,17 +263952,22 @@
           "at": "2026-12-24T07:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T07:18Z",
+          "by": "claudecode",
+          "what": "step 3 of 8 done: 07:20Z monitor: run_all_kept.sh PID 22618 alive, Group 03 PID 59270; 52 VIDEO OK + 1 FAILED_POLICY (P2:05.3, 0 cr); spent 265/800 cr, GBP 0, no Omni; .done absent, no second copy started; disk 5.0 GiB free"
         }
       ],
-      "remaining_action": "Monitor detached Veo Lite batch through Parts 03-05 and Shorts (49/118 harvested; Group 02 done)",
+      "remaining_action": "Detached Flow batch making Part 03-05 and Shorts clips (52 made, P3:03b.1 minting)",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
         "step": 3,
         "of": 8,
-        "at": "2026-12-24T07:13Z",
-        "by": "gemini",
+        "at": "2026-12-24T07:18Z",
+        "by": "claudecode",
         "plan": [
           "Check inputs & build kept-still prompts",
           "Make & visually verify P1:01 oscilloscope clip",
@@ -263973,7 +263978,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "07:14Z: Part 01 (22/22) & Part 02 (25/26 + 1 FAILED_POLICY P2:05.3 0 cr) finished at 07:08:42Z; Part 03 running (2/21, P"
+        "note": "07:20Z monitor: run_all_kept.sh PID 22618 alive, Group 03 PID 59270; 52 VIDEO OK + 1 FAILED_POLICY (P2:05.3, 0 cr); spen"
       },
       "taskKeys": [
         "HOS:137"
