@@ -1167,5 +1167,126 @@ class FilmStoreOnTheNas(unittest.TestCase):
                 self.assertIsNone(mw.film_store())
 
 
+class MiniHeartbeatAlarm(unittest.TestCase):
+    """J6932: slot 1 checks the Mini heartbeat at most every 15 minutes via missed_runs and posts once per 22 hours."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.state = pathlib.Path(self.tmp.name)
+        for p in (
+            mock.patch.object(mw, "STATE", self.state),
+            mock.patch.object(mw, "SLOT", 1),
+            mock.patch.object(mw, "log"),
+        ):
+            p.start()
+            self.addCleanup(p.stop)
+
+    def fake_thread(self, initial=None):
+        comments = list(initial or [])
+        posts = []
+
+        class FakeThread:
+            PR = 264
+
+            @staticmethod
+            def api(method, path, body=None):
+                if method == "GET":
+                    return [{"body": b, "trusted": True} for b in comments]
+                if method == "POST":
+                    comments.append(body["body"])
+                    posts.append(body["body"])
+                    return {"id": len(comments)}
+                raise AssertionError(method)
+
+            @staticmethod
+            def trusted(comment):
+                return bool(comment.get("trusted"))
+
+        return FakeThread, posts
+
+    def test_fresh_beat_posts_nothing(self):
+        import missed_runs
+        thread, posts = self.fake_thread()
+        fresh = T0 - dt.timedelta(minutes=30)
+        with mock.patch.object(missed_runs, "last_seen", return_value=fresh):
+            self.assertFalse(mw.check_mini_heartbeat(now=T0, thread=thread))
+        self.assertEqual(posts, [])
+
+    def test_stale_beat_posts_one_alarm_with_duration_and_safe_steps(self):
+        import missed_runs
+        import test_no_private_network as net
+        thread, posts = self.fake_thread()
+        stale = T0 - dt.timedelta(hours=2)
+        with mock.patch.object(missed_runs, "last_seen", return_value=stale) as seen:
+            self.assertTrue(mw.check_mini_heartbeat(now=T0, thread=thread))
+            check_arg = seen.call_args[0][0]
+            self.assertEqual(check_arg["branch"], "mini-heartbeat")
+            self.assertEqual(check_arg["max_h"], 1.25)
+            self.assertEqual(check_arg["root"], mw.STUDIO)
+        self.assertEqual(len(posts), 1)
+        body = posts[0]
+        self.assertTrue(body.startswith("[alarm mini]"), body)
+        self.assertIn("2.0 h ago", body)
+        self.assertIn("stuck restart dialog at the machine", body)
+        self.assertIn("chief-relay", body)
+        self.assertIsNone(net.ADDRESS.search(body))
+        self.assertNotIn("/Users/", body)
+        self.assertNotIn(str(mw.HOME), body)
+
+    def test_stale_twice_still_posts_once(self):
+        import missed_runs
+        thread, posts = self.fake_thread()
+        stale = T0 - dt.timedelta(hours=2)
+        with mock.patch.object(missed_runs, "last_seen", return_value=stale) as seen:
+            self.assertTrue(mw.check_mini_heartbeat(now=T0, thread=thread))
+            # Inside the 15-minute throttle: does not even check again.
+            self.assertFalse(mw.check_mini_heartbeat(now=T0 + dt.timedelta(minutes=5), thread=thread))
+            self.assertEqual(seen.call_count, 1)
+            # Past 15 minutes: checks again, but missed_runs' 22-hour dedupe stops a second post.
+            self.assertFalse(mw.check_mini_heartbeat(now=T0 + dt.timedelta(minutes=20), thread=thread))
+            self.assertEqual(seen.call_count, 2)
+        self.assertEqual(len(posts), 1)
+
+    def test_already_posted_by_mini_means_macbook_does_not_post(self):
+        import missed_runs
+        thread, posts = self.fake_thread(initial=["[alarm mini] mini missed: last 1.5 h ago (window 1.25 h)."])
+        stale = T0 - dt.timedelta(hours=2)
+        with mock.patch.object(missed_runs, "last_seen", return_value=stale):
+            self.assertFalse(mw.check_mini_heartbeat(now=T0, thread=thread))
+        self.assertEqual(posts, [])
+
+    def test_unreadable_beat_posts_nothing(self):
+        import missed_runs
+        thread, posts = self.fake_thread()
+        with mock.patch.object(missed_runs, "last_seen", return_value=None):
+            self.assertFalse(mw.check_mini_heartbeat(now=T0, thread=thread))
+        self.assertEqual(posts, [])
+
+    def test_slot_two_never_posts(self):
+        import missed_runs
+        thread, posts = self.fake_thread()
+        stale = T0 - dt.timedelta(hours=2)
+        with mock.patch.object(mw, "SLOT", 2), \
+                mock.patch.object(missed_runs, "last_seen", return_value=stale) as seen:
+            self.assertFalse(mw.check_mini_heartbeat(now=T0, thread=thread))
+            seen.assert_not_called()
+        self.assertEqual(posts, [])
+
+    def test_network_error_or_missing_token_never_stops_worker_taking_jobs(self):
+        import missed_runs
+        stale = T0 - dt.timedelta(hours=2)
+        for err in (OSError("network down"), SystemExit("No GitHub token")):
+            with self.subTest(err=type(err).__name__):
+                (self.state / "macbook-mini-check.last").unlink(missing_ok=True)
+                with mock.patch.object(missed_runs, "last_seen", return_value=stale), \
+                        mock.patch.object(missed_runs, "post_misses", side_effect=err), \
+                        mock.patch.object(mw, "pull_main", return_value=""), \
+                        mock.patch.object(mw, "guards", return_value=[]), \
+                        mock.patch.object(mw, "run_ordinary", return_value="ran") as ordinary:
+                    self.assertEqual(mw.run_one(), "ran")
+                    ordinary.assert_called_once_with()
+
+
 if __name__ == "__main__":
     unittest.main()

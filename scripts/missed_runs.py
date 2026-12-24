@@ -83,7 +83,8 @@ def last_seen(check, fetch=True):
             return parse(out) if out else None
         except (ValueError, TypeError):
             return None
-    if fetch and git("fetch", "-q", "origin", check["branch"], root=root) is None:
+    refspec = f"+refs/heads/{check['branch']}:refs/remotes/origin/{check['branch']}"
+    if fetch and git("fetch", "-q", "origin", refspec, root=root) is None:
         return None
     raw = git("show", f"origin/{check['branch']}:heartbeat.json", root=root)
     try:
@@ -128,6 +129,27 @@ def recent_comments(thread, since):
     return out
 
 
+DEDUPE_H = 22
+
+
+def post_misses(found, now, checks=None, thread=None):
+    """Post each miss once per 22 h per check on the studio thread; returns posted keys."""
+    if not found:
+        return []
+    if thread is None:
+        import studio_thread as thread
+    since = (now - dt.timedelta(hours=DEDUPE_H)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    recent = recent_comments(thread, since)
+    posted = []
+    for m in found:
+        if not already_posted(m[0], now, recent):
+            body = line(*m, checks=checks)
+            thread.api("POST", f"/issues/{thread.PR}/comments", {"body": body})
+            posted.append(m[0])
+            recent.append(body)
+    return posted
+
+
 def main(argv=None):
     from engine_guard import require_active
     require_active(ROOT)
@@ -145,13 +167,8 @@ def main(argv=None):
     for l in lines:
         print(l)
     if a.post and found:
-        import studio_thread as thread
-        since = (now - dt.timedelta(hours=22)).strftime("%Y-%m-%dT%H:%M:%SZ")
-        recent = recent_comments(thread, since)
-        for m, l in zip(found, lines):
-            if not already_posted(m[0], now, recent):
-                thread.api("POST", f"/issues/{thread.PR}/comments", {"body": l})
-                print("posted", m[0])
+        for key in post_misses(found, now, checks=checks):
+            print("posted", key)
     return 1 if found else 0
 
 

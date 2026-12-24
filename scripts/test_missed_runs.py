@@ -179,5 +179,79 @@ class DetachedRecords(unittest.TestCase):
             self.assertIsNotNone(m.last_seen(other, fetch=False))
 
 
+class PostMissesAndBeatFetch(unittest.TestCase):
+    def test_post_misses_posts_once_and_dedupes_within_22_hours(self):
+        posted = []
+        since_seen = []
+
+        class FakeThread:
+            PR = 264
+
+            @staticmethod
+            def api(method, path, body=None):
+                if method == "GET":
+                    since_seen.append(path)
+                    return [{"body": b, "trusted": True} for b in posted]
+                if method == "POST":
+                    posted.append(body["body"])
+                    return {"id": len(posted)}
+                raise AssertionError(method)
+
+            @staticmethod
+            def trusted(comment):
+                return bool(comment.get("trusted"))
+
+        found = [("mini", 2.5, 1.25)]
+        self.assertEqual(m.post_misses(found, NOW, thread=FakeThread), ["mini"])
+        self.assertEqual(len(posted), 1)
+        self.assertTrue(posted[0].startswith("[alarm mini]"))
+        self.assertIn("since=2026-11-03T14:00:00Z", since_seen[0])  # 22 h before NOW
+        # Second call sees the first post in the 22 h window and does not post again.
+        self.assertEqual(m.post_misses(found, NOW + dt.timedelta(minutes=20), thread=FakeThread), [])
+        self.assertEqual(len(posted), 1)
+
+    def test_beat_last_seen_fetches_into_single_branch_clone_and_rejects_unreadable(self):
+        import json, subprocess, tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            def git(cwd, *args):
+                return subprocess.run(['git', '-C', str(cwd), *args], check=True,
+                                      capture_output=True, text=True).stdout.strip()
+            git(root, 'init', '-q', '--bare', '-b', 'main', str(root / 'origin.git'))
+            git(root, 'clone', '-q', str(root / 'origin.git'), str(root / 'writer'))
+            w = root / 'writer'
+            git(w, 'config', 'user.name', 'Test')
+            git(w, 'config', 'user.email', 'test@example.invalid')
+            git(w, 'commit', '--allow-empty', '-qm', 'init')
+            git(w, 'push', '-q', 'origin', 'main')
+            # Push a parentless mini-heartbeat branch like the Mini relay does.
+            def push_beat(content):
+                blob = subprocess.run(['git', '-C', str(w), 'hash-object', '-w', '--stdin'],
+                                      input=content, check=True, capture_output=True, text=True).stdout.strip()
+                tree = subprocess.run(['git', '-C', str(w), 'mktree'],
+                                      input=f"100644 blob {blob}\theartbeat.json\n",
+                                      check=True, capture_output=True, text=True).stdout.strip()
+                commit = subprocess.run(['git', '-C', str(w), 'commit-tree', tree, '-m', 'beat'],
+                                        check=True, capture_output=True, text=True).stdout.strip()
+                git(w, 'push', '-q', '-f', 'origin', f'{commit}:refs/heads/mini-heartbeat')
+
+            push_beat(json.dumps({"at": "2026-11-04T11:30:00Z"}) + "\n")
+            # Shallow single-branch clone of main only (like the MacBook worker's STUDIO clone).
+            git(root, 'clone', '-q', '--depth', '1', '--single-branch', '-b', 'main',
+                str(root / 'origin.git'), str(root / 'worker'))
+            check = dict(m.CHECKS["mini"], root=root / 'worker')
+            self.assertEqual(m.last_seen(check, fetch=True), dt.datetime(2026, 11, 4, 11, 30, tzinfo=UTC))
+            # Unreadable JSON returns None.
+            push_beat("not-json\n")
+            self.assertIsNone(m.last_seen(check, fetch=True))
+            # Failed fetch returns None even when an older remote-tracking ref exists.
+            push_beat(json.dumps({"at": "2026-11-04T09:00:00Z"}) + "\n")
+            self.assertIsNotNone(m.last_seen(check, fetch=True))
+            with patch.object(m, 'git', return_value=None) as g:
+                self.assertIsNone(m.last_seen(check, fetch=True))
+                self.assertEqual(g.call_count, 1)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)
