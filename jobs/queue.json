@@ -266259,10 +266259,10 @@
       "stage": "picture",
       "after": "J6940",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-24T00:40Z",
+      "eta": "2026-12-24T02:40Z",
       "created_by": "gemini",
       "created_at": "2026-12-24T00:38Z",
       "result": "",
@@ -266276,6 +266276,11 @@
           "at": "2026-12-24T00:39Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-24T00:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-24T00:40Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Independently inspect P4_53b_lite8s_t03_silent.mp4 (non-maker, not gemini) and commit CLIP_DECISION_P4_53b_t03_v01.json in a small HOS PR",
@@ -266289,7 +266294,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-24T00:40Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [

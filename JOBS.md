@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6934 | mini | open (after J5436) | – | – | 012  · facts · Liberty Ships: written forecast and two lists of ten likely neighbour videos before release |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6943 | mini | blocked | claudecode | – | HOS:011 picture · for claudecode · qa · HOS 011: non-maker check of P5:02b take 2 start still (J6855) |  |
-| J6944 | mini | open (after J6940) | – | – | 136 picture · qa · HOS 136 Trinity: non-maker QA of P4:53b t03 Veo Lite clip (J6940, PR #1294) |  |
+| J6944 | mini | claimed | claudecode | 2026-12-24T02:40Z | 136 picture · qa · HOS 136 Trinity: non-maker QA of P4:53b t03 Veo Lite clip (J6940, PR #1294) |  |
 
 Recently finished:
 
