@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6934 | mini | open (after J5436) | – | – | 012  · facts · Liberty Ships: written forecast and two lists of ten likely neighbour videos before release |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6963 | mini | open | – | – | 136 edit · for codex · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
-| J6964 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-24 |  |
+| J6964 | mini | claimed | gemini | 2026-12-24T08:51Z | studio · Field Order History channel totals read 2026-12-24 |  |
 
 Recently finished:
 
