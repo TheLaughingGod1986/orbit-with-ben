@@ -275000,9 +275000,14 @@
           "at": "2026-12-24T20:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T20:22Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Build, deploy, check the taps go to #2283",
+      "remaining_action": "Build the board site from a clean main worktree and deploy it",
       "due": "2026-12-25T08:00:00Z",
       "kind": "assembly",
       "plain": "Update the studio board so Ben's taps reach the agents' new message thread",
@@ -275013,8 +275018,11 @@
         "of": 3,
         "at": "2026-12-24T20:22Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Build and deploy board",
+          "Verify live version and endpoints",
+          "Copy late Ben comments to 2283"
+        ]
       }
     },
     {
