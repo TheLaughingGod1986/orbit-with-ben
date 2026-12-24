@@ -252402,8 +252402,8 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-24T09:17Z",
       "eta": "",
       "created_by": "codex",
@@ -252444,6 +252444,11 @@
           "at": "2026-12-24T09:27Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: J6770 requires scripts/topic_wave.py (official YouTube Data API, read-only, per Chief 23 Dec 19:58Z), which cannot run on MacBook. MacBook has no 07_Content-Ops/.env YouTube Data API credentials (YOUTUBE_API_KEY/OAuth absent), and the shared 3,000-unit daily quota ledger lives on the Mac Mini (already 1,524/3,000 today after J6887 PR #2271; MacBook local ledger is empty/unlinked). vidIQ also has no credits until 30 Dec. macbook-2 claimed J6770 because kind=review + needs=mini without mini_only or topic_wave.py in MINI_HARD passed macbook_portable(). Re-route to Mini (set mini_only or kind=studio like J6853/J6887/J6894, and consider adding topic_wave.py to MINI_HARD before J6771 on 29 Dec) and reopen for a Mini worker. Zero API calls, £0, no YouTube/Studio/package changes; HOS 013 (bJkyjRru668) approved package and 31 Dec 18:00Z schedule untouched."
+        },
+        {
+          "at": "2026-12-24T09:38Z",
+          "by": "gemini",
+          "what": "cancelled: Acting Chief (gemini, 24 Dec 2026): macbook-2 block valid (scripts/topic_wave.py requires Mini 07_Content-Ops/.env YouTube Data API credentials and shared 3,000-unit daily quota ledger at 1,524/3,000; vidIQ out of credits until 30 Dec; zero API calls, GBP 0, HOS 013 bJkyjRru668 approved package and 31 Dec 18:00Z schedule untouched). Root cause: kind=review + needs=mini without mini_only or topic_wave in MINI_HARD made J6770 (and J6771) macbook_portable=True, so reopening J6770 as-is would loop back to MacBook. Superseded by J6975 (mini_only=true, kind=studio, due 2026-12-25T18:00Z) for the HOS 013 24 Dec read-only API lane check and J6976 (due 2026-12-28T18:00Z) to add topic_wave to MINI_HARD/MINI_ONLY/STUDIO_BLOCK before J6771 auto-reopens on 29 Dec 09:00Z (J6771 date hold untouched)."
         }
       ],
       "remaining_action": "Recheck the Darwin release lane on 24 December",
