@@ -272967,9 +272967,14 @@
           "at": "2026-12-24T17:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T17:06Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7015 as gemini (acting Chief); starting 48h retention autopsy for WW2:010 (vmGsNriZV4g)"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on vmGsNriZV4g, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/vmGsNriZV4g_48h.md",
+      "remaining_action": "Inspect 48h metrics, RSI benchmarks, and funnel data for vmGsNriZV4g",
       "due": "2026-12-25T05:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -272981,12 +272986,21 @@
       "plain": "Analyse why viewers stayed or left on \"Britain Forced Out Its Best Tank General. Then It Needed\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T17:05Z",
+        "of": 5,
+        "at": "2026-12-24T17:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect metrics & Studio 48h read",
+          "Locate master & cut watch clips",
+          "Watch clips with video+audio",
+          "Write autopsy report & learnings",
+          "Commit, verify & report"
+        ],
+        "note": "Claimed J7015 as gemini (acting Chief); starting 48h retention autopsy for WW2:010 (vmGsNriZV4g)"
+      },
+      "taskKeys": [
+        "WW2:010"
+      ]
     }
   ],
   "focus": [
