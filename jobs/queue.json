@@ -155026,9 +155026,14 @@
           "at": "2026-12-24T02:03Z",
           "by": "claudecode",
           "what": "step 2 of 7 done: Runner ported: ~/_desk/J5668/tools/run_batch1.py (011 Flow project 50cd9bba, state ~/_desk/state/flow/hos011-j5668-clips, NAS 04_Generated-Clips/J5668_clips_v01). Offline dry run OK: 8/8 stills hash-match, prompts carry the required line, no reword retries. 0 credits so far"
+        },
+        {
+          "at": "2026-12-24T02:17Z",
+          "by": "claudecode",
+          "what": "step 3 of 7 done: Batch 1 done: 8/8 Veo Lite clips harvested (P2:10a, P4:02b, P4:03b, P4:04b, P2:08a, P3:10a, P4:07a, P4:07b), 40 credits, balance 8925->8885, each debit exactly 5; NAS 04_Generated-Clips/J5668_clips_v01; receipts on HOS PR #1299 (c9a6d037). Non-maker look queued as J6953 for gemini"
         }
       ],
-      "remaining_action": "Batch 1: 8 Veo Lite clips (5 cr each, 40 cr) under the 9222 lock, then a non-maker look",
+      "remaining_action": "Wait for the non-maker look J6953 at batch 1, then read the Omni price and start batch 2",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155037,9 +155042,9 @@
         "HOS:011"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 7,
-        "at": "2026-12-24T02:03Z",
+        "at": "2026-12-24T02:17Z",
         "by": "claudecode",
         "plan": [
           "Hash-verify kept stills + batch 1 plan",
@@ -155050,7 +155055,7 @@
           "P5:02b + remaining rows",
           "Deliverables + J5662 handoff"
         ],
-        "note": "Runner ported: ~/_desk/J5668/tools/run_batch1.py (011 Flow project 50cd9bba, state ~/_desk/state/flow/hos011-j5668-clips"
+        "note": "Batch 1 done: 8/8 Veo Lite clips harvested (P2:10a, P4:02b, P4:03b, P4:04b, P2:08a, P3:10a, P4:07a, P4:07b), 40 credits,"
       }
     },
     {
