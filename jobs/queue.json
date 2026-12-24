@@ -275386,9 +275386,14 @@
           "at": "2026-12-24T21:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T21:32Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Two fixes with tests",
+      "remaining_action": "Fix chief_relay.stated_reset for the two reset lines",
       "due": "2026-12-30T18:00:00Z",
       "kind": "assembly",
       "plain": "Two small repairs: read agents' own reset times, and stop a false alarm",
@@ -275402,11 +275407,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T21:31Z",
+        "of": 4,
+        "at": "2026-12-24T21:32Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fix reset-time parsing",
+          "Missed-run retry + could-not-check",
+          "Tests",
+          "PR and park for Chief"
+        ]
       }
     },
     {
