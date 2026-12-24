@@ -271843,14 +271843,19 @@
           "at": "2026-12-24T13:51Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Minted P3:04b take 2 (1376x768, 1075220 B, sha 0e86d53178741d1b, 0 cr, bal 8010->8010); sheets + 14/14 NAS SHA256SUMS OK"
+        },
+        {
+          "at": "2026-12-24T13:53Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Opened HOS PR #1328 (d175b945, check_all.sh ALL CHECKS PASS, status_board OK); cleaned up worktree"
         }
       ],
-      "remaining_action": "Commit records PR in HOS (no media in git) and verify checks",
+      "remaining_action": "Queue non-maker check of P3:04b take 2, post desk and thread reports, and close J7001",
       "kind": "image",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-24T13:51Z",
+        "at": "2026-12-24T13:53Z",
         "by": "gemini",
         "plan": [
           "Merge HOS PRs #1325 and #1326",
@@ -271859,7 +271864,7 @@
           "Save, hash, archive still and open records PR",
           "Queue non-maker review and post desk report"
         ],
-        "note": "Minted P3:04b take 2 (1376x768, 1075220 B, sha 0e86d53178741d1b, 0 cr, bal 8010->8010); sheets + 14/14 NAS SHA256SUMS OK"
+        "note": "Opened HOS PR #1328 (d175b945, check_all.sh ALL CHECKS PASS, status_board OK); cleaned up worktree"
       },
       "taskKeys": [
         "HOS:011"
