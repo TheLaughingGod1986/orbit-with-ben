@@ -272162,14 +272162,19 @@
           "at": "2026-12-24T14:54Z",
           "by": "gemini",
           "what": "step 2 of 5 done: 6/7 harvested cleanly (7980->7950): P5:02a, P5:02b, P5:03b, P5:04b, P5:07b, P5:09a; P5:15a t02 running now"
+        },
+        {
+          "at": "2026-12-24T14:55Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Harvested 7/7 Batch B clips (35 cr, 7980->7945, Step-2 65/70, J5668 215/400); all 1280x720 24fps 192f silent decode=True"
         }
       ],
-      "remaining_action": "Finishing final clip (P5:15a t02) of Flow Veo Lite Batch B",
+      "remaining_action": "Writing Batch B manifest, report, and opening HOS records PR",
       "kind": "video",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-24T14:54Z",
+        "at": "2026-12-24T14:55Z",
         "by": "gemini",
         "plan": [
           "Merge records PRs 1330 and 1331",
@@ -272178,7 +272183,7 @@
           "Commit Batch B receipts and records PR",
           "Queue Batch B check and update J5668"
         ],
-        "note": "6/7 harvested cleanly (7980->7950): P5:02a, P5:02b, P5:03b, P5:04b, P5:07b, P5:09a; P5:15a t02 running now"
+        "note": "Harvested 7/7 Batch B clips (35 cr, 7980->7945, Step-2 65/70, J5668 215/400); all 1280x720 24fps 192f silent decode=True"
       },
       "taskKeys": [
         "HOS:011"
