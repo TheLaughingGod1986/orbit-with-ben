@@ -275382,13 +275382,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T21:31Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-24T20:03Z",
-      "result": "parked for Chief: PR #2287 (stated_reset reads 'Resets in 48h41m20s' and 'try again at Dec 26th, 2026 10:06 PM'; missed_runs retries a failed read once then says 'could not check'; tests pass) needs review and merge",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T20:03Z",
@@ -275424,6 +275424,11 @@
           "at": "2026-12-24T21:35Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR #2287 (stated_reset reads 'Resets in 48h41m20s' and 'try again at Dec 26th, 2026 10:06 PM'; missed_runs retries a failed read once then says 'could not check'; tests pass) needs review and merge"
+        },
+        {
+          "at": "2026-12-24T21:42Z",
+          "by": "chief",
+          "what": "reopened: Chief ruling 118ae30630: PASS, PR #2287 merged 57ad390c74e1. Closing after the ruling."
         }
       ],
       "remaining_action": "Chief review and merge of PR #2287",
@@ -275437,20 +275442,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-24T21:35Z",
-        "by": "claudecode",
-        "plan": [
-          "Fix reset-time parsing",
-          "Missed-run retry + could-not-check",
-          "Tests",
-          "PR and park for Chief"
-        ],
-        "note": "PR #2287 open, tests pass"
-      }
+      "open_claim": true
     },
     {
       "id": "J7043",
