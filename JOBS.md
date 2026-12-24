@@ -99,11 +99,24 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7006 | mini | open | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
-| J7014 | mini | claimed | claudecode | 2026-12-24T17:21Z | studio · First-day check at 48 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) |  |
 | J7015 | mini | open (after J7014) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Britain Forced Out Its Best Tank General. Then It Needed Him for" (vmGsNriZV4g) |  |
 
 Recently finished:
 
+- J7014 done: First-day check at 48 h: "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) (48 h first-day check read 2026-12-24T17:03Z on FOH Studio CDP 9222 (channel UCu94mInMFosxu3W0H6jlI6Q confirmed; brief's 9224 is HOS). Step 1: Public; Restrictions none; SD/HD/4K complete; description matches 11_Upload-Package/DESCRIPTION_v02.txt (every line present); long, no Related field; pinned question UgziOMnwn0PCN5Wsja14AaABAg verified signed-out ('Pinned by @FieldOrderHistory', text present). No faults. No 'than usual' line in Studio, so --typical omitted; avg viewed from Overview 'Average view duration 16:52 (71%)'; likes 0 from Engagement tab. judge output:
+"Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day" (vmGsNriZV4g) · Field Order History · long · went live Tue 22 Dec 17:00 London
+At 48 h: views 9 · Studio rank 5 of 10 · impressions 55 · click rate 0.0% · pinned question there · average viewed 71.0%
+
+Verdict: AHEAD
+  - 9 views at 48 h; the last 9 checked at the same age had 5 (median).
+  - Studio ranks it 5 of 10 against our latest videos at the same age.
+  - By the next morning it had 2 views; the 9 before it had 3 (median).
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.)
 - J7013 done: HOS 011 J5668: merge Step-3 record #1336 and reopen J5668 after J7012 ruling (Merged HOS PR #1336 at exact head 4a088ad2 via safe_pr_merge.py (HOS main merge 2e0535a3, 5/5 checks pass, 0 privacy hits) and reopened J5668 as elected acting Chief gemini per J7012 ruling bec697dbf9. J5668 is now open to finish 38-row deliverables and J5662/J5669 handoff. GBP 0, 0 Flow credits, no generation/upload/schedule change, not picture PASS; Ben's final watch stands.)
 - J7012 done: Verify condition for J5668 (J5668 condition MET: J7011 done; NAS P3:06b still push sha 431fcb03 verified; HOS records PR #1336 (4a088ad2) open, checks pass. wait --recheck J7012 recorded on J5668. Chief: merge HOS #1336 at 4a088ad2, then reopen J5668.)
 - J7011 done: HOS 011 J5668: record merges and Step-3 finalize after J7009 ruling (done)
@@ -113,4 +126,3 @@ Recently finished:
 - J7007 done: HOS 011 J5668 Step 2: non-maker check of Veo Lite Batch B (7 Part 5 rows) (Closed stale blocked status (acting Chief gemini): Chief of Staff ruling already recorded at 15:05Z in jobs/reviews/J7007/CHIEF_RULING.md (commit a8de941c27, KEEP 0 / FIX 7, Step-3 12-row plan); HOS PR #1332 (3bb47694) & #1333 (80144241) already merged and Step 3 executed in J7008 (done 15:21Z, PR #1334); NAS SHA256SUMS_STEP2_BATCH_B.txt 14/14 OK; no maker re-judgment by gemini. Next Chief duty is J7009 (Step-3 non-maker check, PR #1335). J5668 remains held. GBP 0, 0 cr.)
 - J7005 done: HOS 011 J5668: record merges and Step-2 Veo Lite Batch B after J7004 ruling (done)
 - J7004 done: HOS 011 J5668 Step 2: non-maker check of Veo Lite Batch A (6 rows, P3:04b excluded) (Non-maker check done, HOS PR #1331 (parked for Chief ruling + merge). 12/12 SHA OK. KEEP P2:08a (0-7.60), P3:03b (0-4.58). FIX P3:06b (mouthpiece detaches ~3.5s, clean 0-3.0), P3:07a (snow ~3s, clean 0-2.5), P4:03b (wisp+snow ~1s, clean 0-0.5), P4:05b (snow ~1.5s, clean 0-1.0). Sampled frames/crops only, no playback. QA NAS _qa_J7004. GBP 0, 0 cr. Batch B not started.)
-- J7003 done: HOS 011 J5668: record merges and Step-2 Veo Lite Batch A, excluding P3:04b after J7002 FIX (Merged HOS PR #1328 (2d3df7bd) and #1329 (a3656301) via safe_pr_merge.py; excluded P3:04b (0 takes/0 cr); harvested Step-2 Veo 3.1 Lite Batch A 6/6 (P2:08a, P3:03b, P3:06b, P3:07a, P4:03b, P4:05b using kept Step-1 still c256eb29; 30 cr, 8010->7980, Step-2 30/70, cum 180/400, GBP 0, 12/12 NAS SHA-256 OK); opened HOS record PR #1330 (a5fc9ae6); queued non-maker Batch A QA J7004 (--for claudecode); updated J5668 hold to wait on J7004 (J5668 remains open); posted HOS desk and OWB thread reports.)
