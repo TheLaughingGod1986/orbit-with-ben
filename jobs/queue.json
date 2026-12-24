@@ -1,5 +1,5 @@
 {
-  "next_id": 6958,
+  "next_id": 6960,
   "jobs": [
     {
       "id": "J0886",
@@ -155146,6 +155146,11 @@
           "at": "2026-12-24T03:30Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T08:00:00Z"
+        },
+        {
+          "at": "2026-12-24T03:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J6958"
         }
       ],
       "remaining_action": "Waiting for the non-maker look J6957 at batch 3 before batch 4",
@@ -155171,7 +155176,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Batch 4 (and the one authorised P3:04b reword) may start only after the non-maker look J6957 at batch 3 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec + J6956). Batch 3 receipts: HOS PR #1308",
-        "check_at": "2026-12-24T08:00:00Z"
+        "check_at": "2026-12-24T04:30:35+00:00",
+        "recheck_task": "J6958"
       }
     },
     {
@@ -263379,6 +263385,11 @@
           "at": "2026-12-23T21:30Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T03:30:00Z"
+        },
+        {
+          "at": "2026-12-24T03:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J6959"
         }
       ],
       "remaining_action": "After J6859 releases studio-9222.lock: recover P1:06a.4 via ~/_desk/J6897/run_stills_137.py recover, relaunch detached chain.sh for remaining 101 stills + part sheets, then status.json PR",
@@ -263405,10 +263416,11 @@
       "hold": {
         "type": "input",
         "condition": "MET at 21:29Z (J6926 check by claudecode): ~/_desk/logs/J6859-clips.done = 0 written 21:01:52Z, log ends ALL PARTS 01-06 COMPLETE, PIDs 55864/55869 gone, J6859 done; no Flow driver process running, no claimed image/video job, last Flow writes J6877-take2 21:19Z and J6922-remint 21:24Z both finished (.done present); studio-9222 Flow tab idle. Gates unchanged (stills only, 0 cr, GBP 0, PR #1263 prompt set). Note: earlier J6897 stills run ended exit 11 at 18:32Z (180 s still timeout) - resume from ~/_desk/logs/J6897-stills.log and NAS 137 folder, do not remint saved rows. Chief to run: jobs.py reopen J6897 --reason \"J6926: J6859 clips finished, Flow 9222 free\"",
-        "check_at": "2026-12-24T03:30:00Z",
+        "check_at": "2026-12-24T04:30:35+00:00",
         "last_recheck": "J6926",
         "checked_at": "2026-12-23T21:30:00+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6959"
       }
     },
     {
@@ -267650,6 +267662,68 @@
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the third batch of remade Surgery scene clips before more are made"
+    },
+    {
+      "id": "J6958",
+      "title": "Verify condition for J5668",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5668: Batch 4 (and the one authorised P3:04b reword) may start only after the non-maker look J6957 at batch 3 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec + J6956). Batch 3 receipts: HOS PR #1308. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5668 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T03:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T03:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for the non-maker look J6957 at batch 3 before batch 4",
+      "kind": "review",
+      "recheck_of": "J5668",
+      "due": "2026-12-24T04:30:35+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6959",
+      "title": "Verify condition for J6897",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6897: MET at 21:29Z (J6926 check by claudecode): ~/_desk/logs/J6859-clips.done = 0 written 21:01:52Z, log ends ALL PARTS 01-06 COMPLETE, PIDs 55864/55869 gone, J6859 done; no Flow driver process running, no claimed image/video job, last Flow writes J6877-take2 21:19Z and J6922-remint 21:24Z both finished (.done present); studio-9222 Flow tab idle. Gates unchanged (stills only, 0 cr, GBP 0, PR #1263 prompt set). Note: earlier J6897 stills run ended exit 11 at 18:32Z (180 s still timeout) - resume from ~/_desk/logs/J6897-stills.log and NAS 137 folder, do not remint saved rows. Chief to run: jobs.py reopen J6897 --reason \"J6926: J6859 clips finished, Flow 9222 free\". Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6897 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T03:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T03:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After J6859 releases studio-9222.lock: recover P1:06a.4 via ~/_desk/J6897/run_stills_137.py recover, relaunch detached chain.sh for remaining 101 stills + part sh",
+      "kind": "review",
+      "recheck_of": "J6897",
+      "due": "2026-12-24T04:30:35+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
