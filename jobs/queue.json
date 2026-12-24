@@ -155021,9 +155021,14 @@
           "at": "2026-12-24T02:00Z",
           "by": "claudecode",
           "what": "step 1 of 7 done: Resumed: J6947 Trinity retries done, so batch 1 can open; porting runner now. 0 credits so far"
+        },
+        {
+          "at": "2026-12-24T02:03Z",
+          "by": "claudecode",
+          "what": "step 2 of 7 done: Runner ported: ~/_desk/J5668/tools/run_batch1.py (011 Flow project 50cd9bba, state ~/_desk/state/flow/hos011-j5668-clips, NAS 04_Generated-Clips/J5668_clips_v01). Offline dry run OK: 8/8 stills hash-match, prompts carry the required line, no reword retries. 0 credits so far"
         }
       ],
-      "remaining_action": "Port the J6947 Flow runner to HOS 011, dry run, then batch 1 of 8 clips",
+      "remaining_action": "Batch 1: 8 Veo Lite clips (5 cr each, 40 cr) under the 9222 lock, then a non-maker look",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155032,20 +155037,20 @@
         "HOS:011"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 7,
-        "at": "2026-12-24T02:00Z",
+        "at": "2026-12-24T02:03Z",
         "by": "claudecode",
         "plan": [
-          "Inventory kept start stills",
-          "Batch 1 prompts + runner",
-          "Batch 1 Flow (8 clips)",
-          "Batch 2",
-          "Batch 3",
-          "Batch 4 + P5:02b",
+          "Hash-verify kept stills + batch 1 plan",
+          "Port Flow runner to 011 + dry run",
+          "Batch 1: 8 Lite clips (40 cr)",
+          "Non-maker look at batch 1",
+          "Batches 2-4 (Omni price read first)",
+          "P5:02b + remaining rows",
           "Deliverables + J5662 handoff"
         ],
-        "note": "Resumed: J6947 Trinity retries done, so batch 1 can open; porting runner now. 0 credits so far"
+        "note": "Runner ported: ~/_desk/J5668/tools/run_batch1.py (011 Flow project 50cd9bba, state ~/_desk/state/flow/hos011-j5668-clips"
       }
     },
     {
