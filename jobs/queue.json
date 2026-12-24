@@ -1,5 +1,5 @@
 {
-  "next_id": 6992,
+  "next_id": 6993,
   "jobs": [
     {
       "id": "J0886",
@@ -270779,6 +270779,35 @@
       "remaining_action": "Mint 18 retry Veo 3.1 - Lite clips (90 cr -> 765/800) and open HOS PR",
       "due": "2027-01-11T18:00:00Z",
       "kind": "video"
+    },
+    {
+      "id": "J6992",
+      "title": "HOS 137 Accidental Inventions: non-maker check of the 18 retry clips and final clip list",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent **non-maker** moving-video / frame-sheet QA of the **18 retry Veo 3.1 - Lite clips** for HOS 137 Accidental Inventions (`CLIPS_MANIFEST_v02.json`), merging them with the 108 Chief-kept clips and 2 edit-only clips (`P1:05a` `0.00–4.75 s -> 5.75 s`, `S01:R3` `0.00–4.25 s -> 5.10 s`) from `CLIP_DECISIONS_v01.json` + `CHIEF_CLIP_RULING_J6901_v01.md` into the final `CLIP_DECISIONS_v02.json` (128/128 rows).\n\n### Rules\n- **Must be a non-maker:** do NOT claim if you ran the 18-clip retry job.\n- Inspect every one of the 18 `t02` silent MP4 clips on NAS (`clips_v01/`) across its full required edit window beside its spoken line, prompt fix, and `t01` fault (`P1:04a.1`, `P1:04c.2`, `P1:04d`, `P1:06.2`, `P1:06.3`, `P2:01b`, `P2:04.2`, `P3:03d.2`, `P3:03e.1`, `P4:02.1`, `P4:02.2`, `P4:03.3`, `P4:04.1`, `P4:04d.2`, `P4:04e.2`, `P5:02c.2`, `P5:05.2`, `P5:05a.3`). State honestly whether you inspected moving video (`moving_video_input`) or still frame sheets + metrics only.\n- Verify bit-for-bit SHA-256, `audio=0`, `1280x720`, `decode_ok=True`, `still_mismatch=0`, and total Flow credit spend (`<= 765 / 800`, GBP 0, zero Omni).\n- For any row whose `t02` still has a defect, note whether a clean sub-window or `t01` fallback exists (remember: 1 retry per row already used; stay inside the 800-cr hard cap).\n- Publish `07_Edit-Project/CLIP_DECISIONS_v02.json` (128/128 rows with exact usable time windows for edit assembly) in a clean HOS PR (no media in git) and park for Chief `picture` PASS and edit kickoff. GBP 0, nothing generated.\n",
+      "ref": "HOS PR #1317 (ba96043b)",
+      "film": "137",
+      "stage": "picture",
+      "after": "J6991",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T10:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T10:44Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Non-maker QA of the 18 retry clips -> CLIP_DECISIONS_v02.json",
+      "due": "2027-01-11T18:00:00Z",
+      "kind": "qa"
     }
   ],
   "focus": [
