@@ -100,11 +100,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7006 | mini | open | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
 | J7007 | mini | blocked | claudecode | – | 011 picture · for claudecode · qa · HOS 011 J5668 Step 2: non-maker check of Veo Lite Batch B (7 Part 5 rows) | J7005; J7004 Chief ruling; HOS PR #1332 (6b9807ed) |
-| J7008 | mini | claimed | gemini | 2026-12-24T17:08Z | 011 picture · video · HOS 011 J5668: record merges and Step 3 after J7007 ruling | J7007 Chief ruling; HOS PR #1332 and #1333 |
 | J7009 | mini | open | – | – | 011 picture · for claudecode · qa · HOS 011 J5668 Step 3: non-maker check of 3 Omni 1.2 Flash takes (P3:06b, P5:02a, P5:09a) | J7008 |
 
 Recently finished:
 
+- J7008 done: HOS 011 J5668: record merges and Step 3 after J7007 ruling (done)
 - J7005 done: HOS 011 J5668: record merges and Step-2 Veo Lite Batch B after J7004 ruling (done)
 - J7004 done: HOS 011 J5668 Step 2: non-maker check of Veo Lite Batch A (6 rows, P3:04b excluded) (Non-maker check done, HOS PR #1331 (parked for Chief ruling + merge). 12/12 SHA OK. KEEP P2:08a (0-7.60), P3:03b (0-4.58). FIX P3:06b (mouthpiece detaches ~3.5s, clean 0-3.0), P3:07a (snow ~3s, clean 0-2.5), P4:03b (wisp+snow ~1s, clean 0-0.5), P4:05b (snow ~1.5s, clean 0-1.0). Sampled frames/crops only, no playback. QA NAS _qa_J7004. GBP 0, 0 cr. Batch B not started.)
 - J7003 done: HOS 011 J5668: record merges and Step-2 Veo Lite Batch A, excluding P3:04b after J7002 FIX (Merged HOS PR #1328 (2d3df7bd) and #1329 (a3656301) via safe_pr_merge.py; excluded P3:04b (0 takes/0 cr); harvested Step-2 Veo 3.1 Lite Batch A 6/6 (P2:08a, P3:03b, P3:06b, P3:07a, P4:03b, P4:05b using kept Step-1 still c256eb29; 30 cr, 8010->7980, Step-2 30/70, cum 180/400, GBP 0, 12/12 NAS SHA-256 OK); opened HOS record PR #1330 (a5fc9ae6); queued non-maker Batch A QA J7004 (--for claudecode); updated J5668 hold to wait on J7004 (J5668 remains open); posted HOS desk and OWB thread reports.)
@@ -114,4 +114,3 @@ Recently finished:
 - J6999 done: Verify condition for J6964 (J6964 hold still MET at 12:40Z: J6900 clips .done=0, no driver process, studio-9222.lock is an unheld leftover from gemini J5668 Step-1 (lsof empty; J5668 blocked on J6997), 9222 idle. Recheck recorded (fcbcb86160). Chief to reopen J6964 before J5668 Step-2 takes 9222.)
 - J6998 done: Verify condition for J5668 (Condition UNMET at 2026-12-24T12:40Z: independent non-maker QA J6997 (claudecode) of the 4 HOS 011 Step-1 recovery stills (HOS PR #1325) is still open (created 12:34Z, no review PR or STEP1_STILLS_DECISIONS_v01.json yet; gemini was maker and may not self-check). Kept J5668 blocked and recorded updated wait hold (--type input --check-at 2026-12-24T13:30:00Z --recheck J6998), fixing the dependency-vs-done-J6897 early retrigger. GBP 0, 0 Flow credits spent.)
 - J6997 done: HOS 011 J5668 Step 1: non-maker check of 4 recovery stills (P3:04b, P4:05b, P5:04b, P5:15a) (Non-maker check done: P4:05b, P5:04b, P5:15a KEEP; P3:04b FIX (open mouths, standing upper tiers, hands on rails), 1 take left. Receipts 10/10 OK, 0 cr, GBP 0. HOS PR #1326 (check_all pass). Parked for Chief: merge #1325 + #1326, Step-2 Batch A, P3:04b take 2 order.)
-- J6993 cancelled: Verify condition for J5668 ()
