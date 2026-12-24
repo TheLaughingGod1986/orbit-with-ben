@@ -267527,20 +267527,34 @@
           "at": "2026-12-24T03:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T03:03Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6956 as acting Chief (gemini)"
         }
       ],
-      "remaining_action": "Look at the 7 batch 2 clips and mark each KEEP or FIX",
+      "remaining_action": "Reading batch 2 manifest, used windows, HOS PRs #1305/#1306, and J6953 precedent",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the second batch of remade Surgery scene clips before more are made",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T03:02Z",
+        "of": 5,
+        "at": "2026-12-24T03:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read batch 2 context and precedents",
+          "Generate 4-fps sheets and frame-diff stats",
+          "Inspect 7 clips and score KEEP/FIX",
+          "Rule on P3:04b, 2-of-8 gate, and Batch 3",
+          "Open HOS PR, report, and close job"
+        ],
+        "note": "Claimed J6956 as acting Chief (gemini)"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
