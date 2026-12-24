@@ -262233,9 +262233,14 @@
           "at": "2026-12-24T02:04Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T02:05Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Fix picture_qa + polish_gate fails (12 rows), loudness, ear-sync 8 word edges",
+      "remaining_action": "Inspecting CHIEF_RULING_PICTURES_v02, CLIP_DECISIONS_v02 (J6948), diagrams, archive crops, and VO",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Assembles the 610.765 s first cut of the Trinity Test film",
@@ -262243,19 +262248,18 @@
         "HOS:136"
       ],
       "progress": {
-        "step": 3,
+        "step": 0,
         "of": 6,
-        "at": "2026-12-24T01:55Z",
-        "by": "claudecode",
+        "at": "2026-12-24T02:05Z",
+        "by": "gemini",
         "plan": [
-          "Check inputs",
-          "Build cut list",
-          "Port assembler + render silent-bed cut",
-          "Run gates and fix",
-          "Ear-sync 8 word edges",
-          "Save cut, list, hashes + hand off"
-        ],
-        "note": "Silent-bed cut v01 rendered 610.765 s on studio-live cut_v01; sfx level PASS; picture_qa FAIL (5 low-detail diagrams, 4 "
+          "Inspect ruling, clips, diagrams, archive & VO",
+          "Build edit & SFX assembly script with all 9 List B locks",
+          "Ear-sync 8 rms_scan edges & render first cut + stems",
+          "Run picture_qa, polish_gate, sfx_kit level & loudness",
+          "Fix any QA faults & re-verify",
+          "Archive to studio-live/NAS, update status & open PR"
+        ]
       }
     },
     {
