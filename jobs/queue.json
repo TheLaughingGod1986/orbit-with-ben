@@ -263777,16 +263777,21 @@
           "at": "2026-12-24T05:58Z",
           "by": "gemini",
           "what": "step 0 of 8 done: Confirmed J6859 & J6881 done, Flow accounting clean (pending=False, unposted=0), J6898 PR #1314 has 118 KEEP / 9 FIX / 1 MISSING."
+        },
+        {
+          "at": "2026-12-24T06:01Z",
+          "by": "gemini",
+          "what": "step 1 of 8 done: Merged PR #1314 (STILL_DECISIONS_v01.json); built and SHA-256 verified 118 KEEP clip prompts on NAS (10 FIX/MISSING skipped)."
         }
       ],
-      "remaining_action": "Confirming HOS 128/136 Flow clear, landing J6898 STILL_DECISIONS_v01.json, building prompts and preparing P1:01",
+      "remaining_action": "Generating mandatory first clip P1:01 alone on Veo 3.1 - Lite (5 cr) to verify oscilloscope glow",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 8,
-        "at": "2026-12-24T05:58Z",
+        "at": "2026-12-24T06:01Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -263798,7 +263803,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "Confirmed J6859 & J6881 done, Flow accounting clean (pending=False, unposted=0), J6898 PR #1314 has 118 KEEP / 9 FIX / 1"
+        "note": "Merged PR #1314 (STILL_DECISIONS_v01.json); built and SHA-256 verified 118 KEEP clip prompts on NAS (10 FIX/MISSING skip"
       },
       "taskKeys": [
         "HOS:137"
