@@ -275566,13 +275566,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T21:04Z",
-      "eta": "2026-12-24T23:04Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T20:40Z",
-      "result": "",
+      "result": "Condition for J7016 not yet closed: J7020 verdict written in HOS PR #1342 (OPEN, CI green): P1:09 KEEP, P1:11 KEEP (7/7 KEEP with J7017 #1340), but J7020 still claimed by gemini and not done, #1342 unmerged. J7016 kept blocked, wait --recheck J7048 recorded, check-at 2026-12-24T22:15Z. Once J7020 done + #1342 merged, Chief reopens J7016 (no fallback stills needed).",
       "history": [
         {
           "at": "2026-12-24T20:40Z",
@@ -275598,6 +275598,11 @@
           "at": "2026-12-24T21:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T21:04Z",
+          "by": "claudecode",
+          "what": "done: Condition for J7016 not yet closed: J7020 verdict written in HOS PR #1342 (OPEN, CI green): P1:09 KEEP, P1:11 KEEP (7/7 KEEP with J7017 #1340), but J7020 still claimed by gemini and not done, #1342 unmerged. J7016 kept blocked, wait --recheck J7048 recorded, check-at 2026-12-24T22:15Z. Once J7020 done + #1342 merged, Chief reopens J7016 (no fallback stills needed)."
         }
       ],
       "remaining_action": "Verify readiness: Build the 7 kept-still slow-push plates after J7020",
