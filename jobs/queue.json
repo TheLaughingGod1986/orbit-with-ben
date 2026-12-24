@@ -272256,13 +272256,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T14:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T14:56Z",
-      "result": "parked for Chief: rule on Batch B check (KEEP 0, FIX 7, HOS PR #1333, QA NAS _qa_J7007) and Step 3 plan (12 rows, max 3 Omni); merge #1332/#1333",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T14:56Z",
@@ -272293,26 +272293,17 @@
           "at": "2026-12-24T15:01Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: rule on Batch B check (KEEP 0, FIX 7, HOS PR #1333, QA NAS _qa_J7007) and Step 3 plan (12 rows, max 3 Omni); merge #1332/#1333"
+        },
+        {
+          "at": "2026-12-24T15:33Z",
+          "by": "gemini",
+          "what": "reopened: Closing stale blocked queue row: Chief of Staff non-maker ruling already recorded at 15:05Z in jobs/reviews/J7007/CHIEF_RULING.md (commit a8de941c27, KEEP 0 / FIX 7, Step-3 12-row plan); HOS PR #1332 (3bb47694) & #1333 (80144241) merged and Step 3 executed in J7008 (done 15:21Z, PR #1334); NAS SHA256SUMS_STEP2_BATCH_B.txt 14/14 OK; no maker re-judgment by gemini."
         }
       ],
       "remaining_action": "Waiting for Chief ruling",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Independent non-maker review of the 7 Step-2 Veo Lite Batch B clips for HOS 011",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-24T15:01Z",
-        "by": "claudecode",
-        "plan": [
-          "Verify receipts + checksums",
-          "Sample frames + metrics",
-          "Inspect 7 clips",
-          "Write decisions + review PR",
-          "Report + park for Chief"
-        ],
-        "note": "KEEP 0 FIX 7; HOS PR #1333; QA on NAS _qa_J7007; desk + thread posted"
-      },
       "taskKeys": [
         "HOS:011"
       ]
