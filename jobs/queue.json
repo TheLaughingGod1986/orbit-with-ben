@@ -272072,20 +272072,33 @@
           "at": "2026-12-24T14:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T14:21Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Inspect all 6 Batch A clips on NAS against receipts/faults, open HOS review PR, and report KEEP/FIX per row",
+      "remaining_action": "Verify NAS checksums and receipts for 6 Batch A clips",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Independent non-maker QA of HOS 011 Step-2 Veo Lite Batch A (6 rows, 30 cr, P3:04b excluded) before Batch B starts",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-24T14:21Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify receipts",
+          "Sample frames + metrics",
+          "Inspect 6 rows",
+          "Record PR",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
