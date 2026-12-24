@@ -264269,6 +264269,11 @@
           "at": "2026-12-24T09:16Z",
           "by": "relay",
           "what": "condition verification queued: J6973"
+        },
+        {
+          "at": "2026-12-24T09:21Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T11:15:00Z"
         }
       ],
       "remaining_action": "Mint final 11 Veo Lite clips after J6969 lands STILL_DECISIONS_v02.json, commit manifest PR & hand off to J6901",
@@ -264296,10 +264301,12 @@
         "HOS:137"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Waiting for 11-still 0-cr remint (J6968, remint_11_spec_v01.json) and independent non-maker QA (J6969) to land STILL_DECISIONS_v02.json before minting final 11 Veo Lite clips (55 cr -> 675/800 cr).",
-        "check_at": "2026-12-24T10:16:18+00:00",
-        "recheck_task": "J6973"
+        "type": "input",
+        "condition": "NOT MET at 09:22Z 24 Dec: J6968 (11-still 0-cr remint) still claimed by gemini at step 0/4 (ETA 10:18Z); J6969 (non-maker QA) still open/unclaimed; HOS main has only 137 STILL_DECISIONS_v01.json, no v02. Final 11 Veo Lite clips (55 cr) must wait for J6969 to land STILL_DECISIONS_v02.json.",
+        "check_at": "2026-12-24T11:15:00Z",
+        "last_recheck": "J6973",
+        "checked_at": "2026-12-24T09:21:52+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
