@@ -266427,16 +266427,21 @@
           "at": "2026-12-24T01:00Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Harvested 7/7 retry Veo 3.1 - Lite 8s clips on first attempt (8960->8925, 35 cr; film 485->520/600; reservation released)"
+        },
+        {
+          "at": "2026-12-24T01:01Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Verified 7/7 t02 raw+silent clips & untouched t01 files bit-for-bit on NAS; NAS CLIPS_MANIFEST_v01.json sha256=e4654a9430e8ee11... (520/600 cr, 108 attempts); SharedFlowAccounting clean; ledger committed (649ba171e7)"
         }
       ],
-      "remaining_action": "Verifying all 7 t02 silent clips, untouched t01 clips, NAS CLIPS_MANIFEST_v01.json, and ai_spend ledger",
+      "remaining_action": "Creating clean HOS worktree with updated CLIPS_MANIFEST_v01.json, J6947 receipts, report, and status.json; running checks and opening PR",
       "due": "2026-12-29T18:00:00Z",
       "kind": "video",
       "plain": "Makes seven short Trinity Test clips again, each with one fault fixed",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-24T01:00Z",
+        "at": "2026-12-24T01:01Z",
         "by": "gemini",
         "plan": [
           "Prepare 7 retry prompts & pre-checks",
@@ -266445,7 +266450,7 @@
           "Open HOS PR & run repo checks",
           "Post desk/thread reports & finish"
         ],
-        "note": "Harvested 7/7 retry Veo 3.1 - Lite 8s clips on first attempt (8960->8925, 35 cr; film 485->520/600; reservation released"
+        "note": "Verified 7/7 t02 raw+silent clips & untouched t01 files bit-for-bit on NAS; NAS CLIPS_MANIFEST_v01.json sha256=e4654a943"
       },
       "taskKeys": [
         "HOS:136"
