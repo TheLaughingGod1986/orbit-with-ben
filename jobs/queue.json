@@ -270826,13 +270826,13 @@
       "stage": "picture",
       "after": "J6989",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T11:01Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T10:44Z",
-      "result": "parked for Chief: merge HOS PR #1320 (STILL_DECISIONS_v03, 4/4 remints KEEP, 128/128; merge after/with #1319 J6989). Notes: P3:03d.2 neck slightly taller/cracks finer than P3:03d.1; P4:04d.2 badge + bottle labels have tiny illegible pseudo-marks. Checks PASS, GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T10:44Z",
@@ -270868,6 +270868,11 @@
           "at": "2026-12-24T11:04Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge HOS PR #1320 (STILL_DECISIONS_v03, 4/4 remints KEEP, 128/128; merge after/with #1319 J6989). Notes: P3:03d.2 neck slightly taller/cracks finer than P3:03d.1; P4:04d.2 badge + bottle labels have tiny illegible pseudo-marks. Checks PASS, GBP 0."
+        },
+        {
+          "at": "2026-12-24T11:23Z",
+          "by": "chief",
+          "what": "reopened: Chief review sweep PASS: inspected 4 reminted stills on NAS. P1:06.3 bulb warmly lit, no readable text; P3:03d.2 round spiderweb-cracked flask, blank tag, no cobwebs (neck slightly taller than P3:03d.1, accepted continuity note); P4:04d.2 exactly one helmet, badge marks illegible; P5:05a.3 chocolate melted, plain wrapper. SHA-256 match PR, 1376x768, receipts 0 cr 8100->8100, SHA256SUMS 153/153 OK, 124 carried KEEP unchanged. Merged HOS PR #1319 as 71375caf and PR #1320 as f2888215 (STILL_DECISIONS_v03 on main). tests failure is the pre-existing main pricing check."
         }
       ],
       "remaining_action": "Chief: merge HOS PR #1320 (after #1319)",
@@ -270881,19 +270886,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-24T11:03Z",
-        "by": "claudecode",
-        "plan": [
-          "Find remint outputs",
-          "Inspect 4 stills + verify hashes/receipts",
-          "Write STILL_DECISIONS_v03 + PR",
-          "Park for Chief"
-        ],
-        "note": "STILL_DECISIONS_v03 128/128 KEEP in HOS PR #1320; check_all + status_board PASS"
-      },
       "taskKeys": [
         "HOS:137"
       ]
