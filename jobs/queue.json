@@ -269012,6 +269012,11 @@
           "at": "2026-12-24T10:31Z",
           "by": "relay",
           "what": "condition verification queued: J6988"
+        },
+        {
+          "at": "2026-12-24T10:33Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T11:00:00Z"
         }
       ],
       "remaining_action": "Read Field Order History Lifetime totals on CDP port 9222 once studio-9222.lock is free, then import and commit analytics",
@@ -269033,12 +269038,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J6900 Flow Veo Lite batch still running at 08:34Z: run_all_kept.sh (PID 22619) on group 05 of 01-05,S01,S02 (runner PID 92749, which holds ~/_desk/locks/studio-9222.lock per lsof); ~/_desk/logs/J6900-clips.done absent. Original PID 82276 has exited but the batch continues under new runner PIDs. Recheck when .done exists and no process holds the 9222 lock.",
-        "check_at": "2026-12-24T11:31:39+00:00",
-        "last_recheck": "J6967",
-        "checked_at": "2026-12-24T08:34:01+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6988"
+        "condition": "MET 10:33Z (J6988): ~/_desk/logs/J6900-clips.done = 0 (08:54Z, ALL KEPT GROUPS COMPLETE); final-b1/b2 top-ups finished 10:06Z; ~/_desk/locks/studio-9222.lock absent; no run_all_kept/driver process; 9222 tabs idle. Chief to reopen J6964 for the FOH channel totals read.",
+        "check_at": "2026-12-24T11:00:00Z",
+        "last_recheck": "J6988",
+        "checked_at": "2026-12-24T10:33:12+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
