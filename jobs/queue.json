@@ -268689,14 +268689,19 @@
           "at": "2026-12-24T07:18Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Read OWB (25 longs + 112 Shorts = 137) via CDP 9223 and HOS (10 longs + 46 Shorts = 56; OhdDVA9kWBk 0-view omitted) via CDP 9460"
+        },
+        {
+          "at": "2026-12-24T07:18Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Ran studio_reach morning (not 1st of month -> no archive/monthly scrape) and rebuilt analytics-report.ts cleanly in worktree"
         }
       ],
-      "remaining_action": "Apply studio_ctr.json in clean worktree, run studio_reach, rebuild tracker and publish board",
+      "remaining_action": "Commit and push analytics files, publish board, close J6965 and post report",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
         "at": "2026-12-24T07:18Z",
         "by": "gemini",
@@ -268707,7 +268712,7 @@
           "Run studio_reach and rebuild tracker",
           "Commit, push, and report"
         ],
-        "note": "Read OWB (25 longs + 112 Shorts = 137) via CDP 9223 and HOS (10 longs + 46 Shorts = 56; OhdDVA9kWBk 0-view omitted) via "
+        "note": "Ran studio_reach morning (not 1st of month -> no archive/monthly scrape) and rebuilt analytics-report.ts cleanly in work"
       }
     }
   ],
