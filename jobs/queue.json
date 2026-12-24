@@ -265988,9 +265988,14 @@
           "at": "2026-12-24T00:22Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T00:22Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Assemble 610.765 s cut once clips are final",
+      "remaining_action": "Verify PR #1291, 7 FIX retries, and P4:53b clip J6940",
       "kind": "review",
       "recheck_of": "J6884",
       "due": "2026-12-24T01:20:23+00:00",
@@ -266004,12 +266009,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-24T00:22Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules and J6884 record",
+          "Verify PRs, jobs, and NAS clips",
+          "Update J6884 wait and finish J6942"
+        ]
       }
     }
   ],
