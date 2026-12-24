@@ -267740,9 +267740,14 @@
           "at": "2026-12-24T03:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T03:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: After J6859 releases studio-9222.lock: recover P1:06a.4 via ~/_desk/J6897/run_stills_137.py recover, relaunch detached chain.sh for remaining 101 stills + part sh",
+      "remaining_action": "re-checking Flow 9222 and running Flow jobs",
       "kind": "review",
       "recheck_of": "J6897",
       "due": "2026-12-24T04:30:35+00:00",
@@ -267760,9 +267765,15 @@
         "of": 3,
         "at": "2026-12-24T03:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Re-check Flow free",
+          "Record recheck on J6897",
+          "Park reopen for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     }
   ],
   "focus": [
