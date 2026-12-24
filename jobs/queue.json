@@ -155374,9 +155374,14 @@
           "at": "2026-12-24T17:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T17:14Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Complete J5668 38-row final deliverables and J5662/J5669 handoff after J7011 finishes",
+      "remaining_action": "Gathering every row's kept file from the batch and step records",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155386,11 +155391,15 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-24T17:14Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Gather all row records",
+          "Build 38-row deliverables manifest",
+          "Verify hashes on NAS",
+          "Records PR + J5669 handoff"
+        ]
       }
     },
     {
