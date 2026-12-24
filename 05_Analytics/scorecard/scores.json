@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-24",
  "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
  "rules": {
   "searchPass": 10000,
@@ -2104,6 +2104,16 @@
      "bigChannel": true,
      "lane": "amber",
      "basis": "7-day check (Chief claude, 20 Dec 14:41 sweep): vidIQ 'uranus' medium + long, newest first. Both 50-result pages filled within 18-20 Dec, so the counts cover about 2.5 days. Astrology, gaming and One Piece results excluded. English on-topic from 1k+ channels: 2 (Fiber Secure 4.7k 'NASA Just Mapped Uranus's Upper Atmosphere', 19 Dec; AstroTube 10.7k, 20 Dec), so about 0.8/day; about 25 English uploads in all, so about 10/day, nearly all from channels under 1k. No English 100k+ long in 18-20 Dec. Non-English 100k+ versions of the 'Uranus not a planet?' film (Serial Sisi Terang 291k, Genial Serie 222k, Series do Incrivel 146k) do not compete for English viewers. The 17 Dec BRIGHT SIDE Series (393k) long that turned the 18 Dec check red is still inside 7 days, hence amber, but it is 10 days old by the 27 Dec launch. No date move: the film already moved a week for it (J6367). The 2-day check on 25 Dec decides."
+    },
+    {
+     "at": "2026-12-24",
+     "daysBefore": 3,
+     "busyRealPerDay": null,
+     "bigChannel": true,
+     "bigChannelUntil": "2026-12-24",
+     "lane": "unknown",
+     "source": "topic_wave",
+     "basis": "2-day API lane check (J6887, Gemini, 24 Dec 08:25Z, read-only; 1,524/3,000 quota): incomplete coverage — all four topic_wave.py order=date 7-day queries ('uranus', 'uranus planet', medium+long) hit the 50-result page cap, covering only 1.05-1.07 d (medium, 23-24 Dec) and 2.41-2.54 d (long, 21-24 Dec), plus 1 missing-length astrology row (BKMLkk3favU, 1 sub). After hand strike-outs (MLBB games, astrology, comedy puns), observed in 21-24 Dec: 2 English 1k+ astronomy longs (Jhmu3N3rLbc Brain Wire Facts 1.79k 22 Dec; e5Bz12hGpY0 Midnight Cosmos 1.87k 23 Dec, borderline star comparison) = ~0.8/day observed, not a complete 7-day green. Companion 7-day viewCount sweep (17-24 Dec) confirmed BRIGHT SIDE Series (393k) ATK1qeG6HSY ('Something BAD Is Happening to Uranus's Core', 2026-12-17T23:00:20Z, age 6.39 d) is still inside 7 days on 24 Dec morning and expires 2026-12-24T23:00:20Z (9.8 d old at 27 Dec launch; already moved once in J6367), with 0 new English 100k+ Uranus longs found on 18-24 Dec (viewCount buckets also hit hasMore=true). Per Chief 23 Dec 19:58Z rule: incomplete read with no post-17-Dec 100k+ film and <=6/day observed is recorded as unknown, not green; nothing moved. See jobs/reviews/J6887/REVIEW.md."
     }
    ],
    "score_previous": {
@@ -2128,6 +2138,16 @@
       "colder than neptune": "30+ in 14 days"
      },
      "basis": "vidIQ search, newest first, since 4 Dec: 23 titles use '21-year winter(s)' and 30+ use 'colder than Neptune' (almost all Shorts from channels under 2k). Over the 5 bar: fresh titles scored (vidIQ title score, channel-aware): current 83; 'Uranus Facts: Why the Seventh Planet Is Colder Than Neptune' 84 (crowded too); 'Uranus Facts: What Knocked This Planet Onto Its Side?' 84; 'Uranus Facts: The Sideways Planet With Ten-Minute Cliffs' 82 (the cliffs are on Miranda, so misleading). Sent to Ben; title changes only on his OK."
+    },
+    {
+     "at": "2026-12-24",
+     "hook": "knocked onto its side",
+     "count14d": 1,
+     "alsoChecked": {
+      "knock + side/sideways/over variants": "5 in 14 days (1 long on 0-sub channel, 4 Shorts, largest 18.3k)",
+      "uranus + on/onto its side / sideways": "15 in 52-row sample (mostly <200-sub Shorts)"
+     },
+     "basis": "YouTube Data API (J6887, 24 Dec 08:26Z, after 2026-12-10T08:26Z): exact phrase '\"knocked onto its side\"' (hasMore=false, 7 results total) has 1 matching title (4uq69CTG020 'Something Knocked Uranus Onto Its Side', Aureonova, 0 subs, 13 min, 21 Dec). Hook clear under the 5-video bar."
     }
    ]
   },
