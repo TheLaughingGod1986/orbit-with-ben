@@ -266585,9 +266585,14 @@
           "at": "2026-12-24T01:56Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T01:56Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "HOS 011 P5:02b: non-maker check of the new take beside the kept close-up",
+      "remaining_action": "Finding the new P5:02b still",
       "due": "2027-01-09T18:00:00Z",
       "for": "claudecode",
       "kind": "qa",
@@ -266597,9 +266602,15 @@
         "of": 3,
         "at": "2026-12-24T01:56Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Find new P5:02b still and its maker",
+          "Compare full size with kept stills",
+          "Record verdict in HOS PR and on J5668"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6947",
