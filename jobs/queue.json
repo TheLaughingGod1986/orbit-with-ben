@@ -250395,9 +250395,14 @@
           "at": "2026-12-24T00:51Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: rollout step 1 PR #2270 (topicResearch drafts for 24 undated FOH rows, no reviewedBy yet, offline test clean). Chief reviews patterns (esp. 028 B-17 machine-level, 029 no Samar), stamps reviewedBy/reviewedAt, merges; then step 2 reads at <=1,500 units/day (~2 rows/day)."
+        },
+        {
+          "at": "2026-12-24T01:13Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-25T12:00:00Z"
         }
       ],
-      "remaining_action": "Park PR #2270 for Chief review",
+      "remaining_action": "Hold rollout step 2 reads until J6949 fixes PR #2270 and Chief stamps reviewedBy/reviewedAt and merges",
       "due": "2026-12-29T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds a free tool that spots which subjects are getting popular on YouTube",
@@ -250421,6 +250426,11 @@
           "Park for Chief"
         ],
         "note": "PR #2270: 24 FOH rows drafted, offline test clean after fixing 3 misses; no API call"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX on PR #2270 (comment #8015683402): waiting on J6949 to fix pattern misses/false positives, pass saved-API-title offline checks, and get Chief PASS + reviewedBy/reviewedAt stamp + merge before rollout step 2 reads",
+        "check_at": "2026-12-25T12:00:00Z"
       }
     },
     {
