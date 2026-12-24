@@ -269384,13 +269384,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-24T09:20Z",
-      "eta": "2026-12-24T11:20Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T09:16Z",
-      "result": "",
+      "result": "Condition NOT met: J4089 stays blocked on typed input wait (--recheck J6971, next check 2026-12-28T09:00:00Z). Verified 2026-12-24 09:22Z via Mini daily snapshots 2026-12-24.json (06:40:10Z, through 2026-12-22), channel_daily.json (populated through 2026-12-21), studio_ctr.json (07:17:33Z), and 2026-12-21..23.json (no live YTA API .env or Studio CDP 9223 on MacBook): iyvWYFP_ETA 23 Nov anomaly persists unchanged in lifetime (1,080v / 147m / 1 sub / 17s AVD / 67.49% APV; studio_ctr 1,080v / 38.9% stayed / 18s / 67.5%); 23 Nov rolled out of last28 after 2026-12-22.json (which still showed 6v / 9m / 294s / 1,131.09%), leaving last28 1v / 0m / 5s / 19.42% (11 Dec view only) and last7 absent. channel_daily 2026-11-23 remains 61v / 16m. Watch-minute gaps persist with 0 view gap: last7 (2026-12-16..2026-12-21, 27 videos) 3,971v match, 653m daily sum vs 648m per-video (5m gap); last28 (2026-11-25..2026-12-21, 54 videos) 14,136v match, 2,116m daily sum vs 2,106m per-video (10m gap). No independent Chief reconciliation ruling found since J4276 (1 Dec); unchanged across 8 reads over 24 days. Quarantine intact; no rule promotion; GBP0 spend; queue-only changes (no PR).",
       "history": [
         {
           "at": "2026-12-24T09:16Z",
@@ -269431,6 +269431,11 @@
           "at": "2026-12-24T09:23Z",
           "by": "macbook",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-24T09:24Z",
+          "by": "macbook",
+          "what": "done: Condition NOT met: J4089 stays blocked on typed input wait (--recheck J6971, next check 2026-12-28T09:00:00Z). Verified 2026-12-24 09:22Z via Mini daily snapshots 2026-12-24.json (06:40:10Z, through 2026-12-22), channel_daily.json (populated through 2026-12-21), studio_ctr.json (07:17:33Z), and 2026-12-21..23.json (no live YTA API .env or Studio CDP 9223 on MacBook): iyvWYFP_ETA 23 Nov anomaly persists unchanged in lifetime (1,080v / 147m / 1 sub / 17s AVD / 67.49% APV; studio_ctr 1,080v / 38.9% stayed / 18s / 67.5%); 23 Nov rolled out of last28 after 2026-12-22.json (which still showed 6v / 9m / 294s / 1,131.09%), leaving last28 1v / 0m / 5s / 19.42% (11 Dec view only) and last7 absent. channel_daily 2026-11-23 remains 61v / 16m. Watch-minute gaps persist with 0 view gap: last7 (2026-12-16..2026-12-21, 27 videos) 3,971v match, 653m daily sum vs 648m per-video (5m gap); last28 (2026-11-25..2026-12-21, 54 videos) 14,136v match, 2,116m daily sum vs 2,106m per-video (10m gap). No independent Chief reconciliation ruling found since J4276 (1 Dec); unchanged across 8 reads over 24 days. Quarantine intact; no rule promotion; GBP0 spend; queue-only changes (no PR)."
         }
       ],
       "remaining_action": "Finish J6971 and post MacBook report on studio thread",
