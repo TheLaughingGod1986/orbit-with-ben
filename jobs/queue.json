@@ -268769,13 +268769,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T07:21Z",
-      "eta": "2026-12-24T09:21Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T07:20Z",
-      "result": "",
+      "result": "Condition NOT met at 07:21Z: J6900 HOS 137 clip batch still running (pid 59270 alive, log at 56 Creates / 54 VIDEO OK of ~118, J6900-clips.done absent). J5668 kept waiting (type input, last_recheck J6966, check_at 09:00Z, ~62 Creates left at ~1 min each).",
       "history": [
         {
           "at": "2026-12-24T07:20Z",
@@ -268791,6 +268791,11 @@
           "at": "2026-12-24T07:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T07:21Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met at 07:21Z: J6900 HOS 137 clip batch still running (pid 59270 alive, log at 56 Creates / 54 VIDEO OK of ~118, J6900-clips.done absent). J5668 kept waiting (type input, last_recheck J6966, check_at 09:00Z, ~62 Creates left at ~1 min each)."
         }
       ],
       "remaining_action": "Verify readiness: Mint the four step-1 stills once J6900 frees Flow",
