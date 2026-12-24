@@ -264035,16 +264035,21 @@
           "at": "2026-12-24T07:46Z",
           "by": "gemini",
           "what": "step 3 of 8 done: 07:47Z monitor: run_all_kept.sh PID 22618 alive, Group 04 PID 20911 (HOS137_J6900_P04); P4:02.1 & P4:02.2 VIDEO OK & CLEAN on 0-8s video (P4:02.2 2fps high-res checked); P4:02a.1 FAILED_POLICY (0 cr, added to reworded retry list); P4:02a.2+ minting; .done absent; disk 5.0 GiB free (nas_offload PID 44863 active)"
+        },
+        {
+          "at": "2026-12-24T07:51Z",
+          "by": "gemini",
+          "what": "step 3 of 8 done: 07:52Z monitor: run_all_kept.sh PID 22618 alive, Group 04 PID 20911 (HOS137_J6900_P04); 74 VIDEO OK (P1 22/22, P2 25/26 + P2:05.3 FAILED_POLICY, P3 21/21, P4 6/22 + P4:02a.1 FAILED_POLICY 0 cr); 370/800 cr (bal 8405, GBP 0, no Omni); inspected P4:02.1..P4:02c.1 (P4:02.1, P4:02.2, P4:02a.2, P4:02b CLEAN; flagged P4:02c.1 for t02 retry: right pipette dissolves & graduated flask w/ garbled markings appears 00:03.5-00:05.0); disk 6.1 GiB free (nas_offload active)"
         }
       ],
-      "remaining_action": "Detached Flow batch running Group 04-05 & Shorts (70+ made, Group 04 underway; inspecting Part 04 clips on 0-8s video)",
+      "remaining_action": "Detached Flow batch running Group 04-05 & Shorts (74 made, P4:03.2 minting; inspecting Part 04 clips on 0-8s video)",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
         "step": 3,
         "of": 8,
-        "at": "2026-12-24T07:46Z",
+        "at": "2026-12-24T07:51Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -264056,7 +264061,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "07:47Z monitor: run_all_kept.sh PID 22618 alive, Group 04 PID 20911 (HOS137_J6900_P04); P4:02.1 & P4:02.2 VIDEO OK & CLE"
+        "note": "07:52Z monitor: run_all_kept.sh PID 22618 alive, Group 04 PID 20911 (HOS137_J6900_P04); 74 VIDEO OK (P1 22/22, P2 25/26 "
       },
       "taskKeys": [
         "HOS:137"
