@@ -270186,10 +270186,10 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "macbook-2",
-      "since": "2026-12-24T10:02Z",
-      "eta": "2026-12-24T11:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-24T10:01Z",
       "result": "",
@@ -270203,6 +270203,11 @@
           "at": "2026-12-24T10:02Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T10:02Z",
+          "by": "macbook-2",
+          "what": "released: MacBook worker run on codex ended (exit 1) with the job still open; picked up again next run; codex paused on the MacBook until 2026-12-24T12:02:39Z, so the next run uses the next agent in the chain"
         }
       ],
       "remaining_action": "mini_repair.py: also remove finished, pushed worktrees under ~/_desk",
