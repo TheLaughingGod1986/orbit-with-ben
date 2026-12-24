@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6963 | mini | open | – | – | 136 edit · for codex · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 | J6964 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-24 |  |
-| J6972 | mini | open | – | – | review · Verify condition for J5668 |  |
+| J6972 | mini | claimed | claudecode | 2026-12-24T11:43Z | review · Verify condition for J5668 |  |
 | J6974 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6975 | mini | blocked | claudecode | – | 013 upload · studio · HOS 013: 24 December pre-air lane check by the YouTube Data API |  |
 | J6976 | mini | claimed | gemini | 2026-12-24T11:40Z | assembly · jobs.py: keep topic_wave.py jobs Mini-only in MINI_HARD and STUDIO_BLOCK |  |
