@@ -1,5 +1,5 @@
 {
-  "next_id": 6968,
+  "next_id": 6969,
   "jobs": [
     {
       "id": "J0886",
@@ -269110,6 +269110,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6968",
+      "title": "HOS 137 Accidental Inventions: remint 11 non-KEEP/policy stills (0 cr)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Remint the **11 non-KEEP / policy-refused stills** for HOS 137 Accidental Inventions using `/Users/benjaminoats/_desk/J6897/remint_11_spec_v01.json` on Google Flow `Nano Banana 2.1` (`x1`, `High`, `\"Generating will use 0 credits\"`, `GBP 0`, live balance before == after on every still; stop immediately on any non-zero debit).\n\n### Scope (11 rows, 0 Flow credits)\n- **9 `FIX` rows from `07_Edit-Project/STILL_DECISIONS_v01.json` (take 2):**\n  1. `P1:03.2` — open cream notebook pages completely blank (no cursive words).\n  2. `P1:04.2` — engineer's hands lifted clear in the air above the circuit board, touching nothing.\n  3. `P4:02c.3` — dark-cloth journal cover completely plain unlettered cloth (no gold `'JOURNAL'`).\n  4. `P4:03.1` — every book spine on the high oak shelf completely plain unlettered (no `'JOURNAL'` or pseudo-text).\n  5. `P4:03.3` — every book spine on the high oak shelf completely plain unlettered (no pseudo-words).\n  6. `P5:03a.1` — engineer's clothbound hymnal cover/spine completely plain unlettered (no `'Hymnal'`).\n  7. `P5:03b.2` — open hymnal pages carry only simple blank horizontal musical staves (no `'Hymnal'`, no lyrics/words).\n  8. `P5:03d.1` — shop-door and window glass completely plain clear glass (no `'1981'` or numbers/lettering).\n  9. `S02:R3` (`9:16` vertical) — open hymnal cover/spine completely plain unlettered (no `'HYMNAL'`).\n- **2 Acting Chief prompt rewords (`gemini`, elected acting Chief, 24 Dec 2026):**\n  10. `P1:06a.4` (take 3; J6897 `MISSING` after 2/2 `\"third-party content providers\"` refusals): reworded to sunlit 1960s wooden garden porch & leaf-dappled autumn path beside a timber fence with rocking chair, folded tweed cardigan, and warm teacup, zero people in frame (exact prompt in `remint_11_spec_v01.json`).\n  11. `P2:05.3` (take 2; J6900 Veo Lite `FAILED_POLICY` 2/2 `minor in an unsafe context` caused by boy-like worker in `P2_05_3_t1.png`): reworded to completely empty 1898 Akron sunlit brick courtyard with zero people, zero workers, and zero figures anywhere in frame (exact prompt in `remint_11_spec_v01.json`).\n\n### Guardrails & Deliverables\n- Reuse/adapt `/Users/benjaminoats/_desk/J6897/run_stills_137.py` (supporting take 3 for `P1:06a.4` and `full_prompt_override` for `P1:06a.4` & `P2:05.3`), obeying `~/_desk/locks/studio-9222.lock` and running with NAS write access (`start_new_session` / direct shell, NOT launchd tmux).\n- Attach exact house style refs (`001_how_did_we_discover_germs.jpg` for 10 × `16:9` rows; `hos_004_s01_how_small_cover_live_v06.jpg` for `S02:R3` `9:16`). Attach **NO Explorer ref** (0 of 11 are Explorer rows).\n- Save new PNGs (`*_t2.png`, `P1_06a_4_t3.png`) in `/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/stills_v02/`, update `STILLS_MANIFEST_v02.json` and `SHA256SUMS.txt`, verify all 11 hashes & dimensions (`1376x768` / `768x1376`), and build a labelled 11-up contact sheet (`stills_v02/sheets/sheet_remint_11rows.jpg`).\n- Do NOT mint any video clips (`J6900` waits on independent non-maker QA). GBP 0 cash, 0 Flow credits.\n",
+      "ref": "J6900 / STILL_DECISIONS_v01.json",
+      "film": "137",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T09:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T09:14Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 137 Accidental Inventions: remint 11 non-KEEP/policy stills (0 cr)",
+      "due": "2027-01-09T18:00:00Z",
+      "kind": "image",
+      "plain": "Remint the 9 FIX stills plus reworded P1:06a.4 and empty-courtyard P2:05.3 on Flow Nano Banana 2.1 (0 credits)"
     }
   ],
   "focus": [
