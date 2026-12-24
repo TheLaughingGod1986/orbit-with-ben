@@ -269277,9 +269277,14 @@
           "at": "2026-12-24T09:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T09:17Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for seven clean daily dry runs of the move, then move the studio engine to its own repo",
+      "remaining_action": "Checking the studio_split streak",
       "kind": "review",
       "recheck_of": "J3012",
       "due": "2026-11-27T18:00:00+00:00",
@@ -269297,8 +269302,11 @@
         "of": 3,
         "at": "2026-12-24T09:17Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read streak + history",
+          "Record wait on J3012",
+          "Finish and report"
+        ]
       }
     },
     {
