@@ -1,5 +1,5 @@
 {
-  "next_id": 7001,
+  "next_id": 7002,
   "jobs": [
     {
       "id": "J0886",
@@ -271794,6 +271794,34 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7001",
+      "title": "HOS 011 P3:04b: recovery start still take 2 (last take, 0 credits) after J6997 FIX",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling on J6997, 24 Dec 2026 (jobs/reviews/J6997/CHIEF_RULING.md):\n\nHOS 011 J5668 recovery Step 1. P4:05b, P5:04b and P5:15a are KEEP. P3:04b take 1 is FIX and must not be used as a Veo start frame.\n\nDo this, GBP 0, 0 Flow credits:\n1. If HOS PR #1325 (d950862e) and HOS PR #1326 (bd59829a) are still open, merge them as records. They are owner-authored, same-repo, records only. Their tests failure is the same 119 test_hos137_flow_pricing failures already on HOS main.\n2. Make P3:04b take 2, the last allowed take: same man, golden bundle, demonstration table and tiered lecture hall; every spectator seated low on the bench, lips together, empty hands in laps, crowd below the rail tops; nobody pointing, standing, or holding papers. Save beside the Step-1 stills on NAS, hash it, 0 credits.\n3. Queue a non-maker check of take 2. The maker of take 2 may not judge it.\n4. If take 2 is KEEP, P3:04b may join Step-2. If take 2 is FIX, no video take for P3:04b; use its kept still with our own slow push.\n5. Step-2 Veo 3.1 Lite Batch A may proceed only for rows whose start stills are kept, excluding P3:04b until take 2 is KEEP. Stay inside the existing Step-2 cap (70 credits) and 400 of 450 total. One Flow job at a time. No cash, no top-up, no upload.\n\nDo not close J5668. This is not picture PASS or assembly release.\n",
+      "ref": "J6997 Chief ruling; HOS PR #1325 and #1326",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-24T13:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T13:45Z",
+          "by": "chief",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 P3:04b: recovery start still take 2 (last take, 0 credits) after J6997 FIX",
+      "kind": "image"
     }
   ],
   "focus": [
