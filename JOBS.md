@@ -75,7 +75,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6894 | mini | blocked | – | – | 128 upload · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
-| J6908 | any | open | – | – | 136 thumbs · for codex · review · HOS 136 Trinity: non-maker phone check of 3 thumbnails (J6886, PR #1275) |  |
+| J6908 | mini | open | – | – | 136 thumbs · review · HOS 136 Trinity: non-maker phone check of 3 thumbnails (J6886, PR #1275) |  |
 | J6909 | cloud | open (after J6908) | – | – | 136 thumbs · for claude · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
 | J6920 | mini | blocked | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
