@@ -154774,13 +154774,13 @@
       "stage": "picture",
       "after": "J6947",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T03:49Z",
-      "eta": "2026-12-24T05:49Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "",
+      "result": "Waiting for: P5:02b and the held-row recovery pass may start only after the non-maker look J6960 at batch 4 is done and the Chief rules on it (P3:04b already lost 1 of 8; J6957 says >2/8 lost on apparatus rows routes recovery to Omni or redesigned stills). Batch 4 receipts: HOS PR #1310",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -155176,6 +155176,16 @@
           "at": "2026-12-24T04:04Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Batch 4 done: 7/7 harvested, 35 cr (8810->8775), 150/450 used; P3:04b reword refused again at 0 cr (start still retired); receipts HOS PR #1310; look queued as J6960"
+        },
+        {
+          "at": "2026-12-24T04:04Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: P5:02b and the held-row recovery pass may start only after the non-maker look J6960 at batch 4 is done and the Chief rules on it (P3:04b already lost 1 of 8; J6957 says >2/8 lost on apparatus rows routes recovery to Omni or redesigned stills). Batch 4 receipts: HOS PR #1310"
+        },
+        {
+          "at": "2026-12-24T04:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T08:00:00Z"
         }
       ],
       "remaining_action": "Waiting for the non-maker look J6960 at batch 4, then P5:02b and the recovery pass",
@@ -155197,6 +155207,11 @@
           "Batch 4 receipts PR and non-maker look queued"
         ],
         "note": "Batch 4 done: 7/7 harvested, 35 cr (8810->8775), 150/450 used; P3:04b reword refused again at 0 cr (start still retired)"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "P5:02b and the held-row recovery pass may start only after the non-maker look J6960 at batch 4 is done and the Chief rules on it (P3:04b already lost 1 of 8; J6957 says >2/8 lost on apparatus rows routes recovery to Omni or redesigned stills). Batch 4 receipts: HOS PR #1310",
+        "check_at": "2026-12-24T08:00:00Z"
       }
     },
     {
