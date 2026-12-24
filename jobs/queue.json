@@ -1,5 +1,5 @@
 {
-  "next_id": 7002,
+  "next_id": 7003,
   "jobs": [
     {
       "id": "J0886",
@@ -271869,6 +271869,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7002",
+      "title": "HOS 011 J5668 Step 1: non-maker check of P3:04b recovery still take 2 (last take)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent **non-maker** check of **HOS 011 `J5668` / `J7001` Recovery Step-1 `P3:04b` take 2** (last allowed take) minted by `gemini` at 0 Flow credits per Chief ruling on `J6997` (`orbit-with-ben:jobs/reviews/J6997/CHIEF_RULING.md`, 24 Dec 2026) and `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5668_clips_v01/CHIEF_RULING_RECOVERY_v01.md`.\n\n### Rules\n- **Must be a non-maker:** `gemini` made `P3:04b` take 2 and may NOT claim or judge it.\n- Inspect the full-resolution take-2 PNG AND both comparison sheets beside the original and beside take 1 (FIX in `J6997`) on NAS:\n  `/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/`\n  - `P3_04b_start_rec_t2.png` (`1376x768`, `1,075,220` B, sha `0e86d53178741d1b01ad18354da779025f451486dc779d41ea0e40bd0e291057`)\n  - Original ref: `/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5730_sibling_starts_v01/P3_04b_start_v01.png` (sha `b6e2c84801ce3d1b9ef0a116eefbdc6658188583d698916d98425607c395baa0`)\n  - Take 1 (FIX in `J6997`): `P3_04b_start_rec_t1.png` (sha `70278ff93c38fd4a26ca3f05c691b31d40e9b3aed455e606f8ef23ad991e8fda`)\n  - `sheets/compare_P3_04b_orig_vs_t2.jpg` (sha `c0a693eaef191b4721aba0fb496a4d3d171c1d9520650fd224b805b28b1c357b`)\n  - `sheets/compare_P3_04b_orig_vs_t1_vs_t2.jpg` (sha `620d44cac361e2b40ef490afb64baf754d2d814aceb5e7a977a5150149b689e1`)\n- Receipts and manifest: HOS PR `#1328` (`d175b9455b823297c853e4549429123e2a0ebb09`, `07_Edit-Project/J5668_clips_v01/STEP1_P3_04B_T2_MANIFEST_v01.json` and `STEP1_P3_04B_T2_REPORT_v01.md`) and NAS `SHA256SUMS.txt` (`14/14 OK`).\n\n### Checks\n1. **Foreground continuity:** same man (face, hair, dark frock coat, five-fingered hands), small golden cloth bundle, wooden demonstration table/instruments/chair, and tiered wooden lecture hall with tall sunlit windows and brass rails.\n2. **Audience posture & rail clearance (all J6997 FIX faults):** every spectator seated low on the bench, crowd below the rail tops, nobody standing, nobody leaning on or gripping the brass rails, empty hands in laps, nobody pointing or holding papers/notebooks.\n3. **Faces & mouths:** lips closed together (no open mouths/parted lips that would become talking in Veo).\n4. **Cleanliness & receipts:** no writing or new objects, `16:9` `1376x768`, `SHA256SUMS.txt` `14/14 OK`, `0` Flow credits (`8010 -> 8010`), GBP 0. Zoomed crops of crowd tiers, faces, hands, and rails on NAS `_qa_<job>/` (not in git).\n\n### Deliverables & Outcome Rule\n- Record **KEEP** or **FIX** in `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5668_clips_v01/STEP1_P3_04B_T2_DECISION_v01.json` and `STEP1_P3_04B_T2_REVIEW_v01.md` in a clean HOS PR (no media in git), run `check_all.sh` + `status_board.py --check`, and post on HOS desk + OWB studio thread.\n- Per Chief ruling on `J6997`:\n  - **If KEEP:** `P3:04b` take 2 joins Step-2 (`Veo 3.1 - Lite`).\n  - **If FIX:** take 2 is the last allowed take — no Step-2 video take for `P3:04b`; use its kept still with our own slow push per Step 3 of `CHIEF_RULING_RECOVERY_v01.md`.\n- Do not close `J5668`. This is not picture PASS or assembly release. GBP 0, nothing generated.\n",
+      "ref": "J7001; HOS PR #1328 (d175b945)",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T13:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T13:53Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Inspect P3_04b_start_rec_t2.png beside original and take 1 and record KEEP or FIX",
+      "due": "2027-01-15T12:00:00Z",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Check P3:04b take 2 recovery still beside original and take 1 before Step-2 Veo Lite"
     }
   ],
   "focus": [
