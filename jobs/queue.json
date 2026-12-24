@@ -273809,18 +273809,23 @@
           "at": "2026-12-24T22:17Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: All 7 stills KEEP (5 t1 via J7017, P1:09 + P1:11 t2 via J7020); reusing the J5668 Step-3 still-push builder"
+        },
+        {
+          "at": "2026-12-24T22:19Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Framings set: 2 cuts each, every cut <=4.00 s, max upscale 1.70x; stills hash-matched to KEEP records; render running (log ~/_desk/logs/J7016-render.log)"
         }
       ],
-      "remaining_action": "Pick framings and render the 7 kept-still slow pushes",
+      "remaining_action": "Render the 7 slow pushes on NAS, then check and record them",
       "kind": "image",
       "plain": "Make the seven missing opening pictures for the anesthesia film as slow pushes on stills",
       "taskKeys": [
         "HOS:011"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-24T22:17Z",
+        "at": "2026-12-24T22:19Z",
         "by": "claudecode",
         "plan": [
           "Pick framings for the 7 kept stills",
@@ -273828,7 +273833,7 @@
           "Check frames + SHA256SUMS",
           "HOS records PR and park for Chief"
         ],
-        "note": "All 7 stills KEEP (5 t1 via J7017, P1:09 + P1:11 t2 via J7020); reusing the J5668 Step-3 still-push builder"
+        "note": "Framings set: 2 cuts each, every cut <=4.00 s, max upscale 1.70x; stills hash-matched to KEEP records; render running (l"
       }
     },
     {
