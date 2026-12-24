@@ -271067,9 +271067,14 @@
           "at": "2026-12-24T12:02Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-24T12:03Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: 18/18 t02 SHA-256 raw+silent match, audio=0, 1280x720, decode clean, start stills match, 90 cr -> 765/800"
         }
       ],
-      "remaining_action": "verify the 18 retry clips on NAS",
+      "remaining_action": "review frame sheets of the 18 retries",
       "due": "2027-01-11T18:00:00Z",
       "kind": "qa",
       "rerouted_from": {
@@ -271081,16 +271086,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-24T12:02Z",
+        "at": "2026-12-24T12:03Z",
         "by": "claudecode",
         "plan": [
           "Verify hashes, specs and credits",
           "Frame-sheet review of 18 retries",
           "Build CLIP_DECISIONS_v02",
           "PR and park for Chief"
-        ]
+        ],
+        "note": "18/18 t02 SHA-256 raw+silent match, audio=0, 1280x720, decode clean, start stills match, 90 cr -> 765/800"
       },
       "taskKeys": [
         "HOS:137"
