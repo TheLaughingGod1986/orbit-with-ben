@@ -272435,14 +272435,19 @@
           "at": "2026-12-24T15:23Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-24T15:23Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Checksums 6/6 + 9/9 OK; probes match receipts; 9 still pushes: stills sha match, 2-cut <=4 s, silent 1080p30, cover used window"
         }
       ],
-      "remaining_action": "Verifying NAS checksums and Step-3 receipts",
+      "remaining_action": "Sampling frames from the 3 Omni takes",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Independent non-maker check of the 3 Step-3 Omni 1.2 Flash takes and 9 still-push receipts for HOS 011",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
         "at": "2026-12-24T15:23Z",
         "by": "claudecode",
@@ -272452,7 +272457,8 @@
           "Cross-check 9 still pushes",
           "Write decisions + review PR",
           "Report and park for Chief"
-        ]
+        ],
+        "note": "Checksums 6/6 + 9/9 OK; probes match receipts; 9 still pushes: stills sha match, 2-cut <=4 s, silent 1080p30, cover used"
       },
       "taskKeys": [
         "HOS:011"
