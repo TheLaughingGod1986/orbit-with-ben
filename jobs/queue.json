@@ -268556,23 +268556,29 @@
           "at": "2026-12-24T06:52Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-24T06:55Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Configured port 9224 shows Oops/no permission for UCu94mInMFosxu3W0H6jlI6Q (signed into account with OpptiAI/OWB/HOS only; untouched). Fallback port 9222 is locked by ~/_desk/locks/studio-9222.lock (PID 82276, J6900 Flow Veo batch, 37/118 clips started, ~80 min left)."
         }
       ],
-      "remaining_action": "Verify Field Order History Studio tab on port 9224",
+      "remaining_action": "Waiting on J6900 to release studio-9222.lock before reading FOH Studio on port 9222",
       "due": "2026-12-24T06:41:19Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
         "step": 0,
         "of": 4,
-        "at": "2026-12-24T06:52Z",
+        "at": "2026-12-24T06:55Z",
         "by": "gemini",
         "plan": [
           "Verify FOH Studio tab",
           "Read Lifetime totals",
           "Import and commit analytics",
           "Report and close job"
-        ]
+        ],
+        "note": "Configured port 9224 shows Oops/no permission for UCu94mInMFosxu3W0H6jlI6Q (signed into account with OpptiAI/OWB/HOS onl"
       }
     }
   ],
