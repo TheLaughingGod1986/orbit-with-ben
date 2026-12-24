@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6937 | mini | open | – | – | review · Verify condition for J6855 |  |
 | J6938 | mini | open | – | – | 136 picture · image · HOS 136 Trinity: remint P4:53b still t2 (0 cr, non-actor face for Veo) |  |
+| J6939 | any | open (after J6938) | – | – | 136 picture · qa · HOS 136 Trinity: non-maker check of P4:53b take-2 still |  |
 
 Recently finished:
 
