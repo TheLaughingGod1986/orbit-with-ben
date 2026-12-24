@@ -271201,20 +271201,33 @@
           "at": "2026-12-24T12:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T12:23Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Live ElevenLabs read 24 Dec 12:22Z: creator tier, 106,548 of 128,179 used, 21,631 left, extension off, resets 2026-12-30 01:01:43Z. generate_music_bed.py --generate refuses today: hos009_score_flight.ACTIVATION_AUTHORIZED = False. cut_v01 not assembled yet (J6995 open), so exact long length unknown. Siblings J6861 (128) and J6883 (136) hold for the same reset."
         }
       ],
-      "remaining_action": "HOS 137 Accidental Inventions: music bed",
+      "remaining_action": "Waiting for the 30 Dec allowance reset before any music spend",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T12:21Z",
+        "of": 4,
+        "at": "2026-12-24T12:23Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live balance and preconditions",
+          "Write music plan in 05_Music",
+          "Generate bed + Shorts extracts, ledger",
+          "music_gate + HOS PR"
+        ],
+        "note": "Live ElevenLabs read 24 Dec 12:22Z: creator tier, 106,548 of 128,179 used, 21,631 left, extension off, resets 2026-12-30"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6995",
