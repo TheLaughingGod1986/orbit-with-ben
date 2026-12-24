@@ -273338,8 +273338,8 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-24T18:26Z",
       "eta": "",
       "created_by": "relay",
@@ -273365,6 +273365,11 @@
           "at": "2026-12-24T18:26Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: condition MET. J7017 done 18:14Z with KEEP/FIX for all 7 J7016 stills (HOS PR #1340 99bd2cf9, open, awaiting Chief merge): 5 KEEP, 2 FIX (P1:09 open mouths; P1:11 pseudo-writing). last_recheck=J7018 recorded on J7016. Worker reopen refused. Chief run: python3 scripts/jobs.py reopen J7016 --reason 'J7018: J7017 KEEP/FIX recorded (HOS PR #1340); do one t2 for P1:09 + P1:11, then build 7 pushes' --git"
+        },
+        {
+          "at": "2026-12-24T18:46Z",
+          "by": "chief",
+          "what": "cancelled"
         }
       ],
       "remaining_action": "Verify readiness: After J7017 records KEEP/FIX for the 7 start stills, handle any FIX retry (max 1) or fallback, build the 7 kept-still 2-cut slow pushes on NAS with SHA256SUMS, an",
