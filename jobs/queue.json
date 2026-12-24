@@ -1,5 +1,5 @@
 {
-  "next_id": 6997,
+  "next_id": 6998,
   "jobs": [
     {
       "id": "J0886",
@@ -271379,6 +271379,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6997",
+      "title": "HOS 011 J5668 Step 1: non-maker check of 4 recovery stills (P3:04b, P4:05b, P5:04b, P5:15a)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent **non-maker** check of the **4 HOS 011 `J5668` Recovery Step-1 start stills** (`P3:04b`, `P4:05b`, `P5:04b`, `P5:15a`) minted by `gemini` at 0 Flow credits per `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5668_clips_v01/CHIEF_RULING_RECOVERY_v01.md` (Chief `claude`, 24 Dec 2026).\n\n### Rules\n- **Must be a non-maker:** `gemini` made these 4 stills and may NOT claim or judge them.\n- Inspect all 4 full-resolution PNGs AND the side-by-side comparison sheets beside the originals on NAS:\n  `/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_recovery_step1_stills_v01/`\n  - `sheets/sheet_step1_4rows_orig_vs_t1.jpg` (4-row overview, Original left vs New right)\n  - `sheets/compare_P3_04b_orig_vs_t1.jpg` (`P3_04b_start_rec_t1.png`, sha `70278ff93c38fd4a26ca3f05c691b31d40e9b3aed455e606f8ef23ad991e8fda` vs orig `b6e2c84801ce`)\n  - `sheets/compare_P4_05b_orig_vs_t1.jpg` (`P4_05b_start_rec_t1.png`, sha `c256eb29c629b23cf96f3e698bd9bb537ee3b5154e1e5514597bd07b8ff21eb4` vs orig `d1f315568e5e`)\n  - `sheets/compare_P5_04b_orig_vs_t1.jpg` (`P5_04b_start_rec_t1.png`, sha `350389b341d3b7d99ffaa32f6eb96590ee67f9ceede8a15587438c68b9b0651e` vs orig `7a2d6cd8a62d`)\n  - `sheets/compare_P5_15a_orig_vs_t1.jpg` (`P5_15a_start_rec_t1.png`, sha `a71a5f5ee127759ee24f42d31437fbb2b5b040f6855d5b4ecf42732b572a904d` vs orig `a7c33f143065`)\n- Receipts and manifest: HOS PR #1325 (`d950862e`, `07_Edit-Project/J5668_clips_v01/STEP1_STILLS_MANIFEST_v01.json` and `STEP1_STILLS_REPORT_v01.md`) and NAS `SHA256SUMS.txt`.\n\n### Checks\n1. **`P3:04b` (`t1`, 1 take left only if a stated fault is named):** same man (hair, coat, face), golden cloth bundle, demonstration table, and tiered wooden lecture hall; all spectators calmly seated, mouths closed, no pointing, no standing, no raised papers/notebooks, no writing, 5-finger hands, 16:9 `1376x768`.\n2. **`P4:05b` (`t1`, max 1 take):** mouth fully closed (lips gently together, no teeth visible), blank open book, everything else matches reference side-by-side.\n3. **`P5:04b` (`t1`, max 1 take):** near foreground / tabletop cleared to bare polished dark wood (nothing in the bottom third except tabletop + lit brass oil lamp), man/bottle/lamp/room unchanged, no new objects.\n4. **`P5:15a` (`t1`, max 1 take):** space between brass apparatus nozzle and white tray completely clear and empty (no cone/haze/particles), apparatus/tray/microscope/shelf unchanged, no new objects or writing.\n5. **Receipts & hashes:** verify `SHA256SUMS.txt` OK, all 4 rows `0` Flow credits (`8010 -> 8010`), GBP 0.\n\n### Deliverables\n- Record KEEP/FIX for all 4 rows in `07_Edit-Project/J5668_clips_v01/STEP1_STILLS_DECISIONS_v01.json` and `STEP1_STILLS_REVIEW_v01.md` in a clean HOS PR (no media in git), run `check_all.sh` + `status_board.py --check`, and post on HOS desk + OWB studio thread.\n- If all 4 are KEEP, note that `J5668` is ready for Chief merge of PR #1325 + the review PR and Step-2 `Veo 3.1 - Lite` Batch A (7 rows, 35 cr) per `CHIEF_RULING_RECOVERY_v01.md`. GBP 0, nothing generated.\n",
+      "ref": "HOS PR #1325 (d950862e)",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T12:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T12:34Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Inspect all 4 Step-1 recovery stills side-by-side against originals and publish KEEP/FIX decisions PR",
+      "due": "2027-01-15T12:00:00Z",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Check the 4 new recovery start stills beside their originals before Veo Lite retries"
     }
   ],
   "focus": [
