@@ -155379,9 +155379,14 @@
           "at": "2026-12-24T17:14Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-24T17:15Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: All records gathered: 32 scene rows have a kept file (20 Lite KEEP, 2 Omni KEEP, 10 kept-still pushes); 6 Part01 rows are superseded by the J5663 replacement opening."
         }
       ],
-      "remaining_action": "Gathering every row's kept file from the batch and step records",
+      "remaining_action": "Building the 38-row deliverables manifest and checking every file on the NAS",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155390,16 +155395,17 @@
         "HOS:011"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-24T17:14Z",
+        "at": "2026-12-24T17:15Z",
         "by": "claudecode",
         "plan": [
           "Gather all row records",
           "Build 38-row deliverables manifest",
           "Verify hashes on NAS",
           "Records PR + J5669 handoff"
-        ]
+        ],
+        "note": "All records gathered: 32 scene rows have a kept file (20 Lite KEEP, 2 Omni KEEP, 10 kept-still pushes); 6 Part01 rows ar"
       }
     },
     {
