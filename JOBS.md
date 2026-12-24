@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7019 | mini | claimed | gemini | 2026-12-24T20:33Z | 011 picture · chief · HOS 011 J7016: reopen after J7018 ruling and close J7018 | J7018 |
 | J7020 | mini | open | – | – | 011 picture · for gemini · qa · HOS 011 J7016: non-maker check of t2 start stills P1:09 + P1:11 | J7016; HOS PR #1341 |
 | J7022 | mini | open | – | – | chief · J5436: elected Chief closes the ruled readout so J6211 can start | afdb758f4b |
+| J7023 | mini | open | – | – | review · Verify condition for J6535 |  |
 
 Recently finished:
 
