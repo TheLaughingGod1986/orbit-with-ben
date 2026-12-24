@@ -264176,16 +264176,21 @@
           "at": "2026-12-24T08:45Z",
           "by": "gemini",
           "what": "step 4 of 8 done: 08:45Z: run_kept_tail.sh (PID 57831) healthy via patched context_menu_720p_original: 109/118 kept clips harvested (545/800 cr, bal 8230, GBP 0, no Omni; disk 6.3 GiB). Direct 0-8s moving-video inspection of P5:02d.1..P5:04a: 10/11 CLEAN (incl. recovered P5:04a 1280x720); flagged P5:03a.2 for t02 retry (3 extra giant bookmarks spawn at shoes 00:05-00:07 -> 6 total). Prepared prompts_t02_v01.json (8 retries)."
+        },
+        {
+          "at": "2026-12-24T08:50Z",
+          "by": "gemini",
+          "what": "step 4 of 8 done: 08:50Z: Group 05 FINISHED (22/22 kept clips; HOS137_J6900_P05_B2 released 08:47:38Z); Group S01 running (PID 77030, S01:R1 720x1280 OK via context_menu_720p_original, S01:R3 minting); 112/118 kept clips harvested (560/800 cr, bal 8215, GBP 0, no Omni; disk 6.4 GiB). Direct 0-8s inspection of P5:05.1, P5:05.2 (Explorer Beat 2) and P5:05a.1 all CLEAN."
         }
       ],
-      "remaining_action": "Completing final 7 kept clips (P5:05a.2..P5:05a.3 & Shorts S01/S02) and inspecting newly landed Part 05 clips",
+      "remaining_action": "Finishing final 4 kept Shorts clips (S01:R3, S01:R4, S02:R1, S02:R4) and inspecting newly landed clips",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
         "step": 4,
         "of": 8,
-        "at": "2026-12-24T08:45Z",
+        "at": "2026-12-24T08:50Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -264197,7 +264202,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "08:45Z: run_kept_tail.sh (PID 57831) healthy via patched context_menu_720p_original: 109/118 kept clips harvested (545/8"
+        "note": "08:50Z: Group 05 FINISHED (22/22 kept clips; HOS137_J6900_P05_B2 released 08:47:38Z); Group S01 running (PID 77030, S01:"
       },
       "taskKeys": [
         "HOS:137"
