@@ -267837,10 +267837,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-24T04:08Z",
+      "eta": "2026-12-24T06:08Z",
       "created_by": "relay",
       "created_at": "2026-12-24T03:30Z",
       "result": "",
@@ -267874,6 +267874,11 @@
           "at": "2026-12-24T04:07Z",
           "by": "gemini",
           "what": "reopened: J6897 already reopened at 04:08Z after independently verifying J6859 done, studio-9222.lock free, Flow 9222 idle, and gates unchanged."
+        },
+        {
+          "at": "2026-12-24T04:08Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "re-checking Flow 9222 and running Flow jobs",
@@ -267891,7 +267896,15 @@
       "open_claim": true,
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-24T04:08Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6960",
