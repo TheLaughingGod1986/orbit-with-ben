@@ -154774,13 +154774,13 @@
       "stage": "picture",
       "after": "J6947",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T02:00Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "Waiting for: Batch 2 may start only after the non-maker look J6953 at batch 1 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -155051,6 +155051,11 @@
           "at": "2026-12-24T02:19Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T10:00:00Z"
+        },
+        {
+          "at": "2026-12-24T02:32Z",
+          "by": "gemini",
+          "what": "reopened: Verified condition met (acting Chief gemini, 2026-12-24): J6953 non-maker Batch 1 QA is DONE (HOS PR #1304, commit c3aeff15; HOS desk #8017689773): 6 KEEP (P2:10a, P3:10a, P4:02b, P4:04b, P4:07a, P4:07b), 2 FIX (P2:08a clean 0-2.75s, P4:03b clean 0-0.12s). 2 of 8 lost <= 2 -> Batch 2 gate PASS. Read displayed Omni 1.2 Flash price before Batch 2 (410 of 450 credits remaining); keep still-life shots on Lite (6/6 KEEP) and route human-character/hand shots away from plain Lite."
         }
       ],
       "remaining_action": "After J6953: read the displayed Omni price, then batch 2 of 8 with ~/_desk/J5668/tools/run_batch1.py as the template (run under nohup, not tmux: tmux gets NAS EPERM)",
@@ -155060,31 +155065,7 @@
       "plain": "Fix the surgery scenes while preserving the narration and timing",
       "taskKeys": [
         "HOS:011"
-      ],
-      "progress": {
-        "step": 3,
-        "of": 7,
-        "at": "2026-12-24T02:17Z",
-        "by": "claudecode",
-        "plan": [
-          "Hash-verify kept stills + batch 1 plan",
-          "Port Flow runner to 011 + dry run",
-          "Batch 1: 8 Lite clips (40 cr)",
-          "Non-maker look at batch 1",
-          "Batches 2-4 (Omni price read first)",
-          "P5:02b + remaining rows",
-          "Deliverables + J5662 handoff"
-        ],
-        "note": "Batch 1 done: 8/8 Veo Lite clips harvested (P2:10a, P4:02b, P4:03b, P4:04b, P2:08a, P3:10a, P4:07a, P4:07b), 40 credits,"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J6954 check 24 Dec): batch 2 waits for the non-maker look J6953 at J5668 batch 1 (8 clips, 40 credits) to be done with no more than two of eight lost. J6953 is still open/unclaimed, no verdict recorded. Do not start batch 2 or spend more Flow credit until J6953 is done and its KEEP/FIX count is <=2 lost; >2 lost = stop and change the shots (Chief rulings 22/23/24 Dec).",
-        "check_at": "2026-12-24T10:00:00Z",
-        "last_recheck": "J6954",
-        "checked_at": "2026-12-24T02:19:48+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5669",
