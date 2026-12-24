@@ -262279,9 +262279,14 @@
           "at": "2026-12-24T02:14Z",
           "by": "gemini",
           "what": "step 4 of 6 done: All 155 segments rendered (10 updated segments rebuilt cleanly), sfx_kit level PASS (VO -19.7 / SFX -48.4 LUFS); mux/QA gates running"
+        },
+        {
+          "at": "2026-12-24T02:18Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: cut_v02 silent-bed (610.765s, sha256 66a788a7...) rendered: all 4 near-black clips & all framed archive plates pass raw; P5:67a->67b ear-sync fixed to 527.310s; only 8 verified house-design hits remain for Chief reviewed_ok"
         }
       ],
-      "remaining_action": "Finishing cut_v02 mux and raw picture_qa/polish_gate/ebur128 verification",
+      "remaining_action": "Archiving cut_v02 to NAS, committing records/tools PR, and handing Chief reviewed_ok + post-30 Dec music lay-in cleanly",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Assembles the 610.765 s first cut of the Trinity Test film",
@@ -262289,9 +262294,9 @@
         "HOS:136"
       ],
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-24T02:14Z",
+        "at": "2026-12-24T02:18Z",
         "by": "gemini",
         "plan": [
           "Verify ruling, clips, diagrams, archive & VO",
@@ -262301,7 +262306,7 @@
           "Re-render clean cut & pass all gates",
           "Archive to studio-live/NAS, update status & open PR"
         ],
-        "note": "All 155 segments rendered (10 updated segments rebuilt cleanly), sfx_kit level PASS (VO -19.7 / SFX -48.4 LUFS); mux/QA "
+        "note": "cut_v02 silent-bed (610.765s, sha256 66a788a7...) rendered: all 4 near-black clips & all framed archive plates pass raw;"
       }
     },
     {
