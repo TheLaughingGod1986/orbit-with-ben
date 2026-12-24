@@ -267700,9 +267700,14 @@
           "at": "2026-12-24T03:32Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T03:32Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for the non-maker look J6957 at batch 3 before batch 4",
+      "remaining_action": "Inspecting J6957 status, batch 3 receipts (HOS PR #1308), and J5668 history",
       "kind": "review",
       "recheck_of": "J5668",
       "due": "2026-12-24T04:30:35+00:00",
@@ -267720,9 +267725,15 @@
         "of": 3,
         "at": "2026-12-24T03:32Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J6957 status and batch 3 evidence",
+          "Verify J5668 condition and update J5668 wait/reopen",
+          "Report and close J6958"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6959",
