@@ -273252,9 +273252,14 @@
           "at": "2026-12-24T18:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T18:47Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Reopened after J7018: t2 for P1:09 and P1:11 only; 5 KEEP stills stand"
         }
       ],
-      "remaining_action": "After J7017 records KEEP/FIX for the 7 start stills, handle any FIX retry (max 1) or fallback, build the 7 kept-still 2-cut slow pushes on NAS with SHA256SUMS, and open the final HOS records PR",
+      "remaining_action": "Mint the corrected P1:09 t2 still (mouths closed), 0 Flow credits",
       "kind": "image",
       "plain": "Make the seven missing opening pictures for the anesthesia film as slow pushes on stills",
       "taskKeys": [
@@ -273262,11 +273267,18 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T18:46Z",
+        "of": 6,
+        "at": "2026-12-24T18:47Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Make P1:09 t2 still",
+          "Make P1:11 t2 still",
+          "Save t2 stills + records PR",
+          "Queue non-maker check of t2",
+          "Build 7 slow-push plates",
+          "Plates records PR + park for Chief"
+        ],
+        "note": "Reopened after J7018: t2 for P1:09 and P1:11 only; 5 KEEP stills stand"
       }
     },
     {
