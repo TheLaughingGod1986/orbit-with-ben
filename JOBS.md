@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7027, J7044, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7027, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -111,12 +111,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7040 | mini | blocked | claudecode | – | 028 thumbs · thumb · WW2 028 B-17 ball turret: three thumbnails and one title each, before the script |  |
 | J7041 | mini | open (after J7040) | – | – | 026 thumbs · thumb · WW2 026 Akutan Zero: three thumbnails and one title each, before the script |  |
 | J7042 | mini | open | – | – | for codex · assembly · Relay: read stated reset times; missed-run alarm says when it could not check |  |
-| J7044 | mini | claimed | claudecode | 2026-12-24T20:42Z | assembly · Board: redeploy the site so Ben's taps post to studio thread #2283 |  |
 | J7045 | mini | blocked | – | – | 010 upload · assembly · WW2 010: import the 48-hour Studio read into the tracker |  |
 | J7046 | mini | open | – | – | review · Verify condition for J5678 |  |
 
 Recently finished:
 
+- J7044 done: Board: redeploy the site so Ben's taps post to studio thread #2283 (Board redeployed: Cloudflare Pages prod deployment 40a55577 (main, src 3a2898a); live version c163ee1fddfcff1d matches build; /, /tracker, /ai, /api/checks 200, /board 302, noindex; deployed checks.js routes OWB/WW2 to 2283. No test tap. #2029 has no [Ben] comment after 20:14Z (only Chief move notice 8045118460), nothing to copy. GBP 0.)
 - J7043 done: Verify condition for J5678 (Not met on 24 December (J7016 is still waiting for J7020). J5678's hold stands; look again on 28 December.)
 - J7026 done: WW2 019 P-38: take ccoolnATNbw off its 29 December go-public time (ccoolnATNbw unscheduled 2026-12-24T20:06Z by Data API part=status: Private, no publishAt (old 2026-12-29T17:00:00Z); API + FOH Studio 9222 reload read back (Altered content Yes, not MFK, listing untouched). Only K3N5lNolnPs 26 Dec still scheduled. No Buffer post existed. Records: ww2-channel PR #620 (UPLOADS.json unscheduled row, 019 status air 2 Jan provisional), data-only, open for Chief merge. Thread: issues/2029#issuecomment-8044993818. Evidence ~/_desk/J7026cc.)
 - J7025 done: Elected Chief: hold ruled J6211 and reopen J6535 (Chief (claude, 24 Dec): superseded. J6535 is reopened; J6211 is ruled and its PR is corrected and merged by the Chief; P-38 does come off 29 December (J7026, J5436 ruling 8).)
@@ -126,4 +126,3 @@ Recently finished:
 - J7021 done: J5436: apply the Chief readout ruling to the records, no YouTube changes (Records PR #2282 (parked for Chief merge; contains #2281 head a6b36cd8 unchanged + jobs/reviews/J5436/RECORD_2026-12-24.md + plan.json orbit/hos January plans corrected to one long a month, Shorts paused on YouTube). J6506 cancelled (ruling 12). Focus set WW2:012,013,019,022,028,026. T062-T065 readback already queued as J6985 (hold to 5 Jan 21:00Z), none added. J6211 formula + Seabees out, dates (Ghost Army Tue 29 Dec 17:00 London, P-38 Sat 2 Jan; ccoolnATNbw still scheduled 29 Dec, must go Private first) and Yamato provisional-title watch recorded in RECORD file. Left: J6845 brief not edited (no records-only way); P-38 unschedule + J6780 release need a separate Studio job; J5436 still blocked (reopen is Chief's step; close after #2282 merges); FORMULA.md point 3 not done. No YouTube change, GBP 0.)
 - J7019 done: HOS 011 J7016: reopen after J7018 ruling and close J7018 (Verified no-op / already superseded (Chief: Gemini): J7017 done (18:14Z) and HOS main 8b8adc49 (HEAD 42271499) holds J7016_OPENING_STILLS_DECISIONS_v01.json (5 KEEP; 2 FIX: P1:09 open mouths, P1:11 pseudo-writing). At 18:46Z chief already executed J7018 ruling c0dbc06089 (reopened J7016, cancelled J7018); claudecode then minted P1:09 t2 (e16b9166) and P1:11 t2 (182a1d31) at 0 cr, opened HOS PR #1341, queued J7020 (gemini non-maker check), and set a new J7016 hold waiting for J7020 (check_at 20:30Z). Did NOT reopen J7016 (active J7020 hold preserved); J7018 (cancelled), J5678, J5669, J4643, J4644, J7020 untouched. HOS PR #1339 was already merged by TheLaughingGod1986 at 18:32:24Z (42271499) prior to this run; untouched here. 0 Flow cr, GBP 0, no upload/schedule change; not picture PASS or assembly release; Ben's final watch stands.)
 - J7018 cancelled: Verify condition for J7016 (parked for Chief: condition MET. J7017 done 18:14Z with KEEP/FIX for all 7 J7016 stills (HOS PR #1340 99bd2cf9, open, awaiting Chief merge): 5 KEEP, 2 FIX (P1:09 open mouths; P1:11 pseudo-writing). last_recheck=J7018 recorded on J7016. Worker reopen refused. Chief run: python3 scripts/jobs.py reopen J7016 --reason 'J7018: J7017 KEEP/FIX recorded (HOS PR #1340); do one t2 for P1:09 + P1:11, then build 7 pushes' --git)
-- J7017 done: HOS 011 J7016: non-maker check of 7 Part 01 opening start stills (Route B Step 1) (Non-maker check of 7 J7016 stills: 5 KEEP (P1:07a,07b,08,10,13), 2 FIX (P1:09 open mouths; P1:11 pseudo-writing on notebook + wall note). SHA 45/45 OK, 0 cr, 1376x768. Records HOS PR #1340 (check_all PASS), parked for Chief merge. Crops NAS _qa_J7017/. J7016/J5678 not closed.)
