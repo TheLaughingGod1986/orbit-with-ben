@@ -39,7 +39,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
-| J5668 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
+| J5668 | mini | open (after J6897) | – | – | 011 picture · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5678 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
 | J5741 | cloud | open | – | – | assembly · J5650 follow-up: cloud fresh-clone acknowledgement before HOS writes |  |
@@ -65,7 +65,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6717 | mini | blocked | gemini | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6736 | mini | blocked | gemini | – | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
-| J6749 | mini | blocked | claudecode | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
+| J6749 | mini | blocked | – | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
 | J6770 | mini | blocked | – | – | 013 upload · review · HOS 013: 24 December pre-air lane check |  |
 | J6771 | mini | blocked | – | – | 013 upload · review · HOS 013: 29 December pre-air lane check |  |
 | J6772 | mini | blocked | – | – | 013 upload · review · HOS 013: 6-hour launch read |  |
@@ -101,11 +101,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6920 | mini | blocked | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
 | J6934 | mini | open (after J5436) | – | – | 012  · facts · Liberty Ships: written forecast and two lists of ten likely neighbour videos before release |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
-| J6950 | any | blocked | gemini | – | chief · Chief PASS, stamp reviewedBy/reviewedAt, and merge PR #2270 (J6749 step 1 patterns) | 8015683402 |
-| J6961 | mini | blocked | claudecode | – | review · Verify condition for J5668 |  |
+| J6962 | mini | open | – | – | 128 edit · for claudecode · qa · HOS 128 Edison and Tesla: early film score on the cut without music (cut_v03) |  |
+| J6963 | mini | open | – | – | 136 edit · for codex · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 
 Recently finished:
 
+- J6961 done: Verify condition for J5668 (Chief (claude, 24 Dec) ruled on the recovery: history-of-science 07_Edit-Project/J5668_clips_v01/CHIEF_RULING_RECOVERY_v01.md. J5668 reopened.)
 - J6960 done: HOS 011 J5668 batch 4: non-maker look at the 7 new scene clips (done)
 - J6959 done: Verify condition for J6897 (Acting Chief (gemini) verified 2026-12-24T04:06Z: J6897 wait condition MET. J6859 done (J6859-clips.done=0 at 2026-12-23T21:01:52Z, ALL PARTS 01-06 COMPLETE), J6877/J6922/J6947 done, J5668 Batch 4 finished at 04:04Z and blocked on J6960, no image/video job claimed (J6900 chained after J6898), ~/_desk/locks/studio-9222.lock FREE, no Flow driver running, CDP 9222 Flow tab idle. Gates/PR #1263 unchanged (stills only, 0 cr, GBP 0; CHIEF_ROW_CHANGES_v02.json sha256 25388338f867b017...; 27/128 NAS stills intact). Reopened J6897 with resume guidance (recover P1:06a.4 via ~/_desk/J6897/run_stills_137.py recover, do not remint 27 saved rows, keep one-Flow-job studio-9222.lock discipline).)
 - J6958 done: Verify condition for J5668 (NOT MET: J6957 (non-maker look at J5668 batch 3) is still open/unclaimed with no QA verdict, and HOS PR #1308 remains OPEN (PENDING_NON_MAKER_BATCH3_LOOK). J5668 kept blocked; wait --type input --recheck J6958 recorded (commit 5d433f9ce3), check_at 2026-12-24T08:00:00Z. Batch 4 and P3:04b reword must not start yet. Studio thread #8019263378.)
@@ -115,4 +116,3 @@ Recently finished:
 - J6954 done: Verify condition for J5668 (NOT MET: J6953 (non-maker look at J5668 batch 1) still open, no verdict. J5668 kept blocked; wait --type input --recheck J6954 recorded (commit 38cac1d347), check_at 2026-12-24T10:00Z. Batch 2 must not start.)
 - J6953 done: HOS 011 J5668 batch 1: non-maker look at the 8 new scene clips (HOS 011 J5668 Batch 1 non-maker QA complete (HOS PR #1304, c3aeff15, no media, GBP 0, 0 new credits): 6 KEEP (P2:10a, P3:10a, P4:02b, P4:04b, P4:07a [0-5.29s spotless, tiny 2-frame magenta speck f128-f129 at 5.33-5.38s cut boundary], P4:07b), 2 FIX (P2:08a clean 0-2.75s: second hand morphs out of cloth edge 3.00-4.00s + smoke wisps/lint smudges; P4:03b clean 0-0.12s: duplicate cork at 0.17s + thick vapour plume 3.50-8.00s). Sampled frames (VideoOptions 3-5fps + 4fps sheets + full-res/zooms) and 24fps metrics only; clips are silent. Gate PASS (2 of 8 lost <= 2): Batch 2 cleared after Omni 1.2 Flash price read.)
 - J6952 cancelled: HOS 011 J5668 batch 1: non-maker look at the 8 new scene clips ()
-- J6951 done: Verify condition for J6862 (Verified J6862 waiting condition UNMET: J6861 remains blocked until 2026-12-30T01:30:00Z, live ElevenLabs GET /v1/user/subscription shows 21,631/128,179 remaining with next_reset_utc 2026-12-30T01:01:43+00:00, and no HOS 128 05_Music bed exists. Kept J6862 blocked and updated hold via jobs.py wait J6862 --type input --check-at 2026-12-30T12:30:00Z --recheck J6951 (stopping dependency-hold immediate recheck loop; hold_due=False verified). GBP 0 / 0 credits spent.)
