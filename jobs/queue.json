@@ -272440,16 +272440,21 @@
           "at": "2026-12-24T15:23Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Checksums 6/6 + 9/9 OK; probes match receipts; 9 still pushes: stills sha match, 2-cut <=4 s, silent 1080p30, cover used window"
+        },
+        {
+          "at": "2026-12-24T15:25Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Frames sampled: P3:06b FIX (vapour wisp from ~3.0 s, lips part 0.75-1.75 s); P5:02a + P5:09a gauge/chamber hold but drifting dust motes in used window = FIX under zero-speck rule"
         }
       ],
-      "remaining_action": "Sampling frames from the 3 Omni takes",
+      "remaining_action": "Writing decisions JSON + review note and opening HOS PR",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Independent non-maker check of the 3 Step-3 Omni 1.2 Flash takes and 9 still-push receipts for HOS 011",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-24T15:23Z",
+        "at": "2026-12-24T15:25Z",
         "by": "claudecode",
         "plan": [
           "Verify checksums and receipts",
@@ -272458,7 +272463,7 @@
           "Write decisions + review PR",
           "Report and park for Chief"
         ],
-        "note": "Checksums 6/6 + 9/9 OK; probes match receipts; 9 still pushes: stills sha match, 2-cut <=4 s, silent 1080p30, cover used"
+        "note": "Frames sampled: P3:06b FIX (vapour wisp from ~3.0 s, lips part 0.75-1.75 s); P5:02a + P5:09a gauge/chamber hold but drif"
       },
       "taskKeys": [
         "HOS:011"
