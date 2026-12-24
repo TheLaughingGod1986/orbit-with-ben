@@ -263887,16 +263887,21 @@
           "at": "2026-12-24T06:41Z",
           "by": "gemini",
           "what": "step 2 of 8 done: 06:42Z check: 28/118 KEEP clips harvested & NAS SHA-256 verified (raw=28/28, silent=28/28, bad=0; 140/800 Flow cr, bal 8635, GBP 0, no Omni; disk 4.2 GiB). Direct 0-8s moving-video inspection of Part 02 rows P2:01a..P2:02a.2 (28/28 inspected): 27/28 CLEAN; flagged P2:01b early drop vanish at 00:01.75-00:02.50 (clean 4.75s window 00:03.25-00:08.00 >= 4.0s hold_s, or 5-cr take-2 retry after .done)."
+        },
+        {
+          "at": "2026-12-24T06:50Z",
+          "by": "gemini",
+          "what": "step 2 of 8 done: 06:48Z pre-release check: 32/118 KEEP clips harvested & bit-for-bit NAS SHA-256 verified (raw=32/32, silent=32/32, bad=0; 160/800 Flow cr, bal 8775->8615, GBP 0, no Omni; disk 4.1 GiB). Direct 0-8s moving-video spot-check of 16 newly landed clips (P1:06.2..P1:06b, P2:01a..P2:03b.1): 15/16 CLEAN (31/32 cumulative CLEAN; Part 01 22/22 CLEAN); flagged minor P2:01b early drop vanish at 00:01.50-00:02.50 (4.75s clean window 00:03.25-00:08.00 >= 4.0s hold_s, or 5-cr take-2 retry after .done). Releasing cleanly before 20-min mark while PID 22618/22619 runs P2:03b.2."
         }
       ],
-      "remaining_action": "Monitor detached Flow Veo Lite batch (PID 22618/22619) through Parts 02-05 & Shorts (28/118 harvested; P2:02b.1 minting)",
+      "remaining_action": "Monitor detached Flow Veo Lite batch (PID 22618/22619) through Parts 02-05 & Shorts (32/118 harvested; Part 01 22/22 done, Part 02 10/26, P2:03b.2 minting)",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
         "step": 2,
         "of": 8,
-        "at": "2026-12-24T06:41Z",
+        "at": "2026-12-24T06:50Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -263908,7 +263913,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "06:42Z check: 28/118 KEEP clips harvested & NAS SHA-256 verified (raw=28/28, silent=28/28, bad=0; 140/800 Flow cr, bal 8"
+        "note": "06:48Z pre-release check: 32/118 KEEP clips harvested & bit-for-bit NAS SHA-256 verified (raw=32/32, silent=32/32, bad=0"
       },
       "taskKeys": [
         "HOS:137"
