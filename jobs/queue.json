@@ -263755,10 +263755,10 @@
       "stage": "picture",
       "after": "J6898",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-24T05:54Z",
-      "eta": "2026-12-24T07:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T15:35Z",
       "result": "",
@@ -263787,6 +263787,11 @@
           "at": "2026-12-24T06:03Z",
           "by": "gemini",
           "what": "step 2 of 8 done: P1:01 t01 PASS on direct 0-8s moving video inspection (1280x720, 8.0s, silent, 5 cr, bal 8775->8770, sha f40006ce1195a00c); oscilloscope_cluster unlocked."
+        },
+        {
+          "at": "2026-12-24T06:04Z",
+          "by": "gemini",
+          "what": "released: P1:01 t01 PASS on 0-8s moving video inspection (5 cr, bal 8775->8770, sha f40006ce1195a00c; PR #1314 STILL_DECISIONS_v01.json merged: 118 KEEP / 9 FIX / 1 MISSING). Detached start_new_session batch running remaining 117 KEEP clips: PID 22618/22619 (/Users/benjaminoats/_desk/J6900/run_all_kept.sh), log /Users/benjaminoats/_desk/logs/J6900-clips.log, done file /Users/benjaminoats/_desk/logs/J6900-clips.done (absent while running). Next run: check .done and pgrep -fl J6900/run_all_kept.sh; do not start a second Flow batch while running. Once .done exists, inspect exit code/log, run any take-2 policy retries, queue 0-cr still remint+QA for the 10 non-KEEP rows (9 FIX + P1:06a.4), finish final 10 clips, commit PR, hand off to J6901."
         }
       ],
       "remaining_action": "Running detached Flow Veo 3.1 - Lite batch for remaining 117 KEEP clips (Parts 01-05, S01-S02)",
