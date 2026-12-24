@@ -1,5 +1,5 @@
 {
-  "next_id": 6940,
+  "next_id": 6941,
   "jobs": [
     {
       "id": "J0886",
@@ -265638,6 +265638,36 @@
       "due": "2027-01-04T15:00:00Z",
       "kind": "qa",
       "plain": "Check the remade Trinity Test scene still before animating it"
+    },
+    {
+      "id": "J6940",
+      "title": "HOS 136 Trinity: make final P4:53b Veo Lite clip from kept t2 still (5 cr)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief (gemini, 24 Dec 2026): Mint the final 1/96 Veo 3.1 - Lite 8 s clip for HOS 136 row `P4:53b` from the non-maker-kept take-2 still `P4_53b_t2.png` (`5` Flow credits, bringing HOS 136 total from `480 -> 485 / 600` cr; `115 cr` headroom remaining; GBP 0, no Omni).\n\nRequirements:\n- Verify `STILL_DECISION_P4_53b_t2_v01.json` is `KEEP` and matches `P4_53b_t2.png` SHA-256 on NAS before touching Flow.\n- Use guarded J6619 exact-chat harvest (`Veo 3.1 - Lite`, `16:9`, `8 s`, `x1`, `5 cr`), strip audio (`ffmpeg -map 0:v:0 -c:v copy -an`), verify `1280x720`, `8.0 s`, `audio=0`, `decode_ok=True`, read live Flow balance before/after, log in `SharedFlowAccounting` + `05_Analytics/ai_spend/ledger.jsonl`.\n- Motion-only prompt (no names, places, years, or historical wording; J6620 single camera move + rain on window; include `Preserve the supplied composition and object identities throughout; no new objects or writing. Silent.`).\n- Save as `P4_53b_lite8s_t03_raw.mp4` / `_silent.mp4` on NAS (`clips_v01/`), update `CLIPS_MANIFEST_v01.json`, open small HOS PR, and hand off to non-maker QA (independent reviewer of `P4:53b` t03 clip).\n- Fallback rule (Chief pre-authorized): if even `P4_53b_t2.png` hits a 0-cr `FAILED_POLICY` refusal, STOP (do not burn extra attempts) and record fallback to adjacent `P4:53b2` (`3.28 s + 3.23 s = 6.51 s <= 8.0 s`, same S-10000 rain-streaked bunker, 0 cr) for the edit.\n",
+      "ref": "",
+      "film": "136",
+      "stage": "picture",
+      "after": "J6939",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T00:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T00:07Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Mint P4:53b Veo 3.1 Lite 8 s clip (5 cr inside 600-cr cap) from kept P4_53b_t2.png, update CLIPS_MANIFEST_v01.json, hand to non-maker QA",
+      "due": "2027-01-04T18:00:00Z",
+      "kind": "video",
+      "plain": "Animate the final Trinity Test scene clip from its approved still"
     }
   ],
   "focus": [

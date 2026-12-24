@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6937 | mini | open | – | – | review · Verify condition for J6855 |  |
 | J6938 | mini | open | – | – | 136 picture · image · HOS 136 Trinity: remint P4:53b still t2 (0 cr, non-actor face for Veo) |  |
 | J6939 | any | open (after J6938) | – | – | 136 picture · qa · HOS 136 Trinity: non-maker check of P4:53b take-2 still |  |
+| J6940 | mini | open (after J6939) | – | – | 136 picture · video · HOS 136 Trinity: make final P4:53b Veo Lite clip from kept t2 still (5 cr) |  |
 
 Recently finished:
 
