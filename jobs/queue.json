@@ -154774,13 +154774,13 @@
       "stage": "picture",
       "after": "J6947",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T02:00Z",
-      "eta": "2026-12-24T04:00Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "",
+      "result": "Waiting for: Batch 2 may start only after the non-maker look J6953 at batch 1 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec)",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -155031,9 +155031,19 @@
           "at": "2026-12-24T02:17Z",
           "by": "claudecode",
           "what": "step 3 of 7 done: Batch 1 done: 8/8 Veo Lite clips harvested (P2:10a, P4:02b, P4:03b, P4:04b, P2:08a, P3:10a, P4:07a, P4:07b), 40 credits, balance 8925->8885, each debit exactly 5; NAS 04_Generated-Clips/J5668_clips_v01; receipts on HOS PR #1299 (c9a6d037). Non-maker look queued as J6953 for gemini"
+        },
+        {
+          "at": "2026-12-24T02:17Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Batch 2 may start only after the non-maker look J6953 at batch 1 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec)"
+        },
+        {
+          "at": "2026-12-24T02:17Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T08:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the non-maker look J6953 at batch 1, then read the Omni price and start batch 2",
+      "remaining_action": "After J6953: read the displayed Omni price, then batch 2 of 8 with ~/_desk/J5668/tools/run_batch1.py as the template (run under nohup, not tmux: tmux gets NAS EPERM)",
       "due": "2027-01-15T12:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -155056,6 +155066,11 @@
           "Deliverables + J5662 handoff"
         ],
         "note": "Batch 1 done: 8/8 Veo Lite clips harvested (P2:10a, P4:02b, P4:03b, P4:04b, P2:08a, P3:10a, P4:07a, P4:07b), 40 credits,"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Batch 2 may start only after the non-maker look J6953 at batch 1 is done and no more than two of eight are lost (Chief rulings 22/23/24 Dec)",
+        "check_at": "2026-12-24T08:00:00Z"
       }
     },
     {
