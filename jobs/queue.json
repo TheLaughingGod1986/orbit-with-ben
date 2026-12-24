@@ -1,5 +1,5 @@
 {
-  "next_id": 7018,
+  "next_id": 7019,
   "jobs": [
     {
       "id": "J0886",
@@ -273226,6 +273226,11 @@
           "at": "2026-12-24T18:09Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-24T18:25:00Z"
+        },
+        {
+          "at": "2026-12-24T18:25Z",
+          "by": "relay",
+          "what": "condition verification queued: J7018"
         }
       ],
       "remaining_action": "After J7017 records KEEP/FIX for the 7 start stills, handle any FIX retry (max 1) or fallback, build the 7 kept-still 2-cut slow pushes on NAS with SHA256SUMS, and open the final HOS records PR",
@@ -273250,7 +273255,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J7017 (claudecode) independent non-maker check of all 7 HOS 011 Part 01 opening start stills (HOS PR #1339) completed with KEEP/FIX decisions",
-        "check_at": "2026-12-24T18:25:00Z"
+        "check_at": "2026-12-24T19:25:11+00:00",
+        "recheck_task": "J7018"
       }
     },
     {
@@ -273323,6 +273329,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7018",
+      "title": "Verify condition for J7016",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7016: J7017 (claudecode) independent non-maker check of all 7 HOS 011 Part 01 opening start stills (HOS PR #1339) completed with KEEP/FIX decisions. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7016 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T18:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T18:25Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After J7017 records KEEP/FIX for the 7 start stills, handle any FIX retry (max 1) or fallback, build the 7 kept-still 2-cut slow pushes on NAS with SHA256SUMS, an",
+      "kind": "review",
+      "recheck_of": "J7016",
+      "due": "2026-12-24T19:25:11+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
