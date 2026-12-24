@@ -263342,10 +263342,10 @@
       "stage": "picture",
       "after": "J6877",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-24T04:10Z",
+      "eta": "2026-12-24T06:10Z",
       "created_by": "gemini",
       "created_at": "2026-12-23T15:34Z",
       "result": "",
@@ -263434,6 +263434,11 @@
           "at": "2026-12-24T04:07Z",
           "by": "gemini",
           "what": "reopened: Acting Chief (gemini) verified 2026-12-24T04:06Z (J6959): wait condition MET. J6859 done (J6859-clips.done=0 at 2026-12-23T21:01:52Z, log ends ALL PARTS 01-06 COMPLETE), J6877/J6922/J6947 done, J5668 Batch 4 finished at 04:04Z and is blocked on J6960, no image/video job claimed (J6900 chained after J6898), ~/_desk/locks/studio-9222.lock FREE (non-blocking flock verified), no Flow driver running, CDP 9222 Flow tab idle. Gates unchanged: stills only, 0 Flow credits, GBP 0, PR #1263 prompt set (CHIEF_ROW_CHANGES_v02.json sha256 25388338f867b017... / PICTURE_PLAN_v04.json sha256 e4a78657d67be9ad...) intact. NAS stills_v02 has 27/128 verified PNGs (0 cr, 0 missing). Resume per ~/_desk/J6897/HANDOFF.md: recover P1:06a.4 first, do NOT remint the 27 saved rows, keep fail-closed studio-9222.lock one-Flow-job-at-a-time discipline."
+        },
+        {
+          "at": "2026-12-24T04:10Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "After J6859 releases studio-9222.lock: recover P1:06a.4 via ~/_desk/J6897/run_stills_137.py recover, relaunch detached chain.sh for remaining 101 stills + part sheets, then status.json PR",
@@ -263442,7 +263447,15 @@
       "plain": "Generate the 128 start stills for Accidental Inventions (0 Flow credits) after Trinity stills finish",
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-24T04:10Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6898",
