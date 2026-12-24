@@ -262712,7 +262712,7 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -262724,6 +262724,11 @@
           "at": "2026-12-23T14:03Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-24T08:21Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-24T08:10:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "OWB 033 Uranus: 2-day lane check by the YouTube Data API",
@@ -262731,13 +262736,7 @@
       "for": "gemini",
       "kind": "studio",
       "plain": "Checks how many rival films came out this week on Uranus, before ours airs on Sunday",
-      "mini_only": true,
-      "hold": {
-        "type": "date",
-        "condition": "The YouTube Data API allowance renews at 08:00Z on 24 December",
-        "check_at": "2026-12-24T08:10:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J6888",
