@@ -156276,13 +156276,13 @@
       "stage": "picture",
       "after": "J5668",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T22:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T23:02Z",
-      "result": "parked for Chief: merge HOS PR #1344 (records only). PICTURE_PLAN_v06b_j5678.json binds the 7 J7016 KEEP plates at the exact ruling hashes (P1:10 v02 928e15ed). Each was re-hashed on the NAS; each covers its window with under one frame of overhang. 89/89 rows bound, 14/14 opening rows, 89 distinct hashes, rows end to end with no gaps, longest row 8.00 s. All other rows are identical to v06. 12/12 composite frame checks pass (5 with cues drawn on, 7 mid-row; stills/metrics only). After the merge, close J5678 and J5669 opens for codex independent acceptance. Note for J5669: the October 1846 cue sits over the bright dome on P1:07a. J4643/J4644 stay held. Not a picture PASS. 0 cr, GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T23:02Z",
@@ -156528,6 +156528,11 @@
           "at": "2026-12-24T22:30Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge HOS PR #1344 (records only). PICTURE_PLAN_v06b_j5678.json binds the 7 J7016 KEEP plates at the exact ruling hashes (P1:10 v02 928e15ed). Each was re-hashed on the NAS; each covers its window with under one frame of overhang. 89/89 rows bound, 14/14 opening rows, 89 distinct hashes, rows end to end with no gaps, longest row 8.00 s. All other rows are identical to v06. 12/12 composite frame checks pass (5 with cues drawn on, 7 mid-row; stills/metrics only). After the merge, close J5678 and J5669 opens for codex independent acceptance. Note for J5669: the October 1846 cue sits over the bright dome on P1:07a. J4643/J4644 stay held. Not a picture PASS. 0 cr, GBP 0."
+        },
+        {
+          "at": "2026-12-24T22:40Z",
+          "by": "chief",
+          "what": "reopened: Chief review sweep 24 Dec 22:40Z: PASS as a record. PICTURE_PLAN v06b binds the 7 J7016 KEEP plates, P1:10 v02. HOS PR #1344 merged 50a4970643a2f943ed27edcdac398f5e818d9cbd. Ruling jobs/reviews/J5678/CHIEF_RULING_v06b.md 536c9e52ee. Close J5678. J5669 independent acceptance next. Not picture PASS."
         }
       ],
       "remaining_action": "Chief merges HOS PR #1344, then J5669 independent acceptance",
@@ -156538,20 +156543,7 @@
         "HOS:011"
       ],
       "due": "2027-01-18T12:00:00Z",
-      "escalated_at": "2026-12-24T18:43Z",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-24T22:30Z",
-        "by": "claudecode",
-        "plan": [
-          "Verify 7 kept plates on NAS",
-          "Write PICTURE_PLAN v06b + checks",
-          "Open HOS PR",
-          "Hand off to J5669"
-        ],
-        "note": "PICTURE_PLAN v06b: 89/89 rows bound, 7 J7016 plates at ruling hashes (P1:10 v02), 12/12 composite checks pass; HOS PR #1"
-      }
+      "escalated_at": "2026-12-24T18:43Z"
     },
     {
       "id": "J5679",
