@@ -268664,16 +268664,21 @@
           "at": "2026-12-24T07:14Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-24T07:16Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Confirmed 2026-12-24 snapshot live (25 OWB + 10 HOS longs, 112 OWB + 47 HOS Shorts), CDP 9223 (OWB) and 9460 (HOS) active"
         }
       ],
-      "remaining_action": "Inspect Studio read scripts, CDP sessions, and disk headroom",
+      "remaining_action": "Read OWB Studio lifetime metrics via CDP 9223",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-24T07:14Z",
+        "at": "2026-12-24T07:16Z",
         "by": "gemini",
         "plan": [
           "Check disk and Studio browsers",
@@ -268681,7 +268686,8 @@
           "Read HOS Studio metrics",
           "Run studio_reach and rebuild tracker",
           "Commit, push, and report"
-        ]
+        ],
+        "note": "Confirmed 2026-12-24 snapshot live (25 OWB + 10 HOS longs, 112 OWB + 47 HOS Shorts), CDP 9223 (OWB) and 9460 (HOS) activ"
       }
     }
   ],
