@@ -1,5 +1,5 @@
 {
-  "next_id": 6961,
+  "next_id": 6962,
   "jobs": [
     {
       "id": "J0886",
@@ -155186,6 +155186,11 @@
           "at": "2026-12-24T04:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T08:00:00Z"
+        },
+        {
+          "at": "2026-12-24T04:36Z",
+          "by": "relay",
+          "what": "condition verification queued: J6961"
         }
       ],
       "remaining_action": "Waiting for the non-maker look J6960 at batch 4, then P5:02b and the recovery pass",
@@ -155211,7 +155216,8 @@
       "hold": {
         "type": "dependency",
         "condition": "P5:02b and the held-row recovery pass may start only after the non-maker look J6960 at batch 4 is done and the Chief rules on it (P3:04b already lost 1 of 8; J6957 says >2/8 lost on apparatus rows routes recovery to Omni or redesigned stills). Batch 4 receipts: HOS PR #1310",
-        "check_at": "2026-12-24T08:00:00Z"
+        "check_at": "2026-12-24T05:36:11+00:00",
+        "recheck_task": "J6961"
       }
     },
     {
@@ -268036,6 +268042,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6961",
+      "title": "Verify condition for J5668",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5668: P5:02b and the held-row recovery pass may start only after the non-maker look J6960 at batch 4 is done and the Chief rules on it (P3:04b already lost 1 of 8; J6957 says >2/8 lost on apparatus rows routes recovery to Omni or redesigned stills). Batch 4 receipts: HOS PR #1310. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5668 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T04:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T04:36Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for the non-maker look J6960 at batch 4, then P5:02b and the recovery pass",
+      "kind": "review",
+      "recheck_of": "J5668",
+      "due": "2026-12-24T05:36:11+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
