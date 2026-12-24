@@ -1,5 +1,5 @@
 {
-  "next_id": 6951,
+  "next_id": 6952,
   "jobs": [
     {
       "id": "J0886",
@@ -260020,6 +260020,11 @@
           "at": "2026-12-24T01:58Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-30T12:30:00Z"
+        },
+        {
+          "at": "2026-12-24T01:58Z",
+          "by": "relay",
+          "what": "condition verification queued: J6951"
         }
       ],
       "remaining_action": "Lay in J6861 music bed (cut_v04) and run music_gate.py after 30 Dec renewal",
@@ -260046,7 +260051,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Wait for J6861 (HOS 128 music bed after 30 Dec 01:01Z ElevenLabs renewal) to complete and pass music_gate.py, then run assemble_v01_j6862.py --mode render --tag v04 --music <bed> --reuse-segs ... --reviewed-ok REVIEWED_OK_CUT_J6862_v01.json, run music_gate.py + ebur128, archive cut_v04, and close J6862 for J6863",
-        "check_at": "2026-12-30T12:30:00Z"
+        "check_at": "2026-12-24T02:58:43+00:00",
+        "recheck_task": "J6951"
       }
     },
     {
@@ -266958,6 +266964,37 @@
         "condition": "Non-maker Chief required for PR #2270 (j6749-ww2-topic-patterns -> main, head 8f98a272b2627bd31cb34252fc847068a176216a): gemini authored J6949 fix commit 8f98a272b2 (draftedBy=gemini) and claudecode authored initial draft 702569319a, so neither may self-PASS, self-stamp reviewedBy, or merge. Wait for a non-maker Chief (Claude returning 2026-12-24T04:41Z, or Codex) to be elected and perform independent review, stamping, and merge.",
         "check_at": "2026-12-24T04:45:00Z"
       }
+    },
+    {
+      "id": "J6951",
+      "title": "Verify condition for J6862",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6862: Wait for J6861 (HOS 128 music bed after 30 Dec 01:01Z ElevenLabs renewal) to complete and pass music_gate.py, then run assemble_v01_j6862.py --mode render --tag v04 --music <bed> --reuse-segs ... --reviewed-ok REVIEWED_OK_CUT_J6862_v01.json, run music_gate.py + ebur128, archive cut_v04, and close J6862 for J6863. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6862 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T01:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T01:58Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Lay in J6861 music bed (cut_v04) and run music_gate.py after 30 Dec renewal",
+      "kind": "review",
+      "recheck_of": "J6862",
+      "due": "2026-12-24T02:58:43+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
