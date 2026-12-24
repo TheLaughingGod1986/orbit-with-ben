@@ -272000,14 +272000,19 @@
           "at": "2026-12-24T14:14Z",
           "by": "gemini",
           "what": "step 2 of 5 done: 3/6 harvested cleanly (P2:08a 8010->8005, P3:03b 8005->8000, P3:06b 8000->7995; all 1280x720 24fps 192f silent); P3:07a now running"
+        },
+        {
+          "at": "2026-12-24T14:18Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Step-2 Batch A complete: 6/6 harvested (P2:08a, P3:03b, P3:06b, P3:07a, P4:03b, P4:05b; P3:04b excluded), all 1280x720 24fps 192f silent, 30 cr (8010->7980, Step-2 30/70, cum 180/400), GBP 0"
         }
       ],
-      "remaining_action": "Generate Step-2 Batch A Veo 3.1 Lite clips (3/6 done: P2:08a, P3:03b, P3:06b; running P3:07a, then P4:03b, P4:05b)",
+      "remaining_action": "Verify Batch A NAS hashes, open HOS record PR, and queue non-maker QA",
       "kind": "video",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-24T14:14Z",
+        "at": "2026-12-24T14:18Z",
         "by": "gemini",
         "plan": [
           "Merge record PRs #1328 and #1329",
@@ -272016,7 +272021,7 @@
           "Verify clips, open record PR, and queue non-maker QA",
           "Update J5668 hold, post reports, and finish J7003"
         ],
-        "note": "3/6 harvested cleanly (P2:08a 8010->8005, P3:03b 8005->8000, P3:06b 8000->7995; all 1280x720 24fps 192f silent); P3:07a "
+        "note": "Step-2 Batch A complete: 6/6 harvested (P2:08a, P3:03b, P3:06b, P3:07a, P4:03b, P4:05b; P3:04b excluded), all 1280x720 2"
       },
       "taskKeys": [
         "HOS:011"
