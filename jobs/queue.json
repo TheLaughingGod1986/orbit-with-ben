@@ -1,5 +1,5 @@
 {
-  "next_id": 6941,
+  "next_id": 6943,
   "jobs": [
     {
       "id": "J0886",
@@ -1931,6 +1931,11 @@
           "at": "2026-12-22T00:19Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T00:00:00Z"
+        },
+        {
+          "at": "2026-12-24T00:20Z",
+          "by": "relay",
+          "what": "condition verification queued: J6941"
         }
       ],
       "remaining_action": "Wait for Ben confirmation at the Mini and fresh-session acceptance evidence for the Codex allow-list (PR #490)",
@@ -1955,10 +1960,11 @@
       "hold": {
         "type": "input",
         "condition": "J6595 (22 Dec 00:25Z, claudecode): NOT MET. Codex 0.178.0; ~/.codex/config.toml efa1987b, rules default b6d57758, studio e3b8c84f, studio-no-server-merge 4c42f112 (sha256) unchanged since J6293 (rules dir last modified 13 Dec). PR490 still OPEN draft f521bcd3f1, updated 17 Nov, 0 reviews. No Ben confirmation or fresh-session allow-list acceptance evidence in OWB/HOS issue comments or git logs since 19 Dec 17:00Z, nor in 199 Codex session rollouts since then (only AGENTS.md text and relay queue mentions). Still needed: Ben at the Mini confirms the allow-list plus fresh-session acceptance evidence before PR490 resolves. Preserve approval controls and fallback routing; never retry cancelled J2007.",
-        "check_at": "2026-12-24T00:00:00Z",
+        "check_at": "2026-12-24T01:20:23+00:00",
         "last_recheck": "J6595",
         "checked_at": "2026-12-22T00:19:24+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6941"
       },
       "plain": "Let Codex run the studio's routine commands on the Mac mini without asking each time (needs you at the Mini)"
     },
@@ -261984,6 +261990,11 @@
           "at": "2026-12-24T00:19Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-28T18:00:00Z"
+        },
+        {
+          "at": "2026-12-24T00:20Z",
+          "by": "relay",
+          "what": "condition verification queued: J6942"
         }
       ],
       "remaining_action": "Assemble 610.765 s cut once clips are final",
@@ -262006,7 +262017,8 @@
       "hold": {
         "type": "dependency",
         "condition": "First cut needs the final clip set: HOS PR #1291 (J6882 CLIP_DECISIONS_v01.json, 88 KEEP / 7 FIX / 1 pending) merged; the 7 FIX retries done and re-checked by a non-maker (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a; 35 cr, no retry job queued yet - Chief to queue); P4:53b clip J6940 made and checked. Music J6883 may still lag (silent bed allowed). Cut due Thu 7 Jan 18:00.",
-        "check_at": "2026-12-28T18:00:00Z"
+        "check_at": "2026-12-24T01:20:23+00:00",
+        "recheck_task": "J6942"
       }
     },
     {
@@ -265884,6 +265896,68 @@
       "due": "2027-01-04T18:00:00Z",
       "kind": "video",
       "plain": "Animate the final Trinity Test scene clip from its approved still"
+    },
+    {
+      "id": "J6941",
+      "title": "Verify condition for J2040",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2040: J6595 (22 Dec 00:25Z, claudecode): NOT MET. Codex 0.178.0; ~/.codex/config.toml efa1987b, rules default b6d57758, studio e3b8c84f, studio-no-server-merge 4c42f112 (sha256) unchanged since J6293 (rules dir last modified 13 Dec). PR490 still OPEN draft f521bcd3f1, updated 17 Nov, 0 reviews. No Ben confirmation or fresh-session allow-list acceptance evidence in OWB/HOS issue comments or git logs since 19 Dec 17:00Z, nor in 199 Codex session rollouts since then (only AGENTS.md text and relay queue mentions). Still needed: Ben at the Mini confirms the allow-list plus fresh-session acceptance evidence before PR490 resolves. Preserve approval controls and fallback routing; never retry cancelled J2007.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2040 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T00:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T00:20Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for Ben confirmation at the Mini and fresh-session acceptance evidence for the Codex allow-list (PR #490)",
+      "kind": "review",
+      "recheck_of": "J2040",
+      "due": "2026-12-24T01:20:23+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6942",
+      "title": "Verify condition for J6884",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6884: First cut needs the final clip set: HOS PR #1291 (J6882 CLIP_DECISIONS_v01.json, 88 KEEP / 7 FIX / 1 pending) merged; the 7 FIX retries done and re-checked by a non-maker (P2:19a, P2:25b, P3:46a, P3:48a, P4:63b2, P4:64a, P5:68a; 35 cr, no retry job queued yet - Chief to queue); P4:53b clip J6940 made and checked. Music J6883 may still lag (silent bed allowed). Cut due Thu 7 Jan 18:00.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6884 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-24T00:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T00:20Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Assemble 610.765 s cut once clips are final",
+      "kind": "review",
+      "recheck_of": "J6884",
+      "due": "2026-12-24T01:20:23+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
