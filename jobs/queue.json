@@ -267978,20 +267978,33 @@
           "at": "2026-12-24T04:26Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T04:27Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 011 J5668 batch 4: non-maker look at the 7 new scene clips",
+      "remaining_action": "Reading batch 4 prompts, PR #1309/#1310, and SCENE_REPAIR_SCOPE.json",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the fourth batch of remade Surgery scene clips before more are made",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T04:26Z",
+        "of": 5,
+        "at": "2026-12-24T04:27Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read batch 4 brief and scope",
+          "Build 4fps sheets and frame diffs",
+          "Inspect all 7 clips for KEEP/FIX",
+          "Open HOS PR with QA verdicts",
+          "Post desk and thread reports"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
