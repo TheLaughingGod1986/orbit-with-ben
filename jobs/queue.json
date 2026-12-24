@@ -270986,13 +270986,18 @@
           "at": "2026-12-24T11:57Z",
           "by": "gemini",
           "what": "step 2 of 4 done: All 18/18 J6991 retry clips harvested cleanly on first try (DONE_RC=0 at 11:56:08Z, 1280x720 8.0s audio=0 decode=True, 5 cr each, balance 8100->8010 = 90 cr -> 765/800 total, reservation HOS137_J6991_RETRIES_18 released)"
+        },
+        {
+          "at": "2026-12-24T11:57Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: verify_and_pack_j6991.py PASS: 128/128 active clips bit-for-bit verified (ok_raw=128, ok_sil=128, bad=0, spec_bad=0, still_mismatch=0, retry_missing=0); 90 cr J6991 -> 765/800 total (8100->8010), 36/36 ledger rows logged, accounting clean"
         }
       ],
-      "remaining_action": "Run verify_and_pack_j6991.py bit-for-bit verification, check spend ledger, write CLIPS_REPORT_v02.md, open clean HOS PR, and hand off to non-maker QA J6992",
+      "remaining_action": "Write CLIPS_REPORT_v02.md, update HOS 137 status.json, run check_all.sh & status_board.py --check, open clean HOS PR, and post desk/thread handoff to J6992",
       "due": "2027-01-11T18:00:00Z",
       "kind": "video",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
         "at": "2026-12-24T11:57Z",
         "by": "gemini",
@@ -271002,7 +271007,7 @@
           "Verify MP4 specs, SHA256SUMS & spend ledger",
           "Publish CLIPS_MANIFEST_v02 PR & desk report"
         ],
-        "note": "All 18/18 J6991 retry clips harvested cleanly on first try (DONE_RC=0 at 11:56:08Z, 1280x720 8.0s audio=0 decode=True, 5"
+        "note": "verify_and_pack_j6991.py PASS: 128/128 active clips bit-for-bit verified (ok_raw=128, ok_sil=128, bad=0, spec_bad=0, sti"
       },
       "taskKeys": [
         "HOS:137"
