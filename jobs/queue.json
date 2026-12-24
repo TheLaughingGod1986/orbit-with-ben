@@ -154774,13 +154774,13 @@
       "stage": "picture",
       "after": "J6947",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T02:33Z",
-      "eta": "2026-12-24T04:33Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "",
+      "result": "parked for Chief: batch 2 gate passed (J6953: 6 KEEP, 2 FIX), but a read-only Flow probe (24 Dec 02:35Z, 0 cr, balance 8885 unchanged) shows Omni 1.2 Flash at 60 credits (rulings assumed 24), no duration control, 360p option cannot be selected. 12 Omni-origin rows at 60 = 720 > 410 left of 450. Choose routes and cap per row: options A-E in HOS PR #1305 07_Edit-Project/J5668_batch2_v01/BATCH2_PARKED.md; maker recommends B (all Lite except P3:04b/P3:05a on Omni for 192 frames; 230 cr, total 270). Lite runner ready: ~/_desk/J5668/tools/run_batch1.py",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -155066,6 +155066,11 @@
           "at": "2026-12-24T02:36Z",
           "by": "claudecode",
           "what": "step 3 of 7 done: Batch 2 gate PASS (J6953 6 KEEP/2 FIX). Read-only price probe: Omni 1.2 Flash now 60 cr (was 24), Lite 5, balance 8885 unchanged, 0 cr spent. Options in HOS PR #1305 BATCH2_PARKED.md"
+        },
+        {
+          "at": "2026-12-24T02:36Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: batch 2 gate passed (J6953: 6 KEEP, 2 FIX), but a read-only Flow probe (24 Dec 02:35Z, 0 cr, balance 8885 unchanged) shows Omni 1.2 Flash at 60 credits (rulings assumed 24), no duration control, 360p option cannot be selected. 12 Omni-origin rows at 60 = 720 > 410 left of 450. Choose routes and cap per row: options A-E in HOS PR #1305 07_Edit-Project/J5668_batch2_v01/BATCH2_PARKED.md; maker recommends B (all Lite except P3:04b/P3:05a on Omni for 192 frames; 230 cr, total 270). Lite runner ready: ~/_desk/J5668/tools/run_batch1.py"
         }
       ],
       "remaining_action": "Chief to choose batch 2 routes after Omni price rose to 60 credits",
