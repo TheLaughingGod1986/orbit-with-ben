@@ -269829,19 +269829,28 @@
           "at": "2026-12-24T09:40Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T09:41Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Add topic_wave regex to MINI_HARD, MINI_ONLY and STUDIO_BLOCK in scripts/jobs.py with tests and open PR",
+      "remaining_action": "Inspecting scripts/jobs.py and scripts/test_jobs.py",
       "due": "2026-12-28T18:00:00Z",
       "kind": "assembly",
       "plain": "Pin topic_wave.py lane checks to the Mini so MacBook does not claim J6771",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T09:40Z",
+        "of": 4,
+        "at": "2026-12-24T09:41Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect jobs.py and test_jobs.py",
+          "Add topic_wave regex and regression tests",
+          "Run unit tests",
+          "Open PR for Chief merge"
+        ]
       }
     }
   ],
