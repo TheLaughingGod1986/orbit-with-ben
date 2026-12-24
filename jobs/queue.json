@@ -1,5 +1,5 @@
 {
-  "next_id": 6943,
+  "next_id": 6944,
   "jobs": [
     {
       "id": "J0886",
@@ -266119,6 +266119,36 @@
           "Update J6884 wait and finish J6942"
         ]
       }
+    },
+    {
+      "id": "J6943",
+      "title": "HOS 011: non-maker check of P5:02b take 2 start still (J6855)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Non-maker visual check (claudecode; gemini was maker and claims no KEEP) of HOS 011 P5:02b take 2 start still from reopened J6855.\n\nPrior J6907 decisions (HOS PR #1274 merged, desk comment 8001159057) remain locked:\n- P4:09a -> P4_09a_start_t2.png (5384efc3d9a7) KEEP (2/2 takes)\n- P5:02a -> P5_02a_start_t2.png (a123d7ffa261) KEEP (2/2 takes)\n- P5:03b -> P5_03b_start_t1.png (aba1d53157cc) KEEP (1/2 takes)\n\nCandidate to review under NAS /Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6855_start_stills_v01/:\n- P5:02b take 2 (2/2 takes used, final allowed take): P5_02b_start_t2.png (sha256 a0ea3e716af9292bba7a7976d26901c363a917c73bf595f794cbd131c0fb3d50, 1376x768 PNG)\n- Receipt: P5_02b_t2.receipt.json (Nano Banana 2.1, 16:9 x1 High, 0 credits debited, balance 8965->8965, no person names in prompt, chained to accepted P4:09b v02 031b750154e5 and J6907-KEEP P5:02a t2 a123d7ffa261)\n- Comparison contact sheet with 1:1 mouthpiece zooms: J6855_contact_sheet_v02.jpg (sha256 155b117d8426783f1443c86af4407afb3c76f3a887338f4778e57fb4aae0944f)\n- Archived take 1 fallback: P5_02b_start_t1.png (sha256 fb049403b644ca6f226a0509ae91a7f9e06126b5ab60012937dea17f2abc28a6)\n\nInspect P5_02b_start_t2.png full-size beside accepted P4:09b v02 (J5729_corrected_starts_v02/P4_09b_start_v02.png), P5_02a_start_t2.png, and fallback P5_02b_start_t1.png. Verify P5_02b_t2.receipt.json (Nano Banana 2.1, 16:9 x1 High, 0 credits, zero person names) and shasum -a 256 -c SHA256SUMS. Check whether the J6907 mouthpiece fault (hourglass spool mouthpiece vs flared cup) is fixed without introducing any viewer-doubting defect (wrong apparatus/person/period, broken hand/face, readable text, smoke/vapour, disconnected tube, gore). Decide KEEP on take 2 (or fallback take 1 if take 2 is worse; 2/2 takes used — do not spend additional takes). Record the ruling on HOS desk and in a clean HOS PR (no media in git). GBP 0.\n",
+      "ref": "",
+      "film": "HOS:011",
+      "stage": "picture",
+      "after": "J6855",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T00:28Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T00:28Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Verify P5:02b take 2 receipt/hashes, inspect full-size still against P4:09b v02 and P5:02a t2, and record KEEP/FIX on HOS desk and HOS PR",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Non-maker visual check of J6855 HOS 011 P5:02b take 2 start still (hourglass mouthpiece fix) to decide KEEP"
     }
   ],
   "focus": [
