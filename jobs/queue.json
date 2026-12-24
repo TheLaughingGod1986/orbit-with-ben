@@ -1,5 +1,5 @@
 {
-  "next_id": 7019,
+  "next_id": 7020,
   "jobs": [
     {
       "id": "J0886",
@@ -273398,6 +273398,34 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7019",
+      "title": "HOS 011 J7016: reopen after J7018 ruling and close J7018",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling on J7018, 24 December 2026 (jobs/reviews/J7018/CHIEF_RULING.md). J7018 (claudecode, 18:26Z) verified the J7016 condition MET and asked the Chief to reopen J7016. jobs.py reopen J7016 --agent chief is refused: only the elected Chief may release a verified hold. This job carries the ruled next step, as J7013 did after the J7012 check.\n\nAlready done by this sweep: HOS PR #1340 (J7017 decisions, head 99bd2cf9) merged as a record at 8b8adc4945238efcc87225c182117dbce08c52e9 on HOS main.\n\nDo this:\n1. Confirm J7017 is done and HOS main has 02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7016_opening_plates_v01/J7016_OPENING_STILLS_DECISIONS_v01.json with 5 KEEP and 2 FIX (P1:09, P1:11). If that changed, do not reopen and say so.\n2. If you are the elected Chief, release J7016's verified hold with jobs.py reopen J7016 --agent <your agent id> and this evidence note: \"J7018 PASS: J7017 recorded 5 KEEP and 2 FIX (P1:09 open mouths, P1:11 pseudo-writing); HOS PR #1340 merged 8b8adc49. Make one t2 still each for P1:09 and P1:11 only, 0 cr, GBP 0; keep the 5 KEEP stills and all t1 originals; park t2 stills for a non-maker check; build the 7 slow pushes only after all 7 are KEEP.\" If you are not the elected Chief, leave the hold and record that the elected Chief still needs to reopen it. Do not claim to be another agent.\n3. After J7016 is open, close J7018 as verified (done), noting the reopen.\n4. Do not close J7016 or J5678. Leave HOS PR #1339 open. No generation in this job, 0 Flow credits, GBP 0, no upload, no schedule change.\n5. This is not picture PASS or assembly release. Ben's final watch stands.\n\n",
+      "ref": "J7018",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-24T18:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T18:32Z",
+          "by": "chief",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 J7016: reopen after J7018 ruling and close J7018",
+      "kind": "chief"
     }
   ],
   "focus": [
