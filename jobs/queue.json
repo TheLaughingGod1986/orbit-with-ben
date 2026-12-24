@@ -265663,14 +265663,19 @@
           "at": "2026-12-24T00:12Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Minted P4_53b_t2.png on Flow Nano Banana 2.1 (1376x768, sha dde8defc53f0, balance 8965->8965, 0 cr); P4_53b_t1.png untouched."
+        },
+        {
+          "at": "2026-12-24T00:12Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified 0-cr debit (8965->8965), P4_53b_t1.png untouched (d2411c779c9b), P4_53b_t2.png clean (dde8defc53f0, 1376x768, no dials/text/actor resemblance; single take sufficient)."
         }
       ],
-      "remaining_action": "Inspecting P4_53b_t2.png for garbled text/dials and verifying manifest integrity",
+      "remaining_action": "Writing STILL_REMINT_P4_53b_v01.json, running check_all.sh, opening HOS PR, and posting reports",
       "due": "2027-01-04T12:00:00Z",
       "kind": "image",
       "plain": "Remake one Trinity Test scene still so it passes video safety checks",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
         "at": "2026-12-24T00:12Z",
         "by": "gemini",
@@ -265680,7 +265685,7 @@
           "Verify 0 cr, inspect image, update manifest",
           "Open HOS PR and report"
         ],
-        "note": "Minted P4_53b_t2.png on Flow Nano Banana 2.1 (1376x768, sha dde8defc53f0, balance 8965->8965, 0 cr); P4_53b_t1.png untou"
+        "note": "Verified 0-cr debit (8965->8965), P4_53b_t1.png untouched (d2411c779c9b), P4_53b_t2.png clean (dde8defc53f0, 1376x768, n"
       },
       "taskKeys": [
         "HOS:136"
