@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6968 | mini | open | – | – | 137 picture · image · HOS 137 Accidental Inventions: remint 11 non-KEEP/policy stills (0 cr) | J6900 / STILL_DECISIONS_v01.json |
 | J6969 | mini | open (after J6968) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 11 reminted stills | J6900 / J6968 |
 | J6970 | mini | open | – | – | review · Verify condition for J3012 |  |
-| J6971 | mini | claimed | macbook-2 | 2026-12-24T11:16Z | review · Verify condition for J4089 |  |
+| J6971 | mini | open | – | – | review · Verify condition for J4089 |  |
 | J6972 | mini | open | – | – | review · Verify condition for J5668 |  |
 | J6973 | mini | open | – | – | review · Verify condition for J6900 |  |
 
