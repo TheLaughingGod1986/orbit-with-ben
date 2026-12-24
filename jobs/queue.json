@@ -259909,9 +259909,14 @@
           "at": "2026-12-24T00:52Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T00:55Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Render started 00:53Z under nohup (~/_desk/J6862cc/run_render.sh; memory: tmux gets EPERM on NAS writes). CLIP_DECISIONS_v02 104/104 KEEP, 3 retry t02 sha256 match. Prep in-run: SFX level PASS (VO -19.5 LUFS), source picture QA 0/152 fail. Segments writing to studio-live scratch/hos128_cut_v01/segs."
         }
       ],
-      "remaining_action": "Run assemble_v01_j6862.py --mode render once J6925 lands CLIP_DECISIONS_v02.json (104/104 KEEP)",
+      "remaining_action": "Silent-bed render running detached; read ~/_desk/logs/J6862-render.done and log, then save the cut and hashes",
       "due": "2026-12-30T18:00:00Z",
       "kind": "assembly",
       "plain": "Puts the Edison and Tesla film together",
@@ -259919,12 +259924,17 @@
         "HOS:128"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-24T00:52Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-24T00:55Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Start silent-bed render",
+          "Read render log and gates",
+          "Save cut, cut list, hashes to NAS + PR",
+          "Lay in music after J6861"
+        ],
+        "note": "Render started 00:53Z under nohup (~/_desk/J6862cc/run_render.sh; memory: tmux gets EPERM on NAS writes). CLIP_DECISIONS"
       }
     },
     {
