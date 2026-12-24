@@ -71,7 +71,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6790 | mini | open (after J5436) | – | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6845 | mini | open (after J6211) | – | – | 022 thumbs · listing · WW2 022 Yamato: final packaging score and private watch handoff after title formula |  |
-| J6847 | mini | open | – | – | 012 upload · studio · WW2 012 Liberty Ships: 48-hour pre-air lane and hook check |  |
+| J6847 | mini | claimed | claudecode | 2026-12-24T12:03Z | 012 upload · studio · WW2 012 Liberty Ships: 48-hour pre-air lane and hook check |  |
 | J6848 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch-morning lane and listing check |  |
 | J6849 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch readback and pinned comment |  |
 | J6850 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: first 48-hour performance read |  |
