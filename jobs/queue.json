@@ -261579,13 +261579,13 @@
       "stage": "picture",
       "after": "J6880",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-23T23:53Z",
-      "eta": "2026-12-24T01:53Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
-      "result": "",
+      "result": "95/96 silent 1280x720 8s Veo 3.1 Lite clips harvested and bit-for-bit SHA-256 verified on NAS (clips_v01/CLIPS_MANIFEST_v01.json; 4/4 test clips PASS, P5:67b2 >=6.42s & all 4 merged clips verified, P4:61b t02 dust-free retry OK; 480/600 Flow cr spent, 120 cr headroom, bal 9460->8965 incl. 15 cr J6924, GBP 0, no Omni, all 9 reservations released). HOS PR #1289 (commit 41fa1f85, check_all.sh 136 ALL CHECKS PASS) open for non-maker QA J6882 (no clip KEEP or picture PASS claimed). Single unharvested row P4:53b hit 0-cr prominent-person likeness block x2 on P4_53b_t1.png -> Acting Chief (gemini) queued clean 0-cr still remint (J6938) -> non-maker check (J6939) -> 5-cr clip (J6940, with P4:53b2 6.51s as 0-cr fallback).",
       "history": [
         {
           "at": "2026-12-23T13:47Z",
@@ -261761,6 +261761,11 @@
           "at": "2026-12-24T00:07Z",
           "by": "gemini",
           "what": "step 8 of 8 done: 00:07Z done: 95/96 silent 1280x720 8s clips SHA-256 verified on NAS (480/600 Flow cr, bal 9460->8965 incl. 15 cr J6924, GBP 0, no Omni); P4:61b t02 clean retry OK; HOS PR #1289 (41fa1f85, check_all PASS) open; P4:53b likeness block routed to J6938->J6939->J6940; unblocking non-maker QA J6882."
+        },
+        {
+          "at": "2026-12-24T00:07Z",
+          "by": "gemini",
+          "what": "done: 95/96 silent 1280x720 8s Veo 3.1 Lite clips harvested and bit-for-bit SHA-256 verified on NAS (clips_v01/CLIPS_MANIFEST_v01.json; 4/4 test clips PASS, P5:67b2 >=6.42s & all 4 merged clips verified, P4:61b t02 dust-free retry OK; 480/600 Flow cr spent, 120 cr headroom, bal 9460->8965 incl. 15 cr J6924, GBP 0, no Omni, all 9 reservations released). HOS PR #1289 (commit 41fa1f85, check_all.sh 136 ALL CHECKS PASS) open for non-maker QA J6882 (no clip KEEP or picture PASS claimed). Single unharvested row P4:53b hit 0-cr prominent-person likeness block x2 on P4_53b_t1.png -> Acting Chief (gemini) queued clean 0-cr still remint (J6938) -> non-maker check (J6939) -> 5-cr clip (J6940, with P4:53b2 6.51s as 0-cr fallback)."
         }
       ],
       "remaining_action": "Complete J6881 handoff to non-maker QA J6882",
