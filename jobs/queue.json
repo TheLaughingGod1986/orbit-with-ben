@@ -1,5 +1,5 @@
 {
-  "next_id": 6956,
+  "next_id": 6957,
   "jobs": [
     {
       "id": "J0886",
@@ -267478,6 +267478,36 @@
       "taskKeys": [
         "HOS:136"
       ]
+    },
+    {
+      "id": "J6956",
+      "title": "HOS 011 J5668 batch 2: non-maker look at the 7 new scene clips",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS 011 J5668 batch 2. Chief rulings of 22, 23 and 24 Dec, plus the gemini acting-Chief Option A ruling on HOS PR #1305: someone other than the maker looks at each batch of eight before the next one starts. If more than two of eight are lost, stop and change the shots, not the retries. The maker is claudecode, so claudecode may not judge these.\n\nThe clips are 8 s, 1280x720, 24 fps, 192 frames each (counted), Veo 3.1 Lite, one take each. The 7 harvested clips cost 35 credits (balance 8885 -> 8850, every debit exactly 5). They are on the NAS at studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/<row>_lite8s_t01_silent.mp4 for P4:08a, P4:09a (statue), P5:07b (three inhalers), P5:09a (modern anaesthesia machine), P5:15a (carbolic spray: only the existing fine spray may continue), P3:05a (man at the rail: full 8.00 s window) and P3:08b (first bench push-in, mouths closed, nobody speaking or entering). CLIPS_MANIFEST_v01.json beside them holds the start-still hashes, prompts and receipts. HOS PR #1306 holds BATCH2_NOTE.md and the summary. The used windows for each row are in 07_Edit-Project/J5661_scene_scope_v01/SCENE_REPAIR_SCOPE.json used_window. P3:04b needs the full 7.96 s window.\n\nP3:04b produced no clip: Flow refused the prompt at 0 credits. Record how it counts toward the two-of-eight rule. The Chief rules on any reword.\n\nUse the same method as J6953/J6948: sheets at 4 frames a second plus frame-difference numbers. Record honestly whether motion was perceived or only stills were seen. For each row, mark KEEP if the used seconds are clean (nothing appears, nothing moves by itself, nothing morphs, no writing, faces and hands clean). Otherwise mark FIX with the reason and the clean seconds. Write the decisions to an HOS PR (no media). GBP 0, no generation. Batch 3 of J5668 (P3:03a, P3:03b, P3:06a, P3:06b, P3:07a, P3:08a, P4:04a, P4:05a) starts only after this is done.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-24T03:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T03:00Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Look at the 7 batch 2 clips and mark each KEEP or FIX",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Checks the second batch of remade Surgery scene clips before more are made"
     }
   ],
   "focus": [
