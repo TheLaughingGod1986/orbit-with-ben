@@ -270826,10 +270826,10 @@
       "stage": "picture",
       "after": "J6989",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-24T11:24Z",
+      "eta": "2026-12-24T13:24Z",
       "created_by": "gemini",
       "created_at": "2026-12-24T10:44Z",
       "result": "",
@@ -270873,6 +270873,11 @@
           "at": "2026-12-24T11:23Z",
           "by": "chief",
           "what": "reopened: Chief review sweep PASS: inspected 4 reminted stills on NAS. P1:06.3 bulb warmly lit, no readable text; P3:03d.2 round spiderweb-cracked flask, blank tag, no cobwebs (neck slightly taller than P3:03d.1, accepted continuity note); P4:04d.2 exactly one helmet, badge marks illegible; P5:05a.3 chocolate melted, plain wrapper. SHA-256 match PR, 1376x768, receipts 0 cr 8100->8100, SHA256SUMS 153/153 OK, 124 carried KEEP unchanged. Merged HOS PR #1319 as 71375caf and PR #1320 as f2888215 (STILL_DECISIONS_v03 on main). tests failure is the pre-existing main pricing check."
+        },
+        {
+          "at": "2026-12-24T11:24Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief: merge HOS PR #1320 (after #1319)",
@@ -270888,7 +270893,15 @@
       "open_claim": true,
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-24T11:24Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6991",

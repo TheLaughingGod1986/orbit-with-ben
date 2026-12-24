@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
 | J6986 | cloud | blocked | – | – | review · Orbit sleep film 13q4_EoLEN4: 14-day result in the format-test sheet |  |
-| J6990 | mini | open (after J6989) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 4 reminted stills | HOS PR #1317 (ba96043b) |
+| J6990 | mini | claimed | gemini | 2026-12-24T13:24Z | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 4 reminted stills | HOS PR #1317 (ba96043b) |
 | J6991 | mini | open (after J6990) | – | – | 137 picture · video · HOS 137 Accidental Inventions: make 18 retry Veo Lite clips (90 cr -> 765/800) | HOS PR #1317 (ba96043b) |
 | J6992 | mini | open (after J6991) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 18 retry clips and final clip list | HOS PR #1317 (ba96043b) |
 
