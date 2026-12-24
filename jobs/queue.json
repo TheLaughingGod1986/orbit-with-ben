@@ -265978,20 +265978,33 @@
           "at": "2026-12-24T00:31Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T00:32Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Mint P4:53b Veo 3.1 Lite 8 s clip (5 cr inside 600-cr cap) from kept P4_53b_t2.png, update CLIPS_MANIFEST_v01.json, hand to non-maker QA",
+      "remaining_action": "Verify STILL_DECISION_P4_53b_t2_v01.json KEEP and NAS SHA-256 plus guarded J6619 Flow harvest script",
       "due": "2027-01-04T18:00:00Z",
       "kind": "video",
       "plain": "Animate the final Trinity Test scene clip from its approved still",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T00:31Z",
+        "of": 5,
+        "at": "2026-12-24T00:32Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify kept still and Flow setup",
+          "Mint P4:53b Veo Lite clip",
+          "Strip audio and verify clip",
+          "Log spend and update manifest",
+          "Open PR and queue non-maker QA"
+        ]
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J6941",
