@@ -270458,13 +270458,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-24T10:05Z",
-      "eta": "2026-12-24T11:05Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-24T10:01Z",
-      "result": "",
+      "result": "PR #2276 (macbook/J6987, aeae88f763): extended mini_repair.py (--caches-only and full) to prune ~/_desk worktrees only when job is done (active+archived queue), tree clean, branch merged/pushed, nothing open (lsof/proc fail-closed), no git-ignored files outside known caches (no media/nested repos), older than 48 h, no symlinks/locks; dry run by default, git worktree remove without --force. 34/34 test_mini_repair + ratchet/channels/chief_relay + core/rules/status checks OK. Left on main.",
       "history": [
         {
           "at": "2026-12-24T10:01Z",
@@ -270490,6 +270490,11 @@
           "at": "2026-12-24T10:07Z",
           "by": "macbook",
           "what": "step 1 of 4 done"
+        },
+        {
+          "at": "2026-12-24T10:19Z",
+          "by": "macbook",
+          "what": "done: PR #2276 (macbook/J6987, aeae88f763): extended mini_repair.py (--caches-only and full) to prune ~/_desk worktrees only when job is done (active+archived queue), tree clean, branch merged/pushed, nothing open (lsof/proc fail-closed), no git-ignored files outside known caches (no media/nested repos), older than 48 h, no symlinks/locks; dry run by default, git worktree remove without --force. 34/34 test_mini_repair + ratchet/channels/chief_relay + core/rules/status checks OK. Left on main."
         }
       ],
       "remaining_action": "Implement ~/_desk worktree pruning in mini_repair.py",
@@ -270507,7 +270512,8 @@
           "Write refusal and apply tests",
           "Run checks, open PR, report"
         ]
-      }
+      },
+      "done_ref": "aeae88f763"
     }
   ],
   "focus": [
