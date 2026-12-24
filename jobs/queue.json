@@ -265599,6 +265599,11 @@
           "at": "2026-12-24T21:45Z",
           "by": "chief",
           "what": "condition recorded; next verification 2026-12-25T09:00:00Z"
+        },
+        {
+          "at": "2026-12-24T22:32Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Close J6908 after the Chief phone check so J6909 can pick",
@@ -265625,7 +265630,8 @@
         "type": "input",
         "condition": "Chief non-maker phone check is written: 05_Analytics/tests/panels/hos-136-trinity-thumbs/chief.md. Recommend launch A AIR ON FIRE?, test B MEASURED BY PAPER. J6908 is not closed yet because jobs.py next will not let chief claim it while the open reroute hides chief from the lane. Do not give it back to claudecode or gemini. PR #1275 stays open for J6909.",
         "check_at": "2026-12-25T09:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-24T22:32Z"
     },
     {
       "id": "J6909",
@@ -269670,6 +269676,11 @@
           "at": "2026-12-24T21:45Z",
           "by": "chief",
           "what": "condition recorded; next verification 2026-12-26T22:15:00Z"
+        },
+        {
+          "at": "2026-12-24T22:32Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Wait for Codex, then early film score of HOS 136 cut_v02 without music",
@@ -269702,7 +269713,8 @@
         "requires": [
           "codex"
         ]
-      }
+      },
+      "escalated_at": "2026-12-24T22:32Z"
     },
     {
       "id": "J6964",
