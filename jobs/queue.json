@@ -271444,21 +271444,33 @@
           "at": "2026-12-24T12:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T12:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Inspect all 4 Step-1 recovery stills side-by-side against originals and publish KEEP/FIX decisions PR",
+      "remaining_action": "Checking the 4 recovery stills against the originals",
       "due": "2027-01-15T12:00:00Z",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Check the 4 new recovery start stills beside their originals before Veo Lite retries",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-24T12:38Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check NAS files and hashes",
+          "Inspect 4 stills vs originals",
+          "Write decisions in HOS PR + checks",
+          "Report and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6998",
