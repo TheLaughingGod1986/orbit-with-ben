@@ -265993,16 +265993,21 @@
           "at": "2026-12-24T00:36Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Minted and harvested P4_53b_lite8s_t03_raw.mp4 (2,168,422 B, sha e401ac43d447815c) and stripped silent MP4 (1280x720, 8.0s, audio=0, decode=True); Flow balance 8965->8960 (5 cr, HOS 136 total 485/600 cr, 115 cr headroom); reservation HOS136_J6940_P4_53b_T3 released and NAS CLIPS_MANIFEST_v01.json updated (96/96)."
+        },
+        {
+          "at": "2026-12-24T00:37Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Logged 5 cr spend in SharedFlowAccounting and OWB ai_spend/ledger.jsonl (committed with queue write), updated NAS CLIPS_MANIFEST_v01.json (96/96 rows, 485/600 cr, sha 42b76acbc1c1b011...), and staged J6940 manifest+report in clean HOS worktree."
         }
       ],
-      "remaining_action": "Verify spend ledger export, prepare small HOS PR with manifest/receipt, and queue non-maker QA",
+      "remaining_action": "Run check_all.sh, push HOS PR, queue non-maker QA job, post desk/thread reports, and close J6940",
       "due": "2027-01-04T18:00:00Z",
       "kind": "video",
       "plain": "Animate the final Trinity Test scene clip from its approved still",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-24T00:36Z",
+        "at": "2026-12-24T00:37Z",
         "by": "gemini",
         "plan": [
           "Verify kept still and Flow setup",
@@ -266011,7 +266016,7 @@
           "Log spend and update manifest",
           "Open PR and queue non-maker QA"
         ],
-        "note": "Minted and harvested P4_53b_lite8s_t03_raw.mp4 (2,168,422 B, sha e401ac43d447815c) and stripped silent MP4 (1280x720, 8."
+        "note": "Logged 5 cr spend in SharedFlowAccounting and OWB ai_spend/ledger.jsonl (committed with queue write), updated NAS CLIPS_"
       },
       "taskKeys": [
         "HOS:136"
