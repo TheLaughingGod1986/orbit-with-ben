@@ -261969,20 +261969,30 @@
           "at": "2026-12-24T00:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T00:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 1 done: Inputs not ready at 00:25Z 24 Dec: clip QA J6882 is HOS PR #1291 (unmerged) with 7 FIX rows and no retry job queued; P4:53b clip J6940 open; music J6883 on date hold to 30 Dec"
         }
       ],
-      "remaining_action": "HOS 136 Trinity: first cut",
+      "remaining_action": "Waiting for final clips before assembly",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Assembles the 610.765 s first cut of the Trinity Test film",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T00:18Z",
+        "of": 1,
+        "at": "2026-12-24T00:19Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check inputs ready"
+        ],
+        "note": "Inputs not ready at 00:25Z 24 Dec: clip QA J6882 is HOS PR #1291 (unmerged) with 7 FIX rows and no retry job queued; P4:"
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J6885",
