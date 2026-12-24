@@ -275,5 +275,62 @@ class WorktreeAndPushRetry(unittest.TestCase):
         self.assertFalse((gitdir / "rebase-merge").exists())
 
 
+@unittest.skipUnless(shutil.which("bash") and shutil.which("perl"), "needs bash and perl")
+class RisingAlarmHook(unittest.TestCase):
+    def _setup_stubs(self, root: pathlib.Path, *, rising_post_rc: int = 0, is_rising_rc: int = 0, burst_rc: int = 0):
+        scripts = root / "scripts"
+        scripts.mkdir(parents=True, exist_ok=True)
+        log = root / "calls.log"
+        (scripts / "rising.py").write_text(
+            "import pathlib, sys\n"
+            f"log = pathlib.Path({str(log)!r})\n"
+            "with log.open('a') as f:\n"
+            "    f.write('rising ' + ' '.join(sys.argv[1:]) + '\\n')\n"
+            f"raise SystemExit({is_rising_rc} if '--is-rising' in sys.argv else {rising_post_rc})\n"
+        )
+        (scripts / "burst_read.py").write_text(
+            "import os, pathlib, sys\n"
+            f"log = pathlib.Path({str(log)!r})\n"
+            "with log.open('a') as f:\n"
+            "    f.write('burst env=' + os.environ.get('MARKET_ENV_FILE', '') + ' ' + ' '.join(sys.argv[1:]) + '\\n')\n"
+            f"raise SystemExit({burst_rc})\n"
+        )
+        return log
+
+    def test_run_rising_alarm_runs_burst_read_when_ww2_is_rising(self):
+        with tempfile.TemporaryDirectory() as t:
+            root = pathlib.Path(t)
+            log = self._setup_stubs(root, is_rising_rc=0)
+            r = sh(f'cd "{root}" && run_rising_alarm "{root}/repo" "channels/ww2/05_Analytics" "2026-12-20"')
+            self.assertEqual(r.returncode, 0, r.stderr)
+            lines = log.read_text().splitlines()
+            self.assertEqual(lines, [
+                "rising --all --post",
+                "rising --channel ww2 --is-rising",
+                f"burst env={root}/repo/07_Content-Ops/.env --channel ww2 --days 14 --out channels/ww2/05_Analytics/bursts/2026-12-20.json",
+            ])
+
+    def test_run_rising_alarm_skips_burst_read_when_ww2_is_not_rising(self):
+        with tempfile.TemporaryDirectory() as t:
+            root = pathlib.Path(t)
+            log = self._setup_stubs(root, is_rising_rc=1)
+            r = sh(f'cd "{root}" && run_rising_alarm "{root}/repo" "channels/ww2/05_Analytics" "2026-12-19"')
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(log.read_text().splitlines(), [
+                "rising --all --post",
+                "rising --channel ww2 --is-rising",
+            ])
+
+    def test_run_rising_alarm_failures_never_stop_the_tracker(self):
+        with tempfile.TemporaryDirectory() as t:
+            root = pathlib.Path(t)
+            log = self._setup_stubs(root, rising_post_rc=1, is_rising_rc=0, burst_rc=1)
+            r = sh(f'cd "{root}" && run_rising_alarm "{root}/repo" "channels/ww2/05_Analytics" "2026-12-20"')
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertIn("rising-film alarm failed", r.stderr)
+            self.assertIn("burst_read failed", r.stderr)
+            self.assertEqual(len(log.read_text().splitlines()), 3)
+
+
 if __name__ == "__main__":
     unittest.main()
