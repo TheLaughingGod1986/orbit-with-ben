@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
 | J6986 | cloud | blocked | – | – | review · Orbit sleep film 13q4_EoLEN4: 14-day result in the format-test sheet |  |
-| J6987 | any | open | – | – | assembly · mini_repair.py: also remove finished, pushed worktrees under ~/_desk |  |
+| J6987 | any | claimed | macbook | 2026-12-24T11:05Z | assembly · mini_repair.py: also remove finished, pushed worktrees under ~/_desk |  |
 
 Recently finished:
 
