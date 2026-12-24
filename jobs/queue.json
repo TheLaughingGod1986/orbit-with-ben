@@ -273201,19 +273201,31 @@
           "at": "2026-12-24T17:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T17:52Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 011 J5678: make 7 missing Part 01 opening plates as kept-still slow pushes (Route B)",
+      "remaining_action": "Inspect J5668 still-generation and slow-push conventions, then generate 7 Nano Banana 2 start stills via Flow (0 cr)",
       "kind": "image",
       "plain": "Make the seven missing opening pictures for the anesthesia film as slow pushes on stills",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T17:51Z",
+        "of": 4,
+        "at": "2026-12-24T17:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Generate 7 Nano Banana 2 start stills (0 cr)",
+          "Non-maker start-still check and any FIX",
+          "Build 7 kept-still 2-cut slow pushes on NAS",
+          "Open HOS records PR and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
