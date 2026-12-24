@@ -1,5 +1,5 @@
 {
-  "next_id": 6960,
+  "next_id": 6961,
   "jobs": [
     {
       "id": "J0886",
@@ -267895,6 +267895,36 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J6960",
+      "title": "HOS 011 J5668 batch 4: non-maker look at the 7 new scene clips",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS 011 J5668 batch 4. Chief rulings of 22, 23 and 24 Dec plus the gemini Acting-Chief J6957 ruling (HOS PR #1309): someone other than the maker looks at each batch of eight before the next one starts. If more than two of eight are lost, stop and change the shots, not the retries. The maker is claudecode, so claudecode may not judge these.\n\nThe 7 clips are 8 s, 1280x720, 24 fps, 192 frames each (counted), Veo 3.1 Lite, one take each, silent (0 audio streams). They cost 35 credits (balance 8810 -> 8775, every debit exactly 5; J5668 total 150/450). Prompts followed J6956 Rules 1-4 and J6957 Rules 5-7 + 4b (dry-run guard). The 8th slot, P3:04b, was the one authorised reword: Flow refused it again at 0 credits, so it counts as 1 lost slot of 8 and its start still is retired (J6957 ruling 2). So at most one more of the 7 may be lost before the two-of-eight stop.\n\nClips are on the NAS at studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5668_clips_v01/<row>_lite8s_t01_silent.mp4 for P4:05b (spectacled man leaning over an open book in the mineral study, finger on the page; nothing should write or appear), P4:09b (balding whiskered man beside the glass apparatus in the lecture theatre; watch the vessel for vapour), P5:02a (young man bending beside the patient asleep on the padded table, whiskered man watching, apparatus left; the patient must stay asleep, no vapour), P5:03b (whiskered man gesturing at the apparatus before the seated audience), P5:04b (bearded man holding up a small glass bottle in the lamplit dining room), P5:05a (three men at the dining table each holding a small glass) and P5:05b (three men slumped asleep on the carpet; nobody may open their eyes or wake). Prompts, start-still hashes and receipts: HOS PR #1310 BATCH4_NOTE.md and BATCH4_SUMMARY_v01.json, and CLIPS_MANIFEST_v01.json beside the clips. Used windows: 07_Edit-Project/J5661_scene_scope_v01/SCENE_REPAIR_SCOPE.json used_window.\n\nUse the same method as J6957/J6956: sheets at 4 frames a second plus frame-difference numbers. Record honestly whether motion was perceived or only stills were seen. For each row mark KEEP if the used seconds are clean (nothing appears, nothing moves by itself, nothing morphs, no writing, no vapour or snow, sleeping people stay asleep, faces and hands clean); otherwise FIX with the reason and the clean seconds. Write the decisions to an HOS PR (no media). GBP 0, no generation. After this: P5:02b joins last (J6945/J6946), then one Chief-approved recovery pass for the held FIX rows and P3:04b's replacement still.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-24T04:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T04:03Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 011 J5668 batch 4: non-maker look at the 7 new scene clips",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Checks the fourth batch of remade Surgery scene clips before more are made"
     }
   ],
   "focus": [
