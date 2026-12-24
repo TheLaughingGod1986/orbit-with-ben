@@ -154774,10 +154774,10 @@
       "stage": "picture",
       "after": "J6947",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-24T01:20Z",
-      "eta": "2026-12-24T03:20Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
       "result": "",
@@ -155006,6 +155006,11 @@
           "at": "2026-12-24T01:25Z",
           "by": "claudecode",
           "what": "step 1 of 7 done: Checkpoint: HOS PR #1299 (draft) holds the 31/31 kept-still inventory and batch 1 plan; 0 credits"
+        },
+        {
+          "at": "2026-12-24T01:25Z",
+          "by": "claudecode",
+          "what": "released: Step 1/7 done: 31/31 kept start stills hash-verified on NAS (HOS PR #1299 draft, ~/_desk/J5668/KEPT_STILLS_INVENTORY_v01.json + BATCH1_PLAN_v01.json). Nothing generated, 0 credits. Next: port ~/_desk/J6947/run_retries_t02.py (it imports ~/_desk/J6881/run_clips.py, which is hard-wired to HOS 136: FILM_ID, PROJECT_URL, STATE_DIR, cumulative_j6881_credits, the 136 CLIPS_MANIFEST and ledger by=gemini) to 011 with its own reservation HOS011_J5668_B1_8 (cap 40), output dir J5668_clips_v01, offline dry run, then batch 1 of 8 Lite clips. Finish prompts for P2:08a/P3:10a/P4:07a/P4:07b. Before batch 2, read the displayed Omni price (14 rows were Omni 24 cr; 426 total at posted prices, cap 450). Released at a clean point because the port plus 8 Creates would not fit one 25-min run."
         }
       ],
       "remaining_action": "Port the J6947 Flow runner to HOS 011 (film id, Flow project, state dir, 011 credit counter, own manifest), dry run, then batch 1",
