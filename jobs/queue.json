@@ -155329,6 +155329,11 @@
           "at": "2026-12-24T15:43Z",
           "by": "relay",
           "what": "condition verification queued: J7010"
+        },
+        {
+          "at": "2026-12-24T15:46Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T19:45:00Z"
         }
       ],
       "remaining_action": "Wait for non-maker Chief ruling on J7009 before finalizing Step-3 fallbacks and J5668 deliverables",
@@ -155354,10 +155359,12 @@
         "note": "Step 1 complete: minted 4/4 recovery start stills (P3:04b, P4:05b, P5:04b, P5:15a) on Flow Nano Banana 2.1 at 0 cr (bal "
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Waiting on non-maker Chief ruling on J7009 (maker gemini recused until non-maker Chief claude returns 2026-12-24T19:41:00Z, J7009 check-at 19:45:00Z; HOS PR #1334 and #1335 open/green) before finalizing any Omni-to-still-push fallbacks and completing J5668 deliverables",
-        "check_at": "2026-12-24T16:43:27+00:00",
-        "recheck_task": "J7010"
+        "type": "input",
+        "condition": "MET (J7010 claudecode, 15:55Z): non-maker Chief ruling on J7009 is on OWB main 52f91f912a jobs/reviews/J7009/CHIEF_RULING.md (P3:06b FIX -> kept-still push; P5:02a and P5:09a KEEP; 9 still pushes accepted; 0 credits; J5668 may finalize Step-3 rows then hand to J5669; not picture PASS). No gemini/codex session on the Mini wrote it (gemini recused 15:39Z). HOS PR 1334 fd14ae75 and 1335 39dc11ea open+mergeable at the ruled heads; ruling item 5 asks the Chief to merge them. Chief to reopen J5668.",
+        "check_at": "2026-12-24T19:45:00Z",
+        "last_recheck": "J7010",
+        "checked_at": "2026-12-24T15:46:22+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
