@@ -156494,6 +156494,11 @@
           "at": "2026-12-24T20:21Z",
           "by": "relay",
           "what": "condition verification queued: J7046"
+        },
+        {
+          "at": "2026-12-24T20:24Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T22:00:00Z"
         }
       ],
       "remaining_action": "Block J5678 on Chief missing-footage scope (HOS PR #1338) and post studio thread report",
@@ -156520,10 +156525,12 @@
       },
       "escalated_at": "2026-12-24T18:43Z",
       "hold": {
-        "type": "dependency",
-        "condition": "The seven opening pictures (J7016), each with a KEEP from someone who did not make it",
-        "check_at": "2026-12-24T21:21:23+00:00",
-        "recheck_task": "J7046"
+        "type": "input",
+        "condition": "NOT MET (J7046, 20:25Z): J7016 blocked; 5/7 opening stills KEEP by non-maker J7017 (P1:07a, P1:07b, P1:08, P1:10, P1:13); P1:09 + P1:11 t2 stills (HOS PR #1341) await J7020 gemini non-maker KEEP/FIX, J7020 still claimed; 7 kept-still slow pushes not built yet. Needs: all 7 opening pictures with a non-maker KEEP (J7016 done)",
+        "check_at": "2026-12-24T22:00:00Z",
+        "last_recheck": "J7046",
+        "checked_at": "2026-12-24T20:24:51+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
