@@ -263782,16 +263782,21 @@
           "at": "2026-12-24T06:01Z",
           "by": "gemini",
           "what": "step 1 of 8 done: Merged PR #1314 (STILL_DECISIONS_v01.json); built and SHA-256 verified 118 KEEP clip prompts on NAS (10 FIX/MISSING skipped)."
+        },
+        {
+          "at": "2026-12-24T06:03Z",
+          "by": "gemini",
+          "what": "step 2 of 8 done: P1:01 t01 PASS on direct 0-8s moving video inspection (1280x720, 8.0s, silent, 5 cr, bal 8775->8770, sha f40006ce1195a00c); oscilloscope_cluster unlocked."
         }
       ],
-      "remaining_action": "Generating mandatory first clip P1:01 alone on Veo 3.1 - Lite (5 cr) to verify oscilloscope glow",
+      "remaining_action": "Running detached Flow Veo 3.1 - Lite batch for remaining 117 KEEP clips (Parts 01-05, S01-S02)",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 8,
-        "at": "2026-12-24T06:01Z",
+        "at": "2026-12-24T06:03Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -263803,7 +263808,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "Merged PR #1314 (STILL_DECISIONS_v01.json); built and SHA-256 verified 118 KEEP clip prompts on NAS (10 FIX/MISSING skip"
+        "note": "P1:01 t01 PASS on direct 0-8s moving video inspection (1280x720, 8.0s, silent, 5 cr, bal 8775->8770, sha f40006ce1195a00"
       },
       "taskKeys": [
         "HOS:137"
