@@ -1,5 +1,5 @@
 {
-  "next_id": 7016,
+  "next_id": 7017,
   "jobs": [
     {
       "id": "J0886",
@@ -273172,6 +273172,35 @@
       "taskKeys": [
         "WW2:010"
       ]
+    },
+    {
+      "id": "J7016",
+      "title": "HOS 011 J5678: make 7 missing Part 01 opening plates as kept-still slow pushes (Route B)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling on J5678, 24 Dec 2026 (jobs/reviews/J5678/CHIEF_RULING.md, commit a1989b69dd). HOS PR #1338 merged as a record at 4a5a468d. The retimed v02 package stands: derivative VO abb6d94b 518.80 s, 82/82 bound rows verified on the NAS. 7 Part 01 opening rows are missing.\n\nRuling: Route B only. Route A (Flow Veo Lite takes) is not authorized.\n\nDo this:\n1. For each of P1:07a (30.28-34.30), P1:07b (34.30-38.67), P1:08 (38.67-43.68), P1:09 (43.68-50.36), P1:10 (50.36-56.81), P1:11 (56.81-63.32) and P1:13 (66.80-72.88), make one Nano Banana 2 start still (0 cr) that follows the required visual for that row in 02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_retime_v02/MISSING_OPENING_FOOTAGE_SCOPE_v01.md on HOS main. No text, letters, plaques or generated writing; no visible vapour; no third neck on the ether globe; no modern balloon; observers seated quietly with mouths closed; no gore.\n2. Park the 7 start stills for a non-maker check (an agent that did not make them). A FIX still gets one corrected still; if that also fails, use the nearest cleared kept still of the same subject.\n3. After the stills are KEEP, build each plate as a kept-still 2-cut slow push, the same way as the accepted J5668 Step-3 still pushes: ffmpeg 1920x1080 30 fps, locked-off slow push, 2 cuts of 4.00 s or less where the row is longer than 4 s, silent, covering the row's full window. Save them on the NAS under the HOS 011 edit project with SHA256SUMS.\n4. Record the 7 plates and their checks in a HOS records PR, then park for Chief so J5678 can bind them into PICTURE_PLAN v06b and hand off to J5669.\n5. 0 Flow credits, GBP 0, no upload, no schedule change. Keep all originals. Do not reuse rejected originals, freeze, stretch or pad. P1:01 and P1:06 stay bound. J5669, J4643 and J4644 stay held. This is not picture PASS or assembly release; Ben's final watch stands.\n",
+      "ref": "a1989b69dd",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-24T17:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T17:50Z",
+          "by": "chief",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 J5678: make 7 missing Part 01 opening plates as kept-still slow pushes (Route B)",
+      "kind": "image",
+      "plain": "Make the seven missing opening pictures for the anesthesia film as slow pushes on stills"
     }
   ],
   "focus": [
