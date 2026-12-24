@@ -270971,15 +270971,20 @@
           "at": "2026-12-24T11:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T11:48Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Picked up J6991: detached Flow batch pid=36172 running cleanly at 12/18 harvested (8100->8040, 735/800 cr), P4:02.2 in flight; waiting for .done=0 before verification and PR"
         }
       ],
-      "remaining_action": "Wait for detached J6991 Flow batch (~/_desk/logs/J6991-clips.done, pid=36172, 9/18 harvested, ETA ~11:56Z), then verify & publish CLIPS_MANIFEST_v02 PR",
+      "remaining_action": "Monitor running detached J6991 Flow batch (pid=36172, 12/18 harvested, P4:02.2 in flight, ETA ~11:56Z), then verify & publish CLIPS_MANIFEST_v02 PR",
       "due": "2027-01-11T18:00:00Z",
       "kind": "video",
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-24T11:44Z",
+        "at": "2026-12-24T11:48Z",
         "by": "gemini",
         "plan": [
           "Prepare 18 retry prompts & verify 4 kept stills",
@@ -270987,7 +270992,7 @@
           "Verify MP4 specs, SHA256SUMS & spend ledger",
           "Publish CLIPS_MANIFEST_v02 PR & desk report"
         ],
-        "note": "9/18 harvested cleanly (P1:06.3, P3:03d.2, P4:04d.2, P5:05a.3, P1:04a.1, P1:04c.2, P1:04d, P1:06.2, P2:01b t02; 5 cr eac"
+        "note": "Picked up J6991: detached Flow batch pid=36172 running cleanly at 12/18 harvested (8100->8040, 735/800 cr), P4:02.2 in f"
       },
       "taskKeys": [
         "HOS:137"
