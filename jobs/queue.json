@@ -263914,13 +263914,13 @@
       "stage": "picture",
       "after": "J6898",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-24T08:58Z",
-      "eta": "2026-12-24T10:58Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T15:35Z",
-      "result": "",
+      "result": "Waiting for: Waiting for 11-still 0-cr remint (J6968, remint_11_spec_v01.json) and independent non-maker QA (J6969) to land STILL_DECISIONS_v02.json before minting final 11 Veo Lite clips (55 cr -> 675/800 cr).",
       "history": [
         {
           "at": "2026-12-23T15:35Z",
@@ -264216,9 +264216,19 @@
           "at": "2026-12-24T09:14Z",
           "by": "gemini",
           "what": "step 5 of 8 done: 09:14Z: All 9 t02 retries complete (DONE_RC=0): 8/9 HARVESTED & verified CLEAN on 0-8s moving video (P3:02.2, P3:04, P4:02a.1, P4:02c.1, P4:04c.2, P4:04d.3, P5:03a.2, S02:R1 [trim >=1.6s]; 40 cr -> 620/800 cr, bal 8155, 124/124 raw+silent NAS SHA-256 bad=0); P2:05.3 refused 2/2 (0 cr, boy-like worker in t1 still -> added to 11-still remint). 117/128 unique rows ready; queued J6968 (0-cr remint) -> J6969 (non-maker QA); Flow lock FREE."
+        },
+        {
+          "at": "2026-12-24T09:14Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Waiting for 11-still 0-cr remint (J6968, remint_11_spec_v01.json) and independent non-maker QA (J6969) to land STILL_DECISIONS_v02.json before minting final 11 Veo Lite clips (55 cr -> 675/800 cr)."
+        },
+        {
+          "at": "2026-12-24T09:14Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-24T10:15:00Z"
         }
       ],
-      "remaining_action": "Waiting for 11-still remint (J6968) & non-maker QA (J6969) to land STILL_DECISIONS_v02.json, then mint final 11 clips (55 cr -> 675/800 cr), commit PR & hand off to J6901",
+      "remaining_action": "Mint final 11 Veo Lite clips after J6969 lands STILL_DECISIONS_v02.json, commit manifest PR & hand off to J6901",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
@@ -264241,7 +264251,12 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Waiting for 11-still 0-cr remint (J6968, remint_11_spec_v01.json) and independent non-maker QA (J6969) to land STILL_DECISIONS_v02.json before minting final 11 Veo Lite clips (55 cr -> 675/800 cr).",
+        "check_at": "2026-12-24T10:15:00Z"
+      }
     },
     {
       "id": "J6901",
