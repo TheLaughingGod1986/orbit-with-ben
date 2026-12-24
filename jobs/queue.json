@@ -1,5 +1,5 @@
 {
-  "next_id": 6991,
+  "next_id": 6992,
   "jobs": [
     {
       "id": "J0886",
@@ -270750,6 +270750,35 @@
       "remaining_action": "Non-maker QA of the 4 reminted stills -> STILL_DECISIONS_v03.json",
       "due": "2027-01-11T18:00:00Z",
       "kind": "qa"
+    },
+    {
+      "id": "J6991",
+      "title": "HOS 137 Accidental Inventions: make 18 retry Veo Lite clips (90 cr -> 765/800)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Mint the **18 approved retry Veo 3.1 - Lite 8 s clips** for HOS 137 Accidental Inventions per `07_Edit-Project/CHIEF_CLIP_RULING_J6901_v01.md` and `07_Edit-Project/CLIP_DECISIONS_v01.json` on HOS `main`.\n\n### Prerequisite & Budget Lock\n- Confirm `STILL_DECISIONS_v03.json` is merged/KEEP for the 4 reminted stills (`P1:06.3`, `P3:03d.2`, `P4:04d.2`, `P5:05a.3`) before minting those 4 rows.\n- Model & budget lock: **`flow_veo_3_1_lite` ONLY** (`16:9`, `8 s`, `x1`, `5 cr`/clip; zero Omni, zero Vertex).\n- Hard budget: **`18 × 5 = 90` Flow credits** (`675 -> 765 / 800` total; 35 cr headroom remaining under the 800-cr hard limit; **1 retry per row maximum**, all 18 rows currently at `t01` -> `t02`; GBP 0 cash). Log every spend in `05_Analytics/ai_spend/ledger.jsonl`.\n- Obey `~/_desk/locks/studio-9222.lock` (one Flow job at a time; yield if `J5668` holds Flow). Keep port `9222` free during Claude's blackout windows: **24 Dec 16:55–18:00Z**, **Sat 26 Dec 07:45–09:30Z**, and **Sat 26 Dec 16:45–18:30Z**.\n\n### Scope (18 rows, all `16:9`, `t02`, `5 cr` each = `90 cr`)\nAppend `\"Preserve the supplied composition and object identities throughout; no new objects or writing.\"` to every prompt, keep J6620 motion lock (one slow camera move, at most one small motion, hands still unless specified), harvest via J6619 exact-chat method (`context_menu_720p_original`), strip audio, and SHA-256 verify raw + silent MP4s on NAS:\n\n**A. 4 rows from new kept `STILL_DECISIONS_v03.json` stills (`20 cr`):**\n1. `P1:06.3` (`t2` still): small plain indicator lamp starts warmly lit and slowly dims to fully dark by `3.0 s`; size and shape never change.\n2. `P3:03d.2` (`t2` still): locked slow push-in on round spiderweb-cracked flask with blank tag on shelf; warm sunlight slowly turns to cool shadow; thin dust drifts; no cobwebs.\n3. `P4:04d.2` (`t2` still): slow push-in on single constable's helmet on wooden chair beside crisp white hospital bed; morning light moves softly over linen.\n4. `P5:05a.3` (`t2` still): melted drooping chocolate bar inside plain wrapper held perfectly still in engineer's hand (never turns or re-grips); only motion is he raises one eyebrow under slow push-in.\n\n**B. 14 rows retried from their existing `STILL_DECISIONS_v02.json` stills (`70 cr`):**\n5. `P1:04a.1`: both hands stay resting flat on bench whole shot; only eyes and head turn from oscillator to stethoscope; stethoscope never touched.\n6. `P1:04c.2`: toggle switch lever locked rigid in down position; never moves or changes angle.\n7. `P1:04d`: heart keeps exact same simple stylised translucent shape from first to last frame (never anatomical); no smoke, steam or wisps anywhere.\n8. `P1:06.2`: surgeon's arms stay down out of frame; only motion is one slow nod.\n9. `P2:01b`: single amber drop lands and stays as a small glossy amber spot on floorboards until final frame; no second drop forms.\n10. `P2:04.2`: Explorer's gloved hands stay relaxed at sides whole shot; never reaches toward pail or bench; only movement is one nod.\n11. `P3:03e.1`: camera tracks slowly along car's front three-quarter only; windscreen frame and shattered glass always in view; warm golden light holds unchanged through final frame.\n12. `P4:02.1`: clear still air, no smoke, steam, vapour or swirling wisps anywhere; only sunbeam moves.\n13. `P4:02.2`: hands stay clasped behind back whole time; only eyes and head turn toward dishes; nothing on bench is touched.\n14. `P4:03.3`: every book spine plain and unlettered with no labels; plain dust motes only, no sparkles or swirling wisps.\n15. `P4:04.1`: all three scientists stand perfectly still with hands resting flat on bench; nobody touches any glassware.\n16. `P4:04e.2`: yellow note stays flat against desk edge; only its bottom corner lifts a few millimetres and settles.\n17. `P5:02c.2`: golden spheres fixed in place and keep their size; do not roll, grow, merge or pop; only camera pushes in.\n18. `P5:05.2`: Explorer's gloved hands stay resting at sides whole shot; does not lean, reach, point or wave; only motion is one small nod.\n\n### Deliverables\n- Save raw + silent `t02` MP4s in `/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/04_Generated-Clips/clips_v01/`, update `SHA256SUMS.txt`, and publish `07_Edit-Project/CLIPS_MANIFEST_v02.json` + `07_Edit-Project/CLIPS_REPORT_v02.md` in a clean HOS PR (no media in git). Claim no KEEP or `picture` PASS; hand off to non-maker QA.\n",
+      "ref": "HOS PR #1317 (ba96043b)",
+      "film": "137",
+      "stage": "picture",
+      "after": "J6990",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T10:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T10:44Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Mint 18 retry Veo 3.1 - Lite clips (90 cr -> 765/800) and open HOS PR",
+      "due": "2027-01-11T18:00:00Z",
+      "kind": "video"
     }
   ],
   "focus": [
