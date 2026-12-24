@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
 | J6986 | cloud | blocked | – | – | review · Orbit sleep film 13q4_EoLEN4: 14-day result in the format-test sheet |  |
-| J6988 | mini | open | – | – | review · Verify condition for J6964 |  |
+| J6988 | mini | claimed | claudecode | 2026-12-24T12:32Z | review · Verify condition for J6964 |  |
 
 Recently finished:
 
