@@ -263606,9 +263606,14 @@
           "at": "2026-12-24T05:48Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T05:49Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 137 Accidental Inventions: non-maker check of the 128 stills",
+      "remaining_action": "Inspect the 127 stills on the NAS contact sheets",
       "due": "2027-01-07T18:00:00Z",
       "kind": "qa",
       "plain": "Independent check of all 128 Accidental Inventions start stills before clip generation",
@@ -263622,12 +263627,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T05:48Z",
+        "of": 4,
+        "at": "2026-12-24T05:49Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Locate stills and refs",
+          "Inspect 8 contact sheets",
+          "Full-size checks on flagged rows",
+          "Write STILL_DECISIONS_v01.json PR"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6899",
