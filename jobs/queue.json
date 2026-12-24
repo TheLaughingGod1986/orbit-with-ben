@@ -1,5 +1,5 @@
 {
-  "next_id": 6949,
+  "next_id": 6950,
   "jobs": [
     {
       "id": "J0886",
@@ -266543,6 +266543,36 @@
       "taskKeys": [
         "HOS:136"
       ]
+    },
+    {
+      "id": "J6949",
+      "title": "J6749 step 1 fixes: tighten undated FOH topicResearch patterns on PR #2270",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief FIX follow-up on J6749 rollout step 1 (PR #2270 at `702569319acaadea5071f77cb7d2d2456d335179`). **0 API calls, no `--write`, no merge.**\n\nFull line-by-line Chief FIX review and exact row-by-row requirements are posted on PR #2270:\nhttps://github.com/TheLaughingGod1986/orbit-with-ben/pull/2270#issuecomment-8015683402\n\nApply every fix from that review on branch `j6749-ww2-topic-patterns` (PR #2270), keeping `draftedBy`/`draftedAt` only (Chief stamps `reviewedBy`/`reviewedAt` on PASS):\n\n1. **Scope rulings (confirmed by Chief):**\n   - B-17 ball turret row: keep machine-level B-17 matching (`ball turret|\\bb[- ]?17(?![0-9])|flying fortress`) with its single search phrase; **drop `memphis belle`**.\n   - Escort carrier row: keep Samar / Taffy 3 / Gambier Bay excluded; **add `\\buss casablanca\\b`** (missed saved gap hit `6WSd0ZJuRHg`).\n   - Keep the 24-row undated Field Order History scope, `gapPhrase` choices, and two-phrase choices.\n\n2. **Fix critical misses & false positives caught against saved API titles (`jobs/reviews/J6749/api_runs/` & `api_runs_2026-12-23/`):**\n   - Hawker Typhoon: allow plural `typhoons?` everywhere, symmetric before/after WW2/RAF/Tempest/Hawker/Napier/Sabre/Normandy/Panzer/rocket/tank-buster/Falaise context, and reject `eurofighter` (`^(?!.*eurofighter)`). Must match saved wave hits `r3AicEjUXmU`, `a9Mf8u6J4rI`, `e8siayS_NeE`.\n   - Japanese Zero: drop broad `japan(ese)?.{0,60}zero` (false-matched ~15 off-topic \"Japanese from Zero\" / \"Zero Chaos\" / \"Zero Fatalities\" / \"ZERO Motivation\" rivals); allow plural/possessive `zeros?(?:'s)?`, `a6m\\w*`, `\\bzeke\\b`, `akutan`, adjacent `(?:mitsubishi|japanese|imperial|captured|koga'?s?|super[- ]?) ?zeros?\\b`, plus symmetric before/after WW2 aviation context with plurals. Must match saved hits `N979FpIDumA`, `_NyVMr5U-HU`, `Dflf1iFQj3c` and reject all saved off-topic rivals.\n   - Fix systematic plural & variant-suffix misses across aircraft/sub designations: P-39 (`\\bp[- ]?39(?![0-9])`), P-51 (`\\bp[- ]?51(?![0-9])` + plural `mustangs?` + symmetric WW2 context), B-17 (`\\bb[- ]?17(?![0-9])`), B-24 (`\\bb-?24(?![0-9])`), I-400 (`\\bi-?400s?\\b`), and floating dry docks (`\\babsds?\\b`).\n   - PBY Catalina: fix `\\bpby(?:[a-z]|-\\d\\w*)?\\b`, add `canso`, plural `catalinas?`, and symmetric aviation/WW2 context so `l9bioK7PAbU`, `AgK1nsxs_WA`, `G2nmEWDqmDg`, and `YG4wMZaeLIg` match while travel traps stay excluded.\n\n3. **Fix precision & word-order bugs on the remaining undated rows:**\n   - Ghost Army: remove bare `special troops`; require `23rd headquarters(?: special troops)?`.\n   - Yamato: guard entire pattern with `^(?!.*space battleship)` and allow `battleship.{0,40}musashi`.\n   - Mincemeat, Pedestal, Bulge, Iowa, Norden, and Gustav: apply the symmetry/spelling fixes listed in PR #2270 comment #8015683402.\n\n4. **Regression tests & delivery:**\n   - Add all missed real hits and real off-topic traps from `jobs/reviews/J6749/api_runs/` and `api_runs_2026-12-23/` (plus `Space Battleship Yamato Guns`, `Special Troops Battalion`, `RAF Eurofighter Typhoon QRA`) to `jobs/reviews/J6749/ww2_topic_patterns.py --check`.\n   - Re-apply to `05_Analytics/scorecard/scores.json` (no `reviewedBy`/`reviewedAt`), update `jobs/reviews/J6749/WW2_PATTERNS_2026-12-24.md`, and run `ww2_topic_patterns.py --check`, `scripts/test_topic_wave.py`, `scripts/test_scorecard.py`, and `scripts/test_channel_scorecard.py` offline.\n   - Push to PR #2270 and park for Chief PASS, stamping (`reviewedBy`/`reviewedAt`), and merge. GBP 0.\n",
+      "ref": "8015683402",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-24T01:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T01:13Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Apply Chief FIX regexes on PR #2270, add saved API title regression checks, run offline tests, push and park for Chief PASS + merge",
+      "due": "2026-12-26T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes topic search patterns for upcoming Field Order History videos before live YouTube reads"
     }
   ],
   "focus": [
