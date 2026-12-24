@@ -271400,16 +271400,21 @@
           "at": "2026-12-24T13:06Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: Resumed: prior run's /tmp mux is complete (605.38 s); NAS copy was truncated at 559 MB, re-copying and running long gates now"
+        },
+        {
+          "at": "2026-12-24T13:09Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: Long raw gates: 3 split-panel FAILs all false positives (J6899 house inset border x2, porch post P2:01c), worker-verified in REVIEWED_OK_CUT_J6995_v01.json. Fixed real deviation: P4:04e.2 was retimed 2.232, now Chief 1.992 (4.98 s) + 0.6 s held tail. Silent bed -20.2 LUFS / -3.7 dBTP"
         }
       ],
-      "remaining_action": "Run long cut_v01 QA gates (picture_qa, polish_gate, ebur128), fix real fails, archive to NAS, open PR, park on J6994",
+      "remaining_action": "Re-run long gates on the fixed cut, archive to NAS, open HOS PR, park on J6994 music bed",
       "due": "2027-01-13T18:00:00Z",
       "kind": "assembly",
       "plain": "Assemble silent-bed first cut of HOS 137 long + 2 Shorts from 128 cleared clips & 4 code graphics, then lay in music bed",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-24T13:06Z",
+        "at": "2026-12-24T13:09Z",
         "by": "claudecode",
         "plan": [
           "Inspect locked inputs & stems",
@@ -271419,7 +271424,7 @@
           "Fix any real gate fails & re-verify",
           "Archive NAS copies, open PR & park on music bed"
         ],
-        "note": "Resumed: prior run's /tmp mux is complete (605.38 s); NAS copy was truncated at 559 MB, re-copying and running long gate"
+        "note": "Long raw gates: 3 split-panel FAILs all false positives (J6899 house inset border x2, porch post P2:01c), worker-verifie"
       },
       "taskKeys": [
         "HOS:137"
