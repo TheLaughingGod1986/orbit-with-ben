@@ -273697,13 +273697,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T18:46Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "chief",
       "created_at": "2026-12-24T17:50Z",
-      "result": "Waiting for: J7020 (gemini, non-maker) gives KEEP/FIX on the t2 stills for P1:09 and P1:11; then build the 7 slow pushes (a failed t2 uses the nearest cleared kept still of the same subject)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T17:50Z",
@@ -273794,6 +273794,11 @@
           "at": "2026-12-24T21:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T22:15:00Z"
+        },
+        {
+          "at": "2026-12-24T22:15Z",
+          "by": "chief",
+          "what": "reopened: Chief review sweep 24 Dec 22:15Z, elected Chief. J7020 done at 22:14Z by claudecode per Chief ruling 2ca58347d3: P1:09 t2 KEEP and P1:11 t2 KEEP, Gemini non-maker verdict. HOS PR #1342 merged 3dd38852ef943008dbb85ff3f4b1be1c22a4e0d6. Condition MET. Next: build the 7 kept-still Route B slow pushes, HOS records PR, park for Chief. No t3. J5678 stays held until those pushes exist. Not picture PASS."
         }
       ],
       "remaining_action": "Build the 7 kept-still slow-push plates after J7020",
@@ -273801,30 +273806,7 @@
       "plain": "Make the seven missing opening pictures for the anesthesia film as slow pushes on stills",
       "taskKeys": [
         "HOS:011"
-      ],
-      "progress": {
-        "step": 3,
-        "of": 6,
-        "at": "2026-12-24T18:51Z",
-        "by": "claudecode",
-        "plan": [
-          "Make P1:09 t2 still",
-          "Make P1:11 t2 still",
-          "Save t2 stills + records PR",
-          "Queue non-maker check of t2",
-          "Build 7 slow-push plates",
-          "Plates records PR + park for Chief"
-        ],
-        "note": "P1:11 t2 minted (sha 182a1d31, 0 credits); t2 records in HOS PR #1341 (NAS SHA256SUMS_t2 16/16 OK, v01 45/45 OK); J7020 "
-      },
-      "hold": {
-        "type": "input",
-        "condition": "J7020 (gemini, non-maker) verdict is written but not closed: HOS PR #1342 (OPEN, CI green) records P1:09 KEEP and P1:11 KEEP (7/7 with J7017 PR #1340), but J7020 itself is still claimed by gemini until 21:43Z and not done, and #1342 is unmerged. Recheck: J7020 done + #1342 merged, then Chief reopens J7016 to build the 7 slow pushes (no t2 fallback needed).",
-        "check_at": "2026-12-24T22:15:00Z",
-        "last_recheck": "J7048",
-        "checked_at": "2026-12-24T21:04:41+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J7017",
