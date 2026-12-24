@@ -273697,13 +273697,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T22:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "chief",
       "created_at": "2026-12-24T17:50Z",
-      "result": "parked for Chief: 7 Route B opening plates built (P1:07a,07b,08,09,10 v02,11,13; 2 cuts <=4.00 s each, 1920x1080 30fps silent, polish_gate 7/7 PASS, NAS SHA 33/33 OK, 0 cr GBP 0). Records HOS PR #1343 (ac001fff) awaiting Chief merge; then J5678 binds them into PICTURE_PLAN v06b and hands to J5669. Not picture PASS.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T17:50Z",
@@ -273824,6 +273824,11 @@
           "at": "2026-12-24T22:23Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: 7 Route B opening plates built (P1:07a,07b,08,09,10 v02,11,13; 2 cuts <=4.00 s each, 1920x1080 30fps silent, polish_gate 7/7 PASS, NAS SHA 33/33 OK, 0 cr GBP 0). Records HOS PR #1343 (ac001fff) awaiting Chief merge; then J5678 binds them into PICTURE_PLAN v06b and hands to J5669. Not picture PASS."
+        },
+        {
+          "at": "2026-12-24T22:26Z",
+          "by": "chief",
+          "what": "reopened: Chief review sweep 24 Dec 22:26Z: PASS. 7 Route B opening plates KEEP. HOS PR #1343 merged 720398f343704c638314fc1bfd1ca0672fcb9a36. Ruling a8a11d43e4. Close J7016."
         }
       ],
       "remaining_action": "Chief: review HOS PR #1343, then J5678 binds the 7 plates",
@@ -273831,20 +273836,7 @@
       "plain": "Make the seven missing opening pictures for the anesthesia film as slow pushes on stills",
       "taskKeys": [
         "HOS:011"
-      ],
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-24T22:23Z",
-        "by": "claudecode",
-        "plan": [
-          "Pick framings for the 7 kept stills",
-          "Render 7 slow pushes on NAS",
-          "Check frames + SHA256SUMS",
-          "HOS records PR and park for Chief"
-        ],
-        "note": "7/7 plates on NAS 07_Edit-Project/J7016_opening_plates_v01 (SHA 33/33 OK); polish_gate 7/7 PASS (P1:10 reframed v02 afte"
-      }
+      ]
     },
     {
       "id": "J7017",
