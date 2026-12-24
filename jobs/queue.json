@@ -274120,9 +274120,14 @@
           "at": "2026-12-24T20:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T20:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Remove the go-public time only, read it back, record it",
+      "remaining_action": "Read the Field Order History Studio schedule, then take P-38 off its 29 December go-public time",
       "due": "2026-12-25T12:00:00Z",
       "kind": "studio",
       "plain": "Take the P-38 film off 29 December so the Ghost Army film can have that day",
@@ -274130,12 +274135,20 @@
       "urgent": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T20:04Z",
+        "of": 5,
+        "at": "2026-12-24T20:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read Studio schedule",
+          "Remove P-38 go-public time",
+          "Read back Private, unscheduled",
+          "Update records and open pull request",
+          "Post the change on the thread"
+        ]
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J7027",
