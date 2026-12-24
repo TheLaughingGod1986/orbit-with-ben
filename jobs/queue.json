@@ -263914,10 +263914,10 @@
       "stage": "picture",
       "after": "J6898",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-24T08:35Z",
-      "eta": "2026-12-24T10:35Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T15:35Z",
       "result": "",
@@ -264186,6 +264186,11 @@
           "at": "2026-12-24T08:56Z",
           "by": "gemini",
           "what": "step 5 of 8 done: 08:55Z: Step 5/8 DONE — ALL 118 kept rows finished (run_kept_tail.sh DONE_RC=0 at 08:54:32Z). 116/118 harvested + 2 FAILED_POLICY (P2:05.3, P4:02a.1, 0 cr), 580/800 cr (bal 8775->8195, GBP 0, no Omni). 116/116 NAS SHA-256 verified (bad=0, spec_bad=0) & 116/116 inspected on 0-8s moving video (P5:02d.1..P5:05a.3 & S01/S02: 19/21 CLEAN incl. recovered P5:04a 720p, Explorer Beat 2 P5:05.1/2, S01:R1/R3 oscilloscope; flagged P5:03a.2 & S02:R1 -> 9 total retries ready in prompts_t02_v01.json). Flow lock FREE; disk 6.3 GiB."
+        },
+        {
+          "at": "2026-12-24T08:56Z",
+          "by": "gemini",
+          "what": "released: Step 5/8 DONE (08:55Z): ALL 118 kept rows complete (DONE_RC=0; 116/118 harvested + 2 policy, 580/800 cr, bal 8195, 116/116 NAS SHA-256 verified & 100% moving-video inspected, Flow lock FREE, pending=False, unposted=0). Next run: run 9 take-2 retries from /Users/benjaminoats/_desk/J6900/prompts_t02_v01.json (P2:05.3, P3:02.2, P3:04, P4:02a.1, P4:02c.1, P4:04c.2, P4:04d.3, P5:03a.2, S02:R1; 45 cr -> 625/800 cr) and queue 0-cr still remint + non-maker QA for the 10 non-KEEP rows in STILL_DECISIONS_v01.json (9 FIX + P1:06a.4 reworded; plus P2:05.3 empty courtyard if t02 refuses), then mint final 10 clips (50 cr -> 675/800 cr), commit PR & hand off to J6901."
         }
       ],
       "remaining_action": "Run 9 take-2 retries (prompts_t02_v01.json, 45 cr), remint+QA 10 non-KEEP stills, mint final 10 clips, commit PR & hand off to J6901",
