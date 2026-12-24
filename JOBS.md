@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6920 | mini | blocked | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
 | J6934 | mini | open (after J5436) | – | – | 012  · facts · Liberty Ships: written forecast and two lists of ten likely neighbour videos before release |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
-| J6962 | mini | open | – | – | 128 edit · for claudecode · qa · HOS 128 Edison and Tesla: early film score on the cut without music (cut_v03) |  |
+| J6962 | mini | open | – | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: early film score on the cut without music (cut_v03) |  |
 | J6963 | mini | open | – | – | 136 edit · for codex · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 
 Recently finished:
