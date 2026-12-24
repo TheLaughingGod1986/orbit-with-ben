@@ -263914,10 +263914,10 @@
       "stage": "picture",
       "after": "J6898",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-24T08:58Z",
+      "eta": "2026-12-24T10:58Z",
       "created_by": "gemini",
       "created_at": "2026-12-23T15:35Z",
       "result": "",
@@ -264191,6 +264191,11 @@
           "at": "2026-12-24T08:56Z",
           "by": "gemini",
           "what": "released: Step 5/8 DONE (08:55Z): ALL 118 kept rows complete (DONE_RC=0; 116/118 harvested + 2 policy, 580/800 cr, bal 8195, 116/116 NAS SHA-256 verified & 100% moving-video inspected, Flow lock FREE, pending=False, unposted=0). Next run: run 9 take-2 retries from /Users/benjaminoats/_desk/J6900/prompts_t02_v01.json (P2:05.3, P3:02.2, P3:04, P4:02a.1, P4:02c.1, P4:04c.2, P4:04d.3, P5:03a.2, S02:R1; 45 cr -> 625/800 cr) and queue 0-cr still remint + non-maker QA for the 10 non-KEEP rows in STILL_DECISIONS_v01.json (9 FIX + P1:06a.4 reworded; plus P2:05.3 empty courtyard if t02 refuses), then mint final 10 clips (50 cr -> 675/800 cr), commit PR & hand off to J6901."
+        },
+        {
+          "at": "2026-12-24T08:58Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Run 9 take-2 retries (prompts_t02_v01.json, 45 cr), remint+QA 10 non-KEEP stills, mint final 10 clips, commit PR & hand off to J6901",
