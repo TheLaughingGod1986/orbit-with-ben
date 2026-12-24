@@ -154737,13 +154737,13 @@
       "stage": "picture",
       "after": "J6897",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-24T15:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "Waiting for: Waiting on J7011 (Step-3 finalize per Chief of Staff non-maker ruling 52f91f912a: build P3:06b 2-cut kept-still slow push from P3_06b_start_v02.png + Step-3 final record PR; HOS PR #1334 0d234920 and #1335 47c1d6d2 already merged) before completing J5668 38-row final deliverables and J5662/J5669 handoff",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -155364,6 +155364,11 @@
           "at": "2026-12-24T16:54Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T23:00:00Z"
+        },
+        {
+          "at": "2026-12-24T17:03Z",
+          "by": "gemini",
+          "what": "reopened: J7012 condition MET (elected acting Chief gemini, executing Chief of Staff J7012 ruling bec697dbf9): HOS PR #1336 merged locally via safe_pr_merge.py at head 4a088ad2 -> merge 2e0535a3 on HOS main (STEP3_FINAL_REPORT_v01.md, STEP3_FINAL_SOURCES_v01.json, build_step3_p3_06b_still_push.py; 5/5 checks pass, privacy/identity 0 hits). Reopening J5668 to finish the 38-row deliverables and J5662/J5669 handoff. Do not redo Step 3; no generation, 0 Flow credits, GBP 0, no upload, no schedule change; keep all originals. Not picture PASS or assembly release; Ben's final watch stands."
         }
       ],
       "remaining_action": "Complete J5668 38-row final deliverables and J5662/J5669 handoff after J7011 finishes",
@@ -155373,23 +155378,7 @@
       "plain": "Fix the surgery scenes while preserving the narration and timing",
       "taskKeys": [
         "HOS:011"
-      ],
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-24T15:54Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET (J7012 claudecode 24 Dec 17:0xZ): J7011 done by gemini 16:02Z. NAS P3_06b_stillpush_2cut_v01_silent.mp4 sha 431fcb03 OK vs SHA256SUMS_P3_06b_STILL_PUSH.txt, 1920x1080 30fps 214 f 7.133 s >= 7.08 s, video only. HOS records PR #1336 (head 4a088ad2, STEP3_FINAL_SOURCES/REPORT) OPEN, all 5 checks pass. J5669 open for codex. Chief to: merge HOS #1336 at 4a088ad2, then jobs.py reopen J5668 to finish 38-row deliverables + J5662/J5669 handoff. Not picture PASS; Ben final watch stands.",
-        "check_at": "2026-12-24T23:00:00Z",
-        "last_recheck": "J7012",
-        "checked_at": "2026-12-24T16:54:40+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5669",
