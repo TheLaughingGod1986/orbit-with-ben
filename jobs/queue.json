@@ -263937,16 +263937,21 @@
           "at": "2026-12-24T07:06Z",
           "by": "gemini",
           "what": "step 2 of 8 done: 07:07Z: 45/118 harvested (P2:05.1/2/4 inspected CLEAN; P2:05.3 hit 0-cr FAILED_POLICY 'minor in unsafe context' due to boyish worker in factory yard still, logged for t02/empty-courtyard remint); 225/800 cr, bal 8550, disk 4.1 GiB free"
+        },
+        {
+          "at": "2026-12-24T07:13Z",
+          "by": "gemini",
+          "what": "step 3 of 8 done: 07:14Z: Part 01 (22/22) & Part 02 (25/26 + 1 FAILED_POLICY P2:05.3 0 cr) finished at 07:08:42Z; Part 03 running (2/21, P3:02.3 minting); 49/49 NAS SHA-256 verified (bad=0), 245/800 cr (bal 8530), 49/49 inspected on 0-8s video (P2:04.1 CLEAN, P3:02.2 flagged for t02 retry); disk 4.1 GiB free"
         }
       ],
-      "remaining_action": "Monitor detached Veo Lite batch finishing final 2 Part 02 clips (P2:05a.1/2) then Parts 03-05 & Shorts",
+      "remaining_action": "Monitor detached Veo Lite batch through Parts 03-05 and Shorts (49/118 harvested; Group 02 done)",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 8,
-        "at": "2026-12-24T07:06Z",
+        "at": "2026-12-24T07:13Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -263958,7 +263963,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "07:07Z: 45/118 harvested (P2:05.1/2/4 inspected CLEAN; P2:05.3 hit 0-cr FAILED_POLICY 'minor in unsafe context' due to b"
+        "note": "07:14Z: Part 01 (22/22) & Part 02 (25/26 + 1 FAILED_POLICY P2:05.3 0 cr) finished at 07:08:42Z; Part 03 running (2/21, P"
       },
       "taskKeys": [
         "HOS:137"
