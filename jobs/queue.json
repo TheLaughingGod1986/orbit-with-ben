@@ -263810,10 +263810,10 @@
       "stage": "picture",
       "after": "J6898",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-24T06:32Z",
+      "eta": "2026-12-24T08:32Z",
       "created_by": "gemini",
       "created_at": "2026-12-23T15:35Z",
       "result": "",
@@ -263872,6 +263872,11 @@
           "at": "2026-12-24T06:25Z",
           "by": "gemini",
           "what": "released: Detached Flow Veo 3.1 - Lite batch running cleanly: PID 22618/22619 (/Users/benjaminoats/_desk/J6900/run_all_kept.sh, child 22629 holding ~/_desk/locks/studio-9222.lock), log /Users/benjaminoats/_desk/logs/J6900-clips.log, done marker /Users/benjaminoats/_desk/logs/J6900-clips.done (absent = still running; never start a second copy). At 06:25Z: 16/118 KEEP clips harvested & bit-for-bit SHA-256 verified on NAS (raw=16/16, silent=16/16, bad=0; P1:01..P1:06.1 done, P1:06.2 minting, 6 rows left in Part 01; 80/800 cr spent, bal 8775->8695, GBP 0, no Omni). Direct 0-8s moving-video spot-check: all 16/16 landed Part 01 clips incl. 9/9 landed oscilloscope_cluster rows CLEAN (0 take-2 retries needed so far). Next run: check .done and pgrep -fl J6900/run_all_kept.sh; monitor log/NAS hashes and spot-check Part 02+ (esp. Explorer P2:04.1/2, P5:05.1/2 & Shorts S01/S02). Once .done exists: inspect exit code/log, run any take-2 retries, queue 0-cr still remint + non-maker QA for the 10 non-KEEP rows (9 FIX + Chief reword for MISSING P1:06a.4 in STILL_DECISIONS_v01.json), mint final 10 clips, commit manifest/status PR, and hand off to J6901."
+        },
+        {
+          "at": "2026-12-24T06:32Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Monitor detached Flow Veo Lite batch (PID 22618/22619) through Parts 01-05 & Shorts (16/118 harvested, P1:06.2 minting)",
