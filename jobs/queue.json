@@ -270981,15 +270981,20 @@
           "at": "2026-12-24T11:52Z",
           "by": "gemini",
           "what": "step 1 of 4 done: 15/18 harvested cleanly on Flow (all 15 1280x720 8.0s audio=0 decode=True, 5 cr each, 8100->8025, 750/800 cr); P4:04e.2 in flight (pid=36172)"
+        },
+        {
+          "at": "2026-12-24T11:57Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: All 18/18 J6991 retry clips harvested cleanly on first try (DONE_RC=0 at 11:56:08Z, 1280x720 8.0s audio=0 decode=True, 5 cr each, balance 8100->8010 = 90 cr -> 765/800 total, reservation HOS137_J6991_RETRIES_18 released)"
         }
       ],
-      "remaining_action": "Wait ~3.5 min for final 3 clips of detached J6991 Flow batch (15/18 harvested, P4:04e.2 in flight, P5:02c.2 & P5:05.2 left), then verify & publish CLIPS_MANIFEST_v02 PR",
+      "remaining_action": "Run verify_and_pack_j6991.py bit-for-bit verification, check spend ledger, write CLIPS_REPORT_v02.md, open clean HOS PR, and hand off to non-maker QA J6992",
       "due": "2027-01-11T18:00:00Z",
       "kind": "video",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-24T11:52Z",
+        "at": "2026-12-24T11:57Z",
         "by": "gemini",
         "plan": [
           "Prepare 18 retry prompts & verify 4 kept stills",
@@ -270997,7 +271002,7 @@
           "Verify MP4 specs, SHA256SUMS & spend ledger",
           "Publish CLIPS_MANIFEST_v02 PR & desk report"
         ],
-        "note": "15/18 harvested cleanly on Flow (all 15 1280x720 8.0s audio=0 decode=True, 5 cr each, 8100->8025, 750/800 cr); P4:04e.2 "
+        "note": "All 18/18 J6991 retry clips harvested cleanly on first try (DONE_RC=0 at 11:56:08Z, 1280x720 8.0s audio=0 decode=True, 5"
       },
       "taskKeys": [
         "HOS:137"
