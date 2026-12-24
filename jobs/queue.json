@@ -271323,13 +271323,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-24T13:06Z",
-      "eta": "2026-12-24T15:06Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:20Z",
-      "result": "",
+      "result": "Waiting for: cut_v02 needs the HOS 137 music bed from J6994 (blocked; ElevenLabs allowance resets 30 Dec 01:01Z). cut_v01 silent bed done, all gates PASS, HOS PR #1327.",
       "history": [
         {
           "at": "2026-12-24T12:20Z",
@@ -271410,9 +271410,19 @@
           "at": "2026-12-24T13:16Z",
           "by": "claudecode",
           "what": "step 5 of 6 done: cut_v01 all gates PASS on current files; NAS archive 0 SHA mismatches; HOS PR #1327 (supersedes #1324)"
+        },
+        {
+          "at": "2026-12-24T13:16Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: cut_v02 needs the HOS 137 music bed from J6994 (blocked; ElevenLabs allowance resets 30 Dec 01:01Z). cut_v01 silent bed done, all gates PASS, HOS PR #1327."
+        },
+        {
+          "at": "2026-12-24T13:16Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T03:00:00Z"
         }
       ],
-      "remaining_action": "Render cut_v02 with the J6994 music bed + music_gate, then close for independent cut review",
+      "remaining_action": "Render cut_v02 with J6994 bed (assemble_v01_j6995.py --tag v02 --music <bed> --reuse-segs), music_gate + gates, close for independent review",
       "due": "2027-01-13T18:00:00Z",
       "kind": "assembly",
       "plain": "Assemble silent-bed first cut of HOS 137 long + 2 Shorts from 128 cleared clips & 4 code graphics, then lay in music bed",
@@ -271433,7 +271443,12 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "cut_v02 needs the HOS 137 music bed from J6994 (blocked; ElevenLabs allowance resets 30 Dec 01:01Z). cut_v01 silent bed done, all gates PASS, HOS PR #1327.",
+        "check_at": "2026-12-30T03:00:00Z"
+      }
     },
     {
       "id": "J6996",
