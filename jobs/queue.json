@@ -263853,10 +263853,10 @@
       "stage": "picture",
       "after": "J6898",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-24T07:44Z",
+      "eta": "2026-12-24T09:44Z",
       "created_by": "gemini",
       "created_at": "2026-12-23T15:35Z",
       "result": "",
@@ -264025,6 +264025,11 @@
           "at": "2026-12-24T07:41Z",
           "by": "gemini",
           "what": "released: 07:41Z gemini monitor: Detached Flow Veo 3.1 - Lite batch running cleanly: PID 22618/22619 (/Users/benjaminoats/_desk/J6900/run_all_kept.sh, child PID 20911 on Part 04 holding HOS137_J6900_P04 / studio-9222.lock), log /Users/benjaminoats/_desk/logs/J6900-clips.log, done marker /Users/benjaminoats/_desk/logs/J6900-clips.done (absent = still running; never start a second copy). Group 03 finished cleanly at 07:38:37Z (HOS137_J6900_P03 released, 21/21 HARVESTED); Group 04 started 07:38:37Z (P4:02.1 minting). At 07:40Z: 68/118 KEEP clips harvested & bit-for-bit SHA-256 verified on NAS (raw=68/68, silent=68/68, bad=0, specs_bad=0; Part 01 22/22, Part 02 25/26 + 1 FAILED_POLICY P2:05.3 0 cr, Part 03 21/21; 340/800 cr, bal 8775->8435, GBP 0, no Omni; local / disk 5.1 GiB free, nas_offload PID 44863 active). Direct 0-8s moving-video inspection of all 19 remaining Part 03 clips (P3:02.3..P3:04c.3; 68/68 harvested clips now 100% inspected): 18/19 CLEAN (incl. P3:03a still hand, P3:03e.1 2fps high-res 0-6s, P3:03e.2 high-res 0-8s, P3:04b.1 single head-shake); flagged P3:04 for 5-cr take-2 retry (2fps 0-4s: foreground green bottles intrude 00:00.5-00:03.5 leaving <5.95s clean hold_s, plus celluloid slab thickens 00:06-00:07). Next run: check .done & pgrep -fl J6900/run_all_kept.sh; watch / free space; verify NAS hashes and continue 0-8s spot-checks from P4:02.1 through Part 04-05 (incl. P5:05.1/2) & Shorts S01/S02; after .done run retries (P3:02.2, P3:04, P2:05.3), 10-still remint/QA chain, final clips, manifest PR & J6901 handoff."
+        },
+        {
+          "at": "2026-12-24T07:44Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Detached Flow batch running Group 04-05 & Shorts (68 made, P4:02.1 minting; Part 01-03 100% SHA-256 & 0-8s inspected)",
