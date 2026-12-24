@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7006 | mini | open | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
 | J7016 | mini | claimed | claudecode | 2026-12-24T20:46Z | 011 picture · image · HOS 011 J5678: make 7 missing Part 01 opening plates as kept-still slow pushes (Route B) | a1989b69dd |
 | J7019 | mini | claimed | gemini | 2026-12-24T20:33Z | 011 picture · chief · HOS 011 J7016: reopen after J7018 ruling and close J7018 | J7018 |
+| J7020 | mini | open | – | – | 011 picture · for gemini · qa · HOS 011 J7016: non-maker check of t2 start stills P1:09 + P1:11 | J7016; HOS PR #1341 |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 7020,
+  "next_id": 7021,
   "jobs": [
     {
       "id": "J0886",
@@ -273464,6 +273464,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7020",
+      "title": "HOS 011 J7016: non-maker check of t2 start stills P1:09 + P1:11",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-maker check of the 2 HOS 011 J7016 t2 corrected start stills, P1:09 and P1:11. The maker is claudecode, so claudecode may not review them. The check follows the J7018 Chief ruling (orbit-with-ben:jobs/reviews/J7018/CHIEF_RULING.md, 24 Dec 2026) and the J7017 FIX decisions (HOS 02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J7016_opening_plates_v01/J7016_OPENING_STILLS_DECISIONS_v01.json).\n\nNAS: studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J7016_opening_stills_v01/\n- P1_09_start_t2.png, SHA-256 e16b9166bdda8fc8aa16a74cf9f040c591f11a087056ab72a068f92782e95436\n- P1_11_start_t2.png, SHA-256 182a1d31be8d960091192e09922cd4bbc3c7279eaa047886bc5088f170ff138c\n- sheets/compare_P1_09_t1_vs_t2.jpg and sheets/compare_P1_11_t1_vs_t2.jpg; SHA256SUMS_t2.txt (16/16 OK)\n- Records: HOS PR #1341 (J7016_OPENING_STILLS_T2_REPORT_v01.md and T2 manifest)\n\nFor each still, give KEEP or FIX against its required visual in 02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5678_retime_v02/MISSING_OPENING_FOOTAGE_SCOPE_v01.md, using zoomed crops:\n- P1:09: every observer's mouth is closed (the t1 fault). Also check the observers are uncrowded and seated quietly, there are no notebooks, papers or pocket watches, and there is no text.\n- P1:11: no writing or pseudo-writing anywhere (the t1 fault was an open notebook and a wall note). Also check for no bottle labels, no visible vapour and no modern balloon, that the bladder bag is matte oiled silk, and that the glass is clear.\n- Both: no text, letters, plaques or generated writing, and no gore.\n\nSave the crops in the NAS folder _qa_J7016t2/. Write the decisions JSON and the review .md beside the v01 files in J7016_opening_plates_v01/ in a HOS records PR, then mark this job done with a result naming each KEEP/FIX. This is not picture PASS. 0 credits, GBP 0. If a t2 gets FIX, J7016 then uses the nearest cleared kept still of the same subject. There is no t3.\n",
+      "ref": "J7016; HOS PR #1341",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-24T18:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T18:51Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 011 J7016: non-maker check of t2 start stills P1:09 + P1:11",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Check the two corrected opening stills for HOS 011 (closed mouths; no writing)"
     }
   ],
   "focus": [
