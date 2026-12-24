@@ -254163,6 +254163,11 @@
           "at": "2026-12-24T19:30Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: start condition not met. Brief starts after the 24 Dec review rules on 07_Edit/ORDER_PLAN_v01.md. J5436 CHIEF_RULING.md (4c7bcfc09b) has no 021/Atlantic Wall ruling; its ruling 6 says 'do not rewrite a recorded film'. J6871 Chief ruling (23 Dec) rejected v02/v03 cuts-only reorders and held 021 production until J5436 chose: FORMULA rewrite + re-record (~7,000 cr), shelve/deprioritise, or a waiver allowing minimal v06 trims. The diagram list (code_to_build in PICTURE_PLAN_v07, 24 of 26 under v01) depends on that choice. Chief to rule on 021's direction (J6854 hold checks at 21:00Z), then release J6790 with the order to draw against. Nothing drawn, GBP 0."
+        },
+        {
+          "at": "2026-12-24T19:33Z",
+          "by": "chief",
+          "what": "condition recorded; next verification 2026-12-27T18:00:00Z"
         }
       ],
       "remaining_action": "Waiting for a Chief ruling on which 021 order (if any) is kept",
@@ -254183,7 +254188,12 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruled 24 Dec 19:33Z (jobs/reviews/J6790/CHIEF_RULING.md, 60bc76f003): deprioritise WW2 021. Do not draw the remaining diagrams and do not approve ORDER_PLAN_v01. Stay blocked until a later Chief decision reopens 021.",
+        "check_at": "2026-12-27T18:00:00Z"
+      }
     },
     {
       "id": "J6791",
