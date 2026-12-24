@@ -263342,10 +263342,10 @@
       "stage": "picture",
       "after": "J6877",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-24T04:10Z",
-      "eta": "2026-12-24T06:10Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T15:34Z",
       "result": "",
@@ -263454,6 +263454,11 @@
           "at": "2026-12-24T04:21Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Part 01 complete (24/25 PNGs + P1:06a.4 t2 FAILED_POLICY third-party content providers at 0 cr, bal 8775->8775; P1:06b sha 0ec8ed700f23; sheet_part01_25rows.jpg sha 75fa84ae8bcb ready for non-maker checker). Hardened FAILED_POLICY detection in run_stills_137.py."
+        },
+        {
+          "at": "2026-12-24T04:25Z",
+          "by": "gemini",
+          "what": "released: 30/128 PNGs + 1 FAILED_POLICY (P1:06a.4 t2 refused: third-party content providers, 0 cr, bal 8775->8775, 2 tries used -> needs Chief reword) so far, GBP 0 / 0 Flow credits. Part 01 done (24/25 PNGs + P1:06a.4 FAILED_POLICY); ready sheets for non-maker checker on studio-live stills_v02/sheets/: sheet_make_first_5rows.jpg (01d533390dd5) and sheet_part01_25rows.jpg (75fa84ae8bcb). Remaining Parts 02-05 and Shorts S01-S02 (9:16 dryrun verified) running detached via nohup ~/_desk/J6897/chain.sh (PID 12680/12682/12685, NOT tmux: NAS EPERM; holding ~/_desk/locks/studio-9222.lock; P2:01a 142f6f70ff90 and P2:01b 4fffdbab925e landed OK at 0 cr). Log: ~/_desk/logs/J6897-stills.log; done marker: ~/_desk/logs/J6897-stills.done. Missing .done + active pgrep -fl J6897/chain.sh = still running (~65 min), do NOT start a second copy. Present+0 = verify all hashes/sheets/0 cr + any FAILED_POLICY rows, then status.json PR (preserve test_hos137_flow_pricing tokens, check_all.sh) and done. See ~/_desk/J6897/HANDOFF.md."
         }
       ],
       "remaining_action": "Launch detached Flow stills run for Parts 02-05 and Shorts S01-S02 (99 rows remaining, 0 cr)",
