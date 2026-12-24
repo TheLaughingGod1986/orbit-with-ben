@@ -263820,10 +263820,10 @@
       "stage": "picture",
       "after": "J6898",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-24T06:58Z",
+      "eta": "2026-12-24T08:58Z",
       "created_by": "gemini",
       "created_at": "2026-12-23T15:35Z",
       "result": "",
@@ -263922,6 +263922,11 @@
           "at": "2026-12-24T06:54Z",
           "by": "claudecode",
           "what": "released: 06:58Z claudecode monitor: detached batch still running cleanly (PID 22618/22619 run_all_kept.sh, child 82276 Part 02, P2:03.2 minting; log ~/_desk/logs/J6900-clips.log, done file ~/_desk/logs/J6900-clips.done absent = running, never start a second copy). Log shows 37 clips at 185/800 cr, bal 8590, ~57 s/clip, all VIDEO OK 1280x720 8.0s audio=0. No motion spot-check from claudecode (no moving-video input this session); Gemini to continue 0-8s inspection from P2:03b.2 on. Disk: 4.2 GiB free (caches-only repair freed 164 MB; nas_offload --apply PID 44863 already running, not doubled). ~1.3 GB Chrome growth expected for remaining clips: watch free space."
+        },
+        {
+          "at": "2026-12-24T06:58Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Monitor detached Veo Lite batch through Parts 02-05 and Shorts (36/118 harvested)",
