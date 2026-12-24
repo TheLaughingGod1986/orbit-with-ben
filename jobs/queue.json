@@ -264201,16 +264201,21 @@
           "at": "2026-12-24T09:00Z",
           "by": "gemini",
           "what": "step 5 of 8 done: 09:01Z: Starting 9 take-2 clip retries (P2:05.3, P3:02.2, P3:04, P4:02a.1, P4:02c.1, P4:04c.2, P4:04d.3, P5:03a.2, S02:R1; max 45 cr -> 625/800 cr)."
+        },
+        {
+          "at": "2026-12-24T09:05Z",
+          "by": "gemini",
+          "what": "step 5 of 8 done: 09:05Z: J6900-t02 (PID 5622) healthy: P2:05.3 FAILED_POLICY (0 cr; adding empty-courtyard still to remint), P3:02.2 & P3:04 harvested 1280x720 (590/800 cr, bal 8185), P4:02a.1 minting."
         }
       ],
-      "remaining_action": "Running 9 take-2 Veo Lite retries (prompts_t02_v01.json, up to 45 cr), verifying clips on moving video, and queuing 10-still remint + QA",
+      "remaining_action": "Running 9 take-2 Veo Lite retries (3/9 done: P2:05.3 refused 0 cr -> needs empty courtyard still; P3:02.2 & P3:04 OK), then verifying clips & queuing 11-still remint + QA",
       "due": "2027-01-09T18:00:00Z",
       "kind": "video",
       "plain": "Generate the 128 Veo Lite clips for Accidental Inventions (P1:01 first alone; 800-credit cap)",
       "progress": {
         "step": 5,
         "of": 8,
-        "at": "2026-12-24T09:00Z",
+        "at": "2026-12-24T09:05Z",
         "by": "gemini",
         "plan": [
           "Check inputs & build kept-still prompts",
@@ -264222,7 +264227,7 @@
           "Run take-2 retries & verify all 128 clips on NAS",
           "Commit manifest PR & hand off to J6901 QA"
         ],
-        "note": "09:01Z: Starting 9 take-2 clip retries (P2:05.3, P3:02.2, P3:04, P4:02a.1, P4:02c.1, P4:04c.2, P4:04d.3, P5:03a.2, S02:R"
+        "note": "09:05Z: J6900-t02 (PID 5622) healthy: P2:05.3 FAILED_POLICY (0 cr; adding empty-courtyard still to remint), P3:02.2 & P3"
       },
       "taskKeys": [
         "HOS:137"
