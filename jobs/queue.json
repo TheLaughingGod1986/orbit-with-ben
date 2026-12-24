@@ -155266,6 +155266,11 @@
           "at": "2026-12-24T07:20Z",
           "by": "relay",
           "what": "condition verification queued: J6966"
+        },
+        {
+          "at": "2026-12-24T07:21Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T09:00:00Z"
         }
       ],
       "remaining_action": "Mint the four step-1 stills once J6900 frees Flow",
@@ -155292,10 +155297,12 @@
         "note": "Step 2 Lite prompts drafted for all 14 rows at ~/_desk/J5668/recovery/STEP2_LITE_PLAN_v01.json (word check clean: no smo"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Flow is held by the detached J6900 HOS 137 clip batch (pid 59270, ~/_desk/logs/J6900-clips.log, 56 of ~118 Creates at 07:19Z, ~1.4 min each, no .done yet). Recovery ruling: one Flow job at a time, Accidental Inventions first. Step 1 (4 stills, 0 cr) and step 2 Lite plan are ready in ~/_desk/J5668/recovery; start when ~/_desk/logs/J6900-clips.done exists.",
-        "check_at": "2026-12-24T08:20:15+00:00",
-        "recheck_task": "J6966"
+        "type": "input",
+        "condition": "Flow is held by the detached J6900 HOS 137 clip batch (pid 59270 alive at 07:23Z, ~/_desk/logs/J6900-clips.log: 56 Creates / 54 VIDEO OK of ~118, ~1 min each, ~/_desk/logs/J6900-clips.done absent). Recovery ruling: one Flow job at a time, Accidental Inventions first. Step 1 (4 stills, 0 cr) and step 2 Lite plan are ready in ~/_desk/J5668/recovery; start when ~/_desk/logs/J6900-clips.done exists.",
+        "check_at": "2026-12-24T09:00:00Z",
+        "last_recheck": "J6966",
+        "checked_at": "2026-12-24T07:21:32+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
