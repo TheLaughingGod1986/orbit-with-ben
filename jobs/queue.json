@@ -266184,20 +266184,32 @@
           "at": "2026-12-24T00:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T00:32Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify P5:02b take 2 receipt/hashes, inspect full-size still against P4:09b v02 and P5:02a t2, and record KEEP/FIX on HOS desk and HOS PR",
+      "remaining_action": "Verify hashes and receipt",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Non-maker visual check of J6855 HOS 011 P5:02b take 2 start still (hourglass mouthpiece fix) to decide KEEP",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-24T00:32Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify hashes + receipt",
+          "Inspect stills side by side",
+          "Write ruling PR",
+          "Desk post + done"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
