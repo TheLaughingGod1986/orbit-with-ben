@@ -273814,18 +273814,23 @@
           "at": "2026-12-24T22:19Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Framings set: 2 cuts each, every cut <=4.00 s, max upscale 1.70x; stills hash-matched to KEEP records; render running (log ~/_desk/logs/J7016-render.log)"
+        },
+        {
+          "at": "2026-12-24T22:23Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: 7/7 plates on NAS 07_Edit-Project/J7016_opening_plates_v01 (SHA 33/33 OK); polish_gate 7/7 PASS (P1:10 reframed v02 after v01 near-black, v01 kept); HOS PR #1343 check_all PASS; 0 cr, GBP 0"
         }
       ],
-      "remaining_action": "Render the 7 slow pushes on NAS, then check and record them",
+      "remaining_action": "Chief: review HOS PR #1343, then J5678 binds the 7 plates",
       "kind": "image",
       "plain": "Make the seven missing opening pictures for the anesthesia film as slow pushes on stills",
       "taskKeys": [
         "HOS:011"
       ],
       "progress": {
-        "step": 1,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-24T22:19Z",
+        "at": "2026-12-24T22:23Z",
         "by": "claudecode",
         "plan": [
           "Pick framings for the 7 kept stills",
@@ -273833,7 +273838,7 @@
           "Check frames + SHA256SUMS",
           "HOS records PR and park for Chief"
         ],
-        "note": "Framings set: 2 cuts each, every cut <=4.00 s, max upscale 1.70x; stills hash-matched to KEEP records; render running (l"
+        "note": "7/7 plates on NAS 07_Edit-Project/J7016_opening_plates_v01 (SHA 33/33 OK); polish_gate 7/7 PASS (P1:10 reframed v02 afte"
       }
     },
     {
