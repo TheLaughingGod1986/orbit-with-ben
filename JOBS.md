@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7027, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7027, J7044, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -38,7 +38,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | blocked | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5926 | mini | blocked | codex | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
-| J6211 | mini | blocked | claudecode | – | listing · FOH plan part two: put one title formula on the next six films |  |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the formula films and report to Ben |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: post and pin the comment once Public (Sat 2 January 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: 48-hour Studio read |  |
@@ -113,6 +112,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7041 | mini | open (after J7040) | – | – | 026 thumbs · thumb · WW2 026 Akutan Zero: three thumbnails and one title each, before the script |  |
 | J7042 | mini | open | – | – | for codex · assembly · Relay: read stated reset times; missed-run alarm says when it could not check |  |
 | J7043 | mini | open | – | – | review · Verify condition for J5678 |  |
+| J7044 | mini | open | – | – | assembly · Board: redeploy the site so Ben's taps post to studio thread #2283 |  |
+| J7045 | mini | blocked | – | – | 010 upload · assembly · WW2 010: import the 48-hour Studio read into the tracker |  |
 
 Recently finished:
 

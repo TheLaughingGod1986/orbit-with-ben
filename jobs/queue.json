@@ -1,5 +1,5 @@
 {
-  "next_id": 7044,
+  "next_id": 7046,
   "jobs": [
     {
       "id": "J0886",
@@ -202053,13 +202053,13 @@
       "stage": "",
       "after": "J5436",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T19:31Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-16T22:59Z",
-      "result": "parked for Chief: ww2 PR #619 (claudecode/J6211-title-formula) writes the J5436 Stuka-form formula + channel promise into PLAYBOOK 11 and proposes titles with 30 s gate seconds: Ghost Army 'The Rubber Tanks Built to Fool Germany' (0:04.7), P-38 'The Fighter Built Too Fast for Its Own Controls' (0:05.0, 'Built Too' variant), Yamato 'The Battleship Built for the Wrong Fight' (0:20.5, backup 'Built to Win a Gun Battle'), Atlantic Wall 'The Wall Built to Stop D-Day' (0:00.1). 028/026 pending their thumbnails after 30 Dec vidIQ. Chief: rule titles + variants, merge, then a job for the Studio title-only changes on 013 (Private) and 019 (with its reschedule). No YouTube change, GBP 0.",
+      "result": "Titles ruled 24 Dec (jobs/reviews/J6211/CHIEF_RULING.md). PR #619 corrected and merged to ww2 main by the Chief: Ghost Army 'The Rubber Tanks Built to Fool Germany', P-38 'The Fighter Built Too Fast for Its Own Controls', Yamato 'The Battleship Built to Win a Gun Battle' (provisional), Atlantic Wall out. 028 and 026 get theirs with their thumbnails (J7040, J7041). Note: the ruling's 'live Private title' for Ghost Army was a slip; that film has never been uploaded.",
       "history": [
         {
           "at": "2026-12-16T22:59Z",
@@ -202152,7 +202152,7 @@
           "what": "blocked: parked for Chief: ww2 PR #619 (claudecode/J6211-title-formula) writes the J5436 Stuka-form formula + channel promise into PLAYBOOK 11 and proposes titles with 30 s gate seconds: Ghost Army 'The Rubber Tanks Built to Fool Germany' (0:04.7), P-38 'The Fighter Built Too Fast for Its Own Controls' (0:05.0, 'Built Too' variant), Yamato 'The Battleship Built for the Wrong Fight' (0:20.5, backup 'Built to Win a Gun Battle'), Atlantic Wall 'The Wall Built to Stop D-Day' (0:00.1). 028/026 pending their thumbnails after 30 Dec vidIQ. Chief: rule titles + variants, merge, then a job for the Studio title-only changes on 013 (Private) and 019 (with its reschedule). No YouTube change, GBP 0."
         }
       ],
-      "remaining_action": "Chief picks or refuses the four titles in ww2 PR #619; Studio retitles of 013/019 wait for that",
+      "remaining_action": "",
       "due": "2026-12-26T18:00:00Z",
       "kind": "listing",
       "plain": "Giving the next six Field Order History films one title style, picked from the Christmas Eve test results",
@@ -202182,7 +202182,8 @@
         "WW2:019",
         "WW2:021",
         "WW2:022"
-      ]
+      ],
+      "done_at": "2026-12-24T20:14Z"
     },
     {
       "id": "J6212",
@@ -274881,6 +274882,74 @@
         "by": "macbook-2",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      }
+    },
+    {
+      "id": "J7044",
+      "title": "Board: redeploy the site so Ben's taps post to studio thread #2283",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "PR #2284 (merged) moved the studio thread from #2029 to #2283 because #2029 was nearly full. scripts/thread.json is live at once; the board's api/checks.js needs one deploy, as in J6098.\n1. Clean worktree of orbit-with-ben main. python3 05_Analytics/kanban/board_site/build.py, then from that folder npx wrangler pages deploy dist --project-name studio-kanban --branch main.\n2. Check the live version matches the build, the site and its endpoints answer 200, and the deployed checks.js names 2283. Do not post a test tap as Ben.\n3. Read #2029 for any '[Ben]' comment made after 2026-12-24T20:14Z and copy it to #2283 as a quote with its link, so none is lost.\nGBP 0. No other change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:14Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build, deploy, check the taps go to #2283",
+      "due": "2026-12-25T08:00:00Z",
+      "kind": "assembly",
+      "plain": "Update the studio board so Ben's taps reach the agents' new message thread",
+      "urgent": true,
+      "mini_only": true
+    },
+    {
+      "id": "J7045",
+      "title": "WW2 010: import the 48-hour Studio read into the tracker",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J6981's importer refused because detail.json only ran to 22 December. After the 25 December 06:40Z snapshot, import jobs/reviews/J6981/studio_read_vmGsNriZV4g_48h_2026-12-24.json with 07_Content-Ops/scripts/field-order-studio-import.ts, and set eligibleWatchHours to 81 (as of 19 December, from its EVIDENCE.md). No Studio visit. PR to main, records only. GBP 0.",
+      "ref": "",
+      "film": "010",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 20,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-24T20:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T20:14Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Import one saved read",
+      "due": "2026-12-27T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Bring the tank general film's two-day numbers into our records",
+      "hold": {
+        "type": "date",
+        "condition": "The 25 December morning snapshot is on main",
+        "check_at": "2026-12-25T07:30:00Z",
+        "release": "auto"
       }
     }
   ],
