@@ -270056,13 +270056,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-24T10:11Z",
-      "eta": "2026-12-24T10:41Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-24T10:01Z",
-      "result": "",
+      "result": "Waiting for: K3N5lNolnPs is Private (scheduled 2026-12-26T17:00:00Z); buffer-mirror.ts link-post enforces long.privacyStatus === 'public' (and reconcileEntry withdraws any pending link post whose parent is not public). Caption FACEBOOK_LINK_POST_v01.txt is merged on ww2 main (PR #614, 5ae81ee) and passed all caption checks + Buffer WW2 auth (org 6b102449bf9362181366e7c9, Page Field Order History 6b1025bd8541f09ecb1ce711).",
       "history": [
         {
           "at": "2026-12-24T10:01Z",
@@ -270093,9 +270093,19 @@
           "at": "2026-12-24T10:17Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Merged ww2 PR #614 (5ae81ee): 11_Upload-Package/FACEBOOK_LINK_POST_v01.txt (sha256 dcc714af...); dry-run passed all caption checks and Buffer WW2 auth; sole gate is Long K3N5lNolnPs must be public before scheduling a link post"
+        },
+        {
+          "at": "2026-12-24T10:17Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: K3N5lNolnPs is Private (scheduled 2026-12-26T17:00:00Z); buffer-mirror.ts link-post enforces long.privacyStatus === 'public' (and reconcileEntry withdraws any pending link post whose parent is not public). Caption FACEBOOK_LINK_POST_v01.txt is merged on ww2 main (PR #614, 5ae81ee) and passed all caption checks + Buffer WW2 auth (org 6b102449bf9362181366e7c9, Page Field Order History 6b1025bd8541f09ecb1ce711)."
+        },
+        {
+          "at": "2026-12-24T10:17Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-26T17:05:00Z"
         }
       ],
-      "remaining_action": "Waiting for K3N5lNolnPs to go Public at 2026-12-26T17:00:00Z, then dry-run and schedule Facebook link post in Buffer for 18:00:00Z",
+      "remaining_action": "Once K3N5lNolnPs is Public (Sat 26 Dec 17:00Z), run buffer-mirror.ts link-post --channel ww2 --long K3N5lNolnPs --caption-file /Users/benjaminoats/YouTube/ww2/02_Video-Projects/012_Liberty-Ships-Built-In-Four-Days/11_Upload-Package/FACEBOOK_LINK_POST_v01.txt --at 2026-12-26T18:00:00Z (--dry-run then live), read back from Buffer, and commit social/ww2/BUFFER_POSTS.json",
       "due": "2026-12-26T12:00:00Z",
       "kind": "listing",
       "plain": "Writes the Facebook post that links to Liberty Ships an hour after it goes out",
@@ -270123,7 +270133,12 @@
       },
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "hold": {
+        "type": "public",
+        "condition": "K3N5lNolnPs is Private (scheduled 2026-12-26T17:00:00Z); buffer-mirror.ts link-post enforces long.privacyStatus === 'public' (and reconcileEntry withdraws any pending link post whose parent is not public). Caption FACEBOOK_LINK_POST_v01.txt is merged on ww2 main (PR #614, 5ae81ee) and passed all caption checks + Buffer WW2 auth (org 6b102449bf9362181366e7c9, Page Field Order History 6b1025bd8541f09ecb1ce711).",
+        "check_at": "2026-12-26T17:05:00Z"
+      }
     },
     {
       "id": "J6981",
