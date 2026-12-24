@@ -98,13 +98,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
 | J6986 | cloud | blocked | – | – | review · Orbit sleep film 13q4_EoLEN4: 14-day result in the format-test sheet |  |
-| J6989 | mini | claimed | gemini | 2026-12-24T12:50Z | 137 picture · image · HOS 137 Accidental Inventions: remint 4 FIX stills (P1:06.3, P3:03d.2, P4:04d.2, P5:05a.3; 0 cr) | HOS PR #1317 (ba96043b) |
 | J6990 | mini | open (after J6989) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 4 reminted stills | HOS PR #1317 (ba96043b) |
 | J6991 | mini | open (after J6990) | – | – | 137 picture · video · HOS 137 Accidental Inventions: make 18 retry Veo Lite clips (90 cr -> 765/800) | HOS PR #1317 (ba96043b) |
 | J6992 | mini | open (after J6991) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 18 retry clips and final clip list | HOS PR #1317 (ba96043b) |
 
 Recently finished:
 
+- J6989 done: HOS 137 Accidental Inventions: remint 4 FIX stills (P1:06.3, P3:03d.2, P4:04d.2, P5:05a.3; 0 cr) (done)
 - J6988 done: Verify condition for J6964 (Condition for J6964 MET at 10:33Z: J6900-clips.done = 0 (all kept groups complete 08:54Z), final top-ups ended 10:06Z, studio-9222.lock absent, no Flow runner process, 9222 idle. Recorded via wait --recheck J6988 (last_recheck set). J6964 stays blocked for the Chief to reopen.)
 - J6987 done: mini_repair.py: also remove finished, pushed worktrees under ~/_desk (PR #2276 (macbook/J6987, aeae88f763): extended mini_repair.py (--caches-only and full) to prune ~/_desk worktrees only when job is done (active+archived queue), tree clean, branch merged/pushed, nothing open (lsof/proc fail-closed), no git-ignored files outside known caches (no media/nested repos), older than 48 h, no symlinks/locks; dry run by default, git worktree remove without --force. 34/34 test_mini_repair + ratchet/channels/chief_relay + core/rules/status checks OK. Left on main.)
 - J6983 done: WW2 019 P-38: listing package for cut v02b (captions, chapters, description) (done)
@@ -114,4 +114,3 @@ Recently finished:
 - J6976 done: jobs.py: keep topic_wave.py jobs Mini-only in MINI_HARD and STUDIO_BLOCK (Opened PR #2273 (commit e7058a0ae2, branch j6976-topic-wave-mini-only) adding \btopic_wave(?:\.py)?\b to MINI_HARD, MINI_ONLY and STUDIO_BLOCK in scripts/jobs.py plus regression tests in scripts/test_jobs.py (78/78 test_jobs.py and 197/197 suite PASS; live J6771 verified macbook_portable=False). Ready for Chief merge before J6771 reopens 2026-12-29T09:00:00Z; J6771 hold untouched. GBP 0.)
 - J6975 done: HOS 013: 24 December pre-air lane check by the YouTube Data API (Chief (claude, 24 Dec) accepted the lane as GREEN, 0.0 a day and no big channel: the short search came back empty twice, and the three other searches were complete with nothing that counts. PR #2272 merged. The 29 December check (J6771) still runs.)
 - J6973 done: Verify condition for J6900 (Condition for J6900 NOT MET at 09:22Z: J6968 remint claimed by gemini step 0/4 (ETA 10:18Z), J6969 QA open, no 137 STILL_DECISIONS_v02.json on HOS main. Re-armed J6900 hold (--type input --recheck J6973), next check 11:15Z. No spend, no upload.)
-- J6972 done: Verify condition for J5668 (Condition NOT MET in substance at 09:45Z: J6900-clips.done exists (exit 0, 08:54Z), but J6900 still has its final 11 Accidental Inventions Veo Lite clips (55 cr) to make; J6968 + J6969 are done and STILL_DECISIONS_v02.json is on HOS main, so those go to Flow first (one Flow job at a time, Accidental Inventions first). J5668 wait refreshed with --recheck J6972, next check 12:00Z.)
