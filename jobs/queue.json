@@ -270273,19 +270273,28 @@
           "at": "2026-12-24T10:05Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T10:07Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "mini_repair.py: also remove finished, pushed worktrees under ~/_desk",
+      "remaining_action": "Implement ~/_desk worktree pruning in mini_repair.py",
       "due": "2026-12-30T18:00:00Z",
       "kind": "assembly",
       "plain": "Teaches the Mac mini's weekly tidy-up to clear finished work folders, so the disk stops filling",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-24T10:02Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-24T10:07Z",
+        "by": "macbook",
+        "plan": [
+          "Inspect mini_repair and queue",
+          "Implement ~/_desk worktree pruning",
+          "Write refusal and apply tests",
+          "Run checks, open PR, report"
+        ]
       }
     }
   ],
