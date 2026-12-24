@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6894 | mini | blocked | – | – | 128 upload · for gemini · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
-| J6900 | mini | open (after J6898) | – | – | 137 picture · video · HOS 137 Accidental Inventions: make the 128 Veo Lite clips | HOS PR #1263 (d4dfebe4) |
+| J6900 | mini | claimed | gemini | 2026-12-24T11:47Z | 137 picture · video · HOS 137 Accidental Inventions: make the 128 Veo Lite clips | HOS PR #1263 (d4dfebe4) |
 | J6901 | mini | open (after J6900) | – | – | 137 picture · qa · HOS 137 Accidental Inventions: non-maker check of the 128 clips | HOS PR #1263 (d4dfebe4) |
 | J6908 | any | open | – | – | 136 thumbs · for codex · review · HOS 136 Trinity: non-maker phone check of 3 thumbnails (J6886, PR #1275) |  |
 | J6909 | cloud | open (after J6908) | – | – | 136 thumbs · for claude · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
