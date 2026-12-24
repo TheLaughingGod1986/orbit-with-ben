@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Tests for scripts/mini_repair.py on throwaway git repos: a stuck shared checkout gets back to origin/main and
 nothing local is lost (Ben, 14 Oct 2026)."""
+import io
+import json
 import os
 import pathlib
 import subprocess
@@ -246,6 +248,406 @@ class GeminiSessions(unittest.TestCase):
         with mock.patch.object(mr, "cache_steps", return_value=[]), \
                 mock.patch.object(mr, "prune_sessions", side_effect=OSError("no")):
             self.assertIn("failed", mr.repair(apply=True, repos=[], scan=False)["sessions"][0])
+
+
+class DeskWorktrees(unittest.TestCase):
+    """J6987 (24 Dec 2026): weekly --caches-only also removes finished, clean, merged/pushed, unused, >48 h
+    ~/_desk worktrees (apart from known caches) and lists every refused one; dry run by default."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        t = pathlib.Path(self.tmp.name)
+        self.home = t / "home"
+        self.desk = self.home / "_desk"
+        self.desk.mkdir(parents=True)
+        home_patch = patch.object(mr, "HOME", self.home)
+        home_patch.start()
+        self.addCleanup(home_patch.stop)
+        env = {"GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@t", "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@t"}
+        identity_env = patch.dict(os.environ, env)
+        identity_env.start()
+        self.addCleanup(identity_env.stop)
+
+        self.origin = t / "origin.git"
+        sh(t, "init", "-q", "--bare", "-b", "main", str(self.origin))
+        seed = t / "seed"
+        sh(t, "clone", "-q", str(self.origin), str(seed))
+        (seed / ".gitignore").write_text(
+            "__pycache__/\n*.pyc\n.pytest_cache/\nnode_modules/\n.next/\n.DS_Store\n"
+            "*.png\n*.jpg\n*.log\n*.mp4\n*.wav\n.env\nout/\n"
+        )
+        (seed / "a.txt").write_text("one\n")
+        sh(seed, "add", "-A")
+        sh(seed, "commit", "-qm", "init")
+        sh(seed, "push", "-q", "origin", "HEAD:main")
+        self.seed = seed
+
+        self.repo = t / "repo"
+        sh(t, "clone", "-q", str(self.origin), str(self.repo))
+        self.queue_path = self.repo / "jobs" / "queue.json"
+        self._write_queue([
+            {"id": "J6001", "status": "done"},
+            {"id": "J6002", "status": "open"},
+            {"id": "J6003", "status": "claimed"},
+            {"id": "J6004", "status": "blocked"},
+            {"id": "J6005", "status": "cancelled"},
+        ], archived=[
+            {"id": "J5001", "status": "done"},
+        ])
+
+    def _write_queue(self, active, archived=()):
+        self.queue_path.parent.mkdir(parents=True, exist_ok=True)
+        self.queue_path.write_text(json.dumps({"next_id": 7000, "jobs": active}, indent=2) + "\n")
+        if archived:
+            arch = self.queue_path.parent / "archive" / "queue_2026-11.json"
+            arch.parent.mkdir(parents=True, exist_ok=True)
+            arch.write_text(json.dumps({"version": 1, "jobs": list(archived)}, indent=2) + "\n")
+
+    def _age(self, wt: pathlib.Path, hours: float):
+        at = mr.time.time() - hours * 3600
+        roots = [wt]
+        gd = mr._worktree_gitdir(self.repo, wt)
+        if gd is not None:
+            roots.append(gd)
+        for root in roots:
+            paths = sorted(root.rglob("*"), reverse=True)
+            for p in [*paths, root]:
+                os.utime(p, (at, at), follow_symlinks=False)
+
+    def _make_wt(self, rel: str, *, branch: str | None = None, commit_msg: str | None = None,
+                 push: bool = True, merge: bool = False, age_hours: float = 72) -> pathlib.Path:
+        wt = self.desk / rel
+        wt.parent.mkdir(parents=True, exist_ok=True)
+        if branch:
+            sh(self.repo, "worktree", "add", "-q", "-b", branch, str(wt), "origin/main")
+        else:
+            sh(self.repo, "worktree", "add", "-q", "--detach", str(wt), "origin/main")
+        if commit_msg:
+            fname = f"work_{abs(hash((rel, commit_msg))) % 100000}.txt"
+            (wt / fname).write_text(commit_msg + "\n")
+            sh(wt, "add", "-A")
+            sh(wt, "commit", "-qm", commit_msg)
+            if push and branch:
+                sh(wt, "push", "-q", "origin", f"HEAD:refs/heads/{branch}")
+                sh(self.repo, "fetch", "-q", "origin")
+            elif push:
+                sh(wt, "push", "-q", "origin", "HEAD:refs/heads/pushed-detached")
+                sh(self.repo, "fetch", "-q", "origin")
+            if merge:
+                head = sh(wt, "rev-parse", "HEAD")
+                sh(self.repo, "merge", "-q", "--no-ff", head, "-m", f"merge {commit_msg}")
+        self._age(wt, age_hours)
+        return wt
+
+    def _wt_entry(self, wt: pathlib.Path) -> dict:
+        target = str(wt.resolve())
+        for w in mr.worktrees(self.repo):
+            if str(pathlib.Path(w["path"]).resolve()) == target:
+                return w
+        raise AssertionError(f"worktree {wt} not registered")
+
+    def _run_caches_only(self, apply: bool = False):
+        with patch.object(mr, "cache_steps", return_value=[]), \
+                patch.object(mr, "prune_sessions", return_value=[]), \
+                patch.object(mr, "unblock", side_effect=AssertionError("checkout touched")):
+            return mr.repair(apply=apply, repos=[self.repo], do_caches=True, scan=False,
+                             do_checkouts=False, queue_path=self.queue_path)
+
+    # ---- happy paths & CLI ----
+
+    def test_dry_run_by_default_and_apply_removes_eligible_pushed_worktree(self):
+        wt = self._make_wt("J6001cc/wt", branch="codex/J6001-fix", commit_msg="pushed work", push=True, age_hours=72)
+        # Dry run via main(["--caches-only", "--json"]) touches nothing
+        buf = io.StringIO()
+        with patch.object(mr, "REPOS", (self.repo,)), \
+                patch.object(mr, "cache_steps", return_value=[]), \
+                patch.object(mr, "prune_sessions", return_value=[]), \
+                patch.object(mr, "unblock", side_effect=AssertionError("checkout touched")), \
+                patch("sys.stdout", buf):
+            rc = mr.main(["--caches-only", "--json"])
+        self.assertEqual(rc, 0)
+        dry = json.loads(buf.getvalue())
+        self.assertEqual(dry["checkouts"], [])
+        self.assertEqual(len(dry["worktrees"]), 1)
+        self.assertIn(": would remove (J6001 done, clean, pushed, older than 48 h)", dry["worktrees"][0])
+        self.assertTrue(wt.exists())
+
+        # Verify dry run did not bump index mtime (thanks to --no-optional-locks)
+        gd = mr._worktree_gitdir(self.repo, wt)
+        self.assertLess(mr._newest([wt, gd]), mr.time.time() - 48 * 3600)
+
+        # Apply removes the worktree cleanly (without --force), keeps the branch, leaves shared checkout untouched
+        real_git = mr.git
+        seen_cmds = []
+
+        def spy_git(repo, *args, **kw):
+            seen_cmds.append(args)
+            return real_git(repo, *args, **kw)
+
+        with patch.object(mr, "git", side_effect=spy_git):
+            applied = self._run_caches_only(apply=True)
+        self.assertIn(": remove (J6001 done, clean, pushed, older than 48 h)", applied["worktrees"][0])
+        self.assertFalse(wt.exists())
+        remove_cmds = [a for a in seen_cmds if a[:2] == ("worktree", "remove")]
+        self.assertEqual(len(remove_cmds), 1)
+        self.assertNotIn("--force", remove_cmds[0])
+        # Branch ref is preserved
+        self.assertTrue(sh(self.repo, "branch", "--list", "codex/J6001-fix"))
+
+    def test_merged_branch_without_remote_ref_is_removed(self):
+        wt = self._make_wt("J6001-merged", branch="codex/J6001-merged", commit_msg="merged work",
+                           push=False, merge=True, age_hours=60)
+        rep = self._run_caches_only(apply=True)
+        self.assertIn(": remove (J6001 done, clean, merged, older than 48 h)", rep["worktrees"][0])
+        self.assertFalse(wt.exists())
+
+    def test_archived_done_job_and_branch_only_job_id_are_removed(self):
+        wt = self._make_wt("wt-archived-fix", branch="macbook/J5001", commit_msg="archived job",
+                           push=True, age_hours=72)
+        rep = self._run_caches_only(apply=True)
+        self.assertIn(": remove (J5001 done, clean, pushed, older than 48 h)", rep["worktrees"][0])
+        self.assertFalse(wt.exists())
+
+    def test_known_caches_inside_worktree_are_allowed(self):
+        wt = self._make_wt("J6001-caches", branch="codex/J6001-caches", commit_msg="cache test",
+                           push=True, age_hours=72)
+        (wt / "__pycache__").mkdir()
+        (wt / "__pycache__" / "mod.pyc").write_text("x")
+        (wt / ".pytest_cache" / "v" / "cache").mkdir(parents=True)
+        (wt / ".pytest_cache" / "v" / "cache" / "stepwise").write_text("[]")
+        (wt / "sub" / "node_modules" / "pkg").mkdir(parents=True)
+        (wt / "sub" / "node_modules" / "pkg" / "index.js").write_text("1")
+        (wt / ".next" / "cache").mkdir(parents=True)
+        (wt / ".next" / "cache" / "a.json").write_text("{}")
+        (wt / ".DS_Store").write_text("x")
+        self._age(wt, 72)
+        rep = self._run_caches_only(apply=True)
+        self.assertIn(": remove (", rep["worktrees"][0])
+        self.assertFalse(wt.exists())
+
+    def test_caches_only_ignores_tmp_worktrees_and_full_repair_avoids_duplicates(self):
+        desk_wt = self._make_wt("J6001-desk", branch="codex/J6001-desk", commit_msg="desk", push=True, age_hours=72)
+        tmp_dir = pathlib.Path(tempfile.mkdtemp(dir="/tmp"))
+        self.addCleanup(lambda: subprocess.run(["rm", "-rf", str(tmp_dir)]))
+        tmp_wt = tmp_dir / "tmp-clean"
+        sh(self.repo, "worktree", "add", "-q", "--detach", str(tmp_wt), "origin/main")
+
+        # --caches-only handles only ~/_desk worktrees (leaves /tmp worktree alone)
+        rep_caches = self._run_caches_only(apply=False)
+        self.assertEqual(len(rep_caches["worktrees"]), 1)
+        self.assertIn("J6001-desk", rep_caches["worktrees"][0])
+        self.assertTrue(tmp_wt.exists())
+
+        # Full repair handles both /tmp and ~/_desk once each, no duplicates
+        with patch.object(mr, "cache_steps", return_value=[]), \
+                patch.object(mr, "prune_sessions", return_value=[]):
+            rep_full = mr.repair(apply=False, repos=[self.repo], do_caches=False, scan=False,
+                                 do_checkouts=True, queue_path=self.queue_path)
+        self.assertEqual(len(rep_full["worktrees"]), 2)
+        joined = "\n".join(rep_full["worktrees"])
+        self.assertIn("J6001-desk: would remove (", joined)
+        self.assertIn("tmp-clean: would remove (", joined)
+
+    # ---- refusals: job status & queue ----
+
+    def test_refuses_non_done_jobs(self):
+        cases = [
+            ("J6002", "open"),
+            ("J6003", "claimed"),
+            ("J6004", "blocked"),
+            ("J6005", "cancelled"),
+        ]
+        wts = [self._make_wt(f"{jid}-wt", branch=f"codex/{jid}", commit_msg=jid, push=True, age_hours=72)
+               for jid, _ in cases]
+        rep = self._run_caches_only(apply=True)
+        by_name = {pathlib.Path(line.split(": ", 1)[0]).name: line for line in rep["worktrees"]}
+        for (jid, status), wt in zip(cases, wts):
+            self.assertIn(f": keep (job {jid} is {status}, not done)", by_name[wt.name])
+            self.assertTrue(wt.exists())
+
+    def test_refuses_unknown_job_id(self):
+        wt = self._make_wt("J9999-missing", branch="codex/J9999", commit_msg="x", push=True, age_hours=72)
+        rep = self._run_caches_only(apply=True)
+        self.assertIn(": keep (job J9999 not found in queue)", rep["worktrees"][0])
+        self.assertTrue(wt.exists())
+
+    def test_refuses_missing_job_id_such_as_board_worktree(self):
+        wt = self._make_wt("scratch/chief/board-wt/owb", age_hours=120)
+        rep = self._run_caches_only(apply=True)
+        self.assertIn(": keep (no job id in path or branch)", rep["worktrees"][0])
+        self.assertTrue(wt.exists())
+
+    def test_refuses_ambiguous_job_ids(self):
+        wt = self._make_wt("J6001-path", branch="codex/J5001-branch", commit_msg="x", push=True, age_hours=72)
+        rep = self._run_caches_only(apply=True)
+        self.assertIn(": keep (ambiguous job ids: J5001, J6001)", rep["worktrees"][0])
+        self.assertTrue(wt.exists())
+
+    def test_refuses_when_queue_unreadable_or_missing(self):
+        wt = self._make_wt("J6001-noq", branch="codex/J6001-noq", commit_msg="x", push=True, age_hours=72)
+        self.queue_path.write_text("{not json")
+        rep = self._run_caches_only(apply=True)
+        self.assertIn(": keep (cannot read job queue)", rep["worktrees"][0])
+        self.assertTrue(wt.exists())
+
+    # ---- refusals: age (< 48 h) ----
+
+    def test_refuses_worktree_newer_than_48_hours(self):
+        wt = self._make_wt("J6001-fresh", branch="codex/J6001-fresh", commit_msg="fresh", push=True, age_hours=12)
+        rep = self._run_caches_only(apply=True)
+        self.assertIn(": keep (newer than 48 h", rep["worktrees"][0])
+        self.assertTrue(wt.exists())
+
+    def test_refuses_old_worktree_with_recently_touched_file_or_gitdir(self):
+        wt_file = self._make_wt("J6001-touched-file", branch="codex/J6001-tf", commit_msg="tf", push=True, age_hours=72)
+        now_ts = mr.time.time() - 3600
+        os.utime(wt_file / "a.txt", (now_ts, now_ts))
+
+        wt_gd = self._make_wt("J6001-touched-gd", branch="codex/J6001-tg", commit_msg="tg", push=True, age_hours=72)
+        gd = mr._worktree_gitdir(self.repo, wt_gd)
+        os.utime(gd / "HEAD", (now_ts, now_ts))
+
+        rep = self._run_caches_only(apply=True)
+        self.assertEqual(len(rep["worktrees"]), 2)
+        for line in rep["worktrees"]:
+            self.assertIn(": keep (newer than 48 h", line)
+        self.assertTrue(wt_file.exists() and wt_gd.exists())
+
+    # ---- refusals: dirty tree ----
+
+    def test_refuses_dirty_staged_or_untracked_tree(self):
+        wt_mod = self._make_wt("J6001-mod", branch="codex/J6001-mod", commit_msg="m", push=True, age_hours=72)
+        (wt_mod / "a.txt").write_text("edited\n")
+        self._age(wt_mod, 72)
+
+        wt_staged = self._make_wt("J6001-staged", branch="codex/J6001-staged", commit_msg="s", push=True, age_hours=72)
+        (wt_staged / "staged.txt").write_text("staged\n")
+        sh(wt_staged, "add", "staged.txt")
+        self._age(wt_staged, 72)
+
+        wt_untracked = self._make_wt("J6001-untracked", branch="codex/J6001-u", commit_msg="u", push=True, age_hours=72)
+        (wt_untracked / "notes.txt").write_text("wip\n")
+        self._age(wt_untracked, 72)
+
+        rep = self._run_caches_only(apply=True)
+        self.assertEqual(len(rep["worktrees"]), 3)
+        for line in rep["worktrees"]:
+            self.assertIn(": keep (has uncommitted changes)", line)
+        self.assertTrue(wt_mod.exists() and wt_staged.exists() and wt_untracked.exists())
+
+    # ---- refusals: unmerged and unpushed branch ----
+
+    def test_refuses_branch_not_merged_or_pushed(self):
+        wt_branch = self._make_wt("J6001-unpushed", branch="codex/J6001-unpushed", commit_msg="local only",
+                                  push=False, merge=False, age_hours=72)
+        wt_det = self._make_wt("J6001-det-unpushed", branch=None, commit_msg="detached local only",
+                               push=False, merge=False, age_hours=72)
+        rep = self._run_caches_only(apply=True)
+        self.assertEqual(len(rep["worktrees"]), 2)
+        for line in rep["worktrees"]:
+            self.assertIn(": keep (branch is not merged or pushed)", line)
+        self.assertTrue(wt_branch.exists() and wt_det.exists())
+
+    # ---- refusals: git-ignored files outside known caches & media ----
+
+    def test_refuses_non_cache_gitignored_files_and_media(self):
+        samples = [
+            ("J6001-png", "evidence.png"),
+            ("J6001-log", "v06_submit.log"),
+            ("J6001-env", ".env"),
+            ("J6001-media", "out/clip.mp4"),
+            ("J6001-media-in-cache", "node_modules/pkg/audio.wav"),
+        ]
+        wts = []
+        for name, relfile in samples:
+            wt = self._make_wt(name, branch=f"codex/{name}", commit_msg=name, push=True, age_hours=72)
+            p = wt / relfile
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text("keep me\n")
+            self._age(wt, 72)
+            wts.append((wt, relfile))
+
+        # Also a nested git repo inside a gitignored directory
+        wt_nested = self._make_wt("J6001-nested", branch="codex/J6001-nested", commit_msg="nested", push=True, age_hours=72)
+        (wt_nested / "out" / "subrepo").mkdir(parents=True)
+        sh(wt_nested / "out", "init", "-q", "subrepo")
+        self._age(wt_nested, 72)
+        wts.append((wt_nested, "out/subrepo/"))
+
+        rep = self._run_caches_only(apply=True)
+        by_name = {pathlib.Path(line.split(": ", 1)[0]).name: line for line in rep["worktrees"]}
+        for wt, expected in wts:
+            self.assertIn(": keep (has git-ignored file(s) outside known caches:", by_name[wt.name])
+            self.assertIn(expected, by_name[wt.name])
+            self.assertTrue(wt.exists())
+
+    # ---- refusals: open files, open cwd, and open-check failure ----
+
+    def test_refuses_when_file_or_cwd_is_open_in_worktree(self):
+        wt_file = self._make_wt("J6001-open-file", branch="codex/J6001-of", commit_msg="of", push=True, age_hours=72)
+        wt_cwd = self._make_wt("J6001-open-cwd", branch="codex/J6001-oc", commit_msg="oc", push=True, age_hours=72)
+        proc = subprocess.Popen([sys.executable, "-c", "import time; time.sleep(30)"], cwd=str(wt_cwd))
+        self.addCleanup(lambda: (proc.terminate(), proc.wait()))
+        with open(wt_file / "a.txt", "r"):
+            rep = self._run_caches_only(apply=True)
+        self.assertEqual(len(rep["worktrees"]), 2)
+        for line in rep["worktrees"]:
+            self.assertIn(": keep (has open files or processes", line)
+        self.assertTrue(wt_file.exists() and wt_cwd.exists())
+
+    def test_refuses_fail_closed_when_open_check_fails(self):
+        wt = self._make_wt("J6001-lsof-fail", branch="codex/J6001-lf", commit_msg="lf", push=True, age_hours=72)
+        with patch.object(mr, "open_in", return_value=(None, "lsof unavailable")):
+            rep = self._run_caches_only(apply=True)
+        self.assertIn(": keep (cannot check open files (lsof unavailable))", rep["worktrees"][0])
+        self.assertTrue(wt.exists())
+
+    # ---- refusals: locked worktree & symlinks ----
+
+    def test_refuses_locked_worktree(self):
+        wt = self._make_wt("J6001-locked", branch="codex/J6001-locked", commit_msg="locked", push=True, age_hours=72)
+        sh(self.repo, "worktree", "lock", str(wt))
+        self._age(wt, 72)
+        rep = self._run_caches_only(apply=True)
+        self.assertIn(": keep (worktree is locked)", rep["worktrees"][0])
+        self.assertTrue(wt.exists())
+
+    def test_refuses_symlinked_desk_or_worktree_path(self):
+        outside = pathlib.Path(self.tmp.name) / "outside_target"
+        outside.mkdir()
+        (outside / "important.mp4").write_text("keep")
+
+        # 1. Symlink component inside ~/_desk
+        link_parent = self.desk / "linked"
+        link_parent.symlink_to(outside)
+        wt_dict = {"path": str(link_parent / "J6001"), "head": "", "branch": "", "locked": False}
+        ok, why = mr.desk_removable(self.repo, wt_dict, {"J6001": "done"}, desk=self.desk)
+        self.assertFalse(ok)
+        self.assertIn("symlink", why)
+        self.assertTrue((outside / "important.mp4").exists())
+
+        # 2. ~/_desk itself is a symlink
+        alt_home = pathlib.Path(self.tmp.name) / "alt_home"
+        alt_home.mkdir()
+        (alt_home / "_desk").symlink_to(outside)
+        with patch.object(mr, "HOME", alt_home):
+            rep = self._run_caches_only(apply=True)
+        self.assertIn("~/_desk is a symlink: left alone", rep["worktrees"][0])
+        self.assertTrue((outside / "important.mp4").exists())
+
+    def test_refuses_when_touched_between_scan_and_remove(self):
+        wt = self._make_wt("J6001-race", branch="codex/J6001-race", commit_msg="race", push=True, age_hours=72)
+        real_remove = mr._remove_desk_worktree
+
+        def touch_then_remove(repo, wt_path, keep_hours=mr.DESK_WORKTREE_KEEP_HOURS):
+            os.utime(wt_path / "a.txt", None)
+            return real_remove(repo, wt_path, keep_hours=keep_hours)
+
+        with patch.object(mr, "_remove_desk_worktree", side_effect=touch_then_remove):
+            rep = self._run_caches_only(apply=True)
+        self.assertIn(": keep (touched again within 48 h)", rep["worktrees"][0])
+        self.assertTrue(wt.exists())
 
 
 if __name__ == "__main__":
