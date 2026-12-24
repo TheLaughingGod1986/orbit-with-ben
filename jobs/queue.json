@@ -275100,13 +275100,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T20:24Z",
-      "eta": "2026-12-24T22:24Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-24T20:21Z",
-      "result": "",
+      "result": "J5678 condition NOT MET: J7016 blocked, 5/7 stills KEEP (J7017), P1:09/P1:11 t2 await J7020 (gemini, claimed), slow pushes not built. wait --recheck J7046 recorded, next check 22:00Z.",
       "history": [
         {
           "at": "2026-12-24T20:21Z",
@@ -275132,6 +275132,11 @@
           "at": "2026-12-24T20:24Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T20:25Z",
+          "by": "claudecode",
+          "what": "done: J5678 condition NOT MET: J7016 blocked, 5/7 stills KEEP (J7017), P1:09/P1:11 t2 await J7020 (gemini, claimed), slow pushes not built. wait --recheck J7046 recorded, next check 22:00Z."
         }
       ],
       "remaining_action": "Verify readiness: Block J5678 on Chief missing-footage scope (HOS PR #1338) and post studio thread report",
