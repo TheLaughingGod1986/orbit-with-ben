@@ -1,5 +1,5 @@
 {
-  "next_id": 7003,
+  "next_id": 7004,
   "jobs": [
     {
       "id": "J0886",
@@ -271951,6 +271951,34 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7003",
+      "title": "HOS 011 J5668: record merges and Step-2 Veo Lite Batch A, excluding P3:04b after J7002 FIX",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling on J7002, 24 Dec 2026 (jobs/reviews/J7002/CHIEF_RULING.md):\n\nHOS 011 J5668 recovery Step 1. P3:04b take 2 is FIX and was the last allowed take. Do not use take 1 or take 2 as a Veo start frame. No third still take.\n\nDo this:\n1. If HOS PR #1328 (d175b945) and HOS PR #1329 (18f364d5) are still open, merge them as records. They are owner-authored, same-repo, records only. Their tests failure matches the known HOS main tests failure; check, no-media, no-desk-close and atempo pass.\n2. Do not generate anything for P3:04b. It gets no Step-2 Veo take. In Step 3 it uses take 2, P3_04b_start_rec_t2.png, sha 0e86d53178741d1b01ad18354da779025f451486dc779d41ea0e40bd0e291057, with our own slow push. Do not use the original or take 1 for that push.\n3. Start Step-2 Veo 3.1 Lite Batch A for rows whose start stills are kept, excluding P3:04b. Do not pull a later row forward to fill P3:04b's place. At most 7 rows and 35 credits, fewer if the planned seven included P3:04b. Stay inside the Step-2 cap of 70 credits and 400 of 450 total. One Flow job at a time. Camera locked off or a very slow push in, never a pan. No smoke-family words in any prompt, not even as a prohibition. Read the Flow balance before and after every Create and stop on any change you cannot explain. Keep port 9222 free from 16:55Z to 18:00Z today. Subscription credits only. GBP 0, no top-up, no upload.\n4. Queue a non-maker check of Batch A before Batch B starts. The maker of Batch A may not judge it.\n5. Update the J5668 hold so it no longer waits on the take-2 order. Do not close J5668. This is not picture PASS or assembly release.\n",
+      "ref": "J7002 Chief ruling; HOS PR #1328 and #1329",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-24T14:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-24T14:02Z",
+          "by": "chief",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Merge record PRs #1328 and #1329, then run Step-2 Batch A excluding P3:04b and queue its non-maker check",
+      "kind": "video"
     }
   ],
   "focus": [
