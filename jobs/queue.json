@@ -263439,9 +263439,14 @@
           "at": "2026-12-24T04:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-24T04:12Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Resumed J6897 after J6959 verified Flow lock free and SharedFlowAccounting unposted=0 (27/128 already on NAS, 0 cr)"
         }
       ],
-      "remaining_action": "After J6859 releases studio-9222.lock: recover P1:06a.4 via ~/_desk/J6897/run_stills_137.py recover, relaunch detached chain.sh for remaining 101 stills + part sheets, then status.json PR",
+      "remaining_action": "Verify 27 existing NAS stills, recover P1:06a.4, and resume detached Flow generation for remaining 101 stills",
       "due": "2027-01-06T18:00:00Z",
       "kind": "image",
       "plain": "Generate the 128 start stills for Accidental Inventions (0 Flow credits) after Trinity stills finish",
@@ -263450,11 +263455,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-24T04:10Z",
+        "of": 5,
+        "at": "2026-12-24T04:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify 27 existing stills and make_first sheet",
+          "Recover P1:06a.4 and finish Part 01 + sheet",
+          "Generate Parts 02-03 stills + sheets",
+          "Generate Parts 04-05 and Shorts S01-S02 stills + sheets",
+          "Verify all 128 stills/sheets and open status.json PR"
+        ],
+        "note": "Resumed J6897 after J6959 verified Flow lock free and SharedFlowAccounting unposted=0 (27/128 already on NAS, 0 cr)"
       }
     },
     {
