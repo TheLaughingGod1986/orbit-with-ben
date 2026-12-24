@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6862 | mini | blocked | gemini | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
 | J6883 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
-| J6884 | mini | open (after J6882) | – | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
+| J6884 | mini | claimed | claudecode | 2026-12-24T02:18Z | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6887 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Uranus: 2-day lane check by the YouTube Data API |  |
 | J6894 | mini | blocked | – | – | 128 upload · for gemini · studio · HOS 128, 136 and 137: first lane checks by the YouTube Data API |  |
