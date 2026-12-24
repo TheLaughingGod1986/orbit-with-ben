@@ -267267,16 +267267,21 @@
           "at": "2026-12-24T02:29Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Locked verdicts for all 8 batch-1 clips: 6 KEEP (P2:10a, P3:10a, P4:02b, P4:04b, P4:07a, P4:07b) and 2 FIX (P2:08a clean 0-2.75s, P4:03b clean 0-0.12s). 2 of 8 lost <= 2: Batch 2 gate PASS."
+        },
+        {
+          "at": "2026-12-24T02:31Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Opened HOS PR #1304 (c3aeff15, no media): 6 KEEP (P2:10a, P3:10a, P4:02b, P4:04b, P4:07a, P4:07b), 2 FIX (P2:08a clean 0-2.75s, P4:03b clean 0-0.12s). 2 of 8 lost <= 2: Batch 2 gate PASS."
         }
       ],
-      "remaining_action": "Writing BATCH1_CLIP_DECISIONS_v01.json and BATCH1_REVIEW_J6953.md, running HOS checks, opening PR, and posting reports",
+      "remaining_action": "Done — closing J6953 and reopening J5668 for Batch 2",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the first eight remade Surgery scene clips before more are made",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-24T02:29Z",
+        "at": "2026-12-24T02:31Z",
         "by": "gemini",
         "plan": [
           "Check manifest and J6948 method",
@@ -267284,7 +267289,7 @@
           "Decide KEEP/FIX per row",
           "Open HOS PR and post report"
         ],
-        "note": "Locked verdicts for all 8 batch-1 clips: 6 KEEP (P2:10a, P3:10a, P4:02b, P4:04b, P4:07a, P4:07b) and 2 FIX (P2:08a clean"
+        "note": "Opened HOS PR #1304 (c3aeff15, no media): 6 KEEP (P2:10a, P3:10a, P4:02b, P4:04b, P4:07a, P4:07b), 2 FIX (P2:08a clean 0"
       },
       "taskKeys": [
         "HOS:011"
