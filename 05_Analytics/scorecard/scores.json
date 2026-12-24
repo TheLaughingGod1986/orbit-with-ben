@@ -373,10 +373,10 @@
      "the man who never was",
      "operation mincemeat"
     ],
-    "pattern": "operation mincemeat|man who never was|glyndwr michael|major (william )?martin|mincemeat.{0,40}(ww ?2|wwii|sicily|hitler|nazi|decep|spy|briefcase|corpse|body)",
+    "pattern": "operation mincemeat|man who never was|glyndwr michael|major (?:william )?martin|\\bmincemeat\\b.{0,40}(?:ww ?2|wwii|sicily|hitler|nazi|decep|spy|briefcase|corpse|body)|(?:ww ?2|wwii|sicily|hitler|nazi|decep|spy|briefcase|corpse|body).{0,40}\\bmincemeat\\b",
     "exclude": [],
     "gapPhrase": "the man who never was",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -423,10 +423,10 @@
     "phrases": [
      "operation pedestal"
     ],
-    "pattern": "operation pedestal|\\bss ohio\\b|\\bohio\\b.{0,40}malta|malta convoys?|santa marija",
+    "pattern": "operation pedestal|\\bss ohio\\b|\\bohio\\b.{0,40}\\bmalta\\b|\\bmalta\\b.{0,40}\\bohio\\b|malta convoys?|santa marija",
     "exclude": [],
     "gapPhrase": "operation pedestal",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -555,10 +555,10 @@
     "phrases": [
      "p-51 mustang"
     ],
-    "pattern": "\\bp[- ]?51\\b|\\bmustang\\b.{0,60}\\b(ww ?2|wwii|merlin|fighter|north american|raf|escort|luftwaffe|warbird)|\\b(north american|merlin|rolls[- ]royce)\\b.{0,40}\\bmustang\\b",
+    "pattern": "\\bp[- ]?51(?![0-9])|\\bmustangs?\\b.{0,60}\\b(?:ww ?2|wwii|merlin|rolls[- ]?royce|fighters?|north american|raf|escort|luftwaffe|warbirds?)\\b|\\b(?:ww ?2|wwii|merlin|rolls[- ]?royce|fighters?|north american|raf|escort|luftwaffe|warbirds?)\\b.{0,60}\\bmustangs?\\b",
     "exclude": [],
     "gapPhrase": "p-51 mustang",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -666,10 +666,10 @@
     "phrases": [
      "ghost army"
     ],
-    "pattern": "ghost army|23rd headquarters|special troops|\\b(inflatable|fake|dummy) (tanks?|army)\\b",
+    "pattern": "ghost army|23rd headquarters(?: special troops)?|\\b(?:inflatable|fake|dummy) (?:tanks?|army)\\b",
     "exclude": [],
     "gapPhrase": "ghost army",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -765,7 +765,7 @@
     "pattern": "pearl harbou?r",
     "exclude": [],
     "gapPhrase": "pearl harbor",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -798,10 +798,10 @@
     "phrases": [
      "battle of the bulge"
     ],
-    "pattern": "battle of the bulge|bastogne|wacht am rhein|autumn mist|ardennes.{0,40}(1944|offensive|ww ?2|wwii|battle)",
+    "pattern": "battle of the bulge|bastogne|wacht am rhein|autumn mist|\\bardennes\\b.{0,40}\\b(?:1944|offensive|ww ?2|wwii|battle)\\b|\\b(?:1944|offensive|ww ?2|wwii|battle)\\b.{0,40}\\bardennes\\b",
     "exclude": [],
     "gapPhrase": "battle of the bulge",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -835,10 +835,10 @@
      "ulithi",
      "floating dry dock"
     ],
-    "pattern": "ulithi|floating (dry[- ]?docks?|drydocks?)|service squadron (10|ten)|servron ?10|\\babsd\\b",
+    "pattern": "ulithi|floating (?:dry[- ]?docks?|drydocks?)|service squadron (?:10|ten)|servron ?10|\\babsds?\\b",
     "exclude": [],
     "gapPhrase": "ulithi",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -1475,7 +1475,7 @@
     "pattern": "bletchley|enigma.{0,60}(code|cipher|machine|crack|broke|break|ww ?2|wwii|german|nazi|u-?boat|turing|bombe)|(code|crack|broke|break|ww ?2|wwii|german|nazi|turing).{0,60}enigma|turing.{0,40}(bombe|codebreak|code break)|colossus.{0,30}(computer|codebreak|lorenz)",
     "exclude": [],
     "gapPhrase": "how was enigma cracked at bletchley park",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -1541,7 +1541,7 @@
     "pattern": "atlantic ?wall|atlantikwall|rommel'?s asparagus",
     "exclude": [],
     "gapPhrase": "how was the atlantic wall built",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -1566,7 +1566,7 @@
     "pattern": "red ?ball express",
     "exclude": [],
     "gapPhrase": "red ball express",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -1591,7 +1591,7 @@
     "pattern": "market[- ]garden|arnhem|nijmegen|bridge too far|oosterbeek|hell'?s highway",
     "exclude": [],
     "gapPhrase": "operation market garden",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -1803,10 +1803,10 @@
     "phrases": [
      "yamato battleship"
     ],
-    "pattern": "\\byamato\\b.{0,60}(battleship|sinking|sank|ten[- ]?go|46 ?cm|18\\.1|guns?|ijn|imperial japanese navy)|(?<!space )(battleship|ijn|imperial japanese navy|ten[- ]?go).{0,60}\\byamato\\b|(sinking|sank|sunk|last (voyage|sortie)) of (the )?yamato|musashi.{0,40}battleship|operation ten[- ]?go",
+    "pattern": "^(?!.*space battleship).*(?:\\byamato\\b.{0,60}(?:battleships?|sinking|sank|sunk|ten[- ]?go|46 ?cm|18\\.1|guns?|ijn|imperial japanese navy)|(?:battleships?|ijn|imperial japanese navy|ten[- ]?go).{0,60}\\byamato\\b|(?:sinking|sank|sunk|last (?:voyage|sortie)) of (?:the )?yamato|\\bmusashi\\b.{0,40}battleships?|battleships?.{0,40}\\bmusashi\\b|operation ten[- ]?go)",
     "exclude": [],
     "gapPhrase": "yamato battleship",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -2420,7 +2420,7 @@
     "pattern": "\\bseabees?\\b|naval construction battalions?",
     "exclude": [],
     "gapPhrase": "seabees",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -2466,10 +2466,10 @@
     "phrases": [
      "uss iowa"
     ],
-    "pattern": "\\buss iowa\\b|iowa[- ]class|\\biowa\\b.{0,40}battleships?|\\biowa'?s\\b.{0,20}\\b(16|guns?|turrets?)\\b|\\bbb-6[1-4]\\b|uss (new jersey|missouri|wisconsin)\\b",
+    "pattern": "\\buss iowa\\b|iowa[- ]class|\\biowa\\b.{0,40}battleships?|battleships?.{0,20}\\biowa\\b|\\biowa'?s\\b.{0,20}\\b(?:16|guns?|turrets?)\\b|\\bbb-6[1-4]\\b|uss (?:new jersey|missouri|wisconsin)\\b",
     "exclude": [],
     "gapPhrase": "uss iowa",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -2560,10 +2560,10 @@
     "phrases": [
      "i-400"
     ],
-    "pattern": "\\bi-?400\\b|sen[- ]?toku|submarine (aircraft )?carriers?|aircraft[- ]carrying submarines?|seiran",
+    "pattern": "\\bi-?400s?\\b|sen[- ]?toku|submarine (?:aircraft )?carriers?|aircraft[- ]carrying submarines?|seiran",
     "exclude": [],
     "gapPhrase": "i-400",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -2585,10 +2585,10 @@
     "phrases": [
      "norden bombsight"
     ],
-    "pattern": "norden (bomb)?sight|\\bnorden\\b.{0,40}(bomb|ww ?2|wwii)|pickle[- ]barrel",
+    "pattern": "norden (?:bomb ?)?sight|\\bnorden\\b.{0,40}(?:bomb|ww ?2|wwii)|pickle[- ]barrel",
     "exclude": [],
     "gapPhrase": "norden bombsight",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -2610,10 +2610,10 @@
     "phrases": [
      "willow run"
     ],
-    "pattern": "willow run|b-?24.{0,60}(an hour|per hour|every hour|factory|ford|production|assembly)|(ford|factory|assembly line).{0,60}\\bb-?24\\b|liberator.{0,40}(ford|factory)",
+    "pattern": "willow run|\\bb-?24(?![0-9]).{0,60}(?:an hour|per hour|every hour|factory|ford|production|assembly)|(?:ford|factory|assembly line).{0,60}\\bb-?24(?![0-9])|liberator.{0,40}(?:ford|factory)",
     "exclude": [],
     "gapPhrase": "willow run",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -2636,10 +2636,10 @@
     "phrases": [
      "schwerer gustav"
     ],
-    "pattern": "schwerer gustav|\\bgustav\\b.{0,40}(gun|cannon|railway|artillery)|\\bdora\\b.{0,40}(gun|cannon|railway)|80 ?cm.{0,30}(gun|kanone|railway)|(railway|rail) guns?.{0,40}(nazi|german|hitler|ww ?2|wwii)|(nazi|german|hitler)'?s? (super |giant )?(railway|rail) guns?",
+    "pattern": "(?:schwerer|heavy) gustav|\\bgustav\\b.{0,40}(?:gun|cannon|railway|artillery)|\\bdora\\b.{0,40}(?:gun|cannon|railway)|80 ?cm.{0,30}(?:gun|kanone|railway)|(?:railway|rail) guns?.{0,40}(?:nazi|german|hitler|ww ?2|wwii)|(?:nazi|german|hitler)'?s? (?:super |giant )?(?:railway|rail) guns?",
     "exclude": [],
     "gapPhrase": "schwerer gustav",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -2681,10 +2681,10 @@
     "phrases": [
      "p-39 airacobra"
     ],
-    "pattern": "\\bp[- ]?39\\b|airacobra",
+    "pattern": "\\bp[- ]?39(?![0-9])|airacobra",
     "exclude": [],
     "gapPhrase": "p-39 airacobra",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -2726,10 +2726,10 @@
     "phrases": [
      "hawker typhoon"
     ],
-    "pattern": "hawker typhoon|\\btyphoon\\b.{0,60}\\b(raf|ww ?2|wwii|world war|tempest|napier|sabre|rocket|tank[- ]?buster|falaise|fighter[- ]bomber)\\b|\\b(raf|ww ?2|wwii)\\b.{0,40}\\btyphoon\\b",
+    "pattern": "^(?!.*eurofighter).*(?:hawker typhoons?|\\btyphoons?\\b.{0,60}\\b(?:raf|ww ?2|wwii|world war|tempest|hawker|napier|sabre|normandy|panzers?|rockets?|tank[- ]?busters?|falaise|fighter[- ]?bombers?)\\b|\\b(?:raf|ww ?2|wwii|world war|tempest|hawker|napier|sabre|normandy|panzers?|rockets?|tank[- ]?busters?|falaise|fighter[- ]?bombers?)\\b.{0,60}\\btyphoons?\\b)",
     "exclude": [],
     "gapPhrase": "hawker typhoon",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -2771,10 +2771,10 @@
     "phrases": [
      "japanese zero"
     ],
-    "pattern": "\\ba6m\\d?\\b|akutan|(mitsubishi|captured|koga'?s?) zero|\\b(japan|japanese|imperial|ijn)\\b.{0,60}(?<!ground )\\bzero\\b|\\bzero\\b.{0,60}\\b(fighter|pilot|ww ?2|wwii|pacific|pearl harbou?r|wildcat|hellcat|corsair|dogfight)",
+    "pattern": "\\ba6m\\w*\\b|\\bzeke\\b|\\bakutan\\b|\\b(?:mitsubishi|japanese|imperial|captured|koga['\\u2019]?s?|super[- ]?|japan['\\u2019]?s) ?['\\u2018\\\"]?zeros?(?:['\\u2019]s)?\\b|(?<!ground )\\bzeros?(?:['\\u2019]s)?\\b.{0,60}(?:(?<!street )\\bfighters?\\b|\\b(?:pilots?|aces?|squadrons?|metal|captured|wings?|cockpit|allies|outclassed|out[- ]?rolled|ww ?2|wwii|pacific|pearl harbou?r|midway|alaska|wildcats?|hellcats?|corsairs?|p-?38s?|dogfights?|air superiority|spitfires?|aircraft|japanese engines?)\\b)|(?:(?<!street )\\bfighters?\\b|\\b(?:pilots?|aces?|squadrons?|metal|captured|wings?|cockpit|allies|outclassed|out[- ]?rolled|ww ?2|wwii|pacific|pearl harbou?r|midway|alaska|wildcats?|hellcats?|corsairs?|p-?38s?|dogfights?|air superiority|spitfires?|aircraft)\\b).{0,60}(?<!ground )\\bzeros?(?:['\\u2019]s)?\\b|(?<!ground )\\bzeros?(?:['\\u2019]s)?\\b.{0,25}\\b(?:flies|flying|flew|engine)\\b.{0,35}\\b(?:japanese|pacific|ww ?2|wwii|dive|fighter)\\b",
     "exclude": [],
     "gapPhrase": "japanese zero",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -2816,10 +2816,10 @@
     "phrases": [
      "pby catalina"
     ],
-    "pattern": "\\bpby\\b|\\bcatalina\\b.{0,60}\\b(flying boat|seaplane|ww ?2|wwii|bismarck|consolidated|black cats?|patrol|raf|navy|midway)\\b|\\b(consolidated|flying boat|ww ?2|wwii|raf)\\b.{0,40}\\bcatalina\\b",
+    "pattern": "\\bpby(?:[a-z]|-?\\d\\w*)?\\b|\\bcanso\\b|\\bcatalinas?\\b.{0,60}\\b(?:flying boats?|seaplanes?|ww ?2|wwii|bismarck|consolidated|black cats?|patrol|raf|navy|midway|pacific|aleutians|u-?boats?|rescue|crews?|pilots?|aircraft|planes?|warbirds?|restoration)\\b|\\b(?:flying boats?|seaplanes?|ww ?2|wwii|bismarck|consolidated|black cats?|patrol|raf|navy|midway|pacific|aleutians|u-?boats?|rescue|crews?|pilots?|aircraft|planes?|warbirds?|restoration)\\b.{0,60}\\bcatalinas?\\b",
     "exclude": [],
     "gapPhrase": "pby catalina",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -2861,10 +2861,10 @@
     "phrases": [
      "b-17 ball turret"
     ],
-    "pattern": "ball turret|\\bb[- ]?17\\b|flying fortress|memphis belle",
+    "pattern": "ball turret|\\bb[- ]?17(?![0-9])|flying fortress",
     "exclude": [],
     "gapPhrase": "b-17 ball turret",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
@@ -2906,10 +2906,10 @@
     "phrases": [
      "escort carrier"
     ],
-    "pattern": "escort carriers?|jeep carriers?|baby flat[- ]?tops?|casablanca[- ]class|\\bcve[- ]?\\d|kaiser.{0,40}carriers?",
+    "pattern": "escort carriers?|jeep carriers?|baby flat[- ]?tops?|casablanca[- ]class|\\buss casablanca\\b|\\bcve[- ]?\\d|kaiser.{0,40}carriers?",
     "exclude": [],
     "gapPhrase": "escort carrier",
-    "draftedBy": "claudecode",
+    "draftedBy": "gemini",
     "draftedAt": "2026-12-24"
    }
   },
