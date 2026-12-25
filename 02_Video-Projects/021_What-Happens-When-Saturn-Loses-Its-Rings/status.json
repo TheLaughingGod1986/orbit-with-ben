@@ -100,6 +100,46 @@
     "revert_note": "Studio Save dialog stated edits are permanent and cannot be undone (Google Takeout only); post-edit Editor more menu offers only Keyboard shortcuts (no Revert to original button).",
     "media_review": "Cut boundaries (0:09:12-0:21:12) verified against master waveform & faster-whisper (zero clipped words), Studio Editor preview jump (9.355s -> 21.547s), and post-edit Studio Editor chapter card frames. No public playback.",
     "readback_7d_job": "J6355",
-    "readback_7d_check_at": "2026-12-25T10:00:00Z"
+    "readback_7d_check_at": "2026-12-25T10:00:00Z",
+    "readback_7d": {
+      "job": "J6355",
+      "by": "claudecode",
+      "read_at_utc": "2026-12-25T10:15Z",
+      "window": "2026-12-18 to 2026-12-25 (post-trim)",
+      "new_views_post_trim": 0,
+      "lifetime": {
+        "views": 218,
+        "impressions": 1281,
+        "ctr_pct": 2.03,
+        "avg_view_duration_s": 85.3,
+        "avg_view_pct": 15.23
+      },
+      "post_trim_window": {
+        "views": 0,
+        "impressions": 0,
+        "note": "Studio Advanced-mode table for 18-25 Dec has no row for the video (82 rows, others with 0 impressions present), so no views and no impressions recorded in the window; YouTube Analytics API (channel data through 22 Dec) returns 0 views, 0 watch minutes, no traffic sources, no retention rows for 18-25 Dec; Data API viewCount 218 = before-trim baseline."
+      },
+      "traffic_sources": "none in window (lifetime: SUBSCRIBER 194, RELATED_VIDEO 9, NO_LINK_OTHER 7, YT_SEARCH 4, EXT_URL 2, YT_CHANNEL 1, SHORTS_CONTENT_LINKS 1)",
+      "retention_curve": "no post-trim curve (0 views); lifetime curve is almost all pre-trim views",
+      "listing_check": {
+        "duration": "PT9M8S",
+        "privacy": "public",
+        "processing": "succeeded",
+        "title": "How Long Do Saturn's Rings Have Left?",
+        "chapters": [
+          "0:00 The Rings Are Falling",
+          "1:57 Ice, Not Rock",
+          "3:27 The Rain Into Saturn",
+          "5:45 When the Rings Were New",
+          "7:11 Saturn Without Them"
+        ],
+        "description": "matches saturn_long_description_v05.txt byte-for-byte (no hand edit)",
+        "captions": "en-GB serving (last updated 2026-12-18T09:12Z, unchanged); en-US standard and en ASR also serving",
+        "end_screen": "start 527127 ms, 3 elements x 20000 ms: video y-SPHQ0-VjQ, subscribe, playlist PLdoEpeiktw_Y (unchanged)",
+        "manual_edits": "none found"
+      },
+      "verdict": "insufficient_data",
+      "verdict_reason": "0 new post-trim views, under the 20-view floor; the trim's effect cannot be judged. The film gets no new traffic at all since mid-November (last view 9 Nov)."
+    }
   }
 }
