@@ -278745,13 +278745,13 @@
       "stage": "thumbs",
       "after": "J7074",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-25T15:17Z",
-      "eta": "2026-12-25T16:47Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T14:50Z",
-      "result": "",
+      "result": "Waiting for: Brief gate: 'only after the people check says GO and the Chief has agreed'. J7074 says GO but its PR ww2-channel #636 (opened 15:15Z 25 Dec) has no Chief review or merge yet. Start thumbnails once the Chief merges #636 or rules on it.",
       "history": [
         {
           "at": "2026-12-25T14:50Z",
@@ -278762,9 +278762,19 @@
           "at": "2026-12-25T15:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-25T15:18Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Brief gate: 'only after the people check says GO and the Chief has agreed'. J7074 says GO but its PR ww2-channel #636 (opened 15:15Z 25 Dec) has no Chief review or merge yet. Start thumbnails once the Chief merges #636 or rules on it."
+        },
+        {
+          "at": "2026-12-25T15:18Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-25T19:00:00Z"
         }
       ],
-      "remaining_action": "Make three thumbnail ideas with a title each",
+      "remaining_action": "Wait for the Chief to rule on #636, then build 3 thumbnails and titles",
       "due": "2026-12-30T18:00:00Z",
       "kind": "thumb",
       "plain": "Three thumbnail and title ideas for the Typhoon film",
@@ -278775,6 +278785,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Brief gate: 'only after the people check says GO and the Chief has agreed'. J7074 says GO but its PR ww2-channel #636 (opened 15:15Z 25 Dec) has no Chief review or merge yet. Start thumbnails once the Chief merges #636 or rules on it.",
+        "check_at": "2026-12-25T19:00:00Z"
       }
     }
   ],
