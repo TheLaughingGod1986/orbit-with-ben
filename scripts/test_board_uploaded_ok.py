@@ -201,6 +201,35 @@ class BoardCheckSettledUpload(unittest.TestCase):
         self.assertFalse(res["ok"])
         self.assertTrue(any("approved J1100: no card in Approved, on its way" in p for p in res["problems"]))
 
+    def paused(self, status):
+        """OWB 032 Short 5 (J6385): delivered, then taken off the schedule when Shorts were paused on 22 Dec 2026."""
+        row = {"videoId": "Q-6vXGaL5TA", "kind": "short", "publishAt": "", "privacyStatus": "private", "unscheduled": True}
+        j = job("J6385", status=status, result="Records landed on main. Related set.",
+                approved_from={"job": "J6385", "what": "Titan Short 5", "file": "OWB UAT/032_slow_motion_rain_v05.mp4",
+                               "version": "v05", "airs": "2026-12-28T11:30Z", "type": "short", "channel": "OWB"})
+        files = {"file": {"032_slow_motion_rain_v05.mp4": row}, "id": {row["videoId"]: row}}
+        return board_check.check([j], {"checks": {}, "tracker": {"videos": []}}, site_status=self.site, files=files)
+
+    def test_delivered_cut_taken_off_the_schedule_is_not_missing(self):
+        self.assertTrue(self.paused("done")["ok"])
+
+    def test_unfinished_delivery_with_an_unscheduled_upload_still_fails(self):
+        self.assertFalse(self.paused("open")["ok"])
+
+    def test_older_ok_behind_a_newer_version_with_ben_is_not_missing(self):
+        # WW2 013: v02 OK'd (J6780 delivers it), v04 is with Ben (J7027). The film's one card shows v04.
+        old = job("J6780", status="blocked",
+                  approved_from={"job": "J6780", "what": "Ghost Army", "file": "WW2 UAT/ghost_army_v02.mp4",
+                                 "version": "v02", "type": "long", "card": "WW2:013", "channel": "WW2"})
+        new = asked("J7027", "ghost_army_v04.mp4", "v04", "013", "")
+        new["awaits_ben"]["card"] = "WW2:013"
+        ask = vt.ask_entries([new])[0]
+        card = {"key": "WW2:013", "lane": "ready", "readyFor": "Ben", "ask": {"id": ask["id"]}, "watch": {"url": URL}}
+        res = board_check.check([old, new], {"checks": {}, "tracker": {"videos": [card]}}, site_status=self.site, files={})
+        self.assertFalse([p for p in res["problems"] if "approved J6780" in p])
+        alone = board_check.check([old], {"checks": {}, "tracker": {"videos": []}}, site_status=self.site, files={})
+        self.assertTrue([p for p in alone["problems"] if "approved J6780" in p])
+
     def test_ready_ask_still_flags_dead_play_link(self):
         j = asked("J2426", "owb_ar2_iss_v13.mp4", "v13", "", "2026-11-25 11:30")
         card = {"key": "OWB:ASK:J2426", "lane": "ready", "readyFor": "Ben", "ask": {"id": "J2426"},

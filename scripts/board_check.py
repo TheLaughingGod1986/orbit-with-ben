@@ -153,6 +153,24 @@ def cut_on_youtube(e: dict, vids: list[dict], files: dict | None = None, card: d
     return False
 
 
+def parked_on_youtube(e: dict, files: dict | None = None) -> bool:
+    """True when this OK'd cut was delivered and then taken off the schedule on purpose: uploaded, Private, no time.
+
+    Orbit and HOS Shorts are paused on YouTube (Ben, 22 Dec 2026), so theirs sit there with no go-public time and the
+    board files them under the video itself. Three of them were reported as missing every six hours (J3509, J3964,
+    J6385). Only a finished job counts: one still working keeps its warning."""
+    if e.get("jobStatus") != "done":
+        return False
+    row = vt.registered_upload(e, files or {}, e.get("result") or "")
+    return bool(row and row.get("unscheduled"))
+
+
+def re_asked(e: dict, expected: list[dict]) -> bool:
+    """True when a newer version of the same film is with Ben: its one card shows that, not the older OK behind it
+    (WW2:013 Ghost Army, v02 OK'd and v04 on his list, J6780)."""
+    return bool(e.get("card")) and any(a.get("card") == e["card"] for a in expected)
+
+
 def check(queue_jobs: list[dict], board: dict, site_status=status_of, files: dict | None = None) -> dict:
     checks = board.get("checks") or {}
     expected = [e for e in vt.ask_entries(queue_jobs) if vt.ask_live(e, checks)]
@@ -197,6 +215,8 @@ def check(queue_jobs: list[dict], board: dict, site_status=status_of, files: dic
             continue  # explicit revocation, not a missing delivery card
         if e.get("jobStatus") == "cancelled" or cut_on_youtube(e, vids, files, card):
             continue  # on YouTube (Done), or cancelled: that card carries its own warning while it's shown
+        if parked_on_youtube(e, files) or re_asked(e, expected):
+            continue
         v = by_job.get(e["job"])
         row = {"id": e["job"], "job": e["job"], "what": e.get("what") or e.get("title"), "approved": True}
         if not v:
