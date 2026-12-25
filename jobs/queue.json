@@ -277613,13 +277613,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-25T09:01Z",
-      "eta": "2026-12-25T11:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-25T09:00Z",
-      "result": "",
+      "result": "parked for Chief: J6908 condition MET. chief.md on main (118ae30630) recommends launch A, test B, no fix. Recheck recorded on J6908 (196762b130). Reopen is Chief-only and the brief bars handing J6908 back to claudecode/gemini. Chief run: jobs.py reopen J6908 --agent chief --reason 'chief.md written, J7066' then close J6908 with --result pointing at chief.md; then close J7066. PR #1275 stays open for J6909.",
       "history": [
         {
           "at": "2026-12-25T09:00Z",
@@ -277645,6 +277645,11 @@
           "at": "2026-12-25T09:02Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: wait J6908 --recheck J7066 committed 196762b130 (last_recheck J7066)"
+        },
+        {
+          "at": "2026-12-25T09:02Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J6908 condition MET. chief.md on main (118ae30630) recommends launch A, test B, no fix. Recheck recorded on J6908 (196762b130). Reopen is Chief-only and the brief bars handing J6908 back to claudecode/gemini. Chief run: jobs.py reopen J6908 --agent chief --reason 'chief.md written, J7066' then close J6908 with --result pointing at chief.md; then close J7066. PR #1275 stays open for J6909."
         }
       ],
       "remaining_action": "Park J6908 reopen/close for Chief",
