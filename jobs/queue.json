@@ -264113,21 +264113,35 @@
           "at": "2026-12-25T08:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-25T08:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 128, 136 and 137: first lane checks by the YouTube Data API",
+      "remaining_action": "Running Data API lane reads",
       "due": "2026-12-26T12:00:00Z",
       "kind": "studio",
       "plain": "Counts the rival films out this week for the next three History of Science films",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-25T08:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read history and tool",
+          "Run lane reads 128/136/137",
+          "Add laneChecks + test",
+          "PR and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128",
+        "HOS:136",
+        "HOS:137"
+      ]
     },
     {
       "id": "J6895",
