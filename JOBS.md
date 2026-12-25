@@ -78,7 +78,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6920 | mini | blocked | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6963 | mini | blocked | claudecode | – | 136 edit · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
-| J6974 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J6974 | mini | claimed | claudecode | 2026-12-25T11:03Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6978 | mini | blocked | – | – | studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
 | J6980 | mini | blocked | gemini | – | 012 upload · listing · WW2 012 Liberty Ships: Facebook link post, Sat 26 December 18:00Z |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
