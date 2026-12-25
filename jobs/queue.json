@@ -214650,20 +214650,32 @@
           "at": "2026-12-25T10:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-25T10:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "After 25 Dec 10:00Z: read 7-day post-trim views, impressions, CTR, retention and regenerated ASR captions for AL_-qlWko_g; record without judging on under 20 new views",
+      "remaining_action": "Reading 7-day post-trim analytics for AL_-qlWko_g",
       "due": "2026-12-26T18:00:00Z",
       "kind": "studio",
       "plain": "Checking how the Periodic Table video performs a week after trimming its opening",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-25T10:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read Analytics API + Studio",
+          "Live listing check",
+          "Write readback PRs",
+          "Post desk line"
+        ]
+      },
+      "taskKeys": [
+        "HOS:002"
+      ]
     },
     {
       "id": "J6357",
