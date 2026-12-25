@@ -676,6 +676,59 @@ def link_approval(job: dict, a: dict, by_id: dict, *, agent: str, at: dt.datetim
         job["approved_from"]["okAt"] = a["check_at"]
 
 
+OK_GRACE = dt.timedelta(minutes=10)
+OK_DONE_DAYS = 3   # a finished job's ask counts only this long: older ones went out without an approved_from link
+
+
+def missed_oks(alljobs: list[dict], checks: dict, *, now: dt.datetime) -> list[dict]:
+    """Ben's OKs that no job is carrying: one `chief` action each, for the Chief to release the cut.
+
+    plan_actions leaves a swap to the Chief, and the board files a card as done while an older version of the film is on
+    YouTube. So an OK on a replacement cut could sit unseen: Ben OK'd P-38 v02b and the Betelgeuse trim on 22 Dec 2026
+    and Uranus v07b on 23 Dec, and was still being asked for all three on 25 Dec."""
+    carried = [j.get("approved_from") for j in alljobs if j.get("approved_from") and j.get("status") != "cancelled"]
+    asked = {j.get("ok_handoff") for j in alljobs if j.get("ok_handoff")}
+    out = []
+    for e in vt.ask_entries(alljobs):
+        c = (checks or {}).get(vt.ask_check_id(e)) or {}
+        at = vt._parse_iso(c.get("at"))
+        if c.get("verdict") != "ok" or c.get("handled") or not at or now - at < OK_GRACE:
+            continue
+        if e["jobStatus"] not in vt.LIVE_STATUSES and now - at > dt.timedelta(days=OK_DONE_DAYS):
+            continue
+        if not e.get("version") or str(c.get("version") or "") != e["version"]:
+            continue   # an OK on another version is not an OK on this cut
+        if any(a.get("job") == e["job"] and a.get("version") == e["version"] and a.get("askId") in (None, "", e["id"])
+               for a in carried):
+            continue
+        key = f"{e['id']}@{c['at']}"
+        if key not in asked:
+            out.append({"op": "chief", "key": key, "job": e["job"], "what": e.get("what") or e["id"],
+                        "version": e["version"], "okAt": c["at"], "airs": e.get("airs") or "", "due": e.get("due") or ""})
+    return out
+
+
+def add_missed_ok(data: dict, a: dict, *, agent: str, at: dt.datetime) -> str:
+    """The Chief's job for one missed OK. It releases nothing itself: which upload, swap or trim is the Chief's call."""
+    if any(j.get("ok_handoff") == a["key"] for j in data["jobs"]):
+        return ""
+    asking = next((j for j in data["jobs"] if j["id"] == a["job"]), {})
+    job = J.do_add(data, title=f"Chief: Ben OK'd {a['version']} asked in {a['job']}, release it", needs="any", kind="chief",
+                   by=agent, at=at, repo=asking.get("repo") or channels.default(),
+                   action="Open the job that delivers the cut Ben approved",
+                   body=f"Ben OK'd this on the board at {a['okAt']} and no job is carrying it: {a['what']} ({a['version']}"
+                        + (f", airs {a['airs']}" if a["airs"] else "") + f"). Asked in {a['job']}.\n\nOpen or create the job "
+                        f"that delivers it, link it with `jobs.py approved <job> --from {a['job']}`, then close this one. Do not "
+                        "ask Ben again.")
+    job.update(ok_handoff=a["key"], due=studio_iso(at + dt.timedelta(hours=1)),
+               plain="Release a film Ben has already approved")
+    return job["id"]
+
+
+def studio_iso(at: dt.datetime) -> str:
+    return at.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def apply_actions(data: dict, actions: list[dict], *, agent: str, at: dt.datetime) -> list[str]:
     """Mutate the queue for create/unblock actions. Returns touched job ids."""
     touched = []
@@ -708,6 +761,10 @@ def apply_actions(data: dict, actions: list[dict], *, agent: str, at: dt.datetim
             link_approval(job, a, by_id, agent=agent, at=at)
             touched.append(job["id"])
             by_id[job["id"]] = job
+        elif a.get("op") == "chief":
+            made = add_missed_ok(data, a, agent=agent, at=at)
+            if made:
+                touched.append(made)
     return touched
 
 
@@ -833,7 +890,7 @@ def load_delivery_videos(root: Path, alljobs: list[dict], *, now: dt.datetime,
 
 def run(*, apply: bool = False, git: bool = False, agent: str = "relay",
         root: Path | None = None, at: dt.datetime | None = None,
-        videos: list[dict] | None = None) -> dict:
+        videos: list[dict] | None = None, checks: dict | None = None) -> dict:
     root = root or ROOT
     at = at or now_utc()
     qpath = root / "jobs" / "queue.json"
@@ -843,7 +900,8 @@ def run(*, apply: bool = False, git: bool = False, agent: str = "relay",
             videos = load_delivery_videos(root, data["jobs"], now=at)
         except Exception:  # noqa: BLE001 — never block the publisher; plan with whatever we have
             videos = []
-    actions = plan_actions(videos, data["jobs"], now=at, root=root)
+    checks = _saved_checks() if checks is None else checks
+    actions = plan_actions(videos, data["jobs"], now=at, root=root) + missed_oks(data["jobs"], checks, now=at)
     result = {"at": at.isoformat().replace("+00:00", "Z"), "apply": apply, "actions": actions, "touched": [],
               "videos": len(videos)}
     if not apply:
@@ -852,12 +910,13 @@ def run(*, apply: bool = False, git: bool = False, agent: str = "relay",
     def mutate(d):
         current_actions = plan_actions(videos, d["jobs"], now=at, root=root)
         touched = apply_actions(d, current_actions, agent=agent, at=at)
+        touched += apply_actions(d, missed_oks(d["jobs"], checks, now=at), agent=agent, at=at)   # after a create carried it
         result["touched"] = touched
         return {"touched": touched, "n": len(touched)}, None, []
 
     if git:
         out, err, _ = J.with_git(lambda d: (mutate(d)[0], None, [qpath, J.JOBS_MD]),
-                                 f"jobs: approved_deliver ({len([a for a in actions if a.get('op') in ('create','unblock')])} actions)")
+                                 f"jobs: approved_deliver ({len([a for a in actions if a.get('op') in ('create','unblock','chief')])} actions)")
         if err:
             result["error"] = err
         else:
