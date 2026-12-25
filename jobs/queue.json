@@ -276527,10 +276527,10 @@
       "stage": "script",
       "after": "J7051",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-25T02:59Z",
+      "eta": "2026-12-25T04:59Z",
       "created_by": "claude",
       "created_at": "2026-12-25T00:44Z",
       "result": "",
@@ -276594,6 +276594,11 @@
           "at": "2026-12-25T02:58Z",
           "by": "chief",
           "what": "reopened: Chief review sweep 25 Dec 02:56Z: PASS of script v02 against the FIX notes. Ruling jobs/reviews/J7054/CHIEF_RULING_v02.md 98c57d400e. Close J7054. Do not rewrite v02. Do not merge ww2 PR #628. J7055 checks v02. J7057 may start once J7054 is done. Nothing recorded. GBP 0."
+        },
+        {
+          "at": "2026-12-25T02:59Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Close J7054. Chief PASS of script v02 against the FIX notes, jobs/reviews/J7054/CHIEF_RULING_v02.md 98c57d400e. Do not rewrite v02. Do not merge ww2 PR #628.",
@@ -276610,7 +276615,15 @@
       "open_claim": true,
       "taskKeys": [
         "WW2:026"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-25T02:59Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7055",
