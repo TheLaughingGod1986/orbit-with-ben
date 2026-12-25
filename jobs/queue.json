@@ -278414,9 +278414,14 @@
           "at": "2026-12-25T12:24Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-25T12:26Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: API before: Private, publishAt 2027-01-06T18:00Z, PT9M3S, en-GB standard + en asr captions serving, 6 chapters. Cut from J6736 v04-preview: 0:22.000-0:37.300 (15.30 s)."
         }
       ],
-      "remaining_action": "Make the approved trim in Studio and re-time the captions, chapters and end screen",
+      "remaining_action": "Read the Studio and API before state, then make the cut",
       "due": "2027-01-02T12:00:00Z",
       "kind": "studio",
       "plain": "Take 15 slow seconds out of the Betelgeuse film, as Ben approved",
@@ -278436,12 +278441,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-25T12:24Z",
+        "of": 5,
+        "at": "2026-12-25T12:26Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read Studio + API before state",
+          "Make the 0:22.000-0:37.300 cut in Studio editor",
+          "Wait for processing",
+          "Re-time captions, chapters, end screen",
+          "Read back, records, report"
+        ],
+        "note": "API before: Private, publishAt 2027-01-06T18:00Z, PT9M3S, en-GB standard + en asr captions serving, 6 chapters. Cut from"
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     }
   ],
   "focus": [
