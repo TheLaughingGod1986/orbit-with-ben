@@ -84,6 +84,6 @@ A claim past its ETA counts as stalled; the Mini's watchdog posts it to the thre
 
 | Film | Stage | By | Since (UTC) | ETA (UTC) | Note |
 |---|---|---|---|---|---|
-| 029 | upload | claudecode | 2026-12-25T12:46Z | 2026-12-25T13:45Z | J7073 OWB 029 Betelgeuse: make Ben's approved 15-second trim in Studio |
+| 029 | upload | claudecode | 2026-12-25T14:45Z | 2026-12-25T15:44Z | J7073 OWB 029 Betelgeuse: make Ben's approved 15-second trim in Studio |
 
 Stages: topic, script, sources, vo, shots, picture, edit, thumbs, upload.
