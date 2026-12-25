@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7056 | cloud | open (after J7055) | – | – | 026 script · for claude · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
 | J7059 | mini | blocked | – | – | 024 script · facts · WW2 024 P-39: independent facts check of the latest script draft |  |
 | J7060 | cloud | open (after J7059) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
-| J7063 | mini | open | – | – | review · Field Order History rules review vmGsNriZV4g 48h |  |
+| J7063 | mini | claimed | claudecode | 2026-12-25T09:10Z | review · Field Order History rules review vmGsNriZV4g 48h |  |
 
 Recently finished:
 
