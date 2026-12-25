@@ -41,7 +41,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: post and pin the comment once Public (Sat 2 January 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: 48-hour Studio read |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
-| J6356 | mini | claimed | claudecode | 2026-12-25T12:04Z | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload the Uranus Short about the Miranda cliff (v05) Private, social only, Mon 18 Jan 2027 |  |
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
