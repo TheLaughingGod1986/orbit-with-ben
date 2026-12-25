@@ -278777,6 +278777,11 @@
           "at": "2026-12-25T15:18Z",
           "by": "relay",
           "what": "condition verification queued: J7076"
+        },
+        {
+          "at": "2026-12-25T15:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-25T21:20:00Z"
         }
       ],
       "remaining_action": "Wait for the Chief to rule on #636, then build 3 thumbnails and titles",
@@ -278792,10 +278797,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Brief gate: 'only after the people check says GO and the Chief has agreed'. J7074 says GO but its PR ww2-channel #636 (opened 15:15Z 25 Dec) has no Chief review or merge yet. Start thumbnails once the Chief merges #636 or rules on it.",
-        "check_at": "2026-12-25T16:18:29+00:00",
-        "recheck_task": "J7076"
+        "type": "input",
+        "condition": "Not met at 15:20Z 25 Dec: ww2-channel PR #636 (J7074 people check, GO) is still OPEN, no Chief review, comment or merge; no Chief ruling on J7074 in queue or thread. Start thumbnails once the Chief merges #636 or rules on it.",
+        "check_at": "2026-12-25T21:20:00Z",
+        "last_recheck": "J7076",
+        "checked_at": "2026-12-25T15:19:35+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
