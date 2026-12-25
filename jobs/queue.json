@@ -278392,10 +278392,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-25T12:24Z",
-      "eta": "2026-12-25T13:24Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T11:43Z",
       "result": "",
@@ -278419,6 +278419,11 @@
           "at": "2026-12-25T12:26Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: API before: Private, publishAt 2027-01-06T18:00Z, PT9M3S, en-GB standard + en asr captions serving, 6 chapters. Cut from J6736 v04-preview: 0:22.000-0:37.300 (15.30 s)."
+        },
+        {
+          "at": "2026-12-25T12:28Z",
+          "by": "claudecode",
+          "what": "released: Nothing saved; the video is unchanged. API before (25 Dec 12:30Z): Private, publishAt 2027-01-06T18:00Z, PT9M3S, captions en-GB standard + en asr serving, 6 chapters (0:00/0:37/1:45/2:50/4:08/5:43), end screen Subscribe + Best for viewer, one info card at about 1:30; full read in ~/_desk/J7073cc/before_api.json. Studio Trim on 9223 works: New cut, start field = input 12, end field = input 13 (m:ss:ff). I typed 0:22:00 to 0:37:09, no test warning showed, then pressed Discard because the frame rate is not confirmed: typing 45 frames showed 0:01:14, which does not fit 30 fps cleanly. Next run: ffprobe the v03b master on NAS for fps, work out 37.300 s in frames, enter the cut, Save, then wait for processing. Kit: ~/_desk/J7073cc ui.py + s1-s6.py. There's time: airs 6 Jan, deadline 2 Jan."
         }
       ],
       "remaining_action": "Read the Studio and API before state, then make the cut",
