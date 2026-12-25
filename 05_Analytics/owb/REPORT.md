@@ -249,10 +249,10 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Is Titan Just a Dry Desert?](https://youtu.be/yDwDH-MV2wc) | 3 d | 1247 | 33.7% | MISS | 61.5% | WATCH |
+| [Is Titan Just a Dry Desert?](https://youtu.be/yDwDH-MV2wc) | 3 d | 1253 | 33.9% | MISS | 61.5% | WATCH |
 | [Is a Star Really Coming Towards Us?](https://youtu.be/v6euXX2omz4) | 5 d | 1250 | 47.6% | WATCH | 72.9% | PASS |
 | [How Would You Light a Fire on Titan?](https://youtu.be/McBNig_XScA) | 6 d | 1261 | 37.3% | MISS | 73.9% | PASS |
-| [What Happens When Gliese 710 Passes Through the Oort Cloud?](https://youtu.be/f17XCtUmN-g) | 8 d | 310 | 37.6% | MISS | 75.9% | PASS |
+| [What Happens When Gliese 710 Passes Through the Oort Cloud?](https://youtu.be/f17XCtUmN-g) | 8 d | 318 | 37.2% | MISS | 77.4% | PASS |
 | [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) | 10 d | 289 | 32.6% | MISS | 60.3% | WATCH |
 | [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 12 d | 723 | 33.0% | MISS | 62.1% | WATCH |
 | [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | 13 d | 462 | 43.6% | MISS | 74.7% | PASS |
