@@ -110,12 +110,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7056 | cloud | open (after J7055) | – | – | 026 script · for claude · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
 | J7059 | mini | blocked | – | – | 024 script · facts · WW2 024 P-39: independent facts check of the latest script draft |  |
 | J7060 | cloud | open (after J7059) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
-| J7062 | mini | claimed | chief | 2026-12-25T08:54Z | studio · Field Order History analytics read vmGsNriZV4g 48h |  |
 | J7063 | mini | blocked | macbook-2 | – | review · Field Order History rules review vmGsNriZV4g 48h |  |
 | J7064 | mini | blocked | claudecode | – | studio · Field Order History channel totals read 2026-12-25 |  |
 
 Recently finished:
 
+- J7062 done: Field Order History analytics read vmGsNriZV4g 48h (Chief PASS: FOH 010 vmGsNriZV4g 48h Studio read matches screenshots (53 impressions, 0% CTR, 9 Studio views, returning 0, new null, no Test & Compare). Ruling jobs/reviews/J7062/CHIEF_RULING.md 9884b9a3e4. PR #2290 merged d0fe52528a. No packaging change. J7063 can use the imported read on main. GBP 0.)
 - J7061 done: WW2 027 PBY Catalina: three thumbnails and one title each, before the script (Chief pick A: IWM CH 2448, NO RADAR, title The Flying Boat With No Radar That Found Bismarck. Ruling jobs/reviews/J7061/CHIEF_RULING.md eb3202b780. ww2 PR #631 merged ed63ecf2f2d9. B is the second. C not used. Non-Built form accepted for 027 only. GBP 0.)
 - J7058 done: WW2 024 P-39: script draft v01 from the locked title and thumbnail (Closed per Chief ruling jobs/reviews/J7058/CHIEF_RULING_v02.md (8e52b53034): PASS of WW2 024 script v02 against the FIX notes. ww2 PR #630 left open at 603a3a1, not merged; v02 not rewritten. J7059 checks v02 next; J7061 may start. Nothing recorded. GBP 0.)
 - J7057 done: WW2 024 P-39: three thumbnails and one title each, before the script (Chief pick A: LoC 8e02409, 37MM CANNON, title The Fighter Built Around a 37mm Cannon. Ruling jobs/reviews/J7057/CHIEF_RULING.md 2aafbad651. ww2 PR #629 merged 9c2281f327a8. B is the second. C not used. GBP 0.)
@@ -125,4 +125,3 @@ Recently finished:
 - J7049 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (0 fixes, no PR. 57 public + 1 scheduled (013 Darwin bJkyjRru668, 31 Dec), all checks pass; Studio 23/23 unchanged apart from the new Darwin video, whose end screen checks out; channel:audit 0 errors. Evidence ~/_desk/J7049/report.md)
 - J7048 done: Verify condition for J7016 (Condition for J7016 not yet closed: J7020 verdict written in HOS PR #1342 (OPEN, CI green): P1:09 KEEP, P1:11 KEEP (7/7 KEEP with J7017 #1340), but J7020 still claimed by gemini and not done, #1342 unmerged. J7016 kept blocked, wait --recheck J7048 recorded, check-at 2026-12-24T22:15Z. Once J7020 done + #1342 merged, Chief reopens J7016 (no fallback stills needed).)
 - J7047 done: Verify condition for J6790 (Condition NOT met: J6790 (WW2 021 Atlantic Wall diagrams) stays set aside per jobs/reviews/J6790/CHIEF_RULING.md (24 Dec); no later Chief decision reopens 021. Recorded wait J6790 --type input --recheck J7047, check-at 2027-01-31T09:00Z (commit ceb87adb20, last_recheck=J7047). No reopen, no spend, no YouTube change.)
-- J7046 done: Verify condition for J5678 (J5678 condition NOT MET: J7016 blocked, 5/7 stills KEEP (J7017), P1:09/P1:11 t2 await J7020 (gemini, claimed), slow pushes not built. wait --recheck J7046 recorded, next check 22:00Z.)

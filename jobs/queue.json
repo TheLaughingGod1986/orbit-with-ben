@@ -277093,13 +277093,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "chief",
       "since": "2026-12-25T06:54Z",
-      "eta": "2026-12-25T08:54Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-25T06:41Z",
-      "result": "",
+      "result": "Chief PASS: FOH 010 vmGsNriZV4g 48h Studio read matches screenshots (53 impressions, 0% CTR, 9 Studio views, returning 0, new null, no Test & Compare). Ruling jobs/reviews/J7062/CHIEF_RULING.md 9884b9a3e4. PR #2290 merged d0fe52528a. No packaging change. J7063 can use the imported read on main. GBP 0.",
       "history": [
         {
           "at": "2026-12-25T06:41Z",
@@ -277135,6 +277135,11 @@
           "at": "2026-12-25T06:54Z",
           "by": "chief",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-25T06:55Z",
+          "by": "chief",
+          "what": "done: Chief PASS: FOH 010 vmGsNriZV4g 48h Studio read matches screenshots (53 impressions, 0% CTR, 9 Studio views, returning 0, new null, no Test & Compare). Ruling jobs/reviews/J7062/CHIEF_RULING.md 9884b9a3e4. PR #2290 merged d0fe52528a. No packaging change. J7063 can use the imported read on main. GBP 0."
         }
       ],
       "remaining_action": "Report and park PR #2290 for Chief merge",
@@ -277151,7 +277156,8 @@
         "by": "chief",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "d0fe52528a"
     },
     {
       "id": "J7063",
