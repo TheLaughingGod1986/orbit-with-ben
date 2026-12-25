@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7027, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J6920, J7027, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -47,9 +47,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6542 | cloud | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6702 | mini | blocked | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | cloud | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
-| J6717 | mini | blocked | gemini | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
-| J6736 | mini | blocked | gemini | – | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
 | J6749 | mini | blocked | – | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
 | J6771 | mini | blocked | – | – | 013 scheduled · review · HOS 013: 29 December pre-air lane check |  |
 | J6772 | mini | blocked | – | – | 013 upload · review · HOS 013: 6-hour launch read |  |
@@ -71,7 +69,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
-| J6920 | mini | blocked | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
+| J6920 | mini | open | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6963 | mini | blocked | claudecode | – | 136 edit · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 | J6978 | mini | blocked | – | – | studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
@@ -84,7 +82,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7006 | mini | blocked | claudecode | – | 137 edit · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
 | J7027 | mini | blocked | claudecode | – | 013 edit · assembly · WW2 013 Ghost Army: re-speak the first two sentences and make cut v03 |  |
-| J7028 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: release for Saturday 2 January 17:00 London |  |
+| J7028 | mini | open (after J7026) | – | – | 019 upload · studio · WW2 019 P-38: release for Saturday 2 January 17:00 London |  |
 | J7029 | mini | blocked | – | – | 013 upload · facts · WW2 013 and 019: written forecasts and neighbour lists before release |  |
 | J7030 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: rival check |  |
 | J7031 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
@@ -108,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7070 | mini | claimed | macbook-2 | 2026-12-25T12:51Z | 028 script · script · WW2 028 B-17 ball turret: script draft v03, keep Magee in the story |  |
 | J7071 | mini | open (after J7070) | – | – | 026 script · script · WW2 026 captured Japanese Zero: script draft v03, one sighting and the armour paid off |  |
 | J7072 | mini | open (after J7071) | – | – | 024 script · script · WW2 024 P-39: script draft v03, rewritten around one question and named people |  |
+| J7073 | mini | open | – | – | 029 upload · studio · OWB 029 Betelgeuse: make Ben's approved 15-second trim in Studio |  |
 
 Recently finished:
 

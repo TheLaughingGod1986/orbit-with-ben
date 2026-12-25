@@ -1,5 +1,5 @@
 {
-  "next_id": 7073,
+  "next_id": 7074,
   "jobs": [
     {
       "id": "J0886",
@@ -248157,13 +248157,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-22T21:07Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T17:38Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6717-wt codex/J6717-p38-v02 dc948dc2df1e7c243e8fd8b7302da9f3e6c446eb (queued as J6764; parked for Chief after PR opens for Ben's watch by 27 Dec)",
+      "result": "Ben OK'd v02b on 22 December 23:01 London. Delivered by J7028. The OK was missed until 25 December.",
       "history": [
         {
           "at": "2026-12-22T17:38Z",
@@ -248294,9 +248294,14 @@
           "at": "2026-12-22T22:49Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-25T11:43Z",
+          "by": "claude",
+          "what": "no longer waits on Ben: OK'd, delivered by J7028"
         }
       ],
-      "remaining_action": "Await J6768 final candidate ruling and verified watch delivery",
+      "remaining_action": "",
       "due": "2026-12-27T18:00:00Z",
       "kind": "assembly",
       "plain": "Makes a shorter, tighter version of the P-38 film for Ben to compare, about four minutes shorter",
@@ -248319,12 +248324,7 @@
       "required_capabilities": [
         "audio_input"
       ],
-      "hold": {
-        "type": "ben",
-        "condition": "Ben watches P-38 v02b (due 27 Dec 18:00 London)",
-        "check_at": "2026-12-27T18:00:00Z"
-      },
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch the shorter P-38 film (four minutes shorter) and say OK, or keep the longer one",
         "file": "WW2 UAT/019_P38-Lightning-Twin-Booms-Compressibility-Dive/p38_v02b.mp4",
         "version": "v02b",
@@ -248334,7 +248334,7 @@
         "type": "long",
         "airs": "2027-01-02T17:00Z"
       },
-      "escalated_at": "2026-12-22T22:49Z"
+      "done_at": "2026-12-25T11:43Z"
     },
     {
       "id": "J6718",
@@ -249905,13 +249905,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 45,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-22T19:32Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T18:35Z",
-      "result": "Waiting for Ben's watch OK on Uranus v06-preview (due 2026-12-26 12:00 London) and Betelgeuse v04-preview (due 2026-12-29 12:00 London) before Phase 3 Studio Editor trims. Previews verified by ear and eye and published to iCloud OWB UAT/.",
+      "result": "Ben OK'd both: Betelgeuse v04-preview on 22 December 23:01 London, Uranus v07b on 23 December 19:59 London. Delivered by J7073 and J6920. Both OKs were missed until 25 December.",
       "history": [
         {
           "at": "2026-12-22T18:35Z",
@@ -250032,9 +250032,19 @@
           "at": "2026-12-23T16:59Z",
           "by": "gemini",
           "what": "waits on Ben: Watch the shorter Betelgeuse film (15 seconds out) and say OK or keep the old one (by 2027-01-04 12:00 London)"
+        },
+        {
+          "at": "2026-12-25T11:43Z",
+          "by": "claude",
+          "what": "no longer waits on Ben (entry 1): OK'd, delivered by J6920"
+        },
+        {
+          "at": "2026-12-25T11:43Z",
+          "by": "claude",
+          "what": "no longer waits on Ben: OK'd, delivered by J7073"
         }
       ],
-      "remaining_action": "Waiting for Ben's watch OK on Uranus v06-preview and Betelgeuse v04-preview before Phase 3 Studio trims",
+      "remaining_action": "",
       "due": "2026-12-26T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes slightly shorter versions of the Uranus and Betelgeuse films for Ben to compare",
@@ -250061,42 +250071,18 @@
         "audio_input"
       ],
       "for": "gemini",
-      "awaits_ben": [
-        {
-          "what": "Watch the reworked Uranus film (answer held to the end, 8/10) and say OK or keep the old one",
-          "file": "OWB UAT/033_why_this_planet_has_21_year_winters_master_v07b.mp4",
-          "version": "v07b",
-          "due": "2026-12-26T12:00Z",
-          "airs": "2026-12-27T18:00Z",
-          "ifNot": "The film you already passed goes out on Sunday as it is",
-          "title": "Uranus Facts: What Knocked This Planet Onto Its Side? (v07b, answer held to the end)",
-          "number": "033",
-          "type": "long",
-          "prev": [
-            "J6736.1",
-            "OWB-J6736.1"
-          ],
-          "fixed": [
-            "Moved the collision answer to the final chapter (9:12), cut the Bode naming and quarter-orbit repeat passages (8/10 READY), and fixed all 4 join cuts"
-          ]
-        },
-        {
-          "what": "Watch the shorter Betelgeuse film (15 seconds out) and say OK or keep the old one",
-          "file": "OWB UAT/029_Betelgeuse_full_rough_v04-preview.mp4",
-          "version": "v04-preview",
-          "due": "2027-01-04T12:00Z",
-          "airs": "2027-01-06T18:00Z",
-          "ifNot": "The film you already passed goes out as it is",
-          "title": "Betelgeuse Supernova: How Long Does It Have Left? (15s shorter preview)",
-          "number": "029",
-          "type": "long"
-        }
-      ],
-      "hold": {
-        "type": "ben",
-        "condition": "Ben's watch: Uranus v07b by Sat 26 December 12:00 London, Betelgeuse v04 by Mon 4 January 12:00 London. Each stands on its own: a yes to Uranus reopens J6920 at once.",
-        "check_at": "2026-12-26T12:00:00Z"
-      }
+      "awaits_was": {
+        "what": "Watch the shorter Betelgeuse film (15 seconds out) and say OK or keep the old one",
+        "file": "OWB UAT/029_Betelgeuse_full_rough_v04-preview.mp4",
+        "version": "v04-preview",
+        "due": "2027-01-04T12:00Z",
+        "airs": "2027-01-06T18:00Z",
+        "ifNot": "The film you already passed goes out as it is",
+        "title": "Betelgeuse Supernova: How Long Does It Have Left? (15s shorter preview)",
+        "number": "029",
+        "type": "long"
+      },
+      "done_at": "2026-12-25T11:43Z"
     },
     {
       "id": "J6737",
@@ -266659,36 +266645,51 @@
       "title": "OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot",
       "needs": "mini",
       "repo": "owb",
-      "body": "Runs only after the watch card J6736.1 (Uranus v07b, 8/10) is approved. The Chief opens this job then. With no approval by Sat 26 Dec 12:00 London it is cancelled, and the film already scheduled goes out unchanged.\n\nFinish by Sat 26 Dec 20:00 London. The film airs Sun 27 Dec 18:00 London. GBP 0. Never Public by hand, never delete, never replace a file on an existing id, never play a public video.\n\nMaster: 09_Final-Export/033_why_this_planet_has_21_year_winters_master_v07b.mp4 (studio-live), sha256 a30e773f9436c6fd6662064f661a1a09e7b89e9effafb080577729ed8af7540f. Stop if it differs.\nOld video: oASsmqZfWU4 (Private, goes public Sun 27 Dec 18:00Z).\n\n1. Reload oASsmqZfWU4 in Studio and by the Data API. Write down the live title, description, tags, thumbnail, captions, end screen, cards, playlist and settings. If someone has edited it by hand, that edit wins.\n2. Point PACKAGE_MANIFEST.json at v07b and its hash: live title and tags, description v03 (the new chapter times; carry over any live wording that differs), captions v07 en-GB, thumbnail C (97.77 degrees SIDEWAYS). Run gate:episode and the youtube:package dry run.\n3. Upload as a NEW Private video. PUBLISHING_DRY_RUN=false on that one command only. Use --no-buffer, so nothing is posted twice.\n4. On the new video, before it gets a time: processing finished, thumbnail C set, captions serving, end screen at 9:30 to 9:50, same playlist, not made for kids, altered-content answer, en-GB. Arm a thumbnail-only test, C against A, as a new row in thumb_ledger.py. Leave the test on the old video alone and mark its row T033 as never aired.\n5. Swap the time: give the new video Sun 27 Dec 18:00Z, read it back, then take the go-public time off oASsmqZfWU4 and read back Private with no time. If either read fails, put the old video back exactly as it was, leave the new one Private with no time, and tell the Chief. Never leave both scheduled, and never neither.\n6. Social: add the new id to UPLOADS.json, cancel the three posts tied to oASsmqZfWU4 (Instagram, Facebook, Threads) and mirror the new id for the same time with the same words and trailer. Read back three posts, not six.\n7. Update status.json and the board. Post both privacy and time changes on the studio thread with the ids.\n8. Add the new id to this job's result. These jobs wait on the old id going public, which it never will after the swap, so the Chief moves them to the new id: J2895, J2896, J2986, J4000, J4340, J5023, J6384. Also list any end screen, card, playlist or description on our other videos that links to oASsmqZfWU4.\n\nChief (claude, 23 Dec 22:54Z): Thumbnail for the new upload (Chief, 23 Dec): launch the NEW video id with 02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/08_Thumbnail/033_thumb_C_v01.jpg (97.77 degrees SIDEWAYS; sha256 48abb438ed7a8de3fa0a7d5b1474c725efbc48198c4260b35da5dce5607bc1b2). It tells the same story as the title, which 21-YEAR WINTER does not. Then arm a thumbnail-only Test & Compare on the new id: side A = thumb C, side B = thumb A (21-YEAR WINTER), and add its row with scripts/thumb_ledger.py. This replaces any earlier line in this job that names another thumbnail. Do NOT touch the test already set on oASsmqZfWU4. If Ben does not OK v07b, nothing changes on the old video.",
+      "body": "Runs only after the watch card J6736.1 (Uranus v07b, 8/10) is approved. The Chief opens this job then. With no approval by Sat 26 Dec 12:00 London it is cancelled, and the film already scheduled goes out unchanged.\n\nFinish by Sat 26 Dec 20:00 London. The film airs Sun 27 Dec 18:00 London. GBP 0. Never Public by hand, never delete, never replace a file on an existing id, never play a public video.\n\nMaster: 09_Final-Export/033_why_this_planet_has_21_year_winters_master_v07b.mp4 (studio-live), sha256 a30e773f9436c6fd6662064f661a1a09e7b89e9effafb080577729ed8af7540f. Stop if it differs.\nOld video: oASsmqZfWU4 (Private, goes public Sun 27 Dec 18:00Z).\n\n1. Reload oASsmqZfWU4 in Studio and by the Data API. Write down the live title, description, tags, thumbnail, captions, end screen, cards, playlist and settings. If someone has edited it by hand, that edit wins.\n2. Point PACKAGE_MANIFEST.json at v07b and its hash: live title and tags, description v03 (the new chapter times; carry over any live wording that differs), captions v07 en-GB, thumbnail C (97.77 degrees SIDEWAYS). Run gate:episode and the youtube:package dry run.\n3. Upload as a NEW Private video. PUBLISHING_DRY_RUN=false on that one command only. Use --no-buffer, so nothing is posted twice.\n4. On the new video, before it gets a time: processing finished, thumbnail C set, captions serving, end screen at 9:30 to 9:50, same playlist, not made for kids, altered-content answer, en-GB. Arm a thumbnail-only test, C against A, as a new row in thumb_ledger.py. Leave the test on the old video alone and mark its row T033 as never aired.\n5. Swap the time: give the new video Sun 27 Dec 18:00Z, read it back, then take the go-public time off oASsmqZfWU4 and read back Private with no time. If either read fails, put the old video back exactly as it was, leave the new one Private with no time, and tell the Chief. Never leave both scheduled, and never neither.\n6. Social: add the new id to UPLOADS.json, cancel the three posts tied to oASsmqZfWU4 (Instagram, Facebook, Threads) and mirror the new id for the same time with the same words and trailer. Read back three posts, not six.\n7. Update status.json and the board. Post both privacy and time changes on the studio thread with the ids.\n8. Add the new id to this job's result. These jobs wait on the old id going public, which it never will after the swap, so the Chief moves them to the new id: J2895, J2896, J2986, J4000, J4340, J5023, J6384. Also list any end screen, card, playlist or description on our other videos that links to oASsmqZfWU4.\n\nChief (claude, 23 Dec 22:54Z): Thumbnail for the new upload (Chief, 23 Dec): launch the NEW video id with 02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/08_Thumbnail/033_thumb_C_v01.jpg (97.77 degrees SIDEWAYS; sha256 48abb438ed7a8de3fa0a7d5b1474c725efbc48198c4260b35da5dce5607bc1b2). It tells the same story as the title, which 21-YEAR WINTER does not. Then arm a thumbnail-only Test & Compare on the new id: side A = thumb C, side B = thumb A (21-YEAR WINTER), and add its row with scripts/thumb_ledger.py. This replaces any earlier line in this job that names another thumbnail. Do NOT touch the test already set on oASsmqZfWU4. If Ben does not OK v07b, nothing changes on the old video.\n\nChief (claude, 25 Dec 11:43Z): **Approved: run it now.** Ben OK'd Uranus v07b on the board on Wed 23 December at 19:59 London (board checks store OWB-J6736.1, posted by the owner's account as comment 8006852998 on the December thread, #2029). We missed it when the thread moved to #2283. Everything above stands, thumbnail C included. Finish by Sat 26 December 20:00 London; if step 5 cannot be done cleanly by then, stop, leave oASsmqZfWU4 scheduled as it is and tell the Chief. Report each step as it is done, so a second run can carry on without a second upload: look for an existing new video id in this job's notes and in UPLOADS.json before uploading anything.",
       "ref": "",
       "film": "033",
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T19:50Z",
-      "result": "Waiting for the watch card J6736.1 to be approved",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T19:50Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-25T11:43Z",
+          "by": "claude",
+          "what": "approved by Ben: Watch the reworked Uranus film (answer held to the end, 8/10) and say OK or keep the old one v07b (asked in J6736)"
         }
       ],
-      "remaining_action": "Upload v07b and swap the Sunday slot, only after the watch card is approved",
+      "remaining_action": "Upload Uranus v07b as a new Private video, then swap the Sunday slot",
       "due": "2026-12-26T20:00:00Z",
       "kind": "studio",
       "plain": "Uploads the improved Uranus film in place of the old one, only once Ben has said OK",
       "mini_only": true,
-      "hold": {
-        "type": "input",
-        "condition": "Watch card J6736.1 (Uranus v07b) reads Approved in the board checks store or on the studio thread. Not approved by Sat 26 Dec 12:00Z: cancel this job and leave oASsmqZfWU4 as it is",
-        "check_at": "2026-12-26T12:05:00Z"
-      }
+      "approved_from": {
+        "what": "Watch the reworked Uranus film (answer held to the end, 8/10) and say OK or keep the old one",
+        "file": "OWB UAT/033_why_this_planet_has_21_year_winters_master_v07b.mp4",
+        "version": "v07b",
+        "airs": "2026-12-27T18:00Z",
+        "title": "Uranus Facts: What Knocked This Planet Onto Its Side? (v07b, answer held to the end)",
+        "number": "033",
+        "type": "long",
+        "channel": "OWB",
+        "job": "J6736",
+        "askId": "J6736.1",
+        "okAt": "2026-12-23T19:59Z",
+        "okRef": "8006852998"
+      },
+      "urgent": true
     },
     {
       "id": "J6921",
@@ -275241,13 +275242,13 @@
       "title": "WW2 019 P-38: release for Saturday 2 January 17:00 London",
       "needs": "mini",
       "repo": "ww2",
-      "body": "GBP 0. Title in both cases: \"The Fighter Built Too Fast for Its Own Controls\" (J6211 ruling 2). Go-public time 2027-01-02T17:00:00Z. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel.\nCase A, only if Ben has said yes to v02b (card J6717): fill the title, time and approval in PACKAGE_MANIFEST_v02b.json and metadata_v02.json, upload it as a new video with that manifest, and finish captions, playlist, end screen, next card, AI-use Yes. ccoolnATNbw stays Private with no go-public time, for good.\nCase B, he prefers the longer one or has not answered: reload ccoolnATNbw, keep any hand edit of Ben's, change the title and set the go-public time. If he says yes later, up to 31 December 12:00 London, tell the Chief: Case A can still replace it.\nNever upload v02b without his yes. Never edit PACKAGE_MANIFEST.json of the uploaded longer version. Both cases: check nothing else holds 2 January, read back after a reload, update UPLOADS.json and status.json, post the state change on the thread, and write the final video id and length into J6217 and J6218 (use J6983_PACKAGE_REVIEW_v02b.md section 5).",
+      "body": "GBP 0. Title in both cases: \"The Fighter Built Too Fast for Its Own Controls\" (J6211 ruling 2). Go-public time 2027-01-02T17:00:00Z. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel.\nCase A, only if Ben has said yes to v02b (card J6717): fill the title, time and approval in PACKAGE_MANIFEST_v02b.json and metadata_v02.json, upload it as a new video with that manifest, and finish captions, playlist, end screen, next card, AI-use Yes. ccoolnATNbw stays Private with no go-public time, for good.\nCase B, he prefers the longer one or has not answered: reload ccoolnATNbw, keep any hand edit of Ben's, change the title and set the go-public time. If he says yes later, up to 31 December 12:00 London, tell the Chief: Case A can still replace it.\nNever upload v02b without his yes. Never edit PACKAGE_MANIFEST.json of the uploaded longer version. Both cases: check nothing else holds 2 January, read back after a reload, update UPLOADS.json and status.json, post the state change on the thread, and write the final video id and length into J6217 and J6218 (use J6983_PACKAGE_REVIEW_v02b.md section 5).\n\nChief (claude, 25 Dec 11:43Z): **Case A applies. Run it now, no need to wait for the 27th.** Ben OK'd the shorter film v02b on the board on Tue 22 December at 23:01 London (card WW2:019, comment 7971046830 on #2029, owner's account). Put that approval in PACKAGE_MANIFEST_v02b.json. The new title and Sat 2 January 17:00 London are unchanged. Before uploading, look for an existing new video id in this job's notes and in UPLOADS.json.",
       "ref": "",
       "film": "019",
       "stage": "upload",
       "after": "J7026",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -275259,18 +275260,30 @@
           "at": "2026-12-24T20:03Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-25T11:43Z",
+          "by": "claude",
+          "what": "approved by Ben: Watch the shorter P-38 film (four minutes shorter) and say OK, or keep the longer one v02b (asked in J6717)"
         }
       ],
-      "remaining_action": "Schedule the version Ben chose for Sat 2 January",
-      "due": "2026-12-30T17:00:00Z",
+      "remaining_action": "Upload the shorter P-38 film Private for Saturday 2 January 17:00 London",
+      "due": "2026-12-28T18:00:00Z",
       "kind": "studio",
       "plain": "Put the P-38 film in for Saturday 2 January, in whichever version Ben chooses",
       "mini_only": true,
-      "hold": {
-        "type": "date",
-        "condition": "Ben's watch of the shorter P-38 film is due 27 December 18:00 London",
-        "check_at": "2026-12-27T18:05:00Z",
-        "release": "auto"
+      "approved_from": {
+        "what": "Watch the shorter P-38 film (four minutes shorter) and say OK, or keep the longer one",
+        "file": "WW2 UAT/019_P38-Lightning-Twin-Booms-Compressibility-Dive/p38_v02b.mp4",
+        "version": "v02b",
+        "airs": "2027-01-02T17:00Z",
+        "card": "WW2:019",
+        "type": "long",
+        "channel": "WW2",
+        "number": "019",
+        "job": "J6717",
+        "okAt": "2026-12-22T23:01Z",
+        "okRef": "7971046830"
       }
     },
     {
@@ -278131,6 +278144,55 @@
       "due": "2026-12-29T12:00:00Z",
       "kind": "script",
       "plain": "Rewrite the P-39 script around people instead of reports"
+    },
+    {
+      "id": "J7073",
+      "title": "OWB 029 Betelgeuse: make Ben's approved 15-second trim in Studio",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd the shorter Betelgeuse preview on the board on Tue 22 December at 23:01 London (card J6736.2, v04-preview, comment 7971055110 on #2029). This is phase 3 of J6736 for that film only. GBP 0. Never re-upload, delete, reschedule or play a public video.\n\nVideo vP1BbqZ_dnM, Orbit With Ben, Private, goes public Wed 6 January 18:00 London. Orbit Studio is the browser on port 9223.\n1. Reload Studio and the Data API. Write down title, description, tags, thumbnail, go-public time, captions, chapters, end screen, cards and any test. A hand edit wins.\n2. In Studio's editor (Trim and cut), make the one cut the preview has: about 0:22.0 to 0:37.3, \"In this film, I will show you what kind of star it is ... and the honest answer to when.\" Use the exact in and out times J6736 recorded for v04-preview. It must run from \"see it in the daytime sky.\" to \"Betelgeuse is a red supergiant.\" If Studio says the edit would end or delete a set test, press Cancel, stop and tell the Chief.\n3. After processing: length is about 15 seconds shorter, captions re-timed and serving, every chapter after the cut moved, end screen on the last 20 seconds.\n4. Read back: still Private, same go-public time, same test. Update status.json, post the change on the studio thread, and say so on this job.\nDo it with at least 24 hours to spare before 6 January. If the rival checks move the date (J7035, J7036), the trim still stands.",
+      "ref": "",
+      "film": "029",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T11:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T11:43Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-25T11:43Z",
+          "by": "claude",
+          "what": "approved by Ben: Watch the shorter Betelgeuse film (15 seconds out) and say OK or keep the old one v04-preview (asked in J6736)"
+        }
+      ],
+      "remaining_action": "Make the approved trim in Studio and re-time the captions, chapters and end screen",
+      "due": "2027-01-02T12:00:00Z",
+      "kind": "studio",
+      "plain": "Take 15 slow seconds out of the Betelgeuse film, as Ben approved",
+      "mini_only": true,
+      "approved_from": {
+        "what": "Watch the shorter Betelgeuse film (15 seconds out) and say OK or keep the old one",
+        "file": "OWB UAT/029_Betelgeuse_full_rough_v04-preview.mp4",
+        "version": "v04-preview",
+        "airs": "2027-01-06T18:00Z",
+        "title": "Betelgeuse Supernova: How Long Does It Have Left? (15s shorter preview)",
+        "number": "029",
+        "type": "long",
+        "channel": "OWB",
+        "job": "J6736",
+        "okAt": "2026-12-22T23:01Z",
+        "okRef": "7971055110"
+      }
     }
   ],
   "focus": [
