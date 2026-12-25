@@ -276798,13 +276798,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-25T04:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T04:42Z",
-      "result": "parked for Chief: WW2 024 script v02 on ww2 PR #630 head 603a3a1 (check pass). Answers all three v01 FIX notes: engine line ends word 65 (27.9 s at 140 wpm); tumbling-reputation and both-sides over-claim sentences cut; answer paragraph reorder keeps the answer stated at 88.8% (starts 82.1%). NARRATION_v02.txt 15,551 chars / 2,873 words, 19.2-20.5 min. v01 kept. Not merged; writer does not mark it. GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-25T04:42Z",
@@ -276875,6 +276875,11 @@
           "at": "2026-12-25T04:58Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: WW2 024 script v02 on ww2 PR #630 head 603a3a1 (check pass). Answers all three v01 FIX notes: engine line ends word 65 (27.9 s at 140 wpm); tumbling-reputation and both-sides over-claim sentences cut; answer paragraph reorder keeps the answer stated at 88.8% (starts 82.1%). NARRATION_v02.txt 15,551 chars / 2,873 words, 19.2-20.5 min. v01 kept. Not merged; writer does not mark it. GBP 0."
+        },
+        {
+          "at": "2026-12-25T05:13Z",
+          "by": "chief",
+          "what": "reopened: Chief review sweep 25 Dec 05:09Z: PASS of script v02 against the FIX notes. Ruling jobs/reviews/J7058/CHIEF_RULING_v02.md 8e52b53034. Close J7058. Do not rewrite v02. Do not merge ww2 PR #630. J7059 checks v02. J7061 may start once J7058 is done. Nothing recorded. GBP 0."
         }
       ],
       "remaining_action": "Chief reads v02",
@@ -276891,20 +276896,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-25T04:57Z",
-        "by": "claudecode",
-        "plan": [
-          "Fix opening to 70 words",
-          "Fix two unsourced lines",
-          "Update SCRIPT.md + table",
-          "Push PR and park for Chief"
-        ],
-        "note": "PR #630 check pass at 603a3a1"
-      }
+      "open_claim": true
     },
     {
       "id": "J7059",
