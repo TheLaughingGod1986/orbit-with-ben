@@ -293,3 +293,22 @@ Ben, 20 Dec: *"What's this do to the score system"*. This is a note, not a chang
 - **Records corrected:** Uranus was still down as released on 20 December (it is private for 27 December). Anesthesia was still down as released on 17 December (now 11 February). Torpedoes went public on 30 November, not 1 December. Liberty Ships has its confirmed date and today's green rival check. P-38 and Evolution have their video ids. The three History of Science films for 7, 14 and 21 January were missing and are added with their November search numbers; Edison and Tesla's exact phrase has only 4,071 searches a month.
 - **Change:** none to `scorecard.py`. No dated film's verdict flipped.
 - **Next (Fri 25 Dec, or the first audit after):** Hobart's 48 h read, the 24 December readout (`J5436`), and Uranus's 2-day rival check. After the vidIQ renewal on 30 December: re-score 024 to 029 and the three January History of Science films.
+
+## 25 Dec 2026: no change; one new read, and too few films to test the two scores together
+
+- **New reads since 23 Dec:** Hobart's Funnies at 48 h, 53 impressions, 0% click rate (topic score 3, a deliberate people-led test; the score expected under 300). Stuka reached 7 days with 1,744 impressions, 2.0% and 459 views. No long has aired since 22 December. A change needs three new films, so none was possible today.
+- **Benchmark, same method as 23 Dec:**
+
+  | Topic score against | Films | Rank correlation | One film left out | 23 Dec |
+  |---|---|---|---|---|
+  | 48 h impressions | 43 | +0.40 | +0.36 to +0.46 | +0.43 |
+  | 7-day views | 29 | +0.39 | +0.34 to +0.48 | +0.39 |
+  | 28-day views | 20 | +0.14 | +0.03 to +0.28 | +0.13 |
+
+  By channel, 48 h: Orbit +0.55 (24), Field Order History +0.34 (10), History of Science -0.30 (9). Of 17 films with 10 views or fewer in their first week, a bar of 5 would have stopped 14; it keeps 5 of the 7 best.
+- **Parts:** search is the only part that follows 7-day views (+0.42, 29 films). Competition does not (-0.08). How busy the topic is follows 48 h impressions (+0.31), not later views.
+- **Input tested, the two scores together:** cannot be judged. Only four films already out have both marks. Two pass both (Higgins Boat, 253 views; Stuka, 478). Two do not (Mosquito, film 6 of 10, 221 views; Hobart's, topic 3, 9 views at three days). Mosquito would have been held back by the film mark and is our third best film, so the film mark is not yet shown to pick winners. The next four launches are the test.
+- **Recent-hits test (fixed on 23 Dec):** starts tomorrow with Liberty Ships. Its forecast was written before release: about a 1 in 4 chance of 200 views in 14 days (`ww2-channel` `05_Analytics/forecasts/LIBERTY_SHIPS.md`).
+- **A lead, not a test:** that forecast's list found *Why America's Best WWII Carriers Had Wooden Decks*, 108,509 views in five days from a channel with 217 subscribers (read 25 Dec 08:04Z). It is next door to our planned film 029, escort carriers. To score once vidIQ renews on 30 December (`J6542`).
+- **Change:** none to `scorecard.py`. No dated film's verdict flipped.
+- **Next (Mon 28 Dec):** Liberty Ships at 48 h, Dambusters at 7 days, the sleep film's test result. vidIQ checks return on 30 December.
