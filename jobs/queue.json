@@ -278464,9 +278464,14 @@
           "at": "2026-12-25T12:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-25T12:47Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: 12:49Z: Studio editor still says 'Video editing is in progress'; API still PT9M3S, Private, publishAt 2027-01-06T18:00Z. Trim saved 12:34Z, not re-cut."
         }
       ],
-      "remaining_action": "Wait for Studio to finish processing the edit, then fix captions, chapters and end screen",
+      "remaining_action": "Wait for Studio trim processing, then captions, chapters, end screen, read-back",
       "due": "2027-01-02T12:00:00Z",
       "kind": "studio",
       "plain": "Take 15 slow seconds out of the Betelgeuse film, as Ben approved",
@@ -278485,18 +278490,11 @@
         "okRef": "7971055110"
       },
       "progress": {
-        "step": 2,
-        "of": 5,
-        "at": "2026-12-25T12:43Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-25T12:47Z",
         "by": "claudecode",
-        "plan": [
-          "Read Studio + API before state",
-          "Make the 0:22.000-0:37.300 cut in Studio editor",
-          "Wait for processing",
-          "Re-time captions, chapters, end screen",
-          "Read back, records, report"
-        ],
-        "note": "Cut saved and confirmed 25 Dec 12:34Z (not 12:50Z as noted earlier). Still processing at 12:43Z: API PT9M3S, Studio 'Vid"
+        "note": "12:49Z: Studio editor still says 'Video editing is in progress'; API still PT9M3S, Private, publishAt 2027-01-06T18:00Z."
       },
       "taskKeys": [
         "OWB:029"
