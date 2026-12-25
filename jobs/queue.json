@@ -275955,7 +275955,7 @@
       "id": "J7045",
       "title": "WW2 010: import the 48-hour Studio read into the tracker",
       "needs": "mini",
-      "repo": "owb",
+      "repo": "ww2",
       "body": "J6981's importer refused because detail.json only ran to 22 December. After the 25 December 06:40Z snapshot, import jobs/reviews/J6981/studio_read_vmGsNriZV4g_48h_2026-12-24.json with 07_Content-Ops/scripts/field-order-studio-import.ts, and set eligibleWatchHours to 81 (as of 19 December, from its EVIDENCE.md). No Studio visit. PR to main, records only. GBP 0.",
       "ref": "",
       "film": "010",
@@ -275979,6 +275979,11 @@
           "at": "2026-12-25T07:30Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-25T07:30:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-25T08:20Z",
+          "by": "cursor",
+          "what": "repo corrected owb -> ww2 so the WW2 010 import can claim; title is WW2 010 and channels.of_job already resolves ww2"
         }
       ],
       "remaining_action": "Import one saved read",
