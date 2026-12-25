@@ -277145,13 +277145,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-25T06:42Z",
-      "eta": "2026-12-25T08:42Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-25T06:41Z",
-      "result": "",
+      "result": "Waiting for: J7062 (Field Order History analytics read vmGsNriZV4g 48h, claimed by claudecode since 2026-12-25T06:42Z, step 0/4) has imported the strict 2026-12-22..2026-12-23 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2026-12-25T06:46Z: READS.md 48h row still pending / No matching dated Studio read; board.json impressions/ctr/testCompare null; studio_read.json has no vmGsNriZV4g entry; J6981 partial JSON from 24 Dec is unimported and omits testCompare)",
       "history": [
         {
           "at": "2026-12-25T06:41Z",
@@ -277182,9 +277182,19 @@
           "at": "2026-12-25T06:45Z",
           "by": "macbook-2",
           "what": "step 1 of 5 done"
+        },
+        {
+          "at": "2026-12-25T06:45Z",
+          "by": "macbook-2",
+          "what": "blocked: Waiting for: J7062 (Field Order History analytics read vmGsNriZV4g 48h, claimed by claudecode since 2026-12-25T06:42Z, step 0/4) has imported the strict 2026-12-22..2026-12-23 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2026-12-25T06:46Z: READS.md 48h row still pending / No matching dated Studio read; board.json impressions/ctr/testCompare null; studio_read.json has no vmGsNriZV4g entry; J6981 partial JSON from 24 Dec is unimported and omits testCompare)"
+        },
+        {
+          "at": "2026-12-25T06:45Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-25T07:15:00Z"
         }
       ],
-      "remaining_action": "Waiting for J7062 (claimed by claudecode, step 0/4) to import vmGsNriZV4g 48h Studio read into READS.md, board.json and studio_read.json",
+      "remaining_action": "Run the vmGsNriZV4g 48h rules review once J7062 finishes and its imported 22-23 Dec PT numbers land on main in channels/ww2/05_Analytics/READS.md, board.json and studio_read.json",
       "due": "2026-12-25T05:00:22Z",
       "kind": "review",
       "plain": "Update the channel's rules from what Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day's first two days taught us",
@@ -277208,6 +277218,11 @@
           "Edit RULES/LEARNINGS and open PR",
           "Report on thread"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J7062 (Field Order History analytics read vmGsNriZV4g 48h, claimed by claudecode since 2026-12-25T06:42Z, step 0/4) has imported the strict 2026-12-22..2026-12-23 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2026-12-25T06:46Z: READS.md 48h row still pending / No matching dated Studio read; board.json impressions/ctr/testCompare null; studio_read.json has no vmGsNriZV4g entry; J6981 partial JSON from 24 Dec is unimported and omits testCompare)",
+        "check_at": "2026-12-25T07:15:00Z"
       }
     },
     {
