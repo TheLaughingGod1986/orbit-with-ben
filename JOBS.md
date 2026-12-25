@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7038 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: launch readback, pinned comment and Facebook link |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
 | J7045 | mini | blocked | – | – | 010 upload · assembly · WW2 010: import the 48-hour Studio read into the tracker |  |
-| J7051 | mini | claimed | claudecode | 2026-12-25T04:10Z | 028 script · script · WW2 028 B-17 ball turret: script draft v01 from the locked title and thumbnail |  |
+| J7051 | mini | blocked | claudecode | – | 028 script · script · WW2 028 B-17 ball turret: script draft v01 from the locked title and thumbnail |  |
 | J7052 | mini | blocked | – | – | 028 script · facts · WW2 028 B-17 ball turret: independent facts check of script v01 |  |
 | J7053 | cloud | open (after J7052) | – | – | 028 script · for claude · review · WW2 028 B-17 ball turret: Chief's stranger read and script mark |  |
 | J7054 | mini | open (after J7051) | – | – | 026 script · script · WW2 026 captured Japanese Zero: script draft v01 from the locked title and thumbnail |  |
