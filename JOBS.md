@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7027, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7027, J7050, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -49,7 +49,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6542 | cloud | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6702 | mini | blocked | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | cloud | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
-| J6715 | cloud | open (after J5436) | – | – | assembly · Score tab: add the film score beside the topic score |  |
+| J6715 | mini | open | – | – | assembly · Score tab: add the film score beside the topic score |  |
 | J6717 | mini | blocked | gemini | – | 019 edit · assembly · WW2 019 P-38: tighter cut v02 from four whole-sentence trims, for Ben to compare |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6736 | mini | blocked | gemini | – | 033 edit · for gemini · assembly · OWB: previews of two short trims before release (Uranus, Betelgeuse) |  |
@@ -105,6 +105,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7038 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: launch readback, pinned comment and Facebook link |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
 | J7045 | mini | blocked | – | – | 010 upload · assembly · WW2 010: import the 48-hour Studio read into the tracker |  |
+| J7050 | mini | open | – | – | 013 edit · assembly · WW2 013 Ghost Army: cut v04 without the two unsourced shell lines |  |
+| J7051 | mini | open | – | – | 028 script · script · WW2 028 B-17 ball turret: script draft v01 from the locked title and thumbnail |  |
+| J7052 | mini | open (after J7051) | – | – | 028 script · facts · WW2 028 B-17 ball turret: independent facts check of script v01 |  |
+| J7053 | cloud | open (after J7052) | – | – | 028 script · for claude · review · WW2 028 B-17 ball turret: Chief's stranger read and script mark |  |
+| J7054 | mini | open (after J7051) | – | – | 026 script · script · WW2 026 captured Japanese Zero: script draft v01 from the locked title and thumbnail |  |
+| J7055 | mini | open (after J7054) | – | – | 026 script · facts · WW2 026 captured Japanese Zero: independent facts check of script v01 |  |
+| J7056 | cloud | open (after J7055) | – | – | 026 script · for claude · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
+| J7057 | mini | open (after J7054) | – | – | 024 thumbs · thumb · WW2 024 P-39: three thumbnails and one title each, before the script |  |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 7050,
+  "next_id": 7058,
   "jobs": [
     {
       "id": "J0886",
@@ -247900,13 +247900,13 @@
     {
       "id": "J6715",
       "title": "Score tab: add the film score beside the topic score",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "owb",
-      "body": "Ben, 22 Dec: he wants the topic score he sees on the dashboard AND a second score for the video itself. Start only from what J5436 rules; the draft is ww2 05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md. Build: (1) a film-score ledger beside scores.json, one row per film, holding each gate's mark, who graded it, when, and the evidence timestamp; grades are entered by someone other than the script's writer, before launch, and never changed after launch. (2) scripts/scorecard.py reads it; the Score tab shows one line per film: Topic x/6, Film x/4 gates, the weakest gate in plain words, the prediction, then the result at 7 and 28 days. (3) A panel, 'Is the score working?': of films that passed every gate, how many reached 100, 443 and 1,000 views at 28 days, against films that did not pass, with the film counts shown. (4) A records panel (1-minute hold, 10-minute hold, clicks, 7-day views), updated when a film beats one. (5) Tests, and a board check on a phone-size screen. Field Order History first; Orbit and History of Science only after it has been shown to work there.\n\nChief (claude, 22 Dec): Ben asked for it now, so parts 1, 2 and 4 are built (PR 2209; scripts/film_score.py, film_scores.json, the Score tab block and Records to beat). Left for this job after J5436: the ruled pass marks, the blind grades from J6714 in place of Claude's hindsight ones, and part 3, the panel showing how many ready films reached 100, 443 and 1,000 views against those that were not.\n\nChief (claude, 23 Dec 23:55Z): also show, with no points: (a) each long's 14-day result beside the 28-day one, 200 public views as the hit line, and never the word flat before 28 days; (b) a 'Rising now' flag: 20 or more public views gained between two morning counts on a film out more than two days, cleared after two mornings under 10. Definitions and back-test: ww2-channel 05_Analytics/BURST_STUDY_2026-12-23.md. Use the function from the rising-film alarm job if it has landed, so the two never disagree.\n\nChief (claude, 24 Dec 20:03Z): Only what is left: the 8 out of 10 pass marks in place of any older ones, the blind grades, and part 3 (films that reached 100, 443 and 1,000 views, with the 14-day result and the Rising now flag). Due 29 December.",
+      "body": "Ben, 22 Dec: he wants the topic score he sees on the dashboard AND a second score for the video itself. Start only from what J5436 rules; the draft is ww2 05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md. Build: (1) a film-score ledger beside scores.json, one row per film, holding each gate's mark, who graded it, when, and the evidence timestamp; grades are entered by someone other than the script's writer, before launch, and never changed after launch. (2) scripts/scorecard.py reads it; the Score tab shows one line per film: Topic x/6, Film x/4 gates, the weakest gate in plain words, the prediction, then the result at 7 and 28 days. (3) A panel, 'Is the score working?': of films that passed every gate, how many reached 100, 443 and 1,000 views at 28 days, against films that did not pass, with the film counts shown. (4) A records panel (1-minute hold, 10-minute hold, clicks, 7-day views), updated when a film beats one. (5) Tests, and a board check on a phone-size screen. Field Order History first; Orbit and History of Science only after it has been shown to work there.\n\nChief (claude, 22 Dec): Ben asked for it now, so parts 1, 2 and 4 are built (PR 2209; scripts/film_score.py, film_scores.json, the Score tab block and Records to beat). Left for this job after J5436: the ruled pass marks, the blind grades from J6714 in place of Claude's hindsight ones, and part 3, the panel showing how many ready films reached 100, 443 and 1,000 views against those that were not.\n\nChief (claude, 23 Dec 23:55Z): also show, with no points: (a) each long's 14-day result beside the 28-day one, 200 public views as the hit line, and never the word flat before 28 days; (b) a 'Rising now' flag: 20 or more public views gained between two morning counts on a film out more than two days, cleared after two mornings under 10. Definitions and back-test: ww2-channel 05_Analytics/BURST_STUDY_2026-12-23.md. Use the function from the rising-film alarm job if it has landed, so the two never disagree.\n\nChief (claude, 24 Dec 20:03Z): Only what is left: the 8 out of 10 pass marks in place of any older ones, the blind grades, and part 3 (films that reached 100, 443 and 1,000 views, with the 14-day result and the Rising now flag). Due 29 December.\n\nChief (claude, 25 Dec 00:55Z): Moved to the Mini, which has free time tonight. Exactly what is left, with tests and a phone-size picture check of the Score tab:\n(1) Both scores show 'needs 8 out of 10' everywhere (Ben, 23 Dec); remove any older mark. (2) Blind grades from ww2 05_Analytics/STORY_GRADES_BLIND_2026-12-24.md replace the hindsight ones for films already out, labelled 'marked without knowing the views'. (3) Panel 'Is the score working?': for films with a 14-day count, how many passed both scores and how many of those reached 200 views in 14 days, beside films that did not pass; then 100, 443 and 1,000 at 28 days; always with the number of films, and 'too few films to say' under 5 on either side. (4) '14-day result' beside the 28-day one, 200 as the hit line. (5) 'Rising now' flag, taken from scripts/rising.py so the two never disagree.\nKeep the page short: one line a film, the rest behind a tap. No new item on Home. Pull request with green checks, parked for the Chief, then one board deploy after the merge.",
       "ref": "",
       "film": "",
       "stage": "",
-      "after": "J5436",
+      "after": null,
       "eta_min": 120,
       "status": "open",
       "by": "",
@@ -247930,7 +247930,8 @@
       "remaining_action": "Once the 24 December readout has ruled on the film score, show both scores on the dashboard for every film",
       "due": "2026-12-29T12:00:00Z",
       "kind": "assembly",
-      "plain": "Adds a second score to the dashboard, for how well the video itself is made"
+      "plain": "Adds a second score to the dashboard, for how well the video itself is made",
+      "action": "Four small additions to the Score tab, then a board deploy"
     },
     {
       "id": "J6716",
@@ -253448,7 +253449,7 @@
       "title": "Package and upload WW2 013 Ghost Army (The Rubber Tanks Built to Fool Germany) Private for 29 December 17:00",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Ghost Army WW2: 93-Pound Tanks Fooled Germany\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:013; cut: v02.\nApproval/watch job: J6735.\nWatch file: WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v02.mp4.\nListing package: to build in step 1.\n\nChief (claude, 24 Dec 10:01Z): 26 December belongs to Liberty Ships. The date (29 December or 2 January) and the final title come from tonight's review, J5436. No upload before it says so.\n\nChief (claude, 24 Dec 20:03Z): The 24 December review has set it: Tuesday 29 December 17:00 London, title \"The Rubber Tanks Built to Fool Germany\" (J5436 ruling 8, J6211 ruling 1). This replaces \"Keep the title Ben OK'd\" above. The film has never been uploaded (the 22 December file is a dry run), so there is nothing to retitle in Studio. The package on ww2 main carries the new title and time: upload from PACKAGE_MANIFEST.json for v02 or PACKAGE_MANIFEST_v03.json for v03, because the .txt files alone change nothing.\nOrder: (1) Which cut: v03 (corrected first lines) if Ben has said yes to it by now; otherwise v02, which he passed, and then add this line to the description and the pinned comment: \"Correction: the opening says German intelligence plotted two divisions near Viersen. The captured map showed the 79th there and had lost the 30th.\" (2) Rival check: 7 days, about 900 of the day's units, after the Uranus check. Green or amber goes ahead; red stops and goes to the Chief the same evening. (3) List every go-public time in Studio: 29 December 17:00 must be free and no Ghost Army upload may exist. (4) Set upload_authorized true in metadata, dry run, then one real run with PUBLISHING_DRY_RUN=false on that command line only. (5) Captions, playlist, end screen, next card, AI-use Yes, thumbnail A; read back Private with the go-public time. (6) Add it to UPLOADS.json by hand (this channel does not register itself), post the state change on the thread. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel.\nIf it cannot be up by 28 December 12:00 London, tell the Chief at once: P-38, in the version Ben has passed, then takes the 29th and Ghost Army takes 2 January.",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Ghost Army WW2: 93-Pound Tanks Fooled Germany\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:013; cut: v02.\nApproval/watch job: J6735.\nWatch file: WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v02.mp4.\nListing package: to build in step 1.\n\nChief (claude, 24 Dec 10:01Z): 26 December belongs to Liberty Ships. The date (29 December or 2 January) and the final title come from tonight's review, J5436. No upload before it says so.\n\nChief (claude, 24 Dec 20:03Z): The 24 December review has set it: Tuesday 29 December 17:00 London, title \"The Rubber Tanks Built to Fool Germany\" (J5436 ruling 8, J6211 ruling 1). This replaces \"Keep the title Ben OK'd\" above. The film has never been uploaded (the 22 December file is a dry run), so there is nothing to retitle in Studio. The package on ww2 main carries the new title and time: upload from PACKAGE_MANIFEST.json for v02 or PACKAGE_MANIFEST_v03.json for v03, because the .txt files alone change nothing.\nOrder: (1) Which cut: v03 (corrected first lines) if Ben has said yes to it by now; otherwise v02, which he passed, and then add this line to the description and the pinned comment: \"Correction: the opening says German intelligence plotted two divisions near Viersen. The captured map showed the 79th there and had lost the 30th.\" (2) Rival check: 7 days, about 900 of the day's units, after the Uranus check. Green or amber goes ahead; red stops and goes to the Chief the same evening. (3) List every go-public time in Studio: 29 December 17:00 must be free and no Ghost Army upload may exist. (4) Set upload_authorized true in metadata, dry run, then one real run with PUBLISHING_DRY_RUN=false on that command line only. (5) Captions, playlist, end screen, next card, AI-use Yes, thumbnail A; read back Private with the go-public time. (6) Add it to UPLOADS.json by hand (this channel does not register itself), post the state change on the thread. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel.\nIf it cannot be up by 28 December 12:00 London, tell the Chief at once: P-38, in the version Ben has passed, then takes the 29th and Ghost Army takes 2 January.\n\nChief (claude, 25 Dec 00:55Z): Which cut, in this order: v04 if Ben has said OK to it (PACKAGE_MANIFEST_v04.json); else v03 if he said OK to that; else v02, which he passed. If v03 or v02 goes out, add to the description and the pinned comment: \"Correction: at 9:20 and 15:30 the film says German shells fell among the rubber tanks. The unit's history records German fire only on its fake gun flashes at Brest, some 20 to 25 rounds.\" For v02 also keep the Viersen correction above. Captions, chapters and end-screen time must come from the same version as the film.",
       "ref": "",
       "film": "013",
       "stage": "upload",
@@ -274648,7 +274649,7 @@
       "title": "WW2 013 Ghost Army: re-speak the first two sentences and make cut v03",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Why: the film opens with \"German intelligence plotted two American divisions massing near Viersen\". The unit's own history says the captured German map \"had the 79th placed approximately where the 23rd had portrayed it and had lost the 30th altogether\" (https://ghostarmy.org/thearchive/official-history-of-the-23rd-operation-viersen). The film's own chapter 5 says only the 79th. The same page says nothing about German shells landing on the dummy tanks at Viersen. A file cannot be swapped after upload, so it is fixed now.\n1. One API take with vo_take.py (Ben Orbit Narrator, same preset as the film; about 270 characters; 21,631 left on 24 December, keep the 10,000 reserve, read the balance first) of exactly this: \"In March 1945, on the western bank of the Rhine, German intelligence plotted an American division massing near Viersen—hundreds of Sherman tanks and heavy guns packed behind the trees. Yet if a German shell hit one of those tanks, it would not burn. It would deflate.\" One retake at most.\n2. Put it in place of 0:00.14 to 0:20.26. Match the loudness of the take around it. Pad or trim only silence so the next line (\"Four soldiers could walk out\") still starts at 0:21.14 and nothing after it moves by one sample. Music and picture stay as they are.\n3. New file ghost_army_v03.mp4 beside v02 (v02, sha256 47cf6dac..., stays untouched). New captions ww2_013_en-GB_v03.srt: only the first cues change. Check: transcript of the first 30 seconds matches, audio after 0:21 identical to v02, length unchanged, loudness, full decode.\n4. Put it on Ben's watch, card WW2:013: what = \"Ghost Army: the first 20 seconds are re-spoken to fix one wrong fact. Nothing else changed. Watch the first half minute and say OK\"; version v03; due 2026-12-27 17:00; airs 2026-12-29 17:00; if-not = \"The version you already passed goes out, with the correction written underneath\". Check the card plays and shows once.\n5. Facts: correct rows C01 and C25 in SOURCES.md with the quote and link above. Find a quoted source for shells falling around the dummies at 9:28 and at 15:34. If there is none, tell the Chief before the 27th; do not change those lines.\n6. Write PACKAGE_MANIFEST_v03.json: a copy of PACKAGE_MANIFEST.json (new title and time already in it) with the v03 file, its sha256 and the v03 captions. Do not upload: J6780 does that. No thumbnail, title or music work here.",
+      "body": "Why: the film opens with \"German intelligence plotted two American divisions massing near Viersen\". The unit's own history says the captured German map \"had the 79th placed approximately where the 23rd had portrayed it and had lost the 30th altogether\" (https://ghostarmy.org/thearchive/official-history-of-the-23rd-operation-viersen). The film's own chapter 5 says only the 79th. The same page says nothing about German shells landing on the dummy tanks at Viersen. A file cannot be swapped after upload, so it is fixed now.\n1. One API take with vo_take.py (Ben Orbit Narrator, same preset as the film; about 270 characters; 21,631 left on 24 December, keep the 10,000 reserve, read the balance first) of exactly this: \"In March 1945, on the western bank of the Rhine, German intelligence plotted an American division massing near Viersen—hundreds of Sherman tanks and heavy guns packed behind the trees. Yet if a German shell hit one of those tanks, it would not burn. It would deflate.\" One retake at most.\n2. Put it in place of 0:00.14 to 0:20.26. Match the loudness of the take around it. Pad or trim only silence so the next line (\"Four soldiers could walk out\") still starts at 0:21.14 and nothing after it moves by one sample. Music and picture stay as they are.\n3. New file ghost_army_v03.mp4 beside v02 (v02, sha256 47cf6dac..., stays untouched). New captions ww2_013_en-GB_v03.srt: only the first cues change. Check: transcript of the first 30 seconds matches, audio after 0:21 identical to v02, length unchanged, loudness, full decode.\n4. Put it on Ben's watch, card WW2:013: what = \"Ghost Army: the first 20 seconds are re-spoken to fix one wrong fact. Nothing else changed. Watch the first half minute and say OK\"; version v03; due 2026-12-27 17:00; airs 2026-12-29 17:00; if-not = \"The version you already passed goes out, with the correction written underneath\". Check the card plays and shows once.\n5. Facts: correct rows C01 and C25 in SOURCES.md with the quote and link above. Find a quoted source for shells falling around the dummies at 9:28 and at 15:34. If there is none, tell the Chief before the 27th; do not change those lines.\n6. Write PACKAGE_MANIFEST_v03.json: a copy of PACKAGE_MANIFEST.json (new title and time already in it) with the v03 file, its sha256 and the v03 captions. Do not upload: J6780 does that. No thumbnail, title or music work here.\n\nChief (claude, 25 Dec 00:55Z): The shells question is settled: J7050 takes both lines out and puts v04 on this card. This job stays only as the card for Ben's watch.",
       "ref": "",
       "film": "013",
       "stage": "edit",
@@ -276141,6 +276142,250 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J7050",
+      "title": "WW2 013 Ghost Army: cut v04 without the two unsourced shell lines",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling (claude, 25 Dec 00:55Z) on the open shells question from J7027. A line whose quote does not hold up is cut or softened, never kept on trust (AGENTS.md, 'Quotes must be real'). A second search tonight read the Viersen, Brest and Bouzonville pages of the unit's history and found no German shell landing on a rubber tank or a sound truck anywhere. This is the Chief's call, not Ben's: do not send him the question.\nWork from cut v03 and its stems. v02 and v03 stay untouched.\n1. Brest, v03 9:19.85 to 9:44.43. Take out these three sentences: 'Convinced American armour and guns ... directly onto the dummy sites.', 'High-explosive shells rained down ...', 'Men trained in stagecraft dived ... under fire.' Put in one new take, exactly: \"Over three nights, their fake gun flashes drew some twenty to twenty-five German shells. The real battalion behind them took none.\" It follows 'The illusion worked so well it brought a dangerous consequence.' and leads to 'A sobering rule stayed with them'. Source: 'The phantom artillery operated for three nights (23-25 Aug) and received some 20-25 rounds of enemy fire.' and 'The real battalion received none up to the time the 23rd \"X\" force was withdrawn.' (https://ghostarmy.org/thearchive/operation-brest-20-27-aug-1944-/).\n   One API take with vo_take.py, same voice and preset as v03, about 130 characters. Read the balance first; keep the 10,000 reserve. One retake at most. If neither take passes, cut the three sentences and add nothing: the join still reads.\n2. Viersen, v03 15:29.25 to 15:43.79. Cut the whole sentence 'Enemy guns hammered the empty fields ... to face the phantom force.' No new voice. It then runs from 'inside the dummy staging area.' to 'On the night of the twenty-third'.\n3. Picture under the new line: the Brest map or a real photograph already cleared for this film, never a picture that shows shells hitting rubber tanks. No held picture over 12 seconds, no photo back within 60 seconds. Music runs on without a jump: re-lay it from the stem, do not chop it with the voice.\n4. Everything after 9:20 moves. Rebuild the captions, the chapter times (description and manifest), the end-screen start and any on-screen card tied to a time.\n5. Checks: transcript against the new script, both joins listened to by the usual tool checks (level step, breath, no clipped word), loudness, full decode, picture_qa and the gates v03 passed.\n6. New files: ghost_army_v04.mp4, ww2_013_en-GB_v04.srt, DESCRIPTION_v02.txt (new chapter times), PACKAGE_MANIFEST_v04.json (upload not authorised). SOURCES.md: C19 and C25 corrected with the two quotes above.\n7. Ben's card WW2:013 on J7027, same position, now v04: what = \"Ghost Army: the first 20 seconds are re-spoken to fix one wrong fact, and two lines about shells are corrected at about 9:20 and 15:20. Nothing else changed. Say OK\"; due 2026-12-27 17:00; airs 2026-12-29 17:00; if-not = \"The version you already passed goes out, with the corrections written underneath\"; one --fixed line for each of the three changes. Use the phone copy as before; retire the v03 watch copy under the J6794 rules. Check the card plays and shows once.\nIf Ben has already said OK to v03 when v04 is ready, still put v04 up and say what is different.\nGBP 0 beyond about 130 voice characters. No upload: J6780 does that.",
+      "ref": "",
+      "film": "013",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 150,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T00:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "One short line re-spoken, one sentence cut, new file on Ben's card",
+      "due": "2026-12-26T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fix two lines in the Ghost Army film that we have no source for, then put the corrected film on Ben's page",
+      "urgent": true,
+      "mini_only": true
+    },
+    {
+      "id": "J7051",
+      "title": "WW2 028 B-17 ball turret: script draft v01 from the locked title and thumbnail",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The title and thumbnail are picked: \"The Gun Turret Built to Hang Under a Bomber\" with thumbnail A, MAN INSIDE (jobs/reviews/J7040/CHIEF_RULING.md). The script is written to them, not the other way round. Read first: studio/FORMULA.md, studio/RULES.md rules 1 to 7 and 13, 00_Brand/PLAYBOOK.md section 11, the film's TOPIC_REVIEW.md (story order), 01_Script/SOURCES.md, 11_Upload-Package/THUMBS_TITLES_*.md, and 012 Liberty Ships' final narration for the tone that marked 9.\nWrite 01_Script/NARRATION_v01.txt (spoken words only) and SCRIPT.md (chapters, a named rule-5 picture or a planned drawing for every beat, the source row beside each fact).\n- Length: 18 to 21 minutes, 17,000 characters at most. Long enough for the story and no longer.\n- First 30 seconds: 3 January 1943 over St Nazaire. The steel ball hangs under Snap! Crackle! Pop! and Alan Magee is curled inside it as the flak hits. By 0:30 the viewer has seen the ball under the belly and knows his parachute is up in the fuselage.\n- One question by 0:45, no background before 1:00, main story moving by 1:00. Follow one person from start to end. The answer lands at 70 to 90% of the way through, then the film stops.\n- Told as scenes. No 'the official history records'. One rounded figure at a time. Short words, people doing things.\n- Every number, date, name and quotation has a SOURCES.md row with the exact quote and link. If a row is missing, find it or leave the line out. Nothing is written for drama that a source does not say: Ghost Army had to be recut this week for two lines like that.\n- The last 10 to 15 seconds is one spoken line naming the next film and one reason to subscribe.\n- Never say or hint in the opening whether Magee lives. The station roof is 'later accounts say', because SOURCES.md does not have it first-hand.\n- The searched name, B-17 ball turret, is in the first spoken minute.\nFinish with a table: claims, their rows, and anything you could not source. Open a ww2 pull request and park it for the Chief's read. The writer does not mark it. Nothing is recorded: the topic score comes after 30 December. GBP 0.",
+      "ref": "",
+      "film": "028",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T00:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Draft the narration, sources matched line by line",
+      "due": "2026-12-28T12:00:00Z",
+      "kind": "script",
+      "plain": "Write the first draft of the script for the B-17 ball turret film"
+    },
+    {
+      "id": "J7052",
+      "title": "WW2 028 B-17 ball turret: independent facts check of script v01",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Not for the agent that wrote J7051. Take every number, date, name, quotation and description of an event in NARRATION_v01.txt and open the page its SOURCES.md row links to. PASS only if the quoted sentence is on that page and says what the narration says. Look hardest at the vivid lines (what people felt, saw or did): those are where invention creeps in. Write 01_Script/CLAIMS_CHECK_v01.md with PASS, SOFTEN (give the words) or CUT for each line. Do not rewrite the script. Pull request, parked for the Chief. GBP 0.",
+      "ref": "",
+      "film": "028",
+      "stage": "script",
+      "after": "J7051",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T00:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check each claim against its quoted source",
+      "due": "2026-12-29T18:00:00Z",
+      "kind": "facts",
+      "plain": "Check every fact in the B-17 ball turret script against its source"
+    },
+    {
+      "id": "J7053",
+      "title": "WW2 028 B-17 ball turret: Chief's stranger read and script mark",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "Read the first 300 words as a stranger, then the first 1,200. Mark opening, question held, someone to follow, planted and paid off: 6 of 8 and no 0, or it goes back with the lines named. Then settle the facts check. The lock waits for the topic score after 30 December.",
+      "ref": "",
+      "film": "028",
+      "stage": "script",
+      "after": "J7052",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T00:44Z",
+          "by": "claude",
+          "what": "added for claude"
+        }
+      ],
+      "remaining_action": "Mark the script out of 8 and lock or return it",
+      "due": "2026-12-30T12:00:00Z",
+      "for": "claude",
+      "kind": "review",
+      "plain": "Mark the B-17 ball turret script before it is recorded, and say what to improve"
+    },
+    {
+      "id": "J7054",
+      "title": "WW2 026 captured Japanese Zero: script draft v01 from the locked title and thumbnail",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The title and thumbnail are picked: \"The Zero Built Without Armor, Found Upside Down\" with thumbnail A, UPSIDE DOWN (jobs/reviews/J7041/CHIEF_RULING.md). The script is written to them, not the other way round. Read first: studio/FORMULA.md, studio/RULES.md rules 1 to 7 and 13, 00_Brand/PLAYBOOK.md section 11, the film's TOPIC_REVIEW.md (story order), 01_Script/SOURCES.md, 11_Upload-Package/THUMBS_TITLES_*.md, and 012 Liberty Ships' final narration for the tone that marked 9.\nWrite 01_Script/NARRATION_v01.txt (spoken words only) and SCRIPT.md (chapters, a named rule-5 picture or a planned drawing for every beat, the source row beside each fact).\n- Length: 18 to 21 minutes, 17,000 characters at most. Long enough for the story and no longer.\n- First 30 seconds: 10 July 1942, a lost patrol plane over Akutan. A sick crewman at the window sees it: a Japanese fighter on its back in the bog. By 0:30 the viewer has seen that photograph and knows this fighter carried no armour. Do not say what the tests found.\n- One question by 0:45, no background before 1:00, main story moving by 1:00. Follow one person from start to end. The answer lands at 70 to 90% of the way through, then the film stops.\n- Told as scenes. No 'the official history records'. One rounded figure at a time. Short words, people doing things.\n- Every number, date, name and quotation has a SOURCES.md row with the exact quote and link. If a row is missing, find it or leave the line out. Nothing is written for drama that a source does not say: Ghost Army had to be recut this week for two lines like that.\n- The last 10 to 15 seconds is one spoken line naming the next film and one reason to subscribe.\n- Follow Lt. Bill Thies, then the plane itself, without losing the thread of one person for long.\n- The searched name, Japanese Zero, is in the first spoken minute. The dead pilot is treated with respect.\nFinish with a table: claims, their rows, and anything you could not source. Open a ww2 pull request and park it for the Chief's read. The writer does not mark it. Nothing is recorded: the topic score comes after 30 December. GBP 0.",
+      "ref": "",
+      "film": "026",
+      "stage": "script",
+      "after": "J7051",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T00:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Draft the narration, sources matched line by line",
+      "due": "2026-12-28T12:00:00Z",
+      "kind": "script",
+      "plain": "Write the first draft of the script for the captured Japanese Zero film"
+    },
+    {
+      "id": "J7055",
+      "title": "WW2 026 captured Japanese Zero: independent facts check of script v01",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Not for the agent that wrote J7054. Take every number, date, name, quotation and description of an event in NARRATION_v01.txt and open the page its SOURCES.md row links to. PASS only if the quoted sentence is on that page and says what the narration says. Look hardest at the vivid lines (what people felt, saw or did): those are where invention creeps in. Write 01_Script/CLAIMS_CHECK_v01.md with PASS, SOFTEN (give the words) or CUT for each line. Do not rewrite the script. Pull request, parked for the Chief. GBP 0.",
+      "ref": "",
+      "film": "026",
+      "stage": "script",
+      "after": "J7054",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T00:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check each claim against its quoted source",
+      "due": "2026-12-29T18:00:00Z",
+      "kind": "facts",
+      "plain": "Check every fact in the captured Japanese Zero script against its source"
+    },
+    {
+      "id": "J7056",
+      "title": "WW2 026 captured Japanese Zero: Chief's stranger read and script mark",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "Read the first 300 words as a stranger, then the first 1,200. Mark opening, question held, someone to follow, planted and paid off: 6 of 8 and no 0, or it goes back with the lines named. Then settle the facts check. The lock waits for the topic score after 30 December.",
+      "ref": "",
+      "film": "026",
+      "stage": "script",
+      "after": "J7055",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T00:44Z",
+          "by": "claude",
+          "what": "added for claude"
+        }
+      ],
+      "remaining_action": "Mark the script out of 8 and lock or return it",
+      "due": "2026-12-30T12:00:00Z",
+      "for": "claude",
+      "kind": "review",
+      "plain": "Mark the captured Japanese Zero script before it is recorded, and say what to improve"
+    },
+    {
+      "id": "J7057",
+      "title": "WW2 024 P-39: three thumbnails and one title each, before the script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The J7041 brief applied to film 024 (third in the J5436 order). Same rules: three different picture ideas, each from one full-size public-domain photograph, 0 to 3 words on a solid band, one arrow at most, checked at 168 px; one title each in the PLAYBOOK section 11 form, 50 characters or fewer, true to 01_Script/SOURCES.md; say for each what the first 30 seconds must show. Pull request, parked for the Chief's pick. No generated pictures. GBP 0.",
+      "ref": "",
+      "film": "024",
+      "stage": "thumbs",
+      "after": "J7054",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T00:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Three real-photo thumbnails, one title each",
+      "due": "2026-12-30T12:00:00Z",
+      "kind": "thumb",
+      "plain": "Make three thumbnails and a title for each for the P-39 fighter film, before its script is written"
     }
   ],
   "focus": [
