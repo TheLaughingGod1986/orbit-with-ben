@@ -277738,6 +277738,11 @@
           "at": "2026-12-25T09:02Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J6908 condition MET. chief.md on main (118ae30630) recommends launch A, test B, no fix. Recheck recorded on J6908 (196762b130). Reopen is Chief-only and the brief bars handing J6908 back to claudecode/gemini. Chief run: jobs.py reopen J6908 --agent chief --reason 'chief.md written, J7066' then close J6908 with --result pointing at chief.md; then close J7066. PR #1275 stays open for J6909."
+        },
+        {
+          "at": "2026-12-25T10:05Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Park J6908 reopen/close for Chief",
@@ -277767,7 +277772,8 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "escalated_at": "2026-12-25T10:05Z"
     },
     {
       "id": "J7067",
