@@ -278506,9 +278506,14 @@
           "at": "2026-12-25T14:45Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-25T14:46Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Trim processed: API PT8M47S. YouTube re-timed en-GB captions itself (cue 'Betelgeuse is a red supergiant.' at 0:22.443, 169 cues). Chapters moved by API: 0:22/1:30/2:35/3:53/5:28; title+tags unchanged."
         }
       ],
-      "remaining_action": "Reading Studio and API state for 029",
+      "remaining_action": "Check end screen and card in Studio after the trim",
       "due": "2027-01-02T12:00:00Z",
       "kind": "studio",
       "plain": "Take 15 slow seconds out of the Betelgeuse film, as Ben approved",
@@ -278530,17 +278535,18 @@
         "OWB:029"
       ],
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-25T14:45Z",
+        "at": "2026-12-25T14:46Z",
         "by": "claudecode",
         "plan": [
-          "Read Studio + API state",
-          "Find exact cut times",
-          "Trim in Studio editor",
-          "Check processing, captions, chapters, end screen",
-          "Read back + report"
-        ]
+          "Confirm trim processed",
+          "Captions + chapters",
+          "End screen + card",
+          "Read back",
+          "Status + report"
+        ],
+        "note": "Trim processed: API PT8M47S. YouTube re-timed en-GB captions itself (cue 'Betelgeuse is a red supergiant.' at 0:22.443, "
       }
     }
   ],
