@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7067 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7072 | mini | blocked | macbook-2 | – | 024 script · script · WW2 024 P-39: script draft v03, rewritten around one question and named people |  |
 | J7075 | mini | blocked | claudecode | – | 025 thumbs · thumb · WW2 025 Hawker Typhoon: three thumbnails and one title each, before the script |  |
-| J7076 | mini | open | – | – | review · Verify condition for J7075 |  |
+| J7076 | mini | claimed | claudecode | 2026-12-25T17:19Z | review · Verify condition for J7075 |  |
 
 Recently finished:
 
