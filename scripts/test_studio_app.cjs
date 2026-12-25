@@ -1975,6 +1975,11 @@ console.log('simpler board ok');
   const ot = t.scoreTab(vb, NOW3);
   assert(at(ot, '003') > -1 && at(ot, '003') < at(ot, '001') && at(ot, '015') === -1, 'Already out: aired films, newest first');
   assert(ot.includes('Every published long with its numbers') && ot.includes('Is the score working?'), 'aired view keeps the reference list and the score check');
+  // J6715: the panel counts both sides, says too few under 5, and the 28-day lines sit behind a tap.
+  const side = (n, r14, r28) => ({ day14: { n, reached: { 200: r14 } }, day28: { n, reached: { 100: r28, 443: 0, 1000: 0 } } });
+  const wk = t.scoreTab({ ...vb, scorecard: { ...vb.scorecard, working: { tooFew: 5, passed: side(6, 4, 5), notPassed: side(2, 0, 1) } } }, NOW3);
+  assert(wk.includes('200 views in 14 days: passed <b>4 of 6</b>, not passed <b>0 of 2</b>') && wk.includes('too few films to say'), 'score-working panel shows both sides with film counts');
+  assert(/<details[^>]*working-28[\s\S]*1,000 views/.test(wk), '28-day lines sit behind a tap');
   assert(!ot.includes('Score checked'), 'aired films do not show a freshness line');
   t.setScoreCh('owb'); t.setScoreView('upcoming');
   const ob = t.scoreTab(vb, NOW3);

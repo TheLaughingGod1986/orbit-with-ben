@@ -2752,7 +2752,7 @@
       ${fixes.length ? `<p class="meta score-fix"><b>To fix:</b> ${fixes.map(esc).join(" ")}</p>` : ""}
       <details data-disclosure="marked-${esc(it.id)}"><summary>How it was marked</summary><div class="flags score-gates">${all.map(chip).join("")}</div>
       <ul class="meta">${all.filter(c => c.why).map(c => `<li><b>${esc(c.label)}:</b> ${esc(c.why)}.</li>`).join("")}</ul>
-      <p class="meta">Marked ${esc(scoreDate(f.markedAt))}${f.knewResult ? ", after its results were known" : ", before its results were known"}. The film needs ${esc(f.passMark)}/${esc(f.outOf)} with no 0.</p></details>
+      <p class="meta">Marked ${esc(scoreDate(f.markedAt))}${f.blind ? ", marked without knowing the views" : f.knewResult ? ", after its results were known" : ", before its results were known"}. Each score needs ${esc(f.passMark)} out of ${esc(f.outOf)}; the film also needs no 0.</p></details>
     </div>`;
   }
 
@@ -2785,7 +2785,10 @@
     const busy = `${rivals != null ? rivals : "?"}/day${it.bigChannel ? " + big channel" : ""}`;
     const when = (next ? "Next · " : "") + (it.stage === "idea" ? "Idea" : it.stage === "making" ? "Being made, no date yet" : it.stage === "held" ? "No date: on hold" : it.aired ? `Aired ${scoreDate(it.air)}` : `Airs ${scoreDate(it.air)}`);
     const o = it.outcome || {};
-    const views28 = o.views28d != null ? `<span><b>${esc(fmtCompact(o.views28d))}</b> views in 28 days</span>` : "";
+    // 14 days beside 28, 200 public views the hit line, and never "flat" before day 28 (Chief, 23 Dec; J6715).
+    const early = o.views14d != null ? `<span><b>${esc(fmtCompact(o.views14d))}</b> views in 14 days <span class="tag ${o.views14d >= 200 ? "green" : ""}">${o.views14d >= 200 ? "Hit" : "Under 200"}</span></span>` : "";
+    const rise = it.rising ? '<span class="tag green">Rising now</span>' : "";
+    const views28 = early + (o.views28d != null ? `<span><b>${esc(fmtCompact(o.views28d))}</b> views in 28 days</span>` : "") + rise;
     let result = "";
     if (it.aired) {
       if (o.impressions48h != null) {
@@ -2865,7 +2868,25 @@
     </article>`;
   }
 
-  function scoreCalibration(c) {
+  // 'Is the score working?' (J6715): films that passed both scores against those that did not, by 14 and 28 days.
+  function scoreWorking(w) {
+    if (!w || !w.passed) return '<section aria-label="Is the score working"><h2>Is the score working?</h2><p class="meta">No marked film has its 14-day count yet.</p></section>';
+    const few = w.tooFew || 5;
+    const cell = (s, mark) => s.n ? `<b>${esc(s.reached[String(mark)] || 0)} of ${esc(s.n)}</b>` : "<b>0 films</b>";
+    const row = (label, key, mark) => {
+      const a = w.passed[key], b = w.notPassed[key];
+      const say = a.n < few || b.n < few ? ` <span class="tag">too few films to say</span>` : "";
+      return `<span>${esc(label)}: passed ${cell(a, mark)}, not passed ${cell(b, mark)}${say}</span>`;
+    };
+    return `<section aria-label="Is the score working"><h2>Is the score working?</h2><div class="mkt-panel">
+      <p class="meta">Films that passed both scores (8 out of 10 each) against films that did not.</p>
+      <div class="mkt-stats">${row("200 views in 14 days", "day14", 200)}</div>
+      <details data-disclosure="working-28"><summary>At 28 days</summary><div class="mkt-stats">
+        ${row("100 views", "day28", 100)}${row("443 views", "day28", 443)}${row("1,000 views", "day28", 1000)}</div></details>
+    </div></section>`;
+  }
+
+  function scoreCalibration(c, w) {
     const cal = c || {};
     const by = cal.byVerdict || {};
     const row = v => {
@@ -2880,8 +2901,8 @@
       const val = r.r != null ? `<b>${r.r >= 0 ? "+" : ""}${esc(r.r.toFixed(2))}</b>` : "too few films to say";
       return `<span>${esc(label)}: ${val} (${esc(n)} film${n === 1 ? "" : "s"})</span>`;
     };
-    return `<section aria-label="Is the score working">
-      <h2>Is the score working? <span class="n">${esc(cal.n || 0)}</span></h2>
+    return `${scoreWorking(w)}<section aria-label="Calls at 48 hours">
+      <h2>Topic score at 48 hours <span class="n">${esc(cal.n || 0)}</span></h2>
       <div class="mkt-panel">
         <p class="meta">Called right: <b>${esc(cal.asPredicted || 0)} of ${esc(cal.n || 0)}</b> launches with a 48-hour read.</p>
         <div class="mkt-stats">${row("pass")}${row("amber")}${row("fail")}</div>
@@ -2977,9 +2998,9 @@
         ${pub.length ? pub.map(scorePublishedRow).join("") : '<p class="empty">No published long videos with numbers on this channel yet.</p>'}
       </details>
       ${scoreCh === "all" || scoreCh === "ww2" ? filmRecords(sc.filmScores) : ""}
-      ${scoreCalibration(sc.calibration)}`;
+      ${scoreCalibration(sc.calibration, sc.working)}`;
     return `<div class="top"><h1>Score</h1></div>
-      <p class="meta"><b>Two scores out of 10, on every channel.</b> The first marks the topic, the title and the thumbnail. The second marks the finished film. Each needs 8. Anything weak is listed on the card, so it can be fixed before the film goes live.${(sc.filmScores || {}).provisional ? " The pass marks are still being tested." : ""}</p>
+      <p class="meta"><b>Two scores out of 10, on every channel.</b> The first marks the topic, the title and the thumbnail. The second marks the finished film. Each needs 8 out of 10. Anything weak is listed on the card, so it can be fixed before the film goes live.${(sc.filmScores || {}).provisional ? " The pass marks are still being tested." : ""}</p>
       <details class="score-numbers" data-disclosure="score-how"><summary>How a topic is scored</summary><p class="meta"><b class="green">Pass 6/6</b> goes ahead. <b class="amber">Amber</b> is one point short and can often be fixed. <b class="red">Fail</b> is shelved. New topics need 6/6 on every channel; Orbit and History of Science keep a finished film's date at 4/6 or better. Scores are re-checked every Monday, and 7 days, 2 days and on the morning before air.</p></details>
       <div class="chips mkt-chips" role="group" aria-label="Filter by channel">${chips}</div>
       <div class="chips mkt-chips" role="group" aria-label="View">${viewChips}</div>

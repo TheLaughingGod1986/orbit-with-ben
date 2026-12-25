@@ -82,6 +82,10 @@ def launch_reads(root: pathlib.Path = ROOT) -> dict:
 
 STUDIO_READS = studio_reads()
 VIEWS_DAYS = 28    # lasting views: a film's total views this many days after it went public
+EARLY_DAYS = 14    # the early result beside it (Chief, 23 Dec): never called flat before day 28
+EARLY_HIT = 200    # public views by day 14 that count as a hit (ww2 05_Analytics/BURST_STUDY_2026-12-23.md)
+WORKING_MARKS = (100, 443, 1000)   # 28-day view lines for 'Is the score working?' (J6715)
+TOO_FEW = 5        # under this many films on either side the panel says "too few films to say"
 MIN_CORR = 5       # fewer films than this and a correlation is not shown
 
 
@@ -101,7 +105,8 @@ def _when(value) -> dt.datetime | None:
     return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
 
 
-def views_28d(root: pathlib.Path, slug: str, video: str, published, cache: dict | None = None) -> dict | None:
+def views_28d(root: pathlib.Path, slug: str, video: str, published, cache: dict | None = None,
+              days: int = VIEWS_DAYS) -> dict | None:
     """{"views", "at"}: a public video's total views in the daily snapshot taken in the 24 hours after it had been out
     28 days. None when no snapshot covers that moment: never 0 for a missing read, and never a later read in its place
     (a longer run would look like a better film)."""
@@ -110,7 +115,7 @@ def views_28d(root: pathlib.Path, slug: str, video: str, published, cache: dict 
     if not (slug and video and day):
         return None
     for n in (-1, 0, 1, 2):   # snapshots are named by day; the exact window is tested on takenAt below
-        name = (day + dt.timedelta(days=VIEWS_DAYS + n)).isoformat() + ".json"
+        name = (day + dt.timedelta(days=days + n)).isoformat() + ".json"
         for folder in snapshot_dirs(root, slug):
             path = folder / name
             if path not in cache:
@@ -123,7 +128,7 @@ def views_28d(root: pathlib.Path, slug: str, video: str, published, cache: dict 
             out = _when(row.get("publishedAt"))
             if not (taken and out) or row.get("privacy", "public") != "public" or _num(row.get("views")) is None:
                 continue
-            due = out + dt.timedelta(days=VIEWS_DAYS)
+            due = out + dt.timedelta(days=days)
             if due <= taken < due + dt.timedelta(days=1):
                 return {"views": row["views"], "at": taken.date().isoformat()}
     return None
@@ -526,6 +531,33 @@ def published(root: pathlib.Path) -> list[dict]:
     return sorted(rows.values(), key=lambda r: r.get("publishedAt") or "", reverse=True)
 
 
+def rising_now(root: pathlib.Path, slugs) -> dict:
+    """{channel: {video ids rising now}}, from scripts/rising.py itself so the board flag and the alarm never disagree."""
+    import rising
+    out = {}
+    for slug in slugs:
+        folder = next((d for d in snapshot_dirs(root, slug) if d.is_dir()), None)
+        if folder:
+            out[slug] = {r["id"] for r in rising.analyse(rising.load_snapshots(folder)).get("rising") or []}
+    return out
+
+
+def score_working(items: list[dict]) -> dict:
+    """'Is the score working?' (J6715): films that passed both scores against films that did not, by their 14-day
+    views (200 is a hit) and their 28-day views (100, 443, 1,000). A side with fewer than TOO_FEW films says so."""
+    def side(group, field, marks):
+        have = [i["outcome"][field] for i in group if i["outcome"].get(field) is not None]
+        return {"n": len(have), "enough": len(have) >= TOO_FEW, "reached": {str(m): sum(v >= m for v in have) for m in marks}}
+    marked = [i for i in items if i["aired"] and i.get("filmScore") and not i["filmScore"].get("calm")
+              and i["filmScore"].get("ready") is not None and (i.get("firstScore") or {}).get("ready") is not None]
+    passed = [i for i in marked if i["filmScore"]["ready"] and i["firstScore"]["ready"]]
+    failed = [i for i in marked if i not in passed]
+    out = {"tooFew": TOO_FEW}
+    for name, group in (("passed", passed), ("notPassed", failed)):
+        out[name] = {"day14": side(group, "views14d", (EARLY_HIT,)), "day28": side(group, "views28d", WORKING_MARKS)}
+    return out
+
+
 def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | None = None) -> dict:
     """`airs`: {film key ("WW2:015"): air date or "" for no date}, from the board's tracker, so the Score tab follows
     every re-plan without a ledger edit (Ben, 30 Nov: "in some form of order")."""
@@ -559,6 +591,12 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | 
         got = views_28d(root, it["channel"], it["videoId"], out_on.get((it["channel"], it["videoId"])) or it["air"],
                         snaps) if it["aired"] else None
         it["outcome"].update(views28d=got["views"] if got else None, views28dAt=got["at"] if got else None)
+        early = views_28d(root, it["channel"], it["videoId"], out_on.get((it["channel"], it["videoId"])) or it["air"],
+                          snaps, EARLY_DAYS) if it["aired"] else None
+        it["outcome"].update(views14d=early["views"] if early else None, views14dAt=early["at"] if early else None)
+    rise = rising_now(root, {it["channel"] for it in items if it["aired"]})
+    for it in items:
+        it["rising"] = bool(it["aired"] and it.get("videoId") in rise.get(it["channel"], set()))
     for it in items:   # a scored video that is live but has no numbers yet still belongs in the list (Ben, 30 Nov: B-29)
         if it["stage"] == "out" and it["videoId"] and it["videoId"] not in have:
             due = (dt.date.fromisoformat(it["air"][:10]) + dt.timedelta(days=2)).strftime("%a %-d %b")
@@ -577,7 +615,7 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | 
         if it["filmScore"]:
             it["firstScore"] = film_score.first_score(it["total"], it["filmScore"]["packaging"], films["rules"])
     return {"schemaVersion": 1, "updatedAt": ledger.get("updatedAt", ""), "rules": rules, "items": items,
-            "calibration": calibration(items), "expect": EXPECT, "published": pub,
+            "calibration": calibration(items), "expect": EXPECT, "published": pub, "working": score_working(items),
             "filmScores": {k: films[k] for k in ("updatedAt", "provisional", "rules", "channels", "records")}}
 
 

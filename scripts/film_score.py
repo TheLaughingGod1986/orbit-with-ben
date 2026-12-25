@@ -111,7 +111,8 @@ def grade(film: dict, rules: dict = RULES) -> dict:
             "fixes": [f for f in film.get("fixes") or [] if isinstance(f, str)],
             "packaging": packaging(film), "calm": film.get("format") == "calm",
             "markedAt": film.get("markedAt", ""), "markedBy": film.get("markedBy", ""),
-            "knewResult": bool(film.get("knewResult")), "second": second(film)}
+            "knewResult": bool(film.get("knewResult")), "blind": bool(film.get("blind")) and not film.get("knewResult"),
+            "second": second(film)}
 
 
 def build(root: pathlib.Path = ROOT) -> dict:

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "provisional": false,
-  "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views.",
+  "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views. `blind` rows were marked without knowing the views (J6714), and replace the earlier marks made after the results were known.",
   "channels": [
     "ww2",
     "owb",
@@ -407,22 +407,27 @@
       "cut": "v02",
       "seconds": 1455,
       "markedAt": "2026-12-22",
-      "markedBy": "claude",
-      "knewResult": true,
+      "markedBy": "gemini",
+      "knewResult": false,
       "measured": {
-        "storyStarts": 32,
+        "storyStarts": 0,
         "answerGivenAway": false,
         "questionAsked": true,
-        "answeredAt": 960,
+        "answeredAt": 965,
         "followed": "partly",
-        "payoffs": [],
+        "payoffs": [
+          "Neuenhofen's twin-tail crash, 0:00 and 2:38",
+          "The drag of the gull wing and fixed wheels, 1:34 and 12:08",
+          "The Dunkirk fighter warning, 11:50 and 14:19",
+          "The siren, 9:53 and 10:54"
+        ],
         "longestPicture": 12
       },
       "why": {
-        "opening": "A test pilot dies at 0:00 and the title's question comes at 0:32",
-        "question": "The title's question is answered by 7:00 and the second one by about 16:00, 66% of the way through",
-        "people": "The pilots in danger are only in the opening",
-        "payoff": "Nothing planted early comes back",
+        "opening": "A test pilot dies at 0:00 and the title's question comes at 0:36",
+        "question": "The title's question is answered by 7:25; the second, why it became easy prey, by 16:05, 66% of the way through",
+        "people": "Pilots and crews in danger all through, but a different one each time",
+        "payoff": "Four, among them the twin-tail crash and the drag of the gull wing",
         "pictures": "Longest picture 12 seconds"
       },
       "fixes": [],
@@ -441,32 +446,36 @@
         "mark": 7,
         "by": "gemini",
         "at": "2026-12-22"
-      }
+      },
+      "blind": true,
+      "blindSource": "ww2 05_Analytics/STORY_GRADES_BLIND_2026-12-24.md (J6714)"
     },
     {
       "id": "WW2:015",
       "cut": "v02",
       "seconds": 1350,
       "markedAt": "2026-12-22",
-      "markedBy": "claude",
-      "knewResult": true,
+      "markedBy": "gemini",
+      "knewResult": false,
       "measured": {
-        "storyStarts": 20,
+        "storyStarts": 0,
         "answerGivenAway": false,
         "questionAsked": true,
-        "answeredAt": 1080,
+        "answeredAt": 1273,
         "followed": "all through",
         "payoffs": [
-          "The Lake Pontchartrain test, 0:00 and 7:30",
-          "Eisenhower's words, 0:31 and 22:02"
+          "The Lake Pontchartrain test, 0:00 and 7:22",
+          "'Where did it fail?', 0:47 and Tarawa at 16:26",
+          "Thin plywood walls, 9:51 and D-Day at 20:01",
+          "Eisenhower's words, 0:31 and 21:47"
         ],
         "longestPicture": 14
       },
       "why": {
-        "opening": "The plywood boats and D-Day are there by 0:20",
-        "question": "Where the boat failed is answered by 18:00, 80% of the way through",
-        "people": "Andrew Higgins, from start to finish",
-        "payoff": "Two: the lake test and Eisenhower's words",
+        "opening": "The lake test opens at 0:00 and the 23,000 plywood boats come at 0:24",
+        "question": "How it made D-Day is answered by 21:13, 95% of the way through",
+        "people": "Andrew Higgins against the Navy's designers, from start to finish",
+        "payoff": "Four, among them the lake test, Tarawa and Eisenhower's words",
         "pictures": "Longest picture 14 seconds"
       },
       "fixes": [],
@@ -485,32 +494,35 @@
         "mark": 9,
         "by": "gemini",
         "at": "2026-12-22"
-      }
+      },
+      "blind": true,
+      "blindSource": "ww2 05_Analytics/STORY_GRADES_BLIND_2026-12-24.md (J6714)"
     },
     {
       "id": "WW2:006",
       "cut": "v03",
       "seconds": 1425,
       "markedAt": "2026-12-22",
-      "markedBy": "claude",
-      "knewResult": true,
+      "markedBy": "gemini",
+      "knewResult": false,
       "measured": {
-        "storyStarts": 65,
+        "storyStarts": 60,
         "answerGivenAway": false,
-        "questionAsked": false,
-        "answeredAt": null,
+        "questionAsked": true,
+        "answeredAt": 789,
         "followed": "partly",
         "payoffs": [
-          "Goering's Berlin broadcast, 0:00 and 15:35",
-          "Freeman's Folly, 4:55 and 12:10"
+          "The Berlin broadcast, 0:00 and 16:26",
+          "Freeman's Folly, 4:51 and 12:10",
+          "The 4,000-lb load and low losses, 1:29 and 17:09"
         ],
         "longestPicture": 19
       },
       "why": {
-        "opening": "The wood in the title arrives at about 1:05",
-        "question": "No question is asked",
-        "people": "De Havilland and Freeman lead the first quarter, then the raids take over",
-        "payoff": "Two: Goering's broadcast and Freeman's Folly",
+        "opening": "The wood in the title arrives at 1:00, after a minute of the Berlin raid",
+        "question": "The title's question is never spoken; it is answered by the trials at 13:09, 56% of the way through",
+        "people": "De Havilland and Freeman lead the first half, then the raids take over",
+        "payoff": "Three, among them the Berlin broadcast and Freeman's Folly",
         "pictures": "Longest picture 19 seconds"
       },
       "fixes": [],
@@ -529,7 +541,9 @@
         "mark": 7,
         "by": "gemini",
         "at": "2026-12-22"
-      }
+      },
+      "blind": true,
+      "blindSource": "ww2 05_Analytics/STORY_GRADES_BLIND_2026-12-24.md (J6714)"
     }
   ]
 }
