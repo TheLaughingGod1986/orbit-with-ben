@@ -276253,9 +276253,14 @@
           "at": "2026-12-25T01:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-25T01:22Z",
+          "by": "claudecode",
+          "what": "step 4 of 7 done: Run 2: tmux finish failed at the NAS copy (EPERM); rerunning finish_v04.py under nohup, log ~/_desk/logs/J7050-finish2.log"
         }
       ],
-      "remaining_action": "Checks on v04 (running in tmux J7050-finish), then manifest v04 and Ben's card",
+      "remaining_action": "Checks on v04: finish script rerun under nohup (tmux could not write to the NAS), then picture_qa, gates, manifest and Ben's card",
       "due": "2026-12-26T12:00:00Z",
       "kind": "assembly",
       "plain": "Fix two lines in the Ghost Army film that we have no source for, then put the corrected film on Ben's page",
@@ -276264,7 +276269,7 @@
       "progress": {
         "step": 4,
         "of": 7,
-        "at": "2026-12-25T01:02Z",
+        "at": "2026-12-25T01:22Z",
         "by": "claudecode",
         "plan": [
           "Brest voice take",
@@ -276275,7 +276280,7 @@
           "Files and sources",
           "Ben's watch card"
         ],
-        "note": "v04 rendered: 27,263 frames, -15.6 LUFS; music re-laid from stems (repro of v02 bed bit-exact to 1161.6 s). Captions, ch"
+        "note": "Run 2: tmux finish failed at the NAS copy (EPERM); rerunning finish_v04.py under nohup, log ~/_desk/logs/J7050-finish2.l"
       },
       "taskKeys": [
         "WW2:013"
