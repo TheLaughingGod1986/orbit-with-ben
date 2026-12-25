@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7045 | mini | blocked | – | – | 010 upload · assembly · WW2 010: import the 48-hour Studio read into the tracker |  |
 | J7052 | mini | blocked | – | – | 028 script · facts · WW2 028 B-17 ball turret: independent facts check of script v01 |  |
 | J7053 | cloud | open (after J7052) | – | – | 028 script · for claude · review · WW2 028 B-17 ball turret: Chief's stranger read and script mark |  |
-| J7054 | mini | blocked | claudecode | – | 026 script · script · WW2 026 captured Japanese Zero: script draft v01 from the locked title and thumbnail |  |
+| J7054 | mini | open (after J7051) | – | – | 026 script · script · WW2 026 captured Japanese Zero: script draft v01 from the locked title and thumbnail |  |
 | J7055 | mini | blocked | – | – | 026 script · facts · WW2 026 captured Japanese Zero: independent facts check of script v01 |  |
 | J7056 | cloud | open (after J7055) | – | – | 026 script · for claude · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
 | J7057 | mini | open (after J7054) | – | – | 024 thumbs · thumb · WW2 024 P-39: three thumbnails and one title each, before the script |  |
