@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7067 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7072 | mini | claimed | macbook-2 | 2026-12-25T16:49Z | 024 script · script · WW2 024 P-39: script draft v03, rewritten around one question and named people |  |
 | J7073 | mini | claimed | claudecode | 2026-12-25T15:45Z | 029 upload · studio · OWB 029 Betelgeuse: make Ben's approved 15-second trim in Studio |  |
-| J7074 | mini | open | – | – | 025 sources · facts · WW2 025 Hawker Typhoon: find the people and their own words, and close three source flags |  |
+| J7074 | mini | claimed | macbook | 2026-12-25T16:52Z | 025 sources · facts · WW2 025 Hawker Typhoon: find the people and their own words, and close three source flags |  |
 | J7075 | mini | open (after J7074) | – | – | 025 thumbs · thumb · WW2 025 Hawker Typhoon: three thumbnails and one title each, before the script |  |
 
 Recently finished:
