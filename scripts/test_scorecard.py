@@ -497,5 +497,52 @@ class Wave(unittest.TestCase):
         self.assertEqual(self.grade(making=5, air="2027-01-16")["stage"], "upcoming")
 
 
+class EarlyResult(Views28):
+    """J6715: the 14-day result sits beside the 28-day one, read the same way."""
+
+    def test_takes_the_first_snapshot_after_14_full_days(self):
+        self.snap("2026-11-08", 150)   # 06:40 on day 14: short
+        self.snap("2026-11-09", 205)
+        got = scorecard.views_28d(self.root, "abc", "v1", "2026-10-25T18:00:04Z", None, scorecard.EARLY_DAYS)
+        self.assertEqual(got, {"views": 205, "at": "2026-11-09"})
+
+
+class RisingNow(Views28):
+    """J6715: the board's Rising now flag is scripts/rising.py's own answer."""
+
+    def test_matches_rising_py(self):
+        import rising
+        for day, views in (("2026-11-01", 10), ("2026-11-02", 40), ("2026-11-03", 70)):
+            self.snap(day, views, out="2026-10-25T18:00:04Z", slug="ww2", format="long")
+        folder = self.root / "05_Analytics/ww2/snapshots"
+        want = {r["id"] for r in rising.analyse(rising.load_snapshots(folder))["rising"]}
+        self.assertEqual(want, {"v1"})
+        self.assertEqual(scorecard.rising_now(self.root, {"ww2", "none"}), {"ww2": {"v1"}})
+
+
+class ScoreWorking(unittest.TestCase):
+    """J6715: films that passed both scores against the rest, with film counts and too few under 5."""
+
+    @staticmethod
+    def item(ok_first, ok_film, v14, v28=None, aired=True, calm=False):
+        return {"aired": aired, "outcome": {"views14d": v14, "views28d": v28},
+                "firstScore": {"ready": ok_first}, "filmScore": {"ready": ok_film, "calm": calm}}
+
+    def test_counts_each_side(self):
+        items = [self.item(True, True, 250, 1200), self.item(True, True, 90, 120), self.item(True, False, 300),
+                 self.item(False, True, 5, 50), self.item(None, True, 999), self.item(True, True, 999, aired=False),
+                 self.item(True, True, 999, calm=True)]
+        w = scorecard.score_working(items)
+        self.assertEqual(w["passed"]["day14"], {"n": 2, "enough": False, "reached": {"200": 1}})
+        self.assertEqual(w["notPassed"]["day14"], {"n": 2, "enough": False, "reached": {"200": 1}})
+        self.assertEqual(w["passed"]["day28"]["reached"], {"100": 2, "443": 1, "1000": 1})
+        self.assertEqual(w["notPassed"]["day28"], {"n": 1, "enough": False, "reached": {"100": 0, "443": 0, "1000": 0}})
+
+    def test_enough_at_five(self):
+        w = scorecard.score_working([self.item(True, True, 10) for _ in range(5)])
+        self.assertTrue(w["passed"]["day14"]["enough"])
+        self.assertFalse(w["notPassed"]["day14"]["enough"])
+
+
 if __name__ == "__main__":
     unittest.main()
