@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7067 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7068 | mini | open | – | – | 128 upload · listing · HOS 128 Edison and Tesla: listing package ready for the final cut |  |
 | J7069 | mini | claimed | claudecode | 2026-12-25T12:20Z | 022 upload · listing · WW2 022 Yamato: listing package for cut v02 |  |
-| J7070 | mini | claimed | macbook-2 | 2026-12-25T12:50Z | 028 script · script · WW2 028 B-17 ball turret: script draft v03, keep Magee in the story |  |
+| J7070 | mini | open | – | – | 028 script · script · WW2 028 B-17 ball turret: script draft v03, keep Magee in the story |  |
 | J7071 | mini | open (after J7070) | – | – | 026 script · script · WW2 026 captured Japanese Zero: script draft v03, one sighting and the armour paid off |  |
 | J7072 | mini | open (after J7071) | – | – | 024 script · script · WW2 024 P-39: script draft v03, rewritten around one question and named people |  |
 
