@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J6920, J7027, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7027, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4659 | mini | open (after J5926) | – | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4776 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, no date |  |
-| J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
+| J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after 6mxqkWoUiPk is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5220 | mini | blocked | – | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
 | J5435 | cloud | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5669 | mini | blocked | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
@@ -69,7 +69,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
-| J6920 | mini | blocked | claudecode | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6963 | mini | blocked | claudecode | – | 136 edit · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 | J6978 | mini | blocked | – | – | studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
@@ -100,12 +99,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7059 | mini | blocked | – | – | 024 script · facts · WW2 024 P-39: independent facts check of the latest script draft |  |
 | J7060 | cloud | open (after J7059) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7067 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7071 | mini | blocked | claudecode | – | 026 script · script · WW2 026 captured Japanese Zero: script draft v03, one sighting and the armour paid off |  |
 | J7072 | mini | open (after J7071) | – | – | 024 script · script · WW2 024 P-39: script draft v03, rewritten around one question and named people |  |
 | J7073 | mini | claimed | claudecode | 2026-12-25T15:45Z | 029 upload · studio · OWB 029 Betelgeuse: make Ben's approved 15-second trim in Studio |  |
 
 Recently finished:
 
+- J7071 done: WW2 026 captured Japanese Zero: script draft v03, one sighting and the armour paid off (Done. The Chief read draft 3 (ww2 PR #628, 9cb9670): the sighting is told once, the question lands at about a minute, the armour pays off at the Wildcat and in the advice at the end, and Thies closes it. It goes to the facts check (J7055), then the Chief's mark (J7056). Two small points are on J7055.)
 - J7070 done: WW2 028 B-17 ball turret: script draft v03, keep Magee in the story (ww2-channel PR #627 updated on branch j7051-028-script-v01 (commit f504d99) with NARRATION_v03.txt (2,285 words, 12,261 chars, 15.2 min @150 wpm / 15.8 @145 wpm, answer at 74.4%) beside untouched v01/v02, plus aligned SCRIPT.md and SOURCES.md. Cut all named manual/report passages (pre-flight/tail-wheel, main-door exit order, unbolting steps keeping wrench/hammer/20 min, 40-min figure, one-wheel/Mercy's Madhouse/Thumper, ditching drill, Major Sheridan, MACR trimmed to 1 line). Brought Alan Magee back 3x in middle stretch (3:55 after-takeoff entry, 5:12 morning clothes moved from Ch.2, 7:46 clear day moved from Ch.2). Dated Oct 1944 manual once (vs Jan 1943) and used 'the manual printed the next year' at St Nazaire. Zero new facts; 27/27 quotes match SOURCES.md; read-aloud pass tightened Palmer/stowage so no >1 min idle stretch; pr_checks.py and channel_check.py PASS. Parked for Chief's second read. Nothing recorded. GBP 0.)
 - J7069 done: WW2 022 Yamato: listing package for cut v02 (Closed per Chief ruling 209ba033fa (jobs/reviews/J7069/CHIEF_RULING.md): listing package PASS, ww2 PR #634 merged at 4451d79. No rework, no upload, GBP 0.)
 - J7068 done: HOS 128 Edison and Tesla: listing package ready for the final cut (Closed per Chief ruling 050f0f02d2: PASS of HOS 128 listing package; HOS PR #1346 merged (5b49583c). Package not redone. Upload still blocked on cut_v04 file, sha256, chapter times, captions. GBP 0.)
@@ -115,4 +114,3 @@ Recently finished:
 - J7063 done: Field Order History rules review vmGsNriZV4g 48h (Closed on Chief PASS (jobs/reviews/J7063/CHIEF_RULING.md a65a6ae426). ww2 PR #632 merged ba8125b0ba86 at reviewed head a782164725: Rule 8 defines too little data for the CTR trigger as under 100 stranger impressions with a daily re-read; LEARNINGS row 66; open predictions left for the 7-day read. No title/thumbnail/schedule change to Hobart's (vmGsNriZV4g). GBP 0, no YouTube change.)
 - J7062 done: Field Order History analytics read vmGsNriZV4g 48h (Chief PASS: FOH 010 vmGsNriZV4g 48h Studio read matches screenshots (53 impressions, 0% CTR, 9 Studio views, returning 0, new null, no Test & Compare). Ruling jobs/reviews/J7062/CHIEF_RULING.md 9884b9a3e4. PR #2290 merged d0fe52528a. No packaging change. J7063 can use the imported read on main. GBP 0.)
 - J7061 done: WW2 027 PBY Catalina: three thumbnails and one title each, before the script (Chief pick A: IWM CH 2448, NO RADAR, title The Flying Boat With No Radar That Found Bismarck. Ruling jobs/reviews/J7061/CHIEF_RULING.md eb3202b780. ww2 PR #631 merged ed63ecf2f2d9. B is the second. C not used. Non-Built form accepted for 027 only. GBP 0.)
-- J7058 done: WW2 024 P-39: script draft v01 from the locked title and thumbnail (Closed per Chief ruling jobs/reviews/J7058/CHIEF_RULING_v02.md (8e52b53034): PASS of WW2 024 script v02 against the FIX notes. ww2 PR #630 left open at 603a3a1, not merged; v02 not rewritten. J7059 checks v02 next; J7061 may start. Nothing recorded. GBP 0.)
