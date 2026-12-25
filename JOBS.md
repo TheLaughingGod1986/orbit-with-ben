@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7060 | cloud | open (after J7059) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7067 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7068 | mini | open | – | – | 128 upload · listing · HOS 128 Edison and Tesla: listing package ready for the final cut |  |
-| J7069 | mini | open | – | – | 022 upload · listing · WW2 022 Yamato: listing package for cut v02 |  |
+| J7069 | mini | claimed | claudecode | 2026-12-25T12:20Z | 022 upload · listing · WW2 022 Yamato: listing package for cut v02 |  |
 
 Recently finished:
 
