@@ -278414,13 +278414,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-25T12:46Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T11:43Z",
-      "result": "Waiting for: Studio trim (saved 12:34Z 25 Dec, Cut 0:22.000-0:37.300) still processing at 12:49Z; API duration still PT9M3S. Recheck after 14:45Z: if API reads ~8:47 follow ~/_desk/J7073cc/HANDOFF.md steps 1-4 (captions, chapters, end screen/card, read-back). DO NOT CUT AGAIN.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-25T11:43Z",
@@ -278491,6 +278491,11 @@
           "at": "2026-12-25T12:47Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-25T14:45:00Z"
+        },
+        {
+          "at": "2026-12-25T14:45Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-25T14:45:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "After processing: captions, chapters, end screen, read-back, status.json",
@@ -278511,22 +278516,9 @@
         "okAt": "2026-12-22T23:01Z",
         "okRef": "7971055110"
       },
-      "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-12-25T12:47Z",
-        "by": "claudecode",
-        "note": "12:49Z: Studio editor still says 'Video editing is in progress'; API still PT9M3S, Private, publishAt 2027-01-06T18:00Z."
-      },
       "taskKeys": [
         "OWB:029"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "Studio trim (saved 12:34Z 25 Dec, Cut 0:22.000-0:37.300) still processing at 12:49Z; API duration still PT9M3S. Recheck after 14:45Z: if API reads ~8:47 follow ~/_desk/J7073cc/HANDOFF.md steps 1-4 (captions, chapters, end screen/card, read-back). DO NOT CUT AGAIN.",
-        "check_at": "2026-12-25T14:45:00Z",
-        "release": "auto"
-      }
+      ]
     }
   ],
   "focus": [
