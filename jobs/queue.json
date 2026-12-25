@@ -278402,10 +278402,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-25T12:31Z",
-      "eta": "2026-12-25T13:31Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T11:43Z",
       "result": "",
@@ -278454,6 +278454,11 @@
           "at": "2026-12-25T12:43Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Cut saved and confirmed 25 Dec 12:34Z (not 12:50Z as noted earlier). Still processing at 12:43Z: API PT9M3S, Studio 'Video editing is in progress'. Handoff ~/_desk/J7073cc/HANDOFF.md."
+        },
+        {
+          "at": "2026-12-25T12:44Z",
+          "by": "claudecode",
+          "what": "released: CUT IS SAVED, DO NOT CUT AGAIN. Studio Trim confirmed 25 Dec 12:34Z: Cut 1 0:22:00-0:37:09 (master v03b is 30 fps, so = 0:22.000-0:37.300, from 'daytime sky.' to 'Betelgeuse is a red supergiant.'). Confirm dialog: new length 8:46, no test warning. Still processing at 12:43Z (API PT9M3S). Next run, once API duration is about PT8M47S: (1) check en-GB captions re-timed, else upload prepared ~/_desk/J7073cc/en-GB_v04trim.srt; (2) description chapters 0:37->0:22, 1:45->1:30, 2:50->2:35, 4:08->3:53, 5:43->5:28; (3) end screen on last 20 s, info card ~1:30->~1:15; (4) read back Private, publishAt 2027-01-06T18:00Z, test T010; status.json, thread, done. Full plan + kit: ~/_desk/J7073cc/HANDOFF.md. Still Private, go-public time unchanged (API 12:35Z)."
         }
       ],
       "remaining_action": "Wait for Studio to finish processing the edit, then fix captions, chapters and end screen",
