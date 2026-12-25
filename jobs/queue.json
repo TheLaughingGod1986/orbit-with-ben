@@ -1,5 +1,5 @@
 {
-  "next_id": 7079,
+  "next_id": 7080,
   "jobs": [
     {
       "id": "J0886",
@@ -277338,11 +277338,11 @@
       "title": "WW2 024 P-39: independent facts check of the latest script draft",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Not for the agent that wrote J7058: Gemini first, then Codex. Take every number, date, name, quotation and description of an event in the latest NARRATION_vNN.txt and open the page its SOURCES.md row links to. PASS only if the quoted sentence is on that page and says what the narration says. Look hardest at the vivid lines (what people felt, saw or did): those are where invention creeps in. Write 01_Script/CLAIMS_CHECK_v01.md with PASS, SOFTEN (give the words) or CUT for each line. Do not rewrite the script. Pull request, parked for the Chief. GBP 0.\n\nChief (claude, 25 Dec 11:50Z): check draft 3 (NARRATION_v03.txt), not v02.",
+      "body": "Not for the agent that wrote J7058: Gemini first, then Codex. Take every number, date, name, quotation and description of an event in the latest NARRATION_vNN.txt and open the page its SOURCES.md row links to. PASS only if the quoted sentence is on that page and says what the narration says. Look hardest at the vivid lines (what people felt, saw or did): those are where invention creeps in. Write 01_Script/CLAIMS_CHECK_v01.md with PASS, SOFTEN (give the words) or CUT for each line. Do not rewrite the script. Pull request, parked for the Chief. GBP 0.\n\nChief (claude, 25 Dec 11:50Z): check draft 3 (NARRATION_v03.txt), not v02.\nCheck the latest draft (v04). Look hardest at 'top ace' with its date, and at every line in quotation marks from Suehr against the magazine page.",
       "ref": "",
       "film": "024",
       "stage": "script",
-      "after": "J7072",
+      "after": "J7079",
       "eta_min": 60,
       "status": "blocked",
       "by": "",
@@ -278978,6 +278978,36 @@
       "due": "2027-01-02T18:00:00Z",
       "kind": "facts",
       "plain": "Check every fact in the Typhoon script"
+    },
+    {
+      "id": "J7079",
+      "title": "WW2 024 P-39: script draft v04, four small changes",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Draft 3 (50f9635, pull request #630) is the best draft of the five. Make only the four changes in ww2 05_Analytics/SCRIPT_MARKS_2026-12-25.md, 'Evening: P-39 draft 3':\n1. 'Top ace' is only true for summer 1944: tie every mention to it. Kozhedub passed Pokryshkin before the war ended.\n2. The question lands by about 40 seconds: cannon and engine, then the ace, then America dropping the plane, then the question. Everything else in the opening follows it.\n3. Cut 'It did not happen again.' In the answer, 'the P-39 won' becomes 'Suehr won'.\n4. End on the live Mosquito film, not the Typhoon.\nWrite 01_Script/NARRATION_v04.txt and update SCRIPT.md and SOURCES.md. Leave v03 as it is. Do not rewrite anything else. Push to #630 and finish the job; the facts check opens after it. GBP 0.",
+      "ref": "",
+      "film": "024",
+      "stage": "script",
+      "after": "J7072",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T19:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T19:57Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Make the four changes and push draft 4",
+      "due": "2026-12-26T18:00:00Z",
+      "kind": "script",
+      "plain": "Make four small fixes to the P-39 script, one of them a fact viewers would catch"
     }
   ],
   "focus": [
