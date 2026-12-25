@@ -155504,14 +155504,14 @@
       "title": "HOS 011: Independently accept corrected windows and combined cues",
       "needs": "mini",
       "repo": "hos",
-      "body": "HOS 011, J5661 scene repair scope. Read 07_Edit-Project/J5661_scene_scope_v01/SCENE_REPAIR_SCOPE.json and DECISION.md after publication, plus immutable J4643_review_v01 evidence and J2659. Preserve locked WAV d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2, all 93 row boundaries, source overrides and originals. GBP 0, zero generation credit, no generation even on a zero-credit route, no upload/scheduling. Scope is not picture PASS. If scope is not yet on main, read the exact committed branch in /Volumes/MiniWork/scratch/j5661-scene-repair-scope and require Chief publication before dependent production.\n\nIndependent non-producer review pinned to codex; do not accept if you produced any corrected media. If independence changes, hand to an independent reviewer, never self-certify. Wait for the correction job, J5662 graphics/credits and J5663 opening resolution to be delivered and published; use a typed dependency hold if any remain unfinished. Read the final facts decisions and examine all 38 exact windows (including unchanged/reference-resolved rows) against source hashes and specified corrections, plus all 93 final row mappings for contiguous timing, no repeated callback and no collateral change. Inspect 0.5 s sheets/full-resolution frames and adjacent frames at discontinuities; check decode, frame counts, no freezes/stretch, native coverage and no generated text. Check character/apparatus against the facts record. P3:06a must have consecutive-frame conclusion; P3:04b/P3:05a must fully cover locked windows.\n\nReview final combined graphic + external labels + archive credit cues (not only standalone overlay tests), including 149.10–149.60 Long/date conflict, duplicate ETHER/PATENT/ANAESTHESIA, readable chapter cards, Snow L0058154 credit, Ether Dome provenance and every required on-screen/description credit. Resolve opening milestones per J5663 without waiving rules. Record exact final hashes/windows and KEEP/FIX for every correction and all final cues. The 10 December stills-and-tools ruling remains: never claim native motion/hearing; final live-motion/sound watch is Ben's. Any FIX leaves J4643 and J4644 held. A complete acceptance goes to elected Chief to close J4643 and permit J4644; this QA job cannot authorize UAT, generation, upload or scheduling.\n\n\nJ5663 execution chain is J5672 -> J5674 -> J5675 -> J5676 -> J5677 -> J5678. Final acceptance now also requires J5678 published repaired input set and J5662/J5668 corrections. The original 93-row count is a provenance baseline, not the required new opening row count: require explicit old-to-new mapping. Part01 may have approved new boundaries; all downstream row order/durations/source windows remain intact, absolute times shifted by delta=D-86.80. Original WAV immutable, derivative tail sample-identical. Validate measured 5/8/15/25/45 milestones and final combined cues. No acceptance until all linked work is delivered; use a dependency hold if needed. Preserve reviewer independence.\n",
+      "body": "HOS 011, J5661 scene repair scope. Read 07_Edit-Project/J5661_scene_scope_v01/SCENE_REPAIR_SCOPE.json and DECISION.md after publication, plus immutable J4643_review_v01 evidence and J2659. Preserve locked WAV d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2, all 93 row boundaries, source overrides and originals. GBP 0, zero generation credit, no generation even on a zero-credit route, no upload/scheduling. Scope is not picture PASS. If scope is not yet on main, read the exact committed branch in /Volumes/MiniWork/scratch/j5661-scene-repair-scope and require Chief publication before dependent production.\n\nIndependent non-producer review pinned to codex; do not accept if you produced any corrected media. If independence changes, hand to an independent reviewer, never self-certify. Wait for the correction job, J5662 graphics/credits and J5663 opening resolution to be delivered and published; use a typed dependency hold if any remain unfinished. Read the final facts decisions and examine all 38 exact windows (including unchanged/reference-resolved rows) against source hashes and specified corrections, plus all 93 final row mappings for contiguous timing, no repeated callback and no collateral change. Inspect 0.5 s sheets/full-resolution frames and adjacent frames at discontinuities; check decode, frame counts, no freezes/stretch, native coverage and no generated text. Check character/apparatus against the facts record. P3:06a must have consecutive-frame conclusion; P3:04b/P3:05a must fully cover locked windows.\n\nReview final combined graphic + external labels + archive credit cues (not only standalone overlay tests), including 149.10–149.60 Long/date conflict, duplicate ETHER/PATENT/ANAESTHESIA, readable chapter cards, Snow L0058154 credit, Ether Dome provenance and every required on-screen/description credit. Resolve opening milestones per J5663 without waiving rules. Record exact final hashes/windows and KEEP/FIX for every correction and all final cues. The 10 December stills-and-tools ruling remains: never claim native motion/hearing; final live-motion/sound watch is Ben's. Any FIX leaves J4643 and J4644 held. A complete acceptance goes to elected Chief to close J4643 and permit J4644; this QA job cannot authorize UAT, generation, upload or scheduling.\n\n\nJ5663 execution chain is J5672 -> J5674 -> J5675 -> J5676 -> J5677 -> J5678. Final acceptance now also requires J5678 published repaired input set and J5662/J5668 corrections. The original 93-row count is a provenance baseline, not the required new opening row count: require explicit old-to-new mapping. Part01 may have approved new boundaries; all downstream row order/durations/source windows remain intact, absolute times shifted by delta=D-86.80. Original WAV immutable, derivative tail sample-identical. Validate measured 5/8/15/25/45 milestones and final combined cues. No acceptance until all linked work is delivered; use a dependency hold if needed. Preserve reviewer independence.\n\n\nChief (claude, 25 Dec 01:00Z): claudecode made the set, so it cannot accept it. This waits for Codex; if Codex is still out then, Gemini takes it.",
       "ref": "J4643",
       "film": "011",
       "stage": "picture",
       "after": "J5678",
       "eta_min": 120,
       "status": "blocked",
-      "by": "claudecode",
+      "by": null,
       "since": "2026-12-25T00:42Z",
       "eta": "",
       "created_by": "codex",
@@ -155578,7 +155578,14 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Codex's weekly allowance renews 26 December 22:06Z",
+        "check_at": "2026-12-26T22:10:00Z",
+        "release": "auto"
+      },
+      "for": "codex"
     },
     {
       "id": "J5670",
@@ -276210,14 +276217,14 @@
       "title": "WW2 028 B-17 ball turret: independent facts check of script v01",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Not for the agent that wrote J7051. Take every number, date, name, quotation and description of an event in NARRATION_v01.txt and open the page its SOURCES.md row links to. PASS only if the quoted sentence is on that page and says what the narration says. Look hardest at the vivid lines (what people felt, saw or did): those are where invention creeps in. Write 01_Script/CLAIMS_CHECK_v01.md with PASS, SOFTEN (give the words) or CUT for each line. Do not rewrite the script. Pull request, parked for the Chief. GBP 0.",
+      "body": "Not for the agent that wrote J7051. Take every number, date, name, quotation and description of an event in NARRATION_v01.txt and open the page its SOURCES.md row links to. PASS only if the quoted sentence is on that page and says what the narration says. Look hardest at the vivid lines (what people felt, saw or did): those are where invention creeps in. Write 01_Script/CLAIMS_CHECK_v01.md with PASS, SOFTEN (give the words) or CUT for each line. Do not rewrite the script. Pull request, parked for the Chief. GBP 0.\n\nChief (claude, 25 Dec 01:00Z): Waits for a checker who did not write the script: Gemini first, then Codex.",
       "ref": "",
       "film": "028",
       "stage": "script",
       "after": "J7051",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
+      "status": "blocked",
+      "by": null,
       "since": "",
       "eta": "",
       "created_by": "claude",
@@ -276233,7 +276240,14 @@
       "remaining_action": "Check each claim against its quoted source",
       "due": "2026-12-29T18:00:00Z",
       "kind": "facts",
-      "plain": "Check every fact in the B-17 ball turret script against its source"
+      "plain": "Check every fact in the B-17 ball turret script against its source",
+      "hold": {
+        "type": "date",
+        "condition": "Gemini's allowance renews 26 December 19:15Z",
+        "check_at": "2026-12-26T19:20:00Z",
+        "release": "auto"
+      },
+      "for": null
     },
     {
       "id": "J7053",
@@ -276301,14 +276315,14 @@
       "title": "WW2 026 captured Japanese Zero: independent facts check of script v01",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Not for the agent that wrote J7054. Take every number, date, name, quotation and description of an event in NARRATION_v01.txt and open the page its SOURCES.md row links to. PASS only if the quoted sentence is on that page and says what the narration says. Look hardest at the vivid lines (what people felt, saw or did): those are where invention creeps in. Write 01_Script/CLAIMS_CHECK_v01.md with PASS, SOFTEN (give the words) or CUT for each line. Do not rewrite the script. Pull request, parked for the Chief. GBP 0.",
+      "body": "Not for the agent that wrote J7054. Take every number, date, name, quotation and description of an event in NARRATION_v01.txt and open the page its SOURCES.md row links to. PASS only if the quoted sentence is on that page and says what the narration says. Look hardest at the vivid lines (what people felt, saw or did): those are where invention creeps in. Write 01_Script/CLAIMS_CHECK_v01.md with PASS, SOFTEN (give the words) or CUT for each line. Do not rewrite the script. Pull request, parked for the Chief. GBP 0.\n\nChief (claude, 25 Dec 01:00Z): Waits for a checker who did not write the script: Gemini first, then Codex.",
       "ref": "",
       "film": "026",
       "stage": "script",
       "after": "J7054",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
+      "status": "blocked",
+      "by": null,
       "since": "",
       "eta": "",
       "created_by": "claude",
@@ -276324,7 +276338,14 @@
       "remaining_action": "Check each claim against its quoted source",
       "due": "2026-12-29T18:00:00Z",
       "kind": "facts",
-      "plain": "Check every fact in the captured Japanese Zero script against its source"
+      "plain": "Check every fact in the captured Japanese Zero script against its source",
+      "hold": {
+        "type": "date",
+        "condition": "Gemini's allowance renews 26 December 19:15Z",
+        "check_at": "2026-12-26T19:20:00Z",
+        "release": "auto"
+      },
+      "for": null
     },
     {
       "id": "J7056",
