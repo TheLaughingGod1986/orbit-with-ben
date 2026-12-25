@@ -69,7 +69,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
-| J6920 | mini | claimed | claudecode | 2026-12-25T13:46Z | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
+| J6920 | mini | blocked | claudecode | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6963 | mini | blocked | claudecode | – | 136 edit · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 | J6978 | mini | blocked | – | – | studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
@@ -101,9 +101,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7059 | mini | blocked | – | – | 024 script · facts · WW2 024 P-39: independent facts check of the latest script draft |  |
 | J7060 | cloud | open (after J7059) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7067 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7068 | mini | blocked | claudecode | – | 128 upload · listing · HOS 128 Edison and Tesla: listing package ready for the final cut |  |
+| J7068 | mini | open | – | – | 128 upload · listing · HOS 128 Edison and Tesla: listing package ready for the final cut |  |
 | J7069 | mini | open | – | – | 022 upload · listing · WW2 022 Yamato: listing package for cut v02 |  |
-| J7071 | mini | open (after J7070) | – | – | 026 script · script · WW2 026 captured Japanese Zero: script draft v03, one sighting and the armour paid off |  |
+| J7071 | mini | claimed | claudecode | 2026-12-25T13:16Z | 026 script · script · WW2 026 captured Japanese Zero: script draft v03, one sighting and the armour paid off |  |
 | J7072 | mini | open (after J7071) | – | – | 024 script · script · WW2 024 P-39: script draft v03, rewritten around one question and named people |  |
 | J7073 | mini | open | – | – | 029 upload · studio · OWB 029 Betelgeuse: make Ben's approved 15-second trim in Studio |  |
 

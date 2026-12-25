@@ -266651,13 +266651,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-25T11:46Z",
-      "eta": "2026-12-25T13:46Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T19:50Z",
-      "result": "",
+      "result": "parked for Chief: NEW VIDEO ID 6mxqkWoUiPk (v07b, Private, publishAt 2026-12-27T18:00Z read back); oASsmqZfWU4 Private with no time (read back 11:57Z). All of steps 1-7 done (thread 8065384756). Merge data PR #2299. Move J2895 J2896 J2986 J4000 J4340 J5023 J6384 (and J6978) from oASsmqZfWU4 to 6mxqkWoUiPk. Old-id links: Short 69v9sLTwkMI description + UPLOADS long field; end screens and cards only checked on the Studio list page. Pinned comment once public. DO NOT UPLOAD AGAIN.",
       "history": [
         {
           "at": "2026-12-23T19:50Z",
@@ -266678,9 +266678,44 @@
           "at": "2026-12-25T11:47Z",
           "by": "claudecode",
           "what": "step 0 of 8 done: Run 1: no earlier upload found (no notes, UPLOADS.json has only oASsmqZfWU4). Hashing v07b master."
+        },
+        {
+          "at": "2026-12-25T11:49Z",
+          "by": "claudecode",
+          "what": "step 2 of 8 done: Step 1: oASsmqZfWU4 live read 11:47Z (Private, publishAt 27 Dec 18:00Z, title 'Uranus Facts: What Knocked This Planet Onto Its Side?', 14 tags, en-GB captions + ASR, playlist PLdoEpeiktw_Y pos 10, not for kids, cat 28) saved ~/_desk/J6920/old_live.json; no hand edits beyond desc v03 diff (Bode credit + chapters). Step 2: master sha a30e773f OK; manifest -> v07b, desc v03, captions v07, thumb C (48abb438), no schedule; gate:episode PASS 95.2, dry run OK. Uploading now (log ~/_desk/logs/J6920-upload.log)."
+        },
+        {
+          "at": "2026-12-25T11:50Z",
+          "by": "claudecode",
+          "what": "step 3 of 8 done: Step 3 DONE: NEW VIDEO ID 6mxqkWoUiPk uploaded 11:49Z, Private, no publishAt, thumbnail C set, playlist PLdoEpeiktw_Y added. DO NOT UPLOAD AGAIN. UPLOADS.json + manifest on branch j6920-uranus-v07b (worktree /tmp/wt-J6920)."
+        },
+        {
+          "at": "2026-12-25T11:54Z",
+          "by": "claudecode",
+          "what": "step 3 of 8 done: NEW ID 6mxqkWoUiPk (DO NOT UPLOAD AGAIN). Step 4 so far: processed, thumb C set, en-GB captions v07 serving, defaultLanguage/audio en-GB, category 28, not for kids, altered content YES (Studio read), playlist PLdoEpeiktw_Y pos 10, end screen Subscribe + Best for viewer 570750-590750 ms (same layout as old), no claims. Left: T&C arm, ledger."
+        },
+        {
+          "at": "2026-12-25T11:57Z",
+          "by": "claudecode",
+          "what": "step 4 of 8 done: Step 4 DONE on 6mxqkWoUiPk: T&C thumbnail-only C (slot 1) vs A (slot 2) armed 11:55:56Z, INITIALIZED/NOT_PUBLIC; ledger T067 armed + T033 never-aired on branch j6920-uranus-v07b. Old test untouched."
+        },
+        {
+          "at": "2026-12-25T11:57Z",
+          "by": "claudecode",
+          "what": "step 5 of 8 done: Step 5 DONE 11:57Z: 6mxqkWoUiPk Private publishAt 2026-12-27T18:00Z read back; oASsmqZfWU4 Private, NO publishAt read back (log ~/_desk/J6920/swap_log.json). URGENT for next run: 3 Buffer posts tied to oASsmqZfWU4 still queued for Sun 18:00 until step 6."
+        },
+        {
+          "at": "2026-12-25T12:00Z",
+          "by": "claudecode",
+          "what": "step 7 of 8 done: Steps 6-7 DONE: Buffer 3 old posts deleted, 3 new for 6mxqkWoUiPk at 27 Dec 18:00Z; status.json/STATUS.md in PR #2299; thread post 8065384756. Step 8: desc scan of 239 uploads, only 69v9sLTwkMI links to the old id."
+        },
+        {
+          "at": "2026-12-25T12:00Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: NEW VIDEO ID 6mxqkWoUiPk (v07b, Private, publishAt 2026-12-27T18:00Z read back); oASsmqZfWU4 Private with no time (read back 11:57Z). All of steps 1-7 done (thread 8065384756). Merge data PR #2299. Move J2895 J2896 J2986 J4000 J4340 J5023 J6384 (and J6978) from oASsmqZfWU4 to 6mxqkWoUiPk. Old-id links: Short 69v9sLTwkMI description + UPLOADS long field; end screens and cards only checked on the Studio list page. Pinned comment once public. DO NOT UPLOAD AGAIN."
         }
       ],
-      "remaining_action": "Read the live state of oASsmqZfWU4",
+      "remaining_action": "Chief: merge PR #2299 and move dependent jobs to 6mxqkWoUiPk",
       "due": "2026-12-26T20:00:00Z",
       "kind": "studio",
       "plain": "Uploads the improved Uranus film in place of the old one, only once Ben has said OK",
@@ -266701,9 +266736,9 @@
       },
       "urgent": true,
       "progress": {
-        "step": 0,
+        "step": 7,
         "of": 8,
-        "at": "2026-12-25T11:47Z",
+        "at": "2026-12-25T12:00Z",
         "by": "claudecode",
         "plan": [
           "Read live old video",
@@ -266715,7 +266750,7 @@
           "Status + thread",
           "Result + links"
         ],
-        "note": "Run 1: no earlier upload found (no notes, UPLOADS.json has only oASsmqZfWU4). Hashing v07b master."
+        "note": "Steps 6-7 DONE: Buffer 3 old posts deleted, 3 new for 6mxqkWoUiPk at 27 Dec 18:00Z; status.json/STATUS.md in PR #2299; t"
       },
       "taskKeys": [
         "OWB:033"
@@ -277902,13 +277937,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-25T11:41Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T11:33Z",
-      "result": "parked for Chief: HOS PR #1346 (claudecode/J7068-hos128-listing) holds HOS 128 listing v02: description v02 (11 Dec order, Watch next Franklin kite, chapters [M:SS] until cut_v04), pinned comment v01, thumbs A launch + C test, FACT_CHECK_J7068_v01.md 19/19 OK. Still needs cut file, sha256, chapter times, captions; masterSha256 PENDING_cut_v04 blocks the uploader. Brief named TITLE_FORMULA_J6211.md but none exists for HOS 128 (J6211 = FOH only); title kept from status.json, B title dropped from titleAbc. Chief: review + merge. GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-25T11:33Z",
@@ -277949,9 +277984,19 @@
           "at": "2026-12-25T11:46Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS PR #1346 (claudecode/J7068-hos128-listing) holds HOS 128 listing v02: description v02 (11 Dec order, Watch next Franklin kite, chapters [M:SS] until cut_v04), pinned comment v01, thumbs A launch + C test, FACT_CHECK_J7068_v01.md 19/19 OK. Still needs cut file, sha256, chapter times, captions; masterSha256 PENDING_cut_v04 blocks the uploader. Brief named TITLE_FORMULA_J6211.md but none exists for HOS 128 (J6211 = FOH only); title kept from status.json, B title dropped from titleAbc. Chief: review + merge. GBP 0."
+        },
+        {
+          "at": "2026-12-25T12:01Z",
+          "by": "chief",
+          "what": "reopened: Chief PASS of HOS 128 listing package, ruling 050f0f02d2. HOS PR #1346 merged 5b49583c. Next claim closes this job. Do not redo the package. Upload stays blocked."
+        },
+        {
+          "at": "2026-12-25T12:01Z",
+          "by": "chief",
+          "what": "step 4 of 5 done: Chief PASS recorded. Next claim closes this job."
         }
       ],
-      "remaining_action": "Parking PR #1346 for the Chief",
+      "remaining_action": "Close J7068. Chief PASS, ruling 050f0f02d2. PR #1346 already merged. Do not redo the package.",
       "due": "2027-01-02T12:00:00Z",
       "kind": "listing",
       "plain": "Get the Edison and Tesla film's title, description and tags ready before its final cut",
@@ -277963,23 +278008,16 @@
         "by": ""
       },
       "open_claim": true,
+      "taskKeys": [
+        "HOS:128"
+      ],
       "progress": {
         "step": 4,
         "of": 5,
-        "at": "2026-12-25T11:45Z",
-        "by": "claudecode",
-        "plan": [
-          "Read title ruling and sources",
-          "Write description v02",
-          "Update manifest and missing list",
-          "Fact check every sentence",
-          "PR and park for Chief"
-        ],
-        "note": "HOS PR #1346: description v02, pinned comment v01, thumbs A+C, fact check 19/19 OK"
-      },
-      "taskKeys": [
-        "HOS:128"
-      ]
+        "at": "2026-12-25T12:01Z",
+        "by": "chief",
+        "note": "Chief PASS recorded. Next claim closes this job."
+      }
     },
     {
       "id": "J7069",
@@ -278168,10 +278206,10 @@
       "stage": "script",
       "after": "J7070",
       "eta_min": 75,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-25T12:01Z",
+      "eta": "2026-12-25T13:16Z",
       "created_by": "claude",
       "created_at": "2026-12-25T11:35Z",
       "result": "",
@@ -278180,12 +278218,57 @@
           "at": "2026-12-25T11:35Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-25T12:00Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-25T14:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-25T12:01Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-25T12:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-25T12:02Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Mark read; IIS 85 never defines 'internal protection'; NHHC Wildcat page gives self-sealing tanks + pilot armor, NNAM F4F-3 gives 'defensive armor' - payoff will quote both, not reinterpret the report"
         }
       ],
-      "remaining_action": "Write draft 3 from the Chief's mark",
+      "remaining_action": "Writing NARRATION_v03 from the mark",
       "due": "2026-12-27T18:00:00Z",
       "kind": "script",
-      "plain": "Tighten the captured Zero script and pay off the missing armour"
+      "plain": "Tighten the captured Zero script and pay off the missing armour",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-25T12:02Z",
+        "by": "claudecode",
+        "plan": [
+          "Read mark and v02",
+          "Write v03",
+          "Update SCRIPT and SOURCES",
+          "Stranger read-aloud pass",
+          "Push and park for Chief"
+        ],
+        "note": "Mark read; IIS 85 never defines 'internal protection'; NHHC Wildcat page gives self-sealing tanks + pilot armor, NNAM F4"
+      },
+      "taskKeys": [
+        "WW2:026"
+      ]
     },
     {
       "id": "J7072",
