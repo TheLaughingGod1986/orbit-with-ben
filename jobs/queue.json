@@ -1,5 +1,5 @@
 {
-  "next_id": 7058,
+  "next_id": 7062,
   "jobs": [
     {
       "id": "J0886",
@@ -276786,6 +276786,133 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "done_ref": "2aafbad651"
+    },
+    {
+      "id": "J7058",
+      "title": "WW2 024 P-39: script draft v01 from the locked title and thumbnail",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The title and thumbnail are picked: \"The Fighter Built Around a 37mm Cannon\" with thumbnail A, 37MM CANNON (jobs/reviews/J7057/CHIEF_RULING.md). The script is written to them, not the other way round. Read first: studio/FORMULA.md, studio/RULES.md rules 1 to 7 and 13, 00_Brand/PLAYBOOK.md section 11, TOPIC_REVIEW.md (story order), 01_Script/SOURCES.md, 11_Upload-Package/THUMBS_TITLES_*.md, and 012 Liberty Ships' final narration for the tone that marked 9. The two Chief rulings on J7051 and J7054 show what sent the last two first drafts back: too short, and an opening that landed its picture late.\nWrite 01_Script/NARRATION_v01.txt (spoken words only) and SCRIPT.md (chapters, a named rule-5 picture or a planned drawing for every beat, the source row beside each fact).\n- Length: 18 to 21 minutes, about 14,500 to 17,000 characters. If the sourced story runs short, find more sourced story in the reports already listed; never pad.\n- First 30 seconds: 6 April 1939, Buffalo, the first flight of the XP-39. By 0:30 the viewer has seen the cannon barrel in the propeller hub and knows the plane was designed around that gun, with the engine behind the pilot.\n- One question by 0:45, no background before 1:00, main story moving by 1:00. Follow Robert J. Woods from start to end. The answer lands at 70 to 90% of the way through, then the film stops.\n- Do not say what the test pilot felt or did unless a source says it. TOPIC_REVIEW.md writes that scene more vividly than its sources do.\n- 'Tumbling': the NACA tests found no end-over-end tumbling; say what they did find. Pokryshkin's score is 'credited with', with the source, never as a checked count.\n- Told as scenes. One rounded figure at a time. Short words, people doing things. Every number, date, name and quotation has a SOURCES.md row with the exact quote and link. If a row is missing, find it or leave the line out.\n- The searched name, P-39 Airacobra, is in the first spoken minute. The last 10 to 15 seconds is one spoken line naming the next film and one reason to subscribe.\nFinish with a table: claims, their rows, and anything you could not source. Open a ww2 pull request and park it for the Chief's read. The writer does not mark it. Nothing is recorded: the topic score comes after 30 December. GBP 0.",
+      "ref": "",
+      "film": "024",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T04:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T04:42Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Draft the narration, sources matched line by line",
+      "due": "2026-12-29T12:00:00Z",
+      "kind": "script",
+      "plain": "Write the first draft of the script for the P-39 fighter film"
+    },
+    {
+      "id": "J7059",
+      "title": "WW2 024 P-39: independent facts check of the latest script draft",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Not for the agent that wrote J7058: Gemini first, then Codex. Take every number, date, name, quotation and description of an event in the latest NARRATION_vNN.txt and open the page its SOURCES.md row links to. PASS only if the quoted sentence is on that page and says what the narration says. Look hardest at the vivid lines (what people felt, saw or did): those are where invention creeps in. Write 01_Script/CLAIMS_CHECK_v01.md with PASS, SOFTEN (give the words) or CUT for each line. Do not rewrite the script. Pull request, parked for the Chief. GBP 0.",
+      "ref": "",
+      "film": "024",
+      "stage": "script",
+      "after": "J7058",
+      "eta_min": 60,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T04:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T04:42Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check each claim against its quoted source",
+      "due": "2026-12-30T18:00:00Z",
+      "kind": "facts",
+      "plain": "Check every fact in the P-39 fighter script against its source",
+      "hold": {
+        "type": "date",
+        "condition": "Gemini's allowance renews 26 December 19:15Z",
+        "check_at": "2026-12-26T19:20:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7060",
+      "title": "WW2 024 P-39: Chief's stranger read and script mark",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "Read the first 300 words as a stranger, then the first 1,200. Mark opening, question held, someone to follow, planted and paid off: 6 of 8 and no 0, or it goes back with the lines named. Then settle the facts check. The lock waits for the topic score after 30 December.",
+      "ref": "",
+      "film": "024",
+      "stage": "script",
+      "after": "J7059",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T04:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T04:42Z",
+          "by": "claude",
+          "what": "added for claude"
+        }
+      ],
+      "remaining_action": "Mark the script out of 8 and lock or return it",
+      "due": "2026-12-31T12:00:00Z",
+      "for": "claude",
+      "kind": "review",
+      "plain": "Mark the P-39 fighter script before it is recorded, and say what to improve"
+    },
+    {
+      "id": "J7061",
+      "title": "WW2 027 PBY Catalina: three thumbnails and one title each, before the script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The J7041 brief applied to film 027 (fourth in the J5436 order). Same rules: three different picture ideas, each from one full-size public-domain photograph, 0 to 3 words on a solid band, one arrow at most, checked at 168 px; one title each in the PLAYBOOK section 11 form, 50 characters or fewer, true to 01_Script/SOURCES.md; say for each what the first 30 seconds must show. The Bismarck pictures must be rule-5 clean: check the rights on each, not only the archive. Pull request, parked for the Chief's pick. No generated pictures. GBP 0.",
+      "ref": "",
+      "film": "027",
+      "stage": "thumbs",
+      "after": "J7058",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T04:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T04:42Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Three real-photo thumbnails, one title each",
+      "due": "2026-12-31T12:00:00Z",
+      "kind": "thumb",
+      "plain": "Make three thumbnails and a title for each for the Catalina film, before its script is written"
     }
   ],
   "focus": [
