@@ -275962,10 +275962,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 20,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "chief",
+      "since": "2026-12-25T08:30Z",
+      "eta": "2026-12-25T08:50Z",
       "created_by": "claude",
       "created_at": "2026-12-24T20:14Z",
       "result": "",
@@ -276024,6 +276024,11 @@
           "at": "2026-12-25T08:29Z",
           "by": "chief",
           "what": "reopened"
+        },
+        {
+          "at": "2026-12-25T08:30Z",
+          "by": "chief",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Parked for Chief to review and merge the records pull request",
@@ -276032,7 +276037,15 @@
       "plain": "Bring the tank general film's two-day numbers into our records",
       "taskKeys": [
         "WW2:010"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-25T08:30Z",
+        "by": "chief",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7046",
