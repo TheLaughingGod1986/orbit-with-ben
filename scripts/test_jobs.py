@@ -257,6 +257,32 @@ class BoardLink(unittest.TestCase):
                 studio.FILMS = old
 
 
+    def test_a_film_job_is_filed_under_the_channel_its_title_names(self):
+        # J7045 (25 Dec 2026): "WW2 010: import ..." with no repo was filed as an Orbit film 010, and every claim failed.
+        d = {"next_id": 1, "jobs": []}
+        add = lambda title, **k: jobs.do_add(d, title=title, needs="mini", body="", by="claude", at=T0, stage="upload", **k)
+        self.assertEqual(add("WW2 010: import the 48-hour Studio read", film="010")["repo"], "ww2")
+        self.assertEqual(add("HOS 011 Anesthesia: title", film="011", repo="owb")["repo"], "hos")
+        self.assertEqual(add("OWB 033 Uranus: upload", film="033")["repo"], "owb")
+        self.assertEqual(add("Uranus: upload", film="033")["repo"], "owb")
+        self.assertEqual(add("WW2 010: read", film="010", repo="ww2")["repo"], "ww2")
+
+    def test_a_film_with_no_board_folder_never_blocks_the_job(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            old, studio.FILMS = studio.FILMS, pathlib.Path(tmp)
+            try:
+                d = queue(("mini", "import a read", {"film": "010", "stage": "upload", "repo": "owb"}))
+                j = jobs.do_next(d, "cursor", {"mini"}, T0)
+                self.assertEqual(j["id"], "J0001")
+                self.assertTrue(jobs.on_board(j))
+                self.assertIsNone(jobs.board_claim(j, "cursor", T0))
+                self.assertIsNone(jobs.film_status_path(j))
+                jobs.check_board_completion(j, "")
+                jobs.board_release(j, "cursor", "review")
+                self.assertEqual(list(pathlib.Path(tmp).iterdir()), [])
+            finally:
+                studio.FILMS = old
+
     def test_foreign_qualified_identity_never_reads_or_writes_board(self):
         job = {"repo": "owb", "film": "WW2:003", "stage": "script"}
         with mock.patch.object(studio, "film_dir") as resolve, mock.patch.object(studio, "save") as save:

@@ -177,6 +177,11 @@ def do_add(data: dict, *, title: str, needs: str, body: str, by: str, at: dt.dat
         raise ValueError("Film production jobs require --film and --stage")
     if stage and stage not in studio.STAGES:
         raise ValueError(f"stage must be one of {', '.join(studio.STAGES)}")
+    if film and repo == channels.default():
+        # A film number belongs to the channel the title names. J7045 ("WW2 010: import ...") was filed under the default
+        # channel, so every claim looked for an Orbit film 010 and failed; it was first in line, and the Mini did
+        # nothing else for 50 minutes (25 Dec 2026).
+        repo = channels.of_job({"repo": repo, "title": title})
     if after and not find(data, after):
         raise ValueError(f"--after {after}: no such job")
     if not_before:
@@ -1389,8 +1394,21 @@ def on_board(job: dict) -> bool:
     return identity is not None and identity[0] == channels.board_channel()
 
 
-def board_claim(job: dict, agent: str, at: dt.datetime) -> str | None:
+def board_folder_missing(job: dict) -> bool:
+    """A board job whose film has no folder. It has no stage to claim, and that must never stop the job itself: a claim
+    that fails here fails for every worker, and the job stays first in line (J7045, 25 Dec 2026)."""
     if not on_board(job):
+        return False
+    try:
+        studio.film_dir(studio.FILMS, job["film"])
+    except SystemExit as err:
+        print(f"jobs: {job.get('id', '?')} has no stage board entry, so only the job is claimed ({err})", file=sys.stderr)
+        return True
+    return False
+
+
+def board_claim(job: dict, agent: str, at: dt.datetime) -> str | None:
+    if not on_board(job) or board_folder_missing(job):
         return None
     path = studio.film_dir(studio.FILMS, job["film"]) / "status.json"
     d = studio.load(path)
@@ -1408,7 +1426,7 @@ def board_claim(job: dict, agent: str, at: dt.datetime) -> str | None:
 
 
 def check_board_completion(job: dict, ref: str) -> None:
-    if not on_board(job) or not workflow.role_job(job):
+    if not on_board(job) or not workflow.role_job(job) or board_folder_missing(job):
         return
     record = studio.load(film_status_path(job))
     state = record.get("stages", {}).get(job["stage"], {}).get("state")
@@ -1417,7 +1435,7 @@ def check_board_completion(job: dict, ref: str) -> None:
 
 
 def board_release(job: dict, agent: str, state: str, ref: str = "") -> None:
-    if not on_board(job):
+    if not on_board(job) or board_folder_missing(job):
         return
     path = studio.film_dir(studio.FILMS, job["film"]) / "status.json"
     d = studio.load(path)
@@ -1479,7 +1497,7 @@ def with_git(apply, message: str, tries: int = 3):
 
 
 def film_status_path(job: dict):
-    return studio.film_dir(studio.FILMS, job["film"]) / "status.json" if on_board(job) else None
+    return studio.film_dir(studio.FILMS, job["film"]) / "status.json" if on_board(job) and not board_folder_missing(job) else None
 
 
 def show(job: dict) -> str:
@@ -1778,7 +1796,7 @@ def main(argv=None) -> int:
                     if err:
                         do_release(job, args.agent, f"board stage held: {err}", at)
                         return None, f"{job['id']}: the board stage is held ({err}); left open", touched
-                    touched.append(film_status_path(job))
+                    touched += [p for p in [film_status_path(job)] if p]
                 return job, None, touched
             job = find(data, args.id)
             if not job:
@@ -1863,7 +1881,7 @@ def main(argv=None) -> int:
                 if held:
                     board_release(job, held, "doing")
             if on_board(job):
-                touched.append(film_status_path(job))
+                touched += [p for p in [film_status_path(job)] if p]
             return job, None, touched
         except ValueError as e:
             return None, str(e), touched
