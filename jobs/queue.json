@@ -276004,14 +276004,19 @@
           "at": "2026-12-25T08:21Z",
           "by": "cursor",
           "what": "step 2 of 4 done: J6981 48h file refused as stale; J7062 window kept. eligibleWatchHours imported 18 to 81."
+        },
+        {
+          "at": "2026-12-25T08:21Z",
+          "by": "cursor",
+          "what": "step 3 of 4 done: field-order tests 18/18 PASS. Diff is eligibleWatchHours 18 to 81 plus J7045 evidence."
         }
       ],
-      "remaining_action": "Verifying rebuilt tracker files and field-order tests",
+      "remaining_action": "Opening a records-only pull request for the Chief to merge",
       "due": "2026-12-27T18:00:00Z",
       "kind": "assembly",
       "plain": "Bring the tank general film's two-day numbers into our records",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
         "at": "2026-12-25T08:21Z",
         "by": "cursor",
@@ -276021,7 +276026,7 @@
           "Verify rebuilt records",
           "Open records PR"
         ],
-        "note": "J6981 48h file refused as stale; J7062 window kept. eligibleWatchHours imported 18 to 81."
+        "note": "field-order tests 18/18 PASS. Diff is eligibleWatchHours 18 to 81 plus J7045 evidence."
       },
       "taskKeys": [
         "WW2:010"
