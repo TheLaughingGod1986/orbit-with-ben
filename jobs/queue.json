@@ -277170,13 +277170,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-25T06:42Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-25T06:41Z",
-      "result": "Waiting for: J7062 (Field Order History analytics read vmGsNriZV4g 48h, claimed by claudecode since 2026-12-25T06:42Z, step 0/4) has imported the strict 2026-12-22..2026-12-23 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2026-12-25T06:46Z: READS.md 48h row still pending / No matching dated Studio read; board.json impressions/ctr/testCompare null; studio_read.json has no vmGsNriZV4g entry; J6981 partial JSON from 24 Dec is unimported and omits testCompare)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-25T06:41Z",
@@ -277217,6 +277217,11 @@
           "at": "2026-12-25T06:45Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-25T07:15:00Z"
+        },
+        {
+          "at": "2026-12-25T06:55Z",
+          "by": "chief",
+          "what": "reopened: Chief review sweep 25 Dec 06:51Z: dependency met. J7062 is done (9316469c45) and the vmGsNriZV4g 48h read is on main: READS.md 48h row shows 53 impressions and 0% CTR, board impressions 53, studio_read.json has the 48h window. PR #2290 merged d0fe52528a, PR #2291 merged dc3210776e. Run the rules review."
         }
       ],
       "remaining_action": "Run the vmGsNriZV4g 48h rules review once J7062 finishes and its imported 22-23 Dec PT numbers land on main in channels/ww2/05_Analytics/READS.md, board.json and studio_read.json",
@@ -277230,25 +277235,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 1,
-        "of": 5,
-        "at": "2026-12-25T06:45Z",
-        "by": "macbook-2",
-        "plan": [
-          "Verify 48h Studio import",
-          "Read RULES, LEARNINGS and 48h numbers",
-          "Score open predictions",
-          "Edit RULES/LEARNINGS and open PR",
-          "Report on thread"
-        ]
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "J7062 (Field Order History analytics read vmGsNriZV4g 48h, claimed by claudecode since 2026-12-25T06:42Z, step 0/4) has imported the strict 2026-12-22..2026-12-23 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2026-12-25T06:46Z: READS.md 48h row still pending / No matching dated Studio read; board.json impressions/ctr/testCompare null; studio_read.json has no vmGsNriZV4g entry; J6981 partial JSON from 24 Dec is unimported and omits testCompare)",
-        "check_at": "2026-12-25T07:15:00Z"
-      }
+      "open_claim": true
     },
     {
       "id": "J7064",
