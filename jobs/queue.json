@@ -276258,9 +276258,14 @@
           "at": "2026-12-25T01:22Z",
           "by": "claudecode",
           "what": "step 4 of 7 done: Run 2: tmux finish failed at the NAS copy (EPERM); rerunning finish_v04.py under nohup, log ~/_desk/logs/J7050-finish2.log"
+        },
+        {
+          "at": "2026-12-25T01:25Z",
+          "by": "claudecode",
+          "what": "step 4 of 7 done: v04 copied to iCloud WW2 UAT (sha d2010c66, matches scratch). polish_gate on v04 at row 94 of 119; finish checks running"
         }
       ],
-      "remaining_action": "Checks on v04: finish script rerun under nohup (tmux could not write to the NAS), then picture_qa, gates, manifest and Ben's card",
+      "remaining_action": "Checks on v04 (finish rerun + polish_gate/picture_qa running under nohup), then manifest and Ben's card",
       "due": "2026-12-26T12:00:00Z",
       "kind": "assembly",
       "plain": "Fix two lines in the Ghost Army film that we have no source for, then put the corrected film on Ben's page",
@@ -276269,7 +276274,7 @@
       "progress": {
         "step": 4,
         "of": 7,
-        "at": "2026-12-25T01:22Z",
+        "at": "2026-12-25T01:25Z",
         "by": "claudecode",
         "plan": [
           "Brest voice take",
@@ -276280,7 +276285,7 @@
           "Files and sources",
           "Ben's watch card"
         ],
-        "note": "Run 2: tmux finish failed at the NAS copy (EPERM); rerunning finish_v04.py under nohup, log ~/_desk/logs/J7050-finish2.l"
+        "note": "v04 copied to iCloud WW2 UAT (sha d2010c66, matches scratch). polish_gate on v04 at row 94 of 119; finish checks running"
       },
       "taskKeys": [
         "WW2:013"
