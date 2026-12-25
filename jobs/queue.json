@@ -276161,10 +276161,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 150,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-25T00:45Z",
-      "eta": "2026-12-25T03:15Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T00:44Z",
       "result": "",
@@ -276198,6 +276198,11 @@
           "at": "2026-12-25T01:02Z",
           "by": "claudecode",
           "what": "step 4 of 7 done: v04 rendered: 27,263 frames, -15.6 LUFS; music re-laid from stems (repro of v02 bed bit-exact to 1161.6 s). Captions, chapters, card 16:03, end screen done. ww2 PR 626, handoff v02"
+        },
+        {
+          "at": "2026-12-25T01:02Z",
+          "by": "claudecode",
+          "what": "released: Steps 1-4 of 7 done (ww2 PR 626 branch j7050-cut-v04, handoff 07_Edit/J7050/HANDOFF_v02.md). tmux J7050-finish runs finish_v04.py: log ~/_desk/logs/J7050-finish.log, exit ~/_desk/logs/J7050-finish.done; it writes CUT_V04_RECEIPT.json in the ww2 worktree ~/_desk/J7050/ww2 and copies ghost_army_v04.mp4 to NAS J6649-master-v02. Next: read the receipt, picture_qa + gates, manifest_v04.py, Ben's card (step 7). Do not rerun the render."
         }
       ],
       "remaining_action": "Checks on v04 (running in tmux J7050-finish), then manifest v04 and Ben's card",
