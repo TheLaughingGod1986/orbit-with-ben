@@ -265772,6 +265772,11 @@
           "at": "2026-12-25T09:00Z",
           "by": "relay",
           "what": "condition verification queued: J7066"
+        },
+        {
+          "at": "2026-12-25T09:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-25T15:00:00Z"
         }
       ],
       "remaining_action": "Close J6908 after the Chief phone check so J6909 can pick",
@@ -265796,9 +265801,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Chief non-maker phone check is written: 05_Analytics/tests/panels/hos-136-trinity-thumbs/chief.md. Recommend launch A AIR ON FIRE?, test B MEASURED BY PAPER. J6908 is not closed yet because jobs.py next will not let chief claim it while the open reroute hides chief from the lane. Do not give it back to claudecode or gemini. PR #1275 stays open for J6909.",
-        "check_at": "2026-12-25T10:00:37+00:00",
-        "recheck_task": "J7066"
+        "condition": "MET (J7066, 25 Dec 09:03Z): 05_Analytics/tests/panels/hos-136-trinity-thumbs/chief.md is on main (commit 118ae30630), recommends launch A AIR ON FIRE?, test B MEASURED BY PAPER, no fix needed. Chief to close J6908 (do not give it back to claudecode or gemini). PR #1275 stays open for J6909.",
+        "check_at": "2026-12-25T15:00:00Z",
+        "last_recheck": "J7066",
+        "checked_at": "2026-12-25T09:02:08+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-24T22:32Z"
     },
