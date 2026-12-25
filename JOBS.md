@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7059 | mini | blocked | – | – | 024 script · facts · WW2 024 P-39: independent facts check of the latest script draft |  |
 | J7060 | cloud | open (after J7059) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7067 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7072 | mini | claimed | macbook-2 | 2026-12-25T16:49Z | 024 script · script · WW2 024 P-39: script draft v03, rewritten around one question and named people |  |
+| J7072 | mini | open (after J7071) | – | – | 024 script · script · WW2 024 P-39: script draft v03, rewritten around one question and named people |  |
 | J7073 | mini | claimed | claudecode | 2026-12-25T15:45Z | 029 upload · studio · OWB 029 Betelgeuse: make Ben's approved 15-second trim in Studio |  |
 
 Recently finished:
