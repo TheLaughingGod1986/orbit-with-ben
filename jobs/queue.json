@@ -1,5 +1,5 @@
 {
-  "next_id": 7066,
+  "next_id": 7067,
   "jobs": [
     {
       "id": "J0886",
@@ -265767,6 +265767,11 @@
           "at": "2026-12-24T22:32Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-25T09:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J7066"
         }
       ],
       "remaining_action": "Close J6908 after the Chief phone check so J6909 can pick",
@@ -265792,7 +265797,8 @@
       "hold": {
         "type": "input",
         "condition": "Chief non-maker phone check is written: 05_Analytics/tests/panels/hos-136-trinity-thumbs/chief.md. Recommend launch A AIR ON FIRE?, test B MEASURED BY PAPER. J6908 is not closed yet because jobs.py next will not let chief claim it while the open reroute hides chief from the lane. Do not give it back to claudecode or gemini. PR #1275 stays open for J6909.",
-        "check_at": "2026-12-25T09:00:00Z"
+        "check_at": "2026-12-25T10:00:37+00:00",
+        "recheck_task": "J7066"
       },
       "escalated_at": "2026-12-24T22:32Z"
     },
@@ -270709,13 +270715,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T09:24Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-24T09:24Z",
-      "result": "Waiting for: Daily Orbit With Ben comments check starts at 09:00 London on 25 December 2026",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T09:24Z",
@@ -270736,25 +270742,16 @@
           "at": "2026-12-24T09:24Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-25T09:00:00Z"
+        },
+        {
+          "at": "2026-12-25T09:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-25T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read unanswered viewer comments after tomorrow's daily start time",
       "kind": "studio",
-      "plain": "Read new Orbit With Ben comments and answer simple questions and thanks",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-24T09:24Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily Orbit With Ben comments check starts at 09:00 London on 25 December 2026",
-        "check_at": "2026-12-25T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read new Orbit With Ben comments and answer simple questions and thanks"
     },
     {
       "id": "J6975",
@@ -277597,6 +277594,37 @@
         ],
         "note": "Read Orbit 155 rows (9223) and HOS 58 rows (9460), channel IDs checked"
       }
+    },
+    {
+      "id": "J7066",
+      "title": "Verify condition for J6908",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6908: Chief non-maker phone check is written: 05_Analytics/tests/panels/hos-136-trinity-thumbs/chief.md. Recommend launch A AIR ON FIRE?, test B MEASURED BY PAPER. J6908 is not closed yet because jobs.py next will not let chief claim it while the open reroute hides chief from the lane. Do not give it back to claudecode or gemini. PR #1275 stays open for J6909.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6908 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-25T09:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T09:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Close J6908 after the Chief phone check so J6909 can pick",
+      "kind": "review",
+      "recheck_of": "J6908",
+      "due": "2026-12-25T10:00:37+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
