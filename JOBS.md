@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7027, J7050, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7027, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -105,7 +105,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7038 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: launch readback, pinned comment and Facebook link |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
 | J7045 | mini | blocked | – | – | 010 upload · assembly · WW2 010: import the 48-hour Studio read into the tracker |  |
-| J7050 | mini | claimed | claudecode | 2026-12-25T03:51Z | 013 edit · assembly · WW2 013 Ghost Army: cut v04 without the two unsourced shell lines |  |
 | J7051 | mini | blocked | claudecode | – | 028 script · script · WW2 028 B-17 ball turret: script draft v01 from the locked title and thumbnail |  |
 | J7052 | mini | blocked | – | – | 028 script · facts · WW2 028 B-17 ball turret: independent facts check of script v01 |  |
 | J7053 | cloud | open (after J7052) | – | – | 028 script · for claude · review · WW2 028 B-17 ball turret: Chief's stranger read and script mark |  |
@@ -116,6 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J7050 done: WW2 013 Ghost Army: cut v04 without the two unsourced shell lines (Cut v04 done: ghost_army_v04.mp4 on NAS J6649-master-v02 (sha d2010c66), checks in CUT_V04_RECEIPT.json, no new gate findings vs v02, PACKAGE_MANIFEST_v04.json, card WW2:013 on J7027 at v04 (plays, shows once). ww2 PR 626 (check pass) + OWB PR 2288 for Chief merge. v03 watch copy not retired (retire tool would delete 4 other copies instead; store 6.24 GB < 7 GB).)
 - J7049 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (0 fixes, no PR. 57 public + 1 scheduled (013 Darwin bJkyjRru668, 31 Dec), all checks pass; Studio 23/23 unchanged apart from the new Darwin video, whose end screen checks out; channel:audit 0 errors. Evidence ~/_desk/J7049/report.md)
 - J7048 done: Verify condition for J7016 (Condition for J7016 not yet closed: J7020 verdict written in HOS PR #1342 (OPEN, CI green): P1:09 KEEP, P1:11 KEEP (7/7 KEEP with J7017 #1340), but J7020 still claimed by gemini and not done, #1342 unmerged. J7016 kept blocked, wait --recheck J7048 recorded, check-at 2026-12-24T22:15Z. Once J7020 done + #1342 merged, Chief reopens J7016 (no fallback stills needed).)
 - J7047 done: Verify condition for J6790 (Condition NOT met: J6790 (WW2 021 Atlantic Wall diagrams) stays set aside per jobs/reviews/J6790/CHIEF_RULING.md (24 Dec); no later Chief decision reopens 021. Recorded wait J6790 --type input --recheck J7047, check-at 2027-01-31T09:00Z (commit ceb87adb20, last_recheck=J7047). No reopen, no spend, no YouTube change.)
@@ -125,4 +125,3 @@ Recently finished:
 - J7042 done: Relay: read stated reset times; missed-run alarm says when it could not check (Closed after Chief ruling 118ae30630 (PASS; PR #2287 merged 57ad390c74 on main). Rechecked 24 Dec 23:5xZ: test_missed_runs 23 passed; stated_reset reads 'Resets in 48h41m20s' and 'try again at Dec 26th, 2026 10:06 PM'. No new code.)
 - J7041 done: WW2 026 Akutan Zero: three thumbnails and one title each, before the script (Chief PASS 24 Dec (jobs/reviews/J7041/CHIEF_RULING.md, 8a4633bde2): pick thumbnail A 'UPSIDE DOWN' (NH 82481) with title 'The Zero Built Without Armor, Found Upside Down'. B is the second. C not used. ww2 PR #624 merged 3fcf4fbc1a9c. GBP 0, no YouTube change.)
 - J7040 done: WW2 028 B-17 ball turret: three thumbnails and one title each, before the script (Chief PASS 24 Dec (jobs/reviews/J7040/CHIEF_RULING.md, f4c7c046de): pick thumbnail A 'MAN INSIDE' (NARA 204843302) with title 'The Gun Turret Built to Hang Under a Bomber'. B is the second. C not used. ww2 PR #622 merged c0f45acc9fb4. GBP 0, no YouTube change.)
-- J7026 done: WW2 019 P-38: take ccoolnATNbw off its 29 December go-public time (ccoolnATNbw unscheduled 2026-12-24T20:06Z by Data API part=status: Private, no publishAt (old 2026-12-29T17:00:00Z); API + FOH Studio 9222 reload read back (Altered content Yes, not MFK, listing untouched). Only K3N5lNolnPs 26 Dec still scheduled. No Buffer post existed. Records: ww2-channel PR #620 (UPLOADS.json unscheduled row, 019 status air 2 Jan provisional), data-only, open for Chief merge. Thread: issues/2029#issuecomment-8044993818. Evidence ~/_desk/J7026cc.)
