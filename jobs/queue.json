@@ -264091,7 +264091,7 @@
       "stage": "upload",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -264103,19 +264103,18 @@
           "at": "2026-12-23T14:48Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-25T08:10Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-25T08:10:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "HOS 128, 136 and 137: first lane checks by the YouTube Data API",
       "due": "2026-12-26T12:00:00Z",
       "kind": "studio",
       "plain": "Counts the rival films out this week for the next three History of Science films",
-      "mini_only": true,
-      "hold": {
-        "type": "date",
-        "condition": "The YouTube Data API allowance renews at 08:00Z on 25 December, after the Uranus, Darwin and Liberty Ships checks on the 24th",
-        "check_at": "2026-12-25T08:10:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J6895",
