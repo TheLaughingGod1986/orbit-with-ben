@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7053 | cloud | open (after J7052) | – | – | 028 script · for claude · review · WW2 028 B-17 ball turret: Chief's stranger read and script mark |  |
 | J7055 | mini | blocked | – | – | 026 script · facts · WW2 026 captured Japanese Zero: independent facts check of script v01 |  |
 | J7056 | cloud | open (after J7055) | – | – | 026 script · for claude · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
-| J7057 | mini | claimed | claudecode | 2026-12-25T04:00Z | 024 thumbs · thumb · WW2 024 P-39: three thumbnails and one title each, before the script |  |
+| J7057 | mini | blocked | claudecode | – | 024 thumbs · thumb · WW2 024 P-39: three thumbnails and one title each, before the script |  |
 
 Recently finished:
 
