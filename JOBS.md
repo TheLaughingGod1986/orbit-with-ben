@@ -77,7 +77,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6909 | cloud | open (after J6908) | – | – | 136 thumbs · for claude · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
 | J6920 | mini | blocked | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
-| J6934 | mini | claimed | chief | 2026-12-25T08:48Z | 012  · facts · Liberty Ships: written forecast and two lists of ten likely neighbour videos before release |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
 | J6963 | mini | blocked | claudecode | – | 136 edit · qa · HOS 136 Trinity: early film score on the cut without music (cut_v02) |  |
 | J6974 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
