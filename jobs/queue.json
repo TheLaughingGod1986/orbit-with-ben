@@ -276855,9 +276855,14 @@
           "at": "2026-12-25T04:55Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-25T04:55Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Write script v02 from Chief FIX jobs/reviews/J7058/CHIEF_RULING.md, then park v02 for the Chief's read",
+      "remaining_action": "Writing script v02 from the Chief's three FIX notes",
       "due": "2026-12-29T12:00:00Z",
       "kind": "script",
       "plain": "Write the first draft of the script for the P-39 fighter film",
@@ -276874,11 +276879,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-25T04:55Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fix opening to 70 words",
+          "Fix two unsourced lines",
+          "Update SCRIPT.md + table",
+          "Push PR and park for Chief"
+        ]
       }
     },
     {
