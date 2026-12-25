@@ -108,13 +108,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7053 | cloud | open (after J7052) | – | – | 028 script · for claude · review · WW2 028 B-17 ball turret: Chief's stranger read and script mark |  |
 | J7055 | mini | blocked | – | – | 026 script · facts · WW2 026 captured Japanese Zero: independent facts check of script v01 |  |
 | J7056 | cloud | open (after J7055) | – | – | 026 script · for claude · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
-| J7058 | mini | claimed | claudecode | 2026-12-25T07:14Z | 024 script · script · WW2 024 P-39: script draft v01 from the locked title and thumbnail |  |
 | J7059 | mini | blocked | – | – | 024 script · facts · WW2 024 P-39: independent facts check of the latest script draft |  |
 | J7060 | cloud | open (after J7059) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7061 | mini | open (after J7058) | – | – | 027 thumbs · thumb · WW2 027 PBY Catalina: three thumbnails and one title each, before the script |  |
 
 Recently finished:
 
+- J7058 done: WW2 024 P-39: script draft v01 from the locked title and thumbnail (Closed per Chief ruling jobs/reviews/J7058/CHIEF_RULING_v02.md (8e52b53034): PASS of WW2 024 script v02 against the FIX notes. ww2 PR #630 left open at 603a3a1, not merged; v02 not rewritten. J7059 checks v02 next; J7061 may start. Nothing recorded. GBP 0.)
 - J7057 done: WW2 024 P-39: three thumbnails and one title each, before the script (Chief pick A: LoC 8e02409, 37MM CANNON, title The Fighter Built Around a 37mm Cannon. Ruling jobs/reviews/J7057/CHIEF_RULING.md 2aafbad651. ww2 PR #629 merged 9c2281f327a8. B is the second. C not used. GBP 0.)
 - J7054 done: WW2 026 captured Japanese Zero: script draft v01 from the locked title and thumbnail (Closed on the Chief PASS of WW2 026 script v02 against the FIX notes (jobs/reviews/J7054/CHIEF_RULING_v02.md, 98c57d400e). v02 not rewritten. ww2 PR #628 left open, not merged. J7055 checks the v02 text; J7057 may start now. Nothing recorded, no upload, GBP 0.)
 - J7051 done: WW2 028 B-17 ball turret: script draft v01 from the locked title and thumbnail (Closed per Chief ruling jobs/reviews/J7051/CHIEF_RULING_v02.md (65d7e49cba): v02 draft PASS against the FIX notes (not a facts-check PASS or lock). ww2 PR #627 left open at 4311e20, not merged. Next: J7052 facts check of v02 (Gemini hold to 2026-12-26T19:20Z); J7054 WW2 026 script may start. Nothing recorded, GBP 0.)
@@ -124,4 +124,3 @@ Recently finished:
 - J7047 done: Verify condition for J6790 (Condition NOT met: J6790 (WW2 021 Atlantic Wall diagrams) stays set aside per jobs/reviews/J6790/CHIEF_RULING.md (24 Dec); no later Chief decision reopens 021. Recorded wait J6790 --type input --recheck J7047, check-at 2027-01-31T09:00Z (commit ceb87adb20, last_recheck=J7047). No reopen, no spend, no YouTube change.)
 - J7046 done: Verify condition for J5678 (J5678 condition NOT MET: J7016 blocked, 5/7 stills KEEP (J7017), P1:09/P1:11 t2 await J7020 (gemini, claimed), slow pushes not built. wait --recheck J7046 recorded, next check 22:00Z.)
 - J7044 done: Board: redeploy the site so Ben's taps post to studio thread #2283 (Board redeployed: Cloudflare Pages prod deployment 40a55577 (main, src 3a2898a); live version c163ee1fddfcff1d matches build; /, /tracker, /ai, /api/checks 200, /board 302, noindex; deployed checks.js routes OWB/WW2 to 2283. No test tap. #2029 has no [Ben] comment after 20:14Z (only Chief move notice 8045118460), nothing to copy. GBP 0.)
-- J7043 done: Verify condition for J5678 (Not met on 24 December (J7016 is still waiting for J7020). J5678's hold stands; look again on 28 December.)
