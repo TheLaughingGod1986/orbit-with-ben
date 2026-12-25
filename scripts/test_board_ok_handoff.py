@@ -321,5 +321,59 @@ class BoardOK(unittest.TestCase):
                 self.assertEqual(actions[0]['op'], 'skip')
 
 
+class MissedOK(unittest.TestCase):
+    """25 Dec 2026: three OKs from Ben on replacement cuts sat unseen for two days, and he was asked again."""
+
+    def setUp(self):
+        j = {"id": "J6717", "status": "blocked", "title": "P-38 tighter cut", "kind": "assembly", "repo": "ww2",
+             "film": "019", "history": [], "hold": {"type": "ben", "condition": "Ben watches v02b"}}
+        J.do_awaits(j, "chief", NOW, what="Watch the shorter P-38 film", file="p38_v02b.mp4", version="v02b",
+                    card="WW2:019", vtype="long")
+        self.data = {"next_id": 7000, "jobs": [j]}
+
+    def tick(self, minutes=60, **over):
+        at = (NOW - dt.timedelta(minutes=minutes)).isoformat()
+        return {"WW2-019": {"verdict": "ok", "version": "v02b", "at": at, **over}}
+
+    def find(self, checks):
+        return ad.missed_oks(self.data["jobs"], checks, now=NOW)
+
+    def test_an_ok_nobody_carries_becomes_one_chief_job(self):
+        acts = self.find(self.tick())
+        self.assertEqual([a["job"] for a in acts], ["J6717"])
+        made = ad.apply_actions(self.data, acts, agent="relay", at=NOW)
+        job = self.data["jobs"][-1]
+        self.assertEqual(made, [job["id"]])
+        self.assertEqual((job["kind"], job["repo"], job["status"]), ("chief", "ww2", "open"))
+        self.assertIn("Do not ask Ben again", job["body"])
+        self.assertEqual(self.data["jobs"][0]["status"], "blocked")   # it releases nothing itself
+        self.assertEqual(self.find(self.tick()), [])                  # once per tap
+        self.assertEqual(ad.apply_actions(self.data, acts, agent="relay", at=NOW), [])
+
+    def test_no_job_for_a_new_other_handled_or_carried_ok(self):
+        self.assertEqual(self.find({}), [])
+        self.assertEqual(self.find(self.tick(minutes=5)), [])
+        self.assertEqual(self.find(self.tick(version="v01d")), [])
+        self.assertEqual(self.find(self.tick(verdict="change")), [])
+        self.assertEqual(self.find(self.tick(handled=True)), [])
+        self.data["jobs"].append({"id": "J7028", "status": "open", "title": "release", "repo": "ww2", "history": [],
+                                  "approved_from": {"job": "J6717", "version": "v02b"}})
+        self.assertEqual(self.find(self.tick()), [])
+        self.data["jobs"][-1]["status"] = "cancelled"
+        self.assertEqual(len(self.find(self.tick())), 1)
+
+    def test_a_finished_jobs_ask_counts_for_three_days(self):
+        self.data["jobs"][0]["status"] = "done"
+        self.assertEqual(len(self.find(self.tick())), 1)
+        self.assertEqual(self.find(self.tick(minutes=4 * 24 * 60)), [])
+
+    def test_run_plans_it_from_the_saved_ticks(self):
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "jobs").mkdir()
+            (Path(d) / "jobs" / "queue.json").write_text(json.dumps(self.data))
+            got = ad.run(root=Path(d), at=NOW, videos=[], checks=self.tick())
+        self.assertEqual([a["op"] for a in got["actions"]], ["chief"])
+
+
 if __name__ == '__main__':
     unittest.main()
