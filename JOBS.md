@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7060 | cloud | open (after J7059) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7062 | mini | blocked | claudecode | – | studio · Field Order History analytics read vmGsNriZV4g 48h |  |
 | J7063 | mini | blocked | macbook-2 | – | review · Field Order History rules review vmGsNriZV4g 48h |  |
-| J7064 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-25 |  |
+| J7064 | mini | claimed | claudecode | 2026-12-25T08:47Z | studio · Field Order History channel totals read 2026-12-25 |  |
 
 Recently finished:
 
