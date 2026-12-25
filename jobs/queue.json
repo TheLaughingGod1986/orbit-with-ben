@@ -278402,13 +278402,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-25T12:46Z",
-      "eta": "2026-12-25T13:46Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T11:43Z",
-      "result": "",
+      "result": "Waiting for: Studio trim (saved 12:34Z 25 Dec, Cut 0:22.000-0:37.300) still processing at 12:49Z; API duration still PT9M3S. Recheck after 14:45Z: if API reads ~8:47 follow ~/_desk/J7073cc/HANDOFF.md steps 1-4 (captions, chapters, end screen/card, read-back). DO NOT CUT AGAIN.",
       "history": [
         {
           "at": "2026-12-25T11:43Z",
@@ -278469,9 +278469,19 @@
           "at": "2026-12-25T12:47Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: 12:49Z: Studio editor still says 'Video editing is in progress'; API still PT9M3S, Private, publishAt 2027-01-06T18:00Z. Trim saved 12:34Z, not re-cut."
+        },
+        {
+          "at": "2026-12-25T12:47Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Studio trim (saved 12:34Z 25 Dec, Cut 0:22.000-0:37.300) still processing at 12:49Z; API duration still PT9M3S. Recheck after 14:45Z: if API reads ~8:47 follow ~/_desk/J7073cc/HANDOFF.md steps 1-4 (captions, chapters, end screen/card, read-back). DO NOT CUT AGAIN."
+        },
+        {
+          "at": "2026-12-25T12:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-25T14:45:00Z"
         }
       ],
-      "remaining_action": "Wait for Studio trim processing, then captions, chapters, end screen, read-back",
+      "remaining_action": "After processing: captions, chapters, end screen, read-back, status.json",
       "due": "2027-01-02T12:00:00Z",
       "kind": "studio",
       "plain": "Take 15 slow seconds out of the Betelgeuse film, as Ben approved",
@@ -278498,7 +278508,13 @@
       },
       "taskKeys": [
         "OWB:029"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "Studio trim (saved 12:34Z 25 Dec, Cut 0:22.000-0:37.300) still processing at 12:49Z; API duration still PT9M3S. Recheck after 14:45Z: if API reads ~8:47 follow ~/_desk/J7073cc/HANDOFF.md steps 1-4 (captions, chapters, end screen/card, read-back). DO NOT CUT AGAIN.",
+        "check_at": "2026-12-25T14:45:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
