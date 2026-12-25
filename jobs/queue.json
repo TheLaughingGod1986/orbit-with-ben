@@ -275989,20 +275989,33 @@
           "at": "2026-12-25T08:20Z",
           "by": "cursor",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-25T08:20Z",
+          "by": "cursor",
+          "what": "step 0 of 4 done: Claimed; 48h window already imported by J7062"
         }
       ],
-      "remaining_action": "Import one saved read",
+      "remaining_action": "Checking whether the Hobart 48-hour read is already in the tracker",
       "due": "2026-12-27T18:00:00Z",
       "kind": "assembly",
       "plain": "Bring the tank general film's two-day numbers into our records",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-25T08:20Z",
         "by": "cursor",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check brief and tracker",
+          "Import remaining figures",
+          "Verify rebuilt records",
+          "Open records PR"
+        ],
+        "note": "Claimed; 48h window already imported by J7062"
+      },
+      "taskKeys": [
+        "WW2:010"
+      ]
     },
     {
       "id": "J7046",
