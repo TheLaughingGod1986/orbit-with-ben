@@ -279074,19 +279074,28 @@
           "at": "2026-12-25T19:59Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-25T19:59Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Make the four changes and push draft 4",
+      "remaining_action": "Writing narration v04 with the four marked changes",
       "due": "2026-12-26T18:00:00Z",
       "kind": "script",
       "plain": "Make four small fixes to the P-39 script, one of them a fact viewers would catch",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-25T19:57Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 4,
+        "at": "2026-12-25T19:59Z",
+        "by": "claudecode",
+        "plan": [
+          "Read marks and v03",
+          "Write NARRATION_v04",
+          "Update SCRIPT.md and SOURCES.md",
+          "Push to PR 630 and finish"
+        ]
       },
       "rerouted_from": {
         "needs": "mini",
@@ -279095,7 +279104,10 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "taskKeys": [
+        "WW2:024"
+      ]
     }
   ],
   "focus": [
