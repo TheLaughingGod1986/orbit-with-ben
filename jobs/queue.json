@@ -266673,9 +266673,14 @@
           "at": "2026-12-25T11:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-25T11:47Z",
+          "by": "claudecode",
+          "what": "step 0 of 8 done: Run 1: no earlier upload found (no notes, UPLOADS.json has only oASsmqZfWU4). Hashing v07b master."
         }
       ],
-      "remaining_action": "Upload Uranus v07b as a new Private video, then swap the Sunday slot",
+      "remaining_action": "Read the live state of oASsmqZfWU4",
       "due": "2026-12-26T20:00:00Z",
       "kind": "studio",
       "plain": "Uploads the improved Uranus film in place of the old one, only once Ben has said OK",
@@ -266697,12 +266702,24 @@
       "urgent": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-25T11:46Z",
+        "of": 8,
+        "at": "2026-12-25T11:47Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live old video",
+          "Package manifest + dry run",
+          "Upload new Private",
+          "Set up new video",
+          "Swap the slot",
+          "Social posts",
+          "Status + thread",
+          "Result + links"
+        ],
+        "note": "Run 1: no earlier upload found (no notes, UPLOADS.json has only oASsmqZfWU4). Hashing v07b master."
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J6921",
