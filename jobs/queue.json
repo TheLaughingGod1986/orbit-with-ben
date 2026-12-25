@@ -278444,9 +278444,14 @@
           "at": "2026-12-25T12:32Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Before state read last run (~/_desk/J7073cc/before_api.json); checking master fps now"
+        },
+        {
+          "at": "2026-12-25T12:34Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Cut saved 25 Dec ~12:50Z in Studio Trim: 0:22:00-0:37:09 frames at 30 fps (=0:22.000-0:37.300, master v03b r_frame_rate 30/1). Confirm dialog showed new length 8:46, no test warning. Studio now says 'Video editing is in progress'."
         }
       ],
-      "remaining_action": "Confirm the frame rate, then make the 0:22.000-0:37.300 cut in Studio",
+      "remaining_action": "Wait for Studio to finish processing the edit, then fix captions, chapters and end screen",
       "due": "2027-01-02T12:00:00Z",
       "kind": "studio",
       "plain": "Take 15 slow seconds out of the Betelgeuse film, as Ben approved",
@@ -278465,9 +278470,9 @@
         "okRef": "7971055110"
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-25T12:32Z",
+        "at": "2026-12-25T12:34Z",
         "by": "claudecode",
         "plan": [
           "Read Studio + API before state",
@@ -278476,7 +278481,7 @@
           "Re-time captions, chapters, end screen",
           "Read back, records, report"
         ],
-        "note": "Before state read last run (~/_desk/J7073cc/before_api.json); checking master fps now"
+        "note": "Cut saved 25 Dec ~12:50Z in Studio Trim: 0:22:00-0:37:09 frames at 30 fps (=0:22.000-0:37.300, master v03b r_frame_rate "
       },
       "taskKeys": [
         "OWB:029"
