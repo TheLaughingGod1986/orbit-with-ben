@@ -70,8 +70,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6883 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
 | J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
-| J6908 | mini | open | – | – | 136 thumbs · for cursor · review · HOS 136 Trinity: non-maker phone check of 3 thumbnails (J6886, PR #1275) |  |
-| J6909 | cloud | open (after J6908) | – | – | 136 thumbs · for claude · chief · HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
 | J6920 | mini | blocked | – | – | 033 upload · studio · OWB 033 Uranus v07b: upload as a new Private video and swap the Sunday slot |  |
 | J6936 | mini | blocked | – | – | assembly · Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's |  |
@@ -104,11 +102,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7056 | cloud | open (after J7055) | – | – | 026 script · for claude · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
 | J7059 | mini | blocked | – | – | 024 script · facts · WW2 024 P-39: independent facts check of the latest script draft |  |
 | J7060 | cloud | open (after J7059) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
-| J7066 | mini | blocked | claudecode | – | review · Verify condition for J6908 |  |
 | J7067 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7068 | mini | open | – | – | 128 upload · listing · HOS 128 Edison and Tesla: listing package ready for the final cut |  |
+| J7069 | mini | open | – | – | 022 upload · listing · WW2 022 Yamato: listing package for cut v02 |  |
 
 Recently finished:
 
+- J7066 done: Verify condition for J6908 (Condition met: J6908's phone check is on main and J6908 is closed.)
 - J7065 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (25 OWB + 10 HOS longs, 112 OWB + 46 HOS Shorts (faeb4c7845). CTR hits vs 4%: OWB 5/25 (7WOH8YGkPgU 6.8, 6bbbvfCx6zY 5.0, h8HGfyShEHI 5.0, Js6EQJ8qDi8 4.8, -jmMROGoZCM 4.7); HOS 7/10 (wwcjcFfC-5M 16.0, wiyfRnsTfTY 9.5, VbPubYd6Fbs 7.5, YqCWYlv_LCY 6.6, _C92tIJCk8A 6.0, uAomPaOBrM8 5.9, ETynHpIYLeY 5.1). OhdDVA9kWBk (HOS) still no views, left out. Read-only, GBP 0.)
 - J7064 done: Field Order History channel totals read 2026-12-25 (Chief PASS: FOH channel totals match Studio Lifetime screenshot, 3 subscribers and 235.8 watch hours (2.9 below 24 Dec, recorded as shown). Ruling jobs/reviews/J7064/CHIEF_RULING.md 9884b9a3e4. PR #2291 merged dc3210776e after resolving the readAt conflict; J7062 vmGsNriZV4g 48h window kept. GBP 0.)
 - J7063 done: Field Order History rules review vmGsNriZV4g 48h (Closed on Chief PASS (jobs/reviews/J7063/CHIEF_RULING.md a65a6ae426). ww2 PR #632 merged ba8125b0ba86 at reviewed head a782164725: Rule 8 defines too little data for the CTR trigger as under 100 stranger impressions with a daily re-read; LEARNINGS row 66; open predictions left for the 7-day read. No title/thumbnail/schedule change to Hobart's (vmGsNriZV4g). GBP 0, no YouTube change.)
@@ -118,4 +118,3 @@ Recently finished:
 - J7057 done: WW2 024 P-39: three thumbnails and one title each, before the script (Chief pick A: LoC 8e02409, 37MM CANNON, title The Fighter Built Around a 37mm Cannon. Ruling jobs/reviews/J7057/CHIEF_RULING.md 2aafbad651. ww2 PR #629 merged 9c2281f327a8. B is the second. C not used. GBP 0.)
 - J7054 done: WW2 026 captured Japanese Zero: script draft v01 from the locked title and thumbnail (Closed on the Chief PASS of WW2 026 script v02 against the FIX notes (jobs/reviews/J7054/CHIEF_RULING_v02.md, 98c57d400e). v02 not rewritten. ww2 PR #628 left open, not merged. J7055 checks the v02 text; J7057 may start now. Nothing recorded, no upload, GBP 0.)
 - J7051 done: WW2 028 B-17 ball turret: script draft v01 from the locked title and thumbnail (Closed per Chief ruling jobs/reviews/J7051/CHIEF_RULING_v02.md (65d7e49cba): v02 draft PASS against the FIX notes (not a facts-check PASS or lock). ww2 PR #627 left open at 4311e20, not merged. Next: J7052 facts check of v02 (Gemini hold to 2026-12-26T19:20Z); J7054 WW2 026 script may start. Nothing recorded, GBP 0.)
-- J7050 done: WW2 013 Ghost Army: cut v04 without the two unsourced shell lines (Cut v04 done: ghost_army_v04.mp4 on NAS J6649-master-v02 (sha d2010c66), checks in CUT_V04_RECEIPT.json, no new gate findings vs v02, PACKAGE_MANIFEST_v04.json, card WW2:013 on J7027 at v04 (plays, shows once). ww2 PR 626 (check pass) + OWB PR 2288 for Chief merge. v03 watch copy not retired (retire tool would delete 4 other copies instead; store 6.24 GB < 7 GB).)

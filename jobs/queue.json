@@ -1,5 +1,5 @@
 {
-  "next_id": 7068,
+  "next_id": 7070,
   "jobs": [
     {
       "id": "J0886",
@@ -265799,13 +265799,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-23T17:09Z",
-      "result": "",
+      "result": "Phone check written by Grok Bot, who did not make the thumbnails: 05_Analytics/tests/panels/hos-136-trinity-thumbs/chief.md. Launch A, test B, no fix.",
       "history": [
         {
           "at": "2026-12-23T17:09Z",
@@ -265863,7 +265863,7 @@
           "what": "rerouted to cursor: Chief cannot claim this reopened review: the open reroute hides chief from the review lane. Phone check is already written at 05_Analytics/tests/panels/hos-136-trinity-thumbs/chief.md (118ae30630): launch A AIR ON FIRE?, test B MEASURED BY PAPER, no fix. Cursor is a non-maker. Do not redo the check and do not hand it to claudecode or gemini. Close J6908 with that result so J6909 can pick. PR #1275 stays open for J6909. Then close J7066."
         }
       ],
-      "remaining_action": "Close J6908 after the Chief phone check so J6909 can pick",
+      "remaining_action": "",
       "due": "2026-12-30T18:00:00Z",
       "kind": "review",
       "plain": "Checks the three Trinity thumbnails at phone size beside top performers and recommends one to launch and one to test",
@@ -265875,7 +265875,6 @@
         "by": ""
       },
       "open_claim": true,
-      "escalated_at": "2026-12-24T22:32Z",
       "progress": {
         "step": 0,
         "of": 3,
@@ -265884,7 +265883,8 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "for": "cursor"
+      "for": "cursor",
+      "done_at": "2026-12-25T11:33Z"
     },
     {
       "id": "J6909",
@@ -265897,13 +265897,13 @@
       "stage": "thumbs",
       "after": "J6908",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-23T17:09Z",
-      "result": "",
+      "result": "Chief pick 25 Dec: launch A (AIR ON FIRE?), test B (MEASURED BY PAPER). HOS PR #1275 merged with 08_Thumbnail/CHIEF_PICK_v01.md. The pick rests on J6908's phone check; the cloud Chief has not seen the full-size files.",
       "history": [
         {
           "at": "2026-12-23T17:09Z",
@@ -265916,12 +265916,12 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "HOS 136 Trinity: Chief thumbnail pick and PR #1275 merge",
+      "remaining_action": "",
       "due": "2026-12-31T18:00:00Z",
       "for": "claude",
       "kind": "chief",
       "plain": "Chief picks the Trinity thumbnail to launch and to test, then merges the records",
-      "escalated_at": "2026-12-23T18:31Z"
+      "done_at": "2026-12-25T11:33Z"
     },
     {
       "id": "J6910",
@@ -277717,13 +277717,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-25T09:01Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-25T09:00Z",
-      "result": "parked for Chief: J6908 condition MET. chief.md on main (118ae30630) recommends launch A, test B, no fix. Recheck recorded on J6908 (196762b130). Reopen is Chief-only and the brief bars handing J6908 back to claudecode/gemini. Chief run: jobs.py reopen J6908 --agent chief --reason 'chief.md written, J7066' then close J6908 with --result pointing at chief.md; then close J7066. PR #1275 stays open for J6909.",
+      "result": "Condition met: J6908's phone check is on main and J6908 is closed.",
       "history": [
         {
           "at": "2026-12-25T09:00Z",
@@ -277761,7 +277761,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Park J6908 reopen/close for Chief",
+      "remaining_action": "",
       "kind": "review",
       "recheck_of": "J6908",
       "due": "2026-12-25T10:00:37+00:00",
@@ -277789,7 +277789,7 @@
       "taskKeys": [
         "HOS:136"
       ],
-      "escalated_at": "2026-12-25T10:05Z"
+      "done_at": "2026-12-25T11:33Z"
     },
     {
       "id": "J7067",
@@ -277847,6 +277847,66 @@
         "condition": "Daily run: start at 09:00 London on 26 Dec 2026",
         "check_at": "2026-12-26T09:00:00Z"
       }
+    },
+    {
+      "id": "J7068",
+      "title": "HOS 128 Edison and Tesla: listing package ready for the final cut",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Write the text side of the upload package now, so nothing waits on it after the last cut passes. No upload, no Studio, no spend.\nFilm 128, airs Thursday 7 January 18:00 London. 11_Upload-Package already holds a manifest, scoring notes, Descriptions, Tags and TITLE_FORMULA_J6211.md from November and December: bring them up to date, do not start again.\n1. Title as ruled in TITLE_FORMULA_J6211.md and status.json. Thumbnail A, WASTED AS HEAT; C tests against it while Private (08_Thumbnail/CHIEF_PICK_v01.md).\n2. Description in the channel's current order: a scene from the film's own narration with the searched phrase in the first two sentences, one or two Watch next links to our own public films, chapters (times left as placeholders until cut_v04), one question that matches the pinned comment, four to six Sources from SOURCES.md rows with an exact quote, image credits, one honest line on how it is made.\n3. Say the video still needs: file, sha256, chapter times, captions. Keep the manifest unable to upload until they are in.\n4. A fact check of every sentence against SOURCES.md. HOS pull request, parked for the Chief. GBP 0.",
+      "ref": "",
+      "film": "128",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T11:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T11:33Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Description, tags, pinned comment and manifest, checked against the script",
+      "due": "2027-01-02T12:00:00Z",
+      "kind": "listing",
+      "plain": "Get the Edison and Tesla film's title, description and tags ready before its final cut"
+    },
+    {
+      "id": "J7069",
+      "title": "WW2 022 Yamato: listing package for cut v02",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Write the text side of the upload package now, so nothing waits on it after the last cut passes. No upload, no Studio, no spend.\nFilm 022, on Ben's page as v02, planned for Tuesday 5 January 17:00 London, only after he passes it. Pattern: 013 Ghost Army's 11_Upload-Package on main (DESCRIPTION, PINNED_COMMENT, PACKAGE_MANIFEST with upload not authorised, captions).\n1. Title exactly as ruled in TITLE_FORMULA_J6211.md and status.json. Thumbnail B, 46CM GUNS; A is the first swap (THUMB_PICK_J6845.md).\n2. The first sentence says the searched name, Yamato battleship, and the title's own question in plain words. Chapters from the v02 cut's real times, one of them the question. Watch next: 'Why 15 Torpedoes Couldn't Sink One Japanese Tanker'. Four to six Sources from SOURCES.md rows with an exact quote. Pinned comment asks the same question as the description.\n3. Captions en-GB from the final script, checked against the cut.\n4. Check every sentence against SOURCES.md. Look for lines in the narration that describe what people felt or saw with no source row, and list them: two such lines sent Ghost Army back this week. Do not change the cut. ww2 pull request, parked for the Chief. GBP 0.",
+      "ref": "",
+      "film": "022",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-25T11:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-25T11:33Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Description, chapters, captions, pinned comment and manifest",
+      "due": "2027-01-01T12:00:00Z",
+      "kind": "listing",
+      "plain": "Get the Yamato film's title, description and tags ready while Ben watches it"
     }
   ],
   "focus": [
