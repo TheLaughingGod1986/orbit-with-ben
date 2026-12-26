@@ -117,6 +117,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7152 | macbook | claimed | macbook-2 | 2026-12-26T21:32Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
 | J7163 | mini | blocked | claudecode | – | 028 picture · for claudecode · review · WW2 028 ball turret: non-maker visual sign-off on D3 v03 | ww2 PR #676 |
 | J7164 | mini | claimed | gemini | 2026-12-26T22:33Z | 024 picture · chart · WW2 024 P-39: rebuild diagrams_v02 (+ M1 ALSIB map) and ARCHIVE_HARVEST_v02.json per J7154 review |  |
+| J7165 | mini | open | – | – | 013 thumbs · for claudecode · thumb · WW2 013 Ghost Army: thumbnail with the words at the top |  |
+| J7166 | mini | open (after J7165) | – | – | 013 thumbs · for gemini · review · WW2 013 Ghost Army: independent look at thumbnail v04, and the January four with the time label |  |
+| J7167 | mini | open (after J7166) | – | – | 013 upload · for claudecode · studio · WW2 013 Ghost Army: set thumbnail v04 on the scheduled film |  |
+| J7168 | macbook | open | – | – | assembly · Thumbnail checker: draw YouTube's time label on every preview sheet |  |
 
 Recently finished:
 
