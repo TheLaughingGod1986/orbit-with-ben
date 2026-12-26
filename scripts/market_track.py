@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import csv
 import datetime as dt
 import io
 import json
@@ -47,6 +48,7 @@ BASE = pathlib.Path(__file__).resolve().parents[1]
 MARKET_DIR = BASE.joinpath("05_Analytics", "market")
 WATCHLIST_PATH = MARKET_DIR / "watchlist.json"
 DAILY_DIR = MARKET_DIR / "daily"
+DAILY_VIEWS_DIR = MARKET_DIR / "daily_views"
 WEEKLY_DIR = MARKET_DIR / "weekly"
 PROPOSALS_DIR = MARKET_DIR / "proposals"
 STATE_PATH = MARKET_DIR / "state.json"
@@ -58,6 +60,9 @@ DEFAULT_ENV_PATH = BASE.joinpath("07_Content-Ops", ".env")
 DAILY_QUOTA_CAP = 1500
 MONTHLY_VIDIQ_CAP = 40
 LONG_MIN_SECONDS = 240  # strictly over 4 minutes (> 240 s)
+DAILY_VIEWS_WINDOW_DAYS = 60
+DAILY_VIEWS_MAX_PLAYLIST_PAGES = 10
+DAILY_VIEWS_HEADER = ("date", "video_id", "channel_id", "published_at", "seconds", "views")
 BREAKOUT_MULTIPLE = 3.0
 SMALL_CHANNEL_SUBS = 20_000
 SMALL_BREAKOUT_VIEWS = 100_000
@@ -148,6 +153,20 @@ def parse_iso_duration(duration: str | None) -> int:
     return days * 86400 + hours * 3600 + mins * 60 + secs
 
 
+def parse_view_count(raw: Any) -> int | None:
+    """Parse YouTube statistics.viewCount; a missing/blank count stays None, never 0."""
+    if raw is None or isinstance(raw, bool):
+        return None
+    s = str(raw).strip()
+    if not s:
+        return None
+    try:
+        val = int(s)
+    except ValueError:
+        return None
+    return val if val >= 0 else None
+
+
 def classify_format(duration_s: int, title: str = "") -> str:
     """Long-form is strictly over 4 minutes (> 240 s); shorter videos are flagged as short."""
     if duration_s > LONG_MIN_SECONDS:
@@ -157,9 +176,13 @@ def classify_format(duration_s: int, title: str = "") -> str:
 
 def channel_long_median(videos: list[dict[str, Any]], limit: int = 20) -> float:
     """Median views of a channel's most recent `limit` long uploads (> 4 minutes)."""
-    longs = [v for v in videos if int(v.get("duration_s", 0) or 0) > LONG_MIN_SECONDS]
+    longs = [
+        v
+        for v in videos
+        if int(v.get("duration_s", 0) or 0) > LONG_MIN_SECONDS and v.get("views") is not None
+    ]
     longs.sort(key=lambda v: str(v.get("published_at") or ""), reverse=True)
-    recent = [int(v.get("views", 0) or 0) for v in longs[:limit]]
+    recent = [int(v["views"]) for v in longs[:limit]]
     if not recent:
         return 0.0
     return float(statistics.median(recent))
@@ -426,16 +449,27 @@ class YouTubeDataClient:
             items.extend(res.get("items") or [])
         return items
 
-    def playlist_items(self, playlist_id: str, max_results: int = 25) -> list[dict[str, Any]]:
+    def playlist_items_page(
+        self,
+        playlist_id: str,
+        max_results: int = 50,
+        page_token: str | None = None,
+    ) -> tuple[list[dict[str, Any]], str | None]:
         if not playlist_id:
-            return []
-        res = self._get(
-            "playlistItems",
-            "playlistItems.list",
-            {"part": "contentDetails,snippet", "playlistId": playlist_id, "maxResults": min(50, max_results)},
-            cost=1,
-        )
-        return list(res.get("items") or [])
+            return [], None
+        params: dict[str, Any] = {
+            "part": "contentDetails,snippet",
+            "playlistId": playlist_id,
+            "maxResults": min(50, max_results),
+        }
+        if page_token:
+            params["pageToken"] = page_token
+        res = self._get("playlistItems", "playlistItems.list", params, cost=1)
+        return list(res.get("items") or []), res.get("nextPageToken")
+
+    def playlist_items(self, playlist_id: str, max_results: int = 25) -> list[dict[str, Any]]:
+        items, _ = self.playlist_items_page(playlist_id, max_results=max_results)
+        return items
 
     def videos_by_ids(self, ids: list[str]) -> list[dict[str, Any]]:
         items: list[dict[str, Any]] = []
@@ -926,17 +960,243 @@ def load_recent_breakouts(
     return list(by_vid.values()), list(farms_by_vid.values())
 
 
+def load_daily_view_panel(watchlist: dict[str, Any]) -> dict[str, Any]:
+    """Read the fixed daily-view-tracking panel from watchlist.json (if configured)."""
+    raw = watchlist.get("daily_view_tracking")
+    if not isinstance(raw, dict):
+        return {
+            "name": "",
+            "window_days": DAILY_VIEWS_WINDOW_DAYS,
+            "min_duration_seconds": LONG_MIN_SECONDS,
+            "channels": [],
+        }
+    channels_out: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for ch in raw.get("channels") or []:
+        if not isinstance(ch, dict):
+            continue
+        cid = str(ch.get("id") or "").strip()
+        if not cid or cid in seen:
+            continue
+        seen.add(cid)
+        channels_out.append(dict(ch))
+    return {
+        "name": str(raw.get("name") or "daily_views"),
+        "window_days": max(1, int(raw.get("window_days", DAILY_VIEWS_WINDOW_DAYS) or DAILY_VIEWS_WINDOW_DAYS)),
+        "min_duration_seconds": int(raw.get("min_duration_seconds", LONG_MIN_SECONDS) or LONG_MIN_SECONDS),
+        "channels": channels_out,
+    }
+
+
+def load_daily_view_rows(
+    daily_views_dir: pathlib.Path = DAILY_VIEWS_DIR,
+    min_month: str | None = None,
+) -> list[dict[str, Any]]:
+    """Load compact daily view rows from `daily_views/YYYY-MM.csv`; empty views parse as None (missing)."""
+    if not daily_views_dir.is_dir():
+        return []
+    rows: list[dict[str, Any]] = []
+    for path in sorted(daily_views_dir.glob("*.csv")):
+        if min_month and path.stem < min_month:
+            continue
+        try:
+            with path.open("r", encoding="utf-8", newline="") as fh:
+                reader = csv.DictReader(fh)
+                for r in reader:
+                    vid = (r.get("video_id") or "").strip()
+                    cid = (r.get("channel_id") or "").strip()
+                    date_s = (r.get("date") or "").strip()
+                    pub_s = (r.get("published_at") or "").strip()
+                    if not (date_s and vid and cid):
+                        continue
+                    try:
+                        seconds = int((r.get("seconds") or "0").strip())
+                    except ValueError:
+                        seconds = 0
+                    rows.append({
+                        "date": date_s,
+                        "video_id": vid,
+                        "channel_id": cid,
+                        "published_at": pub_s,
+                        "seconds": seconds,
+                        "views": parse_view_count(r.get("views")),
+                    })
+        except OSError:
+            continue
+    return rows
+
+
+def _load_known_panel_longs(
+    daily_views_dir: pathlib.Path,
+    panel_ids: set[str],
+    cutoff: dt.datetime,
+    min_duration_seconds: int = LONG_MIN_SECONDS,
+) -> dict[str, dict[str, Any]]:
+    """Return known panel long films still inside the 60-day window from prior daily_views CSVs."""
+    if not panel_ids or not daily_views_dir.is_dir():
+        return {}
+    min_month = cutoff.strftime("%Y-%m")
+    known: dict[str, dict[str, Any]] = {}
+    for row in load_daily_view_rows(daily_views_dir, min_month=min_month):
+        cid = row["channel_id"]
+        if cid not in panel_ids:
+            continue
+        if row["seconds"] <= min_duration_seconds:
+            continue
+        pub = parse_iso_utc(row["published_at"])
+        if not pub or pub < cutoff:
+            continue
+        known[row["video_id"]] = {
+            "video_id": row["video_id"],
+            "channel_id": cid,
+            "published_at": row["published_at"],
+            "seconds": row["seconds"],
+        }
+    return known
+
+
+def write_daily_view_rows(
+    daily_views_dir: pathlib.Path,
+    today_str: str,
+    rows: list[dict[str, Any]],
+) -> pathlib.Path:
+    """Persist today's compact rows into `daily_views/YYYY-MM.csv` (idempotent on `today_str`, never rolled up)."""
+    month_str = today_str[:7]
+    out_path = daily_views_dir / f"{month_str}.csv"
+    daily_views_dir.mkdir(parents=True, exist_ok=True)
+
+    kept: list[dict[str, Any]] = []
+    if out_path.is_file():
+        with out_path.open("r", encoding="utf-8", newline="") as fh:
+            for r in csv.DictReader(fh):
+                if (r.get("date") or "").strip() == today_str:
+                    continue
+                vid = (r.get("video_id") or "").strip()
+                cid = (r.get("channel_id") or "").strip()
+                date_s = (r.get("date") or "").strip()
+                if not (date_s and vid and cid):
+                    continue
+                try:
+                    seconds = int((r.get("seconds") or "0").strip())
+                except ValueError:
+                    seconds = 0
+                kept.append({
+                    "date": date_s,
+                    "video_id": vid,
+                    "channel_id": cid,
+                    "published_at": (r.get("published_at") or "").strip(),
+                    "seconds": seconds,
+                    "views": parse_view_count(r.get("views")),
+                })
+
+    dedup_today: dict[str, dict[str, Any]] = {}
+    for r in rows:
+        vid = str(r.get("video_id") or "").strip()
+        cid = str(r.get("channel_id") or "").strip()
+        if not (vid and cid):
+            continue
+        views_val = parse_view_count(r.get("views"))
+        dedup_today[vid] = {
+            "date": today_str,
+            "video_id": vid,
+            "channel_id": cid,
+            "published_at": str(r.get("published_at") or "").strip(),
+            "seconds": int(r.get("seconds", 0) or 0),
+            "views": views_val,
+        }
+
+    merged = kept + list(dedup_today.values())
+    merged.sort(key=lambda x: (x["date"], x["channel_id"], x["published_at"], x["video_id"]))
+
+    with out_path.open("w", encoding="utf-8", newline="") as fh:
+        writer = csv.writer(fh, lineterminator="\n")
+        writer.writerow(DAILY_VIEWS_HEADER)
+        for r in merged:
+            views_cell = "" if r["views"] is None else str(r["views"])
+            writer.writerow([r["date"], r["video_id"], r["channel_id"], r["published_at"], str(r["seconds"]), views_cell])
+    return out_path
+
+
+def _playlist_item_published(item: dict[str, Any]) -> dt.datetime | None:
+    cd = item.get("contentDetails") or {}
+    sn = item.get("snippet") or {}
+    return parse_iso_utc(cd.get("videoPublishedAt") or sn.get("publishedAt"))
+
+
+def _fetch_playlist_window(
+    yt: Any,
+    playlist_id: str,
+    cutoff: dt.datetime,
+    quota: QuotaGuard,
+    max_pages: int = DAILY_VIEWS_MAX_PLAYLIST_PAGES,
+    page_size: int = 50,
+) -> tuple[list[str], list[str], int, bool, bool]:
+    """Fetch uploads playlist pages covering `cutoff` using playlistItems.list only.
+
+    Returns (all_vids_ordered, in_window_vids, pages_fetched, cap_hit, failed).
+    """
+    all_vids: list[str] = []
+    in_window: list[str] = []
+    pages = 0
+    cap_hit = False
+    failed = False
+    token: str | None = None
+
+    while pages < max_pages:
+        if pages > 0 and quota.remaining <= 1:
+            cap_hit = True
+            break
+        if quota.remaining < 1:
+            cap_hit = True
+            break
+        try:
+            if hasattr(yt, "playlist_items_page"):
+                items, next_token = yt.playlist_items_page(playlist_id, max_results=page_size, page_token=token)
+            else:
+                items = yt.playlist_items(playlist_id, max_results=page_size)
+                next_token = None
+        except QuotaError:
+            cap_hit = True
+            break
+        except (OSError, urllib.error.URLError):
+            failed = True
+            break
+
+        pages += 1
+        page_pubs: list[dt.datetime] = []
+        for it in items:
+            vid = (it.get("contentDetails") or {}).get("videoId")
+            if not vid:
+                continue
+            all_vids.append(vid)
+            pub = _playlist_item_published(it)
+            if pub is not None:
+                page_pubs.append(pub)
+            if pub is None or pub >= cutoff:
+                in_window.append(vid)
+
+        if not next_token:
+            break
+        if page_pubs and page_pubs[-1] < cutoff:
+            break
+        token = next_token
+
+    return all_vids, list(dict.fromkeys(in_window)), pages, cap_hit, failed
+
+
 def run_daily(
     watchlist_path: pathlib.Path = WATCHLIST_PATH,
     market_dir: pathlib.Path = MARKET_DIR,
     client: Any = None,
     now: dt.datetime | None = None,
     env_path: pathlib.Path = DEFAULT_ENV_PATH,
+    quota_guard: QuotaGuard | None = None,
 ) -> dict[str, Any]:
     """Run the daily read-only YouTube Data API sweep within the 1,500-unit quota cap."""
     now = now or utc_now()
     today_str = now.date().isoformat()
     daily_dir = market_dir / "daily"
+    daily_views_dir = market_dir / "daily_views"
     weekly_dir = market_dir / "weekly"
     state_path = market_dir / "state.json"
     farms_path = market_dir / "farms.json"
@@ -945,7 +1205,14 @@ def run_daily(
 
     watchlist = json.loads(watchlist_path.read_text())
     channels = watchlist.get("channels") or []
-    quota = QuotaGuard(daily_cap=DAILY_QUOTA_CAP, allow_search=False, state_path=quota_path, today=today_str)
+    panel = load_daily_view_panel(watchlist)
+    panel_channels = panel["channels"]
+    panel_ids = {c["id"] for c in panel_channels}
+    panel_window_days = panel["window_days"]
+    panel_min_seconds = panel["min_duration_seconds"]
+    panel_cutoff = now - dt.timedelta(days=panel_window_days)
+
+    quota = quota_guard or QuotaGuard(daily_cap=DAILY_QUOTA_CAP, allow_search=False, state_path=quota_path, today=today_str)
     yt = client or YouTubeDataClient(quota=quota, env_path=env_path)
 
     state: dict[str, Any] = {}
@@ -966,72 +1233,152 @@ def run_daily(
 
     # 1. Refresh subscriber counts in batches of 50 (2 units for ~90 channels).
     by_cid = {c["id"]: dict(c) for c in channels if c.get("id")}
-    if quota.remaining >= 4:
-        for it in yt.channels_by_ids(list(by_cid.keys())):
-            cid = it.get("id")
-            if cid in by_cid:
-                st = it.get("statistics") or {}
-                if st.get("subscriberCount") is not None:
-                    by_cid[cid]["subscribers"] = int(st["subscriberCount"])
-                uploads = ((it.get("contentDetails") or {}).get("relatedPlaylists") or {}).get("uploads")
-                if uploads:
-                    by_cid[cid]["uploads_playlist"] = uploads
+    if by_cid and quota.remaining >= 4:
+        try:
+            for it in yt.channels_by_ids(list(by_cid.keys())):
+                cid = it.get("id")
+                if cid in by_cid:
+                    st = it.get("statistics") or {}
+                    if st.get("subscriberCount") is not None:
+                        by_cid[cid]["subscribers"] = int(st["subscriberCount"])
+                    uploads = ((it.get("contentDetails") or {}).get("relatedPlaylists") or {}).get("uploads")
+                    if uploads:
+                        by_cid[cid]["uploads_playlist"] = uploads
+        except (OSError, urllib.error.URLError, QuotaError):
+            pass
 
     # 2. Read each channel's uploads playlist (1 unit/channel) to collect last 25 uploads.
+    #    For fixed daily-view panel channels, fetch page 1 at maxResults=50 (same 1 unit) and
+    #    paginate only if needed to cover the full 60-day window.
     playlist_vids_by_ch: dict[str, list[str]] = {}
-    all_vids_needed: list[str] = []
+    base_vids_needed: list[str] = []
+    panel_vids_by_ch: dict[str, list[str]] = {}
+    panel_extra_playlist_units = 0
+    panel_cap_hit = False
+
+    known_panel_longs = _load_known_panel_longs(
+        daily_views_dir=daily_views_dir,
+        panel_ids=panel_ids,
+        cutoff=panel_cutoff,
+        min_duration_seconds=panel_min_seconds,
+    )
+
     for cid, ch in by_cid.items():
         pl = ch.get("uploads_playlist")
-        if not pl or quota.remaining <= 10:
+        if not pl:
             continue
-        try:
-            items = yt.playlist_items(pl, max_results=25)
-        except (OSError, urllib.error.URLError, QuotaError):
+        if cid in panel_ids:
+            if quota.remaining < 1:
+                panel_cap_hit = True
+                continue
+            all_vids, in_win, pages, cap_hit, _failed = _fetch_playlist_window(
+                yt, pl, panel_cutoff, quota=quota, max_pages=DAILY_VIEWS_MAX_PLAYLIST_PAGES, page_size=50
+            )
+            if cap_hit:
+                panel_cap_hit = True
+            if pages > 1:
+                panel_extra_playlist_units += pages - 1
+            if all_vids:
+                first25 = all_vids[:25]
+                playlist_vids_by_ch[cid] = first25
+                base_vids_needed.extend(first25)
+            panel_vids_by_ch[cid] = in_win
+        else:
+            if quota.remaining <= 10:
+                continue
+            try:
+                items = yt.playlist_items(pl, max_results=25)
+            except (OSError, urllib.error.URLError, QuotaError):
+                continue
+            vids = []
+            for it in items:
+                vid = (it.get("contentDetails") or {}).get("videoId")
+                if vid:
+                    vids.append(vid)
+                    base_vids_needed.append(vid)
+            playlist_vids_by_ch[cid] = vids
+
+    # Also support any panel channel listed in daily_view_tracking that wasn't in watchlist.channels.
+    for pch in panel_channels:
+        cid = pch["id"]
+        if cid in by_cid:
             continue
-        vids = []
-        for it in items:
-            vid = (it.get("contentDetails") or {}).get("videoId")
-            if vid:
-                vids.append(vid)
-                all_vids_needed.append(vid)
-        playlist_vids_by_ch[cid] = vids
+        pl = pch.get("uploads_playlist") or (f"UU{cid[2:]}" if cid.startswith("UC") else "")
+        if not pl:
+            continue
+        if quota.remaining < 1:
+            panel_cap_hit = True
+            continue
+        _, in_win, pages, cap_hit, _failed = _fetch_playlist_window(
+            yt, pl, panel_cutoff, quota=quota, max_pages=DAILY_VIEWS_MAX_PLAYLIST_PAGES, page_size=50
+        )
+        if cap_hit:
+            panel_cap_hit = True
+        panel_extra_playlist_units += pages
+        panel_vids_by_ch[cid] = in_win
+
+    # Keep polling any known in-window panel long films even if their channel's playlist call failed.
+    panel_vid_to_cid: dict[str, str] = {}
+    for cid, vids in panel_vids_by_ch.items():
+        for vid in vids:
+            panel_vid_to_cid.setdefault(vid, cid)
+    for vid, meta in known_panel_longs.items():
+        panel_vid_to_cid.setdefault(vid, meta["channel_id"])
+        panel_vids_by_ch.setdefault(meta["channel_id"], [])
+        if vid not in panel_vids_by_ch[meta["channel_id"]]:
+            panel_vids_by_ch[meta["channel_id"]].append(vid)
 
     # Also keep polling any tracked videos still inside the 96h snapshot window.
     for vid, rec in list(tracked.items()):
         pub = parse_iso_utc(rec.get("published_at"))
         if pub and (now - pub).total_seconds() / 3600.0 <= TRACK_WINDOW_HOURS:
-            all_vids_needed.append(vid)
+            base_vids_needed.append(vid)
         else:
             tracked.pop(vid, None)
 
-    # 3. Fetch video stats in batches of 50 (1 unit per 50 videos).
+    # 3. Fetch video stats in batches of 50 (1 unit per 50 videos), strictly within quota.
+    base_unique_vids = list(dict.fromkeys(base_vids_needed))
+    base_vid_set = set(base_unique_vids)
+    panel_extra_vids = [v for v in panel_vid_to_cid if v not in base_vid_set]
+    unique_vids = base_unique_vids + panel_extra_vids
+
     video_map: dict[str, dict[str, Any]] = {}
-    unique_vids = list(dict.fromkeys(all_vids_needed))
     max_batches = max(0, quota.remaining)
+    if len(unique_vids) > max_batches * 50:
+        panel_cap_hit = True
     capped_vids = unique_vids[: max_batches * 50]
-    for it in yt.videos_by_ids(capped_vids):
-        vid = it.get("id")
-        if not vid:
-            continue
-        sn = it.get("snippet") or {}
-        st = it.get("statistics") or {}
-        cd = it.get("contentDetails") or {}
-        thumbs = sn.get("thumbnails") or {}
-        thumb_url = (
-            (thumbs.get("high") or {}).get("url")
-            or (thumbs.get("medium") or {}).get("url")
-            or f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
-        )
-        video_map[vid] = {
-            "video_id": vid,
-            "channel_id": sn.get("channelId", ""),
-            "title": sn.get("title", ""),
-            "published_at": sn.get("publishedAt", ""),
-            "duration_s": parse_iso_duration(cd.get("duration")),
-            "views": int(st.get("viewCount", 0) or 0),
-            "likes": int(st["likeCount"]) if st.get("likeCount") is not None else None,
-            "thumbnail_url": thumb_url,
-        }
+
+    base_fetched_count = min(len(base_unique_vids), len(capped_vids))
+    base_video_batches_est = (base_fetched_count + 49) // 50 if base_fetched_count else 0
+    video_units_before = quota.by_endpoint.get("videos.list", 0)
+    try:
+        for it in yt.videos_by_ids(capped_vids):
+            vid = it.get("id")
+            if not vid:
+                continue
+            sn = it.get("snippet") or {}
+            st = it.get("statistics") or {}
+            cd = it.get("contentDetails") or {}
+            thumbs = sn.get("thumbnails") or {}
+            thumb_url = (
+                (thumbs.get("high") or {}).get("url")
+                or (thumbs.get("medium") or {}).get("url")
+                or f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+            )
+            video_map[vid] = {
+                "video_id": vid,
+                "channel_id": sn.get("channelId", ""),
+                "title": sn.get("title", ""),
+                "published_at": sn.get("publishedAt", ""),
+                "duration_s": parse_iso_duration(cd.get("duration")),
+                "views": parse_view_count(st.get("viewCount")),
+                "likes": int(st["likeCount"]) if st.get("likeCount") is not None else None,
+                "thumbnail_url": thumb_url,
+            }
+    except (OSError, urllib.error.URLError, QuotaError):
+        panel_cap_hit = True
+    video_units_used = max(0, quota.by_endpoint.get("videos.list", 0) - video_units_before)
+    panel_extra_video_units = max(0, video_units_used - base_video_batches_est) if panel_extra_vids else 0
 
     # 4. Compute per-channel median of last 20 long uploads & evaluate recent uploads.
     breakouts_today: list[dict[str, Any]] = []
@@ -1056,7 +1403,7 @@ def run_daily(
             vid = v["video_id"]
             rec = tracked.get(vid) or {"published_at": v["published_at"], "channel_id": cid, "snapshots": {}}
             bucket = snapshot_bucket(age_h)
-            if bucket and bucket not in rec["snapshots"]:
+            if bucket and bucket not in rec["snapshots"] and v["views"] is not None:
                 rec["snapshots"][bucket] = {"at": iso_utc(now), "age_hours": round(age_h, 1), "views": v["views"]}
             tracked[vid] = rec
 
@@ -1082,6 +1429,80 @@ def run_daily(
     breakouts_today.sort(
         key=lambda x: (0 if x["format"] == "long" else 1, -(x.get("multiple") or 0), -(x.get("views_per_hour") or 0))
     )
+
+    # 4b. Collect compact daily view rows for the fixed small-WW2 panel (longs > 4 min, last 60 days).
+    #     A missing count is always recorded as missing (None -> empty CSV cell), never 0.
+    daily_view_rows: list[dict[str, Any]] = []
+    daily_views_file_rel = ""
+    if panel_ids:
+        seen_panel_vids: set[str] = set()
+        for vid, fallback_cid in panel_vid_to_cid.items():
+            if vid in seen_panel_vids:
+                continue
+            seen_panel_vids.add(vid)
+            v = video_map.get(vid)
+            if v is not None:
+                cid = v.get("channel_id") or fallback_cid
+                if cid not in panel_ids:
+                    continue
+                pub_s = str(v.get("published_at") or "").strip()
+                pub = parse_iso_utc(pub_s)
+                seconds = int(v.get("duration_s", 0) or 0)
+                if seconds <= panel_min_seconds:
+                    # Fallback to known long metadata only if duration was omitted by the API.
+                    prior = known_panel_longs.get(vid)
+                    if seconds == 0 and prior:
+                        seconds = prior["seconds"]
+                        pub_s = pub_s or prior["published_at"]
+                        pub = pub or parse_iso_utc(pub_s)
+                    else:
+                        continue
+                if not pub or pub < panel_cutoff:
+                    continue
+                daily_view_rows.append({
+                    "date": today_str,
+                    "video_id": vid,
+                    "channel_id": cid,
+                    "published_at": pub_s,
+                    "seconds": seconds,
+                    "views": v["views"],  # int or None (missing), never coerced to 0
+                })
+            elif vid in known_panel_longs:
+                # Known in-window long film missed today (e.g. quota cap, API omission, playlist error):
+                # record today's row explicitly with missing views (None), never 0.
+                prior = known_panel_longs[vid]
+                pub = parse_iso_utc(prior["published_at"])
+                if pub and pub >= panel_cutoff and prior["seconds"] > panel_min_seconds:
+                    daily_view_rows.append({
+                        "date": today_str,
+                        "video_id": vid,
+                        "channel_id": prior["channel_id"],
+                        "published_at": prior["published_at"],
+                        "seconds": prior["seconds"],
+                        "views": None,
+                    })
+
+        if daily_view_rows:
+            out_csv = write_daily_view_rows(daily_views_dir, today_str, daily_view_rows)
+            try:
+                daily_views_file_rel = str(out_csv.relative_to(BASE))
+            except ValueError:
+                daily_views_file_rel = str(out_csv)
+
+    daily_views_summary = {
+        "panel": panel["name"],
+        "channels_count": len(panel_ids),
+        "window_days": panel_window_days,
+        "rows_written": len(daily_view_rows),
+        "missing_views_count": sum(1 for r in daily_view_rows if r["views"] is None),
+        "file": daily_views_file_rel,
+        "extra_quota_units": panel_extra_playlist_units + panel_extra_video_units,
+        "extra_by_endpoint": {
+            "playlistItems.list": panel_extra_playlist_units,
+            "videos.list": panel_extra_video_units,
+        },
+        "cap_hit": panel_cap_hit,
+    }
     quota.save()
 
     # 5. Persist compact daily snapshot, state, farms registry, weekly roll-up & board payload.
@@ -1093,6 +1514,7 @@ def run_daily(
         "channels_scanned": len(playlist_vids_by_ch),
         "recent_videos_checked": recent_checked,
         "quota": quota.summary(),
+        "daily_views": daily_views_summary,
         "breakouts": breakouts_today,
         "farms": farms_today,
     }
@@ -1327,10 +1749,13 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.cmd == "daily":
         res = run_daily()
+        dv = res.get("daily_views") or {}
         print(
             f"market daily {res['date']}: scanned={res['channels_scanned']} "
             f"recent={res['recent_videos_checked']} breakouts={len(res['breakouts'])} "
-            f"farms={len(res['farms'])} quota={res['quota']['used']}/{res['quota']['cap']}"
+            f"farms={len(res['farms'])} daily_views={dv.get('rows_written', 0)} "
+            f"(missing={dv.get('missing_views_count', 0)}, extra_quota=+{dv.get('extra_quota_units', 0)}) "
+            f"quota={res['quota']['used']}/{res['quota']['cap']}"
         )
         return 0
     if args.cmd == "weekly":
