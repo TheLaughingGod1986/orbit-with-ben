@@ -286542,19 +286542,34 @@
           "at": "2026-12-26T21:11Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T21:12Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 028, 026 and 024: rebuild chosen thumbnails v02 with top band clear of time label",
+      "remaining_action": "Inspecting J7166 PR #682, existing v01 builders, archive photos, and top-band reference thumbs",
       "due": "2027-01-05T00:00:00Z",
       "kind": "thumb",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T21:11Z",
+        "of": 5,
+        "at": "2026-12-26T21:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J7166 audit & builders",
+          "Rebuild 028/026/024 v02 on NAS",
+          "Build & visually inspect check sheets",
+          "Open ww2 PR (builder, manifest, hashes)",
+          "Finish job & post thread report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:028",
+        "WW2:026",
+        "WW2:024"
+      ]
     },
     {
       "id": "J7171",
