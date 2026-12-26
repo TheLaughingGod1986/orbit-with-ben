@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "provisional": false,
   "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views. `blind` rows were marked without knowing the views (J6714), and replace the earlier marks made after the results were known.",
   "channels": [
@@ -152,11 +152,11 @@
         "title": "The Rubber Tanks Built to Fool Germany",
         "titlePlain": true,
         "titleHook": true,
-        "thumbReads": null,
-        "thumbSameStory": null,
+        "thumbReads": true,
+        "thumbSameStory": true,
         "why": {
           "title": "Says what the tanks were and who they fooled; the film gets there by 0:05",
-          "thumbnail": "RUBBER TANK chosen on 24 December; still to be marked by someone who did not make it"
+          "thumbnail": "RUBBER TANK (thumb_A_v03, 74073f59), marked by claudecode J7098: at 168 px the gun barrel, round turret and two soldiers beside it read as a tank, and the words name it as rubber, the title's own story"
         }
       },
       "packFixes": [],
@@ -248,14 +248,16 @@
         "title": "The Battleship Built to Win a Gun Battle",
         "titlePlain": true,
         "titleHook": true,
-        "thumbReads": null,
-        "thumbSameStory": null,
+        "thumbReads": false,
+        "thumbSameStory": true,
         "why": {
           "title": "What the ship was built for, and a promise the film turns over; it is made at 0:20",
-          "thumbnail": "46CM GUNS chosen on 24 December; still to be marked by someone who did not make it"
+          "thumbnail": "46CM GUNS (option B, 2b7b78e0), marked by claudecode J7098: the words and the arrowed turret tell the title's gun-battle story, but at 168 px the top-down deck, cut off at both ends, reads as a grey diagonal band in white spray, not a ship"
         }
       },
-      "packFixes": []
+      "packFixes": [
+        "Thumbnail does not read at phone size: rebuild option A v02's side-on photo (L42-09.06.05, clear ship and smoke at 168 px) with B's words 46CM GUNS on the band (config change in 08_Thumbs/build_thumbnail_A_v02.py, GBP 0), then mark it again; A v02 as it stands would swap this point for the same-story point (72,000 TONS is the old title's hook)"
+      ]
     },
     {
       "id": "OWB:033",
