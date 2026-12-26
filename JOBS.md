@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7126 | macbook | open (after J7125) | – | – | 030 edit · qa · WW2 030 hour film: independent film score, then Ben's watch |  |
 | J7127 | mini | open (after J7126) | – | – | 030 upload · studio · WW2 030 hour film: upload Private after Ben's OK |  |
 | J7128 | cloud | blocked | – | – | 030 upload · review · WW2 030 hour film: 14-day read, monthly or not |  |
-| J7129 | macbook | open | – | – | 028 picture · review · WW2 028 ball turret: independent picture review of the archive harvest and code diagrams (PR #657) | ww2 PR #657 |
+| J7129 | macbook | claimed | macbook | 2026-12-26T18:40Z | 028 picture · review · WW2 028 ball turret: independent picture review of the archive harvest and code diagrams (PR #657) | ww2 PR #657 |
 | J7131 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
 | J7132 | macbook | claimed | macbook-2 | 2026-12-26T19:10Z | 025 picture · assembly · WW2 025 Hawker Typhoon: gather the archive photographs and diagrams for the final script |  |
 | J7133 | mini | open (after J7109) | – | – | 024 picture · assembly · WW2 024 P-39: gather the archive photographs and diagrams for the final script |  |
