@@ -155592,9 +155592,14 @@
           "at": "2026-12-26T22:24Z",
           "by": "codex",
           "what": "step 2 of 4 done: All 89 sources hash-match and decode. All 38 originals unchanged; 75 downstream rows preserve order and duration; WAV tail byte-identical. Half-second sheets and full-size repair frames inspected; P3:06a consecutive frames 54-72 show no discontinuity. P4:07a frame 128 confirms a magenta artifact in the used window."
+        },
+        {
+          "at": "2026-12-26T22:28Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: All 76 combined cue samples checked. Seven fixes recorded: opening Morton/Abbott and Liston continuity, Simpson continuity, monument architecture, used-frame magenta speck, caption carryover and border collision. Repository checks all pass; picture does not."
         }
       ],
-      "remaining_action": "Record the picture faults and finish the combined caption review",
+      "remaining_action": "Publish the independent FIX report and keep final assembly held",
       "due": "2027-01-19T12:00:00Z",
       "kind": "qa",
       "plain": "Independently check the repaired surgery scenes, labels and credits",
@@ -155609,9 +155614,9 @@
       "for": "codex",
       "escalated_at": "2026-12-25T01:43Z",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-26T22:24Z",
+        "at": "2026-12-26T22:28Z",
         "by": "codex",
         "plan": [
           "Check published inputs and independence",
@@ -155619,7 +155624,7 @@
           "Inspect combined graphics and credits",
           "Record findings and hand off"
         ],
-        "note": "All 89 sources hash-match and decode. All 38 originals unchanged; 75 downstream rows preserve order and duration; WAV ta"
+        "note": "All 76 combined cue samples checked. Seven fixes recorded: opening Morton/Abbott and Liston continuity, Simpson continui"
       },
       "taskKeys": [
         "HOS:011"
