@@ -286965,9 +286965,14 @@
           "at": "2026-12-26T21:40Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Data API v3 read complete: all 10 live titles and description SHA-256 hashes match J6928 byte-for-byte; 064 and sleep chapters match local packages and cuts; Studio DOM confirms all 7 expected Related pills (8A81QH9kNAA standalone None) and both long end screens; running final Studio JSON ID verification"
+        },
+        {
+          "at": "2026-12-26T21:42Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: All 10 live listings verified via Data API v3 and read-only Studio CDP 9223 (0 fixes needed; dragonfly.jhuapl.edu transient TCP timeout logged for next audit)"
         }
       ],
-      "remaining_action": "Verifying Studio JSON IDs for Related pills and end screens and checking dragonfly.jhuapl.edu timeout",
+      "remaining_action": "Writing 05_Analytics/live_fixes/2026-12-26_J7174.md and evidence JSON, committing via PR, and reporting",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "rerouted_from": {
@@ -286979,9 +286984,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-26T21:40Z",
+        "at": "2026-12-26T21:42Z",
         "by": "gemini",
         "plan": [
           "Identify last 10 live OWB videos",
@@ -286989,7 +286994,7 @@
           "Verify chapters and sources against local cuts/packages",
           "Write fix list and update job status"
         ],
-        "note": "Data API v3 read complete: all 10 live titles and description SHA-256 hashes match J6928 byte-for-byte; 064 and sleep ch"
+        "note": "All 10 live listings verified via Data API v3 and read-only Studio CDP 9223 (0 fixes needed; dragonfly.jhuapl.edu transi"
       },
       "taskKeys": [
         "OWB:032",
