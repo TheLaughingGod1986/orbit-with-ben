@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-25",
+ "updatedAt": "2026-12-26",
  "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
  "rules": {
   "searchPass": 10000,
@@ -778,7 +778,23 @@
      "basis": "Launch-morning check (Chief sweep 19 Dec): vidIQ 'dambusters', newest first, since 12 Dec, limit 50 (the 50 cover 3.6 days, mostly Shorts): 7 English longs over 4 min (1.95/day), all from channels under 1k except a 4k gaming channel's Fallout 4 episode (off-topic), so 0 on-topic English longs from 1k+ channels; no 100k+ channel. Green: airs 17:00 London as planned."
     }
    ],
-   "videoId": "-wX7mzNM4DY"
+   "videoId": "-wX7mzNM4DY",
+   "rankChecks": [
+    {
+     "at": "2026-12-26",
+     "phrase": "how did the bouncing bomb work",
+     "position": null,
+     "of": 50,
+     "basis": "vidIQ YouTube search, US, relevance, 7 days after launch: not listed. 4 of the top 10 are weak (3+ years old or under 50k subscribers)."
+    },
+    {
+     "at": "2026-12-26",
+     "phrase": "dambusters bouncing bomb",
+     "position": null,
+     "of": 50,
+     "basis": "vidIQ YouTube search, US, relevance, 7 days after launch: not listed. 8 of the top 10 are weak."
+    }
+   ]
   },
   {
    "id": "WW2:017",
@@ -1879,7 +1895,8 @@
     "draftedAt": "2026-12-24",
     "reviewedBy": "claude",
     "reviewedAt": "2026-12-24"
-   }
+   },
+   "air": "2027-01-05"
   },
   {
    "id": "HOS:009",
@@ -2776,7 +2793,7 @@
    "id": "WW2:024",
    "channel": "ww2",
    "film": "024",
-   "title": "P-39: Why Its Engine Was Behind the Pilot",
+   "title": "The Fighter Built Around a 37mm Cannon",
    "phrase": "p-39 airacobra",
    "air": null,
    "making": 5,
@@ -2825,7 +2842,7 @@
    "id": "WW2:025",
    "channel": "ww2",
    "film": "025",
-   "title": "Hawker Typhoon: Why Its Tail Kept Breaking Off",
+   "title": "His Hawker Typhoon Lost Its Tail at 27,000 Feet",
    "phrase": "hawker typhoon",
    "air": null,
    "making": 6,
@@ -2874,7 +2891,7 @@
    "id": "WW2:026",
    "channel": "ww2",
    "film": "026",
-   "title": "Japanese Zero: The Crash That Exposed Its Flaw",
+   "title": "The Zero Built Without Armor, Found Upside Down",
    "phrase": "akutan zero",
    "air": null,
    "making": 7,
@@ -2972,7 +2989,7 @@
    "id": "WW2:028",
    "channel": "ww2",
    "film": "028",
-   "title": "B-17 Ball Turret: The Gunner With No Parachute",
+   "title": "The Gun Turret Built to Hang Under a Bomber",
    "phrase": "ball turret",
    "air": null,
    "making": 9,
