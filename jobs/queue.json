@@ -282125,10 +282125,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 150,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-26T17:02Z",
-      "eta": "2026-12-26T19:32Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
       "result": "",
@@ -282267,6 +282267,11 @@
           "at": "2026-12-26T17:20Z",
           "by": "claudecode",
           "what": "step 0 of 6 done: Run 6: rows 44-53 eye-checked (KEEP 44,47,48,49,50,53; SPARE 46,51,52; DROP 45 Avengers not Wildcats). Pass 2 at row 54"
+        },
+        {
+          "at": "2026-12-26T17:20Z",
+          "by": "claudecode",
+          "what": "released: Run 6 stop at 25-min cap. Pass 2 harvest still running detached (pid 91520, log ~/_desk/logs/J7109-harvest-pass2.log, .done file J7109-harvest-pass2.done; pass3.sh pid 4286 then row 59). Do not start a second copy. Rows 1-53 eye-checked on NAS EYECHECK_v01.md; handoff ~/_desk/J7109cc/HANDOFF.md v06. Next: rows 54-59, sheets, coverage.py, PR, review job."
         }
       ],
       "remaining_action": "Eye-check rows 54-59 once downloaded; then contact sheets, coverage count, ww2 PR, independent review job",
