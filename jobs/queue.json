@@ -282776,9 +282776,14 @@
           "at": "2026-12-26T19:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T19:51Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 028 ball turret: independent listening review of narration v01",
+      "remaining_action": "Verify NAS hashes, script SHA-256, and read PR #654 VO_REPORT_J7104.md and TAKE receipt",
       "kind": "review",
       "required_capabilities": [
         "audio_input"
@@ -282796,12 +282801,20 @@
       "due": "2026-12-27T12:00:00Z",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-26T19:51Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify hashes and PR #654",
+          "Listen to full v01 audio",
+          "Check Scribe diffs and joins",
+          "Write LISTENING_REVIEW.md and PR",
+          "Park J7117 for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:028"
+      ]
     },
     {
       "id": "J7118",
