@@ -279951,9 +279951,14 @@
           "at": "2026-12-26T09:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T09:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Reply to new viewer comments on Orbit With Ben (daily)",
+      "remaining_action": "Release the daily comment job now its start time has passed",
       "kind": "review",
       "recheck_of": "J7067",
       "due": "2026-12-26T10:00:20+00:00",
@@ -279968,11 +279973,13 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T09:00Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 2,
+        "at": "2026-12-26T09:01Z",
+        "by": "claudecode",
+        "plan": [
+          "Check the start time has passed",
+          "Release the daily comment job"
+        ]
       }
     }
   ],
