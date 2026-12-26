@@ -1,5 +1,5 @@
 {
-  "next_id": 7172,
+  "next_id": 7173,
   "jobs": [
     {
       "id": "J0886",
@@ -286696,6 +286696,36 @@
         "WW2:026",
         "WW2:024"
       ]
+    },
+    {
+      "id": "J7172",
+      "title": "WW2 024 P-39: fix D4_zeros_above climb path detachment (per J7169)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Surgical single-diagram fix for WW2 film 024 (Bell P-39 Airacobra) `D4_zeros_above.png` per `claudecode`'s independent non-maker review in `jobs/reviews/J7169/REVIEW.md` (OWB PR #2323) and Acting Chief ruling (`gemini`, 26 Dec 2026).\n\n**Non-`claudecode` maker required:** `claudecode` reviewed `J7169`, so a non-`claudecode` worker (`codex` primary, or `gemini`) should make this fix so `claudecode` can do the quick independent non-maker visual check on `D4_zeros_above.png` only.\n\n**What is already APPROVED (do NOT touch):**\n- `D1_mid_engine_layout.png` (KEEP)\n- `D2_turbo_pump.png` (KEEP)\n- `D3_power_vs_height.png` (KEEP)\n- `D5_low_vs_high.png` (KEEP)\n- `M1_alsib_route.png` (KEEP)\n- `03_Picture/ARCHIVE_HARVEST_v02.json` and `03_Picture/ARCHIVE_PROVENANCE.md` (KEEP, merged in ww2 PR #679)\n\n**Required fix — `D4_zeros_above.png` (P32-P35, P51) ONLY:**\n1. In `02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/03_Picture/tools/build_diagrams_v02.py`, fix the single layout fault found in `J7169`:\n   - Currently the dashed climb path (`x≈1362, y≈537-705`) floats ~340 px to the right of the P-39 (`x≈725-1020`) and is not visually connected to the plane.\n   - Reconnect the climb path so it rises directly from the P-39. Either:\n     - shift the P-39 silhouette and its `P-39 below` label right until the plane sits directly under the path at `x≈1362` (with the path starting cleanly just above the P-39 canopy), OR\n     - move the dashed climb path, red ceiling cap bar, and `X` left to `x≈880` directly above the P-39 canopy, keeping `X` (`y≈450-500`) clearly separated from `Zeros above` (`bottom y≈425`) and moving `Cannot climb` cleanly beside the cap/`X`.\n   - Change nothing else in `D4_zeros_above.png` and do not alter `D1`, `D2`, `D3`, `D5`, or `M1` bytes/hashes.\n2. Re-render `D4_zeros_above.png` and `contact_sheet_diagrams_v02.jpg` on NAS (`studio-live/ww2/02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/03_Picture/harvest_v01/diagrams_v02/`), confirming all programmatic label (<= 4 words), clip, collision, and zero-internal-ID checks PASS.\n3. Update `03_Picture/DIAGRAM_MANIFEST_v02.json` (new `D4_zeros_above.png` bytes/sha256 + updated `contact_sheet_diagrams_v02.jpg` bytes/sha256; mark D1/D2/D3/D5/M1 as `KEEP (J7169)` and D4 as `candidate v02b; non-maker visual sign-off required`) and `status.json` in a clean ww2 worktree and open a ww2 PR (no media in git).\n4. Queue a quick independent non-maker visual sign-off job (`--kind review`, `--repo ww2`, `--film 024`, `--stage picture`, `--ref \"ww2 PR #<new>\"`) for `D4_zeros_above.png` ONLY (explicitly excluding this job's maker; `claudecode` is eligible) before `J7138` finishes the first cut. Do not build the cut. GBP 0.\n",
+      "ref": "OWB PR #2323; ww2 PR #679",
+      "film": "024",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-26T21:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T21:25Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fix D4_zeros_above climb path position, re-render + verify manifest/contact sheet, open ww2 PR, queue D4-only non-maker review",
+      "due": "2026-12-29T20:00:00Z",
+      "kind": "chart",
+      "plain": "Reconnect the dashed climb path to the P-39 in D4_zeros_above and queue D4-only sign-off"
     }
   ],
   "focus": [
