@@ -283124,9 +283124,14 @@
           "at": "2026-12-26T16:40Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T16:40Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "One read-only check of eight video ids",
+      "remaining_action": "Reading the eight videos from the YouTube Data API",
       "due": "2026-12-26T18:30:00Z",
       "for": "claudecode",
       "kind": "studio",
@@ -283134,11 +283139,13 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-26T16:40Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read the eight videos from the API",
+          "Write the result"
+        ]
       }
     }
   ],
