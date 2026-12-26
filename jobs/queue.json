@@ -285407,21 +285407,34 @@
           "at": "2026-12-26T20:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T20:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7160; J7117 already done"
         }
       ],
-      "remaining_action": "Open both redrawn diagrams full size and give KEEP or FIX for each",
+      "remaining_action": "Verify diagram hashes and read DIAGRAMS_v02_J7134.md, J7129 review, and NARRATION_v05.txt",
       "due": "2026-12-28T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Second pair of eyes on two redrawn diagrams for the ball turret film",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-26T20:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify diagram hashes and source docs",
+          "Inspect D1 and D3 full size against script",
+          "Write review and open ww2 PR",
+          "Park J7160 for Chief and post report"
+        ],
+        "note": "Claimed J7160; J7117 already done"
+      },
+      "taskKeys": [
+        "WW2:028"
+      ]
     },
     {
       "id": "J7161",
