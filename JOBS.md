@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7149 | mini | open (after J7109) | – | – | 026 picture · review · WW2 026 captured Zero: independent picture review of the archive harvest and code diagrams | ww2 PR #664 |
-| J7150 | any | open | – | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
+| J7150 | any | claimed | macbook-2 | 2026-12-26T20:03Z | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 
 Recently finished:
 
