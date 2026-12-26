@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7060 | cloud | open (after J7059) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7067 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7078 | mini | blocked | claudecode | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: independent facts check of the script |  |
-| J7083 | mini | claimed | claudecode | 2026-12-26T08:41Z | studio · Field Order History channel totals read 2026-12-26 |  |
+| J7083 | mini | blocked | claudecode | – | studio · Field Order History channel totals read 2026-12-26 |  |
 
 Recently finished:
 
