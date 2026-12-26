@@ -278312,6 +278312,11 @@
           "at": "2026-12-26T09:00Z",
           "by": "relay",
           "what": "condition verification queued: J7085"
+        },
+        {
+          "at": "2026-12-26T09:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-26T09:03:00Z"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
@@ -278327,9 +278332,12 @@
       },
       "hold": {
         "type": "date",
-        "condition": "Daily run: start at 09:00 London on 26 Dec 2026",
-        "check_at": "2026-12-26T10:00:20+00:00",
-        "recheck_task": "J7085"
+        "condition": "MET 26 Dec 09:01Z: start time 09:00 London (GMT) on 26 Dec 2026 has passed; pure date hold, auto-release",
+        "check_at": "2026-12-26T09:03:00Z",
+        "release": "auto",
+        "last_recheck": "J7085",
+        "checked_at": "2026-12-26T09:01:19+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
