@@ -1,5 +1,5 @@
 {
-  "next_id": 7164,
+  "next_id": 7165,
   "jobs": [
     {
       "id": "J0886",
@@ -285877,6 +285877,35 @@
       "taskKeys": [
         "WW2:028"
       ]
+    },
+    {
+      "id": "J7164",
+      "title": "WW2 024 P-39: rebuild diagrams_v02 (+ M1 ALSIB map) and ARCHIVE_HARVEST_v02.json per J7154 review",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Rebuild WW2:024 P-39 Airacobra code diagrams as `diagrams_v02` and update the archive manifest to `ARCHIVE_HARVEST_v02.json` following the independent picture review and Acting Chief ruling in `03_Picture/HARVEST_v01_REVIEW_J7154.md` (ww2 PR #678).\n\n1. Rebuild `diagrams_v02/` on NAS (`studio-live/ww2/02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/03_Picture/harvest_v01/diagrams_v02/`) + `DIAGRAM_MANIFEST_v02.json` + contact sheet (all labels <= 4 words, zero internal numbers/job IDs, real shapes, zero label/line collisions):\n   - `D1_mid_engine_layout.png` (P11-P12 only, never P01): fix propeller spinner/hub geometry so cannon exits cleanly through spinner without crossing prop blades, replace black oval pilot blob with a recognizable seated-pilot silhouette, keep gearbox inside fuselage contour, keep `Cannon through hub` pointer off the prop blade.\n   - `D2_turbo_pump.png` (P15 only): replace blank circles and flat box with recognizable compressor/turbine impeller wheels on a clean shaft and an engine/cylinder silhouette.\n   - `D3_power_vs_height.png` (P16, P21): eliminate vertical line slicing through `Power starts falling` and add padding between `Power` and Y-axis.\n   - `D4_zeros_above.png` (P32-P35, P51): replace crude plus-sign icons with recognizable side-profile Zero and P-39 silhouettes; replace solid upward `Cannot climb` arrow with a capped ceiling line / stopped arrow so it visually reads as unable to climb.\n   - `D5_low_vs_high.png` (P49-P52): replace text-only rectangles with real aircraft/ground silhouettes and shorten title to <= 4 words (e.g. `Low war, high war`).\n   - Add `M1_alsib_route.png` (P42): real Natural Earth coastline/border map of the ALSIB ferry route (Great Falls, MT -> Edmonton -> Whitehorse -> Ladd Field / Fairbanks -> Nome -> Siberia).\n2. Write `03_Picture/ARCHIVE_HARVEST_v02.json` and update `03_Picture/ARCHIVE_PROVENANCE.md` applying the binding J7154 verdicts (`19 KEEP / 22 SPARE / 9 REJECT`, deduplicating `N10`, rejecting Row 32 swastika & Row 8 crashed biplane & Row 35 modern museum & Row 15 dup, promoting `N9` to KEEP for P43, populating `\"licence\"` on all pass-1 rows, correcting Row 14/15/22/32/35 notes, and applying narrowed P-line mappings).\n3. Open a ww2 PR with `DIAGRAM_MANIFEST_v02.json`, `ARCHIVE_HARVEST_v02.json`, updated `ARCHIVE_PROVENANCE.md`, and contact sheet on NAS. Queue an independent non-maker visual review of `diagrams_v02` before `J7138` finishes the cut. Do not build the cut. GBP 0.\n",
+      "ref": "",
+      "film": "024",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-26T20:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T20:31Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 024 P-39: rebuild diagrams_v02 (+ M1 ALSIB map) and ARCHIVE_HARVEST_v02.json per J7154 review",
+      "kind": "chart",
+      "plain": "Rebuild the five P-39 code diagrams, add the ALSIB route map, and update the picture manifest after review J7154."
     }
   ],
   "focus": [
