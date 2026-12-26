@@ -89,7 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
 | J7086 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7100 | macbook | claimed | macbook-2 | 2026-12-26T15:39Z | 028 script · facts · WW2 028 and 026: facts check of the changed lines, and one cold read each |  |
-| J7101 | macbook | open | – | – | 024 script · facts · WW2 024 and 025: facts check of the changed lines, and one cold read each |  |
+| J7101 | macbook | claimed | macbook | 2026-12-26T16:00Z | 024 script · facts · WW2 024 and 025: facts check of the changed lines, and one cold read each |  |
 | J7102 | mini | blocked | claudecode | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: read the National Archives record AIR 81/21461 |  |
 | J7104 | mini | open (after J7100) | – | – | 028 vo · vo · WW2 028 B-17 ball turret: narration in Ben's voice from the final script |  |
 | J7105 | mini | blocked | – | – | 026 vo · vo · WW2 026 captured Zero: narration in Ben's voice from the final script |  |
