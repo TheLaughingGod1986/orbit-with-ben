@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7106 | mini | blocked | – | – | 024 vo · vo · WW2 024 P-39: narration in Ben's voice from the final script |  |
 | J7107 | mini | blocked | – | – | 025 vo · vo · WW2 025 Hawker Typhoon: narration in Ben's voice from the final script |  |
 | J7108 | mini | open | – | – | 028 picture · assembly · WW2 028 ball turret: gather the archive photographs and diagrams for the final script |  |
-| J7109 | mini | claimed | claudecode | 2026-12-26T17:48Z | 026 picture · assembly · WW2 026 captured Zero: gather the archive photographs and diagrams for the final script |  |
+| J7109 | mini | open | – | – | 026 picture · assembly · WW2 026 captured Zero: gather the archive photographs and diagrams for the final script |  |
 | J7112 | mini | open (after J7111) | – | – | 022 upload · studio · WW2 022 Yamato yWXi2WMHj-U: set thumbnail A v03 before it goes live |  |
 | J7113 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch-morning rival check |  |
 | J7114 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch readback, pinned comment and Facebook link |  |
