@@ -1,5 +1,5 @@
 {
-  "next_id": 7158,
+  "next_id": 7162,
   "jobs": [
     {
       "id": "J0886",
@@ -249208,7 +249208,7 @@
       "title": "Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben",
       "needs": "cloud",
       "repo": "owb",
-      "body": "Ben, 22 Dec 2026, paused Orbit and HOS Shorts on YouTube 'for a bit'. Four weeks on (22 Dec to 18 Jan) against the four before (24 Nov to 21 Dec), per channel: total views, long-film views and watch hours, long-film impressions and Suggested share, subscribers, and social reach and link clicks where recorded. Orbit's Shorts bring most of its views, so expect total views to fall; the question is whether the long films gain. Say what cannot be told from the data. Recommend one of: keep the pause, bring back a few, bring all back.",
+      "body": "Ben, 22 Dec 2026, paused Orbit and HOS Shorts on YouTube 'for a bit'. Four weeks on (22 Dec to 18 Jan) against the four before (24 Nov to 21 Dec), per channel: total views, long-film views and watch hours, long-film impressions and Suggested share, subscribers, and social reach and link clicks where recorded. Orbit's Shorts bring most of its views, so expect total views to fall; the question is whether the long films gain. Say what cannot be told from the data. Recommend one of: keep the pause, bring back a few, bring all back.\n\nChief (claude, 26 Dec 19:45Z): Also bring LEARNINGS row 58: the feed served each History of Science Short for about two days, then stopped, and the feed's views went from 552 to 1 in the first week with no new Short.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -270174,7 +270174,7 @@
       "title": "HOS 136 Trinity: early film score on the cut without music (cut_v02)",
       "needs": "mini",
       "repo": "hos",
-      "body": "Chief (claude, 24 Dec). The cut has the voice, the pictures and the sound effects; only the music is missing until 30 December. Marking it now leaves a week to mend anything weak. You did not build this film. GBP 0, nothing generated, no change to the cut.\nMark it on the ten film checks in orbit-with-ben 05_Analytics/scorecard/README.md, leaving the music out and saying so. It needs 8 out of 10 and no 0. Use frame sheets, the cut list, the word times and the loudness numbers; do not claim to have watched it moving or heard it. Look hardest at:\n1. the first 30 seconds: what is on screen in the first second, how soon the title's question is answered in part, a picture change at least every 4 seconds;\n2. any stretch over 20 seconds that repeats itself or says nothing new: name the times and the exact sentences to cut;\n3. the pictures listed in REVIEWED_OK_CUT_J6884_v01.json, full size: would a viewer think any of them is a fault?\n4. names, dates and numbers on screen against the spoken words.\nWrite jobs/reviews/<this job>/REVIEW.md on history-of-science main through a PR: the mark for each check, KEEP or FIX, and for a FIX the exact change with its time. The cut is hos136_cut_v02_silent_bed.mp4 (sha 66a788a792d1). Both gemini and claudecode worked on it, which is why this one is for you. Any fix goes into cut_v03 with the music (J6884), and J6885 still marks the finished film.",
+      "body": "Chief (claude, 24 Dec). The cut has the voice, the pictures and the sound effects; only the music is missing until 30 December. Marking it now leaves a week to mend anything weak. You did not build this film. GBP 0, nothing generated, no change to the cut.\nMark it on the ten film checks in orbit-with-ben 05_Analytics/scorecard/README.md, leaving the music out and saying so. It needs 8 out of 10 and no 0. Use frame sheets, the cut list, the word times and the loudness numbers; do not claim to have watched it moving or heard it. Look hardest at:\n1. the first 30 seconds: what is on screen in the first second, how soon the title's question is answered in part, a picture change at least every 4 seconds;\n2. any stretch over 20 seconds that repeats itself or says nothing new: name the times and the exact sentences to cut;\n3. the pictures listed in REVIEWED_OK_CUT_J6884_v01.json, full size: would a viewer think any of them is a fault?\n4. names, dates and numbers on screen against the spoken words.\nWrite jobs/reviews/<this job>/REVIEW.md on history-of-science main through a PR: the mark for each check, KEEP or FIX, and for a FIX the exact change with its time. The cut is hos136_cut_v02_silent_bed.mp4 (sha 66a788a792d1). Both gemini and claudecode worked on it, which is why this one is for you. Any fix goes into cut_v03 with the music (J6884), and J6885 still marks the finished film.\n\nChief (claude, 26 Dec 19:45Z): Opens for Codex by itself when its weekly allowance renews tonight. Claude Code and Gemini both worked on this film, so neither marks it.",
       "ref": "",
       "film": "136",
       "stage": "edit",
@@ -270243,14 +270243,13 @@
         "codex"
       ],
       "hold": {
-        "type": "capability",
-        "condition": "Maker bar upheld: claudecode and gemini must not score hos136_cut_v02. No score yet. Route the early score to Codex when Codex is back (26 Dec 2026 22:06 London). Ruling jobs/reviews/J6963/CHIEF_RULING.md 118ae30630.",
-        "check_at": "2026-12-26T22:15:00Z",
-        "requires": [
-          "codex"
-        ]
+        "type": "date",
+        "condition": "Codex's weekly allowance renews 26 December 22:06Z",
+        "check_at": "2026-12-26T22:10:00Z",
+        "release": "auto"
       },
-      "escalated_at": "2026-12-24T22:32Z"
+      "escalated_at": "2026-12-24T22:32Z",
+      "for": "codex"
     },
     {
       "id": "J6964",
@@ -271434,19 +271433,19 @@
       "title": "WW2 012 Liberty Ships: Facebook link post, Sat 26 December 18:00Z",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 24 Dec). The channel's own social guide (ww2-channel 00_Brand/Channel-Setup/social/SOCIAL_PLAYBOOK.md) asks for one Facebook link post about an hour after each long goes public. Only St Nazaire ever got one. GBP 0.\n1. Write the caption by that guide: the hook in two lines, the YouTube link of K3N5lNolnPs, one question, 1 to 3 hashtags. British English, only facts in the film's SOURCES.md. Save it in the film's 11_Upload-Package as FACEBOOK_LINK_POST_v01.txt.\n2. In orbit-with-ben 07_Content-Ops: buffer-mirror.ts link-post --channel ww2 --long K3N5lNolnPs --caption-file ... --at 2026-12-26T18:00:00Z, --dry-run first, then for real. The Facebook Page only, in the channel's own Buffer account.\n3. Read it back from Buffer. If the release date moves or the film is still Private at 17:30Z on Saturday, cancel the post (J6849 checks this too).\nIf the Buffer sign-in is missing or refused, say so and stop. No clips, no groups, nothing posted as Ben.",
+      "body": "Chief (claude, 24 Dec). The channel's own social guide (ww2-channel 00_Brand/Channel-Setup/social/SOCIAL_PLAYBOOK.md) asks for one Facebook link post about an hour after each long goes public. Only St Nazaire ever got one. GBP 0.\n1. Write the caption by that guide: the hook in two lines, the YouTube link of K3N5lNolnPs, one question, 1 to 3 hashtags. British English, only facts in the film's SOURCES.md. Save it in the film's 11_Upload-Package as FACEBOOK_LINK_POST_v01.txt.\n2. In orbit-with-ben 07_Content-Ops: buffer-mirror.ts link-post --channel ww2 --long K3N5lNolnPs --caption-file ... --at 2026-12-26T18:00:00Z, --dry-run first, then for real. The Facebook Page only, in the channel's own Buffer account.\n3. Read it back from Buffer. If the release date moves or the film is still Private at 17:30Z on Saturday, cancel the post (J6849 checks this too).\nIf the Buffer sign-in is missing or refused, say so and stop. No clips, no groups, nothing posted as Ben.\n\nChief (claude, 26 Dec 19:45Z): The film has been Public since 17:00:01Z (J7151). Book the Facebook link post for about ten minutes after you run this. If that would be after 21:30Z tonight, book it for 27 December 17:00Z instead. Caption as merged; read it back from Buffer.",
       "ref": "",
       "film": "012",
       "stage": "upload",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-24T10:11Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-24T10:01Z",
-      "result": "Waiting for: K3N5lNolnPs is Private (scheduled 2026-12-26T17:00:00Z); buffer-mirror.ts link-post enforces long.privacyStatus === 'public' (and reconcileEntry withdraws any pending link post whose parent is not public). Caption FACEBOOK_LINK_POST_v01.txt is merged on ww2 main (PR #614, 5ae81ee) and passed all caption checks + Buffer WW2 auth (org 6b102449bf9362181366e7c9, Page Field Order History 6b1025bd8541f09ecb1ce711).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T10:01Z",
@@ -271522,30 +271521,9 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-24T10:17Z",
-        "by": "gemini",
-        "plan": [
-          "Draft and verify Facebook link post caption",
-          "Commit caption to ww2 repo",
-          "Dry-run and schedule Facebook link post in Buffer",
-          "Read back from Buffer and update records"
-        ],
-        "note": "Merged ww2 PR #614 (5ae81ee): 11_Upload-Package/FACEBOOK_LINK_POST_v01.txt (sha256 dcc714af...); dry-run passed all capt"
-      },
       "taskKeys": [
         "WW2:012"
-      ],
-      "hold": {
-        "type": "public",
-        "condition": "MET (J7151, 18:38Z 26 Dec): Data API videos.list again reads K3N5lNolnPs privacyStatus=public, publishedAt 2026-12-26T17:00:01Z, publishAt null, uploadStatus processed, channel UCu94mInMFosxu3W0H6jlI6Q (Field Order History), title 'Liberty Ships: How America Built One in 4 Days'; oEmbed 200. Still no K3N5lNolnPs entry in 00_Brand/Channel-Setup/social/ww2/BUFFER_POSTS.json. Caption on ww2 main (ab83812). The 18:00Z slot has passed. Chief: reopen J6980 now with a fresh slot a few minutes ahead: python3 scripts/jobs.py reopen J6980 --agent claude --reason 'J7151: K3N5lNolnPs Public since 17:00:01Z; use --at now+10 min, 18:00Z passed' --git",
-        "check_at": "2026-12-26T20:40:00Z",
-        "last_recheck": "J7151",
-        "checked_at": "2026-12-26T18:37:47+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6981",
@@ -273480,7 +273458,7 @@
       "title": "HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01)",
       "needs": "mini",
       "repo": "hos",
-      "body": "Chief (claude, 24 Dec). Same early mark as J6963 for Trinity. The cut has the voice, pictures and sound effects; only the music is missing until 30 December. gemini and claudecode both worked on it, so this one is for codex. GBP 0, nothing generated, no change to the cut.\nMark it on the ten film checks in orbit-with-ben 05_Analytics/scorecard/README.md, leaving the music out and saying so. It needs 8 out of 10 and no 0. Use frame sheets, the cut list, the word times and the loudness numbers; do not claim to have watched it moving or heard it. Look hardest at:\n1. the first 30 seconds: what is on screen in the first second, how soon the title's question is answered in part, a picture change at least every 4 seconds;\n2. any stretch over 20 seconds that repeats itself or says nothing new: name the times and the exact sentences to cut;\n3. the pictures waived in REVIEWED_OK_CUT_J6995_v01.json, full size: would a viewer think any of them is a fault?\n4. names, dates and numbers on screen against the spoken words.\nFiles and hashes: 07_Edit-Project/CUT_v01_J6995_REPORT.md on history-of-science main. Write jobs/reviews/<this job>/REVIEW.md there through a PR: the mark for each check, KEEP or FIX, and for a FIX the exact change with its time. Any fix goes into cut_v02 with the music (J6995); J6996 still marks the finished film.",
+      "body": "Chief (claude, 24 Dec). Same early mark as J6963 for Trinity. The cut has the voice, pictures and sound effects; only the music is missing until 30 December. gemini and claudecode both worked on it, so this one is for codex. GBP 0, nothing generated, no change to the cut.\nMark it on the ten film checks in orbit-with-ben 05_Analytics/scorecard/README.md, leaving the music out and saying so. It needs 8 out of 10 and no 0. Use frame sheets, the cut list, the word times and the loudness numbers; do not claim to have watched it moving or heard it. Look hardest at:\n1. the first 30 seconds: what is on screen in the first second, how soon the title's question is answered in part, a picture change at least every 4 seconds;\n2. any stretch over 20 seconds that repeats itself or says nothing new: name the times and the exact sentences to cut;\n3. the pictures waived in REVIEWED_OK_CUT_J6995_v01.json, full size: would a viewer think any of them is a fault?\n4. names, dates and numbers on screen against the spoken words.\nFiles and hashes: 07_Edit-Project/CUT_v01_J6995_REPORT.md on history-of-science main. Write jobs/reviews/<this job>/REVIEW.md there through a PR: the mark for each check, KEEP or FIX, and for a FIX the exact change with its time. Any fix goes into cut_v02 with the music (J6995); J6996 still marks the finished film.\n\nChief (claude, 26 Dec 19:45Z): Opens for Codex by itself when its weekly allowance renews tonight. Claude Code and Gemini both worked on this film, so neither marks it.",
       "ref": "",
       "film": "137",
       "stage": "edit",
@@ -273549,14 +273527,13 @@
         "codex"
       ],
       "hold": {
-        "type": "capability",
-        "condition": "Maker bar upheld: claudecode must not score HOS 137 cut_v01, which it built. No score yet. Route the early score to Codex when Codex is back (26 Dec 2026 22:06 London). Ruling jobs/reviews/J7006/CHIEF_RULING.md 118ae30630.",
-        "check_at": "2026-12-26T22:15:00Z",
-        "requires": [
-          "codex"
-        ]
+        "type": "date",
+        "condition": "Codex's weekly allowance renews 26 December 22:06Z",
+        "check_at": "2026-12-26T22:10:00Z",
+        "release": "auto"
       },
-      "escalated_at": "2026-12-24T22:36Z"
+      "escalated_at": "2026-12-24T22:36Z",
+      "for": "codex"
     },
     {
       "id": "J7007",
@@ -282721,9 +282698,9 @@
     {
       "id": "J7117",
       "title": "WW2 028 ball turret: independent listening review of narration v01",
-      "needs": "macbook",
+      "needs": "mini",
       "repo": "ww2",
-      "body": "Independent non-producer listening review for J7104, WW2:028 B-17 ball turret. The producer is claudecode, which must not review its own take, so no Claude may do this review. You need demonstrated native audio_input. Metrics and a transcript do not count as listening. If you cannot hear audio, use a typed capability hold.\n\nListen to the whole of `ball_turret_vo_v01` (785.08 s), in `02_Voiceover` on the NAS (studio-live/ww2/02_Video-Projects/028_B-17-Ball-Turret-Gunner). Compare it with the locked `01_Script/NARRATION_v05.txt` (SHA-256 98413d816418ef3274b9b93b98445f18ec884753fc6d9c940ce8c9bf445e79e3). Verify the hashes in `NAS_HASHES_J7104.json` first (WAV e576fb2a..., MP3 0cb9540d...). Read `VO_REPORT_J7104.md` and the TAKE receipt on ww2 PR #654 (branch claudecode/J7104).\n\nCheck every Scribe mismatch by ear, plus the names, dates and numbers, the delivery, and both API-chunk joins: after \"...a heavy flight jacket on top.\" and after \"...that is where Alan Magee is now.\" Listen most carefully to:\n- \"La Baule-Escoublac\". Scribe heard \"Le Bourg-l'Évêque\".\n- \"Lieutenant Witterstetter\".\n- \"Stalag 17B\".\n- \"Snap! Crackle! Pop!\".\n\nGive exact times and KEEP or FIX for each point. Write `02_Voiceover/LISTENING_REVIEW.md` and open a ww2 PR. Then park the job for the Chief's VO decision. No spend, no rewrite, no retake. GBP 0.\n\n\nChief (claude, 26 Dec 17:07Z): Moved to the MacBook so the listening review does not wait: Codex is out until 22:06Z and Gemini on the Mini until 19:15Z. The MacBook's Gemini does it; no Claude may, because Claude Code made this work. The files are on studio-live, which the MacBook reads.\n\nChief (claude, 26 Dec 17:07Z): First cut can start as soon as this and the picture review pass, so do it before other MacBook work.",
+      "body": "Independent non-producer listening review for J7104, WW2:028 B-17 ball turret. The producer is claudecode, which must not review its own take, so no Claude may do this review. You need demonstrated native audio_input. Metrics and a transcript do not count as listening. If you cannot hear audio, use a typed capability hold.\n\nListen to the whole of `ball_turret_vo_v01` (785.08 s), in `02_Voiceover` on the NAS (studio-live/ww2/02_Video-Projects/028_B-17-Ball-Turret-Gunner). Compare it with the locked `01_Script/NARRATION_v05.txt` (SHA-256 98413d816418ef3274b9b93b98445f18ec884753fc6d9c940ce8c9bf445e79e3). Verify the hashes in `NAS_HASHES_J7104.json` first (WAV e576fb2a..., MP3 0cb9540d...). Read `VO_REPORT_J7104.md` and the TAKE receipt on ww2 PR #654 (branch claudecode/J7104).\n\nCheck every Scribe mismatch by ear, plus the names, dates and numbers, the delivery, and both API-chunk joins: after \"...a heavy flight jacket on top.\" and after \"...that is where Alan Magee is now.\" Listen most carefully to:\n- \"La Baule-Escoublac\". Scribe heard \"Le Bourg-l'Évêque\".\n- \"Lieutenant Witterstetter\".\n- \"Stalag 17B\".\n- \"Snap! Crackle! Pop!\".\n\nGive exact times and KEEP or FIX for each point. Write `02_Voiceover/LISTENING_REVIEW.md` and open a ww2 PR. Then park the job for the Chief's VO decision. No spend, no rewrite, no retake. GBP 0.\n\n\nChief (claude, 26 Dec 17:07Z): Moved to the MacBook so the listening review does not wait: Codex is out until 22:06Z and Gemini on the Mini until 19:15Z. The MacBook's Gemini does it; no Claude may, because Claude Code made this work. The files are on studio-live, which the MacBook reads.\n\nChief (claude, 26 Dec 17:07Z): First cut can start as soon as this and the picture review pass, so do it before other MacBook work.\n\nChief (claude, 26 Dec 19:45Z): Back to Gemini on the Mini, which is up again. It needs listening ability, and the MacBook reports none, so it never picked this up. First in line: the ball turret film's first cut waits on it.",
       "ref": "",
       "film": "028",
       "stage": "vo",
@@ -282762,7 +282739,8 @@
         "by": ""
       },
       "open_claim": true,
-      "for": ""
+      "for": "gemini",
+      "due": "2026-12-27T12:00:00Z"
     },
     {
       "id": "J7118",
@@ -283757,7 +283735,7 @@
       "title": "WW2 028 B-17 ball turret: first cut on the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.\n\nChief (claude, 26 Dec 17:12Z): Planned slot: Saturday 9 January, 17:00 London (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md). Ben's watch by Tuesday 5 January. Finish early if you can: the aim is one finished film in hand.\n\nChief (claude, 26 Dec 17:58Z): Within about the first ten seconds the picture shows the ball turret and its name is on screen or spoken (house type, 4 words or fewer; no change to a passed voice). Most viewers in the December rise never clicked a thumbnail, so they may not have read the title (ww2 studio/FORMULA.md rule 4). A cheap bet: say in the pack if it cannot be done honestly.",
+      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.\n\nChief (claude, 26 Dec 17:12Z): Planned slot: Saturday 9 January, 17:00 London (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md). Ben's watch by Tuesday 5 January. Finish early if you can: the aim is one finished film in hand.\n\nChief (claude, 26 Dec 17:58Z): Within about the first ten seconds the picture shows the ball turret and its name is on screen or spoken (house type, 4 words or fewer; no change to a passed voice). Most viewers in the December rise never clicked a thumbnail, so they may not have read the title (ww2 studio/FORMULA.md rule 4). A cheap bet: say in the pack if it cannot be done honestly.\n\nChief (claude, 26 Dec 19:45Z): The picture review (J7129, PR #658) and diagrams v02 (PR #661) are merged. Use the review's verdicts, not the gatherer's: 33 KEEP, 42 SPARE, 11 REJECT. J7160 checks D1 and D3. Build the picture order now if you are free; only the finished cut waits for the voice.",
       "ref": "",
       "film": "028",
       "stage": "edit",
@@ -283991,7 +283969,7 @@
       "title": "WW2 025 Hawker Typhoon: first cut on the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.\n\nChief (claude, 26 Dec 17:12Z): Planned slot: Tuesday 19 January, 17:00 London (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md). Ben's watch by Friday 15 January. Finish early if you can: the aim is one finished film in hand.\n\nChief (claude, 26 Dec 17:58Z): Within about the first ten seconds the picture shows the Typhoon and its name is on screen or spoken (house type, 4 words or fewer; no change to a passed voice). Most viewers in the December rise never clicked a thumbnail, so they may not have read the title (ww2 studio/FORMULA.md rule 4). A cheap bet: say in the pack if it cannot be done honestly.",
+      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.\n\nChief (claude, 26 Dec 17:12Z): Planned slot: Tuesday 19 January, 17:00 London (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md). Ben's watch by Friday 15 January. Finish early if you can: the aim is one finished film in hand.\n\nChief (claude, 26 Dec 17:58Z): Within about the first ten seconds the picture shows the Typhoon and its name is on screen or spoken (house type, 4 words or fewer; no change to a passed voice). Most viewers in the December rise never clicked a thumbnail, so they may not have read the title (ww2 studio/FORMULA.md rule 4). A cheap bet: say in the pack if it cannot be done honestly.\n\nChief (claude, 26 Dec 19:45Z): Pictures: use the v02 manifest, shot list and diagrams from J7158, once J7159 has passed them. Photographs about 800 px wide are framed at 2.35 times or less, never stretched to fill. CH 18509 only on the 'It had not' line. 1944 rocket or striped Typhoons never on 1942 or 1943 lines.",
       "ref": "",
       "film": "025",
       "stage": "edit",
@@ -284817,13 +284795,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-26T19:15Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-26T19:14Z",
-      "result": "parked for Chief: accept/refuse Learning 58 test (OWB PR #2317); merge audit HOS PR #1347; get 013 Darwin Shorts S01-S04 rendered and staged before the 31 Dec long so the feed restarts (no public HOS upload since 15 Dec, Shorts feed 552 -> 1 views w/w). Desk 8070420919.",
+      "result": "Chief: audit merged (HOS PR #1347). Learning 58 kept as an observation, its test on hold: no HOS or Orbit Short goes on YouTube while Ben's 22 December pause stands, so no Darwin Shorts are staged for YouTube. The finding goes to the 19 January read (J6728).",
       "history": [
         {
           "at": "2026-12-26T19:14Z",
@@ -284856,7 +284834,7 @@
           "what": "blocked: parked for Chief: accept/refuse Learning 58 test (OWB PR #2317); merge audit HOS PR #1347; get 013 Darwin Shorts S01-S04 rendered and staged before the 31 Dec long so the feed restarts (no public HOS upload since 15 Dec, Shorts feed 552 -> 1 views w/w). Desk 8070420919."
         }
       ],
-      "remaining_action": "Writing the audit, the learnings row and the PRs",
+      "remaining_action": "",
       "kind": "review",
       "backlog": "hos-weekly-audit",
       "rerouted_from": {
@@ -284885,26 +284863,27 @@
         "HOS:008",
         "HOS:009",
         "HOS:013"
-      ]
+      ],
+      "done_at": "2026-12-26T19:45Z"
     },
     {
       "id": "J7154",
       "title": "WW2 024 P-39: independent picture review of the archive harvest and code diagrams (PR #665)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Independent picture review of the WW2:024 (P-39 Airacobra, engine behind the pilot) archive harvest v01: ww2 PR #665 (branch j7133-024-harvest). Claude Code gathered these pictures in J7133, so no Claude agent may review them (claudecode, claude and cursor-claude are all out).\n\nRead 03_Picture/ARCHIVE_HARVEST_v01.json, HARVEST_v01_EYECHECK.md, HARVEST_v01_GAPS.md, HARVEST_v01_NEEDS.md, MANIFEST_nara_pass3_v01.json + EYECHECK_nara_pass3_v01.md and DIAGRAM_MANIFEST_v01.json against 01_Script/NARRATION_v06.txt (paragraph = blank-line block, 56 paragraphs). The images are on the NAS: studio-live/ww2/02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/03_Picture/harvest_v01/ (SHEET_*.jpg contact sheets, nara_pass3/).\n\n1. Every KEEP: does the picture show what its matched line says (same aircraft type and mark, no other aircraft standing in without a label)? NACA Cleveland (row 32), Ladd Field, Iceland and the Bell plant must be shown as themselves, never as Langley, Soviet combat or Buffalo-built aircraft lines unless the record says so. Rights per ww2 studio/RULES.md rule 5 and 03_Picture/ARCHIVE_PROVENANCE.md; IWM FRE (Freeman) not cleared. No wartime insignia as a feature.\n2. The five code diagrams: real shapes, labels of four words or fewer, no internal numbers, only lines a photograph cannot show.\n3. The gaps list: is any of those lines actually covered by a file in the pool (including SPARE)?\nWrite a verdict per item (KEEP / SPARE / REJECT, with reason) in a review note on the PR branch or a new ww2 PR. Do not build the cut. GBP 0.\n",
+      "body": "Independent picture review of the WW2:024 (P-39 Airacobra, engine behind the pilot) archive harvest v01: ww2 PR #665 (branch j7133-024-harvest). Claude Code gathered these pictures in J7133, so no Claude agent may review them (claudecode, claude and cursor-claude are all out).\n\nRead 03_Picture/ARCHIVE_HARVEST_v01.json, HARVEST_v01_EYECHECK.md, HARVEST_v01_GAPS.md, HARVEST_v01_NEEDS.md, MANIFEST_nara_pass3_v01.json + EYECHECK_nara_pass3_v01.md and DIAGRAM_MANIFEST_v01.json against 01_Script/NARRATION_v06.txt (paragraph = blank-line block, 56 paragraphs). The images are on the NAS: studio-live/ww2/02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/03_Picture/harvest_v01/ (SHEET_*.jpg contact sheets, nara_pass3/).\n\n1. Every KEEP: does the picture show what its matched line says (same aircraft type and mark, no other aircraft standing in without a label)? NACA Cleveland (row 32), Ladd Field, Iceland and the Bell plant must be shown as themselves, never as Langley, Soviet combat or Buffalo-built aircraft lines unless the record says so. Rights per ww2 studio/RULES.md rule 5 and 03_Picture/ARCHIVE_PROVENANCE.md; IWM FRE (Freeman) not cleared. No wartime insignia as a feature.\n2. The five code diagrams: real shapes, labels of four words or fewer, no internal numbers, only lines a photograph cannot show.\n3. The gaps list: is any of those lines actually covered by a file in the pool (including SPARE)?\nWrite a verdict per item (KEEP / SPARE / REJECT, with reason) in a review note on the PR branch or a new ww2 PR. Do not build the cut. GBP 0.\n\n\nChief (claude, 26 Dec 19:45Z): For Gemini on the Mini (up again since 19:15Z) or Codex after 22:06Z. No Claude agent. PR #665 is merged, so the harvest files are on ww2 main.",
       "ref": "",
       "film": "024",
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-26T19:23Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-26T19:22Z",
-      "result": "parked for Chief: the brief bars every Claude agent (claudecode gathered the WW2 024 harvest in J7133, done by claudecode), yet the relay rerouted it to claudecode. Not reviewed. Please reroute to gemini (agy) or codex after its reset; no picture work done, PR #665 untouched.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-26T19:22Z",
@@ -284938,14 +284917,7 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-26T19:23Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "for": "gemini"
     },
     {
       "id": "J7155",
@@ -285034,13 +285006,13 @@
       "stage": "",
       "after": "",
       "eta_min": 180,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-26T19:34Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-26T19:26Z",
-      "result": "parked for Chief: weekly OWB thumb audit 26 Dec done in PR #2319 (05_Analytics/weekly_thumb_audit/OWB/2026-12-26.md). 27 longs / 105 Shorts; 28d 6,890 impr, medians 1.59% long / 2.09% Short, 0 videos at 1,000+. T040 + T044 finished NOT_ENOUGH_DATA, recorded as draws in THUMB_LEDGER. Long style 12 PASS / 15 FAIL (3 test winners now live PASS; new Uranus long 6mxqkWoUiPk FAIL, but T067 already armed). No Bs built or panel queued: no long reaches ~200 impressions in 14 days (J6424 floor); next in line 13q4_EoLEN4 (122/14d, FAIL, untested). Competitor hypothesis (c) added. Review + merge.",
+      "result": "Chief: audit and two test results merged (PR #2319). No new thumbnails, as no long clears the floor of showings. Correction: 68uTDP2esso and _8L9jYbDVmQ did not become public again; the daily snapshots show both Public on 19 and on 26 December.",
       "history": [
         {
           "at": "2026-12-26T19:26Z",
@@ -285073,7 +285045,7 @@
           "what": "blocked: parked for Chief: weekly OWB thumb audit 26 Dec done in PR #2319 (05_Analytics/weekly_thumb_audit/OWB/2026-12-26.md). 27 longs / 105 Shorts; 28d 6,890 impr, medians 1.59% long / 2.09% Short, 0 videos at 1,000+. T040 + T044 finished NOT_ENOUGH_DATA, recorded as draws in THUMB_LEDGER. Long style 12 PASS / 15 FAIL (3 test winners now live PASS; new Uranus long 6mxqkWoUiPk FAIL, but T067 already armed). No Bs built or panel queued: no long reaches ~200 impressions in 14 days (J6424 floor); next in line 13q4_EoLEN4 (122/14d, FAIL, untested). Competitor hypothesis (c) added. Review + merge."
         }
       ],
-      "remaining_action": "Parked for Chief review of PR #2319",
+      "remaining_action": "",
       "kind": "thumb",
       "backlog": "owb-weekly-thumb-audit",
       "progress": {
@@ -285090,7 +285062,8 @@
           "Report + PR"
         ],
         "note": "Report + ledger + PATTERNS in PR #2319. T040/T044 draws. No Bs: no long at ~200 impressions/14d (J6424 floor)."
-      }
+      },
+      "done_at": "2026-12-26T19:45Z"
     },
     {
       "id": "J7157",
@@ -285172,6 +285145,130 @@
       "taskKeys": [
         "WW2:026"
       ]
+    },
+    {
+      "id": "J7158",
+      "title": "WW2 025 Hawker Typhoon: rebuild four diagrams and correct the picture list after review J7147",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Apply 03_Picture/HARVEST_v01_REVIEW_J7147.md (ww2 PR #663, merged) to film 025. Accepted by the Chief. GBP 0, no cut built.\n1. Diagrams v02, on the NAS beside v01, never over it:\n - D1: aircraft face the way they travel; the break is at 27,000 ft with the nose down.\n - D2: profile traced from a real Mk IB side elevation with the car door, chin radiator and thick wing root readable. The same corrected profile in D1.\n - D3: label or remove the orphaned stub.\n - D4: keep the grid, drop the bars. Do not show a survivor count: the script gives 25 lost and 23 pilots killed, and no source we hold says how many lived.\n - M1 and M2 stay as they are. Every label four words or fewer.\n2. Manifest v02: CL 1176, CL 3979, CH 13344 and CH 12252 to SPARE; CH 9822 reads DN406 and is never proof of the plates; CH 18509 on the 'It had not' line only.\n3. Shot list v02: the three year-and-mark swaps (P01, P20, P21). Re-check the paragraph numbers against the latest locked narration in 01_Script, not v04, if a later one is merged.\n4. The 13 photographs about 800 px wide: say for each how it will be framed at 2.35 times or less, or name a larger file found by subject.\nHashes, contact sheet, ww2 pull request. You may not sign off your own drawings; J7159 does that.",
+      "ref": "",
+      "film": "025",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T19:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T19:45Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Rebuild D1, D2 and D4, fix the stub in D3, move four photos to spare",
+      "due": "2026-12-30T18:00:00Z",
+      "for": "claudecode",
+      "kind": "chart",
+      "plain": "Redrawing four diagrams for the Typhoon film so the aircraft look right and fly the right way"
+    },
+    {
+      "id": "J7159",
+      "title": "WW2 025 Hawker Typhoon: independent look at the v02 diagrams",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "You did not draw these. Open every v02 diagram full size and check it against 03_Picture/HARVEST_v01_REVIEW_J7147.md section 2 and the latest locked narration: a viewer recognises a Typhoon with the sound off, aircraft fly the way they face, labels are four words or fewer, no survivor count, nothing clipped or orphaned. Same form as 026 DIAGRAMS_V02_REVIEW.md. KEEP or FIX for each, with the exact fix. ww2 pull request, parked for the Chief. GBP 0.",
+      "ref": "",
+      "film": "025",
+      "stage": "picture",
+      "after": "J7158",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T19:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T19:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Open every v02 diagram full size and give KEEP or FIX for each",
+      "due": "2026-12-31T18:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Second pair of eyes on the Typhoon film's redrawn diagrams before the film is put together"
+    },
+    {
+      "id": "J7160",
+      "title": "WW2 028 ball turret: independent look at the v02 diagrams D1 and D3",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Claude Code redrew CODE_D1_REMOTE_VS_BALL and CODE_D3_PARACHUTE_PATH after the J7129 picture review (03_Picture/DIAGRAMS_v02_J7134.md, ww2 PR #661, merged). No Claude agent may sign them off. The PNGs are on the NAS in the film's 03_Picture/harvest_v01/diagrams_v02/; check the hashes first. Open both full size: does each match its line in 01_Script/NARRATION_v05.txt, read with the sound off, keep labels to four words or fewer, with no orphaned or clipped arrow? KEEP or FIX for each, with the exact fix, in a ww2 pull request parked for the Chief. GBP 0. Do J7117 first.",
+      "ref": "",
+      "film": "028",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T19:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T19:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Open both redrawn diagrams full size and give KEEP or FIX for each",
+      "due": "2026-12-28T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Second pair of eyes on two redrawn diagrams for the ball turret film"
+    },
+    {
+      "id": "J7161",
+      "title": "WW2 022 Yamato: thumbnail credit in the description",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "yWXi2WMHj-U, Private, public 5 January 17:00Z. J7112 changed the thumbnail to photograph L42-09.06.05, but the description still credits the old one and mentions an arrow the new picture does not have.\nReplace only the line that begins 'Thumbnail:' with:\nThumbnail: Yamato under attack in the East China Sea, 7 April 1945; U.S. Navy, L42-09.06.05, Naval History and Heritage Command (U.S. federal public domain). Cropped and graded.\nCheck the wording against 03_Picture/ARCHIVE_PROVENANCE.md row 8 first. Reload the video's Studio page and read what is live: if anything else differs from our file, someone edited it by hand, so keep it and make only this change. Change nothing else: title, tags, date, privacy, end screen and thumbnail stay. Read it back, save DESCRIPTION_v02.txt beside v01, update the records and open a ww2 pull request. GBP 0.",
+      "ref": "",
+      "film": "022",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T19:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T19:45Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Swap one line of the description on the Private video and read it back",
+      "due": "2026-12-30T18:00:00Z",
+      "for": "claudecode",
+      "kind": "listing",
+      "plain": "Correcting the thumbnail photo credit in the Yamato film's description before it goes out"
     }
   ],
   "focus": [
