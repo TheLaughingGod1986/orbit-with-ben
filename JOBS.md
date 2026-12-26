@@ -119,6 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7149 | mini | blocked | claudecode | – | 026 picture · review · WW2 026 captured Zero: independent picture review of the archive harvest and code diagrams | ww2 PR #664 |
 | J7150 | any | blocked | macbook-2 | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
+| J7152 | macbook | open | – | – | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
 
 Recently finished:
 

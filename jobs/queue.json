@@ -1,5 +1,5 @@
 {
-  "next_id": 7152,
+  "next_id": 7153,
   "jobs": [
     {
       "id": "J0886",
@@ -284574,6 +284574,36 @@
           "Record recheck and finish"
         ]
       }
+    },
+    {
+      "id": "J7152",
+      "title": "Gemini models: compare Carbon and Helium with Neon on our own checks",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "Ben, 26 Dec 2026 18:59 London: \"Some of the latest Gemini models are very powerful, are we under utilising them\". GBP 0, Gemini plan only, no API key, no spend. Read only on every film.\n\nWhere we are: every Gemini lane runs gemini-4-neon-high since 21 Nov (05_Analytics/ai_spend/MODELS_2026-11-20.md). Carbon was listed then and never tested. Helium came out in December. Google's page (antigravity.google/docs/models) calls Carbon its strongest reasoning model and Helium its fast one, all on one shared weekly allowance.\n\n1. `agy --version`, `agy update` if older than 1.5.28, then `agy models`. Write the exact ids of Carbon, Helium and Neon. An id that is not listed is reported, not guessed.\n2. For Neon High, Carbon High and Helium High, the listening and moving-picture probe: AGY_PROBE_MODEL=<id> python3 scripts/capability_probe.py gemini. Do not use --record.\n3. Same prompt, same files, one run each, none told the answer or shown another's output:\n   a. Fact check: an earlier ww2-channel narration draft with its SOURCES.md where a later CLAIMS_CHECK file already lists the real errors. Pick one with at least five and name it. Score errors found, missed, and false alarms.\n   b. Finished-film check: an earlier cut on the NAS whose review file already lists real faults by time. Pick one with at least three and name it. Score the same way.\n4. Before and after each model's runs, read `agy -p /usage` and note the weekly percentage. One percent is the finest it shows, so say when a run was too small to move it. Run them one at a time with no other Gemini job on this machine.\n5. Write 05_Analytics/ai_spend/MODELS_2026-12-28.md: a table (model, found, missed, false alarms, minutes, allowance used), then one recommendation for hard checks (facts, finished films) and one for routine work (Studio reads, record keeping). One test of each is a pointer, not proof; say so.\nChange no routing. Open a PR to main and park for the Chief. If Gemini runs out part way, record what is done and release.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T19:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T19:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Run the three models on the same two checks, record what each found and what it used, recommend",
+      "due": "2026-12-29T20:00:00Z",
+      "kind": "review",
+      "plain": "Trying Google's two newest Gemini models against the one we use now, to see which spots the most mistakes and which costs the least of our weekly allowance"
     }
   ],
   "focus": [
