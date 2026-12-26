@@ -282781,9 +282781,14 @@
           "at": "2026-12-26T19:51Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-26T19:52Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified all hashes (NARRATION_v05.txt, NAS WAV/MP3/TAKE.json) and PR #654 (merged)"
         }
       ],
-      "remaining_action": "Verify NAS hashes, script SHA-256, and read PR #654 VO_REPORT_J7104.md and TAKE receipt",
+      "remaining_action": "Listen to full ball_turret_vo_v01 audio (785.08 s) by ear via native audio_input",
       "kind": "review",
       "required_capabilities": [
         "audio_input"
@@ -282800,9 +282805,9 @@
       "for": "gemini",
       "due": "2026-12-27T12:00:00Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-26T19:51Z",
+        "at": "2026-12-26T19:52Z",
         "by": "gemini",
         "plan": [
           "Verify hashes and PR #654",
@@ -282810,7 +282815,8 @@
           "Check Scribe diffs and joins",
           "Write LISTENING_REVIEW.md and PR",
           "Park J7117 for Chief"
-        ]
+        ],
+        "note": "Verified all hashes (NARRATION_v05.txt, NAS WAV/MP3/TAKE.json) and PR #654 (merged)"
       },
       "taskKeys": [
         "WW2:028"
