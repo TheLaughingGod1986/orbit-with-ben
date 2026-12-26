@@ -276864,13 +276864,13 @@
       "stage": "script",
       "after": "J7070",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-26T04:45Z",
-      "eta": "2026-12-26T05:45Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T00:44Z",
-      "result": "",
+      "result": "Independent Gemini claims check of WW2:028 NARRATION_v03.txt (PR #627, commit f504d99) completed at GBP 0. Opened ww2-channel PR #641 (branch macbook/J7052 -> main, commit 182c692, parked for Chief) with 01_Script/CLAIMS_CHECK_v03.md. All 13 linked SOURCES.md URLs fetched live (HTTP 200) plus visual read of scanned MACR 15464.pdf and 009.pdf. Verdict: HOLD FOR REVISION (47 PASS, 27 SOFTEN, 1 CUT + SOFTEN across 75 paragraphs). Key defects: P71 misspelled co-pilot Wintersetter -> Witterstetter (MACR 15464 pp. 1,2,4); P39 conflated 480 B-17 damage subset with 944-bomber Table 184 count (624 B-17 + 320 B-24); P42 misstated Palmer B-24 caveat, unsupported fewer-hits-than-all-inside claim (B-17 66/742=8.9%), and armored-ball overstatement; P22 cut unverified/conflicting R8 external ammo feed + soften armor exclusivity; P58-P59 blackout contradiction with P53-P54; P23 misattributed wiper suggestion to Boeing instead of Army Armament Lab; P09/P11 unqualified R8-only claims (R8 has 6 verifiable errors on the same page). Script untouched; all checkouts clean on main.",
       "history": [
         {
           "at": "2026-12-25T00:44Z",
@@ -276911,6 +276911,11 @@
           "at": "2026-12-26T04:55Z",
           "by": "macbook",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-26T04:56Z",
+          "by": "macbook",
+          "what": "done: Independent Gemini claims check of WW2:028 NARRATION_v03.txt (PR #627, commit f504d99) completed at GBP 0. Opened ww2-channel PR #641 (branch macbook/J7052 -> main, commit 182c692, parked for Chief) with 01_Script/CLAIMS_CHECK_v03.md. All 13 linked SOURCES.md URLs fetched live (HTTP 200) plus visual read of scanned MACR 15464.pdf and 009.pdf. Verdict: HOLD FOR REVISION (47 PASS, 27 SOFTEN, 1 CUT + SOFTEN across 75 paragraphs). Key defects: P71 misspelled co-pilot Wintersetter -> Witterstetter (MACR 15464 pp. 1,2,4); P39 conflated 480 B-17 damage subset with 944-bomber Table 184 count (624 B-17 + 320 B-24); P42 misstated Palmer B-24 caveat, unsupported fewer-hits-than-all-inside claim (B-17 66/742=8.9%), and armored-ball overstatement; P22 cut unverified/conflicting R8 external ammo feed + soften armor exclusivity; P58-P59 blackout contradiction with P53-P54; P23 misattributed wiper suggestion to Boeing instead of Army Armament Lab; P09/P11 unqualified R8-only claims (R8 has 6 verifiable errors on the same page). Script untouched; all checkouts clean on main."
         }
       ],
       "remaining_action": "Commit macbook/J7052, push PR to main, switch back to main, and post report",
