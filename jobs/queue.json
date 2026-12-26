@@ -275536,7 +275536,7 @@
       "stage": "upload",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -275548,19 +275548,18 @@
           "at": "2026-12-24T20:03Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-26T08:30Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-26T08:30:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read the last 7 days of rival uploads",
       "due": "2026-12-27T12:00:00Z",
       "kind": "studio",
       "plain": "Check whether big channels have just posted on the same subject as P-38",
-      "mini_only": true,
-      "hold": {
-        "type": "date",
-        "condition": "The day's search allowance, after 08:00Z",
-        "check_at": "2026-12-26T08:30:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J7032",

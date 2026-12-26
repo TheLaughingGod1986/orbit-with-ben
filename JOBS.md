@@ -82,7 +82,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7027 | mini | blocked | claudecode | – | 013 edit · assembly · WW2 013 Ghost Army: re-speak the first two sentences and make cut v03 |  |
 | J7029 | mini | blocked | – | – | 013 upload · facts · WW2 013 and 019: written forecasts and neighbour lists before release |  |
 | J7030 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: rival check |  |
-| J7031 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
+| J7031 | mini | open | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
 | J7032 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
 | J7033 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
 | J7034 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: rival check |  |
