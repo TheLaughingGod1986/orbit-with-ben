@@ -1,5 +1,5 @@
 {
-  "next_id": 7163,
+  "next_id": 7164,
   "jobs": [
     {
       "id": "J0886",
@@ -285692,6 +285692,36 @@
       "taskKeys": [
         "WW2:028"
       ]
+    },
+    {
+      "id": "J7163",
+      "title": "WW2 028 ball turret: non-maker visual sign-off on D3 v03",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-maker visual sign-off of WW2:028 (`028_B-17-Ball-Turret-Gunner`) rebuilt diagram `CODE_D3_PARACHUTE_PATH.png` (`v03`) from `J7162` (`ww2` PR `#676`, `03_Picture/DIAGRAMS_v03_D3.md`, `03_Picture/diagrams_v03/diag_v03.py`).\n\nNo Gemini agent may sign it off (`gemini` built `D3 v03` in `J7162`; use `claudecode`, `claude`, or `codex`).\n\n1. Verify the NAS PNG hash matches `03_Picture/DIAGRAMS_v03_D3.md`:\n   - Path: `/Volumes/data/studio-live/ww2/02_Video-Projects/028_B-17-Ball-Turret-Gunner/03_Picture/harvest_v01/diagrams_v03/CODE_D3_PARACHUTE_PATH.png`\n   - Expected SHA-256: `91667727d8b4ad09fc4a805d1fe0a4b4ee102401899f8a4506e70e10fa0cf7ff` (`1920x1080` RGB PNG, `36,902` bytes)\n2. Open the PNG full size (and zoomed on the bulkhead/pack/arrows and waist door) and verify against `01_Script/NARRATION_v05.txt` (`P25`-`P29`), `01_Script/SOURCES.md` (`R1` p. 151 / `R2` p. 144), and `03_Picture/DIAGRAMS_v02_REVIEW_J7160.md`:\n   - Radio-room rear bulkhead shifted forward cleanly inside fuselage; salmon parachute pack sits on its aft (right) face facing the ball turret.\n   - Step 1->2 joined amber elbow and step 3 return arrow connect directly to the pack with no wall blocking them and no overshoot.\n   - `\"2  Parachute on wall\"` salmon leader line points straight to the pack top, clear of the bulkhead and arrows.\n   - Amber waist door box sits cleanly inside the fuselage silhouette with `\"3  Out the door\"` leader cleanly anchored below it.\n   - All existing <=4-word labels preserved, zero internal numbers/job IDs, reads clearly with the sound off.\n3. Record KEEP or FIX (with exact fix list if FIX) in a `ww2` PR (and merge `ww2` PR `#676` + your sign-off if you are acting Chief, else park for Chief) so `J7134` can drop `D3 v03` into the first cut. Do not touch `D1`, `D4`, `D5`, or `M1`. GBP 0.\n",
+      "ref": "ww2 PR #676",
+      "film": "028",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-26T20:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T20:14Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Visually check NAS diagrams_v03/CODE_D3_PARACHUTE_PATH.png (non-gemini reviewer) and record KEEP or FIX",
+      "due": "2026-12-28T12:00:00Z",
+      "kind": "review",
+      "plain": "Check rebuilt B-17 parachute path diagram D3 v03 before it enters the first cut"
     }
   ],
   "focus": [
