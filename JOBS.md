@@ -115,7 +115,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7150 | mini | blocked | claudecode | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J7152 | macbook | claimed | macbook-2 | 2026-12-26T21:13Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
-| J7154 | mini | claimed | gemini | 2026-12-26T22:20Z | 024 picture · for gemini · review · WW2 024 P-39: independent picture review of the archive harvest and code diagrams (PR #665) |  |
 | J7163 | mini | blocked | claudecode | – | 028 picture · for claudecode · review · WW2 028 ball turret: non-maker visual sign-off on D3 v03 | ww2 PR #676 |
 | J7164 | mini | open | – | – | 024 picture · chart · WW2 024 P-39: rebuild diagrams_v02 (+ M1 ALSIB map) and ARCHIVE_HARVEST_v02.json per J7154 review |  |
 
@@ -129,5 +128,5 @@ Recently finished:
 - J7157 done: WW2 026 captured Zero: non-maker visual sign-off on diagrams_v02 (done)
 - J7156 done: Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest (Chief: audit and two test results merged (PR #2319). No new thumbnails, as no long clears the floor of showings. Correction: 68uTDP2esso and _8L9jYbDVmQ did not become public again; the daily snapshots show both Public on 19 and on 26 December.)
 - J7155 done: WW2 026 captured Zero: rebuild diagrams_v02 and update harvest manifest and provenance (ww2 PR #667 (open; Chief to merge): build_diagrams_v02.py with hard <=4-word, clip, collision and map land/route-label checks; CODE_01-05 rebuilt per J7149 (CODE_06 retitled) on NAS harvest_v01/diagrams_v02 with DIAGRAM_MANIFEST_v02.json + contact_sheet_diagrams_v02.jpg; HARVEST_MANIFEST_v02.json 72 rows (E02/E08 restored), J7149 tally 40/26/6, corrected paragraph maps, all NAS hashes re-checked, COVERAGE_v02.json on NAS (KEEP covers 54/69 paragraphs); ARCHIVE_PROVENANCE.md Part E logs E01-E13 + IIS-85 cover. Optional E14 not added. Non-maker sign-off queued as J7157 (for gemini) before J7136 builds the cut. GBP 0.)
+- J7154 done: WW2 024 P-39: independent picture review of the archive harvest and code diagrams (PR #665) (done)
 - J7153 done: Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements (Chief: audit merged (HOS PR #1347). Learning 58 kept as an observation, its test on hold: no HOS or Orbit Short goes on YouTube while Ben's 22 December pause stands, so no Darwin Shorts are staged for YouTube. The finding goes to the 19 January read (J6728).)
-- J7151 done: Verify condition for J6980 (MET: K3N5lNolnPs public since 2026-12-26T17:00:01Z (Data API + oEmbed 200, FOH channel); no Buffer link post yet; J6980 hold rechecked (last_recheck J7151, check_at 20:40Z); Chief to reopen J6980 with a fresh --at (18:00Z passed))
