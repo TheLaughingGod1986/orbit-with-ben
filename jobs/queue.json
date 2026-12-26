@@ -281618,19 +281618,29 @@
           "at": "2026-12-26T15:00Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T15:01Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check the changed lines of both scripts, then read each cold",
+      "remaining_action": "Verify file hashes and perform cold reads before checking marks",
       "due": "2026-12-28T12:00:00Z",
       "kind": "facts",
       "plain": "Check the last changes in the P-39 and Hawker Typhoon scripts",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-26T15:00Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-26T15:01Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify files and cold read 024 and 025",
+          "Diff and fact-check 024",
+          "Diff and fact-check 025",
+          "Write CLAIMS_CHECK files and update sources",
+          "Push PR and post report"
+        ]
       }
     },
     {
