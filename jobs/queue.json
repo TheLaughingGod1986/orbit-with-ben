@@ -287394,19 +287394,29 @@
           "at": "2026-12-26T22:40Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T22:40Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Claude Code repairs the seven picture and caption faults on the Mini, then returns the exact corrected set for independent review",
+      "remaining_action": "Reading the J5669 review findings and the v06b inputs",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix the mismatched characters, monument and captions in the anesthesia film",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T22:33Z",
-        "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 5,
+        "at": "2026-12-26T22:40Z",
+        "by": "claudecode",
+        "plan": [
+          "Read review + inputs",
+          "Fix cue faults F06 F07",
+          "Fix f128 artifact F05",
+          "Check existing sources for F01-F04",
+          "Publish set + hand back"
+        ]
       },
       "rerouted_from": {
         "needs": "mini",
@@ -287416,7 +287426,10 @@
         "by": "macbook"
       },
       "model": "mini-claude-opus-5-5",
-      "mini_only": true
+      "mini_only": true,
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J7178",
