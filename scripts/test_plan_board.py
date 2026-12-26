@@ -64,12 +64,16 @@ class PlanBoardTest(unittest.TestCase):
         self.assertEqual(ww2["id"], "ww2-breakout-2026-12")
         self.assertEqual(ww2["channel"], "ww2")
         self.assertEqual(ww2["card"]["title"], "Plan: do what the breakout channels do (Field Order History)")
-        self.assertEqual(len(ww2["steps"]), 11)
+        self.assertEqual(len(ww2["steps"]), 12)
+        ids = [step["id"] for step in ww2["steps"]]
+        # Ben, 26 Dec: the hour film comes after the title trial is read.
+        self.assertEqual(ids[ids.index("p2-readout") + 1], "hour-film")
         self.assertEqual([s["id"] for s in ww2["steps"]][:3], ["study", "p1-mosquito", "p1-stuka"])
         self.assertEqual(ww2["baseline"]["best"], "Best long so far: 88 views")
-        # Newest first: the new goal (Ben, 26 Dec 2026), and his 16 Dec decisions still listed under it.
+        # Newest first: the hour film, then the new goal (Ben, both 26 Dec 2026), and his 16 Dec decisions under them.
         said = [d["text"] for d in ww2["decisions"]]
-        self.assertTrue(said[0].startswith("Yes to a new goal: 500 subscribers and 3,000 watch hours"))
+        self.assertIn("make one hour-long film", said[0])
+        self.assertTrue(said[1].startswith("Yes to a new goal: 500 subscribers and 3,000 watch hours"))
         self.assertTrue(any(t.startswith("Yes to part two") for t in said))
         self.assertTrue(any(t.startswith('"Remember') for t in said))
         hos = block["plans"][3]
