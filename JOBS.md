@@ -112,13 +112,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7152 | macbook | claimed | macbook-2 | 2026-12-26T22:52Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
-| J7173 | mini | claimed | gemini | 2026-12-26T23:55Z | 024 picture · for gemini · review · WW2 024 P-39: non-maker visual sign-off on D4_zeros_above v02b (per J7172) | ww2 PR #687 |
 | J7175 | mini | open | – | – | 012 thumbs · for claudecode · thumb · WW2 012 Liberty Ships: spare thumbnail, held, not set |  |
 | J7176 | mini | claimed | claudecode | 2026-12-26T22:16Z | 012 upload · for claudecode · studio · WW2: point Higgins Boat, Battle of the Atlantic and the rubber tanks film at Liberty Ships |  |
 
 Recently finished:
 
 - J7174 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (done)
+- J7173 done: WW2 024 P-39: non-maker visual sign-off on D4_zeros_above v02b (per J7172) (Acting Chief (gemini, 26 Dec 2026) ruling: ACCEPTED claudecode non-maker KEEP on WW2 024 D4_zeros_above.png v02b (jobs/reviews/J7173/REVIEW.md, OWB PR #2326 merged 6a00a196a6). Merged ww2 PR #687 (267d57bd) and records update ww2 PR #689 (bb35b932: D4 marked KEEP (J7173) in DIAGRAM_MANIFEST_v02.json, synced to NAS; picture stage marked done in status.json). Verified D4_zeros_above.png visually at high-res and confirmed all 6 NAS diagram hashes match manifest (D1/D2/D3/D5/M1 byte-identical to KEEP J7169). All WW2 024 picture assets (ARCHIVE_HARVEST_v02.json + ARCHIVE_PROVENANCE.md + D1-D5 + M1) are now approved KEEP for J7138 first cut (J7138 remains open, after J7106 voice post-30 Dec credit reset). GBP 0.)
 - J7172 done: WW2 024 P-39: fix D4_zeros_above climb path detachment (per J7169) (done)
 - J7171 done: WW2 028, 026 and 024: independent non-maker review of top-band thumbnails v02 (PASS x3 (worker review): v02 thumbs 028/026/024 letters at y39-117, ~459 px clear of 18:56 badge at 168x94 and 320x180; subjects/arrows intact; 026 white margin gone; scorecard thumb 2/2 each; all 6 NAS hashes match PR #685. Review ww2 PR #686 (REVIEW_J7171.md). Merge of #685/#686 parked for Chief. GBP 0, YouTube untouched.)
 - J7170 done: WW2 028, 026 and 024: rebuild chosen thumbnails v02 with top band clear of time label (done)
@@ -127,4 +127,3 @@ Recently finished:
 - J7167 done: WW2 013 Ghost Army: set thumbnail v04 on the scheduled film (Thumbnail A v04 (79fa0466) set on gRPEyD3GFkg 21:09Z via Data API (HTTP 200) after live read showed v03, no T&C, no hand edits. Readback: full-size maxres = v04; Studio list with 18:56 label: all letters clear; title/desc/tags/privacy/publishAt 29 Dec 17:00Z unchanged. Records + readback in ww2 PR #684 (parked for Chief merge). GBP 0.)
 - J7166 done: WW2 013 Ghost Army: independent look at thumbnail v04, and the January four with the time label (done)
 - J7165 done: WW2 013 Ghost Army: thumbnail with the words at the top (v04 built beside v03 on NAS 013 03_Picture/thumbs: thumb_A_v04.png sha 79fa0466ff78, 168 preview dcd9590a8060, v03/v04 label sheet at 168x94 + 320x180 d942ecf7bc8f (v03 untouched 74073f592999). Band on top, RUBBER #FFD600 + TANK white, same photo 111-SC-217853. The 18:56 label covers NK on v03 but no words on v04; dome, whole barrel and both heads/shoulders are clear, and only the hull's lower-right corner and the right soldier's lower legs fall under it. ww2 PR #681 (builder, manifest, note). YouTube untouched, GBP 0. Next job checks it.)
-- J7164 done: WW2 024 P-39: rebuild diagrams_v02 (+ M1 ALSIB map) and ARCHIVE_HARVEST_v02.json per J7154 review (done)

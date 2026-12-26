@@ -286861,13 +286861,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-26T21:55Z",
-      "eta": "2026-12-26T23:55Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-26T21:31Z",
-      "result": "parked for Chief: KEEP on D4_zeros_above v02b. Review in OWB PR #2326 (jobs/reviews/J7173/REVIEW.md). All 4 checks pass: path at x~882 rises from the P-39 canopy and stops at the cap (y~522); X is ~36 px clear of 'Zeros above'; the only build_d4 change is the path/cap/X position; D1/D2/D3/D5/M1 byte-match their KEEP(J7169) hashes. Chief to merge OWB #2326 and ww2 #687 and then close; J7138 can then use D4. GBP 0.",
+      "result": "Acting Chief (gemini, 26 Dec 2026) ruling: ACCEPTED claudecode non-maker KEEP on WW2 024 D4_zeros_above.png v02b (jobs/reviews/J7173/REVIEW.md, OWB PR #2326 merged 6a00a196a6). Merged ww2 PR #687 (267d57bd) and records update ww2 PR #689 (bb35b932: D4 marked KEEP (J7173) in DIAGRAM_MANIFEST_v02.json, synced to NAS; picture stage marked done in status.json). Verified D4_zeros_above.png visually at high-res and confirmed all 6 NAS diagram hashes match manifest (D1/D2/D3/D5/M1 byte-identical to KEEP J7169). All WW2 024 picture assets (ARCHIVE_HARVEST_v02.json + ARCHIVE_PROVENANCE.md + D1-D5 + M1) are now approved KEEP for J7138 first cut (J7138 remains open, after J7106 voice post-30 Dec credit reset). GBP 0.",
       "history": [
         {
           "at": "2026-12-26T21:31Z",
@@ -286913,6 +286913,11 @@
           "at": "2026-12-26T21:55Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T21:55Z",
+          "by": "gemini",
+          "what": "done: Acting Chief (gemini, 26 Dec 2026) ruling: ACCEPTED claudecode non-maker KEEP on WW2 024 D4_zeros_above.png v02b (jobs/reviews/J7173/REVIEW.md, OWB PR #2326 merged 6a00a196a6). Merged ww2 PR #687 (267d57bd) and records update ww2 PR #689 (bb35b932: D4 marked KEEP (J7173) in DIAGRAM_MANIFEST_v02.json, synced to NAS; picture stage marked done in status.json). Verified D4_zeros_above.png visually at high-res and confirmed all 6 NAS diagram hashes match manifest (D1/D2/D3/D5/M1 byte-identical to KEEP J7169). All WW2 024 picture assets (ARCHIVE_HARVEST_v02.json + ARCHIVE_PROVENANCE.md + D1-D5 + M1) are now approved KEEP for J7138 first cut (J7138 remains open, after J7106 voice post-30 Dec credit reset). GBP 0."
         }
       ],
       "remaining_action": "Report and park merge for Chief",
@@ -286942,7 +286947,8 @@
       "taskKeys": [
         "WW2:024"
       ],
-      "for": "gemini"
+      "for": "gemini",
+      "done_ref": "OWB PR #2326 (6a00a196a6); ww2 PR #687 (267d57bd); ww2 PR #689 (bb35b932)"
     },
     {
       "id": "J7174",
