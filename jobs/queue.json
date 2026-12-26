@@ -283389,9 +283389,14 @@
           "at": "2026-12-26T19:28Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T19:28Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7131; reviewed 48h autopsy and channel rules."
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on -wX7mzNM4DY, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/-wX7mzNM4DY_7d.md",
+      "remaining_action": "Running RSI & funnel inspector and gathering 7d Studio/API analytics for -wX7mzNM4DY",
       "due": "2026-12-27T05:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -283403,12 +283408,20 @@
       "plain": "Analyse why viewers stayed or left on \"The Engineer Who Tested a Dam-Busting Bomb With His Chil\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-26T19:28Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Run RSI inspector & gather 7d Studio/API data",
+          "Cut and watch 40s retention drop clips with audio",
+          "Write 7d autopsy report & LEARNINGS update",
+          "Verify trim rule, commit/push PR & report"
+        ],
+        "note": "Claimed J7131; reviewed 48h autopsy and channel rules."
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     },
     {
       "id": "J7132",
