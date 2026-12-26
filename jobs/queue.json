@@ -1,5 +1,5 @@
 {
-  "next_id": 7154,
+  "next_id": 7155,
   "jobs": [
     {
       "id": "J0886",
@@ -284761,6 +284761,35 @@
         "HOS:009",
         "HOS:013"
       ]
+    },
+    {
+      "id": "J7154",
+      "title": "WW2 024 P-39: independent picture review of the archive harvest and code diagrams (PR #665)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent picture review of the WW2:024 (P-39 Airacobra, engine behind the pilot) archive harvest v01: ww2 PR #665 (branch j7133-024-harvest). Claude Code gathered these pictures in J7133, so no Claude agent may review them (claudecode, claude and cursor-claude are all out).\n\nRead 03_Picture/ARCHIVE_HARVEST_v01.json, HARVEST_v01_EYECHECK.md, HARVEST_v01_GAPS.md, HARVEST_v01_NEEDS.md, MANIFEST_nara_pass3_v01.json + EYECHECK_nara_pass3_v01.md and DIAGRAM_MANIFEST_v01.json against 01_Script/NARRATION_v06.txt (paragraph = blank-line block, 56 paragraphs). The images are on the NAS: studio-live/ww2/02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/03_Picture/harvest_v01/ (SHEET_*.jpg contact sheets, nara_pass3/).\n\n1. Every KEEP: does the picture show what its matched line says (same aircraft type and mark, no other aircraft standing in without a label)? NACA Cleveland (row 32), Ladd Field, Iceland and the Bell plant must be shown as themselves, never as Langley, Soviet combat or Buffalo-built aircraft lines unless the record says so. Rights per ww2 studio/RULES.md rule 5 and 03_Picture/ARCHIVE_PROVENANCE.md; IWM FRE (Freeman) not cleared. No wartime insignia as a feature.\n2. The five code diagrams: real shapes, labels of four words or fewer, no internal numbers, only lines a photograph cannot show.\n3. The gaps list: is any of those lines actually covered by a file in the pool (including SPARE)?\nWrite a verdict per item (KEEP / SPARE / REJECT, with reason) in a review note on the PR branch or a new ww2 PR. Do not build the cut. GBP 0.\n",
+      "ref": "",
+      "film": "024",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-26T19:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T19:22Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 024 P-39: independent picture review of the archive harvest and code diagrams (PR #665)",
+      "kind": "review",
+      "plain": "Someone other than Claude checks the pictures gathered for the P-39 film"
     }
   ],
   "focus": [
