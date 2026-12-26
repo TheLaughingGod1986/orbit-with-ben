@@ -280341,9 +280341,14 @@
           "at": "2026-12-26T09:56Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Diff v03->v04 gathered: 27 changed hunks; Gemini run started in tmux J7090-agy"
+        },
+        {
+          "at": "2026-12-26T10:02Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Gemini check written: 24 PASS, 2 SOFTEN (L89 turning, L127 push-over), 0 CUT; ww2 PR #645"
         }
       ],
-      "remaining_action": "Gemini (agy neon-high) checking the v04 changed lines",
+      "remaining_action": "Finishing the job",
       "due": "2026-12-28T14:00:00Z",
       "kind": "facts",
       "plain": "Check the changed lines in the captured Zero script against their sources",
@@ -280356,9 +280361,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-26T09:56Z",
+        "at": "2026-12-26T10:02Z",
         "by": "claudecode",
         "plan": [
           "Gather v03/v04 diff and marks",
@@ -280366,7 +280371,7 @@
           "Check Gemini output complete",
           "PR and finish"
         ],
-        "note": "Diff v03->v04 gathered: 27 changed hunks; Gemini run started in tmux J7090-agy"
+        "note": "Gemini check written: 24 PASS, 2 SOFTEN (L89 turning, L127 push-over), 0 CUT; ww2 PR #645"
       },
       "taskKeys": [
         "WW2:026"
