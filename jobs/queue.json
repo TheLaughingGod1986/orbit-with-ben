@@ -285145,23 +285145,29 @@
           "at": "2026-12-26T21:52Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T21:52Z",
+          "by": "macbook-2",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "Running sequential Neon, Carbon, and Helium benchmarks (probes, fact check, finished-film check)",
+      "remaining_action": "Check agy usage output and pick fact-check and film-check test cases",
       "due": "2026-12-29T20:00:00Z",
       "kind": "review",
       "plain": "Trying Google's two newest Gemini models against the one we use now, to see which spots the most mistakes and which costs the least of our weekly allowance",
       "progress": {
-        "step": 3,
-        "of": 5,
-        "at": "2026-12-26T21:39Z",
+        "step": 1,
+        "of": 6,
+        "at": "2026-12-26T21:52Z",
         "by": "macbook-2",
         "plan": [
-          "Version, models and test-case selection",
-          "Capability probes (Neon, Carbon, Helium)",
-          "Fact-check benchmark (3 models)",
-          "Finished-film check benchmark (3 models)",
-          "Score, write report, PR and thread post"
+          "Check agy & pick test cases",
+          "Capability probes (Neon/Carbon/Helium)",
+          "Run Neon High benchmark",
+          "Run Carbon High benchmark",
+          "Run Helium High benchmark",
+          "Score results, write report & open PR"
         ]
       }
     },
