@@ -23,7 +23,7 @@ WAIT = "not in yet"
 
 
 def load(folder: pathlib.Path) -> tuple[dict[str, dict], dict[str, dict], dict]:
-    """Snapshots by morning, YouTube's daily rows by day, and the board's targets."""
+    """Snapshots by morning, YouTube's daily rows by day, and the board's targets (with Studio's own qualifying hours)."""
     snaps = {}
     for path in sorted((folder / "snapshots").glob("20*.json")):
         try:
@@ -40,6 +40,11 @@ def load(folder: pathlib.Path) -> tuple[dict[str, dict], dict[str, dict], dict]:
         board = json.loads((folder / "board.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         board = {}
+    try:
+        read = json.loads((folder / "studio_read.json").read_text(encoding="utf-8"))
+        board["qualifying"] = {"hours": read["eligibleWatchHours"], "readAt": read["eligibleWatchHoursReadAt"]}
+    except (OSError, ValueError, KeyError):
+        pass
     return snaps, rows, board
 
 
@@ -91,6 +96,11 @@ def render(name: str, snaps: dict, rows: dict, board: dict, days: int = 7) -> st
     for t in board.get("targets") or []:
         if t.get("current") is not None and t.get("target"):
             lines.append(f"Goal, {t['name'].lower()}: {t['current']:,} of {t['target']:,}.")
+    own = board.get("qualifying") or {}
+    if isinstance(own.get("hours"), (int, float)) and own.get("readAt"):
+        read = dt.date.fromisoformat(own["readAt"][:10])
+        lines.append(f"YouTube's own count towards the watch-hour goal: {own['hours']:,}, read {read:%a} {read.day} {read:%b}. This is the one "
+                     "that counts. It runs several days behind and leaves out Shorts and extra people sharing a TV.")
     lines += ["", "| Day | Views | Subscribers | Watch hours | Mostly from |", "|---|---|---|---|---|"]
     for r in reversed(table):
         day = dt.date.fromisoformat(r["day"]).strftime("%a %-d %b")

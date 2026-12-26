@@ -19,6 +19,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 API = "https://youtubeanalytics.googleapis.com/v2/reports"
 BURST_VIEWS = 20        # a film with this many views in a day, or a source sending this many in all, is worth a line
 HOST_SHARE = 0.25
+WIDE_HOSTS = 10         # what a rise means, fixed on 26 Dec 2026 before the next one: this many videos sending viewers in a
+CARRIED_SHARE = 0.5     # day with none sending half of them = tried widely; one sending half or more = that video carries us
 
 
 def seconds(iso):
@@ -112,6 +114,20 @@ def add_details(client, hosts, own):
                  channelVideos=num(s.get("videoCount")), channelCreated=(c.get("snippet") or {}).get("publishedAt"), own=i in own)
 
 
+def rise_kind(film):
+    """On the film's best day beside other videos: how many sent viewers, the top one's share, and what that means. The
+    meaning is a label for comparing rises, not a proof of why YouTube did it. None under BURST_VIEWS views."""
+    days = {day: [h["views"] for h in hosts or [] if h["views"]] for day, hosts in (film.get("hosts") or {}).items()}
+    day = max(sorted(days), key=lambda x: sum(days[x]), default=None)
+    got = days.get(day) or []
+    if sum(got) < BURST_VIEWS:
+        return None
+    share = max(got) / sum(got)
+    says = ("one video is carrying it" if share >= CARRIED_SHARE else "tried widely" if len(got) >= WIDE_HOSTS
+            else "a few videos, too early to say")
+    return {"day": day, "senders": len(got), "topShare": round(share, 2), "says": says}
+
+
 def summary(d):
     lines = [f"{d['channel']}: {d['start']} to {d['end']} (YouTube days, Pacific)"]
     for vid, f in d["films"].items():
@@ -122,6 +138,10 @@ def summary(d):
         sent = collections.Counter({i: h["to"][vid] for i, h in d["hosts"].items() if vid in h["to"]})
         lines += ["", f"{f['title']}  {total} views, best day {max(days, key=lambda x: x[1])[0]}",
                   "  " + "  ".join(f"{day[5:]}:{n}" for day, n in days)]
+        rise = rise_kind(f)
+        if rise:
+            lines.append(f"  busiest day {rise['day'][5:]}: {rise['senders']}{'+' if rise['senders'] >= 25 else ''} videos sent viewers, the top one "
+                         f"{rise['topShare']:.0%} of them: {rise['says']}")
         for i, n in sent.most_common(4):
             h = d["hosts"][i]
             if n < 3:
