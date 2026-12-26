@@ -102,6 +102,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7118 | macbook | claimed | macbook-2 | 2026-12-26T15:59Z | 026 script · facts · WW2 026 captured Zero: check the two changed lines in the final script |  |
 | J7119 | mini | open | – | – | studio · Field Order History: read the end-screen clicks on Stuka, Higgins and Mosquito |  |
 | J7120 | mini | open (after J6985) | – | – | studio · Field Order History: subscribe line in three pins and descriptions, channel trailer and About text |  |
+| J7121 | mini | open (after J6985) | – | – | 030 script · script · WW2 030 hour film: titles, one question, and the new narration |  |
+| J7122 | mini | open (after J7121) | – | – | 030 thumbs · thumb · WW2 030 hour film: three thumbnails for the chosen titles |  |
+| J7123 | macbook | open (after J7122) | – | – | 030 sources · facts · WW2 030 hour film: independent facts check, cold read and first score |  |
+| J7124 | mini | open (after J7123) | – | – | 030 vo · vo · WW2 030 hour film: record the new opening, links and ending |  |
+| J7125 | mini | open (after J7124) | – | – | 030 edit · assembly · WW2 030 hour film: build the first cut from the three aired films |  |
+| J7126 | macbook | open (after J7125) | – | – | 030 edit · qa · WW2 030 hour film: independent film score, then Ben's watch |  |
+| J7127 | mini | open (after J7126) | – | – | 030 upload · studio · WW2 030 hour film: upload Private after Ben's OK |  |
+| J7128 | cloud | blocked | – | – | 030 upload · review · WW2 030 hour film: 14-day read, monthly or not |  |
 
 Recently finished:
 
