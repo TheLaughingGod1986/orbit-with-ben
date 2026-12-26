@@ -115,6 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7173 | mini | blocked | claudecode | – | 024 picture · review · WW2 024 P-39: non-maker visual sign-off on D4_zeros_above v02b (per J7172) | ww2 PR #687 |
 | J7174 | mini | claimed | gemini | 2026-12-26T22:33Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J7175 | mini | blocked | claudecode | – | 012 thumbs · for claudecode · thumb · WW2 012 Liberty Ships: spare thumbnail, held, not set |  |
+| J7176 | mini | open | – | – | 012 upload · for claudecode · studio · WW2: point Higgins Boat, Battle of the Atlantic and the rubber tanks film at Liberty Ships |  |
 
 Recently finished:
 
