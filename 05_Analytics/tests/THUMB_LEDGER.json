@@ -1660,7 +1660,7 @@
     },
     {
       "id": "T040",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-18",
       "channel": "owb",
       "video": "ileYnHpLLCU",
@@ -1678,7 +1678,17 @@
         "sha256": "8683d73456275cd868077a02c342b677946f2f9ef5109e66dd4acac9ea90a92e",
         "text": "764× OUR SUN"
       },
-      "result": null,
+      "result": {
+        "winner": "draw",
+        "read": "2026-12-26",
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "experiment_id": 1,
+        "started_at_utc": "2026-12-08T18:00:21Z",
+        "finished_at_utc": "2026-12-22T18:54:20Z",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "studio_read_utc": "2026-12-26T19:36Z",
+        "read_by": "J7156 claudecode, get_creator_videos videoCreatorExperiment (read-only, CDP 9223)"
+      },
       "film": "J01",
       "c": {
         "maker": "house",
@@ -2083,14 +2093,24 @@
     },
     {
       "id": "T044",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-28",
       "channel": "owb",
       "film": "034",
       "video": "jaAIgi5WuSM",
       "title": "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)",
       "job": "J3119",
-      "result": null,
+      "result": {
+        "winner": "draw",
+        "read": "2026-12-26",
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "experiment_id": 1,
+        "started_at_utc": "2026-12-06T18:00:31Z",
+        "finished_at_utc": "2026-12-20T18:29:17Z",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "studio_read_utc": "2026-12-26T19:36Z",
+        "read_by": "J7156 claudecode, get_creator_videos videoCreatorExperiment (read-only, CDP 9223)"
+      },
       "note": "Armed 28 Nov 2026 (J3119, after Ben long v02 UAT OK 18 Nov 22:16Z in J2868 and Chief J3115 exact-file PASS): 3-way thumbnail-only Test & Compare in YouTube Studio on jaAIgi5WuSM (Private scheduled for 2026-12-13T18:00:00Z) with fixed 58-char search-first title 'Why Does Pluto Have a Heart? (And Why It Has Zero Craters)'. Slot 1 (A): 034_pluto_A_j3105_v02.jpg (NITROGEN GLACIER, sha256 8f567360); Slot 2 (B): 034_pluto_B_j3105_v02.jpg (ICE MOUNTAINS, sha256 3b17f4c7); Slot 3 (C): 034_pluto_C_j3105_v02.jpg (FLOWING ICE, sha256 c23a7420). No prior test existed. Reloaded Studio edit page verified 3-way split preview with Ineligible status (scheduled Private until air), fixed title, and Scheduled visibility unchanged.",
       "a": {
         "maker": "codex",
