@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7100 | macbook | claimed | macbook-2 | 2026-12-26T15:39Z | 028 script · facts · WW2 028 and 026: facts check of the changed lines, and one cold read each |  |
 | J7101 | macbook | open | – | – | 024 script · facts · WW2 024 and 025: facts check of the changed lines, and one cold read each |  |
 | J7102 | mini | open | – | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: read the National Archives record AIR 81/21461 |  |
-| J7103 | macbook | open | – | – | 028 thumbs · review · WW2 028, 026, 024 and 025: independent marks for the four chosen thumbnails |  |
+| J7103 | macbook | claimed | macbook | 2026-12-26T15:24Z | 028 thumbs · review · WW2 028, 026, 024 and 025: independent marks for the four chosen thumbnails |  |
 | J7104 | mini | open (after J7100) | – | – | 028 vo · vo · WW2 028 B-17 ball turret: narration in Ben's voice from the final script |  |
 | J7105 | mini | blocked | – | – | 026 vo · vo · WW2 026 captured Zero: narration in Ben's voice from the final script |  |
 | J7106 | mini | blocked | – | – | 024 vo · vo · WW2 024 P-39: narration in Ben's voice from the final script |  |
