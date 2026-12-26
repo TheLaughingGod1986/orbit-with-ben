@@ -282012,10 +282012,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 150,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-26T15:38Z",
-      "eta": "2026-12-26T18:08Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
       "result": "",
@@ -282064,6 +282064,11 @@
           "at": "2026-12-26T15:43Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: Run 2: 5 code diagrams drawn and checked (remote vs ball, parachute path, drop the ball, Palmer count, route map); eye-check of 33 NARA + 29 Commons files committed (HARVEST_v01_EYECHECK.md, ww2 branch j7108-028-harvest); 5 more NARA originals (heated suits, belly landing)"
+        },
+        {
+          "at": "2026-12-26T15:44Z",
+          "by": "claudecode",
+          "what": "released: Run 2: diagrams done (5 of 6 on NAS harvest_v01/diagrams_v01), eye-check so far committed (ww2 branch j7108-028-harvest, HARVEST_v01_EYECHECK.md, no PR yet). Commons download still running under nohup (pid 2001; log ~/_desk/logs/J7108-dl.log; finished when ~/_desk/logs/J7108-dl.done exists; never start a second copy while pgrep -f dl_commons.py shows it). Next: eye-check Commons 30-58, Commons gap searches, ARCHIVE_HARVEST_v01.json, PR, queue independent review. Full state: ~/_desk/J7108cc/HANDOFF.md"
         }
       ],
       "remaining_action": "Commons downloads finishing (429 pauses); then eye-check the rest, gap searches, manifest JSON, PR, independent review",
