@@ -259713,20 +259713,33 @@
           "at": "2026-12-26T08:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T08:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 012 Liberty Ships: launch-morning lane and listing check",
+      "remaining_action": "Run the 7-day lane read for Liberty Ships",
       "due": "2026-12-26T09:00:00Z",
       "kind": "studio",
       "plain": "Checks that the Liberty Ships film is ready on release morning",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T08:01Z",
+        "of": 5,
+        "at": "2026-12-26T08:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Lane read (topic_wave, read only)",
+          "Hook count 14 days",
+          "Listing readback API + Studio 9222",
+          "Review file + PR",
+          "Finish and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J6849",
