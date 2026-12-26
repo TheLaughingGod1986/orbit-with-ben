@@ -283,6 +283,36 @@ class Relay(unittest.TestCase):
         self.assertEqual(self.chief(T0), "codex")
         self.assertEqual(self.chief(T0 + 61 * MIN), "cursor")
 
+    def test_gemini_comes_back_when_googles_meter_shows_room(self):
+        """25 Dec 2026: the allowance came back early, and the relay kept Gemini out for about 35 more hours."""
+        import ai_spend_daily
+        meter = lambda week, five: mock.Mock(returncode=0, stderr="", stdout=(  # noqa: E731
+            f"Gemini Models\tWeekly Limit Remaining\t{week}%\t2026-10-10T19:15:00Z\n"
+            f"Gemini Models\tFive Hour Limit Remaining\t{five}%\t2026-10-07T16:00:00Z\n"))
+        out = "out of usage, credit or signed out (its last run ended: \"Individual quota reached\")"
+        with mock.patch.object(ai_spend_daily, "_agy_bin", lambda: "agy"), mock.patch.object(cr.subprocess, "run") as run:
+            cr.mark_down("gemini", out, T0 + 2 * 1440 * MIN, T0)
+            run.return_value = meter(100, 100)
+            self.assertFalse(cr.gemini_back(T0 + 30 * MIN))       # too soon after the refusal to ask
+            run.assert_not_called()
+            for week, five in ((4, 100), (90, 0)):                # the week or the five hours is still spent
+                cr.d("gemini_recheck.json").unlink(missing_ok=True)
+                run.return_value = meter(week, five)
+                self.assertFalse(cr.gemini_back(T0 + 61 * MIN))
+            run.reset_mock()
+            self.assertFalse(cr.gemini_back(T0 + 90 * MIN))       # asked under an hour ago
+            run.assert_not_called()
+            run.side_effect = OSError("no agy")
+            self.assertFalse(cr.gemini_back(T0 + 122 * MIN))      # no reading is not a reading of room
+            self.assertIn("marked down", cr.state_of("gemini", T0 + 122 * MIN)[1])
+            run.side_effect, run.return_value = None, meter(96, 94)
+            self.assertTrue(cr.gemini_back(T0 + 183 * MIN))
+            self.assertNotIn("marked down", cr.state_of("gemini", T0 + 183 * MIN)[1])
+            cr.mark_down("gemini", out, T0 + 2 * 1440 * MIN, T0 + 200 * MIN)
+            self.assertFalse(cr.gemini_back(T0 + 300 * MIN))      # refused again after a lift: believe the refusal
+            cr.mark_down("gemini", "Ben switched it off", None, T0)
+            self.assertFalse(cr.gemini_back(T0 + 5 * 1440 * MIN))  # only a usage mark
+
     def test_a_stalled_grok_is_not_brought_back_by_a_thread_post(self):
         # Ben, 28 Oct 2026: Grok kept posting but never cleared its inbox, and each post made it Chief again.
         cr.mark_down("chief", "Chief inbox delivered but not progressed", T0 + 30 * MIN, T0, kind="stalled")

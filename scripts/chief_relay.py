@@ -562,6 +562,47 @@ def mark_up(agent: str) -> None:
         pass
 
 
+GEMINI_RECHECK = dt.timedelta(hours=1)    # ask Google's own meter this often while Gemini is marked out of usage
+GEMINI_LIFT_GAP = dt.timedelta(hours=12)  # lifted, then out again: believe the refusal, not the meter, for this long
+GEMINI_LIFT_LEFT = 10                     # percent that must be left, in the week and in the five hours
+
+
+def gemini_back(at: dt.datetime) -> bool:
+    """Google sometimes hands back the whole Gemini allowance before the reset time its refusal printed. On 25 Dec 2026
+    its meter read 0% used while the relay still held Gemini out until 26 Dec 19:15Z, about 35 hours, on a day Codex and
+    Cursor were out too. So while Gemini is marked out of usage, read the meter (`agy -p /usage`, free) at most once an
+    hour and lift the mark when it shows room. True when it lifted it. Any failure to read leaves the mark alone."""
+    mark = read_json(d("down", "gemini.json")) or {}
+    if "out of usage" not in str(mark.get("reason") or ""):
+        return False
+    log_path = d("gemini_recheck.json")
+    past = read_json(log_path) or {}
+    try:
+        if at - parse(mark["since"]) < GEMINI_RECHECK or (past.get("checked") and at - parse(past["checked"]) < GEMINI_RECHECK):
+            return False
+        if past.get("lifted") and at - parse(past["lifted"]) < GEMINI_LIFT_GAP:
+            return False
+    except (KeyError, ValueError, TypeError):
+        return False
+    past["checked"] = iso(at)
+    write_json(log_path, past)
+    try:
+        import ai_spend_daily
+        out = subprocess.run([ai_spend_daily._agy_bin(), "-p", "/usage", "--print-timeout", "30s"],
+                             capture_output=True, text=True, timeout=45)
+        used = ai_spend_daily.parse_gemini((out.stdout or "") + "\n" + (out.stderr or ""))["used"]
+    except Exception as e:  # noqa: BLE001  no reading is not a reading of zero
+        log(f"gemini: its meter could not be read ({e.__class__.__name__}); the mark stays")
+        return False
+    if max(used.values()) > 100 - GEMINI_LIFT_LEFT:
+        return False
+    past["lifted"] = iso(at)
+    write_json(log_path, past)
+    mark_up("gemini")
+    log(f"gemini: its meter shows {used['weekly']}% of the week used, so the mark (until {mark.get('until')}) is lifted")
+    return True
+
+
 def find_bin(env: str, name: str):
     """launchd's `zsh -lc` doesn't read .zshrc, so npm-global and ~/.local CLIs aren't on PATH there: look in the
     usual install places too."""
@@ -3207,6 +3248,7 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
     note_grok_posts(at)
     fetch_claude_beat(at)
     flags = load_out(at)
+    gemini_back(at)
     if flags:
         log("out of credit: " + "; ".join(f"{k} ({v})" for k, v in sorted(flags.items())))
     healthy = self_heal(at)
