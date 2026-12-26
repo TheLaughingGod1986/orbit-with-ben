@@ -253719,9 +253719,14 @@
           "at": "2026-12-26T11:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T11:42Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Upload v04 Private for Tue 29 December 17:00 London",
+      "remaining_action": "Checking the v04 file hash and that 29 Dec 17:00 is free",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -253750,11 +253755,17 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-26T11:42Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check file, slot and no existing upload",
+          "Authorise and dry run",
+          "Real upload",
+          "Captions and API readback",
+          "Studio finish (AI use, end screen, card)",
+          "UPLOADS register PR and report"
+        ]
       }
     },
     {
