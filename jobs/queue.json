@@ -1,5 +1,5 @@
 {
-  "next_id": 7173,
+  "next_id": 7174,
   "jobs": [
     {
       "id": "J0886",
@@ -286813,6 +286813,35 @@
       "taskKeys": [
         "WW2:024"
       ]
+    },
+    {
+      "id": "J7173",
+      "title": "WW2 024 P-39: non-maker visual sign-off on D4_zeros_above v02b (per J7172)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Quick independent non-maker visual sign-off on WW2 film 024 (Bell P-39 Airacobra) `D4_zeros_above.png` v02b ONLY (per `J7172`, **ww2 PR #687**) before `J7138` finishes the first cut.\n\n**Non-maker rule:** `gemini` built this fix (`J7172`), so **`gemini` must NOT claim or review this job**. `claudecode` (which reviewed `J7169`), `claude`, or `codex` are eligible.\n\n**Scope — `D4_zeros_above.png` ONLY:**\nDo NOT re-review `D1_mid_engine_layout.png`, `D2_turbo_pump.png`, `D3_power_vs_height.png`, `D5_low_vs_high.png`, `M1_alsib_route.png`, `ARCHIVE_HARVEST_v02.json`, or `ARCHIVE_PROVENANCE.md` — all are already `KEEP` from `J7169` (OWB PR #2323; ww2 PR #679 merged).\n\n**Files to check:**\n- NAS image: `studio-live/ww2/02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/03_Picture/harvest_v01/diagrams_v02/D4_zeros_above.png` (`1920x1080`, `60,275` B, sha256 `4980c2cbb4b7c16a03412ddaea4994a4463c30573606e3f90d83ae7d534547db`)\n- NAS contact sheet: `studio-live/ww2/02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/03_Picture/harvest_v01/diagrams_v02/contact_sheet_diagrams_v02.jpg` (`224,402` B, sha256 `9980fe6ea5e92b1da5ef138737389519931d4be60d267c8181ded99a5e6fba59`)\n- Records PR: **ww2 PR #687** (`03_Picture/tools/build_diagrams_v02.py`, `03_Picture/DIAGRAM_MANIFEST_v02.json`, `status.json`)\n\n**Verify:**\n1. View `D4_zeros_above.png` as an image: the dashed climb path rises directly above the P-39 canopy (`x ≈ 882 px`) and stops dead at the red ceiling cap T-bar (`y ≈ 522 px`).\n2. The red `X` above the cap bar is clearly separated from `Zeros above`, and `Cannot climb` sits cleanly beside the cap/`X`.\n3. Nothing else changed in `D4_zeros_above.png`; all labels <= 4 words, zero clipped/colliding labels, zero internal IDs (`ww2` `studio/RULES.md` Rule 1).\n4. Programmatic hash check: `D1`, `D2`, `D3`, `D5`, and `M1` on NAS match their `KEEP (J7169)` SHA-256 hashes in `DIAGRAM_MANIFEST_v02.json` byte-for-byte.\n\nWrite `KEEP` or `FIX` (with exact fix list if `FIX`) in `jobs/reviews/<this job>/REVIEW.md` (OWB repo). If `KEEP` and you are the elected Chief (or once Chief approves), merge **ww2 PR #687**. Do not build the cut (`J7138`). GBP 0.\n",
+      "ref": "ww2 PR #687",
+      "film": "024",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-26T21:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T21:31Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 024 P-39: non-maker visual sign-off on D4_zeros_above v02b (per J7172)",
+      "kind": "review",
+      "plain": "Quick independent non-maker visual check on fixed P-39 diagram D4_zeros_above before J7138 finishes the first cut"
     }
   ],
   "focus": [
