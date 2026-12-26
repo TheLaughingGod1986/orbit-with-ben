@@ -287041,13 +287041,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-26T22:00Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T21:35Z",
-      "result": "parked for Chief: B rebuilt as v02 from cleared LoC cph.3c07213 (Patrick Henry after launching; FINAL_ASSET_RECONCILIATION_J6846 shots 39/169; source sha 0e3f4609 matches allocation). NAS 012/08_Thumbs/J7175_v01: liberty_J7175_B_v02.jpg 84c2e56b, PHONE_SHEET_J7175_v02.jpg b9e26d1f (live + A v01 + B v02, 168/320 px, 18:35 label), SHA256SUMS_J7175_v02.txt verified. A v01 365374ec unchanged. ww2 PR #688 d7aff37b: v01 B fsa.8e00940 records marked rejected. Recommend A first, B v02 close second, both beat live (visual). Live K3N5lNolnPs untouched, GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-26T21:35Z",
@@ -287113,6 +287113,11 @@
           "at": "2026-12-26T22:03Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: B rebuilt as v02 from cleared LoC cph.3c07213 (Patrick Henry after launching; FINAL_ASSET_RECONCILIATION_J6846 shots 39/169; source sha 0e3f4609 matches allocation). NAS 012/08_Thumbs/J7175_v01: liberty_J7175_B_v02.jpg 84c2e56b, PHONE_SHEET_J7175_v02.jpg b9e26d1f (live + A v01 + B v02, 168/320 px, 18:35 label), SHA256SUMS_J7175_v02.txt verified. A v01 365374ec unchanged. ww2 PR #688 d7aff37b: v01 B fsa.8e00940 records marked rejected. Recommend A first, B v02 close second, both beat live (visual). Live K3N5lNolnPs untouched, GBP 0."
+        },
+        {
+          "at": "2026-12-26T22:12Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Chief review and merge of ww2 PR #688",
@@ -287122,20 +287127,7 @@
       "plain": "Making a spare Liberty Ships thumbnail with a bigger ship and bigger words, in case the clicks drop",
       "taskKeys": [
         "WW2:012"
-      ],
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-26T22:03Z",
-        "by": "claudecode",
-        "plan": [
-          "Pick cleared B source",
-          "Build B v02 + sheet v02",
-          "NAS files + hashes",
-          "Update PR 688 and park"
-        ],
-        "note": "PR #688 updated (d7aff37b): B v01 fsa.8e00940 records marked rejected; B v02 manifest + builder added"
-      }
+      ]
     },
     {
       "id": "J7176",
