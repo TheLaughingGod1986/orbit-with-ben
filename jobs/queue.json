@@ -1,5 +1,5 @@
 {
-  "next_id": 7130,
+  "next_id": 7131,
   "jobs": [
     {
       "id": "J0886",
@@ -283090,6 +283090,38 @@
       "for": "codex",
       "kind": "review",
       "plain": "Checks the ball turret film's gathered photographs and diagrams before the first cut"
+    },
+    {
+      "id": "J7130",
+      "title": "Field Order History: confirm two deleted uploads are gone and the scheduled films are safe",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Read only, one YouTube Data API videos.list call (1 unit), GBP 0. Ben deleted two private uploads by hand today and told the Chief both are removed.\n1. Expect no item for `ccoolnATNbw` and `J9WGu8aPnHI`.\n2. Expect an item for each of these, with its privacy and publishAt: `K3N5lNolnPs` (public from 17:00Z today), `gRPEyD3GFkg` (29 Dec 17:00Z), `QiNeRPm4tsI` (2 Jan 17:00Z), `yWXi2WMHj-U` (5 Jan 17:00Z), `qfc6EBStOfo` (public), `YR4Hbvg5-iw` (public).\nWrite the answer in this job's result. If any of the six is missing or its time is wrong, say MISSING in the first word, post one line on the studio thread and change nothing. No pull request is needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 5,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T16:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T16:35Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "One read-only check of eight video ids",
+      "due": "2026-12-26T18:30:00Z",
+      "for": "claudecode",
+      "kind": "studio",
+      "plain": "Check the two old uploads are gone and nothing else is missing",
+      "mini_only": true
     }
   ],
   "focus": [
