@@ -284230,7 +284230,7 @@
     {
       "id": "J7149",
       "title": "WW2 026 captured Zero: independent picture review of the archive harvest and code diagrams",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Independent picture review of the WW2:026 (Akutan captured Zero) archive harvest v01: ww2 PR #664 (branch j7109-026-harvest). Claude Code gathered these pictures in J7109, so no Claude agent may review them (claudecode, claude and cursor-claude are all out).\n\nRead 03_Picture/harvest_v01/HARVEST_MANIFEST_v01.json, EYECHECK_v01.md, NO_HONEST_PICTURE_v01.md and 03_Picture/DIAGRAM_MANIFEST_v01.json against 01_Script/NARRATION_v06.txt (paragraph = non-blank line). The images are on the NAS: studio-live/ww2/02_Video-Projects/026_Akutan-Zero-Captured-Fighter/03_Picture/harvest_v01/ (contact_sheet_01..06.jpg, diagrams_v01/).\n\n1. Every KEEP: does the picture show what its matched line says (same aircraft type and mark, no other aircraft standing in without a label; Adak, Kodiak, Langley and Patuxent shown as themselves, never as Dutch Harbor or San Diego)? Rights per ww2 studio/RULES.md rule 5 and 03_Picture/ARCHIVE_PROVENANCE.md. No wartime insignia as a feature. Never NH 82484.\n2. The six code diagrams: real shapes, labels of four words or fewer, no internal numbers, only lines a photograph cannot show.\n3. The no-honest-picture list: is any of those lines actually covered by a file in the pool (including SPARE)?\nWrite a verdict per item (KEEP / SPARE / REJECT, with reason) in a review note on the PR branch or a new ww2 PR. Do not build the cut. GBP 0.\n",
       "ref": "ww2 PR #664",
@@ -284250,11 +284250,24 @@
           "at": "2026-12-26T17:50Z",
           "by": "claudecode",
           "what": "added"
+        },
+        {
+          "at": "2026-12-26T17:51Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-26T19:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "WW2 026 captured Zero: independent picture review of the archive harvest and code diagrams",
       "kind": "review",
-      "plain": "Someone other than Claude checks the pictures gathered for the captured Zero film"
+      "plain": "Someone other than Claude checks the pictures gathered for the captured Zero film",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
