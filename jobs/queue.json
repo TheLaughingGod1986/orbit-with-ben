@@ -287699,21 +287699,33 @@
           "at": "2026-12-26T23:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T23:03Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Reading WW2 012 upload package and checking CDP 9224 tabs",
       "due": "2026-12-27T01:02:00Z",
       "kind": "studio",
       "launch": "K3N5lNolnPs@6",
       "plain": "Check how \"Liberty Ships: How America Built One in 4 Days\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T23:02Z",
+        "of": 4,
+        "at": "2026-12-26T23:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read upload package and connect to Studio",
+          "Check video status, pinned comment and analytics",
+          "Record 6 h reading and run judge",
+          "Post report and close or park job"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     }
   ],
   "focus": [
