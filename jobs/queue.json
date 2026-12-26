@@ -286960,9 +286960,14 @@
           "at": "2026-12-26T21:34Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Confirmed the last 10 public OWB videos via 2026-12-26 snapshot and live RSS (same 10 as J6928; next long Uranus 6mxqkWoUiPk airs 2026-12-27T18:00Z)"
+        },
+        {
+          "at": "2026-12-26T21:40Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Data API v3 read complete: all 10 live titles and description SHA-256 hashes match J6928 byte-for-byte; 064 and sleep chapters match local packages and cuts; Studio DOM confirms all 7 expected Related pills (8A81QH9kNAA standalone None) and both long end screens; running final Studio JSON ID verification"
         }
       ],
-      "remaining_action": "Fetching live watch/Shorts HTML, YouTube Data API metadata, end screens, Related pills, and checking all description URLs",
+      "remaining_action": "Verifying Studio JSON IDs for Related pills and end screens and checking dragonfly.jhuapl.edu timeout",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "rerouted_from": {
@@ -286974,9 +286979,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-26T21:34Z",
+        "at": "2026-12-26T21:40Z",
         "by": "gemini",
         "plan": [
           "Identify last 10 live OWB videos",
@@ -286984,7 +286989,7 @@
           "Verify chapters and sources against local cuts/packages",
           "Write fix list and update job status"
         ],
-        "note": "Confirmed the last 10 public OWB videos via 2026-12-26 snapshot and live RSS (same 10 as J6928; next long Uranus 6mxqkWo"
+        "note": "Data API v3 read complete: all 10 live titles and description SHA-256 hashes match J6928 byte-for-byte; 064 and sleep ch"
       },
       "taskKeys": [
         "OWB:032",
