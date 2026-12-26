@@ -283897,13 +283897,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-26T17:20Z",
-      "eta": "2026-12-26T19:20Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:12Z",
-      "result": "",
+      "result": "PR #2314 open for Chief review/merge (macbook/J7145, aeeaf91465): locked 10-channel <50k WW2 long-form panel with reasons in 05_Analytics/market/watchlist.json (plus 5 excluded with reasons); added compact daily view-count tracking in scripts/market_track.py daily mode writing 05_Analytics/market/daily_views/YYYY-MM.csv (60-day window, >240s longs, ~79 B/row, never rolled up); playlistItems.list + videos.list only inside 1,500/day cap (~2-5 extra units/day shared, ~16 standalone; live figure logged on first Mini run since MacBook has no .env); missing counts/gaps recorded as empty/None never 0; 6 new unit tests + full 160-test check green.",
       "history": [
         {
           "at": "2026-12-26T17:12Z",
@@ -283924,6 +283924,11 @@
           "at": "2026-12-26T17:26Z",
           "by": "macbook",
           "what": "step 2 of 5 done"
+        },
+        {
+          "at": "2026-12-26T17:34Z",
+          "by": "macbook",
+          "what": "done: PR #2314 open for Chief review/merge (macbook/J7145, aeeaf91465): locked 10-channel <50k WW2 long-form panel with reasons in 05_Analytics/market/watchlist.json (plus 5 excluded with reasons); added compact daily view-count tracking in scripts/market_track.py daily mode writing 05_Analytics/market/daily_views/YYYY-MM.csv (60-day window, >240s longs, ~79 B/row, never rolled up); playlistItems.list + videos.list only inside 1,500/day cap (~2-5 extra units/day shared, ~16 standalone; live figure logged on first Mini run since MacBook has no .env); missing counts/gaps recorded as empty/None never 0; 6 new unit tests + full 160-test check green."
         }
       ],
       "remaining_action": "Implement fixed 10-channel WW2 panel in watchlist.json and daily view-count tracking in scripts/market_track.py",
@@ -283942,7 +283947,8 @@
           "Write unit tests & verify full suite",
           "Open PR & post report"
         ]
-      }
+      },
+      "done_ref": "aeeaf91465"
     },
     {
       "id": "J7146",
