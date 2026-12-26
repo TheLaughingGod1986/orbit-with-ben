@@ -285327,16 +285327,21 @@
           "at": "2026-12-26T23:34Z",
           "by": "macbook-2",
           "what": "step 1 of 6 done: agy 1.6.4, fixtures WW2:023 v01 & WW2:014 v09"
+        },
+        {
+          "at": "2026-12-26T23:50Z",
+          "by": "macbook-2",
+          "what": "step 2 of 6 done: Steps 1-2 done (agy 1.6.4, all 3 probes, fixtures in ~/_desk/J7152_bench)"
         }
       ],
-      "remaining_action": "Run capability probe, fact check, and film check on gemini-4-neon-high",
+      "remaining_action": "Run 3a/3b benchmarks sequentially for Neon/Carbon/Helium via ~/_desk/J7152_bench/run_bench_one.py (300s timeout), score, write MODELS_2026-12-28.md, open PR",
       "due": "2026-12-29T20:00:00Z",
       "kind": "review",
       "plain": "Trying Google's two newest Gemini models against the one we use now, to see which spots the most mistakes and which costs the least of our weekly allowance",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-26T23:34Z",
+        "at": "2026-12-26T23:50Z",
         "by": "macbook-2",
         "plan": [
           "Check agy models & fixtures",
@@ -285346,7 +285351,7 @@
           "Score & write report",
           "Open PR & report"
         ],
-        "note": "agy 1.6.4, fixtures WW2:023 v01 & WW2:014 v09"
+        "note": "Steps 1-2 done (agy 1.6.4, all 3 probes, fixtures in ~/_desk/J7152_bench)"
       }
     },
     {
