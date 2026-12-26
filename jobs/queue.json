@@ -286950,9 +286950,14 @@
           "at": "2026-12-26T21:33Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-26T21:34Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Confirmed the last 10 public OWB videos via 2026-12-26 snapshot and live RSS (same 10 as J6928; next long Uranus 6mxqkWoUiPk airs 2026-12-27T18:00Z)"
         }
       ],
-      "remaining_action": "Identifying the last 10 live OWB videos and checking previous live_fixes reports",
+      "remaining_action": "Fetching live watch/Shorts HTML, YouTube Data API metadata, end screens, Related pills, and checking all description URLs",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "rerouted_from": {
@@ -286964,17 +286969,25 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-26T21:33Z",
+        "at": "2026-12-26T21:34Z",
         "by": "gemini",
         "plan": [
           "Identify last 10 live OWB videos",
           "Inspect live YouTube listings and Studio end screens/Related",
           "Verify chapters and sources against local cuts/packages",
           "Write fix list and update job status"
-        ]
-      }
+        ],
+        "note": "Confirmed the last 10 public OWB videos via 2026-12-26 snapshot and live RSS (same 10 as J6928; next long Uranus 6mxqkWo"
+      },
+      "taskKeys": [
+        "OWB:032",
+        "OWB:028",
+        "OWB:064",
+        "OWB:034",
+        "OWB:027"
+      ]
     }
   ],
   "focus": [
