@@ -122,6 +122,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7145 | any | claimed | macbook | 2026-12-26T19:20Z | assembly · Market check: save daily view counts for about ten small WW2 channels |  |
 | J7147 | mini | open | – | – | 025 picture · review · WW2 025 Hawker Typhoon: independent picture review of the archive harvest and code diagrams (PR #660) | ww2 PR #660 |
+| J7148 | mini | open | – | – | review · Verify condition for J7134 |  |
 
 Recently finished:
 
