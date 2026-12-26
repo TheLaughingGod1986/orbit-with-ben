@@ -282125,10 +282125,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 150,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-26T16:43Z",
-      "eta": "2026-12-26T19:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
       "result": "",
@@ -282222,6 +282222,11 @@
           "at": "2026-12-26T16:56Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Rows 25-38 eye-checked (KEEP 25,27,29-33,35,36; 34 DROP dup). KEEP covers 31/69 paragraphs (45%) with 20 rows still to come."
+        },
+        {
+          "at": "2026-12-26T16:56Z",
+          "by": "claudecode",
+          "what": "released: Run 4: pass 2 download still running detached (pid 91520, log ~/_desk/logs/J7109-harvest-pass2.log, .done file J7109-harvest-pass2.done; pass3.sh pid 4286 waits on it, J7109-harvest-pass3.*). Do not start second copies. Rows 1-38 + E01-E13 eye-checked in NAS harvest_v01/EYECHECK_v01.md; KEEP covers 31/69 paragraphs. Next: when .done exists, eye-check 39-59, run ~/_desk/J7109cc/coverage.py + sheet.py, PR from /Volumes/MiniWork/scratch/J7109-ww2 (branch j7109-026-harvest), queue independent review. Handoff ~/_desk/J7109cc/HANDOFF.md v04."
         }
       ],
       "remaining_action": "finish download rows 39-59, eye-check them, coverage, PR, review job",
