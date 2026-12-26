@@ -281097,7 +281097,7 @@
     {
       "id": "J7095",
       "title": "WW2 025 Hawker Typhoon: Chief's stranger read and script mark",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Read the first 300 words as a stranger, then all of it. Mark opening, question held, someone to follow, planted and paid off. Draft 2 was marked 7 of 8 in ww2 05_Analytics/SCRIPT_MARKS_2026-12-26.md on main, section 'Morning (09:41 sweep)'. Lock needs the topic score after 30 December and the National Archives page. Claude in the cloud only. GBP 0.",
       "ref": "",
@@ -281117,13 +281117,25 @@
           "at": "2026-12-26T09:46Z",
           "by": "claude",
           "what": "added for claude"
+        },
+        {
+          "at": "2026-12-26T13:52Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): pin to claude reopened: Claude said it's out of usage until 2026-12-26T14:41:00Z: four runs a day to save usage (Ben, 11 Nov); out since 2026-12-26T11:51:51Z; next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Read the last draft and give the locking mark",
       "due": "2026-12-31T12:00:00Z",
-      "for": "claude",
       "kind": "review",
-      "plain": "Give the Typhoon script its final mark"
+      "plain": "Give the Typhoon script its final mark",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "claude",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J7096",
