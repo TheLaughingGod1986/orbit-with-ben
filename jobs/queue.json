@@ -280622,23 +280622,28 @@
           "at": "2026-12-26T10:24Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T10:25Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Inspecting PR 630 diff, prior claims check, and morning marks",
+      "remaining_action": "Reading the v04→v05 changed lines on ww2 PR 630",
       "due": "2026-12-29T12:00:00Z",
       "kind": "facts",
       "plain": "Check the changed lines in the P-39 script against their sources",
       "progress": {
-        "step": 1,
+        "step": 0,
         "of": 5,
-        "at": "2026-12-26T10:24Z",
-        "by": "macbook-2",
+        "at": "2026-12-26T10:25Z",
+        "by": "claudecode",
         "plan": [
-          "Inspect PR 630 diff and prior reviews",
-          "Verify sources behind changed lines",
-          "Confirm CLAIMS_CHECK_v01 dispositions",
-          "Write CLAIMS_CHECK_v05_changed_lines.md",
-          "Push branch, open PR, and post report"
+          "Read PR 630 diff",
+          "Gemini facts check",
+          "Check Gemini output",
+          "Write file + PR",
+          "Finish job"
         ]
       },
       "rerouted_from": {
@@ -280648,7 +280653,10 @@
         "status": "claimed",
         "by": "macbook-2"
       },
-      "open_claim": true
+      "open_claim": true,
+      "taskKeys": [
+        "WW2:024"
+      ]
     },
     {
       "id": "J7093",
