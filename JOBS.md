@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7115 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: 48-hour Studio read |  |
 | J7116 | mini | blocked | – | – | 019 upload · listing · WW2 019 P-38: Facebook link post, Sat 2 January 18:00Z |  |
 | J7117 | mini | open (after J7104) | – | – | 028 vo · review · WW2 028 ball turret: independent listening review of narration v01 |  |
-| J7119 | mini | open | – | – | studio · Field Order History: read the end-screen clicks on Stuka, Higgins and Mosquito |  |
+| J7119 | mini | claimed | claudecode | 2026-12-26T16:51Z | studio · Field Order History: read the end-screen clicks on Stuka, Higgins and Mosquito |  |
 | J7120 | mini | open (after J6985) | – | – | studio · Field Order History: subscribe line in three pins and descriptions, channel trailer and About text |  |
 | J7121 | mini | open (after J6985) | – | – | 030 script · script · WW2 030 hour film: titles, one question, and the new narration |  |
 | J7122 | mini | open (after J7121) | – | – | 030 thumbs · thumb · WW2 030 hour film: three thumbnails for the chosen titles |  |
