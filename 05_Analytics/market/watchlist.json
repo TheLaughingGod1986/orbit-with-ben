@@ -1373,5 +1373,119 @@
       "long_angle": "HOS long: 3D cartoon discovery story + proof apparatus behind '{topic}' (searched name first, adult US/UK framing).",
       "short_angle": "HOS Short: 16-19s 3D cartoon apparatus hook on '{topic}', looping last line into first."
     }
+  },
+  "daily_view_tracking": {
+    "name": "ww2_small_rise_panel",
+    "purpose": "Save daily public view counts for every long film (>4 min) released in the last 60 days across a fixed panel of small WW2 channels (<50,000 subscribers, posting long films at least weekly) so we can detect when a rise starts and test whether concurrent releases are carried (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md, ruling 6).",
+    "locked_at": "2026-12-26",
+    "review_after": "2027-02-09",
+    "min_rises_for_review": 15,
+    "window_days": 60,
+    "min_duration_seconds": 240,
+    "max_subscribers": 50000,
+    "channels": [
+      {
+        "id": "UC5k_ckq9JPG3MtcK30yES5A",
+        "title": "History’s DarkestFiles",
+        "uploads_playlist": "UU5k_ckq9JPG3MtcK30yES5A",
+        "subscribers_at_lock": 12500,
+        "reason": "12.5k subs; active WW2 armour and military-history long-form channel posting ~3.8 long films/week (15 longs in 28 days through 2026-12-25)."
+      },
+      {
+        "id": "UC5RiB1Zmr49q0hU0Zu8s0lQ",
+        "title": "Frontline WW2 Tales",
+        "uploads_playlist": "UU5RiB1Zmr49q0hU0Zu8s0lQ",
+        "subscribers_at_lock": 8110,
+        "reason": "8.1k subs; pure WW2 combat and logistics long-form channel (249 total videos since May 2026, ~1.1 longs/week over the last 64 days, active through 2026-12-19, ~25.6k median views)."
+      },
+      {
+        "id": "UC51z1Rn0zevAK9xWpfMg_ZA",
+        "title": "Iron Behemoth",
+        "uploads_playlist": "UU51z1Rn0zevAK9xWpfMg_ZA",
+        "subscribers_at_lock": 4520,
+        "reason": "4.5k subs; high-cadence military hardware and WW2 aircraft/tank/warship engineering channel posting ~3.9 long films/week (15 longs in 27 days through 2026-12-25, ~32.6k median views)."
+      },
+      {
+        "id": "UCwxjLJ5vMJ8WVXozeiYyEFg",
+        "title": "WW2 Combat Files",
+        "uploads_playlist": "UUwxjLJ5vMJ8WVXozeiYyEFg",
+        "subscribers_at_lock": 3640,
+        "reason": "3.6k subs; WW2 aviation and engineering long-form channel posting ~2.7 long films/week (15 longs in 39 days through 2026-12-21)."
+      },
+      {
+        "id": "UCLEkjLaaKaLmLWLt82hkj4Q",
+        "title": "Steel At War",
+        "uploads_playlist": "UULEkjLaaKaLmLWLt82hkj4Q",
+        "subscribers_at_lock": 2890,
+        "reason": "2.9k subs; pure WW2 weapons and warship long-form channel (~1.0 long film/week over the last 70 days, 49 videos since Jun 2026, active through 2026-12-23, ~6.1k median views)."
+      },
+      {
+        "id": "UCBPScyNOC9MUXSvRIg6Rs1Q",
+        "title": "Ship Tales",
+        "uploads_playlist": "UUBPScyNOC9MUXSvRIg6Rs1Q",
+        "subscribers_at_lock": 1200,
+        "reason": "1.2k subs; active WW2 US Navy museum warship and battleship long-form channel posting ~6.2 long films/week (15 longs in 17 days through 2026-12-25, ~1.9k median views)."
+      },
+      {
+        "id": "UCJc8uBU1wusMGf2lUlq338w",
+        "title": "American Naval History",
+        "uploads_playlist": "UUJc8uBU1wusMGf2lUlq338w",
+        "subscribers_at_lock": 1060,
+        "reason": "1.1k subs; pure WW2 Pacific and Atlantic naval history long-form channel posting ~3.1 long films/week (15 longs in 34 days through 2026-12-25) with verified long-form breakouts."
+      },
+      {
+        "id": "UCXfqONbYrLvooabHsqQz8uQ",
+        "title": "No Brain Required",
+        "uploads_playlist": "UUXfqONbYrLvooabHsqQz8uQ",
+        "subscribers_at_lock": 627,
+        "reason": "627 subs; sub-1k military-history counterfactual long-form channel posting ~2.9 long films/week (15 longs in 36 days through 2026-12-23), including regular WW2 scenarios (1941, Stalingrad, Pearl Harbor)."
+      },
+      {
+        "id": "UCvq8mikALOy5UvRlsvcc02Q",
+        "title": "The War Off Our Shores",
+        "uploads_playlist": "UUvq8mikALOy5UvRlsvcc02Q",
+        "subscribers_at_lock": 591,
+        "reason": "591 subs; pure WW2 U-boat and naval wreck long-form channel posting ~2.0 long films/week (13 longs in 46 days through 2026-12-19, ~3.4k median views)."
+      },
+      {
+        "id": "UCAVyQTpKiPSq8HiBI-sy8PA",
+        "title": "Iron Archive",
+        "uploads_playlist": "UUAVyQTpKiPSq8HiBI-sy8PA",
+        "subscribers_at_lock": 574,
+        "reason": "574 subs; pure WW2 tanks and small-arms long-form channel posting ~2.2 long films/week (15 longs in 48 days through 2026-12-26)."
+      }
+    ],
+    "excluded_under_50k_ww2": [
+      {
+        "id": "UC_Xw_LxnxJmYfzAGoe8f13g",
+        "title": "INSIDER INK",
+        "subscribers_at_lock": 622,
+        "reason": "Excluded: Shorts-only channel (15/15 recent uploads are Shorts; 20-long median = 1.0)."
+      },
+      {
+        "id": "UCoGViC-OSb_NqfwPEd_jmIA",
+        "title": "Tactically Documentaries",
+        "subscribers_at_lock": 2690,
+        "reason": "Excluded: mostly Shorts (11/15 recent uploads are Shorts; 0 long films in the last 30 days)."
+      },
+      {
+        "id": "UCcsQf3nDqM8o3O2BJhOTimQ",
+        "title": "INKTROOPS",
+        "subscribers_at_lock": 3100,
+        "reason": "Excluded: inactive since 2026-11-24 (0 uploads in the last 30 days)."
+      },
+      {
+        "id": "UCDTPLEFcDzyuNnoz5X4XRrA",
+        "title": "TheWarExplained",
+        "subscribers_at_lock": 1210,
+        "reason": "Excluded: inactive since 2026-11-25 (0 uploads in the last 30 days) and shifted to modern country military comparisons."
+      },
+      {
+        "id": "UCvRRlnQBvW5BGzleAHQ0uAw",
+        "title": "The American Edge | WW2 Stories",
+        "subscribers_at_lock": 1120,
+        "reason": "Excluded: inactive since 2026-11-17 (0 uploads in the last 30 days)."
+      }
+    ]
   }
 }
