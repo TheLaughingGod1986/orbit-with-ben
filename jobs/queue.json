@@ -279339,9 +279339,14 @@
           "at": "2026-12-26T04:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T04:46Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Gemini on the Mini answered a probe (neon-high), so it writes v02; Claude Code only checks"
         }
       ],
-      "remaining_action": "Make the seven changes and push draft 2",
+      "remaining_action": "Gemini (Mini) is writing draft 2 from the seven marks",
       "due": "2026-12-28T18:00:00Z",
       "kind": "script",
       "plain": "Tighten the Typhoon script: seven small changes",
@@ -279355,12 +279360,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T04:45Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "of": 4,
+        "at": "2026-12-26T04:46Z",
+        "by": "claudecode",
+        "plan": [
+          "Gemini writes draft 2",
+          "Check the seven changes",
+          "Push to PR 638",
+          "Finish job"
+        ],
+        "note": "Gemini on the Mini answered a probe (neon-high), so it writes v02; Claude Code only checks"
+      },
+      "taskKeys": [
+        "WW2:025"
+      ]
     },
     {
       "id": "J7082",
