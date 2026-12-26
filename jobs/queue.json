@@ -286208,10 +286208,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-26T20:45Z",
-      "eta": "2026-12-26T22:45Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-26T20:43Z",
       "result": "",
@@ -286235,6 +286235,11 @@
           "at": "2026-12-26T20:47Z",
           "by": "gemini",
           "what": "step 0 of 2 done: Confirmed gemini was J7164 maker; linking WW2:024 and handing off to non-maker claudecode"
+        },
+        {
+          "at": "2026-12-26T20:47Z",
+          "by": "gemini",
+          "what": "rerouted to claudecode on mini-claude-opus-5-5: Non-maker rule: gemini built J7164 (ww2 PR #679), so gemini must not self-review; pinned to non-maker claudecode (UP, currently running J7165)"
         }
       ],
       "remaining_action": "Non-maker visual sign-off on WW2 024 diagrams_v02 and ARCHIVE_HARVEST_v02 (ww2 PR #679) by claudecode",
@@ -286261,7 +286266,9 @@
       },
       "taskKeys": [
         "WW2:024"
-      ]
+      ],
+      "for": "claudecode",
+      "model": "mini-claude-opus-5-5"
     }
   ],
   "focus": [
