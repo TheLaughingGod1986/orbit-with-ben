@@ -97,6 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7094 | mini | blocked | macbook | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: facts check of the changed lines in v03 |  |
 | J7095 | cloud | open (after J7094) | – | – | 025 script · for claude · review · WW2 025 Hawker Typhoon: Chief's stranger read and script mark |  |
 | J7096 | mini | claimed | claudecode | 2026-12-26T13:34Z | studio · Upload WW2 022 long v02 (The Battleship Built to Win a Gun Battle) Private, 2027-01-05T17:00Z |  |
+| J7097 | mini | open (after J7096) | – | – | 022 upload · studio · WW2 022 Yamato yWXi2WMHj-U: Studio finish (AI use check, end screen, card) | ww2 PR #648 |
 
 Recently finished:
 
