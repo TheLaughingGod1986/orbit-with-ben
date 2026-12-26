@@ -283785,20 +283785,31 @@
           "at": "2026-12-26T17:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T17:33Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: rising.py --channel ww2 --is-rising exit 1: no film rising"
         }
       ],
-      "remaining_action": "Make the playlist and switch the series setting on",
+      "remaining_action": "Read existing playlists in Studio 9222",
       "due": "2027-01-01T18:00:00Z",
       "kind": "studio",
       "plain": "Group the aircraft films in one series so YouTube can suggest them beside each other",
       "mini_only": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2026-12-26T17:33Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Rising check",
+          "Read playlists",
+          "Make playlist",
+          "Official series switch",
+          "Readback + PR"
+        ],
+        "note": "rising.py --channel ww2 --is-rising exit 1: no film rising"
       }
     },
     {
