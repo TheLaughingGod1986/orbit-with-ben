@@ -1,5 +1,5 @@
 {
-  "next_id": 7157,
+  "next_id": 7158,
   "jobs": [
     {
       "id": "J0886",
@@ -285013,6 +285013,36 @@
       "remaining_action": "Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest",
       "kind": "thumb",
       "backlog": "owb-weekly-thumb-audit"
+    },
+    {
+      "id": "J7157",
+      "title": "WW2 026 captured Zero: non-maker visual sign-off on diagrams_v02",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Quick non-maker visual sign-off on WW2 film 026 (captured Akutan Zero) code diagrams v02, before J7136 builds the first cut. The maker was claudecode (J7155), so claudecode must not take this review.\n\nLook at the six PNGs and the contact sheet in the NAS folder for film 026: 03_Picture/harvest_v01/diagrams_v02/ (DIAGRAM_MANIFEST_v02.json lists the sha256 hashes). The builder is 03_Picture/tools/build_diagrams_v02.py and the change list is ww2 PR #667. Check each fix that the J7149 review asked for (03_Picture/harvest_v01/INDEPENDENT_REVIEW_v01.md, Part 2):\n- CODE_01 (P33): title 4 words or fewer; no label touches the coastline or the sea route.\n- CODE_02 (P21): the propeller turns with the aircraft in stage 2; arrows point at the wheels; 1-2-3 flow; the A6M2 profile reads (cowling, canopy, tailplane, gear).\n- CODE_03 (P41): arrowheads show the direction; Zero and Wildcat silhouettes; the Wildcat label is easy to read.\n- CODE_04 (P52-P53): title 4 words or fewer; a real Zero planform; reads as slow against fast, not left wing against right wing.\n- CODE_05 (P54-P55): silhouettes along the pushover path; \"Engine cuts out\" sits clear of its arrow.\n- CODE_06: unchanged apart from the title \"Designed before the capture\".\nAlso check every label is 4 words or fewer, nothing is clipped, and no pointer arrow is orphaned (ww2 studio/RULES.md).\n\nWrite KEEP or FIX for each diagram, with an exact fix list, in jobs/reviews/<this job>/REVIEW.md (OWB repo) or alongside the film's picture review. GBP 0. Do not build the cut.\n",
+      "ref": "ww2 PR #667",
+      "film": "026",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-26T19:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T19:33Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Check six rebuilt diagrams and write KEEP or FIX for each",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Second pair of eyes on the six rebuilt diagrams for the captured Zero film before the first cut"
     }
   ],
   "focus": [
