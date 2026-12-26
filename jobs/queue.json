@@ -285395,13 +285395,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-26T19:51Z",
-      "eta": "2026-12-26T20:16Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T19:45Z",
-      "result": "",
+      "result": "Description line 25 'Thumbnail:' on yWXi2WMHj-U now credits L42-09.06.05 (NHHC, 7 Apr 1945, no arrow), checked against ARCHIVE_PROVENANCE row 8. Before: Studio 9222 reload + Data API read, live desc/title = v01 exact (no hand edits). Applied via Data API videos.update snippet+localizations, HTTP 200 at 19:52:56Z. Readback: API desc + en-GB localization = DESCRIPTION_v02; title, tags, category, langs, thumbnail, privacy and publishAt unchanged; Studio fresh tab shows the new credit, no old ID, still Scheduled. End screen not touched. Records (DESCRIPTION_v02.txt, J7161_DESCRIPTION_READBACK.json, manifest, UPLOADS.json, status.json) in ww2 PR #671 (not merged, Chief's call). GBP 0.",
       "history": [
         {
           "at": "2026-12-26T19:45Z",
@@ -285417,6 +285417,11 @@
           "at": "2026-12-26T19:52Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Provenance row 8 matches: L42-09.06.05, U.S. Navy/NHHC, 7 Apr 1945, East China Sea, US Federal PD."
+        },
+        {
+          "at": "2026-12-26T19:56Z",
+          "by": "claudecode",
+          "what": "done: Description line 25 'Thumbnail:' on yWXi2WMHj-U now credits L42-09.06.05 (NHHC, 7 Apr 1945, no arrow), checked against ARCHIVE_PROVENANCE row 8. Before: Studio 9222 reload + Data API read, live desc/title = v01 exact (no hand edits). Applied via Data API videos.update snippet+localizations, HTTP 200 at 19:52:56Z. Readback: API desc + en-GB localization = DESCRIPTION_v02; title, tags, category, langs, thumbnail, privacy and publishAt unchanged; Studio fresh tab shows the new credit, no old ID, still Scheduled. End screen not touched. Records (DESCRIPTION_v02.txt, J7161_DESCRIPTION_READBACK.json, manifest, UPLOADS.json, status.json) in ww2 PR #671 (not merged, Chief's call). GBP 0."
         }
       ],
       "remaining_action": "Read the live description in Studio and change the Thumbnail: line",
