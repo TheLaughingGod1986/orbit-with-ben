@@ -283979,13 +283979,13 @@
       "stage": "edit",
       "after": "J7134",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-26T20:45Z",
-      "eta": "2026-12-26T22:45Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
-      "result": "",
+      "result": "Independent QA + film score of WW2:028 cut v01 (ball_turret_cut_v01.mp4, sha256 50702b36, built by claudecode) complete in orbit-with-ben PR #2324 (macbook/J7135; film_scores.json + jobs/reviews/J7135/REVIEW.md; film_score.py + 83 tests PASS). Film score 10/10 ready (no 0s; packaging 4/4 from J7103 + Chief 26 Dec swap to Option B, first score 9/10; cold read 7/10; captions PASS). 100% ear listen + all-99-shot visual audit caught 4 zero-narration technical fixes for a quick v02 rebuild before Ben's watch (by Tue 5 Jan): (1) swap shot 39 from J7160-failed D3 v02 to J7163-signed-off D3 v03 (91667727, ww2 PR #676/#677), (2) tighten NARA mount-border crops on N11981 (shots 17,89), N12770 (shots 36,82), N14139 (shot 90), N28932 (shots 41,67), (3) remove wide grey mosaic corners on N19205 (shots 80,92), (4) raise loudness from -15.54 LUFS to ~-14.0 LUFS (TP <= -1.0 dBTP) and lower bed_unducked 2-3 dB. Parked for Chief. GBP 0.",
       "history": [
         {
           "at": "2026-12-26T17:07Z",
@@ -284016,6 +284016,11 @@
           "at": "2026-12-26T20:53Z",
           "by": "macbook",
           "what": "step 4 of 5 done"
+        },
+        {
+          "at": "2026-12-26T21:00Z",
+          "by": "macbook",
+          "what": "done: Independent QA + film score of WW2:028 cut v01 (ball_turret_cut_v01.mp4, sha256 50702b36, built by claudecode) complete in orbit-with-ben PR #2324 (macbook/J7135; film_scores.json + jobs/reviews/J7135/REVIEW.md; film_score.py + 83 tests PASS). Film score 10/10 ready (no 0s; packaging 4/4 from J7103 + Chief 26 Dec swap to Option B, first score 9/10; cold read 7/10; captions PASS). 100% ear listen + all-99-shot visual audit caught 4 zero-narration technical fixes for a quick v02 rebuild before Ben's watch (by Tue 5 Jan): (1) swap shot 39 from J7160-failed D3 v02 to J7163-signed-off D3 v03 (91667727, ww2 PR #676/#677), (2) tighten NARA mount-border crops on N11981 (shots 17,89), N12770 (shots 36,82), N14139 (shot 90), N28932 (shots 41,67), (3) remove wide grey mosaic corners on N19205 (shots 80,92), (4) raise loudness from -15.54 LUFS to ~-14.0 LUFS (TP <= -1.0 dBTP) and lower bed_unducked 2-3 dB. Parked for Chief. GBP 0."
         }
       ],
       "remaining_action": "Writing jobs/reviews/J7135/REVIEW.md, updating film_scores.json, and running scripts/film_score.py + tests",
