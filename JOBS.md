@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7114 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch readback, pinned comment and Facebook link |  |
 | J7115 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: 48-hour Studio read |  |
 | J7116 | mini | blocked | – | – | 019 upload · listing · WW2 019 P-38: Facebook link post, Sat 2 January 18:00Z |  |
-| J7117 | mini | open (after J7104) | – | – | 028 vo · for gemini · review · WW2 028 ball turret: independent listening review of narration v01 |  |
+| J7117 | mini | open (after J7104) | – | – | 028 vo · review · WW2 028 ball turret: independent listening review of narration v01 |  |
 
 Recently finished:
 
