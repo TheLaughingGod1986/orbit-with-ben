@@ -285292,16 +285292,21 @@
           "at": "2026-12-26T23:09Z",
           "by": "macbook-2",
           "what": "step 1 of 6 done: agy 1.6.4 verified; benchmarks staged blind"
+        },
+        {
+          "at": "2026-12-26T23:30Z",
+          "by": "macbook-2",
+          "what": "step 2 of 6 done: Helium High 100% done; Neon High probe+film done; see ~/_desk/tmp_j7152_bench/HANDOFF.md"
         }
       ],
-      "remaining_action": "Run capability probe, fact check (WW2:019 v01), and film check (OWB:031 Short 2 v01) on Neon High",
+      "remaining_action": "Run Neon High fact_check_023 (420s timeout), Carbon High full suite, score all 3 models, write MODELS_2026-12-28.md and open PR",
       "due": "2026-12-29T20:00:00Z",
       "kind": "review",
       "plain": "Trying Google's two newest Gemini models against the one we use now, to see which spots the most mistakes and which costs the least of our weekly allowance",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-26T23:09Z",
+        "at": "2026-12-26T23:30Z",
         "by": "macbook-2",
         "plan": [
           "Check agy models and pick benchmarks",
@@ -285311,7 +285316,7 @@
           "Score runs and write comparison report",
           "Open PR and post studio report"
         ],
-        "note": "agy 1.6.4 verified; benchmarks staged blind"
+        "note": "Helium High 100% done; Neon High probe+film done; see ~/_desk/tmp_j7152_bench/HANDOFF.md"
       }
     },
     {
