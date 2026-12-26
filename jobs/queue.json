@@ -155612,6 +155612,11 @@
           "at": "2026-12-26T22:32Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-27T02:00:00Z"
+        },
+        {
+          "at": "2026-12-26T22:33Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T02:00:00Z"
         }
       ],
       "remaining_action": "Wait for corrected characters, monument and captions before independent acceptance",
@@ -155646,7 +155651,7 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "HOS PR #1348 must be merged and J7177 must deliver published corrections for F01-F07 with exact hashes/windows and combined cues. Then codex independently rechecks the changed set; J4643/J4644 stay held until actual acceptance, not report publication.",
+        "condition": "Review PR #1348 is merged as 9e670eff75331e86a77ec32af2004e2584635a13 with all CI green; HOS desk report #8104990312. Waiting for J7177 to deliver published F01-F07 corrections with exact hashes/windows and combined cues. Independent codex acceptance must follow; J4643/J4644 remain held.",
         "check_at": "2026-12-27T02:00:00Z"
       }
     },
