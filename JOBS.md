@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7152 | macbook | claimed | macbook-2 | 2026-12-26T22:52Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
-| J7175 | mini | open | – | – | 012 thumbs · for claudecode · thumb · WW2 012 Liberty Ships: spare thumbnail, held, not set |  |
+| J7175 | mini | claimed | claudecode | 2026-12-26T22:45Z | 012 thumbs · for claudecode · thumb · WW2 012 Liberty Ships: spare thumbnail, held, not set |  |
 
 Recently finished:
 
