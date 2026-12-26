@@ -285724,10 +285724,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-26T20:16Z",
-      "eta": "2026-12-26T22:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-26T20:14Z",
       "result": "",
@@ -285746,6 +285746,11 @@
           "at": "2026-12-26T20:16Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T20:18Z",
+          "by": "gemini",
+          "what": "rerouted to claudecode: Non-maker independence: gemini built D3 v03 in J7162 (ww2 PR #676, OPEN/MERGEABLE/CI green), and J7163 forbids any Gemini sign-off. Pinned for=claudecode (UP and ready; currently finishing J7134) so a non-maker performs the visual sign-off and records KEEP/FIX; codex returns 22:06Z as alternate non-maker."
         }
       ],
       "remaining_action": "Visually check NAS diagrams_v03/CODE_D3_PARACHUTE_PATH.png (non-gemini reviewer) and record KEEP or FIX",
@@ -285767,7 +285772,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "for": "claudecode"
     }
   ],
   "focus": [
