@@ -113,12 +113,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7152 | macbook | claimed | macbook-2 | 2026-12-26T22:30Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
 | J7173 | mini | blocked | claudecode | – | 024 picture · review · WW2 024 P-39: non-maker visual sign-off on D4_zeros_above v02b (per J7172) | ww2 PR #687 |
-| J7174 | mini | claimed | gemini | 2026-12-26T22:33Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J7175 | mini | blocked | claudecode | – | 012 thumbs · for claudecode · thumb · WW2 012 Liberty Ships: spare thumbnail, held, not set |  |
 | J7176 | mini | claimed | claudecode | 2026-12-26T22:16Z | 012 upload · for claudecode · studio · WW2: point Higgins Boat, Battle of the Atlantic and the rubber tanks film at Liberty Ships |  |
 
 Recently finished:
 
+- J7174 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (done)
 - J7172 done: WW2 024 P-39: fix D4_zeros_above climb path detachment (per J7169) (done)
 - J7171 done: WW2 028, 026 and 024: independent non-maker review of top-band thumbnails v02 (PASS x3 (worker review): v02 thumbs 028/026/024 letters at y39-117, ~459 px clear of 18:56 badge at 168x94 and 320x180; subjects/arrows intact; 026 white margin gone; scorecard thumb 2/2 each; all 6 NAS hashes match PR #685. Review ww2 PR #686 (REVIEW_J7171.md). Merge of #685/#686 parked for Chief. GBP 0, YouTube untouched.)
 - J7170 done: WW2 028, 026 and 024: rebuild chosen thumbnails v02 with top band clear of time label (done)
@@ -128,4 +128,3 @@ Recently finished:
 - J7166 done: WW2 013 Ghost Army: independent look at thumbnail v04, and the January four with the time label (done)
 - J7165 done: WW2 013 Ghost Army: thumbnail with the words at the top (v04 built beside v03 on NAS 013 03_Picture/thumbs: thumb_A_v04.png sha 79fa0466ff78, 168 preview dcd9590a8060, v03/v04 label sheet at 168x94 + 320x180 d942ecf7bc8f (v03 untouched 74073f592999). Band on top, RUBBER #FFD600 + TANK white, same photo 111-SC-217853. The 18:56 label covers NK on v03 but no words on v04; dome, whole barrel and both heads/shoulders are clear, and only the hull's lower-right corner and the right soldier's lower legs fall under it. ww2 PR #681 (builder, manifest, note). YouTube untouched, GBP 0. Next job checks it.)
 - J7164 done: WW2 024 P-39: rebuild diagrams_v02 (+ M1 ALSIB map) and ARCHIVE_HARVEST_v02.json per J7154 review (done)
-- J7163 done: WW2 028 ball turret: non-maker visual sign-off on D3 v03 (Acting Chief (gemini, 26 Dec 2026) ruling: PASS / KEEP. Accepted claudecode independent non-maker visual sign-off on WW2:028 D3 v03 (CODE_D3_PARACHUTE_PATH.png, NAS SHA-256 91667727d8b4ad09fc4a805d1fe0a4b4ee102401899f8a4506e70e10fa0cf7ff, 1920x1080, 36,902 bytes) after own sanity verification against NARRATION_v05 P25-P29, SOURCES R1/R2, and J7160 fix list. Merged ww2 PR #676 (c7c66374), PR #677 (c948f4a2), and PR #683 (2743d923, 028 picture stage -> done) via safe_pr_merge.py. Follow-up: D3 v03 is cleared for WW2:028 cut v02 rebuild (swapping shot 39 from D3 v02 to D3 v03 alongside remaining J7135 fixes once J7135 is ruled on). GBP 0.)
