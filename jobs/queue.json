@@ -282589,19 +282589,28 @@
           "at": "2026-12-26T15:49Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T15:49Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Check two changed lines, then lock the script",
+      "remaining_action": "Verify SHA-256, diff v05 vs v06, read WW2 rules and 018/026 sources",
       "due": "2026-12-28T18:00:00Z",
       "kind": "facts",
       "plain": "Check the two last lines changed in the captured Zero script",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2026-12-26T15:49Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read WW2 rules and diff v05 vs v06",
+          "Verify changed lines against sources and read ending aloud",
+          "Write CLAIMS_CHECK_v06_final.md and open WW2 PR",
+          "Close job and post studio thread report"
+        ]
       }
     },
     {
