@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7150 | mini | blocked | claudecode | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J7152 | macbook | claimed | macbook-2 | 2026-12-26T21:32Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
 | J7163 | mini | blocked | claudecode | – | 028 picture · for claudecode · review · WW2 028 ball turret: non-maker visual sign-off on D3 v03 | ww2 PR #676 |
-| J7164 | mini | open | – | – | 024 picture · chart · WW2 024 P-39: rebuild diagrams_v02 (+ M1 ALSIB map) and ARCHIVE_HARVEST_v02.json per J7154 review |  |
+| J7164 | mini | claimed | gemini | 2026-12-26T22:33Z | 024 picture · chart · WW2 024 P-39: rebuild diagrams_v02 (+ M1 ALSIB map) and ARCHIVE_HARVEST_v02.json per J7154 review |  |
 
 Recently finished:
 
