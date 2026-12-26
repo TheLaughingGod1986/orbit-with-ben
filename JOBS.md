@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
 | J7052 | mini | claimed | macbook | 2026-12-26T05:45Z | 028 script · facts · WW2 028 B-17 ball turret: independent facts check of script v01 |  |
 | J7053 | cloud | open (after J7052) | – | – | 028 script · for claude · review · WW2 028 B-17 ball turret: Chief's stranger read and script mark |  |
-| J7055 | macbook | open (after J7071) | – | – | 026 script · facts · WW2 026 captured Japanese Zero: independent facts check of script v01 |  |
+| J7055 | macbook | claimed | macbook-2 | 2026-12-26T05:45Z | 026 script · facts · WW2 026 captured Japanese Zero: independent facts check of script v01 |  |
 | J7056 | cloud | open (after J7055) | – | – | 026 script · for claude · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
 | J7059 | mini | open (after J7079) | – | – | 024 script · facts · WW2 024 P-39: independent facts check of the latest script draft |  |
 | J7060 | cloud | open (after J7059) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
