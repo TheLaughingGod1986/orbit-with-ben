@@ -280185,9 +280185,14 @@
           "at": "2026-12-26T09:51Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T09:52Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Check only the changed lines and give each a verdict",
+      "remaining_action": "Diffing NARRATION_v03 vs NARRATION_v04 and reading CLAIMS_CHECK_v03 and SCRIPT_MARKS",
       "due": "2026-12-28T12:00:00Z",
       "kind": "facts",
       "plain": "Check the changed lines in the B-17 ball turret script against their sources",
@@ -280200,12 +280205,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-26T09:51Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-26T09:52Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Diff v03 vs v04 and read v03 claims check",
+          "Verify every changed line and Palmer tables against primary sources",
+          "Write CLAIMS_CHECK_v04_changed_lines.md",
+          "Open PR, complete job, and post thread report"
+        ]
       }
     },
     {
