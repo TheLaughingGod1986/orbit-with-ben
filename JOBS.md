@@ -123,7 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7145 | any | claimed | macbook | 2026-12-26T19:20Z | assembly · Market check: save daily view counts for about ten small WW2 channels |  |
-| J7146 | mini | open | – | – | review · Verify condition for J6980 |  |
+| J7146 | mini | claimed | claudecode | 2026-12-26T19:21Z | review · Verify condition for J6980 |  |
 
 Recently finished:
 
