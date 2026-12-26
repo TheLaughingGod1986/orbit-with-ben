@@ -283394,9 +283394,14 @@
           "at": "2026-12-26T19:28Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J7131; reviewed 48h autopsy and channel rules."
+        },
+        {
+          "at": "2026-12-26T19:30Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Ran 7d RSI inspect (Views 29 / 55↑ ch, 1↓↓ niche; Avg% 47.06% / 58↑ ch, 57↑ niche; 0:30 75.0% / 47→ ch, 56↑ niche; Subs/1k 0.0) and verified 1:1 v11 master SHA-256; cut all 5 40s clips."
         }
       ],
-      "remaining_action": "Running RSI & funnel inspector and gathering 7d Studio/API analytics for -wX7mzNM4DY",
+      "remaining_action": "Watching the three measured 40s retention drop clips (plus 0:40-1:20 & 21:48-22:28) with moving video and audio",
       "due": "2026-12-27T05:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -283407,9 +283412,9 @@
       "autopsy": "-wX7mzNM4DY@7d",
       "plain": "Analyse why viewers stayed or left on \"The Engineer Who Tested a Dam-Busting Bomb With His Chil\" (7d) and write up to 3 fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-26T19:28Z",
+        "at": "2026-12-26T19:30Z",
         "by": "gemini",
         "plan": [
           "Run RSI inspector & gather 7d Studio/API data",
@@ -283417,7 +283422,7 @@
           "Write 7d autopsy report & LEARNINGS update",
           "Verify trim rule, commit/push PR & report"
         ],
-        "note": "Claimed J7131; reviewed 48h autopsy and channel rules."
+        "note": "Ran 7d RSI inspect (Views 29 / 55↑ ch, 1↓↓ niche; Avg% 47.06% / 58↑ ch, 57↑ niche; 0:30 75.0% / 47→ ch, 56↑ niche; Subs/"
       },
       "taskKeys": [
         "WW2:014"
