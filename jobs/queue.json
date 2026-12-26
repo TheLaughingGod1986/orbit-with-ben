@@ -283474,13 +283474,13 @@
       "stage": "edit",
       "after": "J7129",
       "eta_min": 240,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-26T17:28Z",
-      "eta": "2026-12-26T21:28Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
-      "result": "",
+      "result": "Waiting for: Waiting on J7117. The first cut needs the Chief's voice PASS on ball_turret_vo_v01, and J7117 (independent listening review) is still open. A retake of the flagged names would change the Scribe timings. Diagrams v02 are done (ww2 PR #661) and need an independent look. Archive review J7129 (PR #658) is done but not merged.",
       "history": [
         {
           "at": "2026-12-26T17:07Z",
@@ -283496,9 +283496,19 @@
           "at": "2026-12-26T17:30Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: D1 fixed and D3 rebuilt as diagrams v02, ww2 PR #661 (NAS harvest_v01/diagrams_v02, hashes match). Cut not started: the VO has no listening review or Chief PASS yet (J7117 open)."
+        },
+        {
+          "at": "2026-12-26T17:30Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Waiting on J7117. The first cut needs the Chief's voice PASS on ball_turret_vo_v01, and J7117 (independent listening review) is still open. A retake of the flagged names would change the Scribe timings. Diagrams v02 are done (ww2 PR #661) and need an independent look. Archive review J7129 (PR #658) is done but not merged."
+        },
+        {
+          "at": "2026-12-26T17:30Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-27T03:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the narration PASS, then build the timed cut",
+      "remaining_action": "Build the timed first cut once the narration is passed",
       "kind": "assembly",
       "plain": "Build the first full version of the B-17 gun turret film",
       "due": "2026-12-31T20:00:00Z",
@@ -283517,7 +283527,12 @@
       },
       "taskKeys": [
         "WW2:028"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Waiting on J7117. The first cut needs the Chief's voice PASS on ball_turret_vo_v01, and J7117 (independent listening review) is still open. A retake of the flagged names would change the Scribe timings. Diagrams v02 are done (ww2 PR #661) and need an independent look. Archive review J7129 (PR #658) is done but not merged.",
+        "check_at": "2026-12-27T03:00:00Z"
+      }
     },
     {
       "id": "J7135",
