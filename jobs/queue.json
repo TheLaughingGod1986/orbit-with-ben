@@ -271516,9 +271516,14 @@
           "at": "2026-12-26T19:47Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-26T19:48Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified merged FACEBOOK_LINK_POST_v01.txt against SOCIAL_PLAYBOOK.md and SOURCES.md; confirmed K3N5lNolnPs Public since 17:00:01Z (LAUNCH_READBACK_J6849.json) and BUFFER_WW2_API_KEY present"
         }
       ],
-      "remaining_action": "Check merged caption file, SOCIAL_PLAYBOOK.md, and video status",
+      "remaining_action": "Run dry-run of buffer-mirror.ts link-post for K3N5lNolnPs at 2026-12-26T20:00:00Z",
       "due": "2026-12-26T12:00:00Z",
       "kind": "listing",
       "plain": "Writes the Facebook post that links to Liberty Ships an hour after it goes out",
@@ -271535,16 +271540,17 @@
         "WW2:012"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-26T19:47Z",
+        "at": "2026-12-26T19:48Z",
         "by": "gemini",
         "plan": [
           "Verify caption and Public status",
           "Dry-run Buffer link-post",
           "Schedule Buffer link-post",
           "Read back from Buffer and update records"
-        ]
+        ],
+        "note": "Verified merged FACEBOOK_LINK_POST_v01.txt against SOCIAL_PLAYBOOK.md and SOURCES.md; confirmed K3N5lNolnPs Public since"
       }
     },
     {
