@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
 | J7053 | mini | blocked | claudecode | – | 028 script · review · WW2 028 B-17 ball turret: Chief's stranger read and script mark |  |
 | J7056 | mini | blocked | claudecode | – | 026 script · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
-| J7060 | mini | open (after J7092) | – | – | 024 script · review · WW2 024 P-39: Chief's stranger read and script mark |  |
+| J7060 | mini | claimed | macbook-2 | 2026-12-26T14:22Z | 024 script · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7086 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7095 | mini | open (after J7094) | – | – | 025 script · review · WW2 025 Hawker Typhoon: Chief's stranger read and script mark |  |
 
