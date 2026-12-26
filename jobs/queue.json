@@ -286746,20 +286746,33 @@
           "at": "2026-12-26T21:27Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T21:27Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Fix D4_zeros_above climb path position, re-render + verify manifest/contact sheet, open ww2 PR, queue D4-only non-maker review",
+      "remaining_action": "Inspecting J7169 review, build_diagrams_v02.py, and current D4_zeros_above.png",
       "due": "2026-12-29T20:00:00Z",
       "kind": "chart",
       "plain": "Reconnect the dashed climb path to the P-39 in D4_zeros_above and queue D4-only sign-off",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-26T21:27Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J7169 review and D4 script",
+          "Fix D4 climb path and re-render on NAS",
+          "Visually inspect D4 and verify hashes and gates",
+          "Commit manifest and status in clean ww2 PR",
+          "Queue non-maker review job and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:024"
+      ]
     }
   ],
   "focus": [
