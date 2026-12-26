@@ -1929,9 +1929,9 @@ console.log('score tab ok');
   const topics = t.renderTab('topics', tb, NOW);
   assert(topics.includes('data-tv="score"') && topics.includes('data-tv="market"') && topics.includes('<h1>Score</h1>'), 'Topics opens on Score with a Market switch');
   const home = t.overview(tb, NOW);
-  assert(!home.includes('overview-p24-stats') && !home.includes('pending / 1,000'), 'Home drops Studio totals and the monetisation card');
+  assert(!home.includes('overview-p24-stats') && !home.includes('pending / 500'), 'Home drops Studio totals and the monetisation card');
   assert(t.renderTab('agents', tb, NOW).includes('overview-p24-stats'), 'Studio totals sit on Agents');
-  assert(t.channelsPage(tb).includes('pending / 1,000'), 'the monetisation card sits on Channels');
+  assert(t.channelsPage(tb).includes('pending / 500'), 'the monetisation card sits on Channels');
 }
 console.log('simpler board ok');
 
