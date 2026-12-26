@@ -283511,6 +283511,11 @@
           "at": "2026-12-26T17:31Z",
           "by": "relay",
           "what": "condition verification queued: J7148"
+        },
+        {
+          "at": "2026-12-26T17:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-26T20:30:00Z"
         }
       ],
       "remaining_action": "Build the timed first cut once the narration is passed",
@@ -283534,10 +283539,12 @@
         "WW2:028"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Waiting on J7117. The first cut needs the Chief's voice PASS on ball_turret_vo_v01, and J7117 (independent listening review) is still open. A retake of the flagged names would change the Scribe timings. Diagrams v02 are done (ww2 PR #661) and need an independent look. Archive review J7129 (PR #658) is done but not merged.",
-        "check_at": "2026-12-26T18:31:21+00:00",
-        "recheck_task": "J7148"
+        "type": "input",
+        "condition": "Checked 26 Dec 17:35Z (J7148): J7117 listening review of ball_turret_vo_v01 still open (moved to MacBook Gemini 17:07Z), no LISTENING_REVIEW PR on ww2, so no Chief voice PASS yet. Diagrams v02 ww2 PR #661 OPEN, no independent look recorded. Archive review PR #658 OPEN, not merged. Picture work may continue; cut cannot finish until voice PASS.",
+        "check_at": "2026-12-26T20:30:00Z",
+        "last_recheck": "J7148",
+        "checked_at": "2026-12-26T17:32:39+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
