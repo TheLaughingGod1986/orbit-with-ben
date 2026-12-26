@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7053 | mini | blocked | claudecode | – | 028 script · review · WW2 028 B-17 ball turret: Chief's stranger read and script mark |  |
 | J7056 | mini | blocked | claudecode | – | 026 script · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
 | J7060 | mini | blocked | claudecode | – | 024 script · review · WW2 024 P-39: Chief's stranger read and script mark |  |
-| J7067 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7067 | mini | claimed | claudecode | 2026-12-26T11:03Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7078 | mini | blocked | claudecode | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: independent facts check of the script |  |
 | J7083 | mini | blocked | claudecode | – | studio · Field Order History channel totals read 2026-12-26 |  |
 
