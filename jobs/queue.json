@@ -280978,9 +280978,14 @@
           "at": "2026-12-26T11:34Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T11:35Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: History read: Ben passed v02 (J6845), Chief PASS on listing package (J7069). No earlier upload job for 022."
         }
       ],
-      "remaining_action": "Upload to YouTube Studio as Private",
+      "remaining_action": "Checking the live channel for an existing Yamato upload",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -281004,12 +281009,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T11:34Z",
+        "of": 5,
+        "at": "2026-12-26T11:35Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check for an existing upload and free slot",
+          "Upload v02 Private with publishAt",
+          "Captions and readback",
+          "Record in ww2 PR",
+          "Report"
+        ],
+        "note": "History read: Ben passed v02 (J6845), Chief PASS on listing package (J7069). No earlier upload job for 022."
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     }
   ],
   "focus": [
