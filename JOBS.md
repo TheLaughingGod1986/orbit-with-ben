@@ -55,7 +55,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6774 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 post-public start confirmation |  |
 | J6775 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 14-day result |  |
 | J6776 | mini | blocked | – | – | 013 upload · studio · HOS 013: public pinned question |  |
-| J6780 | mini | blocked | – | – | 013 upload · studio · Package and upload WW2 013 Ghost Army (The Rubber Tanks Built to Fool Germany) Private for 29 December 17:00 |  |
+| J6780 | mini | open (after J7026) | – | – | 013 upload · studio · Package and upload WW2 013 Ghost Army (The Rubber Tanks Built to Fool Germany) Private for 29 December 17:00 |  |
 | J6790 | mini | blocked | claudecode | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6849 | mini | blocked | – | – | 012 upload · studio · WW2 012 Liberty Ships: launch readback and pinned comment |  |
@@ -93,10 +93,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7056 | cloud | open (after J7090) | – | – | 026 script · for claude · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
 | J7060 | cloud | open (after J7092) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7086 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7092 | mini | blocked | claudecode | – | 024 script · facts · WW2 024 P-39: facts check of the changed lines in v05 |  |
-| J7094 | mini | blocked | macbook | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: facts check of the changed lines in v03 |  |
+| J7092 | macbook | open (after J7091) | – | – | 024 script · facts · WW2 024 P-39: facts check of the changed lines in v05 |  |
+| J7094 | mini | open (after J7093) | – | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: facts check of the changed lines in v03 |  |
 | J7095 | cloud | open (after J7094) | – | – | 025 script · for claude · review · WW2 025 Hawker Typhoon: Chief's stranger read and script mark |  |
 | J7097 | mini | open (after J7096) | – | – | 022 upload · studio · WW2 022 Yamato yWXi2WMHj-U: Studio finish (AI use check, end screen, card) | ww2 PR #648 |
+| J7098 | mini | open | – | – | 013 thumbs · for gemini · review · WW2 013 Ghost Army and 022 Yamato: independent marks for the two chosen thumbnails |  |
 
 Recently finished:
 
