@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """The daily growth report Ben asked for (26 Dec 2026): views, subscribers and watch hours, day by day.
 
-  python3 scripts/daily_growth.py                    # Field Order History, the last seven days
-  python3 scripts/daily_growth.py --channel owb --days 14
+  python3 scripts/daily_growth.py                              # every channel, the last seven days
+  python3 scripts/daily_growth.py --channel <slug> --days 14   # one channel, as named in channels/
 
 Views and subscribers come from the public counts in the 06:40 daily snapshots. Watch hours come from YouTube
 Analytics (`channel_daily.json`), which runs about two days late. A figure that has not arrived says "not in yet",
@@ -16,8 +16,9 @@ import json
 import pathlib
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-FOLDERS = {"ww2": "channels/ww2/05_Analytics", "owb": "05_Analytics/owb", "hos": "05_Analytics/hos"}
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import channels  # noqa: E402
+
 WAIT = "not in yet"
 
 
@@ -110,13 +111,15 @@ def render(name: str, snaps: dict, rows: dict, board: dict, days: int = 7) -> st
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--channel", choices=sorted(FOLDERS), default="ww2")
+    ap.add_argument("--channel", choices=channels.slugs(), help="one channel; every channel when left out")
     ap.add_argument("--days", type=int, default=7)
     args = ap.parse_args(argv)
-    names = {"ww2": "Field Order History", "owb": "Orbit With Ben", "hos": "History of Science"}
-    snaps, rows, board = load(ROOT / FOLDERS[args.channel])
-    print(render(names[args.channel], snaps, rows, board, max(1, args.days)))
-    return 0 if snaps else 1
+    missing = 0
+    for n, slug in enumerate([args.channel] if args.channel else channels.slugs()):
+        snaps, rows, board = load(channels.analytics_dir(slug))
+        missing += not snaps
+        print(("\n" if n else "") + render(channels.name(slug), snaps, rows, board, max(1, args.days)))
+    return 1 if missing else 0
 
 
 if __name__ == "__main__":

@@ -17,7 +17,7 @@ def snap(subs=3, **views):
 
 class DailyGrowthTest(unittest.TestCase):
     def test_real_december_week(self):
-        snaps, rows, _ = dg.load(HERE.parent / dg.FOLDERS["ww2"])
+        snaps, rows, _ = dg.load(dg.channels.analytics_dir("ww2"))
         week = {k: v for k, v in snaps.items() if "2026-12-19" <= k <= "2026-12-26"}
         got = {r["day"]: r for r in dg.report(week, rows, 7)}
         self.assertEqual([got[f"2026-12-{d}"]["views"] for d in range(19, 26)], [158, 405, 228, 70, 31, 13, 7])
