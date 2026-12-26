@@ -285651,16 +285651,21 @@
           "at": "2026-12-26T20:11Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Read J7160 review, diag_v02.py, and visually inspected v02 CODE_D3_PARACHUTE_PATH.png on NAS"
+        },
+        {
+          "at": "2026-12-26T20:12Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Wrote diagrams_v03/diag_v03.py and rendered 1920x1080 RGB CODE_D3_PARACHUTE_PATH.png (sha256 91667727...); visually inspected full-size + zoomed pack/door crops"
         }
       ],
-      "remaining_action": "Writing diagrams_v03/diag_v03.py and rendering CODE_D3_PARACHUTE_PATH.png",
+      "remaining_action": "Copying verified PNG to NAS diagrams_v03/, writing DIAGRAMS_v03_D3.md, and verifying SHA-256",
       "due": "2027-01-05T17:00:00Z",
       "kind": "chart",
       "plain": "Redraw D3 parachute path diagram with pack on aft bulkhead face and door inside fuselage",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-26T20:11Z",
+        "at": "2026-12-26T20:12Z",
         "by": "gemini",
         "plan": [
           "Inspect v02 script and review",
@@ -285668,7 +285673,7 @@
           "Visually verify and copy to NAS",
           "Open ww2 PR and queue non-maker review"
         ],
-        "note": "Read J7160 review, diag_v02.py, and visually inspected v02 CODE_D3_PARACHUTE_PATH.png on NAS"
+        "note": "Wrote diagrams_v03/diag_v03.py and rendered 1920x1080 RGB CODE_D3_PARACHUTE_PATH.png (sha256 91667727...); visually insp"
       },
       "taskKeys": [
         "WW2:028"
