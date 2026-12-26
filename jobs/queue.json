@@ -285813,19 +285813,27 @@
           "at": "2026-12-26T20:25Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T20:25Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Visually check NAS diagrams_v03/CODE_D3_PARACHUTE_PATH.png (non-gemini reviewer) and record KEEP or FIX",
+      "remaining_action": "Verifying D3 v03 PNG hash",
       "due": "2026-12-28T12:00:00Z",
       "kind": "review",
       "plain": "Check rebuilt B-17 parachute path diagram D3 v03 before it enters the first cut",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-26T20:16Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "at": "2026-12-26T20:25Z",
+        "by": "claudecode",
+        "plan": [
+          "Verify NAS hash",
+          "Visual check vs script/sources",
+          "Record verdict PR"
+        ]
       },
       "rerouted_from": {
         "needs": "mini",
@@ -285834,7 +285842,10 @@
         "status": "open",
         "by": ""
       },
-      "for": "claudecode"
+      "for": "claudecode",
+      "taskKeys": [
+        "WW2:028"
+      ]
     }
   ],
   "focus": [
