@@ -328,3 +328,10 @@ Ben asked whether the film score can be checked quickly against clicks and watch
   | Mosquito | 6 | 80% | 68% |
 
   The best mark held best at 1:00, but the lowest mark beat the middle one. The film checks were drawn partly from these three films, so this is not a test. Liberty Ships is the first fair one.
+
+## 26 December 2026: what would count as proof (written before the results; Ben asked)
+
+- **A hit** is 200 public views in 14 days. Before Liberty Ships, 3 of 10 Field Order History longs had one, so luck alone gives about 3 in 10.
+- **The recipe works** if 5 or more of the eight films from Liberty Ships (26 Dec) to Typhoon (19 Jan) are hits. By luck alone that happens about 1 time in 17. Two or more of the first four happens by luck about 1 time in 3, three or more about 1 in 12: encouraging, not proof.
+- **The scores work** is a separate question: the higher-scored films must also beat the lower-scored ones. All eight were passed at about 8 or more, so there is little spread to test, and eight hits would still not show it.
+- Films out between 26 Dec and 2 Jan are read as slightly flattered by the holiday. Read on 2 February (J6212).
