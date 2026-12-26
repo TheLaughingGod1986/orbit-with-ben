@@ -1,5 +1,5 @@
 {
-  "next_id": 7162,
+  "next_id": 7163,
   "jobs": [
     {
       "id": "J0886",
@@ -285581,6 +285581,36 @@
       "taskKeys": [
         "WW2:022"
       ]
+    },
+    {
+      "id": "J7162",
+      "title": "WW2 028 ball turret: rebuild diagram D3 v03 (parachute path)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up to J7160 independent visual review and acting-Chief ruling on WW2:028 diagrams_v02 (03_Picture/DIAGRAMS_v02_REVIEW_J7160.md, ww2 PR #674).\n\nCODE_D1_REMOTE_VS_BALL.png (5fb86f3f...) PASSED (KEEP) and joins D4, D5, and M1 as cleared for J7134. Only CODE_D3_PARACHUTE_PATH.png (P25-P29) needs a quick redraw into NAS studio-live/ww2/02_Video-Projects/028_B-17-Ball-Turret-Gunner/03_Picture/harvest_v01/diagrams_v03/CODE_D3_PARACHUTE_PATH.png (script in 03_Picture/diagrams_v03/diag_v03.py). Do not touch D1, D4, D5, or M1, and do not build the cut.\n\nExact geometry fixes required in CODE_D3_PARACHUTE_PATH.png:\n1. Bulkhead wall blocks both path arrows from the salmon parachute pack, and the pack sits on the forward (left) face instead of the aft (right) face (contrary to SOURCES.md R1 p. 151 / R2 p. 144: \"Parachute mounted on aft starboard side of rear bulkhead of radio compartment\").\n   - Shift the cream radio-room rear bulkhead forward to wx, wy = m(620, 10) (leaving ~108 px horizontal clearance to BALL_X = 728 at cx = 988). Keep bulkhead cleanly inside the fuselage ([wx - 8, wy - 10, wx + 8, wy + 70]).\n   - Place the salmon parachute pack on the aft (right) face of the bulkhead: [wx + 12, wy + 12, wx + 50, wy + 58] (facing the ball turret).\n   - Route step 1->2 joined elbow: (cx + 22, cy + 6) -> (cx + 22, oy + 52) -> arrowhead at (wx + 56, oy + 52) (6 px clear of the pack's right edge, no wall between them).\n   - Route step 3 return arrow: (wx + 56, oy + 24) -> arrowhead at (dx_ - 34, oy + 24) (starting 6 px off the upper-right of the salmon pack, running aft to the waist door).\n   - Aim the \"2  Parachute on wall\" salmon leader line (tx, ty = wx - 160, oy - 170) straight to the top of the relocated salmon pack (wx + 31, wy + 8), clear of bulkhead and arrows.\n2. Waist door rectangle protrudes 6 px below the bottom fuselage line (y = 636 vs belly y = 630).\n   - Draw the amber door box cleanly inside the fuselage silhouette at [dx_ - 26, dy_ - 12, dx_ + 26, dy_ + 54] (y = 558..624 inside fuselage y = 544..630) and end the \"3  Out the door\" leader line at (dx_ + 6, dy_ + 58).\n\nKeep all existing <=4-word labels (\"Where his parachute was\", \"1  Climb out of ball\", \"2  Parachute on wall\", \"3  Out the door\"), zero internal numbers/job IDs, verify the rebuilt 1920x1080 RGB PNG visually at full size, copy it to NAS diagrams_v03/ with SHA-256 logged in 03_Picture/DIAGRAMS_v03_D3.md, open a ww2 PR, and queue one quick non-maker visual sign-off (different agent from whoever builds D3 v03) before J7134 places D3 in the cut. GBP 0.\n",
+      "ref": "ww2 PR #674",
+      "film": "028",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-26T20:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T20:08Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 028 ball turret: rebuild diagram D3 v03 (parachute path)",
+      "due": "2027-01-05T17:00:00Z",
+      "kind": "chart",
+      "plain": "Redraw D3 parachute path diagram with pack on aft bulkhead face and door inside fuselage"
     }
   ],
   "focus": [

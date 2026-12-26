@@ -118,6 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7154 | mini | open | – | – | 024 picture · for gemini · review · WW2 024 P-39: independent picture review of the archive harvest and code diagrams (PR #665) |  |
 | J7159 | mini | claimed | macbook | 2026-12-26T20:35Z | 025 picture · for gemini · review · WW2 025 Hawker Typhoon: independent look at the v02 diagrams |  |
 | J7160 | mini | claimed | gemini | 2026-12-26T20:27Z | 028 picture · for gemini · review · WW2 028 ball turret: independent look at the v02 diagrams D1 and D3 |  |
+| J7162 | mini | open | – | – | 028 picture · chart · WW2 028 ball turret: rebuild diagram D3 v03 (parachute path) | ww2 PR #674 |
 
 Recently finished:
 
