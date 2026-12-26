@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7056 | cloud | open (after J7090) | – | – | 026 script · for claude · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
 | J7060 | cloud | open (after J7092) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7086 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7092 | macbook | open (after J7091) | – | – | 024 script · facts · WW2 024 P-39: facts check of the changed lines in v05 |  |
+| J7092 | macbook | claimed | macbook-2 | 2026-12-26T12:11Z | 024 script · facts · WW2 024 P-39: facts check of the changed lines in v05 |  |
 | J7094 | mini | open (after J7093) | – | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: facts check of the changed lines in v03 |  |
 | J7095 | cloud | open (after J7094) | – | – | 025 script · for claude · review · WW2 025 Hawker Typhoon: Chief's stranger read and script mark |  |
 | J7097 | mini | open (after J7096) | – | – | 022 upload · studio · WW2 022 Yamato yWXi2WMHj-U: Studio finish (AI use check, end screen, card) | ww2 PR #648 |
