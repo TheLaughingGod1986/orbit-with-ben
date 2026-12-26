@@ -117,7 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7139 | macbook | open (after J7138) | – | – | 024 edit · qa · WW2 024 P-39: independent check and film score of the first cut |  |
 | J7140 | mini | open (after J7107) | – | – | 025 edit · assembly · WW2 025 Hawker Typhoon: first cut on the passed narration |  |
 | J7141 | macbook | open (after J7140) | – | – | 025 edit · qa · WW2 025 Hawker Typhoon: independent check and film score of the first cut |  |
-| J7142 | mini | open | – | – | studio · Field Order History: aircraft playlist set as an official series |  |
+| J7142 | mini | claimed | claudecode | 2026-12-26T18:03Z | studio · Field Order History: aircraft playlist set as an official series |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7145 | any | claimed | macbook | 2026-12-26T19:20Z | assembly · Market check: save daily view counts for about ten small WW2 channels |  |
