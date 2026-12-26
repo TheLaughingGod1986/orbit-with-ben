@@ -286766,14 +286766,19 @@
           "at": "2026-12-26T21:29Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Updated build_diagrams_v02.py (cx=735 directly above P-39 canopy, y=348..456, X y=483..517) and re-rendered D4_zeros_above.png + contact_sheet_diagrams_v02.jpg on NAS; D1/D2/D3/D5/M1 byte-identical."
+        },
+        {
+          "at": "2026-12-26T21:29Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Visually verified rebuilt D4_zeros_above.png (1920x1080) and contact_sheet_diagrams_v02.jpg: climb path rises directly above P-39 canopy to red cap bar and X, clear of Zeros above and Cannot climb; all programmatic checks PASS; D1/D2/D3/D5/M1 SHA-256s unchanged."
         }
       ],
-      "remaining_action": "Visually inspecting rebuilt D4_zeros_above.png and contact sheet and verifying all checks",
+      "remaining_action": "Running ww2 pr_checks, committing changes in clean worktree, and opening ww2 PR",
       "due": "2026-12-29T20:00:00Z",
       "kind": "chart",
       "plain": "Reconnect the dashed climb path to the P-39 in D4_zeros_above and queue D4-only sign-off",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
         "at": "2026-12-26T21:29Z",
         "by": "gemini",
@@ -286784,7 +286789,7 @@
           "Commit manifest and status in clean ww2 PR",
           "Queue non-maker review job and report"
         ],
-        "note": "Updated build_diagrams_v02.py (cx=735 directly above P-39 canopy, y=348..456, X y=483..517) and re-rendered D4_zeros_abo"
+        "note": "Visually verified rebuilt D4_zeros_above.png (1920x1080) and contact_sheet_diagrams_v02.jpg: climb path rises directly a"
       },
       "taskKeys": [
         "WW2:024"
