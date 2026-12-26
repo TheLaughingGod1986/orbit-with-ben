@@ -285091,20 +285091,32 @@
           "at": "2026-12-26T19:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T19:36Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check six rebuilt diagrams and write KEEP or FIX for each",
+      "remaining_action": "Inspect WW2 rules, PR #667, J7149 review, and diagrams_v02 manifest",
       "for": "gemini",
       "kind": "review",
       "plain": "Second pair of eyes on the six rebuilt diagrams for the captured Zero film before the first cut",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-26T19:36Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect rules, PR #667, J7149 checklist, and manifest",
+          "Visually inspect all six v02 PNGs and contact sheet",
+          "Write verdict and fix list in REVIEW.md and commit",
+          "Report on thread and update queue/board"
+        ]
+      },
+      "taskKeys": [
+        "WW2:026"
+      ]
     }
   ],
   "focus": [
