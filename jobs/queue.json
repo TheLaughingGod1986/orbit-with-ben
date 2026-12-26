@@ -281959,10 +281959,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 150,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-26T14:59Z",
-      "eta": "2026-12-26T17:29Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
       "result": "",
@@ -281991,6 +281991,11 @@
           "at": "2026-12-26T15:08Z",
           "by": "claudecode",
           "what": "step 1 of 6 done: NARA 342-FH batch done (23 originals incl. 303rd BG ball gunner, gunner over turret inside fuselage, St Nazaire raids); 19 eye-checked; 111-SC-94103 rejected (WWI); Commons NARA 292575 is a banquet, not Memphis Belle crew (reject). Handoff ~/_desk/J7108cc/HANDOFF.md"
+        },
+        {
+          "at": "2026-12-26T15:08Z",
+          "by": "claudecode",
+          "what": "released: Step 1/6 done (SHOTLIST_v01 on ww2 branch j7108-028-harvest, pushed, no PR yet). Commons download still running under nohup: log ~/_desk/logs/J7108-dl.log, finished when ~/_desk/logs/J7108-dl.done exists (resumable; never start a second copy while pgrep -f dl_commons.py shows it). NARA batches done (.done files present). Full state + eye-check notes: ~/_desk/J7108cc/HANDOFF.md. Next: finish eye-check, crop boxes, Commons gap searches, <=6 diagrams, manifest PR, queue independent review."
         }
       ],
       "remaining_action": "Downloads still running (Commons slowed by a 429 pause); then eye-check, crops, diagrams, PR",
