@@ -285433,17 +285433,22 @@
           "at": "2026-12-26T20:02Z",
           "by": "gemini",
           "what": "step 1 of 4 done: SHA-256 verified for D1 (5fb86f3f...) and D3 (51263a82...), 1920x1080 RGB PNGs match DIAGRAMS_v02_J7134.md"
+        },
+        {
+          "at": "2026-12-26T20:05Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Full-size inspection complete: D1 KEEP; D3 FIX (bulkhead blocks arrows from pack on wrong side + waist door extends 6 px below belly)"
         }
       ],
-      "remaining_action": "Inspect D1 and D3 full size against NARRATION_v05.txt, REVIEW_J7129.md, and SHOTLIST_v01.md",
+      "remaining_action": "Write DIAGRAMS_v02_REVIEW_J7160.md, update status.json, run pr_checks, and open ww2 PR",
       "due": "2026-12-28T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Second pair of eyes on two redrawn diagrams for the ball turret film",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-26T20:02Z",
+        "at": "2026-12-26T20:05Z",
         "by": "gemini",
         "plan": [
           "Verify diagram hashes and source docs",
@@ -285451,7 +285456,7 @@
           "Write review and open ww2 PR",
           "Park J7160 for Chief and post report"
         ],
-        "note": "SHA-256 verified for D1 (5fb86f3f...) and D3 (51263a82...), 1920x1080 RGB PNGs match DIAGRAMS_v02_J7134.md"
+        "note": "Full-size inspection complete: D1 KEEP; D3 FIX (bulkhead blocks arrows from pack on wrong side + waist door extends 6 px"
       },
       "taskKeys": [
         "WW2:028"
