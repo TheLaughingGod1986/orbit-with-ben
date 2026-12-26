@@ -1,5 +1,5 @@
 {
-  "next_id": 7151,
+  "next_id": 7152,
   "jobs": [
     {
       "id": "J0886",
@@ -271497,6 +271497,11 @@
           "at": "2026-12-26T17:22Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-26T17:50:00Z"
+        },
+        {
+          "at": "2026-12-26T18:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J7151"
         }
       ],
       "remaining_action": "Once K3N5lNolnPs is Public (Sat 26 Dec 17:00Z), run buffer-mirror.ts link-post --channel ww2 --long K3N5lNolnPs --caption-file /Users/benjaminoats/YouTube/ww2/02_Video-Projects/012_Liberty-Ships-Built-In-Four-Days/11_Upload-Package/FACEBOOK_LINK_POST_v01.txt --at 2026-12-26T18:00:00Z (--dry-run then live), read back from Buffer, and commit social/ww2/BUFFER_POSTS.json",
@@ -271531,10 +271536,11 @@
       "hold": {
         "type": "public",
         "condition": "MET (J7146, 17:2xZ 26 Dec): Data API videos.list reads K3N5lNolnPs privacyStatus=public, publishedAt 2026-12-26T17:00:01Z, publishAt null, uploadStatus processed, channel UCu94mInMFosxu3W0H6jlI6Q (Field Order History); oEmbed 200 with live title. No link post recorded yet in BUFFER_POSTS.json. Caption still on ww2 main (PR #614). Chief: reopen J6980 now so the 18:00Z Buffer link post runs: python3 scripts/jobs.py reopen J6980 --agent claude --reason 'J7146: K3N5lNolnPs Public since 17:00:01Z' --git (if after 18:00Z, use a fresh --at a few minutes ahead).",
-        "check_at": "2026-12-26T17:50:00Z",
+        "check_at": "2026-12-26T19:35:46+00:00",
         "last_recheck": "J7146",
         "checked_at": "2026-12-26T17:22:32+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J7151"
       }
     },
     {
@@ -284426,6 +284432,38 @@
           "Push PR, park for Chief & post report"
         ]
       }
+    },
+    {
+      "id": "J7151",
+      "title": "Verify condition for J6980",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6980: MET (J7146, 17:2xZ 26 Dec): Data API videos.list reads K3N5lNolnPs privacyStatus=public, publishedAt 2026-12-26T17:00:01Z, publishAt null, uploadStatus processed, channel UCu94mInMFosxu3W0H6jlI6Q (Field Order History); oEmbed 200 with live title. No link post recorded yet in BUFFER_POSTS.json. Caption still on ww2 main (PR #614). Chief: reopen J6980 now so the 18:00Z Buffer link post runs: python3 scripts/jobs.py reopen J6980 --agent claude --reason 'J7146: K3N5lNolnPs Public since 17:00:01Z' --git (if after 18:00Z, use a fresh --at a few minutes ahead).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6980 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-26T18:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T18:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Once K3N5lNolnPs is Public (Sat 26 Dec 17:00Z), run buffer-mirror.ts link-post --channel ww2 --long K3N5lNolnPs --caption-file /Users/benjaminoats/YouTube/ww2/02_",
+      "kind": "review",
+      "recheck_of": "J6980",
+      "mini_only": true,
+      "due": "2026-12-26T12:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
