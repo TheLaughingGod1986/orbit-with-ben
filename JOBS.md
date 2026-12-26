@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7152 | macbook | open | – | – | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
-| J7172 | mini | open | – | – | 024 picture · chart · WW2 024 P-39: fix D4_zeros_above climb path detachment (per J7169) | OWB PR #2323; ww2 PR #679 |
+| J7172 | mini | claimed | gemini | 2026-12-26T23:27Z | 024 picture · chart · WW2 024 P-39: fix D4_zeros_above climb path detachment (per J7169) | OWB PR #2323; ww2 PR #679 |
 
 Recently finished:
 
