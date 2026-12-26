@@ -120,7 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7158 | mini | open | – | – | 025 picture · for claudecode · chart · WW2 025 Hawker Typhoon: rebuild four diagrams and correct the picture list after review J7147 |  |
 | J7159 | mini | open (after J7158) | – | – | 025 picture · for gemini · review · WW2 025 Hawker Typhoon: independent look at the v02 diagrams |  |
 | J7160 | mini | open | – | – | 028 picture · for gemini · review · WW2 028 ball turret: independent look at the v02 diagrams D1 and D3 |  |
-| J7161 | mini | open | – | – | 022 upload · for claudecode · listing · WW2 022 Yamato: thumbnail credit in the description |  |
+| J7161 | mini | claimed | claudecode | 2026-12-26T20:16Z | 022 upload · for claudecode · listing · WW2 022 Yamato: thumbnail credit in the description |  |
 
 Recently finished:
 
