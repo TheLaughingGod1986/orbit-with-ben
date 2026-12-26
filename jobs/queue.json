@@ -282299,21 +282299,34 @@
           "at": "2026-12-26T15:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T15:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: J7111 gave A v03 2 of 2 (PR #2307), so the condition is met"
         }
       ],
-      "remaining_action": "Set the new thumbnail if it scored 2 of 2",
+      "remaining_action": "Reload Studio on 9222 and check channel, Private, 5 Jan schedule, no test",
       "due": "2027-01-03T18:00:00Z",
       "kind": "studio",
       "plain": "Put the clearer thumbnail on the Yamato film",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-26T15:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Studio state",
+          "Set thumbnail A v03 and read back",
+          "Records pull request",
+          "Studio thread line"
+        ],
+        "note": "J7111 gave A v03 2 of 2 (PR #2307), so the condition is met"
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     },
     {
       "id": "J7113",
