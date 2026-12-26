@@ -280338,9 +280338,14 @@
           "at": "2026-12-26T09:47Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T09:48Z",
+          "by": "macbook",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Write draft v03 with the marked lines fixed",
+      "remaining_action": "Reading claims check (PR #643) and v02 script (PR #638)",
       "due": "2026-12-28T12:00:00Z",
       "kind": "script",
       "plain": "Fix the lines the fact-checker marked in the Typhoon script",
@@ -280354,11 +280359,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T09:47Z",
+        "of": 4,
+        "at": "2026-12-26T09:48Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read claims check and v02 script",
+          "Draft NARRATION_v03.txt",
+          "Update SCRIPT.md and SOURCES.md",
+          "Verify, push to PR #638, and report"
+        ]
       }
     },
     {
