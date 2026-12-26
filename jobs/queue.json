@@ -280649,13 +280649,13 @@
       "stage": "script",
       "after": "J7091",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-26T11:41Z",
-      "eta": "2026-12-26T12:11Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T09:46Z",
-      "result": "",
+      "result": "ww2 PR #647 (macbook/J7092 -> main, head e5fc3a7; 1 file: 01_Script/CLAIMS_CHECK_v05_changed_lines.md). Independent Gemini check of all 17 diff items (16 changed paras + 1 deleted para) between NARRATION_v04.txt and NARRATION_v05.txt on ww2 PR #630 (df14349), with all 9 sources re-opened live (HTTP 200): 14 PASS, 1 PASS (clean cut v04 P47), 2 small SOFTEN (v05 P03 and v05 P52 on 'By August 1944' vs 'in summer / a month after'), 0 CUT. WRL489 vs NASM turbo passage PASS; STATDIG Table 76 Aug 1944 acceptances (13, then 0; 9,588 total) PASS; Table 84 Aug 1944 AAF inventory verified at 1,163. CLAIMS_CHECK_v01.md 14/14 accounted for against Morning (09:41 sweep) rulings. No script edits; pr_checks.py clean. GBP 0.",
       "history": [
         {
           "at": "2026-12-26T09:46Z",
@@ -280726,6 +280726,11 @@
           "at": "2026-12-26T11:49Z",
           "by": "macbook-2",
           "what": "step 4 of 5 done"
+        },
+        {
+          "at": "2026-12-26T11:52Z",
+          "by": "macbook-2",
+          "what": "done: ww2 PR #647 (macbook/J7092 -> main, head e5fc3a7; 1 file: 01_Script/CLAIMS_CHECK_v05_changed_lines.md). Independent Gemini check of all 17 diff items (16 changed paras + 1 deleted para) between NARRATION_v04.txt and NARRATION_v05.txt on ww2 PR #630 (df14349), with all 9 sources re-opened live (HTTP 200): 14 PASS, 1 PASS (clean cut v04 P47), 2 small SOFTEN (v05 P03 and v05 P52 on 'By August 1944' vs 'in summer / a month after'), 0 CUT. WRL489 vs NASM turbo passage PASS; STATDIG Table 76 Aug 1944 acceptances (13, then 0; 9,588 total) PASS; Table 84 Aug 1944 AAF inventory verified at 1,163. CLAIMS_CHECK_v01.md 14/14 accounted for against Morning (09:41 sweep) rulings. No script edits; pr_checks.py clean. GBP 0."
         }
       ],
       "remaining_action": "Writing CLAIMS_CHECK_v05_changed_lines.md and opening PR to main",
