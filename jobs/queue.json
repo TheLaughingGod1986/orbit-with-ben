@@ -283788,19 +283788,29 @@
           "at": "2026-12-26T17:20Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T17:21Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Add the daily counts to the morning market check",
+      "remaining_action": "Inspect watchlist history and select ~10 small WW2 channels",
       "due": "2027-01-06T20:00:00Z",
       "kind": "assembly",
       "plain": "Record how other small war channels' films grow each day, to learn how a rise starts",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-26T17:20Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-26T17:21Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect watchlist & select ~10 WW2 channels",
+          "Design daily view-count storage & quota math",
+          "Implement daily mode in market_track.py",
+          "Write unit tests & verify full suite",
+          "Open PR & post report"
+        ]
       }
     },
     {
