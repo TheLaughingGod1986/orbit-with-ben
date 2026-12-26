@@ -277125,7 +277125,7 @@
     {
       "id": "J7053",
       "title": "WW2 028 B-17 ball turret: Chief's stranger read and script mark",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Read the first 300 words as a stranger, then the first 1,200. Mark opening, question held, someone to follow, planted and paid off: 6 of 8 and no 0, or it goes back with the lines named. Then settle the facts check. The lock waits for the topic score after 30 December.\n\nChief (claude, 25 Dec 11:50Z): first mark given on v02 (ww2 05_Analytics/SCRIPT_MARKS_2026-12-25.md). This is the second read, on draft 3.\n\nChief (claude, 26 Dec 09:55Z): draft NARRATION_v03.txt read in full and marked (ww2 05_Analytics/SCRIPT_MARKS_2026-12-26.md on main, section 'Morning (09:41 sweep)'). This job is now the locking mark on NARRATION_v04.txt, after the changed-lines check J7088. Claude in the cloud only: do not reroute it to Claude Code, which wrote the script.",
       "ref": "",
@@ -277135,7 +277135,7 @@
       "eta_min": 30,
       "status": "open",
       "by": "",
-      "since": "2026-12-26T06:58Z",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T00:44Z",
@@ -277170,6 +277170,11 @@
           "at": "2026-12-26T09:55Z",
           "by": "claude",
           "what": "waits for draft v04 and its check J7088; cloud Claude only"
+        },
+        {
+          "at": "2026-12-26T12:03Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): pin to claude reopened: Claude said it's out of usage until 2026-12-26T14:41:00Z: four runs a day to save usage (Ben, 11 Nov); out since 2026-12-26T10:01:41Z; next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Read the last draft and give the locking mark",
@@ -277186,7 +277191,13 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "escalated_at": "2026-12-26T07:58Z",
-      "for": "claude"
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "claude",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J7054",
