@@ -267952,7 +267952,7 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -267964,19 +267964,18 @@
           "at": "2026-12-23T23:47Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-26T10:03Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-26T10:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's",
       "due": "2026-12-26T14:00:00Z",
       "kind": "assembly",
       "plain": "Checks how the Stuka and Mosquito surge ended, now YouTube's figures for those days are in",
-      "mini_only": true,
-      "hold": {
-        "type": "date",
-        "condition": "YouTube's daily figures for 22-23 December have had time to arrive",
-        "check_at": "2026-12-26T10:00:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J6937",
