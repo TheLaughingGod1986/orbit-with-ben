@@ -1,5 +1,5 @@
 {
-  "next_id": 7129,
+  "next_id": 7130,
   "jobs": [
     {
       "id": "J0886",
@@ -283025,6 +283025,36 @@
         "check_at": "2027-02-21T18:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J7129",
+      "title": "WW2 028 ball turret: independent picture review of the archive harvest and code diagrams (PR #657)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent picture review of the WW2:028 (B-17 ball turret gunner) archive harvest v01: ww2 PR #657 (branch j7108-028-harvest). Gathered by claudecode in J7108, so claudecode must not review it.\n\nRead 03_Picture/ARCHIVE_HARVEST_v01.json, HARVEST_v01_EYECHECK.md and SHOTLIST_v01.md against 01_Script/NARRATION_v05.txt. Media on the NAS: studio-live/ww2/02_Video-Projects/028_B-17-Ball-Turret-Gunner/03_Picture/harvest_v01/ (archive/, meta/, contact_sheets/, diagrams_v01/).\n\n1. Every KEEP: does the picture show what its matched line says (same aircraft type, no other aircraft or man standing in for Magee or his bomber without a label)? Rights per ww2 studio/RULES.md rule 5 (US federal PD or UK Crown-expired official collections only; IWM FRE/Freeman and other private donations are not cleared). No wartime insignia as a feature; no injury or gore.\n2. The 5 code diagrams in diagrams_v01/: real shapes, labels of four words or fewer, no internal numbers, nothing a photo already shows.\n3. The gap list: is anything marked \"no honest picture\" actually covered by a file in the pool?\n4. Mark the 7 Commons spares that were still downloading when the PR opened (if their files are now in archive/), and flag any FRE file as not cleared.\nWrite the verdict per item (KEEP / SPARE / REJECT, with reason) in a review note on the PR branch or a new ww2 PR. Do not build the cut. GBP 0.\n",
+      "ref": "ww2 PR #657",
+      "film": "028",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-26T16:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T16:26Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Check each picture and diagram against the script and the rights rule",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Checks the ball turret film's gathered photographs and diagrams before the first cut"
     }
   ],
   "focus": [
