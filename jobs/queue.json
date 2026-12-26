@@ -1,5 +1,5 @@
 {
-  "next_id": 7155,
+  "next_id": 7156,
   "jobs": [
     {
       "id": "J0886",
@@ -284831,6 +284831,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7155",
+      "title": "WW2 026 captured Zero: rebuild diagrams_v02 and update harvest manifest and provenance",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up to J7149 independent picture review (02_Video-Projects/026_Akutan-Zero-Captured-Fighter/03_Picture/harvest_v01/INDEPENDENT_REVIEW_v01.md, ww2 PR #666). Fix the five diagram defects, restore the two omitted manifest rows, and complete ARCHIVE_PROVENANCE.md before J7136 builds the first cut. Do not build the cut. GBP 0.\n\n1. Rebuild CODE_01 through CODE_05 into NAS 03_Picture/harvest_v01/diagrams_v02/ via 03_Picture/tools/build_diagrams_v02.py (copy/keep CODE_06_HELLCAT_TIMELINE.png, optionally polishing its title to \"Designed before the capture\"). Enforce hard label check `len(words) > 4` (fixing the `> 5` bug in v01), zero internal numbers, zero clipped or colliding labels, and real aircraft shapes:\n   - CODE_01_ROUTE_TO_SAN_DIEGO (line P33, not P32): shorten title to 4 words or fewer (e.g. \"Akutan to San Diego\"); offset \"Akutan Island\", \"Dutch Harbor\", and \"San Diego\" cleanly into open ocean/space with subtle leader ticks so no label touches the coastline or sea-route line.\n   - CODE_02_BOG_FLIP (line P21): rotate the propeller disc with aircraft pitch in stage 2 (\"Wheels stick\"); point arrows cleanly to the landing gear or show 1->2->3 flow; refine A6M2 side profile (cowling, canopy, tailplane, gear strut).\n   - CODE_03_TURNING_CIRCLES (line P41, not P40): add directional arrowheads and clean small A6M2/F4F silhouettes on the turning circles; brighten \"Wildcat\" label contrast.\n   - CODE_04_AILERONS_AT_SPEED (lines P52-P53): shorten title to 4 words or fewer (e.g. \"Stiff above 300 mph\"); draw a real A6M2 Zero planform (radial cowling, propeller, canopy, tapered wings with flush ailerons, horizontal tailplane, rudder); clarify speed comparison (\"< 300 mph\" nimble vs \"> 300 mph\" stiff) so it does not read as left-wing vs right-wing.\n   - CODE_05_PUSHOVER_ENGINE_CUT (lines P54-P55): add clean A6M2 side silhouettes along the level-to-nose-down pushover path and separate the \"Engine cuts out\" label cleanly from its pointer arrow.\n   Save DIAGRAM_MANIFEST_v02.json (with sha256 hashes, corrected P33/P41 refs, and contact_sheet_diagrams_v02.jpg on the NAS).\n\n2. Write 03_Picture/harvest_v01/HARVEST_MANIFEST_v02.json (and NAS COVERAGE_v02.json) restoring omitted NAS rows E02 (SPARE) and E08 (SPARE) so all 72 files are tracked, and recording J7149's binding verdicts (40 KEEP, 26 SPARE, 6 REJECT), corrected paragraph mappings (remove P24-P25 from 05/06; remove P10 from 39 Adak; remove P20/P23 from 29; remove P40 from 48/49; remove P48/P50 from E11/E12; upgrade 45 to SPARE and E09 to KEEP), and mandatory place/date label & crop flags.\n\n3. Append the 13 NARA extras (E01-E13, all Unrestricted PD) and 59_IIS-85_PDF_p1 (USAAF Dec 1942) to 03_Picture/ARCHIVE_PROVENANCE.md per ww2 studio/RULES.md rule 5. Optional (non-blocking): if a clean official NARA 1942 Allison-engined P-51/P-51A photo is readily found (16 s polite spacing), add it as E14 so P49 does not rely on late-1943 P-51B spares E01/E02.\n\n4. Open a ww2 PR with the v02 manifests, build_diagrams_v02.py, and updated ARCHIVE_PROVENANCE.md, and queue one quick non-maker visual sign-off on diagrams_v02 before J7136 builds the cut. GBP 0.\n",
+      "ref": "ww2 PR #666",
+      "film": "026",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-26T19:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T19:25Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rebuild CODE_01-05 in diagrams_v02, write HARVEST_MANIFEST_v02 (restore E02/E08), and update ARCHIVE_PROVENANCE.md",
+      "due": "2026-12-30T20:00:00Z",
+      "kind": "chart",
+      "plain": "Fix the captured Zero diagrams and picture records before the first cut"
     }
   ],
   "focus": [
