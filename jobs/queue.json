@@ -285656,16 +285656,21 @@
           "at": "2026-12-26T20:12Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Wrote diagrams_v03/diag_v03.py and rendered 1920x1080 RGB CODE_D3_PARACHUTE_PATH.png (sha256 91667727...); visually inspected full-size + zoomed pack/door crops"
+        },
+        {
+          "at": "2026-12-26T20:13Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Copied verified CODE_D3_PARACHUTE_PATH.png to NAS diagrams_v03/ (SHA-256 91667727... matched byte-for-byte; diagrams_v02 untouched)"
         }
       ],
-      "remaining_action": "Copying verified PNG to NAS diagrams_v03/, writing DIAGRAMS_v03_D3.md, and verifying SHA-256",
+      "remaining_action": "Running channel/hygiene checks, opening ww2 PR, and queueing non-maker visual sign-off",
       "due": "2027-01-05T17:00:00Z",
       "kind": "chart",
       "plain": "Redraw D3 parachute path diagram with pack on aft bulkhead face and door inside fuselage",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-26T20:12Z",
+        "at": "2026-12-26T20:13Z",
         "by": "gemini",
         "plan": [
           "Inspect v02 script and review",
@@ -285673,7 +285678,7 @@
           "Visually verify and copy to NAS",
           "Open ww2 PR and queue non-maker review"
         ],
-        "note": "Wrote diagrams_v03/diag_v03.py and rendered 1920x1080 RGB CODE_D3_PARACHUTE_PATH.png (sha256 91667727...); visually insp"
+        "note": "Copied verified CODE_D3_PARACHUTE_PATH.png to NAS diagrams_v03/ (SHA-256 91667727... matched byte-for-byte; diagrams_v02"
       },
       "taskKeys": [
         "WW2:028"
