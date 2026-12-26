@@ -282125,10 +282125,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 150,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-26T16:27Z",
-      "eta": "2026-12-26T18:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
       "result": "",
@@ -282192,6 +282192,11 @@
           "at": "2026-12-26T16:30Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Run 3: rows 11-24 eye-checked on NAS (KEEP 6, SPARE 7, DROP 1); downloader still running detached"
+        },
+        {
+          "at": "2026-12-26T16:30Z",
+          "by": "claudecode",
+          "what": "released: Run 3: harvest pass 2 still running detached (nohup pid 91520; log ~/_desk/logs/J7109-harvest-pass2.log; done file J7109-harvest-pass2.done; ~2 min a row, row 25/58 at 16:35Z). pass3.sh (row 59, IIS-85 PDF) waits on it. Rows 1-24 + E01-E13 eye-checked in NAS harvest_v01/EYECHECK_v01.md; six diagrams done; branch j7109-026-harvest pushed, no PR yet. Handoff v03: ~/_desk/J7109cc/HANDOFF.md. Do not start a second downloader."
         }
       ],
       "remaining_action": "Wait for the archive download (row 25 of 58), then eye-check rows 25-59, contact sheets, coverage count, PR and review job",
