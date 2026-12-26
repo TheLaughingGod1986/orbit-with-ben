@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7152 | macbook | claimed | macbook-2 | 2026-12-26T23:43Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
 | J7177 | mini | blocked | codex | – | 011 picture · for codex · assembly · `gpt-6-astra` · HOS 011: repair seven integrated picture and caption faults | J5669 / HOS PR #1348 |
-| J7180 | mini | open | – | – | for claudecode · assembly · Publish J7177 via Claude Code after privacy review (587b2764a5) |  |
+| J7180 | mini | claimed | claudecode | 2026-12-26T23:33Z | for claudecode · assembly · Publish J7177 via Claude Code after privacy review (587b2764a5) |  |
 | J7181 | mini | claimed | gemini | 2026-12-26T23:22Z | studio · First-day check at 6 h: "Liberty Ships: How America Built One in 4 Days" (K3N5lNolnPs) |  |
 
 Recently finished:
