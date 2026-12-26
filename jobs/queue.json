@@ -267974,21 +267974,33 @@
           "at": "2026-12-26T10:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T10:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Burst read again: 22-24 December figures for Stuka, Mosquito, Higgins and Hobart's",
+      "remaining_action": "Run burst_read for ww2, 14 days",
       "due": "2026-12-26T14:00:00Z",
       "kind": "assembly",
       "plain": "Checks how the Stuka and Mosquito surge ended, now YouTube's figures for those days are in",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T10:03Z",
+        "of": 4,
+        "at": "2026-12-26T10:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Run burst read",
+          "Commit JSON",
+          "Write How it ended",
+          "Finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J6937",
