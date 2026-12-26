@@ -281847,21 +281847,36 @@
           "at": "2026-12-26T15:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T15:10Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: 028 LOCKED in J7100 (ww2 PR 652, v05 sha 98413d81 matches); first score 8 = topic 5 (SCRIPT_MARKS_2026-12-25) + title 1 + thumb 2 (J7103, OWB PR 2306)"
         }
       ],
-      "remaining_action": "Record the narration once the script check and thumbnail mark are in",
+      "remaining_action": "Checking the live voice balance, then recording one take",
       "due": "2026-12-29T18:00:00Z",
       "kind": "vo",
       "plain": "Record the ball turret film's narration",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T15:09Z",
+        "of": 6,
+        "at": "2026-12-26T15:10Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check the three start conditions",
+          "Record one take",
+          "Scribe, loudness and peak checks",
+          "Ledger row and NAS copy",
+          "ww2 pull request",
+          "Queue listening review"
+        ],
+        "note": "028 LOCKED in J7100 (ww2 PR 652, v05 sha 98413d81 matches); first score 8 = topic 5 (SCRIPT_MARKS_2026-12-25) + title 1 "
+      },
+      "taskKeys": [
+        "WW2:028"
+      ]
     },
     {
       "id": "J7105",
