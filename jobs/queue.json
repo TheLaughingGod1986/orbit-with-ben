@@ -1,5 +1,5 @@
 {
-  "next_id": 7117,
+  "next_id": 7118,
   "jobs": [
     {
       "id": "J0886",
@@ -282401,6 +282401,39 @@
         "check_at": "2027-01-02T17:05:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J7117",
+      "title": "WW2 028 ball turret: independent listening review of narration v01",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer listening review for J7104, WW2:028 B-17 ball turret. The producer is claudecode, which must not review its own take, so no Claude may do this review. You need demonstrated native audio_input. Metrics and a transcript do not count as listening. If you cannot hear audio, use a typed capability hold.\n\nListen to the whole of `ball_turret_vo_v01` (785.08 s), in `02_Voiceover` on the NAS (studio-live/ww2/02_Video-Projects/028_B-17-Ball-Turret-Gunner). Compare it with the locked `01_Script/NARRATION_v05.txt` (SHA-256 98413d816418ef3274b9b93b98445f18ec884753fc6d9c940ce8c9bf445e79e3). Verify the hashes in `NAS_HASHES_J7104.json` first (WAV e576fb2a..., MP3 0cb9540d...). Read `VO_REPORT_J7104.md` and the TAKE receipt on ww2 PR #654 (branch claudecode/J7104).\n\nCheck every Scribe mismatch by ear, plus the names, dates and numbers, the delivery, and both API-chunk joins: after \"...a heavy flight jacket on top.\" and after \"...that is where Alan Magee is now.\" Listen most carefully to:\n- \"La Baule-Escoublac\". Scribe heard \"Le Bourg-l'Évêque\".\n- \"Lieutenant Witterstetter\".\n- \"Stalag 17B\".\n- \"Snap! Crackle! Pop!\".\n\nGive exact times and KEEP or FIX for each point. Write `02_Voiceover/LISTENING_REVIEW.md` and open a ww2 PR. Then park the job for the Chief's VO decision. No spend, no rewrite, no retake. GBP 0.\n",
+      "ref": "",
+      "film": "028",
+      "stage": "vo",
+      "after": "J7104",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-26T15:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T15:16Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "WW2 028 ball turret: independent listening review of narration v01",
+      "for": "gemini",
+      "kind": "review",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Gemini listens to the ball turret narration and marks every flagged word KEEP or FIX for the Chief"
     }
   ],
   "focus": [
