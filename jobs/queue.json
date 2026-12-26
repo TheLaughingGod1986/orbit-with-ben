@@ -286301,19 +286301,29 @@
           "at": "2026-12-26T21:03Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T21:05Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Add the label to thumb_preview.py, with a test",
+      "remaining_action": "designing YouTube time label overlay and cleaning channel names",
       "due": "2027-01-05T18:00:00Z",
       "kind": "assembly",
       "plain": "Making our thumbnail checker draw YouTube's time label, so covered words are caught every time",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-26T21:03Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-26T21:05Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect script and design overlay",
+          "Update thumb_preview.py",
+          "Add tests and verify",
+          "Open PR for Chief",
+          "Report on studio thread"
+        ]
       }
     },
     {
