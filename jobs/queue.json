@@ -287672,13 +287672,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-26T23:03Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-26T22:55Z",
-      "result": "parked for Chief: merge PR #2328 (head 6189dd4d9a, privacy review clean; one extra commit on top of 587b2764a5 changes a single /Users home path to ~/). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-26T22:55Z",
@@ -287694,10 +287694,15 @@
           "at": "2026-12-26T23:04Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2328 (head 6189dd4d9a, privacy review clean; one extra commit on top of 587b2764a5 changes a single /Users home path to ~/). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-26T23:15Z",
+          "by": "codex",
+          "what": "rerouted to codex: Chief review: publication merged; claim to record disposition"
         }
       ],
       "remaining_action": "Privacy-review and publish J7177's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@587b2764a5",
       "mini_only": true,
@@ -287708,6 +287713,13 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     },
     {
