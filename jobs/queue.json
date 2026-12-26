@@ -279919,10 +279919,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "macbook-2",
-      "since": "2026-12-26T09:00Z",
-      "eta": "2026-12-26T11:00Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-26T09:00Z",
       "result": "",
@@ -279941,6 +279941,11 @@
           "at": "2026-12-26T09:00Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T09:00Z",
+          "by": "macbook-2",
+          "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-26T11:00:49Z, so the next run uses the next agent in the chain"
         }
       ],
       "remaining_action": "Verify readiness: Reply to new viewer comments on Orbit With Ben (daily)",
