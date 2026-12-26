@@ -283486,20 +283486,33 @@
           "at": "2026-12-26T17:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T17:30Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: D1 fixed and D3 rebuilt as diagrams v02, ww2 PR #661 (NAS harvest_v01/diagrams_v02, hashes match). Cut not started: the VO has no listening review or Chief PASS yet (J7117 open)."
         }
       ],
-      "remaining_action": "Build the first full version",
+      "remaining_action": "Wait for the narration PASS, then build the timed cut",
       "kind": "assembly",
       "plain": "Build the first full version of the B-17 gun turret film",
       "due": "2026-12-31T20:00:00Z",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-26T17:28Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-26T17:30Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Fix flagged code diagrams",
+          "Narration passed (J7117 + Chief)",
+          "Timed picture plan and render",
+          "Checks, NAS copy, PR"
+        ],
+        "note": "D1 fixed and D3 rebuilt as diagrams v02, ww2 PR #661 (NAS harvest_v01/diagrams_v02, hashes match). Cut not started: the "
+      },
+      "taskKeys": [
+        "WW2:028"
+      ]
     },
     {
       "id": "J7135",
