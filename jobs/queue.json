@@ -284995,10 +284995,10 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-26T23:30Z",
+      "eta": "2026-12-27T00:30Z",
       "created_by": "claude",
       "created_at": "2026-12-26T19:03Z",
       "result": "",
@@ -285302,6 +285302,11 @@
           "at": "2026-12-26T23:30Z",
           "by": "macbook-2",
           "what": "released: 25-min cap checkpoint: agy 1.6.4 + exact IDs verified; Helium High 100% done (probe PASS 29.9s, fact 133.3s, film 149.9s, weekly 82%->82%); Neon High probe PASS (45.9s) + film done (118.6s, weekly 83%->82%), fact needs --print-timeout 420s; Carbon High remaining. All files and run_model.py saved in /Users/ben/_desk/tmp_j7152_bench/ (see HANDOFF.md). All checkouts clean on main."
+        },
+        {
+          "at": "2026-12-26T23:30Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Run Neon High fact_check_023 (420s timeout), Carbon High full suite, score all 3 models, write MODELS_2026-12-28.md and open PR",
