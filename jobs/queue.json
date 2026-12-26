@@ -280759,10 +280759,10 @@
       "stage": "script",
       "after": "J7093",
       "eta_min": 30,
-      "status": "claimed",
-      "by": "macbook",
-      "since": "2026-12-26T10:25Z",
-      "eta": "2026-12-26T10:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T09:46Z",
       "result": "",
@@ -280846,6 +280846,11 @@
           "at": "2026-12-26T10:25Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T10:26Z",
+          "by": "macbook",
+          "what": "released: Released without starting (8th Gemini claim): MacBook worker launched Gemini (agy) because MacBook Claude Code is paused until 2026-12-26T11:00:49Z in macbook-agent-down.json, but J7094 explicitly requires 'For Claude Code, not Gemini: the writer never checks its own lines' (Gemini wrote NARRATION_v03.txt in J7093). Left open for Mini claudecode (free after J7092 at 10:26Z) or MacBook Claude Code after 11:01Z."
         }
       ],
       "remaining_action": "Check only the changed lines and give each a verdict",
