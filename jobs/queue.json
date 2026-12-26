@@ -286935,9 +286935,14 @@
           "at": "2026-12-26T21:33Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T21:33Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on recent Orbit videos",
+      "remaining_action": "Identifying the last 10 live OWB videos and checking previous live_fixes reports",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "rerouted_from": {
@@ -286950,11 +286955,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-26T21:33Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Identify last 10 live OWB videos",
+          "Inspect live YouTube listings and Studio end screens/Related",
+          "Verify chapters and sources against local cuts/packages",
+          "Write fix list and update job status"
+        ]
       }
     }
   ],
