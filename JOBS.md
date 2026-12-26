@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7090 | mini | open (after J7089) | – | – | 026 script · for gemini · facts · WW2 026 captured Japanese Zero: facts check of the changed lines in v04 |  |
 | J7091 | mini | open | – | – | 024 script · for claudecode · script · WW2 024 P-39: script draft v05 from the facts check |  |
 | J7092 | mini | open (after J7091) | – | – | 024 script · for gemini · facts · WW2 024 P-39: facts check of the changed lines in v05 |  |
-| J7093 | mini | open | – | – | 025 script · for gemini · script · WW2 025 Hawker Typhoon: script draft v03 from the facts check |  |
+| J7093 | mini | open | – | – | 025 script · script · WW2 025 Hawker Typhoon: script draft v03 from the facts check |  |
 | J7094 | mini | open (after J7093) | – | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: facts check of the changed lines in v03 |  |
 | J7095 | cloud | open (after J7094) | – | – | 025 script · for claude · review · WW2 025 Hawker Typhoon: Chief's stranger read and script mark |  |
 
