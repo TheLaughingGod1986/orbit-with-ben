@@ -1,5 +1,5 @@
 {
-  "next_id": 7169,
+  "next_id": 7170,
   "jobs": [
     {
       "id": "J0886",
@@ -286116,6 +286116,35 @@
       "due": "2027-01-05T18:00:00Z",
       "kind": "assembly",
       "plain": "Making our thumbnail checker draw YouTube's time label, so covered words are caught every time"
+    },
+    {
+      "id": "J7169",
+      "title": "WW2 024 P-39: non-maker visual sign-off on diagrams_v02 and ARCHIVE_HARVEST_v02",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-maker visual sign-off on WW2 film 024 (Bell P-39 Airacobra) code diagrams v02 (`diagrams_v02/`, including `M1_alsib_route.png`) and `ARCHIVE_HARVEST_v02.json` reconciliation, before `J7138` finishes the first cut. The maker was `gemini` (`J7164`), so `gemini` must NOT take this review.\n\nLook at all six `1920x1080` PNGs and `contact_sheet_diagrams_v02.jpg` on NAS:\n`studio-live/ww2/02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/03_Picture/harvest_v01/diagrams_v02/`\nManifest + hashes + builder + updated harvest/provenance are in **ww2 PR #679** (`03_Picture/DIAGRAM_MANIFEST_v02.json`, `03_Picture/tools/build_diagrams_v02.py`, `03_Picture/ARCHIVE_HARVEST_v02.json`, `03_Picture/ARCHIVE_PROVENANCE.md`).\n\nCheck every fix requested by `03_Picture/HARVEST_v01_REVIEW_J7154.md` (ww2 PR #678):\n- `D1_mid_engine_layout.png` (P11-P12 only, never P01): conical spinner/hub geometry so 37 mm cannon exits cleanly through spinner without crossing prop blades; recognizable seated-pilot silhouette; gearbox strictly inside fuselage contour; `Cannon through hub` and `Gearbox` pointers clear of prop blades.\n- `D2_turbo_pump.png` (P15 only): recognizable centrifugal compressor impeller & exhaust turbine rotor wheels on a clean straight shared shaft + recognizable V-12 engine silhouette; airflow labels clear of curved ducts.\n- `D3_power_vs_height.png` (P16, P21): vertical dashed guide line strictly clear of `Power starts falling`; generous padding between `Power` and Y-axis; `Without turbo` clear of curve.\n- `D4_zeros_above.png` (P32-P35, P51): recognizable side-profile Zero and P-39 silhouettes; dashed climb path stopped dead at capped red ceiling bar + `X` (`Cannot climb`) instead of an upward arrow.\n- `D5_low_vs_high.png` (P49-P52): real aircraft (bomber, Zero, P-39) and ground tank silhouettes (no text-only rectangles) and title <= 4 words (`Low war, high war`).\n- `M1_alsib_route.png` (P42): real Natural Earth 1:50m coastlines & international borders cleanly clipped inside frame, plotting `Great Falls -> Edmonton -> Whitehorse -> Ladd Field, Fairbanks -> Nome -> Siberia` with zero label/route/frame clipping or overlap.\n- Also verify `ARCHIVE_HARVEST_v02.json` (`19 KEEP / 22 SPARE / 9 REJECT`, `N10` deduplicated, `N9` promoted for P43, Rows 8 & 32 & 35 & 15 rejected, all pass-1 `\"licence\"` populated, narrowed P-line mappings) and `ARCHIVE_PROVENANCE.md` notes, and confirm every diagram label is <= 4 words with zero internal IDs or clipped/colliding labels (`ww2` `studio/RULES.md` Rule 1).\n\nWrite KEEP or FIX for each diagram (with an exact fix list if FIX) in `jobs/reviews/<this job>/REVIEW.md` (OWB repo) or in the film's `03_Picture/` folder. If PASS and you are the elected Chief (or once Chief approves), merge ww2 PR #679. Do not build the cut. GBP 0.\n",
+      "ref": "ww2 PR #679",
+      "film": "024",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-26T20:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T20:43Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Visually inspect all 6 diagrams_v02 PNGs and verify ARCHIVE_HARVEST_v02.json in ww2 PR #679 (non-gemini reviewer)",
+      "kind": "review",
+      "plain": "Independent visual sign-off on P-39 diagrams v02 and archive manifest v02 before the first cut"
     }
   ],
   "focus": [
