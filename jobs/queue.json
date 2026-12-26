@@ -283659,18 +283659,28 @@
           "at": "2026-12-26T19:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T19:20Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: run 8: pass1 done (rows 24-35 landed); pass2 in 429 wait from 19:14Z"
         }
       ],
-      "remaining_action": "Eye-check rows 30-35 and pass2 rows, rebuild manifest, ready PR #665, queue review",
+      "remaining_action": "Eye-checking rows 30-35 while pass2 waits out a 429",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Collect the real wartime pictures for the P-39 fighter film",
       "progress": {
-        "step": 3,
-        "of": 5,
-        "at": "2026-12-26T19:11Z",
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-26T19:20Z",
         "by": "claudecode",
-        "note": "Rows 24-29 eye-checked: KEEP 27-29 Bell plant metalwork, SPARE 24-26 portraits; rows 31-35 still downloading"
+        "plan": [
+          "Eye-check rows 30-35",
+          "Rebuild coverage + manifest",
+          "PR + queue review"
+        ],
+        "note": "run 8: pass1 done (rows 24-35 landed); pass2 in 429 wait from 19:14Z"
       },
       "taskKeys": [
         "WW2:024"
