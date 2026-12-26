@@ -96,7 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7067 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7078 | mini | blocked | claudecode | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: independent facts check of the script |  |
 | J7083 | mini | blocked | claudecode | – | studio · Field Order History channel totals read 2026-12-26 |  |
-| J7085 | mini | open | – | – | review · Verify condition for J7067 |  |
+| J7085 | mini | claimed | macbook-2 | 2026-12-26T11:00Z | review · Verify condition for J7067 |  |
 
 Recently finished:
 
