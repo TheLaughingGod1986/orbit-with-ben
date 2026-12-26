@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7127 | mini | open (after J7126) | – | – | 030 upload · studio · WW2 030 hour film: upload Private after Ben's OK |  |
 | J7128 | cloud | blocked | – | – | 030 upload · review · WW2 030 hour film: 14-day read, monthly or not |  |
 | J7131 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
-| J7133 | mini | claimed | claudecode | 2026-12-26T20:52Z | 024 picture · assembly · WW2 024 P-39: gather the archive photographs and diagrams for the final script |  |
+| J7133 | mini | open (after J7109) | – | – | 024 picture · assembly · WW2 024 P-39: gather the archive photographs and diagrams for the final script |  |
 | J7134 | mini | blocked | claudecode | – | 028 edit · assembly · WW2 028 B-17 ball turret: first cut on the passed narration |  |
 | J7135 | macbook | open (after J7134) | – | – | 028 edit · qa · WW2 028 B-17 ball turret: independent check and film score of the first cut |  |
 | J7136 | mini | open (after J7105) | – | – | 026 edit · assembly · WW2 026 captured Zero: first cut on the passed narration |  |
