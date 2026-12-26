@@ -280674,9 +280674,14 @@
           "at": "2026-12-26T11:41Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T11:42Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Reading the v04→v05 changed lines on ww2 PR 630",
+      "remaining_action": "Inspecting PR #630 v04/v05 diff and CLAIMS_CHECK_v01.md",
       "due": "2026-12-29T12:00:00Z",
       "kind": "facts",
       "plain": "Check the changed lines in the P-39 script against their sources",
@@ -280693,12 +280698,17 @@
       ],
       "for": "",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-26T11:41Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-26T11:42Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read v04-v05 diff and v01 claims check",
+          "Verify changed lines against live sources",
+          "Audit v01 SOFTEN/CUT and 09:41 rulings",
+          "Write report and open PR to main",
+          "Finish job and report on thread"
+        ]
       }
     },
     {
