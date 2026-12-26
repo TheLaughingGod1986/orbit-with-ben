@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7152 | macbook | claimed | macbook | 2026-12-26T22:03Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
-| J7163 | mini | open | – | – | 028 picture · for gemini · review · WW2 028 ball turret: non-maker visual sign-off on D3 v03 | ww2 PR #676 |
+| J7163 | mini | claimed | gemini | 2026-12-26T23:10Z | 028 picture · for gemini · review · WW2 028 ball turret: non-maker visual sign-off on D3 v03 | ww2 PR #676 |
 | J7167 | mini | claimed | claudecode | 2026-12-26T21:26Z | 013 upload · for claudecode · studio · WW2 013 Ghost Army: set thumbnail v04 on the scheduled film |  |
 | J7169 | mini | blocked | claudecode | – | 024 picture · for claudecode · review · `mini-claude-opus-5-5` · WW2 024 P-39: non-maker visual sign-off on diagrams_v02 and ARCHIVE_HARVEST_v02 | ww2 PR #679 |
 | J7170 | mini | open | – | – | WW2:028 thumbs · thumb · WW2 028, 026 and 024: rebuild chosen thumbnails v02 with top band clear of time label | J7166 / ww2 PR #682 |
