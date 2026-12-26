@@ -285756,6 +285756,11 @@
           "at": "2026-12-26T20:19Z",
           "by": "gemini",
           "what": "handed back: Clear stale open_claim flag before pinning to non-maker claudecode"
+        },
+        {
+          "at": "2026-12-26T20:19Z",
+          "by": "gemini",
+          "what": "rerouted to claudecode: Non-maker independence: gemini built D3 v03 in J7162 (ww2 PR #676, OPEN/MERGEABLE/CI green), and J7163 forbids any Gemini sign-off. Pinned for=claudecode (UP and ready; currently finishing J7134) so a non-maker performs the visual sign-off and records KEEP/FIX; codex returns 22:06Z as alternate non-maker."
         }
       ],
       "remaining_action": "Visually check NAS diagrams_v03/CODE_D3_PARACHUTE_PATH.png (non-gemini reviewer) and record KEEP or FIX",
@@ -285769,7 +285774,15 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "for": "claudecode"
     }
   ],
   "focus": [
