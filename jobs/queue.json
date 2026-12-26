@@ -285322,16 +285322,21 @@
           "at": "2026-12-26T23:31Z",
           "by": "macbook-2",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-26T23:34Z",
+          "by": "macbook-2",
+          "what": "step 1 of 6 done: agy 1.6.4, fixtures WW2:023 v01 & WW2:014 v09"
         }
       ],
-      "remaining_action": "Check agy version, models, running agy jobs, and select benchmark fixtures",
+      "remaining_action": "Run capability probe, fact check, and film check on gemini-4-neon-high",
       "due": "2026-12-29T20:00:00Z",
       "kind": "review",
       "plain": "Trying Google's two newest Gemini models against the one we use now, to see which spots the most mistakes and which costs the least of our weekly allowance",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-26T23:31Z",
+        "at": "2026-12-26T23:34Z",
         "by": "macbook-2",
         "plan": [
           "Check agy models & fixtures",
@@ -285340,7 +285345,8 @@
           "Probe & test Helium High",
           "Score & write report",
           "Open PR & report"
-        ]
+        ],
+        "note": "agy 1.6.4, fixtures WW2:023 v01 & WW2:014 v09"
       }
     },
     {
