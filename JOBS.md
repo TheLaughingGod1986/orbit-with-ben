@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7027, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -77,7 +77,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
 | J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7006 | mini | blocked | claudecode | – | 137 edit · qa · HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01) |  |
-| J7027 | mini | blocked | claudecode | – | 013 edit · assembly · WW2 013 Ghost Army: re-speak the first two sentences and make cut v03 |  |
 | J7029 | mini | blocked | – | – | 013 upload · facts · WW2 013 and 019: written forecasts and neighbour lists before release |  |
 | J7030 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: rival check |  |
 | J7032 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
@@ -88,11 +87,24 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
 | J7038 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: launch readback, pinned comment and Facebook link |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
-| J7053 | mini | blocked | claudecode | – | 028 script · review · WW2 028 B-17 ball turret: Chief's stranger read and script mark |  |
-| J7056 | mini | blocked | claudecode | – | 026 script · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
-| J7060 | mini | blocked | macbook-2 | – | 024 script · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7086 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7095 | mini | blocked | macbook | – | 025 script · review · WW2 025 Hawker Typhoon: Chief's stranger read and script mark |  |
+| J7100 | macbook | open | – | – | 028 script · facts · WW2 028 and 026: facts check of the changed lines, and one cold read each |  |
+| J7101 | macbook | open | – | – | 024 script · facts · WW2 024 and 025: facts check of the changed lines, and one cold read each |  |
+| J7102 | mini | open | – | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: read the National Archives record AIR 81/21461 |  |
+| J7103 | macbook | open | – | – | 028 thumbs · review · WW2 028, 026, 024 and 025: independent marks for the four chosen thumbnails |  |
+| J7104 | mini | open (after J7100) | – | – | 028 vo · vo · WW2 028 B-17 ball turret: narration in Ben's voice from the final script |  |
+| J7105 | mini | blocked | – | – | 026 vo · vo · WW2 026 captured Zero: narration in Ben's voice from the final script |  |
+| J7106 | mini | blocked | – | – | 024 vo · vo · WW2 024 P-39: narration in Ben's voice from the final script |  |
+| J7107 | mini | blocked | – | – | 025 vo · vo · WW2 025 Hawker Typhoon: narration in Ben's voice from the final script |  |
+| J7108 | mini | open | – | – | 028 picture · assembly · WW2 028 ball turret: gather the archive photographs and diagrams for the final script |  |
+| J7109 | mini | open | – | – | 026 picture · assembly · WW2 026 captured Zero: gather the archive photographs and diagrams for the final script |  |
+| J7110 | mini | open | – | – | 022 thumbs · for claudecode · thumb · WW2 022 Yamato: rebuild thumbnail A's side view with the words 46CM GUNS |  |
+| J7111 | macbook | open (after J7110) | – | – | 022 thumbs · review · WW2 022 Yamato: independent mark for thumbnail A v03 |  |
+| J7112 | mini | open (after J7111) | – | – | 022 upload · studio · WW2 022 Yamato yWXi2WMHj-U: set thumbnail A v03 before it goes live |  |
+| J7113 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch-morning rival check |  |
+| J7114 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch readback, pinned comment and Facebook link |  |
+| J7115 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: 48-hour Studio read |  |
+| J7116 | mini | blocked | – | – | 019 upload · listing · WW2 019 P-38: Facebook link post, Sat 2 January 18:00Z |  |
 
 Recently finished:
 
@@ -100,9 +112,9 @@ Recently finished:
 - J7098 done: WW2 013 Ghost Army and 022 Yamato: independent marks for the two chosen thumbnails (PR #2305: WW2:013 RUBBER TANK reads yes / same story yes (10/10 packaging); WW2:022 46CM GUNS reads no (top-down deck is a grey band at 168 px) / same story yes (9/10). Fix in packFixes: rebuild A v02 photo with 46CM GUNS words, GBP 0, then remark. claudecode made neither (an earlier claudecode session picked B in J6845). test_film_score 11 OK. Merge for Chief.)
 - J7097 done: WW2 022 Yamato yWXi2WMHj-U: Studio finish (AI use check, end screen, card) (yWXi2WMHj-U Studio finish done on 9222. AI use Yes, not Made for Kids, no copyright claims, single custom thumbnail with no A/B test. End screen imported from QiNeRPm4tsI (it copied B-29 RqYjADxvJy8), fixed tile swapped to 54sAav3iMQw: start 589583 ms, 20 s, Subscribe + 54sAav3iMQw + Best for viewer. One Next card at 09:20:23 (560970 ms) to 54sAav3iMQw, 'Next: 15 torpedoes, one tanker' / 'Why 15 torpedoes failed'. Both read back after reload. Readback J7097_STUDIO_READBACK.json pushed to ww2 PR #648 (0d92ab5); merge is the Chief's. Title, description, thumbnail, privacy and schedule not touched. GBP 0.)
 - J7096 done: Upload WW2 022 long v02 (The Battleship Built to Win a Gun Battle) Private, 2027-01-05T17:00Z (Uploaded cut v02 (0a5a3f8b) as NEW id yWXi2WMHj-U: Private, publishAt 2027-01-05T17:00:00Z, title 'The Battleship Built to Win a Gun Battle', DESCRIPTION_v01 exact, 10 tags, cat 27, en-GB, thumb B 46CM GUNS (no test), playlist pos 14, en-GB captions serving (captions.insert). No prior Yamato upload (18 on channel); 5 Jan slot free. Records in ww2 PR #648 (manifest approval, UPLOADS.json, status.json, result + readback), merge is Chief's. Studio finish (AI use check, end screen to 54sAav3iMQw, card) queued as a follow-up job; rival check stays J7034; pinned comment after 5 Jan 17:00Z. DO NOT UPLOAD AGAIN. GBP 0.)
+- J7095 done: WW2 025 Hawker Typhoon: Chief's stranger read and script mark (Chief mark 8 of 8. Four cold readers gave 6 to 7 of 10 on the drafts as they stood. The Chief made the last changes: 01_Script/NARRATION_v04.txt is the final draft. Why, line by line: ww2 05_Analytics/SCRIPT_MARKS_2026-12-26.md, "Afternoon (14:41 sweep)". It locks when an independent checker passes the changed lines.)
 - J7094 done: WW2 025 Hawker Typhoon: facts check of the changed lines in v03 (ww2 PR #650 (one file, CLAIMS_CHECK_v03_changed_lines.md). Changed lines of NARRATION_v03: 37 PASS, 1 SOFTEN, 0 CUT, 2 HOLD. SOFTEN line 59: he rejoined the squadron after hospital and went to Langley afterwards (family page); suggested words: 'Kilpatrick went back to his squadron and climbed back into a Hawker Typhoon.' Every SOFTEN and CUT in CLAIMS_CHECK_v01 (PR #643) dealt with, none overruled. National Archives AIR 81/21461: opened in an ordinary Chrome tab about 11:50Z, Discovery 'Service Unavailable' site-wide (home page too), title NOT copied. Lines 1, 5, 31 and 55 (date, rank, place, refit already under way) still wait on it. GBP 0.)
 - J7093 done: WW2 025 Hawker Typhoon: script draft v03 from the facts check (WW2 025 Hawker Typhoon script draft v03 pushed to ww2 PR #638 (branch macbook/J7077, commit e5799ef). Wrote 01_Script/NARRATION_v03.txt (1,839 words / 10,926 stripped chars, down 444 words from v02; answer tightly at 74.3-84.0%), updated SCRIPT.md with a complete 37-row OLD/NEW changed-lines table for independent re-check, and updated SOURCES.md. Applied all 28 SOFTENs, both CUTs, and all 8 Chief rulings from SCRIPT_MARKS_2026-12-26.md (serial DN510/MN510 removed; all TNA-503 file names/studies cut; Dec 1942-Mar 1943 refit clearly placed before/across Kilpatrick's fall and plates-as-belief removed; Beamont and TR 1091 May 1943 photo claim cut). Only TNA AIR 81/21461 (C18307006) browser check for date/rank/place remains open before lock. Local pr_checks.py clean; text only, GBP 0.)
 - J7092 done: WW2 024 P-39: facts check of the changed lines in v05 (ww2 PR #647 (macbook/J7092 -> main, head e5fc3a7; 1 file: 01_Script/CLAIMS_CHECK_v05_changed_lines.md). Independent Gemini check of all 17 diff items (16 changed paras + 1 deleted para) between NARRATION_v04.txt and NARRATION_v05.txt on ww2 PR #630 (df14349), with all 9 sources re-opened live (HTTP 200): 14 PASS, 1 PASS (clean cut v04 P47), 2 small SOFTEN (v05 P03 and v05 P52 on 'By August 1944' vs 'in summer / a month after'), 0 CUT. WRL489 vs NASM turbo passage PASS; STATDIG Table 76 Aug 1944 acceptances (13, then 0; 9,588 total) PASS; Table 84 Aug 1944 AAF inventory verified at 1,163. CLAIMS_CHECK_v01.md 14/14 accounted for against Morning (09:41 sweep) rulings. No script edits; pr_checks.py clean. GBP 0.)
 - J7091 done: WW2 024 P-39: script draft v05 from the facts check (WW2 024 NARRATION_v05.txt pushed to ww2 PR #630 (df14349): every SOFTEN and CUT from CLAIMS_CHECK_v01 taken the Chief's way (26 Dec marks, 024 list 1-9). 2,093 words / 11,351 chars (v04 2,232 / 12,100). Question word 108 (43 s), answer 81.6%. SCRIPT.md 'What changed from v04' lists 17 changed paragraphs old and new for the changed-lines check; SOURCES.md J7091 rows name the line each fix rests on and the rows no longer spoken. Alaska now 1:58 (v04 2:38); next 19 words to cut named if the lock wants 1:30. Nothing recorded. GBP 0.)
 - J7090 done: WW2 026 captured Japanese Zero: facts check of the changed lines in v04 (Gemini (agy neon-high) facts check of 026 v04 changed lines: 26 lines, 24 PASS, 2 SOFTEN (L89 'out-turn every American fighter in the tests' -> 'out-manoeuvre every American service fighter then flying'; L127 -> 'push over and roll at high speed'), 0 CUT. Armour line PASS. All 27 v03 SOFTEN/CUT accounted for (26 dealt, 1 overruled by ruling 7). ww2 PR #645 (one file, CLAIMS_CHECK_v04_changed_lines.md). GBP 0.)
-- J7089 done: WW2 026 captured Japanese Zero: script draft v04 from the facts check (WW2 026 NARRATION_v04.txt pushed to ww2 PR #628 (fd77a1a): all 26 SOFTEN + 1 CUT from CLAIMS_CHECK_v03 taken, Chief 26 Dec rulings where they differ; 10,825 chars / 2,007 words (v03 11,415 / 2,128). SCRIPT.md v04 section lists each changed line old/new (26 rows) for the changed-lines check; SOURCES.md section 6 notes, no new source. Last line hands on to live 018 Stuka. Text only, nothing recorded, GBP 0. Next: independent changed-lines check (Gemini), then Chief locking mark.)

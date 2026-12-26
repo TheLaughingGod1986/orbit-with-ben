@@ -1,5 +1,5 @@
 {
-  "next_id": 7100,
+  "next_id": 7117,
   "jobs": [
     {
       "id": "J0886",
@@ -275131,13 +275131,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T21:07Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-24T20:03Z",
-      "result": "Waiting for Ben's OK on the v04 watch (card WW2:013, due 27 Dec 17:00 London). Nothing here waits for the Chief: ww2 PR #623 and OWB PR #2286 are merged and the shell lines were re-spoken for v04.",
+      "result": "Ben said OK to v04 on 26 December at 11:31 London and v04 is uploaded Private for 29 December (J6780). Card answered.",
       "history": [
         {
           "at": "2026-12-24T20:03Z",
@@ -275405,7 +275405,7 @@
           "what": "no longer waits on Ben: OK'd, delivered by J6780"
         }
       ],
-      "remaining_action": "Waiting for Ben's watch OK on v03 (due 27 Dec 17:00); Chief to merge ww2 PR #623 + OWB PR #2286 and rule on the unsourced shells lines",
+      "remaining_action": "",
       "due": "2026-12-26T12:00:00Z",
       "kind": "assembly",
       "plain": "Fix one wrong fact in the first lines of the Ghost Army film and send the new opening to Ben",
@@ -275428,7 +275428,6 @@
       "taskKeys": [
         "WW2:013"
       ],
-      "escalated_at": "2026-12-24T22:12Z",
       "awaits_was": {
         "what": "Ghost Army: the first 20 seconds are re-spoken to fix one wrong fact, and two lines about shells are corrected at about 9:20 and 15:20. Nothing else changed. Say OK",
         "file": "WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v04.mp4",
@@ -275446,7 +275445,8 @@
           "About 9:20 (Brest): three sentences about shells raining on rubber tanks replaced by one sourced line: over three nights the fake gun flashes drew some 20 to 25 German shells, and the real battalion took none",
           "About 15:20 (Viersen): the sentence about enemy guns shredding rubber tanks is cut; nothing replaces it"
         ]
-      }
+      },
+      "done_at": "2026-12-26T14:52Z"
     },
     {
       "id": "J7028",
@@ -277133,13 +277133,13 @@
       "stage": "script",
       "after": "J7088",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-26T12:04Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T00:44Z",
-      "result": "parked for Chief: brief says Claude in the cloud only (Chief 26 Dec 09:55Z); claudecode wrote v01/v02 (J7051) that the v03/v04 drafts build on, so it cannot give the locking mark (ww2 RULES rule 7). Relay reopened it at 12:03Z because Claude is out until 14:41Z. Please re-pin to Claude cloud after 14:41Z (or codex/cursor if the Chief prefers); due 30 Dec 12:00Z, lock also waits for the topic score after 30 Dec. Nothing read or marked, GBP 0.",
+      "result": "Chief mark 8 of 8. Four cold readers gave 6 to 7 of 10 on the drafts as they stood. The Chief made the last changes: 01_Script/NARRATION_v05.txt is the final draft. Why, line by line: ww2 05_Analytics/SCRIPT_MARKS_2026-12-26.md, \"Afternoon (14:41 sweep)\". It locks when an independent checker passes the changed lines.",
       "history": [
         {
           "at": "2026-12-25T00:44Z",
@@ -277192,7 +277192,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Read the last draft and give the locking mark",
+      "remaining_action": "",
       "due": "2026-12-30T12:00:00Z",
       "kind": "review",
       "plain": "Mark the B-17 ball turret script before it is recorded, and say what to improve",
@@ -277205,14 +277205,14 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "escalated_at": "2026-12-26T13:04Z",
       "rerouted_from": {
         "needs": "cloud",
         "for": "claude",
         "model": "",
         "status": "open",
         "by": ""
-      }
+      },
+      "done_at": "2026-12-26T14:52Z"
     },
     {
       "id": "J7054",
@@ -277429,13 +277429,13 @@
       "stage": "script",
       "after": "J7090",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-26T12:05Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T00:44Z",
-      "result": "parked for Chief: the brief says 'Claude in the cloud only: do not reroute it to Claude Code, which wrote the script', and this is the Chief's locking script mark on ww2 026 NARRATION_v04 (after J7090). The relay rerouted it to claudecode anyway. Claude Code wrote the draft, so it cannot give an independent mark, and the mark is a Chief call. No work done. Please route it back to claude (cloud).",
+      "result": "Chief mark 7 of 8. Four cold readers gave 6 to 7 of 10 on the drafts as they stood. The Chief made the last changes: 01_Script/NARRATION_v05.txt is the final draft. Why, line by line: ww2 05_Analytics/SCRIPT_MARKS_2026-12-26.md, \"Afternoon (14:41 sweep)\". It locks when an independent checker passes the changed lines.",
       "history": [
         {
           "at": "2026-12-25T00:44Z",
@@ -277488,7 +277488,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Read the last draft and give the locking mark",
+      "remaining_action": "",
       "due": "2026-12-30T12:00:00Z",
       "kind": "review",
       "plain": "Mark the captured Japanese Zero script before it is recorded, and say what to improve",
@@ -277501,14 +277501,14 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "escalated_at": "2026-12-26T13:06Z",
       "rerouted_from": {
         "needs": "cloud",
         "for": "claude",
         "model": "",
         "status": "open",
         "by": ""
-      }
+      },
+      "done_at": "2026-12-26T14:52Z"
     },
     {
       "id": "J7057",
@@ -277834,13 +277834,13 @@
       "stage": "script",
       "after": "J7092",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-26T13:53Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-25T04:42Z",
-      "result": "parked for Chief: brief says 'Claude in the cloud only: do not reroute it to Claude Code, which wrote the script' (Chief 26 Dec 09:55Z), and this is the Chief's locking script mark on WW2 024 NARRATION_v05.txt (ww2 PR #630 df14349) after J7092 (ww2 PR #647 e5fc3a7: 14 PASS, 1 clean cut, 2 small SOFTEN on 'By August 1944', 0 CUT). As an ordinary MacBook worker (macbook-2 on Gemini), I cannot give a protected Chief locking mark or override a 'Claude in the cloud only' pin. Relay reopened it at 13:51Z while Claude cloud is paused until 14:41Z. Please route back to claude (cloud) at 14:41Z; due 31 Dec 12:00Z, lock also waits for the topic score after 30 Dec. Nothing read, edited or marked; no PR opened. GBP 0.",
+      "result": "Chief mark 7 of 8. Four cold readers gave 6 to 7 of 10 on the drafts as they stood. The Chief made the last changes: 01_Script/NARRATION_v06.txt is the final draft. Why, line by line: ww2 05_Analytics/SCRIPT_MARKS_2026-12-26.md, \"Afternoon (14:41 sweep)\". It locks when an independent checker passes the changed lines.",
       "history": [
         {
           "at": "2026-12-25T04:42Z",
@@ -277898,7 +277898,7 @@
           "what": "blocked: parked for Chief: brief says 'Claude in the cloud only: do not reroute it to Claude Code, which wrote the script' (Chief 26 Dec 09:55Z), and this is the Chief's locking script mark on WW2 024 NARRATION_v05.txt (ww2 PR #630 df14349) after J7092 (ww2 PR #647 e5fc3a7: 14 PASS, 1 clean cut, 2 small SOFTEN on 'By August 1944', 0 CUT). As an ordinary MacBook worker (macbook-2 on Gemini), I cannot give a protected Chief locking mark or override a 'Claude in the cloud only' pin. Relay reopened it at 13:51Z while Claude cloud is paused until 14:41Z. Please route back to claude (cloud) at 14:41Z; due 31 Dec 12:00Z, lock also waits for the topic score after 30 Dec. Nothing read, edited or marked; no PR opened. GBP 0."
         }
       ],
-      "remaining_action": "Read the last draft and give the locking mark",
+      "remaining_action": "",
       "due": "2026-12-31T12:00:00Z",
       "kind": "review",
       "plain": "Mark the P-39 fighter script before it is recorded, and say what to improve",
@@ -277911,14 +277911,14 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "escalated_at": "2026-12-26T08:09Z",
       "rerouted_from": {
         "needs": "cloud",
         "for": "claude",
         "model": "",
         "status": "open",
         "by": ""
-      }
+      },
+      "done_at": "2026-12-26T14:52Z"
     },
     {
       "id": "J7061",
@@ -281125,13 +281125,13 @@
       "stage": "script",
       "after": "J7094",
       "eta_min": 20,
-      "status": "blocked",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-26T13:52Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T09:46Z",
-      "result": "parked for Chief: brief says 'Claude in the cloud only' and this is the Chief's stranger read and locking script mark for WW2 025 Hawker Typhoon (after J7094, ww2 PR #650). Relay reopened the claude pin at 13:52Z because Claude is on its 4-runs/day hold until 2026-12-26T14:41:00Z, and macbook (running Gemini) claimed it. MacBook Gemini wrote NARRATION_v01 (J7077) and NARRATION_v03 (J7093) on ww2 PR #638, so it cannot give an independent script mark (ww2 RULES rule 7), and an ordinary worker never makes a Chief locking call. Blocked (matching J7053/J7056 precedent) to stop a worker spin loop. Please re-pin to claude (cloud) after 14:41Z; due 31 Dec 12:00Z, lock also waits for the topic score after 30 Dec and National Archives AIR 81/21461 (Discovery returned Service Unavailable in J7094). Nothing read or marked, GBP 0.",
+      "result": "Chief mark 8 of 8. Four cold readers gave 6 to 7 of 10 on the drafts as they stood. The Chief made the last changes: 01_Script/NARRATION_v04.txt is the final draft. Why, line by line: ww2 05_Analytics/SCRIPT_MARKS_2026-12-26.md, \"Afternoon (14:41 sweep)\". It locks when an independent checker passes the changed lines.",
       "history": [
         {
           "at": "2026-12-26T09:46Z",
@@ -281154,7 +281154,7 @@
           "what": "blocked: parked for Chief: brief says 'Claude in the cloud only' and this is the Chief's stranger read and locking script mark for WW2 025 Hawker Typhoon (after J7094, ww2 PR #650). Relay reopened the claude pin at 13:52Z because Claude is on its 4-runs/day hold until 2026-12-26T14:41:00Z, and macbook (running Gemini) claimed it. MacBook Gemini wrote NARRATION_v01 (J7077) and NARRATION_v03 (J7093) on ww2 PR #638, so it cannot give an independent script mark (ww2 RULES rule 7), and an ordinary worker never makes a Chief locking call. Blocked (matching J7053/J7056 precedent) to stop a worker spin loop. Please re-pin to claude (cloud) after 14:41Z; due 31 Dec 12:00Z, lock also waits for the topic score after 30 Dec and National Archives AIR 81/21461 (Discovery returned Service Unavailable in J7094). Nothing read or marked, GBP 0."
         }
       ],
-      "remaining_action": "Read the last draft and give the locking mark",
+      "remaining_action": "",
       "due": "2026-12-31T12:00:00Z",
       "kind": "review",
       "plain": "Give the Typhoon script its final mark",
@@ -281173,7 +281173,8 @@
         "by": "macbook",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_at": "2026-12-26T14:52Z"
     },
     {
       "id": "J7096",
@@ -281520,6 +281521,567 @@
       "taskKeys": [
         "WW2:013"
       ]
+    },
+    {
+      "id": "J7100",
+      "title": "WW2 028 and 026: facts check of the changed lines, and one cold read each",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "- 028: `02_Video-Projects/028_B-17-Ball-Turret-Gunner/01_Script/NARRATION_v05.txt` (sha256 98413d816418ef3274b9b93b98445f18ec884753fc6d9c940ce8c9bf445e79e3), compared with `NARRATION_v04.txt` beside it\n- 026: `02_Video-Projects/026_Akutan-Zero-Captured-Fighter/01_Script/NARRATION_v05.txt` (sha256 953ef67fea497f80a3b7175ae8a700182b70c5dac506afb234e93e68b22e58ba), compared with `NARRATION_v04.txt` beside it\n\nThe Chief (cloud Claude) made these last changes, so no Claude may check them, even by asking Gemini. If Gemini has no allowance, release the job with that reason.\n\n1. Diff the two files paragraph by paragraph. For every changed or moved line, open its source page (the film's SOURCES.md) and mark PASS, SOFTEN (give the exact words) or CUT. A cut needs no source, but say if what is left now reads wrong, or lost the fact it needs. Lines that did not change were checked already: do not re-check them.\n2. Before looking at any mark or score, one cold read of the whole new script, as a stranger who clicked the title: would you stay after the first 300 words, where would you leave, what stays unanswered, and how much do you want to keep watching, out of 10.\n3. Write CLAIMS_CHECK_<version>_final.md in each film's 01_Script. Do not edit the scripts. Ask the Chief only for a CUT, a SOFTEN, or a cold read under 6. If every line passes and the read is 6 or more, write LOCKED in the first line: that locks the draft (ww2 05_Analytics/SCRIPT_MARKS_2026-12-26.md).\nOpen a ww2 pull request. GBP 0.",
+      "ref": "",
+      "film": "028",
+      "stage": "script",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the changed lines of both scripts, then read each cold",
+      "due": "2026-12-27T18:00:00Z",
+      "kind": "facts",
+      "plain": "Check the last changes in the ball turret and captured Zero scripts"
+    },
+    {
+      "id": "J7101",
+      "title": "WW2 024 and 025: facts check of the changed lines, and one cold read each",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "- 024: `02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/01_Script/NARRATION_v06.txt` (sha256 4b3ab568e88efa79c6d7cea5e8f87cdc50de65ff63fd2246509bb5636f41b3a6), compared with `NARRATION_v05.txt` beside it\n- 025: `02_Video-Projects/025_Hawker-Typhoon-Tail-Failures/01_Script/NARRATION_v04.txt` (sha256 e212c16107c99989e46ee7fa445623ae55c4d1d39ed428c6538067615e671b8d), compared with `NARRATION_v03.txt` beside it\n\nThe Chief (cloud Claude) made these last changes, so no Claude may check them, even by asking Gemini. If Gemini has no allowance, release the job with that reason.\n\n1. Diff the two files paragraph by paragraph. For every changed or moved line, open its source page (the film's SOURCES.md) and mark PASS, SOFTEN (give the exact words) or CUT. A cut needs no source, but say if what is left now reads wrong, or lost the fact it needs. Lines that did not change were checked already: do not re-check them.\n2. Before looking at any mark or score, one cold read of the whole new script, as a stranger who clicked the title: would you stay after the first 300 words, where would you leave, what stays unanswered, and how much do you want to keep watching, out of 10.\n3. Write CLAIMS_CHECK_<version>_final.md in each film's 01_Script. Do not edit the scripts. Ask the Chief only for a CUT, a SOFTEN, or a cold read under 6. If every line passes and the read is 6 or more, write LOCKED in the first line: that locks the draft (ww2 05_Analytics/SCRIPT_MARKS_2026-12-26.md).\nOpen a ww2 pull request. GBP 0.\n\nTwo extra points for 024. The script now says the export model Dick Suehr flew (the P-400) had a 20 mm cannon, and quotes the Army's Guadalcanal history. Open that page yourself (SOURCES.md, S-GUAD-1) and check the quote word for word and that Suehr's own aircraft were P-400s on that date. Then look for one official or museum source on how the 37 mm gun itself did in combat (rate of fire, jams, what it hit). If you find an exact quote, add it to SOURCES.md and tell the Chief. Do not write a line from it.\nFor 025: does any source say whether Kilpatrick's aircraft had the riveted band? If one does, quote it.",
+      "ref": "",
+      "film": "024",
+      "stage": "script",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the changed lines of both scripts, then read each cold",
+      "due": "2026-12-28T12:00:00Z",
+      "kind": "facts",
+      "plain": "Check the last changes in the P-39 and Hawker Typhoon scripts"
+    },
+    {
+      "id": "J7102",
+      "title": "WW2 025 Hawker Typhoon: read the National Archives record AIR 81/21461",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The National Archives catalogue was down for everyone at about 11:50Z on 26 December. Open the Discovery page for AIR 81/21461 in an ordinary Chrome window. Copy the exact wording for the pilot's rank, the date, the aircraft and the place into SOURCES.md of ww2 02_Video-Projects/025_Hawker-Typhoon-Tail-Failures/01_Script, with the link. The script says: 'The fourth of February, 1943. High over Dartmoor, Pilot Officer Will Kilpatrick ...' and 'came down by parachute at Meavy, not far from his airfield at Harrowbeer'. If the record says anything different, stop and tell the Chief with both wordings. If the site is still down, use a typed wait for the next morning; nothing else waits on it except the recording of this film. Open a ww2 pull request. GBP 0.",
+      "ref": "",
+      "film": "025",
+      "stage": "script",
+      "after": "",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Open the National Archives page and copy date, rank and place",
+      "due": "2026-12-29T12:00:00Z",
+      "for": "claudecode",
+      "kind": "facts",
+      "plain": "Look up the official record of the Hawker Typhoon crash",
+      "mini_only": true
+    },
+    {
+      "id": "J7103",
+      "title": "WW2 028, 026, 024 and 025: independent marks for the four chosen thumbnails",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "Claude Code made all four, so Gemini marks them; no Claude may. Nothing is recorded until a film's first score is 8 of 10 (05_Analytics/scorecard/README.md, 'The two scores'), and the thumbnail is 2 of those points. The chosen files are on the NAS under each film's 08_Thumbs; the picks and hashes are in each film's 11_Upload-Package/THUMBS_TITLES_*.md:\n- 028 option A, MAN INSIDE, under 'The Gun Turret Built to Hang Under a Bomber'\n- 026 option A, UPSIDE DOWN, under 'The Zero Built Without Armor, Found Upside Down'\n- 024 option A, 37MM CANNON, under 'The Fighter Built Around a 37mm Cannon'\n- 025 option A v02, HE LIVED, under 'His Hawker Typhoon Lost Its Tail at 27,000 Feet'\nLook at each full size and at 168 x 94. One point if a stranger can say at phone size what the picture shows, one if it tells the same story as the title. Be strict: Yamato's top-down picture lost a point today because at phone size it is a grey band. For any no, name the single cheapest fix from the options that already exist. Also mark each title's 2 points (says plainly what the film is about; carries a hook).\nWrite jobs/reviews/<this job>/REVIEW.md in orbit-with-ben and open a pull request. Change nothing in Studio. GBP 0.",
+      "ref": "",
+      "film": "028",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Mark the four chosen thumbnails, 2 points each",
+      "due": "2026-12-27T18:00:00Z",
+      "kind": "review",
+      "plain": "Mark the thumbnails chosen for the next four films"
+    },
+    {
+      "id": "J7104",
+      "title": "WW2 028 B-17 ball turret: narration in Ben's voice from the final script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "This month's voice credits end on 30 December and there is room for this one film first: 21,388 characters were left on 26 December 14:48Z, the script is 10,103 and the 10,000 reserve stays.\n\nStart only when all of these are true, and record each in the take notes:\n1. J7100 says LOCKED for 028, or the Chief has settled its points. The file is NARRATION_v05.txt, sha256 98413d816418ef3274b9b93b98445f18ec884753fc6d9c940ce8c9bf445e79e3, or the Chief's later version.\n2. The first score is 8 or more: topic 5 (scored 25 December) plus the title and thumbnail points from J7103. If that review is not in yet, use a typed wait on it.\n3. The live balance covers the script plus the 10,000 reserve, with no overage. If it does not, use a typed credits wait for 30 December 01:10Z.\nThen vo_take.py --script only (the API, eleven_v3, Ben Orbit Narrator, the same settings as Yamato's narration, one take). Run Scribe, loudness and peak checks, the ledger row, a checksummed NAS copy, and a ww2 pull request. Queue an independent listening review by an agent that did not record it, then the Chief's decision. Never top up, change the plan or use the website.",
+      "ref": "",
+      "film": "028",
+      "stage": "vo",
+      "after": "J7100",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the narration once the script check and thumbnail mark are in",
+      "due": "2026-12-29T18:00:00Z",
+      "kind": "vo",
+      "plain": "Record the ball turret film's narration",
+      "mini_only": true
+    },
+    {
+      "id": "J7105",
+      "title": "WW2 026 captured Zero: narration in Ben's voice from the final script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Voice credits reset on 30 December at 01:01Z. An early refresh counts: go by the live balance, not the clock.\nSame start conditions and steps as J7104: J7100 says LOCKED for 026 or the Chief has settled its points; the first score is 8 or more with J7103's marks; the live balance covers the script plus the 10,000 reserve with no overage. File: NARRATION_v05.txt, sha256 953ef67fea497f80a3b7175ae8a700182b70c5dac506afb234e93e68b22e58ba (10,368 characters), or the Chief's later version. One film at a time, in the order 028, 026, 024, 025. If a credit check fails, use a typed credits wait. GBP 0 beyond the month's credits.",
+      "ref": "",
+      "film": "026",
+      "stage": "vo",
+      "after": "J7100",
+      "eta_min": 60,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the narration after the voice credits reset on 30 December",
+      "due": "2026-12-30T20:00:00Z",
+      "kind": "vo",
+      "plain": "Record the captured Zero film's narration",
+      "mini_only": true,
+      "hold": {
+        "type": "credits",
+        "condition": "The live voice balance covers this script plus the 10,000 reserve (the monthly reset is 30 December 01:01Z; an early refresh counts)",
+        "check_at": "2026-12-30T01:10:00Z"
+      }
+    },
+    {
+      "id": "J7106",
+      "title": "WW2 024 P-39: narration in Ben's voice from the final script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Voice credits reset on 30 December at 01:01Z. An early refresh counts: go by the live balance, not the clock.\nSame start conditions and steps as J7104: J7101 says LOCKED for 024 or the Chief has settled its points; the first score is 8 or more with J7103's marks; the live balance covers the script plus the 10,000 reserve with no overage. File: NARRATION_v06.txt, sha256 4b3ab568e88efa79c6d7cea5e8f87cdc50de65ff63fd2246509bb5636f41b3a6 (10,662 characters), or the Chief's later version. One film at a time, in the order 028, 026, 024, 025. If a credit check fails, use a typed credits wait. GBP 0 beyond the month's credits.",
+      "ref": "",
+      "film": "024",
+      "stage": "vo",
+      "after": "J7101",
+      "eta_min": 60,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the narration after the voice credits reset on 30 December",
+      "due": "2026-12-31T12:00:00Z",
+      "kind": "vo",
+      "plain": "Record the P-39 film's narration",
+      "mini_only": true,
+      "hold": {
+        "type": "credits",
+        "condition": "The live voice balance covers this script plus the 10,000 reserve (the monthly reset is 30 December 01:01Z; an early refresh counts)",
+        "check_at": "2026-12-30T01:10:00Z"
+      }
+    },
+    {
+      "id": "J7107",
+      "title": "WW2 025 Hawker Typhoon: narration in Ben's voice from the final script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Voice credits reset on 30 December at 01:01Z. An early refresh counts: go by the live balance, not the clock.\nSame start conditions and steps as J7104: J7101 says LOCKED for 025 or the Chief has settled its points; the first score is 8 or more with J7103's marks; the live balance covers the script plus the 10,000 reserve with no overage. J7102 (the National Archives record) must be in too, or the Chief must have settled it. File: NARRATION_v04.txt, sha256 e212c16107c99989e46ee7fa445623ae55c4d1d39ed428c6538067615e671b8d (9,445 characters), or the Chief's later version. One film at a time, in the order 028, 026, 024, 025. If a credit check fails, use a typed credits wait. GBP 0 beyond the month's credits.",
+      "ref": "",
+      "film": "025",
+      "stage": "vo",
+      "after": "J7101",
+      "eta_min": 60,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the narration after the voice credits reset on 30 December",
+      "due": "2026-12-31T20:00:00Z",
+      "kind": "vo",
+      "plain": "Record the Hawker Typhoon film's narration",
+      "mini_only": true,
+      "hold": {
+        "type": "credits",
+        "condition": "The live voice balance covers this script plus the 10,000 reserve (the monthly reset is 30 December 01:01Z; an early refresh counts)",
+        "check_at": "2026-12-30T01:10:00Z"
+      }
+    },
+    {
+      "id": "J7108",
+      "title": "WW2 028 ball turret: gather the archive photographs and diagrams for the final script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Script: 02_Video-Projects/028_B-17-Ball-Turret-Gunner/01_Script/NARRATION_v05.txt (only small word changes may still come).\nNeeded most: the ball turret from outside and inside, a gunner climbing in, the retracted and lowered positions, the parachute stowed outside, St Nazaire under attack, the station's glass roof, Magee if an official portrait exists.\n\nGather the pictures now so the first cut can start the day the narration passes. GBP 0.\n1. From the final script and 03_Picture/ARCHIVE_PROVENANCE.md, list what each paragraph needs on screen. Archive photographs or footage for at least half the film, aiming for two-thirds, plus about ten spares. Rights as in ww2 studio/RULES.md rule 5: official US photographs, and only the other sources that file already clears for this film. Never agency, private or museum pictures that are not cleared.\n2. Download slowly: one at a time, at least 15 seconds apart on Wikimedia, and respect any Retry-After. Take NARA and Navy originals first.\n3. Check each picture shows what its line says (same type, same mark, no other aircraft standing in without a label). Save on the NAS under the film's 03_Picture/harvest_v01, with sizes, hashes, source links and contact sheets, and a list of any line with no honest picture.\n4. Draw at most six code diagrams, only for lines a photograph cannot show. Real shapes, labels of four words or fewer, no internal numbers.\n5. Open a ww2 pull request with the manifest, and queue one independent picture review by an agent that did not gather them. Do not build the cut. No wartime insignia as a feature.",
+      "ref": "",
+      "film": "028",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 150,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Gather and check the photographs, then the few diagrams",
+      "due": "2026-12-29T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Gather the photographs and diagrams for the ball turret film"
+    },
+    {
+      "id": "J7109",
+      "title": "WW2 026 captured Zero: gather the archive photographs and diagrams for the final script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Script: 02_Video-Projects/026_Akutan-Zero-Captured-Fighter/01_Script/NARRATION_v05.txt (only small word changes may still come).\nNeeded most: the Zero upside down in the marsh, the salvage, the docks at Dutch Harbor, the repaired aircraft at San Diego, the Wildcat, Mustang and Corsair it flew against, and the PBY patrol crews.\n\nGather the pictures now so the first cut can start the day the narration passes. GBP 0.\n1. From the final script and 03_Picture/ARCHIVE_PROVENANCE.md, list what each paragraph needs on screen. Archive photographs or footage for at least half the film, aiming for two-thirds, plus about ten spares. Rights as in ww2 studio/RULES.md rule 5: official US photographs, and only the other sources that file already clears for this film. Never agency, private or museum pictures that are not cleared.\n2. Download slowly: one at a time, at least 15 seconds apart on Wikimedia, and respect any Retry-After. Take NARA and Navy originals first.\n3. Check each picture shows what its line says (same type, same mark, no other aircraft standing in without a label). Save on the NAS under the film's 03_Picture/harvest_v01, with sizes, hashes, source links and contact sheets, and a list of any line with no honest picture.\n4. Draw at most six code diagrams, only for lines a photograph cannot show. Real shapes, labels of four words or fewer, no internal numbers.\n5. Open a ww2 pull request with the manifest, and queue one independent picture review by an agent that did not gather them. Do not build the cut. No wartime insignia as a feature.",
+      "ref": "",
+      "film": "026",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 150,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Gather and check the photographs, then the few diagrams",
+      "due": "2026-12-30T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Gather the photographs and diagrams for the captured Zero film"
+    },
+    {
+      "id": "J7110",
+      "title": "WW2 022 Yamato: rebuild thumbnail A's side view with the words 46CM GUNS",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The independent mark (J7098) found the chosen thumbnail B, a view from above, reads as a grey band at phone size. The film is Private until 5 January, no test runs on it, so it can still be put right. Rebuild option A v02's side view of the ship (L42-09.06.05, 08_Thumbs/build_thumbnail_A_v02.py) with B's words, 46CM GUNS, on the solid band. One ship, the big guns easy to see at 168 x 94, words clear of the bottom-right corner, bright enough for ww2 studio/RULES.md rule 2. Save it as A v03 beside the others on the NAS, never over them, with a phone-size preview, hash and recipe. Open a ww2 pull request. Change nothing in Studio. GBP 0.",
+      "ref": "",
+      "film": "022",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Rebuild the side-view thumbnail with the 46CM GUNS words",
+      "due": "2026-12-28T18:00:00Z",
+      "for": "claudecode",
+      "kind": "thumb",
+      "plain": "Make the Yamato thumbnail readable on a phone"
+    },
+    {
+      "id": "J7111",
+      "title": "WW2 022 Yamato: independent mark for thumbnail A v03",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "For Gemini: Claude Code made it, so no Claude may mark it. Compare A v03 (J7110) with the present B (46CM GUNS from above) full size and at 168 x 94, under the title 'The Battleship Built to Win a Gun Battle'. One point if a stranger can say what the picture shows, one if it tells the title's story. Say which should go live. If A v03 scores 2, set thumbReads and thumbSameStory true for WW2:022 in 05_Analytics/scorecard/film_scores.json, remove the finished packFixes line, and run scripts/test_film_score.py. Write jobs/reviews/<this job>/REVIEW.md and open an orbit-with-ben pull request. GBP 0.",
+      "ref": "",
+      "film": "022",
+      "stage": "thumbs",
+      "after": "J7110",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Mark the new thumbnail against the present one",
+      "due": "2026-12-29T18:00:00Z",
+      "kind": "review",
+      "plain": "Mark the new Yamato thumbnail"
+    },
+    {
+      "id": "J7112",
+      "title": "WW2 022 Yamato yWXi2WMHj-U: set thumbnail A v03 before it goes live",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief decision, 26 December: if J7111 gives A v03 2 of 2, set it on yWXi2WMHj-U. If not, change nothing and close this job saying so.\nStudio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel. Reload first: the film must be Private, scheduled 5 January 17:00Z, with no Test & Compare set and no hand edit by Ben. If any of that differs, stop and tell the Chief. Change the thumbnail only, save, reload, read it back. Keep the old file. Update PACKAGE_MANIFEST.json (new file and hash), THUMB_PICK, UPLOADS records and status.json by pull request, and put one line on the studio thread. GBP 0.",
+      "ref": "",
+      "film": "022",
+      "stage": "upload",
+      "after": "J7111",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Set the new thumbnail if it scored 2 of 2",
+      "due": "2027-01-03T18:00:00Z",
+      "kind": "studio",
+      "plain": "Put the clearer thumbnail on the Yamato film",
+      "mini_only": true
+    },
+    {
+      "id": "J7113",
+      "title": "WW2 022 Yamato: launch-morning rival check",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Launch morning for the 5 January 17:00Z release. Also reload Studio and confirm title, thumbnail, go-public time, captions and end screen. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel. Method as in J6848 and J7033: scripts/topic_wave.py, read only, newest first, 7 days, medium and long. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, tell the Chief at once. Never open or play a public video. GBP 0.",
+      "ref": "",
+      "film": "022",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read this week's rivals and check the listing",
+      "due": "2027-01-05T12:00:00Z",
+      "kind": "studio",
+      "plain": "Check whether big channels have just posted about the Yamato",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "The day's search allowance, after 08:00Z",
+        "check_at": "2027-01-05T08:05:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7114",
+      "title": "WW2 022 Yamato: launch readback, pinned comment and Facebook link",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Film yWXi2WMHj-U. Same steps as J6849 and J6980 did for Liberty Ships. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel. Reload Studio, confirm it is Public with the right title, thumbnail, captions, playlist and end screen; post and pin 11_Upload-Package/PINNED_COMMENT_v01.txt; add it to PINNED_COMMENTS.json; Facebook link post for 18:00Z by SOCIAL_PLAYBOOK.md. If it is not Public, never force it: typed wait and tell the Chief. Never play the video. GBP 0.",
+      "ref": "",
+      "film": "022",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 40,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the live film back, pin the comment, send the Facebook link",
+      "due": "2027-01-05T18:30:00Z",
+      "kind": "studio",
+      "plain": "Check the Yamato film went live correctly and pin its comment",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "Yamato goes public on 5 January 17:00Z",
+        "check_at": "2027-01-05T17:05:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7115",
+      "title": "WW2 022 Yamato: 48-hour Studio read",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Film yWXi2WMHj-U. Same read as J6850. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel. Record showings, click rate, views, engaged views, time watched, sources, search terms, and the views each neighbour video sent. Fewer than 100 showings is no verdict. Judge at 14 and 28 days. GBP 0.",
+      "ref": "",
+      "film": "022",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 40,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the first 48 hours",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "studio",
+      "plain": "Read the Yamato film's first two days of numbers",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "48 hours after Yamato goes public",
+        "check_at": "2027-01-07T17:05:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7116",
+      "title": "WW2 019 P-38: Facebook link post, Sat 2 January 18:00Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Film QiNeRPm4tsI, 'The Fighter Built Too Fast for Its Own Controls'. Same steps as J6980 (caption by ww2 00_Brand/Channel-Setup/social/SOCIAL_PLAYBOOK.md, facts only from the film's SOURCES.md, buffer-mirror.ts link-post --channel ww2, dry run first, read back). The post is accepted only once the film is Public, so queue it after 17:05Z for 18:00Z. If the film is not Public, send nothing and tell the Chief. GBP 0.",
+      "ref": "",
+      "film": "019",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T14:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T14:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write and queue the Facebook link post once the film is Public",
+      "due": "2027-01-02T18:00:00Z",
+      "kind": "listing",
+      "plain": "Send the Facebook link post for the P-38 film",
+      "mini_only": true,
+      "hold": {
+        "type": "date",
+        "condition": "P-38 goes public on 2 January 17:00Z",
+        "check_at": "2027-01-02T17:05:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
