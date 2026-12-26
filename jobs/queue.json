@@ -285342,26 +285342,30 @@
           "at": "2026-12-26T23:52Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T23:53Z",
+          "by": "macbook-2",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "Run 3a/3b benchmarks sequentially for Neon/Carbon/Helium via ~/_desk/J7152_bench/run_bench_one.py (300s timeout), score, write MODELS_2026-12-28.md, open PR",
+      "remaining_action": "Selecting fact-check and finished-film benchmarks",
       "due": "2026-12-29T20:00:00Z",
       "kind": "review",
       "plain": "Trying Google's two newest Gemini models against the one we use now, to see which spots the most mistakes and which costs the least of our weekly allowance",
       "progress": {
-        "step": 2,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-26T23:50Z",
+        "at": "2026-12-26T23:53Z",
         "by": "macbook-2",
         "plan": [
-          "Check agy models & fixtures",
-          "Probe & test Neon High",
-          "Probe & test Carbon High",
-          "Probe & test Helium High",
-          "Score & write report",
-          "Open PR & report"
-        ],
-        "note": "Steps 1-2 done (agy 1.6.4, all 3 probes, fixtures in ~/_desk/J7152_bench)"
+          "Check agy and pick benchmarks",
+          "Probe Neon, Carbon and Helium",
+          "Run Neon checks",
+          "Run Carbon checks",
+          "Run Helium checks",
+          "Score, write report and open PR"
+        ]
       }
     },
     {
