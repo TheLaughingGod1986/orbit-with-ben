@@ -114,7 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7152 | macbook | open | – | – | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
 | J7163 | mini | blocked | claudecode | – | 028 picture · for claudecode · review · WW2 028 ball turret: non-maker visual sign-off on D3 v03 | ww2 PR #676 |
-| J7166 | mini | open (after J7165) | – | – | 013 thumbs · for gemini · review · WW2 013 Ghost Army: independent look at thumbnail v04, and the January four with the time label |  |
+| J7166 | mini | claimed | gemini | 2026-12-26T21:26Z | 013 thumbs · for gemini · review · WW2 013 Ghost Army: independent look at thumbnail v04, and the January four with the time label |  |
 | J7167 | mini | open (after J7166) | – | – | 013 upload · for claudecode · studio · WW2 013 Ghost Army: set thumbnail v04 on the scheduled film |  |
 | J7168 | macbook | open | – | – | assembly · Thumbnail checker: draw YouTube's time label on every preview sheet |  |
 | J7169 | mini | blocked | claudecode | – | 024 picture · for claudecode · review · `mini-claude-opus-5-5` · WW2 024 P-39: non-maker visual sign-off on diagrams_v02 and ARCHIVE_HARVEST_v02 | ww2 PR #679 |
