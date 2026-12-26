@@ -271511,9 +271511,14 @@
           "at": "2026-12-26T19:46Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T19:47Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Once K3N5lNolnPs is Public (Sat 26 Dec 17:00Z), run buffer-mirror.ts link-post --channel ww2 --long K3N5lNolnPs --caption-file /Users/benjaminoats/YouTube/ww2/02_Video-Projects/012_Liberty-Ships-Built-In-Four-Days/11_Upload-Package/FACEBOOK_LINK_POST_v01.txt --at 2026-12-26T18:00:00Z (--dry-run then live), read back from Buffer, and commit social/ww2/BUFFER_POSTS.json",
+      "remaining_action": "Check merged caption file, SOCIAL_PLAYBOOK.md, and video status",
       "due": "2026-12-26T12:00:00Z",
       "kind": "listing",
       "plain": "Writes the Facebook post that links to Liberty Ships an hour after it goes out",
@@ -271531,11 +271536,15 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T19:46Z",
+        "of": 4,
+        "at": "2026-12-26T19:47Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify caption and Public status",
+          "Dry-run Buffer link-post",
+          "Schedule Buffer link-post",
+          "Read back from Buffer and update records"
+        ]
       }
     },
     {
