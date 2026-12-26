@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7141 | macbook | open (after J7140) | – | – | 025 edit · qa · WW2 025 Hawker Typhoon: independent check and film score of the first cut |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
-| J7150 | any | blocked | macbook-2 | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
+| J7150 | mini | open | – | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J7152 | macbook | claimed | macbook-2 | 2026-12-26T20:28Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
 | J7153 | mini | blocked | claudecode | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J7154 | mini | blocked | claudecode | – | 024 picture · review · WW2 024 P-39: independent picture review of the archive harvest and code diagrams (PR #665) |  |
