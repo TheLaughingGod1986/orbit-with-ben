@@ -280108,15 +280108,20 @@
           "at": "2026-12-26T09:47Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-26T09:47Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Read marks (028 list, 7 rulings) and CLAIMS_CHECK_v03 (47 pass, 27 soften, 1 cut)"
         }
       ],
-      "remaining_action": "Reading the script marks and the facts check",
+      "remaining_action": "Writing NARRATION_v04 from the Chief rulings and the 28 check marks",
       "due": "2026-12-27T18:00:00Z",
       "for": "claudecode",
       "kind": "script",
       "plain": "Fix the lines the fact-checker marked in the B-17 ball turret script",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-26T09:47Z",
         "by": "claudecode",
@@ -280125,7 +280130,8 @@
           "Write v04 draft",
           "Update SCRIPT.md and SOURCES.md",
           "Push to PR 627 and finish"
-        ]
+        ],
+        "note": "Read marks (028 list, 7 rulings) and CLAIMS_CHECK_v03 (47 pass, 27 soften, 1 cut)"
       },
       "taskKeys": [
         "WW2:028"
@@ -280310,10 +280316,10 @@
       "stage": "script",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook",
+      "since": "2026-12-26T09:47Z",
+      "eta": "2026-12-26T10:32Z",
       "created_by": "claude",
       "created_at": "2026-12-26T09:46Z",
       "result": "",
@@ -280327,6 +280333,11 @@
           "at": "2026-12-26T09:46Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): pin to gemini reopened: out of usage, credit or signed out (its last run ended: \"error: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 45h12m17s.\"); out since 2026-12-24T22:03:09Z; next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-26T09:47Z",
+          "by": "macbook",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Write draft v03 with the marked lines fixed",
@@ -280340,7 +280351,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-26T09:47Z",
+        "by": "macbook",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7094",
