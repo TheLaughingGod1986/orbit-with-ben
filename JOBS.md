@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7060 | cloud | open (after J7092) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7086 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7095 | cloud | open (after J7094) | – | – | 025 script · for claude · review · WW2 025 Hawker Typhoon: Chief's stranger read and script mark |  |
-| J7098 | mini | open | – | – | 013 thumbs · review · WW2 013 Ghost Army and 022 Yamato: independent marks for the two chosen thumbnails |  |
+| J7098 | mini | claimed | claudecode | 2026-12-26T12:38Z | 013 thumbs · review · WW2 013 Ghost Army and 022 Yamato: independent marks for the two chosen thumbnails |  |
 
 Recently finished:
 
