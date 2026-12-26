@@ -282572,10 +282572,10 @@
       "stage": "script",
       "after": "",
       "eta_min": 10,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-26T15:49Z",
+      "eta": "2026-12-26T15:59Z",
       "created_by": "claude",
       "created_at": "2026-12-26T15:46Z",
       "result": "",
@@ -282584,12 +282584,25 @@
           "at": "2026-12-26T15:46Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-26T15:49Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Check two changed lines, then lock the script",
       "due": "2026-12-28T18:00:00Z",
       "kind": "facts",
-      "plain": "Check the two last lines changed in the captured Zero script"
+      "plain": "Check the two last lines changed in the captured Zero script",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-26T15:49Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7119",

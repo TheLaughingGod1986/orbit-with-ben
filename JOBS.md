@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7115 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: 48-hour Studio read |  |
 | J7116 | mini | blocked | – | – | 019 upload · listing · WW2 019 P-38: Facebook link post, Sat 2 January 18:00Z |  |
 | J7117 | mini | open (after J7104) | – | – | 028 vo · review · WW2 028 ball turret: independent listening review of narration v01 |  |
-| J7118 | macbook | open | – | – | 026 script · facts · WW2 026 captured Zero: check the two changed lines in the final script |  |
+| J7118 | macbook | claimed | macbook-2 | 2026-12-26T15:59Z | 026 script · facts · WW2 026 captured Zero: check the two changed lines in the final script |  |
 | J7119 | mini | open | – | – | studio · Field Order History: read the end-screen clicks on Stuka, Higgins and Mosquito |  |
 | J7120 | mini | open (after J6985) | – | – | studio · Field Order History: subscribe line in three pins and descriptions, channel trailer and About text |  |
 
