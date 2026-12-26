@@ -45,6 +45,12 @@ class DailyGrowthTest(unittest.TestCase):
         self.assertIn("Goal, subscribers: 3 of 500.", dg.render("X", {"2026-12-01": snap(a=1)}, {}, board))
         self.assertEqual(dg.render("X", {}, {}, {}), "X: no daily counts found.")
 
+    def test_youtubes_own_qualifying_hours_sit_beside_our_estimate(self):
+        board = {"qualifying": {"hours": 81, "readAt": "2026-12-25T08:21:19Z"}}
+        self.assertIn("own count towards the watch-hour goal: 81, read Fri 25 Dec.", dg.render("X", {"2026-12-01": snap(a=1)}, {}, board))
+        self.assertNotIn("own count", dg.render("X", {"2026-12-01": snap(a=1)}, {}, {}))
+        self.assertGreaterEqual(dg.load(dg.channels.analytics_dir("ww2"))[2]["qualifying"]["hours"], 81)
+
 
 if __name__ == "__main__":
     unittest.main()

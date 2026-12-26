@@ -40,6 +40,16 @@ class T(unittest.TestCase):
         self.assertIn("120 from Tanker wreck (Ships, 2026-12-18, 120000 views) 12-19 to 12-20 <- carried it", s)
         self.assertNotIn("12-18:0", s)
 
+    def test_says_what_kind_of_rise_it_is(self):
+        kind = lambda *views: b.rise_kind({"hosts": {"2026-12-18": [{"views": 1}], "2026-12-19": [{"views": n} for n in views]}})  # noqa: E731
+        self.assertEqual(kind(20, 10, 10), {"day": "2026-12-19", "senders": 3, "topShare": 0.5, "says": "one video is carrying it"})
+        self.assertEqual(kind(*[4] * 10)["says"], "tried widely")
+        self.assertEqual(kind(*[4] * 9)["says"], "a few videos, too early to say")
+        self.assertIsNone(kind(19))
+        self.assertIsNone(b.rise_kind({"hosts": {"2026-12-19": None}}))
+        self.assertIsNone(b.rise_kind({}))
+        self.assertIn("busiest day 12-19: 2 videos sent viewers, the top one 99% of them: one video is carrying it", b.summary(self.data()))
+
     def test_a_removed_video_and_descriptions(self):
         d = self.data()
         self.assertTrue(d["hosts"]["goneBBBBBBB"]["gone"])
