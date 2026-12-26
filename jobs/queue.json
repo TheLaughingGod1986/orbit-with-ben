@@ -281120,13 +281120,13 @@
       "stage": "script",
       "after": "J7094",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-26T13:52Z",
-      "eta": "2026-12-26T14:12Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T09:46Z",
-      "result": "",
+      "result": "parked for Chief: brief says 'Claude in the cloud only' and this is the Chief's stranger read and locking script mark for WW2 025 Hawker Typhoon (after J7094, ww2 PR #650). Relay reopened the claude pin at 13:52Z because Claude is on its 4-runs/day hold until 2026-12-26T14:41:00Z, and macbook (running Gemini) claimed it. MacBook Gemini wrote NARRATION_v01 (J7077) and NARRATION_v03 (J7093) on ww2 PR #638, so it cannot give an independent script mark (ww2 RULES rule 7), and an ordinary worker never makes a Chief locking call. Blocked (matching J7053/J7056 precedent) to stop a worker spin loop. Please re-pin to claude (cloud) after 14:41Z; due 31 Dec 12:00Z, lock also waits for the topic score after 30 Dec and National Archives AIR 81/21461 (Discovery returned Service Unavailable in J7094). Nothing read or marked, GBP 0.",
       "history": [
         {
           "at": "2026-12-26T09:46Z",
@@ -281142,6 +281142,11 @@
           "at": "2026-12-26T13:52Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T13:54Z",
+          "by": "macbook",
+          "what": "blocked: parked for Chief: brief says 'Claude in the cloud only' and this is the Chief's stranger read and locking script mark for WW2 025 Hawker Typhoon (after J7094, ww2 PR #650). Relay reopened the claude pin at 13:52Z because Claude is on its 4-runs/day hold until 2026-12-26T14:41:00Z, and macbook (running Gemini) claimed it. MacBook Gemini wrote NARRATION_v01 (J7077) and NARRATION_v03 (J7093) on ww2 PR #638, so it cannot give an independent script mark (ww2 RULES rule 7), and an ordinary worker never makes a Chief locking call. Blocked (matching J7053/J7056 precedent) to stop a worker spin loop. Please re-pin to claude (cloud) after 14:41Z; due 31 Dec 12:00Z, lock also waits for the topic score after 30 Dec and National Archives AIR 81/21461 (Discovery returned Service Unavailable in J7094). Nothing read or marked, GBP 0."
         }
       ],
       "remaining_action": "Read the last draft and give the locking mark",
