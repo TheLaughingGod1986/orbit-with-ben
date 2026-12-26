@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7094 | mini | open (after J7093) | – | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: facts check of the changed lines in v03 |  |
 | J7095 | cloud | open (after J7094) | – | – | 025 script · for claude · review · WW2 025 Hawker Typhoon: Chief's stranger read and script mark |  |
 | J7097 | mini | open (after J7096) | – | – | 022 upload · studio · WW2 022 Yamato yWXi2WMHj-U: Studio finish (AI use check, end screen, card) | ww2 PR #648 |
-| J7098 | mini | open | – | – | 013 thumbs · for gemini · review · WW2 013 Ghost Army and 022 Yamato: independent marks for the two chosen thumbnails |  |
+| J7098 | mini | open | – | – | 013 thumbs · review · WW2 013 Ghost Army and 022 Yamato: independent marks for the two chosen thumbnails |  |
 
 Recently finished:
 
