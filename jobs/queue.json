@@ -276891,9 +276891,14 @@
           "at": "2026-12-26T04:45Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T04:46Z",
+          "by": "macbook",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check each claim against its quoted source",
+      "remaining_action": "Read NARRATION_v03.txt, SCRIPT.md, and SOURCES.md from PR #627",
       "due": "2026-12-29T18:00:00Z",
       "kind": "facts",
       "plain": "Check every fact in the B-17 ball turret script against its source",
@@ -276907,11 +276912,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T04:45Z",
+        "of": 4,
+        "at": "2026-12-26T04:46Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read script & sources",
+          "Fetch & verify source pages",
+          "Audit every line & write CLAIMS_CHECK",
+          "Open PR & report"
+        ]
       }
     },
     {
