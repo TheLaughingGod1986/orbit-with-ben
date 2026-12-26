@@ -155597,9 +155597,14 @@
           "at": "2026-12-26T22:28Z",
           "by": "codex",
           "what": "step 3 of 4 done: All 76 combined cue samples checked. Seven fixes recorded: opening Morton/Abbott and Liston continuity, Simpson continuity, monument architecture, used-frame magenta speck, caption carryover and border collision. Repository checks all pass; picture does not."
+        },
+        {
+          "at": "2026-12-26T22:31Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Independent FIX review complete and pushed in HOS PR #1348 (2625b9b8). All local checks pass; CI tests still running. Follow-up J7177 is assigned to the prior producer; no production work performed by this reviewer. J4643/J4644 remain held."
         }
       ],
-      "remaining_action": "Publish the independent FIX report and keep final assembly held",
+      "remaining_action": "Wait for the seven picture corrections, then review the revised set independently",
       "due": "2027-01-19T12:00:00Z",
       "kind": "qa",
       "plain": "Independently check the repaired surgery scenes, labels and credits",
@@ -155614,9 +155619,9 @@
       "for": "codex",
       "escalated_at": "2026-12-25T01:43Z",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-26T22:28Z",
+        "at": "2026-12-26T22:31Z",
         "by": "codex",
         "plan": [
           "Check published inputs and independence",
@@ -155624,7 +155629,7 @@
           "Inspect combined graphics and credits",
           "Record findings and hand off"
         ],
-        "note": "All 76 combined cue samples checked. Seven fixes recorded: opening Morton/Abbott and Liston continuity, Simpson continui"
+        "note": "Independent FIX review complete and pushed in HOS PR #1348 (2625b9b8). All local checks pass; CI tests still running. Fo"
       },
       "taskKeys": [
         "HOS:011"
