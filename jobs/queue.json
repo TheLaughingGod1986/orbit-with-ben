@@ -277460,9 +277460,14 @@
           "at": "2026-12-26T04:54Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T04:55Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Check each claim against its quoted source",
+      "remaining_action": "Reading NARRATION_v04.txt and SOURCES.md from ww2 PR #630",
       "due": "2026-12-30T18:00:00Z",
       "kind": "facts",
       "plain": "Check every fact in the P-39 fighter script against its source",
@@ -277475,12 +277480,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-26T04:54Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-26T04:55Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read draft v04 and sources",
+          "Verify linked pages and quotes",
+          "Write CLAIMS_CHECK_v01.md",
+          "Open PR and post report"
+        ]
       }
     },
     {
