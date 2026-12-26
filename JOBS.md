@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7127 | mini | open (after J7126) | – | – | 030 upload · studio · WW2 030 hour film: upload Private after Ben's OK |  |
 | J7128 | cloud | blocked | – | – | 030 upload · review · WW2 030 hour film: 14-day read, monthly or not |  |
 | J7129 | mini | open | – | – | 028 picture · for codex · review · WW2 028 ball turret: independent picture review of the archive harvest and code diagrams (PR #657) | ww2 PR #657 |
-| J7130 | mini | open | – | – | for claudecode · studio · Field Order History: confirm two deleted uploads are gone and the scheduled films are safe |  |
+| J7130 | mini | claimed | claudecode | 2026-12-26T16:45Z | for claudecode · studio · Field Order History: confirm two deleted uploads are gone and the scheduled films are safe |  |
 
 Recently finished:
 
