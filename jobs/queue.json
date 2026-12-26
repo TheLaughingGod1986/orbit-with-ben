@@ -284438,13 +284438,13 @@
       "stage": "picture",
       "after": "J7109",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-26T19:26Z",
-      "eta": "2026-12-26T21:26Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-26T17:50Z",
-      "result": "",
+      "result": "Independent non-Claude picture review and Chief ruling complete (gemini, ww2 PR #666 merged a6cde4a; PR #664 merged 21fae4d; GBP 0). Archive pool (72 NAS files, all US Federal PD, 0 NH 82484): PASS with binding verdicts/labels (40 KEEP, 26 SPARE, 6 REJECT; upgraded 45 Wildcats to SPARE and E09 P-40 to KEEP; downgraded E08 to SPARE; restored omitted E02/E08; removed P10 from 39 Adak and P24-P25 from 05/06; flagged E01/E02 as 1943 P-51B). Diagrams v01: FAIL (1 KEEP CODE_06, 1 SPARE/FIX CODE_03, 4 REJECT CODE_01/02/04/05). Follow-up chart/manifest/provenance fix queued as J7155 before J7136.",
       "history": [
         {
           "at": "2026-12-26T17:50Z",
@@ -284480,6 +284480,11 @@
           "at": "2026-12-26T19:26Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T19:26Z",
+          "by": "gemini",
+          "what": "done: Independent non-Claude picture review and Chief ruling complete (gemini, ww2 PR #666 merged a6cde4a; PR #664 merged 21fae4d; GBP 0). Archive pool (72 NAS files, all US Federal PD, 0 NH 82484): PASS with binding verdicts/labels (40 KEEP, 26 SPARE, 6 REJECT; upgraded 45 Wildcats to SPARE and E09 P-40 to KEEP; downgraded E08 to SPARE; restored omitted E02/E08; removed P10 from 39 Adak and P24-P25 from 05/06; flagged E01/E02 as 1943 P-51B). Diagrams v01: FAIL (1 KEEP CODE_06, 1 SPARE/FIX CODE_03, 4 REJECT CODE_01/02/04/05). Follow-up chart/manifest/provenance fix queued as J7155 before J7136."
         }
       ],
       "remaining_action": "WW2 026 captured Zero: independent picture review of the archive harvest and code diagrams",
@@ -284501,7 +284506,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "ww2 PR #664, ww2 PR #666, J7155"
     },
     {
       "id": "J7150",
