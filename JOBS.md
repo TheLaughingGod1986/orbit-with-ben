@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7141 | macbook | open (after J7140) | – | – | 025 edit · qa · WW2 025 Hawker Typhoon: independent check and film score of the first cut |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
-| J7152 | macbook | open | – | – | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
+| J7152 | macbook | claimed | macbook-2 | 2026-12-26T22:52Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
 | J7173 | mini | blocked | claudecode | – | 024 picture · review · WW2 024 P-39: non-maker visual sign-off on D4_zeros_above v02b (per J7172) | ww2 PR #687 |
 | J7175 | mini | open | – | – | 012 thumbs · for claudecode · thumb · WW2 012 Liberty Ships: spare thumbnail, held, not set |  |
 | J7176 | mini | claimed | claudecode | 2026-12-26T22:16Z | 012 upload · for claudecode · studio · WW2: point Higgins Boat, Battle of the Atlantic and the rubber tanks film at Liberty Ships |  |
