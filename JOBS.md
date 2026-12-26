@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7152 | macbook | claimed | macbook-2 | 2026-12-26T23:43Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
-| J7177 | mini | claimed | codex | 2026-12-27T00:53Z | 011 picture · for codex · assembly · `gpt-6-astra` · HOS 011: repair seven integrated picture and caption faults | J5669 / HOS PR #1348 |
+| J7177 | mini | blocked | codex | – | 011 picture · for codex · assembly · `gpt-6-astra` · HOS 011: repair seven integrated picture and caption faults | J5669 / HOS PR #1348 |
 | J7179 | mini | open | – | – | 011 picture · for claudecode · review · `mini-claude-opus-5-5` · HOS 011: prepare exact compliant replacements for J7177 | J7177 / ruling 587b2764a5 / HOS PR 1349 |
 
 Recently finished:
