@@ -282282,13 +282282,13 @@
       "stage": "upload",
       "after": "J7111",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-26T15:31Z",
-      "eta": "2026-12-26T15:56Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
-      "result": "",
+      "result": "J7111 gave A v03 2/2, so A v03 (08_Thumbs/v03, sha256 48cab2e9...9eed) was set on yWXi2WMHj-U at 15:33:18Z (Data API thumbnails.set, HTTP 200). Pre-checks on Studio 9222: channel UCu94mInMFosxu3W0H6jlI6Q, Private, scheduled 2027-01-05T17:00Z, no Test & Compare, no hand edit. After a Studio reload the new thumbnail is live (matches A v03) and the video is still Private and scheduled. B v01 kept on the NAS. Records (manifest, UPLOADS.json, status.json, THUMB_PICK_J7112.md, readback receipt) in ww2 PR #655 (not merged). For the Chief: DESCRIPTION_v01 line 25 still credits the old B photo (80-G-325953, arrow), left unchanged. GBP 0.",
       "history": [
         {
           "at": "2026-12-26T14:52Z",
@@ -282309,6 +282309,11 @@
           "at": "2026-12-26T15:33Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Studio 9222 channel UCu94mInMFosxu3W0H6jlI6Q, Private, 5 Jan 17:00Z, no test, no hand edit; A v03 set via thumbnails.set 15:33Z HTTP 200"
+        },
+        {
+          "at": "2026-12-26T15:35Z",
+          "by": "claudecode",
+          "what": "done: J7111 gave A v03 2/2, so A v03 (08_Thumbs/v03, sha256 48cab2e9...9eed) was set on yWXi2WMHj-U at 15:33:18Z (Data API thumbnails.set, HTTP 200). Pre-checks on Studio 9222: channel UCu94mInMFosxu3W0H6jlI6Q, Private, scheduled 2027-01-05T17:00Z, no Test & Compare, no hand edit. After a Studio reload the new thumbnail is live (matches A v03) and the video is still Private and scheduled. B v01 kept on the NAS. Records (manifest, UPLOADS.json, status.json, THUMB_PICK_J7112.md, readback receipt) in ww2 PR #655 (not merged). For the Chief: DESCRIPTION_v01 line 25 still credits the old B photo (80-G-325953, arrow), left unchanged. GBP 0."
         }
       ],
       "remaining_action": "Records pull request in ww2, then one studio thread line",
