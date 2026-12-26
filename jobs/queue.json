@@ -155572,9 +155572,14 @@
           "at": "2026-12-26T22:14Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T22:15Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review the corrected surgery picture and combined cues before final assembly",
+      "remaining_action": "Check the repaired surgery scenes and their combined labels and credits",
       "due": "2027-01-19T12:00:00Z",
       "kind": "qa",
       "plain": "Independently check the repaired surgery scenes, labels and credits",
@@ -155590,12 +155595,19 @@
       "escalated_at": "2026-12-25T01:43Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T22:14Z",
+        "of": 4,
+        "at": "2026-12-26T22:15Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check published inputs and independence",
+          "Check hashes timing and repaired windows",
+          "Inspect combined graphics and credits",
+          "Record findings and hand off"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5670",
