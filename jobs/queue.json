@@ -1,5 +1,5 @@
 {
-  "next_id": 7132,
+  "next_id": 7142,
   "jobs": [
     {
       "id": "J0886",
@@ -282621,9 +282621,9 @@
     {
       "id": "J7117",
       "title": "WW2 028 ball turret: independent listening review of narration v01",
-      "needs": "mini",
+      "needs": "macbook",
       "repo": "ww2",
-      "body": "Independent non-producer listening review for J7104, WW2:028 B-17 ball turret. The producer is claudecode, which must not review its own take, so no Claude may do this review. You need demonstrated native audio_input. Metrics and a transcript do not count as listening. If you cannot hear audio, use a typed capability hold.\n\nListen to the whole of `ball_turret_vo_v01` (785.08 s), in `02_Voiceover` on the NAS (studio-live/ww2/02_Video-Projects/028_B-17-Ball-Turret-Gunner). Compare it with the locked `01_Script/NARRATION_v05.txt` (SHA-256 98413d816418ef3274b9b93b98445f18ec884753fc6d9c940ce8c9bf445e79e3). Verify the hashes in `NAS_HASHES_J7104.json` first (WAV e576fb2a..., MP3 0cb9540d...). Read `VO_REPORT_J7104.md` and the TAKE receipt on ww2 PR #654 (branch claudecode/J7104).\n\nCheck every Scribe mismatch by ear, plus the names, dates and numbers, the delivery, and both API-chunk joins: after \"...a heavy flight jacket on top.\" and after \"...that is where Alan Magee is now.\" Listen most carefully to:\n- \"La Baule-Escoublac\". Scribe heard \"Le Bourg-l'Évêque\".\n- \"Lieutenant Witterstetter\".\n- \"Stalag 17B\".\n- \"Snap! Crackle! Pop!\".\n\nGive exact times and KEEP or FIX for each point. Write `02_Voiceover/LISTENING_REVIEW.md` and open a ww2 PR. Then park the job for the Chief's VO decision. No spend, no rewrite, no retake. GBP 0.\n",
+      "body": "Independent non-producer listening review for J7104, WW2:028 B-17 ball turret. The producer is claudecode, which must not review its own take, so no Claude may do this review. You need demonstrated native audio_input. Metrics and a transcript do not count as listening. If you cannot hear audio, use a typed capability hold.\n\nListen to the whole of `ball_turret_vo_v01` (785.08 s), in `02_Voiceover` on the NAS (studio-live/ww2/02_Video-Projects/028_B-17-Ball-Turret-Gunner). Compare it with the locked `01_Script/NARRATION_v05.txt` (SHA-256 98413d816418ef3274b9b93b98445f18ec884753fc6d9c940ce8c9bf445e79e3). Verify the hashes in `NAS_HASHES_J7104.json` first (WAV e576fb2a..., MP3 0cb9540d...). Read `VO_REPORT_J7104.md` and the TAKE receipt on ww2 PR #654 (branch claudecode/J7104).\n\nCheck every Scribe mismatch by ear, plus the names, dates and numbers, the delivery, and both API-chunk joins: after \"...a heavy flight jacket on top.\" and after \"...that is where Alan Magee is now.\" Listen most carefully to:\n- \"La Baule-Escoublac\". Scribe heard \"Le Bourg-l'Évêque\".\n- \"Lieutenant Witterstetter\".\n- \"Stalag 17B\".\n- \"Snap! Crackle! Pop!\".\n\nGive exact times and KEEP or FIX for each point. Write `02_Voiceover/LISTENING_REVIEW.md` and open a ww2 PR. Then park the job for the Chief's VO decision. No spend, no rewrite, no retake. GBP 0.\n\n\nChief (claude, 26 Dec 17:07Z): Moved to the MacBook so the listening review does not wait: Codex is out until 22:06Z and Gemini on the Mini until 19:15Z. The MacBook's Gemini does it; no Claude may, because Claude Code made this work. The files are on studio-live, which the MacBook reads.\n\nChief (claude, 26 Dec 17:07Z): First cut can start as soon as this and the picture review pass, so do it before other MacBook work.",
       "ref": "",
       "film": "028",
       "stage": "vo",
@@ -282661,7 +282661,8 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "for": ""
     },
     {
       "id": "J7118",
@@ -283122,9 +283123,9 @@
     {
       "id": "J7129",
       "title": "WW2 028 ball turret: independent picture review of the archive harvest and code diagrams (PR #657)",
-      "needs": "mini",
+      "needs": "macbook",
       "repo": "ww2",
-      "body": "Independent picture review of the WW2:028 (B-17 ball turret gunner) archive harvest v01: ww2 PR #657 (branch j7108-028-harvest). Gathered by claudecode in J7108, so claudecode must not review it.\n\nRead 03_Picture/ARCHIVE_HARVEST_v01.json, HARVEST_v01_EYECHECK.md and SHOTLIST_v01.md against 01_Script/NARRATION_v05.txt. Media on the NAS: studio-live/ww2/02_Video-Projects/028_B-17-Ball-Turret-Gunner/03_Picture/harvest_v01/ (archive/, meta/, contact_sheets/, diagrams_v01/).\n\n1. Every KEEP: does the picture show what its matched line says (same aircraft type, no other aircraft or man standing in for Magee or his bomber without a label)? Rights per ww2 studio/RULES.md rule 5 (US federal PD or UK Crown-expired official collections only; IWM FRE/Freeman and other private donations are not cleared). No wartime insignia as a feature; no injury or gore.\n2. The 5 code diagrams in diagrams_v01/: real shapes, labels of four words or fewer, no internal numbers, nothing a photo already shows.\n3. The gap list: is anything marked \"no honest picture\" actually covered by a file in the pool?\n4. Mark the 7 Commons spares that were still downloading when the PR opened (if their files are now in archive/), and flag any FRE file as not cleared.\nWrite the verdict per item (KEEP / SPARE / REJECT, with reason) in a review note on the PR branch or a new ww2 PR. Do not build the cut. GBP 0.\n",
+      "body": "Independent picture review of the WW2:028 (B-17 ball turret gunner) archive harvest v01: ww2 PR #657 (branch j7108-028-harvest). Gathered by claudecode in J7108, so claudecode must not review it.\n\nRead 03_Picture/ARCHIVE_HARVEST_v01.json, HARVEST_v01_EYECHECK.md and SHOTLIST_v01.md against 01_Script/NARRATION_v05.txt. Media on the NAS: studio-live/ww2/02_Video-Projects/028_B-17-Ball-Turret-Gunner/03_Picture/harvest_v01/ (archive/, meta/, contact_sheets/, diagrams_v01/).\n\n1. Every KEEP: does the picture show what its matched line says (same aircraft type, no other aircraft or man standing in for Magee or his bomber without a label)? Rights per ww2 studio/RULES.md rule 5 (US federal PD or UK Crown-expired official collections only; IWM FRE/Freeman and other private donations are not cleared). No wartime insignia as a feature; no injury or gore.\n2. The 5 code diagrams in diagrams_v01/: real shapes, labels of four words or fewer, no internal numbers, nothing a photo already shows.\n3. The gap list: is anything marked \"no honest picture\" actually covered by a file in the pool?\n4. Mark the 7 Commons spares that were still downloading when the PR opened (if their files are now in archive/), and flag any FRE file as not cleared.\nWrite the verdict per item (KEEP / SPARE / REJECT, with reason) in a review note on the PR branch or a new ww2 PR. Do not build the cut. GBP 0.\n\n\nChief (claude, 26 Dec 17:07Z): Moved to the MacBook so the picture review does not wait: Codex is out until 22:06Z and Gemini on the Mini until 19:15Z. The MacBook's Gemini does it; no Claude may, because Claude Code made this work. The files are on studio-live, which the MacBook reads.",
       "ref": "ww2 PR #657",
       "film": "028",
       "stage": "picture",
@@ -283145,7 +283146,7 @@
         }
       ],
       "remaining_action": "Check each picture and diagram against the script and the rights rule",
-      "for": "codex",
+      "for": "",
       "kind": "review",
       "plain": "Checks the ball turret film's gathered photographs and diagrams before the first cut"
     },
@@ -283241,6 +283242,298 @@
       ],
       "autopsy": "-wX7mzNM4DY@7d",
       "plain": "Analyse why viewers stayed or left on \"The Engineer Who Tested a Dam-Busting Bomb With His Chil\" (7d) and write up to 3 fixes"
+    },
+    {
+      "id": "J7132",
+      "title": "WW2 025 Hawker Typhoon: gather the archive photographs and diagrams for the final script",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "Script: 02_Video-Projects/025_Hawker-Typhoon-Tail-Failures/01_Script/NARRATION_v04.txt (at most one sentence, in paragraph 3, may still change).\nNeeded most: Typhoons with the car-door cockpit and the later clear canopy, the tail joint and its strengthening plates, Hawker's works, the squadrons and pilots the script names, and the airfields in 1942. Mostly Imperial War Museums pictures taken by British official photographers, whose copyright has expired.\n\nGather the pictures now so the first cut can start the day the narration passes. GBP 0.\n1. From the final script and 03_Picture/ARCHIVE_PROVENANCE.md, list what each paragraph needs on screen. Archive photographs or footage for at least half the film, aiming for two-thirds, plus about ten spares. Rights as in ww2 studio/RULES.md rule 5: only the sources that file already clears for this film. Never agency, private or museum pictures that are not cleared; IWM FRE (Freeman) is a private donation and is not cleared.\n2. Download slowly: one at a time, at least 15 seconds apart on Wikimedia, and respect any Retry-After. Another film's pictures may be downloading on the same home connection; on a 429 wait at least 30 minutes, do not loop.\n3. Check each picture shows what its line says (same type, same mark, no other aircraft standing in without a label). Save on the NAS under the film's 03_Picture/harvest_v01, with sizes, hashes, source links and contact sheets, and a list of any line with no honest picture.\n4. Draw at most six code diagrams, only for lines a photograph cannot show. Real shapes, labels of four words or fewer, no internal numbers.\n5. Open a ww2 pull request with the manifest, and queue one independent picture review by an agent that did not gather them. Do not build the cut. No wartime insignia as a feature.",
+      "ref": "",
+      "film": "025",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T17:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T17:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Gather, check and list the pictures",
+      "due": "2026-12-29T20:00:00Z",
+      "kind": "assembly",
+      "plain": "Collect the real wartime pictures for the Hawker Typhoon film"
+    },
+    {
+      "id": "J7133",
+      "title": "WW2 024 P-39: gather the archive photographs and diagrams for the final script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Script: 02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/01_Script/NARRATION_v06.txt (LOCKED).\nNeeded most: the engine behind the pilot and its long drive shaft, the 37 mm cannon in the nose, the car-style door, the Buffalo factory, Guadalcanal and Port Moresby in 1942, and P-39s in Soviet service only from cleared official sources.\n\nGather the pictures now so the first cut can start the day the narration passes. GBP 0.\n1. From the final script and 03_Picture/ARCHIVE_PROVENANCE.md, list what each paragraph needs on screen. Archive photographs or footage for at least half the film, aiming for two-thirds, plus about ten spares. Rights as in ww2 studio/RULES.md rule 5: only the sources that file already clears for this film. Never agency, private or museum pictures that are not cleared; IWM FRE (Freeman) is a private donation and is not cleared.\n2. Download slowly: one at a time, at least 15 seconds apart on Wikimedia, and respect any Retry-After. Another film's pictures may be downloading on the same home connection; on a 429 wait at least 30 minutes, do not loop.\n3. Check each picture shows what its line says (same type, same mark, no other aircraft standing in without a label). Save on the NAS under the film's 03_Picture/harvest_v01, with sizes, hashes, source links and contact sheets, and a list of any line with no honest picture.\n4. Draw at most six code diagrams, only for lines a photograph cannot show. Real shapes, labels of four words or fewer, no internal numbers.\n5. Open a ww2 pull request with the manifest, and queue one independent picture review by an agent that did not gather them. Do not build the cut. No wartime insignia as a feature.",
+      "ref": "",
+      "film": "024",
+      "stage": "picture",
+      "after": "J7109",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T17:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T17:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Gather, check and list the pictures",
+      "due": "2026-12-30T20:00:00Z",
+      "kind": "assembly",
+      "plain": "Collect the real wartime pictures for the P-39 fighter film"
+    },
+    {
+      "id": "J7134",
+      "title": "WW2 028 B-17 ball turret: first cut on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "J7129",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T17:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T17:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first full version",
+      "kind": "assembly",
+      "plain": "Build the first full version of the B-17 gun turret film"
+    },
+    {
+      "id": "J7135",
+      "title": "WW2 028 B-17 ball turret: independent check and film score of the first cut",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "Not by the agent that built the cut. Do the independent picture, sound and caption check first, then mark the finished cut on the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md, Film score) and add its row, with the title and thumbnail marks already recorded in jobs/reviews/J7103/REVIEW.md, to film_scores.json; run scripts/film_score.py. It needs 8 of 10 with no 0. Under that it goes back with exact fixes that need no new narration, at most twice, then the Chief decides. At 8 or more, open the pull request and park for the Chief to put it on Ben's watch. GBP 0.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "J7134",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T17:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T17:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check and score the finished cut",
+      "kind": "qa",
+      "plain": "Check and score the B-17 gun turret film before Ben watches it"
+    },
+    {
+      "id": "J7136",
+      "title": "WW2 026 captured Zero: first cut on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.",
+      "ref": "",
+      "film": "026",
+      "stage": "edit",
+      "after": "J7105",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T17:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T17:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first full version",
+      "kind": "assembly",
+      "plain": "Build the first full version of the captured Zero film"
+    },
+    {
+      "id": "J7137",
+      "title": "WW2 026 captured Zero: independent check and film score of the first cut",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "Not by the agent that built the cut. Do the independent picture, sound and caption check first, then mark the finished cut on the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md, Film score) and add its row, with the title and thumbnail marks already recorded in jobs/reviews/J7103/REVIEW.md, to film_scores.json; run scripts/film_score.py. It needs 8 of 10 with no 0. Under that it goes back with exact fixes that need no new narration, at most twice, then the Chief decides. At 8 or more, open the pull request and park for the Chief to put it on Ben's watch. GBP 0.",
+      "ref": "",
+      "film": "026",
+      "stage": "edit",
+      "after": "J7136",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T17:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T17:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check and score the finished cut",
+      "kind": "qa",
+      "plain": "Check and score the captured Zero film before Ben watches it"
+    },
+    {
+      "id": "J7138",
+      "title": "WW2 024 P-39: first cut on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.",
+      "ref": "",
+      "film": "024",
+      "stage": "edit",
+      "after": "J7106",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T17:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T17:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first full version",
+      "kind": "assembly",
+      "plain": "Build the first full version of the P-39 film"
+    },
+    {
+      "id": "J7139",
+      "title": "WW2 024 P-39: independent check and film score of the first cut",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "Not by the agent that built the cut. Do the independent picture, sound and caption check first, then mark the finished cut on the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md, Film score) and add its row, with the title and thumbnail marks already recorded in jobs/reviews/J7103/REVIEW.md, to film_scores.json; run scripts/film_score.py. It needs 8 of 10 with no 0. Under that it goes back with exact fixes that need no new narration, at most twice, then the Chief decides. At 8 or more, open the pull request and park for the Chief to put it on Ben's watch. GBP 0.",
+      "ref": "",
+      "film": "024",
+      "stage": "edit",
+      "after": "J7138",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T17:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T17:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check and score the finished cut",
+      "kind": "qa",
+      "plain": "Check and score the P-39 film before Ben watches it"
+    },
+    {
+      "id": "J7140",
+      "title": "WW2 025 Hawker Typhoon: first cut on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.",
+      "ref": "",
+      "film": "025",
+      "stage": "edit",
+      "after": "J7107",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T17:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T17:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first full version",
+      "kind": "assembly",
+      "plain": "Build the first full version of the Hawker Typhoon film"
+    },
+    {
+      "id": "J7141",
+      "title": "WW2 025 Hawker Typhoon: independent check and film score of the first cut",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "Not by the agent that built the cut. Do the independent picture, sound and caption check first, then mark the finished cut on the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md, Film score) and add its row, with the title and thumbnail marks already recorded in jobs/reviews/J7103/REVIEW.md, to film_scores.json; run scripts/film_score.py. It needs 8 of 10 with no 0. Under that it goes back with exact fixes that need no new narration, at most twice, then the Chief decides. At 8 or more, open the pull request and park for the Chief to put it on Ben's watch. GBP 0.",
+      "ref": "",
+      "film": "025",
+      "stage": "edit",
+      "after": "J7140",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-26T17:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T17:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check and score the finished cut",
+      "kind": "qa",
+      "plain": "Check and score the Hawker Typhoon film before Ben watches it"
     }
   ],
   "focus": [

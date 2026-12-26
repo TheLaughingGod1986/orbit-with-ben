@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7114 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch readback, pinned comment and Facebook link |  |
 | J7115 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: 48-hour Studio read |  |
 | J7116 | mini | blocked | – | – | 019 upload · listing · WW2 019 P-38: Facebook link post, Sat 2 January 18:00Z |  |
-| J7117 | mini | open (after J7104) | – | – | 028 vo · review · WW2 028 ball turret: independent listening review of narration v01 |  |
+| J7117 | macbook | open (after J7104) | – | – | 028 vo · review · WW2 028 ball turret: independent listening review of narration v01 |  |
 | J7119 | mini | blocked | claudecode | – | studio · Field Order History: read the end-screen clicks on Stuka, Higgins and Mosquito |  |
 | J7120 | mini | open (after J6985) | – | – | studio · Field Order History: subscribe line in three pins and descriptions, channel trailer and About text |  |
 | J7121 | mini | open (after J6985) | – | – | 030 script · script · WW2 030 hour film: titles, one question, and the new narration |  |
@@ -108,8 +108,18 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7126 | macbook | open (after J7125) | – | – | 030 edit · qa · WW2 030 hour film: independent film score, then Ben's watch |  |
 | J7127 | mini | open (after J7126) | – | – | 030 upload · studio · WW2 030 hour film: upload Private after Ben's OK |  |
 | J7128 | cloud | blocked | – | – | 030 upload · review · WW2 030 hour film: 14-day read, monthly or not |  |
-| J7129 | mini | open | – | – | 028 picture · for codex · review · WW2 028 ball turret: independent picture review of the archive harvest and code diagrams (PR #657) | ww2 PR #657 |
+| J7129 | macbook | open | – | – | 028 picture · review · WW2 028 ball turret: independent picture review of the archive harvest and code diagrams (PR #657) | ww2 PR #657 |
 | J7131 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
+| J7132 | macbook | open | – | – | 025 picture · assembly · WW2 025 Hawker Typhoon: gather the archive photographs and diagrams for the final script |  |
+| J7133 | mini | open (after J7109) | – | – | 024 picture · assembly · WW2 024 P-39: gather the archive photographs and diagrams for the final script |  |
+| J7134 | mini | open (after J7129) | – | – | 028 edit · assembly · WW2 028 B-17 ball turret: first cut on the passed narration |  |
+| J7135 | macbook | open (after J7134) | – | – | 028 edit · qa · WW2 028 B-17 ball turret: independent check and film score of the first cut |  |
+| J7136 | mini | open (after J7105) | – | – | 026 edit · assembly · WW2 026 captured Zero: first cut on the passed narration |  |
+| J7137 | macbook | open (after J7136) | – | – | 026 edit · qa · WW2 026 captured Zero: independent check and film score of the first cut |  |
+| J7138 | mini | open (after J7106) | – | – | 024 edit · assembly · WW2 024 P-39: first cut on the passed narration |  |
+| J7139 | macbook | open (after J7138) | – | – | 024 edit · qa · WW2 024 P-39: independent check and film score of the first cut |  |
+| J7140 | mini | open (after J7107) | – | – | 025 edit · assembly · WW2 025 Hawker Typhoon: first cut on the passed narration |  |
+| J7141 | macbook | open (after J7140) | – | – | 025 edit · qa · WW2 025 Hawker Typhoon: independent check and film score of the first cut |  |
 
 Recently finished:
 
