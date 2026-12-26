@@ -283996,19 +283996,29 @@
           "at": "2026-12-26T20:45Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T20:46Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check and score the finished cut",
+      "remaining_action": "Inspecting 028 cut, provenance, captions, and builder provenance",
       "kind": "qa",
       "plain": "Check and score the B-17 gun turret film before Ben watches it",
       "due": "2027-01-02T20:00:00Z",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-26T20:45Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-26T20:46Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect cut and docs",
+          "Independent picture, sound, caption QA",
+          "Mark 5 film checks",
+          "Update film_scores.json and review report",
+          "Open PR and post thread report"
+        ]
       }
     },
     {
