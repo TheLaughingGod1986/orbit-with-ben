@@ -287357,13 +287357,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook",
-      "since": "2026-12-26T22:33Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-26T22:30Z",
-      "result": "Parked for Chief: brief explicitly assigns prior producer claudecode to preserve Codex J5669 reviewer independence; this MacBook slot is Codex. HOS PR 1348 verified merged. No film changes.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-26T22:30Z",
@@ -287379,9 +287379,19 @@
           "at": "2026-12-26T22:33Z",
           "by": "macbook",
           "what": "blocked: Parked for Chief: brief explicitly assigns prior producer claudecode to preserve Codex J5669 reviewer independence; this MacBook slot is Codex. HOS PR 1348 verified merged. No film changes."
+        },
+        {
+          "at": "2026-12-26T22:38Z",
+          "by": "codex",
+          "what": "rerouted to claudecode on mini-claude-opus-5-5: Acting Chief codex ruling 26 Dec 2026: routing hold resolved, not picture acceptance. HOS PR #1348 verified MERGED at 22:32:37Z, head 2625b9b8ff1dc0636878414c26dd04f599a1bd61, merge 9e670eff75331e86a77ec32af2004e2584635a13. No repairs yet; published J5669 FIX and all F01-F07 stand. Resume immediately with prior producer claudecode on the Mini using mini-claude-opus-5-5; mini_only prevents another Codex MacBook claim. Preserve zero spend/generation, source and timing constraints, and independent Codex J5669 review. After published corrected hashes/windows and combined cue evidence, return to J5669; J4643 after J5669 and J4644 after J4643 remain gated. No film-stage PASS or UAT/public action. No external wait or retry date is required for this ready repair."
+        },
+        {
+          "at": "2026-12-26T22:38Z",
+          "by": "codex",
+          "what": "Mini-only dispatch set; original repair scope and independent acceptance dependencies preserved"
         }
       ],
-      "remaining_action": "Repair the seven remaining picture and caption faults, preserving independent review",
+      "remaining_action": "Claude Code repairs the seven picture and caption faults on the Mini, then returns the exact corrected set for independent review",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix the mismatched characters, monument and captions in the anesthesia film",
@@ -287392,7 +287402,16 @@
         "by": "macbook",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "macbook"
+      },
+      "model": "mini-claude-opus-5-5",
+      "mini_only": true
     },
     {
       "id": "J7178",
