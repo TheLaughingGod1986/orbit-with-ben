@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7067 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7078 | mini | open (after J7081) | – | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: independent facts check of the script |  |
 | J7081 | mini | open (after J7077) | – | – | 025 script · script · WW2 025 Hawker Typhoon: script draft v02, seven small changes |  |
-| J7082 | mini | open | – | – | 025 thumbs · thumb · WW2 025 Hawker Typhoon: thumbnail A with the words HE LIVED |  |
+| J7082 | mini | claimed | claudecode | 2026-12-26T05:08Z | 025 thumbs · thumb · WW2 025 Hawker Typhoon: thumbnail A with the words HE LIVED |  |
 
 Recently finished:
 
