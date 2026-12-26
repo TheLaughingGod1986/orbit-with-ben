@@ -281626,13 +281626,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 15,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-26T14:56Z",
-      "eta": "2026-12-26T15:11Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
-      "result": "",
+      "result": "Waiting for: TNA Discovery down (503 Service Unavailable in ordinary Chrome tab at 14:58Z 26 Dec, page C18307006 and home page). Retry the read at 08:00Z 27 Dec; brief says wait for next morning, only the recording waits on it.",
       "history": [
         {
           "at": "2026-12-26T14:52Z",
@@ -281648,9 +281648,19 @@
           "at": "2026-12-26T14:58Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: 14:58Z 26 Dec: Chrome tab (9222) on discovery.nationalarchives.gov.uk/details/r/C18307006 shows 'Service Unavailable - The National Archives'; home page also 503. No wording copied."
+        },
+        {
+          "at": "2026-12-26T14:58Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: TNA Discovery down (503 Service Unavailable in ordinary Chrome tab at 14:58Z 26 Dec, page C18307006 and home page). Retry the read at 08:00Z 27 Dec; brief says wait for next morning, only the recording waits on it."
+        },
+        {
+          "at": "2026-12-26T14:58Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-27T08:00:00Z"
         }
       ],
-      "remaining_action": "Retry Discovery AIR 81/21461 tomorrow morning; site 503",
+      "remaining_action": "Reopen at 08:00Z 27 Dec, open AIR 81/21461 in Chrome, copy rank/date/aircraft/place into ww2 025 SOURCES.md, open ww2 PR",
       "due": "2026-12-29T12:00:00Z",
       "for": "claudecode",
       "kind": "facts",
@@ -281670,7 +281680,13 @@
       },
       "taskKeys": [
         "WW2:025"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "TNA Discovery down (503 Service Unavailable in ordinary Chrome tab at 14:58Z 26 Dec, page C18307006 and home page). Retry the read at 08:00Z 27 Dec; brief says wait for next morning, only the recording waits on it.",
+        "check_at": "2026-12-27T08:00:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J7103",
