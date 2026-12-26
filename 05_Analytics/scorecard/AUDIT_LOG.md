@@ -312,3 +312,19 @@ Ben, 20 Dec: *"What's this do to the score system"*. This is a note, not a chang
 - **A lead, not a test:** that forecast's list found *Why America's Best WWII Carriers Had Wooden Decks*, 108,509 views in five days from a channel with 217 subscribers (read 25 Dec 08:04Z). It is next door to our planned film 029, escort carriers. To score once vidIQ renews on 30 December (`J6542`).
 - **Change:** none to `scorecard.py`. No dated film's verdict flipped.
 - **Next (Mon 28 Dec):** Liberty Ships at 48 h, Dambusters at 7 days, the sleep film's test result. vidIQ checks return on 30 December.
+
+## 26 Dec 2026: what each score is judged on (note, no change to either score)
+
+Ben asked whether the film score can be checked quickly against clicks and watch length. From the next audit, each score is read against the thing it can affect:
+
+- **Topic, title and thumbnail:** showings and click rate. No reading under 100 showings; a fair one needs about 1,000. Recent films had 50 to 105 in their first 48 hours.
+- **The film:** share still watching at 1:00 and 10:00, and average share viewed. No reading under about 100 views. Views and clicks do not judge it.
+- **So far (22 Dec curves, 69 to 129 viewers each):**
+
+  | Film | Film score | At 1:00 | At 10:00 |
+  |---|---|---|---|
+  | Higgins | 9 | 91% | 68% |
+  | Stuka | 8 | 72% | 49% |
+  | Mosquito | 6 | 80% | 68% |
+
+  The best mark held best at 1:00, but the lowest mark beat the middle one. The film checks were drawn partly from these three films, so this is not a test. Liberty Ships is the first fair one.
