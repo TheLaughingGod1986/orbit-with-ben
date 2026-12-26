@@ -271461,6 +271461,11 @@
           "at": "2026-12-26T17:20Z",
           "by": "relay",
           "what": "condition verification queued: J7146"
+        },
+        {
+          "at": "2026-12-26T17:22Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-26T17:50:00Z"
         }
       ],
       "remaining_action": "Once K3N5lNolnPs is Public (Sat 26 Dec 17:00Z), run buffer-mirror.ts link-post --channel ww2 --long K3N5lNolnPs --caption-file /Users/benjaminoats/YouTube/ww2/02_Video-Projects/012_Liberty-Ships-Built-In-Four-Days/11_Upload-Package/FACEBOOK_LINK_POST_v01.txt --at 2026-12-26T18:00:00Z (--dry-run then live), read back from Buffer, and commit social/ww2/BUFFER_POSTS.json",
@@ -271494,9 +271499,11 @@
       ],
       "hold": {
         "type": "public",
-        "condition": "K3N5lNolnPs is Private (scheduled 2026-12-26T17:00:00Z); buffer-mirror.ts link-post enforces long.privacyStatus === 'public' (and reconcileEntry withdraws any pending link post whose parent is not public). Caption FACEBOOK_LINK_POST_v01.txt is merged on ww2 main (PR #614, 5ae81ee) and passed all caption checks + Buffer WW2 auth (org 6b102449bf9362181366e7c9, Page Field Order History 6b1025bd8541f09ecb1ce711).",
-        "check_at": "2026-12-26T18:20:54+00:00",
-        "recheck_task": "J7146"
+        "condition": "MET (J7146, 17:2xZ 26 Dec): Data API videos.list reads K3N5lNolnPs privacyStatus=public, publishedAt 2026-12-26T17:00:01Z, publishAt null, uploadStatus processed, channel UCu94mInMFosxu3W0H6jlI6Q (Field Order History); oEmbed 200 with live title. No link post recorded yet in BUFFER_POSTS.json. Caption still on ww2 main (PR #614). Chief: reopen J6980 now so the 18:00Z Buffer link post runs: python3 scripts/jobs.py reopen J6980 --agent claude --reason 'J7146: K3N5lNolnPs Public since 17:00:01Z' --git (if after 18:00Z, use a fresh --at a few minutes ahead).",
+        "check_at": "2026-12-26T17:50:00Z",
+        "last_recheck": "J7146",
+        "checked_at": "2026-12-26T17:22:32+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
