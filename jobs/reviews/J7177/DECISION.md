@@ -22,4 +22,4 @@ Preserve original files, source provenance/credits, v06b plan, both WAVs, downst
 
 ## Evidence and limits
 
-Viewed the producer's Simpson variant sheet, F07 before/after composite, and full-size F05 corrected frame under /Users/benjaminoats/_desk/J7177/evidence. Those support the scope choices; no audio listening or moving-video perception is claimed. Session capability record is empty. This is not J5669's final media review. No media changed, no spend and no generation occurred during this review. Scratch offload was already running; no duplicate was started.
+Viewed the producer's Simpson variant sheet, F07 before/after composite, and full-size F05 corrected frame under ~/_desk/J7177/evidence. Those support the scope choices; no audio listening or moving-video perception is claimed. Session capability record is empty. This is not J5669's final media review. No media changed, no spend and no generation occurred during this review. Scratch offload was already running; no duplicate was started.
