@@ -285262,24 +285262,29 @@
           "at": "2026-12-26T22:43Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T22:44Z",
+          "by": "macbook-2",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "Re-running Neon High film check with bounded read_file budget, then running Carbon High full suite",
+      "remaining_action": "checking agy version, models, and selecting benchmark films",
       "due": "2026-12-29T20:00:00Z",
       "kind": "review",
       "plain": "Trying Google's two newest Gemini models against the one we use now, to see which spots the most mistakes and which costs the least of our weekly allowance",
       "progress": {
-        "step": 4,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-26T22:33Z",
+        "at": "2026-12-26T22:44Z",
         "by": "macbook-2",
         "plan": [
-          "Check agy version and model IDs",
-          "Pick fact-check and film-check cases",
-          "Run Neon High probe, fact and film checks",
-          "Run Carbon High probe, fact and film checks",
-          "Run Helium High probe, fact and film checks",
-          "Score results, write report and open PR"
+          "Check agy version and pick benchmarks",
+          "Run capability probes",
+          "Run fact-check benchmark",
+          "Run finished-film benchmark",
+          "Write report and open PR",
+          "Finish job and post thread report"
         ]
       }
     },
