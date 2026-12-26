@@ -280759,13 +280759,13 @@
       "stage": "script",
       "after": "J7093",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-26T10:29Z",
-      "eta": "2026-12-26T10:59Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T09:46Z",
-      "result": "",
+      "result": "parked for Chief: 10th consecutive MacBook Gemini claim on J7094 in 35 min. Brief requires Claude Code, not Gemini ('the writer never checks its own lines'; Gemini wrote NARRATION_v01/v02/v03 on ww2 PR #638). MacBook claude is paused until 2026-12-26T11:00:49Z, so macbook_worker.py falls through pick_agent() to Gemini on every claim, and releasing back to open immediately loops on macbook/macbook-2 before Mini claudecode can claim. Blocked (matching J7092 precedent) to stop the spin loop; reopen with mini_only=true for Mini claudecode (free now) or reopen after 2026-12-26T11:01Z when MacBook Claude Code unpauses.",
       "history": [
         {
           "at": "2026-12-26T09:46Z",
@@ -280866,6 +280866,11 @@
           "at": "2026-12-26T10:29Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T10:32Z",
+          "by": "macbook",
+          "what": "blocked: parked for Chief: 10th consecutive MacBook Gemini claim on J7094 in 35 min. Brief requires Claude Code, not Gemini ('the writer never checks its own lines'; Gemini wrote NARRATION_v01/v02/v03 on ww2 PR #638). MacBook claude is paused until 2026-12-26T11:00:49Z, so macbook_worker.py falls through pick_agent() to Gemini on every claim, and releasing back to open immediately loops on macbook/macbook-2 before Mini claudecode can claim. Blocked (matching J7092 precedent) to stop the spin loop; reopen with mini_only=true for Mini claudecode (free now) or reopen after 2026-12-26T11:01Z when MacBook Claude Code unpauses."
         }
       ],
       "remaining_action": "Check only the changed lines and give each a verdict",
