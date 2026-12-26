@@ -283314,19 +283314,30 @@
           "at": "2026-12-26T17:11Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T17:13Z",
+          "by": "macbook-2",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "Gather, check and list the pictures",
+      "remaining_action": "Creating branch and NAS harvest_v01 workspace",
       "due": "2026-12-29T20:00:00Z",
       "kind": "assembly",
       "plain": "Collect the real wartime pictures for the Hawker Typhoon film",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-26T17:10Z",
+        "step": 1,
+        "of": 6,
+        "at": "2026-12-26T17:13Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Map script to shots",
+          "Resolve archive metadata",
+          "Download verified photos slowly",
+          "Draw code diagrams",
+          "Eye-check and contact sheets",
+          "Write manifest, PR and review job"
+        ]
       }
     },
     {
