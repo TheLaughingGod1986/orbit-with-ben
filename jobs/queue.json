@@ -285936,19 +285936,33 @@
           "at": "2026-12-26T20:33Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T20:34Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7164 as gemini (chart fallback, codex out of credit until 22:06Z); inspecting J7154 and v01 assets."
         }
       ],
-      "remaining_action": "WW2 024 P-39: rebuild diagrams_v02 (+ M1 ALSIB map) and ARCHIVE_HARVEST_v02.json per J7154 review",
+      "remaining_action": "Reading J7154 review, v01 diagrams/scripts, and archive harvest manifests",
       "kind": "chart",
       "plain": "Rebuild the five P-39 code diagrams, add the ALSIB route map, and update the picture manifest after review J7154.",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-26T20:33Z",
+        "of": 5,
+        "at": "2026-12-26T20:34Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J7154 review and v01 diagrams/manifests",
+          "Rebuild diagrams_v02 (D1-D5 + M1) and sheet on NAS",
+          "Visual QA all diagrams at full-res and small scale",
+          "Write harvest_v02, diagram manifest and provenance",
+          "Open ww2 PR, queue non-maker review and report"
+        ],
+        "note": "Claimed J7164 as gemini (chart fallback, codex out of credit until 22:06Z); inspecting J7154 and v01 assets."
+      },
+      "taskKeys": [
+        "WW2:024"
+      ]
     }
   ],
   "focus": [
