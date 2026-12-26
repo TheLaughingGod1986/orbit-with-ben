@@ -1027,7 +1027,7 @@ def add_field_order(board: dict) -> None:
     try:
         source = wt() / "channels/ww2/05_Analytics/board.json"
         board["fieldOrder"] = json.loads(source.read_text()) if source.is_file() else {
-            "name": "Field Order History", "through": None, "deadline": "2027-02-01",
+            "name": "Field Order History", "through": None, "deadline": "no date set",
             "targets": [], "films": [], "note": "Analytics will start after channel creation and the read-only sign-in."}
     except (OSError, ValueError):
         board["fieldOrder"] = {"name": "Field Order History", "targets": [], "films": [],

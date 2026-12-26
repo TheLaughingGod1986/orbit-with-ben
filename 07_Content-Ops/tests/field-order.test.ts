@@ -27,7 +27,7 @@ describe('Field Order History learning loop',()=>{
  });
  it('uses strict triggers and seven complete days for forecasts',()=>{
   expect(triggers(1000,2,25)).toEqual([]);expect(triggers(1001,3,25)).toEqual([]);
-  const r=buildFieldOrder(fixture(),studio());expect(r.targets[0].eta).toBe('2027-02-15');
+  const r=buildFieldOrder(fixture(),studio());expect(r.targets[0].eta).toBe('2026-12-27');
   expect(projection('2026-11-17',100,1000,0)).toBeNull();
   expect(projection('2026-11-17',1000,1000,0)).toBe('2026-11-17');
  });
@@ -190,6 +190,8 @@ describe('Queue and import integration with disk fixtures',()=>{
  it('does not forecast watch hours from private or unlisted channel watch time',()=>{
   const d=fixture();d.channel.publicLongDaily={'2026-11-17':60};
   const r=buildFieldOrder(d,null);
-  expect(r.targets[1].eta).toBe(projection(d.through,200,4000,1/7));
+  expect(r.targets[1].eta).toBe(projection(d.through,200,3000,1/7));
+  expect(r.targets.map(t=>[t.name,t.target])).toEqual([['Subscribers',500],['Public watch hours (estimate)',3000]]);
+  expect(r.deadline).toBe('no date set');
  });
 });
