@@ -1,5 +1,5 @@
 {
-  "next_id": 7147,
+  "next_id": 7148,
   "jobs": [
     {
       "id": "J0886",
@@ -283936,6 +283936,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7147",
+      "title": "WW2 025 Hawker Typhoon: independent picture review of the archive harvest and code diagrams (PR #660)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent picture review of the WW2:025 (Hawker Typhoon tail failures) archive harvest v01: ww2 PR #660 (branch macbook/J7132). Gathered by macbook-2 (Gemini) in J7132, so macbook-2 and Gemini must not review it (Claude, Claude Code, or Codex reviews independently).\n\nRead 03_Picture/ARCHIVE_HARVEST_v01.json, HARVEST_v01_EYECHECK.md and SHOTLIST_v01.md against 01_Script/NARRATION_v04.txt. Media on the NAS: studio-live/ww2/02_Video-Projects/025_Hawker-Typhoon-Tail-Failures/03_Picture/harvest_v01/ (archive/ 44 JPGs, meta/ 44 JSONs, contact_sheets/ 5 sheets, diagrams_v01/ 6 PNGs).\n\n1. Every KEEP (33) and SPARE (11): does the picture show what its matched line says (same aircraft type and mark: car-door cockpit for 1942-43 beats vs clear bubble canopy / Tempest V for 1944; no other pilot or aircraft standing in for Kilpatrick, Lucas, Seth-Smith, or DN510 without an explicit label)? Rights per ww2 studio/RULES.md rule 5 (UK Crown-copyright-expired IWM official collections only; zero FRE/Freeman, HU, agency, or uncleared museum photos). No wartime insignia as a feature; check corner IWM/negative crop notes.\n2. The 6 code diagrams in diagrams_v01/: real shapes (Hawker Typhoon Mk IB profile, Natural Earth 10m maps), labels of four words or fewer, no internal numbers or job IDs, no collisions or orphaned arrows, nothing a photo already shows.\n3. The 8 documented gap groups: is anything marked \"no honest picture\" actually covered by a file in the pool or in the 15-item ARCHIVE_PROVENANCE.md reserve?\n4. Write the verdict per item (KEEP / SPARE / REJECT, with reason) in a review note on a new ww2 PR. Do not build the cut. GBP 0.\n",
+      "ref": "ww2 PR #660",
+      "film": "025",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook-2",
+      "created_at": "2026-12-26T17:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T17:30Z",
+          "by": "macbook-2",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independent picture review of WW2 025 archive harvest v01 and 6 code diagrams",
+      "kind": "review",
+      "plain": "Checking the gathered photos and diagrams for the Hawker Typhoon film"
     }
   ],
   "focus": [
