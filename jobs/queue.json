@@ -279927,13 +279927,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-26T09:00Z",
-      "eta": "2026-12-26T11:00Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-26T09:00Z",
-      "result": "",
+      "result": "J7067 date hold MET (09:00 London 26 Dec passed, checked 09:01Z); wait --type date --release-at-time --check-at 09:03Z --recheck J7085 accepted (release auto, commit 4c7770048e). No Chief step needed.",
       "history": [
         {
           "at": "2026-12-26T09:00Z",
@@ -279969,6 +279969,11 @@
           "at": "2026-12-26T09:01Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: Start time passed; daily comment job set to release itself at 09:03Z"
+        },
+        {
+          "at": "2026-12-26T09:01Z",
+          "by": "claudecode",
+          "what": "done: J7067 date hold MET (09:00 London 26 Dec passed, checked 09:01Z); wait --type date --release-at-time --check-at 09:03Z --recheck J7085 accepted (release auto, commit 4c7770048e). No Chief step needed."
         }
       ],
       "remaining_action": "Release the daily comment job now its start time has passed",
