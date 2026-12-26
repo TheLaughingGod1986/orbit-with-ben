@@ -281655,19 +281655,29 @@
           "at": "2026-12-26T14:54Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T14:55Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Mark the four chosen thumbnails, 2 points each",
+      "remaining_action": "Read THUMBS_TITLES docs, opening scripts, and verify NAS thumb files",
       "due": "2026-12-27T18:00:00Z",
       "kind": "review",
       "plain": "Mark the thumbnails chosen for the next four films",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-26T14:54Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-26T14:55Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read briefs and verify hashes",
+          "Inspect 028 and 026 thumbs",
+          "Inspect 024 and 025 thumbs",
+          "Write review and open PR",
+          "Finish job and post thread"
+        ]
       }
     },
     {
