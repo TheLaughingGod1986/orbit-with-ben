@@ -1656,7 +1656,11 @@ assert.equal(t.agentReason("Chief inbox delivered but not progressed within the 
 assert(!t.agentReason("Waiting (J2829 probe)").includes("J2829"));
 
 // Third-channel analytics never turn missing reads into zero progress.
-assert(t.fieldOrderCard({fieldOrder:{name:'Field Order History',targets:[],films:[]}}).includes('pending / 1,000'));
+{ // The goal is the first partner step and has no date (Ben, 26 Dec 2026).
+  const card = t.fieldOrderCard({fieldOrder:{name:'Field Order History',targets:[],films:[]}});
+  for (const words of ['pending / 500', 'pending / 3,000', 'no date set']) assert(card.includes(words), words);
+  assert(!card.includes('2027-02-01'));
+}
 const fieldHtml=t.fieldOrderCard({fieldOrder:{through:'2026-11-17',targets:[{name:'Subscribers',current:50,target:1000,eta:null}],films:[{title:'<unsafe>',window:'48h',ctr:2,medianCtr:3,viewed:20,medianViewed:30,flags:['Tighten opening']} ]}});
 assert(fieldHtml.includes('&lt;unsafe&gt;'));
 assert(fieldHtml.includes('median 3'));
@@ -1925,9 +1929,9 @@ console.log('score tab ok');
   const topics = t.renderTab('topics', tb, NOW);
   assert(topics.includes('data-tv="score"') && topics.includes('data-tv="market"') && topics.includes('<h1>Score</h1>'), 'Topics opens on Score with a Market switch');
   const home = t.overview(tb, NOW);
-  assert(!home.includes('overview-p24-stats') && !home.includes('pending / 1,000'), 'Home drops Studio totals and the monetisation card');
+  assert(!home.includes('overview-p24-stats') && !home.includes('pending / 500'), 'Home drops Studio totals and the monetisation card');
   assert(t.renderTab('agents', tb, NOW).includes('overview-p24-stats'), 'Studio totals sit on Agents');
-  assert(t.channelsPage(tb).includes('pending / 1,000'), 'the monetisation card sits on Channels');
+  assert(t.channelsPage(tb).includes('pending / 500'), 'the monetisation card sits on Channels');
 }
 console.log('simpler board ok');
 

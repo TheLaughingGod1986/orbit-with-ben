@@ -67,7 +67,11 @@ class PlanBoardTest(unittest.TestCase):
         self.assertEqual(len(ww2["steps"]), 11)
         self.assertEqual([s["id"] for s in ww2["steps"]][:3], ["study", "p1-mosquito", "p1-stuka"])
         self.assertEqual(ww2["baseline"]["best"], "Best long so far: 88 views")
-        self.assertTrue(ww2["decisions"][0]["text"].startswith("Yes to part two") or ww2["decisions"][0]["text"].startswith('"Remember'))
+        # Newest first: the new goal (Ben, 26 Dec 2026), and his 16 Dec decisions still listed under it.
+        said = [d["text"] for d in ww2["decisions"]]
+        self.assertTrue(said[0].startswith("Yes to a new goal: 500 subscribers and 3,000 watch hours"))
+        self.assertTrue(any(t.startswith("Yes to part two") for t in said))
+        self.assertTrue(any(t.startswith('"Remember') for t in said))
         hos = block["plans"][3]
         self.assertEqual(hos["id"], "hos-search-2027-01")
         self.assertEqual(hos["channel"], "hos")

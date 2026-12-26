@@ -64,6 +64,10 @@ export function median(values: (number|null)[]) {
 export function triggers(impressions:number|null,ctr:number|null,viewed:number|null) {
   return [...(impressions!=null && impressions>1000 && ctr!=null && ctr<3 ? ['Change thumbnail first, then title; Chief reviews before any change.'] : []),...(viewed!=null && viewed<25 ? ["Tighten the next script's first two minutes."] : [])];
 }
+// The goal (Ben, 26 Dec 2026): YouTube's first partner step, 500 subscribers and 3,000 public watch hours in a year.
+// It has no date. It replaced the 1 February 2027 line (1,000 subscribers and 4,000 hours), which was out of reach.
+export const GOAL = { subscribers: 500, watchHours: 3000 } as const;
+export const NO_DATE = 'no date set';
 export function projection(date:string, current:number|null, target:number, perDay:number|null) {
   if(current==null) return null;
   if(current>=target) return date;
@@ -109,10 +113,10 @@ export function buildFieldOrder(d:Detail, studio:StudioRead|null) {
   const subCurrent=studioSubs ?? d.subscribers, hourCurrent=studioHours ?? estimate;
   const subFrom=studioSubs!=null ? {asOf:totalsAt, source:'Studio'} : {asOf:d.takenAt ?? null, source:'YouTube API'};
   const hourFrom=studioHours!=null ? {asOf:totalsAt, source:'Studio, all watch time'} : {asOf:`data through ${d.through}`, source:'API estimate'};
-  const targets=[{name:'Subscribers',current:subCurrent,target:1000,eta:projection(subBase,subCurrent,1000,subPace),...subFrom},
-    ...[4000,8000].map(target=>({name:'Public watch hours (estimate)',current:hourCurrent,target,eta:projection(hourBase,hourCurrent,target,hourPace),...hourFrom}))];
-  return {name:'Field Order History',through:d.through,deadline:'2027-02-01',targets,eligibleWatchHours:hours,studioReadAt:own?.eligibleWatchHoursReadAt??own?.readAt??null,estimatedPublicLongHours:estimate,
-    note:'Watch-hour forecasts are estimates, not YPP eligibility. Rolling 365-day hours can expire. February 1 is the studio planning line; confirm current policy before applying.',
+  const targets=[{name:'Subscribers',current:subCurrent,target:GOAL.subscribers,eta:projection(subBase,subCurrent,GOAL.subscribers,subPace),...subFrom},
+    {name:'Public watch hours (estimate)',current:hourCurrent,target:GOAL.watchHours,eta:projection(hourBase,hourCurrent,GOAL.watchHours,hourPace),...hourFrom}];
+  return {name:'Field Order History',through:d.through,deadline:NO_DATE,targets,eligibleWatchHours:hours,studioReadAt:own?.eligibleWatchHoursReadAt??own?.readAt??null,estimatedPublicLongHours:estimate,
+    note:'Watch-hour forecasts are estimates, not YPP eligibility. Rolling 365-day hours can expire. The goal is the first partner step (memberships and tips, no ads); ads need 1,000 subscribers and, from 1 February 2027, 8,000 hours. Confirm current policy before applying.',
     films,countries:d.channel.countries,ageGroups:d.channel.ageGroups,whenViewers:own?.whenViewers??null,whenViewersTimezone:own?.whenViewersTimezone??null,studioMissing:own?.missing??{},failures:d.failures};
 }
 export function renderReads(report:ReturnType<typeof buildFieldOrder>) {
