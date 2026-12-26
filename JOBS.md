@@ -119,7 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7149 | mini | blocked | claudecode | – | 026 picture · review · WW2 026 captured Zero: independent picture review of the archive harvest and code diagrams | ww2 PR #664 |
 | J7150 | any | blocked | macbook-2 | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J7151 | mini | open | – | – | review · Verify condition for J6980 |  |
+| J7151 | mini | claimed | claudecode | 2026-12-26T20:36Z | review · Verify condition for J6980 |  |
 
 Recently finished:
 
