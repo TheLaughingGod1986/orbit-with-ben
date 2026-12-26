@@ -280612,19 +280612,29 @@
           "at": "2026-12-26T10:24Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): pin to gemini reopened: out of usage, credit or signed out (its last run ended: \"error: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 45h12m17s.\"); out since 2026-12-24T22:03:09Z; next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-26T10:24Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check only the changed lines and give each a verdict",
+      "remaining_action": "Inspecting PR 630 diff, prior claims check, and morning marks",
       "due": "2026-12-29T12:00:00Z",
       "kind": "facts",
       "plain": "Check the changed lines in the P-39 script against their sources",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2026-12-26T10:24Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR 630 diff and prior reviews",
+          "Verify sources behind changed lines",
+          "Confirm CLAIMS_CHECK_v01 dispositions",
+          "Write CLAIMS_CHECK_v05_changed_lines.md",
+          "Push branch, open PR, and post report"
+        ]
       },
       "rerouted_from": {
         "needs": "mini",
