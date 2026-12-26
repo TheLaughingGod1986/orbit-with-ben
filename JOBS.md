@@ -119,7 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7152 | macbook | claimed | macbook-2 | 2026-12-26T20:28Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
 | J7153 | mini | blocked | claudecode | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J7154 | mini | blocked | claudecode | – | 024 picture · review · WW2 024 P-39: independent picture review of the archive harvest and code diagrams (PR #665) |  |
-| J7156 | mini | claimed | claudecode | 2026-12-26T22:34Z | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
+| J7156 | mini | blocked | claudecode | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J7157 | any | claimed | gemini | 2026-12-26T21:36Z | 026 picture · for gemini · review · WW2 026 captured Zero: non-maker visual sign-off on diagrams_v02 | ww2 PR #667 |
 
 Recently finished:
