@@ -280236,21 +280236,33 @@
           "at": "2026-12-26T09:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T09:51Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Write draft v04 with the marked lines fixed",
+      "remaining_action": "Reading the marks and facts check",
       "due": "2026-12-27T20:00:00Z",
       "for": "claudecode",
       "kind": "script",
       "plain": "Fix the lines the fact-checker marked in the captured Zero script",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-26T09:51Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read marks + facts check",
+          "Write NARRATION_v04",
+          "Update SCRIPT.md + SOURCES.md",
+          "Push to PR 628 + finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:026"
+      ]
     },
     {
       "id": "J7090",
