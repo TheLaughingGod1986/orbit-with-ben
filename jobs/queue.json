@@ -285120,24 +285120,28 @@
           "at": "2026-12-26T21:30Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-26T21:30Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Benchmarking gemini-4-carbon-high (probe + 3a fact check + 3b film check + /usage)",
+      "remaining_action": "Selecting test cases and checking initial /usage",
       "due": "2026-12-29T20:00:00Z",
       "kind": "review",
       "plain": "Trying Google's two newest Gemini models against the one we use now, to see which spots the most mistakes and which costs the least of our weekly allowance",
       "progress": {
-        "step": 4,
-        "of": 6,
-        "at": "2026-12-26T21:20Z",
-        "by": "macbook",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-26T21:30Z",
+        "by": "macbook-2",
         "plan": [
-          "Check agy & models",
-          "Pick test cases",
-          "Run Neon High",
-          "Run Carbon High",
-          "Run Helium High",
-          "Write report & PR"
+          "Version, models and test-case selection",
+          "Capability probes (Neon, Carbon, Helium)",
+          "Fact-check benchmark (3 models)",
+          "Finished-film check benchmark (3 models)",
+          "Score, write report, PR and thread post"
         ]
       }
     },
