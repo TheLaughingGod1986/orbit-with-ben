@@ -282217,16 +282217,21 @@
           "at": "2026-12-26T16:45Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Rows 25-33 checked (KEEP 25,27,29-33; SPARE 26,28). Archive KEEP covers 26/69 paragraphs so far; coverage.py written for the final count."
+        },
+        {
+          "at": "2026-12-26T16:56Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Rows 25-38 eye-checked (KEEP 25,27,29-33,35,36; 34 DROP dup). KEEP covers 31/69 paragraphs (45%) with 20 rows still to come."
         }
       ],
-      "remaining_action": "waiting for download rows 34-59, then eye-check them",
+      "remaining_action": "finish download rows 39-59, eye-check them, coverage, PR, review job",
       "due": "2026-12-30T12:00:00Z",
       "kind": "assembly",
       "plain": "Gather the photographs and diagrams for the captured Zero film",
       "progress": {
         "step": 0,
         "of": 5,
-        "at": "2026-12-26T16:45Z",
+        "at": "2026-12-26T16:56Z",
         "by": "claudecode",
         "plan": [
           "Finish slow download (rows 34-59)",
@@ -282235,7 +282240,7 @@
           "Pull request with manifest",
           "Queue independent picture review"
         ],
-        "note": "Rows 25-33 checked (KEEP 25,27,29-33; SPARE 26,28). Archive KEEP covers 26/69 paragraphs so far; coverage.py written for"
+        "note": "Rows 25-38 eye-checked (KEEP 25,27,29-33,35,36; 34 DROP dup). KEEP covers 31/69 paragraphs (45%) with 20 rows still to c"
       },
       "taskKeys": [
         "WW2:026"
