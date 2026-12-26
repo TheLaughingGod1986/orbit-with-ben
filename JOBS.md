@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7056 | cloud | open (after J7090) | – | – | 026 script · for claude · review · WW2 026 captured Japanese Zero: Chief's stranger read and script mark |  |
 | J7060 | cloud | open (after J7092) | – | – | 024 script · for claude · review · WW2 024 P-39: Chief's stranger read and script mark |  |
 | J7086 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7087 | mini | open | – | – | 028 script · for claudecode · script · WW2 028 B-17 ball turret: script draft v04 from the facts check |  |
+| J7087 | mini | claimed | claudecode | 2026-12-26T10:32Z | 028 script · for claudecode · script · WW2 028 B-17 ball turret: script draft v04 from the facts check |  |
 | J7088 | mini | open (after J7087) | – | – | 028 script · for gemini · facts · WW2 028 B-17 ball turret: facts check of the changed lines in v04 |  |
 | J7089 | mini | open | – | – | 026 script · for claudecode · script · WW2 026 captured Japanese Zero: script draft v04 from the facts check |  |
 | J7090 | mini | open (after J7089) | – | – | 026 script · for gemini · facts · WW2 026 captured Japanese Zero: facts check of the changed lines in v04 |  |
