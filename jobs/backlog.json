@@ -53,7 +53,8 @@
     {
       "key": "owb-weekly-audit",
       "repo": "owb",
-      "needs": "any",
+      "needs": "mini",
+      "mini_only": true,
       "kind": "review",
       "eta": 120,
       "every_h": 168,
@@ -76,7 +77,8 @@
     {
       "key": "hos-weekly-audit",
       "repo": "hos",
-      "needs": "any",
+      "needs": "mini",
+      "mini_only": true,
       "kind": "review",
       "eta": 120,
       "every_h": 168,
