@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7152 | macbook | claimed | macbook-2 | 2026-12-26T22:30Z | review · Gemini models: compare Carbon and Helium with Neon on our own checks |  |
-| J7173 | mini | open | – | – | 024 picture · review · WW2 024 P-39: non-maker visual sign-off on D4_zeros_above v02b (per J7172) | ww2 PR #687 |
+| J7173 | mini | claimed | claudecode | 2026-12-26T23:32Z | 024 picture · review · WW2 024 P-39: non-maker visual sign-off on D4_zeros_above v02b (per J7172) | ww2 PR #687 |
 | J7174 | any | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
