@@ -282577,13 +282577,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 10,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-26T15:49Z",
-      "eta": "2026-12-26T15:59Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T15:46Z",
-      "result": "",
+      "result": "LOCKED (2/2 PASS): verified NARRATION_v06.txt (sha256 d2cda2463b7f80bb9784f07fc5b88fde9cc7799e7985dbdb22c55f09b5153aee) differs from v05 in only 2 paragraphs (P51 and P69). P51 PASS (exact J7100 fix). P69 PASS (Stuka automatic pull-out verified vs 018 SOURCES.md R1/R4/R10/C07, CLAIMS_CHECK_v01.md, NARRATION_v03.txt, and live HTTP 200 R10 luftarchiv.de/bordgerate/sturz.htm; 31 words, ~11.6-14.3s <= 15s, follows naturally from Bill Thies's last words). Wrote CLAIMS_CHECK_v06_final.md with LOCKED on line 1; script untouched. Opened ww2-channel PR #656 (macbook/J7118 -> main). GBP 0.",
       "history": [
         {
           "at": "2026-12-26T15:46Z",
@@ -282609,6 +282609,11 @@
           "at": "2026-12-26T15:50Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-26T15:51Z",
+          "by": "macbook-2",
+          "what": "done: LOCKED (2/2 PASS): verified NARRATION_v06.txt (sha256 d2cda2463b7f80bb9784f07fc5b88fde9cc7799e7985dbdb22c55f09b5153aee) differs from v05 in only 2 paragraphs (P51 and P69). P51 PASS (exact J7100 fix). P69 PASS (Stuka automatic pull-out verified vs 018 SOURCES.md R1/R4/R10/C07, CLAIMS_CHECK_v01.md, NARRATION_v03.txt, and live HTTP 200 R10 luftarchiv.de/bordgerate/sturz.htm; 31 words, ~11.6-14.3s <= 15s, follows naturally from Bill Thies's last words). Wrote CLAIMS_CHECK_v06_final.md with LOCKED on line 1; script untouched. Opened ww2-channel PR #656 (macbook/J7118 -> main). GBP 0."
         }
       ],
       "remaining_action": "Write CLAIMS_CHECK_v06_final.md (LOCKED), push macbook/J7118, and open WW2 PR",
