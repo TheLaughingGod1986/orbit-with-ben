@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7167 | mini | open (after J7166) | – | – | 013 upload · for claudecode · studio · WW2 013 Ghost Army: set thumbnail v04 on the scheduled film |  |
 | J7168 | macbook | claimed | macbook-2 | 2026-12-26T21:48Z | assembly · Thumbnail checker: draw YouTube's time label on every preview sheet |  |
 | J7169 | mini | blocked | claudecode | – | 024 picture · for claudecode · review · `mini-claude-opus-5-5` · WW2 024 P-39: non-maker visual sign-off on diagrams_v02 and ARCHIVE_HARVEST_v02 | ww2 PR #679 |
+| J7170 | mini | open | – | – | WW2:028 thumbs · thumb · WW2 028, 026 and 024: rebuild chosen thumbnails v02 with top band clear of time label | J7166 / ww2 PR #682 |
 
 Recently finished:
 

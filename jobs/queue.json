@@ -1,5 +1,5 @@
 {
-  "next_id": 7170,
+  "next_id": 7171,
   "jobs": [
     {
       "id": "J0886",
@@ -286405,6 +286405,35 @@
       ],
       "for": "claudecode",
       "model": "mini-claude-opus-5-5"
+    },
+    {
+      "id": "J7170",
+      "title": "WW2 028, 026 and 024: rebuild chosen thumbnails v02 with top band clear of time label",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J7166 (gemini, Acting Chief, ww2 PR #682) drew YouTube's bottom-right 18:56 time label (25% width x 20% height) on the January four chosen thumbnails and found three of the four have centered bottom-band text covered by the badge at both 168x94 and 320x180:\n- WW2:028 (028_J7040_A_v01.png, MAN INSIDE): E covered -> reads \"MAN INSID\" (86 px overlap).\n- WW2:026 (026_J7041_A_v01.png, UPSIDE DOWN): right half of W and all of N covered -> reads \"UPSIDE DOV\" (154 px overlap).\n- WW2:024 (024_J7057_A_v01.png, 37MM CANNON): ON covered -> reads \"37MM CANN\" (184 px overlap).\n(WW2:025 HE LIVED passed with +274 px clearance; do not rebuild 025.)\n\nRebuild v02 beside v01 on the NAS (never overwrite v01) for 028, 026 and 024, using the same archive photographs and the same words, moving the dark band across the TOP (matching WW2 013 v04 / 022 Yamato / 019 P-38) so zero letters and zero key subject elements sit in the bottom-right quarter-width x fifth-height badge zone:\n- WW2:028 (028_J7040_A_v02.png): MAN INSIDE across top band; keep full B-17 silhouette, hanging ball turret, and yellow arrow intact; bottom-right stays empty sky.\n- WW2:026 (026_J7041_A_v02.png): UPSIDE DOWN across top band (top ~20% is hillside above the aircraft); also crop out the narrow white right-edge scan margin noted in J7103.\n- WW2:024 (024_J7057_A_v02.png): 37MM CANNON across top band; keep fighter nose, spinning prop, 37mm cannon muzzle, cockpit and crewman intact; re-anchor the yellow arrow cleanly below the top band pointing at the cannon barrel.\n\nFor each film build a v01-vs-v02 time-label check sheet at 168x94 and 320x180 (exact J7165 18:56 badge). One ww2 PR with builder, manifest and hashes (no media in git). Do not touch YouTube. GBP 0.\n",
+      "ref": "J7166 / ww2 PR #682",
+      "film": "WW2:028",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-26T21:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-26T21:04Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 028, 026 and 024: rebuild chosen thumbnails v02 with top band clear of time label",
+      "due": "2027-01-05T00:00:00Z",
+      "kind": "thumb"
     }
   ],
   "focus": [
