@@ -289276,16 +289276,21 @@
           "at": "2026-12-27T02:09Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Reconstructed all 17 rows from roots_r2.json, J5926 state/lane receipts, J5984 verification, mini-cleanup-archive.out (obj#5/obj#6), and identified com.local.archive-miniwork-scratch (~/bin/archive_miniwork_scratch.py) as the active untarred-hash remover of ~/_desk/J####* (>7d) and /Volumes/MiniWork/scratch/* (>3d)"
+        },
+        {
+          "at": "2026-12-27T02:12Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Completed bounded read-only NAS verification inside 01:00-06:00 UTC: verified 2026-12-15 J5926 destinations (4 moved sums + 2 file-only payloads/sidecars + 6 partials), 2026-12-13 nas_offload copies (3 MiniWork/scratch roots), and 16 targeted archive_miniwork_scratch.py .tar archives on /Volumes/nas-staging including J3532.tar (2.32 GB) and J5926.tar (sweep.py sha match)"
         }
       ],
-      "remaining_action": "Verifying exact local receipts and performing bounded read-only checks on specific recorded NAS archives",
+      "remaining_action": "Drafting 17-row reconciliation report, structured JSON evidence, remaining blockers, and Chief dispositions",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks what happened to missing working copies and whether their archives can be proved",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-27T02:09Z",
+        "at": "2026-12-27T02:12Z",
         "by": "gemini",
         "plan": [
           "Read PR1354, J6472 & predecessor findings",
@@ -289294,7 +289299,7 @@
           "Draft reconciliation report, table & dispositions",
           "Privacy-review, commit in clean worktree & hand off"
         ],
-        "note": "Reconstructed all 17 rows from roots_r2.json, J5926 state/lane receipts, J5984 verification, mini-cleanup-archive.out (o"
+        "note": "Completed bounded read-only NAS verification inside 01:00-06:00 UTC: verified 2026-12-15 J5926 destinations (4 moved sum"
       }
     },
     {
