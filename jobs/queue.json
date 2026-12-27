@@ -289761,16 +289761,21 @@
           "at": "2026-12-27T03:02Z",
           "by": "codex",
           "what": "step 2 of 4 done: Implemented four defect groups and hygiene fixes. Controller 59 tests, both 111-test kernel runs, 67 preflight checks and full HOS checks passed; final boundary checks and evidence binding underway."
+        },
+        {
+          "at": "2026-12-27T03:05Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: All checks complete: 62 controller/correction tests, 111 original + 111 overlay tests, 67 preflight checks, full HOS check_all, privacy scan and diff check. Evidence and all sibling hashes refreshed; accepted originals/history unchanged."
         }
       ],
-      "remaining_action": "Finish validation and refresh the archive-controller evidence bundle",
+      "remaining_action": "Publish the corrected controller for independent Gemini re-verification",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing four stop-guarantee, namespace, budget and coverage defects found in the archive controller review",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-27T03:02Z",
+        "at": "2026-12-27T03:05Z",
         "by": "codex",
         "plan": [
           "Inspect review and controller",
@@ -289778,7 +289783,7 @@
           "Run required checks and bind evidence",
           "Publish correction for independent review"
         ],
-        "note": "Implemented four defect groups and hygiene fixes. Controller 59 tests, both 111-test kernel runs, 67 preflight checks an"
+        "note": "All checks complete: 62 controller/correction tests, 111 original + 111 overlay tests, 67 preflight checks, full HOS che"
       }
     },
     {
