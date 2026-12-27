@@ -290637,9 +290637,14 @@
           "at": "2026-12-27T05:58Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Completed full code audit and macOS lsof probe; identified concrete race, lsof fail-open, restore/receipt, off-mount symlink, and aged-receipt defects."
+        },
+        {
+          "at": "2026-12-27T06:01Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Reran supplied test suite (83 run, 82 passed, 1 skipped) and ran 13 independent disposable counterexamples against unmodified exact head 88b55fef9ad11cafebcbc6d9650fbc08ddf3b8f7 (13/13 reproduced)."
         }
       ],
-      "remaining_action": "Running supplied tests and writing independent disposable counterexample suite",
+      "remaining_action": "Writing exact-head KEEP/FIX review document with reproducible evidence and concrete repair specifications",
       "due": "2026-12-27T09:30:00Z",
       "for": "gemini",
       "kind": "review",
@@ -290647,9 +290652,9 @@
       "plain": "Independently checking that the scratch tidy-up cannot lose files",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-27T05:58Z",
+        "at": "2026-12-27T06:01Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 2333 and J7208/J7209 artifacts",
@@ -290658,7 +290663,7 @@
           "Draft exact-head KEEP/FIX review",
           "Publish evidence and report"
         ],
-        "note": "Completed full code audit and macOS lsof probe; identified concrete race, lsof fail-open, restore/receipt, off-mount sym"
+        "note": "Reran supplied test suite (83 run, 82 passed, 1 skipped) and ran 13 independent disposable counterexamples against unmod"
       }
     },
     {
