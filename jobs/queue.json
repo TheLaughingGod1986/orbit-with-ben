@@ -7334,10 +7334,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-27T19:50Z",
+      "eta": "2026-12-27T21:50Z",
       "created_by": "claude",
       "created_at": "2026-11-15T12:52Z",
       "result": "",
@@ -7451,6 +7451,11 @@
           "at": "2026-12-27T18:09Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-27T19:50:00Z"
+        },
+        {
+          "at": "2026-12-27T19:50Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief to reopen J2896 (6mxqkWoUiPk verified Public in J7246); then upload 033 Short 1 v02 Private with no publish time and add to social/SOCIAL_ONLY.json for Wed 20 Jan 2027 11:30Z linking 6mxqkWoUiPk",
@@ -7479,7 +7484,15 @@
       "model": "gemini-argon",
       "taskKeys": [
         "OWB:033"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-27T19:50Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J2901",
