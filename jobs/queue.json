@@ -289271,16 +289271,21 @@
           "at": "2026-12-27T02:07Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read HOS PR #1354 (4cbd13d8), J6472 REVIEW.md, OWB J5989 CHIEF_DECISION_2026-12-15.md, and J7195 PR #1355 preservation findings (0dee3fbb)"
+        },
+        {
+          "at": "2026-12-27T02:09Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Reconstructed all 17 rows from roots_r2.json, J5926 state/lane receipts, J5984 verification, mini-cleanup-archive.out (obj#5/obj#6), and identified com.local.archive-miniwork-scratch (~/bin/archive_miniwork_scratch.py) as the active untarred-hash remover of ~/_desk/J####* (>7d) and /Volumes/MiniWork/scratch/* (>3d)"
         }
       ],
-      "remaining_action": "Reconstructing 17-row manifest, J5984 verification provenance, and local/queue removal records",
+      "remaining_action": "Verifying exact local receipts and performing bounded read-only checks on specific recorded NAS archives",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks what happened to missing working copies and whether their archives can be proved",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-27T02:07Z",
+        "at": "2026-12-27T02:09Z",
         "by": "gemini",
         "plan": [
           "Read PR1354, J6472 & predecessor findings",
@@ -289289,7 +289294,7 @@
           "Draft reconciliation report, table & dispositions",
           "Privacy-review, commit in clean worktree & hand off"
         ],
-        "note": "Read HOS PR #1354 (4cbd13d8), J6472 REVIEW.md, OWB J5989 CHIEF_DECISION_2026-12-15.md, and J7195 PR #1355 preservation f"
+        "note": "Reconstructed all 17 rows from roots_r2.json, J5926 state/lane receipts, J5984 verification, mini-cleanup-archive.out (o"
       }
     },
     {
