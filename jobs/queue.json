@@ -290109,17 +290109,22 @@
           "at": "2026-12-27T06:14Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: Run 2: P1:01.r reuse dropped; code graphic P1:04b.2 now 26.20-32.69 with its settled 1 MOhm end frame held 2.06 s (3.80 s inside the first 30 s). Re-render started 06:14Z under nohup, log ~/_desk/logs/J7205-render.log, .done file beside it"
+        },
+        {
+          "at": "2026-12-27T06:24Z",
+          "by": "claudecode",
+          "what": "step 6 of 6 done: cut_v02 596.18 s on NAS with SHA256SUMS; picture_qa PASS, polish_gate PASS (v01 waivers), sfx_kit level PASS; report + chapters + question times in HOS PR #1361"
         }
       ],
-      "remaining_action": "Re-render after the picture_qa fix, then gates, captions/chapters, NAS hashes, PR",
+      "remaining_action": "Chief: independent cut review + film score, then merge HOS PR #1361",
       "due": "2027-01-04T20:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Accidental Inventions film: keep the answer back at the start and quicken the opening pictures",
       "progress": {
-        "step": 2,
+        "step": 6,
         "of": 6,
-        "at": "2026-12-27T06:14Z",
+        "at": "2026-12-27T06:24Z",
         "by": "claudecode",
         "plan": [
           "Plan the cut and new opening",
@@ -290129,7 +290134,7 @@
           "NAS copy and hashes",
           "HOS pull request, park for Chief"
         ],
-        "note": "Run 2: P1:01.r reuse dropped; code graphic P1:04b.2 now 26.20-32.69 with its settled 1 MOhm end frame held 2.06 s (3.80 "
+        "note": "cut_v02 596.18 s on NAS with SHA256SUMS; picture_qa PASS, polish_gate PASS (v01 waivers), sfx_kit level PASS; report + c"
       },
       "taskKeys": [
         "HOS:137"
