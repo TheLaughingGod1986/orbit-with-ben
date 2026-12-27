@@ -22,14 +22,16 @@ Fill each column on its date. Views: that day's `05_Analytics/owb/snapshots/<dat
 | Goes public | Tue 8 Dec, 18:00 | Sat 12 Dec, 21:00 | Wed 16 Dec, 18:00 | Sun 10 Jan 2027, 18:00 (`orbit-search-2027-01` step `first`) |
 | **Read on** | **Tue 22 Dec** | **Sat 26 Dec** | **Wed 30 Dec** | **Sun 24 Jan 2027** |
 | Video id | `ileYnHpLLCU` | `13q4_EoLEN4` | `7WOH8YGkPgU` | *(TBD at upload)* |
-| Views at 14 days | 23 (22 Dec snapshot) | | | |
-| Showings (impressions) | 213 (lifetime, 24 Dec) | | | |
-| Click rate | 2.4% | | | |
-| Average view duration | 39 seconds | | | |
-| Share of the film watched | 1.1% | | | |
-| Where the views came from (search, browse, suggested) | Browse 74%, direct or unknown 22%, search 4% (7-day read, 15 Dec) | | | |
-| **Result (keep / one more / drop)** | **Drop** (23 against 230) | | | |
-| Read at (UTC) and by | 24 Dec 2026 10:05Z, Chief (claude), two days late | | | |
+| Views at 14 days | 23 (22 Dec snapshot) | 15 (26 Dec snapshot, 06:40Z; still 15 on 27 Dec) | | |
+| Showings (impressions) | 213 (lifetime, 24 Dec) | 125 (lifetime, 27 Dec) | | |
+| Click rate | 2.4% | 1.6% | | |
+| Average view duration | 39 seconds | 38.6 minutes (2,319 s) | | |
+| Share of the film watched | 1.1% | 35.7% | | |
+| Where the views came from (search, browse, suggested) | Browse 74%, direct or unknown 22%, search 4% (7-day read, 15 Dec) | Search 7, suggested 3, subscribers 1, channel page 1 of 12 Analytics views (28-day read through 25 Dec) | | |
+| **Result (keep / one more / drop)** | **Drop** (23 against 230) | **Drop** (15 against 230) | | |
+| Read at (UTC) and by | 24 Dec 2026 10:05Z, Chief (claude), two days late | 27 Dec 2026 07:27Z (Studio) and 26 Dec 06:40Z (views), Claude Code covering (J6986), one day late | | |
+
+**Sleep film reading (J6986, 27 Dec 2026).** 15 views against the 230 bar: **Drop**, so Sleep 2 (*From Titan to the Last Star*) stays an outline. The other numbers say why: 125 showings is far under the ~1,300 mark, so YouTube barely offered it, and 1.6% of those clicked. Those who came stayed: 38.6 minutes on average (35.7% of 1 h 48 min), a good sleep-film result by this sheet's minutes rule. Most views came from search (7 of 12). Views are the public count in the daily snapshot; Studio's lifetime Analytics count (12, through 25 Dec) lags it. **With Journey also a Drop, the hard branch now rests on Every Planet** (`7WOH8YGkPgU`, J6916 on 30 Dec): it had 20 views on 27 Dec, three days before its reading. If it ends under 230, all three are under 230 and the "All three under 230" steps above apply, read with Ben's 23 Dec decision of one new Orbit long a month (`studio/plan.json`): the January style-test film is the one new long, built in the best-scoring December format. Shorts supply (rule 34, item 5): Shorts are paused on YouTube since Ben's 22 Dec decision, so there is no 4-a-week run-out date to report.
 
 **Reading the other numbers.** Views decide the result. The others say why:
 - Few showings (under about 1,300, our best long's total): YouTube did not offer it. That is a packaging and search question, not proof the format fails.
