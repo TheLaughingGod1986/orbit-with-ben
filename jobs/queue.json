@@ -290283,9 +290283,14 @@
           "at": "2026-12-27T05:14Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j7208-chief-review codex/j7208-chief-review"
+        },
+        {
+          "at": "2026-12-27T05:14Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-28T12:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief: review, merge, install decision",
+      "remaining_action": "Await archiver repairs and authorship evidence from J7209, then independent Chief review",
       "due": "2026-12-29T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
@@ -290311,9 +290316,9 @@
         "by": "claudecode"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j7208-chief-review codex/j7208-chief-review",
-        "check_at": "2026-12-27T11:14:31+00:00"
+        "type": "dependency",
+        "condition": "Chief FIX recorded 27 Dec: J7209 must repair PR #2333 and provide provenance, then a non-producer Chief reviews the exact repaired head. No merge or install authorized. Review evidence commit 198f2906b3 is local in /Volumes/MiniWork/scratch/j7208-chief-review; Claude Code privacy-reviewed publication is pending after sandbox push rejection.",
+        "check_at": "2026-12-28T12:00:00Z"
       }
     },
     {
