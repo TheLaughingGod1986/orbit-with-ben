@@ -294822,13 +294822,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-27T20:16Z",
-      "eta": "2026-12-27T22:16Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-27T19:48Z",
-      "result": "",
+      "result": "Verified 27 Dec 20:18Z: NOT MET. J6994 (music bed) still blocked on date hold, auto-release 30 Dec 01:30Z after ElevenLabs renewal; no bed exists. J6995 kept on wait (dependency), condition updated to lay bed on cut_v03 6d6997a8 per Chief 19:44Z; next check 2026-12-30T06:00Z (recheck J7256 recorded).",
       "history": [
         {
           "at": "2026-12-27T19:48Z",
@@ -294844,6 +294844,11 @@
           "at": "2026-12-27T20:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T20:17Z",
+          "by": "claudecode",
+          "what": "done: Verified 27 Dec 20:18Z: NOT MET. J6994 (music bed) still blocked on date hold, auto-release 30 Dec 01:30Z after ElevenLabs renewal; no bed exists. J6995 kept on wait (dependency), condition updated to lay bed on cut_v03 6d6997a8 per Chief 19:44Z; next check 2026-12-30T06:00Z (recheck J7256 recorded)."
         }
       ],
       "remaining_action": "Verify readiness: Render cut_v02 with J6994 bed (assemble_v01_j6995.py --tag v02 --music <bed> --reuse-segs), music_gate + gates, close for independent review",
