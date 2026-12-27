@@ -290780,18 +290780,23 @@
           "at": "2026-12-27T10:09Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Script rewritten to Chief scope (243 lines, no quarantine/lsof/restore); 31 disposable tests pass"
+        },
+        {
+          "at": "2026-12-27T10:11Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: Head 0020a24cfd pushed; 31/31 tests; provenance unproven"
         }
       ],
-      "remaining_action": "Provenance check, handoff note, push PR #2333 and park for Chief",
+      "remaining_action": "Parked for a separate non-producer Chief review of PR #2333",
       "due": null,
       "kind": "assembly",
       "plain": "Simplifies the Mini's tidy-up script so it checks every file before removing a folder",
       "mini_only": true,
       "for": "claudecode",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-27T10:09Z",
+        "at": "2026-12-27T10:11Z",
         "by": "claudecode",
         "plan": [
           "Rewrite archiver to Chief's smaller scope",
@@ -290800,7 +290805,7 @@
           "Provenance note and handoff",
           "Push PR and park for Chief"
         ],
-        "note": "Script rewritten to Chief scope (243 lines, no quarantine/lsof/restore); 31 disposable tests pass"
+        "note": "Head 0020a24cfd pushed; 31/31 tests; provenance unproven"
       }
     },
     {
