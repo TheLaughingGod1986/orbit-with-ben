@@ -289560,13 +289560,13 @@
       "stage": "",
       "after": "J7198",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-27T02:49Z",
-      "eta": "2026-12-27T04:49Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T01:48Z",
-      "result": "",
+      "result": "Needs J7201 controller repair then J7202 exact-head independent re-verification, followed by non-producer elected-Chief decision. Codex is explicitly excluded by 15 Dec J5989 ruling and this brief. J7198 recommends FIX (HOS PR1358); no acceptance, per-row clearance or bounded proof authorized. J5926 remains STOPPED and J4659 dependent.",
       "history": [
         {
           "at": "2026-12-27T01:48Z",
@@ -289587,6 +289587,11 @@
           "at": "2026-12-27T02:51Z",
           "by": "codex",
           "what": "step 1 of 2 done: Confirmed explicit Codex self-approval prohibition and J7198 FIX; existing J7201 repair then J7202 re-verification must precede acceptance."
+        },
+        {
+          "at": "2026-12-27T02:51Z",
+          "by": "codex",
+          "what": "blocked: Needs J7201 controller repair then J7202 exact-head independent re-verification, followed by non-producer elected-Chief decision. Codex is explicitly excluded by 15 Dec J5989 ruling and this brief. J7198 recommends FIX (HOS PR1358); no acceptance, per-row clearance or bounded proof authorized. J5926 remains STOPPED and J4659 dependent."
         }
       ],
       "remaining_action": "Await controller repair and independent review before non-producer Chief decision",
@@ -289603,6 +289608,11 @@
           "Record independent Chief handoff"
         ],
         "note": "Confirmed explicit Codex self-approval prohibition and J7198 FIX; existing J7201 repair then J7202 re-verification must "
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Needs J7201 controller repair then J7202 exact-head independent re-verification, followed by non-producer elected-Chief decision. Codex is explicitly excluded by 15 Dec J5989 ruling and this brief. J7198 recommends FIX (HOS PR1358); no acceptance, per-row clearance or bounded proof authorized. J5926 remains STOPPED and J4659 dependent.",
+        "check_at": "2026-12-27T08:51:19+00:00"
       }
     },
     {
