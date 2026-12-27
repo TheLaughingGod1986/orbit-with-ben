@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7209 | mini | blocked | claudecode | – | assembly · J7208 follow-up: repair scratch archiver and establish provenance |  |
 | J7212 | cloud | blocked | codex | – | for claude · chief · J7209 non-producer Chief disposition after independent review |  |
 | J7214 | mini | blocked | gemini | – | 137 edit · for gemini · qa · HOS 137 independent cut_v02 audiovisual review and film score |  |
-| J7225 | mini | open (after J7185) | – | – | 011 picture · for claudecode · video · `mini-claude-opus-5-5` · HOS 011: produce four identity-consistent F01-F03 replacements | J7185 / HOS PR 1350 / J5669 |
+| J7225 | mini | claimed | claudecode | 2026-12-27T11:43Z | 011 picture · for claudecode · video · `mini-claude-opus-5-5` · HOS 011: produce four identity-consistent F01-F03 replacements | J7185 / HOS PR 1350 / J5669 |
 | J7227 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7228 | mini | blocked | claudecode | – | review · Verify condition for J7212 |  |
 
