@@ -290622,9 +290622,14 @@
           "at": "2026-12-27T05:55Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T05:55Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Review the exact repaired archiver using disposable tests",
+      "remaining_action": "Inspecting PR #2333 head, J7208/J7209 artifacts, and full diff",
       "due": "2026-12-27T09:30:00Z",
       "for": "gemini",
       "kind": "review",
@@ -290633,11 +290638,16 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-27T05:55Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR 2333 and J7208/J7209 artifacts",
+          "Audit archiver safety and race guarantees",
+          "Run supplied and counterexample tests",
+          "Draft exact-head KEEP/FIX review",
+          "Publish evidence and report"
+        ]
       }
     },
     {
