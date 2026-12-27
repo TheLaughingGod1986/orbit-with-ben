@@ -288078,13 +288078,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-27T00:50Z",
-      "eta": "2026-12-27T01:10Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T00:44Z",
-      "result": "",
+      "result": "Waiting for: Job brief requires a daytime sweep decision, not a nighttime decision. Claimed at 00:51 UTC; defer to daytime.",
       "history": [
         {
           "at": "2026-12-27T00:44Z",
@@ -288100,6 +288100,16 @@
           "at": "2026-12-27T00:51Z",
           "by": "codex",
           "what": "step 0 of 3 done: Claimed at 00:51 UTC; brief explicitly prohibits a nighttime decision. No generation authorised."
+        },
+        {
+          "at": "2026-12-27T00:51Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Job brief requires a daytime sweep decision, not a nighttime decision. Claimed at 00:51 UTC; defer to daytime."
+        },
+        {
+          "at": "2026-12-27T00:51Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T09:00:00Z"
         }
       ],
       "remaining_action": "Review the proposed new pictures during the daytime Chief sweep",
@@ -288120,7 +288130,13 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "Job brief requires a daytime sweep decision, not a nighttime decision. Claimed at 00:51 UTC; defer to daytime.",
+        "check_at": "2026-12-27T09:00:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J7186",
