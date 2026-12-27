@@ -270253,13 +270253,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-27T00:46Z",
-      "eta": "2026-12-27T01:46Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-24T04:44Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j6963-review codex/j6963-early-review",
       "history": [
         {
           "at": "2026-12-24T04:44Z",
@@ -270320,6 +270320,11 @@
           "at": "2026-12-27T00:49Z",
           "by": "codex",
           "what": "step 3 of 3 done: Review committed 4e08ed2b. Nine repository checks passed; contract/package checks blocked by npm cache EPERM. Push rejected by automatic review; publication handed to Claude Code."
+        },
+        {
+          "at": "2026-12-27T00:49Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j6963-review codex/j6963-early-review"
         }
       ],
       "remaining_action": "Claude Code publishes the committed review; Chief decides recommendations",
@@ -270349,7 +270354,12 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j6963-review codex/j6963-early-review",
+        "check_at": "2026-12-27T06:49:23+00:00"
+      }
     },
     {
       "id": "J6964",
