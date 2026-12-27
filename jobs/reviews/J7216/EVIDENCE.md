@@ -15,16 +15,20 @@ Gemini covering (specialist worker; Codex is Chief for Field Order History). Str
 - **Test & Compare:** None running (`status: "unavailable"`, `variants: []`; Details shows `View all A/B Tests` only with no active test, Reach tab has no A/B card or watch-time shares).
 
 ## 7d Traffic-Source Breakdown (`19–25 Dec 2026` PT, Studio Advanced Mode, read `2026-12-27T06:45:57Z`)
-| Source | Impressions | CTR | Studio Views | Studio Watch Hours | Studio AVD | Studio Avg % |
-|---|---:|---:|---:|---:|---:|---:|
-| **Total** | **242** | **2.1%** | **30** | **2.5** | **8:33** | **38.0%** |
-| Suggested videos | 107 | 2.8% | 14 (46.7%) | 2.1 (83.8%) | 9:24 | 41.9% |
-| YouTube search | 91 | 1.1% | 6 (20.0%) | 0.0 (0.7%) | 0:54 | 4.0% |
-| Browse features | 43 | 2.3% | 8 (26.7%) | 0.3 (13.0%) | 19:06 | 85.0% |
-| Channel pages | 1 | 0% | — | — | — | — |
-| External | — | — | 1 (3.3%) | 0.0 (0.1%) | 0:11 | 0.8% |
-| End screens | — | — | 1 (3.3%) | 0.1 (2.5%) | 3:42 | 16.5% |
-| Direct or unknown | — | — | 0 (0.0%) | 0.0 (0.0%) | — | — |
+| Source | Impressions | CTR | Studio Views | Studio Engaged Views | Studio Watch Hours | Studio AVD | Studio Avg % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| **Total** | **242** | **2.1%** | **30** | **16** | **2.5** | **8:33** | **38.0%** |
+| Suggested videos | 107 | 2.8% | 14 (46.7%) | 12 (75.0%) | 2.1 (83.8%) | 9:24 | 41.9% |
+| YouTube search | 91 | 1.1% | 6 (20.0%) | 1 (6.3%) | 0.0 (0.7%) | 0:54 | 4.0% |
+| Browse features | 43 | 2.3% | 8 (26.7%) | 1 (6.3%) | 0.3 (13.0%) | 19:06 | 85.0% |
+| Channel pages | 1 | 0% | — | — | — | — | — |
+| External | — | — | 1 (3.3%) | 1 (6.3%) | 0.0 (0.1%) | 0:11 | 0.8% |
+| End screens | — | — | 1 (3.3%) | 1 (6.3%) | 0.1 (2.5%) | 3:42 | 16.5% |
+| Direct or unknown | — | — | 0 (0.0%) | 0 (0.0%) | 0.0 (0.0%) | — | — |
+
+- **J7219 denominator verification (Codex, 27 Dec 2026 07:10–07:11Z):** Fresh read of the same video and exact `19–25 Dec 2026` Custom window, reusing the Studio tab on port 9222 and verifying channel ID `UCu94mInMFosxu3W0H6jlI6Q`. Added the separately selectable **Engaged views** column above. All original displayed source values were confirmed; no numerical transcription correction was required. Sanitized table screenshot and interpretation: [J7219 verification](../J7219/VERIFICATION.md).
+- **Denominator limitation:** Views and Engaged views are distinct displayed metrics. Studio defines engaged views as viewers staying beyond the initial seconds, excluding co-views. Its Average view duration tooltip describes an estimated average per view for the selected filters, without explicitly identifying which view count it divides by. The precise AVD denominator is therefore **unavailable from this read**; do not infer it, or recompute displayed AVD/watch hours, from rounded values. Browse has 8 views / 1 engaged view / 19:06 AVD / 0.3h; Search has 6 views / 1 engaged view / 0:54 / 0.0h.
+- **Import unchanged:** The allowlisted importer stores impressions, CTR, audience, test status and search terms, not source AVD, watch hours or engaged counts. Those stored fields match the fresh table. No schema expansion, import rewrite, prior-window changes or API changes are needed.
 
 - **Stranger subtotal (Suggested + Search + Browse):** `241` impressions (`242` total incl. `1` Channel pages), `2.1%` CTR (`5` engaged views from impressions per Reach tab).
 - `external` and `other`: Studio shows dashes (`—`) for External impressions/CTR and no `Other YouTube features` row; stored `null` with missing reasons. Channel pages (`1` impr, `0%` CTR), End screens (`1` view), and Direct or unknown (`0` views) are noted and not mapped to `other`.
