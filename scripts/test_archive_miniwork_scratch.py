@@ -6,6 +6,7 @@ real scratch, the NAS, the queue or a LaunchAgent.
 import importlib.util
 import json
 import os
+import shutil
 from pathlib import Path
 import sys
 import tarfile
@@ -326,6 +327,55 @@ class Move(Base):
     def test_fixture_mode_needs_marker(self):
         self.old(); os.unlink(self.base / '.archive-disposable-fixture')
         self.assertEqual(self.m.main(), 1); self.assert_kept()
+
+
+class StudioQueue(unittest.TestCase):
+    """Default --queue from the channel registry, for a copy installed outside any checkout (~/bin)."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory(prefix='archive-fixture-')
+        self.addCleanup(self.tmp.cleanup)
+        self.home = Path(self.tmp.name).resolve()
+        (self.home / '.archive-disposable-fixture').touch()
+        (self.home / 'bin').mkdir()
+        self.copy = self.home / 'bin' / 'archive_miniwork_scratch.py'
+        shutil.copy(Path(__file__).with_name('archive_miniwork_scratch.py'), self.copy)
+        self.src = self.home / 'src'; self.src.mkdir(); (self.home / 'dest').mkdir()
+        self.said = []
+
+    def checkout(self, name, mtime):
+        root = self.home / 'YouTube' / name
+        (root / 'channels').mkdir(parents=True); (root / 'channels' / 'channels.json').write_text('{}')
+        (root / 'scripts').mkdir(); (root / 'jobs').mkdir()
+        (root / 'scripts' / 'channels.py').write_text(
+            'import pathlib\ndef studio_checkout():\n    return pathlib.Path(__file__).resolve().parent.parent\n')
+        q = root / 'jobs' / 'queue.json'; q.write_text(json.dumps({'jobs': []})); os.utime(q, (mtime, mtime))
+        return q
+
+    def load(self):
+        spec = importlib.util.spec_from_file_location('archive_installed', self.copy)
+        m = importlib.util.module_from_spec(spec)
+        args = ['archive', '--fixture-mode', '--src', str(self.src), '--root', str(self.home / 'dest'),
+                '--log', str(self.home / 'log')]
+        with patch.dict(os.environ, {'HOME': str(self.home)}), patch.object(sys, 'argv', args):
+            spec.loader.exec_module(m)
+        self.addCleanup(m.LOG.close)
+        m.say = lambda msg: self.said.append(msg)
+        return m
+
+    def test_no_registry_archives_nothing(self):
+        (self.src / 'folder').mkdir(); (self.src / 'folder' / 'a.txt').write_bytes(b'x')
+        os.utime(self.src / 'folder' / 'a.txt', (OLD, OLD)); os.utime(self.src / 'folder', (OLD, OLD))
+        m = self.load()
+        self.assertIsNone(m.A.queue)
+        self.assertEqual(m.main(), 1)
+        self.assertTrue((self.src / 'folder' / 'a.txt').is_file())
+        self.assertIn('queue unreadable', ' '.join(self.said))
+
+    def test_installed_copy_finds_live_queue(self):
+        self.checkout('stale', OLD)
+        live = self.checkout('live', time.time())
+        self.assertEqual(self.load().A.queue, str(live))
 
 
 if __name__ == '__main__':

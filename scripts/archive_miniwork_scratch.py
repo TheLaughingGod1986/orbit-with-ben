@@ -11,7 +11,29 @@ caches are never touched. --src/--root overrides need --fixture-mode and a dispo
 """
 import argparse, datetime, fcntl, hashlib, json, os, re, shutil, subprocess, sys, tarfile, time
 
-OWB = "/Users/benjaminoats/YouTube/orbit-with-ben"
+
+
+def studio_queue():
+    """The studio's job queue, by the registry (channels.studio_checkout()). Run from a checkout's scripts/, that
+    checkout's channels.py answers; installed elsewhere (~/bin), the one registry found under ~/YouTube answers.
+    Two registries that disagree (a rehearsal copy of the studio): the queue written most recently, the live one.
+    None found: None, and live_jobs() then archives nothing."""
+    here = os.path.dirname(os.path.realpath(__file__))
+    yt = os.path.expanduser("~/YouTube")
+    if os.path.isfile(os.path.join(here, "channels.py")):
+        homes = [here]
+    else:
+        homes = [os.path.join(yt, d, "scripts") for d in sorted(os.listdir(yt) if os.path.isdir(yt) else [])
+                 if os.path.isfile(os.path.join(yt, d, "channels", "channels.json"))]
+    found = set()
+    for d in homes:
+        out = subprocess.run([sys.executable, "-I", "-c", "import sys; sys.path.insert(0, sys.argv[1]); import channels;"
+                              " print(channels.studio_checkout())", d], capture_output=True, text=True, timeout=60)
+        if out.returncode == 0 and out.stdout.strip():
+            found.add(os.path.realpath(out.stdout.strip()))
+    queues = [q for q in (os.path.join(c, "jobs", "queue.json") for c in found) if os.path.isfile(q)]
+    return max(queues, key=os.path.getmtime) if queues else None
+
 MOUNT, ROOT = "/Volumes/nas-staging", "/Volumes/nas-staging/mac-mini-archive"
 MEDIA = (".mp4", ".mov", ".mkv", ".m4v", ".mxf", ".webm", ".avi", ".prores",
          ".wav", ".flac", ".aif", ".aiff")
@@ -23,11 +45,12 @@ ap.add_argument("days", nargs="?", type=float, default=3)
 ap.add_argument("--root", default=ROOT)
 ap.add_argument("--src", help="fixture only: archive this folder's children")
 ap.add_argument("--fixture-mode", action="store_true")
-ap.add_argument("--queue", default=os.path.join(OWB, "jobs/queue.json"))
+ap.add_argument("--queue", help="job queue (default: the studio's, from the channel registry)")
 ap.add_argument("--log", default=os.path.expanduser("~/Library/Logs/archive-miniwork-scratch.log"))
 ap.add_argument("--dry-run", action="store_true")
 ap.add_argument("--move", action="store_true", help="remove a verified source and leave MOVED_TO_NAS.txt")
 A = ap.parse_args()
+A.queue = A.queue or studio_queue()
 TODAY = datetime.date.today().isoformat()
 LOG = open(A.log, "a", buffering=1)
 
