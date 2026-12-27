@@ -290775,18 +290775,23 @@
           "at": "2026-12-27T10:07Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed; read J7211 review and Chief ruling; worktree on MiniWork"
+        },
+        {
+          "at": "2026-12-27T10:09Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Script rewritten to Chief scope (243 lines, no quarantine/lsof/restore); 31 disposable tests pass"
         }
       ],
-      "remaining_action": "Rewriting the scratch archiver to the 27 Dec Chief scope (~200 lines, no quarantine/lsof)",
+      "remaining_action": "Provenance check, handoff note, push PR #2333 and park for Chief",
       "due": null,
       "kind": "assembly",
       "plain": "Simplifies the Mini's tidy-up script so it checks every file before removing a folder",
       "mini_only": true,
       "for": "claudecode",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-27T10:07Z",
+        "at": "2026-12-27T10:09Z",
         "by": "claudecode",
         "plan": [
           "Rewrite archiver to Chief's smaller scope",
@@ -290795,7 +290800,7 @@
           "Provenance note and handoff",
           "Push PR and park for Chief"
         ],
-        "note": "Claimed; read J7211 review and Chief ruling; worktree on MiniWork"
+        "note": "Script rewritten to Chief scope (243 lines, no quarantine/lsof/restore); 31 disposable tests pass"
       }
     },
     {
