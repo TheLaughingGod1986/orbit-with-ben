@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7204 | mini | blocked | claudecode | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: silent cut_v03 with the opening and recap fixes |  |
 | J7205 | mini | open | – | – | 137 edit · for codex · assembly · HOS 137 Accidental Inventions: silent cut_v02 with the opening fixes |  |
 | J7208 | mini | blocked | codex | – | for codex · assembly · Mini: archive_miniwork_scratch must check hashes before it removes a folder |  |
-| J7209 | mini | open | – | – | for claudecode · assembly · J7208 follow-up: repair scratch archiver and establish provenance |  |
+| J7209 | mini | claimed | claudecode | 2026-12-27T10:51Z | for claudecode · assembly · J7208 follow-up: repair scratch archiver and establish provenance |  |
 | J7225 | mini | blocked | claudecode | – | 011 picture · for claudecode · video · `mini-claude-opus-5-5` · HOS 011: produce four identity-consistent F01-F03 replacements | J7185 / HOS PR 1350 / J5669 |
 | J7227 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7229 | mini | open (after J7209) | – | – | for gemini · review · Mini tidy-up script: independent check of the repaired PR #2333 |  |
