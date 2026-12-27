@@ -289029,13 +289029,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-27T01:41Z",
-      "eta": "2026-12-27T03:41Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T01:39Z",
-      "result": "",
+      "result": "parked for Chief: FIX on PR #2330 (acbdce7deed5996a7ac76bda3278b96f088eeb6c); independent Gemini review published in PR #2332 (0fcf5e5156, jobs/reviews/J7187/INDEPENDENT_REVIEW.md) and bounded repair queued as J7200; PR #2330, J7187, and J7184 remain held (no merge)",
       "history": [
         {
           "at": "2026-12-27T01:39Z",
@@ -289076,6 +289076,11 @@
           "at": "2026-12-27T01:49Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Published jobs/reviews/J7187/INDEPENDENT_REVIEW.md in PR #2332 (0fcf5e5156), queued bounded repair J7200, preserved no-merge hold on PR #2330 / J7187 / J7184"
+        },
+        {
+          "at": "2026-12-27T01:49Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: FIX on PR #2330 (acbdce7deed5996a7ac76bda3278b96f088eeb6c); independent Gemini review published in PR #2332 (0fcf5e5156, jobs/reviews/J7187/INDEPENDENT_REVIEW.md) and bounded repair queued as J7200; PR #2330, J7187, and J7184 remain held (no merge)"
         }
       ],
       "remaining_action": "Await elected Chief review of FIX report (PR #2332) and J7200 bounded repair",
