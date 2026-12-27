@@ -289288,19 +289288,29 @@
           "at": "2026-12-27T01:50Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T01:51Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Apply bounded repair to PR 2330, add regression tests, re-run all checks, and park for independent review",
+      "remaining_action": "Reading PR 2330 and the J7194 review",
       "due": "2026-12-27T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixing a bypass and reporting bugs found in the independent review of the faster Google model trial",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T01:50Z",
+        "of": 5,
+        "at": "2026-12-27T01:51Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read PR + review",
+          "Fix dispatch bypass",
+          "Fix trial report",
+          "Tighten review exclusion",
+          "Tests, push, park"
+        ]
       }
     }
   ],
