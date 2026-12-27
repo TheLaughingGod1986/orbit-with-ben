@@ -2066,6 +2066,11 @@ print(json.dumps({'jobStates': k.job_state_records(jobs), 'done': k.completed_jo
   const aired = t.scoreTab(bd([mk('WW2:002', {stage: 'out', aired: true, air: '2026-12-15'})]), NOWT);
   assert(aired.includes('Below the mark') && !aired.includes('To fix:</b> New thumbnail'), 'an aired film shows its marks, not fixes');
   assert(aired.includes('Records to beat') && aired.includes('445'), 'the records to beat sit with the aired films');
+  const watched = mk('WW2:010', {stage: 'out', aired: true, air: '2026-12-15'});
+  watched.filmScore.viewers = {clicked: 1.8, homeStayed: null, at1: 72, at10: 49, small: ['at1']};
+  const did = t.scoreTab(bd([watched]), NOWT);
+  assert(did.includes('1.8% clicked when shown it · 72% still watching at 1 minute (small sample) · 49% at 10 minutes') && !did.includes('home-page views stayed'), 'what viewers did, with thin readings named and missing ones left out');
+  assert(!aired.includes('What viewers did'), 'a film with no reading shows no line');
   t.setScoreView('upcoming');
   const wave = (w, o = {}) => { t.setScoreView('making'); const h = t.scoreTab(bd([mk('WW2:007', {stage: 'making', making: 2, air: '', wave: w, ...o}), mk('WW2:008', {stage: 'making', making: 1, air: ''})]), NOWT); t.setScoreView('upcoming'); return h; };
   const busyWave = wave({hits: 3, views: 991224, small: 3, days: 90, level: 'strong'});

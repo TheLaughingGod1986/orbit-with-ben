@@ -118,6 +118,22 @@ class FirstLook(unittest.TestCase):
         self.assertEqual(self.mark(subjectSeen=0, subjectNamed=0)["outOf"], 10)
 
 
+class Viewers(unittest.TestCase):
+    """What viewers did sits beside the marks and never changes them."""
+
+    def test_it_never_changes_a_mark(self):
+        g = film_score.grade({**GOOD, "viewers": {"clicked": 0.2, "shown": 5000, "homeStayed": 5, "homeViews": 900}})
+        self.assertEqual((g["total"], g["ready"]), (10, True))
+        self.assertEqual(g["viewers"]["small"], [])
+
+    def test_thin_readings_say_so_and_an_empty_one_is_nothing(self):
+        v = film_score.viewers({"viewers": {"clicked": 2.3, "shown": 700, "at1": 91, "at10": 68, "watchers": 129}})
+        self.assertEqual((v["small"], v["at1"], v["homeStayed"]), (["clicked"], 91, None))
+        self.assertEqual(film_score.viewers({"viewers": {"clicked": 2.0}})["small"], ["clicked"], "no size is a thin reading")
+        for none in ({}, {"viewers": None}, {"viewers": {}}, {"viewers": {"shown": 400}}):
+            self.assertIsNone(film_score.viewers(none))
+
+
 class SecondOpinion(unittest.TestCase):
     def test_it_sits_beside_the_score_and_never_changes_it(self):
         film = {"id": "X", "seconds": 1000, "measured": {"storyStarts": 5, "questionAsked": True, "answeredAt": 900,

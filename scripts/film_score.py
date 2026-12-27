@@ -95,6 +95,21 @@ def first_look(film: dict, rules: dict = RULES) -> dict:
             "needed": str(film.get("markedAt") or "") >= rules["firstLookFrom"]}
 
 
+def viewers(film: dict) -> dict | None:
+    """What viewers did after launch, beside the marks that tried to predict it (Ben, 28 Dec 2026: "what can we bring
+    into the score system based on what we know"). Never changes a mark. `small` names the readings too thin to judge."""
+    v = film.get("viewers")
+    if not isinstance(v, dict):
+        return None
+    out = {k: _num(v.get(k)) for k in ("shown", "clicked", "homeViews", "homeStayed", "watchers", "at1", "at10")}
+    if all(out[k] is None for k in ("clicked", "homeStayed", "at1", "at10")):
+        return None
+    small = [name for name, size, least in (("clicked", "shown", 1000), ("homeStayed", "homeViews", 100),
+                                            ("at1", "watchers", 100), ("at10", "watchers", 100))
+             if out[name] is not None and (out[size] or 0) < least]
+    return {**out, "small": small, "at": str(v.get("at") or "")}
+
+
 def packaging(film: dict) -> dict | None:
     """The title and thumbnail, 2 points each, or None when the row has no packaging. An unread half leaves it unknown."""
     p = film.get("packaging")
@@ -138,6 +153,7 @@ def grade(film: dict, rules: dict = RULES) -> dict:
             "passMark": rules["passMark"], "checks": [{"key": k, "label": label, "points": pts[k],
                                                       "why": (film.get("why") or {}).get(k, "")} for k, label in CHECKS],
             "fixes": look["fixes"] + [f for f in film.get("fixes") or [] if isinstance(f, str)], "firstLook": look,
+            "viewers": viewers(film),
             "packaging": packaging(film), "calm": film.get("format") == "calm",
             "markedAt": film.get("markedAt", ""), "markedBy": film.get("markedBy", ""),
             "knewResult": bool(film.get("knewResult")), "blind": bool(film.get("blind")) and not film.get("knewResult"),

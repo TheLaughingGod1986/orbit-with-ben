@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updatedAt": "2026-12-27",
   "provisional": false,
-  "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views. `blind` rows were marked without knowing the views (J6714), and replace the earlier marks made after the results were known.",
+  "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it, except for `viewers`, what viewers did once it was out; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views. `blind` rows were marked without knowing the views (J6714), and replace the earlier marks made after the results were known.",
   "channels": [
     "ww2",
     "owb",
@@ -261,6 +261,13 @@
         "mark": 9,
         "by": "gemini",
         "at": "2026-12-22"
+      },
+      "viewers": {
+        "at": "2026-12-27",
+        "shown": 5149,
+        "clicked": 1.8,
+        "homeViews": 476,
+        "homeStayed": 25
       }
     },
     {
@@ -545,7 +552,15 @@
         "at": "2026-12-22"
       },
       "blind": true,
-      "blindSource": "ww2 05_Analytics/STORY_GRADES_BLIND_2026-12-24.md (J6714)"
+      "blindSource": "ww2 05_Analytics/STORY_GRADES_BLIND_2026-12-24.md (J6714)",
+      "viewers": {
+        "at": "2026-12-22",
+        "shown": 1744,
+        "clicked": 2.0,
+        "watchers": 81,
+        "at1": 72,
+        "at10": 49
+      }
     },
     {
       "id": "WW2:015",
@@ -593,7 +608,13 @@
         "at": "2026-12-22"
       },
       "blind": true,
-      "blindSource": "ww2 05_Analytics/STORY_GRADES_BLIND_2026-12-24.md (J6714)"
+      "blindSource": "ww2 05_Analytics/STORY_GRADES_BLIND_2026-12-24.md (J6714)",
+      "viewers": {
+        "at": "2026-12-22",
+        "watchers": 129,
+        "at1": 91,
+        "at10": 68
+      }
     },
     {
       "id": "WW2:006",
@@ -640,7 +661,13 @@
         "at": "2026-12-22"
       },
       "blind": true,
-      "blindSource": "ww2 05_Analytics/STORY_GRADES_BLIND_2026-12-24.md (J6714)"
+      "blindSource": "ww2 05_Analytics/STORY_GRADES_BLIND_2026-12-24.md (J6714)",
+      "viewers": {
+        "at": "2026-12-22",
+        "watchers": 69,
+        "at1": 80,
+        "at10": 68
+      }
     }
   ]
 }
