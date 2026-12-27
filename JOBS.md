@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7214 | mini | blocked | gemini | – | 137 edit · for gemini · qa · HOS 137 independent cut_v02 audiovisual review and film score |  |
 | J7216 | mini | blocked | gemini | – | studio · Field Order History analytics read -wX7mzNM4DY 7d |  |
 | J7219 | mini | blocked | codex | – | studio · Verify Dambusters dated source metric denominators for J7216 |  |
-| J7220 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J7220 | mini | claimed | gemini | 2026-12-27T08:08Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J7221 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7219 via Claude Code after privacy review (94eebfc774) |  |
 | J7222 | any | claimed | macbook-2 | 2026-12-27T09:21Z | assembly · Integrate verified Dambusters seven-day read and return for merge |  |
 | J7223 | any | open | – | – | chief · Review combined Dambusters analytics and verification PRs |  |
