@@ -98,7 +98,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7208 | mini | blocked | codex | – | for codex · assembly · Mini: archive_miniwork_scratch must check hashes before it removes a folder |  |
 | J7227 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7231 | mini | claimed | gemini | 2026-12-27T21:41Z | 011 picture · for gemini · qa · HOS 011: independent motion check of the four new F01-F03 clips and P4:07a |  |
 | J7252 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: rival check |  |
 | J7253 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch-morning rival check |  |
 | J7254 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch readback, pinned comment and Facebook link |  |
