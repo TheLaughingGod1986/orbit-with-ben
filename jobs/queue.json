@@ -292929,13 +292929,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-27T10:41Z",
-      "eta": "2026-12-27T11:11Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T10:39Z",
-      "result": "",
+      "result": "DECISION: USE NARRATION_v07.txt (post-SOFTEN, 3 exact edits applied, 11/11 PASS, 0 CUT; beats v06 on TV cold read; continuation follows cleanly). File: 02_Video-Projects/026_Akutan-Zero-Captured-Fighter/01_Script/NARRATION_v07.txt, sha256 1f324ba549e0db247d20cba60d2ff083193321dddfda1a4b212a9c9dbd1e6b46 (10,463 chars). Report: CLAIMS_CHECK_v07_opening.md. ww2 PR #697 (macbook/J7238, commit 909bb78) parked for Chief merge and J7105 body update (macbook-2 cannot mutate blocked J7105 directly). GBP 0.",
       "history": [
         {
           "at": "2026-12-27T10:39Z",
@@ -292971,6 +292971,11 @@
           "at": "2026-12-27T10:48Z",
           "by": "macbook-2",
           "what": "step 5 of 5 done"
+        },
+        {
+          "at": "2026-12-27T10:49Z",
+          "by": "macbook-2",
+          "what": "done: DECISION: USE NARRATION_v07.txt (post-SOFTEN, 3 exact edits applied, 11/11 PASS, 0 CUT; beats v06 on TV cold read; continuation follows cleanly). File: 02_Video-Projects/026_Akutan-Zero-Captured-Fighter/01_Script/NARRATION_v07.txt, sha256 1f324ba549e0db247d20cba60d2ff083193321dddfda1a4b212a9c9dbd1e6b46 (10,463 chars). Report: CLAIMS_CHECK_v07_opening.md. ww2 PR #697 (macbook/J7238, commit 909bb78) parked for Chief merge and J7105 body update (macbook-2 cannot mutate blocked J7105 directly). GBP 0."
         }
       ],
       "remaining_action": "Pushing ww2 PR macbook/J7238, closing J7238, and posting studio thread report",
@@ -292989,7 +292994,8 @@
           "Write report, apply decision, update J7105",
           "Push PR and post thread report"
         ]
-      }
+      },
+      "done_ref": "ww2#697"
     },
     {
       "id": "J7239",
