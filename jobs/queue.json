@@ -288490,9 +288490,14 @@
           "at": "2026-12-27T01:14Z",
           "by": "codex",
           "what": "blocked: parked for Chief: correction complete in PR 2330 at acbdce7deed5996a7ac76bda3278b96f088eeb6c; independent non-producer review required before merge. J7184 stays held. After merge arrange Jan 10 interim and Jan 12 mature 48-hour trial reads."
+        },
+        {
+          "at": "2026-12-27T01:40Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T12:00:00Z"
         }
       ],
-      "remaining_action": "Independent Chief review of the corrected routine-only Helium routing",
+      "remaining_action": "Await J7194 independent Gemini evidence, then elected-Chief decision on the corrected change",
       "kind": "assembly",
       "plain": "Fixing which jobs may use the faster Google model",
       "progress": {
@@ -288506,6 +288511,11 @@
           "Run checks and update review"
         ],
         "note": "All 249 tests passed across trial, routing, queue, relay and channel-ratchet suites; core_sync and diff checks clean. Up"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 27 Dec: PR 2330 acbdce7dee remains unmerged. Full diff and history reviewed; all 7 trial and 16 routing tests pass, including original false positives. Codex produced this correction, so J7194 is now assigned to Gemini on Neon for independent non-producer review of the exact head and all requested checks. Require its published KEEP evidence and elected-Chief acceptance before merge; FIX requires a bounded repair. Original J7184 remains held.",
+        "check_at": "2026-12-27T12:00:00Z"
       }
     },
     {
