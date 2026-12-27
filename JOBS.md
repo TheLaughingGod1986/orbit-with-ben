@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7209 | mini | blocked | claudecode | – | for claudecode · assembly · J7208 follow-up: repair scratch archiver and establish provenance |  |
 | J7225 | mini | blocked | claudecode | – | 011 picture · for claudecode · video · `mini-claude-opus-5-5` · HOS 011: produce four identity-consistent F01-F03 replacements | J7185 / HOS PR 1350 / J5669 |
 | J7227 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7229 | mini | open (after J7209) | – | – | for gemini · review · Mini tidy-up script: independent check of the repaired PR #2333 |  |
+| J7229 | mini | open (after J7239) | – | – | for gemini · review · Mini tidy-up script: independent check of the repaired PR #2333 |  |
 | J7230 | mini | open (after J7225) | – | – | 011 picture · for claudecode · assembly · HOS 011: P4:07a without the colour flicker at 5.0 s |  |
 | J7231 | mini | open (after J7230) | – | – | 011 picture · for gemini · qa · HOS 011: independent motion check of the four new F01-F03 clips and P4:07a |  |
 | J7233 | mini | blocked | – | – | 012 thumbs · for gemini · studio · WW2 012 Liberty Ships: early-evening read, and thumbnail test only if still quiet |  |

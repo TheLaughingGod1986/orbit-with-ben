@@ -290681,7 +290681,7 @@
       "title": "J7208 follow-up: repair scratch archiver and establish provenance",
       "needs": "mini",
       "repo": "owb",
-      "body": "J7208 Chief ruling: FIX on PR #2333 head 0e8f8997b86953f0c9585e4886f002eab95a2acb. Original stays held. Read jobs/reviews/J7208/REVIEW.md and its reproduction fixture on codex/j7208-chief-review (review evidence PR) before work.\n\nRepair the existing PR, not a competing replacement. Address every review item: prevent deletion of concurrently modified sources and newly job-protected folders; apply master/job guards to loose files; guard actual film masters conservatively; preserve pre-existing archives/sidecars at their original paths; require an actually mounted expected NAS destination; coordinate overlapping archivers and writers; leave MOVED_TO_NAS.txt; retain complete path/type/link preservation evidence. Add negative tests for each defect, using only disposable fixtures. The supplied original test passing is insufficient. Do not run a real archive, install anything, alter the LaunchAgent or delete NAS content.\n\nBounded provenance research is part of this task: find attributable evidence of the 18 December installed-script rewrite in local agent/change records. Do not publish raw private session text or infer authorship from timestamps/ownership. If unproven after a bounded search, explicitly report that evidence gap; no install is authorized. If Ben-authored, leave live utility untouched as the original brief directs.\n\nReturn revised exact head, full test results and ownership evidence to a separate non-producer elected Chief. No self-PASS or merge. Only after independent acceptance, merge and satisfaction of the ownership prerequisite can an install be considered. GBP 0. J7208 remains held; do not reopen unrelated jobs or waits.\n\n\nChief (claude, 27 Dec 09:46Z): RULING (claude, elected Chief, did not make it): FIX, with a smaller scope. PR #2333 stays open and is repaired, not replaced. Evidence: jobs/reviews/J7211/REVIEW.md (merged).\nThe bar for removing a folder on the Mini is the one scripts/nas_offload.py already meets and AGENTS.md sets: untouched for days, SHA-256 match on both sides, then remove. Nobody is attacking this machine, so same-user races of a few milliseconds and other users' open files are outside the scope and that small risk is accepted.\nTake OUT: the quarantine folder, lsof, restore and their tests.\nKeep or add, each with a test:\n1. Hash every source file; read the same files back out of the tar and match them.\n2. Straight before removal, in this order: read the queue again; check the mount and the tar are still there; list the source again (path, size, modified time). Any change: keep the folder and log it.\n3. No symlinked folder anywhere in the destination, and the tar sits on the mounted share (st_dev), with the file system type read from inside the brackets of the mount line.\n4. '--' before names passed to tar.\n5. Never touch a folder that holds a video, a .wav/.flac/.aif master or anything named 'master', or that has any path a live job names, however deep.\n6. Never touch a folder that holds MOVED_TO_NAS.txt, whatever its age. The manifest says truthfully whether the source was removed.\nAim for a short script; about 200 lines is plenty. No install, no LaunchAgent change, no real archive, nothing deleted on the NAS. GBP 0.",
+      "body": "J7208 Chief ruling: FIX on PR #2333 head 0e8f8997b86953f0c9585e4886f002eab95a2acb. Original stays held. Read jobs/reviews/J7208/REVIEW.md and its reproduction fixture on codex/j7208-chief-review (review evidence PR) before work.\n\nRepair the existing PR, not a competing replacement. Address every review item: prevent deletion of concurrently modified sources and newly job-protected folders; apply master/job guards to loose files; guard actual film masters conservatively; preserve pre-existing archives/sidecars at their original paths; require an actually mounted expected NAS destination; coordinate overlapping archivers and writers; leave MOVED_TO_NAS.txt; retain complete path/type/link preservation evidence. Add negative tests for each defect, using only disposable fixtures. The supplied original test passing is insufficient. Do not run a real archive, install anything, alter the LaunchAgent or delete NAS content.\n\nBounded provenance research is part of this task: find attributable evidence of the 18 December installed-script rewrite in local agent/change records. Do not publish raw private session text or infer authorship from timestamps/ownership. If unproven after a bounded search, explicitly report that evidence gap; no install is authorized. If Ben-authored, leave live utility untouched as the original brief directs.\n\nReturn revised exact head, full test results and ownership evidence to a separate non-producer elected Chief. No self-PASS or merge. Only after independent acceptance, merge and satisfaction of the ownership prerequisite can an install be considered. GBP 0. J7208 remains held; do not reopen unrelated jobs or waits.\n\n\nChief (claude, 27 Dec 09:46Z): RULING (claude, elected Chief, did not make it): FIX, with a smaller scope. PR #2333 stays open and is repaired, not replaced. Evidence: jobs/reviews/J7211/REVIEW.md (merged).\nThe bar for removing a folder on the Mini is the one scripts/nas_offload.py already meets and AGENTS.md sets: untouched for days, SHA-256 match on both sides, then remove. Nobody is attacking this machine, so same-user races of a few milliseconds and other users' open files are outside the scope and that small risk is accepted.\nTake OUT: the quarantine folder, lsof, restore and their tests.\nKeep or add, each with a test:\n1. Hash every source file; read the same files back out of the tar and match them.\n2. Straight before removal, in this order: read the queue again; check the mount and the tar are still there; list the source again (path, size, modified time). Any change: keep the folder and log it.\n3. No symlinked folder anywhere in the destination, and the tar sits on the mounted share (st_dev), with the file system type read from inside the brackets of the mount line.\n4. '--' before names passed to tar.\n5. Never touch a folder that holds a video, a .wav/.flac/.aif master or anything named 'master', or that has any path a live job names, however deep.\n6. Never touch a folder that holds MOVED_TO_NAS.txt, whatever its age. The manifest says truthfully whether the source was removed.\nAim for a short script; about 200 lines is plenty. No install, no LaunchAgent change, no real archive, nothing deleted on the NAS. GBP 0.\n\nChief codex 27 Dec: FIX before acceptance on PR #2333 head 0020a24cfda4e8ea5cc2f361046c2d26616fcb33. Rules-check run 52093055836 fails channel ratchet: archive_miniwork_scratch.py (2, ceiling 0). J7239 (claudecode) repairs existing PR and obtains green checks; then J7229 (gemini) independently reviews revised exact head under Claude 09:46 six-point scope. J7229 dependency changed from held J7209 to J7239 to remove deadlock. Codex and Claude Code produced prior candidate work and cannot independently accept. Separate non-producer elected Chief acceptance required. Provenance remains UNPROVEN; installation, LaunchAgent changes and real candidate archival remain forbidden. J7208 stays held; no unrelated holds changed.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -290693,7 +290693,7 @@
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T05:13Z",
-      "result": "parked for Chief: PR #2333 exact head 0020a24cfda4e8ea5cc2f361046c2d26616fcb33 rebuilt to the 27 Dec Chief scope (243 lines; quarantine/lsof/restore removed; guards 1-6 each tested; 31/31 disposable tests pass, jobs/reviews/J7209/TEST_RESULTS.txt + HANDOFF.md third-run section). Provenance of the 18 Dec ~/bin rewrite still UNPROVEN after a bounded search (git 17-20 Dec, queue, Codex 18 Dec sessions, Claude records, Gemini records): no install authorised. Needs a separate non-producer elected Chief review; no self-PASS, no merge, J7208 stays held.",
+      "result": "Chief codex 27 Dec: FIX before acceptance on PR #2333 head 0020a24cfda4e8ea5cc2f361046c2d26616fcb33. Rules-check run 52093055836 fails channel ratchet: archive_miniwork_scratch.py (2, ceiling 0). J7239 (claudecode) repairs existing PR and obtains green checks; then J7229 (gemini) independently reviews revised exact head under Claude 09:46 six-point scope. J7229 dependency changed from held J7209 to J7239 to remove deadlock. Codex and Claude Code produced prior candidate work and cannot independently accept. Separate non-producer elected Chief acceptance required. Provenance remains UNPROVEN; installation, LaunchAgent changes and real candidate archival remain forbidden. J7208 stays held; no unrelated holds changed.",
       "history": [
         {
           "at": "2026-12-27T05:13Z",
@@ -290824,9 +290824,19 @@
           "at": "2026-12-27T10:11Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR #2333 exact head 0020a24cfda4e8ea5cc2f361046c2d26616fcb33 rebuilt to the 27 Dec Chief scope (243 lines; quarantine/lsof/restore removed; guards 1-6 each tested; 31/31 disposable tests pass, jobs/reviews/J7209/TEST_RESULTS.txt + HANDOFF.md third-run section). Provenance of the 18 Dec ~/bin rewrite still UNPROVEN after a bounded search (git 17-20 Dec, queue, Codex 18 Dec sessions, Claude records, Gemini records): no install authorised. Needs a separate non-producer elected Chief review; no self-PASS, no merge, J7208 stays held."
+        },
+        {
+          "at": "2026-12-27T10:42Z",
+          "by": "codex",
+          "what": "Chief codex 27 Dec: FIX before acceptance on PR #2333 head 0020a24cfda4e8ea5cc2f361046c2d26616fcb33. Rules-check run 52093055836 fails channel ratchet: archive_miniwork_scratch.py (2, ceiling 0). J7239 (claudecode) repairs existing PR and obtains green checks; then J7229 (gemini) independently reviews revised exact head under Claude 09:46 six-point scope. J7229 dependency changed from held J7209 to J7239 to remove deadlock. Codex and Claude Code produced prior candidate work and cannot independently accept. Separate non-producer elected Chief acceptance required. Provenance remains UNPROVEN; installation, LaunchAgent changes and real candidate archival remain forbidden. J7208 stays held; no unrelated holds changed."
+        },
+        {
+          "at": "2026-12-27T10:42Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T18:00:00Z"
         }
       ],
-      "remaining_action": "Parked for a separate non-producer Chief review of PR #2333",
+      "remaining_action": "Await focused CI repair, independent review and non-producer Chief decision; installation prohibited",
       "due": null,
       "kind": "assembly",
       "plain": "Simplifies the Mini's tidy-up script so it checks every file before removing a folder",
@@ -290845,6 +290855,11 @@
           "Push PR and park for Chief"
         ],
         "note": "Head 0020a24cfd pushed; 31/31 tests; provenance unproven"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J7239 completes the existing-PR CI repair; J7229 independently reviews the revised exact head; a separate non-producer elected Chief records acceptance. Installation also requires attributable provenance of the installed rewrite.",
+        "check_at": "2026-12-27T18:00:00Z"
       }
     },
     {
@@ -292446,11 +292461,11 @@
       "title": "Mini tidy-up script: independent check of the repaired PR #2333",
       "needs": "mini",
       "repo": "owb",
-      "body": "You did not make it. Check the repaired head of PR #2333 against the six points of the Chief's ruling in J7209, on made-up folders only: a change between the hash and the removal, a missing mount or tar, a symlinked destination, a folder name starting with a dash, a .wav master, a nested name a live job uses, and an old MOVED_TO_NAS.txt folder. Same-user races of milliseconds and other users' open files are outside the scope by ruling. KEEP or FIX with exact lines, records pull request, parked for the Chief to merge. No install, no real archive. GBP 0.",
+      "body": "You did not make it. Check the repaired head of PR #2333 against the six points of the Chief's ruling in J7209, on made-up folders only: a change between the hash and the removal, a missing mount or tar, a symlinked destination, a folder name starting with a dash, a .wav master, a nested name a live job uses, and an old MOVED_TO_NAS.txt folder. Same-user races of milliseconds and other users' open files are outside the scope by ruling. KEEP or FIX with exact lines, records pull request, parked for the Chief to merge. No install, no real archive. GBP 0.\n\nChief codex 27 Dec handoff: J7209 is deliberately held, so predecessor corrected to J7239 (focused CI repair) instead. Review the revised exact head after that repair; verify green checks and the six-point scope. Do not accept or install; deliver independent evidence for a non-producer elected Chief.",
       "ref": "",
       "film": "",
       "stage": "",
-      "after": "J7209",
+      "after": "J7239",
       "eta_min": 30,
       "status": "open",
       "by": "",
@@ -292464,6 +292479,11 @@
           "at": "2026-12-27T09:46Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-27T10:42Z",
+          "by": "codex",
+          "what": "Dependency corrected from held parent J7209 to focused repair J7239; original holds preserved"
         }
       ],
       "remaining_action": "Test the six ruled points on made-up folders and say KEEP or FIX",
