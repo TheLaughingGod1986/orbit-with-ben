@@ -7466,9 +7466,14 @@
           "at": "2026-12-27T19:52Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified 6mxqkWoUiPk is Public (2026-12-27T18:00:04Z), Short 01 v02 SHA-256 matches db6a23420952151244161c7be209cdebd0440f3ce4aef314c1ce9fc6a3f9d203, gate_shorts_open PASS (0/73 padded), no prior upload."
+        },
+        {
+          "at": "2026-12-27T19:53Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Built versioned package 11_Upload-Package_v02_social_2027-01-20 (privacy=private, publishAt=null, relatedVideoId=6mxqkWoUiPk); dry-run + opening gate + SHA-256 PASS."
         }
       ],
-      "remaining_action": "Create clean worktree, build versioned package and run dry-run",
+      "remaining_action": "Upload Short 01 v02 Private with no publishAt, set en-GB language and captions, verify API readback",
       "due": "2027-01-10T18:00:00Z",
       "kind": "listing",
       "approved_from": {
@@ -7496,9 +7501,9 @@
         "OWB:033"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-27T19:52Z",
+        "at": "2026-12-27T19:53Z",
         "by": "gemini",
         "plan": [
           "Verify live parent, hash and gates",
@@ -7507,7 +7512,7 @@
           "Set Related video in Studio and verify",
           "Register media, update SOCIAL_ONLY and report"
         ],
-        "note": "Verified 6mxqkWoUiPk is Public (2026-12-27T18:00:04Z), Short 01 v02 SHA-256 matches db6a23420952151244161c7be209cdebd044"
+        "note": "Built versioned package 11_Upload-Package_v02_social_2027-01-20 (privacy=private, publishAt=null, relatedVideoId=6mxqkWo"
       }
     },
     {
