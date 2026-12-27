@@ -64,7 +64,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
-| J6978 | mini | open | – | – | studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
+| J6978 | mini | claimed | gemini | 2026-12-27T08:41Z | studio · Uranus long: launch-morning rival check, Sunday 27 December |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
 | J6994 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: music bed | HOS PR #1323 (f72be428) |
