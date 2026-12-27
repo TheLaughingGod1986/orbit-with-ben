@@ -288926,13 +288926,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-27T01:38Z",
-      "eta": "2026-12-27T03:38Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T01:35Z",
-      "result": "",
+      "result": "parked for Chief: HOS PR #1354 corrected at exact head 4cbd13d82e684d64d1699d0098113dbb55e3550a (pushed, no force). RESUME now acknowledges 20 Dec preparation-only acceptance (PR #1131 38b00200 at 7c7677d4; J6472 PR #1221 941c3978, both on main), names the remaining restart gates and proposes 6 ordered jobs (no existing ready job covers them; none queued). JSON measurements unchanged; script gate text corrected without re-run. check_all passes except the unchanged HOS 011 schedule.past. Privacy-reviewed. Not merged. J5926 stopped; J4659 held.",
       "history": [
         {
           "at": "2026-12-27T01:35Z",
@@ -288963,6 +288963,11 @@
           "at": "2026-12-27T01:41Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: HOS PR #1354 corrected and pushed (no force): head 4cbd13d82e684d64d1699d0098113dbb55e3550a"
+        },
+        {
+          "at": "2026-12-27T01:41Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: HOS PR #1354 corrected at exact head 4cbd13d82e684d64d1699d0098113dbb55e3550a (pushed, no force). RESUME now acknowledges 20 Dec preparation-only acceptance (PR #1131 38b00200 at 7c7677d4; J6472 PR #1221 941c3978, both on main), names the remaining restart gates and proposes 6 ordered jobs (no existing ready job covers them; none queued). JSON measurements unchanged; script gate text corrected without re-run. check_all passes except the unchanged HOS 011 schedule.past. Privacy-reviewed. Not merged. J5926 stopped; J4659 held."
         }
       ],
       "remaining_action": "Parking for Chief merge review",
