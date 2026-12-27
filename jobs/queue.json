@@ -292069,13 +292069,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-27T09:09Z",
-      "eta": "2026-12-27T11:09Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-27T09:08Z",
-      "result": "",
+      "result": "Condition NOT met (09:10Z 27 Dec): J7225 F01-F03 replacements still open/unstarted, no published replacements or start-still checks; no repair job for J7189 F05 FIX (5.000-5.250 s). J5669 kept blocked; wait recorded with --recheck J7226, next check 2026-12-27T15:10Z. J4643/J4644 remain gated.",
       "history": [
         {
           "at": "2026-12-27T09:08Z",
@@ -292091,6 +292091,11 @@
           "at": "2026-12-27T09:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T09:10Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met (09:10Z 27 Dec): J7225 F01-F03 replacements still open/unstarted, no published replacements or start-still checks; no repair job for J7189 F05 FIX (5.000-5.250 s). J5669 kept blocked; wait recorded with --recheck J7226, next check 2026-12-27T15:10Z. J4643/J4644 remain gated."
         }
       ],
       "remaining_action": "Verify readiness: Wait for the four consistent replacement scenes and the remaining picture repair before independent acceptance",
