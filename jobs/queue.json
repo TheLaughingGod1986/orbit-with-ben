@@ -291515,16 +291515,21 @@
           "at": "2026-12-27T07:24Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-27T07:27Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: OWB read complete: 25 longs + 112 Shorts (5/25 longs >= 4% CTR)"
         }
       ],
-      "remaining_action": "Inspecting Studio CDP sessions and scripts to read OWB lifetime metrics",
+      "remaining_action": "Reading HOS lifetime Studio metrics via CDP 9460",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-27T07:24Z",
+        "at": "2026-12-27T07:27Z",
         "by": "gemini",
         "plan": [
           "Read OWB Studio metrics",
@@ -291532,7 +291537,8 @@
           "Run studio_reach morning",
           "Rebuild tracker and publish board",
           "Commit and complete job"
-        ]
+        ],
+        "note": "OWB read complete: 25 longs + 112 Shorts (5/25 longs >= 4% CTR)"
       }
     },
     {
