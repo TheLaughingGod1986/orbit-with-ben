@@ -1,5 +1,5 @@
 {
-  "next_id": 7196,
+  "next_id": 7197,
   "jobs": [
     {
       "id": "J0886",
@@ -289102,6 +289102,36 @@
       "for": "claudecode",
       "kind": "review",
       "plain": "Finds the missing preservation records needed to assess old working copies"
+    },
+    {
+      "id": "J7196",
+      "title": "Independently reconcile missing archive sources and prior removals",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief scope from J7193, 27 Dec 2026. Read HOS PR1354 at 4cbd13d82e684d64d1699d0098113dbb55e3550a and its corrected RESUME, HOS J6472 REVIEW.md, and OWB jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md. J5989 helper preparation was accepted on 20 Dec (HOS merges 38b00200 and 941c3978); this is not production approval. Preserve existing historical JSON, manifest and stopped controller. Never delete, overwrite or merge into NAS data. No archive copy/removal, live controller execution, rule amendment, spend or account changes. J5926 remains STOPPED and J4659 depends on it. Commit privacy-reviewed evidence in a clean worktree and hand off for the separate Chief decision. Read predecessor preservation findings. Produce one evidence table for all 17 manifest rows distinguishing the original 13 retained rows from the four previously removed roots and the 14 sources absent at the 27 Dec check. Reconstruct original manifests and receipt provenance from tracked history and existing local receipts; identify each former removal and what independent source/destination verification actually exists. Absence and a fresh dated destination prove no archive. Assess surviving-root eligibility including preservation evidence without treating old ps/PR checks as fresh execution permission. NAS reads only to specific recorded archives within 01:00-06:00 UTC if mounted, bounded with timeouts; no bulk scan, copy, writes or deletions. Unverifiable rows stay EXCLUDED, no invented replacement evidence. Report exact remaining blockers and propose dispositions for a separate non-producer Chief.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1354",
+      "film": "",
+      "stage": "",
+      "after": "J7195",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-27T01:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T01:48Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Checks what happened to missing working copies and whether their archives can be proved",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Checks what happened to missing working copies and whether their archives can be proved"
     }
   ],
   "focus": [

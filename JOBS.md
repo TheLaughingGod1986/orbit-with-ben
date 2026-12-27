@@ -119,6 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7193 | mini | blocked | claudecode | – | for claudecode · assembly · Correct the stale archive prerequisite report before publication | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
 | J7194 | mini | claimed | gemini | 2026-12-27T03:41Z | for gemini · review · `gemini-argon` · J7187: independent review of corrected Helium routing |  |
 | J7195 | mini | open | – | – | for claudecode · review · Recover and verify the missing archive preservation evidence | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
+| J7196 | mini | open (after J7195) | – | – | for gemini · review · Independently reconcile missing archive sources and prior removals | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
 
 Recently finished:
 
