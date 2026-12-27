@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "provisional": false,
   "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views. `blind` rows were marked without knowing the views (J6714), and replace the earlier marks made after the results were known.",
   "channels": [
@@ -33,10 +33,10 @@
   "films": [
     {
       "id": "WW2:028",
-      "cut": "v01",
+      "cut": "v02",
       "seconds": 785,
-      "markedAt": "2026-12-26",
-      "markedBy": "gemini (macbook)",
+      "markedAt": "2026-12-27",
+      "markedBy": "gemini (macbook-2)",
       "knewResult": false,
       "measured": {
         "storyStarts": 8,
@@ -57,14 +57,9 @@
         "question": "'So that is the answer' begins at 9:40 (73.9%), the remote-gun aiming reason lands at 9:42-9:48 (74.9%), and the full two-part answer (why built plus the climb to a holed parachute) completes at 10:03 (603 s, 76.8% of 785 s)",
         "people": "Alan Magee anchors the opening (0:15), mission crew (1:39), Wright Field (2:07, 3:20), inside the ball (3:45, 4:29), clear-sky morning (6:08), Palmer bridge (8:24), St Nazaire fall and survival (8:35-11:44), and 1995 return (11:50-12:48)",
         "payoff": "Four: the parachute stowed inside the plane, Magee's cold-weather layers, crewmates Herrington and Gordon, and the 1940 trade held from 5:35 to 9:40",
-        "pictures": "Longest picture 11.7 seconds (shot 93 N292573, 11.667 s); 94.4% archive, min repeat gap 65.7 s, first 60 s and last 20 s all archive (four zero-narration v01 picture/mix fixes listed below)"
+        "pictures": "Longest picture 11.7 seconds (shot 93 N292573, 11.667 s); 94.35% archive, min repeat gap 65.67 s, first 60 s and last 20 s all archive; all J7135 section 5 fixes confirmed at full size and all 99 shots checked on all four edges (zero paper mounts, tape or archive writing)"
       },
-      "fixes": [
-        "Swap shot 39 (04:59.8-05:09.1) from J7160-FAILED diagrams_v02/CODE_D3_PARACHUTE_PATH.png (51263a82) to J7163-signed-off diagrams_v03/CODE_D3_PARACHUTE_PATH.png (91667727, PR #676/#677).",
-        "Tighten NARA mount-border crops in prep_frames_v02.py on 4 frames (7 shots) showing visible paper borders/handwriting: N11981 (shots 17 & 89, right 0.985 -> ~0.90), N12770 (shots 36 & 82, right 0.986 -> ~0.90), N14139 (shot 90, left 0.015 -> ~0.10), and N28932 (shots 41 & 67, right 0.985 -> ~0.94).",
-        "Tighten crop on N19205 (shots 80 & 92, 10:18.5 & 11:49.7) inside the reconnaissance mosaic to remove wide blank grey corner borders, or swap to a clean St Nazaire / 303rd BG archive frame.",
-        "Raise integrated loudness from -15.54 LUFS to about -14.0 LUFS (true peak <= -1.0 dBTP; currently -0.90 dBTP) and lower bed_unducked by 2-3 dB (-26 -> -28/-29 LUFS, ducked bed ~19-20 LU under VO) so Pavane's upper violin swells sit further behind speech."
-      ],
+      "fixes": [],
       "packaging": {
         "title": "The Turret Built to Fold a Gunner Into a Ball",
         "titlePlain": true,
@@ -73,7 +68,7 @@
         "thumbSameStory": true,
         "why": {
           "title": "J7103 (jobs/reviews/J7103/REVIEW.md) gave the earlier title 'The Gun Turret Built to Hang Under a Bomber' 1/2 (titleHook: no) and recommended Option B 'The Turret Built to Fold a Gunner Into a Ball' (45 chars, 2/2: turret + person + fold-into-a-ball hook delivered by 0:15); Chief (claude, 26 Dec, TITLE_FORMULA_J6211.md) adopted that exact swap",
-          "thumbnail": "MAN INSIDE (028_J7040_A_v01.png, 6b0fe7ae), marked 2/2 in J7103 (jobs/reviews/J7103/REVIEW.md): full B-17 silhouette in flak with yellow arrow pointing cleanly to the dark hanging ball against pale sky at 168x94, adding MAN INSIDE without repeating title words"
+          "thumbnail": "MAN INSIDE top-band v02 (028_J7040_A_v02.png, 5d294f37, ww2 PR #685/#686; J7170/J7171 PASS 2/2, clear of the 18:56 time label): full B-17 silhouette in flak with yellow arrow pointing cleanly to the dark hanging ball at 168x94, adding MAN INSIDE without repeating title words"
         }
       },
       "packFixes": [],
@@ -82,7 +77,7 @@
         "by": "gemini (macbook-2, J7100 cold read on locked NARRATION_v05)",
         "at": "2026-12-26"
       },
-      "note": "Independent picture, sound, motion, caption QA and film score on cut v01 (ball_turret_cut_v01.mp4, sha256 50702b36, J7134) in jobs/reviews/J7135/REVIEW.md. Film score 10/10 ready (no 0s; second opinion cold read 7/10, 3 points lower due to 1940 procurement middle and brief P30 payoff, both locked in VO). Four zero-narration technical picture/mix fixes are listed for a quick v02 rebuild before Ben's watch (due Tue 5 Jan); parked for Chief decision."
+      "note": "Independent picture, 4-edge, sound, motion, caption QA and film score on cut v02 (ball_turret_cut_v02.mp4, sha256 cd0f4774, J7182 / ww2 PR #691) in jobs/reviews/J7183/REVIEW.md. PASS recommendation: all five J7135 section 5 fixes confirmed at full 1920x1080, all 99 shots clean on all four edges, -14.33 LUFS / -1.72 dBTP / 19.8 LU bed under VO, captions 0 diffs. Film score 10/10 ready (no 0s; first score 9/10; second opinion cold read 7/10). Parked for Chief to put on Ben's watch (by Tue 5 Jan; slot Sat 9 Jan 17:00 London)."
     },
     {
       "id": "WW2:019",
