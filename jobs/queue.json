@@ -293597,9 +293597,14 @@
           "at": "2026-12-27T15:07Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J7225 ruling stop points hit. P1:06 t03 (still t4 054f91a2 + prompt v06, both Gemini KEEP) was refused by Flow as possibly harmful, 0 cr; ruling says stop if the benign scene is refused. P5:05a t02 harvested (5 cr, NAS J7243_repair_clips_v02), Gemini motion review FIX: all three glasses touch faces and the centre glass deforms 0.75-2.9 s real; last used frame f143 has artefacts (f142 reported clean). Both rows' allowances are used. P5:05b not started (needs a kept 05a), its 5 cr unspent. Spend 5/15 follow-up, 25/35 combined, balance 7907. Handoff ~/_desk/J7243/HANDOFF_v01.md, reviews ~/_desk/J7243/reviews (r3-r6 stills/prompts, v_r3 motion). Step 6 evidence not built; nothing accepted."
+        },
+        {
+          "at": "2026-12-27T15:18Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-28T18:00:00Z"
         }
       ],
-      "remaining_action": "Returned to Chief: P1:06 refused, P5:05a FIX, P5:05b not started",
+      "remaining_action": "Await the replacement picture plan in J7244; failed scenes remain rejected",
       "due": "2026-12-29T12:00:00Z",
       "for": "claudecode",
       "kind": "video",
@@ -293621,7 +293626,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded 27 Dec: no further Creates. Await J7244 replacement scope, elected-Chief scope decision and independently accepted corrections; failed takes cannot advance. J7230/J7231/J5669 retain dependency order.",
+        "check_at": "2026-12-28T18:00:00Z"
+      }
     },
     {
       "id": "J7244",
