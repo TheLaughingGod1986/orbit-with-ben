@@ -289825,19 +289825,29 @@
           "at": "2026-12-27T03:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T03:08Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Independently re-verify exact revised head of HOS PR #1357 after J7201 fixes F1-F4 and H1-H4, then hand off for separate non-producer Chief decision",
+      "remaining_action": "Verifying exact head b649b8c0, diff scope, hashes, privacy and CI",
       "for": "gemini",
       "kind": "review",
       "plain": "Re-verifying the archive controller fixes independently before the Chief decision",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T03:07Z",
+        "of": 5,
+        "at": "2026-12-27T03:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify exact head, diff scope, hashes, privacy and CI",
+          "Run all producer suites in isolated git-archive sandbox",
+          "Run independent adversarial probes for F1-F4 and H1-H4",
+          "Audit code and commit re-verification PR in clean HOS worktree",
+          "Post ACCEPT/FIX recommendation and finalize J7202"
+        ]
       }
     },
     {
