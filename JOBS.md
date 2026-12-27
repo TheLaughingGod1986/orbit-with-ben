@@ -35,7 +35,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5435 | cloud | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5669 | mini | blocked | codex | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5869 | cloud | blocked | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J5926 | mini | open | – | – | for codex · assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
+| J5926 | mini | claimed | codex | 2026-12-27T03:02Z | for codex · assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the formula films and report to Ben |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: post and pin the comment once Public (Sat 2 January 17:00Z) |  |
