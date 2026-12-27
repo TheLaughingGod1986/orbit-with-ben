@@ -291933,13 +291933,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-27T09:01Z",
-      "eta": "2026-12-27T11:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-27T09:00Z",
-      "result": "",
+      "result": "J7086 date hold MET (09:00 London / GMT 27 Dec passed, checked 09:04Z; Ben's 21 Nov approval and gates remain valid, J7067 closed cleanly 26 Dec 09:05Z); wait --type date --release-at-time --check-at 2026-12-27T09:06:00Z --recheck J7224 recorded (release auto, commit f773b5c816). No Chief step needed; queue-only verification, no PR, GBP 0, no YouTube/schedule/NAS changes.",
       "history": [
         {
           "at": "2026-12-27T09:00Z",
@@ -291975,6 +291975,11 @@
           "at": "2026-12-27T09:04Z",
           "by": "macbook-2",
           "what": "step 2 of 2 done: Start time passed; J7086 set to auto-release at 2026-12-27T09:06:00Z (commit f773b5c816)"
+        },
+        {
+          "at": "2026-12-27T09:04Z",
+          "by": "macbook-2",
+          "what": "done: J7086 date hold MET (09:00 London / GMT 27 Dec passed, checked 09:04Z; Ben's 21 Nov approval and gates remain valid, J7067 closed cleanly 26 Dec 09:05Z); wait --type date --release-at-time --check-at 2026-12-27T09:06:00Z --recheck J7224 recorded (release auto, commit f773b5c816). No Chief step needed; queue-only verification, no PR, GBP 0, no YouTube/schedule/NAS changes."
         }
       ],
       "remaining_action": "Finish J7224",
