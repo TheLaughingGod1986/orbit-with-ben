@@ -289378,21 +289378,26 @@
           "at": "2026-12-27T02:19Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T02:20Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the accepted archive controller design and safety requirements",
+      "remaining_action": "Build and test the guarded archive controller using local synthetic fixtures",
       "for": "codex",
       "kind": "assembly",
       "plain": "Builds and tests the controller needed before any old working copies can be archived",
       "progress": {
         "step": 0,
         "of": 4,
-        "at": "2026-12-27T02:17Z",
+        "at": "2026-12-27T02:20Z",
         "by": "codex",
         "plan": [
-          "Read accepted design and scope",
-          "Build synthetic controller",
-          "Test failure and ownership cases",
+          "Read accepted contract",
+          "Build fixture-only controller",
+          "Test failure and stop paths",
           "Commit evidence for independent review"
         ]
       }
