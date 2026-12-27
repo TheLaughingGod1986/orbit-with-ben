@@ -287743,6 +287743,11 @@
           "at": "2026-12-27T01:20Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-27T09:30:00Z"
+        },
+        {
+          "at": "2026-12-27T02:18Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await J7189 evidence audit and J7185 daytime scope, then complete repairs for independent J5669 review",
@@ -287782,7 +287787,8 @@
         "last_recheck": "J7190",
         "checked_at": "2026-12-27T01:20:05+00:00",
         "checked_by": "claudecode"
-      }
+      },
+      "escalated_at": "2026-12-27T02:18Z"
     },
     {
       "id": "J7178",
@@ -288442,6 +288448,11 @@
           "at": "2026-12-27T01:30Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-28T01:00:00Z"
+        },
+        {
+          "at": "2026-12-27T02:18Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await the corrected Trinity scoring report, then review its PR for merge",
@@ -288461,7 +288472,8 @@
         "type": "dependency",
         "condition": "Chief FIX 27 Dec: HOS PR 1353 head 4e08ed2bee is privacy-clean with green CI, but its question-held zero excludes the later first-minute question allowed by film_score.py. J7192 must correct the same PR with exact question/payoff timings, then Chief reviews the corrected head before merge. No film PASS or score waiver.",
         "check_at": "2026-12-28T01:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-27T02:18Z"
     },
     {
       "id": "J7187",
@@ -288526,6 +288538,11 @@
           "at": "2026-12-27T01:54Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-27T12:00:00Z"
+        },
+        {
+          "at": "2026-12-27T02:18Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await J7200 repair, fresh independent review and Chief acceptance; preserve no-merge hold",
@@ -288547,7 +288564,8 @@
         "type": "dependency",
         "condition": "J7194 Chief ruling 27 Dec 2026: accept Gemini independent FIX in PR 2332 at 0fcf5e5156 on PR 2330 acbdce7dee. Chief reproduced dispatch bypass with trial disabled, ordinary review eligibility, same-minute reopen omission and progress-note false positive. PR 2330 remains unmerged. Dependency: J7200 bounded repair, currently claimed by claudecode; require its completed evidence, fresh independent non-producer review on the corrected exact head, then elected-Chief acceptance and unchanged head/base/CI checks before merge. After an accepted merge arrange 10 Jan interim and 12 Jan mature 48-hour reads. No scope expansion or enrolment authorized.",
         "check_at": "2026-12-27T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-27T02:18Z"
     },
     {
       "id": "J7188",
