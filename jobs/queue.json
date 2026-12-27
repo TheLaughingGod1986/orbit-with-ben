@@ -96995,10 +96995,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-27T20:00Z",
+      "eta": "2026-12-27T22:00Z",
       "created_by": "gemini",
       "created_at": "2026-12-06T21:20Z",
       "result": "",
@@ -97062,6 +97062,11 @@
           "at": "2026-12-27T18:12Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-27T19:50:00Z"
+        },
+        {
+          "at": "2026-12-27T20:00Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief to reopen J5023 (6mxqkWoUiPk & jaAIgi5WuSM verified Public; confirm updated J6375 line-7 hash c39e6c57 and J5265 end-screen scope), then Mini Studio worker updates jaAIgi5WuSM line 7",
@@ -97071,7 +97076,15 @@
         "OWB:034",
         "OWB:033"
       ],
-      "due": "2026-12-29T18:00:00Z"
+      "due": "2026-12-29T18:00:00Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-27T20:00Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5024",
