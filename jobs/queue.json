@@ -155647,9 +155647,14 @@
           "at": "2026-12-27T01:26Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-27T15:00:00Z"
+        },
+        {
+          "at": "2026-12-27T09:06Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T15:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the remaining corrections and independent motion review before accepting the surgery film pictures",
+      "remaining_action": "Wait for the four consistent replacement scenes and the remaining picture repair before independent acceptance",
       "due": "2027-01-19T12:00:00Z",
       "kind": "qa",
       "plain": "Independently check the repaired surgery scenes, labels and credits",
@@ -155680,12 +155685,9 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "input",
-        "condition": "F01 to F03 decided (J7185) and delivered, and J7189's motion check of F04, F05 and F07 finished. F04 to F07 are on main (HOS PR #1352).",
-        "check_at": "2026-12-27T15:00:00Z",
-        "last_recheck": "J7191",
-        "checked_at": "2026-12-27T01:26:27+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J7225 delivers published F01-F03 replacements after independent start-still checks; remaining F05 FIX from J7189 / HOS PR 1360 is resolved and independently checked. Review the complete corrected set, including F04/F07 evidence, before acceptance; J4643/J4644 remain gated.",
+        "check_at": "2026-12-27T15:00:00Z"
       }
     },
     {
