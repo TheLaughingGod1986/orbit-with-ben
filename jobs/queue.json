@@ -1,5 +1,5 @@
 {
-  "next_id": 7193,
+  "next_id": 7194,
   "jobs": [
     {
       "id": "J0886",
@@ -288856,6 +288856,36 @@
       "taskKeys": [
         "HOS:136"
       ]
+    },
+    {
+      "id": "J7193",
+      "title": "Correct the stale archive prerequisite report before publication",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief FIX from J7188, 27 Dec 2026. Correct HOS PR #1354 (reviewed head bd909fb4327eed32ca9ff63a7faf9f2d48bd63ed) before a fresh Chief merge review. Do not repeat the original archive job or run any copier.\n\nThe 27 Dec report accurately records 17 skipped rows and missing preservation inputs, but its prerequisite account stops at J5992/J5994. Claude accepted the repaired preparation-only proposal on 20 Dec: PR #1131 merged as 38b00200, and independent J6472 PR #1221 as 941c3978. Reviewed producer head 7c7677d4ca9370982d6d8affa1d60493528c6e36. Verify these on current main and read the J5989 completion history and J6472 REVIEW.md. Preserve the original measured JSON as historical observations; distinguish obsolete interpretation from actual source/destination measurements.\n\nAmend RESUME_2026-12-27.md and the PR description to acknowledge accepted preparation and name what still prevents restart: independently reviewed integration controller, namespace ownership and parent verification, studio-wide lease and mount identity, dual source inventories, durable external receipts, process-group deadline supervisor and hung-copy/hung-verification tests; recovery and verification of the missing preservation evidence; historical disposition of missing roots/four prior removals; and the bounded night-window proof required by the existing decision. Correct the recheck script's explanatory gate text without rerunning it over the historical output.\n\nProduce a concrete ordered handoff mapping each remaining requirement to an existing ready job, or propose separately scoped producer and non-producer jobs for the fresh Chief decision. This is a documentation and read-only evidence reconciliation task only: no acceptance of producer code, no rule amendment, no controller execution, no archive copy/removal, no NAS writes/probes, no spend. J5926 remains stopped and J4659 continues to depend on it. Privacy-review the entire corrected diff, run appropriate checks, push without force on the existing PR branch, then park for Chief with the new exact head. Do not merge it yourself.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1354",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-27T01:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T01:35Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Correct the stale archive prerequisite report before publication",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Corrects the archive report and identifies the work still needed before old copies can be moved safely"
     }
   ],
   "focus": [
