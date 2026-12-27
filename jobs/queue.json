@@ -290491,9 +290491,14 @@
           "at": "2026-12-27T05:49Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR #2333 head 88b55fef9ad11cafebcbc6d9650fbc08ddf3b8f7 needs review by a Chief who did not produce it (Codex and Claude Code both produced). Adds opt-in --move: atomic rename into private quarantine, lsof fail-closed, identity+SHA+queue+mount+archive re-verify, restore never over a reappeared path, MOVED_TO_NAS.txt (sidecar if path recreated). Default stays copy-only. 83 tests run, 82 pass, 1 skip (jobs/reviews/J7209/TEST_RESULTS.txt; HANDOFF.md third-run section lists residual risks). Ownership of the 18 Dec ~/bin rewrite UNPROVEN after bounded search (0 matches in Codex 17-19 Dec rollouts and Claude JSONL), so no install. No real archive, install, LaunchAgent change, merge or PASS. J7208 stays held."
+        },
+        {
+          "at": "2026-12-27T05:53Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T12:00:00Z"
         }
       ],
-      "remaining_action": "Independent non-producer Chief review of head 88b55fef9a",
+      "remaining_action": "Await independent safety review and non-producer Chief decision",
       "due": "2026-12-28T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the scratch tidy-up safeguards before it can be installed",
@@ -290511,6 +290516,11 @@
           "Validate and submit review"
         ],
         "note": "Guarded opt-in --move (quarantine rename, lsof, full re-verify, MOVED_TO_NAS receipt) on PR 2333 head 88b55fef9a; 83 tes"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief disposition HOLD on head 88b55fef9ad11cafebcbc6d9650fbc08ddf3b8f7: Codex and Claude Code are producers, so no independent acceptance. J7211 assigns Gemini independent technical review; J7212 assigns Claude non-producer Chief disposition after J7211. Rerun: 83 tests, 82 pass, 1 skip. Authorship of the installed 18 December rewrite remains unproven; no merge, install, launchd change or real archive authorized. J7208 remains held with its existing retry.",
+        "check_at": "2026-12-27T12:00:00Z"
       }
     },
     {
