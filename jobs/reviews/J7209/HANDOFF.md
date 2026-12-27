@@ -89,3 +89,53 @@ not meet that requirement. Do not add a misleading MOVED_TO_NAS receipt while
 sources remain in place. No completion, PASS, merge or installation is claimed.
 J7208 stays held. A separate non-producer Chief reviews the final implementation;
 this checkpoint is still partial and must not be installed.
+
+
+## Third run — Claude Code (claudecode), 27 December: guarded move
+
+Producer: Claude Code, continuing the same branch from 88df5f31ba. Not a reviewer.
+
+Implemented an opt-in `--move` that does not depend on writers cooperating.
+Default behaviour is still copy-only, so every earlier retention test holds.
+With `--move`, after a verified copy each folder is:
+1. renamed atomically (same filesystem) into a fresh `0700` quarantine dir
+   `.archive-quarantine-<pid>-<ns>` inside the source root, so no path-based
+   writer can reach it by its old name;
+2. rejected if `lsof +D` shows any open file, dir or cwd inside it; lsof
+   failure or unknown output also counts as "open" (fails closed);
+3. re-checked under the archiver lock: full path identity (device, inode, mode,
+   size, mtime, uid/gid, link target; ctime ignored because rename changes it)
+   and SHA-256 content equal the verified copy; queue still does not protect
+   it; NAS mount identity unchanged; archive re-read matches; lsof again;
+4. otherwise renamed back. If the original path reappeared meanwhile, it is
+   never overwritten: the source stays intact in quarantine and is logged.
+   Later runs never archive or remove quarantine dirs or sidecar receipts;
+5. only then removed and `MOVED_TO_NAS.txt` created at the original path
+   (exclusive mkdir + `x` open). If a writer recreated the path, the receipt
+   goes beside it as `<name>.MOVED_TO_NAS.txt` and the writer's folder is left alone.
+
+Loose files and caches are never removed (copy only). Folders holding any
+video file are never archived.
+
+Residual risks the reviewer should judge: a process that holds the folder open
+only by an fd opened *after* the second lsof and before rmtree (needs a path or
+inherited fd into the private quarantine dir); writers that use the old path
+after rename create a fresh folder, which is kept and gets the sidecar
+receipt. Hard links and special files still fail closed. A real `--move` run,
+install and LaunchAgent change stay unauthorized.
+
+Tests: 83 run, 82 pass, 1 skip (the copy-only success test, which does not
+apply under `--move`). The `GuardedMove` class reruns every copy-safety test
+with `--move` on, plus 15 new move negatives: clean move + receipt, receipt
+folder not re-archived, mocked and real open file, late write, late new file,
+late master, late job protection, mount change before removal, archive
+damaged before removal, path recreated during quarantine, path recreated after
+removal (sidecar receipt), lsof failure, loose files kept, video folder kept.
+Mutation check: with the lsof guard disabled, the real-open-file and
+lsof-failure tests fail (so they test what they say).
+
+Provenance, extra bounded search: Codex rollouts for 17-19 Dec (186 files) and
+Claude project JSONL changed 17-19 Dec (190 files) have zero matches for the
+utility name or `bin/archive_`; Gemini records mentioning it were all last
+modified 20 or 27 Dec (not opened). The `~/bin` file mtime (18 Dec 17:47) is not
+authorship evidence. Ownership remains UNPROVEN: no install allowed.

@@ -1,13 +1,19 @@
 #!/Library/Frameworks/Python.framework/Versions/3.13/bin/python3.13
-"""Verified scratch archive copies; source removal is deliberately disabled.
+"""Verified scratch archive copies, with an opt-in guarded move (--move).
 
-Existing writers do not share a lock. Neither age nor a final checksum excludes a
-writer between check and unlink. Until writer coordination is independently
-implemented and accepted, this utility never removes sources or tidies caches.
-A verified copy writes complete path/type/link evidence beside the tar. It does
-not write MOVED_TO_NAS.txt because no move has taken place. No installation is
-authorized by this candidate. --src/--root overrides require --fixture-mode and
-are restricted to a disposable TemporaryDirectory identified by a fixture marker.
+Default: copy-only. Every source is retained; a verified copy writes complete
+path/type/link/SHA-256 evidence (.sha256 + .manifest.json) beside the tar.
+
+--move (J7209): writers on scratch share no lock, so check-then-unlink is unsafe.
+A verified folder is instead atomically renamed into a fresh private quarantine
+directory, so no path-based writer can reach it; it is then removed only if no
+process holds anything open inside it (lsof +D), its identity and content still
+equal the verified copy, no live job protects it, the NAS mount is unchanged and
+the archive re-reads identically. Otherwise it is renamed back (or left intact in
+quarantine if its path reappeared). After removal MOVED_TO_NAS.txt is left at the
+original path (or beside it, if a writer recreated the path). Loose files and
+caches are never removed. No installation is authorized by this candidate.
+--src/--root overrides require --fixture-mode and a disposable fixture marker.
 """
 import argparse
 import contextlib
@@ -21,12 +27,14 @@ import re
 import subprocess
 import sys
 import stat
+import shutil
 import tarfile
 import time
 
 OWB = "/Users/benjaminoats/YouTube/orbit-with-ben"
 VIDEO_EXT = (".mp4", ".mov", ".mkv", ".m4v", ".mxf", ".webm", ".avi", ".prores")
 LIVE = ("open", "claimed", "blocked")
+VERIFIED_IDENTITY = {}
 
 
 def parse():
@@ -39,6 +47,8 @@ def parse():
     ap.add_argument("--log", default=os.path.expanduser("~/Library/Logs/archive-miniwork-scratch.log"))
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-tidy", action="store_true")
+    ap.add_argument("--move", action="store_true",
+                    help="after a verified copy, quarantine-rename, re-verify and remove the source folder")
     return ap.parse_args()
 
 
@@ -274,9 +284,108 @@ def write_and_verify(tar, src, members, want):
         with open(tar + ".manifest.json", "x") as f:
             json.dump({"source_retained": True, "entries": want,
                        "source_identity": before, "queue_sha256": initial_queue}, f, indent=2)
+        VERIFIED_IDENTITY[tar] = before
         return []
     except Exception as e:
         return [f"archive failed: {type(e).__name__}: {e}"]
+
+
+# ---------- J7209 guarded move (opt-in with --move) ----------
+# Writers on scratch do not share a lock, so a check-then-unlink is unsafe. Instead the
+# folder is first renamed (same filesystem, atomic) into a fresh private quarantine dir.
+# After the rename no path-based writer can reach it by its old name. Then, under the
+# archiver lock: no process may hold any file or cwd open inside it (lsof), its full
+# identity/content must equal the verified copy, the queue must still not protect it,
+# the destination mount must be unchanged and the archive must re-read identically.
+# Any failure renames it back (never over a path that reappeared; then it stays in the
+# quarantine dir and is reported). Only then is it removed and MOVED_TO_NAS.txt left.
+
+def open_handles(path):
+    """True if any process holds a file, dir or cwd open under path; unknown -> True."""
+    try:
+        r = subprocess.run(["/usr/sbin/lsof", "-n", "-P", "+D", path],
+                           stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, timeout=600)
+    except Exception:
+        return True
+    if r.returncode == 1 and not r.stdout.strip():
+        return False  # lsof exits 1 when nothing is open
+    return True
+
+
+def stable_identity(ev):
+    # rename updates ctime of the moved root only; compare everything else exactly
+    return {rel: {k: v for k, v in e.items() if k != "ctime_ns"} for rel, e in ev.items()}
+
+
+def restore(qdir, name, orig):
+    held = os.path.join(qdir, name)
+    if os.path.lexists(orig):
+        say(f"RESTORE BLOCKED: {orig} reappeared; source left intact at {held}")
+        return
+    os.rename(held, orig)
+    os.rmdir(qdir)
+
+
+def write_receipt(src, name, tar, want):
+    orig = os.path.join(src, name)
+    body = (f"{name} moved to NAS on {datetime.datetime.now().isoformat(timespec='seconds')}\n"
+            f"archive: {tar}\nmanifest: {tar}.manifest.json\n"
+            f"entries: {len(want)} (path/type/link/SHA-256 verified before removal)\n")
+    try:
+        os.mkdir(orig)
+        target = os.path.join(orig, "MOVED_TO_NAS.txt")
+    except FileExistsError:
+        # a writer recreated the path: never touch it, receipt goes beside it
+        target = os.path.join(src, name + ".MOVED_TO_NAS.txt")
+    try:
+        with open(target, "x") as f:
+            f.write(body)
+    except FileExistsError:
+        say(f"receipt path already exists; left untouched: {target}")
+
+
+def quarantine_and_remove(src, name, tar, want, identity, initial_mount):
+    """Return [] after removal + receipt, else reasons (source restored/retained)."""
+    orig = os.path.join(src, name)
+    qdir = os.path.join(src, f".archive-quarantine-{os.getpid()}-{time.time_ns()}")
+    os.mkdir(qdir, 0o700)  # fails if it exists: fresh, private
+    held = os.path.join(qdir, name)
+    try:
+        os.rename(orig, held)
+    except OSError as e:
+        os.rmdir(qdir)
+        return [f"quarantine rename failed: {type(e).__name__}"]
+    try:
+        bad = []
+        if open_handles(qdir):
+            bad.append("a process holds files open inside the source")
+        if not bad:
+            now = source_evidence(qdir, [name])
+            if stable_identity(now) != stable_identity(identity):
+                bad.append("source identity changed before removal")
+            cur = {rel: (e["kind"], e["link"]) for rel, e in now.items()}
+            hash_manifest(qdir, cur)
+            if compare(want, cur):
+                bad.append("source content changed before removal")
+        if not bad:
+            live = live_job_text(A.queue)
+            if live is None or named_by_live_job(name, live):
+                bad.append("source job-protected before removal")
+        if not bad and destination_identity() != initial_mount:
+            bad.append("destination changed before removal")
+        if not bad and compare(want, tar_manifest(tar)):
+            bad.append("archive no longer matches before removal")
+        if not bad and open_handles(qdir):
+            bad.append("a process opened files inside the source")
+    except Exception as e:
+        bad = [f"pre-removal check failed: {type(e).__name__}: {e}"]
+    if bad:
+        restore(qdir, name, orig)
+        return bad
+    shutil.rmtree(held)
+    os.rmdir(qdir)
+    write_receipt(src, name, tar, want)
+    return []
 
 
 def destination_identity():
@@ -336,6 +445,8 @@ def archive(src, days, label, pattern, loose_files, live):
     for name in names:
         if pattern and not pattern.match(name):
             continue
+        if name.startswith(".archive-quarantine-") or name.endswith(".MOVED_TO_NAS.txt"):
+            continue
         p = os.path.join(src, name)
         if os.path.islink(p):
             continue
@@ -387,9 +498,16 @@ def archive(src, days, label, pattern, loose_files, live):
         if bad:
             failed += 1
             keep_failed(tar, "; ".join(bad[:5]) + (f" (+{len(bad) - 5} more)" if len(bad) > 5 else ""))
+        elif A.move:
+            why = quarantine_and_remove(src, name, tar, man, VERIFIED_IDENTITY[tar], initial_mount)
+            if why:
+                failed += 1
+                say(f"verified copy; NOT removed, source retained: {name}: {'; '.join(why)}")
+            else:
+                say(f"moved {name}: removed after re-verification; MOVED_TO_NAS.txt left")
+                copied += 1
         else:
-            # No deletion without a shared writer exclusion protocol.
-            say(f"verified copy; source retained: {name}")
+            say(f"verified copy; source retained (no --move): {name}")
             copied += 1
         if (copied + failed) % 250 == 0 and copied + failed:
             say(f"  progress copied={copied} failed={failed} {time.strftime('%H:%M')}")

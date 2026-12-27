@@ -265,4 +265,158 @@ class ArchiveSafety(unittest.TestCase):
         self.m.main()
         self.assertFalse((self.dest/'folder.tar.manifest.json').exists())
 
+
+class GuardedMove(ArchiveSafety):
+    """J7209 --move: removal only after quarantine re-verification (disposable fixtures only)."""
+    def setUp(self):
+        super().setUp()
+        self.m.A.move = True
+
+    def quarantines(self):
+        return [p for p in self.src.iterdir() if p.name.startswith('.archive-quarantine-')]
+
+    def test_verified_copy_retains_source_and_complete_manifest(self):
+        self.skipTest('copy-only contract; covered by ArchiveSafety')
+
+    def test_clean_move_removes_and_leaves_receipt(self):
+        p = self.old()
+        self.assertEqual(self.m.main(), 0)
+        self.assertFalse(p.exists())
+        receipt = (self.src / 'folder' / 'MOVED_TO_NAS.txt').read_text()
+        self.assertIn('folder.tar', receipt)
+        self.assertEqual(sorted(x.name for x in (self.src / 'folder').iterdir()), ['MOVED_TO_NAS.txt'])
+        self.assertTrue((self.dest / 'folder.tar.manifest.json').exists())
+        self.assertEqual(self.quarantines(), [])
+
+    def test_receipt_folder_is_not_rearchived(self):
+        self.old(); self.m.main()
+        self.assertFalse((self.dest / 'folder.tar').unlink() or False)
+        self.m.main()  # recent receipt folder: skipped, not re-copied over nothing
+        self.assertTrue((self.src / 'folder' / 'MOVED_TO_NAS.txt').exists())
+
+    def test_open_handle_blocks_removal(self):
+        p = self.old()
+        self.m.open_handles = lambda path: True
+        self.m.main()
+        self.assertEqual(p.read_bytes(), b'original')
+        self.assertEqual(self.quarantines(), [])
+        self.assertFalse((self.src / 'folder' / 'MOVED_TO_NAS.txt').exists())
+
+    def test_real_open_file_blocks_removal(self):
+        p = self.old()
+        with open(p, 'rb'):
+            self.m.main()
+        self.assertEqual(p.read_bytes(), b'original')
+        self.assertEqual(self.quarantines(), [])
+
+    def hook_before_removal(self, fn):
+        real = self.m.open_handles
+        state = {'n': 0}
+        def hooked(path):
+            state['n'] += 1
+            if state['n'] == 1:
+                fn(Path(path))
+            return real(path)
+        self.m.open_handles = hooked
+
+    def test_write_after_copy_blocks_removal(self):
+        p = self.old()
+        self.hook_before_removal(lambda q: (q / 'folder' / 'a').write_bytes(b'late write'))
+        self.m.main()
+        self.assertEqual(p.read_bytes(), b'late write')
+        self.assertEqual(self.quarantines(), [])
+
+    def test_new_file_after_copy_blocks_removal(self):
+        p = self.old()
+        self.hook_before_removal(lambda q: (q / 'folder' / 'new').write_bytes(b'x'))
+        self.m.main()
+        self.assertTrue((p.parent / 'new').exists() and p.exists())
+
+    def test_new_master_after_copy_blocks_removal(self):
+        p = self.old()
+        self.hook_before_removal(lambda q: (q / 'folder' / 'final.mov').write_bytes(b'm'))
+        self.m.main()
+        self.assertTrue((p.parent / 'final.mov').exists())
+
+    def test_job_protection_after_copy_blocks_removal(self):
+        p = self.old()
+        self.hook_before_removal(lambda q: self.queue.write_text(json.dumps(
+            {'jobs': [{'id': 'J1', 'status': 'open', 'brief': 'use scratch/folder'}]})))
+        self.m.main()
+        self.assertEqual(p.read_bytes(), b'original')
+
+    def test_mount_change_before_removal_blocks(self):
+        p = self.old()
+        real = self.m.destination_identity
+        calls = {'n': 0}
+        def changing():
+            calls['n'] += 1
+            v = real()
+            return v if calls['n'] < 4 else ('changed',)
+        self.m.destination_identity = changing
+        self.m.main()
+        self.assertEqual(p.read_bytes(), b'original')
+
+    def test_archive_damaged_before_removal_blocks(self):
+        p = self.old()
+        def damage(q):
+            t = self.dest / 'folder.tar'
+            data = t.read_bytes(); self.assertIn(b'original', data); t.write_bytes(data.replace(b'original', b'0riginal'))
+        self.hook_before_removal(damage)
+        self.m.main()
+        self.assertEqual(p.read_bytes(), b'original')
+
+    def test_path_recreated_during_quarantine_never_overwritten(self):
+        p = self.old()
+        def recreate(q):
+            (self.src / 'folder').mkdir(); (self.src / 'folder' / 'a').write_bytes(b'new writer')
+            (q / 'folder' / 'a').write_bytes(b'changed')  # force a restore
+        self.hook_before_removal(recreate)
+        self.m.main()
+        self.assertEqual(p.read_bytes(), b'new writer')
+        held = self.quarantines()
+        self.assertEqual(len(held), 1)
+        self.assertEqual((held[0] / 'folder' / 'a').read_bytes(), b'changed')
+        self.m.main()  # quarantine dirs are never archived or removed by later runs
+        self.assertEqual((held[0] / 'folder' / 'a').read_bytes(), b'changed')
+
+    def test_path_recreated_after_removal_gets_sidecar_receipt(self):
+        p = self.old()
+        real = self.m.shutil.rmtree
+        def rm(path):
+            real(path); (self.src / 'folder').mkdir(); (self.src / 'folder' / 'w').write_bytes(b'w')
+        self.m.shutil.rmtree = rm
+        try:
+            self.m.main()
+        finally:
+            self.m.shutil.rmtree = real
+        self.assertEqual((self.src / 'folder' / 'w').read_bytes(), b'w')
+        self.assertFalse((self.src / 'folder' / 'MOVED_TO_NAS.txt').exists())
+        self.assertTrue((self.src / 'folder.MOVED_TO_NAS.txt').exists())
+
+    def test_lsof_failure_fails_closed(self):
+        p = self.old()
+        real = self.m.subprocess.run
+        def run(cmd, *a, **k):
+            if cmd and cmd[0].endswith('lsof'):
+                raise OSError('no lsof')
+            return real(cmd, *a, **k)
+        self.m.subprocess.run = run
+        try:
+            self.m.main()
+        finally:
+            self.m.subprocess.run = real
+        self.assertEqual(p.read_bytes(), b'original')
+
+    def test_loose_files_never_removed_by_move(self):
+        p = self.old('loose.txt')
+        self.m.main()
+        self.assertEqual(p.read_bytes(), b'original')
+
+    def test_desk_master_folder_never_moved(self):
+        p = self.old('folder/clip.mp4')
+        self.m.main()
+        self.assertTrue(p.exists())
+        self.assertFalse((self.dest / 'folder.tar').exists())
+
 if __name__ == '__main__': unittest.main()
