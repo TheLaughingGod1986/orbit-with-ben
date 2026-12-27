@@ -291058,9 +291058,14 @@
           "at": "2026-12-27T06:58Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T06:58Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Hear and watch the changed sections and report exact fixes to the Chief",
+      "remaining_action": "Verify audiovisual tool capabilities, PR #1362 docs, and NAS SHA256SUMS",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -291070,12 +291075,20 @@
       "plain": "Check the Trinity opening, two sound joins and corrected labels",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-27T06:58Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify tools, hashes, captions & chapters",
+          "Audit opening 0-35s and recap join",
+          "Audit WHO and concept overlays",
+          "Inspect six raw gate failures",
+          "Deliver evidence report to Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J7216",
