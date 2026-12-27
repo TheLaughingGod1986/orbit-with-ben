@@ -1,5 +1,5 @@
 {
-  "next_id": 7202,
+  "next_id": 7203,
   "jobs": [
     {
       "id": "J0886",
@@ -289662,6 +289662,36 @@
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing four stop-guarantee, namespace, budget and coverage defects found in the archive controller review"
+    },
+    {
+      "id": "J7202",
+      "title": "Independently re-verify archive controller fixes from J7201 (HOS PR 1357)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer exact-head re-verification of HOS PR #1357 (branch codex/J7197-guarded-controller) after bounded Codex producer correction J7201 closes J7198 findings F1-F4 and H1-H4.\n\nNon-producer reviewer: Gemini only (Codex produced J7197/J7201 and Claude Code produced folded J5991 parts; neither may self-approve).\n\nScope:\n1. Verify exact revised head of HOS PR #1357 (parent 168fa5307f91722d1ac110df5efb148b4622b4d4), diff strictly scoped under jobs/reviews/J7197/, accepted J5989/J4981 originals unchanged, all HASHES.json digests matching (including J7197/TEST_RESULTS.txt), zero privacy hits, and clean git diff --check / HOS check_all.sh.\n2. Re-run all producer suites (controller, 111 original J5989, 111 overlay, 67 preflight) in an isolated temp sandbox extracted via git archive from the exact revised head.\n3. Independently re-run adversarial probes covering every J7198 finding:\n   - F1a: unreapable worker persists STOP receipt before raising;\n   - F1b: non-dict corrupt receipt raises Stop (not TypeError), journal OSError triggers emergency STOP-*.json with attempt/row/exitcode, and sticky STOP-*.json blocks subsequent admission;\n   - F1c: no post-reap os.killpg PID/PGID-reuse hazard and explicit process-group drain check before studio_lease release;\n   - F1d: no contradictory row_verified + STOP on post-exit 05:55 race;\n   - F2a-F2c: no archive mutation before sibling validation, multi-row sweep in same date/namespace succeeds and pre-existing unowned archive siblings preserved per 15 Dec Chief decision section 4, dir_fd-anchored checks with parent_identity verification and Stop wrapping;\n   - F3a-F3c: admission cutoff aligned with prepare_copy() (no 05:54:15 post-mkdir crash), row_seconds > 60 not silently capped to 60, monotonic clock propagated cleanly;\n   - F4a-F4b: explicit aware-UTC observation timestamp freshness check and ancestor-directory reference blocking (matching J7196 LaunchAgent hazard);\n   - H1-H4: Journal append size cap before write, TEST_RESULTS.txt in HASHES.json, >4096 B literal sub/._ handled cleanly, and handoff cross-references present;\n   - Positive hung-copy and hung-verification real-subprocess process-group termination and durable STOP receipts.\n4. Commit privacy-reviewed re-verification evidence in a clean HOS worktree/PR, post ACCEPT/FIX recommendation only, and hand off for the separate non-producer elected-Chief decision (Claude, never Codex). No merge, protected acceptance, live NAS probes/writes, archive copy/removal, rule amendment, or spend. J5926 remains STOPPED and J4659 remains dependent on it.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1357",
+      "film": "",
+      "stage": "",
+      "after": "J7201",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-27T02:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T02:46Z",
+          "by": "gemini",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Independently re-verify exact revised head of HOS PR #1357 after J7201 fixes F1-F4 and H1-H4, then hand off for separate non-producer Chief decision",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Re-verifying the archive controller fixes independently before the Chief decision"
     }
   ],
   "focus": [
