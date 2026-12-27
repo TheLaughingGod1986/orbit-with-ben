@@ -1,5 +1,5 @@
 {
-  "next_id": 7201,
+  "next_id": 7202,
   "jobs": [
     {
       "id": "J0886",
@@ -289632,6 +289632,36 @@
         ],
         "note": "PR 2330 updated to 58665e65dc; all 7 suites, core_sync and diff-check pass"
       }
+    },
+    {
+      "id": "J7201",
+      "title": "Fix J7198 stop-guarantee, namespace, budget, and coverage defects in archive controller (PR 1357)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Bounded producer correction for HOS PR #1357 (reviewed exact head 168fa5307f91722d1ac110df5efb148b4622b4d4, branch codex/J7197-guarded-controller) following independent non-producer Gemini FIX review J7198.\n\nPreparation only under jobs/reviews/J7197/ on current HOS main. No NAS reads/probes/writes, no live controller execution, no archive copy/removal, no rule amendment, no spend, no self-approval, and no merge. Preserve accepted J5989 originals (38b00200, 941c3978), historical J5926 JSON/manifests, and existing holds (J5926 STOPPED, J4659 dependent).\n\nFix all four blocking defects (F1-F4) and hygiene items (H1-H4) reproduced in J7198:\n1. F1 (supervise() durable STOP & process-group termination, controller.py:426-448):\n   - F1a: If worker p cannot be reaped after join timeout, persist an explicit STOP receipt (journal or external emergency STOP file) BEFORE raising Stop; never skip STOP recording in finally.\n   - F1b: In Journal.read(), check isinstance(event, dict) before set(event) so non-dict corrupt JSON raises Stop (not TypeError). In supervise() STOP fallback, catch (Stop, OSError) (not Stop alone) so I/O failures also write an exclusive emergency STOP-*.json containing attempt, row hash, reason, exitcode, and cleanup=False. Check lab.state for existing sticky emergency STOP-*.json markers at admission and fail closed.\n   - F1c: Avoid PID/PGID-reuse hazard of calling os.killpg(pgid, SIGKILL) after p.join() has already reaped p on normal exit (or gate/track active pgid before reap), and after SIGKILL explicitly poll os.killpg(pgid, 0) until ProcessLookupError (bounded) so lingering descendants (e.g. rsync) cannot outlive studio_lease release; fail closed with a durable STOP/lock-fault receipt if the group does not drain.\n   - F1d: Eliminate the post-exit 05:55 race that appends both row_verified and STOP for the same attempt (e.g. parent commits final row_verified only after post-exit budget/lease/group checks pass, or worker writes a candidate result that parent promotes to row_verified under the lease).\n2. F2 (namespace_check() & pre-existing / multi-row siblings, controller.py:311-366):\n   - F2a: Never mutate the archive (os.mkdir + creation receipt) before verifying parent directory state; reject unsafe/unacceptable pre-existing entries before creating any new directory.\n   - F2b: Reconcile sibling handling with the 15 Dec Chief decision section 4 and multi-row sweeps: committed sibling directories owned by this controller in the same date/namespace (e.g. fixture-row-1 when running fixture-row-2) must not be misclassified as unowned, and pre-existing unowned archive-root siblings (e.g. repo-backups or prior date dirs) must be left untouched and not counted as controller-owned twins rather than blocking Row 1 after mutating archive/.\n   - F2c: Anchor namespace_check() and creation checks through pp.Anchor / dir_fd (no raw os.lstat(parent/name), os.listdir(parent), or os.path.lexists(parent/name)), re-verify parent_identity inside namespace_check(), and wrap missing-component OSError into Stop.\n3. F3 (Budget vs sweep.prepare_copy() alignment, controller.py:145-162, 371, 378-379):\n   - F3a: Align admission cutoff with sweep.copy_budget() (MIN_TIMEOUT_S=60 or explicit reconciled minimum) BEFORE creating any archive directory so 05:54:01-05:54:59 UTC cannot create 3 directories and then crash in prepare_copy().\n   - F3b: Do not hardcode timeout=60 in sweep.prepare_copy(); derive timeout from row_seconds (bounded by MAX_TIMEOUT_S and remaining time before 05:55) so row_seconds > 60 is not silently truncated.\n   - F3c: Pass monotonic=budget.mono in probes to sweep.prepare_copy() and use budget.mono() (never raw time.monotonic()) in guarded_copy() without rounding expired/sub-second budgets past the deadline.\n4. F4 (Coverage observation freshness & ancestor-directory references, controller.py:196-232):\n   - F4a: Require explicit aware-UTC observation timestamp (e.g. observed_at/captured_at) on each page/view and verify freshness against self.now() (fail closed on missing/naive/non-UTC/future/stale timestamps).\n   - F4b: Match path references that target either root/descendants OR an ancestor directory of root (matching how J7196 found launchd jobs targeting parent directories), without false-ignoring parent-targeted archivers.\n5. Hygiene (H1-H4):\n   - H1: Enforce Journal's 4_000_000-byte receipt cap before writing in Journal.append() (or store large inventories externally by digest) so append() cannot write a receipt that read() rejects.\n   - H2: Include J7197/TEST_RESULTS.txt in jobs/reviews/J7197/HASHES.json so all non-hash siblings are bound.\n   - H3: Reconcile independent_inventory() for >4096 B literal sub/._ payload files (matching the disclosed len(base) > 2 overlay) and add a regression test.\n   - H4: Cross-reference J7195 (PR #1355), J7196 (PR #1356, including ~/_desk/J5926 19 Dec tar finding and LaunchAgent hazard), and the 20 Dec accepted J6476/J6497 baseline (ff0e08fe/6492b505) in J7197/REVIEW.md.\n\nAdd regression tests covering every item F1-F4 and H1-H3, refresh HASHES.json and TEST_RESULTS.txt, re-run all suites (controller, 111 original J5989, 111 overlay, 67 preflight, HOS check_all.sh, privacy scan, git diff --check), push without force to codex/J7197-guarded-controller, and hand off for independent Gemini re-verification. Never self-approve or merge.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1357",
+      "film": "",
+      "stage": "",
+      "after": "J7198",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-27T02:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T02:45Z",
+          "by": "gemini",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Fix F1-F4 and H1-H4 on HOS PR #1357 (from exact reviewed head 168fa5307f91722d1ac110df5efb148b4622b4d4) and push updated synthetic tests and hashes",
+      "for": "codex",
+      "kind": "assembly",
+      "plain": "Fixing four stop-guarantee, namespace, budget and coverage defects found in the archive controller review"
     }
   ],
   "focus": [
