@@ -290203,20 +290203,29 @@
           "at": "2026-12-27T04:59Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T05:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Add a file-by-file hash check to the scratch archiver, or report whose script it is",
+      "remaining_action": "Finding who wrote the scratch archiver",
       "due": "2026-12-29T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Making the Mini's own tidy-up check every file before it removes anything",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T04:59Z",
+        "of": 4,
+        "at": "2026-12-27T05:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Find author",
+          "Rewrite with hash check",
+          "Test on made-up folder",
+          "PR parked for Chief"
+        ]
       }
     }
   ],
