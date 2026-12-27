@@ -290610,13 +290610,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-27T05:55Z",
-      "eta": "2026-12-27T07:55Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T05:52Z",
-      "result": "",
+      "result": "Advisory FIX on PR #2333 exact head 88b55fef9ad11cafebcbc6d9650fbc08ddf3b8f7 (unchanged). Evidence in PR #2336 (commit 42ccb93305, jobs/reviews/J7211/REVIEW.md, 20/20 privacy checks passed): supplied suite 83 run (82 pass, 1 skip); 13/13 independent disposable counterexamples reproduced (final queue race, same-user 0700 quarantine writes, real macOS lsof stderr fail-open + 1-UID visibility, late mount/archive loss, off-mount dest symlink bypass, restore empty-dir overwrite & crash, write_receipt symlink escape, aged MOVED_TO_NAS.txt self-destruction, manifest source_retained inaccuracy, tar leading-dash, non-video master and nested job gaps). 18 Dec provenance remains unproven; installation prohibited; J7208/J7209 holds preserved; hand off to J7212.",
       "history": [
         {
           "at": "2026-12-27T05:52Z",
@@ -290657,6 +290657,11 @@
           "at": "2026-12-27T06:02Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Published privacy-checked review evidence PR #2336 (42ccb93305, 20/20 privacy checks passed) and posted studio thread report."
+        },
+        {
+          "at": "2026-12-27T06:02Z",
+          "by": "gemini",
+          "what": "done: Advisory FIX on PR #2333 exact head 88b55fef9ad11cafebcbc6d9650fbc08ddf3b8f7 (unchanged). Evidence in PR #2336 (commit 42ccb93305, jobs/reviews/J7211/REVIEW.md, 20/20 privacy checks passed): supplied suite 83 run (82 pass, 1 skip); 13/13 independent disposable counterexamples reproduced (final queue race, same-user 0700 quarantine writes, real macOS lsof stderr fail-open + 1-UID visibility, late mount/archive loss, off-mount dest symlink bypass, restore empty-dir overwrite & crash, write_receipt symlink escape, aged MOVED_TO_NAS.txt self-destruction, manifest source_retained inaccuracy, tar leading-dash, non-video master and nested job gaps). 18 Dec provenance remains unproven; installation prohibited; J7208/J7209 holds preserved; hand off to J7212."
         }
       ],
       "remaining_action": "Completing advisory review job J7211 for dependent non-producer Chief job J7212",
@@ -290679,7 +290684,8 @@
           "Publish evidence and report"
         ],
         "note": "Published privacy-checked review evidence PR #2336 (42ccb93305, 20/20 privacy checks passed) and posted studio thread re"
-      }
+      },
+      "done_ref": "42ccb93305"
     },
     {
       "id": "J7212",
