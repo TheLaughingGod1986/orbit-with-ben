@@ -1,5 +1,5 @@
 {
-  "next_id": 7258,
+  "next_id": 7264,
   "jobs": [
     {
       "id": "J0886",
@@ -276324,7 +276324,7 @@
       "title": "WW2 013 Ghost Army: rival check",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Launch morning for the 29 December 17:00Z release. Also reload Studio and confirm title, thumbnail, go-public time, captions and end screen. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel. Method as in J6848: scripts/topic_wave.py, read only, newest first, 7 days, medium and long, about 900 units. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Strike off-topic titles by hand. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, park for the Chief at once. Never open or play a public video. GBP 0.",
+      "body": "Launch morning for the 29 December 17:00Z release. Also reload Studio and confirm title, thumbnail, go-public time, captions and end screen. Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first, because 9224 opens a different channel. Method as in J6848: scripts/topic_wave.py, read only, newest first, 7 days, medium and long, about 900 units. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Strike off-topic titles by hand. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, park for the Chief at once. Never open or play a public video. GBP 0.\n\nChief (claude, 27 Dec 23:46Z): If Ben has passed v05 (J7259), check the v05 upload is the one scheduled for 17:00Z and that gRPEyD3GFkg is Private with no go-public time. Never both.",
       "ref": "",
       "film": "013",
       "stage": "upload",
@@ -295138,6 +295138,218 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J7258",
+      "title": "WW2 013 rubber tanks: cut v05, a rubber tank on screen from the first frame",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Film 013, 'The Rubber Tanks Built to Fool Germany', goes public Tuesday 29 December 17:00Z. In v04 no rubber tank is seen until 19.3 s; before that come tank destroyers, a bridge and artillery. On Liberty Ships 109 of 448 home-page viewers stayed, and most had not clicked, so the first pictures have to show the subject (studio/FORMULA.md point 4).\nChange PICTURES ONLY from 0:00 to 26.04 s. The sound must stay byte-identical to v04, and every frame after 26.04 s the same. Use photographs already cleared and used in this film (03_Picture/ARCHIVE_PROVENANCE.md):\n- 0.00 to 4.6 s: NARA 100310466, two soldiers holding the inflatable Sherman on its side. Whole tank and both soldiers in frame, a slow smooth move. On-screen words, 4 or fewer: THIS TANK IS RUBBER, from 0.4 s, clear of the captions and the tank. Keep the honest label 'British-designed decoy · Anzio, May 1944'.\n- 4.6 to 8.1 s: NARA 175539155, the 30th Infantry Division tank destroyers, with its label.\n- 8.1 to 14.4 s: NARA 100310474, side view of the dummy ('packed behind the trees'), with the Anzio label.\n- 14.4 to 19.0 s: NARA 531199, as now ('if a German shell hit one of those tanks').\n- 19.0 to 21.1 s: NARA 100310446, the flat, empty tank being unfolded ('It would deflate').\n- 21.1 to 26.04 s: NARA 100310454, four soldiers moving the inflatable tank ('Four soldiers could walk out and lift a Sherman').\nNothing may suggest these are the Ghost Army's own tanks: the labels stay. Crop out paper mounts, tape and handwriting at full size. The same photograph at least 60 seconds apart later in the film, no more than 4 uses each; say so if a later use has to move, and do not move it without asking.\nThen: picture, polish and caption gates, loudness unchanged, hashes, a still of each new shot, a copy on the film's NAS folder and in Ben's WW2 UAT folder, a ww2 pull request with the new cut list. v04 stays as it is on the NAS and on YouTube, scheduled, as the fallback. No upload. GBP 0. If it cannot be done by Monday 20:00 London, stop and say so; v04 airs.",
+      "ref": "",
+      "film": "013",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T23:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T23:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Swap the first 26 seconds of pictures and render v05",
+      "due": "2026-12-28T17:00:00Z",
+      "kind": "assembly",
+      "plain": "Changes the first pictures of the rubber tanks film so a rubber tank is on screen straight away"
+    },
+    {
+      "id": "J7259",
+      "title": "WW2 013 rubber tanks: independent check of v05, then Ben's watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "By an agent that did not build J7258. Check: the sound stream equals v04's; frames after 26.04 s match v04; the first frame is a rubber tank, whole and readable at phone size; the words are THIS TANK IS RUBBER and clear of captions; every photo is labelled and right for its line; no mounts, tape or empty edges; all gates pass. KEEP or FIX with the exact list. A FIX goes back to J7258 once.\nOn KEEP: jobs.py awaits on this job (card WW2:013, version v05, what: 'Only the first 26 seconds have new pictures; the sound is the same. Watch the first half minute', due 2026-12-29 12:00 London, airs 2026-12-29 17:00 London, --if-not 'v04, the version you passed on 26 December, goes out as planned'). Check it plays on the watch page. No upload before Ben's OK. GBP 0.",
+      "ref": "",
+      "film": "013",
+      "stage": "edit",
+      "after": "J7258",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T23:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T23:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check v05 against v04 and put it up for Ben",
+      "due": "2026-12-28T20:00:00Z",
+      "kind": "qa",
+      "plain": "Checks the new opening of the rubber tanks film, then puts it up for you to watch"
+    },
+    {
+      "id": "J7260",
+      "title": "WW2 013 rubber tanks: first-night check 1 of 4 (9 pm London)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The film is 'The Rubber Tanks Built to Fool Germany', public 29 December 17:00Z: gRPEyD3GFkg, or the v05 upload if that replaced it (read UPLOADS.json). Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first. Never play the video. GBP 0.\nWhy: Liberty Ships got 4,300 of its 4,650 showings in 13 hours, mostly from midnight to 5 in the morning, and our thumbnail test began after they had stopped.\nRead since publishing, by source: showings, click rate, views, engaged views; and the hourly bars. Write them in one dated file, 05_Analytics/RUBBER_TANKS_FIRST_NIGHT.md, one section a check, same pull request.\nRULE. If a test is already running, only record. Otherwise start a thumbnail-only Test & Compare at once when either is true: 500 or more home-page showings with a home-page click rate under 2%; or 1,000 or more showings from home page, suggested and search together with a click rate under 2%. A = the live thumbnail RUBBER TANK. B = the accepted spare JUST AIR (013_J7235, 1280x720, sha256 6207a8604521db59bd2533de179e27a61749ba4125ae96ced549506fa9e793d0). Reload first; if Ben changed anything by hand, leave it and say so. Record it in the thumbnail ledger and on the thread. Do not touch the title, description, end screen or card. Neither true: change nothing. This is the Chief's decision in advance (27 December); no further OK is needed.\nCompare with Liberty Ships at the same age (05_Analytics/LIBERTY_SHIPS_STUDIO_READ_2026-12-27_1000Z.md): 1.7% home-page clicks, 24% of home-page viewers stayed.",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 25,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T23:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T23:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 013 rubber tanks: first-night check 1 of 4 (9 pm London)",
+      "due": "2026-12-29T22:30:00Z",
+      "kind": "studio",
+      "plain": "Checks how the rubber tanks film is doing at 9 pm on its first night, and acts if few people click",
+      "mini_only": true,
+      "urgent": true,
+      "hold": {
+        "type": "date",
+        "condition": "The film is out and showings have built up",
+        "check_at": "2026-12-29T21:05:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7261",
+      "title": "WW2 013 rubber tanks: first-night check 2 of 4 (11:35 pm London)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The film is 'The Rubber Tanks Built to Fool Germany', public 29 December 17:00Z: gRPEyD3GFkg, or the v05 upload if that replaced it (read UPLOADS.json). Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first. Never play the video. GBP 0.\nWhy: Liberty Ships got 4,300 of its 4,650 showings in 13 hours, mostly from midnight to 5 in the morning, and our thumbnail test began after they had stopped.\nRead since publishing, by source: showings, click rate, views, engaged views; and the hourly bars. Write them in one dated file, 05_Analytics/RUBBER_TANKS_FIRST_NIGHT.md, one section a check, same pull request.\nRULE. If a test is already running, only record. Otherwise start a thumbnail-only Test & Compare at once when either is true: 500 or more home-page showings with a home-page click rate under 2%; or 1,000 or more showings from home page, suggested and search together with a click rate under 2%. A = the live thumbnail RUBBER TANK. B = the accepted spare JUST AIR (013_J7235, 1280x720, sha256 6207a8604521db59bd2533de179e27a61749ba4125ae96ced549506fa9e793d0). Reload first; if Ben changed anything by hand, leave it and say so. Record it in the thumbnail ledger and on the thread. Do not touch the title, description, end screen or card. Neither true: change nothing. This is the Chief's decision in advance (27 December); no further OK is needed.\nCompare with Liberty Ships at the same age (05_Analytics/LIBERTY_SHIPS_STUDIO_READ_2026-12-27_1000Z.md): 1.7% home-page clicks, 24% of home-page viewers stayed.",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 25,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T23:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T23:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 013 rubber tanks: first-night check 2 of 4 (11:35 pm London)",
+      "due": "2026-12-30T00:45:00Z",
+      "kind": "studio",
+      "plain": "Checks how the rubber tanks film is doing at 11:35 pm on its first night, and acts if few people click",
+      "mini_only": true,
+      "urgent": true,
+      "hold": {
+        "type": "date",
+        "condition": "The film is out and showings have built up",
+        "check_at": "2026-12-29T23:35:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7262",
+      "title": "WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The film is 'The Rubber Tanks Built to Fool Germany', public 29 December 17:00Z: gRPEyD3GFkg, or the v05 upload if that replaced it (read UPLOADS.json). Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first. Never play the video. GBP 0.\nWhy: Liberty Ships got 4,300 of its 4,650 showings in 13 hours, mostly from midnight to 5 in the morning, and our thumbnail test began after they had stopped.\nRead since publishing, by source: showings, click rate, views, engaged views; and the hourly bars. Write them in one dated file, 05_Analytics/RUBBER_TANKS_FIRST_NIGHT.md, one section a check, same pull request.\nRULE. If a test is already running, only record. Otherwise start a thumbnail-only Test & Compare at once when either is true: 500 or more home-page showings with a home-page click rate under 2%; or 1,000 or more showings from home page, suggested and search together with a click rate under 2%. A = the live thumbnail RUBBER TANK. B = the accepted spare JUST AIR (013_J7235, 1280x720, sha256 6207a8604521db59bd2533de179e27a61749ba4125ae96ced549506fa9e793d0). Reload first; if Ben changed anything by hand, leave it and say so. Record it in the thumbnail ledger and on the thread. Do not touch the title, description, end screen or card. Neither true: change nothing. This is the Chief's decision in advance (27 December); no further OK is needed.\nCompare with Liberty Ships at the same age (05_Analytics/LIBERTY_SHIPS_STUDIO_READ_2026-12-27_1000Z.md): 1.7% home-page clicks, 24% of home-page viewers stayed.",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 25,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T23:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T23:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London)",
+      "due": "2026-12-30T02:30:00Z",
+      "kind": "studio",
+      "plain": "Checks how the rubber tanks film is doing at 1:20 am on its first night, and acts if few people click",
+      "mini_only": true,
+      "urgent": true,
+      "hold": {
+        "type": "date",
+        "condition": "The film is out and showings have built up",
+        "check_at": "2026-12-30T01:20:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7263",
+      "title": "WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The film is 'The Rubber Tanks Built to Fool Germany', public 29 December 17:00Z: gRPEyD3GFkg, or the v05 upload if that replaced it (read UPLOADS.json). Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first. Never play the video. GBP 0.\nWhy: Liberty Ships got 4,300 of its 4,650 showings in 13 hours, mostly from midnight to 5 in the morning, and our thumbnail test began after they had stopped.\nRead since publishing, by source: showings, click rate, views, engaged views; and the hourly bars. Write them in one dated file, 05_Analytics/RUBBER_TANKS_FIRST_NIGHT.md, one section a check, same pull request.\nRULE. If a test is already running, only record. Otherwise start a thumbnail-only Test & Compare at once when either is true: 500 or more home-page showings with a home-page click rate under 2%; or 1,000 or more showings from home page, suggested and search together with a click rate under 2%. A = the live thumbnail RUBBER TANK. B = the accepted spare JUST AIR (013_J7235, 1280x720, sha256 6207a8604521db59bd2533de179e27a61749ba4125ae96ced549506fa9e793d0). Reload first; if Ben changed anything by hand, leave it and say so. Record it in the thumbnail ledger and on the thread. Do not touch the title, description, end screen or card. Neither true: change nothing. This is the Chief's decision in advance (27 December); no further OK is needed.\nCompare with Liberty Ships at the same age (05_Analytics/LIBERTY_SHIPS_STUDIO_READ_2026-12-27_1000Z.md): 1.7% home-page clicks, 24% of home-page viewers stayed.",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 25,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T23:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T23:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London)",
+      "due": "2026-12-30T04:30:00Z",
+      "kind": "studio",
+      "plain": "Checks how the rubber tanks film is doing at 3:20 am on its first night, and acts if few people click",
+      "mini_only": true,
+      "urgent": true,
+      "hold": {
+        "type": "date",
+        "condition": "The film is out and showings have built up",
+        "check_at": "2026-12-30T03:20:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
