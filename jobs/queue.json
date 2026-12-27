@@ -8574,6 +8574,11 @@
           "at": "2026-12-27T18:30Z",
           "by": "relay",
           "what": "condition verification queued: J7250"
+        },
+        {
+          "at": "2026-12-27T18:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-28T00:40:00Z"
         }
       ],
       "remaining_action": "Pinned comment and Shorts Related once 6mxqkWoUiPk is public",
@@ -8612,13 +8617,12 @@
         "OWB:033"
       ],
       "hold": {
-        "type": "input",
-        "condition": "6mxqkWoUiPk (033 Uranus, now titled 'Uranus Facts: What Knocked This Planet Onto Its Side?' per J6375/Ben OK 18 Dec; OWB UC_esArsDKd3GJvOkeO0DUog) must be Public; then post+pin the pinned comment and set Related video on Shorts J2895/J2896. NOT MET at 2026-12-20T18:37Z (J6525, Data API): privacy=private, publishAt=2026-12-27T18:00:00Z (moved from 20 Dec by J6367, PR #2099, recorded in commit 12dbffc96e); uploadStatus=processed; oEmbed 403. Everything else done (upload, T&C T033, captions, language, altered content, end screen). Do not re-upload or re-arm. Calendar date alone never releases this hold.",
-        "check_at": "2026-12-27T19:30:47+00:00",
-        "last_recheck": "J6525",
-        "checked_at": "2026-12-20T18:37:37+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J7250"
+        "type": "public",
+        "condition": "MET 2026-12-27T18:33Z (J7250, Data API videos.list as OWB): 6mxqkWoUiPk privacy=public, publishedAt=2026-12-27T18:00:04Z, publishAt=null, uploadStatus=processed, channelId=UC_esArsDKd3GJvOkeO0DUog, title Uranus Facts: What Knocked This Planet Onto Its Side?; oEmbed 200 author Orbit With Ben. No 6mxqkWoUiPk entry in PINNED_COMMENTS.json yet. Remaining: post+pin pinned comment, set Related video on Shorts J2895/J2896. Do not re-upload or re-arm. Chief run: python3 scripts/jobs.py reopen J2986 --reason \"J7250: 6mxqkWoUiPk Public since 18:00:04Z\" --git",
+        "check_at": "2026-12-28T00:40:00Z",
+        "last_recheck": "J7250",
+        "checked_at": "2026-12-27T18:32:14+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
