@@ -114,7 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7233 | mini | blocked | – | – | 012 thumbs · for gemini · studio · WW2 012 Liberty Ships: early-evening read, and thumbnail test only if still quiet |  |
 | J7235 | mini | blocked | codex | – | 013 thumbs · for codex · thumb · WW2 013 Ghost Army: spare thumbnail, held, not set |  |
 | J7237 | mini | open | – | – | 022 thumbs · for codex · thumb · WW2 022 Yamato: spare thumbnail, held, not set |  |
-| J7241 | mini | open | – | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
+| J7241 | mini | claimed | gemini | 2026-12-27T16:12Z | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 
 Recently finished:
 
