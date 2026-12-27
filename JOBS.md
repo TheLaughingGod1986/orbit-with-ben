@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7233 | mini | blocked | – | – | 012 thumbs · for gemini · studio · WW2 012 Liberty Ships: early-evening read, and thumbnail test only if still quiet |  |
 | J7237 | mini | blocked | claudecode | – | 022 thumbs · thumb · WW2 022 Yamato: spare thumbnail, held, not set |  |
 | J7243 | mini | blocked | claudecode | – | 011 picture · for claudecode · video · HOS 011: bounded repair of P1:06, P5:05a and P5:05b (J7225 ruling) |  |
+| J7244 | mini | open | – | – | 011 picture · review · HOS 011: redesign three rejected scenes using existing moving material |  |
 
 Recently finished:
 
