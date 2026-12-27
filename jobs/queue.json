@@ -288013,19 +288013,27 @@
           "at": "2026-12-27T00:46Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T00:47Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Change the fallback and add the bounded trial, with tests",
+      "remaining_action": "Implement bounded routing and reporting",
       "due": "2027-01-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Trying Google's faster model on simple jobs, and fixing the backup that Google removed",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-27T00:46Z",
+        "at": "2026-12-27T00:47Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect routing",
+          "Implement trial and tests",
+          "Validate and open PR"
+        ]
       }
     },
     {
