@@ -290460,9 +290460,14 @@
           "at": "2026-12-27T15:19Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Waived picture_qa PASS (0/129 fail, 7 warn), waived polish_gate PASS (0/129 fail, 7 warn), sfx_kit level PASS, SHA256SUMS.txt generated (master 6d6997a8...)."
+        },
+        {
+          "at": "2026-12-27T15:20Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Directly verified open_0_36.mp4, peel_500_512.mp4, and full-res frames (11.5s, 506.0s, 506.8s): P1:OV03 gone, opening cuts <=4s and P1:04b.2 27.90-32.69s (max film shot 6.00s), single cream peel label with no collision."
         }
       ],
-      "remaining_action": "Visually verify the three changed windows and prepare HOS PR",
+      "remaining_action": "Commit, push HOS PR for cut_v03, post desk report, and park J7205 for Chief",
       "due": "2026-12-30T20:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -290475,9 +290480,9 @@
         "moving_video_input"
       ],
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-27T15:19Z",
+        "at": "2026-12-27T15:20Z",
         "by": "gemini",
         "plan": [
           "Write cut_v03 assembler",
@@ -290486,7 +290491,7 @@
           "Verify changed windows",
           "Open HOS PR and park for Chief"
         ],
-        "note": "Waived picture_qa PASS (0/129 fail, 7 warn), waived polish_gate PASS (0/129 fail, 7 warn), sfx_kit level PASS, SHA256SUM"
+        "note": "Directly verified open_0_36.mp4, peel_500_512.mp4, and full-res frames (11.5s, 506.0s, 506.8s): P1:OV03 gone, opening cu"
       }
     },
     {
