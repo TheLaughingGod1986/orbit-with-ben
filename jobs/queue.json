@@ -292175,6 +292175,11 @@
           "at": "2026-12-27T10:16Z",
           "by": "relay",
           "what": "condition verification queued: J7234"
+        },
+        {
+          "at": "2026-12-27T10:18Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-27T16:00:00Z"
         }
       ],
       "remaining_action": "publish via Claude Code: /Volumes/MiniWork/scratch/j7225-chief-review codex/j7225-chief-review",
@@ -292203,10 +292208,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "FIX retained after review of HANDOFF_v03 and Gemini video_r1. Local ruling 47f9e3a04f and repair brief require privacy-reviewed publication via Claude Code before dispatch; then bounded repairs and independent J5669 acceptance. Production remains held.",
-        "check_at": "2026-12-27T11:16:57+00:00",
-        "recheck_task": "J7234"
+        "type": "input",
+        "condition": "PART MET: Codex ruling 47f9e3a04f published by Claude Code after privacy check as draft PR #2345 (records only, exact SHA). UNMET: Chief merge of #2345 and dispatch of the follow-up repair job per FOLLOWUP_PENDING_PUBLICATION.json; then bounded repairs and independent J5669 acceptance. Production remains held.",
+        "check_at": "2026-12-27T16:00:00Z",
+        "last_recheck": "J7234",
+        "checked_at": "2026-12-27T10:18:36+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
