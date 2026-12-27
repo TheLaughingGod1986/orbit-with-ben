@@ -18,9 +18,9 @@ import hashlib
 import json
 import os
 import re
-import shutil
 import subprocess
 import sys
+import stat
 import tarfile
 import time
 
@@ -87,6 +87,8 @@ def live_job_text(queue):
         return None
     ids, text = set(), []
     for j in jobs:
+        if j.get("status") not in (*LIVE, "done", "cancelled"):
+            return None
         if j.get("status") in LIVE:
             ids.add(str(j.get("id", "")).upper())
             text.append(json.dumps(j, ensure_ascii=False))
@@ -139,6 +141,8 @@ def scan(path, cutoff):
                 low = f.lower()
                 if low.endswith(VIDEO_EXT):
                     master = rel
+                if st.st_nlink != 1:
+                    raise ValueError("hard-linked source is unsupported: " + rel)
                 man[rel] = ("file", None)  # hashed after the guards pass
             else:
                 raise ValueError("unsupported source entry: " + rel)
@@ -195,12 +199,53 @@ def keep_failed(tar, why):
     say(f"FAILED (source kept): {os.path.basename(tar)}: {why}")
 
 
+def source_evidence(src, members):
+    """Snapshot path identities and metadata, without following symbolic links.
+
+    Content hashes are checked separately. Hard links and special entries fail
+    closed until their restoration fidelity is implemented and independently tested.
+    This is copy-validation evidence, never permission to unlink a source.
+    """
+    out = {}
+    def visit(path):
+        st = os.lstat(path)
+        rel = os.path.relpath(path, src)
+        if stat.S_ISLNK(st.st_mode):
+            kind, link = "link", os.readlink(path)
+        elif stat.S_ISDIR(st.st_mode):
+            kind, link = "dir", None
+        elif stat.S_ISREG(st.st_mode) and st.st_nlink == 1:
+            kind, link = "file", None
+        else:
+            raise ValueError("unsupported source type/link: " + rel)
+        out[rel] = {"kind": kind, "link": link, "device": st.st_dev,
+                    "inode": st.st_ino, "mode": st.st_mode, "size": st.st_size,
+                    "mtime_ns": st.st_mtime_ns, "ctime_ns": st.st_ctime_ns,
+                    "uid": st.st_uid, "gid": st.st_gid}
+        if kind == "dir":
+            for child in sorted(Path(path).iterdir()):
+                visit(child)
+    for member in members:
+        visit(os.path.join(src, member))
+    return out
+
+
 def write_and_verify(tar, src, members, want):
     """Exclusive creation; never overwrite or rename any existing artifact."""
     paths = [tar, tar + ".sha256", tar + ".manifest.json"]
     if any(os.path.lexists(p) for p in paths):
         return ["archive or sidecar already exists; preserved"]
     try:
+        initial_mount = destination_identity()
+        initial_queue = sha_file(A.queue)
+        before = source_evidence(src, members)
+        current = {rel: (entry["kind"], entry["link"]) for rel, entry in before.items()}
+        hash_manifest(src, current)
+        if compare(want, current):
+            return ["source changed before archive creation"]
+        live = live_job_text(A.queue)
+        if live is None or any(named_by_live_job(member, live) for member in members):
+            return ["source became job-protected before creation"]
         # x mode closes the check/create race, including dangling symlinks.
         with open(tar, "xb") as output:
             result = subprocess.run(["/usr/bin/tar", "-cf", "-", "-C", src, *members],
@@ -213,12 +258,22 @@ def write_and_verify(tar, src, members, want):
         bad = compare(want, got)
         if bad:
             return bad
+        after = source_evidence(src, members)
+        current = {rel: (entry["kind"], entry["link"]) for rel, entry in after.items()}
+        hash_manifest(src, current)
+        if before != after or compare(want, current):
+            return ["source changed during archive verification; source retained"]
+        if sha_file(A.queue) != initial_queue or live_job_text(A.queue) is None:
+            return ["queue changed during archive verification; source retained"]
+        if destination_identity() != initial_mount:
+            return ["destination changed during archive verification; source retained"]
         with open(tar + ".sha256", "x") as f:
             for rel, (kind, value) in sorted(want.items()):
                 if kind == "file":
                     f.write(f"{value}  {rel}\n")
         with open(tar + ".manifest.json", "x") as f:
-            json.dump({"source_retained": True, "entries": want}, f, indent=2)
+            json.dump({"source_retained": True, "entries": want,
+                       "source_identity": before, "queue_sha256": initial_queue}, f, indent=2)
         return []
     except Exception as e:
         return [f"archive failed: {type(e).__name__}: {e}"]

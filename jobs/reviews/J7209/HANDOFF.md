@@ -28,11 +28,12 @@ MOVED_TO_NAS.txt receipt and test its removal protocol. No move receipt is writt
 by this checkpoint because no move takes place. Add production source-reference
 master checks if conservative all-video protection is narrowed. Audit hard-link
 identity and filesystem metadata preservation: this candidate fails closed on
-unsupported tar entry types rather than claiming full fidelity. Add fresh
-queue-change-before-copy and full production mount-admission negative tests.
-The current repeated mount check cannot protect a mount disappearing during
-creation; that must also be resolved before installation. Existing sources are
-retained even in that case.
+unsupported tar entry types rather than claiming full fidelity. Fresh queue-change-before-copy, network-filesystem admission and mount-loss
+during read-back negative tests are now covered.
+The post-copy mount check now rejects a lost or changed mount before a
+verification manifest is written. It does not pin the destination filesystem
+throughout creation; that must still be resolved before installation. Existing
+sources are retained even in that case.
 
 ## Bounded provenance result
 
@@ -45,7 +46,7 @@ text is included. Ownership prerequisite remains unmet; no installation allowed.
 
 ## Validation and system disk
 
-18 disposable regression tests pass (TEST_RESULTS.txt); byte-compilation and
+34 disposable regression tests pass (TEST_RESULTS.txt); byte-compilation and
 whitespace checks pass. Tests now require retention rather than the original
 unsafe deletion behavior. They are not evidence of complete review compliance.
 The isolated worktree is on the scratch SSD. System free space was about 6 GB;
@@ -55,3 +56,36 @@ unwritable. No broad cleanup or archive was attempted under this narrow task.
 Resume this same job/branch, preserve J7208's hold, and submit a completed exact
 head to a separate non-producer elected Chief. This checkpoint is not eligible
 for self-approval or installation.
+
+
+## Second bounded run — 27 December, copy validation only
+
+Resumed existing PR branch from bc45011553; did not replace the five-step plan.
+Added before/after source identity and metadata evidence for every supported path,
+content revalidation, queue fingerprint revalidation, late loose-file job guard,
+post-copy mount identity validation, unknown-status fail-closed handling, and
+explicit rejection of hard links. Copy verification now withholds its manifest
+when a source, link, mode, queue or destination changes during read-back. These
+checks do not provide writer exclusion and never authorize source removal.
+
+Validation: 34 disposable regression tests; seven personal-email checks and five
+private-network checks pass; byte-compilation and git diff whitespace checks pass.
+The personal-email suite emits an existing unclosed-file ResourceWarning from
+studio_thread.py; no test failures. No real archives were run.
+
+Additional bounded provenance search: 29 date-selected session files contained no
+utility-basename matches. A separate scan of 65 Claude project JSONL files
+(127,971,054 bytes; cap 300 recent files/128 MB, individual files <=16 MB) found 54
+basename mentions, none explicitly timestamped 18 December. This is a bounded
+negative result, not exhaustive evidence and not authorship attribution. Raw
+session contents were not copied to the repository. Ownership remains unproven.
+
+Next implementation work is larger than one short unattended run: inventory and
+integrate all relevant scratch producers with a shared writer protocol and the
+queue metadata lock, prove closed admission for legacy/uncoordinated sources,
+and implement and test actual removal with MOVED_TO_NAS.txt only when a move is
+safe. A generic advisory lock around this archiver or a second source hash does
+not meet that requirement. Do not add a misleading MOVED_TO_NAS receipt while
+sources remain in place. No completion, PASS, merge or installation is claimed.
+J7208 stays held. A separate non-producer Chief reviews the final implementation;
+this checkpoint is still partial and must not be installed.

@@ -137,4 +137,132 @@ class ArchiveSafety(unittest.TestCase):
         self.old(); (self.base/'.archive-disposable-fixture').unlink()
         self.assertEqual(self.m.main(),1)
 
+    def test_changed_source_never_gets_verified_sidecar(self):
+        p = self.old()
+        self.mutate_after_read(lambda: p.write_bytes(b'changed'))
+        self.m.main()
+        self.assertFalse((self.dest/'folder.tar.manifest.json').exists())
+
+    def test_new_job_invalidates_verification_sidecar(self):
+        p = self.old()
+        self.mutate_after_read(lambda: self.queue.write_text(json.dumps({'jobs':[
+            {'id':'J9999','status':'open','body':str(p.parent)}]})))
+        self.m.main()
+        self.assertFalse((self.dest/'folder.tar.manifest.json').exists())
+
+    def test_loose_job_introduced_before_copy_is_guarded(self):
+        p = self.old('loose.bin')
+        real = self.m.write_and_verify
+        def protect(*args):
+            self.queue.write_text(json.dumps({'jobs':[
+                {'id':'J9999','status':'blocked','body':str(p)}]}))
+            return real(*args)
+        self.m.write_and_verify = protect
+        self.m.main()
+        self.assertEqual(list(self.dest.glob('*.tar')), [])
+        self.assertTrue(p.exists())
+
+    def test_hard_links_fail_closed(self):
+        p = self.old()
+        os.link(p, p.parent/'hardlink')
+        os.utime(p.parent, (time.time()-864000,)*2)
+        self.m.main()
+        self.assertFalse((self.dest/'folder.tar').exists())
+        self.assertEqual(p.stat().st_nlink, 2)
+
+    def test_loose_hard_link_fails_closed(self):
+        p = self.old('loose.bin'); os.link(p,self.src/'second.bin')
+        self.m.main()
+        self.assertEqual(list(self.dest.glob('*.tar')), [])
+        self.assertEqual(p.stat().st_nlink, 2)
+
+    def test_unknown_queue_status_fails_closed(self):
+        self.old()
+        self.queue.write_text(json.dumps({'jobs':[{'id':'J1','status':'unknown'}]}))
+        self.assertEqual(self.m.main(),1)
+
+    def test_expected_mount_is_network_filesystem(self):
+        self.m.A.fixture_mode=False; self.m.A.src=None
+        self.m.A.root='/Volumes/nas-staging/mac-mini-archive'
+        with patch.object(self.m.Path,'is_symlink',return_value=False), \
+             patch.object(self.m.os.path,'ismount',return_value=True), \
+             patch.object(self.m.subprocess,'check_output',return_value='disk on /Volumes/nas-staging (apfs, local)'):
+            self.assertEqual(self.m.main(),1)
+
+    def test_mount_disappearing_during_copy_invalidates_verification(self):
+        self.old()
+        identity = self.m.destination_identity
+        changed = [False]
+        self.mutate_after_read(lambda: changed.__setitem__(0,True))
+        def check():
+            if changed[0]: raise ValueError('mount disappeared')
+            return identity()
+        self.m.destination_identity = check
+        self.m.main()
+        self.assertFalse((self.dest/'folder.tar.manifest.json').exists())
+        self.assertTrue((self.src/'folder/a').exists())
+
+    def test_symlink_archive_collision_preserved(self):
+        self.old(); self.dest.mkdir(parents=True)
+        target=self.dest/'folder.tar'; os.symlink('absent-target',target)
+        self.m.main()
+        self.assertTrue(target.is_symlink())
+        self.assertEqual(os.readlink(target),'absent-target')
+
+    def test_source_identity_evidence_includes_each_path(self):
+        self.old(); self.m.main()
+        doc=json.loads((self.dest/'folder.tar.manifest.json').read_text())
+        self.assertEqual(set(doc['source_identity']),set(doc['entries']))
+        self.assertEqual(doc['source_identity']['folder/a']['kind'],'file')
+        self.assertIn('inode',doc['source_identity']['folder/a'])
+        self.assertEqual(len(doc['queue_sha256']),64)
+
+    def test_real_damaged_tar_has_no_verification_receipt(self):
+        p=self.old()
+        real=self.m.tar_manifest
+        def damage(tar):
+            with open(tar,'r+b') as stream:
+                stream.seek(0); stream.write(b'X'*512)
+            return real(tar)
+        self.m.tar_manifest=damage; self.m.main()
+        self.assertTrue(p.exists())
+        self.assertFalse((self.dest/'folder.tar.manifest.json').exists())
+
+    def test_real_truncated_tar_has_no_verification_receipt(self):
+        p=self.old(content=b'x'*16384)
+        real=self.m.tar_manifest
+        def truncate(tar):
+            with open(tar,'r+b') as stream: stream.truncate(700)
+            return real(tar)
+        self.m.tar_manifest=truncate; self.m.main()
+        self.assertTrue(p.exists())
+        self.assertFalse((self.dest/'folder.tar.manifest.json').exists())
+
+    def test_unreadable_source_hash_never_creates_archive(self):
+        p=self.old()
+        with patch.object(self.m,'hash_manifest',side_effect=PermissionError):
+            self.m.main()
+        self.assertTrue(p.exists()); self.assertFalse((self.dest/'folder.tar').exists())
+
+    def test_symlink_target_change_invalidates_verification(self):
+        p=self.old(); link=p.parent/'link'; os.symlink('a',link)
+        os.utime(link,(time.time()-864000,)*2,follow_symlinks=False)
+        os.utime(p.parent,(time.time()-864000,)*2)
+        def change():
+            link.unlink(); os.symlink('elsewhere',link)
+        self.mutate_after_read(change); self.m.main()
+        self.assertEqual(os.readlink(link),'elsewhere')
+        self.assertFalse((self.dest/'folder.tar.manifest.json').exists())
+
+    def test_queue_becomes_unreadable_after_copy_invalidates_verification(self):
+        self.old(); self.mutate_after_read(lambda:self.queue.write_text('{'))
+        self.m.main()
+        self.assertFalse((self.dest/'folder.tar.manifest.json').exists())
+
+    def test_mode_change_invalidates_verification(self):
+        p=self.old(); self.mutate_after_read(lambda:p.chmod(0o600))
+        p.chmod(0o644)
+        self.m.main()
+        self.assertFalse((self.dest/'folder.tar.manifest.json').exists())
+
 if __name__ == '__main__': unittest.main()
