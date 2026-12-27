@@ -224068,10 +224068,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-27T19:23Z",
+      "eta": "2026-12-27T21:23Z",
       "created_by": "gemini",
       "created_at": "2026-12-19T23:33Z",
       "result": "",
@@ -224105,6 +224105,11 @@
           "at": "2026-12-27T19:00Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-27T19:00:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-27T19:23Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait until Sun 27 Dec 19:00Z (after 20-26 Dec PT complete), then run 7-day post-swap read for 54sAav3iMQw",
@@ -224113,7 +224118,15 @@
       "plain": "Reads Torpedoes impressions and CTR by source for 7 days after the T2 thumbnail swap against the 7 days before",
       "taskKeys": [
         "WW2:004"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-27T19:23Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6466",
