@@ -289102,14 +289102,26 @@
           "at": "2026-12-27T01:55Z",
           "by": "codex",
           "what": "reopened: Elected Chief accepts independent Gemini FIX evidence in PR 2332. Reopening only to claim and record this Chief disposition; independent review is complete, implementation remains held through J7200."
+        },
+        {
+          "at": "2026-12-27T01:55Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6-astra: Independent Gemini review is complete. Exact task is now the elected-Chief disposition requested in this run, not a replacement independent review."
         }
       ],
       "remaining_action": "Await elected Chief review of FIX report (PR #2332) and J7200 bounded repair",
       "due": "2026-12-27T12:00:00Z",
-      "for": "gemini",
+      "for": "codex",
       "kind": "review",
-      "model": "gemini-argon",
-      "plain": "Independently checking that the faster Google model is limited to simple read-only jobs"
+      "model": "gpt-6-astra",
+      "plain": "Independently checking that the faster Google model is limited to simple read-only jobs",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "gemini",
+        "model": "gemini-argon",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J7195",
