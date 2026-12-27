@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7260, J7261, J7262, J7263, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7260, J7261, J7262, J7263, J7264, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -102,12 +102,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7253 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch-morning rival check |  |
 | J7254 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch readback, pinned comment and Facebook link |  |
 | J7255 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: 48-hour Studio read |  |
-| J7258 | mini | blocked | codex | – | 013 edit · assembly · WW2 013 rubber tanks: cut v05, a rubber tank on screen from the first frame |  |
+| J7258 | mini | open | – | – | 013 edit · for codex · assembly · WW2 013 rubber tanks: cut v05, a rubber tank on screen from the first frame |  |
 | J7259 | mini | open (after J7258) | – | – | 013 edit · qa · WW2 013 rubber tanks: independent check of v05, then Ben's watch |  |
 | J7260 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 1 of 4 (9 pm London) |  |
 | J7261 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 2 of 4 (11:35 pm London) |  |
 | J7262 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London) |  |
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
+| J7264 | mini | open | – | – | review · All channels: check the first pictures of every film with a date |  |
 
 Recently finished:
 
