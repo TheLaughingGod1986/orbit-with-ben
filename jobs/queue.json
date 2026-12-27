@@ -288533,13 +288533,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-27T01:19Z",
-      "eta": "2026-12-27T03:19Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T01:17Z",
-      "result": "",
+      "result": "Waiting for: Publication audit complete and PR1352 merged 96f52c50; HOS desk 8108576924 records exact hashes and findings returned to J5669. Remaining independent F04 tilt/cut, F05 [0,5.35), F07 label/credit motion inspection requires demonstrated moving_video_input. Session mock-media probe returned two still-image blocks and explicitly omitted audio; native moving-video perception was not demonstrated. Preserve completed publication; J7177 remains held and F01-F03 belong to J7185.",
       "history": [
         {
           "at": "2026-12-27T01:17Z",
@@ -288565,9 +288565,19 @@
           "at": "2026-12-27T01:23Z",
           "by": "codex",
           "what": "step 3 of 4 done: PR1352 merged 96f52c50, GitHub confirmed. Publication audit and parent handoff documented; mock-media probe yielded still images and omitted audio, so native motion review remains unperformed."
+        },
+        {
+          "at": "2026-12-27T01:24Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Publication audit complete and PR1352 merged 96f52c50; HOS desk 8108576924 records exact hashes and findings returned to J5669. Remaining independent F04 tilt/cut, F05 [0,5.35), F07 label/credit motion inspection requires demonstrated moving_video_input. Session mock-media probe returned two still-image blocks and explicitly omitted audio; native moving-video perception was not demonstrated. Preserve completed publication; J7177 remains held and F01-F03 belong to J7185."
+        },
+        {
+          "at": "2026-12-27T01:24Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T07:00:00Z"
         }
       ],
-      "remaining_action": "Review the monument move, paper crop and label timing with verified moving-video input",
+      "remaining_action": "Find a reviewer with verified moving-video input for the surgery film corrections",
       "kind": "chief",
       "plain": "Check the repaired monument and caption evidence before accepting it",
       "progress": {
@@ -288585,6 +288595,17 @@
       },
       "taskKeys": [
         "HOS:011"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "Publication audit complete and PR1352 merged 96f52c50; HOS desk 8108576924 records exact hashes and findings returned to J5669. Remaining independent F04 tilt/cut, F05 [0,5.35), F07 label/credit motion inspection requires demonstrated moving_video_input. Session mock-media probe returned two still-image blocks and explicitly omitted audio; native moving-video perception was not demonstrated. Preserve completed publication; J7177 remains held and F01-F03 belong to J7185.",
+        "check_at": "2026-12-27T07:00:00Z",
+        "requires": [
+          "moving_video_input"
+        ]
+      },
+      "required_capabilities": [
+        "moving_video_input"
       ]
     },
     {
