@@ -294065,9 +294065,14 @@
           "at": "2026-12-27T18:08Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T18:10Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for 033 Uranus (6mxqkWoUiPk) to be verified Public (scheduled 2026-12-27T18:00:00Z), then update jaAIgi5WuSM line 7 to 'Uranus Facts: What Knocked This Plane",
+      "remaining_action": "Verify live status of 6mxqkWoUiPk and jaAIgi5WuSM and check J5023 records and approvals",
       "kind": "review",
       "recheck_of": "J5023",
       "due": "2026-12-27T19:05:08+00:00",
@@ -294081,12 +294086,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-27T18:08Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-27T18:10Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check J5023 history and approvals",
+          "Verify live status and evidence",
+          "Check local records and hashes",
+          "Record verification and report"
+        ]
       }
     },
     {
