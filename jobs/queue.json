@@ -1,5 +1,5 @@
 {
-  "next_id": 7187,
+  "next_id": 7188,
   "jobs": [
     {
       "id": "J0886",
@@ -288228,6 +288228,35 @@
       "kind": "assembly",
       "publish_key": "hos@4e08ed2bee",
       "mini_only": true
+    },
+    {
+      "id": "J7187",
+      "title": "J7184: enforce routine-only Helium scope before merge",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief review of PR 2330 at f55fb8d6f175008007d641ad2af9bdffd18eff71: FIX, do not merge. Exact routine_helium_job predicate was extracted with AST and run locally: assembly titled Read-only records check with body Retitle the live video and change its privacy to public returns True; review titled Verify condition for J1234 with recheck_of J1234, film 019, stage script, body Check the signed narration against sources also returns True. These breach the routine-only and no live changes exclusions. Replace title/keyword-only eligibility with explicit verified read-only scope, propagate/check original parent scope for condition checks, fail closed on missing scope, preserve hard facts/script/QA/audio exclusions. Add regression tests for these cases and actual generated verifier bodies plus positive routine examples, expiry, switch and model selection. Re-run requested checks and update existing PR 2330; leave AGENTS.md unchanged. Return for Chief review. GBP 0. After merge arrange Jan 10 interim trial read and Jan 12 mature 48-hour read. Original J7184 stays held pending this correction and Chief re-review.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-27T00:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T00:59Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J7184: enforce routine-only Helium scope before merge",
+      "kind": "assembly",
+      "plain": "Fixing which jobs may use the faster Google model"
     }
   ],
   "focus": [
