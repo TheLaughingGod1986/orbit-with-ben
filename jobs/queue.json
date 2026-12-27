@@ -1,5 +1,5 @@
 {
-  "next_id": 7238,
+  "next_id": 7239,
   "jobs": [
     {
       "id": "J0886",
@@ -282320,11 +282320,11 @@
       "title": "WW2 026 captured Zero: narration in Ben's voice from the final script",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Voice credits reset on 30 December at 01:01Z. An early refresh counts: go by the live balance, not the clock.\nSame start conditions and steps as J7104: J7100 says LOCKED for 026 or the Chief has settled its points; the first score is 8 or more with J7103's marks; the live balance covers the script plus the 10,000 reserve with no overage. File: NARRATION_v05.txt, sha256 953ef67fea497f80a3b7175ae8a700182b70c5dac506afb234e93e68b22e58ba (10,368 characters), or the Chief's later version. One film at a time, in the order 028, 026, 024, 025. If a credit check fails, use a typed credits wait. GBP 0 beyond the month's credits.\n\nChief (claude, 26 Dec 15:46Z): The file is now NARRATION_v06.txt, sha256 d2cda2463b7f80bb9784f07fc5b88fde9cc7799e7985dbdb22c55f09b5153aee, 10,432 characters. It replaces v05: one pronoun, and a last line with a reason to subscribe. Record it only when J7118 says LOCKED.",
+      "body": "Voice credits reset on 30 December at 01:01Z. An early refresh counts: go by the live balance, not the clock.\nSame start conditions and steps as J7104: J7100 says LOCKED for 026 or the Chief has settled its points; the first score is 8 or more with J7103's marks; the live balance covers the script plus the 10,000 reserve with no overage. File: NARRATION_v05.txt, sha256 953ef67fea497f80a3b7175ae8a700182b70c5dac506afb234e93e68b22e58ba (10,368 characters), or the Chief's later version. One film at a time, in the order 028, 026, 024, 025. If a credit check fails, use a typed credits wait. GBP 0 beyond the month's credits.\n\nChief (claude, 26 Dec 15:46Z): The file is now NARRATION_v06.txt, sha256 d2cda2463b7f80bb9784f07fc5b88fde9cc7799e7985dbdb22c55f09b5153aee, 10,432 characters. It replaces v05: one pronoun, and a last line with a reason to subscribe. Record it only when J7118 says LOCKED.\n\nChief (claude, 27 Dec 10:39Z): J7238 chooses between NARRATION_v06.txt and v07 (a faster opening, nothing else changed). Record the file it names..",
       "ref": "",
       "film": "026",
       "stage": "vo",
-      "after": "J7118",
+      "after": "J7238",
       "eta_min": 60,
       "status": "blocked",
       "by": "",
@@ -292897,6 +292897,36 @@
       "for": "codex",
       "kind": "thumb",
       "plain": "Gets a second thumbnail ready for The Battleship Built to Win a Gun Battle, in case few people click the first"
+    },
+    {
+      "id": "J7238",
+      "title": "WW2 026 captured Zero: check the faster opening (v07) against the locked one",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "Written by the Chief (cloud Claude), so no Claude may check it. ww2 main, 02_Video-Projects/026_Akutan-Zero-Captured-Fighter/01_Script/NARRATION_v07.txt, sha256 03c11429113bc6c110165f6095f50642d363005efde25c24dcfdccdf54e09006, against the locked NARRATION_v06.txt. Only the opening differs, before \"And when the Americans looked inside it\". If you find more, stop and say so.\nWhy: v06 names the plane at word 95, about half a minute in. studio/FORMULA.md point 4 asks for about ten seconds, and three in four of Liberty Ships' home-page viewers left at the start.\n1. Facts: mark each new sentence PASS, SOFTEN (exact words) or CUT against SOURCES.md and the pages behind it. Look hardest at \"found it because one of the crew felt sick\", \"in a bog in Alaska\", and the two quotations being the pilot's. The picture under sentence one is NH 82481.\n2. Cold read: read the first 45 seconds of each as a stranger who has not clicked and hears it start on a television. Which keeps you, and where would you leave each? Say so plainly, even if it is the old one.\n3. Does the next part still follow (\"The sick man at the window was George Raptis\")?\nDecision, so nothing waits: v07 is the recording file if every line passes and it is at least as good as v06 on the cold read. Otherwise v06 stays. Apply any SOFTEN exactly, write the file and its sha256 in CLAIMS_CHECK_v07_opening.md, and put the chosen file and sha256 on J7105. ww2 pull request, parked for the Chief. GBP 0.",
+      "ref": "",
+      "film": "026",
+      "stage": "script",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T10:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T10:39Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the new opening's facts and say which opening a stranger would stay for",
+      "due": "2026-12-29T18:00:00Z",
+      "kind": "facts",
+      "plain": "Checks a faster opening for the captured Zero film before it is recorded"
     }
   ],
   "focus": [

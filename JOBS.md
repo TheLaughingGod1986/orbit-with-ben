@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7235 | mini | blocked | codex | – | 013 thumbs · for codex · thumb · WW2 013 Ghost Army: spare thumbnail, held, not set |  |
 | J7236 | mini | blocked | codex | – | 019 thumbs · for codex · thumb · WW2 019 P-38: spare thumbnail, held, not set |  |
 | J7237 | mini | open | – | – | 022 thumbs · for codex · thumb · WW2 022 Yamato: spare thumbnail, held, not set |  |
+| J7238 | macbook | open | – | – | 026 script · facts · WW2 026 captured Zero: check the faster opening (v07) against the locked one |  |
 
 Recently finished:
 
