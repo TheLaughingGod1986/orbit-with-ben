@@ -270374,9 +270374,14 @@
           "at": "2026-12-27T00:49Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j6963-review codex/j6963-early-review"
+        },
+        {
+          "at": "2026-12-27T01:30Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-28T01:00:00Z"
         }
       ],
-      "remaining_action": "Claude Code publishes the committed review; Chief decides recommendations",
+      "remaining_action": "Await corrected score evidence and Chief acceptance of the early review",
       "due": "2026-12-29T18:00:00Z",
       "kind": "qa",
       "plain": "Marks the Trinity Test film early, before its music is added, so weak parts can be fixed in time",
@@ -270405,9 +270410,9 @@
         "HOS:136"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j6963-review codex/j6963-early-review",
-        "check_at": "2026-12-27T06:49:23+00:00"
+        "type": "dependency",
+        "condition": "J7186 Chief ruling: early review remains unaccepted until J7192 corrects question-held scoring on HOS PR 1353 and Chief reviews and merges the corrected head. Retain the early answer; no-zero gate and J6885 final review remain. No production approval.",
+        "check_at": "2026-12-28T01:00:00Z"
       }
     },
     {
