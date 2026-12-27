@@ -290740,9 +290740,14 @@
           "at": "2026-12-27T06:06Z",
           "by": "relay",
           "what": "condition verification queued: J7213"
+        },
+        {
+          "at": "2026-12-27T06:09Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-27T09:41:00Z"
         }
       ],
-      "remaining_action": "Have a non-producer Chief decide the scratch archiver repair after checking actual authority",
+      "remaining_action": "Have a non-producer elected Chief decide PR 2333 after checking actual Claude availability and Chief authority",
       "due": "2026-12-28T12:00:00Z",
       "for": "claude",
       "kind": "chief",
@@ -290761,10 +290766,12 @@
         "note": "Read original ruling, producer handoff and Gemini review at 42ccb93305. PR 2333 remains open at 88b55fef9ad11cafebcbc6d9"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Authority and independence prerequisite: a non-producer elected Chief must decide PR 2333 after J7211. Codex is elected but produced the repair and is explicitly excluded by this brief; Claude Code is also excluded. Claude is recorded unavailable until 2026-12-27T09:41:00Z. Recheck actual availability and Chief authority then; elapsed time alone grants no approval. Preserve J7208 and J7209 holds, existing PR, and installation prohibition; do not route acceptance to either producer.",
-        "check_at": "2026-12-27T07:06:22+00:00",
-        "recheck_task": "J7213"
+        "type": "input",
+        "condition": "Unmet at 2026-12-27T06:08Z (verified by J7213): a non-producer elected Chief must decide PR #2333 (still OPEN at 88b55fef9ad11cafebcbc6d9650fbc08ddf3b8f7; J7211 advisory FIX in OPEN PR #2336 at 42ccb93305). Live chief_relay and origin/claude-heartbeat confirm Claude is out of usage until 2026-12-27T09:41:00Z (beat 04:47:40Z, four runs/day limit) and Codex is currently elected Chief, but Codex and Claude Code produced PR #2333 and are explicitly excluded; Gemini and Grok Bot are not elected Chief. Recheck actual Claude availability and Chief authority at 2026-12-27T09:41:00Z; elapsed time alone grants no approval. Preserve J7208/J7209 holds, existing PR #2333, and installation prohibition; do not route acceptance to either producer.",
+        "check_at": "2026-12-27T09:41:00Z",
+        "last_recheck": "J7213",
+        "checked_at": "2026-12-27T06:09:21+00:00",
+        "checked_by": "gemini"
       }
     },
     {
