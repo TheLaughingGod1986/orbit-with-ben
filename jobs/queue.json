@@ -289261,19 +289261,29 @@
           "at": "2026-12-27T02:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T02:06Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Checks what happened to missing working copies and whether their archives can be proved",
+      "remaining_action": "Reading HOS PR #1354, J6472 REVIEW.md, and predecessor preservation findings",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks what happened to missing working copies and whether their archives can be proved",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T02:05Z",
+        "of": 5,
+        "at": "2026-12-27T02:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read PR1354, J6472 & predecessor findings",
+          "Reconstruct 17-row manifest & removal provenance",
+          "Verify local receipts & bounded NAS archive state",
+          "Draft reconciliation report, table & dispositions",
+          "Privacy-review, commit in clean worktree & hand off"
+        ]
       }
     },
     {
