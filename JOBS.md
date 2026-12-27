@@ -118,6 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7216 | mini | blocked | gemini | – | studio · Field Order History analytics read -wX7mzNM4DY 7d |  |
 | J7218 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-27 |  |
 | J7219 | mini | open | – | – | studio · Verify Dambusters dated source metric denominators for J7216 |  |
+| J7220 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
