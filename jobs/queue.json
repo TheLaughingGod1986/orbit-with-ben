@@ -291951,9 +291951,14 @@
           "at": "2026-12-27T09:01Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T09:03Z",
+          "by": "macbook-2",
+          "what": "step 1 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Reply to new viewer comments on Orbit With Ben (daily)",
+      "remaining_action": "Record verified pure-date auto-release hold on J7086 and finish J7224",
       "kind": "review",
       "recheck_of": "J7086",
       "due": "2026-12-27T10:00:12+00:00",
@@ -291967,12 +291972,14 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-27T09:01Z",
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-27T09:03Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify J7086 start time and approvals",
+          "Record verified auto-release wait and close J7224"
+        ]
       }
     }
   ],
