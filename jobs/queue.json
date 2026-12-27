@@ -293879,9 +293879,14 @@
           "at": "2026-12-27T18:06Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T18:06Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: After the Uranus long is public, upload the Short Private with no publish time and add it to social/SOCIAL_ONLY.json for Wed 20 January",
+      "remaining_action": "Inspect J2896 history, rules, and live YouTube status of 033 Uranus long 6mxqkWoUiPk",
       "kind": "review",
       "recheck_of": "J2896",
       "due": "2026-12-16T18:00:00+00:00",
@@ -293896,12 +293901,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-27T18:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J2896 history and rules",
+          "Check live public status of 6mxqkWoUiPk",
+          "Verify gates, approvals and slot",
+          "Update J2896 and finish J7246"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J7247",
