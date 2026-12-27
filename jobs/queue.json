@@ -290800,9 +290800,14 @@
           "at": "2026-12-27T06:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T06:08Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Have a non-producer Chief decide the scratch archiver repair after checking actual authority",
+      "remaining_action": "Verify Chief authority, Claude availability, PR 2333/2336 state, and J7212 waiting condition",
       "kind": "review",
       "recheck_of": "J7212",
       "due": "2026-12-27T07:06:22+00:00",
@@ -290818,10 +290823,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-27T06:07Z",
+        "at": "2026-12-27T06:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J7212 history, Chief authority, and PR 2333/2336 state",
+          "Verify waiting condition and update J7212 wait",
+          "Complete J7213 and post thread report"
+        ]
       }
     }
   ],
