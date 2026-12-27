@@ -288968,9 +288968,14 @@
           "at": "2026-12-27T01:41Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS PR #1354 corrected at exact head 4cbd13d82e684d64d1699d0098113dbb55e3550a (pushed, no force). RESUME now acknowledges 20 Dec preparation-only acceptance (PR #1131 38b00200 at 7c7677d4; J6472 PR #1221 941c3978, both on main), names the remaining restart gates and proposes 6 ordered jobs (no existing ready job covers them; none queued). JSON measurements unchanged; script gate text corrected without re-run. check_all passes except the unchanged HOS 011 schedule.past. Privacy-reviewed. Not merged. J5926 stopped; J4659 held."
+        },
+        {
+          "at": "2026-12-27T01:48Z",
+          "by": "codex",
+          "what": "remaining action: Chief ACCEPT documentation at 4cbd13d8; merge PR1354 and queue bounded preparation work. J5926 stays stopped; no live proof authorized."
         }
       ],
-      "remaining_action": "Parking for Chief merge review",
+      "remaining_action": "Chief ACCEPT documentation at 4cbd13d8; merge PR1354 and queue bounded preparation work. J5926 stays stopped; no live proof authorized.",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Corrects the archive report and identifies the work still needed before old copies can be moved safely",
