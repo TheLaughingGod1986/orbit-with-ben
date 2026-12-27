@@ -290119,9 +290119,14 @@
           "at": "2026-12-27T06:24Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS 137 silent cut_v02 built (NAS cut_v02/hos137_cut_v02_silent_bed.mp4, 596.18 s, -20.2 LUFS, TP -3.7, sha d389ee7a; SHA256SUMS beside it). Sentence 5.90-15.10 cut at silences; picture change <=4 s to 30 s from approved windows with the P1:01 apparatus close-up at 0.00; P1:04b.2 code graphic 26.20-32.69 holds its settled end frame 2.06 s (longest picture 6.49 s, reviewer to judge; it replaced the picture_qa-failed P1:01 reuse); cream 'Peels clean, no residue' 504.80-507.00. picture_qa PASS, polish_gate PASS (REVIEWED_OK_CUT_J6995_v01 waivers), sfx_kit level PASS. Title question asked 0.10-5.57, settled 560.02-578.90 (97%). Chapters 0:00/1:52/4:04/5:47/7:53. HOS PR #1361 has the report. film_score measured values are in the report; the OWB ledger is not written (maker can't mark its own film). Needs an independent (non-claudecode) cut review + film score, then merge. Music after 30 Dec."
+        },
+        {
+          "at": "2026-12-27T06:28Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-28T07:00:00Z"
         }
       ],
-      "remaining_action": "Chief: independent cut review + film score, then merge HOS PR #1361",
+      "remaining_action": "Await J7214 independent viewing, listening and film score, then Chief decision",
       "due": "2027-01-04T20:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -290143,7 +290148,20 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "Chief HOLD: independent audiovisual review and film score required in J7214 (Gemini, not builder). Codex mock probe returned still frames only and explicitly omitted unsupported audio. Keep HOS PR 1361 unmerged until independent evidence and Chief ruling; check J7214 outcome.",
+        "check_at": "2026-12-28T07:00:00Z",
+        "requires": [
+          "audio_input",
+          "moving_video_input"
+        ]
+      }
     },
     {
       "id": "J7206",
