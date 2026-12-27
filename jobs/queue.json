@@ -292926,19 +292926,29 @@
           "at": "2026-12-27T10:41Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T10:42Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check the new opening's facts and say which opening a stranger would stay for",
+      "remaining_action": "Verifying v06/v07 diff, sha256, and reading prior claims checks",
       "due": "2026-12-29T18:00:00Z",
       "kind": "facts",
       "plain": "Checks a faster opening for the captured Zero film before it is recorded",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-27T10:41Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-27T10:42Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify diff and sha256",
+          "Check primary sources for v07",
+          "Cold read and flow check",
+          "Write report, apply decision, update J7105",
+          "Push PR and post thread report"
+        ]
       }
     },
     {
