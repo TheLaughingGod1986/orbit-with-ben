@@ -293105,17 +293105,22 @@
           "at": "2026-12-27T21:07Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-27T21:08Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified all 5 NAS files and SHA-256 hashes (P1:01 dea32f7e, P1:06 ea1e69dc, P5:05a f443b1ec, P5:05b d16e3016, P4:07a e13d5503)"
         }
       ],
-      "remaining_action": "Fetching PRs #1364, #1369, #1370 and checking NAS file paths and SHA256 hashes",
+      "remaining_action": "Watching P1:01 t01 [0, 4.20) and P1:06 stillpush [0, 7.86) in motion",
       "due": "2026-12-30T12:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "plain": "Watches five repaired shots of the anesthesia film in motion and says whether each is good",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-27T21:07Z",
+        "at": "2026-12-27T21:08Z",
         "by": "gemini",
         "plan": [
           "Load manifests and verify NAS hashes",
@@ -293123,7 +293128,8 @@
           "Watch P5:05a and P5:05b in motion",
           "Watch P4:07a v08 in motion",
           "Write review PR and park for Chief"
-        ]
+        ],
+        "note": "Verified all 5 NAS files and SHA-256 hashes (P1:01 dea32f7e, P1:06 ea1e69dc, P5:05a f443b1ec, P5:05b d16e3016, P4:07a e1"
       },
       "taskKeys": [
         "HOS:011"
