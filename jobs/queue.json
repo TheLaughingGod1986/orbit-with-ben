@@ -292495,19 +292495,28 @@
           "at": "2026-12-27T10:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T10:52Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Test the six ruled points on made-up folders and say KEEP or FIX",
+      "remaining_action": "Inspecting PR #2333 head, CI status, and J7209/J7239 rulings",
       "for": "gemini",
       "kind": "review",
       "plain": "Independent check of the simpler Mini tidy-up script",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T10:51Z",
+        "of": 4,
+        "at": "2026-12-27T10:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR #2333 head, CI checks, and J7209/J7239 rulings",
+          "Review code and tests line by line against all ruling points",
+          "Run test suite and independent sandbox checks on made-up folders",
+          "Open review record PR and report findings for Chief"
+        ]
       }
     },
     {
