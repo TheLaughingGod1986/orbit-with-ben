@@ -32,7 +32,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after 6mxqkWoUiPk is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5220 | mini | blocked | – | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
 | J5435 | cloud | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
-| J5669 | mini | blocked | codex | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
+| J5669 | mini | open (after J7231) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5869 | cloud | blocked | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the formula films and report to Ben |  |
@@ -104,18 +104,19 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7141 | macbook | open (after J7140) | – | – | 025 edit · qa · WW2 025 Hawker Typhoon: independent check and film score of the first cut |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
-| J7204 | mini | blocked | claudecode | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: silent cut_v03 with the opening and recap fixes |  |
-| J7205 | mini | blocked | claudecode | – | 137 edit · for claudecode · assembly · HOS 137 Accidental Inventions: silent cut_v02 with the opening fixes |  |
+| J7204 | mini | open | – | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: silent cut_v03 with the opening and recap fixes |  |
+| J7205 | mini | open | – | – | 137 edit · for codex · assembly · HOS 137 Accidental Inventions: silent cut_v02 with the opening fixes |  |
 | J7208 | mini | blocked | codex | – | for codex · assembly · Mini: archive_miniwork_scratch must check hashes before it removes a folder |  |
-| J7209 | mini | blocked | claudecode | – | assembly · J7208 follow-up: repair scratch archiver and establish provenance |  |
-| J7212 | cloud | blocked | codex | – | for claude · chief · J7209 non-producer Chief disposition after independent review |  |
-| J7214 | mini | blocked | gemini | – | 137 edit · for gemini · qa · HOS 137 independent cut_v02 audiovisual review and film score |  |
+| J7209 | mini | open | – | – | for claudecode · assembly · J7208 follow-up: repair scratch archiver and establish provenance |  |
 | J7225 | mini | claimed | claudecode | 2026-12-27T11:43Z | 011 picture · for claudecode · video · `mini-claude-opus-5-5` · HOS 011: produce four identity-consistent F01-F03 replacements | J7185 / HOS PR 1350 / J5669 |
 | J7227 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7228 | mini | blocked | claudecode | – | review · Verify condition for J7212 |  |
+| J7229 | mini | open (after J7209) | – | – | for gemini · review · Mini tidy-up script: independent check of the repaired PR #2333 |  |
+| J7230 | mini | open (after J7225) | – | – | 011 picture · for claudecode · assembly · HOS 011: P4:07a without the colour flicker at 5.0 s |  |
+| J7231 | mini | open (after J7230) | – | – | 011 picture · for gemini · qa · HOS 011: independent motion check of the four new F01-F03 clips and P4:07a |  |
 
 Recently finished:
 
+- J7228 done: Verify condition for J7212 (Chief (claude, 27 Dec): condition met, Claude is elected and did not make PR #2333. Ruled in J7212.)
 - J7226 done: Verify condition for J5669 (Condition NOT met (09:10Z 27 Dec): J7225 F01-F03 replacements still open/unstarted, no published replacements or start-still checks; no repair job for J7189 F05 FIX (5.000-5.250 s). J5669 kept blocked; wait recorded with --recheck J7226, next check 2026-12-27T15:10Z. J4643/J4644 remain gated.)
 - J7224 done: Verify condition for J7086 (J7086 date hold MET (09:00 London / GMT 27 Dec passed, checked 09:04Z; Ben's 21 Nov approval and gates remain valid, J7067 closed cleanly 26 Dec 09:05Z); wait --type date --release-at-time --check-at 2026-12-27T09:06:00Z --recheck J7224 recorded (release auto, commit f773b5c816). No Chief step needed; queue-only verification, no PR, GBP 0, no YouTube/schedule/NAS changes.)
 - J7223 done: Review combined Dambusters analytics and verification PRs (KEEP. PR 2342 merged at 41941e2720c9; full ruling 23515b4a57. 95 tests passed and reports reproduce exactly. PRs 2341/2338 and holds J7216/J7219/J7221 closed as superseded with accepted-deliverable evidence. J7217 remains separate; J6702 unchanged. No spend/live changes.)
@@ -125,4 +126,3 @@ Recently finished:
 - J7219 cancelled: Verify Dambusters dated source metric denominators for J7216 (publish via Claude Code: /private/tmp/J7219 codex/J7219-denominators)
 - J7218 done: Field Order History channel totals read 2026-12-27 (Chief PASS: screenshot confirms 5 subscribers and 235.8 lifetime hours at 2026-12-27T06:55:50Z. Full diff reviewed; eligible hours and video data preserved. PR 2339 safe-merged as 51cb739db7833a7f4018434b20608678c64ef6dd and GitHub confirms MERGED. Follow-up normal next daily read; no external wait. Report 8114457362.)
 - J7217 done: Field Order History rules review -wX7mzNM4DY 7d (ww2-channel PR #693 opened for Chief merge (merge orbit-with-ben PR #2338 from J7216 before or alongside it): FOH 014 Dambusters (-wX7mzNM4DY) 7d rules review (19-25 Dec 2026 PT: 242 total / 241 stranger impr, 2.1% overall / ~2.07% stranger CTR, 30 Studio / 29 API views, 38.0% Studio / 39.06% API avg viewed, 80.00% at 0:30 on n=15 curve, no Test & Compare). Scored #62, #61, #19, #27, #33, #20, #56 & baselines in studio/LEARNINGS.md (Row #73); updated Rule 2 & Rule 8 data notes only in studio/RULES.md (no substantive rule changed; zero twice-failed rule predictions; all Rule 8 bars passed; existing J6702 3 Jan title swap stands, £0, zero live edits).)
-- J7216 cancelled: Field Order History analytics read -wX7mzNM4DY 7d (parked for Chief: review and merge PR #2338 (FOH 014 Dambusters -wX7mzNM4DY 7d Studio read, 19-25 Dec 2026 PT; 242 impr, 2.1% CTR, 30 Studio views, no Test & Compare, no packaging changes made))
