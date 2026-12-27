@@ -295094,9 +295094,14 @@
           "at": "2026-12-27T21:35Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T21:36Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Data API read done: 87 videos, 57 public, 1 scheduled (same as J7049)"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on HOS videos",
+      "remaining_action": "Check links, chapters and sources, then read Studio",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -295108,13 +295113,21 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-27T21:35Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-27T21:36Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Data API read",
+          "Check links, chapters, sources",
+          "Studio read of end screens and Related",
+          "Report"
+        ],
+        "note": "Data API read done: 87 videos, 57 public, 1 scheduled (same as J7049)"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
