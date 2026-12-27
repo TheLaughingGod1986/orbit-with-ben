@@ -293100,21 +293100,34 @@
           "at": "2026-12-27T21:06Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T21:07Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Watch the five used windows and mark each KEEP or FIX",
+      "remaining_action": "Fetching PRs #1364, #1369, #1370 and checking NAS file paths and SHA256 hashes",
       "due": "2026-12-30T12:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "plain": "Watches five repaired shots of the anesthesia film in motion and says whether each is good",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T21:06Z",
+        "of": 5,
+        "at": "2026-12-27T21:07Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Load manifests and verify NAS hashes",
+          "Watch P1:01 and P1:06 in motion",
+          "Watch P5:05a and P5:05b in motion",
+          "Watch P4:07a v08 in motion",
+          "Write review PR and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J7232",
