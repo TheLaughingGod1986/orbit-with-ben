@@ -23099,9 +23099,14 @@
           "at": "2026-12-27T20:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T20:11Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4000 for Titan/Uranus phase (Gliese phase done PR #1467); starting fresh API + Studio CDP 9223 verification"
         }
       ],
-      "remaining_action": "Chief reopen J4000 (Uranus 6mxqkWoUiPk verified Public); then add Uranus end-screen element and next-film line to Titan T3cBBss1F60",
+      "remaining_action": "Verify Uranus 6mxqkWoUiPk Public via Data API and capture fresh Titan T3cBBss1F60 before-state via Data API and Studio CDP 9223",
       "kind": "studio",
       "plain": "Connect Earth Spin and Titan to their next films once those films are public",
       "taskKeys": [
@@ -23113,11 +23118,17 @@
       "due": "2026-12-29T18:00:00Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T20:10Z",
+        "of": 5,
+        "at": "2026-12-27T20:11Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify Uranus Public and capture Titan before-state",
+          "Add Uranus end-screen element on Titan",
+          "Add Uranus next-film line to Titan description",
+          "Reload-verify Titan metadata, end screen, and test state",
+          "Commit receipt PR and post final report"
+        ],
+        "note": "Claimed J4000 for Titan/Uranus phase (Gliese phase done PR #1467); starting fresh API + Studio CDP 9223 verification"
       }
     },
     {
