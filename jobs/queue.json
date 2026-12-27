@@ -270300,9 +270300,14 @@
           "at": "2026-12-27T00:46Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T00:46Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Wait for Codex, then early film score of HOS 136 cut_v02 without music",
+      "remaining_action": "Check the Trinity cut evidence and score its film checks",
       "due": "2026-12-29T18:00:00Z",
       "kind": "qa",
       "plain": "Marks the Trinity Test film early, before its music is added, so weak parts can be fixed in time",
@@ -270320,9 +270325,15 @@
         "of": 3,
         "at": "2026-12-27T00:46Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect review evidence",
+          "Score the cut and identify fixes",
+          "Commit review and hand to Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J6964",
