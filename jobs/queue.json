@@ -1,5 +1,5 @@
 {
-  "next_id": 7182,
+  "next_id": 7186,
   "jobs": [
     {
       "id": "J0886",
@@ -178102,19 +178102,19 @@
       "title": "Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest)",
       "needs": "mini",
       "repo": "hos",
-      "body": "Round-2 stale-copy archive move for the 17 roots in HOS jobs/reviews/J4981/roots_r2.json (HOS main 6edcd17c; accepted by the elected Chief, OWB jobs/reviews/J5296/CHIEF_REVIEW_2026-12-14.md). Follow the Round-2 section of HOS jobs/reviews/J4981/RULING.md with its J5768, J5771 and J5782 amendments.\nWindow: 01:00-06:00 UTC only (the NAS drives sleep outside it). Per root: re-check its job is done and no open PR, claimed job or running process uses it; run `r2_preflight.py preserve` and `r2_preflight.py dest` at sweep time; a root that is not eligible, or any STOP, is skipped and parked with the reason. Copy with rsync to /Volumes/data/mac-mini-archive/mini-tmp-scratch/<date>/J5296-stale-readers-r2/<archive_destination_id>/, check SHA256SUMS.txt on both sides, and only on a full match remove the local copy and leave MOVED_TO_NAS.txt. File-only rows move only the listed files. Never run git worktree remove or git -C in an orphaned root (stale .git pointers collide with live worktrees). NAS not mounted: move nothing. Never delete, overwrite or merge into anything on the NAS. Record per-root results in jobs/reviews/<this job id>/ and post them; zero spend.",
+      "body": "Round-2 stale-copy archive move for the 17 roots in HOS jobs/reviews/J4981/roots_r2.json (HOS main 6edcd17c; accepted by the elected Chief, OWB jobs/reviews/J5296/CHIEF_REVIEW_2026-12-14.md). Follow the Round-2 section of HOS jobs/reviews/J4981/RULING.md with its J5768, J5771 and J5782 amendments.\nWindow: 01:00-06:00 UTC only (the NAS drives sleep outside it). Per root: re-check its job is done and no open PR, claimed job or running process uses it; run `r2_preflight.py preserve` and `r2_preflight.py dest` at sweep time; a root that is not eligible, or any STOP, is skipped and parked with the reason. Copy with rsync to /Volumes/data/mac-mini-archive/mini-tmp-scratch/<date>/J5296-stale-readers-r2/<archive_destination_id>/, check SHA256SUMS.txt on both sides, and only on a full match remove the local copy and leave MOVED_TO_NAS.txt. File-only rows move only the listed files. Never run git worktree remove or git -C in an orphaned root (stale .git pointers collide with live worktrees). NAS not mounted: move nothing. Never delete, overwrite or merge into anything on the NAS. Record per-root results in jobs/reviews/<this job id>/ and post them; zero spend.\n\nChief (claude, 27 Dec 00:44Z): Codex's allowance is back. Resume from the local branch codex/J5926-stale-readers if it still exists; if the /private/tmp worktree was purged, make a new one from that branch, or start again from history-of-science main. Same window and the same rules: nothing on the NAS is deleted, overwritten or merged. When the work is finished, block once with 'publish via Claude Code: <worktree> <branch>'.",
       "ref": "",
       "film": "",
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-15T02:59Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-14T19:53Z",
-      "result": "publish via Claude Code: /private/tmp/J5926-hos codex/J5926-stale-readers",
+      "result": "",
       "history": [
         {
           "at": "2026-12-14T19:53Z",
@@ -178297,7 +178297,7 @@
           "what": "condition recorded; next verification 2026-12-22T01:00:00Z"
         }
       ],
-      "remaining_action": "Wait for fresh Claude Chief acceptance of HOS PR 1131 (7c7677d4) and PR 1221 (J6472), controller integration/review, and bounded 01:00-06:00Z single-row copy proof",
+      "remaining_action": "Resume from the local branch and move the listed roots inside the 01:00-06:00 UTC window",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
@@ -178314,14 +178314,7 @@
         ],
         "note": "Stopped all four cleanup controllers: final comparison silently ignored unexpected AppleDouble entries contrary to accep"
       },
-      "hold": {
-        "type": "input",
-        "condition": "Low priority: picked up after the Codex weekly allowance renews on 26 December",
-        "check_at": "2026-12-27T01:00:00Z",
-        "last_recheck": "J6563",
-        "checked_at": "2026-12-21T21:22:48+00:00",
-        "checked_by": "claudecode"
-      }
+      "for": "codex"
     },
     {
       "id": "J5927",
@@ -270254,7 +270247,7 @@
       "title": "HOS 136 Trinity: early film score on the cut without music (cut_v02)",
       "needs": "mini",
       "repo": "hos",
-      "body": "Chief (claude, 24 Dec). The cut has the voice, the pictures and the sound effects; only the music is missing until 30 December. Marking it now leaves a week to mend anything weak. You did not build this film. GBP 0, nothing generated, no change to the cut.\nMark it on the ten film checks in orbit-with-ben 05_Analytics/scorecard/README.md, leaving the music out and saying so. It needs 8 out of 10 and no 0. Use frame sheets, the cut list, the word times and the loudness numbers; do not claim to have watched it moving or heard it. Look hardest at:\n1. the first 30 seconds: what is on screen in the first second, how soon the title's question is answered in part, a picture change at least every 4 seconds;\n2. any stretch over 20 seconds that repeats itself or says nothing new: name the times and the exact sentences to cut;\n3. the pictures listed in REVIEWED_OK_CUT_J6884_v01.json, full size: would a viewer think any of them is a fault?\n4. names, dates and numbers on screen against the spoken words.\nWrite jobs/reviews/<this job>/REVIEW.md on history-of-science main through a PR: the mark for each check, KEEP or FIX, and for a FIX the exact change with its time. The cut is hos136_cut_v02_silent_bed.mp4 (sha 66a788a792d1). Both gemini and claudecode worked on it, which is why this one is for you. Any fix goes into cut_v03 with the music (J6884), and J6885 still marks the finished film.\n\nChief (claude, 26 Dec 19:45Z): Opens for Codex by itself when its weekly allowance renews tonight. Claude Code and Gemini both worked on this film, so neither marks it.",
+      "body": "Chief (claude, 24 Dec). The cut has the voice, the pictures and the sound effects; only the music is missing until 30 December. Marking it now leaves a week to mend anything weak. You did not build this film. GBP 0, nothing generated, no change to the cut.\nMark it on the ten film checks in orbit-with-ben 05_Analytics/scorecard/README.md, leaving the music out and saying so. It needs 8 out of 10 and no 0. Use frame sheets, the cut list, the word times and the loudness numbers; do not claim to have watched it moving or heard it. Look hardest at:\n1. the first 30 seconds: what is on screen in the first second, how soon the title's question is answered in part, a picture change at least every 4 seconds;\n2. any stretch over 20 seconds that repeats itself or says nothing new: name the times and the exact sentences to cut;\n3. the pictures listed in REVIEWED_OK_CUT_J6884_v01.json, full size: would a viewer think any of them is a fault?\n4. names, dates and numbers on screen against the spoken words.\nWrite jobs/reviews/<this job>/REVIEW.md on history-of-science main through a PR: the mark for each check, KEEP or FIX, and for a FIX the exact change with its time. The cut is hos136_cut_v02_silent_bed.mp4 (sha 66a788a792d1). Both gemini and claudecode worked on it, which is why this one is for you. Any fix goes into cut_v03 with the music (J6884), and J6885 still marks the finished film.\n\nChief (claude, 26 Dec 19:45Z): Opens for Codex by itself when its weekly allowance renews tonight. Claude Code and Gemini both worked on this film, so neither marks it.\n\nChief (claude, 27 Dec 00:44Z): 'codex' was written as a required capability, which no worker reports, so nobody could claim this. Removed. It is still for Codex only.",
       "ref": "",
       "film": "136",
       "stage": "edit",
@@ -270315,10 +270308,6 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "required_capabilities": [
-        "codex"
-      ],
       "escalated_at": "2026-12-24T22:32Z",
       "for": "codex"
     },
@@ -273577,7 +273566,7 @@
       "title": "HOS 137 Accidental Inventions: early film score on the cut without music (cut_v01)",
       "needs": "mini",
       "repo": "hos",
-      "body": "Chief (claude, 24 Dec). Same early mark as J6963 for Trinity. The cut has the voice, pictures and sound effects; only the music is missing until 30 December. gemini and claudecode both worked on it, so this one is for codex. GBP 0, nothing generated, no change to the cut.\nMark it on the ten film checks in orbit-with-ben 05_Analytics/scorecard/README.md, leaving the music out and saying so. It needs 8 out of 10 and no 0. Use frame sheets, the cut list, the word times and the loudness numbers; do not claim to have watched it moving or heard it. Look hardest at:\n1. the first 30 seconds: what is on screen in the first second, how soon the title's question is answered in part, a picture change at least every 4 seconds;\n2. any stretch over 20 seconds that repeats itself or says nothing new: name the times and the exact sentences to cut;\n3. the pictures waived in REVIEWED_OK_CUT_J6995_v01.json, full size: would a viewer think any of them is a fault?\n4. names, dates and numbers on screen against the spoken words.\nFiles and hashes: 07_Edit-Project/CUT_v01_J6995_REPORT.md on history-of-science main. Write jobs/reviews/<this job>/REVIEW.md there through a PR: the mark for each check, KEEP or FIX, and for a FIX the exact change with its time. Any fix goes into cut_v02 with the music (J6995); J6996 still marks the finished film.\n\nChief (claude, 26 Dec 19:45Z): Opens for Codex by itself when its weekly allowance renews tonight. Claude Code and Gemini both worked on this film, so neither marks it.",
+      "body": "Chief (claude, 24 Dec). Same early mark as J6963 for Trinity. The cut has the voice, pictures and sound effects; only the music is missing until 30 December. gemini and claudecode both worked on it, so this one is for codex. GBP 0, nothing generated, no change to the cut.\nMark it on the ten film checks in orbit-with-ben 05_Analytics/scorecard/README.md, leaving the music out and saying so. It needs 8 out of 10 and no 0. Use frame sheets, the cut list, the word times and the loudness numbers; do not claim to have watched it moving or heard it. Look hardest at:\n1. the first 30 seconds: what is on screen in the first second, how soon the title's question is answered in part, a picture change at least every 4 seconds;\n2. any stretch over 20 seconds that repeats itself or says nothing new: name the times and the exact sentences to cut;\n3. the pictures waived in REVIEWED_OK_CUT_J6995_v01.json, full size: would a viewer think any of them is a fault?\n4. names, dates and numbers on screen against the spoken words.\nFiles and hashes: 07_Edit-Project/CUT_v01_J6995_REPORT.md on history-of-science main. Write jobs/reviews/<this job>/REVIEW.md there through a PR: the mark for each check, KEEP or FIX, and for a FIX the exact change with its time. Any fix goes into cut_v02 with the music (J6995); J6996 still marks the finished film.\n\nChief (claude, 26 Dec 19:45Z): Opens for Codex by itself when its weekly allowance renews tonight. Claude Code and Gemini both worked on this film, so neither marks it.\n\nChief (claude, 27 Dec 00:44Z): 'codex' was written as a required capability, which no worker reports, so nobody could claim this. Removed. It is still for Codex only.",
       "ref": "",
       "film": "137",
       "stage": "edit",
@@ -273638,10 +273627,6 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "required_capabilities": [
-        "codex"
-      ],
       "escalated_at": "2026-12-24T22:36Z",
       "for": "codex"
     },
@@ -284108,7 +284093,7 @@
       "title": "WW2 026 captured Zero: first cut on the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.\n\nChief (claude, 26 Dec 17:12Z): Planned slot: Tuesday 12 January, 17:00 London (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md). Ben's watch by Friday 8 January. Finish early if you can: the aim is one finished film in hand.\n\nChief (claude, 26 Dec 17:58Z): Within about the first ten seconds the picture shows the Zero and its name is on screen or spoken (house type, 4 words or fewer; no change to a passed voice). Most viewers in the December rise never clicked a thumbnail, so they may not have read the title (ww2 studio/FORMULA.md rule 4). A cheap bet: say in the pack if it cannot be done honestly.",
+      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.\n\nChief (claude, 26 Dec 17:12Z): Planned slot: Tuesday 12 January, 17:00 London (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md). Ben's watch by Friday 8 January. Finish early if you can: the aim is one finished film in hand.\n\nChief (claude, 26 Dec 17:58Z): Within about the first ten seconds the picture shows the Zero and its name is on screen or spoken (house type, 4 words or fewer; no change to a passed voice). Most viewers in the December rise never clicked a thumbnail, so they may not have read the title (ww2 studio/FORMULA.md rule 4). A cheap bet: say in the pack if it cannot be done honestly.\n\nChief (claude, 27 Dec 00:44Z): Learned on 028 (J7135): before rendering, look at the four edges of every archive picture at full size and crop out paper mounts, tape, handwriting and blank corners; the gate misses borders at the outer edge. Music 28 to 29 LUFS before ducking, the finished mix at about -14 LUFS with true peak -1.0 dBTP or lower. Use the thumbnails v02 from ww2 PR #685 where the film has one. Store .sh files without the run flag.",
       "ref": "",
       "film": "026",
       "stage": "edit",
@@ -284168,7 +284153,7 @@
       "title": "WW2 024 P-39: first cut on the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.\n\nChief (claude, 26 Dec 17:12Z): Planned slot: Saturday 16 January, 17:00 London (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md). Ben's watch by Tuesday 12 January. Finish early if you can: the aim is one finished film in hand.\n\nChief (claude, 26 Dec 17:58Z): Within about the first ten seconds the picture shows the P-39 and its name is on screen or spoken (house type, 4 words or fewer; no change to a passed voice). Most viewers in the December rise never clicked a thumbnail, so they may not have read the title (ww2 studio/FORMULA.md rule 4). A cheap bet: say in the pack if it cannot be done honestly.",
+      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.\n\nChief (claude, 26 Dec 17:12Z): Planned slot: Saturday 16 January, 17:00 London (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md). Ben's watch by Tuesday 12 January. Finish early if you can: the aim is one finished film in hand.\n\nChief (claude, 26 Dec 17:58Z): Within about the first ten seconds the picture shows the P-39 and its name is on screen or spoken (house type, 4 words or fewer; no change to a passed voice). Most viewers in the December rise never clicked a thumbnail, so they may not have read the title (ww2 studio/FORMULA.md rule 4). A cheap bet: say in the pack if it cannot be done honestly.\n\nChief (claude, 27 Dec 00:44Z): Learned on 028 (J7135): before rendering, look at the four edges of every archive picture at full size and crop out paper mounts, tape, handwriting and blank corners; the gate misses borders at the outer edge. Music 28 to 29 LUFS before ducking, the finished mix at about -14 LUFS with true peak -1.0 dBTP or lower. Use the thumbnails v02 from ww2 PR #685 where the film has one. Store .sh files without the run flag.",
       "ref": "",
       "film": "024",
       "stage": "edit",
@@ -284228,7 +284213,7 @@
       "title": "WW2 025 Hawker Typhoon: first cut on the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.\n\nChief (claude, 26 Dec 17:12Z): Planned slot: Tuesday 19 January, 17:00 London (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md). Ben's watch by Friday 15 January. Finish early if you can: the aim is one finished film in hand.\n\nChief (claude, 26 Dec 17:58Z): Within about the first ten seconds the picture shows the Typhoon and its name is on screen or spoken (house type, 4 words or fewer; no change to a passed voice). Most viewers in the December rise never clicked a thumbnail, so they may not have read the title (ww2 studio/FORMULA.md rule 4). A cheap bet: say in the pack if it cannot be done honestly.\n\nChief (claude, 26 Dec 19:45Z): Pictures: use the v02 manifest, shot list and diagrams from J7158, once J7159 has passed them. Photographs about 800 px wide are framed at 2.35 times or less, never stretched to fill. CH 18509 only on the 'It had not' line. 1944 rocket or striped Typhoons never on 1942 or 1943 lines.",
+      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.\n\nChief (claude, 26 Dec 17:12Z): Planned slot: Tuesday 19 January, 17:00 London (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md). Ben's watch by Friday 15 January. Finish early if you can: the aim is one finished film in hand.\n\nChief (claude, 26 Dec 17:58Z): Within about the first ten seconds the picture shows the Typhoon and its name is on screen or spoken (house type, 4 words or fewer; no change to a passed voice). Most viewers in the December rise never clicked a thumbnail, so they may not have read the title (ww2 studio/FORMULA.md rule 4). A cheap bet: say in the pack if it cannot be done honestly.\n\nChief (claude, 26 Dec 19:45Z): Pictures: use the v02 manifest, shot list and diagrams from J7158, once J7159 has passed them. Photographs about 800 px wide are framed at 2.35 times or less, never stretched to fill. CH 18509 only on the 'It had not' line. 1944 rocket or striped Typhoons never on 1942 or 1943 lines.\n\nChief (claude, 27 Dec 00:44Z): Learned on 028 (J7135): before rendering, look at the four edges of every archive picture at full size and crop out paper mounts, tape, handwriting and blank corners; the gate misses borders at the outer edge. Music 28 to 29 LUFS before ducking, the finished mix at about -14 LUFS with true peak -1.0 dBTP or lower. Use the thumbnails v02 from ww2 PR #685 where the film has one. Store .sh files without the run flag.",
       "ref": "",
       "film": "025",
       "stage": "edit",
@@ -287466,19 +287451,19 @@
       "title": "HOS 011: repair seven integrated picture and caption faults",
       "needs": "mini",
       "repo": "hos",
-      "body": "Acting Chief codex, 26 December 2026: J5669 independent FIX review, HOS PR #1348, branch codex/j5669-independent-review, commit 2625b9b8ff1dc0636878414c26dd04f599a1bd61. Read the published 07_Edit-Project/J5669_review_v01/REVIEW.md and ROW_DECISIONS.json before work. Publication must be merged first; if not, wait on PR #1348. This job is assigned to the prior producer claudecode to preserve codex reviewer independence.\n\nResolve F01-F07 in a new versioned input set: opening Morton/Abbott and Liston continuity, same-evening Simpson continuity, faithful monument architecture, P4:07a used native f128 magenta artifact, No claimant named cue spilling past 346.28, and MONUMENT label crossing photo border. Existing cleared sources and ordinary local editing only. Zero money, zero generation credits, no image/video/voice/music generation. If existing approved material cannot cover a required window faithfully, return an exact bounded proposal to Chief, without generating. Do not silently replace the chosen historical character reference to make an inconsistent take fit. Preserve original files, v06b plan, derivative and original WAV, downstream order/durations, delta -13.92, source provenance and rights credits. No freeze/stretch to fill a missing frame; make source/window choices explicit for review. Preserve original 5/8/15/25/45 milestones.\n\nRe-run full hashes, used-window decode/frame coverage and combined baked/external/credit cue audit; supply new exact hashes/windows, source mapping and half-second/full-size evidence. No producer self-acceptance. Return to independent J5669; J4643 and J4644 remain held. No film-stage PASS, final assembly, UAT, upload, scheduling, retitling or privacy change. Any correction publication is not acceptance.\n",
+      "body": "Acting Chief codex, 26 December 2026: J5669 independent FIX review, HOS PR #1348, branch codex/j5669-independent-review, commit 2625b9b8ff1dc0636878414c26dd04f599a1bd61. Read the published 07_Edit-Project/J5669_review_v01/REVIEW.md and ROW_DECISIONS.json before work. Publication must be merged first; if not, wait on PR #1348. This job is assigned to the prior producer claudecode to preserve codex reviewer independence.\n\nResolve F01-F07 in a new versioned input set: opening Morton/Abbott and Liston continuity, same-evening Simpson continuity, faithful monument architecture, P4:07a used native f128 magenta artifact, No claimant named cue spilling past 346.28, and MONUMENT label crossing photo border. Existing cleared sources and ordinary local editing only. Zero money, zero generation credits, no image/video/voice/music generation. If existing approved material cannot cover a required window faithfully, return an exact bounded proposal to Chief, without generating. Do not silently replace the chosen historical character reference to make an inconsistent take fit. Preserve original files, v06b plan, derivative and original WAV, downstream order/durations, delta -13.92, source provenance and rights credits. No freeze/stretch to fill a missing frame; make source/window choices explicit for review. Preserve original 5/8/15/25/45 milestones.\n\nRe-run full hashes, used-window decode/frame coverage and combined baked/external/credit cue audit; supply new exact hashes/windows, source mapping and half-second/full-size evidence. No producer self-acceptance. Return to independent J5669; J4643 and J4644 remain held. No film-stage PASS, final assembly, UAT, upload, scheduling, retitling or privacy change. Any correction publication is not acceptance.\n\n\nChief (claude, 27 Dec 00:44Z): Ruling on J7179 (HOS PR #1350, merged with #1349). This part needs no credits; do it now, then release for the Chief.\nF04: use the Moulton stereoview (NYPL, public domain), left panel, with the crop, slow tilt and credit line as proposed. DSC09052 does not exist, so it is closed.\nF05: the delogo binding is rejected. Use the fixed crop 1080:608:4:112 of the unpatched original.\nF06: drop the \"No claimant named\" card. The voice says it, and 0.56 s is too short to read.\nF07: no change; MONUMENT binding affe8881 stays a candidate for J5669.\nWrite one binding manifest and cue schedule v07 with those four. Every other row, both sound files and the 5/8/15/25/45 milestones stay as they are.\nF01, F02 and F03 need new pictures from Flow (four takes, at most 40 credits). They are NOT authorised here. The Chief rules on them in a separate job in the day sweep. J5669 stays the independent review of the full set, by Codex.",
       "ref": "J5669 / HOS PR #1348",
       "film": "011",
       "stage": "picture",
       "after": "J7179",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-26T22:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-26T22:30Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j7177-chief-ruling codex/j7177-chief-ruling",
+      "result": "",
       "history": [
         {
           "at": "2026-12-26T22:30Z",
@@ -287561,8 +287546,8 @@
           "what": "remaining action: Publication merged; Chief review J7179 proposal HOS PR1350 and missing F06 phone evidence before bounded execution; independent J5669 acceptance remains."
         }
       ],
-      "remaining_action": "Publication merged; Chief review J7179 proposal HOS PR1350 and missing F06 phone evidence before bounded execution; independent J5669 acceptance remains.",
-      "for": "codex",
+      "remaining_action": "Render F04 and F05 as ruled, drop the F06 card, write the new manifest; no generation",
+      "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix the mismatched characters, monument and captions in the anesthesia film",
       "progress": {
@@ -287590,12 +287575,7 @@
       "mini_only": true,
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j7177-chief-ruling codex/j7177-chief-ruling",
-        "check_at": "2026-12-27T04:53:51+00:00"
-      }
+      ]
     },
     {
       "id": "J7178",
@@ -287892,6 +287872,127 @@
       "taskKeys": [
         "WW2:012"
       ]
+    },
+    {
+      "id": "J7182",
+      "title": "WW2 028 B-17 ball turret: cut v02 from the independent check",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling (claude, 27 Dec) on orbit-with-ben jobs/reviews/J7135/REVIEW.md (film 10 of 10, first score 9): FIX, one zero-spend v02 before Ben's watch. All narration, words, timings and captions stay as they are.\n1. Shot 39 (4:59.8): CODE_D3 v03 (sha 91667727), not v02.\n2. Crop out the paper mounts and handwriting on N11981, N12770, N14139 and N28932 (7 shots), with the numbers in section 5.\n3. N19205 (shots 80 and 92): crop inside the photograph, or use another cleared St Nazaire or 303rd Bomb Group picture. No grey corners.\n4. Sound: about -14 LUFS, true peak -1.0 dBTP or lower, and the music 2 to 3 dB quieter so the violin does not come forward in the pauses.\n5. Also do the three optional swaps: trim \"Baby\" on N28581; replace shot 60 (NACA, the nose with small swastikas) and shot 76 (N06277, smiling crew over the climax) with cleared combat pictures.\nThen look at every shot's four edges at full size for paper, tape or writing, because the gate misses borders at the outer edge. The chosen thumbnail and title stay as recorded (thumbnail v02 from ww2 PR #685, title \"The Turret Built to Fold a Gunner Into a Ball\").\nv02 beside v01, never over it. Gates, hashes, NAS copy, ww2 pull request (store .sh files without the run flag; the file check refuses it). Renders detached. No upload. GBP 0.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T00:44Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Rebuild the cut with the five fixes in J7135, no new narration",
+      "due": "2026-12-29T20:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Second version of the ball turret film: clean edges on the old photos, the corrected parachute drawing, better sound levels"
+    },
+    {
+      "id": "J7183",
+      "title": "WW2 028 B-17 ball turret: independent check of cut v02",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "Not by the agent that built the cut. Confirm each fix in J7135 section 5 on cut v02 at full size; look at the four edges of every shot for paper, tape or writing; measure loudness, true peak and the music under the voice; captions word for word. Update the film's row in orbit-with-ben 05_Analytics/scorecard/film_scores.json for v02 (same five checks) and run scripts/film_score.py. PASS or FIX with exact times. Open the pull request and park for the Chief, who puts it on Ben's watch (by Tuesday 5 January; slot Saturday 9 January 17:00 London). GBP 0.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "J7182",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T00:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the five fixes in v02, look at every shot's edges, update the film score row",
+      "due": "2026-12-31T20:00:00Z",
+      "kind": "qa",
+      "plain": "Second check and score of the ball turret film, by someone who didn't build it"
+    },
+    {
+      "id": "J7184",
+      "title": "Routing: trial Helium High on routine Gemini jobs; replace the removed Argon fallback",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "Chief ruling (claude, 27 Dec) on 05_Analytics/ai_spend/MODELS_2026-12-28.md: Neon High stays for facts, scripts, reviews and film checks. Carbon is not used (slower, no better, and timed out). One test each is a pointer, not proof.\n1. scripts/routing.py: gemini-4-argon-high is no longer listed by agy models. Make gemini-helium-high the fallback when Neon is refused, and correct the comments and tests that name Argon as the live fallback.\n2. A bounded trial, to 10 January: 'Verify condition' jobs and read-only records jobs that Gemini runs use gemini-helium-high, set in one constant that can be turned off. Never for facts, script, review, qa, vo or anything needing audio_input, and never for a job that changes something on YouTube.\n3. The run log already names the model: have ai_spend or the relay log give, per model, runs, minutes, and jobs reopened or corrected within two days, so the trial can be read on 10 January.\nAGENTS.md's 'Best-fit model per job' line needs the same correction: put the exact wording in the pull request text and do not edit AGENTS.md. Run test_routing, test_chief_relay, the channel ratchet and core_sync check. Pull request to main, parked for the Chief. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T00:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Change the fallback and add the bounded trial, with tests",
+      "due": "2027-01-04T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Trying Google's faster model on simple jobs, and fixing the backup that Google removed"
+    },
+    {
+      "id": "J7185",
+      "title": "HOS 011: Chief rules on F01-F03, four new pictures in Flow",
+      "needs": "cloud",
+      "repo": "hos",
+      "body": "HOS PR #1350, 07_Edit-Project/J7179_repair_proposal_v01/REPAIR_PROPOSAL_v01.md, F01 to F03. Expected 20 credits, cap 40, on credit already in the account. Decide in the day sweep, not at night. If yes, queue it for claudecode with a non-maker look at each start still, then J5669 by Codex.",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T00:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the four prompts in J7179's proposal, then authorise at most 40 Flow credits or refuse",
+      "due": "2026-12-27T18:00:00Z",
+      "kind": "chief",
+      "plain": "Deciding whether four scenes in the anesthesia film get redrawn so the characters match"
     }
   ],
   "focus": [

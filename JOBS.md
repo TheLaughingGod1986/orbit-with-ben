@@ -35,7 +35,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5435 | cloud | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5669 | mini | blocked | codex | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5869 | cloud | blocked | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J5926 | mini | blocked | codex | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
+| J5926 | mini | open | – | – | for codex · assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the formula films and report to Ben |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: post and pin the comment once Public (Sat 2 January 17:00Z) |  |
@@ -111,7 +111,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7141 | macbook | open (after J7140) | – | – | 025 edit · qa · WW2 025 Hawker Typhoon: independent check and film score of the first cut |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
-| J7177 | mini | blocked | codex | – | 011 picture · for codex · assembly · `gpt-6-astra` · HOS 011: repair seven integrated picture and caption faults | J5669 / HOS PR #1348 |
+| J7177 | mini | open (after J7179) | – | – | 011 picture · for claudecode · assembly · `gpt-6-astra` · HOS 011: repair seven integrated picture and caption faults | J5669 / HOS PR #1348 |
+| J7182 | mini | open | – | – | 028 edit · for claudecode · assembly · WW2 028 B-17 ball turret: cut v02 from the independent check |  |
+| J7183 | macbook | open (after J7182) | – | – | 028 edit · qa · WW2 028 B-17 ball turret: independent check of cut v02 |  |
+| J7184 | macbook | open | – | – | assembly · Routing: trial Helium High on routine Gemini jobs; replace the removed Argon fallback |  |
+| J7185 | cloud | open | – | – | 011 picture · chief · HOS 011: Chief rules on F01-F03, four new pictures in Flow |  |
 
 Recently finished:
 
