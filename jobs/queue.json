@@ -288098,19 +288098,29 @@
           "at": "2026-12-27T01:05Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T01:05Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check the five fixes in v02, look at every shot's edges, update the film score row",
+      "remaining_action": "Inspecting J7182 cut v02 manifest, PR and verifying SHA-256 hashes",
       "due": "2026-12-31T20:00:00Z",
       "kind": "qa",
       "plain": "Second check and score of the ball turret film, by someone who didn't build it",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2026-12-27T01:05Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify v02 files and hashes",
+          "Inspect fixes and all shot edges",
+          "Measure loudness, peak and music bed",
+          "Check captions word for word",
+          "Score v02, update ledger and open PR"
+        ]
       }
     },
     {
