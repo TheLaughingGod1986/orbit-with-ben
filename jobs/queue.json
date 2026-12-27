@@ -155657,6 +155657,11 @@
           "at": "2026-12-27T09:08Z",
           "by": "relay",
           "what": "condition verification queued: J7226"
+        },
+        {
+          "at": "2026-12-27T09:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-27T15:10:00Z"
         }
       ],
       "remaining_action": "Wait for the four consistent replacement scenes and the remaining picture repair before independent acceptance",
@@ -155690,10 +155695,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J7225 delivers published F01-F03 replacements after independent start-still checks; remaining F05 FIX from J7189 / HOS PR 1360 is resolved and independently checked. Review the complete corrected set, including F04/F07 evidence, before acceptance; J4643/J4644 remain gated.",
-        "check_at": "2026-12-27T10:08:31+00:00",
-        "recheck_task": "J7226"
+        "type": "input",
+        "condition": "J7225 (four F01-F03 replacements) still open and unstarted at 09:10Z 27 Dec: no published replacements and no independent start-still checks. F05 FIX from J7189 / HOS PR 1360 (5.000-5.250 s) has no open or finished repair job in the queue. Complete corrected set incl. F04/F07 evidence still needs independent review before acceptance; J4643/J4644 stay gated.",
+        "check_at": "2026-12-27T15:10:00Z",
+        "last_recheck": "J7226",
+        "checked_at": "2026-12-27T09:09:50+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
