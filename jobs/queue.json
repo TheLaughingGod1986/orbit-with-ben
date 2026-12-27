@@ -288801,19 +288801,28 @@
           "at": "2026-12-27T01:30Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T01:30Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Correct the question timing and score explanation on the existing review",
+      "remaining_action": "Inspecting PR 1353, script, and cut-list evidence",
       "due": "2026-12-28T18:00:00Z",
       "kind": "review",
       "plain": "Corrects how the early Trinity review applies the film scoring rules",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2026-12-27T01:30Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR 1353 & source script/cut timings",
+          "Verify formula & calculate exact timings",
+          "Update J6963 REVIEW.md & run checks",
+          "Push commit to PR 1353 & post report"
+        ]
       }
     }
   ],
