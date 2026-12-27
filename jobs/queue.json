@@ -289830,16 +289830,21 @@
           "at": "2026-12-27T03:08Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-27T03:10Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Step 1-2 passed: exact head b649b8c0 verified (parent 168fa530, 9 files strictly under jobs/reviews/J7197, 12/12 HASHES match, 0 missing siblings, 4/4 originals unchanged); isolated sandbox suites passed (62 controller+corrections, 111 original J5989, 111 overlay, 67 preflight)"
         }
       ],
-      "remaining_action": "Verifying exact head b649b8c0, diff scope, hashes, privacy and CI",
+      "remaining_action": "Running independent adversarial probes for F1-F4, H1-H4 and real-subprocess hangs",
       "for": "gemini",
       "kind": "review",
       "plain": "Re-verifying the archive controller fixes independently before the Chief decision",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-27T03:08Z",
+        "at": "2026-12-27T03:10Z",
         "by": "gemini",
         "plan": [
           "Verify exact head, diff scope, hashes, privacy and CI",
@@ -289847,7 +289852,8 @@
           "Run independent adversarial probes for F1-F4 and H1-H4",
           "Audit code and commit re-verification PR in clean HOS worktree",
           "Post ACCEPT/FIX recommendation and finalize J7202"
-        ]
+        ],
+        "note": "Step 1-2 passed: exact head b649b8c0 verified (parent 168fa530, 9 files strictly under jobs/reviews/J7197, 12/12 HASHES "
       }
     },
     {
