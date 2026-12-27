@@ -288928,20 +288928,33 @@
           "at": "2026-12-27T01:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T01:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Correct the stale archive prerequisite report before publication",
+      "remaining_action": "Reading HOS PR #1354 and the J5989/J6472 history",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Corrects the archive report and identifies the work still needed before old copies can be moved safely",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-27T01:38Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR and history",
+          "Verify accepted preparation on main",
+          "Amend resume note and script text",
+          "Write handoff and PR body",
+          "Privacy check, push, park"
+        ]
+      },
+      "taskKeys": [
+        "HOS:000"
+      ]
     }
   ],
   "focus": [
