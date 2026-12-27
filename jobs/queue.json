@@ -178315,23 +178315,28 @@
           "at": "2026-12-27T01:05Z",
           "by": "codex",
           "what": "step 2 of 3 done: All 17 rows checked: 14 source STOP verdicts; 2 directory destinations fresh but preservation excluded; 1 file-only destination fresh but restart remains barred by the unresolved metadata gate. Zero copies or removals."
+        },
+        {
+          "at": "2026-12-27T01:07Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Committed 9eba19ba on codex/J5926-stale-readers in /Volumes/MiniWork/scratch/J5926-resume. Recheck/report complete; archive itself remains incomplete: zero moved, all 17 skipped. check_all passes except unchanged HOS 011 past schedule."
         }
       ],
-      "remaining_action": "Commit the seventeen-root safety report and hand off publication",
+      "remaining_action": "Publish the recheck evidence, then resolve archive prerequisites before resuming",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-27T01:05Z",
+        "at": "2026-12-27T01:07Z",
         "by": "codex",
         "plan": [
           "Check prior archive evidence and current eligibility",
           "Archive eligible copies and verify checksums",
           "Commit results and hand off publication"
         ],
-        "note": "All 17 rows checked: 14 source STOP verdicts; 2 directory destinations fresh but preservation excluded; 1 file-only dest"
+        "note": "Committed 9eba19ba on codex/J5926-stale-readers in /Volumes/MiniWork/scratch/J5926-resume. Recheck/report complete; arch"
       },
       "for": "codex"
     },
