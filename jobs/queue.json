@@ -291990,13 +291990,13 @@
       "stage": "picture",
       "after": "J7185",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-27T09:43Z",
-      "eta": "2026-12-27T11:43Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T09:05Z",
-      "result": "",
+      "result": "parked for Chief: non-maker Gemini motion check (HOS PR 1364 15725a7c, HANDOFF_v03): P1:01 t01 KEEP; P1:06 t02 FIX (Liston face turned away 4.0 s onward, before 7.46 s fact; instrument pop-in) and both P1:06 takes used; P5:05a t01 FIX (Simpson grows moustache 1.0 s, glasses morph); P5:05b t01 FIX (two men un-collapse; built-in jump cut from upright 05a end to collapsed 05b start). Retakes for P5:05a/b blocked by runner duplicate-prompt guard and verbatim-prompt ruling; changed prompt/start or new P1:06 route is a Chief call. Spent 20/40 cr (7932->7912), no money. Binding manifest v01 on v06b (unchanged), polish PASS (P5:05b low-detail WARN), cue schedule v07 unchanged. Nothing accepted.",
       "history": [
         {
           "at": "2026-12-27T09:05Z",
@@ -292077,6 +292077,11 @@
           "at": "2026-12-27T09:46Z",
           "by": "claudecode",
           "what": "step 5 of 7 done: Binding manifest v01 built (v06b sha asserted, windows/frames OK); polish gate PASS 4 rows (P5:05b low-detail WARN); cue schedule v07 unchanged over windows; Gemini video review running (tmux J7225-vrev)"
+        },
+        {
+          "at": "2026-12-27T09:50Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: non-maker Gemini motion check (HOS PR 1364 15725a7c, HANDOFF_v03): P1:01 t01 KEEP; P1:06 t02 FIX (Liston face turned away 4.0 s onward, before 7.46 s fact; instrument pop-in) and both P1:06 takes used; P5:05a t01 FIX (Simpson grows moustache 1.0 s, glasses morph); P5:05b t01 FIX (two men un-collapse; built-in jump cut from upright 05a end to collapsed 05b start). Retakes for P5:05a/b blocked by runner duplicate-prompt guard and verbatim-prompt ruling; changed prompt/start or new P1:06 route is a Chief call. Spent 20/40 cr (7932->7912), no money. Binding manifest v01 on v06b (unchanged), polish PASS (P5:05b low-detail WARN), cue schedule v07 unchanged. Nothing accepted."
         }
       ],
       "remaining_action": "Waiting on Gemini motion check; then commit manifest + checks to HOS PR 1364 and publish for J5669",
