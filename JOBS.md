@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7253 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch-morning rival check |  |
 | J7254 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch readback, pinned comment and Facebook link |  |
 | J7255 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: 48-hour Studio read |  |
-| J7258 | mini | claimed | codex | 2026-12-28T01:18Z | 013 edit · assembly · WW2 013 rubber tanks: cut v05, a rubber tank on screen from the first frame |  |
+| J7258 | mini | blocked | codex | – | 013 edit · assembly · WW2 013 rubber tanks: cut v05, a rubber tank on screen from the first frame |  |
 | J7259 | mini | open (after J7258) | – | – | 013 edit · qa · WW2 013 rubber tanks: independent check of v05, then Ben's watch |  |
 | J7260 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 1 of 4 (9 pm London) |  |
 | J7261 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 2 of 4 (11:35 pm London) |  |
