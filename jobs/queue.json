@@ -290399,24 +290399,31 @@
           "at": "2026-12-27T05:26Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-27T05:27Z",
+          "by": "codex",
+          "what": "step 3 of 5 done: Resumed existing checkpoint bc45011553; preserving its five-step plan. Candidate is copy-only and cannot be installed."
         }
       ],
-      "remaining_action": "Read the scratch archiver review and reproduce its safety defects",
+      "remaining_action": "Strengthen copy validation and tests; source removal still needs a shared writer protocol",
       "due": "2026-12-28T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the scratch tidy-up safeguards before it can be installed",
       "mini_only": true,
       "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2026-12-27T05:26Z",
+        "step": 3,
+        "of": 5,
+        "at": "2026-12-27T05:27Z",
         "by": "codex",
         "plan": [
-          "Read review and reproduce",
-          "Repair archiver and add negative tests",
-          "Check rewrite provenance",
-          "Test and submit for independent review"
-        ]
+          "Read review",
+          "Repair safety defects",
+          "Check provenance",
+          "Complete writer and move protocol",
+          "Validate and submit review"
+        ],
+        "note": "Resumed existing checkpoint bc45011553; preserving its five-step plan. Candidate is copy-only and cannot be installed."
       }
     },
     {
