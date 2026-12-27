@@ -96,7 +96,7 @@ def first_look(film: dict, rules: dict = RULES) -> dict:
 
 
 def viewers(film: dict) -> dict | None:
-    """What viewers did after launch, beside the marks that tried to predict it (Ben, 28 Dec 2026: "what can we bring
+    """What viewers did after launch, beside the marks that tried to predict it (Ben, 27 Dec 2026: "what can we bring
     into the score system based on what we know"). Never changes a mark. `small` names the readings too thin to judge."""
     v = film.get("viewers")
     if not isinstance(v, dict):
