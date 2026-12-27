@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7237 | mini | blocked | claudecode | – | 022 thumbs · thumb · WW2 022 Yamato: spare thumbnail, held, not set |  |
 | J7243 | mini | blocked | claudecode | – | 011 picture · for claudecode · video · HOS 011: bounded repair of P1:06, P5:05a and P5:05b (J7225 ruling) |  |
 | J7244 | mini | claimed | macbook-2 | 2026-12-27T17:19Z | 011 picture · review · HOS 011: redesign three rejected scenes using existing moving material |  |
+| J7245 | mini | open | – | – | for claudecode · assembly · Privacy review and publication of J7243 ruling |  |
 
 Recently finished:
 
