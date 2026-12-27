@@ -22983,9 +22983,14 @@
           "at": "2026-12-27T18:05Z",
           "by": "relay",
           "what": "condition verification queued: J7247"
+        },
+        {
+          "at": "2026-12-27T18:11Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-27T19:50:00Z"
         }
       ],
-      "remaining_action": "Add the Uranus end-screen element and next-film line to the Titan film once Uranus is public",
+      "remaining_action": "Chief reopen J4000 (Uranus 6mxqkWoUiPk verified Public); then add Uranus end-screen element and next-film line to Titan T3cBBss1F60",
       "kind": "studio",
       "plain": "Connect Earth Spin and Titan to their next films once those films are public",
       "taskKeys": [
@@ -23011,12 +23016,11 @@
       },
       "hold": {
         "type": "public",
-        "condition": "Authenticated YouTube Data API v3 must show 6mxqkWoUiPk (OWB 033 Uranus) privacyStatus=public and verify it is the intended OWB 033 Uranus long against J2986 before adding the third end-screen element (keeping Subscribe + PLOw2VKzGCOWU at 565.433-585.433 s, non-overlapping) and Next in the series description line above Sources on Titan T3cBBss1F60. Evidence 2026-12-20T18:07:14Z (J6523, Data API): 6mxqkWoUiPk 'Uranus Facts: What Knocked This Planet Onto Its Side?' (retitled by J6375 PR #2106; use the live title in the Titan line), channel UC_esArsDKd3GJvOkeO0DUog, 10:30, privacy=private, publishAt=2026-12-27T18:00:00Z (moved from 20 Dec by J6367, PR #2099). NOT MET. Titan T3cBBss1F60 public, untouched. Gliese phase on 6bbbvfCx6zY already complete (PR #1467); J2986 untouched.",
-        "check_at": "2026-12-27T19:05:08+00:00",
-        "last_recheck": "J6523",
-        "checked_at": "2026-12-20T18:07:26+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J7247"
+        "condition": "MET at 2026-12-27T18:07:19Z (J7246 Mini Data API, thread #8127043110) & corroborated 2026-12-27T18:10:03Z (J7247 MacBook oEmbed): 6mxqkWoUiPk (OWB 033 Uranus v07b, sha256 a30e773f, 591 s, J6920 PR #2299, Ben OK 23 Dec J6736.1) is PUBLIC on UC_esArsDKd3GJvOkeO0DUog (privacyStatus=public, publishedAt=2026-12-27T18:00:04Z, publishAt=null, uploadStatus=processed, title 'Uranus Facts: What Knocked This Planet Onto Its Side?'; oEmbed HTTP 200). Replaced v05 oASsmqZfWU4 confirmed private (publishAt=null, oEmbed 403). Identity verified against J2986/J6920 (Chief 25 Dec 14:55Z binding); Titan T3cBBss1F60 public (oEmbed 200), Gliese phase on 6bbbvfCx6zY done (PR #1467), J3999 done, J2986 untouched. Note: macbook-2 has no 07_Content-Ops/.env so API proof relies on J7246 Mini read; J4000 Studio worker must re-read live API+Studio before editing Titan. Reopen is elected-Chief-only (Chief: codex; worker macbook-2 cannot reopen): Chief to run jobs.py reopen J4000.",
+        "check_at": "2026-12-27T19:50:00Z",
+        "last_recheck": "J7247",
+        "checked_at": "2026-12-27T18:11:30+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
