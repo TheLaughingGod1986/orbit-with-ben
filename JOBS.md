@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7189 | mini | blocked | codex | – | 011 picture · chief · HOS 011: audit v07 publication and route independent motion check | J7177 |
 | J7199 | cloud | blocked | codex | – | for claude · chief · Decide archive controller acceptance and each source disposition | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
 | J7200 | mini | blocked | claudecode | – | assembly · J7187/J7194: close Helium dispatch bypass, report bugs, and review exclusion in PR 2330 |  |
-| J7201 | mini | open (after J7198) | – | – | for codex · assembly · Fix J7198 stop-guarantee, namespace, budget, and coverage defects in archive controller (PR 1357) | https://github.com/TheLaughingGod1986/history-of-science/pull/1357 |
+| J7201 | mini | claimed | codex | 2026-12-27T04:52Z | for codex · assembly · Fix J7198 stop-guarantee, namespace, budget, and coverage defects in archive controller (PR 1357) | https://github.com/TheLaughingGod1986/history-of-science/pull/1357 |
 | J7202 | mini | open (after J7201) | – | – | for gemini · review · Independently re-verify archive controller fixes from J7201 (HOS PR 1357) | https://github.com/TheLaughingGod1986/history-of-science/pull/1357 |
 | J7203 | mini | claimed | macbook-2 | 2026-12-27T04:52Z | review · Verify condition for J7199 |  |
 
