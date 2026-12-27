@@ -789,12 +789,7 @@ def reconcile_holds(data, at):
         # Rule H (Ben, 5 Nov 2026): a condition check is a review-lane call, not a Chief call.
         # J2649: it takes its `needs` from the job it checks, so a Mini-only read is not sent to the MacBook.
         task = do_add(data,title="Verify condition for " + parent["id"],needs=check_needs(parent),kind="review",by="relay",at=at,
-            body="Verify the waiting condition for " + parent["id"] + ": " + condition +
-            ". Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. "
-            "If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. "
-            "Otherwise keep it blocked and run jobs.py wait " + parent["id"] + " --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. "
-            "Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. "
-            "If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.")
+            body=routing.condition_verification_body(parent))
         task["recheck_of"] = parent["id"]
         if parent.get("mini_only"):
             task["mini_only"] = True
@@ -806,6 +801,10 @@ def reconcile_holds(data, at):
             target = min(target,due[parent["id"]])
         task["due"] = target.isoformat()
         task["due_kind"] = "condition-verification"
+        # Propagate only a current, explicit read-only attestation. Routing also
+        # checks the live parent and the exact generated body at dispatch time.
+        if routing.routine_helium_job(parent, at.date(), by_id):
+            task["helium_parent_scope"] = dict(parent["helium_scope"])
         parent.setdefault("hold",{"type":"dependency","condition":condition})["check_at"] = (at+dt.timedelta(hours=1)).isoformat()
         parent["hold"]["recheck_task"] = task["id"]
         log(parent,at,"relay","condition verification queued: " + task["id"])

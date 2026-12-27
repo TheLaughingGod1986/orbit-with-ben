@@ -26,6 +26,9 @@ An ordinary worker never makes a protected call (PROTECTED); the elected acting 
 from __future__ import annotations
 
 import os
+import hashlib
+import json
+import pathlib
 import datetime as dt
 import re
 import shutil
@@ -105,20 +108,80 @@ RUNS_ON["gemini-helium-high"] = "gemini"
 CLI_MODEL["gemini-helium-high"] = "gemini-helium-high"
 
 
-def routine_helium_job(job: dict, today=None) -> bool:
-    """Only structured condition checks or explicitly read-only records; fail closed."""
+# Scope is an explicit reviewer attestation, bound to the task text. Titles never enrol jobs.
+# This digest detects stale scope after edits; it is not an authentication boundary.
+HELIUM_SCOPE_FIELDS = ("id", "title", "body", "kind", "film", "films", "stage",
+                       "remaining_action", "required_capabilities", "recheck_of", "review_of")
+HELIUM_EXCLUDED = re.compile(
+    r"audio|moving_video|voice|listen|spoken|narration|film|YouTube|Studio|upload|publish|"
+    r"schedule|retitle|privacy|live video|caption|thumbnail|facts|script|QA|spend", re.I)
+
+
+def helium_scope_digest(job: dict) -> str:
+    values = {k: job.get(k) for k in HELIUM_SCOPE_FIELDS}
+    hold = job.get("hold") or {}
+    values["hold"] = {k: hold.get(k) for k in ("type", "condition", "requires")}
+    return hashlib.sha256(json.dumps(values, sort_keys=True).encode()).hexdigest()
+
+
+def verified_helium_scope(job: dict) -> bool:
+    scope = job.get("helium_scope")
+    return (isinstance(scope, dict) and scope.get("version") == 1
+            and scope.get("operation") == "records_read_only"
+            and scope.get("verified_by") in {"claude", "codex", "gemini", "chief"}
+            and scope.get("task_sha256") == helium_scope_digest(job))
+
+
+def helium_excluded(job: dict, *, generated_body=False) -> bool:
+    if job.get("kind") not in {"assembly", "review"}:
+        return True
+    if any(job.get(k) for k in ("film", "films", "stage", "required_capabilities", "review_of")):
+        return True
+    fields = ("title", "remaining_action") if generated_body else ("title", "body", "remaining_action")
+    hold = job.get("hold") or {}
+    text = " ".join(str(job.get(k) or "") for k in fields) + " " + str(hold.get("condition") or "")
+    return bool(hold.get("requires") or HELIUM_EXCLUDED.search(text))
+
+
+def condition_verification_body(parent: dict) -> str:
+    condition = (parent.get("hold") or {}).get("condition") or "Required predecessor is complete; verify remaining gates and approvals"
+    return ("Verify the waiting condition for " + parent["id"] + ": " + condition +
+            ". Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. "
+            "If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. "
+            "Otherwise keep it blocked and run jobs.py wait " + parent["id"] + " --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. "
+            "Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. "
+            "If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.")
+
+
+def routine_helium_job(job: dict, today=None, parents=None) -> bool:
+    """Only attested read-only records and their exact generated verifiers qualify.
+
+    Verifiers re-read the current parent, so a copied or stale parent attestation
+    cannot conceal a hard-lane task. Missing/unreadable scope stays on Neon.
+    """
     if not HELIUM_TRIAL_ENABLED or (today or dt.datetime.now(dt.timezone.utc).date()) > HELIUM_TRIAL_END:
         return False
-    title = str(job.get("title") or "")
-    body = str(job.get("body") or "").replace("This is a verification task, not permission to upload, spend or change a schedule.", "")
-    text = body + " " + " ".join(str(job.get(k) or "") for k in ("title", "remaining_action", "required_capabilities"))
-    if re.search(r"audio_input|moving_video_input|voice|listen|spoken|film|YouTube|Studio|upload|publish|schedule", text, re.I):
+    parent_id = job.get("recheck_of")
+    if not parent_id:
+        return verified_helium_scope(job) and not helium_excluded(job)
+    if (job.get("kind") != "review" or job.get("title") != "Verify condition for " + str(parent_id)
+            or helium_excluded(job, generated_body=True)):
         return False
-    # Condition verifiers are generated as review jobs; this is the sole review exception.
-    condition = bool(re.match(r"Verify condition for J\d+$", title, re.I)) and bool(job.get("recheck_of"))
-    records = job.get("kind") in {"assembly", "review"} and (bool(re.search(r"read.only records", title, re.I))
-        or (bool(re.search(r"records.only", title, re.I)) and bool(re.search(r"read.only", body, re.I))))
-    return (condition and job.get("kind") == "review") or records
+    if parents is None:
+        try:
+            rows = json.loads((pathlib.Path(__file__).resolve().parents[1] / "jobs/queue.json").read_text())["jobs"]
+            parents = {j["id"]: j for j in rows}
+        except (OSError, ValueError, KeyError, TypeError):
+            return False
+    parent = parents.get(parent_id)
+    if not isinstance(parent, dict) or parent.get("recheck_of") or parent.get("status") != "blocked":
+        return False
+    hold = parent.get("hold") or {}
+    return (hold.get("type") in {"input", "dependency"}
+            and routine_helium_job(parent, today, parents)
+            and job.get("helium_parent_scope") == parent.get("helium_scope")
+            and verified_helium_scope(parent)
+            and job.get("body") == condition_verification_body(parent))
 
 
 # Claude's first fallback when Claude Code is out of usage or rate-limited (Ben, 11 Oct 2026 23:40).
@@ -374,6 +437,7 @@ def model_for(job: dict, agent: str) -> str:
     m = job.get("model") or ""
     if m == "gemini-helium-high" and not routine_helium_job(job):
         m = ""
+        job = dict(job, model="")  # job_chain must not reintroduce the rejected override
     if m and RUNS_ON.get(m) == agent and lane_ok(agent, m):
         return m
     for a, lm in job_chain(job):

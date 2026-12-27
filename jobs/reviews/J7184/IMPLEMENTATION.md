@@ -6,13 +6,25 @@ The trial is controlled by `routing.HELIUM_TRIAL_ENABLED` and ends after
 fallback constant now names `gemini-helium-high`, replacing removed Argon High.
 The existing operator override remains `AGY_ARGON_MODEL=gemini-helium-high`.
 
-Only structured condition verification jobs (`recheck_of`, exact generated title,
-review kind), and explicitly titled “read-only records” assembly/review jobs
-qualify. Audio/video inputs, film/listening work, and YouTube operations named
-in the title, body, remaining action or required capabilities exclude a job. Generic
-review, facts, script, QA, VO and Studio jobs do not qualify. The special
-read-only verification/records review exception implements the brief's routine
-trial; it grants no review authority. No live Gemini runs or credits used here.
+J7187 correction: titles never enrol a job. Records assembly/review work needs an
+explicit `helium_scope` reviewer attestation: `version: 1`,
+`operation: "records_read_only"`, `verified_by` naming the actual studio reviewer,
+and `task_sha256` from `routing.helium_scope_digest(job)`. Review the whole task
+before recording this scope in the queue; do not bulk-enrol by keyword. The digest
+covers task text, kind, film/stage links, input requirements and hold condition;
+editing these invalidates the attestation. It detects stale scope, not a forged
+reviewer identity. No existing queue jobs are enrolled by this implementation.
+
+Generated condition checks inherit only a valid parent's scope. At dispatch they
+must match the unchanged generated body and copied parent attestation, and the
+current queue parent must still be blocked, explicitly scoped, and routine. Only
+input/dependency conditions qualify. Missing/unreadable parents, stale scope,
+film/stage links, media requirements, facts, scripts, QA, VO, ordinary unscoped
+reviews and live operations fail closed to the usual hard lane. The standard
+verifier boilerplate is validated exactly rather than removing prohibition words
+from arbitrary instructions. Explicit Helium overrides cannot bypass the filter.
+The switch, expiry and model availability still apply. The review exception grants
+no extra authority. No live Gemini runs or credits used here.
 
 Read on 10 January:
 
