@@ -289423,16 +289423,21 @@
           "at": "2026-12-27T02:32Z",
           "by": "codex",
           "what": "step 2 of 4 done: Synthetic controller and regression suite written; accepted originals untouched. Testing deadline supervisor, namespace ownership, mount changes and receipt interruptions."
+        },
+        {
+          "at": "2026-12-27T02:34Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: 38 synthetic controller tests, 111 unchanged-kernel tests, 111 integration-kernel tests, 67 preflight selfchecks and full HOS check_all all pass. No live archive probes or writes."
         }
       ],
-      "remaining_action": "Run and repair synthetic interruption and ownership tests",
+      "remaining_action": "Commit the evidence and hand the exact head to independent Gemini review",
       "for": "codex",
       "kind": "assembly",
       "plain": "Builds and tests the controller needed before any old working copies can be archived",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-27T02:32Z",
+        "at": "2026-12-27T02:34Z",
         "by": "codex",
         "plan": [
           "Read accepted helpers and scope",
@@ -289440,7 +289445,7 @@
           "Test interruption and ownership cases",
           "Commit evidence and hand off"
         ],
-        "note": "Synthetic controller and regression suite written; accepted originals untouched. Testing deadline supervisor, namespace "
+        "note": "38 synthetic controller tests, 111 unchanged-kernel tests, 111 integration-kernel tests, 67 preflight selfchecks and ful"
       }
     },
     {
