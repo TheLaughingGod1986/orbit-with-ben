@@ -97043,9 +97043,14 @@
           "at": "2026-12-27T18:05Z",
           "by": "relay",
           "what": "condition verification queued: J7248"
+        },
+        {
+          "at": "2026-12-27T18:12Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-27T19:50:00Z"
         }
       ],
-      "remaining_action": "Wait for 033 Uranus (6mxqkWoUiPk) to be verified Public (scheduled 2026-12-27T18:00:00Z), then update jaAIgi5WuSM line 7 to 'Uranus Facts: What Knocked This Planet Onto Its Side?' + link",
+      "remaining_action": "Chief to reopen J5023 (6mxqkWoUiPk & jaAIgi5WuSM verified Public; confirm updated J6375 line-7 hash c39e6c57 and J5265 end-screen scope), then Mini Studio worker updates jaAIgi5WuSM line 7",
       "kind": "studio",
       "plain": "Update the Uranus series title and link in the Pluto long description once Uranus is public",
       "progress": {
@@ -97067,9 +97072,11 @@
       ],
       "hold": {
         "type": "public",
-        "condition": "Authenticated YouTube Data API v3 must confirm 6mxqkWoUiPk (OWB 033 Uranus) and jaAIgi5WuSM (OWB 034 Pluto) are both Public on UC_esArsDKd3GJvOkeO0DUog and confirm 6mxqkWoUiPk live title matches 'Uranus Facts: What Knocked This Planet Onto Its Side?' (J6375, Ben OK 18 Dec; PR #2106 merged 008cda579c) before updating jaAIgi5WuSM's description line 7 to 'More in the Real Worlds series: Uranus Facts: What Knocked This Planet Onto Its Side? (https://www.youtube.com/watch?v=6mxqkWoUiPk)'. Evidence 2026-12-18T18:56Z (Data API read): jaAIgi5WuSM public (desc sha256 6add821a8bfa, 4,601 chars, line 7 still names first title); 6mxqkWoUiPk private, publishAt 2026-12-27T18:00:00Z (moved by J6367), live title 'Uranus Facts: What Knocked This Planet Onto Its Side?'. NOT MET. Calendar date alone never releases this hold.",
-        "check_at": "2026-12-27T19:05:08+00:00",
-        "recheck_task": "J7248"
+        "condition": "MET at 2026-12-27T18:07:19Z (J7246 Mini authenticated YouTube Data API v3, thread #2283 comment 8127043110) & corroborated 2026-12-27T18:10:51Z (J7248 MacBook live public oEmbed): 6mxqkWoUiPk (OWB 033 Uranus v07b, UPLOADS.json sha256 a30e773f, J6920 PR #2299 merged 9c4d7bbc27b, Ben OK 23 Dec OWB-J6736.1, Chief 25 Dec 14:55Z binding) is PUBLIC on UC_esArsDKd3GJvOkeO0DUog (privacyStatus=public, publishedAt=2026-12-27T18:00:04Z, publishAt=null, uploadStatus=processed, title 'Uranus Facts: What Knocked This Planet Onto Its Side?'; oEmbed HTTP 200); replaced v05 oASsmqZfWU4 confirmed private (publishAt=null, oEmbed HTTP 403). jaAIgi5WuSM (OWB 034 Pluto) is PUBLIC on UC_esArsDKd3GJvOkeO0DUog (2026-12-27T06:40:09Z Data API snapshot privacy=public, publishedAt=2026-12-06T18:00:28Z, J7174 evidence channelId/public, corroborated 18:10:51Z oEmbed HTTP 200). Approvals valid: J5022 PR #1784, J6375 Ben OK 18 Dec PR #2106 (008cda579c), J6920 PR #2299. Note: MacBook lacks 07_Content-Ops/.env & CDP 9223 so API proof relies on Mini J7246 + 06:40Z snapshot; J5023 Mini Studio worker must do a fresh Studio+API read of jaAIgi5WuSM before editing. Two Chief clarifications on reopen: (1) J5023 body steps 1/3 still cite old 6 Dec title & 4,647-char hash 6291ec48 and 7 Dec footer cites 21-Year Winters; confirm live J6375 line 7 'More in the Real Worlds series: Uranus Facts: What Knocked This Planet Onto Its Side? (https://www.youtube.com/watch?v=6mxqkWoUiPk)' (expected stripped after from 6add821a8bfa 4,601c/4,625b: 4,653 chars / 4,677 bytes, sha256 c39e6c57daf5b0729d44f9f6ee0bbfa4a10f69c33110f734fbaeedf03f5be2ae); (2) confirm whether J5023 stays description-only (preserving J5265 Best for viewer) or also restores Pluto end-screen video tile to 6mxqkWoUiPk per Claude 9 Dec note / 034 status.json. Reopen is elected-Chief-only (Chief: codex; worker macbook cannot reopen): Chief to run jobs.py reopen J5023.",
+        "check_at": "2026-12-27T19:50:00Z",
+        "last_recheck": "J7248",
+        "checked_at": "2026-12-27T18:12:44+00:00",
+        "checked_by": "macbook"
       }
     },
     {
