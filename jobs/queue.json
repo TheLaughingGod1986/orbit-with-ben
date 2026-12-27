@@ -289346,13 +289346,13 @@
       "stage": "",
       "after": "J7196",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-27T02:27Z",
-      "eta": "2026-12-27T04:27Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T01:48Z",
-      "result": "",
+      "result": "Producer preparation complete at 168fa5307f91722d1ac110df5efb148b4622b4d4, HOS PR1357, branch codex/J7197-guarded-controller. 38 controller tests; 111 accepted-original and 111 integration-overlay regression executions; 67 preflight checks; full HOS check_all and privacy scan pass. Exact hashes and limitations in jobs/reviews/J7197/REVIEW.md and HASHES.json. J7198 independent Gemini review, then J7199 non-producer Chief decision required. No self-approval, merge, production adapters/install, live NAS probe/write, archive copy/removal or spend. J5926 STOPPED and J4659 dependency unchanged.",
       "history": [
         {
           "at": "2026-12-27T01:48Z",
@@ -289433,6 +289433,11 @@
           "at": "2026-12-27T02:36Z",
           "by": "codex",
           "what": "step 4 of 4 done: Committed and published exact producer head 168fa5307f91722d1ac110df5efb148b4622b4d4 on codex/J7197-guarded-controller; independent J7198 review and J7199 decision remain required. No self-approval or live archive work."
+        },
+        {
+          "at": "2026-12-27T02:37Z",
+          "by": "codex",
+          "what": "done: Producer preparation complete at 168fa5307f91722d1ac110df5efb148b4622b4d4, HOS PR1357, branch codex/J7197-guarded-controller. 38 controller tests; 111 accepted-original and 111 integration-overlay regression executions; 67 preflight checks; full HOS check_all and privacy scan pass. Exact hashes and limitations in jobs/reviews/J7197/REVIEW.md and HASHES.json. J7198 independent Gemini review, then J7199 non-producer Chief decision required. No self-approval, merge, production adapters/install, live NAS probe/write, archive copy/removal or spend. J5926 STOPPED and J4659 dependency unchanged."
         }
       ],
       "remaining_action": "Independent Gemini review of the published controller is next",
@@ -289451,7 +289456,8 @@
           "Commit evidence and hand off"
         ],
         "note": "Committed and published exact producer head 168fa5307f91722d1ac110df5efb148b4622b4d4 on codex/J7197-guarded-controller; "
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1357"
     },
     {
       "id": "J7198",
