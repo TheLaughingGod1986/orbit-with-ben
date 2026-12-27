@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7236 | mini | blocked | codex | – | 019 thumbs · for codex · thumb · WW2 019 P-38: spare thumbnail, held, not set |  |
 | J7237 | mini | open | – | – | 022 thumbs · for codex · thumb · WW2 022 Yamato: spare thumbnail, held, not set |  |
 | J7238 | macbook | claimed | macbook-2 | 2026-12-27T11:11Z | 026 script · facts · WW2 026 captured Zero: check the faster opening (v07) against the locked one |  |
-| J7239 | mini | open | – | – | for claudecode · assembly · J7209: fix PR 2333 channel-ratchet failure before independent review |  |
+| J7239 | mini | claimed | claudecode | 2026-12-27T12:43Z | for claudecode · assembly · J7209: fix PR 2333 channel-ratchet failure before independent review |  |
 
 Recently finished:
 
