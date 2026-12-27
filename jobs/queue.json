@@ -288463,13 +288463,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-27T09:01Z",
-      "eta": "2026-12-27T09:21Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T00:44Z",
-      "result": "",
+      "result": "Daytime Chief decision complete: authorise four F01-F03 replacement candidates, expected 20 existing Flow credits, hard cap 40 including retries; no real money. Independent exact-hash start-still KEEP required before each video take; no producer self-acceptance. J7225 queued for claudecode on Mini after J7185. J5669 hold updated to require J7225 delivery and unresolved F05 FIX; downstream gates intact. Ruling HOS PR 1363, commit 8841e112bbecc8d8c1068e95a7b3395e476bdd66. All four reference hashes matched; check_all.sh ALL CHECKS PASS. PR remains open pending GitHub checks (none appeared); no merge or picture PASS. No generation/spend this run.",
       "history": [
         {
           "at": "2026-12-27T00:44Z",
@@ -288525,6 +288525,11 @@
           "at": "2026-12-27T09:07Z",
           "by": "codex",
           "what": "step 3 of 3 done: HOS PR 1363 at 8841e112 publishes the ruling; local check_all.sh ALL CHECKS PASS. J7225 is pinned to claudecode after J7185; J5669 hold now names it and the unresolved F05 FIX. CI has not appeared, so PR remains open."
+        },
+        {
+          "at": "2026-12-27T09:08Z",
+          "by": "codex",
+          "what": "done: Daytime Chief decision complete: authorise four F01-F03 replacement candidates, expected 20 existing Flow credits, hard cap 40 including retries; no real money. Independent exact-hash start-still KEEP required before each video take; no producer self-acceptance. J7225 queued for claudecode on Mini after J7185. J5669 hold updated to require J7225 delivery and unresolved F05 FIX; downstream gates intact. Ruling HOS PR 1363, commit 8841e112bbecc8d8c1068e95a7b3395e476bdd66. All four reference hashes matched; check_all.sh ALL CHECKS PASS. PR remains open pending GitHub checks (none appeared); no merge or picture PASS. No generation/spend this run."
         }
       ],
       "remaining_action": "Decision recorded; four-scene repair queued for Claude Code",
@@ -288545,7 +288550,8 @@
           "Record decision and queue follow-up"
         ],
         "note": "HOS PR 1363 at 8841e112 publishes the ruling; local check_all.sh ALL CHECKS PASS. J7225 is pinned to claudecode after J7"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1363"
     },
     {
       "id": "J7186",
