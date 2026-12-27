@@ -290379,25 +290379,31 @@
           "at": "2026-12-27T05:21Z",
           "by": "codex",
           "what": "step 2 of 4 done: Implemented exclusive archive creation, conservative video and loose-file guards, network mount admission, archiver lock, complete manifest and unconditional source retention. This is a safe partial candidate, not yet a functioning space-reclaiming replacement."
+        },
+        {
+          "at": "2026-12-27T05:22Z",
+          "by": "codex",
+          "what": "step 3 of 5 done: Checkpoint bc45011553 pushed to existing PR 2333. 18 regression tests, 8 email checks, 5 private-network checks pass; compilation and whitespace pass. Copy-only candidate retains all sources. Provenance remains unproven. HANDOFF.md lists remaining requirements; no install, merge, PASS or real archive."
         }
       ],
-      "remaining_action": "Validate the source-retaining candidate and document remaining writer coordination",
+      "remaining_action": "Finish writer coordination and truthful move receipts before independent review",
       "due": "2026-12-28T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the scratch tidy-up safeguards before it can be installed",
       "mini_only": true,
       "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-27T05:21Z",
+        "step": 3,
+        "of": 5,
+        "at": "2026-12-27T05:22Z",
         "by": "codex",
         "plan": [
           "Inspect review and fixtures",
-          "Repair archive safeguards",
+          "Add source-retaining safeguards",
           "Run negative tests and provenance search",
-          "Commit and hand off revised head"
+          "Integrate writer exclusion and move receipts",
+          "Submit complete head for independent review"
         ],
-        "note": "Implemented exclusive archive creation, conservative video and loose-file guards, network mount admission, archiver lock"
+        "note": "Checkpoint bc45011553 pushed to existing PR 2333. 18 regression tests, 8 email checks, 5 private-network checks pass; co"
       }
     },
     {
