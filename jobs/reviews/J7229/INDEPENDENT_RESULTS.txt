@@ -1,0 +1,19 @@
+# Independent disposable-fixture verification of PR #2333 exact head a14ab15df4131ca9b333bb20e6c2b1e5ff2bc5e8
+# Command: /Library/Frameworks/Python.framework/Versions/3.13/bin/python3.13 jobs/reviews/J7229/verify_j7229.py <detached-worktree>/scripts/archive_miniwork_scratch.py
+# Date: 2026-12-27T11:00:10Z
+
+[PASS] 1a_happy_copy_and_move: copy-only and move verified with nested dirs, empty/binary files, good/broken/dir symlinks
+[PASS] 1b_change_between_hash_and_tar: mismatch caught; source kept; main rc=0; log='  FAILED folder: tar exit 0 or read-back mismatch; source kept'
+[OBSERVATION] 1c_corrupt_tar_after_write: source kept safely, but main() raised uncaught ReadError: truncated header (TarError not in line 259 except)
+[PASS] 1d_macos_xattr_appledouble: real macOS xattr -> AppleDouble ._ member skipped cleanly on read-back; move succeeded
+[PASS] 1e_real_dot_underscore_file: real ._ file fails closed (source kept, no manifest); log='  FAILED folder: tar exit 0 or read-back mismatch; source kept'
+[OBSERVATION] 1f_unreadable_subdir_with_master: --move safely kept folder (tar failed, rc=0, '  FAILED folder: tar exit 1 or read-back mismatch; source kept'); --dry-run said '  would archive folder (3 entries)' (os.walk has no onerror)
+[PASS] 2a_guard2_exact_order: exact pre-removal order verified (L215-225): ['live_jobs', 'scan', 'mount_dev', 'stat_tar', 'stat_tar', 'scan']
+[PASS] 2b_changes_between_hash_and_removal: all 7 post-hash/pre-removal change variants kept source & set source_removed=False: size-change, mtime-change, file-deleted, file-added, symlink-retarget, dir-mtime-only, nested-live-job-added
+[PASS] 2c_missing_mount_or_tar: all checked (mount-dev-changed, tar-unlinked, tar-replaced) kept source & logged
+[OBSERVATION] 2d_tar_truncated_in_place_same_inode: in-place truncate (same st_dev/st_ino, size->0) was NOT caught by tar_id=(st_dev, st_ino): tar_size=0, source_removed=True
+[PASS] 3_symlinked_destinations_and_mount: symlink-root, symlink-root-trailing-slash(fixture-only:kept=False), broken-symlink-date, mount-brackets-and-spoofs
+[PASS] 4_leading_dash_names: leading-dash dirs (-flagdir, --exclude=a.txt), nested -file, and job-protected -jobdash handled; literal '-C' (bsdtar quirk) fails closed keeping source
+[PASS] 5_masters_videos_and_live_jobs: all 19 master/video/deep-job folders kept; done/cancelled moved; note: non-prefix embedded job id 'wt-J9111' kept=False (line 88 uses ^(J\d+))
+[PASS] 6_old_moved_to_nas_and_manifest: 365-day-old top-level, nested, and lowercase MOVED_TO_NAS.txt folders untouched; 0 archives created
+[PASS] 7_studio_queue_and_scope: 266 lines; no quarantine/lsof/restore in code or tests; simulated ~/bin studio_queue() resolved to live queue.json
