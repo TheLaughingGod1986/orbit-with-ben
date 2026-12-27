@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7189 | mini | open | – | – | 011 picture · for gemini · qa · HOS 011: audit v07 publication and route independent motion check | J7177 |
 | J7204 | mini | open | – | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: silent cut_v03 with the opening and recap fixes |  |
 | J7205 | mini | open | – | – | 137 edit · for claudecode · assembly · HOS 137 Accidental Inventions: silent cut_v02 with the opening fixes |  |
-| J7206 | mini | open | – | – | 028 edit · assembly · WW2 028 B-17 ball turret: put cut v02 on Ben's watch |  |
+| J7206 | mini | claimed | claudecode | 2026-12-27T05:17Z | 028 edit · assembly · WW2 028 B-17 ball turret: put cut v02 on Ben's watch |  |
 | J7207 | macbook | claimed | macbook-2 | 2026-12-27T05:32Z | 028 upload · listing · WW2 028 B-17 ball turret: listing package for cut v02 |  |
 | J7208 | mini | open | – | – | for claudecode · assembly · Mini: archive_miniwork_scratch must check hashes before it removes a folder |  |
 
