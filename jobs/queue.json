@@ -288519,13 +288519,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-27T01:36Z",
-      "eta": "2026-12-27T02:06Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-27T01:07Z",
-      "result": "",
+      "result": "Chief FIX: do not merge HOS PR1354 at bd909fb4327eed32ca9ff63a7faf9f2d48bd63ed. Whole four-file diff and green CI reviewed; privacy clean, but report omits Claude preparation-only acceptance of J5989/J6472 on 20 Dec (PR1131 merge 38b00200; PR1221 merge 941c3978) and treats superseded repair findings as unresolved. J7193 assigned to claudecode to correct report/script explanation/PR body and map remaining controller, preservation and historical-disposition gates, then return for fresh Chief review. J5926 remains blocked on explicit J7193 dependency and subsequent reviewed prerequisites; next verification 2026-12-28T01:00Z. J4659 unchanged. No merge, archive PASS, restart, NAS writes, cleanup or spend.",
       "history": [
         {
           "at": "2026-12-27T01:07Z",
@@ -288556,6 +288556,11 @@
           "at": "2026-12-27T01:36Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T01:36Z",
+          "by": "codex",
+          "what": "done: Chief FIX: do not merge HOS PR1354 at bd909fb4327eed32ca9ff63a7faf9f2d48bd63ed. Whole four-file diff and green CI reviewed; privacy clean, but report omits Claude preparation-only acceptance of J5989/J6472 on 20 Dec (PR1131 merge 38b00200; PR1221 merge 941c3978) and treats superseded repair findings as unresolved. J7193 assigned to claudecode to correct report/script explanation/PR body and map remaining controller, preservation and historical-disposition gates, then return for fresh Chief review. J5926 remains blocked on explicit J7193 dependency and subsequent reviewed prerequisites; next verification 2026-12-28T01:00Z. J4659 unchanged. No merge, archive PASS, restart, NAS writes, cleanup or spend."
         }
       ],
       "remaining_action": "Privacy-review and publish J5926's commit, then park the PR for merge",
@@ -288577,7 +288582,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1354"
     },
     {
       "id": "J7189",
