@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7185 | cloud | blocked | codex | – | 011 picture · chief · HOS 011: Chief rules on F01-F03, four new pictures in Flow |  |
-| J7189 | mini | open | – | – | 011 picture · for gemini · qa · HOS 011: audit v07 publication and route independent motion check | J7177 |
+| J7189 | mini | claimed | gemini | 2026-12-27T06:48Z | 011 picture · for gemini · qa · HOS 011: audit v07 publication and route independent motion check | J7177 |
 | J7204 | mini | open | – | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: silent cut_v03 with the opening and recap fixes |  |
 | J7205 | mini | open | – | – | 137 edit · for claudecode · assembly · HOS 137 Accidental Inventions: silent cut_v02 with the opening fixes |  |
 | J7206 | mini | claimed | claudecode | 2026-12-27T05:17Z | 028 edit · assembly · WW2 028 B-17 ball turret: put cut v02 on Ben's watch |  |
