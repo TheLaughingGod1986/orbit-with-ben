@@ -139,3 +139,46 @@ Claude project JSONL changed 17-19 Dec (190 files) have zero matches for the
 utility name or `bin/archive_`; Gemini records mentioning it were all last
 modified 20 or 27 Dec (not opened). The `~/bin` file mtime (18 Dec 17:47) is not
 authorship evidence. Ownership remains UNPROVEN: no install allowed.
+
+
+## Third run (Claude Code, 27 Dec ~10:10Z): rebuilt to the Chief's smaller scope
+
+Chief ruling 27 Dec 09:46Z (claude, elected Chief; evidence jobs/reviews/J7211/REVIEW.md) set the
+bar at scripts/nas_offload.py's: untouched for days, SHA-256 on both sides, then remove. Same-user
+millisecond races are accepted risk. The script was rewritten from scratch to that scope.
+
+Taken out: quarantine folder, lsof, restore, loose-file archiving (loose files are never touched now).
+
+Kept/added, each with a disposable test (scripts/test_archive_miniwork_scratch.py):
+1. Every source file hashed; the tar is read back and every member hashed and matched
+   (read-back mismatch, tar exit failure).
+2. Straight before removal, in order: queue re-read (new live job naming the folder, unreadable
+   queue); mount + tar still there with the identity pinned at creation (mount lost, tar deleted,
+   tar replaced); source re-listed by path/size/mtime (file changed, mtime changed, file added,
+   master added). Any change: folder kept, logged, manifest says source_removed false.
+3. No symlinked folder anywhere from the archive root down (label and date symlinks), every
+   destination folder and the tar's own descriptor on the share's st_dev, fs type read from the
+   first token inside the brackets of the mount line (smbfs/nfs only).
+4. '--' before names given to tar (folder named -flagdir archives and moves).
+5. Kept however deep: any video, .wav/.flac/.aif/.aiff, any name containing 'master'
+   (case-insensitive), any path or path component a live (open/claimed/blocked) job names or
+   whose J-number is a live job.
+6. A folder holding MOVED_TO_NAS.txt anywhere is never touched, whatever its age (aged receipt
+   rerun test). The manifest is rewritten atomically with source_removed true only after removal.
+Also: untouched-for-days applies to every nested entry; existing archive/sidecar never overwritten
+(exclusive create); hard links and special files fail closed; --src/--root need --fixture-mode and
+the archive-fixture-* marker; one run at a time (flock); removal only with --move.
+
+Size: 243 lines (aim ~200). Tests: 31 run, 31 pass, all disposable (TEST_RESULTS.txt).
+No install, no LaunchAgent change, no real archive, nothing on the NAS touched. GBP 0.
+
+### Provenance (bounded, third pass)
+The LaunchAgent runs ~/bin/archive_miniwork_scratch.py (modified 18 Dec 17:47 local, 4523 bytes).
+Searched: OWB git history 17-20 Dec (all refs) for the script name or a scratch-archiver message:
+none. Queue: only J7196 and J7208 mention it, neither from 18 Dec. Codex session records dated
+18 Dec: 0 files name it. Claude project records modified 18 Dec-19 Dec 06:00: 0 name the installed
+path. Gemini records: all 60 files naming it are from 27 Dec (this review). No raw session text
+is quoted. Result: authorship of the 18 Dec rewrite remains UNPROVEN; the J7208 install
+prerequisite is unmet and no install is authorised.
+
+Next: a separate non-producer elected Chief reviews this exact head. No self-PASS, no merge.
