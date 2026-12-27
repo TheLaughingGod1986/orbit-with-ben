@@ -115,6 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7212 | cloud | blocked | codex | – | for claude · chief · J7209 non-producer Chief disposition after independent review |  |
 | J7214 | mini | claimed | gemini | 2026-12-27T08:32Z | 137 edit · for gemini · qa · HOS 137 independent cut_v02 audiovisual review and film score |  |
 | J7215 | mini | open | – | – | 136 edit · for gemini · qa · HOS 136 Trinity: audiovisual evidence for cut_v03 changes |  |
+| J7216 | mini | open | – | – | studio · Field Order History analytics read -wX7mzNM4DY 7d |  |
 
 Recently finished:
 
