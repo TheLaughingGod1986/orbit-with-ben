@@ -1,5 +1,5 @@
 {
-  "next_id": 7195,
+  "next_id": 7196,
   "jobs": [
     {
       "id": "J0886",
@@ -289072,6 +289072,36 @@
         ],
         "note": "All 249 required tests (7+16+80+133+13) + core_sync check + diff/privacy checks passed on unchanged acbdce7dee; concrete"
       }
+    },
+    {
+      "id": "J7195",
+      "title": "Recover and verify the missing archive preservation evidence",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief scope from J7193, 27 Dec 2026. Read HOS PR1354 at 4cbd13d82e684d64d1699d0098113dbb55e3550a and its corrected RESUME, HOS J6472 REVIEW.md, and OWB jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md. J5989 helper preparation was accepted on 20 Dec (HOS merges 38b00200 and 941c3978); this is not production approval. Preserve existing historical JSON, manifest and stopped controller. Never delete, overwrite or merge into NAS data. No archive copy/removal, live controller execution, rule amendment, spend or account changes. J5926 remains STOPPED and J4659 depends on it. Commit privacy-reviewed evidence in a clean worktree and hand off for the separate Chief decision. Bounded 20-minute read-only search of recorded local rescue/quarantine locations and git history for the quarantined pre-rewrite metadata and J3532 commit map expected by J4981 r2_preflight.py. Start with the J5311 quarantine records. Record exact artifact hashes, provenance, known locations checked and FOUND/NOT FOUND/UNVERIFIABLE; do not equate a bounded negative search with proved loss. No substitutes and no publication of raw metadata or personal identities. NAS inspection only of specific documented locations in 01:00-06:00 UTC if already mounted, with a bounded timeout and no namespace creation; if unavailable, give exact missing evidence and a typed external wait. Do not restore into live repositories or change the helper. Code or preservation acceptance is outside this job.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1354",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-27T01:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T01:48Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Finds the missing preservation records needed to assess old working copies",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Finds the missing preservation records needed to assess old working copies"
     }
   ],
   "focus": [
