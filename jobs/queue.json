@@ -292455,21 +292455,33 @@
           "at": "2026-12-27T09:59Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T09:59Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read Studio for K3N5lNolnPs and post the figures",
+      "remaining_action": "Inspecting existing ww2 analytics format and connecting to CDP 9222",
       "due": "2026-12-27T11:00:00Z",
       "for": "gemini",
       "kind": "studio",
       "plain": "Reads this morning's numbers for the Liberty Ships film: is it still growing, and where the clicks fell",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-27T09:59Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read Studio analytics on CDP 9222",
+          "Save report and open PR in ww2",
+          "Update J6850 notes",
+          "Post table to studio thread"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     }
   ],
   "focus": [
