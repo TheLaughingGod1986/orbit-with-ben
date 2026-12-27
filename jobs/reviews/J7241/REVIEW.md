@@ -17,7 +17,7 @@ Competitor cohort patterns and exact-title search ranks are descriptive, not cau
 ## Concrete follow-up
 
 - J6774 already holds for a fresh observation of Darwin bJkyjRru668 Public AND experiment 1 STARTED, check 2026-12-31T18:10:00Z. It records the actual start without replacing/restarting the test.
-- J6775 remains after J6774, provisional check 2027-01-14T18:10:00Z; reset its read date to 14 days after the actual observed start, or read an earlier finished report. No fabricated shares or winner.
+- J6775 retains its existing condition-based wait for the observed start and elapsed test window (no queue after dependency is set), provisional check 2027-01-14T18:10:00Z; reset its read date to 14 days after the actual observed start, or read an earlier finished report. No fabricated shares or winner.
 - The existing hos-weekly-thumb-audit backlog recurs every 168 hours: next audit due 2027-01-03T13:11:00Z. Re-read the exact seven-day impressions then; retain the redesign hold unless a long exceeds 100/week. Title eligibility separately requires current rule 57 (300/day over three complete Studio days and no longer rising). No duplicate production job or arbitrary retry of this completed audit.
 - Close J7241 only after the corrected audit and this ruling are merged. No action for Ben.
 
