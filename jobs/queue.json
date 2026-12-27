@@ -290956,9 +290956,14 @@
           "at": "2026-12-27T06:32Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-27T06:34Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified NAS cut_v02 sha256 exact match (d389ee7a...) and all 11 PR #1361 hashes; confirmed fresh relay capability probe (audio_input, moving_video_input) and sliced lossless sub-clips for direct playback."
         }
       ],
-      "remaining_action": "Verify NAS cut_v02 hash, read PR 1361 evidence, and demonstrate audio_input and moving_video_input",
+      "remaining_action": "Watch and listen to cut_v02 opening (0-48s) to inspect 5.90/6.44 seam, apparatus first 4s, distinct pictures to 30s, and P1:04b.2 hold",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -290967,9 +290972,9 @@
       ],
       "plain": "Watch and score the revised Accidental Inventions film independently",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-27T06:32Z",
+        "at": "2026-12-27T06:34Z",
         "by": "gemini",
         "plan": [
           "Verify NAS hash, PR 1361 & prove media capabilities",
@@ -290977,7 +290982,8 @@
           "Review full cut, label, closing, 7 flags & 3 waivers",
           "Check shifted captions/chapters & independent film score",
           "Write review report, commit PR & hand back to Chief"
-        ]
+        ],
+        "note": "Verified NAS cut_v02 sha256 exact match (d389ee7a...) and all 11 PR #1361 hashes; confirmed fresh relay capability probe"
       },
       "taskKeys": [
         "HOS:137"
