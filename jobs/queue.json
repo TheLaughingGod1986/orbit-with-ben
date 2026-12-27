@@ -288095,20 +288095,32 @@
           "at": "2026-12-27T00:50Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T00:51Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Claimed at 00:51 UTC; brief explicitly prohibits a nighttime decision. No generation authorised."
         }
       ],
-      "remaining_action": "Read the four prompts in J7179's proposal, then authorise at most 40 Flow credits or refuse",
+      "remaining_action": "Review the proposed new pictures during the daytime Chief sweep",
       "due": "2026-12-27T18:00:00Z",
       "kind": "chief",
       "plain": "Deciding whether four scenes in the anesthesia film get redrawn so the characters match",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-27T00:50Z",
+        "at": "2026-12-27T00:51Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Review repair evidence",
+          "Decide bounded generation",
+          "Record decision and next work"
+        ],
+        "note": "Claimed at 00:51 UTC; brief explicitly prohibits a nighttime decision. No generation authorised."
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J7186",
