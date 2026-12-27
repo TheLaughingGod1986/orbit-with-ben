@@ -97222,9 +97222,14 @@
           "at": "2026-12-27T20:57Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Hard-reloaded jaAIgi5WuSM on CDP 9223 (tabs 2->2, desk-lock studio); Studio DOM, Creator API, and Data API all match SHA-256 6add821a (no hand edits); protected fields and end screens captured"
+        },
+        {
+          "at": "2026-12-27T21:01Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Applied single-line series update on Pluto (jaAIgi5WuSM) in Studio CDP 9223 (HTTP 200, no reauth) and verified byte-identical after hard reload + Data API read-back (4653 chars / 4677 bytes, SHA-256 c39e6c57)"
         }
       ],
-      "remaining_action": "Apply single series-line update on Pluto (jaAIgi5WuSM) in Studio and verify via reload and Data API",
+      "remaining_action": "Generate sanitised before/after/result evidence, reconcile local records in clean worktree, open worker PR, and report",
       "kind": "studio",
       "plain": "Update the Uranus series title and link in the Pluto long description once Uranus is public",
       "taskKeys": [
@@ -97233,9 +97238,9 @@
       ],
       "due": "2026-12-29T18:00:00Z",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-27T20:57Z",
+        "at": "2026-12-27T21:01Z",
         "by": "gemini",
         "plan": [
           "Verify live API state for Pluto and Uranus",
@@ -97243,7 +97248,7 @@
           "Update Pluto series line and verify via Studio and API",
           "Save evidence, reconcile local records, open PR, and report"
         ],
-        "note": "Hard-reloaded jaAIgi5WuSM on CDP 9223 (tabs 2->2, desk-lock studio); Studio DOM, Creator API, and Data API all match SHA"
+        "note": "Applied single-line series update on Pluto (jaAIgi5WuSM) in Studio CDP 9223 (HTTP 200, no reauth) and verified byte-iden"
       }
     },
     {
