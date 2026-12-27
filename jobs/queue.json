@@ -289189,16 +289189,21 @@
           "at": "2026-12-27T01:58Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Read PR1354 RESUME + J4981 r2_preflight: expects ~/_desk/J3532/J5311/mini-old-git and ~/_desk/J3532/commit-map; both absent locally"
+        },
+        {
+          "at": "2026-12-27T02:03Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: commit-map + mini-old-git NOT FOUND (local full search); J3532 pre-rewrite bundle FOUND on NAS, sha 563744a1 matches EVIDENCE.json (not a substitute)"
         }
       ],
-      "remaining_action": "Searching recorded rescue/quarantine locations for J3532 commit map and old metadata",
+      "remaining_action": "Commit privacy-reviewed evidence and hand off to Chief",
       "for": "claudecode",
       "kind": "review",
       "plain": "Finds the missing preservation records needed to assess old working copies",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-27T01:58Z",
+        "at": "2026-12-27T02:03Z",
         "by": "claudecode",
         "plan": [
           "Read sources",
@@ -289206,8 +289211,11 @@
           "NAS documented paths",
           "Commit evidence + hand off"
         ],
-        "note": "Read PR1354 RESUME + J4981 r2_preflight: expects ~/_desk/J3532/J5311/mini-old-git and ~/_desk/J3532/commit-map; both abs"
-      }
+        "note": "commit-map + mini-old-git NOT FOUND (local full search); J3532 pre-rewrite bundle FOUND on NAS, sha 563744a1 matches EVI"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J7196",
