@@ -293008,13 +293008,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-27T10:43Z",
-      "eta": "2026-12-27T12:43Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T10:41Z",
-      "result": "",
+      "result": "PR #2333 repaired on its own branch (no competing PR). Exact head a14ab15df4131ca9b333bb20e6c2b1e5ff2bc5e8 (one commit on 0020a24c). Rules check run 52096977536 = success on that sha (core check skipped by scope). archive_miniwork_scratch.py names no channel: default --queue = channels.studio_checkout()/jobs/queue.json; from a checkout's scripts/ its own registry answers; installed copy (~/bin) asks each ~/YouTube/*/channels/channels.json registry and uses the most recently written queue (live repo, not the 27 Nov ~/YouTube/studio rehearsal copy); no registry -> no queue -> archives nothing; explicit --queue still overrides. Ratchet ceiling unchanged (0). Local: 33/33 archive tests (31 original + 2 new disposable: no-registry keeps folder, installed copy picks live queue over stale), test_channel_ratchet, test_channels, test_no_private_network, test_personal_email all OK. Six-point 09:46 scope untouched. No install, LaunchAgent edit, real archive or NAS change. Provenance still UNPROVEN. No PASS or merge; J7229 independent review next; J7208/J7209 stay held. GBP 0.",
       "history": [
         {
           "at": "2026-12-27T10:41Z",
@@ -293035,6 +293035,11 @@
           "at": "2026-12-27T10:46Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Queue path now from channels.studio_checkout() (installed copy: registry under ~/YouTube, newest queue; none = archive nothing). 33/33 archive tests, ratchet, channels, privacy tests pass locally"
+        },
+        {
+          "at": "2026-12-27T10:49Z",
+          "by": "claudecode",
+          "what": "done: PR #2333 repaired on its own branch (no competing PR). Exact head a14ab15df4131ca9b333bb20e6c2b1e5ff2bc5e8 (one commit on 0020a24c). Rules check run 52096977536 = success on that sha (core check skipped by scope). archive_miniwork_scratch.py names no channel: default --queue = channels.studio_checkout()/jobs/queue.json; from a checkout's scripts/ its own registry answers; installed copy (~/bin) asks each ~/YouTube/*/channels/channels.json registry and uses the most recently written queue (live repo, not the 27 Nov ~/YouTube/studio rehearsal copy); no registry -> no queue -> archives nothing; explicit --queue still overrides. Ratchet ceiling unchanged (0). Local: 33/33 archive tests (31 original + 2 new disposable: no-registry keeps folder, installed copy picks live queue over stale), test_channel_ratchet, test_channels, test_no_private_network, test_personal_email all OK. Six-point 09:46 scope untouched. No install, LaunchAgent edit, real archive or NAS change. Provenance still UNPROVEN. No PASS or merge; J7229 independent review next; J7208/J7209 stay held. GBP 0."
         }
       ],
       "remaining_action": "Push the repair to PR 2333 and wait for green checks",
