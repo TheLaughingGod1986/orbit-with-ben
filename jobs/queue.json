@@ -288417,22 +288417,27 @@
           "at": "2026-12-27T01:11Z",
           "by": "codex",
           "what": "step 2 of 3 done: Implemented content-bound read-only scope and current-parent validation. Six trial regressions, 16 routing tests, 80 queue tests and 13 channel-ratchet tests pass; relay suite running."
+        },
+        {
+          "at": "2026-12-27T01:13Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: All 249 tests passed across trial, routing, queue, relay and channel-ratchet suites; core_sync and diff checks clean. Updated PR 2330 at acbdce7dee; AGENTS.md unchanged."
         }
       ],
-      "remaining_action": "Finish relay checks and publish the correction to the existing review",
+      "remaining_action": "Independent Chief review of the corrected routine-only Helium routing",
       "kind": "assembly",
       "plain": "Fixing which jobs may use the faster Google model",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-27T01:11Z",
+        "at": "2026-12-27T01:13Z",
         "by": "codex",
         "plan": [
           "Inspect routing and verifier scope",
           "Enforce scope and add regressions",
           "Run checks and update review"
         ],
-        "note": "Implemented content-bound read-only scope and current-parent validation. Six trial regressions, 16 routing tests, 80 que"
+        "note": "All 249 tests passed across trial, routing, queue, relay and channel-ratchet suites; core_sync and diff checks clean. Up"
       }
     },
     {
