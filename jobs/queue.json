@@ -288983,15 +288983,27 @@
           "at": "2026-12-27T01:49Z",
           "by": "codex",
           "what": "reopened: Correction reviewed and accepted as documentation only. Taking this specific completed correction to record the Chief ruling and five queued follow-ups; PR1354 merge was rejected by automatic approval review and remains unperformed. J5926 hold retained."
+        },
+        {
+          "at": "2026-12-27T01:49Z",
+          "by": "codex",
+          "what": "rerouted to codex: Dispatched acting-Chief review completion; no additional producer work or merge."
         }
       ],
       "remaining_action": "Chief ACCEPT documentation at 4cbd13d8; merge PR1354 and queue bounded preparation work. J5926 stays stopped; no live proof authorized.",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "plain": "Corrects the archive report and identifies the work still needed before old copies can be moved safely",
       "taskKeys": [
         "HOS:000"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J7194",
