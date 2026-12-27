@@ -290286,9 +290286,14 @@
           "at": "2026-12-27T10:26Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Chief FIX (REVIEW_v03b): only P2:20b2 shadow; v03c beside v03b"
+        },
+        {
+          "at": "2026-12-27T10:27Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Shadow tuned on the 124.30 s frame: one layer alpha 170, stroke 7, blur 6 (was 4x stroke 20 blur 14). Render running nohup: ~/_desk/J7204/run_render_v03c.sh, log ~/_desk/logs/J7204c-render.log, .done file J7204c-render.done"
         }
       ],
-      "remaining_action": "Tune a single light soft shadow for X-RAYS AND LIGHT",
+      "remaining_action": "Render cut_v03c (P2:20b2 only) and re-run gates",
       "due": "2026-12-30T01:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -290297,9 +290302,9 @@
         "HOS:136"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-27T10:26Z",
+        "at": "2026-12-27T10:27Z",
         "by": "claudecode",
         "plan": [
           "Tune lighter shadow on a still",
@@ -290307,7 +290312,7 @@
           "Stills, hashes, NAS, PR update",
           "Park for Chief"
         ],
-        "note": "Chief FIX (REVIEW_v03b): only P2:20b2 shadow; v03c beside v03b"
+        "note": "Shadow tuned on the 124.30 s frame: one layer alpha 170, stroke 7, blur 6 (was 4x stroke 20 blur 14). Render running noh"
       }
     },
     {
