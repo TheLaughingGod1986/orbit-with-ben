@@ -7175,10 +7175,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-27T20:02Z",
+      "eta": "2026-12-27T22:02Z",
       "created_by": "claude",
       "created_at": "2026-11-15T12:52Z",
       "result": "",
@@ -7292,6 +7292,11 @@
           "at": "2026-12-27T18:12Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-28T00:15:00Z"
+        },
+        {
+          "at": "2026-12-27T20:02Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "After the Uranus long is public, upload the Short Private with no publish time and add it to social/SOCIAL_ONLY.json for Fri 22 January",
@@ -7321,7 +7326,15 @@
       "model": "gemini-argon",
       "taskKeys": [
         "OWB:033"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-27T20:02Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J2896",
