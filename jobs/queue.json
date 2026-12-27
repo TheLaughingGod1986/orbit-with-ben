@@ -289346,10 +289346,10 @@
       "stage": "",
       "after": "J7196",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-27T02:27Z",
+      "eta": "2026-12-27T04:27Z",
       "created_by": "codex",
       "created_at": "2026-12-27T01:48Z",
       "result": "",
@@ -289403,6 +289403,11 @@
           "at": "2026-12-27T02:24Z",
           "by": "codex",
           "what": "released: Clean pre-implementation checkpoint: scope and J5989 decision read; four-step plan recorded at 0/4. Controller implementation and synthetic failure suite remain entirely unfinished; exceeds about 20 minutes. No NAS probes, copies, cleanup, live execution or approvals. Resume by reading exact PR1354 corrected RESUME and J6472 review in a clean HOS worktree."
+        },
+        {
+          "at": "2026-12-27T02:27Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Build and test the guarded archive controller using local synthetic fixtures",
