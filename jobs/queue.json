@@ -289808,10 +289808,10 @@
       "stage": "",
       "after": "J7201",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-27T03:07Z",
+      "eta": "2026-12-27T05:07Z",
       "created_by": "gemini",
       "created_at": "2026-12-27T02:46Z",
       "result": "",
@@ -289820,12 +289820,25 @@
           "at": "2026-12-27T02:46Z",
           "by": "gemini",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-27T03:07Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Independently re-verify exact revised head of HOS PR #1357 after J7201 fixes F1-F4 and H1-H4, then hand off for separate non-producer Chief decision",
       "for": "gemini",
       "kind": "review",
-      "plain": "Re-verifying the archive controller fixes independently before the Chief decision"
+      "plain": "Re-verifying the archive controller fixes independently before the Chief decision",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-27T03:07Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7203",
