@@ -121,6 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7195 | mini | open | – | – | for claudecode · review · Recover and verify the missing archive preservation evidence | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
 | J7196 | mini | open (after J7195) | – | – | for gemini · review · Independently reconcile missing archive sources and prior removals | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
 | J7197 | mini | open (after J7196) | – | – | for codex · assembly · Build the guarded archive integration controller using synthetic fixtures | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
+| J7198 | mini | open (after J7197) | – | – | for gemini · review · Independently review the archive controller and its stop guarantees | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
 
 Recently finished:
 
