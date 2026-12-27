@@ -289718,19 +289718,28 @@
           "at": "2026-12-27T02:52Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T02:53Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Fix F1-F4 and H1-H4 on HOS PR #1357 (from exact reviewed head 168fa5307f91722d1ac110df5efb148b4622b4d4) and push updated synthetic tests and hashes",
+      "remaining_action": "Inspect the archive controller and independent defect review",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing four stop-guarantee, namespace, budget and coverage defects found in the archive controller review",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T02:52Z",
+        "of": 4,
+        "at": "2026-12-27T02:53Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect controller and review",
+          "Correct safety defects",
+          "Run regression suites",
+          "Publish for independent review"
+        ]
       }
     },
     {
