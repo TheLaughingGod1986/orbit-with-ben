@@ -178340,9 +178340,14 @@
           "at": "2026-12-27T01:07Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5926-resume codex/J5926-stale-readers"
+        },
+        {
+          "at": "2026-12-27T01:35Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-28T01:00:00Z"
         }
       ],
-      "remaining_action": "Publish the recheck evidence, then resolve archive prerequisites before resuming",
+      "remaining_action": "Wait for the corrected report and reviewed archive prerequisites; do not copy or remove files",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
@@ -178360,9 +178365,9 @@
       },
       "for": "codex",
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5926-resume codex/J5926-stale-readers",
-        "check_at": "2026-12-27T07:07:08+00:00"
+        "type": "dependency",
+        "condition": "J7193 must correct PR 1354 and reconcile the remaining gates against accepted J5989/J6472; then a fresh Chief decision must scope and accept controller integration, eligibility/preservation recovery and historical disposition before any night-window restart. Publication alone never releases J5926.",
+        "check_at": "2026-12-28T01:00:00Z"
       }
     },
     {
