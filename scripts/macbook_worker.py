@@ -395,7 +395,9 @@ def pick_agent(job: dict, have: list) -> tuple:
         if a == "claudecode":  # the Mini's Claude Code lane = this MacBook's Claude Code
             a, m = "claude", ("claude-opus-5-5" if m == "mini-claude-opus-5-5" else m)
         if a in have and routing.lane_ok(a, m):
-            return a, (m if routing.RUNS_ON.get(m) == a else "")
+            if a == "claude":
+                return a, (m if routing.RUNS_ON.get(m) == a else "")
+            return a, routing.model_for(job, a)  # J7200: never the raw chain model (Helium gate, expiry, switch)
     return (have[0], "") if have else ("", "")
 
 

@@ -803,7 +803,8 @@ def reconcile_holds(data, at):
         task["due_kind"] = "condition-verification"
         # Propagate only a current, explicit read-only attestation. Routing also
         # checks the live parent and the exact generated body at dispatch time.
-        if routing.routine_helium_job(parent, at.date(), by_id):
+        if ((parent.get("hold") or {}).get("type") in {"input", "dependency"}
+                and routing.routine_helium_job(parent, at.date(), by_id)):
             task["helium_parent_scope"] = dict(parent["helium_scope"])
         parent.setdefault("hold",{"type":"dependency","condition":condition})["check_at"] = (at+dt.timedelta(hours=1)).isoformat()
         parent["hold"]["recheck_task"] = task["id"]

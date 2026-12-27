@@ -111,10 +111,11 @@ CLI_MODEL["gemini-helium-high"] = "gemini-helium-high"
 # Scope is an explicit reviewer attestation, bound to the task text. Titles never enrol jobs.
 # This digest detects stale scope after edits; it is not an authentication boundary.
 HELIUM_SCOPE_FIELDS = ("id", "title", "body", "kind", "film", "films", "stage",
-                       "remaining_action", "required_capabilities", "recheck_of", "review_of")
+                       "remaining_action", "required_capabilities", "recheck_of", "review_of", "needs", "ref")
 HELIUM_EXCLUDED = re.compile(
     r"audio|moving_video|voice|listen|spoken|narration|film|YouTube|Studio|upload|publish|"
-    r"schedule|retitle|privacy|live video|caption|thumbnail|facts|script|QA|spend", re.I)
+    r"schedule|retitle|privacy|live video|caption|thumbnail|facts?|claims?|sources?|script|QA|spend|"
+    r"\bVO\b|video|mp4|wav|mp3|merge|delete|buffer|description|tags|pinned comment|deploy", re.I)
 
 
 def helium_scope_digest(job: dict) -> str:
@@ -133,11 +134,12 @@ def verified_helium_scope(job: dict) -> bool:
 
 
 def helium_excluded(job: dict, *, generated_body=False) -> bool:
-    if job.get("kind") not in {"assembly", "review"}:
+    # J7200: kind "review" qualifies only as an exact generated condition verifier.
+    if job.get("kind") != ("review" if job.get("recheck_of") else "assembly"):
         return True
     if any(job.get(k) for k in ("film", "films", "stage", "required_capabilities", "review_of")):
         return True
-    fields = ("title", "remaining_action") if generated_body else ("title", "body", "remaining_action")
+    fields = ("title", "remaining_action", "ref") if generated_body else ("title", "body", "remaining_action", "ref")
     hold = job.get("hold") or {}
     text = " ".join(str(job.get(k) or "") for k in fields) + " " + str(hold.get("condition") or "")
     return bool(hold.get("requires") or HELIUM_EXCLUDED.search(text))
@@ -167,6 +169,8 @@ def routine_helium_job(job: dict, today=None, parents=None) -> bool:
     if (job.get("kind") != "review" or job.get("title") != "Verify condition for " + str(parent_id)
             or helium_excluded(job, generated_body=True)):
         return False
+    if not isinstance(job.get("helium_parent_scope"), dict):  # J7200: no 18 MB queue read for ordinary verifiers
+        return False
     if parents is None:
         try:
             rows = json.loads((pathlib.Path(__file__).resolve().parents[1] / "jobs/queue.json").read_text())["jobs"]
@@ -182,6 +186,13 @@ def routine_helium_job(job: dict, today=None, parents=None) -> bool:
             and job.get("helium_parent_scope") == parent.get("helium_scope")
             and verified_helium_scope(parent)
             and job.get("body") == condition_verification_body(parent))
+
+
+def rejected_helium_stripped(job: dict) -> str:
+    """The job's own `model`, or "" when it is a Helium override the trial rejects (J7200: no dispatch path may
+    observe a rejected gemini-helium-high, so job_chain/next_lane/lane_fits/preferred_worker all read it here)."""
+    m = job.get("model") or ""
+    return "" if m == "gemini-helium-high" and not routine_helium_job(job) else m
 
 
 # Claude's first fallback when Claude Code is out of usage or rate-limited (Ben, 11 Oct 2026 23:40).
@@ -381,7 +392,7 @@ def job_chain(job: dict) -> list:
             # fallback, still inside the written spend rules.
             ch = [(a, FLOW_NAMES.get(m, m)) for a, m in ch] + ch
         return ch
-    m = job.get("model") or ""
+    m = rejected_helium_stripped(job)
     for k, (_, ch, _) in CHAINS.items():
         if ch[0][1] == m:
             return list(ch)
@@ -449,7 +460,7 @@ def model_for(job: dict, agent: str) -> str:
 def preferred_worker(job: dict, up=None) -> str:
     """The Mini worker a job should go to: its own model's worker, else the first Mini worker in its chain that is in
     `up` (all of them when up is None); "" when the chain names none (any worker will do)."""
-    m = job.get("model") or ""
+    m = rejected_helium_stripped(job)
     if RUNS_ON.get(m) in MINI_WORKERS and (up is None or RUNS_ON[m] in up) and lane_ok(RUNS_ON[m], m):
         return RUNS_ON[m]
     lane = next_lane(job, up=up)
