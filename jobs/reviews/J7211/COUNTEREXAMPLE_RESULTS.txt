@@ -1,0 +1,15 @@
+[REPRODUCED] 1_final_queue_race_deletes_job_protected_folder: rc=0 source_exists=False receipt_exists=True
+[REPRODUCED] 2_same_user_quarantine_write_between_rehash_and_rmtree: rc=0 source_exists=False new_file_in_tar=False
+[REPRODUCED] 3_same_user_quarantine_write_after_second_lsof: rc=0 source_exists=False receipt_exists=True
+[REPRODUCED] 4a_real_lsof_fail_open_on_stderr_and_hidden_open_handle: lsof_rc=1 stdout_empty=True stderr_has_perm_denied=True open_handles_locked=False open_handles_missing=False
+[REPRODUCED] 4b_unprivileged_lsof_partial_visibility_other_uids_invisible: lsof_visible_uid_count=1 ps_other_uid_count=34
+[REPRODUCED] 5_mount_loss_after_pre_removal_check_still_deletes: rc=0 mount_lost=True source_exists=False
+[REPRODUCED] 6_archive_deleted_after_reread_still_deletes_source: rc=0 source_exists=False archive_exists=False
+[REPRODUCED] 7_symlinked_dest_subdir_writes_off_mount_and_deletes_source: rc=0 source_exists=False tar_in_off_mount=True
+[REPRODUCED] 8a_restore_toctou_overwrites_writer_empty_dir_inode: writer_ino=44356197 restored_ino=44356194 writer_dirfd_create_enoent=True
+[REPRODUCED] 8b_restore_toctou_nonempty_crashes_run_and_orphans_quarantine: rc=1 orphan_quarantines=1
+[REPRODUCED] 9a_aged_receipt_folder_rearchived_destroying_original_pointer_and_manifest_inaccurate: rc1=0 rc2=0 second_tar_created=True receipt_overwritten=True manifest_claims_source_retained=True
+[REPRODUCED] 9b_write_receipt_intermediate_symlink_escapes_src: receipt_written_outside_src=True
+[REPRODUCED] 10_tar_leading_dash_and_nonvideo_master_and_nested_job_gaps: rc=0 dash_tar_failed=True wav_master_removed=True nested_job_file_removed=True
+
+All 13 independent counterexamples reproduced against disposable fixtures only.
