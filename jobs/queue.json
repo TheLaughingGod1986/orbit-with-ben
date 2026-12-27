@@ -290715,9 +290715,14 @@
           "at": "2026-12-27T06:04Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T06:05Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Read the independent review and record the archiver decision",
+      "remaining_action": "Check evidence and route the decision to an eligible non-producer Chief",
       "due": "2026-12-28T12:00:00Z",
       "for": "claude",
       "kind": "chief",
@@ -290726,10 +290731,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-27T06:04Z",
+        "at": "2026-12-27T06:05Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read candidate and independent evidence",
+          "Record independent Chief decision",
+          "Reconcile holds and report"
+        ]
       }
     }
   ],
