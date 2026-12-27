@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7141 | macbook | open (after J7140) | – | – | 025 edit · qa · WW2 025 Hawker Typhoon: independent check and film score of the first cut |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
-| J7177 | mini | open (after J7179) | – | – | 011 picture · for claudecode · assembly · `gpt-6-astra` · HOS 011: repair seven integrated picture and caption faults | J5669 / HOS PR #1348 |
+| J7177 | mini | claimed | claudecode | 2026-12-27T03:03Z | 011 picture · for claudecode · assembly · `gpt-6-astra` · HOS 011: repair seven integrated picture and caption faults | J5669 / HOS PR #1348 |
 | J7183 | macbook | open (after J7182) | – | – | 028 edit · qa · WW2 028 B-17 ball turret: independent check of cut v02 |  |
 | J7184 | macbook | blocked | macbook-2 | – | assembly · Routing: trial Helium High on routine Gemini jobs; replace the removed Argon fallback |  |
 | J7185 | cloud | blocked | codex | – | 011 picture · chief · HOS 011: Chief rules on F01-F03, four new pictures in Flow |  |
