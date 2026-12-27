@@ -32,6 +32,59 @@
   ],
   "films": [
     {
+      "id": "WW2:028",
+      "cut": "v01",
+      "seconds": 785,
+      "markedAt": "2026-12-26",
+      "markedBy": "gemini (macbook)",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 8,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 603,
+        "followed": "all through",
+        "payoffs": [
+          "The parachute stored outside on the radio-room wall, 0:20 and 8:45/10:00",
+          "Magee's cold-weather clothing layers, 4:29 and 10:58",
+          "Crewmates Herrington and Gordon, 1:51 and 11:18",
+          "The 1940 remote-vs-ball trade ('Hold on to that'), 5:35 and 9:40"
+        ],
+        "longestPicture": 11.7
+      },
+      "why": {
+        "opening": "Under the belly of Snap! Crackle! Pop! hangs the ball turret at 0:08 (with 'B-17 ball turret' on screen) and Alan Magee is curled up inside at 0:15; the two-part question lands at 0:39-0:51 with neither answer nor survival hinted",
+        "question": "'So that is the answer' begins at 9:40 (73.9%), the remote-gun aiming reason lands at 9:42-9:48 (74.9%), and the full two-part answer (why built plus the climb to a holed parachute) completes at 10:03 (603 s, 76.8% of 785 s)",
+        "people": "Alan Magee anchors the opening (0:15), mission crew (1:39), Wright Field (2:07, 3:20), inside the ball (3:45, 4:29), clear-sky morning (6:08), Palmer bridge (8:24), St Nazaire fall and survival (8:35-11:44), and 1995 return (11:50-12:48)",
+        "payoff": "Four: the parachute stowed inside the plane, Magee's cold-weather layers, crewmates Herrington and Gordon, and the 1940 trade held from 5:35 to 9:40",
+        "pictures": "Longest picture 11.7 seconds (shot 93 N292573, 11.667 s); 94.4% archive, min repeat gap 65.7 s, first 60 s and last 20 s all archive (four zero-narration v01 picture/mix fixes listed below)"
+      },
+      "fixes": [
+        "Swap shot 39 (04:59.8-05:09.1) from J7160-FAILED diagrams_v02/CODE_D3_PARACHUTE_PATH.png (51263a82) to J7163-signed-off diagrams_v03/CODE_D3_PARACHUTE_PATH.png (91667727, PR #676/#677).",
+        "Tighten NARA mount-border crops in prep_frames_v02.py on 4 frames (7 shots) showing visible paper borders/handwriting: N11981 (shots 17 & 89, right 0.985 -> ~0.90), N12770 (shots 36 & 82, right 0.986 -> ~0.90), N14139 (shot 90, left 0.015 -> ~0.10), and N28932 (shots 41 & 67, right 0.985 -> ~0.94).",
+        "Tighten crop on N19205 (shots 80 & 92, 10:18.5 & 11:49.7) inside the reconnaissance mosaic to remove wide blank grey corner borders, or swap to a clean St Nazaire / 303rd BG archive frame.",
+        "Raise integrated loudness from -15.54 LUFS to about -14.0 LUFS (true peak <= -1.0 dBTP; currently -0.90 dBTP) and lower bed_unducked by 2-3 dB (-26 -> -28/-29 LUFS, ducked bed ~19-20 LU under VO) so Pavane's upper violin swells sit further behind speech."
+      ],
+      "packaging": {
+        "title": "The Turret Built to Fold a Gunner Into a Ball",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": true,
+        "why": {
+          "title": "J7103 (jobs/reviews/J7103/REVIEW.md) gave the earlier title 'The Gun Turret Built to Hang Under a Bomber' 1/2 (titleHook: no) and recommended Option B 'The Turret Built to Fold a Gunner Into a Ball' (45 chars, 2/2: turret + person + fold-into-a-ball hook delivered by 0:15); Chief (claude, 26 Dec, TITLE_FORMULA_J6211.md) adopted that exact swap",
+          "thumbnail": "MAN INSIDE (028_J7040_A_v01.png, 6b0fe7ae), marked 2/2 in J7103 (jobs/reviews/J7103/REVIEW.md): full B-17 silhouette in flak with yellow arrow pointing cleanly to the dark hanging ball against pale sky at 168x94, adding MAN INSIDE without repeating title words"
+        }
+      },
+      "packFixes": [],
+      "second": {
+        "mark": 7,
+        "by": "gemini (macbook-2, J7100 cold read on locked NARRATION_v05)",
+        "at": "2026-12-26"
+      },
+      "note": "Independent picture, sound, motion, caption QA and film score on cut v01 (ball_turret_cut_v01.mp4, sha256 50702b36, J7134) in jobs/reviews/J7135/REVIEW.md. Film score 10/10 ready (no 0s; second opinion cold read 7/10, 3 points lower due to 1940 procurement middle and brief P30 payoff, both locked in VO). Four zero-narration technical picture/mix fixes are listed for a quick v02 rebuild before Ben's watch (due Tue 5 Jan); parked for Chief decision."
+    },
+    {
       "id": "WW2:019",
       "cut": "v02b",
       "seconds": 1069,
