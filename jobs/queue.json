@@ -7297,9 +7297,14 @@
           "at": "2026-12-27T20:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T20:03Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "After the Uranus long is public, upload the Short Private with no publish time and add it to social/SOCIAL_ONLY.json for Fri 22 January",
+      "remaining_action": "Verify live parent 6mxqkWoUiPk, SHA-256 hash, and gate_shorts_open",
       "due": "2027-01-10T18:00:00Z",
       "kind": "listing",
       "approved_from": {
@@ -7329,11 +7334,16 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T20:02Z",
+        "of": 5,
+        "at": "2026-12-27T20:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify parent, hash and ship gate",
+          "Build versioned package and dry-run",
+          "Upload Private with captions and verify API readback",
+          "Set and verify Related video in Studio",
+          "Register media, update SOCIAL_ONLY and report"
+        ]
       }
     },
     {
