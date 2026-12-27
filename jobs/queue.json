@@ -178108,13 +178108,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-27T01:02Z",
-      "eta": "2026-12-27T03:02Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-14T19:53Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5926-resume codex/J5926-stale-readers",
       "history": [
         {
           "at": "2026-12-14T19:53Z",
@@ -178320,6 +178320,11 @@
           "at": "2026-12-27T01:07Z",
           "by": "codex",
           "what": "step 3 of 3 done: Committed 9eba19ba on codex/J5926-stale-readers in /Volumes/MiniWork/scratch/J5926-resume. Recheck/report complete; archive itself remains incomplete: zero moved, all 17 skipped. check_all passes except unchanged HOS 011 past schedule."
+        },
+        {
+          "at": "2026-12-27T01:07Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5926-resume codex/J5926-stale-readers"
         }
       ],
       "remaining_action": "Publish the recheck evidence, then resolve archive prerequisites before resuming",
@@ -178338,7 +178343,12 @@
         ],
         "note": "Committed 9eba19ba on codex/J5926-stale-readers in /Volumes/MiniWork/scratch/J5926-resume. Recheck/report complete; arch"
       },
-      "for": "codex"
+      "for": "codex",
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5926-resume codex/J5926-stale-readers",
+        "check_at": "2026-12-27T07:07:08+00:00"
+      }
     },
     {
       "id": "J5927",
