@@ -290445,9 +290445,14 @@
           "at": "2026-12-27T15:06Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Wrote assemble_v03_j7205.py in clean worktree gemini/J7205-hos137-cut-v03 with the 3 Chief fixes (drop P1:OV03, widen opening so P1:04b.2 is 27.90-32.69s, drop P5:OV_J7205_PEEL)."
+        },
+        {
+          "at": "2026-12-27T15:12Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: 118 unchanged segments seeded from v01, 11 fresh segments rendered (129/129 done), SFX level PASS (VO -20.2 LUFS, SFX -50.5 LUFS, rc=0); mux and raw QA gates running."
         }
       ],
-      "remaining_action": "Render cut_v03 long master, stems, captions, and raw QA gates on NAS",
+      "remaining_action": "Finish muxing cut_v03 and running raw picture_qa / polish_gate",
       "due": "2026-12-30T20:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -290462,7 +290467,7 @@
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-12-27T15:06Z",
+        "at": "2026-12-27T15:12Z",
         "by": "gemini",
         "plan": [
           "Write cut_v03 assembler",
@@ -290471,7 +290476,7 @@
           "Verify changed windows",
           "Open HOS PR and park for Chief"
         ],
-        "note": "Wrote assemble_v03_j7205.py in clean worktree gemini/J7205-hos137-cut-v03 with the 3 Chief fixes (drop P1:OV03, widen op"
+        "note": "118 unchanged segments seeded from v01, 11 fresh segments rendered (129/129 done), SFX level PASS (VO -20.2 LUFS, SFX -5"
       }
     },
     {
