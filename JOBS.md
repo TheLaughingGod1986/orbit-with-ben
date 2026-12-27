@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7212 | cloud | blocked | codex | – | for claude · chief · J7209 non-producer Chief disposition after independent review |  |
 | J7214 | mini | blocked | gemini | – | 137 edit · for gemini · qa · HOS 137 independent cut_v02 audiovisual review and film score |  |
 | J7216 | mini | blocked | gemini | – | studio · Field Order History analytics read -wX7mzNM4DY 7d |  |
-| J7219 | mini | claimed | codex | 2026-12-27T09:06Z | studio · Verify Dambusters dated source metric denominators for J7216 |  |
+| J7219 | mini | blocked | codex | – | studio · Verify Dambusters dated source metric denominators for J7216 |  |
 | J7220 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:

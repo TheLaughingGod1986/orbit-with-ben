@@ -291399,13 +291399,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-27T07:06Z",
-      "eta": "2026-12-27T09:06Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T07:01Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J7219 codex/J7219-denominators",
       "history": [
         {
           "at": "2026-12-27T07:01Z",
@@ -291436,6 +291436,11 @@
           "at": "2026-12-27T07:13Z",
           "by": "codex",
           "what": "step 3 of 3 done: Verification complete: source numbers confirmed, engaged counts documented, exact AVD denominator unavailable from tooltip. Evidence-only local commit; automatic approval review refused publication. No import/API changes."
+        },
+        {
+          "at": "2026-12-27T07:13Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J7219 codex/J7219-denominators"
         }
       ],
       "remaining_action": "Publish the completed verification through Claude Code and return J7216 for Chief review",
@@ -291455,7 +291460,12 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/J7219 codex/J7219-denominators",
+        "check_at": "2026-12-27T13:13:42+00:00"
+      }
     },
     {
       "id": "J7220",
