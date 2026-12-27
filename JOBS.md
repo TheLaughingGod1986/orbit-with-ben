@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7185 | cloud | blocked | codex | – | 011 picture · chief · HOS 011: Chief rules on F01-F03, four new pictures in Flow |  |
 | J7186 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6963 via Claude Code after privacy review (4e08ed2bee) |  |
 | J7187 | mini | blocked | codex | – | assembly · J7184: enforce routine-only Helium scope before merge |  |
-| J7188 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5926 via Claude Code after privacy review (9eba19ba0c) |  |
+| J7188 | mini | open | – | – | for claudecode · assembly · Publish J5926 via Claude Code after privacy review (9eba19ba0c) |  |
 | J7189 | mini | blocked | codex | – | 011 picture · chief · HOS 011: audit v07 publication and route independent motion check | J7177 |
 | J7192 | mini | claimed | claudecode | 2026-12-27T03:31Z | review · Correct J6963 question-held scoring interpretation on HOS PR 1353 |  |
 | J7193 | mini | open | – | – | for claudecode · assembly · Correct the stale archive prerequisite report before publication | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
