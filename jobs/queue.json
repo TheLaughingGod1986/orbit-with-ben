@@ -1,5 +1,5 @@
 {
-  "next_id": 7192,
+  "next_id": 7193,
   "jobs": [
     {
       "id": "J0886",
@@ -288757,6 +288757,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7192",
+      "title": "Correct J6963 question-held scoring interpretation on HOS PR 1353",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief Codex ruling, 27 December 2026, J7186 publication review: FIX on HOS PR #1353 at 4e08ed2beeeaf4827150fa1e7de9f65b96766cf4. Whole diff is privacy-clean and required CI checks passed, but do not merge the inaccurate scoring claim unchanged. Original J6963 remains held.\n\nCorrect the existing J6963 review on the SAME HOS PR/branch. Read scripts/film_score.py lines 17-19 in orbit-with-ben: question held permits the title question OR the last question asked in the first minute, whichever is settled later. The review incorrectly excludes the later paper/test question and calls 6/10 with two zeros the literal formula result. Read the exact opening script/cut-list question and its payoff, record their actual times, calculate answeredAt/seconds using the existing formula, and correct or qualify the total. Do not invent timings or mark unknown evidence as passed. Preserve the existing opening zero if answerGivenAway remains true; the no-zero gate still fails. No score-rule change or waiver, no delaying the approved early answer to manufacture a pass. If the last first-minute question is genuinely unanswered, explain that with exact text and retain its justified zero.\n\nKeep the factual/static observations, proposed cadence repairs and label timing findings, and label recap deletion as a recommendation until separately approved. No edit, generation, spend, music, live action, film-stage PASS or changes to J6883/J6884/J6885 holds. This is text correction only and does not require audio or motion input. Provide corrected report as an additional commit, run applicable checks, and return the exact PR head for Chief review. A finished-film score, independent second opinion, motion and listening review remain J6885 after J6884.\n\nThis job fixes interpretation of a published formula, not an independent re-mark of the film; the worker may be a builder but may not grant a film score PASS. Complete promptly before the 29 December review deadline.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-27T01:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T01:29Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct the question timing and score explanation on the existing review",
+      "due": "2026-12-28T18:00:00Z",
+      "kind": "review",
+      "plain": "Corrects how the early Trinity review applies the film scoring rules"
     }
   ],
   "focus": [

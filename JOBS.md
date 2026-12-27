@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7187 | mini | blocked | codex | – | assembly · J7184: enforce routine-only Helium scope before merge |  |
 | J7188 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5926 via Claude Code after privacy review (9eba19ba0c) |  |
 | J7189 | mini | blocked | codex | – | 011 picture · chief · HOS 011: audit v07 publication and route independent motion check | J7177 |
+| J7192 | any | open | – | – | review · Correct J6963 question-held scoring interpretation on HOS PR 1353 |  |
 
 Recently finished:
 
