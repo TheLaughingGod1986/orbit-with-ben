@@ -290455,9 +290455,14 @@
           "at": "2026-12-27T15:18Z",
           "by": "gemini",
           "what": "step 2 of 5 done: cut_v03 long rendered on NAS (596.18s, -20.2 LUFS, -3.7 dBTP, sfx_level PASS, raw QA matches exact 3 waived rows + 7 low-detail warns)."
+        },
+        {
+          "at": "2026-12-27T15:19Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Waived picture_qa PASS (0/129 fail, 7 warn), waived polish_gate PASS (0/129 fail, 7 warn), sfx_kit level PASS, SHA256SUMS.txt generated (master 6d6997a8...)."
         }
       ],
-      "remaining_action": "Run waived picture_qa/polish_gate, compute SHA-256 sums, and verify changed windows",
+      "remaining_action": "Visually verify the three changed windows and prepare HOS PR",
       "due": "2026-12-30T20:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -290470,9 +290475,9 @@
         "moving_video_input"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-27T15:18Z",
+        "at": "2026-12-27T15:19Z",
         "by": "gemini",
         "plan": [
           "Write cut_v03 assembler",
@@ -290481,7 +290486,7 @@
           "Verify changed windows",
           "Open HOS PR and park for Chief"
         ],
-        "note": "cut_v03 long rendered on NAS (596.18s, -20.2 LUFS, -3.7 dBTP, sfx_level PASS, raw QA matches exact 3 waived rows + 7 low"
+        "note": "Waived picture_qa PASS (0/129 fail, 7 warn), waived polish_gate PASS (0/129 fail, 7 warn), sfx_kit level PASS, SHA256SUM"
       }
     },
     {
