@@ -292107,18 +292107,23 @@
           "at": "2026-12-27T09:16Z",
           "by": "claudecode",
           "what": "step 2 of 7 done: Stills minted at 0 cr (balance 7932 before/after): P1:01 21025d5b, P1:06 b61f5c19, P5:05a 693f99fc; copied to NAS J7225_f01_f03_stills_v01. Gemini neon-high review running (tmux J7225-rev)"
+        },
+        {
+          "at": "2026-12-27T09:22Z",
+          "by": "claudecode",
+          "what": "step 3 of 7 done: Gemini r1 (neon-high): P1:01 KEEP, P5:05a KEEP, P1:06 FIX (camera repeats ref, inhaler cropped). Made P5:05b t1 e2939dbc (refs P5:04b + accepted P5:05a 693f99fc) and P1:06 t2 f31dc0c1 (v02 prompt = v01 + camera/inhaler fix), both 0 cr"
         }
       ],
-      "remaining_action": "Independent Gemini review of the three new start stills",
+      "remaining_action": "Gemini review round 2: P1:06 take 2 and P5:05b",
       "for": "claudecode",
       "kind": "video",
       "model": "mini-claude-opus-5-5",
       "plain": "Redraw four surgery scenes so the people match, with an independent check before animation",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 7,
-        "at": "2026-12-27T09:16Z",
+        "at": "2026-12-27T09:22Z",
         "by": "claudecode",
         "plan": [
           "Recheck gates",
@@ -292129,7 +292134,7 @@
           "Manifest + evidence",
           "Publish for J5669"
         ],
-        "note": "Stills minted at 0 cr (balance 7932 before/after): P1:01 21025d5b, P1:06 b61f5c19, P5:05a 693f99fc; copied to NAS J7225_"
+        "note": "Gemini r1 (neon-high): P1:01 KEEP, P5:05a KEEP, P1:06 FIX (camera repeats ref, inhaler cropped). Made P5:05b t1 e2939dbc"
       },
       "taskKeys": [
         "HOS:011"
