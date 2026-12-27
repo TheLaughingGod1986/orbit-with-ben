@@ -289761,10 +289761,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-27T02:52Z",
+      "eta": "2026-12-27T04:52Z",
       "created_by": "relay",
       "created_at": "2026-12-27T02:51Z",
       "result": "",
@@ -289788,6 +289788,11 @@
           "at": "2026-12-27T02:52Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-27T04:52:13Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-27T02:52Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Await controller repair and independent review before non-producer Chief decision",
