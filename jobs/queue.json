@@ -1,5 +1,5 @@
 {
-  "next_id": 7194,
+  "next_id": 7195,
   "jobs": [
     {
       "id": "J0886",
@@ -288966,6 +288966,38 @@
       "taskKeys": [
         "HOS:000"
       ]
+    },
+    {
+      "id": "J7194",
+      "title": "J7187: independent review of corrected Helium routing",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling on J7187, 27 December 2026: Codex produced the correction, so its successful repeat checks do not satisfy the recorded independent non-producer review. Review PR 2330 at acbdce7deed5996a7ac76bda3278b96f088eeb6c independently. Reviewer: Gemini on the existing Neon High lane; do not use Helium to validate its own trial. GBP 0; existing subscription only.\n\nRead J7184 and J7187 bodies/results/history, the full PR diff, jobs/reviews/J7184/IMPLEMENTATION.md, jobs/reviews/J7187/IMPLEMENTATION.md, and the original model comparison. Use a clean isolated checkout of the exact PR head. Do not modify implementation or AGENTS.md, merge, deploy, enrol jobs or change any live service. Preserve the existing FIX/no-merge ruling until the elected Chief accepts your findings.\n\nCheck that the two original false positives reject Helium: read-only records title with retitle/privacy instructions; generated condition verification of a script/source check. Check explicit attestation binding and stale/missing scope, current blocked parent scope, exact generated verifier body, hard facts/script/ordinary review/QA/VO exclusions, film/media and live-operation exclusions, explicit model override rejection, expiry after 10 January UTC, switch and model availability. Check the report and run timing changes for correctness, noting incomplete 48-hour cohorts and unknown historic durations. Assess any production dispatch path that can bypass model_for. Check the entire diff for privacy.\n\nRun test_model_trial, test_routing, test_jobs, test_chief_relay, channel ratchet and core_sync check against unchanged source. Record exact head, commands and results in jobs/reviews/J7187/INDEPENDENT_REVIEW.md. Give KEEP or FIX with concrete findings and reproducers; green tests alone are not approval. Publish your review evidence and return it to the elected Chief. J7187 and J7184 remain held until the Chief records acceptance and checks the unchanged PR head/base/CI before merge. If FIX, queue a bounded implementation repair and preserve the no-merge hold. If KEEP, queue a Chief decision linked to this review and both original jobs; after acceptance and merge that decision must arrange the 10 January interim and 12 January mature 48-hour trial reads. Never self-grant Chief authority. Deadline: 27 December 12:00 UTC; eligible immediately, no date delay.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-27T01:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T01:39Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Review the exact corrected change and return evidence for the Chief decision",
+      "due": "2026-12-27T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "model": "gemini-argon",
+      "plain": "Independently checking that the faster Google model is limited to simple read-only jobs"
     }
   ],
   "focus": [
