@@ -288401,9 +288401,14 @@
           "at": "2026-12-27T01:11Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1353 (head 4e08ed2bee, privacy review clean)"
+        },
+        {
+          "at": "2026-12-27T01:30Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-28T01:00:00Z"
         }
       ],
-      "remaining_action": "Privacy-review and publish J6963's commit, then park the PR for merge",
+      "remaining_action": "Await the corrected Trinity scoring report, then review its PR for merge",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "hos@4e08ed2bee",
@@ -288415,6 +288420,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX 27 Dec: HOS PR 1353 head 4e08ed2bee is privacy-clean with green CI, but its question-held zero excludes the later first-minute question allowed by film_score.py. J7192 must correct the same PR with exact question/payoff timings, then Chief reviews the corrected head before merge. No film PASS or score waiver.",
+        "check_at": "2026-12-28T01:00:00Z"
       }
     },
     {
