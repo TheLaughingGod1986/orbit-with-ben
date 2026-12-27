@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7209 | mini | blocked | claudecode | – | assembly · J7208 follow-up: repair scratch archiver and establish provenance |  |
 | J7212 | cloud | blocked | codex | – | for claude · chief · J7209 non-producer Chief disposition after independent review |  |
 | J7214 | mini | blocked | gemini | – | 137 edit · for gemini · qa · HOS 137 independent cut_v02 audiovisual review and film score |  |
-| J7224 | mini | open | – | – | review · Verify condition for J7086 |  |
+| J7224 | mini | claimed | macbook-2 | 2026-12-27T11:01Z | review · Verify condition for J7086 |  |
 
 Recently finished:
 
