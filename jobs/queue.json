@@ -290450,9 +290450,14 @@
           "at": "2026-12-27T15:12Z",
           "by": "gemini",
           "what": "step 1 of 5 done: 118 unchanged segments seeded from v01, 11 fresh segments rendered (129/129 done), SFX level PASS (VO -20.2 LUFS, SFX -50.5 LUFS, rc=0); mux and raw QA gates running."
+        },
+        {
+          "at": "2026-12-27T15:18Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: cut_v03 long rendered on NAS (596.18s, -20.2 LUFS, -3.7 dBTP, sfx_level PASS, raw QA matches exact 3 waived rows + 7 low-detail warns)."
         }
       ],
-      "remaining_action": "Finish muxing cut_v03 and running raw picture_qa / polish_gate",
+      "remaining_action": "Run waived picture_qa/polish_gate, compute SHA-256 sums, and verify changed windows",
       "due": "2026-12-30T20:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -290465,9 +290470,9 @@
         "moving_video_input"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-27T15:12Z",
+        "at": "2026-12-27T15:18Z",
         "by": "gemini",
         "plan": [
           "Write cut_v03 assembler",
@@ -290476,7 +290481,7 @@
           "Verify changed windows",
           "Open HOS PR and park for Chief"
         ],
-        "note": "118 unchanged segments seeded from v01, 11 fresh segments rendered (129/129 done), SFX level PASS (VO -20.2 LUFS, SFX -5"
+        "note": "cut_v03 long rendered on NAS (596.18s, -20.2 LUFS, -3.7 dBTP, sfx_level PASS, raw QA matches exact 3 waived rows + 7 low"
       }
     },
     {
