@@ -1,5 +1,5 @@
 {
-  "next_id": 7200,
+  "next_id": 7201,
   "jobs": [
     {
       "id": "J0886",
@@ -289227,6 +289227,36 @@
       "for": "claude",
       "kind": "chief",
       "plain": "Decides whether the archive safeguards and evidence are sufficient for a separately scoped trial"
+    },
+    {
+      "id": "J7200",
+      "title": "J7187/J7194: close Helium dispatch bypass, report bugs, and review exclusion in PR 2330",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Bounded implementation repair for PR #2330 (head acbdce7deed5996a7ac76bda3278b96f088eeb6c) following independent non-producer Gemini review J7194 (FIX; evidence in PR #2332, commit 0fcf5e5156, jobs/reviews/J7187/INDEPENDENT_REVIEW.md). Preserve the existing FIX/no-merge hold on PR #2330, J7187, and J7184 until the repair passes independent non-producer review and elected-Chief acceptance.\n\nRequired bounded fixes on PR #2330 (branch macbook/J7184):\n1. Close the production dispatch bypass of model_for:\n   - In scripts/routing.py: job_chain() and preferred_worker() must strip m = \"\" when m == \"gemini-helium-high\" and not routine_helium_job(job), so no caller (job_chain, next_lane, lane_fits, preferred_worker, chief_relay reroute/walk_on, or macbook_worker) can observe a rejected Helium override.\n   - In scripts/macbook_worker.py: pick_agent() must resolve the model through routing.model_for(job, a) on its job_chain loop branch (matching its pin, is_studio_job, and addressed branches), never returning raw m from job_chain directly.\n2. Fix the four correctness bugs in scripts/model_trial_report.py:\n   - Load jobs via queue_store.load(a.queue) (with plain-JSON fallback when no archive exists) so jobs archived into jobs/archive/queue_YYYY-MM.json before the 10 Jan / 12 Jan reads are not silently dropped.\n   - Handle minute-precision jobs.py history timestamps (YYYY-MM-DDTHH:MMZ) against second-precision finished_at (YYYY-MM-DDTHH:MM:SSZ) so same-minute reopens are not dropped as negative deltas.\n   - Replace naive substring matching ('reopened'/'corrected' anywhere in what) with structured reopen/correction event matching (excluding relay pin-outage recoveries 'pin to ... reopened', scheduled 'release-at-time hold' auto-reopens, progress notes, and clean done: notes mentioning corrected).\n   - Include as_of and per-model mature_48h_runs / immature_48h_runs counts in summarize() output so incomplete 48-hour cohorts are explicit; note in IMPLEMENTATION.md that runs.jsonl records Mini relay runs only.\n3. Close the ordinary kind=\"review\" exclusion gap and tighten defense-in-depth:\n   - Restrict non-verifier jobs (not job.get(\"recheck_of\")) to kind == \"assembly\" so kind == \"review\" qualifies only as an exact generated condition verifier.\n   - Expand HELIUM_EXCLUDED to cover singular/plural fact/claim/source, VO, video, mp4/wav/mp3, merge, delete, buffer, description, tags, pinned comment, deploy.\n   - Short-circuit routine_helium_job() on missing/non-dict helium_parent_scope before reading the 18 MB jobs/queue.json; include needs and ref in HELIUM_SCOPE_FIELDS (and scan ref in helium_excluded); guard jobs.reconcile_holds() helium_parent_scope copy with hold.type in {\"input\", \"dependency\"}.\n\nAdd unit/regression tests for all items above (including macbook_worker.pick_agent bypass/valid cases and all four model_trial_report cases). Leave AGENTS.md unchanged, do not merge, deploy, or enrol existing queue jobs. Re-run test_model_trial, test_routing, test_jobs, test_chief_relay, test_macbook_worker, test_channel_ratchet, test_email_ratchet, core_sync check, and git diff --check against unchanged source, update PR #2330, and park for independent non-producer review and elected-Chief decision. GBP 0.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-27T01:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T01:49Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Apply bounded repair to PR 2330, add regression tests, re-run all checks, and park for independent review",
+      "due": "2026-12-27T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixing a bypass and reporting bugs found in the independent review of the faster Google model trial"
     }
   ],
   "focus": [

@@ -123,6 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7197 | mini | open (after J7196) | – | – | for codex · assembly · Build the guarded archive integration controller using synthetic fixtures | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
 | J7198 | mini | open (after J7197) | – | – | for gemini · review · Independently review the archive controller and its stop guarantees | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
 | J7199 | cloud | open (after J7198) | – | – | for claude · chief · Decide archive controller acceptance and each source disposition | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
+| J7200 | mini | open | – | – | assembly · J7187/J7194: close Helium dispatch bypass, report bugs, and review exclusion in PR 2330 |  |
 
 Recently finished:
 
