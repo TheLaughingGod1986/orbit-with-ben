@@ -289020,9 +289020,14 @@
           "at": "2026-12-27T01:41Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T01:41Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Review the exact corrected change and return evidence for the Chief decision",
+      "remaining_action": "Reading J7184/J7187 history, PR 2330 diff, implementation notes, and original model comparison",
       "due": "2026-12-27T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -289030,11 +289035,16 @@
       "plain": "Independently checking that the faster Google model is limited to simple read-only jobs",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-27T01:41Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J7184/J7187 context & PR 2330 diff",
+          "Create clean worktree at PR head & inspect code",
+          "Verify all security, routing, timing & bypass criteria",
+          "Run full test suite & checks on unchanged source",
+          "Write INDEPENDENT_REVIEW.md, publish & report to Chief"
+        ]
       }
     }
   ],
