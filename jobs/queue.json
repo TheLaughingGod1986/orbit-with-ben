@@ -288586,13 +288586,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-27T01:19Z",
-      "eta": "2026-12-27T03:19Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-27T01:18Z",
-      "result": "",
+      "result": "Condition for J7177 NOT met at 01:20Z: J7189 still claimed by codex (publication audit + motion check of HOS PR #1352 not finished); J7185 F01-F03 decision date-held to 09:00Z day sweep. J7177 kept blocked, hold rechecked (last_recheck J7190, commit 17e5fa79), next check 09:30Z. No reopen, spend or upload.",
       "history": [
         {
           "at": "2026-12-27T01:18Z",
@@ -288608,6 +288608,11 @@
           "at": "2026-12-27T01:19Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T01:20Z",
+          "by": "claudecode",
+          "what": "done: Condition for J7177 NOT met at 01:20Z: J7189 still claimed by codex (publication audit + motion check of HOS PR #1352 not finished); J7185 F01-F03 decision date-held to 09:00Z day sweep. J7177 kept blocked, hold rechecked (last_recheck J7190, commit 17e5fa79), next check 09:30Z. No reopen, spend or upload."
         }
       ],
       "remaining_action": "Verify readiness: Await J7189 evidence audit and J7185 daytime scope, then complete repairs for independent J5669 review",
