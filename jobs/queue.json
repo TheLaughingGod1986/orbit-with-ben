@@ -291063,9 +291063,14 @@
           "at": "2026-12-27T06:58Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-27T07:01Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified session audio_input+moving_video_input via read_file VideoOptions; all 10 SHA256SUMS OK; SRT/chapters match v03 cuts"
         }
       ],
-      "remaining_action": "Verify audiovisual tool capabilities, PR #1362 docs, and NAS SHA256SUMS",
+      "remaining_action": "Audit opening 0-35s, recap join 548.54s, WHO/concept overlays, and six raw gate failures",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -291074,9 +291079,9 @@
       ],
       "plain": "Check the Trinity opening, two sound joins and corrected labels",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-27T06:58Z",
+        "at": "2026-12-27T07:01Z",
         "by": "gemini",
         "plan": [
           "Verify tools, hashes, captions & chapters",
@@ -291084,7 +291089,8 @@
           "Audit WHO and concept overlays",
           "Inspect six raw gate failures",
           "Deliver evidence report to Chief"
-        ]
+        ],
+        "note": "Verified session audio_input+moving_video_input via read_file VideoOptions; all 10 SHA256SUMS OK; SRT/chapters match v03"
       },
       "taskKeys": [
         "HOS:136"
