@@ -178345,9 +178345,14 @@
           "at": "2026-12-27T01:35Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-28T01:00:00Z"
+        },
+        {
+          "at": "2026-12-27T01:49Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-28T01:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the corrected report and reviewed archive prerequisites; do not copy or remove files",
+      "remaining_action": "Wait for preservation and controller reviews, explicit merge approval, then a separately authorised trial; archive remains stopped",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
@@ -178366,7 +178371,7 @@
       "for": "codex",
       "hold": {
         "type": "dependency",
-        "condition": "J7193 must correct PR 1354 and reconcile the remaining gates against accepted J5989/J6472; then a fresh Chief decision must scope and accept controller integration, eligibility/preservation recovery and historical disposition before any night-window restart. Publication alone never releases J5926.",
+        "condition": "J7193 documentation correction accepted at 4cbd13d8, but PR1354 remains unmerged because automatic approval review rejected the protected-main merge against its no-merge brief. Explicit merge approval is required; no indirect merge delegation. Preparation chain J7195 -> J7196 -> J7197 -> J7198 -> J7199 covers preservation, historical disposition, controller, independent review and non-producer Chief decision. Then a separately authorized single-row night-window proof and explicit restart ruling are required. No automatic restart; publication alone releases nothing. J4659 unchanged.",
         "check_at": "2026-12-28T01:00:00Z"
       }
     },
