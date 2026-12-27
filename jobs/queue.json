@@ -291510,19 +291510,29 @@
           "at": "2026-12-27T07:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T07:24Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read the latest Studio performance figures",
+      "remaining_action": "Inspecting Studio CDP sessions and scripts to read OWB lifetime metrics",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T07:23Z",
+        "of": 5,
+        "at": "2026-12-27T07:24Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read OWB Studio metrics",
+          "Read HOS Studio metrics",
+          "Run studio_reach morning",
+          "Rebuild tracker and publish board",
+          "Commit and complete job"
+        ]
       }
     },
     {
