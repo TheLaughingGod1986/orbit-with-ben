@@ -293110,17 +293110,22 @@
           "at": "2026-12-27T21:08Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified all 5 NAS files and SHA-256 hashes (P1:01 dea32f7e, P1:06 ea1e69dc, P5:05a f443b1ec, P5:05b d16e3016, P4:07a e13d5503)"
+        },
+        {
+          "at": "2026-12-27T21:09Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Watched P1:01 [0,4.20) (motion smooth/coherent; smoke from ~1.0s & motes from ~0.5s noted for J5669) and P1:06 [0,7.86) (smooth 2-cut push, Liston front-facing through 7.86s)"
         }
       ],
-      "remaining_action": "Watching P1:01 t01 [0, 4.20) and P1:06 stillpush [0, 7.86) in motion",
+      "remaining_action": "Watching P5:05a [0, 5.98), P5:05b [0, 5.02), and P5:04b->05a->05b->06a joins in motion",
       "due": "2026-12-30T12:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "plain": "Watches five repaired shots of the anesthesia film in motion and says whether each is good",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-27T21:08Z",
+        "at": "2026-12-27T21:09Z",
         "by": "gemini",
         "plan": [
           "Load manifests and verify NAS hashes",
@@ -293129,7 +293134,7 @@
           "Watch P4:07a v08 in motion",
           "Write review PR and park for Chief"
         ],
-        "note": "Verified all 5 NAS files and SHA-256 hashes (P1:01 dea32f7e, P1:06 ea1e69dc, P5:05a f443b1ec, P5:05b d16e3016, P4:07a e1"
+        "note": "Watched P1:01 [0,4.20) (motion smooth/coherent; smoke from ~1.0s & motes from ~0.5s noted for J5669) and P1:06 [0,7.86) "
       },
       "taskKeys": [
         "HOS:011"
