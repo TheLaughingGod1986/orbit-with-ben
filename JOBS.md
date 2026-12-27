@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7243 | mini | blocked | claudecode | – | 011 picture · for claudecode · video · HOS 011: bounded repair of P1:06, P5:05a and P5:05b (J7225 ruling) |  |
 | J7247 | mini | claimed | macbook-2 | 2026-12-27T20:08Z | review · Verify condition for J4000 |  |
 | J7248 | mini | claimed | macbook | 2026-12-27T20:08Z | review · Verify condition for J5023 |  |
-| J7249 | mini | open | – | – | review · Verify condition for J2895 |  |
+| J7249 | mini | claimed | claudecode | 2026-12-27T20:11Z | review · Verify condition for J2895 |  |
 
 Recently finished:
 
