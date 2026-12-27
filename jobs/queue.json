@@ -293949,10 +293949,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-27T20:38Z",
+      "eta": "2026-12-27T22:38Z",
       "created_by": "claude",
       "created_at": "2026-12-27T14:46Z",
       "result": "",
@@ -294031,6 +294031,11 @@
           "at": "2026-12-27T20:15Z",
           "by": "claudecode",
           "what": "released: Final scope steps 1-2 done, 0 cr: HOS draft PR #1369 (branch claudecode/J7243-stillpush) has P1:06 push ea1e69dc (237f) and P5:05b v02 push d16e3016 (152f; v01 8d2930b3 cropped a face and is superseded, kept on the NAS), NAS 04_Generated-Clips/J7243_stillpush_v01, BINDING_MANIFEST_v02 with P5:05a pending. Next: step 3 P5:05a (<=2 free stills, Gemini KEEP on still+prompt, one Omni 1.2 Flash take <=24 cr, Gemini motion; any failure = fallback: build_j7243_still_pushes.py P5:05a), then step-6 joins/polish/cue audit. Handoff ~/_desk/J7243/HANDOFF_v02.md (also in PR). Released at a clean point because the guarded Omni pipeline does not fit the 25-min cap."
+        },
+        {
+          "at": "2026-12-27T20:38Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "P5:05a: still + Gemini still/prompt KEEP, one Omni 1.2 Flash take (<=24 cr) or fallback push; then joins/polish/cue audit",
