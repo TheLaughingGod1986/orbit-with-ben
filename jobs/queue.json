@@ -1,5 +1,5 @@
 {
-  "next_id": 7191,
+  "next_id": 7192,
   "jobs": [
     {
       "id": "J0886",
@@ -155637,6 +155637,11 @@
           "at": "2026-12-27T01:25Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-27T07:00:00Z"
+        },
+        {
+          "at": "2026-12-27T01:25Z",
+          "by": "relay",
+          "what": "condition verification queued: J7191"
         }
       ],
       "remaining_action": "Wait for the remaining corrections and independent motion review before accepting the surgery film pictures",
@@ -155672,7 +155677,8 @@
       "hold": {
         "type": "dependency",
         "condition": "PARTLY MET by J7189: HOS PR1352 published as 96f52c50; F04/F05/F07 media and both WAV hashes verified, authorised-only v07 cue changes checked, new clips decoded. Full audit: https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-8108576924 . Independent motion review remains on J7189 capability hold; F01-F03 remain with J7185 and J7177 is still held. Full corrected set is not accepted; J4643/J4644 remain held.",
-        "check_at": "2026-12-27T07:00:00Z"
+        "check_at": "2026-12-27T02:25:14+00:00",
+        "recheck_task": "J7191"
       }
     },
     {
@@ -288672,6 +288678,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7191",
+      "title": "Verify condition for J5669",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5669: PARTLY MET by J7189: HOS PR1352 published as 96f52c50; F04/F05/F07 media and both WAV hashes verified, authorised-only v07 cue changes checked, new clips decoded. Full audit: https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-8108576924 . Independent motion review remains on J7189 capability hold; F01-F03 remain with J7185 and J7177 is still held. Full corrected set is not accepted; J4643/J4644 remain held.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5669 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-27T01:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T01:25Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the remaining corrections and independent motion review before accepting the surgery film pictures",
+      "kind": "review",
+      "recheck_of": "J5669",
+      "due": "2026-12-27T02:25:14+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
