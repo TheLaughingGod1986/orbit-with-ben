@@ -293004,19 +293004,28 @@
           "at": "2026-12-27T10:43Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T10:43Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Repair channel discovery on the existing branch and obtain green checks",
+      "remaining_action": "Remove hard-coded channel checkout discovery from the tidy-up script",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixing the tidy-up script’s failed check before its independent review",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-27T10:43Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Set up worktree on PR head",
+          "Remove channel names from script",
+          "Run tests and checks",
+          "Push, get green CI, hand off"
+        ]
       }
     }
   ],
