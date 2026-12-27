@@ -290352,10 +290352,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-27T05:26Z",
-      "eta": "2026-12-27T07:26Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T05:13Z",
       "result": "",
@@ -290414,6 +290414,11 @@
           "at": "2026-12-27T05:30Z",
           "by": "codex",
           "what": "step 3 of 5 done: Checkpoint 88df5f31ba pushed to existing PR 2333: 34 disposable archive tests, 7 personal-email and 5 private-network tests pass; compilation and whitespace pass. Added source identity/content/queue/mount revalidation and late loose-file guards. Ownership still unproven. Copy-only; no install or completion."
+        },
+        {
+          "at": "2026-12-27T05:30Z",
+          "by": "codex",
+          "what": "released: Partial checkpoint 88df5f31ba pushed to existing PR 2333; clean worktree /Volumes/MiniWork/scratch/j7209-archiver, branch j7208-archiver-sha. Resume updated jobs/reviews/J7209/HANDOFF.md: shared producer/writer and queue exclusion plus safe removal/MOVED_TO_NAS receipt remain substantial work. 34 regression tests pass. Ownership of 18 Dec rewrite remains unproven after bounded search. No PASS/merge/install/real archive; J7208 stays held. Final exact head requires separate non-producer Chief review."
         }
       ],
       "remaining_action": "Integrate shared writer and queue exclusion, then implement and test safe moves and receipts",
