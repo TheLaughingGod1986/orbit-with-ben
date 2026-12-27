@@ -290627,9 +290627,14 @@
           "at": "2026-12-27T05:55Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-27T05:56Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Confirmed PR #2333 exact head 88b55fef9ad11cafebcbc6d9650fbc08ddf3b8f7; read J7208 REVIEW.md, J7209 HANDOFF.md, TEST_RESULTS.txt, CHIEF_DISPOSITION.md, and full diff in isolated worktree on MiniWork scratch."
         }
       ],
-      "remaining_action": "Inspecting PR #2333 head, J7208/J7209 artifacts, and full diff",
+      "remaining_action": "Auditing archive_miniwork_scratch.py against J7208 requirements, exclusion guarantees, and race vectors",
       "due": "2026-12-27T09:30:00Z",
       "for": "gemini",
       "kind": "review",
@@ -290637,9 +290642,9 @@
       "plain": "Independently checking that the scratch tidy-up cannot lose files",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-27T05:55Z",
+        "at": "2026-12-27T05:56Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 2333 and J7208/J7209 artifacts",
@@ -290647,7 +290652,8 @@
           "Run supplied and counterexample tests",
           "Draft exact-head KEEP/FIX review",
           "Publish evidence and report"
-        ]
+        ],
+        "note": "Confirmed PR #2333 exact head 88b55fef9ad11cafebcbc6d9650fbc08ddf3b8f7; read J7208 REVIEW.md, J7209 HANDOFF.md, TEST_RES"
       }
     },
     {
