@@ -291096,16 +291096,21 @@
           "at": "2026-12-27T06:44Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Confirmed API detail.json through 2026-12-25 (7d window 2026-12-19..2026-12-25: 29 views, 146 min, 526s, 39.06%) and FOH studio_port 9224."
+        },
+        {
+          "at": "2026-12-27T06:48Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Collected read-only 7d Studio read (19-25 Dec 2026 PT) on port 9222 (UCu94mInMFosxu3W0H6jlI6Q): 242 impr, 2.1% CTR, 30 Studio views, 2.5h, 8:33 (38.0%); Suggested 107/2.8%, Search 91/1.1%, Browse 43/2.3%; search terms tr 1000 (1v), tr-1000 (1v); newViewers null, returningViewers 5; no Test & Compare."
         }
       ],
-      "remaining_action": "Read dated 7d Studio metrics (2026-12-19 to 2026-12-25 PT), search terms, audience and Test & Compare on port 9224",
+      "remaining_action": "Create clean worktree, build dated Studio import JSON, and run field-order-studio-import.ts",
       "due": "2026-12-26T17:00:13Z",
       "kind": "studio",
       "plain": "Read how The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles performed in its first seven days",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-27T06:44Z",
+        "at": "2026-12-27T06:48Z",
         "by": "gemini",
         "plan": [
           "Inspect API window and Studio browser",
@@ -291114,7 +291119,7 @@
           "Commit analytics updates from clean worktree",
           "Report evidence and finish job"
         ],
-        "note": "Confirmed API detail.json through 2026-12-25 (7d window 2026-12-19..2026-12-25: 29 views, 146 min, 526s, 39.06%) and FOH"
+        "note": "Collected read-only 7d Studio read (19-25 Dec 2026 PT) on port 9222 (UCu94mInMFosxu3W0H6jlI6Q): 242 impr, 2.1% CTR, 30 S"
       },
       "taskKeys": [
         "WW2:014"
