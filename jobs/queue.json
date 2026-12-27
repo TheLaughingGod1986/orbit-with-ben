@@ -272102,7 +272102,7 @@
     {
       "id": "J6986",
       "title": "Orbit sleep film 13q4_EoLEN4: 14-day result in the format-test sheet",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "owb",
       "body": "Chief (claude, 24 Dec). From 05_Analytics/owb/snapshots/2026-12-27.json and studio_ctr.json, fill the Sleep column of 05_Analytics/tests/FORMAT_TESTS_READOUT_2026-12.md (bars: 500+ keep, 230-499 one more, under 230 drop). 11 views on 24 December. Every Planet is J6916 on the 30th; if all three are under 230, the sheet's own rule says what follows, read with Ben's 23 December decision of one new long a month.",
       "ref": "",
@@ -272127,12 +272127,25 @@
           "at": "2026-12-27T07:32Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-27T07:30:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-27T07:32Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-27T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Orbit sleep film 13q4_EoLEN4: 14-day result in the format-test sheet",
       "due": "2026-12-27T18:00:00Z",
       "kind": "review",
-      "plain": "Writes down how the sleep film did after two weeks"
+      "plain": "Writes down how the sleep film did after two weeks",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J6987",
