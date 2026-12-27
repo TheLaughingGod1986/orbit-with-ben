@@ -289597,9 +289597,14 @@
           "at": "2026-12-27T02:51Z",
           "by": "relay",
           "what": "condition verification queued: J7203"
+        },
+        {
+          "at": "2026-12-27T02:55Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-27T06:00:00Z"
         }
       ],
-      "remaining_action": "Await controller repair and independent review before non-producer Chief decision",
+      "remaining_action": "Await J7201 controller repair (PR #1357) and J7202 Gemini exact-head re-verification, then non-producer elected-Chief decision (not Codex)",
       "for": "claude",
       "kind": "chief",
       "plain": "Decides whether the archive safeguards and evidence are sufficient for a separately scoped trial",
@@ -289615,10 +289620,12 @@
         "note": "Confirmed explicit Codex self-approval prohibition and J7198 FIX; existing J7201 repair then J7202 re-verification must "
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Needs J7201 controller repair then J7202 exact-head independent re-verification, followed by non-producer elected-Chief decision. Codex is explicitly excluded by 15 Dec J5989 ruling and this brief. J7198 recommends FIX (HOS PR1358); no acceptance, per-row clearance or bounded proof authorized. J5926 remains STOPPED and J4659 dependent.",
-        "check_at": "2026-12-27T03:51:32+00:00",
-        "recheck_task": "J7203"
+        "type": "input",
+        "condition": "Unmet as of 2026-12-27T02:55Z: J7201 controller repair on HOS PR #1357 (still at J7198-reviewed head 168fa530, OPEN) is open at 0/4 after Codex release (029ce16122), and J7202 independent Gemini exact-head re-verification (after J7201) is still open/unclaimed. J7198 FIX (HOS PR #1358) stands; separate non-producer elected-Chief decision required after J7201+J7202 (Codex excluded by 15 Dec J5989 ruling and J7199 brief; Claude out of usage until 04:41Z). J5926 remains STOPPED and J4659 dependent.",
+        "check_at": "2026-12-27T06:00:00Z",
+        "last_recheck": "J7203",
+        "checked_at": "2026-12-27T02:55:06+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
