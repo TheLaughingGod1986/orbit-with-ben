@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7215 | mini | open | – | – | 136 edit · for gemini · qa · HOS 136 Trinity: audiovisual evidence for cut_v03 changes |  |
 | J7216 | mini | open | – | – | studio · Field Order History analytics read -wX7mzNM4DY 7d |  |
 | J7217 | any | open | – | – | review · Field Order History rules review -wX7mzNM4DY 7d |  |
+| J7218 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-27 |  |
 
 Recently finished:
 
