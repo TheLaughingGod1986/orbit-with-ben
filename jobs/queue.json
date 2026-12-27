@@ -7287,6 +7287,11 @@
           "at": "2026-12-27T18:10Z",
           "by": "relay",
           "what": "condition verification queued: J7249"
+        },
+        {
+          "at": "2026-12-27T18:12Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-28T00:15:00Z"
         }
       ],
       "remaining_action": "After the Uranus long is public, upload the Short Private with no publish time and add it to social/SOCIAL_ONLY.json for Fri 22 January",
@@ -7325,13 +7330,12 @@
         "OWB:033"
       ],
       "hold": {
-        "type": "public",
-        "condition": "033 Uranus long 6mxqkWoUiPk is Public. NOT MET at 2026-12-20T18:13Z (J6524): Data API privacy=private, publishAt=2026-12-27T18:00:00Z (OWB channel UC_esArsDKd3GJvOkeO0DUog), uploadStatus processed; oEmbed 403. Air was moved again from 20 Dec to Sun 27 Dec 18:00 London by J6367 (PR #2099, recorded in commit 12dbffc96e), so recheck after 27 Dec 18:00. Ben watch/approval evidence (J2870 board OK) and J4755 PLANNED 22 Jan slot + buffer condition unchanged; upload still needs the new package/dry-run and full Rule 35 recheck.",
-        "check_at": "2026-12-27T19:10:43+00:00",
-        "last_recheck": "J6524",
-        "checked_at": "2026-12-20T18:14:07+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J7249"
+        "type": "input",
+        "condition": "MET at 2026-12-27T18:12Z (J7249): 033 Uranus long 6mxqkWoUiPk is Public: signed-out oEmbed 200 (title \"Uranus Facts: What Knocked This Planet Onto Its Side?\", author Orbit With Ben) and it is top of the public channel RSS feed UC_esArsDKd3GJvOkeO0DUog, published 2026-12-27T18:00:04Z (unlisted videos never appear there). Chief to reopen J2895. Ben watch/approval (J2870 board OK) and J4755 PLANNED Fri 22 Jan 2027 slot unchanged; upload still needs the new package/dry-run and full Rule 35 recheck.",
+        "check_at": "2026-12-28T00:15:00Z",
+        "last_recheck": "J7249",
+        "checked_at": "2026-12-27T18:12:05+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
