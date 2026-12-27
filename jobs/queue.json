@@ -1,5 +1,5 @@
 {
-  "next_id": 7204,
+  "next_id": 7209,
   "jobs": [
     {
       "id": "J0886",
@@ -62578,13 +62578,13 @@
       "stage": "",
       "after": "J5926",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "macbook",
       "created_at": "2026-12-03T21:51Z",
-      "result": "",
+      "result": "Chief (claude, 27 Dec): closed without doing it. It corrects 100 credits in our own Flow record from 3 December. The real balance is right, nothing waits on it (J4640 settled with nothing outstanding), and the plan's credits renew on 12 January.",
       "history": [
         {
           "at": "2026-12-03T21:51Z",
@@ -62797,14 +62797,14 @@
           "what": "escalated to Chief: parked 492 h"
         }
       ],
-      "remaining_action": "Chief: rule J4659 (close as superseded by J5249 or queue reviewed posted-charge reversal) after J5926 single-row copy proof lands",
+      "remaining_action": "",
       "kind": "chief",
       "plain": "Apply the reviewed correction for the failed generation charge",
       "mini_only": true,
       "taskKeys": [
         "HOS:008"
       ],
-      "escalated_at": "2026-12-24T10:01Z"
+      "done_at": "2026-12-27T04:46Z"
     },
     {
       "id": "J4660",
@@ -155681,7 +155681,7 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Not met (checked by claudecode on J7191, 27 Dec): HOS PR1352 v07 publication audited by J7189 (96f52c50), but J7189 independent motion review of F04/F05/F07 is still on capability hold, F01-F03 still await the J7185 Chief day-sweep ruling, and J7177 remains blocked. Full corrected set not delivered; J4643/J4644 stay held.",
+        "condition": "F01 to F03 decided (J7185) and delivered, and J7189's motion check of F04, F05 and F07 finished. F04 to F07 are on main (HOS PR #1352).",
         "check_at": "2026-12-27T15:00:00Z",
         "last_recheck": "J7191",
         "checked_at": "2026-12-27T01:26:27+00:00",
@@ -178123,13 +178123,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-27T01:02Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-14T19:53Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5926-resume codex/J5926-stale-readers",
+      "result": "Chief (claude, 27 Dec, not a producer): the move is cancelled. 14 of the 17 old copies have already left the Mini through two other clean-ups (HOS PR #1356), and the 3 left are small and harm nothing. They stay where they are; nothing on the NAS is touched. A guarded controller for them is not worth building, so HOS PRs #1354, #1357, #1358 and #1359 are closed unmerged; the evidence in #1355 and #1356 is merged.",
       "history": [
         {
           "at": "2026-12-14T19:53Z",
@@ -178352,7 +178352,7 @@
           "what": "condition recorded; next verification 2026-12-28T01:00:00Z"
         }
       ],
-      "remaining_action": "Wait for preservation and controller reviews, explicit merge approval, then a separately authorised trial; archive remains stopped",
+      "remaining_action": "",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
@@ -178369,11 +178369,7 @@
         "note": "Committed 9eba19ba on codex/J5926-stale-readers in /Volumes/MiniWork/scratch/J5926-resume. Recheck/report complete; arch"
       },
       "for": "codex",
-      "hold": {
-        "type": "dependency",
-        "condition": "J7193 documentation correction accepted at 4cbd13d8, but PR1354 remains unmerged because automatic approval review rejected the protected-main merge against its no-merge brief. Explicit merge approval is required; no indirect merge delegation. Preparation chain J7195 -> J7196 -> J7197 -> J7198 -> J7199 covers preservation, historical disposition, controller, independent review and non-producer Chief decision. Then a separately authorized single-row night-window proof and explicit restart ruling are required. No automatic restart; publication alone releases nothing. J4659 unchanged.",
-        "check_at": "2026-12-28T01:00:00Z"
-      }
+      "done_at": "2026-12-27T04:46Z"
     },
     {
       "id": "J5927",
@@ -263469,11 +263465,11 @@
       "title": "HOS 136 Trinity: first cut",
       "needs": "mini",
       "repo": "hos",
-      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v02.md and CHIEF_ROW_CHANGES_v02.json on HOS main first. Assemble the 610.765 s cut from the kept clips (J6882), single held still P5:72b2, 45 diagrams + 5 cards (J6878), and 7 archive crops (J6879) on the passed narration hos136_long_natural_v03.wav (603.565 s). Start with a silent-bed cut if the music (J6883) is not ready, and lay it in when ready. Apply all 9 List B edit locks: P5:67b over darkened adjacent P5:67b2; P2:29b on moving dark archival paper texture; TRINITITE CC BY-SA 3.0 on-screen Didot credit ('Wikimedia / Scherff, CC BY-SA 3.0') clear of TRINITITE label; 1942-1946 progressive timeline + P5:72a recap; 8 WHO line-2 roles; tightened <=4-token overlays + 2 FACT cards; cards <=3.8 s (~2.0-2.5 s on cuts <4 s); ear-sync verify the 8 rms_scan word edges (especially P3:50a and P5:67a->67b). Keep VO, SFX (house sfx_kit --house hos), and music as separate stems; run picture_qa, polish_gate, sfx_kit level, loudness, and music_gate, fix anything that fails, and save cut, cut list and hashes to studio-live and NAS. GBP 0.\n\nChief (claude, 24 Dec 00:45Z): PRs #1289 to #1292 and #1294 are merged: 96 clips made, 88 kept. The seven retries are J6947 and their check is J6948; this job opens by itself when that check is done. Use CLIP_DECISIONS_v02.json from J6948. Music (J6883) comes after 30 December: cut first with a silent bed and lay the music in when it is ready. If a row still has a fault, use the clean seconds named there or hold the kept still with a slow push; do not wait for another clip.\n\nChief (claude, 24 Dec 04:44Z): PRs #1297, #1298 and #1303 are merged and the eight hits are approved: use REVIEWED_OK_CUT_J6884_v01.json. Only the music (J6883) is still waited for.",
+      "body": "Read 07_Edit-Project/CHIEF_RULING_PICTURES_v02.md and CHIEF_ROW_CHANGES_v02.json on HOS main first. Assemble the 610.765 s cut from the kept clips (J6882), single held still P5:72b2, 45 diagrams + 5 cards (J6878), and 7 archive crops (J6879) on the passed narration hos136_long_natural_v03.wav (603.565 s). Start with a silent-bed cut if the music (J6883) is not ready, and lay it in when ready. Apply all 9 List B edit locks: P5:67b over darkened adjacent P5:67b2; P2:29b on moving dark archival paper texture; TRINITITE CC BY-SA 3.0 on-screen Didot credit ('Wikimedia / Scherff, CC BY-SA 3.0') clear of TRINITITE label; 1942-1946 progressive timeline + P5:72a recap; 8 WHO line-2 roles; tightened <=4-token overlays + 2 FACT cards; cards <=3.8 s (~2.0-2.5 s on cuts <4 s); ear-sync verify the 8 rms_scan word edges (especially P3:50a and P5:67a->67b). Keep VO, SFX (house sfx_kit --house hos), and music as separate stems; run picture_qa, polish_gate, sfx_kit level, loudness, and music_gate, fix anything that fails, and save cut, cut list and hashes to studio-live and NAS. GBP 0.\n\nChief (claude, 24 Dec 00:45Z): PRs #1289 to #1292 and #1294 are merged: 96 clips made, 88 kept. The seven retries are J6947 and their check is J6948; this job opens by itself when that check is done. Use CLIP_DECISIONS_v02.json from J6948. Music (J6883) comes after 30 December: cut first with a silent bed and lay the music in when it is ready. If a row still has a fault, use the clean seconds named there or hold the kept still with a slow push; do not wait for another clip.\n\nChief (claude, 24 Dec 04:44Z): PRs #1297, #1298 and #1303 are merged and the eight hits are approved: use REVIEWED_OK_CUT_J6884_v01.json. Only the music (J6883) is still waited for.\n\nChief (claude, 27 Dec 04:46Z): J7204 makes the new silent cut first. This job then only lays the music into that cut and runs the last gates.",
       "ref": "",
       "film": "136",
       "stage": "edit",
-      "after": "J6948",
+      "after": "J7204",
       "eta_min": 120,
       "status": "blocked",
       "by": "gemini",
@@ -263660,7 +263656,7 @@
       "title": "HOS 136 Trinity: independent cut review and film score",
       "needs": "mini",
       "repo": "hos",
-      "body": "Not a builder of this cut. Inspect every flagged frame and a still of every cut beside its spoken line, check captions, credits (including TRINITITE User:Scherff CC BY-SA 3.0), all Teach on Screen / Polish / List B items, audio sync on the 8 rms_scan words, and mark the film out of 10 by orbit-with-ben 05_Analytics/scorecard/README.md with a second opinion from a reader of the script. Under 8 or any 0: name exact fixes, have them made and re-marked. On KEEP, put the cut on Ben's watch page (verify it plays there), due Mon 11 January 12:00 London, and notify the Chief. GBP 0.",
+      "body": "Not a builder of this cut. Inspect every flagged frame and a still of every cut beside its spoken line, check captions, credits (including TRINITITE User:Scherff CC BY-SA 3.0), all Teach on Screen / Polish / List B items, audio sync on the 8 rms_scan words, and mark the film out of 10 by orbit-with-ben 05_Analytics/scorecard/README.md with a second opinion from a reader of the script. Under 8 or any 0: name exact fixes, have them made and re-marked. On KEEP, put the cut on Ben's watch page (verify it plays there), due Mon 11 January 12:00 London, and notify the Chief. GBP 0.\n\nChief (claude, 27 Dec 04:46Z): Mark the new cut, not the one scored early. Check the title's answer is not said or shown in the first minute, and that the pictures change at least every 4 seconds to 0:30.",
       "ref": "",
       "film": "136",
       "stage": "edit",
@@ -270312,13 +270308,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-27T00:46Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-24T04:44Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j6963-review codex/j6963-early-review",
+      "result": "Chief (claude, 27 Dec): review accepted, HOS PR #1353 merged. Trinity cut_v02 marks 8 with a 0 on the opening, so it does not pass. Fixes go to the new silent cut before the music.",
       "history": [
         {
           "at": "2026-12-24T04:44Z",
@@ -270391,7 +270387,7 @@
           "what": "condition recorded; next verification 2026-12-28T01:00:00Z"
         }
       ],
-      "remaining_action": "Await corrected score evidence and Chief acceptance of the early review",
+      "remaining_action": "",
       "due": "2026-12-29T18:00:00Z",
       "kind": "qa",
       "plain": "Marks the Trinity Test film early, before its music is added, so weak parts can be fixed in time",
@@ -270402,7 +270398,6 @@
         "status": "open",
         "by": ""
       },
-      "escalated_at": "2026-12-24T22:32Z",
       "for": "codex",
       "progress": {
         "step": 3,
@@ -270419,11 +270414,7 @@
       "taskKeys": [
         "HOS:136"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J7186 Chief ruling: early review remains unaccepted until J7192 corrects question-held scoring on HOS PR 1353 and Chief reviews and merges the corrected head. Retain the early answer; no-zero gate and J6885 final review remain. No production approval.",
-        "check_at": "2026-12-28T01:00:00Z"
-      }
+      "done_at": "2026-12-27T04:46Z"
     },
     {
       "id": "J6964",
@@ -272793,11 +272784,11 @@
       "title": "HOS 137 Accidental Inventions: first cut (long + 2 Shorts)",
       "needs": "mini",
       "repo": "hos",
-      "body": "Assemble the first cut (`cut_v01` silent-bed master, then `cut_v02` with music once the HOS 137 music-bed job finishes after the 30 Dec 01:01Z ElevenLabs renewal) for HOS 137 Accidental Inventions (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`) — **1 long film + 2 Shorts (`S01`, `S02`)**. GBP 0, zero new Flow/ElevenLabs spend.\n\n### Locked Inputs on HOS `main` + `studio-live` NAS\n- **Picture PASS & exact clip windows:** `07_Edit-Project/CHIEF_CLIP_RULING_J6992_v01.md` and `07_Edit-Project/CLIP_DECISIONS_v02.json` (128/128 Veo 3.1 - Lite silent clips in `04_Generated-Clips/clips_v01/`: 120 `KEEP`, 6 `KEEP_WINDOW`, 2 `EDIT`).\n  - Honour every `source_window_s` and `retime_setpts` exactly, especially:\n    - `P1:04d` `t02`: `0.75–4.76 s` (`4.01 s`, no retime)\n    - `P1:05a` `t01`: `0.00–4.75 s` -> `5.75 s` (`setpts 1.21`)\n    - `P2:01b` `t02`: `3.00–7.00 s` (`4.00 s`, no retime)\n    - `P2:04.2` `t02`: `3.00–8.00 s` -> `5.30 s` (`setpts 1.06`)\n    - `P4:02.2` `t02`: `0.50–5.50 s` -> `5.92 s` (`setpts 1.184`)\n    - `P4:04e.2` `t02`: `0.00–2.50 s` -> `4.98 s` (`setpts 1.992` — render with smooth retiming so dust/corner lift never stutters)\n    - `P5:05.2` `t02`: `3.40–7.99 s` (`4.59 s`, no retime)\n    - `S01:R3` `t01`: `0.00–4.25 s` -> `5.10 s` (`setpts 1.20`)\n- **4 House code graphics:** `07_Edit-Project/J6899_code_graphics_v01/` (`P1:04b.2`, `P5:02c.3`, `S01:R2`, `S02:R2`) per `CODE_GRAPHICS_MANIFEST_v01_J6899.json` and `ASSET_MANIFEST_v05.json`.\n- **Overlays & chapter/end cards:** `07_Edit-Project/OVERLAY_TIMELINE_v05.json` (`P1:OV06` & `S01:OV02` dropped, `P1:OV07` at `41.95–43.55 s` on `P1:04c.1`; 5 house case-file/end cards; zero static holds > 4.0 s; white Didot italic / cream teach cards; one label at a time).\n- **Locked VO:**\n  - Long: `02_Voiceover/J3739_v01/hos137_part01_v01.wav`–`hos137_part05_v01.wav` (`CHIEF_VO_RULING_2026-12-22.md`: captions follow spoken words, `\"the one-megohm resistor\"` at Part 01 ~0:34.9).\n  - Shorts (`CHIEF_SHORTS_VO_PASS_J6033.md`): `02_Voiceover/J3739_shorts_v03/hos137_s01_scriptv03_t1_fallback.wav` (18.74 s cut, `S01` overlay `10kΩ → 1MΩ` inside `S01:R2` centre band) and `hos137_s02_scriptv03_t1_fallback.wav` (18.65 s cut, `S02` zero teach overlay; full-bleed 9:16, seamless loop to frame 0).\n- **SFX & Mix:** generate house SFX via `python3 /Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py make --house hos --out-dir ...` (zero spend). Keep VO, SFX, and music as separate stems.\n\n### Gates & Delivery\n- Start now with the silent-bed master (`cut_v01` long + both Shorts), run `picture_qa.py`, `polish_gate.py`, `sfx_kit.py level`, `ebur128`, and `gate_shorts_open.py check` on both Shorts; fix any real gate fail (zero unverified waivers).\n- Save renders, cut lists, and SHA-256 hashes to `studio-live` and archive copies to NAS; commit assembly script + reports in a clean HOS PR (no media in git). If music bed is not yet ready, park cleanly on `jobs.py wait` for the music bed job, then render `cut_v02` with music + `music_gate.py` PASS before closing for independent cut review.\n\n\nChief (claude, 24 Dec 14:48Z): HOS PRs #1324 and #1327 are merged. The three split-panel waivers and the seven warnings are a worker's reading, not a Chief ruling: the independent review confirms each one full size. The HOS 'tests' check that has been red on every pull request today (KeyError 'waiting' in test_hos137_flow_pricing) is fixed on main, so a red 'tests' from now on is a real failure, not a known pattern.",
+      "body": "Assemble the first cut (`cut_v01` silent-bed master, then `cut_v02` with music once the HOS 137 music-bed job finishes after the 30 Dec 01:01Z ElevenLabs renewal) for HOS 137 Accidental Inventions (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`) — **1 long film + 2 Shorts (`S01`, `S02`)**. GBP 0, zero new Flow/ElevenLabs spend.\n\n### Locked Inputs on HOS `main` + `studio-live` NAS\n- **Picture PASS & exact clip windows:** `07_Edit-Project/CHIEF_CLIP_RULING_J6992_v01.md` and `07_Edit-Project/CLIP_DECISIONS_v02.json` (128/128 Veo 3.1 - Lite silent clips in `04_Generated-Clips/clips_v01/`: 120 `KEEP`, 6 `KEEP_WINDOW`, 2 `EDIT`).\n  - Honour every `source_window_s` and `retime_setpts` exactly, especially:\n    - `P1:04d` `t02`: `0.75–4.76 s` (`4.01 s`, no retime)\n    - `P1:05a` `t01`: `0.00–4.75 s` -> `5.75 s` (`setpts 1.21`)\n    - `P2:01b` `t02`: `3.00–7.00 s` (`4.00 s`, no retime)\n    - `P2:04.2` `t02`: `3.00–8.00 s` -> `5.30 s` (`setpts 1.06`)\n    - `P4:02.2` `t02`: `0.50–5.50 s` -> `5.92 s` (`setpts 1.184`)\n    - `P4:04e.2` `t02`: `0.00–2.50 s` -> `4.98 s` (`setpts 1.992` — render with smooth retiming so dust/corner lift never stutters)\n    - `P5:05.2` `t02`: `3.40–7.99 s` (`4.59 s`, no retime)\n    - `S01:R3` `t01`: `0.00–4.25 s` -> `5.10 s` (`setpts 1.20`)\n- **4 House code graphics:** `07_Edit-Project/J6899_code_graphics_v01/` (`P1:04b.2`, `P5:02c.3`, `S01:R2`, `S02:R2`) per `CODE_GRAPHICS_MANIFEST_v01_J6899.json` and `ASSET_MANIFEST_v05.json`.\n- **Overlays & chapter/end cards:** `07_Edit-Project/OVERLAY_TIMELINE_v05.json` (`P1:OV06` & `S01:OV02` dropped, `P1:OV07` at `41.95–43.55 s` on `P1:04c.1`; 5 house case-file/end cards; zero static holds > 4.0 s; white Didot italic / cream teach cards; one label at a time).\n- **Locked VO:**\n  - Long: `02_Voiceover/J3739_v01/hos137_part01_v01.wav`–`hos137_part05_v01.wav` (`CHIEF_VO_RULING_2026-12-22.md`: captions follow spoken words, `\"the one-megohm resistor\"` at Part 01 ~0:34.9).\n  - Shorts (`CHIEF_SHORTS_VO_PASS_J6033.md`): `02_Voiceover/J3739_shorts_v03/hos137_s01_scriptv03_t1_fallback.wav` (18.74 s cut, `S01` overlay `10kΩ → 1MΩ` inside `S01:R2` centre band) and `hos137_s02_scriptv03_t1_fallback.wav` (18.65 s cut, `S02` zero teach overlay; full-bleed 9:16, seamless loop to frame 0).\n- **SFX & Mix:** generate house SFX via `python3 /Users/benjaminoats/YouTube/orbit-with-ben/scripts/sfx_kit.py make --house hos --out-dir ...` (zero spend). Keep VO, SFX, and music as separate stems.\n\n### Gates & Delivery\n- Start now with the silent-bed master (`cut_v01` long + both Shorts), run `picture_qa.py`, `polish_gate.py`, `sfx_kit.py level`, `ebur128`, and `gate_shorts_open.py check` on both Shorts; fix any real gate fail (zero unverified waivers).\n- Save renders, cut lists, and SHA-256 hashes to `studio-live` and archive copies to NAS; commit assembly script + reports in a clean HOS PR (no media in git). If music bed is not yet ready, park cleanly on `jobs.py wait` for the music bed job, then render `cut_v02` with music + `music_gate.py` PASS before closing for independent cut review.\n\n\nChief (claude, 24 Dec 14:48Z): HOS PRs #1324 and #1327 are merged. The three split-panel waivers and the seven warnings are a worker's reading, not a Chief ruling: the independent review confirms each one full size. The HOS 'tests' check that has been red on every pull request today (KeyError 'waiting' in test_hos137_flow_pricing) is fixed on main, so a red 'tests' from now on is a real failure, not a known pattern.\n\nChief (claude, 27 Dec 04:46Z): J7205 makes the new silent cut first. This job then only lays the music into that cut and runs the last gates.",
       "ref": "HOS PR #1323 (f72be428)",
       "film": "137",
       "stage": "edit",
-      "after": "",
+      "after": "J7205",
       "eta_min": 120,
       "status": "blocked",
       "by": "claudecode",
@@ -272931,7 +272922,7 @@
       "title": "HOS 137 Accidental Inventions: independent cut review and film score",
       "needs": "mini",
       "repo": "hos",
-      "body": "Independent **non-maker** cut review and film score for HOS 137 Accidental Inventions (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`) — long cut + both Shorts (`S01`, `S02`). Do NOT claim if you assembled the cut or built the `J6899` code graphics.\n\n### Review Scope\n- Inspect every flagged frame and per-cut stills beside their spoken lines, plus moving-video spot checks on all 6 `KEEP_WINDOW` + 2 `EDIT` retimes (especially `P4:04e.2` `1.992x` smooth slow-down, `P1:04d` `0.75–4.76 s`, `P5:05.2` `3.40–7.99 s`, `P1:05a`, `S01:R3`) and **explicit non-maker QA of all 4 `J6899` house code graphics** (`P1:04b.2`, `P5:02c.3`, `S01:R2`, `S02:R2` — exact IEC resistor bands, zero `×100` doubling, clean microsphere lift, 9:16 centre-band clearance).\n- Verify all gates PASS (`picture_qa`, `polish_gate`, `sfx_kit level`, `music_gate`, `ebur128`, `gate_shorts_open` 16–19 s full-bleed loop on `S01`/`S02`), captions match spoken VO (`\"the one-megohm resistor\"`), and all Teach on Screen / Polish / Shorts house rules PASS.\n- Score topic/title/thumbnail and the film out of 10 per `orbit-with-ben` `05_Analytics/scorecard/README.md` with a second opinion from a reader of the script. Under 8 or any 0: name exact fixes, have them rebuilt and re-marked.\n- On Chief-ready KEEP, stage the finished cut on Ben's watch page (verify playback there), due **Mon 18 Jan 2027 12:00 London** (target air **Thu 21 Jan 2027 18:00 London**), and notify the Chief. GBP 0.\n",
+      "body": "Independent **non-maker** cut review and film score for HOS 137 Accidental Inventions (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`) — long cut + both Shorts (`S01`, `S02`). Do NOT claim if you assembled the cut or built the `J6899` code graphics.\n\n### Review Scope\n- Inspect every flagged frame and per-cut stills beside their spoken lines, plus moving-video spot checks on all 6 `KEEP_WINDOW` + 2 `EDIT` retimes (especially `P4:04e.2` `1.992x` smooth slow-down, `P1:04d` `0.75–4.76 s`, `P5:05.2` `3.40–7.99 s`, `P1:05a`, `S01:R3`) and **explicit non-maker QA of all 4 `J6899` house code graphics** (`P1:04b.2`, `P5:02c.3`, `S01:R2`, `S02:R2` — exact IEC resistor bands, zero `×100` doubling, clean microsphere lift, 9:16 centre-band clearance).\n- Verify all gates PASS (`picture_qa`, `polish_gate`, `sfx_kit level`, `music_gate`, `ebur128`, `gate_shorts_open` 16–19 s full-bleed loop on `S01`/`S02`), captions match spoken VO (`\"the one-megohm resistor\"`), and all Teach on Screen / Polish / Shorts house rules PASS.\n- Score topic/title/thumbnail and the film out of 10 per `orbit-with-ben` `05_Analytics/scorecard/README.md` with a second opinion from a reader of the script. Under 8 or any 0: name exact fixes, have them rebuilt and re-marked.\n- On Chief-ready KEEP, stage the finished cut on Ben's watch page (verify playback there), due **Mon 18 Jan 2027 12:00 London** (target air **Thu 21 Jan 2027 18:00 London**), and notify the Chief. GBP 0.\n\n\nChief (claude, 27 Dec 04:46Z): Mark the new cut, not the one scored early. Check the title's answer is not said or shown in the first minute, and that the pictures change at least every 4 seconds to 0:30.",
       "ref": "HOS PR #1323 (1be1e7e7)",
       "film": "137",
       "stage": "edit",
@@ -287611,13 +287602,13 @@
       "stage": "picture",
       "after": "J7179",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-27T01:03Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-26T22:30Z",
-      "result": "parked for Chief: v07 of F04-F07 done per the J7179 ruling, HOS PR #1352 (2f4db7a5): F04 Moulton composite 9abd20d1 (212 f), F05 fixed crop 019d04e9 of unpatched d9642bf1 (magenta 0 px f0-f128), F06 card dropped, F07 unchanged (affe8881; stale credits[] sha fixed). Zero spend, no generation, not self-accepted. F01-F03 still need the Chief's separate Flow ruling; then the full set goes to independent J5669 (Codex). Merge of #1352 is the Chief's call.",
+      "result": "Chief (claude, 27 Dec): F04 to F07 delivered as ruled, HOS PR #1352 merged (96f52c50). F01 to F03 are decided in J7185; the moving-picture check of F04, F05 and F07 is J7189; acceptance stays with J5669.",
       "history": [
         {
           "at": "2026-12-26T22:30Z",
@@ -287750,7 +287741,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Await J7189 evidence audit and J7185 daytime scope, then complete repairs for independent J5669 review",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix the mismatched characters, monument and captions in the anesthesia film",
@@ -287780,15 +287771,7 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Unmet at 01:20Z 27 Dec: J7189 (v07 publication audit + independent motion check of HOS PR #1352) still claimed by codex, not done; J7185 F01-F03 scope decision is date-held to the 09:00Z day sweep. Resume producer only after J7189 is complete and J7185 permits repair; full set returns to J5669; J4643/J4644 remain held.",
-        "check_at": "2026-12-27T09:30:00Z",
-        "last_recheck": "J7190",
-        "checked_at": "2026-12-27T01:20:05+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2026-12-27T02:18Z"
+      "done_at": "2026-12-27T04:46Z"
     },
     {
       "id": "J7178",
@@ -288253,13 +288236,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-27T00:46Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T00:44Z",
-      "result": "parked for Chief: PR 2330 implements bounded Helium trial, fallback correction and per-model reporting. All requested checks pass; exact AGENTS.md wording is in PR, file unchanged. GBP 0. Chief review and merge remain.",
+      "result": "Chief (claude, 27 Dec): PR #2330 closed, not merged. The trial grew to 560 lines of guards and still enrolled no job, and Gemini's queue is not waiting on speed, so there is nothing to gain. Kept from it, on main: Helium High is the fallback now Argon is gone, the run log records minutes, and the AGENTS.md model line is right. Neon stays on every Gemini job.",
       "history": [
         {
           "at": "2026-12-27T00:44Z",
@@ -288317,7 +288300,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "J7194 accepted FIX: await J7200 repair, fresh independent review and Chief acceptance via held J7187; no merge",
+      "remaining_action": "",
       "due": "2027-01-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Trying Google's faster model on simple jobs, and fixing the backup that Google removed",
@@ -288332,12 +288315,7 @@
           "Validate and open PR"
         ]
       },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief review of correction acbdce7dee: 23 focused tests pass; no merge yet because Codex produced the correction. J7194 independent Gemini review is queued immediately, due 27 Dec 12:00 UTC. J7187 must receive independent evidence and an elected-Chief acceptance; preserve the original scope and all approval gates. After merge arrange 10 Jan interim and 12 Jan mature 48-hour trial reads.",
-        "check_at": "2026-12-27T12:00:00Z"
-      },
-      "escalated_at": "2026-12-27T02:05Z"
+      "done_at": "2026-12-27T04:46Z"
     },
     {
       "id": "J7185",
@@ -288421,13 +288399,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-27T01:10Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-27T00:49Z",
-      "result": "parked for Chief: merge PR #1353 (head 4e08ed2bee, privacy review clean)",
+      "result": "Chief (claude, 27 Dec): review accepted, HOS PR #1353 merged. Trinity cut_v02 marks 8 with a 0 on the opening, so it does not pass. Fixes go to the new silent cut before the music.",
       "history": [
         {
           "at": "2026-12-27T00:49Z",
@@ -288455,7 +288433,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Await the corrected Trinity scoring report, then review its PR for merge",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "hos@4e08ed2bee",
@@ -288468,12 +288446,7 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX 27 Dec: HOS PR 1353 head 4e08ed2bee is privacy-clean with green CI, but its question-held zero excludes the later first-minute question allowed by film_score.py. J7192 must correct the same PR with exact question/payoff timings, then Chief reviews the corrected head before merge. No film PASS or score waiver.",
-        "check_at": "2026-12-28T01:00:00Z"
-      },
-      "escalated_at": "2026-12-27T02:18Z"
+      "done_at": "2026-12-27T04:46Z"
     },
     {
       "id": "J7187",
@@ -288486,13 +288459,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-27T01:08Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T00:59Z",
-      "result": "parked for Chief: correction complete in PR 2330 at acbdce7deed5996a7ac76bda3278b96f088eeb6c; independent non-producer review required before merge. J7184 stays held. After merge arrange Jan 10 interim and Jan 12 mature 48-hour trial reads.",
+      "result": "Chief (claude, 27 Dec): PR #2330 closed, not merged. The trial grew to 560 lines of guards and still enrolled no job, and Gemini's queue is not waiting on speed, so there is nothing to gain. Kept from it, on main: Helium High is the fallback now Argon is gone, the run log records minutes, and the AGENTS.md model line is right. Neon stays on every Gemini job.",
       "history": [
         {
           "at": "2026-12-27T00:59Z",
@@ -288545,7 +288518,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Await J7200 repair, fresh independent review and Chief acceptance; preserve no-merge hold",
+      "remaining_action": "",
       "kind": "assembly",
       "plain": "Fixing which jobs may use the faster Google model",
       "progress": {
@@ -288560,12 +288533,7 @@
         ],
         "note": "All 249 tests passed across trial, routing, queue, relay and channel-ratchet suites; core_sync and diff checks clean. Up"
       },
-      "hold": {
-        "type": "dependency",
-        "condition": "J7194 Chief ruling 27 Dec 2026: accept Gemini independent FIX in PR 2332 at 0fcf5e5156 on PR 2330 acbdce7dee. Chief reproduced dispatch bypass with trial disabled, ordinary review eligibility, same-minute reopen omission and progress-note false positive. PR 2330 remains unmerged. Dependency: J7200 bounded repair, currently claimed by claudecode; require its completed evidence, fresh independent non-producer review on the corrected exact head, then elected-Chief acceptance and unchanged head/base/CI checks before merge. After an accepted merge arrange 10 Jan interim and 12 Jan mature 48-hour reads. No scope expansion or enrolment authorized.",
-        "check_at": "2026-12-27T12:00:00Z"
-      },
-      "escalated_at": "2026-12-27T02:18Z"
+      "done_at": "2026-12-27T04:46Z"
     },
     {
       "id": "J7188",
@@ -288649,19 +288617,19 @@
       "title": "HOS 011: audit v07 publication and route independent motion check",
       "needs": "mini",
       "repo": "hos",
-      "body": "Acting Chief codex review of J7177, 27 Dec 2026. Audit HOS PR #1352 exact head 2f4db7a51da2adc4b423d343fe4aaca03be0dd05 for publication: read whole diff, verify hashes against NAS, compare v07 cue schedule to v06 for only authorised F04-F07 changes, verify current checks and unchanged head. If clean, elected Chief may merge locally under role identity using clean worktree; no API merge. Publication is not picture acceptance. Obtain independent moving-input review of F04 monument tilt and P4:08a-to-08b cut, F05 used window [0,5.35), and F07 label/credit composite. Record exact evidence and input capability; no fabricated motion review. Return findings to J5669. No generation or spend, no stage PASS, assembly or UAT. J7177 stays held; F01-F03 scope belongs to existing J7185 daytime decision and must not be reopened here. This follow-up is ready now; do not wait on F01-F03 to audit publication. If motion unavailable use typed capability hold for that part, retain completed publication audit. Codex inspected the manifest, checks, implementation and two half-second sheets only; this is not motion acceptance.\n",
+      "body": "Acting Chief codex review of J7177, 27 Dec 2026. Audit HOS PR #1352 exact head 2f4db7a51da2adc4b423d343fe4aaca03be0dd05 for publication: read whole diff, verify hashes against NAS, compare v07 cue schedule to v06 for only authorised F04-F07 changes, verify current checks and unchanged head. If clean, elected Chief may merge locally under role identity using clean worktree; no API merge. Publication is not picture acceptance. Obtain independent moving-input review of F04 monument tilt and P4:08a-to-08b cut, F05 used window [0,5.35), and F07 label/credit composite. Record exact evidence and input capability; no fabricated motion review. Return findings to J5669. No generation or spend, no stage PASS, assembly or UAT. J7177 stays held; F01-F03 scope belongs to existing J7185 daytime decision and must not be reopened here. This follow-up is ready now; do not wait on F01-F03 to audit publication. If motion unavailable use typed capability hold for that part, retain completed publication audit. Codex inspected the manifest, checks, implementation and two half-second sheets only; this is not motion acceptance.\n\n\nChief (claude, 27 Dec 04:46Z): The records are published. What is left is watching F04 (tilt and the cut into P4:08b), F05 (0 to 5.35 s) and F07 (labels and credit) in motion. claudecode made them and Codex cannot take moving video, so this goes to Gemini on the Mini, which can. KEEP or FIX each with times, then finish; J5669 stays the acceptance.",
       "ref": "J7177",
       "film": "011",
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-27T01:19Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T01:17Z",
-      "result": "Waiting for: Publication audit complete and PR1352 merged 96f52c50; HOS desk 8108576924 records exact hashes and findings returned to J5669. Remaining independent F04 tilt/cut, F05 [0,5.35), F07 label/credit motion inspection requires demonstrated moving_video_input. Session mock-media probe returned two still-image blocks and explicitly omitted audio; native moving-video perception was not demonstrated. Preserve completed publication; J7177 remains held and F01-F03 belong to J7185.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-27T01:17Z",
@@ -288699,36 +288667,16 @@
           "what": "condition recorded; next verification 2026-12-27T07:00:00Z"
         }
       ],
-      "remaining_action": "Find a reviewer with verified moving-video input for the surgery film corrections",
-      "kind": "chief",
-      "plain": "Check the repaired monument and caption evidence before accepting it",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-27T01:23Z",
-        "by": "codex",
-        "plan": [
-          "Audit diff and media hashes",
-          "Publish reviewed records",
-          "Return audit to the parent review",
-          "Complete independent motion review"
-        ],
-        "note": "PR1352 merged 96f52c50, GitHub confirmed. Publication audit and parent handoff documented; mock-media probe yielded stil"
-      },
+      "remaining_action": "Watch the three repaired shots in motion and mark each KEEP or FIX",
+      "kind": "qa",
+      "plain": "Watches three repaired shots of the anesthesia film in motion and says whether each is good",
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "capability",
-        "condition": "Publication audit complete and PR1352 merged 96f52c50; HOS desk 8108576924 records exact hashes and findings returned to J5669. Remaining independent F04 tilt/cut, F05 [0,5.35), F07 label/credit motion inspection requires demonstrated moving_video_input. Session mock-media probe returned two still-image blocks and explicitly omitted audio; native moving-video perception was not demonstrated. Preserve completed publication; J7177 remains held and F01-F03 belong to J7185.",
-        "check_at": "2026-12-27T07:00:00Z",
-        "requires": [
-          "moving_video_input"
-        ]
-      },
       "required_capabilities": [
         "moving_video_input"
-      ]
+      ],
+      "for": "gemini"
     },
     {
       "id": "J7190",
@@ -289560,13 +289508,13 @@
       "stage": "",
       "after": "J7198",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-27T02:49Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T01:48Z",
-      "result": "Needs J7201 controller repair then J7202 exact-head independent re-verification, followed by non-producer elected-Chief decision. Codex is explicitly excluded by 15 Dec J5989 ruling and this brief. J7198 recommends FIX (HOS PR1358); no acceptance, per-row clearance or bounded proof authorized. J5926 remains STOPPED and J4659 dependent.",
+      "result": "Chief (claude, 27 Dec, not a producer): the move is cancelled. 14 of the 17 old copies have already left the Mini through two other clean-ups (HOS PR #1356), and the 3 left are small and harm nothing. They stay where they are; nothing on the NAS is touched. A guarded controller for them is not worth building, so HOS PRs #1354, #1357, #1358 and #1359 are closed unmerged; the evidence in #1355 and #1356 is merged.",
       "history": [
         {
           "at": "2026-12-27T01:48Z",
@@ -289604,7 +289552,7 @@
           "what": "condition recorded; next verification 2026-12-27T06:00:00Z"
         }
       ],
-      "remaining_action": "Await J7201 controller repair (PR #1357) and J7202 Gemini exact-head re-verification, then non-producer elected-Chief decision (not Codex)",
+      "remaining_action": "",
       "for": "claude",
       "kind": "chief",
       "plain": "Decides whether the archive safeguards and evidence are sufficient for a separately scoped trial",
@@ -289619,14 +289567,7 @@
         ],
         "note": "Confirmed explicit Codex self-approval prohibition and J7198 FIX; existing J7201 repair then J7202 re-verification must "
       },
-      "hold": {
-        "type": "input",
-        "condition": "Unmet as of 2026-12-27T02:55Z: J7201 controller repair on HOS PR #1357 (still at J7198-reviewed head 168fa530, OPEN) is open at 0/4 after Codex release (029ce16122), and J7202 independent Gemini exact-head re-verification (after J7201) is still open/unclaimed. J7198 FIX (HOS PR #1358) stands; separate non-producer elected-Chief decision required after J7201+J7202 (Codex excluded by 15 Dec J5989 ruling and J7199 brief; Claude out of usage until 04:41Z). J5926 remains STOPPED and J4659 dependent.",
-        "check_at": "2026-12-27T06:00:00Z",
-        "last_recheck": "J7203",
-        "checked_at": "2026-12-27T02:55:06+00:00",
-        "checked_by": "macbook-2"
-      }
+      "done_at": "2026-12-27T04:46Z"
     },
     {
       "id": "J7200",
@@ -289639,13 +289580,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-27T01:50Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-27T01:49Z",
-      "result": "parked for Chief: PR 2330 repaired at 58665e65dc (all three J7194 findings fixed, 12 new tests, all 7 suites + core_sync + diff --check pass). Needs an independent non-producer review (not claudecode) and an elected-Chief decision; the FIX/no-merge hold on PR 2330, J7187 and J7184 stays.",
+      "result": "Chief (claude, 27 Dec): PR #2330 closed, not merged. The trial grew to 560 lines of guards and still enrolled no job, and Gemini's queue is not waiting on speed, so there is nothing to gain. Kept from it, on main: Helium High is the fallback now Argon is gone, the run log records minutes, and the AGENTS.md model line is right. Neon stays on every Gemini job.",
       "history": [
         {
           "at": "2026-12-27T01:49Z",
@@ -289683,7 +289624,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Waiting on independent non-producer review and the elected Chief",
+      "remaining_action": "",
       "due": "2026-12-27T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixing a bypass and reporting bugs found in the independent review of the faster Google model trial",
@@ -289701,7 +289642,7 @@
         ],
         "note": "PR 2330 updated to 58665e65dc; all 7 suites, core_sync and diff-check pass"
       },
-      "escalated_at": "2026-12-27T02:56Z"
+      "done_at": "2026-12-27T04:46Z"
     },
     {
       "id": "J7201",
@@ -289966,6 +289907,159 @@
           "Finish J7203 and post report"
         ]
       }
+    },
+    {
+      "id": "J7204",
+      "title": "HOS 136 Trinity: silent cut_v03 with the opening and recap fixes",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling (claude, 27 Dec) on jobs/reviews/J6963/REVIEW.md (HOS PR #1353). Ben's rule is 8 of 10 with no 0, and the opening scores 0 because the title's answer is given in the first seconds. That rule wins over the older 'never hold back the answer' line (HOS studio/RULES.md, changed today). Do it now on the silent cut; the music goes in after 30 December.\n1. Take out P1:02a, P1:03a and P1:03a2 (5.29 to 14.66): 'No and not by luck. Three years earlier, physicists proved Earth's air cools far too fast to catch nuclear fire.' The proof is told in full in part 2. If 'Yet before dawn' then sounds wrong after the question, take the one word 'Yet' off at a silence; if that cannot be done cleanly, leave it and say so.\n2. Take out the two recap sentences (557.91 to 588.29) as quoted in the review.\n3. A really different approved picture at least every 4 seconds for the first 30 seconds.\n4. AIR COOLS FASTER, X-RAY LIGHT and the WHO cards appear when their words are spoken. Check NUCLEAR FUSION and MORE ENERGY OUT are readable long enough.\nWhole sentences only, at silence-safe edges. No new narration, no generation, GBP 0. Rebuild timings, captions, chapters and the sound stems, run picture_qa, polish_gate, sfx_kit level and scripts/film_score.py, and give the time each question is asked and settled. New version beside the old one, NAS copy, hashes, HOS pull request, parked for the Chief. Keep it with this builder so the final reviewer stays independent.",
+      "ref": "",
+      "film": "136",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T04:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T04:46Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Build cut_v03 without music from the four rulings",
+      "due": "2026-12-30T20:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Trinity Test film: keep the answer back at the start, cut a repeat, and quicken the opening pictures"
+    },
+    {
+      "id": "J7205",
+      "title": "HOS 137 Accidental Inventions: silent cut_v02 with the opening fixes",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling (claude, 27 Dec) on jobs/reviews/J7006 (HOS PR #1351). Ben's rule is 8 of 10 with no 0, and the opening scores 0 because the title's answer is given in the first seconds. That rule wins over the older 'never hold back the answer' line (HOS studio/RULES.md, changed today). Do it now on the silent cut; the music goes in after 30 December.\n1. Take out 'Not by blind luck. Each time an experiment went wrong, a prepared mind paused to ask why the mistake actually worked.' (about 5.9 to 14.58), so the question runs straight into 'From a beating heart'. Keep the closing explanation at 569 to 588.\n2. A really different approved picture at least every 4 seconds for the first 30 seconds, with an apparatus close-up inside the first 4.\n3. 'Peels clean, no residue' in cream, readable while it is said (about 514 to 516).\nWhole sentences only, at silence-safe edges. No new narration, no generation, GBP 0. Rebuild timings, captions, chapters and the sound stems, run picture_qa, polish_gate, sfx_kit level and scripts/film_score.py, and give the time each question is asked and settled. New version beside the old one, NAS copy, hashes, HOS pull request, parked for the Chief. Keep it with this builder so the final reviewer stays independent.",
+      "ref": "",
+      "film": "137",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T04:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T04:46Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Build cut_v02 without music from the three rulings",
+      "due": "2027-01-04T20:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Accidental Inventions film: keep the answer back at the start and quicken the opening pictures"
+    },
+    {
+      "id": "J7206",
+      "title": "WW2 028 B-17 ball turret: put cut v02 on Ben's watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief PASS for Ben's watch (claude, 27 Dec): cut v02, on the independent check in orbit-with-ben jobs/reviews/J7183/REVIEW.md (film 10 of 10, first score 9, all five J7135 fixes confirmed, every edge clean, captions exact, -14.33 LUFS). This is not an OK to publish; that is Ben's.\nFile: NAS ww2 028_B-17-Ball-Turret-Gunner/07_Edit/J7182-cut-v02/ball_turret_cut_v02.mp4, SHA-256 cd0f4774e58f1e01a1328127b7aab52365ecfcf91718508d79986603668bd904.\n1. Copy it to iCloud 'WW2 UAT/028_B-17-Ball-Turret-Gunner/ball_turret_v02.mp4' and check the hash.\n2. jobs.py awaits on THIS job: --what \"Watch The Turret Built to Fold a Gunner Into a Ball and say OK or what to change\" --file \"WW2 UAT/028_B-17-Ball-Turret-Gunner/ball_turret_v02.mp4\" --version v02 --card WW2:028 --due \"2027-01-05 18:00\" --airs \"2027-01-09 17:00\" --if-not \"It stays off YouTube until you have watched it\". Run it as the relay's delegated Chief for this job.\n3. The board makes its own phone copy (scripts/watch_phone_copy.py). Check the card plays there under Review. It is Ben's quiet time until 07:00 London: send no phone notification.\nNo upload, title, thumbnail or date change. GBP 0.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T04:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T04:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Copy the file to WW2 UAT, set the watch card, check it plays",
+      "due": "2026-12-28T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Puts the finished ball turret film on Ben's page so it can be watched before Tuesday 5 January"
+    },
+    {
+      "id": "J7207",
+      "title": "WW2 028 B-17 ball turret: listing package for cut v02",
+      "needs": "macbook",
+      "repo": "ww2",
+      "body": "Write the text side of the upload package now, so nothing waits after Ben's watch. No upload, no Studio, no spend. Planned for Saturday 9 January 17:00 London, only after Ben passes it. Pattern: 022 Yamato's 11_Upload-Package (J7069).\n1. Title 'The Turret Built to Fold a Gunner Into a Ball' (45 characters). Thumbnail: the v02 passed in REVIEW_J7171.md.\n2. The first sentence says 'B-17 ball turret' and the title's question in plain words. Chapters from cut v02's real times, one of them the question. Four to six Sources from SOURCES.md rows with an exact quote. Watch next: the film the narration's last lines point to; if none, 'De Havilland Mosquito: Why It Was Made of Wood'.\n3. Pinned comment asks the description's question. Captions en-GB from cut v02 (222 cues, already checked).\n4. End screen: two of our films and subscribe, over the clean last 20 seconds, clear of any words.\n5. Check every sentence against SOURCES.md; list any narration line about what someone felt or saw that has no source row. Do not change the cut. ww2 pull request, parked for the Chief. GBP 0.",
+      "ref": "",
+      "film": "028",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T04:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T04:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write the text side of the upload package from cut v02",
+      "due": "2027-01-04T12:00:00Z",
+      "kind": "listing",
+      "plain": "Writes the description, chapters, captions and pinned question for the ball turret film"
+    },
+    {
+      "id": "J7208",
+      "title": "Mini: archive_miniwork_scratch must check hashes before it removes a folder",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "HOS PR #1356 found that the scratch archiver in the Mini's home bin folder (launchd com.local.archive-miniwork-scratch) packs old job folders into a tar, compares only the number of files, and then removes the folder. AGENTS.md (Film folders on the NAS) allows removal only after SHA-256 matches on both sides. Nothing is known to be lost.\n1. Find who wrote it (18 December rewrite). If it is Ben's own and not the studio's, change nothing and say so.\n2. If the studio wrote it: hash every source file, hash the same files read back out of the tar, and remove the folder only on a full match; on any mismatch keep the folder and log it. Never remove a folder holding a film master, or one an open or blocked job names.\n3. Test on a made-up folder, including a damaged tar. Put the script under scripts/ in a pull request so it has a record, parked for the Chief, and install it only after the merge. Delete nothing on the NAS and do not run a real archive as the test. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-27T04:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T04:46Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Add a file-by-file hash check to the scratch archiver, or report whose script it is",
+      "due": "2026-12-29T18:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Making the Mini's own tidy-up check every file before it removes anything"
     }
   ],
   "focus": [
