@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7186 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6963 via Claude Code after privacy review (4e08ed2bee) |  |
 | J7187 | mini | blocked | codex | – | assembly · J7184: enforce routine-only Helium scope before merge |  |
 | J7189 | mini | blocked | codex | – | 011 picture · chief · HOS 011: audit v07 publication and route independent motion check | J7177 |
-| J7195 | mini | open | – | – | for claudecode · review · Recover and verify the missing archive preservation evidence | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
+| J7195 | mini | claimed | claudecode | 2026-12-27T03:57Z | for claudecode · review · Recover and verify the missing archive preservation evidence | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
 | J7196 | mini | open (after J7195) | – | – | for gemini · review · Independently reconcile missing archive sources and prior removals | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
 | J7197 | mini | open (after J7196) | – | – | for codex · assembly · Build the guarded archive integration controller using synthetic fixtures | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
 | J7198 | mini | open (after J7197) | – | – | for gemini · review · Independently review the archive controller and its stop guarantees | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
