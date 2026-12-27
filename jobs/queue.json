@@ -289470,13 +289470,13 @@
       "stage": "",
       "after": "J7197",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-27T02:38Z",
-      "eta": "2026-12-27T04:38Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T01:48Z",
-      "result": "",
+      "result": "Independent non-producer exact-head review of HOS PR #1357 (codex/J7197-guarded-controller, reviewed SHA 168fa5307f91722d1ac110df5efb148b4622b4d4, base 96f52c50e8addd90f1fdb8938b5f56b0dc3ad357) committed in HOS PR #1358 (c3bf93ed7e63fda0d45879f85ae6f57a82798d42, jobs/reviews/J7198/{REVIEW.md,VERIFICATION_RESULTS.json,verify_j7197_controller.py}) and reported on HOS desk #8110156149. Recommends FIX to separate non-producer elected Chief (Claude, J7199). Verified passing: exact 8-file scope under jobs/reviews/J7197/, 4/4 accepted J4981/J5989 originals unchanged, exact 2-line len(base)>2 overlay diff, 10/10 listed HASHES.json digests match, 0 privacy hits, clean diff, isolated sandbox producer suites pass (38 controller, 111 original J5989, 111 overlay, 67 preflight), real-subprocess hung-copy (P15) and hung-verify (P16) group kills pass, and HOS check_all.sh ALL CHECKS PASS. Reproduced 4 blocking defects (F1a-F1d: unreapable worker skips STOP receipts, non-dict corrupt receipt TypeError & journal OSError bypass emergency STOP + missing fields/sticky halt check, post-reap killpg PID/PGID-reuse hazard & unverified group drain before lease release, post-exit 05:55 row_verified+STOP race; F2a-F2c: archive mkdir before sibling check, Row 2 fails claiming own Row 1 unowned + conflicts with 15 Dec §4, non-anchored lstat/listdir/lexists & raw FileNotFoundError; F3a-F3c: 05:54:15 row_seconds=30 creates 3 dirs then crashes prepare_copy, hardcoded timeout=60 caps row_seconds=180, monotonic mismatch; F4a-F4b: no observed_at freshness check & root-in-ref misses parent-dir LaunchAgent targets) plus hygiene items H1-H4 (>4MB journal append bricks read, TEST_RESULTS.txt omitted from HASHES.json, >4096B literal sub/._ rejected by independent_inventory, missing J7195/J7196/J6476 cross-refs). Queued bounded follow-ups J7201 (Codex fix, after J7198) -> J7202 (Gemini re-verify, after J7201) feeding into J7199. Zero NAS probes/writes, zero archive copy/removal, zero live execution, zero spend, no merge or acceptance; J5926 remains STOPPED and J4659 stays dependent.",
       "history": [
         {
           "at": "2026-12-27T01:48Z",
@@ -289522,6 +289522,11 @@
           "at": "2026-12-27T02:48Z",
           "by": "gemini",
           "what": "step 6 of 6 done: Published HOS PR #1358 (c3bf93ed) recommending FIX on PR #1357 (168fa530); HOS check_all.sh ALL CHECKS PASS; posted HOS desk #8110156149; queued J7201 -> J7202"
+        },
+        {
+          "at": "2026-12-27T02:48Z",
+          "by": "gemini",
+          "what": "done: Independent non-producer exact-head review of HOS PR #1357 (codex/J7197-guarded-controller, reviewed SHA 168fa5307f91722d1ac110df5efb148b4622b4d4, base 96f52c50e8addd90f1fdb8938b5f56b0dc3ad357) committed in HOS PR #1358 (c3bf93ed7e63fda0d45879f85ae6f57a82798d42, jobs/reviews/J7198/{REVIEW.md,VERIFICATION_RESULTS.json,verify_j7197_controller.py}) and reported on HOS desk #8110156149. Recommends FIX to separate non-producer elected Chief (Claude, J7199). Verified passing: exact 8-file scope under jobs/reviews/J7197/, 4/4 accepted J4981/J5989 originals unchanged, exact 2-line len(base)>2 overlay diff, 10/10 listed HASHES.json digests match, 0 privacy hits, clean diff, isolated sandbox producer suites pass (38 controller, 111 original J5989, 111 overlay, 67 preflight), real-subprocess hung-copy (P15) and hung-verify (P16) group kills pass, and HOS check_all.sh ALL CHECKS PASS. Reproduced 4 blocking defects (F1a-F1d: unreapable worker skips STOP receipts, non-dict corrupt receipt TypeError & journal OSError bypass emergency STOP + missing fields/sticky halt check, post-reap killpg PID/PGID-reuse hazard & unverified group drain before lease release, post-exit 05:55 row_verified+STOP race; F2a-F2c: archive mkdir before sibling check, Row 2 fails claiming own Row 1 unowned + conflicts with 15 Dec §4, non-anchored lstat/listdir/lexists & raw FileNotFoundError; F3a-F3c: 05:54:15 row_seconds=30 creates 3 dirs then crashes prepare_copy, hardcoded timeout=60 caps row_seconds=180, monotonic mismatch; F4a-F4b: no observed_at freshness check & root-in-ref misses parent-dir LaunchAgent targets) plus hygiene items H1-H4 (>4MB journal append bricks read, TEST_RESULTS.txt omitted from HASHES.json, >4096B literal sub/._ rejected by independent_inventory, missing J7195/J7196/J6476 cross-refs). Queued bounded follow-ups J7201 (Codex fix, after J7198) -> J7202 (Gemini re-verify, after J7201) feeding into J7199. Zero NAS probes/writes, zero archive copy/removal, zero live execution, zero spend, no merge or acceptance; J5926 remains STOPPED and J4659 stays dependent."
         }
       ],
       "remaining_action": "Completed J7198 independent review (FIX), published HOS PR #1358, posted desk #8110156149, and queued J7201 -> J7202",
