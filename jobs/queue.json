@@ -1,5 +1,5 @@
 {
-  "next_id": 7250,
+  "next_id": 7251,
   "jobs": [
     {
       "id": "J0886",
@@ -8569,6 +8569,11 @@
           "at": "2026-12-20T18:37Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-27T18:30:00Z"
+        },
+        {
+          "at": "2026-12-27T18:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J7250"
         }
       ],
       "remaining_action": "Pinned comment and Shorts Related once 6mxqkWoUiPk is public",
@@ -8609,10 +8614,11 @@
       "hold": {
         "type": "input",
         "condition": "6mxqkWoUiPk (033 Uranus, now titled 'Uranus Facts: What Knocked This Planet Onto Its Side?' per J6375/Ben OK 18 Dec; OWB UC_esArsDKd3GJvOkeO0DUog) must be Public; then post+pin the pinned comment and set Related video on Shorts J2895/J2896. NOT MET at 2026-12-20T18:37Z (J6525, Data API): privacy=private, publishAt=2026-12-27T18:00:00Z (moved from 20 Dec by J6367, PR #2099, recorded in commit 12dbffc96e); uploadStatus=processed; oEmbed 403. Everything else done (upload, T&C T033, captions, language, altered content, end screen). Do not re-upload or re-arm. Calendar date alone never releases this hold.",
-        "check_at": "2026-12-27T18:30:00Z",
+        "check_at": "2026-12-27T19:30:47+00:00",
         "last_recheck": "J6525",
         "checked_at": "2026-12-20T18:37:37+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J7250"
       }
     },
     {
@@ -294209,6 +294215,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7250",
+      "title": "Verify condition for J2986",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2986: 6mxqkWoUiPk (033 Uranus, now titled 'Uranus Facts: What Knocked This Planet Onto Its Side?' per J6375/Ben OK 18 Dec; OWB UC_esArsDKd3GJvOkeO0DUog) must be Public; then post+pin the pinned comment and set Related video on Shorts J2895/J2896. NOT MET at 2026-12-20T18:37Z (J6525, Data API): privacy=private, publishAt=2026-12-27T18:00:00Z (moved from 20 Dec by J6367, PR #2099, recorded in commit 12dbffc96e); uploadStatus=processed; oEmbed 403. Everything else done (upload, T&C T033, captions, language, altered content, end screen). Do not re-upload or re-arm. Calendar date alone never releases this hold.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2986 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-27T18:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T18:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Pinned comment and Shorts Related once 6mxqkWoUiPk is public",
+      "kind": "review",
+      "recheck_of": "J2986",
+      "due": "2026-12-07T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
