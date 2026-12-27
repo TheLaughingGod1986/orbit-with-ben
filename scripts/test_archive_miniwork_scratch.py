@@ -1,132 +1,140 @@
-"""J7208: made-up-folder test for archive_miniwork_scratch.py. Touches only a temp dir (no NAS, no real archive).
-
-Run: python3 scripts/test_archive_miniwork_scratch.py
-"""
+"""Disposable-only regression tests for the source-retaining J7209 candidate."""
 import importlib.util
 import json
 import os
+from pathlib import Path
 import sys
 import tempfile
 import time
-
-HERE = os.path.dirname(os.path.abspath(__file__))
-
-
-def load(argv):
-    sys.argv = ["archive_miniwork_scratch.py", *argv]
-    spec = importlib.util.spec_from_file_location("ams_under_test", os.path.join(HERE, "archive_miniwork_scratch.py"))
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
-    return m
+import unittest
+from unittest.mock import patch
 
 
-def make(path, files, old=True):
-    for rel, data in files.items():
-        p = os.path.join(path, rel)
-        os.makedirs(os.path.dirname(p), exist_ok=True)
-        with open(p, "wb") as f:
-            f.write(data)
-    if old:
-        t = time.time() - 10 * 86400
-        for dp, dns, fns in os.walk(path, topdown=False):
-            for n in fns + dns:
-                os.utime(os.path.join(dp, n), (t, t), follow_symlinks=False)
-        os.utime(path, (t, t))
+class ArchiveSafety(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory(prefix='archive-fixture-')
+        self.addCleanup(self.tmp.cleanup)
+        self.base = Path(self.tmp.name)
+        self.src = self.base / 'src'; self.src.mkdir()
+        self.root = self.base / 'dest'; self.root.mkdir()
+        (self.base / '.archive-disposable-fixture').touch()
+        self.queue = self.base / 'queue.json'
+        self.queue.write_text('{"jobs": []}')
+        spec = importlib.util.spec_from_file_location('archive_test', Path(__file__).with_name('archive_miniwork_scratch.py'))
+        self.m = importlib.util.module_from_spec(spec)
+        args = ['archive', '--fixture-mode', '--src', str(self.src), '--root', str(self.root), '--queue', str(self.queue), '--log', str(self.base / 'log')]
+        with patch.object(sys, 'argv', args):
+            spec.loader.exec_module(self.m)
+        self.addCleanup(self.m.log.close)
+        self.m.say = lambda message: None
+        self.dest = self.root / 'test-src' / self.m.TODAY
 
+    def old(self, name='folder/a', content=b'original'):
+        p = self.src / name; p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(content)
+        for entry in (p, p.parent):
+            os.utime(entry, (time.time() - 864000,) * 2)
+        return p
 
-def age(p):
-    t = time.time() - 10 * 86400
-    os.utime(p, (t, t), follow_symlinks=False)
+    def mutate_after_read(self, fn):
+        real = self.m.tar_manifest
+        def changed(tar):
+            got = real(tar); fn(); return got
+        self.m.tar_manifest = changed
 
+    def test_verified_copy_retains_source_and_complete_manifest(self):
+        p = self.old(); os.symlink('a', p.parent / 'link')
+        os.utime(p.parent / 'link', (time.time()-864000,)*2, follow_symlinks=False)
+        os.utime(p.parent, (time.time()-864000,)*2)
+        self.assertEqual(self.m.main(), 0)
+        self.assertEqual(p.read_bytes(), b'original')
+        entries = json.loads((self.dest / 'folder.tar.manifest.json').read_text())['entries']
+        self.assertEqual(entries['folder/link'], ['link', 'a'])
+        self.assertEqual(entries['folder'], ['dir', None])
+        self.assertFalse((p.parent / 'MOVED_TO_NAS.txt').exists())
 
-def main():
-    fails = []
-    with tempfile.TemporaryDirectory() as tmp:
-        src, root = os.path.join(tmp, "src"), os.path.join(tmp, "nas")
-        os.makedirs(src)
-        os.makedirs(root)
-        queue = os.path.join(tmp, "queue.json")
-        json.dump({"jobs": [
-            {"id": "J9001", "status": "open", "body": "work in Volumes/MiniWork/scratch/keepme_by_path"},
-            {"id": "J9002", "status": "blocked", "body": ""},
-            {"id": "J9003", "status": "done", "body": "good_folder"},
-        ]}, open(queue, "w"))
-        make(os.path.join(src, "good_folder"), {"a.txt": b"alpha", "sub/b.bin": os.urandom(300000), "sub/deep/c": b""})
-        os.symlink("a.txt", os.path.join(src, "good_folder", "link"))
-        age(os.path.join(src, "good_folder", "link"))
-        age(os.path.join(src, "good_folder"))
-        make(os.path.join(src, "damaged_folder"), {"x.txt": b"x" * 5000, "y.txt": b"y" * 5000})
-        make(os.path.join(src, "has_master"), {"023_v05_MASTER.mp4": b"not really video"})
-        make(os.path.join(src, "J9002cc"), {"n.txt": b"n"})
-        make(os.path.join(src, "keepme_by_path"), {"n.txt": b"n"})
-        make(os.path.join(src, "fresh_folder"), {"n.txt": b"n"}, old=False)
-        with open(os.path.join(src, "loose.log"), "w") as f:
-            f.write("loose")
-        age(os.path.join(src, "loose.log"))
+    def test_modified_during_read_kept(self):
+        p = self.old(); self.mutate_after_read(lambda: p.write_bytes(b'new'))
+        self.m.main(); self.assertEqual(p.read_bytes(), b'new')
 
-        m = load(["3", "--src", src, "--root", root, "--queue", queue, "--log", os.path.join(tmp, "log")])
-        real_run = m.subprocess.run
+    def test_added_during_read_kept(self):
+        p = self.old(); self.mutate_after_read(lambda: (p.parent/'new').write_bytes(b'new'))
+        self.m.main(); self.assertTrue((p.parent/'new').exists())
 
-        def run(cmd, *a, **k):
-            r = real_run(cmd, *a, **k)
-            # damage the tar of damaged_folder after tar exits 0: flip bytes inside y.txt's data
-            if cmd[:2] == ["/usr/bin/tar", "-cf"] and cmd[1:] and cmd[2].endswith("damaged_folder.tar"):
-                with open(cmd[2], "r+b") as f:
-                    data = f.read()
-                    i = data.find(b"y" * 100)
-                    f.seek(i)
-                    f.write(b"Z" * 100)
-            return r
+    def test_replaced_during_read_kept(self):
+        p = self.old()
+        def replace():
+            q = p.with_name('replacement'); q.write_bytes(b'replacement'); q.replace(p)
+        self.mutate_after_read(replace); self.m.main(); self.assertEqual(p.read_bytes(), b'replacement')
 
-        m.subprocess.run = run
-        rc = m.main()
-        dest = os.path.join(root, "test-src", m.TODAY)
-        out = sorted(os.listdir(dest))
-        print("NAS dest:", out)
+    def test_new_master_during_read_kept(self):
+        p = self.old(); self.mutate_after_read(lambda: (p.parent/'final.mp4').write_bytes(b'master'))
+        self.m.main(); self.assertTrue((p.parent/'final.mp4').exists())
 
-        def check(cond, what):
-            print(("ok   " if cond else "FAIL ") + what)
-            if not cond:
-                fails.append(what)
+    def test_new_job_during_read_kept(self):
+        p = self.old()
+        self.mutate_after_read(lambda: self.queue.write_text(json.dumps({'jobs':[{'id':'J9999','status':'blocked','body':str(p.parent)}]})))
+        self.m.main(); self.assertTrue(p.exists())
 
-        check(rc == 0, "main returns 0")
-        check(not os.path.exists(os.path.join(src, "good_folder")), "good folder removed after full hash match")
-        check("good_folder.tar" in out and "good_folder.tar.sha256" in out, "good tar + sha256 manifest written")
-        check(len(open(os.path.join(dest, "good_folder.tar.sha256")).read().splitlines()) == 3, "manifest lists 3 files")
-        check(os.path.isdir(os.path.join(src, "damaged_folder")), "damaged tar: folder kept")
-        check(any(n.startswith("damaged_folder.tar.FAILED-") for n in out) and "damaged_folder.tar" not in out,
-              "damaged tar set aside, not deleted, not left as a good copy")
-        logtxt = open(os.path.join(tmp, "log")).read()
-        check("FAILED (folder kept): damaged_folder.tar: differs damaged_folder/y.txt" in logtxt, "mismatch logged")
-        check(os.path.isdir(os.path.join(src, "has_master")) and "has_master.tar" not in out, "film master folder untouched")
-        check(os.path.isdir(os.path.join(src, "J9002cc")), "blocked job's folder untouched")
-        check(os.path.isdir(os.path.join(src, "keepme_by_path")), "folder named in an open job untouched")
-        check(os.path.isdir(os.path.join(src, "fresh_folder")), "recent folder skipped")
-        check(not os.path.exists(os.path.join(src, "loose.log")) and any(n.startswith("_loose-files-") and n.endswith(".tar") for n in out),
-              "loose file archived after hash match")
+    def test_loose_master_and_job_guards(self):
+        master = self.old('final.mp4'); active = self.old('active.bin')
+        self.queue.write_text(json.dumps({'jobs':[{'id':'J9999','status':'blocked','body':str(active)}]}))
+        self.m.main(); self.assertTrue(master.exists()); self.assertTrue(active.exists())
+        self.assertEqual(list(self.dest.glob('*.tar')), [])
 
-        # second pass: a truncated (unreadable) tar
-        make(os.path.join(src, "trunc_folder"), {"big.bin": os.urandom(200000)})
+    def test_ambiguous_video_in_folder_guarded(self):
+        self.old('folder/release_v02.mov'); self.m.main()
+        self.assertFalse((self.dest/'folder.tar').exists())
 
-        def run2(cmd, *a, **k):
-            r = real_run(cmd, *a, **k)
-            if cmd[:2] == ["/usr/bin/tar", "-cf"] and cmd[2].endswith("trunc_folder.tar"):
-                os.truncate(cmd[2], 4096)
-            return r
+    def test_collisions_preserve_original_paths(self):
+        self.old(); self.dest.mkdir(parents=True)
+        for suffix in ('', '.sha256', '.manifest.json'):
+            p = self.dest / ('folder.tar'+suffix); p.write_bytes(b'prior')
+        self.m.main()
+        for p in self.dest.iterdir(): self.assertEqual(p.read_bytes(), b'prior')
+        self.assertEqual(len(list(self.dest.iterdir())), 3)
 
-        m.subprocess.run = run2
-        m.main()
-        out = sorted(os.listdir(dest))
-        check(os.path.isdir(os.path.join(src, "trunc_folder")), "truncated tar: folder kept")
-        check(any(n.startswith("trunc_folder.tar.FAILED-") for n in out), "truncated tar set aside")
+    def test_sidecar_only_collision(self):
+        self.old(); self.dest.mkdir(parents=True)
+        (self.dest/'folder.tar.sha256').write_bytes(b'prior')
+        self.m.main(); self.assertFalse((self.dest/'folder.tar').exists())
 
-        # unreadable queue -> archive nothing
-        make(os.path.join(src, "q_folder"), {"a": b"a"})
-        m2 = load(["3", "--src", src, "--root", root, "--queue", os.path.join(tmp, "nope.json"), "--log", os.path.join(tmp, "log")])
-        check(m2.main() == 1 and os.path.isdir(os.path.join(src, "q_folder")), "unreadable job queue: nothing archived")
-    print("PASS" if not fails else f"FAIL {len(fails)}")
-    return 1 if fails else 0
+    def test_unmounted_destination_rejected(self):
+        self.old(); self.m.A.fixture_mode=False; self.m.A.src=None
+        self.m.A.root='/Volumes/nas-staging/mac-mini-archive'
+        with patch.object(self.m.os.path, 'ismount', return_value=False):
+            self.assertEqual(self.m.main(), 1)
 
+    def test_mount_change_rejected(self):
+        p=self.old()
+        with patch.object(self.m, 'destination_identity', side_effect=[(1,), (1,), (2,)]):
+            self.assertEqual(self.m.main(), 1)
+        self.assertTrue(p.exists()); self.assertFalse((self.dest/'folder.tar').exists())
 
-if __name__ == "__main__":
-    sys.exit(main())
+    def test_overlapping_archiver_rejected(self):
+        self.old()
+        with self.m.archive_lock(): self.assertEqual(self.m.main(), 1)
+
+    def test_malformed_queue_fails_closed(self):
+        for data in ('null', '{"jobs": [4]}', '{"jobs": [{"id":"J1"}]}', '{'):
+            self.queue.write_text(data); self.assertEqual(self.m.main(), 1)
+
+    def test_unreadable_scan_retains(self):
+        p=self.old()
+        with patch.object(self.m, 'scan', side_effect=PermissionError): self.m.main()
+        self.assertTrue(p.exists()); self.assertFalse((self.dest/'folder.tar').exists())
+
+    def test_corrupt_archive_retains_source(self):
+        p=self.old()
+        with patch.object(self.m, 'tar_manifest', side_effect=ValueError('corrupt')): self.m.main()
+        self.assertTrue(p.exists()); self.assertFalse((self.dest/'folder.tar.manifest.json').exists())
+
+    def test_special_file_rejected(self):
+        p=self.old(); os.mkfifo(p.parent/'fifo'); os.utime(p.parent,(time.time()-864000,)*2)
+        os.utime(p.parent/'fifo',(time.time()-864000,)*2)
+        self.m.main(); self.assertTrue(p.exists()); self.assertFalse((self.dest/'folder.tar').exists())
+
+    def test_fixture_override_requires_marker(self):
+        self.old(); (self.base/'.archive-disposable-fixture').unlink()
+        self.assertEqual(self.m.main(),1)
+
+if __name__ == '__main__': unittest.main()

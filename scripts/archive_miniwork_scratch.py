@@ -1,31 +1,18 @@
 #!/Library/Frameworks/Python.framework/Versions/3.13/bin/python3.13
-"""Mac Mini keep-clean job (launchd: com.local.archive-miniwork-scratch, twice a day).
+"""Verified scratch archive copies; source removal is deliberately disabled.
 
-J7208 replacement for ~/bin/archive_miniwork_scratch.py (18 Dec rewrite), which removed a folder after
-comparing only the number of entries in its tar. AGENTS.md ("Film folders on the NAS") allows removal only
-after SHA-256 matches on both sides, so this version:
-
-  1. hashes every regular file in the folder (symlinks: their target text),
-  2. writes the tar to the NAS, then reads the SAME tar back off the NAS and hashes each member,
-  3. removes the local folder only when every path, type, link target and SHA-256 matches;
-     any mismatch, unreadable tar or error keeps the folder and logs it. The tar is never deleted
-     (nothing on the NAS is deleted); a failed tar is renamed <name>.tar.FAILED-<time> for a person to look at.
-  4. never touches a folder that holds a film master (a video file with "master" in its name) or one that an
-     open, claimed or blocked job in jobs/queue.json names (by job id prefix or by folder name in its text).
-
-A <name>.tar.sha256 manifest is written next to each verified tar.
-
-Folders archived (one .tar each):
-  - /Volumes/MiniWork/scratch/*   untouched for 3 days (first positional arg overrides)
-  - ~/_desk/J####*                untouched for 7 days (job folders only)
-Loose files at the top of scratch older than the window go in one tar, removed only on the same hash match.
-Then tidies regenerable caches (Homebrew downloads, npm cache).
-
-Options (tests): --dry-run, --root DIR (NAS archive root), --src DIR (only this source, scratch rules),
---queue FILE, --log FILE, --no-tidy. Runs under this Python because macOS only lets it (not zsh) read the
-external SSD and NAS from launchd.
+Existing writers do not share a lock. Neither age nor a final checksum excludes a
+writer between check and unlink. Until writer coordination is independently
+implemented and accepted, this utility never removes sources or tidies caches.
+A verified copy writes complete path/type/link evidence beside the tar. It does
+not write MOVED_TO_NAS.txt because no move has taken place. No installation is
+authorized by this candidate. --src/--root overrides require --fixture-mode and
+are restricted to a disposable TemporaryDirectory identified by a fixture marker.
 """
 import argparse
+import contextlib
+import fcntl
+from pathlib import Path
 import datetime
 import hashlib
 import json
@@ -44,6 +31,7 @@ LIVE = ("open", "claimed", "blocked")
 
 def parse():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--fixture-mode", action="store_true")
     ap.add_argument("days", nargs="?", type=float, default=3)
     ap.add_argument("--root", default="/Volumes/nas-staging/mac-mini-archive")
     ap.add_argument("--src", help="test: archive only this folder's children (scratch rules)")
@@ -85,12 +73,18 @@ def sha_stream(f):
 def live_job_text(queue):
     """(set of live job ids, joined text of live jobs). Unreadable queue -> None: archive nothing."""
     try:
-        q = json.load(open(queue))
+        with open(queue) as handle:
+            q = json.load(handle)
     except Exception as e:
         say(f"cannot read job queue {queue}: {e!r}; archiving nothing")
         return None
     jobs = q.get("jobs", q) if isinstance(q, dict) else q
     jobs = jobs.values() if isinstance(jobs, dict) else jobs
+    if not isinstance(jobs, (list, tuple, type({}.values()))):
+        return None
+    jobs = list(jobs)
+    if any(not isinstance(j, dict) or not isinstance(j.get("status"), str) or not isinstance(j.get("id"), str) for j in jobs):
+        return None
     ids, text = set(), []
     for j in jobs:
         if j.get("status") in LIVE:
@@ -116,8 +110,12 @@ def scan(path, cutoff):
     man, master = {}, None
     if os.lstat(path).st_mtime > cutoff:
         return True, None, None
+    if os.path.islink(path):
+        raise ValueError("symlink candidate")
     man[os.path.relpath(path, base)] = ("dir", None)
-    for dp, dns, fns in os.walk(path):
+    def fail(error):
+        raise error
+    for dp, dns, fns in os.walk(path, onerror=fail):
         for d in list(dns):
             p = os.path.join(dp, d)
             st = os.lstat(p)
@@ -139,11 +137,11 @@ def scan(path, cutoff):
                 man[rel] = ("link", os.readlink(p))
             elif os.path.isfile(p):
                 low = f.lower()
-                if "master" in low and low.endswith(VIDEO_EXT):
+                if low.endswith(VIDEO_EXT):
                     master = rel
                 man[rel] = ("file", None)  # hashed after the guards pass
             else:
-                man[rel] = ("other", None)
+                raise ValueError("unsupported source entry: " + rel)
     return False, master, man
 
 
@@ -159,6 +157,8 @@ def tar_manifest(tar):
     with tarfile.open(tar, "r:") as t:
         for m in t:
             name = m.name.rstrip("/")
+            if name in out or name.startswith("/") or ".." in Path(name).parts:
+                raise ValueError("duplicate or unsafe tar path")
             if m.isdir():
                 out[name] = ("dir", None)
             elif m.issym():
@@ -190,33 +190,78 @@ def compare(want, got):
 
 
 def keep_failed(tar, why):
-    """Never delete on the NAS: set a failed tar aside so it is not mistaken for a good copy."""
-    say(f"FAILED (folder kept): {os.path.basename(tar)}: {why}")
-    if os.path.exists(tar):
-        try:
-            os.rename(tar, f"{tar}.FAILED-{time.strftime('%H%M%S')}")
-        except OSError as e:
-            say(f"  could not rename failed tar: {e!r}")
+    # Never rename an archive: it may predate this run. Failed new copies remain
+    # in place without a verification sidecar and block automatic retries.
+    say(f"FAILED (source kept): {os.path.basename(tar)}: {why}")
 
 
 def write_and_verify(tar, src, members, want):
-    """Create tar of members (relative to src), read it back, compare. Returns list of problems."""
-    if os.path.exists(tar):
-        return [f"{tar} already exists; not overwriting"]
-    r = subprocess.run(["/usr/bin/tar", "-cf", tar, "-C", src, *members], capture_output=True)
-    if r.returncode != 0:
-        return [f"tar exit {r.returncode}: {r.stderr.decode(errors='replace')[:200]}"]
+    """Exclusive creation; never overwrite or rename any existing artifact."""
+    paths = [tar, tar + ".sha256", tar + ".manifest.json"]
+    if any(os.path.lexists(p) for p in paths):
+        return ["archive or sidecar already exists; preserved"]
     try:
+        # x mode closes the check/create race, including dangling symlinks.
+        with open(tar, "xb") as output:
+            result = subprocess.run(["/usr/bin/tar", "-cf", "-", "-C", src, *members],
+                                    stdout=output, stderr=subprocess.PIPE)
+            output.flush()
+            os.fsync(output.fileno())
+        if result.returncode:
+            return [f"tar exit {result.returncode}"]
         got = tar_manifest(tar)
-    except Exception as e:
-        return [f"tar unreadable on read-back: {e!r}"]
-    bad = compare(want, got)
-    if not bad:
-        with open(tar + ".sha256", "w") as f:
-            for rel, (kind, v) in sorted(want.items()):
+        bad = compare(want, got)
+        if bad:
+            return bad
+        with open(tar + ".sha256", "x") as f:
+            for rel, (kind, value) in sorted(want.items()):
                 if kind == "file":
-                    f.write(f"{v}  {rel}\n")
-    return bad
+                    f.write(f"{value}  {rel}\n")
+        with open(tar + ".manifest.json", "x") as f:
+            json.dump({"source_retained": True, "entries": want}, f, indent=2)
+        return []
+    except Exception as e:
+        return [f"archive failed: {type(e).__name__}: {e}"]
+
+
+def destination_identity():
+    root = Path(A.root)
+    if A.fixture_mode:
+        if not A.src:
+            raise ValueError("fixture mode requires --src")
+        parent = Path(A.src).resolve().parent
+        if not (parent / ".archive-disposable-fixture").is_file():
+            raise ValueError("missing disposable fixture marker")
+        if parent not in root.resolve().parents or not parent.name.startswith("archive-fixture-"):
+            raise ValueError("fixture destination must be inside disposable local root")
+        return ("fixture", root.stat().st_dev, root.stat().st_ino)
+    if A.src or root != Path("/Volumes/nas-staging/mac-mini-archive"):
+        raise ValueError("source/root overrides require fixture mode")
+    mount = Path("/Volumes/nas-staging")
+    if mount.is_symlink() or root.is_symlink() or not os.path.ismount(mount):
+        raise ValueError("expected NAS staging share is not mounted")
+    # Require a network filesystem at the exact expected mount, not a local disk.
+    entries = subprocess.check_output(["/sbin/mount"], text=True).splitlines()
+    matching = [line for line in entries if " on /Volumes/nas-staging (" in line]
+    if len(matching) != 1 or not any(k in matching[0] for k in ("smbfs", "nfs")):
+        raise ValueError("expected network mount missing")
+    st = mount.stat()
+    return (st.st_dev, st.st_ino, matching[0])
+
+
+@contextlib.contextmanager
+def archive_lock():
+    # One global lock, independent of source selection. Cooperating archivers
+    # serialize here. Uncoordinated writers are why sources are NEVER deleted.
+    path = (Path(A.src).resolve().parent / ".archive.lock" if A.fixture_mode
+            else Path.home() / "_desk/locks/archive-miniwork-scratch.lock")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "a") as handle:
+        fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        try:
+            yield
+        finally:
+            fcntl.flock(handle, fcntl.LOCK_UN)
 
 
 def archive(src, days, label, pattern, loose_files, live):
@@ -230,15 +275,26 @@ def archive(src, days, label, pattern, loose_files, live):
         return
     if not A.dry_run:
         os.makedirs(dest, exist_ok=True)
-    moved = skipped = failed = guarded = 0
+    copied = skipped = failed = guarded = 0
     loose = []
+    initial_mount = destination_identity()
     for name in names:
         if pattern and not pattern.match(name):
             continue
         p = os.path.join(src, name)
         if os.path.islink(p):
             continue
+        live = live_job_text(A.queue)
+        if live is None:
+            say("queue unavailable; stop")
+            return
+        if named_by_live_job(name, live):
+            guarded += 1
+            continue
         if os.path.isfile(p):
+            if name.lower().endswith(VIDEO_EXT):
+                guarded += 1
+                continue
             if loose_files and os.lstat(p).st_mtime < cutoff and not name.startswith("._"):
                 loose.append(name)
             continue
@@ -247,7 +303,11 @@ def archive(src, days, label, pattern, loose_files, live):
             guarded += 1
             say(f"  kept {name}: {why}")
             continue
-        recent, master, man = scan(p, cutoff)
+        try:
+            recent, master, man = scan(p, cutoff)
+        except (OSError, ValueError) as e:
+            say(f"source scan failed; kept {name}: {type(e).__name__}")
+            continue
         if recent:
             skipped += 1
             continue
@@ -257,7 +317,7 @@ def archive(src, days, label, pattern, loose_files, live):
             continue
         if A.dry_run:
             say(f"  would archive {name} ({len(man)} entries)")
-            moved += 1
+            copied += 1
             continue
         try:
             hash_manifest(src, man)
@@ -266,15 +326,18 @@ def archive(src, days, label, pattern, loose_files, live):
             say(f"FAILED (folder kept): {name}: cannot hash source: {e!r}")
             continue
         tar = os.path.join(dest, name + ".tar")
+        if destination_identity() != initial_mount:
+            raise ValueError("NAS mount identity changed")
         bad = write_and_verify(tar, src, [name], man)
         if bad:
             failed += 1
             keep_failed(tar, "; ".join(bad[:5]) + (f" (+{len(bad) - 5} more)" if len(bad) > 5 else ""))
         else:
-            shutil.rmtree(p)
-            moved += 1
-        if (moved + failed) % 250 == 0 and moved + failed:
-            say(f"  progress moved={moved} failed={failed} {time.strftime('%H:%M')}")
+            # No deletion without a shared writer exclusion protocol.
+            say(f"verified copy; source retained: {name}")
+            copied += 1
+        if (copied + failed) % 250 == 0 and copied + failed:
+            say(f"  progress copied={copied} failed={failed} {time.strftime('%H:%M')}")
     if loose:
         want = {}
         try:
@@ -287,25 +350,14 @@ def archive(src, days, label, pattern, loose_files, live):
             say(f"  would archive {len(loose)} loose files")
         elif want:
             t = os.path.join(dest, f"_loose-files-{time.strftime('%H%M%S')}.tar")
+            if destination_identity() != initial_mount:
+                raise ValueError("NAS mount identity changed")
             bad = write_and_verify(t, src, loose, want)
             if bad:
                 keep_failed(t, "; ".join(bad[:5]))
             else:
-                for f in loose:
-                    os.remove(os.path.join(src, f))
-                say(f"archived {len(loose)} loose files")
-    say(f"=== {time.ctime()} {label}: done moved={moved} skipped={skipped} guarded={guarded} failed={failed}")
-
-
-def tidy_caches():
-    """Remove regenerable caches only."""
-    env = dict(os.environ, PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin")
-    for cmd in (["brew", "cleanup", "-s", "--prune=7"], ["npm", "cache", "clean", "--force"]):
-        try:
-            subprocess.run(cmd, env=env, capture_output=True, timeout=600)
-        except Exception as e:
-            say(f"  {cmd[0]} tidy skipped: {e!r}")
-    say("  tidied Homebrew and npm caches")
+                say(f"verified {len(loose)} loose files; all sources retained")
+    say(f"=== {time.ctime()} {label}: done copied={copied} skipped={skipped} guarded={guarded} failed={failed}")
 
 
 def main():
@@ -319,18 +371,15 @@ def main():
             ("/Volumes/MiniWork/scratch", A.days, "miniwork-scratch", None, True),
             (os.path.expanduser("~/_desk"), 7, "desk-jobs", re.compile(r"^[Jj]\d+"), False),
         ]
-    if not A.dry_run and not os.access(A.root, os.W_OK):
-        say(f"=== {time.ctime()} NAS staging not writable, skipping archive")
-    else:
-        for job in jobs:
-            archive(*job, live)
-    if not (A.dry_run or A.src or A.no_tidy):
-        tidy_caches()
-        for vol in ("/Volumes/MiniWork", "/"):
-            try:
-                say(f"    free on {vol}: {shutil.disk_usage(vol).free / 2**30:.0f} GB")
-            except OSError:
-                pass
+    try:
+        destination_identity()
+        with archive_lock():
+            for job in jobs:
+                archive(*job, live)
+    except (OSError, ValueError, subprocess.SubprocessError) as e:
+        say(f"archive admission failed; all sources retained: {type(e).__name__}")
+        return 1
+
     return 0
 
 
