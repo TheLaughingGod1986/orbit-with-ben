@@ -293696,19 +293696,29 @@
           "at": "2026-12-27T15:19Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T15:22Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check existing footage and deliver an exact replacement picture plan",
+      "remaining_action": "Inspect locked script, VO timings, v06b/v07 bindings, and J7179/J7189 records",
       "due": "2026-12-28T18:00:00Z",
       "kind": "review",
       "plain": "Plans replacement pictures for three failed surgery-film scenes without spending credits",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-27T15:19Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-27T15:22Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read locked lines and v06b/v07 state",
+          "Verify J7243 NAS evidence and hashes",
+          "Audit approved moving assets (bounded)",
+          "Design replacement scope and check facts",
+          "Open HOS PR and post report"
+        ]
       }
     },
     {
