@@ -291970,9 +291970,14 @@
           "at": "2026-12-27T09:03Z",
           "by": "macbook-2",
           "what": "step 1 of 2 done"
+        },
+        {
+          "at": "2026-12-27T09:04Z",
+          "by": "macbook-2",
+          "what": "step 2 of 2 done: Start time passed; J7086 set to auto-release at 2026-12-27T09:06:00Z (commit f773b5c816)"
         }
       ],
-      "remaining_action": "Record verified pure-date auto-release hold on J7086 and finish J7224",
+      "remaining_action": "Finish J7224",
       "kind": "review",
       "recheck_of": "J7086",
       "due": "2026-12-27T10:00:12+00:00",
@@ -291986,14 +291991,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 2,
-        "at": "2026-12-27T09:03Z",
+        "at": "2026-12-27T09:04Z",
         "by": "macbook-2",
         "plan": [
           "Verify J7086 start time and approvals",
           "Record verified auto-release wait and close J7224"
-        ]
+        ],
+        "note": "Start time passed; J7086 set to auto-release at 2026-12-27T09:06:00Z (commit f773b5c816)"
       }
     }
   ],
