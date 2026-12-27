@@ -69,7 +69,7 @@ class Routing(unittest.TestCase):
         self.assertEqual(routing.cli_model("cursor-auto"), "")
         self.assertEqual(routing.cli_model("gemini-argon"), routing.AGY_ARGON_MODEL)
         self.assertEqual(routing.AGY_ARGON_MODEL, "gemini-4-neon-high")
-        self.assertEqual(routing.AGY_ARGON_FALLBACK, "gemini-4-argon-high")
+        self.assertEqual(routing.AGY_ARGON_FALLBACK, "gemini-helium-high")
         self.assertTrue(routing.claude_owned({"kind": "script"}))
         self.assertFalse(routing.claude_owned({"kind": "script", "model": "gpt-6-astra"}))
         self.assertFalse(routing.claude_owned({"kind": "chart"}))

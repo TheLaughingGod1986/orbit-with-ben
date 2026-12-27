@@ -26,6 +26,8 @@ An ordinary worker never makes a protected call (PROTECTED); the elected acting 
 from __future__ import annotations
 
 import os
+import datetime as dt
+import re
 import shutil
 import sys
 
@@ -40,7 +42,7 @@ MODELS = {
     "cursor-grok-4-7": "Grok 4.7 inside the Cursor agent CLI (`agent --model grok-4.7`; Ben, 15 Oct 2026: plenty of "
                        "usage left). Cursor's own default for code, assembly and Studio work",
     "gemini-argon": "Gemini hard lane via Antigravity `agy` (routing key `gemini-argon`; switched 20 Nov 2026 in J3218 "
-                    "to Gemini 4 Neon High `gemini-4-neon-high` with `gemini-4-argon-high` as documented fallback): "
+                    "to Gemini 4 Neon High `gemini-4-neon-high` with `gemini-helium-high` as documented fallback): "
                     "Gemini's lane for reasoning, review, QA, listings and claim checks",
     "cursor-claude-opus-5-5": "Claude Opus 5.5 inside the Cursor agent CLI on the Mini (`agent --model claude-opus-5-5`); "
                               "Claude's first fallback when Claude Code is out of usage",
@@ -82,18 +84,42 @@ CURSOR_CLAUDE_MODEL = os.environ.get("CURSOR_CLAUDE_MODEL", "claude-opus-5-5")
 # fails on an unknown model flags that model and the job walks on, so a wrong id never stops the queue.
 # Read on the Mini 15 Oct 2026 (J0270, 05_Analytics/ai_spend/MODELS_2026-10-15.md): `agent` takes the bare "grok-4.7"
 # (its list shows only grok-4.7-low…xhigh, but the bare id ran); `agy` has no "gemini-argon" (it exits "not recognized")
-# and lists gemini-4-argon-low/-medium/-high, so the hard lanes take High.
+# Argon has since been removed; Neon High remains the hard-lane default (J7184).
 # Updated 20 Nov 2026 (J3218, 05_Analytics/ai_spend/MODELS_2026-11-20.md): Gemini 4 Neon (High) passed reply,
 # audio_input (0.99-1.00) and moving_video_input (3/3, left_to_right + right_to_left) on agy 1.5.13. Routing key stays
 # "gemini-argon" so CHAINS and tests don't change. Documented fallback if Neon errors or hits quota: set
-# AGY_ARGON_MODEL=gemini-4-argon-high (AGY_ARGON_FALLBACK).
+# AGY_ARGON_MODEL=gemini-helium-high (AGY_ARGON_FALLBACK).
 # 21 Nov 2026 (Ben, in chat: "Sure" to Neon on every Gemini lane): `gemini-agy` (charts, thumbnails, assembly and the facts
-# first lane) runs the same model as `gemini-argon` instead of agy's default, so every Gemini run is Neon High.
+# first lane) uses Neon High too; J7184 adds a bounded routine-only Helium trial below.
 CURSOR_GROK_MODEL = os.environ.get("CURSOR_GROK_MODEL", "grok-4.7")
-AGY_ARGON_FALLBACK = "gemini-4-argon-high"
+AGY_ARGON_FALLBACK = "gemini-helium-high"
 AGY_ARGON_MODEL = os.environ.get("AGY_ARGON_MODEL", "gemini-4-neon-high")
 CLI_MODEL = {"cursor-auto": "", "cursor-claude-opus-5-5": CURSOR_CLAUDE_MODEL, "cursor-grok-4-7": CURSOR_GROK_MODEL,
              "gemini-agy": AGY_ARGON_MODEL, "gemini-argon": AGY_ARGON_MODEL, "mini-claude-opus-5-5": ""}
+
+# J7184: one switch, automatically ends after 10 January (UTC).
+HELIUM_TRIAL_ENABLED = True
+HELIUM_TRIAL_END = dt.date(2027, 1, 10)
+MODELS["gemini-helium-high"] = "Helium High: bounded routine read-only trial"
+RUNS_ON["gemini-helium-high"] = "gemini"
+CLI_MODEL["gemini-helium-high"] = "gemini-helium-high"
+
+
+def routine_helium_job(job: dict, today=None) -> bool:
+    """Only structured condition checks or explicitly read-only records; fail closed."""
+    if not HELIUM_TRIAL_ENABLED or (today or dt.datetime.now(dt.timezone.utc).date()) > HELIUM_TRIAL_END:
+        return False
+    title = str(job.get("title") or "")
+    body = str(job.get("body") or "").replace("This is a verification task, not permission to upload, spend or change a schedule.", "")
+    text = body + " " + " ".join(str(job.get(k) or "") for k in ("title", "remaining_action", "required_capabilities"))
+    if re.search(r"audio_input|moving_video_input|voice|listen|spoken|film|YouTube|Studio|upload|publish|schedule", text, re.I):
+        return False
+    # Condition verifiers are generated as review jobs; this is the sole review exception.
+    condition = bool(re.match(r"Verify condition for J\d+$", title, re.I)) and bool(job.get("recheck_of"))
+    records = job.get("kind") in {"assembly", "review"} and (bool(re.search(r"read.only records", title, re.I))
+        or (bool(re.search(r"records.only", title, re.I)) and bool(re.search(r"read.only", body, re.I))))
+    return (condition and job.get("kind") == "review") or records
+
 
 # Claude's first fallback when Claude Code is out of usage or rate-limited (Ben, 11 Oct 2026 23:40).
 CLAUDE_FALLBACK = ("cursor", "cursor-claude-opus-5-5")
@@ -343,7 +369,11 @@ def model_for(job: dict, agent: str) -> str:
     """The model `agent` should run for this job: the job's own `model` if it names one this agent runs, else the
     table's model for this agent in the job's kind (primary, then fallbacks in order), else "" (the agent's default).
     A Claude job handed to Cursor gets cursor-claude-opus-5-5, so Cursor runs it on the Claude model, not Auto."""
+    if agent == "gemini" and routine_helium_job(job) and lane_ok(agent, "gemini-helium-high"):
+        return "gemini-helium-high"
     m = job.get("model") or ""
+    if m == "gemini-helium-high" and not routine_helium_job(job):
+        m = ""
     if m and RUNS_ON.get(m) == agent and lane_ok(agent, m):
         return m
     for a, lm in job_chain(job):
