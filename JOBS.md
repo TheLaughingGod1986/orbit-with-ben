@@ -105,13 +105,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7141 | macbook | open (after J7140) | – | – | 025 edit · qa · WW2 025 Hawker Typhoon: independent check and film score of the first cut |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
-| J7185 | cloud | blocked | codex | – | 011 picture · chief · HOS 011: Chief rules on F01-F03, four new pictures in Flow |  |
+| J7185 | cloud | open | – | – | 011 picture · chief · HOS 011: Chief rules on F01-F03, four new pictures in Flow |  |
 | J7204 | mini | blocked | claudecode | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: silent cut_v03 with the opening and recap fixes |  |
 | J7205 | mini | blocked | claudecode | – | 137 edit · for claudecode · assembly · HOS 137 Accidental Inventions: silent cut_v02 with the opening fixes |  |
 | J7208 | mini | blocked | codex | – | for codex · assembly · Mini: archive_miniwork_scratch must check hashes before it removes a folder |  |
 | J7209 | mini | blocked | claudecode | – | assembly · J7208 follow-up: repair scratch archiver and establish provenance |  |
 | J7212 | cloud | blocked | codex | – | for claude · chief · J7209 non-producer Chief disposition after independent review |  |
 | J7214 | mini | blocked | gemini | – | 137 edit · for gemini · qa · HOS 137 independent cut_v02 audiovisual review and film score |  |
+| J7224 | mini | open | – | – | review · Verify condition for J7086 |  |
 
 Recently finished:
 

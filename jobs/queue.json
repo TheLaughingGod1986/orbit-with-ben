@@ -1,5 +1,5 @@
 {
-  "next_id": 7224,
+  "next_id": 7225,
   "jobs": [
     {
       "id": "J0886",
@@ -280597,6 +280597,11 @@
           "at": "2026-12-26T09:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-27T09:00:00Z"
+        },
+        {
+          "at": "2026-12-27T09:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J7224"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
@@ -280613,7 +280618,8 @@
       "hold": {
         "type": "date",
         "condition": "start time 09:00 London (GMT) on 27 Dec 2026",
-        "check_at": "2026-12-27T09:00:00Z"
+        "check_at": "2026-12-27T10:00:12+00:00",
+        "recheck_task": "J7224"
       }
     },
     {
@@ -288447,13 +288453,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-27T00:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T00:44Z",
-      "result": "Waiting for: Job brief requires a daytime sweep decision, not a nighttime decision. Claimed at 00:51 UTC; defer to daytime.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-27T00:44Z",
@@ -288479,33 +288485,20 @@
           "at": "2026-12-27T00:51Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-27T09:00:00Z"
+        },
+        {
+          "at": "2026-12-27T09:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-27T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Review the proposed new pictures during the daytime Chief sweep",
       "due": "2026-12-27T18:00:00Z",
       "kind": "chief",
       "plain": "Deciding whether four scenes in the anesthesia film get redrawn so the characters match",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-27T00:51Z",
-        "by": "codex",
-        "plan": [
-          "Review repair evidence",
-          "Decide bounded generation",
-          "Record decision and next work"
-        ],
-        "note": "Claimed at 00:51 UTC; brief explicitly prohibits a nighttime decision. No generation authorised."
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "Job brief requires a daytime sweep decision, not a nighttime decision. Claimed at 00:51 UTC; defer to daytime.",
-        "check_at": "2026-12-27T09:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J7186",
@@ -291893,6 +291886,37 @@
         "WW2:014"
       ],
       "done_ref": "41941e2720c97fa1a12d4176eb0cccea9514764d"
+    },
+    {
+      "id": "J7224",
+      "title": "Verify condition for J7086",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7086: start time 09:00 London (GMT) on 27 Dec 2026. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7086 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-27T09:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T09:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Reply to new viewer comments on Orbit With Ben (daily)",
+      "kind": "review",
+      "recheck_of": "J7086",
+      "due": "2026-12-27T10:00:12+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
