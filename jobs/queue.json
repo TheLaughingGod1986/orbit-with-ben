@@ -290208,24 +290208,30 @@
           "at": "2026-12-27T05:00Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-27T05:05Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Author not established: no Codex or Claude Code session from 18 Dec mentions writing ~/bin/archive_miniwork_scratch.py, no repo commit has it; live file left untouched"
         }
       ],
-      "remaining_action": "Finding who wrote the scratch archiver",
+      "remaining_action": "Writing the hash-checking archiver under scripts/",
       "due": "2026-12-29T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Making the Mini's own tidy-up check every file before it removes anything",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-27T05:00Z",
+        "at": "2026-12-27T05:05Z",
         "by": "claudecode",
         "plan": [
           "Find author",
           "Rewrite with hash check",
           "Test on made-up folder",
           "PR parked for Chief"
-        ]
+        ],
+        "note": "Author not established: no Codex or Claude Code session from 18 Dec mentions writing ~/bin/archive_miniwork_scratch.py, "
       }
     }
   ],
