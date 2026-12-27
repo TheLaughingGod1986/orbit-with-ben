@@ -1,5 +1,5 @@
 {
-  "next_id": 7190,
+  "next_id": 7191,
   "jobs": [
     {
       "id": "J0886",
@@ -287703,6 +287703,11 @@
           "at": "2026-12-27T01:17Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-27T12:00:00Z"
+        },
+        {
+          "at": "2026-12-27T01:18Z",
+          "by": "relay",
+          "what": "condition verification queued: J7190"
         }
       ],
       "remaining_action": "Await J7189 evidence audit and J7185 daytime scope, then complete repairs for independent J5669 review",
@@ -287738,7 +287743,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling: v07 F04-F07 remain candidates, not accepted. Complete J7189 exact-head publication audit and independent motion findings; J7185 retains the existing daytime F01-F03 scope decision. Resume producer only after that scope permits repair; full set returns to J5669. J4643/J4644 remain held.",
-        "check_at": "2026-12-27T12:00:00Z"
+        "check_at": "2026-12-27T02:18:02+00:00",
+        "recheck_task": "J7190"
       }
     },
     {
@@ -288537,6 +288543,38 @@
       "remaining_action": "HOS 011: audit v07 publication and route independent motion check",
       "kind": "chief",
       "plain": "Check the repaired monument and caption evidence before accepting it"
+    },
+    {
+      "id": "J7190",
+      "title": "Verify condition for J7177",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7177: Chief ruling: v07 F04-F07 remain candidates, not accepted. Complete J7189 exact-head publication audit and independent motion findings; J7185 retains the existing daytime F01-F03 scope decision. Resume producer only after that scope permits repair; full set returns to J5669. J4643/J4644 remain held.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7177 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-27T01:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T01:18Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J7189 evidence audit and J7185 daytime scope, then complete repairs for independent J5669 review",
+      "kind": "review",
+      "recheck_of": "J7177",
+      "mini_only": true,
+      "due": "2026-12-27T02:18:02+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
