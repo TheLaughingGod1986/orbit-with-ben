@@ -117,7 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7187 | mini | blocked | codex | – | assembly · J7184: enforce routine-only Helium scope before merge |  |
 | J7189 | mini | blocked | codex | – | 011 picture · chief · HOS 011: audit v07 publication and route independent motion check | J7177 |
 | J7193 | mini | claimed | claudecode | 2026-12-27T03:38Z | for claudecode · assembly · Correct the stale archive prerequisite report before publication | https://github.com/TheLaughingGod1986/history-of-science/pull/1354 |
-| J7194 | mini | open | – | – | for gemini · review · `gemini-argon` · J7187: independent review of corrected Helium routing |  |
+| J7194 | mini | claimed | gemini | 2026-12-27T03:41Z | for gemini · review · `gemini-argon` · J7187: independent review of corrected Helium routing |  |
 
 Recently finished:
 
