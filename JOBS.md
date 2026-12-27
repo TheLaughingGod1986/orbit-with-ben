@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7219 | mini | blocked | codex | – | studio · Verify Dambusters dated source metric denominators for J7216 |  |
 | J7220 | mini | claimed | gemini | 2026-12-27T08:08Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J7221 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7219 via Claude Code after privacy review (94eebfc774) |  |
-| J7223 | any | open | – | – | chief · Review combined Dambusters analytics and verification PRs |  |
+| J7223 | any | claimed | codex | 2026-12-27T09:25Z | chief · Review combined Dambusters analytics and verification PRs |  |
 
 Recently finished:
 
