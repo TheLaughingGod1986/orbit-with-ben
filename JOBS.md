@@ -19,7 +19,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3692 | any | blocked | gemini | – | review · AI spend: Google AI Ultra 20x vs Ultra 5x re-review before 12 Jan 2027 renewal, for Ben |  |
 | J3823 | mini | blocked | – | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
 | J3962 | mini | blocked | – | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
-| J4000 | mini | claimed | gemini | 2026-12-27T22:10Z | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4155 | mini | blocked | – | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4643 | mini | open (after J5669) | – | – | 011 picture · qa · HOS 011 / J4636: Review all anesthesia scenes before the final edit | J4636 |
