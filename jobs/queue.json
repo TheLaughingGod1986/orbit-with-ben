@@ -293959,13 +293959,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-27T20:38Z",
-      "eta": "2026-12-27T22:38Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T14:46Z",
-      "result": "",
+      "result": "Final scope done, 0 credits, no money. P1:06 push ea1e69dc (237 f), P5:05b v02 push d16e3016 (152 f). P5:05a: both free new-scene stills (t2 84447221, t3 7ee9b4ea) got Gemini FIX on still + Omni prompt (r7, r8), so no Omni Create, no retry; fallback push from kept still 693f99fc = f443b1ec, 180 f = 6.000 s. BINDING_MANIFEST_v02 binds all three rows on plan v06b (unchanged). Evidence + joins sheet: HOS PR #1369 (ready, commit 42933b0b; jpg sheets on NAS J7243_stillpush_v01/evidence_sheets). Merge is Chief's. Not a picture PASS; J7230 -> J7231 -> J5669 next.",
       "history": [
         {
           "at": "2026-12-27T14:46Z",
@@ -294061,6 +294061,11 @@
           "at": "2026-12-27T20:50Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: P5:05a: stills t2/t3 Gemini FIX (r7/r8), no Omni Create (0/24 cr), fallback push f443b1ec 180 f; v02 bindings for all 3 rows on PR #1369 (42933b0b)"
+        },
+        {
+          "at": "2026-12-27T20:50Z",
+          "by": "claudecode",
+          "what": "done: Final scope done, 0 credits, no money. P1:06 push ea1e69dc (237 f), P5:05b v02 push d16e3016 (152 f). P5:05a: both free new-scene stills (t2 84447221, t3 7ee9b4ea) got Gemini FIX on still + Omni prompt (r7, r8), so no Omni Create, no retry; fallback push from kept still 693f99fc = f443b1ec, 180 f = 6.000 s. BINDING_MANIFEST_v02 binds all three rows on plan v06b (unchanged). Evidence + joins sheet: HOS PR #1369 (ready, commit 42933b0b; jpg sheets on NAS J7243_stillpush_v01/evidence_sheets). Merge is Chief's. Not a picture PASS; J7230 -> J7231 -> J5669 next."
         }
       ],
       "remaining_action": "Chief: merge HOS PR #1369; then J7230",
