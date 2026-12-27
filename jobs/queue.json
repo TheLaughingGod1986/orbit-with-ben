@@ -293185,21 +293185,33 @@
           "at": "2026-12-27T11:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T11:03Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Independently inspect the spare thumbnail and record keep or fix",
+      "remaining_action": "Inspecting WW2 PR 695 diff, J7235 history, and cleared picture pool",
       "due": "2026-12-28T20:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks whether the Ghost Army spare thumbnail is suitable to keep ready",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T11:02Z",
+        "of": 4,
+        "at": "2026-12-27T11:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 695 and J7235",
+          "Verify NAS files and hashes",
+          "Review thumbnails and provenance",
+          "Write and push independent review"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     }
   ],
   "focus": [
