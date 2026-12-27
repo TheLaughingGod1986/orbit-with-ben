@@ -292473,10 +292473,10 @@
       "stage": "",
       "after": "J7239",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-27T10:51Z",
+      "eta": "2026-12-27T11:21Z",
       "created_by": "claude",
       "created_at": "2026-12-27T09:46Z",
       "result": "",
@@ -292490,12 +292490,25 @@
           "at": "2026-12-27T10:42Z",
           "by": "codex",
           "what": "Dependency corrected from held parent J7209 to focused repair J7239; original holds preserved"
+        },
+        {
+          "at": "2026-12-27T10:51Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Test the six ruled points on made-up folders and say KEEP or FIX",
       "for": "gemini",
       "kind": "review",
-      "plain": "Independent check of the simpler Mini tidy-up script"
+      "plain": "Independent check of the simpler Mini tidy-up script",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-27T10:51Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7230",
