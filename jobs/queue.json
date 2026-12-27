@@ -292316,13 +292316,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-27T09:41Z",
-      "eta": "2026-12-27T11:41Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-27T09:41Z",
-      "result": "",
+      "result": "parked for Chief: condition MET at 09:43Z - Claude is up and elected Chief (chief_relay status; claude-heartbeat 592221d8 09:41:40Z 'Chief sweep') and did not produce PR #2333 (still OPEN 88b55fef; J7211 FIX advisory PR #2336 OPEN 42ccb933). Recheck recorded on J7212 (last_recheck J7228). Chief run: python3 scripts/jobs.py reopen J7212 --agent claude --reason 'J7228: non-producer Chief Claude elected and available' --git, then rule KEEP/FIX on #2333. J7208/J7209 holds and installation prohibition untouched.",
       "history": [
         {
           "at": "2026-12-27T09:41Z",
@@ -292343,6 +292343,11 @@
           "at": "2026-12-27T09:42Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-27T09:42Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: condition MET at 09:43Z - Claude is up and elected Chief (chief_relay status; claude-heartbeat 592221d8 09:41:40Z 'Chief sweep') and did not produce PR #2333 (still OPEN 88b55fef; J7211 FIX advisory PR #2336 OPEN 42ccb933). Recheck recorded on J7212 (last_recheck J7228). Chief run: python3 scripts/jobs.py reopen J7212 --agent claude --reason 'J7228: non-producer Chief Claude elected and available' --git, then rule KEEP/FIX on #2333. J7208/J7209 holds and installation prohibition untouched."
         }
       ],
       "remaining_action": "Checking whether a non-producer Chief can now decide PR #2333",
