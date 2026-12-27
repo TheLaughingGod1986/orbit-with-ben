@@ -289393,6 +289393,11 @@
           "at": "2026-12-27T02:23Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T02:23Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: Claimed and read scope plus J5989 Chief decision. No implementation or NAS access performed. Full controller and failure suite exceed this bounded run; releasing at clean pre-implementation point."
         }
       ],
       "remaining_action": "Build and test the guarded archive controller using local synthetic fixtures",
@@ -289402,14 +289407,15 @@
       "progress": {
         "step": 0,
         "of": 4,
-        "at": "2026-12-27T02:20Z",
+        "at": "2026-12-27T02:23Z",
         "by": "codex",
         "plan": [
-          "Read accepted contract",
-          "Build fixture-only controller",
-          "Test failure and stop paths",
+          "Read accepted kernel and review evidence",
+          "Build synthetic controller and durable receipts",
+          "Test failure and deadline cases",
           "Commit evidence for independent review"
-        ]
+        ],
+        "note": "Claimed and read scope plus J5989 Chief decision. No implementation or NAS access performed. Full controller and failure"
       }
     },
     {
