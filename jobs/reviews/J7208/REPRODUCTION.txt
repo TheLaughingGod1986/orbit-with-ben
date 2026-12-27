@@ -1,0 +1,15 @@
+=== Sun Dec 27 05:11:48 2026 test-src: start (older than 3 days)
+=== Sun Dec 27 05:11:48 2026 test-src: done moved=1 skipped=0 guarded=0 failed=0
+REPRODUCED source-change: True
+=== Sun Dec 27 05:11:48 2026 test-src: start (older than 3 days)
+=== Sun Dec 27 05:11:48 2026 test-src: done moved=1 skipped=0 guarded=0 failed=0
+REPRODUCED new-job: True
+=== Sun Dec 27 05:11:48 2026 test-src: start (older than 3 days)
+archived 2 loose files
+=== Sun Dec 27 05:11:48 2026 test-src: done moved=0 skipped=0 guarded=0 failed=0
+REPRODUCED loose-guards: True
+=== Sun Dec 27 05:11:49 2026 test-src: start (older than 3 days)
+FAILED (folder kept): old-folder.tar: /Volumes/MiniWork/scratch/j7208-review-m1yik4ve/existing-tar/archive/test-src/2026-12-27/old-folder.tar already exists; not overwriting
+=== Sun Dec 27 05:11:49 2026 test-src: done moved=0 skipped=0 guarded=0 failed=1
+REPRODUCED existing-tar: True
+All four review findings reproduced using disposable fixtures only.
