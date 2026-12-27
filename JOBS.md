@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7231 | mini | open (after J7230) | – | – | 011 picture · for gemini · qa · HOS 011: independent motion check of the four new F01-F03 clips and P4:07a |  |
 | J7233 | mini | open | – | – | 012 thumbs · for gemini · studio · WW2 012 Liberty Ships: early-evening read, and thumbnail test only if still quiet |  |
 | J7243 | mini | blocked | claudecode | – | 011 picture · for claudecode · video · HOS 011: bounded repair of P1:06, P5:05a and P5:05b (J7225 ruling) |  |
-| J7251 | mini | open | – | – | review · Verify condition for J6384 |  |
+| J7251 | mini | claimed | claudecode | 2026-12-27T21:01Z | review · Verify condition for J6384 |  |
 
 Recently finished:
 
