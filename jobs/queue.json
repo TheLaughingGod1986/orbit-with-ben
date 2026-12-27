@@ -224115,9 +224115,14 @@
           "at": "2026-12-27T19:24Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-27T19:25Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Data API + Analytics API + maxres verified: T2 ETag 1797723098 (PSNR 41.13 dB), title/desc/tags/captions byte-identical to J6459, Data API views=2, Analytics API settled through 2026-12-24"
         }
       ],
-      "remaining_action": "Inspecting live listing, Data/Analytics API credentials, and FOH Studio CDP 9222",
+      "remaining_action": "Checking FOH Studio CDP 9222 live listing, no T&C, and 20-26 Dec PT settlement & metrics",
       "due": "2026-12-28T19:00:00Z",
       "kind": "studio",
       "plain": "Reads Torpedoes impressions and CTR by source for 7 days after the T2 thumbnail swap against the 7 days before",
@@ -224125,16 +224130,17 @@
         "WW2:004"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-27T19:24Z",
+        "at": "2026-12-27T19:25Z",
         "by": "gemini",
         "plan": [
           "Verify live listing & no T&C",
           "Check Studio settlement & read 20-26 Dec PT metrics",
           "Pull Analytics API & compare vs 12-18 Dec PT",
           "Write report, update status.json PR, post thread summary"
-        ]
+        ],
+        "note": "Data API + Analytics API + maxres verified: T2 ETag 1797723098 (PSNR 41.13 dB), title/desc/tags/captions byte-identical "
       }
     },
     {
