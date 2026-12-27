@@ -288284,9 +288284,14 @@
           "at": "2026-12-27T01:00Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-28T01:00:00Z"
+        },
+        {
+          "at": "2026-12-27T01:40Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T12:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for J7187 to fix trial eligibility, then Chief re-review of PR 2330",
+      "remaining_action": "Await J7194 independent review and J7187 Chief acceptance before merge and trial readouts",
       "due": "2027-01-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Trying Google's faster model on simple jobs, and fixing the backup that Google removed",
@@ -288303,8 +288308,8 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Chief FIX on PR 2330 f55fb8d6f1: predicate admits live retitle/privacy changes and script-source checks. J7187 must correct scope and add regression tests; Chief must review updated evidence before merge.",
-        "check_at": "2026-12-28T01:00:00Z"
+        "condition": "Chief review of correction acbdce7dee: 23 focused tests pass; no merge yet because Codex produced the correction. J7194 independent Gemini review is queued immediately, due 27 Dec 12:00 UTC. J7187 must receive independent evidence and an elected-Chief acceptance; preserve the original scope and all approval gates. After merge arrange 10 Jan interim and 12 Jan mature 48-hour trial reads.",
+        "check_at": "2026-12-27T12:00:00Z"
       }
     },
     {
