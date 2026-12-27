@@ -273269,6 +273269,11 @@
           "at": "2026-12-27T19:48Z",
           "by": "relay",
           "what": "condition verification queued: J7256"
+        },
+        {
+          "at": "2026-12-27T20:17Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T06:00:00Z"
         }
       ],
       "remaining_action": "Render cut_v02 with J6994 bed (assemble_v01_j6995.py --tag v02 --music <bed> --reuse-segs), music_gate + gates, close for independent review",
@@ -273295,9 +273300,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "cut_v02 needs the HOS 137 music bed from J6994 (blocked; ElevenLabs allowance resets 30 Dec 01:01Z). cut_v01 silent bed done, all gates PASS, HOS PR #1327.",
-        "check_at": "2026-12-27T20:48:42+00:00",
-        "recheck_task": "J7256"
+        "condition": "NOT MET (J7256 check 27 Dec 20:18Z): music bed job J6994 is still blocked on a date hold (ElevenLabs allowance renews ~01:01Z 30 Dec; J6994 auto-releases 30 Dec 01:30Z). No HOS 137 bed exists yet. When J6994 is done, lay its bed on cut_v03 (sha256 6d6997a8, 596.18 s) per Chief 27 Dec 19:44Z, picture unchanged, then music_gate.",
+        "check_at": "2026-12-30T06:00:00Z",
+        "last_recheck": "J7256",
+        "checked_at": "2026-12-27T20:17:08+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
