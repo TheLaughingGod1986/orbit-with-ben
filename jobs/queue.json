@@ -290049,9 +290049,14 @@
           "at": "2026-12-27T06:30Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS 136 silent cut_v03 built (HOS PR #1362, report 07_Edit-Project/CUT_v03_J7204_REPORT.md). Opening answer + recap removed on silent edges ('Yet' kept, no silence), 571.015 s, picture changes every <=3.93 s to 31 s, labels + WHO cards retimed. picture_qa/polish_gate 0/148 with reviewed-OK list, sfx level PASS, -19.3 LUFS. NAS cut_v03 beside v02 with SHA256SUMS. Proposed score 9-10/10 no zero (payoff call for the independent reviewer: the cut sky/cooling plant). Needs independent review + merge."
+        },
+        {
+          "at": "2026-12-27T06:37Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T10:00:00Z"
         }
       ],
-      "remaining_action": "Chief review of cut_v03 (HOS PR #1362)",
+      "remaining_action": "Review the changed-cut sound and motion evidence from J7215, then decide on the silent cut",
       "due": "2026-12-30T20:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -290074,7 +290079,12 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 27 Dec: HOLD, no merge or film PASS. Await J7215 technical audiovisual evidence on exact cut_v03 83f93a2c, including both sound joins, changed overlays and six raw QA hits; then elected Chief adjudicates. Missing NAS cut list restored and all ten manifest entries now hash-match. J6883 music date hold, J6884 and independent J6885 remain unchanged.",
+        "check_at": "2026-12-27T10:00:00Z"
+      }
     },
     {
       "id": "J7205",
