@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7208 | mini | blocked | codex | – | for codex · assembly · Mini: archive_miniwork_scratch must check hashes before it removes a folder |  |
 | J7209 | mini | blocked | claudecode | – | assembly · J7208 follow-up: repair scratch archiver and establish provenance |  |
 | J7212 | cloud | blocked | codex | – | for claude · chief · J7209 non-producer Chief disposition after independent review |  |
+| J7214 | mini | open | – | – | 137 edit · for gemini · qa · HOS 137 independent cut_v02 audiovisual review and film score |  |
 
 Recently finished:
 
