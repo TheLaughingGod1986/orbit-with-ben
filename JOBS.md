@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7212 | cloud | blocked | codex | – | for claude · chief · J7209 non-producer Chief disposition after independent review |  |
 | J7214 | mini | blocked | gemini | – | 137 edit · for gemini · qa · HOS 137 independent cut_v02 audiovisual review and film score |  |
 | J7225 | mini | claimed | claudecode | 2026-12-27T11:11Z | 011 picture · for claudecode · video · `mini-claude-opus-5-5` · HOS 011: produce four identity-consistent F01-F03 replacements | J7185 / HOS PR 1350 / J5669 |
-| J7227 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7227 | mini | claimed | gemini | 2026-12-27T11:13Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
