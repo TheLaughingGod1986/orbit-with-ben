@@ -1,5 +1,5 @@
 {
-  "next_id": 7249,
+  "next_id": 7250,
   "jobs": [
     {
       "id": "J0886",
@@ -7282,6 +7282,11 @@
           "at": "2026-12-22T18:04Z",
           "by": "claude",
           "what": "Shorts paused on YouTube (Ben, 22 Dec): social only"
+        },
+        {
+          "at": "2026-12-27T18:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J7249"
         }
       ],
       "remaining_action": "After the Uranus long is public, upload the Short Private with no publish time and add it to social/SOCIAL_ONLY.json for Fri 22 January",
@@ -7322,10 +7327,11 @@
       "hold": {
         "type": "public",
         "condition": "033 Uranus long 6mxqkWoUiPk is Public. NOT MET at 2026-12-20T18:13Z (J6524): Data API privacy=private, publishAt=2026-12-27T18:00:00Z (OWB channel UC_esArsDKd3GJvOkeO0DUog), uploadStatus processed; oEmbed 403. Air was moved again from 20 Dec to Sun 27 Dec 18:00 London by J6367 (PR #2099, recorded in commit 12dbffc96e), so recheck after 27 Dec 18:00. Ben watch/approval evidence (J2870 board OK) and J4755 PLANNED 22 Jan slot + buffer condition unchanged; upload still needs the new package/dry-run and full Rule 35 recheck.",
-        "check_at": "2026-12-27T18:10:00Z",
+        "check_at": "2026-12-27T19:10:43+00:00",
         "last_recheck": "J6524",
         "checked_at": "2026-12-20T18:14:07+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J7249"
       }
     },
     {
@@ -294082,6 +294088,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7249",
+      "title": "Verify condition for J2895",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2895: 033 Uranus long 6mxqkWoUiPk is Public. NOT MET at 2026-12-20T18:13Z (J6524): Data API privacy=private, publishAt=2026-12-27T18:00:00Z (OWB channel UC_esArsDKd3GJvOkeO0DUog), uploadStatus processed; oEmbed 403. Air was moved again from 20 Dec to Sun 27 Dec 18:00 London by J6367 (PR #2099, recorded in commit 12dbffc96e), so recheck after 27 Dec 18:00. Ben watch/approval evidence (J2870 board OK) and J4755 PLANNED 22 Jan slot + buffer condition unchanged; upload still needs the new package/dry-run and full Rule 35 recheck.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2895 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-27T18:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T18:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After the Uranus long is public, upload the Short Private with no publish time and add it to social/SOCIAL_ONLY.json for Fri 22 January",
+      "kind": "review",
+      "recheck_of": "J2895",
+      "due": "2026-12-16T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
