@@ -290231,13 +290231,13 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-27T04:59Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T04:46Z",
-      "result": "parked for Chief: PR #2333 (scripts/archive_miniwork_scratch.py + test, PASS) needs review + merge, then install to ~/bin. Authorship of the 18 Dec ~/bin rewrite NOT established (no Codex/Claude session or commit mentions it); live file untouched. If it is Ben's own, do not install.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-27T04:46Z",
@@ -290268,11 +290268,16 @@
           "at": "2026-12-27T05:07Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR #2333 (scripts/archive_miniwork_scratch.py + test, PASS) needs review + merge, then install to ~/bin. Authorship of the 18 Dec ~/bin rewrite NOT established (no Codex/Claude session or commit mentions it); live file untouched. If it is Ben's own, do not install."
+        },
+        {
+          "at": "2026-12-27T05:14Z",
+          "by": "codex",
+          "what": "rerouted to codex: Chief ruling FIX on PR #2333 head 0e8f8997b8: reproduced source-change deletion, newly job-protected deletion, loose master/job guard bypass and existing archive rename; missing mount admission also blocks. No merge/install. J7209 owns repairs and provenance. Taking only the completed review publication handoff; worker progress preserved. Evidence committed at 198f2906b3 in /Volumes/MiniWork/scratch/j7208-chief-review."
         }
       ],
       "remaining_action": "Parked for Chief: review, merge, install decision",
       "due": "2026-12-29T18:00:00Z",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "plain": "Making the Mini's own tidy-up check every file before it removes anything",
       "progress": {
@@ -290287,6 +290292,13 @@
           "PR parked for Chief"
         ],
         "note": "PR #2333: hash-checking archiver + made-up-folder test (damaged + truncated tar) PASS; dry run on real sources 73 would "
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     },
     {
