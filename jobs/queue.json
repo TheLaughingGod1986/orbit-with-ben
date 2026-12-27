@@ -292165,9 +292165,14 @@
           "at": "2026-12-27T09:58Z",
           "by": "codex",
           "what": "remaining action: Publication approval pending after automatic review rejection; local decision 47f9e3a04f and prepared follow-up. See HOS desk #8117471238. Keep production held."
+        },
+        {
+          "at": "2026-12-27T10:16Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T15:00:00Z"
         }
       ],
-      "remaining_action": "Publication approval pending after automatic review rejection; local decision 47f9e3a04f and prepared follow-up. See HOS desk #8117471238. Keep production held.",
+      "remaining_action": "publish via Claude Code: /Volumes/MiniWork/scratch/j7225-chief-review codex/j7225-chief-review",
       "for": "claudecode",
       "kind": "video",
       "model": "mini-claude-opus-5-5",
@@ -292191,7 +292196,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "FIX retained after review of HANDOFF_v03 and Gemini video_r1. Local ruling 47f9e3a04f and repair brief require privacy-reviewed publication via Claude Code before dispatch; then bounded repairs and independent J5669 acceptance. Production remains held.",
+        "check_at": "2026-12-27T15:00:00Z"
+      }
     },
     {
       "id": "J7226",
