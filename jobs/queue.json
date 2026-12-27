@@ -290770,9 +290770,14 @@
           "at": "2026-12-27T10:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T10:07Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; read J7211 review and Chief ruling; worktree on MiniWork"
         }
       ],
-      "remaining_action": "Cut PR #2333 down to the ruled scope and test the six points",
+      "remaining_action": "Rewriting the scratch archiver to the 27 Dec Chief scope (~200 lines, no quarantine/lsof)",
       "due": null,
       "kind": "assembly",
       "plain": "Simplifies the Mini's tidy-up script so it checks every file before removing a folder",
@@ -290780,11 +290785,17 @@
       "for": "claudecode",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T10:06Z",
+        "of": 5,
+        "at": "2026-12-27T10:07Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Rewrite archiver to Chief's smaller scope",
+          "Rewrite negative tests",
+          "Run full tests",
+          "Provenance note and handoff",
+          "Push PR and park for Chief"
+        ],
+        "note": "Claimed; read J7211 review and Chief ruling; worktree on MiniWork"
       }
     },
     {
