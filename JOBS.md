@@ -40,8 +40,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: 48-hour Studio read |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload the Uranus Short about the Miranda cliff (v05) Private, social only, Mon 18 Jan 2027 |  |
-| J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
-| J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
+| J6464 | mini | open | – | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
+| J6465 | mini | open | – | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6542 | cloud | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6702 | mini | blocked | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | cloud | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
@@ -109,8 +109,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7227 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7230 | mini | open (after J7243) | – | – | 011 picture · for claudecode · assembly · HOS 011: P4:07a without the colour flicker at 5.0 s |  |
 | J7231 | mini | open (after J7230) | – | – | 011 picture · for gemini · qa · HOS 011: independent motion check of the four new F01-F03 clips and P4:07a |  |
-| J7233 | mini | blocked | – | – | 012 thumbs · for gemini · studio · WW2 012 Liberty Ships: early-evening read, and thumbnail test only if still quiet |  |
+| J7233 | mini | open | – | – | 012 thumbs · for gemini · studio · WW2 012 Liberty Ships: early-evening read, and thumbnail test only if still quiet |  |
 | J7243 | mini | blocked | claudecode | – | 011 picture · for claudecode · video · HOS 011: bounded repair of P1:06, P5:05a and P5:05b (J7225 ruling) |  |
+| J7251 | mini | open | – | – | review · Verify condition for J6384 |  |
 
 Recently finished:
 

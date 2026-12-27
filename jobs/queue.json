@@ -1,5 +1,5 @@
 {
-  "next_id": 7251,
+  "next_id": 7252,
   "jobs": [
     {
       "id": "J0886",
@@ -217365,6 +217365,11 @@
           "at": "2026-12-22T18:04Z",
           "by": "claude",
           "what": "Shorts paused on YouTube (Ben, 22 Dec): social only"
+        },
+        {
+          "at": "2026-12-27T19:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J7251"
         }
       ],
       "remaining_action": "After the Uranus long is public, upload the Short Private with no publish time and add it to social/SOCIAL_ONLY.json for Mon 18 January",
@@ -217409,7 +217414,8 @@
       "hold": {
         "type": "input",
         "condition": "Uranus long 6mxqkWoUiPk is Public (Studio or Data API read after 27 Dec 18:00Z). PR #2118 (v05 manifest and captions) is on main (landed by Chief claude, 19 Dec). v05 is the cut to upload: the same Ben-OK'd v04 picture, with the card showing the long's live title (J6391).",
-        "check_at": "2026-12-27T19:00:00Z"
+        "check_at": "2026-12-27T20:00:59+00:00",
+        "recheck_task": "J7251"
       }
     },
     {
@@ -223987,13 +223993,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-19T23:37Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-19T23:33Z",
-      "result": "Waiting for: WW2:005 aW1cF9DPcY8 post-swap 7 completed Pacific days (20-26 Dec 2026 PT, after 2026-12-19T23:30:58Z N3 thumbnail swap) ready at or after Sun 27 Dec 2026 19:00Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-19T23:33Z",
@@ -224019,28 +224025,20 @@
           "at": "2026-12-19T23:38Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-27T19:00:00Z"
+        },
+        {
+          "at": "2026-12-27T19:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-27T19:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Wait until Sun 27 Dec 19:00Z (after 20-26 Dec PT complete), then run 7-day post-swap read for aW1cF9DPcY8",
       "due": "2026-12-28T19:00:00Z",
       "kind": "studio",
       "plain": "Reads St Nazaire impressions and CTR by source for 7 days after the N3 thumbnail swap against the 7 days before",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-19T23:38Z",
-        "by": "gemini",
-        "note": "Queued by J6459 after 2026-12-19T23:30:58Z N3 thumbnail swap; placing auto-releasing date hold until 2026-12-27T19:00:00"
-      },
       "taskKeys": [
         "WW2:005"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "WW2:005 aW1cF9DPcY8 post-swap 7 completed Pacific days (20-26 Dec 2026 PT, after 2026-12-19T23:30:58Z N3 thumbnail swap) ready at or after Sun 27 Dec 2026 19:00Z",
-        "check_at": "2026-12-27T19:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J6465",
@@ -224053,13 +224051,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-19T23:38Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-19T23:33Z",
-      "result": "Waiting for: WW2:004 54sAav3iMQw post-swap 7 completed Pacific days (20-26 Dec 2026 PT, after 2026-12-19T23:31:36Z T2 thumbnail swap) ready at or after Sun 27 Dec 2026 19:00Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-19T23:33Z",
@@ -224085,28 +224083,20 @@
           "at": "2026-12-19T23:38Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-27T19:00:00Z"
+        },
+        {
+          "at": "2026-12-27T19:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-27T19:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Wait until Sun 27 Dec 19:00Z (after 20-26 Dec PT complete), then run 7-day post-swap read for 54sAav3iMQw",
       "due": "2026-12-28T19:00:00Z",
       "kind": "studio",
       "plain": "Reads Torpedoes impressions and CTR by source for 7 days after the T2 thumbnail swap against the 7 days before",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-19T23:38Z",
-        "by": "gemini",
-        "note": "Queued by J6459 after 2026-12-19T23:31:36Z T2 thumbnail swap; placing auto-releasing date hold until 2026-12-27T19:00:00"
-      },
       "taskKeys": [
         "WW2:004"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "WW2:004 54sAav3iMQw post-swap 7 completed Pacific days (20-26 Dec 2026 PT, after 2026-12-19T23:31:36Z T2 thumbnail swap) ready at or after Sun 27 Dec 2026 19:00Z",
-        "check_at": "2026-12-27T19:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J6466",
@@ -292844,7 +292834,7 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -292856,19 +292846,18 @@
           "at": "2026-12-27T10:12Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-27T19:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-27T19:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read the last three hours, then start the test or leave it alone",
       "due": "2026-12-27T20:15:00Z",
       "for": "gemini",
       "kind": "studio",
-      "plain": "Checks the Liberty Ships film early this evening and, only if it is still quiet, starts a thumbnail test",
-      "hold": {
-        "type": "date",
-        "condition": "Early evening read, before the American evening",
-        "check_at": "2026-12-27T19:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Checks the Liberty Ships film early this evening and, only if it is still quiet, starts a thumbnail test"
     },
     {
       "id": "J7234",
@@ -294281,6 +294270,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7251",
+      "title": "Verify condition for J6384",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6384: Uranus long 6mxqkWoUiPk is Public (Studio or Data API read after 27 Dec 18:00Z). PR #2118 (v05 manifest and captions) is on main (landed by Chief claude, 19 Dec). v05 is the cut to upload: the same Ben-OK'd v04 picture, with the card showing the long's live title (J6391).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6384 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-27T19:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T19:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After the Uranus long is public, upload the Short Private with no publish time and add it to social/SOCIAL_ONLY.json for Mon 18 January",
+      "kind": "review",
+      "recheck_of": "J6384",
+      "due": "2026-12-25T11:30:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
