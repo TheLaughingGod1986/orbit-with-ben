@@ -290653,13 +290653,13 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-27T10:06Z",
-      "eta": "2026-12-27T10:51Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T05:13Z",
-      "result": "",
+      "result": "parked for Chief: PR #2333 exact head 0020a24cfda4e8ea5cc2f361046c2d26616fcb33 rebuilt to the 27 Dec Chief scope (243 lines; quarantine/lsof/restore removed; guards 1-6 each tested; 31/31 disposable tests pass, jobs/reviews/J7209/TEST_RESULTS.txt + HANDOFF.md third-run section). Provenance of the 18 Dec ~/bin rewrite still UNPROVEN after a bounded search (git 17-20 Dec, queue, Codex 18 Dec sessions, Claude records, Gemini records): no install authorised. Needs a separate non-producer elected Chief review; no self-PASS, no merge, J7208 stays held.",
       "history": [
         {
           "at": "2026-12-27T05:13Z",
@@ -290785,6 +290785,11 @@
           "at": "2026-12-27T10:11Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: Head 0020a24cfd pushed; 31/31 tests; provenance unproven"
+        },
+        {
+          "at": "2026-12-27T10:11Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: PR #2333 exact head 0020a24cfda4e8ea5cc2f361046c2d26616fcb33 rebuilt to the 27 Dec Chief scope (243 lines; quarantine/lsof/restore removed; guards 1-6 each tested; 31/31 disposable tests pass, jobs/reviews/J7209/TEST_RESULTS.txt + HANDOFF.md third-run section). Provenance of the 18 Dec ~/bin rewrite still UNPROVEN after a bounded search (git 17-20 Dec, queue, Codex 18 Dec sessions, Claude records, Gemini records): no install authorised. Needs a separate non-producer elected Chief review; no self-PASS, no merge, J7208 stays held."
         }
       ],
       "remaining_action": "Parked for a separate non-producer Chief review of PR #2333",
