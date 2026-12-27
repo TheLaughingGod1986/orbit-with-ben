@@ -290471,17 +290471,22 @@
           "at": "2026-12-27T05:44Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Resumed existing branch 88df5f31ba; read handoff; designing rename-quarantine move"
+        },
+        {
+          "at": "2026-12-27T05:48Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Guarded opt-in --move (quarantine rename, lsof, full re-verify, MOVED_TO_NAS receipt) on PR 2333 head 88b55fef9a; 83 tests run, 82 pass, 1 skip; ownership still unproven after extra bounded search"
         }
       ],
-      "remaining_action": "Complete writer exclusion and safe move with MOVED_TO_NAS receipt",
+      "remaining_action": "Independent non-producer Chief review of head 88b55fef9a",
       "due": "2026-12-28T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the scratch tidy-up safeguards before it can be installed",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-27T05:44Z",
+        "at": "2026-12-27T05:48Z",
         "by": "claudecode",
         "plan": [
           "Read review",
@@ -290490,7 +290495,7 @@
           "Complete writer and move protocol",
           "Validate and submit review"
         ],
-        "note": "Resumed existing branch 88df5f31ba; read handoff; designing rename-quarantine move"
+        "note": "Guarded opt-in --move (quarantine rename, lsof, full re-verify, MOVED_TO_NAS receipt) on PR 2333 head 88b55fef9a; 83 tes"
       }
     },
     {
