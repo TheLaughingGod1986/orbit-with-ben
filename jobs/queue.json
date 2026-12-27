@@ -291185,9 +291185,14 @@
           "at": "2026-12-27T07:01Z",
           "by": "codex",
           "what": "remaining action: Chief FIX: await J7219 source-metric denominator verification, then re-review PR 2338 before merge. Keep packaging and J6702 unchanged; J7217 uses approved merged data."
+        },
+        {
+          "at": "2026-12-27T07:18Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T09:00:00Z"
         }
       ],
-      "remaining_action": "Chief FIX: await J7219 source-metric denominator verification, then re-review PR 2338 before merge. Keep packaging and J6702 unchanged; J7217 uses approved merged data.",
+      "remaining_action": "Await J7222 integration fix and final Chief merge; verified source figures accepted, exact retention label needs clarification",
       "due": "2026-12-26T17:00:13Z",
       "kind": "studio",
       "plain": "Read how The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles performed in its first seven days",
@@ -291207,7 +291212,12 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief review: source-table collection accepted with unknown AVD denominator; merge remains FIX. J7222 must resolve PR 2341/2338 conflicts, regenerate analytics preserving newer reads, clarify approximate retention checkpoint, and return green checks for final Chief merge. J6702 unchanged.",
+        "check_at": "2026-12-27T09:00:00Z"
+      }
     },
     {
       "id": "J7217",
