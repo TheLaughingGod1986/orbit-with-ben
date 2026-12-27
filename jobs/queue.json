@@ -292873,21 +292873,33 @@
           "at": "2026-12-27T19:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T19:04Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the last three hours, then start the test or leave it alone",
+      "remaining_action": "Verify live Studio state, channel ID, and local records for K3N5lNolnPs",
       "due": "2026-12-27T20:15:00Z",
       "for": "gemini",
       "kind": "studio",
       "plain": "Checks the Liberty Ships film early this evening and, only if it is still quiet, starts a thumbnail test",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T19:03Z",
+        "of": 4,
+        "at": "2026-12-27T19:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify live Studio state and records",
+          "Read 16-19Z hourly views and CTR by source",
+          "Apply threshold rule or arm Test and Compare",
+          "Record outcome, ledgers and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J7234",
