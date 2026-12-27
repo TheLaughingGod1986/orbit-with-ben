@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7229 | mini | open (after J7209) | – | – | for gemini · review · Mini tidy-up script: independent check of the repaired PR #2333 |  |
 | J7230 | mini | open (after J7225) | – | – | 011 picture · for claudecode · assembly · HOS 011: P4:07a without the colour flicker at 5.0 s |  |
 | J7231 | mini | open (after J7230) | – | – | 011 picture · for gemini · qa · HOS 011: independent motion check of the four new F01-F03 clips and P4:07a |  |
+| J7232 | mini | open | – | – | 012 upload · for gemini · studio · WW2 012 Liberty Ships: Studio read this morning (growth, click rate by source, watch time) |  |
 
 Recently finished:
 
