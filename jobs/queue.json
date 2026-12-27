@@ -289293,16 +289293,21 @@
           "at": "2026-12-27T01:51Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-27T01:53Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Fixes 1-3 written with 12 new regression tests; test_model_trial passes"
         }
       ],
-      "remaining_action": "Reading PR 2330 and the J7194 review",
+      "remaining_action": "Running the full test list, then updating PR 2330 and parking it for review",
       "due": "2026-12-27T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixing a bypass and reporting bugs found in the independent review of the faster Google model trial",
       "progress": {
-        "step": 0,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-27T01:51Z",
+        "at": "2026-12-27T01:53Z",
         "by": "claudecode",
         "plan": [
           "Read PR + review",
@@ -289310,7 +289315,8 @@
           "Fix trial report",
           "Tighten review exclusion",
           "Tests, push, park"
-        ]
+        ],
+        "note": "Fixes 1-3 written with 12 new regression tests; test_model_trial passes"
       }
     }
   ],
