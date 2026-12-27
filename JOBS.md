@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7253 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch-morning rival check |  |
 | J7254 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch readback, pinned comment and Facebook link |  |
 | J7255 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: 48-hour Studio read |  |
+| J7256 | mini | open | – | – | review · Verify condition for J6995 |  |
 
 Recently finished:
 
