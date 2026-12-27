@@ -288543,9 +288543,14 @@
           "at": "2026-12-27T01:19Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T01:19Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "HOS 011: audit v07 publication and route independent motion check",
+      "remaining_action": "Audit the prism film picture correction records and media",
       "kind": "chief",
       "plain": "Check the repaired monument and caption evidence before accepting it",
       "progress": {
@@ -288553,9 +288558,15 @@
         "of": 3,
         "at": "2026-12-27T01:19Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit publication diff and media hashes",
+          "Check independent motion evidence",
+          "Record decision and return findings"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J7190",
