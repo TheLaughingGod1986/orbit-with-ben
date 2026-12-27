@@ -290374,17 +290374,22 @@
           "at": "2026-12-27T05:18Z",
           "by": "codex",
           "what": "step 1 of 4 done: Read exact review and reproduction fixture. Existing writers do not participate in an exclusion protocol; deletion must fail closed rather than relying on a second hash."
+        },
+        {
+          "at": "2026-12-27T05:21Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Implemented exclusive archive creation, conservative video and loose-file guards, network mount admission, archiver lock, complete manifest and unconditional source retention. This is a safe partial candidate, not yet a functioning space-reclaiming replacement."
         }
       ],
-      "remaining_action": "Repair archive safety; retain sources until writer exclusion can be proved",
+      "remaining_action": "Validate the source-retaining candidate and document remaining writer coordination",
       "due": "2026-12-28T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the scratch tidy-up safeguards before it can be installed",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-27T05:18Z",
+        "at": "2026-12-27T05:21Z",
         "by": "codex",
         "plan": [
           "Inspect review and fixtures",
@@ -290392,7 +290397,7 @@
           "Run negative tests and provenance search",
           "Commit and hand off revised head"
         ],
-        "note": "Read exact review and reproduction fixture. Existing writers do not participate in an exclusion protocol; deletion must "
+        "note": "Implemented exclusive archive creation, conservative video and loose-file guards, network mount admission, archiver lock"
       }
     },
     {
