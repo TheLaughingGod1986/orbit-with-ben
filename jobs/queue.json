@@ -7461,9 +7461,14 @@
           "at": "2026-12-27T19:51Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-27T19:52Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified 6mxqkWoUiPk is Public (2026-12-27T18:00:04Z), Short 01 v02 SHA-256 matches db6a23420952151244161c7be209cdebd0440f3ce4aef314c1ce9fc6a3f9d203, gate_shorts_open PASS (0/73 padded), no prior upload."
         }
       ],
-      "remaining_action": "Verify 6mxqkWoUiPk is Public, check v02 SHA-256 hash and gates",
+      "remaining_action": "Create clean worktree, build versioned package and run dry-run",
       "due": "2027-01-10T18:00:00Z",
       "kind": "listing",
       "approved_from": {
@@ -7491,9 +7496,9 @@
         "OWB:033"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-27T19:51Z",
+        "at": "2026-12-27T19:52Z",
         "by": "gemini",
         "plan": [
           "Verify live parent, hash and gates",
@@ -7501,7 +7506,8 @@
           "Upload Private with no publish time",
           "Set Related video in Studio and verify",
           "Register media, update SOCIAL_ONLY and report"
-        ]
+        ],
+        "note": "Verified 6mxqkWoUiPk is Public (2026-12-27T18:00:04Z), Short 01 v02 SHA-256 matches db6a23420952151244161c7be209cdebd044"
       }
     },
     {
