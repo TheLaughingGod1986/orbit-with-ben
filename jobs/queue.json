@@ -1,5 +1,5 @@
 {
-  "next_id": 7199,
+  "next_id": 7200,
   "jobs": [
     {
       "id": "J0886",
@@ -289192,6 +289192,36 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Independently tests the archive controller before it can be considered for use"
+    },
+    {
+      "id": "J7199",
+      "title": "Decide archive controller acceptance and each source disposition",
+      "needs": "cloud",
+      "repo": "hos",
+      "body": "Chief scope from J7193, 27 Dec 2026. Read HOS PR1354 at 4cbd13d82e684d64d1699d0098113dbb55e3550a and its corrected RESUME, HOS J6472 REVIEW.md, and OWB jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md. J5989 helper preparation was accepted on 20 Dec (HOS merges 38b00200 and 941c3978); this is not production approval. Preserve existing historical JSON, manifest and stopped controller. Never delete, overwrite or merge into NAS data. No archive copy/removal, live controller execution, rule amendment, spend or account changes. J5926 remains STOPPED and J4659 depends on it. Commit privacy-reviewed evidence in a clean worktree and hand off for the separate Chief decision. Separate non-producer elected-Chief decision, preserving the existing prohibition on Codex approving its own controller. Read all predecessors in this chain: preservation recovery, historical disposition, controller build and independent Gemini review. Require exact-head independent acceptance, all relevant tests green, and explicit per-row dispositions. Missing preservation remains excluded unless original required evidence is recovered and verified; no waiver or new contract by inference. If ready, separately scope and queue one named eligible-row copy-only bounded proof in 01:00-06:00 UTC with 05:55 STOP, fresh admission evidence and independent result review; do not authorize source deletion or further rows here. If not ready, record concrete FIX jobs/dependencies. J5926 stays STOPPED until the separately reviewed proof and a further explicit restart ruling; J4659 stays dependent. No live operation in this decision job.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1354",
+      "film": "",
+      "stage": "",
+      "after": "J7198",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-27T01:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T01:48Z",
+          "by": "codex",
+          "what": "added for claude"
+        }
+      ],
+      "remaining_action": "Decides whether the archive safeguards and evidence are sufficient for a separately scoped trial",
+      "for": "claude",
+      "kind": "chief",
+      "plain": "Decides whether the archive safeguards and evidence are sufficient for a separately scoped trial"
     }
   ],
   "focus": [
