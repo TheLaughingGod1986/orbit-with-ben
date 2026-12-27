@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7177 | mini | open (after J7179) | – | – | 011 picture · for claudecode · assembly · `gpt-6-astra` · HOS 011: repair seven integrated picture and caption faults | J5669 / HOS PR #1348 |
-| J7182 | mini | open | – | – | 028 edit · for claudecode · assembly · WW2 028 B-17 ball turret: cut v02 from the independent check |  |
+| J7182 | mini | claimed | claudecode | 2026-12-27T02:16Z | 028 edit · for claudecode · assembly · WW2 028 B-17 ball turret: cut v02 from the independent check |  |
 | J7183 | macbook | open (after J7182) | – | – | 028 edit · qa · WW2 028 B-17 ball turret: independent check of cut v02 |  |
 | J7184 | macbook | claimed | macbook-2 | 2026-12-27T01:46Z | assembly · Routing: trial Helium High on routine Gemini jobs; replace the removed Argon fallback |  |
 | J7185 | cloud | open | – | – | 011 picture · chief · HOS 011: Chief rules on F01-F03, four new pictures in Flow |  |
