@@ -289428,16 +289428,21 @@
           "at": "2026-12-27T02:34Z",
           "by": "codex",
           "what": "step 3 of 4 done: 38 synthetic controller tests, 111 unchanged-kernel tests, 111 integration-kernel tests, 67 preflight selfchecks and full HOS check_all all pass. No live archive probes or writes."
+        },
+        {
+          "at": "2026-12-27T02:36Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Committed and published exact producer head 168fa5307f91722d1ac110df5efb148b4622b4d4 on codex/J7197-guarded-controller; independent J7198 review and J7199 decision remain required. No self-approval or live archive work."
         }
       ],
-      "remaining_action": "Commit the evidence and hand the exact head to independent Gemini review",
+      "remaining_action": "Independent Gemini review of the published controller is next",
       "for": "codex",
       "kind": "assembly",
       "plain": "Builds and tests the controller needed before any old working copies can be archived",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-27T02:34Z",
+        "at": "2026-12-27T02:36Z",
         "by": "codex",
         "plan": [
           "Read accepted helpers and scope",
@@ -289445,7 +289450,7 @@
           "Test interruption and ownership cases",
           "Commit evidence and hand off"
         ],
-        "note": "38 synthetic controller tests, 111 unchanged-kernel tests, 111 integration-kernel tests, 67 preflight selfchecks and ful"
+        "note": "Committed and published exact producer head 168fa5307f91722d1ac110df5efb148b4622b4d4 on codex/J7197-guarded-controller; "
       }
     },
     {
