@@ -114,7 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7230 | mini | open (after J7225) | – | – | 011 picture · for claudecode · assembly · HOS 011: P4:07a without the colour flicker at 5.0 s |  |
 | J7231 | mini | open (after J7230) | – | – | 011 picture · for gemini · qa · HOS 011: independent motion check of the four new F01-F03 clips and P4:07a |  |
 | J7233 | mini | blocked | – | – | 012 thumbs · for gemini · studio · WW2 012 Liberty Ships: early-evening read, and thumbnail test only if still quiet |  |
-| J7235 | mini | open | – | – | 013 thumbs · for codex · thumb · WW2 013 Ghost Army: spare thumbnail, held, not set |  |
+| J7235 | mini | claimed | codex | 2026-12-27T10:55Z | 013 thumbs · for codex · thumb · WW2 013 Ghost Army: spare thumbnail, held, not set |  |
 | J7236 | mini | open | – | – | 019 thumbs · for codex · thumb · WW2 019 P-38: spare thumbnail, held, not set |  |
 | J7237 | mini | open | – | – | 022 thumbs · for codex · thumb · WW2 022 Yamato: spare thumbnail, held, not set |  |
 
