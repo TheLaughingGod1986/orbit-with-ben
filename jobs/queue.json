@@ -224110,9 +224110,14 @@
           "at": "2026-12-27T19:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T19:24Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Wait until Sun 27 Dec 19:00Z (after 20-26 Dec PT complete), then run 7-day post-swap read for 54sAav3iMQw",
+      "remaining_action": "Inspecting live listing, Data/Analytics API credentials, and FOH Studio CDP 9222",
       "due": "2026-12-28T19:00:00Z",
       "kind": "studio",
       "plain": "Reads Torpedoes impressions and CTR by source for 7 days after the T2 thumbnail swap against the 7 days before",
@@ -224121,11 +224126,15 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-27T19:23Z",
+        "of": 4,
+        "at": "2026-12-27T19:24Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify live listing & no T&C",
+          "Check Studio settlement & read 20-26 Dec PT metrics",
+          "Pull Analytics API & compare vs 12-18 Dec PT",
+          "Write report, update status.json PR, post thread summary"
+        ]
       }
     },
     {
