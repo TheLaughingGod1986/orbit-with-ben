@@ -293179,13 +293179,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-27T11:02Z",
-      "eta": "2026-12-27T13:02Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-27T10:53Z",
-      "result": "",
+      "result": "KEEP-AS-RESERVE (stored reserve only; retain live A v04 on gRPEyD3GFkg; no public change/test authorized). Reviewed WW2 PR #695 at exact head e93f2a8153ec29b3f512ace9ba9afb175e131d53; review in WW2 PR #698 (acbba8bf1b5c6400a30f900f6489d1a484ebbd01, CI green, jobs/reviews/J7235/INDEPENDENT_REVIEW.md). Verified hashes: source NAID100310474_111-SC-217857.jpg ac6a6956f59896345551efa2b3f2aaf8ad938feb800ae1e91960effd056abf69 (live NARA RG 111 Unrestricted, Anzio guard ok); live A v04 unchanged 79fa0466ff7878931bc37ae44a6004d68f895e7d7d59783910a212ffa7e157ad; spare 1280 6207a8604521db59bd2533de179e27a61749ba4125ae96ced549506fa9e793d0; spare 168 77985a0e67c9e662ddb802ef69b2f4ee0922579e0c47ee5c1ccb9b97e005bab7; spare 320 43d1270e0b494c5da6e2ae2e7e13a83a67a660b81c40863d8f664be2bec3c005; comparison c60d624e7033520409d74bebb0d7d880d930ebc75374300c8c86eb00b565e6e4. Spare does not beat A visually (no CTR inferred); direct zoomed still check confirms no Signal Corps stamp on tracks (stamp cropped out). Handed back to elected Chief for J7235 merge/closure. GBP 0.",
       "history": [
         {
           "at": "2026-12-27T10:53Z",
@@ -293221,6 +293221,11 @@
           "at": "2026-12-27T11:07Z",
           "by": "gemini",
           "what": "step 4 of 4 done: WW2 PR 698 (acbba8bf1b5c6400a30f900f6489d1a484ebbd01) CI green; verdict KEEP-AS-RESERVE returned for J7235"
+        },
+        {
+          "at": "2026-12-27T11:07Z",
+          "by": "gemini",
+          "what": "done: KEEP-AS-RESERVE (stored reserve only; retain live A v04 on gRPEyD3GFkg; no public change/test authorized). Reviewed WW2 PR #695 at exact head e93f2a8153ec29b3f512ace9ba9afb175e131d53; review in WW2 PR #698 (acbba8bf1b5c6400a30f900f6489d1a484ebbd01, CI green, jobs/reviews/J7235/INDEPENDENT_REVIEW.md). Verified hashes: source NAID100310474_111-SC-217857.jpg ac6a6956f59896345551efa2b3f2aaf8ad938feb800ae1e91960effd056abf69 (live NARA RG 111 Unrestricted, Anzio guard ok); live A v04 unchanged 79fa0466ff7878931bc37ae44a6004d68f895e7d7d59783910a212ffa7e157ad; spare 1280 6207a8604521db59bd2533de179e27a61749ba4125ae96ced549506fa9e793d0; spare 168 77985a0e67c9e662ddb802ef69b2f4ee0922579e0c47ee5c1ccb9b97e005bab7; spare 320 43d1270e0b494c5da6e2ae2e7e13a83a67a660b81c40863d8f664be2bec3c005; comparison c60d624e7033520409d74bebb0d7d880d930ebc75374300c8c86eb00b565e6e4. Spare does not beat A visually (no CTR inferred); direct zoomed still check confirms no Signal Corps stamp on tracks (stamp cropped out). Handed back to elected Chief for J7235 merge/closure. GBP 0."
         }
       ],
       "remaining_action": "Complete: KEEP-AS-RESERVE posted in WW2 PR 698 for Chief disposition of J7235",
@@ -293243,7 +293248,8 @@
       },
       "taskKeys": [
         "WW2:013"
-      ]
+      ],
+      "done_ref": "acbba8bf1b5c6400a30f900f6489d1a484ebbd01"
     }
   ],
   "focus": [
