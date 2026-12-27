@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7233 | mini | blocked | – | – | 012 thumbs · for gemini · studio · WW2 012 Liberty Ships: early-evening read, and thumbnail test only if still quiet |  |
 | J7243 | mini | blocked | claudecode | – | 011 picture · for claudecode · video · HOS 011: bounded repair of P1:06, P5:05a and P5:05b (J7225 ruling) |  |
 | J7246 | mini | claimed | gemini | 2026-12-27T20:06Z | review · Verify condition for J2896 |  |
-| J7247 | mini | claimed | macbook-2 | 2026-12-27T20:08Z | review · Verify condition for J4000 |  |
+| J7247 | mini | open | – | – | review · Verify condition for J4000 |  |
 | J7248 | mini | claimed | macbook | 2026-12-27T20:08Z | review · Verify condition for J5023 |  |
 
 Recently finished:
