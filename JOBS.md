@@ -114,6 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7230 | mini | open (after J7225) | – | – | 011 picture · for claudecode · assembly · HOS 011: P4:07a without the colour flicker at 5.0 s |  |
 | J7231 | mini | open (after J7230) | – | – | 011 picture · for gemini · qa · HOS 011: independent motion check of the four new F01-F03 clips and P4:07a |  |
 | J7233 | mini | blocked | – | – | 012 thumbs · for gemini · studio · WW2 012 Liberty Ships: early-evening read, and thumbnail test only if still quiet |  |
+| J7234 | mini | open | – | – | review · Verify condition for J7225 |  |
 
 Recently finished:
 
