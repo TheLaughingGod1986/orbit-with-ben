@@ -290291,9 +290291,14 @@
           "at": "2026-12-27T10:27Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Shadow tuned on the 124.30 s frame: one layer alpha 170, stroke 7, blur 6 (was 4x stroke 20 blur 14). Render running nohup: ~/_desk/J7204/run_render_v03c.sh, log ~/_desk/logs/J7204c-render.log, .done file J7204c-render.done"
+        },
+        {
+          "at": "2026-12-27T10:39Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: cut_v03c on NAS (f4e4ba30), gates PASS 0/148 with reviewed-OK, stills 124.30/125.77, HOS PR #1365 commit 8d52f6b3"
         }
       ],
-      "remaining_action": "Render cut_v03c (P2:20b2 only) and re-run gates",
+      "remaining_action": "Park for Chief review of cut_v03c",
       "due": "2026-12-30T01:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -290302,9 +290307,9 @@
         "HOS:136"
       ],
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-27T10:27Z",
+        "at": "2026-12-27T10:39Z",
         "by": "claudecode",
         "plan": [
           "Tune lighter shadow on a still",
@@ -290312,7 +290317,7 @@
           "Stills, hashes, NAS, PR update",
           "Park for Chief"
         ],
-        "note": "Shadow tuned on the 124.30 s frame: one layer alpha 170, stroke 7, blur 6 (was 4x stroke 20 blur 14). Render running noh"
+        "note": "cut_v03c on NAS (f4e4ba30), gates PASS 0/148 with reviewed-OK, stills 124.30/125.77, HOS PR #1365 commit 8d52f6b3"
       }
     },
     {
