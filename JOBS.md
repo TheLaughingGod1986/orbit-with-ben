@@ -14,7 +14,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J2537 | cloud | open (after J3962) | – | – | chief · HOS, then Orbit: take the email addresses out of the files and then out of the history (Ben's OK 10 Nov), in stages with planned windows | Ben 10 Nov: Ok on both |
 | J2895 | mini | open | – | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about landing on an ice giant (v02) Private, social only, Fri 22 Jan 2027 |  |
 | J2896 | mini | open | – | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about the 21-year winters (v02) Private, social only, Wed 20 Jan 2027 |  |
-| J2986 | mini | open | – | – | 033 upload · studio · `mini-claude-opus-5-5` · Upload the Uranus long master v05 Private and scheduled for Wed 9 Dec 18:00, arm the thumbnail test |  |
+| J2986 | mini | claimed | claudecode | 2026-12-27T21:49Z | 033 upload · studio · `mini-claude-opus-5-5` · Upload the Uranus long master v05 Private and scheduled for Wed 9 Dec 18:00, arm the thumbnail test |  |
 | J3012 | mini | open (after J3962) | – | – | for gemini · chief · `gemini-argon` · Decoupling phase 3: move the studio engine into its own repo, runbook now, move after a clean week |  |
 | J3481 | cloud | blocked | – | – | WW2:007 script · review · WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO |  |
 | J3610 | mini | blocked | – | – | 010 upload · studio · Schedule HOS 010 bird Short after its long is confirmed | J3511 |
