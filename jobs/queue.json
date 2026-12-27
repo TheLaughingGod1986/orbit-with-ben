@@ -1,5 +1,5 @@
 {
-  "next_id": 7209,
+  "next_id": 7210,
   "jobs": [
     {
       "id": "J0886",
@@ -290288,6 +290288,37 @@
         ],
         "note": "PR #2333: hash-checking archiver + made-up-folder test (damaged + truncated tar) PASS; dry run on real sources 73 would "
       }
+    },
+    {
+      "id": "J7209",
+      "title": "J7208 follow-up: repair scratch archiver and establish provenance",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J7208 Chief ruling: FIX on PR #2333 head 0e8f8997b86953f0c9585e4886f002eab95a2acb. Original stays held. Read jobs/reviews/J7208/REVIEW.md and its reproduction fixture on codex/j7208-chief-review (review evidence PR) before work.\n\nRepair the existing PR, not a competing replacement. Address every review item: prevent deletion of concurrently modified sources and newly job-protected folders; apply master/job guards to loose files; guard actual film masters conservatively; preserve pre-existing archives/sidecars at their original paths; require an actually mounted expected NAS destination; coordinate overlapping archivers and writers; leave MOVED_TO_NAS.txt; retain complete path/type/link preservation evidence. Add negative tests for each defect, using only disposable fixtures. The supplied original test passing is insufficient. Do not run a real archive, install anything, alter the LaunchAgent or delete NAS content.\n\nBounded provenance research is part of this task: find attributable evidence of the 18 December installed-script rewrite in local agent/change records. Do not publish raw private session text or infer authorship from timestamps/ownership. If unproven after a bounded search, explicitly report that evidence gap; no install is authorized. If Ben-authored, leave live utility untouched as the original brief directs.\n\nReturn revised exact head, full test results and ownership evidence to a separate non-producer elected Chief. No self-PASS or merge. Only after independent acceptance, merge and satisfaction of the ownership prerequisite can an install be considered. GBP 0. J7208 remains held; do not reopen unrelated jobs or waits.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-27T05:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T05:13Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair the rejected archiver, test safe retention and establish who wrote the installed utility",
+      "due": "2026-12-28T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixing the scratch tidy-up safeguards before it can be installed",
+      "mini_only": true
     }
   ],
   "focus": [
