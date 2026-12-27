@@ -291540,9 +291540,14 @@
           "at": "2026-12-27T07:15Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2341 (head 94eebfc774fab0fcebac7d779ec569cf53d2efab, privacy review clean). Stacked on PR #2338 (6f6d08f552). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-27T07:23Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T10:00:00Z"
         }
       ],
-      "remaining_action": "Privacy-review and publish J7219's commit, then park the PR for merge",
+      "remaining_action": "Await combined report review and merge in J7223",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@94eebfc774",
@@ -291554,6 +291559,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: publication verified at PR 2341 head 94eebfc774; J7219 source-count verification accepted against screenshot, exact AVD denominator unavailable. Await J7223 combined analytics review and merge; publication alone grants no analytics approval.",
+        "check_at": "2026-12-27T10:00:00Z"
       }
     },
     {
