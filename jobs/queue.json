@@ -292304,7 +292304,7 @@
     {
       "id": "J7228",
       "title": "Verify condition for J7212",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J7212: Unmet at 2026-12-27T06:08Z (verified by J7213): a non-producer elected Chief must decide PR #2333 (still OPEN at 88b55fef9ad11cafebcbc6d9650fbc08ddf3b8f7; J7211 advisory FIX in OPEN PR #2336 at 42ccb93305). Live chief_relay and origin/claude-heartbeat confirm Claude is out of usage until 2026-12-27T09:41:00Z (beat 04:47:40Z, four runs/day limit) and Codex is currently elected Chief, but Codex and Claude Code produced PR #2333 and are explicitly excluded; Gemini and Grok Bot are not elected Chief. Recheck actual Claude availability and Chief authority at 2026-12-27T09:41:00Z; elapsed time alone grants no approval. Preserve J7208/J7209 holds, existing PR #2333, and installation prohibition; do not route acceptance to either producer.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7212 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -292324,13 +292324,26 @@
           "at": "2026-12-27T09:41Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-27T09:41Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-27T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Have a non-producer elected Chief decide PR 2333 after checking actual Claude availability and Chief authority",
       "kind": "review",
       "recheck_of": "J7212",
       "due": "2026-12-27T10:41:03+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
