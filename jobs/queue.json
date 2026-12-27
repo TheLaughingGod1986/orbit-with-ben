@@ -291451,9 +291451,14 @@
           "at": "2026-12-27T07:13Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /private/tmp/J7219 codex/J7219-denominators"
+        },
+        {
+          "at": "2026-12-27T07:23Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-27T10:00:00Z"
         }
       ],
-      "remaining_action": "Publish the completed verification through Claude Code and return J7216 for Chief review",
+      "remaining_action": "Await J7223 review and merge of the verified report",
       "kind": "studio",
       "plain": "Check the watch-time figures in the Dambusters seven-day report",
       "progress": {
@@ -291472,9 +291477,9 @@
         "WW2:014"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/J7219 codex/J7219-denominators",
-        "check_at": "2026-12-27T13:13:42+00:00"
+        "type": "dependency",
+        "condition": "Verification accepted in J7221 review; publication exists as PR 2341. Await J7223 combined merge decision with original J7216. Keep held until approved merged deliverable.",
+        "check_at": "2026-12-27T10:00:00Z"
       }
     },
     {
