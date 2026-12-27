@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7185 | cloud | blocked | codex | – | 011 picture · chief · HOS 011: Chief rules on F01-F03, four new pictures in Flow |  |
 | J7204 | mini | open | – | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: silent cut_v03 with the opening and recap fixes |  |
-| J7205 | mini | open | – | – | 137 edit · for claudecode · assembly · HOS 137 Accidental Inventions: silent cut_v02 with the opening fixes |  |
+| J7205 | mini | claimed | claudecode | 2026-12-27T06:43Z | 137 edit · for claudecode · assembly · HOS 137 Accidental Inventions: silent cut_v02 with the opening fixes |  |
 | J7208 | mini | blocked | claudecode | – | for claudecode · assembly · Mini: archive_miniwork_scratch must check hashes before it removes a folder |  |
 
 Recently finished:
