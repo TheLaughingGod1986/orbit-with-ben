@@ -290409,9 +290409,14 @@
           "at": "2026-12-27T05:27Z",
           "by": "codex",
           "what": "step 3 of 5 done: Resumed existing checkpoint bc45011553; preserving its five-step plan. Candidate is copy-only and cannot be installed."
+        },
+        {
+          "at": "2026-12-27T05:30Z",
+          "by": "codex",
+          "what": "step 3 of 5 done: Checkpoint 88df5f31ba pushed to existing PR 2333: 34 disposable archive tests, 7 personal-email and 5 private-network tests pass; compilation and whitespace pass. Added source identity/content/queue/mount revalidation and late loose-file guards. Ownership still unproven. Copy-only; no install or completion."
         }
       ],
-      "remaining_action": "Strengthen copy validation and tests; source removal still needs a shared writer protocol",
+      "remaining_action": "Integrate shared writer and queue exclusion, then implement and test safe moves and receipts",
       "due": "2026-12-28T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the scratch tidy-up safeguards before it can be installed",
@@ -290419,7 +290424,7 @@
       "progress": {
         "step": 3,
         "of": 5,
-        "at": "2026-12-27T05:27Z",
+        "at": "2026-12-27T05:30Z",
         "by": "codex",
         "plan": [
           "Read review",
@@ -290428,7 +290433,7 @@
           "Complete writer and move protocol",
           "Validate and submit review"
         ],
-        "note": "Resumed existing checkpoint bc45011553; preserving its five-step plan. Candidate is copy-only and cannot be installed."
+        "note": "Checkpoint 88df5f31ba pushed to existing PR 2333: 34 disposable archive tests, 7 personal-email and 5 private-network te"
       }
     },
     {
