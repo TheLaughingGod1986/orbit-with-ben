@@ -116,6 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7183 | macbook | open (after J7182) | – | – | 028 edit · qa · WW2 028 B-17 ball turret: independent check of cut v02 |  |
 | J7184 | macbook | claimed | macbook-2 | 2026-12-27T01:46Z | assembly · Routing: trial Helium High on routine Gemini jobs; replace the removed Argon fallback |  |
 | J7185 | cloud | open | – | – | 011 picture · chief · HOS 011: Chief rules on F01-F03, four new pictures in Flow |  |
+| J7186 | mini | open | – | – | for claudecode · assembly · Publish J6963 via Claude Code after privacy review (4e08ed2bee) |  |
 
 Recently finished:
 
