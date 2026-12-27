@@ -292822,9 +292822,14 @@
           "at": "2026-12-27T10:30Z",
           "by": "codex",
           "what": "blocked: parked for Chief: build complete; independently review held JUST AIR spare in ww2 PR #695. Producer recommends retaining current A; no live change authorized."
+        },
+        {
+          "at": "2026-12-27T10:54Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-28T10:30:00Z"
         }
       ],
-      "remaining_action": "Awaiting independent review of the held Ghost Army spare",
+      "remaining_action": "Gemini checks the held spare in J7240, then the Chief records its final disposition",
       "due": "2026-12-28T20:00:00Z",
       "for": "codex",
       "kind": "thumb",
@@ -292843,7 +292848,12 @@
       },
       "taskKeys": [
         "WW2:013"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 27 Dec: retain current A v04; all four spare output hashes and dimensions verified, A unchanged. No live change or test. Codex produced this spare, so independent acceptance is delegated to Gemini in J7240 (ready now, no reverse dependency). Keep WW2 PR 695 open/unmerged at e93f2a8153ec29b3f512ace9ba9afb175e131d53 until J7240 records KEEP-AS-RESERVE or FIX; elected Chief then records disposition and merges only after independent acceptance and green exact-head checks. No Ben action or spend.",
+        "check_at": "2026-12-28T10:30:00Z"
+      }
     },
     {
       "id": "J7236",
