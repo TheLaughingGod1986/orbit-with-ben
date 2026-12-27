@@ -290504,13 +290504,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-27T05:31Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-27T05:15Z",
-      "result": "parked for Chief: merge PR #2334 (head 198f2906b3, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-27T05:15Z",
@@ -290526,10 +290526,15 @@
           "at": "2026-12-27T05:31Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2334 (head 198f2906b3, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-27T05:45Z",
+          "by": "codex",
+          "what": "rerouted to codex: Chief accepted and merged evidence PR 2334; claim to record publication completion only."
         }
       ],
       "remaining_action": "Privacy-review and publish J7208's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@198f2906b3",
       "mini_only": true,
@@ -290540,6 +290545,13 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     }
   ],

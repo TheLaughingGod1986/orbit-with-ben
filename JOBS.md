@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7205 | mini | open | – | – | 137 edit · for claudecode · assembly · HOS 137 Accidental Inventions: silent cut_v02 with the opening fixes |  |
 | J7208 | mini | blocked | codex | – | for codex · assembly · Mini: archive_miniwork_scratch must check hashes before it removes a folder |  |
 | J7209 | mini | claimed | claudecode | 2026-12-27T07:44Z | assembly · J7208 follow-up: repair scratch archiver and establish provenance |  |
-| J7210 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7208 via Claude Code after privacy review (198f2906b3) |  |
+| J7210 | mini | open | – | – | for codex · assembly · Publish J7208 via Claude Code after privacy review (198f2906b3) |  |
 
 Recently finished:
 
