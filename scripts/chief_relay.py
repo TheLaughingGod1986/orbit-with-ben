@@ -2881,7 +2881,7 @@ def route_worker(who: str, up: set) -> tuple:
     return who, (routing.model_for(job, who) if job else ""), job
 
 
-def log_run(at: dt.datetime, job, who: str, model: str, code: int, usage: bool) -> None:
+def log_run(at: dt.datetime, job, who: str, model: str, code: int, usage: bool, minutes=None) -> None:
     """Which worker actually ran which job, on which model (Ben, 11 Oct 23:47): one line in the log and in
     ~/_desk/state/chief/runs.jsonl (the board and Chief read it)."""
     jid = (job or {}).get("id", "")
@@ -2889,7 +2889,7 @@ def log_run(at: dt.datetime, job, who: str, model: str, code: int, usage: bool) 
     lane = next((i for i, (a, m) in enumerate(ch, 1) if a == who and (not model or m == model)), 0)
     row = {"at": iso(at), "job": jid, "kind": (job or {}).get("kind", ""), "worker": who, "model": model,
            "cli_model": routing.cli_model(model) if model else "", "lane": lane, "of": len(ch), "exit": code,
-           "out_of_usage": usage}
+           "out_of_usage": usage, "minutes": minutes}
     log(f"ran: {jid or '(sweep)'} by {who}" + (f" on {row['cli_model'] or model}" if model else "")
         + (f" (lane {lane} of {len(ch)})" if lane else "") + f", exit {code}" + (", out of usage" if usage else ""))
     p = d("runs.jsonl")
@@ -3566,7 +3566,7 @@ def run_locked(at: dt.datetime, slot: int = 0) -> int:
                 clear_slot_json(slot, "active")
         said = credit_phrase(code, tail)
         usage = bool(said)
-        log_run(at, reviews[0] if review_work else job, who, model, code, usage)
+        log_run(at, reviews[0] if review_work else job, who, model, code, usage, round((now() - started).total_seconds() / 60, 1))
         if review_work and code in (0, 124) and not usage:
             record_chief_attempt(reviews[0], who, now())
             if records_only:  # counted whether or not it merged: a merged one has closed and leaves the list

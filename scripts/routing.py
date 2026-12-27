@@ -40,7 +40,7 @@ MODELS = {
     "cursor-grok-4-7": "Grok 4.7 inside the Cursor agent CLI (`agent --model grok-4.7`; Ben, 15 Oct 2026: plenty of "
                        "usage left). Cursor's own default for code, assembly and Studio work",
     "gemini-argon": "Gemini hard lane via Antigravity `agy` (routing key `gemini-argon`; switched 20 Nov 2026 in J3218 "
-                    "to Gemini 4 Neon High `gemini-4-neon-high` with `gemini-4-argon-high` as documented fallback): "
+                    "to Gemini 4 Neon High `gemini-4-neon-high` with `gemini-helium-high` as documented fallback): "
                     "Gemini's lane for reasoning, review, QA, listings and claim checks",
     "cursor-claude-opus-5-5": "Claude Opus 5.5 inside the Cursor agent CLI on the Mini (`agent --model claude-opus-5-5`); "
                               "Claude's first fallback when Claude Code is out of usage",
@@ -86,11 +86,12 @@ CURSOR_CLAUDE_MODEL = os.environ.get("CURSOR_CLAUDE_MODEL", "claude-opus-5-5")
 # Updated 20 Nov 2026 (J3218, 05_Analytics/ai_spend/MODELS_2026-11-20.md): Gemini 4 Neon (High) passed reply,
 # audio_input (0.99-1.00) and moving_video_input (3/3, left_to_right + right_to_left) on agy 1.5.13. Routing key stays
 # "gemini-argon" so CHAINS and tests don't change. Documented fallback if Neon errors or hits quota: set
-# AGY_ARGON_MODEL=gemini-4-argon-high (AGY_ARGON_FALLBACK).
+# AGY_ARGON_MODEL=gemini-helium-high (AGY_ARGON_FALLBACK). 27 Dec 2026: agy no longer lists Argon, so it was no fallback;
+# Helium High got 6 of 8 facts in half the time but more false alarms on film checks (MODELS_2026-12-28.md), so Neon stays first.
 # 21 Nov 2026 (Ben, in chat: "Sure" to Neon on every Gemini lane): `gemini-agy` (charts, thumbnails, assembly and the facts
 # first lane) runs the same model as `gemini-argon` instead of agy's default, so every Gemini run is Neon High.
 CURSOR_GROK_MODEL = os.environ.get("CURSOR_GROK_MODEL", "grok-4.7")
-AGY_ARGON_FALLBACK = "gemini-4-argon-high"
+AGY_ARGON_FALLBACK = "gemini-helium-high"
 AGY_ARGON_MODEL = os.environ.get("AGY_ARGON_MODEL", "gemini-4-neon-high")
 CLI_MODEL = {"cursor-auto": "", "cursor-claude-opus-5-5": CURSOR_CLAUDE_MODEL, "cursor-grok-4-7": CURSOR_GROK_MODEL,
              "gemini-agy": AGY_ARGON_MODEL, "gemini-argon": AGY_ARGON_MODEL, "mini-claude-opus-5-5": ""}
