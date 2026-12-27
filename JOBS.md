@@ -12,9 +12,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J0923 | mini | blocked | – | – | 029 upload · studio · 029 Betelgeuse: Studio finish (captions en-GB, Test & Compare A/B/C, end screen + cards, pinned comment), read back | 6384887788 |
 | J2040 | mini | blocked | – | – | for codex · assembly · `gpt-6.1-sol` · Codex allow-list for unattended Mini runs (Ben's yes to F, 4 Nov): our 2 repos, R2 owb-media, Buffer, YouTube API |  |
 | J2537 | cloud | open (after J3962) | – | – | chief · HOS, then Orbit: take the email addresses out of the files and then out of the history (Ben's OK 10 Nov), in stages with planned windows | Ben 10 Nov: Ok on both |
-| J2895 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about landing on an ice giant (v02) Private, social only, Fri 22 Jan 2027 |  |
-| J2896 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about the 21-year winters (v02) Private, social only, Wed 20 Jan 2027 |  |
-| J2986 | mini | blocked | claudecode | – | 033 upload · for claudecode · studio · `mini-claude-opus-5-5` · Upload the Uranus long master v05 Private and scheduled for Wed 9 Dec 18:00, arm the thumbnail test |  |
+| J2895 | mini | open | – | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about landing on an ice giant (v02) Private, social only, Fri 22 Jan 2027 |  |
+| J2896 | mini | open | – | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about the 21-year winters (v02) Private, social only, Wed 20 Jan 2027 |  |
+| J2986 | mini | open | – | – | 033 upload · studio · `mini-claude-opus-5-5` · Upload the Uranus long master v05 Private and scheduled for Wed 9 Dec 18:00, arm the thumbnail test |  |
 | J3012 | mini | open (after J3962) | – | – | for gemini · chief · `gemini-argon` · Decoupling phase 3: move the studio engine into its own repo, runbook now, move after a clean week |  |
 | J3481 | cloud | blocked | – | – | WW2:007 script · review · WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO |  |
 | J3610 | mini | blocked | – | – | 010 upload · studio · Schedule HOS 010 bird Short after its long is confirmed | J3511 |
@@ -22,14 +22,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3692 | any | blocked | gemini | – | review · AI spend: Google AI Ultra 20x vs Ultra 5x re-review before 12 Jan 2027 renewal, for Ben |  |
 | J3823 | mini | blocked | – | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
 | J3962 | mini | blocked | – | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
-| J4000 | mini | blocked | gemini | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
+| J4000 | mini | open (after J3999) | – | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4155 | mini | blocked | – | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4643 | mini | open (after J5669) | – | – | 011 picture · qa · HOS 011 / J4636: Review all anesthesia scenes before the final edit | J4636 |
 | J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
 | J4776 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, no date |  |
-| J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after 6mxqkWoUiPk is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
+| J5023 | mini | open | – | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after 6mxqkWoUiPk is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5220 | mini | blocked | – | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
 | J5435 | cloud | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5669 | mini | open (after J7231) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
@@ -39,7 +39,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: post and pin the comment once Public (Sat 2 January 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: 48-hour Studio read |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
-| J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload the Uranus Short about the Miranda cliff (v05) Private, social only, Mon 18 Jan 2027 |  |
+| J6384 | mini | open (after J6391) | – | – | 033 upload · studio · Package and upload the Uranus Short about the Miranda cliff (v05) Private, social only, Mon 18 Jan 2027 |  |
 | J6464 | mini | claimed | gemini | 2026-12-27T21:33Z | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6542 | cloud | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6702 | mini | blocked | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
@@ -67,7 +67,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
 | J6994 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: music bed | HOS PR #1323 (f72be428) |
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
-| J6996 | mini | open (after J6995) | – | – | 137 edit · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
+| J6996 | mini | open (after J6995) | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7029 | mini | blocked | – | – | 013 upload · studio · WW2 013 and 019: written forecasts and neighbour lists before release |  |
 | J7030 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: rival check |  |
 | J7032 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
@@ -103,12 +103,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7141 | macbook | open (after J7140) | – | – | 025 edit · qa · WW2 025 Hawker Typhoon: independent check and film score of the first cut |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
-| J7205 | mini | blocked | gemini | – | 137 edit · assembly · HOS 137 Accidental Inventions: silent cut_v02 with the opening fixes |  |
 | J7208 | mini | blocked | codex | – | for codex · assembly · Mini: archive_miniwork_scratch must check hashes before it removes a folder |  |
 | J7227 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7230 | mini | open (after J7243) | – | – | 011 picture · for claudecode · assembly · HOS 011: P4:07a without the colour flicker at 5.0 s |  |
 | J7231 | mini | open (after J7230) | – | – | 011 picture · for gemini · qa · HOS 011: independent motion check of the four new F01-F03 clips and P4:07a |  |
-| J7243 | mini | blocked | claudecode | – | 011 picture · for claudecode · video · HOS 011: bounded repair of P1:06, P5:05a and P5:05b (J7225 ruling) |  |
+| J7243 | mini | open | – | – | 011 picture · for claudecode · video · HOS 011: bounded repair of P1:06, P5:05a and P5:05b (J7225 ruling) |  |
 
 Recently finished:
 
