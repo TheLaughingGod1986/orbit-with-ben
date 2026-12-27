@@ -281993,13 +281993,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 15,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-26T14:56Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
-      "result": "Waiting for: TNA Discovery down (503 Service Unavailable in ordinary Chrome tab at 14:58Z 26 Dec, page C18307006 and home page). Retry the read at 08:00Z 27 Dec; brief says wait for next morning, only the recording waits on it.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-26T14:52Z",
@@ -282025,6 +282025,11 @@
           "at": "2026-12-26T14:58Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-27T08:00:00Z"
+        },
+        {
+          "at": "2026-12-27T08:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-27T08:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Reopen at 08:00Z 27 Dec, open AIR 81/21461 in Chrome, copy rank/date/aircraft/place into ww2 025 SOURCES.md, open ww2 PR",
@@ -282033,27 +282038,9 @@
       "kind": "facts",
       "plain": "Look up the official record of the Hawker Typhoon crash",
       "mini_only": true,
-      "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-26T14:58Z",
-        "by": "claudecode",
-        "plan": [
-          "Open Discovery page in Chrome",
-          "Copy record wording into SOURCES.md",
-          "Open ww2 PR"
-        ],
-        "note": "14:58Z 26 Dec: Chrome tab (9222) on discovery.nationalarchives.gov.uk/details/r/C18307006 shows 'Service Unavailable - T"
-      },
       "taskKeys": [
         "WW2:025"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "TNA Discovery down (503 Service Unavailable in ordinary Chrome tab at 14:58Z 26 Dec, page C18307006 and home page). Retry the read at 08:00Z 27 Dec; brief says wait for next morning, only the recording waits on it.",
-        "check_at": "2026-12-27T08:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J7103",
