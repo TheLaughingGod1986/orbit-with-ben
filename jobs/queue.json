@@ -287979,13 +287979,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-27T00:46Z",
-      "eta": "2026-12-27T02:16Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T00:44Z",
-      "result": "",
+      "result": "Cut v02 built (zero spend, narration and captions unchanged): ball_turret_cut_v02.mp4 sha256 cd0f4774e58f, 18,842 frames, 785.08 s, on NAS 028/07_Edit/J7182-cut-v02 (8 files hash-checked, v01 untouched). All J7135 items done: D3 v03; N11981/N12770/N14139/N28932 mount crops; N19205 inside the mosaic; N28581 Baby trimmed; shot 60 NACA->FWATT28, shot 76 N06277->N13706. Full-size edge look of all 63 frames found 9 more thin print borders (SENTRY, FACT, WOMEN, N292573, MBELLE, NARA292574, BOMBS, N06291, N12796), cropped out and rechecked (EDGE_CHECK_v03.md). Loudness -14.3 LUFS, TP -1.7, bed 19.8 LU under voice. Gates: only the known CODE_M1 false positive. ww2 PR #691 (handoff J7182_HANDOFF_v01.md) waits for a Chief merge; J7183 independent check next. Measured only: no listening or motion judged.",
       "history": [
         {
           "at": "2026-12-27T00:44Z",
@@ -288016,6 +288016,11 @@
           "at": "2026-12-27T01:02Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: Cut v02 cd0f4774, -14.3 LUFS / TP -1.7, PR #691"
+        },
+        {
+          "at": "2026-12-27T01:02Z",
+          "by": "claudecode",
+          "what": "done: Cut v02 built (zero spend, narration and captions unchanged): ball_turret_cut_v02.mp4 sha256 cd0f4774e58f, 18,842 frames, 785.08 s, on NAS 028/07_Edit/J7182-cut-v02 (8 files hash-checked, v01 untouched). All J7135 items done: D3 v03; N11981/N12770/N14139/N28932 mount crops; N19205 inside the mosaic; N28581 Baby trimmed; shot 60 NACA->FWATT28, shot 76 N06277->N13706. Full-size edge look of all 63 frames found 9 more thin print borders (SENTRY, FACT, WOMEN, N292573, MBELLE, NARA292574, BOMBS, N06291, N12796), cropped out and rechecked (EDGE_CHECK_v03.md). Loudness -14.3 LUFS, TP -1.7, bed 19.8 LU under voice. Gates: only the known CODE_M1 false positive. ww2 PR #691 (handoff J7182_HANDOFF_v01.md) waits for a Chief merge; J7183 independent check next. Measured only: no listening or motion judged."
         }
       ],
       "remaining_action": "Done: cut v02 on the NAS, ww2 PR #691 waits for the Chief merge and the J7183 check",

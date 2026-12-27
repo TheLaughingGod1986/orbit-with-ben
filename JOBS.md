@@ -111,7 +111,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
 | J7177 | mini | open (after J7179) | – | – | 011 picture · for claudecode · assembly · `gpt-6-astra` · HOS 011: repair seven integrated picture and caption faults | J5669 / HOS PR #1348 |
-| J7182 | mini | claimed | claudecode | 2026-12-27T02:16Z | 028 edit · for claudecode · assembly · WW2 028 B-17 ball turret: cut v02 from the independent check |  |
 | J7183 | macbook | open (after J7182) | – | – | 028 edit · qa · WW2 028 B-17 ball turret: independent check of cut v02 |  |
 | J7184 | macbook | blocked | macbook-2 | – | assembly · Routing: trial Helium High on routine Gemini jobs; replace the removed Argon fallback |  |
 | J7185 | cloud | blocked | codex | – | 011 picture · chief · HOS 011: Chief rules on F01-F03, four new pictures in Flow |  |
@@ -120,6 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J7182 done: WW2 028 B-17 ball turret: cut v02 from the independent check (Cut v02 built (zero spend, narration and captions unchanged): ball_turret_cut_v02.mp4 sha256 cd0f4774e58f, 18,842 frames, 785.08 s, on NAS 028/07_Edit/J7182-cut-v02 (8 files hash-checked, v01 untouched). All J7135 items done: D3 v03; N11981/N12770/N14139/N28932 mount crops; N19205 inside the mosaic; N28581 Baby trimmed; shot 60 NACA->FWATT28, shot 76 N06277->N13706. Full-size edge look of all 63 frames found 9 more thin print borders (SENTRY, FACT, WOMEN, N292573, MBELLE, NARA292574, BOMBS, N06291, N12796), cropped out and rechecked (EDGE_CHECK_v03.md). Loudness -14.3 LUFS, TP -1.7, bed 19.8 LU under voice. Gates: only the known CODE_M1 false positive. ww2 PR #691 (handoff J7182_HANDOFF_v01.md) waits for a Chief merge; J7183 independent check next. Measured only: no listening or motion judged.)
 - J7181 done: First-day check at 6 h: "Liberty Ships: How America Built One in 4 Days" (K3N5lNolnPs) ("Liberty Ships: How America Built One in 4 Days" (K3N5lNolnPs) · Field Order History · long · went live Sat 26 Dec 17:00 London
 At 6 h: views 74 · Studio rank 1 of 10 · impressions 950 · click rate 2.6% · pinned question there · average viewed 50.0%
 
@@ -141,4 +141,3 @@ Carry forward
 - J7174 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (done)
 - J7173 done: WW2 024 P-39: non-maker visual sign-off on D4_zeros_above v02b (per J7172) (Acting Chief (gemini, 26 Dec 2026) ruling: ACCEPTED claudecode non-maker KEEP on WW2 024 D4_zeros_above.png v02b (jobs/reviews/J7173/REVIEW.md, OWB PR #2326 merged 6a00a196a6). Merged ww2 PR #687 (267d57bd) and records update ww2 PR #689 (bb35b932: D4 marked KEEP (J7173) in DIAGRAM_MANIFEST_v02.json, synced to NAS; picture stage marked done in status.json). Verified D4_zeros_above.png visually at high-res and confirmed all 6 NAS diagram hashes match manifest (D1/D2/D3/D5/M1 byte-identical to KEEP J7169). All WW2 024 picture assets (ARCHIVE_HARVEST_v02.json + ARCHIVE_PROVENANCE.md + D1-D5 + M1) are now approved KEEP for J7138 first cut (J7138 remains open, after J7106 voice post-30 Dec credit reset). GBP 0.)
 - J7172 done: WW2 024 P-39: fix D4_zeros_above climb path detachment (per J7169) (done)
-- J7171 done: WW2 028, 026 and 024: independent non-maker review of top-band thumbnails v02 (PASS x3 (worker review): v02 thumbs 028/026/024 letters at y39-117, ~459 px clear of 18:56 badge at 168x94 and 320x180; subjects/arrows intact; 026 white margin gone; scorecard thumb 2/2 each; all 6 NAS hashes match PR #685. Review ww2 PR #686 (REVIEW_J7171.md). Merge of #685/#686 parked for Chief. GBP 0, YouTube untouched.)
