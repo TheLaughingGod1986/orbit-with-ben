@@ -1,5 +1,5 @@
 {
-  "next_id": 7246,
+  "next_id": 7249,
   "jobs": [
     {
       "id": "J0886",
@@ -7446,6 +7446,11 @@
           "at": "2026-12-22T18:04Z",
           "by": "claude",
           "what": "Shorts paused on YouTube (Ben, 22 Dec): social only"
+        },
+        {
+          "at": "2026-12-27T18:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J7246"
         }
       ],
       "remaining_action": "After the Uranus long is public, upload the Short Private with no publish time and add it to social/SOCIAL_ONLY.json for Wed 20 January",
@@ -7485,10 +7490,11 @@
       "hold": {
         "type": "public",
         "condition": "033 Uranus long 6mxqkWoUiPk is Public. NOT MET at 2026-12-20T18:07:47Z (J6522): Data API privacyStatus=private, publishAt=2026-12-27T18:00:00Z on OWB UC_esArsDKd3GJvOkeO0DUog (title 'Uranus Facts: What Knocked This Planet Onto Its Side?', J6375 PR #2106); public oEmbed HTTP 403 Forbidden. Air moved Sun 20 Dec -> Sun 27 Dec 18:00 London by J6367 (PR #2099). Ben UAT OK (J2870, sha256 db6a2342...) and J4755 PLANNED Sat 16 Jan 2027 11:30Z slot remain after parent air date (J3065 Pluto Eb3FWvyzLys uploaded Private 13 Jan 2027 11:30Z); all J4755 new-package (using updated parent title), dry-run, hash, opening gate, language/caption, Related-video and Rule 35 spacing rechecks still required before upload. Calendar date alone never releases this hold.",
-        "check_at": "2026-12-27T18:05:00Z",
+        "check_at": "2026-12-27T19:05:08+00:00",
         "last_recheck": "J6522",
         "checked_at": "2026-12-20T18:08:43+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J7246"
       }
     },
     {
@@ -22962,6 +22968,11 @@
           "at": "2026-12-20T18:07Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-27T18:05:00Z"
+        },
+        {
+          "at": "2026-12-27T18:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J7247"
         }
       ],
       "remaining_action": "Add the Uranus end-screen element and next-film line to the Titan film once Uranus is public",
@@ -22991,10 +23002,11 @@
       "hold": {
         "type": "public",
         "condition": "Authenticated YouTube Data API v3 must show 6mxqkWoUiPk (OWB 033 Uranus) privacyStatus=public and verify it is the intended OWB 033 Uranus long against J2986 before adding the third end-screen element (keeping Subscribe + PLOw2VKzGCOWU at 565.433-585.433 s, non-overlapping) and Next in the series description line above Sources on Titan T3cBBss1F60. Evidence 2026-12-20T18:07:14Z (J6523, Data API): 6mxqkWoUiPk 'Uranus Facts: What Knocked This Planet Onto Its Side?' (retitled by J6375 PR #2106; use the live title in the Titan line), channel UC_esArsDKd3GJvOkeO0DUog, 10:30, privacy=private, publishAt=2026-12-27T18:00:00Z (moved from 20 Dec by J6367, PR #2099). NOT MET. Titan T3cBBss1F60 public, untouched. Gliese phase on 6bbbvfCx6zY already complete (PR #1467); J2986 untouched.",
-        "check_at": "2026-12-27T18:05:00Z",
+        "check_at": "2026-12-27T19:05:08+00:00",
         "last_recheck": "J6523",
         "checked_at": "2026-12-20T18:07:26+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J7247"
       }
     },
     {
@@ -97008,6 +97020,11 @@
           "at": "2026-12-18T18:57Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-27T18:05:00Z"
+        },
+        {
+          "at": "2026-12-27T18:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J7248"
         }
       ],
       "remaining_action": "Wait for 033 Uranus (6mxqkWoUiPk) to be verified Public (scheduled 2026-12-27T18:00:00Z), then update jaAIgi5WuSM line 7 to 'Uranus Facts: What Knocked This Planet Onto Its Side?' + link",
@@ -97033,7 +97050,8 @@
       "hold": {
         "type": "public",
         "condition": "Authenticated YouTube Data API v3 must confirm 6mxqkWoUiPk (OWB 033 Uranus) and jaAIgi5WuSM (OWB 034 Pluto) are both Public on UC_esArsDKd3GJvOkeO0DUog and confirm 6mxqkWoUiPk live title matches 'Uranus Facts: What Knocked This Planet Onto Its Side?' (J6375, Ben OK 18 Dec; PR #2106 merged 008cda579c) before updating jaAIgi5WuSM's description line 7 to 'More in the Real Worlds series: Uranus Facts: What Knocked This Planet Onto Its Side? (https://www.youtube.com/watch?v=6mxqkWoUiPk)'. Evidence 2026-12-18T18:56Z (Data API read): jaAIgi5WuSM public (desc sha256 6add821a8bfa, 4,601 chars, line 7 still names first title); 6mxqkWoUiPk private, publishAt 2026-12-27T18:00:00Z (moved by J6367), live title 'Uranus Facts: What Knocked This Planet Onto Its Side?'. NOT MET. Calendar date alone never releases this hold.",
-        "check_at": "2026-12-27T18:05:00Z"
+        "check_at": "2026-12-27T19:05:08+00:00",
+        "recheck_task": "J7248"
       }
     },
     {
@@ -293827,6 +293845,99 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7246",
+      "title": "Verify condition for J2896",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2896: 033 Uranus long 6mxqkWoUiPk is Public. NOT MET at 2026-12-20T18:07:47Z (J6522): Data API privacyStatus=private, publishAt=2026-12-27T18:00:00Z on OWB UC_esArsDKd3GJvOkeO0DUog (title 'Uranus Facts: What Knocked This Planet Onto Its Side?', J6375 PR #2106); public oEmbed HTTP 403 Forbidden. Air moved Sun 20 Dec -> Sun 27 Dec 18:00 London by J6367 (PR #2099). Ben UAT OK (J2870, sha256 db6a2342...) and J4755 PLANNED Sat 16 Jan 2027 11:30Z slot remain after parent air date (J3065 Pluto Eb3FWvyzLys uploaded Private 13 Jan 2027 11:30Z); all J4755 new-package (using updated parent title), dry-run, hash, opening gate, language/caption, Related-video and Rule 35 spacing rechecks still required before upload. Calendar date alone never releases this hold.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2896 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-27T18:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T18:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After the Uranus long is public, upload the Short Private with no publish time and add it to social/SOCIAL_ONLY.json for Wed 20 January",
+      "kind": "review",
+      "recheck_of": "J2896",
+      "due": "2026-12-16T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J7247",
+      "title": "Verify condition for J4000",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4000: Authenticated YouTube Data API v3 must show 6mxqkWoUiPk (OWB 033 Uranus) privacyStatus=public and verify it is the intended OWB 033 Uranus long against J2986 before adding the third end-screen element (keeping Subscribe + PLOw2VKzGCOWU at 565.433-585.433 s, non-overlapping) and Next in the series description line above Sources on Titan T3cBBss1F60. Evidence 2026-12-20T18:07:14Z (J6523, Data API): 6mxqkWoUiPk 'Uranus Facts: What Knocked This Planet Onto Its Side?' (retitled by J6375 PR #2106; use the live title in the Titan line), channel UC_esArsDKd3GJvOkeO0DUog, 10:30, privacy=private, publishAt=2026-12-27T18:00:00Z (moved from 20 Dec by J6367, PR #2099). NOT MET. Titan T3cBBss1F60 public, untouched. Gliese phase on 6bbbvfCx6zY already complete (PR #1467); J2986 untouched.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4000 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-27T18:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T18:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Add the Uranus end-screen element and next-film line to the Titan film once Uranus is public",
+      "kind": "review",
+      "recheck_of": "J4000",
+      "due": "2026-12-27T19:05:08+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J7248",
+      "title": "Verify condition for J5023",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5023: Authenticated YouTube Data API v3 must confirm 6mxqkWoUiPk (OWB 033 Uranus) and jaAIgi5WuSM (OWB 034 Pluto) are both Public on UC_esArsDKd3GJvOkeO0DUog and confirm 6mxqkWoUiPk live title matches 'Uranus Facts: What Knocked This Planet Onto Its Side?' (J6375, Ben OK 18 Dec; PR #2106 merged 008cda579c) before updating jaAIgi5WuSM's description line 7 to 'More in the Real Worlds series: Uranus Facts: What Knocked This Planet Onto Its Side? (https://www.youtube.com/watch?v=6mxqkWoUiPk)'. Evidence 2026-12-18T18:56Z (Data API read): jaAIgi5WuSM public (desc sha256 6add821a8bfa, 4,601 chars, line 7 still names first title); 6mxqkWoUiPk private, publishAt 2026-12-27T18:00:00Z (moved by J6367), live title 'Uranus Facts: What Knocked This Planet Onto Its Side?'. NOT MET. Calendar date alone never releases this hold.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5023 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-27T18:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T18:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for 033 Uranus (6mxqkWoUiPk) to be verified Public (scheduled 2026-12-27T18:00:00Z), then update jaAIgi5WuSM line 7 to 'Uranus Facts: What Knocked This Plane",
+      "kind": "review",
+      "recheck_of": "J5023",
+      "due": "2026-12-27T19:05:08+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
