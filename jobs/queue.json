@@ -288109,9 +288109,14 @@
           "at": "2026-12-27T00:54Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: PR 2330 implements bounded Helium trial, fallback correction and per-model reporting. All requested checks pass; exact AGENTS.md wording is in PR, file unchanged. GBP 0. Chief review and merge remain."
+        },
+        {
+          "at": "2026-12-27T01:00Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-28T01:00:00Z"
         }
       ],
-      "remaining_action": "Chief review and merge of PR 2330 remain",
+      "remaining_action": "Waiting for J7187 to fix trial eligibility, then Chief re-review of PR 2330",
       "due": "2027-01-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Trying Google's faster model on simple jobs, and fixing the backup that Google removed",
@@ -288125,6 +288130,11 @@
           "Implement trial and tests",
           "Validate and open PR"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX on PR 2330 f55fb8d6f1: predicate admits live retitle/privacy changes and script-source checks. J7187 must correct scope and add regression tests; Chief must review updated evidence before merge.",
+        "check_at": "2026-12-28T01:00:00Z"
       }
     },
     {
