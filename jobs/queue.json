@@ -178310,23 +178310,28 @@
           "at": "2026-12-27T01:03Z",
           "by": "codex",
           "what": "step 1 of 3 done: Restored the existing branch. The approved preservation helper excludes all fifteen directory roots because its quarantined metadata and commit-map are missing; no copy or removal started."
+        },
+        {
+          "at": "2026-12-27T01:05Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: All 17 rows checked: 14 source STOP verdicts; 2 directory destinations fresh but preservation excluded; 1 file-only destination fresh but restart remains barred by the unresolved metadata gate. Zero copies or removals."
         }
       ],
-      "remaining_action": "Recheck all seventeen sources and record archive exclusions",
+      "remaining_action": "Commit the seventeen-root safety report and hand off publication",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-27T01:03Z",
+        "at": "2026-12-27T01:05Z",
         "by": "codex",
         "plan": [
           "Check prior archive evidence and current eligibility",
           "Archive eligible copies and verify checksums",
           "Commit results and hand off publication"
         ],
-        "note": "Restored the existing branch. The approved preservation helper excludes all fifteen directory roots because its quaranti"
+        "note": "All 17 rows checked: 14 source STOP verdicts; 2 directory destinations fresh but preservation excluded; 1 file-only dest"
       },
       "for": "codex"
     },
