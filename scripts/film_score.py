@@ -21,6 +21,13 @@ into points, so nobody types a score by hand:
   payoff    details planted early that come back late: two or more (2), one (1), none (0)
   pictures  the longest any picture is held: 12 seconds or less (2), 19 (1), longer (0)
 
+And one must-pass that carries no points (Ben, 27 Dec 2026: "should not all films pass this"):
+
+  first look  the thing the title names is on screen by 0:03 and its name is spoken or written by 0:10. Most home-page
+              viewers never clicked a thumbnail, so the first pictures have to say what the film is. A miss sends the
+              film back whatever its total. A film marked before 28 Dec 2026 and never
+              checked says so.
+
 Both scores need 8 out of 10 (Ben, 23 Dec 2026: "Ok go with 8 out of 10 for both"). The first also needs at least 5 of
 the topic's 6 points, so a strong title and thumbnail cannot carry a weak topic. The second needs no 0. Below that the
 film goes back for the fixes listed on its row, for at most two rounds; then the Chief decides.
@@ -36,7 +43,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LEDGER = "05_Analytics/scorecard/film_scores.json"
 RULES = {"passMark": 8, "firstMark": 8, "topicMark": 5, "openFull": 40, "openHalf": 70, "heldFull": 0.75, "heldHalf": 0.5,
-         "pictureFull": 12, "pictureHalf": 19}
+         "pictureFull": 12, "pictureHalf": 19, "seenBy": 3, "namedBy": 10, "firstLookFrom": "2026-12-28"}
 CHECKS = (("opening", "Opening"), ("question", "Question held"), ("people", "Someone to follow"),
           ("payoff", "Planted and paid off"), ("pictures", "Pictures"))
 
@@ -67,6 +74,25 @@ def points(film: dict, rules: dict = RULES) -> dict:
     if longest is not None:
         out["pictures"] = 2 if longest <= rules["pictureFull"] else 1 if longest <= rules["pictureHalf"] else 0
     return out
+
+
+def clock(seconds) -> str:
+    return f"{int(seconds) // 60}:{int(seconds) % 60:02d}"
+
+
+def first_look(film: dict, rules: dict = RULES) -> dict:
+    """Is the title's subject seen and named at once? `ok` is None when either was not measured; `needed` says whether
+    that holds the film (every film marked from the day the check began)."""
+    m = film.get("measured") or {}
+    seen, named = _num(m.get("subjectSeen")), _num(m.get("subjectNamed"))
+    late = []
+    if seen is not None and seen > rules["seenBy"]:
+        late.append(f"Its subject is not on screen until {clock(seen)}. Show it from the first second.")
+    if named is not None and named > rules["namedBy"]:
+        late.append(f"Its subject is not named until {clock(named)}. Say it or write it on screen in the first {rules['namedBy']} seconds.")
+    ok = False if late else None if None in (seen, named) else True
+    return {"ok": ok, "seen": seen, "named": named, "fixes": late,
+            "needed": str(film.get("markedAt") or "") >= rules["firstLookFrom"]}
 
 
 def packaging(film: dict) -> dict | None:
@@ -104,11 +130,14 @@ def grade(film: dict, rules: dict = RULES) -> dict:
     pts = points(film, rules)
     known = [v for v in pts.values() if v is not None]
     total = sum(known) if len(known) == len(CHECKS) else None
+    look = first_look(film, rules)
     ready = None if total is None else total >= rules["passMark"] and 0 not in known
+    if ready and look["ok"] is not True:
+        ready = False if look["ok"] is False else None if look["needed"] else ready
     return {"cut": film.get("cut", ""), "points": pts, "total": total, "outOf": 2 * len(CHECKS), "ready": ready,
             "passMark": rules["passMark"], "checks": [{"key": k, "label": label, "points": pts[k],
                                                       "why": (film.get("why") or {}).get(k, "")} for k, label in CHECKS],
-            "fixes": [f for f in film.get("fixes") or [] if isinstance(f, str)],
+            "fixes": look["fixes"] + [f for f in film.get("fixes") or [] if isinstance(f, str)], "firstLook": look,
             "packaging": packaging(film), "calm": film.get("format") == "calm",
             "markedAt": film.get("markedAt", ""), "markedBy": film.get("markedBy", ""),
             "knewResult": bool(film.get("knewResult")), "blind": bool(film.get("blind")) and not film.get("knewResult"),
@@ -132,7 +161,8 @@ def main() -> int:
     for fid, g in data["films"].items():
         state = "not fully marked" if g["ready"] is None else "ready" if g["ready"] else "fix first"
         marks = " ".join(f"{c['key']}={'?' if c['points'] is None else c['points']}" for c in g["checks"])
-        print(f"{fid:9} {'?' if g['total'] is None else g['total']}/{g['outOf']} {state:16} {marks}  cut {g['cut']}")
+        look = {True: "first look yes", False: "first look NO", None: "first look not checked"}[g["firstLook"]["ok"]]
+        print(f"{fid:9} {'?' if g['total'] is None else g['total']}/{g['outOf']} {state:16} {marks}  {look}  cut {g['cut']}")
     return 0
 
 
