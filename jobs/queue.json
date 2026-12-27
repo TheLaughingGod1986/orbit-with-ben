@@ -1,5 +1,5 @@
 {
-  "next_id": 7197,
+  "next_id": 7198,
   "jobs": [
     {
       "id": "J0886",
@@ -289132,6 +289132,36 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Checks what happened to missing working copies and whether their archives can be proved"
+    },
+    {
+      "id": "J7197",
+      "title": "Build the guarded archive integration controller using synthetic fixtures",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief scope from J7193, 27 Dec 2026. Read HOS PR1354 at 4cbd13d82e684d64d1699d0098113dbb55e3550a and its corrected RESUME, HOS J6472 REVIEW.md, and OWB jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md. J5989 helper preparation was accepted on 20 Dec (HOS merges 38b00200 and 941c3978); this is not production approval. Preserve existing historical JSON, manifest and stopped controller. Never delete, overwrite or merge into NAS data. No archive copy/removal, live controller execution, rule amendment, spend or account changes. J5926 remains STOPPED and J4659 depends on it. Commit privacy-reviewed evidence in a clean worktree and hand off for the separate Chief decision. Preparation only under jobs/reviews/<this id> on current HOS main. Use the accepted sweep_unified.py and paired_proposal.py kernel, not a new copy route. Implement durable creation ownership and parent_twins wiring at each owned namespace edge; preserve unowned entries; align literal sub/._ checks with len(base)>2 and test it. Add stable studio-wide lease, pinned mount identity, two independent complete source inventories, full paginated PR and queue checks plus ps/lsof/tmux/launchd usage coverage, durable external row/attempt/creation/namespace receipts. Add out-of-process supervisor terminating worker process group at 05:55 UTC, a finite row budget and 300-second reserve, recording STOP outside payload and preserving interruptions without cleanup. Test hung copy, hung verification, lease contention, mount change, interrupted receipts, namespace ownership and stop propagation with synthetic local fixtures only. No live NAS read/probe/write, production install, execution or cleanup. Preserve accepted helper unless a narrowly tested change is separately disclosed. Deliver exact head, tests and hashes; never self-approve. Independent Gemini review follows.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1354",
+      "film": "",
+      "stage": "",
+      "after": "J7196",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-27T01:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-27T01:48Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Builds and tests the controller needed before any old working copies can be archived",
+      "for": "codex",
+      "kind": "assembly",
+      "plain": "Builds and tests the controller needed before any old working copies can be archived"
     }
   ],
   "focus": [
