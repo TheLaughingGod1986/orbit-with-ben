@@ -292085,10 +292085,10 @@
       "stage": "picture",
       "after": "J7185",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-27T09:43Z",
+      "eta": "2026-12-27T11:43Z",
       "created_by": "codex",
       "created_at": "2026-12-27T09:05Z",
       "result": "",
@@ -292157,9 +292157,19 @@
           "at": "2026-12-27T09:40Z",
           "by": "claudecode",
           "what": "released: Video gate 3 done: 4 rows harvested 720p silent, 20/40 cr spent (balance 7932->7912), P1:06 used both takes (t01 FAILED_POLICY refunded, t02 harvested); P1:01/P5:05a/P5:05b have 1 take left. Clips NAS 04_Generated-Clips/J7225_f01_f03_clips_v01 (+evidence_v01). HOS draft PR #1364 head a76ae79b: video_receipts, EVIDENCE_v01.json (used-window frames 101/101, 189/189, 144/144, 121/121), half-second sheets, HANDOFF_v02.md with producer still-sheet notes (P5:05a Simpson moustache appears ~2.5 s; P5:05b centre man sits up then slumps; P1:06 t02 Liston face hidden after ~3.5 s). Next: non-maker video check, versioned binding manifest into v06b, picture/polish + cue audit, joins, then publish for J5669. Runner ~/_desk/J7225/scripts/video.py (ONLY_ROWS/TAKE2_FAULT env), evidence.py. No Flow process running."
+        },
+        {
+          "at": "2026-12-27T09:43Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-27T09:44Z",
+          "by": "claudecode",
+          "what": "step 5 of 7 done: Resumed: starting independent Gemini motion check of 4 harvested takes"
         }
       ],
-      "remaining_action": "Binding manifest into v06b + picture/polish + cue audit, non-maker video check, then publish for J5669",
+      "remaining_action": "Non-maker Gemini video check of the 4 takes, then binding manifest + checks, publish for J5669",
       "for": "claudecode",
       "kind": "video",
       "model": "mini-claude-opus-5-5",
@@ -292168,7 +292178,7 @@
       "progress": {
         "step": 5,
         "of": 7,
-        "at": "2026-12-27T09:40Z",
+        "at": "2026-12-27T09:44Z",
         "by": "claudecode",
         "plan": [
           "Recheck gates",
@@ -292179,7 +292189,7 @@
           "Manifest + evidence",
           "Publish for J5669"
         ],
-        "note": "Veo Lite done: P1:01 t01, P1:06 t02 (t01 policy-blocked, 0 cr), P5:05a t01, P5:05b t01 harvested; 20/40 cr (7932->7912);"
+        "note": "Resumed: starting independent Gemini motion check of 4 harvested takes"
       },
       "taskKeys": [
         "HOS:011"
