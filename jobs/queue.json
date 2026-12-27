@@ -281993,13 +281993,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 15,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-27T08:01Z",
-      "eta": "2026-12-27T08:16Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
-      "result": "",
+      "result": "Waiting for: TNA Discovery still down: 503 Service Unavailable at 08:02Z 27 Dec in a fresh Chrome tab (9222) for C18307006, plus 503 on Discovery home and the records API; main TNA site 200. Second day down. Retry 08:00Z 28 Dec; only the 025 recording waits on it.",
       "history": [
         {
           "at": "2026-12-26T14:52Z",
@@ -282045,6 +282045,16 @@
           "at": "2026-12-27T08:03Z",
           "by": "claudecode",
           "what": "step 0 of 3 done: 08:02Z 27 Dec: Discovery still 503 (record page C18307006, home page and records API); www.nationalarchives.gov.uk is up. Nothing copied."
+        },
+        {
+          "at": "2026-12-27T08:03Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: TNA Discovery still down: 503 Service Unavailable at 08:02Z 27 Dec in a fresh Chrome tab (9222) for C18307006, plus 503 on Discovery home and the records API; main TNA site 200. Second day down. Retry 08:00Z 28 Dec; only the 025 recording waits on it."
+        },
+        {
+          "at": "2026-12-27T08:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-28T08:00:00Z"
         }
       ],
       "remaining_action": "Read AIR 81/21461 once Discovery is back",
@@ -282067,6 +282077,12 @@
           "Open ww2 PR"
         ],
         "note": "08:02Z 27 Dec: Discovery still 503 (record page C18307006, home page and records API); www.nationalarchives.gov.uk is up"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "TNA Discovery still down: 503 Service Unavailable at 08:02Z 27 Dec in a fresh Chrome tab (9222) for C18307006, plus 503 on Discovery home and the records API; main TNA site 200. Second day down. Retry 08:00Z 28 Dec; only the 025 recording waits on it.",
+        "check_at": "2026-12-28T08:00:00Z",
+        "release": "auto"
       }
     },
     {
