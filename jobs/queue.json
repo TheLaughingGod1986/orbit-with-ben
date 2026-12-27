@@ -7302,9 +7302,14 @@
           "at": "2026-12-27T20:03Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-27T20:04Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Parent 6mxqkWoUiPk verified public (2026-12-27T18:00:04Z); v02 mp4 SHA-256 279c9531 and cover 541e254b verified; gate_shorts_open PASS (27.48s, 0/28 and 0/55 padded)."
         }
       ],
-      "remaining_action": "Verify live parent 6mxqkWoUiPk, SHA-256 hash, and gate_shorts_open",
+      "remaining_action": "Build versioned social-only package in clean worktree and run dry-run",
       "due": "2027-01-10T18:00:00Z",
       "kind": "listing",
       "approved_from": {
@@ -7333,9 +7338,9 @@
         "OWB:033"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-27T20:03Z",
+        "at": "2026-12-27T20:04Z",
         "by": "gemini",
         "plan": [
           "Verify parent, hash and ship gate",
@@ -7343,7 +7348,8 @@
           "Upload Private with captions and verify API readback",
           "Set and verify Related video in Studio",
           "Register media, update SOCIAL_ONLY and report"
-        ]
+        ],
+        "note": "Parent 6mxqkWoUiPk verified public (2026-12-27T18:00:04Z); v02 mp4 SHA-256 279c9531 and cover 541e254b verified; gate_sh"
       }
     },
     {
