@@ -290440,9 +290440,14 @@
           "at": "2026-12-27T15:03Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J7205; verified PR #1361 and J7214 review specs; preparing clean HOS worktree and cut_v03 assembler."
+        },
+        {
+          "at": "2026-12-27T15:06Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Wrote assemble_v03_j7205.py in clean worktree gemini/J7205-hos137-cut-v03 with the 3 Chief fixes (drop P1:OV03, widen opening so P1:04b.2 is 27.90-32.69s, drop P5:OV_J7205_PEEL)."
         }
       ],
-      "remaining_action": "Write assemble_v03_j7205.py with the three Chief-ordered fixes",
+      "remaining_action": "Render cut_v03 long master, stems, captions, and raw QA gates on NAS",
       "due": "2026-12-30T20:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -290455,9 +290460,9 @@
         "moving_video_input"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-27T15:03Z",
+        "at": "2026-12-27T15:06Z",
         "by": "gemini",
         "plan": [
           "Write cut_v03 assembler",
@@ -290466,7 +290471,7 @@
           "Verify changed windows",
           "Open HOS PR and park for Chief"
         ],
-        "note": "Claimed J7205; verified PR #1361 and J7214 review specs; preparing clean HOS worktree and cut_v03 assembler."
+        "note": "Wrote assemble_v03_j7205.py in clean worktree gemini/J7205-hos137-cut-v03 with the 3 Chief fixes (drop P1:OV03, widen op"
       }
     },
     {
