@@ -300159,9 +300159,14 @@
           "at": "2026-12-28T15:33Z",
           "by": "gemini",
           "what": "step 1 of 7 done: Step 1 done: verified v04b master (9a6eb3e0..., 526.933 s), confirmed no prior v04b upload, read live vP1BbqZ_dnM via Data API + Studio 9223 (UC_esArsDKd3GJvOkeO0DUog; post-trim chapters 0:22/1:30/2:35/3:53/5:28, NOIRLab credit already in description, captions byte-identical to J7270 captions_v04_en-GB.srt, playlists none, End screen Subscribe+Best for viewer 8:26:28-8:46:27, Card F-jImX5h7ws at 1:14:21, Private scheduled 2027-01-06T18:00:00Z)"
+        },
+        {
+          "at": "2026-12-28T15:38Z",
+          "by": "gemini",
+          "what": "step 2 of 7 done: Step 2 done: wrote PACKAGE_MANIFEST_v04b.json, live post-trim description/chapters (NOIRLab credit verified present), en-GB captions (byte-identical to live vP1BbqZ_dnM); dry-run upload passed (private, publishAt null, madeForKids false, containsSyntheticMedia true, sha256 9a6eb3e0...)"
         }
       ],
-      "remaining_action": "Creating worktree, writing v04b manifest/description/chapters/captions, and running dry-run upload",
+      "remaining_action": "Uploading 029_Betelgeuse_full_rough_v04b.mp4 as new Private video (no publishAt, no social)",
       "due": "2026-12-30T18:00:00Z",
       "kind": "studio",
       "plain": "Puts the approved new version of the Betelgeuse film on YouTube, private, ready for 6 January",
@@ -300181,9 +300186,9 @@
         "okRef": "board check, 28 Dec 12:06Z"
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 7,
-        "at": "2026-12-28T15:33Z",
+        "at": "2026-12-28T15:38Z",
         "by": "gemini",
         "plan": [
           "Inspect live video & verify master",
@@ -300194,7 +300199,7 @@
           "Update Buffer social posts",
           "Commit PR & post thread report"
         ],
-        "note": "Step 1 done: verified v04b master (9a6eb3e0..., 526.933 s), confirmed no prior v04b upload, read live vP1BbqZ_dnM via Da"
+        "note": "Step 2 done: wrote PACKAGE_MANIFEST_v04b.json, live post-trim description/chapters (NOIRLab credit verified present), en"
       },
       "taskKeys": [
         "OWB:029"
