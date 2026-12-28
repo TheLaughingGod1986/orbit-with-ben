@@ -251627,13 +251627,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-28T10:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T19:38Z",
-      "result": "publish via Claude Code: /private/tmp/J6749-close codex/J6749-close-1228",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T19:38Z",
@@ -251974,6 +251974,11 @@
           "at": "2026-12-28T10:23Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-28T12:00:00Z"
+        },
+        {
+          "at": "2026-12-28T10:33Z",
+          "by": "codex",
+          "what": "reopened: Current verification: J7302 KEEP recorded; PR 2373 merged at dcdcc16a702062cdca2b3159aace2ba883472893 verified on remote main. Dependency satisfied. Resume bounded closure now; old Zero reads provide no akutan-zero coverage. Preserve 1500 daily task cap, 909 used, at most 591 remain subject to shared quota. No repeated full reads. WW2:028 wave/rivals incomplete, large rival observed, apiGap advisory only. Stop API work 2026-12-28T23:59Z; close with limitations if no read fits. No green incomplete scores; release is not research acceptance."
         }
       ],
       "remaining_action": "Wait for the reviewed Zero configuration repair, then close bounded research with missing coverage stated",
@@ -251983,24 +251988,7 @@
       "taskKeys": [
         "WW2:028",
         "WW2:026"
-      ],
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-28T10:15Z",
-        "by": "codex",
-        "plan": [
-          "Check saved coverage",
-          "Read missing evidence",
-          "Review and record results"
-        ],
-        "note": "028 saved and title-screened; 909 units used, day total 1223. 026 legacy migration refused because reviewed phrases omit"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "J7301 ACCEPTED evidence-only PR 2372, merged 0ec9cd384a5ef040951ee78506e05d821cd5e47a. J7302 must finish offline WW2:026 configuration review and its Chief-reviewed merge before this parent resumes bounded closure. Old japanese-zero evidence must not imply akutan-zero coverage. WW2:028 wave/rivals incomplete; big rival observed; apiGap advisory only. Preserve 1500-unit DAILY task cap (909 used; at most 591 left), shared quota and 28 December 23:59Z stop. No repeat full reads or green incomplete lanes.",
-        "check_at": "2026-12-28T12:00:00Z"
-      }
+      ]
     },
     {
       "id": "J6750",
