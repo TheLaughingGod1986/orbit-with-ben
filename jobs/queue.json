@@ -291491,13 +291491,13 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-28T18:31Z",
-      "eta": "2026-12-28T19:16Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T04:46Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7208-install-record codex/j7208-install-record",
       "history": [
         {
           "at": "2026-12-27T04:46Z",
@@ -291573,6 +291573,11 @@
           "at": "2026-12-28T18:36Z",
           "by": "codex",
           "what": "step 3 of 4 done: Dry run exit 0: 2075 kept, 3 done-job candidates independently traversed; no masters or live-job references. Receipt committed locally at 09cf51cb7a; direct publication rejected by auto-review, Claude Code publication required. First scheduled run is 29 Dec 03:30 UTC."
+        },
+        {
+          "at": "2026-12-28T18:36Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7208-install-record codex/j7208-install-record"
         }
       ],
       "remaining_action": "Check the first scheduled run and publish the installation receipt through Claude Code",
@@ -291600,6 +291605,11 @@
           "Check first scheduled run"
         ],
         "note": "Dry run exit 0: 2075 kept, 3 done-job candidates independently traversed; no masters or live-job references. Receipt com"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7208-install-record codex/j7208-install-record",
+        "check_at": "2026-12-29T00:36:58+00:00"
       }
     },
     {
