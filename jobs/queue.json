@@ -1,5 +1,5 @@
 {
-  "next_id": 7290,
+  "next_id": 7291,
   "jobs": [
     {
       "id": "J0886",
@@ -298095,6 +298095,36 @@
       "taskKeys": [
         "OWB:029"
       ]
+    },
+    {
+      "id": "J7290",
+      "title": "OWB 029: reconcile v04b review records and decide PR2366",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J7289 workflow repair, Codex elected Chief, 28 December 2026. This is the missing decision handoff for OWB:029/edit, after completed independent review J7271. Do not rebuild or repeat the completed independent review by default.\n\nEvidence: J7270 construction v04b was accepted in J7288; PR2365 merged d64669d45c6c8df45563a9ba0d16f12c36731458. Independent non-builder Gemini rechecked v04b in J7271 and opened PR2366, head e2b433dc4709e19008d516e94734f0159fb5f413, base main, owner repository. Connector read on 28 December found it open and mergeable=false. Its whole diff is the review note plus OWB:029 film_scores.json edits. J7271 is done and already has Ben watch card OWB:029 v04b; no live queue job carries the pending review decision.\n\nFIX required to records before acceptance: the proposed score row renames the cut v04b but still records seconds=519, markedAt=2026-12-22, and the old outstanding 0:22-0:37 trim fix. The actual independently verified candidate is 526.933333 s / 15808 frames and already includes that trim (J7073, J6736 approved preview). Preserve original score authorship and historical marks explicitly; distinguish the 28 December first-look review from those older marks, and correct candidate duration and the already-completed trim action without inventing new whole-film scores or shifted timestamps. If the schema cannot express both histories, retain the original rationale in the review note and make the current row unambiguous. Preserve every other film row and concurrent main changes when resolving PR2366.\n\nRead J7271 REVIEW_v04b.md and J7270 HANDOFF_v04b.md and receipts at their exact revisions; check any intervening Chief ruling first. Recheck Chief authority before final approval or local merge. Validate the corrected scorecard with existing film_score tests and repository privacy checks. Review the complete final diff, green checks and unchanged head; use the studio role identity for a local merge, never GitHub merge API. Record the precise review verdict and update 029 edit state/ref to the accepted evidence or exact FIX successor; PR merge alone is not a film approval. No new motion/audio perception is claimed by J7289; rely on independently documented J7271 evidence only within its actual scope. If a missing perception check really remains, route it to a verified capable independent reviewer with a typed condition.\n\nPreserve existing jobs.py awaits on J7271, version v04b, phone copy OWB UAT/029_Betelgeuse_full_rough_v04b_PHONE.mp4, due 3 January 2027 12:00 London. Do not duplicate the card or treat it as Ben approval. Confirm the existing watch link works through the usual board check. Scheduled vP1BbqZ_dnM for 6 January 18:00Z remains untouched fallback. No upload, schedule, visibility, title, test, Buffer, generation or spending is authorized here. A later delivery job requires Ben approval and the prior Chief instructions. GBP 0.\n",
+      "ref": "J7289",
+      "film": "029",
+      "stage": "edit",
+      "after": "J7271",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-28T06:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T06:01Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct v04b score records, review PR2366 and record the edit decision",
+      "due": "2027-01-01T20:00:00Z",
+      "kind": "chief",
+      "plain": "Resolve the Betelgeuse opening review and correct its film record before approval"
     }
   ],
   "focus": [
