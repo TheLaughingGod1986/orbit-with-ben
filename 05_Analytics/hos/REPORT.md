@@ -1,33 +1,37 @@
 # History of Science: channel tracker
 
-Generated from the 2026-12-27 snapshot by `npm run analytics:report`. Don't edit by hand.
+Generated from the 2026-12-28 snapshot by `npm run analytics:report`. Don't edit by hand.
 
-**7 subscribers · 6,681 views · 57 videos**
+**7 subscribers · 6,700 views · 57 videos**
 
 | Growth | Views | Subscribers |
 |---|---:|---:|
-| Last 24 hours | +15 | 0 |
-| Last 7 days | +87 | 0 |
-| Last 30 days | +1,511 | +1 |
+| Last 24 hours | +19 | 0 |
+| Last 7 days | +89 | 0 |
+| Last 30 days | +1,517 | 0 |
 
 ## Top videos, last 24 hours
 
-Public view-count change, snapshot 2026-12-26 to 2026-12-27.
+Public view-count change, snapshot 2026-12-27 to 2026-12-28.
 
 | Video | Format | Views | Share |
 |---|---|---:|---:|
-| [What Is Dalton's Atomic Theory?](https://www.youtube.com/shorts/xzKoHg0E0_U) | short | +8 | 53.3% |
-| [Benjamin Franklin's Kite Experiment Explained](https://www.youtube.com/watch?v=YqCWYlv_LCY) | long | +4 | 26.7% |
-| [What Were Franklin's Bells?](https://www.youtube.com/shorts/zNcWUK-9SzU) | short | +2 | 13.3% |
-| [How Isaac Newton Proved Gravity Using the Moon](https://www.youtube.com/watch?v=wiyfRnsTfTY) | long | +1 | 6.7% |
-| Other videos (53) | | 0 | 0.0% |
-| **Channel total, last 24 hours** | | **+15** | **100.0%** |
+| [How Does the Heart Pump Blood?](https://www.youtube.com/shorts/el30-mHiH-0) | short | +2 | 10.5% |
+| [What Is Dalton's Atomic Theory?](https://www.youtube.com/shorts/xzKoHg0E0_U) | short | +2 | 10.5% |
+| [What Is the Pasteur Swan Neck Flask Experiment?](https://www.youtube.com/shorts/-3L6HzJ_d_4) | short | +2 | 10.5% |
+| [How Does a Lightning Rod Work?](https://www.youtube.com/shorts/4sYTV_rQcqs) | short | +1 | 5.3% |
+| [Benjamin Franklin's Kite Experiment Explained](https://www.youtube.com/watch?v=YqCWYlv_LCY) | long | +1 | 5.3% |
+| Other videos (52) | | 0 | 0.0% |
+| Not matched to a listed video | | +11 | 57.9% |
+| **Channel total, last 24 hours** | | **+19** | **100.0%** |
+
+YouTube's channel view total and its per-video counts refresh at different times, and a video made private or removed since keeps its views in the channel total. That difference is the unmatched row; nothing here is estimated.
 
 ## Week on week (weeks start Monday)
 
 | Week of | Views | vs previous | Watch hours | vs previous | Subscribers | Uploads |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12-21 (so far, to 12-24) | 53 | -68% | 0.2 | -96% | 0 | 0 |
+| 2026-12-21 (so far, to 12-25) | 65 | -63% | 0.2 | -95% | 0 | 0 |
 | 2026-12-14 | 189 | -72% | 3.9 | +32% | 0 | 1 |
 | 2026-12-07 | 675 | +51% | 3 | +131% | 0 | 5 |
 | 2026-11-30 | 447 | +84% | 1.3 | +51% | 0 | 5 |
@@ -44,7 +48,7 @@ Public view-count change, snapshot 2026-12-26 to 2026-12-27.
 
 | Month | Views | vs previous | Watch hours | vs previous | Subscribers | Uploads |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12 (so far, to 12-24) | 1,322 | -27% | 7.9 | +79% | 0 | 11 |
+| 2026-12 (so far, to 12-25) | 1,334 | -28% | 8 | +70% | 0 | 11 |
 | 2026-11 | 2,038 | -26% | 5.6 | -1% | +3 | 17 |
 | 2026-10 | 2,755 | +369% | 5.6 | +276% | +3 | 14 |
 | 2026-09 | 587 | – | 1.5 | – | +1 | 15 |
@@ -54,8 +58,8 @@ A period still running is compared with the same number of days at the start of 
 
 ## Where views come from (last 28 days)
 
-- **Shorts:** Shorts feed 65% · YouTube search 34% · Other sites 0% · Other YouTube pages 0% (1,372 views)
-- **Longs:** YouTube search 40% · Direct / unknown 39% · Suggested 8% · Other sites 6% (90 views)
+- **Shorts:** Shorts feed 64% · YouTube search 35% · Other sites 0% · Other YouTube pages 0% (1,375 views)
+- **Longs:** YouTube search 40% · Direct / unknown 40% · Suggested 8% · Other sites 6% (87 views)
 
 ## Where viewers leave (longs, lifetime)
 
@@ -65,7 +69,7 @@ A period still running is compared with the same number of days at the start of 
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | [Experiments That Changed the World (Blood, Germs and Atoms)](https://youtu.be/uAomPaOBrM8) | 3 | – | – | – | – | – | – | too few views |
 | [How Isaac Newton Proved Gravity Using the Moon](https://youtu.be/wiyfRnsTfTY) | 5 | – | – | – | – | – | – | too few views |
-| [Benjamin Franklin's Kite Experiment Explained](https://youtu.be/YqCWYlv_LCY) | 32 | 78% | 61% | 36% | 35% | 41% | 18% | lower |
+| [Benjamin Franklin's Kite Experiment Explained](https://youtu.be/YqCWYlv_LCY) | 33 | 78% | 61% | 36% | 35% | 41% | 18% | lower |
 | [How Was the First Vaccine Made? (And Why It's Named After a Cow)](https://youtu.be/ETynHpIYLeY) | 13 | – | – | – | – | – | – | too few views |
 | [The Willow Tree That Was Made of Air](https://youtu.be/VbPubYd6Fbs) | 71 | 81% | 73% | 68% | 62% | 56% | 18% | higher |
 | [The Tied Arm That Proved Your Blood Circulates](https://youtu.be/wwcjcFfC-5M) | 9 | – | – | – | – | – | – | too few views |
@@ -78,31 +82,31 @@ A period still running is compared with the same number of days at the start of 
 
 | Published | Title | Format | Views | +1 day | +7 days | +30 days | Views/day | Avg % viewed (28 d) | Feed share, day 1 | Top source (28 d) |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2026-12-15 | [What Is a Leyden Jar?](https://youtu.be/WRbU25M0joY) | short | 76 | 0 | +5 | +76 | 6.3 | 62% | 91% | Shorts feed |
-| 2026-12-13 | [Why Do Astronauts Float in Space?](https://youtu.be/TRkMMfqGez4) | short | 189 | 0 | 0 | +189 | 13.5 | 83% | 98% | Shorts feed |
-| 2026-12-12 | [Who Proved Lightning Is Electricity?](https://youtu.be/WFg4FpyoEkE) | short | 321 | 0 | 0 | +321 | 21.4 | 468% | 91% | Shorts feed |
-| 2026-12-11 | [When Did Halley's Comet Come Back?](https://youtu.be/FZTj5Pt8ae4) | short | 27 | 0 | 0 | +27 | 1.7 | 71% | 77% | Shorts feed |
+| 2026-12-15 | [What Is a Leyden Jar?](https://youtu.be/WRbU25M0joY) | short | 76 | 0 | +5 | +76 | 5.8 | 62% | 91% | Shorts feed |
+| 2026-12-13 | [Why Do Astronauts Float in Space?](https://youtu.be/TRkMMfqGez4) | short | 189 | 0 | 0 | +189 | 12.6 | 83% | 98% | Shorts feed |
+| 2026-12-12 | [Who Proved Lightning Is Electricity?](https://youtu.be/WFg4FpyoEkE) | short | 321 | 0 | 0 | +321 | 20.1 | 468% | 91% | Shorts feed |
+| 2026-12-11 | [When Did Halley's Comet Come Back?](https://youtu.be/FZTj5Pt8ae4) | short | 27 | 0 | 0 | +27 | 1.6 | 71% | 77% | Shorts feed |
 | 2026-12-10 | [Experiments That Changed the World (Blood, Germs and Atoms)](https://youtu.be/uAomPaOBrM8) | long | 3 | 0 | +1 | +3 | 0.2 | 0% | – | YouTube search |
-| 2026-12-08 | [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | short | 55 | +2 | +10 | +55 | 2.9 | 143% | 91% | Shorts feed |
+| 2026-12-08 | [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | short | 55 | 0 | +8 | +55 | 2.8 | 143% | 91% | Shorts feed |
 | 2026-12-06 | [Did an Apple Fall on Newton's Head?](https://youtu.be/3QEIJ2I8q9s) | short | 4 | 0 | 0 | +4 | 0.2 | 64% | 0% | YouTube search |
-| 2026-12-05 | [How Did Newton Discover Gravity?](https://youtu.be/9ETHUOUH5-A) | short | 211 | 0 | 0 | +211 | 9.6 | 51% | 79% | Shorts feed |
+| 2026-12-05 | [How Did Newton Discover Gravity?](https://youtu.be/9ETHUOUH5-A) | short | 211 | 0 | 0 | +211 | 9.2 | 51% | 79% | Shorts feed |
 | 2026-12-04 | [What Would Happen If the Moon Stopped Moving?](https://youtu.be/OhdDVA9kWBk) | short | 0 | 0 | 0 | 0 | 0 | – | – | – |
-| 2026-12-03 | [How Isaac Newton Proved Gravity Using the Moon](https://youtu.be/wiyfRnsTfTY) | long | 5 | +1 | +1 | +5 | 0.2 | 27% | – | Suggested |
-| 2026-12-01 | [Why Did Franklin Never Patent the Lightning Rod?](https://youtu.be/f_-BsKZf8X0) | short | 80 | 0 | +1 | +80 | 3.1 | 58% | 88% | Shorts feed |
-| 2026-11-29 | [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | short | 102 | 0 | 0 | +102 | 3.6 | 82% | 79% | Shorts feed |
-| 2026-11-27 | [Why Was Franklin's Kite Experiment So Dangerous?](https://youtu.be/__UtUYdEUwg) | short | 13 | 0 | 0 | +13 | 0.4 | 107% | 40% | YouTube search |
-| 2026-11-26 | [Benjamin Franklin's Kite Experiment Explained](https://youtu.be/YqCWYlv_LCY) | long | 32 | +4 | +11 | +32 | 1 | 35% | – | YouTube search |
-| 2026-11-22 | [How Does the Heart Pump Blood?](https://youtu.be/el30-mHiH-0) | short | 571 | 0 | +6 | +21 | 16.3 | 35% | 88% | YouTube search |
-| 2026-11-21 | [How Do Plants Make Oxygen?](https://youtu.be/Bks_JLId1ew) | short | 131 | 0 | +5 | +40 | 3.6 | 82% | 25% | YouTube search |
-| 2026-11-20 | [How Does a Blood Pressure Cuff Work?](https://youtu.be/l8bxm9L3zl8) | short | 33 | 0 | 0 | +1 | 0.9 | – | 56% | – |
+| 2026-12-03 | [How Isaac Newton Proved Gravity Using the Moon](https://youtu.be/wiyfRnsTfTY) | long | 5 | 0 | +1 | +5 | 0.2 | 27% | – | Suggested |
+| 2026-12-01 | [Why Did Franklin Never Patent the Lightning Rod?](https://youtu.be/f_-BsKZf8X0) | short | 80 | 0 | +1 | +80 | 3 | 58% | 88% | Shorts feed |
+| 2026-11-29 | [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | short | 103 | +1 | +1 | +103 | 3.6 | 82% | 79% | Shorts feed |
+| 2026-11-27 | [Why Was Franklin's Kite Experiment So Dangerous?](https://youtu.be/__UtUYdEUwg) | short | 13 | 0 | 0 | +10 | 0.4 | 107% | 40% | YouTube search |
+| 2026-11-26 | [Benjamin Franklin's Kite Experiment Explained](https://youtu.be/YqCWYlv_LCY) | long | 33 | +1 | +12 | +31 | 1 | 37% | – | YouTube search |
+| 2026-11-22 | [How Does the Heart Pump Blood?](https://youtu.be/el30-mHiH-0) | short | 573 | +2 | +8 | +23 | 15.9 | 35% | 88% | YouTube search |
+| 2026-11-21 | [How Do Plants Make Oxygen?](https://youtu.be/Bks_JLId1ew) | short | 131 | 0 | +5 | +35 | 3.5 | 82% | 25% | YouTube search |
+| 2026-11-20 | [How Does a Blood Pressure Cuff Work?](https://youtu.be/l8bxm9L3zl8) | short | 33 | 0 | 0 | 0 | 0.9 | – | 56% | – |
 | 2026-11-18 | [How Do Plants Clean the Air?](https://youtu.be/ChbsigHD5_o) | short | 5 | 0 | 0 | 0 | 0.1 | – | 0% | – |
 | 2026-11-17 | [Why Is It Called a Vaccine?](https://youtu.be/xgx2lYHhYZM) | short | 7 | 0 | 0 | +3 | 0.2 | 11% | 0% | YouTube search |
-| 2026-11-16 | [What Is Dalton's Atomic Theory?](https://youtu.be/xzKoHg0E0_U) | short | 398 | +8 | +31 | +132 | 9.7 | 59% | 12% | YouTube search |
-| 2026-11-15 | [The Blood Vessels Finer Than a Hair](https://youtu.be/Wvjd8g0CpzE) | short | 224 | 0 | +1 | +6 | 5.3 | 105% | 93% | YouTube search |
-| 2026-11-13 | [What Was the Edward Jenner Experiment?](https://youtu.be/cLKDiYP55J8) | short | 48 | 0 | 0 | +1 | 1.1 | – | 19% | – |
+| 2026-11-16 | [What Is Dalton's Atomic Theory?](https://youtu.be/xzKoHg0E0_U) | short | 400 | +2 | +31 | +134 | 9.5 | 62% | 12% | YouTube search |
+| 2026-11-15 | [The Blood Vessels Finer Than a Hair](https://youtu.be/Wvjd8g0CpzE) | short | 224 | 0 | +1 | +6 | 5.2 | 105% | 93% | YouTube search |
+| 2026-11-13 | [What Was the Edward Jenner Experiment?](https://youtu.be/cLKDiYP55J8) | short | 48 | 0 | 0 | 0 | 1.1 | – | 19% | – |
 | 2026-11-12 | [How Was the First Vaccine Made? (And Why It's Named After a Cow)](https://youtu.be/ETynHpIYLeY) | long | 13 | 0 | 0 | +4 | 0.3 | 2% | – | YouTube search |
-| 2026-11-08 | [One Tight Band Proved Your Blood Goes Round](https://youtu.be/PFj6172YU4Q) | short | 225 | 0 | 0 | +2 | 4.6 | 61% | 89% | YouTube search |
-| 2026-11-05 | [The Willow Tree That Was Made of Air](https://youtu.be/VbPubYd6Fbs) | long | 71 | 0 | +2 | +53 | 1.4 | 58% | – | Direct / unknown |
+| 2026-11-08 | [One Tight Band Proved Your Blood Goes Round](https://youtu.be/PFj6172YU4Q) | short | 225 | 0 | 0 | +2 | 4.5 | 0% | 89% | YouTube search |
+| 2026-11-05 | [The Willow Tree That Was Made of Air](https://youtu.be/VbPubYd6Fbs) | long | 71 | 0 | +2 | +51 | 1.3 | 58% | – | Direct / unknown |
 | 2026-11-05 | [Why Do Veins Have Valves?](https://youtu.be/xHnIi9GqOsM) | short | 42 | 0 | 0 | 0 | 0.8 | – | 87% | – |
 | 2026-11-03 | [The Four Elements Were Wrong](https://youtu.be/qW2OsD4mujc) | short | 38 | 0 | 0 | +4 | 0.7 | 88% | 9% | YouTube search |
 | 2026-11-01 | [Why Gold Foil Bounced Rutherford's Particles Back](https://youtu.be/pWySvZsneZg) | short | 137 | 0 | 0 | 0 | 2.4 | – | 45% | – |
@@ -110,16 +114,16 @@ A period still running is compared with the same number of days at the start of 
 | 2026-10-30 | [Your Heart Pumps More Blood Than You Have](https://youtu.be/Rl2uZ-KOTl8) | short | 78 | 0 | 0 | 0 | 1.3 | – | 85% | – |
 | 2026-10-29 | [The Tied Arm That Proved Your Blood Circulates](https://youtu.be/wwcjcFfC-5M) | long | 9 | 0 | 0 | +2 | 0.2 | 4% | – | Channel page |
 | 2026-10-28 | [Are Marie Curie's Notebooks Still Radioactive?](https://youtu.be/AMSriTQ-lcQ) | short | 278 | 0 | +2 | +3 | 4.6 | 0% | 86% | YouTube search |
-| 2026-10-27 | [What Is the Pasteur Swan Neck Flask Experiment?](https://youtu.be/-3L6HzJ_d_4) | short | 218 | 0 | +5 | +70 | 3.6 | 66% | 13% | YouTube search |
-| 2026-10-26 | [How Did John Snow Stop Cholera?](https://youtu.be/OnJ8MFu0Mi0) | short | 231 | 0 | 0 | 0 | 3.7 | – | 95% | – |
-| 2026-10-23 | [What Are Cathode Rays?](https://youtu.be/LCZRHUyTiq0) | short | 49 | 0 | 0 | 0 | 0.8 | – | – | – |
-| 2026-10-21 | [How Was Phosphorus Discovered?](https://youtu.be/oKqmnJNGiHg) | short | 206 | 0 | +1 | +12 | 3.1 | 84% | – | YouTube search |
+| 2026-10-27 | [What Is the Pasteur Swan Neck Flask Experiment?](https://youtu.be/-3L6HzJ_d_4) | short | 220 | +2 | +5 | +66 | 3.5 | 64% | 13% | YouTube search |
+| 2026-10-26 | [How Did John Snow Stop Cholera?](https://youtu.be/OnJ8MFu0Mi0) | short | 231 | 0 | 0 | 0 | 3.7 | – | – | – |
+| 2026-10-23 | [What Are Cathode Rays?](https://youtu.be/LCZRHUyTiq0) | short | 49 | 0 | 0 | 0 | 0.7 | – | – | – |
+| 2026-10-21 | [How Was Phosphorus Discovered?](https://youtu.be/oKqmnJNGiHg) | short | 206 | 0 | +1 | +12 | 3 | 84% | – | YouTube search |
 | 2026-10-20 | [The spray that stopped surgery killing patients](https://youtu.be/clV6E10NLPw) | short | 158 | 0 | 0 | +3 | 2.3 | 45% | – | YouTube search |
 | 2026-10-19 | [Who Discovered Infrared Light?](https://youtu.be/c2q7w0pgcn8) | short | 146 | 0 | +2 | +8 | 2.1 | 107% | – | YouTube search |
 | 2026-10-18 | [He said every eighth element repeats](https://youtu.be/TbMMJSRKC3U) | short | 65 | 0 | 0 | +2 | 0.9 | 19% | – | YouTube search |
-| 2026-10-16 | [What happens if you keep cutting gold in half?](https://youtu.be/29bpGAI0wb8) | short | 1,237 | 0 | +1 | +2 | 17.2 | 0% | – | YouTube search |
+| 2026-10-16 | [What happens if you keep cutting gold in half?](https://youtu.be/29bpGAI0wb8) | short | 1,237 | 0 | +1 | +2 | 16.9 | 0% | – | YouTube search |
 | 2026-10-15 | [What's Inside an Atom? Mostly Empty Space](https://youtu.be/GHZDsiH7L7A) | long | 38 | 0 | +1 | +2 | 0.5 | 3% | – | Channel page |
-| 2026-10-13 | [Invisible life is still everywhere](https://youtu.be/qOZgess30h0) | short | 169 | 0 | 0 | 0 | 2.3 | – | – | – |
+| 2026-10-13 | [Invisible life is still everywhere](https://youtu.be/qOZgess30h0) | short | 169 | 0 | 0 | 0 | 2.2 | – | – | – |
 | 2026-09-27 | [The first X-ray showed a wedding ring](https://youtu.be/zI_eD3vFWmE) | short | 9 | 0 | 0 | 0 | 0.1 | – | – | – |
 | 2026-09-26 | [How did Röntgen see bones without cutting](https://youtu.be/xvanpsLeADE) | short | 47 | 0 | 0 | +3 | 0.5 | 0% | – | YouTube search |
 | 2026-09-25 | [How X-rays Were Discovered by Accident](https://youtu.be/oowAOWTBoq0) | short | 32 | 0 | 0 | 0 | 0.3 | – | – | – |
@@ -146,7 +150,6 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [What Is a Leyden Jar?](https://youtu.be/WRbU25M0joY) | 11 d | 76 | 50.0% | too few to judge | 62.4% | too few to judge |
-| [Why Do Astronauts Float in Space?](https://youtu.be/TRkMMfqGez4) | 13 d | 189 | 32.0% | MISS | 83.3% | PASS |
+| [What Is a Leyden Jar?](https://youtu.be/WRbU25M0joY) | 12 d | 76 | 50.0% | too few to judge | 62.4% | too few to judge |
 
-Stayed to watch: 0 of 1 judged Shorts at 60%+. Average viewed: 1 of 1 at 70%+.
+Stayed to watch: 0 of 0 judged Shorts at 60%+. Average viewed: 0 of 0 at 70%+.
