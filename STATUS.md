@@ -84,6 +84,6 @@ A claim past its ETA counts as stalled; the Mini's watchdog posts it to the thre
 
 | Film | Stage | By | Since (UTC) | ETA (UTC) | Note |
 |---|---|---|---|---|---|
-| 029 | edit | codex | 2026-12-28T00:55Z | 2026-12-28T01:54Z | J7270 OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |
+| 029 | edit | codex | 2026-12-28T00:56Z | 2026-12-28T01:16Z | - |
 
 Stages: topic, script, sources, vo, shots, picture, edit, thumbs, upload.
