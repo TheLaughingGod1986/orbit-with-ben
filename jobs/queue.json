@@ -301217,24 +301217,30 @@
           "at": "2026-12-28T22:26Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-28T22:27Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Confirmed registry-driven ports, Studio flock path and film-hours schema; configured FOH port previously showed a different channel, which must cause a safe skip."
         }
       ],
-      "remaining_action": "Inspect the existing Studio watch-time reader and lock",
+      "remaining_action": "Build the read-only collector, isolated publisher and regression tests",
       "due": "2026-12-29T07:30:00Z",
       "kind": "assembly",
       "plain": "Read every Field Order History film's exact watch time several times a day, so the reports show small gains",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-28T22:26Z",
+        "at": "2026-12-28T22:27Z",
         "by": "codex",
         "plan": [
           "Inspect Studio read paths",
           "Build reader and tests",
           "Take and verify readings",
           "Publish and install schedule"
-        ]
+        ],
+        "note": "Confirmed registry-driven ports, Studio flock path and film-hours schema; configured FOH port previously showed a differ"
       },
       "taskKeys": [
         "WW2:012",
