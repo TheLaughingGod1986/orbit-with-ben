@@ -296339,9 +296339,14 @@
           "at": "2026-12-28T04:45Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T04:46Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Move and complete the picture credit in the first six seconds, then hand it to the check",
+      "remaining_action": "Correct the opening credits for v04b",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Puts the subject on screen from the first second of \"Betelgeuse Supernova: How Long Does It Have Left?\"",
@@ -296353,10 +296358,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-28T04:45Z",
+        "at": "2026-12-28T04:46Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Correct opening credits",
+          "Render and verify parity",
+          "Copy and hand off"
+        ]
       }
     },
     {
