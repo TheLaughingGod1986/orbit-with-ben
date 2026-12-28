@@ -1,5 +1,6 @@
 // Upload a cut so Ben's Watch button plays it in the phone's browser (Studio Kanban /api/watch).
 //   node scripts/watch_upload.mjs <id> <file.mp4>
+//   node scripts/watch_upload.mjs <id> <file.mp4> --check-only [--bytes=N]   is there room (for N bytes)? Uploads nothing
 // R2 only (23 Oct 2026: the Vercel Blob store was suspended on 15 Oct; the Blob fallback was removed on 29 Oct): with
 // R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY and R2_PUBLIC_URL in the environment or in 07_Content-Ops/.env (the
 // Buffer mirror's keys), the file goes to watch/<id>/<random>-<file>.mp4 in the R2 bucket, and /api/watch?v=<id> redirects
@@ -52,12 +53,15 @@ if (!r2) {
 }
 let key;
 try {
-  const projected = statSync(file).size;
+  const probe = process.argv.includes("--check-only");
+  const asked = Number((process.argv.find(a => a.startsWith("--bytes=")) || "").slice(8));
+  if (asked && !probe) throw new Error("--bytes is only for --check-only");
+  const projected = asked || statSync(file).size;
   key = await guardedUpload(r2, projected, async () => {
     const data = await readFile(file);
     if (data.length !== projected) throw new Error("source size changed; retry capacity admission");
     return putWatchFile(r2, id, path.basename(file), data, randomBytes(8).toString("hex"));
-  }, {probe:process.argv.includes("--check-only")});
+  }, {probe});
 } catch (e) { console.error(e.message.startsWith("Storage hold:") ? e.message : "Watch upload failed; see local storage status."); process.exit(1); }
 if (process.argv.includes("--check-only")) process.exit(0);
 console.error(`uploaded ${key} to R2`);

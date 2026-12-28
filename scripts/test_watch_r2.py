@@ -88,6 +88,14 @@ class AutoUpload(unittest.TestCase):
                 ks.auto_upload("ww2-013-v02", self.film, "WW2 UAT/013/film.mp4", big_ok=True)
         self.assertEqual(start.call_count, 1)   # one at a time
         self.assertTrue(all("--check-only" in c.args[0] for c in run.call_args_list))
+        self.assertTrue(all("--bytes=2" in c.args[0] for c in run.call_args_list))   # a fifth of the film, not all of it
+
+    def test_the_room_asked_for_is_the_copys_not_the_films(self):
+        # 28 Dec 2026: 6.2 GB of 7 used, and a 1.44 GB film was refused although its copy is about 180 MB.
+        self.assertLess(6_215_063_374 + ks.phone_copy_guess(1_444_643_793), 7_000_000_000)
+        self.assertGreater(ks.phone_copy_guess(1_444_643_793), 180_000_000)
+        self.assertEqual(ks.phone_copy_guess(4_999_000_000), ks.PHONE_COPY_MAX_GUESS)   # a near-lossless master
+        self.assertEqual(ks.phone_copy_guess(3), 1)
 
     def test_a_failed_phone_copy_waits_before_the_next_try(self):
         import watch_phone_copy as wpc

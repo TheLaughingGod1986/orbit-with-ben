@@ -163,6 +163,19 @@ class BoardCheckSettledUpload(unittest.TestCase):
         res = board_check.check([j], {"checks": {}, "tracker": {"videos": []}}, site_status=self.site, files=FILES)
         self.assertTrue(res["ok"], res["problems"])
 
+    def test_a_waiting_new_cut_is_checked_though_the_old_one_is_scheduled(self):
+        # 28 Dec 2026: v02 of the Yamato film was scheduled, so nobody was told that v03b opened in iCloud Drive.
+        j = asked("J7267", "yamato_cut_v03b.mp4", "v03b", "022", "2027-01-05 17:00")
+        def card(url, lane="ready"):
+            return {"key": "WW2:022", "lane": lane, "readyFor": "Ben", "ask": {"id": "J7267"}, "watch": {"url": url},
+                    "youtube": {"videoId": "AAAAAAAAAAA", "state": "scheduled", "publishAt": "2027-01-05T17:00Z"}}
+        def run(c):
+            return board_check.check([j], {"checks": {}, "tracker": {"videos": [c]}}, site_status=self.site, files={})
+        self.assertEqual(run(card("shareddocuments:///x/yamato_cut_v03b.mp4"))["problems"],
+                         ["J7267: the film opens in iCloud Drive and does not play on the page"])
+        self.assertTrue(run(card(URL))["ok"])
+        self.assertTrue(run(card("shareddocuments:///x", lane="done"))["ok"])   # delivered: nothing left to watch
+
     def test_genuine_missing_ask_card_still_fails(self):
         j = asked("J2426", "owb_ar2_iss_v13.mp4", "v13", "", "2026-11-25 11:30")
         res = board_check.check([j], {"checks": {}, "tracker": {"videos": []}}, site_status=self.site, files={})

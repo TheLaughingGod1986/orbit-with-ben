@@ -183,7 +183,10 @@ def check(queue_jobs: list[dict], board: dict, site_status=status_of, files: dic
         ch = (e.get("channel") or channels.home_label()).upper()
         v = by_ask.get(e["id"]) or by_key.get(e.get("card") or "") or by_key.get(f"{ch}:ASK:{e['id']}")
         row = {"id": e["id"], "job": e["job"], "what": e["what"], "due": e.get("due", ""), "file": e.get("file", "")}
-        if cut_on_youtube(e, vids, files, v):
+        # An older version of a waiting film may already be scheduled: that must not hide the new cut's broken player
+        # (WW2:022 and WW2:028 opened in iCloud Drive for ten hours with no alarm, 28 Dec 2026).
+        waiting = bool(v and v.get("lane") == "ready" and (v.get("ask") or {}).get("id") == e["id"])
+        if not waiting and cut_on_youtube(e, vids, files, v):
             cards.append({**row, "card": (v or {}).get("key") or "on_youtube", "lane": (v or {}).get("lane") or "done"})
             continue
         if not v:

@@ -727,6 +727,20 @@ def ask_live(e: dict, checks: dict) -> bool:
     return not (c and same and c.get("handled"))
 
 
+def ask_waiting(e: dict, at: datetime | None = None) -> bool:
+    """Could Ben still be about to watch this cut? Any live job's; and a finished job's until the cut's slot has passed.
+
+    Checkers often close their own job as done and leave the watch with Ben (J7267, J7269, 28 Dec 2026). His card
+    stayed up, but nothing made the copy it plays from, so it only opened iCloud Drive. A done entry with no date, or
+    one whose dates have passed (J5504, the Dambusters cuts), is an old film nobody is waiting to watch."""
+    if e.get("jobStatus") in LIVE_STATUSES:
+        return True
+    if e.get("jobStatus") != "done":
+        return False
+    at = at or datetime.now(timezone.utc)
+    return any(t and t > at for t in (_parse_iso(e.get("due")), _parse_iso(e.get("airs"))))
+
+
 def carry_destination(card: dict, e: dict) -> None:
     """Put this entry's own destination on its card, dropping any the card had from another cut. An entry that carries
     no such field (settle_ready's tick on the same card) leaves the card as it is."""

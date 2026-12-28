@@ -24,6 +24,20 @@ class Pending(unittest.TestCase):
         self.assertNotIn('J100',ks.pending_watch_ids([pending,replacement],{}))
         delivery=dict(id='J200',status='open',repo='ww2',approved_from=dict(job='J100',channel='WW2',card='WW2:013',version='v01',file='/cut.mp4'))
         self.assertEqual(ks.pending_watch_ids([pending,delivery],{}),set())
+    def test_a_finished_checking_job_still_waits_on_ben_until_the_slot_passes(self):
+        # 28 Dec 2026: J7267 and J7269 were closed as done with Ben's watch still open, so the board never made the copy
+        # those films play from and the cards only opened iCloud Drive.
+        import datetime as dt
+        at=dt.datetime(2026,12,28,12,tzinfo=dt.timezone.utc)
+        def done(due,airs,version='v03'):
+            j=self.job(status='done',version=version);j['awaits_ben'].update(due=due,airs=airs);return j
+        waiting=done('2027-01-03T12:00Z','2027-01-05T17:00Z')
+        earlier={'WW2-013':{'verdict':'ok','version':'v02'}}             # his OK on the version before
+        self.assertEqual(ks.pending_watch_ids([waiting],earlier,at),{'J100'})
+        self.assertEqual(ks.pending_watch_ids([done('2026-12-27T12:00Z','2027-01-05T17:00Z')],earlier,at),{'J100'})
+        self.assertEqual(ks.pending_watch_ids([waiting],{'WW2-013':{'verdict':'ok','version':'v03'}},at),set())
+        self.assertEqual(ks.pending_watch_ids([done('2026-12-17T18:00Z','2026-12-19T17:00Z')],earlier,at),set())
+        self.assertEqual(ks.pending_watch_ids([done('','')],earlier,at),set())
     def test_approved_historical_reuse_and_pending_write(self):
         with tempfile.TemporaryDirectory() as d:
             f=pathlib.Path(d)/'cut.mp4';f.write_bytes(b'cut')

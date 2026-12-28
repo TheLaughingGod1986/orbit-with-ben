@@ -313,5 +313,24 @@ class Rules(unittest.TestCase):
         self.assertEqual({x['key']: x['action'] for x in r}[other['key']], 'RETIRE')
 
 
+class Protected(unittest.TestCase):
+    def test_a_cut_ben_is_still_to_watch_is_kept_though_its_job_is_done(self):
+        # 28 Dec 2026: a checker closes its own job and leaves the watch with Ben; his copy must not be cleared away.
+        import datetime as dt
+        import kanban_snapshot as ks
+        soon = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=3)).strftime('%Y-%m-%dT%H:%MZ')
+        def job(jid, due):
+            return dict(id=jid, status='done', repo='ww2', awaits_ben=dict(channel='WW2', card='WW2:022', version='v03b',
+                                                                          file=f'WW2 UAT/{jid}.mp4', due=due))
+        reg = {'WW2 UAT/J1.mp4': 'ww2-j1', 'WW2 UAT/J2.mp4': 'ww2-j2'}
+        with tempfile.TemporaryDirectory() as d:
+            (pathlib.Path(d) / 'jobs').mkdir()
+            (pathlib.Path(d) / 'jobs/queue.json').write_text(json.dumps({'jobs': [job('J1', soon), job('J2', '2026-12-01T12:00Z')]}))
+            with mock.patch.object(ks, "watch_register", return_value=reg):
+                kept = wr.protected(pathlib.Path(d))
+        self.assertIn('ww2-j1', kept)
+        self.assertNotIn('ww2-j2', kept)
+
+
 if __name__ == '__main__':
     unittest.main()

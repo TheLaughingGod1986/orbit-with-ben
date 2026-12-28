@@ -998,6 +998,16 @@ def start_phone_copy(wid: str, path: Path, rel: str) -> bool:
     return True
 
 
+PHONE_COPY_MAX_GUESS = 300_000_000
+
+
+def phone_copy_guess(size: int) -> int:
+    """Room to ask the video store for before making a phone copy. A 720p copy is about an eighth of a 1080p master
+    (Rubber Tanks: 1.44 GB to 180 MB), so a fifth is a safe guess; a near-lossless master is far bigger than its copy,
+    hence the ceiling. Only a guess, to save a pointless encode: the real copy is measured under the upload lock."""
+    return max(1, min(size // 5, PHONE_COPY_MAX_GUESS))
+
+
 def auto_upload(wid: str, path: Path, rel: str, big_ok: bool = False) -> bool:
     """Send a cut to the board's player. A cut over WATCH_AUTO_MAX gets a phone copy only with `big_ok`, which ask_watch
     sets for a cut waiting on Ben. Without that limit every old film in the UAT folders was queued for one (22 Dec 2026:
@@ -1008,7 +1018,8 @@ def auto_upload(wid: str, path: Path, rel: str, big_ok: bool = False) -> bool:
     try:
         if not r2_ready():
             return False
-        big = path.stat().st_size > WATCH_AUTO_MAX
+        size = path.stat().st_size
+        big = size > WATCH_AUTO_MAX
     except OSError:
         return False
     if big and not big_ok:
@@ -1022,9 +1033,11 @@ def auto_upload(wid: str, path: Path, rel: str, big_ok: bool = False) -> bool:
         return False
     import subprocess
     if big:
-        # Probe before expensive encoding; the final proxy is checked again under the upload lock.
+        # Probe before expensive encoding; the final proxy is checked again under the upload lock. It asks for the
+        # copy's size, never the master's: a 1.4 GB film was refused at 6.2 GB of 7 (28 Dec 2026) for a 180 MB copy.
         try:
-            check = subprocess.run(["node", str(ROOT / "scripts" / "watch_upload.mjs"), wid, str(path), "--check-only"],
+            check = subprocess.run(["node", str(ROOT / "scripts" / "watch_upload.mjs"), wid, str(path), "--check-only",
+                                    f"--bytes={phone_copy_guess(size)}"],
                                    capture_output=True, text=True, timeout=60)
         except (OSError, subprocess.TimeoutExpired):
             return False
@@ -1206,14 +1219,14 @@ def ask_watch(e: dict, *, pending: bool = False) -> dict | None:
             "source": "Studio Kanban (plays in the browser)"}
 
 
-def pending_watch_ids(alljobs: list[dict], checks: dict) -> set[str]:
-    """Only live, undecided, non-superseded asks may create a new copy. Reuse is always allowed."""
-    from video_tracker import ask_entries, ask_check_id, approved_entries, LIVE_STATUSES
+def pending_watch_ids(alljobs: list[dict], checks: dict, at=None) -> set[str]:
+    """Only waiting, undecided, non-superseded asks may create a new copy. Reuse is always allowed."""
+    from video_tracker import ask_entries, ask_check_id, ask_waiting, approved_entries
     entries = ask_entries(alljobs)
     approved = {(e.get("askJob"), e.get("version"), e.get("file")) for e in approved_entries(alljobs)}
     out = set()
     for e in entries:
-        if e.get("jobStatus") not in LIVE_STATUSES or (e.get("job"), e.get("version"), e.get("file")) in approved:
+        if not ask_waiting(e, at) or (e.get("job"), e.get("version"), e.get("file")) in approved:
             continue
         cid = ask_check_id(e)
         if any(other["id"] != e["id"] and (cid in ([other["prev"]] if isinstance(other.get("prev"), str) else other.get("prev") or [])

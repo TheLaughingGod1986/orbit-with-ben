@@ -27,7 +27,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 TARGET = 6_000_000_000
 REL = '05_Analytics/kanban/watch_uploads.json'
-LIVE = {'open', 'claimed', 'blocked'}
 
 
 def load(p):
@@ -281,12 +280,12 @@ def protected(root: Path):
     """Watch ids named by live asks waiting on Ben (registered file or the id the board would generate)."""
     import queue_store
     import kanban_snapshot as ks
-    from video_tracker import ask_entries
+    from video_tracker import ask_entries, ask_waiting
     jobs = queue_store.load(root / 'jobs/queue.json')['jobs']
     reg = ks.watch_register()
     out = set()
     for e in ask_entries(jobs):
-        if e.get('jobStatus') not in LIVE:
+        if not ask_waiting(e):   # also a finished checking job whose cut Ben has still to watch (28 Dec 2026)
             continue
         f = str(e.get('file') or '').removeprefix(str(ks.ICLOUD) + '/')
         if f in reg:

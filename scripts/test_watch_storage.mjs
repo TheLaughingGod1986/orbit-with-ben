@@ -54,3 +54,16 @@ test('real uploader entry point: direct and phone-sized files denied before PUT;
   }
  }finally{await rm(home,{recursive:true});}
 });
+test('--bytes asks for the copy\'s room, only with --check-only',async()=>{
+ const home=await mkdtemp(path.join(os.tmpdir(),'watch-bytes-'));
+ try {
+  const file=path.join(home,'film.mp4');await writeFile(file,'x'.repeat(2000));
+  const used=LIMIT-1000;   // room for 1,000 bytes: the 2,000-byte film would not fit, its copy does
+  for(const [args,expected] of [[['--check-only'],1],[['--check-only','--bytes=400'],0],[['--check-only','--bytes=1001'],1],[['--bytes=400'],1]]) {
+   const js=`globalThis.fetch=async(url,opts)=>{if(opts?.method==='PUT'){console.error('FAKE_PUT');return {ok:true};}return {ok:true,text:async()=>${JSON.stringify(xml(used))}};};process.argv=['node','uploader','fixture-cut',${JSON.stringify(file)},...${JSON.stringify(args)}];await import(${JSON.stringify(uploader)});`;
+   const res=spawnSync(process.execPath,['--input-type=module','-e',js],{encoding:'utf8',env:{...process.env,HOME:home,ORBIT_REPO:home,R2_ACCOUNT_ID:'dummy',R2_ACCESS_KEY_ID:'dummy',R2_SECRET_ACCESS_KEY:'dummy',R2_PUBLIC_URL:'https://dummy.invalid'}});
+   assert.equal(res.status,expected,args.join(' ')+res.stderr);
+   assert.equal(res.stderr.includes('FAKE_PUT'),false);
+  }
+ }finally{await rm(home,{recursive:true});}
+});
