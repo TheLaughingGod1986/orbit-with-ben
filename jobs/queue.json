@@ -299577,13 +299577,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-28T12:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T12:15Z",
-      "result": "Waiting for: Exact pre-test arm-A thumbnail inputs must be readable and match ledger hashes. Both local 10_Thumbnail directories absent; NAS directory listing hangs across repeated polls. Research committed in /private/tmp/j7304-wt branch codex/j7304-question-thumbnails. No renders or stranger review yet.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-28T12:15Z",
@@ -299609,32 +299609,21 @@
           "at": "2026-12-28T12:18Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-28T14:00:00Z"
+        },
+        {
+          "at": "2026-12-28T12:19Z",
+          "by": "codex",
+          "what": "reopened: Current verification: shell session 8446 completed exit 0 and listed ww2_006_thumb_C_v01.jpg and ww2_015_thumb_D1_wooden_boat_v01.jpg in the exact NAS 10_Thumbnail directories. Transient listing hang resolved. Hash verification remains next; checkpoint 1699a687 /private/tmp/j7304-wt."
         }
       ],
       "remaining_action": "Recover exact source thumbnails, then build and independently review question variants",
       "due": "2027-01-05T12:00:00Z",
       "kind": "thumb",
       "plain": "Makes two new thumbnails that ask the same question as the film title, for the Mosquito and Higgins Boat films",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-28T12:17Z",
-        "by": "codex",
-        "plan": [
-          "Verify source thumbnails and spoken answers",
-          "Build question variants and phone sheet",
-          "Independent stranger check and publication"
-        ]
-      },
       "taskKeys": [
         "WW2:006",
         "WW2:015"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Exact pre-test arm-A thumbnail inputs must be readable and match ledger hashes. Both local 10_Thumbnail directories absent; NAS directory listing hangs across repeated polls. Research committed in /private/tmp/j7304-wt branch codex/j7304-question-thumbnails. No renders or stranger review yet.",
-        "check_at": "2026-12-28T14:00:00Z"
-      }
+      ]
     }
   ],
   "focus": [
