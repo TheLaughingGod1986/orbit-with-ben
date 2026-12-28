@@ -298043,13 +298043,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-28T05:58Z",
-      "eta": "2026-12-28T07:58Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-28T05:56Z",
-      "result": "",
+      "result": "Workflow FIX recorded and missing handoff resolved: J7290 is open on OWB:029/edit after independent J7271, to reconcile PR2366 score records and record the final review decision. Reviewed complete PR2366 diff: candidate duration remains stale at 519s versus verified 526.933333s, old trim fix remains despite J7073 completion, and review provenance needs distinguishing. Edit stays review with J7290 reference; no film PASS claimed. Verification passed: linked ready successor, no edit claim or orphan, completion guard satisfied, J7271 Ben watch due 3 January noon and scheduled fallback unchanged. No media, Studio or spend changes.",
       "history": [
         {
           "at": "2026-12-28T05:56Z",
@@ -298080,6 +298080,11 @@
           "at": "2026-12-28T06:02Z",
           "by": "codex",
           "what": "step 3 of 3 done: Verification PASS: successor linked and ready, edit remains review, stage claim released, Ben watch and fallback retained, no orphan finding and completion guard passes."
+        },
+        {
+          "at": "2026-12-28T06:02Z",
+          "by": "codex",
+          "what": "done: Workflow FIX recorded and missing handoff resolved: J7290 is open on OWB:029/edit after independent J7271, to reconcile PR2366 score records and record the final review decision. Reviewed complete PR2366 diff: candidate duration remains stale at 519s versus verified 526.933333s, old trim fix remains despite J7073 completion, and review provenance needs distinguishing. Edit stays review with J7290 reference; no film PASS claimed. Verification passed: linked ready successor, no edit claim or orphan, completion guard satisfied, J7271 Ben watch due 3 January noon and scheduled fallback unchanged. No media, Studio or spend changes."
         }
       ],
       "remaining_action": "Handoff repaired; J7290 owns the remaining review decision",
@@ -298104,7 +298109,8 @@
       },
       "taskKeys": [
         "OWB:029"
-      ]
+      ],
+      "done_ref": "J7290"
     },
     {
       "id": "J7290",
