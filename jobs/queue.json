@@ -300154,9 +300154,14 @@
           "at": "2026-12-28T15:29Z",
           "by": "gemini",
           "what": "step 0 of 7 done"
+        },
+        {
+          "at": "2026-12-28T15:33Z",
+          "by": "gemini",
+          "what": "step 1 of 7 done: Step 1 done: verified v04b master (9a6eb3e0..., 526.933 s), confirmed no prior v04b upload, read live vP1BbqZ_dnM via Data API + Studio 9223 (UC_esArsDKd3GJvOkeO0DUog; post-trim chapters 0:22/1:30/2:35/3:53/5:28, NOIRLab credit already in description, captions byte-identical to J7270 captions_v04_en-GB.srt, playlists none, End screen Subscribe+Best for viewer 8:26:28-8:46:27, Card F-jImX5h7ws at 1:14:21, Private scheduled 2027-01-06T18:00:00Z)"
         }
       ],
-      "remaining_action": "Inspecting live vP1BbqZ_dnM, verifying master hash, and confirming no prior v04b upload",
+      "remaining_action": "Creating worktree, writing v04b manifest/description/chapters/captions, and running dry-run upload",
       "due": "2026-12-30T18:00:00Z",
       "kind": "studio",
       "plain": "Puts the approved new version of the Betelgeuse film on YouTube, private, ready for 6 January",
@@ -300176,9 +300181,9 @@
         "okRef": "board check, 28 Dec 12:06Z"
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 7,
-        "at": "2026-12-28T15:29Z",
+        "at": "2026-12-28T15:33Z",
         "by": "gemini",
         "plan": [
           "Inspect live video & verify master",
@@ -300188,7 +300193,8 @@
           "Swap 6 Jan publish time",
           "Update Buffer social posts",
           "Commit PR & post thread report"
-        ]
+        ],
+        "note": "Step 1 done: verified v04b master (9a6eb3e0..., 526.933 s), confirmed no prior v04b upload, read live vP1BbqZ_dnM via Da"
       },
       "taskKeys": [
         "OWB:029"
