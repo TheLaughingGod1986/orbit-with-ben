@@ -301195,13 +301195,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-28T22:26Z",
-      "eta": "2026-12-28T23:26Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T22:24Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j7321-wt codex/j7321-film-hours",
       "history": [
         {
           "at": "2026-12-28T22:24Z",
@@ -301227,6 +301227,11 @@
           "at": "2026-12-28T22:29Z",
           "by": "codex",
           "what": "step 2 of 4 done: Reader, isolated 400-read publisher, cleaned-fixture regression tests and seven-time LaunchAgent built; 9 tests pass. Live run safely skipped: configured port 9224 currently verifies HOS, not FOH. No first read or installation claimed."
+        },
+        {
+          "at": "2026-12-28T22:30Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j7321-wt codex/j7321-film-hours"
         }
       ],
       "remaining_action": "Verify a first reading once the configured Studio browser has the correct channel, then merge and install",
@@ -301252,7 +301257,12 @@
         "WW2:018",
         "WW2:006",
         "WW2:015"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j7321-wt codex/j7321-film-hours",
+        "check_at": "2026-12-29T04:30:52+00:00"
+      }
     }
   ],
   "focus": [
