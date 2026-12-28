@@ -105,11 +105,24 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 | J7296 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7313 | mini | claimed | gemini | 2026-12-28T17:21Z | studio · First-day check at 48 h: "Liberty Ships: How America Built One in 4 Days" (K3N5lNolnPs) |  |
 | J7314 | mini | open (after J7313) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Liberty Ships: How America Built One in 4 Days" (K3N5lNolnPs) |  |
 
 Recently finished:
 
+- J7313 done: First-day check at 48 h: "Liberty Ships: How America Built One in 4 Days" (K3N5lNolnPs) ("Liberty Ships: How America Built One in 4 Days" (K3N5lNolnPs) · Field Order History · long · went live Sat 26 Dec 17:00 London
+At 48 h: views 564 · Studio rank 1 of 10 · impressions 5306 · click rate 1.8% · pinned question there · average viewed 37.0%
+
+Verdict: AHEAD
+  - 564 views at 48 h; the last 10 checked at the same age had 7 (median).
+  - 564 views at 48 h; Studio says the usual for us at this age is 20.
+  - Studio ranks it 1 of 10 against our latest videos at the same age.
+  - By the next morning it had 415 views; the 10 before it had 2 (median).
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.)
 - J7312 done: HOS 011: scope a clean opening edit using existing footage (Scoped constraint finding: HOS PR #1374 (6bee1696). The permitted 1.5 s prefix conflicts with 011's 4–6 s picture rule; exact source hashes, conditional timeline and alternatives documented. No compliant candidate or join acceptance claimed; Chief scoping required. J4643/J4644 remain held. HOS returned to main; no spend or live changes.)
 - J7311 done: Publish J5669 via Claude Code after privacy review (0bb170b4fc) (PR1373 merged dde046714e5d20c644ea8e8430530d81b844aec6; privacy and CI clean. Ruling desk 8155316378. F01 FIX; J7312 repair scope queued. J5669 held until approved repair, check 21:30Z. J4643/J4644 held.)
 - J7310 done: OWB 029 Betelgeuse v04b: upload as a new Private video and swap the 6 January slot (done)
@@ -119,4 +132,3 @@ Recently finished:
 - J7306 done: Field Order History: next four films, Watch next links and one subscribe line (4 descriptions (013 v03, 019 v03, 022 v03, 028 v02) applied via Data API, read back API + Studio 9222; no Ben edits found; 013 still Private/scheduled 29 Dec. 019 Next card -> YR4Hbvg5-iw 15:47 'Next: the dive bomber', end screen unchanged. 013 PINNED_COMMENT_v03 for J7038. Manifests point at new files. ww2 PR #719 parked for Chief merge. GBP 0.)
 - J7305 done: Field Order History: fill the channel page now (trailer, featured film, About text) (FOH channel page updated and hard-reload verified on Studio CDP 9222 (UCu94mInMFosxu3W0H6jlI6Q, published 14:01Z, verified 14:03Z, £0): Home tab enabled, trailer FY9D-R2ORPo (Higgins Boat), featured video K3N5lNolnPs (Liberty Ships), About text 747 chars (<1000, first two paragraphs replaced, rest preserved). Main playlist PLPPi-oWEDYtA cleaned 18->15 (removed deleted J9WGu8aPnHI, ccoolnATNbw and retired Private gRPEyD3GFkg from playlist only; gRPEyD3GFkg verified still Private on channel; order and officialSeries=false unchanged; PLUShs1wxbI90 untouched). All leave-alone items untouched; contact email omitted from records. Recorded in ww2 PR #718 (pr_checks clean), ready for Chief merge.)
 - J7304 done: FOH: question thumbnails for Mosquito and Higgins Boat, ready for 5 January (Prepared four question thumbnails, selected WHY NOT METAL? and HOW WITHOUT A PORT?, hash-verified NAS delivery and 168px badge sheet, blind Gemini review and caption quotations. PR https://github.com/TheLaughingGod1986/ww2-channel/pull/717 at 002ad58e; local checks clean. Chief decision remains after J6985 on 5 January. No YouTube changes or spend.)
-- J7303 done: Publish J6749 via Claude Code after privacy review (819eb112ed) (KEEP exact 819eb112ed; safe merged PR 2374 at 15f6af4. 162 tests pass; absent remote checks excepted. Parent bounded closure accepted; incomplete wave/rivals and Zero remain unapproved.)
