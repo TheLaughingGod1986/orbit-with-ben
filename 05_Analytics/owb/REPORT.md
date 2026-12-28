@@ -250,10 +250,10 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Is Titan Just a Dry Desert?](https://youtu.be/yDwDH-MV2wc) | 6 d | 1248 | 33.9% | MISS | 61.8% | WATCH |
+| [Is Titan Just a Dry Desert?](https://youtu.be/yDwDH-MV2wc) | 6 d | 1249 | 33.9% | MISS | 61.8% | WATCH |
 | [Is a Star Really Coming Towards Us?](https://youtu.be/v6euXX2omz4) | 8 d | 1254 | 47.7% | WATCH | 72.8% | PASS |
 | [How Would You Light a Fire on Titan?](https://youtu.be/McBNig_XScA) | 9 d | 1271 | 37.4% | MISS | 93.8% | PASS |
-| [What Happens When Gliese 710 Passes Through the Oort Cloud?](https://youtu.be/f17XCtUmN-g) | 11 d | 320 | 37.2% | MISS | 77.0% | PASS |
-| [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) | 13 d | 291 | 32.9% | MISS | 60.7% | WATCH |
+| [What Happens When Gliese 710 Passes Through the Oort Cloud?](https://youtu.be/f17XCtUmN-g) | 11 d | 321 | 37.1% | MISS | 77.0% | PASS |
+| [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) | 13 d | 292 | 32.9% | MISS | 60.7% | WATCH |
 
 Stayed to watch: 0 of 5 judged Shorts at 60%+. Average viewed: 3 of 5 at 70%+.
