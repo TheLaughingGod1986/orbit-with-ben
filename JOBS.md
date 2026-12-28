@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7262 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London) |  |
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
-| J7290 | mini | open (after J7271) | – | – | 029 edit · chief · OWB 029: reconcile v04b review records and decide PR2366 | J7289 |
+| J7290 | mini | claimed | codex | 2026-12-28T08:04Z | 029 edit · chief · OWB 029: reconcile v04b review records and decide PR2366 | J7289 |
 
 Recently finished:
 
