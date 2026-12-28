@@ -296753,17 +296753,22 @@
           "at": "2026-12-28T01:09Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-28T01:10Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Inspected PACKAGING_LIBRARY (1020), bursts hosts (132), and FOH public longs (11); 1158 unique IDs (24 videos.list calls)"
         }
       ],
-      "remaining_action": "Inspecting video lists, existing report, and YouTube API auth",
+      "remaining_action": "Fetching YouTube Data API metadata for all 1,158 unique videos",
       "due": "2026-12-28T18:00:00Z",
       "kind": "facts",
       "plain": "Checking which category and settings other war-history channels use, and how ours differ",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-28T01:09Z",
+        "at": "2026-12-28T01:10Z",
         "by": "gemini",
         "plan": [
           "Inspect source lists and report",
@@ -296771,7 +296776,8 @@
           "Analyze categories and settings",
           "Update report and open ww2 PR",
           "Post thread report and finish"
-        ]
+        ],
+        "note": "Inspected PACKAGING_LIBRARY (1020), bursts hosts (132), and FOH public longs (11); 1158 unique IDs (24 videos.list calls"
       }
     },
     {
