@@ -291563,9 +291563,14 @@
           "at": "2026-12-28T18:32Z",
           "by": "codex",
           "what": "step 1 of 4 done: All 33 fixture tests pass, including damaged-tar cases. Existing schedule is 03:30 and 15:30; launchd reports not running."
+        },
+        {
+          "at": "2026-12-28T18:33Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Preserved dated script/plist backups and SHA256 sidecars; installed exact merged hash e28a13a09296b6596edcea06e5b6088947f2f9adafdae390b7c6e5c52a796f30. Same 03:30/15:30 schedule; added --move; service idle."
         }
       ],
-      "remaining_action": "Preserve the old archiver and schedule, then install the tested version",
+      "remaining_action": "Inspect the installed archiver dry run and record the scheduled verification",
       "due": "2026-12-29T18:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -291579,9 +291584,9 @@
       },
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-28T18:32Z",
+        "at": "2026-12-28T18:33Z",
         "by": "codex",
         "plan": [
           "Verify merged tests",
@@ -291589,7 +291594,7 @@
           "Install and inspect dry run",
           "Check first scheduled run"
         ],
-        "note": "All 33 fixture tests pass, including damaged-tar cases. Existing schedule is 03:30 and 15:30; launchd reports not runnin"
+        "note": "Preserved dated script/plist backups and SHA256 sidecars; installed exact merged hash e28a13a09296b6596edcea06e5b6088947"
       }
     },
     {
