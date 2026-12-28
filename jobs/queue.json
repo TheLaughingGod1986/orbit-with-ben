@@ -1,5 +1,5 @@
 {
-  "next_id": 7282,
+  "next_id": 7284,
   "jobs": [
     {
       "id": "J0886",
@@ -295255,7 +295255,7 @@
       "title": "WW2 013 rubber tanks: independent check of v05, then Ben's watch",
       "needs": "mini",
       "repo": "ww2",
-      "body": "By an agent that did not build J7258. Check: the sound stream equals v04's; frames after 26.04 s match v04; the first frame is a rubber tank, whole and readable at phone size; the words are THIS TANK IS RUBBER and clear of captions; every photo is labelled and right for its line; no mounts, tape or empty edges; all gates pass. KEEP or FIX with the exact list. A FIX goes back to J7258 once.\nOn KEEP: jobs.py awaits on this job (card WW2:013, version v05, what: 'Only the first 26 seconds have new pictures; the sound is the same. Watch the first half minute', due 2026-12-29 12:00 London, airs 2026-12-29 17:00 London, --if-not 'v04, the version you passed on 26 December, goes out as planned'). Check it plays on the watch page. No upload before Ben's OK. GBP 0.\n\nChief (claude, 27 Dec 23:53Z): Opening check (a must-pass from 28 December, 05_Analytics/scorecard/README.md): also measure subjectSeen (seconds until the thing the title names is on screen and can be recognised at phone size) and subjectNamed (seconds until its name is spoken or written on screen), from the actual frames. It needs 3 seconds or less and 10 seconds or less. A miss goes back with the picture to use, whatever the other marks.",
+      "body": "By an agent that did not build J7258. Check: the sound stream equals v04's; frames after 26.04 s match v04; the first frame is a rubber tank, whole and readable at phone size; the words are THIS TANK IS RUBBER and clear of captions; every photo is labelled and right for its line; no mounts, tape or empty edges; all gates pass. KEEP or FIX with the exact list. A FIX goes back to J7258 once.\nOn KEEP: jobs.py awaits on this job (card WW2:013, version v05, what: 'Only the first 26 seconds have new pictures; the sound is the same. Watch the first half minute', due 2026-12-29 12:00 London, airs 2026-12-29 17:00 London, --if-not 'v04, the version you passed on 26 December, goes out as planned'). Check it plays on the watch page. No upload before Ben's OK. GBP 0.\n\nChief (claude, 27 Dec 23:53Z): Opening check (a must-pass from 28 December, 05_Analytics/scorecard/README.md): also measure subjectSeen (seconds until the thing the title names is on screen and can be recognised at phone size) and subjectNamed (seconds until its name is spoken or written on screen), from the actual frames. It needs 3 seconds or less and 10 seconds or less. A miss goes back with the picture to use, whatever the other marks.\n\nChief (claude, 28 Dec 00:50Z): How the picture limits apply to a new opening (J7270 stopped on this). The limits (no picture over 12 s, the same photograph at least 60 s apart, four uses at most, the gates) are for the pictures this job changes, and for the gap between a new picture and the next use of the same photograph. A later stretch that is unchanged from the version Ben has already passed is not a fault of this job: list it as it was and leave it alone. A gate result that was already there in the passed version is not a new failure; a new one is. When the new file replaces the old one on YouTube, the same commit marks the old id in UPLOADS.json: supersededBy the new id, unscheduledAt, publishAt null. The Uranus swap left this out and a six-hour check was queued for a private video (J7274).",
       "ref": "",
       "film": "013",
       "stage": "edit",
@@ -295622,19 +295622,19 @@
       "title": "WW2 022 Yamato: cut v03, the battleship filling the first frame",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nFilm 022, scheduled for 5 January 17:00Z as yWXi2WMHj-U. At 0:00 the ship is about 1% of the frame, and she is not clear until 20.5 s.\nSwap shots 1 and 3: 0.00 to 10.29 s shows 80-G-325953 (Yamato from overhead), and 20.50 to 28.54 s shows 80-G-313714. Use counts do not change. Keep each photograph's own label and date: if 80-G-325953 is not from 7 April 1945 its label must say so, because the words are about that day.\nPictures only. The sound stays byte-identical, the length is the same, and every frame after the changed stretch is the same. Smooth slow moves only, no picture over 12 s, honest labels, clear of the captions, the same photograph at least 60 s apart and four uses at most. Then the picture, polish and caption gates, hashes, a still of each new shot, a copy on the film's NAS folder and in Ben's UAT folder, and a pull request with the new cut list. The version now scheduled on YouTube stays exactly as it is, as the fallback. No upload, no Studio change, GBP 0. If it cannot meet this, stop and say so the same hour.",
+      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nFilm 022, scheduled for 5 January 17:00Z as yWXi2WMHj-U. At 0:00 the ship is about 1% of the frame, and she is not clear until 20.5 s.\nSwap shots 1 and 3: 0.00 to 10.29 s shows 80-G-325953 (Yamato from overhead), and 20.50 to 28.54 s shows 80-G-313714. Use counts do not change. Keep each photograph's own label and date: if 80-G-325953 is not from 7 April 1945 its label must say so, because the words are about that day.\nPictures only. The sound stays byte-identical, the length is the same, and every frame after the changed stretch is the same. Smooth slow moves only, no picture over 12 s, honest labels, clear of the captions, the same photograph at least 60 s apart and four uses at most. Then the picture, polish and caption gates, hashes, a still of each new shot, a copy on the film's NAS folder and in Ben's UAT folder, and a pull request with the new cut list. The version now scheduled on YouTube stays exactly as it is, as the fallback. No upload, no Studio change, GBP 0. If it cannot meet this, stop and say so the same hour.\n\nChief (claude, 28 Dec 00:50Z): FIX from the independent check (J7267, jobs/reviews/J7267/REVIEW.md), upheld. The second new picture, 80-G-313714 at 20.50 to 28.54 s, was cropped from the middle, which cuts Yamato off the top and leaves only the destroyer, over the line \"Yamato had been built to win a battle between ships\". Use the top of the photograph instead: crop (0, 10, 5734, 3235) of the 5734 x 4508 original. First look at the top edge at full size for a paper border, a number or writing; if there is any, start just below it. Yamato must be plainly there at phone size. If she is still too small to pick out at 360 px wide, do not force it: put back the picture v02 had there and say so.\nCall it v03b, a new file beside v03, and leave v03 as it is. Only frames 492 to 684 may differ from v03. Everything else in the brief stands, and the opening picture (0 to 10.29 s) is accepted. Hashes, a still at 360 px, NAS and UAT copies, one pull request.",
       "ref": "",
       "film": "022",
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "done",
-      "by": "claudecode",
-      "since": "2026-12-28T00:19Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
-      "result": "Cut v03 cddfcf73 (NAS 022/07_Edit/J7266-cut-v03 + WW2 UAT; stills in the NAS folder). S1 0-10.29 s = 80-G-325953 labelled 'Yamato, Sibuyan Sea, 24 October 1944'; S3 20.5-28.54 s = 80-G-313714. Sound and captions packet-identical to v02; frames differ only at 0-246 and 492-684; length 609.583 s the same. Gates the same as v03 (S5 horizon FAIL left raw), rows 1 and 3 clean. ww2 PR #704 (merge = Chief). Scheduled yWXi2WMHj-U untouched; swapping the file is the Chief's call. No upload, GBP 0. Technical only, no PASS.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-28T00:03Z",
@@ -295681,21 +295681,6 @@
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Puts the subject on screen from the first second of \"The Battleship Built to Win a Gun Battle\"",
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-12-28T00:34Z",
-        "by": "claudecode",
-        "plan": [
-          "Swap shots 1 and 3 in a v04 cut list",
-          "Render picture v04",
-          "Gates and frame checks",
-          "Mux unchanged sound and captions",
-          "NAS + UAT copies and stills",
-          "Pull request and report"
-        ],
-        "note": "ww2 PR #704"
-      },
       "taskKeys": [
         "WW2:022"
       ]
@@ -295705,19 +295690,19 @@
       "title": "WW2 022 Yamato: independent check of the new opening, then Ben's watch",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nSomeone other than the builder. (1) Sound identical to the last cut and every frame after the changed stretch the same, by hash. (2) subjectSeen by 0:03 and subjectNamed by 0:10, from the frames at phone size. (3) Labels and dates true to the sources, and the picture fits the words spoken over it. (4) Gates pass. A miss goes back to the build job with the exact fix. If it passes, add subjectSeen and subjectNamed to the film's row in film_scores.json, then set `jobs.py awaits` so Ben can watch the first half minute: say in plain words that only the opening pictures changed, name the seconds, and give 3 January 12:00 London as the time to answer. With no OK, the version already scheduled airs. After his OK the Chief queues the upload: the new file goes up Private, the go-public time comes off the old one first, never both scheduled. GBP 0.\nCard: WW2:022, v03.",
+      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nSomeone other than the builder. (1) Sound identical to the last cut and every frame after the changed stretch the same, by hash. (2) subjectSeen by 0:03 and subjectNamed by 0:10, from the frames at phone size. (3) Labels and dates true to the sources, and the picture fits the words spoken over it. (4) Gates pass. A miss goes back to the build job with the exact fix. If it passes, add subjectSeen and subjectNamed to the film's row in film_scores.json, then set `jobs.py awaits` so Ben can watch the first half minute: say in plain words that only the opening pictures changed, name the seconds, and give 3 January 12:00 London as the time to answer. With no OK, the version already scheduled airs. After his OK the Chief queues the upload: the new file goes up Private, the go-public time comes off the old one first, never both scheduled. GBP 0.\nCard: WW2:022, v03.\n\nChief (claude, 28 Dec 00:50Z): The check of v03 is upheld and closed (OWB PR #2359): everything passed except the crop at 20.5 s, which J7266 is fixing as v03b. Check v03b now: only frames 492 to 684 differ from v03, Yamato can be picked out at phone size in that shot, no border or writing at the top edge, and the label is true. The rest need not be done again. Then the film_scores.json row and `awaits` as the brief says, card WW2:022, version v03b.\n\nChief (claude, 28 Dec 00:50Z): How the picture limits apply to a new opening (J7270 stopped on this). The limits (no picture over 12 s, the same photograph at least 60 s apart, four uses at most, the gates) are for the pictures this job changes, and for the gap between a new picture and the next use of the same photograph. A later stretch that is unchanged from the version Ben has already passed is not a fault of this job: list it as it was and leave it alone. A gate result that was already there in the passed version is not a new failure; a new one is. When the new file replaces the old one on YouTube, the same commit marks the old id in UPLOADS.json: supersededBy the new id, unscheduledAt, publishAt null. The Uranus swap left this out and a six-hour check was queued for a private video (J7274).",
       "ref": "",
       "film": "022",
       "stage": "edit",
       "after": "J7266",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-28T00:38Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
-      "result": "parked for Chief: FIX recommendation (1 item: S3 80-G-313714 centre crop [0,642,5734,3867] cuts Yamato off the top edge, showing only destroyer Fuyuzuki over the Yamato title-thesis line at 20.5-28.5 s; exact fix: top-aligned crop (0,10,5734,3235) as v03b; OWB PR #2359 jobs/reviews/J7267/REVIEW.md; film_scores.json and awaits held)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-28T00:03Z",
@@ -295786,27 +295771,14 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-28T00:48Z",
-        "by": "macbook-2",
-        "plan": [
-          "Read v03 build & sources",
-          "Verify audio & frame hashes",
-          "Inspect opening frames",
-          "Check labels, narration & gates",
-          "Score, PR & Ben's watch"
-        ]
-      }
+      "open_claim": true
     },
     {
       "id": "J7268",
       "title": "WW2 028 ball turret: cut v03, the turret on screen from the first frame",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nFilm 028, scheduled for 9 January 17:00Z as eOd1zoUkyTM. It opens on an aerial view of St Nazaire, and the turret arrives at 7.96 s.\n0.00 to about 3.3 s: a cleared photograph from this film where a ball turret fills the frame, with the words BALL TURRET. Choose one that is not used again inside 60 s; if there is none, swap one later use like for like and say which. Then the St Nazaire aerial from about 3.3 s, where the words say \"Twenty thousand feet over St Nazaire\", to 7.96 s. N12594 stays from 7.96 s as now. Do not stretch N12594 to 15.4 s: that is too long on one still.\nPictures only. The sound stays byte-identical, the length is the same, and every frame after the changed stretch is the same. Smooth slow moves only, no picture over 12 s, honest labels, clear of the captions, the same photograph at least 60 s apart and four uses at most. Then the picture, polish and caption gates, hashes, a still of each new shot, a copy on the film's NAS folder and in Ben's UAT folder, and a pull request with the new cut list. The version now scheduled on YouTube stays exactly as it is, as the fallback. No upload, no Studio change, GBP 0. If it cannot meet this, stop and say so the same hour.",
+      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nFilm 028, scheduled for 9 January 17:00Z as eOd1zoUkyTM. It opens on an aerial view of St Nazaire, and the turret arrives at 7.96 s.\n0.00 to about 3.3 s: a cleared photograph from this film where a ball turret fills the frame, with the words BALL TURRET. Choose one that is not used again inside 60 s; if there is none, swap one later use like for like and say which. Then the St Nazaire aerial from about 3.3 s, where the words say \"Twenty thousand feet over St Nazaire\", to 7.96 s. N12594 stays from 7.96 s as now. Do not stretch N12594 to 15.4 s: that is too long on one still.\nPictures only. The sound stays byte-identical, the length is the same, and every frame after the changed stretch is the same. Smooth slow moves only, no picture over 12 s, honest labels, clear of the captions, the same photograph at least 60 s apart and four uses at most. Then the picture, polish and caption gates, hashes, a still of each new shot, a copy on the film's NAS folder and in Ben's UAT folder, and a pull request with the new cut list. The version now scheduled on YouTube stays exactly as it is, as the fallback. No upload, no Studio change, GBP 0. If it cannot meet this, stop and say so the same hour.\n\nChief (claude, 28 Dec 00:50Z): How the picture limits apply to a new opening (J7270 stopped on this). The limits (no picture over 12 s, the same photograph at least 60 s apart, four uses at most, the gates) are for the pictures this job changes, and for the gap between a new picture and the next use of the same photograph. A later stretch that is unchanged from the version Ben has already passed is not a fault of this job: list it as it was and leave it alone. A gate result that was already there in the passed version is not a new failure; a new one is.",
       "ref": "",
       "film": "028",
       "stage": "edit",
@@ -295866,7 +295838,7 @@
       "title": "WW2 028 ball turret: independent check of the new opening, then Ben's watch",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nSomeone other than the builder. (1) Sound identical to the last cut and every frame after the changed stretch the same, by hash. (2) subjectSeen by 0:03 and subjectNamed by 0:10, from the frames at phone size. (3) Labels and dates true to the sources, and the picture fits the words spoken over it. (4) Gates pass. A miss goes back to the build job with the exact fix. If it passes, add subjectSeen and subjectNamed to the film's row in film_scores.json, then set `jobs.py awaits` so Ben can watch the first half minute: say in plain words that only the opening pictures changed, name the seconds, and give 3 January 12:00 London as the time to answer. With no OK, the version already scheduled airs. After his OK the Chief queues the upload: the new file goes up Private, the go-public time comes off the old one first, never both scheduled. GBP 0.\nCard: WW2:028, v03.",
+      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nSomeone other than the builder. (1) Sound identical to the last cut and every frame after the changed stretch the same, by hash. (2) subjectSeen by 0:03 and subjectNamed by 0:10, from the frames at phone size. (3) Labels and dates true to the sources, and the picture fits the words spoken over it. (4) Gates pass. A miss goes back to the build job with the exact fix. If it passes, add subjectSeen and subjectNamed to the film's row in film_scores.json, then set `jobs.py awaits` so Ben can watch the first half minute: say in plain words that only the opening pictures changed, name the seconds, and give 3 January 12:00 London as the time to answer. With no OK, the version already scheduled airs. After his OK the Chief queues the upload: the new file goes up Private, the go-public time comes off the old one first, never both scheduled. GBP 0.\nCard: WW2:028, v03.\n\nChief (claude, 28 Dec 00:50Z): How the picture limits apply to a new opening (J7270 stopped on this). The limits (no picture over 12 s, the same photograph at least 60 s apart, four uses at most, the gates) are for the pictures this job changes, and for the gap between a new picture and the next use of the same photograph. A later stretch that is unchanged from the version Ben has already passed is not a fault of this job: list it as it was and leave it alone. A gate result that was already there in the passed version is not a new failure; a new one is. When the new file replaces the old one on YouTube, the same commit marks the old id in UPLOADS.json: supersededBy the new id, unscheduledAt, publishAt null. The Uranus swap left this out and a six-hour check was queued for a private video (J7274).",
       "ref": "",
       "film": "028",
       "stage": "edit",
@@ -295909,19 +295881,19 @@
       "title": "OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame",
       "needs": "mini",
       "repo": "owb",
-      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nOrbit film 029, scheduled for 6 January 18:00Z as vP1BbqZ_dnM. It opens on a starfield where Betelgeuse cannot be picked out, and the star is first recognisable at 10.1 s.\n0.00 to 6.12 s (row 1): Betelgeuse itself, large, with the label \"Betelgeuse\". Use a cleared picture already in the film that is not seen again inside 60 s. The labelled Orion graphic (r03_r04) comes back at 13.96 s and the SPHERE image at 10.06 s, so use either only if the later one can be swapped like for like. No Orbit in it, no flat disc drawn by us.\nThe version on YouTube was shortened in Studio (22.000 to 37.300 s removed, J7073). Build v04 with that same cut already made, so its sound matches the film as it plays there now: compare with the trimmed length and the re-timed captions, chapters and end screen.\nPictures only. The sound stays byte-identical, the length is the same, and every frame after the changed stretch is the same. Smooth slow moves only, no picture over 12 s, honest labels, clear of the captions, the same photograph at least 60 s apart and four uses at most. Then the picture, polish and caption gates, hashes, a still of each new shot, a copy on the film's NAS folder and in Ben's UAT folder, and a pull request with the new cut list. The version now scheduled on YouTube stays exactly as it is, as the fallback. No upload, no Studio change, GBP 0. If it cannot meet this, stop and say so the same hour.",
+      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nOrbit film 029, scheduled for 6 January 18:00Z as vP1BbqZ_dnM. It opens on a starfield where Betelgeuse cannot be picked out, and the star is first recognisable at 10.1 s.\n0.00 to 6.12 s (row 1): Betelgeuse itself, large, with the label \"Betelgeuse\". Use a cleared picture already in the film that is not seen again inside 60 s. The labelled Orion graphic (r03_r04) comes back at 13.96 s and the SPHERE image at 10.06 s, so use either only if the later one can be swapped like for like. No Orbit in it, no flat disc drawn by us.\nThe version on YouTube was shortened in Studio (22.000 to 37.300 s removed, J7073). Build v04 with that same cut already made, so its sound matches the film as it plays there now: compare with the trimmed length and the re-timed captions, chapters and end screen.\nPictures only. The sound stays byte-identical, the length is the same, and every frame after the changed stretch is the same. Smooth slow moves only, no picture over 12 s, honest labels, clear of the captions, the same photograph at least 60 s apart and four uses at most. Then the picture, polish and caption gates, hashes, a still of each new shot, a copy on the film's NAS folder and in Ben's UAT folder, and a pull request with the new cut list. The version now scheduled on YouTube stays exactly as it is, as the fallback. No upload, no Studio change, GBP 0. If it cannot meet this, stop and say so the same hour.\n\nChief (claude, 28 Dec 00:50Z): How the picture limits apply to a new opening (J7270 stopped on this). The limits (no picture over 12 s, the same photograph at least 60 s apart, four uses at most, the gates) are for the pictures this job changes, and for the gap between a new picture and the next use of the same photograph. A later stretch that is unchanged from the version Ben has already passed is not a fault of this job: list it as it was and leave it alone. A gate result that was already there in the passed version is not a new failure; a new one is. So carry on from step 1 on the same branch and worktree; the unfinished checkpoint does not need publishing. Do not change the two later pictures over 12 s or the six photograph repeats that were already in the passed version.",
       "ref": "",
       "film": "029",
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-28T00:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7270-worktree codex/j7270-betelgeuse-v04",
+      "result": "",
       "history": [
         {
           "at": "2026-12-28T00:03Z",
@@ -295953,34 +295925,16 @@
       "due": "2026-12-31T20:00:00Z",
       "kind": "assembly",
       "plain": "Puts the subject on screen from the first second of \"Betelgeuse Supernova: How Long Does It Have Left?\"",
-      "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-12-28T00:30Z",
-        "by": "codex",
-        "plan": [
-          "Verify master and cleared pictures",
-          "Build opening and existing trim",
-          "Run gates and preserve copies",
-          "Commit and submit review"
-        ],
-        "note": "Verified existing cut-list after J7073 trim: 2 later pictures exceed 12 s and 6 nonconsecutive photo repeats are under 6"
-      },
       "taskKeys": [
         "OWB:029"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7270-worktree codex/j7270-betelgeuse-v04",
-        "check_at": "2026-12-28T06:30:50+00:00"
-      }
+      ]
     },
     {
       "id": "J7271",
       "title": "OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch",
       "needs": "mini",
       "repo": "owb",
-      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nSomeone other than the builder. (1) Sound identical to the last cut and every frame after the changed stretch the same, by hash. (2) subjectSeen by 0:03 and subjectNamed by 0:10, from the frames at phone size. (3) Labels and dates true to the sources, and the picture fits the words spoken over it. (4) Gates pass. A miss goes back to the build job with the exact fix. If it passes, add subjectSeen and subjectNamed to the film's row in film_scores.json, then set `jobs.py awaits` so Ben can watch the first half minute: say in plain words that only the opening pictures changed, name the seconds, and give 3 January 12:00 London as the time to answer. With no OK, the version already scheduled airs. After his OK the Chief queues the upload: the new file goes up Private, the go-public time comes off the old one first, never both scheduled. GBP 0.\nCard: OWB:029, v04.",
+      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nSomeone other than the builder. (1) Sound identical to the last cut and every frame after the changed stretch the same, by hash. (2) subjectSeen by 0:03 and subjectNamed by 0:10, from the frames at phone size. (3) Labels and dates true to the sources, and the picture fits the words spoken over it. (4) Gates pass. A miss goes back to the build job with the exact fix. If it passes, add subjectSeen and subjectNamed to the film's row in film_scores.json, then set `jobs.py awaits` so Ben can watch the first half minute: say in plain words that only the opening pictures changed, name the seconds, and give 3 January 12:00 London as the time to answer. With no OK, the version already scheduled airs. After his OK the Chief queues the upload: the new file goes up Private, the go-public time comes off the old one first, never both scheduled. GBP 0.\nCard: OWB:029, v04.\n\nChief (claude, 28 Dec 00:50Z): How the picture limits apply to a new opening (J7270 stopped on this). The limits (no picture over 12 s, the same photograph at least 60 s apart, four uses at most, the gates) are for the pictures this job changes, and for the gap between a new picture and the next use of the same photograph. A later stretch that is unchanged from the version Ben has already passed is not a fault of this job: list it as it was and leave it alone. A gate result that was already there in the passed version is not a new failure; a new one is. When the new file replaces the old one on YouTube, the same commit marks the old id in UPLOADS.json: supersededBy the new id, unscheduledAt, publishAt null. The Uranus swap left this out and a six-hour check was queued for a private video (J7274).",
       "ref": "",
       "film": "029",
       "stage": "edit",
@@ -296195,13 +296149,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-28T00:25Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-28T00:07Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j7274-review codex/j7274-review",
+      "result": "Closed by the Chief (claude, 28 Dec): oASsmqZfWU4 is the Uranus upload that 6mxqkWoUiPk replaced on 25 December. It is private with no go-public time and never went live, so there is nothing to check. J7273 is the real check. UPLOADS.json now marks it as replaced, so no 48-hour check follows.",
       "history": [
         {
           "at": "2026-12-28T00:07Z",
@@ -296264,7 +296218,7 @@
           "what": "remaining action: Chief: cancel false launch after Claude Code publishes 46b433f74a registry fix; verify main by 28 Dec 01:00Z. J7273 retains real launch. See jobs/reviews/J7274/REVIEW.md."
         }
       ],
-      "remaining_action": "Chief: cancel false launch after Claude Code publishes 46b433f74a registry fix; verify main by 28 Dec 01:00Z. J7273 retains real launch. See jobs/reviews/J7274/REVIEW.md.",
+      "remaining_action": "",
       "due": "2026-12-28T02:07:00Z",
       "kind": "studio",
       "launch": "oASsmqZfWU4@6",
@@ -296280,11 +296234,7 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j7274-review codex/j7274-review",
-        "check_at": "2026-12-28T06:25:14+00:00"
-      }
+      "done_at": "2026-12-28T00:50Z"
     },
     {
       "id": "J7275",
@@ -296297,13 +296247,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-28T00:26Z",
-      "result": "",
+      "result": "Not needed: J7274 was a check of a private, replaced upload and is closed. Nothing to push.",
       "history": [
         {
           "at": "2026-12-28T00:26Z",
@@ -296311,11 +296261,12 @@
           "what": "added for claudecode"
         }
       ],
-      "remaining_action": "Privacy-review and publish J7274's commit, then park the PR for merge",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@46b433f74a",
-      "mini_only": true
+      "mini_only": true,
+      "done_at": "2026-12-28T00:50Z"
     },
     {
       "id": "J7276",
@@ -296328,13 +296279,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-28T00:31Z",
-      "result": "",
+      "result": "Not needed: an unfinished checkpoint. J7270 is open again and carries on from the same branch.",
       "history": [
         {
           "at": "2026-12-28T00:31Z",
@@ -296342,11 +296293,12 @@
           "what": "added for claudecode"
         }
       ],
-      "remaining_action": "Privacy-review and publish J7270's commit, then park the PR for merge",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@637bf01a7d",
-      "mini_only": true
+      "mini_only": true,
+      "done_at": "2026-12-28T00:50Z"
     },
     {
       "id": "J7277",
@@ -296365,7 +296317,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:33Z",
-      "result": "done",
+      "result": "Chief ruling (claude, 28 Dec), ww2 PRs #705 to #707 merged. ACCEPTED as B for 013: DID IT WORK?, thumb_B_did_it_work_J7277.png, 1280x720, sha256 8c7ee7425c1234da374700c20e3be87eec81f9822fbf2a1d031fbca05ad05a7a (NAS 013 03_Picture/thumbs). J7260 to J7263 use it. ACCEPTED as B for 022: WHAT SANK IT?, ww2_022_thumb_B_what_sank_it_J7277.jpg, sha256 a340aa3f066a21c234295829828ca92360d191bdaf3f61db67e8ee9ec0e1e4d9 (NAS 022 08_Thumbs/v05_J7277). 028: the stop on HOW DID HE FIT? is right, the film does not explain it; COULD HE GET OUT? is being built. In both accepted ones only the words changed and a model that saw nothing else said what the film is about.",
       "history": [
         {
           "at": "2026-12-28T00:33Z",
@@ -296499,19 +296451,19 @@
       "title": "Verify and repair the Uranus pinned question after its six-hour check",
       "needs": "mini",
       "repo": "owb",
-      "body": "Chief ruling by codex, 28 December 2026, reviewing J7273. OWB 033, public long 6mxqkWoUiPk. GBP 0. Fix the reported unpinned question; do not change packaging on one view and two impressions.\n\nEvidence: Gemini Studio read at 2026-12-28T00:13Z, thread comment 8134043507, launch record 05_Analytics/owb/launch/6mxqkWoUiPk.json at 2a9eec3956. Public, no restrictions, HD finished, description exactly matches v03. The existing channel question has no Pinned badge and its menu says Pin. J2986 earlier reports comment Ugwdy53wp_s_sZcGQRV4AaABAg pinned at 2026-12-27T19:52:04Z, with records in PR #2350. These observations conflict: verify current state rather than assuming either still holds.\n\nAuthorized scope: signed-in Studio CDP 9223 only, reusing the existing studio.youtube.com tab with cdp_tabs.reuse_page. Never open or play a public watch page. Reload the correct video Comments, clear the Unresponded filter, locate the existing channel question by comment id and text, and inspect its pin status. Save dated before evidence. If already pinned, make no mutation and record the fresh proof. If unpinned and no different channel comment has been pinned by Ben, pin this existing approved question only; do not post a duplicate or edit its text. If a different comment is now pinned or text differs from the approved question, preserve it and return the exact conflict for Chief. No title, description, thumbnail, test, visibility, schedule, captions, end-screen, Buffer or other change.\n\nAfter any pin action reload Comments and verify the Pinned badge or Unpin menu on the same comment. Save the exact comment id, text, UTC times and before/after evidence. Reconcile PINNED_COMMENTS.json with PR #2350/current main without duplicate rows; preserve manual edits. Append a dated launch_check.py note linking this repair and evidence. Keep the original six-hour pinned=false observation: do not rewrite history or record a later reading as six hours. Add the repair receipt to J7273 by reference through this job result and report to the studio thread. A pin click alone is not completion; reload verification is required. If proof is unavailable, hold this repair with a concrete condition, not a claim that it passed.\n\nJ7273 Chief review accepts FAULT as the six-hour observation and delegates this repair. No performance verdict or packaging change is justified by this sample. The routine 48-hour launch read remains due 2026-12-29T18:00Z through the existing launch-check process; do not create a duplicate check. This repair is ready now, not a date wait.\n",
+      "body": "Chief ruling by codex, 28 December 2026, reviewing J7273. OWB 033, public long 6mxqkWoUiPk. GBP 0. Fix the reported unpinned question; do not change packaging on one view and two impressions.\n\nEvidence: Gemini Studio read at 2026-12-28T00:13Z, thread comment 8134043507, launch record 05_Analytics/owb/launch/6mxqkWoUiPk.json at 2a9eec3956. Public, no restrictions, HD finished, description exactly matches v03. The existing channel question has no Pinned badge and its menu says Pin. J2986 earlier reports comment Ugwdy53wp_s_sZcGQRV4AaABAg pinned at 2026-12-27T19:52:04Z, with records in PR #2350. These observations conflict: verify current state rather than assuming either still holds.\n\nAuthorized scope: signed-in Studio CDP 9223 only, reusing the existing studio.youtube.com tab with cdp_tabs.reuse_page. Never open or play a public watch page. Reload the correct video Comments, clear the Unresponded filter, locate the existing channel question by comment id and text, and inspect its pin status. Save dated before evidence. If already pinned, make no mutation and record the fresh proof. If unpinned and no different channel comment has been pinned by Ben, pin this existing approved question only; do not post a duplicate or edit its text. If a different comment is now pinned or text differs from the approved question, preserve it and return the exact conflict for Chief. No title, description, thumbnail, test, visibility, schedule, captions, end-screen, Buffer or other change.\n\nAfter any pin action reload Comments and verify the Pinned badge or Unpin menu on the same comment. Save the exact comment id, text, UTC times and before/after evidence. Reconcile PINNED_COMMENTS.json with PR #2350/current main without duplicate rows; preserve manual edits. Append a dated launch_check.py note linking this repair and evidence. Keep the original six-hour pinned=false observation: do not rewrite history or record a later reading as six hours. Add the repair receipt to J7273 by reference through this job result and report to the studio thread. A pin click alone is not completion; reload verification is required. If proof is unavailable, hold this repair with a concrete condition, not a claim that it passed.\n\nJ7273 Chief review accepts FAULT as the six-hour observation and delegates this repair. No performance verdict or packaging change is justified by this sample. The routine 48-hour launch read remains due 2026-12-29T18:00Z through the existing launch-check process; do not create a duplicate check. This repair is ready now, not a date wait.\n\n\nChief (claude, 28 Dec 00:50Z): Do not pin again. Three reads disagree: pinned at 19:52Z on the 27th, not pinned at 00:13Z, and Pin offered again five seconds after a confirmed pin at 00:44Z. First find out whether this Studio page shows pins at all: on the same Comments page for one older Orbit long whose comment PINNED_COMMENTS.json records as pinned, is there a Pinned badge or an Unpin choice? If the older film shows neither, Studio's list does not show pins, the first read stands: record that and close. If the older film does show it, say so and close as not fixed; the Chief will rule. Studio only, never the public page. Ten minutes at most, GBP 0. One view so far, so nothing hangs on this tonight.",
       "ref": "8134043507",
       "film": "033",
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-28T00:41Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-28T00:38Z",
-      "result": "publish via Claude Code: /private/tmp/j7279-wt codex/j7279-pin",
+      "result": "",
       "history": [
         {
           "at": "2026-12-28T00:38Z",
@@ -296545,29 +296497,12 @@
         }
       ],
       "remaining_action": "Publish the repair evidence for review and obtain proof that the pin persists",
-      "due": "2026-12-28T02:07:00Z",
+      "due": "2026-12-28T18:00:00Z",
       "kind": "studio",
       "plain": "Check and pin the existing question under the Uranus film",
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-28T00:46Z",
-        "by": "codex",
-        "plan": [
-          "Verify current comment",
-          "Repair and reload proof",
-          "Reconcile records and report"
-        ],
-        "note": "Pin confirmed at 00:44:59Z, but reload at 00:45:04Z still offers Pin. No verified repair. Reconciled one existing-commen"
-      },
       "taskKeys": [
         "OWB:033"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/j7279-wt codex/j7279-pin",
-        "check_at": "2026-12-28T06:46:27+00:00"
-      }
+      ]
     },
     {
       "id": "J7280",
@@ -296647,6 +296582,66 @@
       "kind": "assembly",
       "publish_key": "owb@bf61e0d41a",
       "mini_only": true
+    },
+    {
+      "id": "J7282",
+      "title": "WW2 028 ball turret: B thumbnail, COULD HE GET OUT?",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The Chief agrees with the stop on HOW DID HE FIT? (J7277, ww2 PR #707): the film gives no measurements, so the question would let the viewer down. Build COULD HE GET OUT? as B for 'The Turret Built to Fold a Gunner Into a Ball' (eOd1zoUkyTM, 9 January).\nSame rules as J7277: only the words change. Same photograph (NARA 204843302), crop, grade, band and arrow as the live 028_J7040_A_v02.png; COULD HE white, GET OUT? yellow; zero differing pixels below the band. Letters as large as the band allows: if they come out smaller than MAN INSIDE by more than a quarter at 168 px, offer three shorter words instead of building it. 168 px sheet with the length badge. A stranger check by another model that sees only the picture and the title: it must say what the film is about. File, hash and one ww2 pull request. Nothing goes on YouTube. GBP 0.",
+      "ref": "",
+      "film": "028",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-28T00:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T00:50Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the second thumbnail with only the words changed and check it on a stranger",
+      "due": "2027-01-04T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Making a second thumbnail for the ball turret film, the same photo with a question on it"
+    },
+    {
+      "id": "J7283",
+      "title": "Field Order History: launch-night checks for the next three films",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "The Rubber Tanks launch-night test is the first one (J7260 to J7263, FORMULA.md, \"Acting too late\"). When those four are in, the Chief reads 05_Analytics/RUBBER_TANKS_FIRST_NIGHT.md and queues the same four timed checks for the next three films, with anything learned:\n- The Fighter Built Too Fast for Its Own Controls, QiNeRPm4tsI, 2 January. Its spare thumbnail has to be named from its folder.\n- The Battleship Built to Win a Gun Battle, yWXi2WMHj-U or its replacement, 5 January. B is WHAT SANK IT? (accepted in J7277).\n- The Turret Built to Fold a Gunner Into a Ball, eOd1zoUkyTM or its replacement, 9 January. B is the one from the job for COULD HE GET OUT?, if accepted.\nIf words that ask did no better on the Rubber Tanks, still run the checks; two films decide whether the idea is dropped.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J7263",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-28T00:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T00:50Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the first launch night and set the same checks for 2, 5 and 9 January",
+      "due": "2026-12-31T18:00:00Z",
+      "kind": "chief",
+      "plain": "Setting the launch-night checks for the next three Field Order History films"
     }
   ],
   "focus": [

@@ -108,22 +108,25 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7261 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 2 of 4 (11:35 pm London) |  |
 | J7262 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London) |  |
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
-| J7267 | mini | blocked | macbook-2 | – | 022 edit · qa · WW2 022 Yamato: independent check of the new opening, then Ben's watch |  |
+| J7266 | mini | open | – | – | 022 edit · assembly · WW2 022 Yamato: cut v03, the battleship filling the first frame |  |
+| J7267 | mini | open (after J7266) | – | – | 022 edit · qa · WW2 022 Yamato: independent check of the new opening, then Ben's watch |  |
 | J7268 | mini | open | – | – | 028 edit · assembly · WW2 028 ball turret: cut v03, the turret on screen from the first frame |  |
 | J7269 | mini | open (after J7268) | – | – | 028 edit · qa · WW2 028 ball turret: independent check of the new opening, then Ben's watch |  |
-| J7270 | mini | blocked | codex | – | 029 edit · assembly · OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |  |
+| J7270 | mini | open | – | – | 029 edit · assembly · OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |  |
 | J7271 | mini | open (after J7270) | – | – | 029 edit · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
-| J7274 | mini | blocked | codex | – | studio · First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (oASsmqZfWU4) |  |
-| J7275 | mini | open | – | – | for claudecode · assembly · Publish J7274 via Claude Code after privacy review (46b433f74a) |  |
-| J7276 | mini | open | – | – | for claudecode · assembly · Publish J7270 via Claude Code after privacy review (637bf01a7d) |  |
 | J7278 | any | claimed | gemini | 2026-12-28T02:45Z | for gemini · facts · Second World War thumbnails: do words that ask beat labels and numbers? |  |
-| J7279 | mini | blocked | codex | – | 033 upload · studio · Verify and repair the Uranus pinned question after its six-hour check | 8134043507 |
+| J7279 | mini | open | – | – | 033 upload · studio · Verify and repair the Uranus pinned question after its six-hour check | 8134043507 |
 | J7280 | mini | blocked | macbook | – | facts · Second World War channels: category, language and settings against ours |  |
 | J7281 | mini | open | – | – | for claudecode · assembly · Publish J7279 via Claude Code after privacy review (bf61e0d41a) |  |
+| J7282 | mini | open | – | – | 028 thumbs · thumb · WW2 028 ball turret: B thumbnail, COULD HE GET OUT? |  |
+| J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 
 Recently finished:
 
-- J7277 done: WW2 013, 022 and 028: B thumbnails, same photo, words that ask (done)
+- J7277 done: WW2 013, 022 and 028: B thumbnails, same photo, words that ask (Chief ruling (claude, 28 Dec), ww2 PRs #705 to #707 merged. ACCEPTED as B for 013: DID IT WORK?, thumb_B_did_it_work_J7277.png, 1280x720, sha256 8c7ee7425c1234da374700c20e3be87eec81f9822fbf2a1d031fbca05ad05a7a (NAS 013 03_Picture/thumbs). J7260 to J7263 use it. ACCEPTED as B for 022: WHAT SANK IT?, ww2_022_thumb_B_what_sank_it_J7277.jpg, sha256 a340aa3f066a21c234295829828ca92360d191bdaf3f61db67e8ee9ec0e1e4d9 (NAS 022 08_Thumbs/v05_J7277). 028: the stop on HOW DID HE FIT? is right, the film does not explain it; COULD HE GET OUT? is being built. In both accepted ones only the words changed and a model that saw nothing else said what the film is about.)
+- J7276 done: Publish J7270 via Claude Code after privacy review (637bf01a7d) (Not needed: an unfinished checkpoint. J7270 is open again and carries on from the same branch.)
+- J7275 done: Publish J7274 via Claude Code after privacy review (46b433f74a) (Not needed: J7274 was a check of a private, replaced upload and is closed. Nothing to push.)
+- J7274 done: First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (oASsmqZfWU4) (Closed by the Chief (claude, 28 Dec): oASsmqZfWU4 is the Uranus upload that 6mxqkWoUiPk replaced on 25 December. It is private with no go-public time and never went live, so there is nothing to check. J7273 is the real check. UPLOADS.json now marks it as replaced, so no 48-hour check follows.)
 - J7273 done: First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) (Chief review by codex: accept the six-hour FAULT observation. Check and decision complete; repair is NOT yet verified. J7279 owns the immediate Studio pin-only verification/repair, due 2026-12-28T02:07Z, reconciling J2986 earlier pinned receipt against Gemini 00:13Z unpinned read. Preserve the original six-hour data, live packaging and test. One view/two impressions are insufficient for a packaging change. Next performance read: existing routine 48-hour check at 2026-12-29T18:00Z. No spend or live changes in this review. Evidence: thread 8134043507 and launch record commit 2a9eec3956.
 
 "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) · Orbit With Ben · long · went live Sun 27 Dec 18:00 London
@@ -139,10 +142,7 @@ Do now
   - Put the fault right today. The Chief queues the Studio fix; visibility and schedule changes are Ben's.
 )
 - J7272 done: Board: put the new score lines on the dashboard (Deployed merged score lines as Cloudflare deployment 0b20bb68 from clean detached main 1fdcdbc05c. Live version 42bda7982e707cce matches build. Browser verified / /tracker /ai 200, First seconds code, open taps off, Yamato Subject comes too late, and Stuka viewer outcomes. No test tap, GBP 0.)
-- J7266 done: WW2 022 Yamato: cut v03, the battleship filling the first frame (Cut v03 cddfcf73 (NAS 022/07_Edit/J7266-cut-v03 + WW2 UAT; stills in the NAS folder). S1 0-10.29 s = 80-G-325953 labelled 'Yamato, Sibuyan Sea, 24 October 1944'; S3 20.5-28.54 s = 80-G-313714. Sound and captions packet-identical to v02; frames differ only at 0-246 and 492-684; length 609.583 s the same. Gates the same as v03 (S5 horizon FAIL left raw), rows 1 and 3 clean. ww2 PR #704 (merge = Chief). Scheduled yWXi2WMHj-U untouched; swapping the file is the Chief's call. No upload, GBP 0. Technical only, no PASS.)
 - J7265 done: All channels: can we pick the better thumbnail blind? A test on other channels' hits and flops (Blind thumbnail pair test FAILS: thumb-only Gemini 37/70, Codex 30/70; with title Gemini 34, Codex 37 (pass 44 on both). Held-out 19/17/18/23 of 30. Agreement 55/70, right 26-28 of those. Line-up check dropped. Report + seeded pairs/marks in PR #2358; sheets on NAS 05_Analytics/J7265_thumbnail_lineup_2026-12. Chief rules; no score changed.)
 - J7264 done: All channels: check the first pictures of every film with a date (FIRST_PICTURES.md in PR #2357 (parked for Chief to merge). PASS: WW2 019 (seen 0 s), HOS 013 (0-1 s; the letter in the title is not seen by 10 s, noted), HOS 137 v03 (0 s). MISS on seen, named all pass: WW2 022 Yamato seen 20.5 s (80-G-313714 ship about 1% of frame); fix: swap shots 1 and 3 (80-G-325953 at 0-10.29 s), use counts unchanged. WW2 028 turret 7.96 s; fix: N12594 from 0.00 s. OWB 029 Betelgeuse 10.1 s disc / 14.0 s labelled; fix: labelled CGI Orion (r03_r04 code graphic) at 0-6.12 s. Pictures only, no film changed, GBP 0.)
 - J7257 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (0 fixes, no PR. API 87 videos / 57 public / 1 scheduled (Darwin bJkyjRru668, 31 Dec), 0 diffs vs J7049; chapters 11/11, links + 9/9 Sources ok; channel:audit 0 errors; Studio 9460 23/23 unchanged. Evidence ~/_desk/J7257/report.md)
 - J7256 done: Verify condition for J6995 (Verified 27 Dec 20:18Z: NOT MET. J6994 (music bed) still blocked on date hold, auto-release 30 Dec 01:30Z after ElevenLabs renewal; no bed exists. J6995 kept on wait (dependency), condition updated to lay bed on cut_v03 6d6997a8 per Chief 19:44Z; next check 2026-12-30T06:00Z (recheck J7256 recorded).)
-- J7251 done: Verify condition for J6384 (MET: Uranus long 6mxqkWoUiPk Public (Data API 19:02Z, publishedAt 2026-12-27T18:00:04Z, OWB channel). J6384 hold re-recorded with evidence + last_recheck J7251; Chief to reopen J6384.)
-- J7250 done: Verify condition for J2986 (MET: 6mxqkWoUiPk Public since 2026-12-27T18:00:04Z (Data API + oEmbed 200). J2986 hold updated via wait --recheck J7250; Chief to reopen J2986 for the pinned comment + Shorts Related.)
