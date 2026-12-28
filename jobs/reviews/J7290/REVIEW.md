@@ -26,7 +26,7 @@ The existing J7271 watch remains the sole request: OWB:029, v04b, OWB UAT/029_Be
 
 PR2366 contains data/review files excluded from hosted workflow triggers. Acceptance requires the local film-score and privacy checks and full final diff review; absent hosted checks are not represented as green. This records the elected-Chief exception for using the passed local checks for this data-only PR. The PR head and Chief authority must be rechecked immediately before local merge/publication, under the studio role identity.
 
-No media rebuild, generation, spend, YouTube or Buffer change. After the records land, release edit to review with this decision as ref; Ben's watch remains pending. A later delivery job needs Ben's approval and the prior Chief instructions.
+No media rebuild, generation, spend, YouTube or Buffer change. After the records land, mark the internal edit decision done with this decision as ref; Ben's separate watch remains pending. A later delivery job needs Ben's approval and the prior Chief instructions.
 
 ## Original row (22 December; unchanged history)
 
@@ -91,4 +91,6 @@ No media rebuild, generation, spend, YouTube or Buffer change. After the records
 - private-network privacy: 5 tests PASS.
 - git diff --check: PASS.
 - Other film rows equal the main baseline; original OWB:029 row preserved exactly.
-- Whole four-file review/score diff read: no secrets, personal addresses, private network details or media. Film state is review for Ben, not done or approved.
+- Whole four-file review/score diff read: no secrets, personal addresses, private network details or media. The internal edit decision is done; the separate J7271 Ben watch remains pending, not approved.
+
+The completion guard requires an explicit done/skip/blocked stage ruling for a Chief review. Therefore edit=done records acceptance of the internal J7271 review only. J7271 awaits_ben remains the authority for the pending v04b watch; no Ben approval or delivery permission is implied.
