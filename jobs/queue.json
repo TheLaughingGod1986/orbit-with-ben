@@ -1,5 +1,5 @@
 {
-  "next_id": 7299,
+  "next_id": 7300,
   "jobs": [
     {
       "id": "J0886",
@@ -155957,6 +155957,11 @@
           "at": "2026-12-28T09:54Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-28T13:00:00Z"
+        },
+        {
+          "at": "2026-12-28T09:54Z",
+          "by": "relay",
+          "what": "condition verification queued: J7299"
         }
       ],
       "remaining_action": "After opening records merge, review F01 and six F08 label composites; require draw_label_at in assembly",
@@ -155986,7 +155991,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J7297 records must be published on HOS main before the required combined F01/F08 acceptance pass. GitHub PR 1372 verified OPEN with mergedAt null on 28 December; J7297 folder absent from synced main. Producer reports possible tube/apparatus drift; not independently reviewed. Existing v02 findings stand; J4643/J4644 remain held.",
-        "check_at": "2026-12-28T13:00:00Z"
+        "check_at": "2026-12-28T10:54:39+00:00",
+        "recheck_task": "J7299"
       }
     },
     {
@@ -299013,6 +299019,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7299",
+      "title": "Verify condition for J5669",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5669: J7297 records must be published on HOS main before the required combined F01/F08 acceptance pass. GitHub PR 1372 verified OPEN with mergedAt null on 28 December; J7297 folder absent from synced main. Producer reports possible tube/apparatus drift; not independently reviewed. Existing v02 findings stand; J4643/J4644 remain held.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5669 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-28T09:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T09:54Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After opening records merge, review F01 and six F08 label composites; require draw_label_at in assembly",
+      "kind": "review",
+      "recheck_of": "J5669",
+      "due": "2026-12-28T10:54:39+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
