@@ -1,5 +1,5 @@
 {
-  "next_id": 7294,
+  "next_id": 7295,
   "jobs": [
     {
       "id": "J0886",
@@ -298388,6 +298388,36 @@
       "due": "2026-12-28T06:41:00Z",
       "kind": "studio",
       "plain": "Read Field Order History’s audience and progress towards monetisation"
+    },
+    {
+      "id": "J7294",
+      "title": "Field Order History channel totals read 2026-12-28",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J3006 automatic daily read, about ten minutes. Read-only, £0; channel UCu94mInMFosxu3W0H6jlI6Q. Reuse its configured Studio tab and verify channel identity. Never switch accounts, save settings or start a sign-in. In Studio Analytics, Overview, period Lifetime, read the channel's total subscribers and total watch time in hours, exactly as Studio shows them. Never invent numbers; if one is hidden, use null and a missing reason.\nIn the same visit read every public video's own watch time in hours and views (Ben, 28 Dec 2026: the reports show hours gained film by film). Films out seven days or less: the video's own Analytics, Since published, which is fresher. All others, Shorts included: the channel's Analytics, Advanced mode, Content, period Lifetime, one table. Open Analytics pages only; never open or play a video.\nImport it all with the strict dated importer 07_Content-Ops/scripts/field-order-studio-import.ts as channelTotals {subscribers, watchHours} and filmTotals {\"<video id>\": {watchHours, views}}, with readAt the time you read them and videos {}. If a film's figure is hidden, use null. If the film table cannot be read, import channelTotals alone and say so. Commit the generated analytics, film_hours.json included, from a clean worktree and report the two numbers and how many films were read. No public changes.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-28T06:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T06:41Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read Field Order History’s subscribers and watch hours so the board stays current",
+      "due": "2026-12-28T06:41:00Z",
+      "kind": "studio",
+      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
     }
   ],
   "focus": [
