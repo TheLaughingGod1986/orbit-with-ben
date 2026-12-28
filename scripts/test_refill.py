@@ -257,6 +257,30 @@ class MonthlyReviews(unittest.TestCase):
         self.assertEqual(len(refill.do_refill(fresh,[it],dt.datetime(2027,6,7,8,tzinfo=dt.timezone.utc))),1)
 
 
+class StoreRoom(unittest.TestCase):
+    def test_a_clear_out_is_queued_before_the_store_is_full_once_a_day(self):
+        import json, tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            f = pathlib.Path(tmp) / "watch_storage.json"
+            d = empty()
+            self.assertEqual(refill.store_room(d, T0, f), [])                     # not on the Mini
+            f.write_text(json.dumps({"bytes": 6_304_064_389, "held": False}))
+            self.assertEqual(refill.store_room(d, T0, f), [])
+            f.write_text(json.dumps({"bytes": 6_450_000_000, "held": False}))
+            self.assertEqual(len(refill.store_room(d, T0, f)), 1)
+            j = d["jobs"][0]
+            self.assertTrue(j["mini_only"] and j["storeRoom"] and j["plain"])
+            for status in ("open", "claimed", "blocked", "done"):
+                j["status"] = status
+                self.assertEqual(refill.store_room(d, T0 + H, f), [], status)
+            j["status"] = "blocked"
+            self.assertEqual(refill.store_room(d, T0 + 30 * H, f), [])            # one at a time, however old
+            j["status"] = "done"
+            self.assertEqual(len(refill.store_room(d, T0 + 30 * H, f)), 1)
+            f.write_text("{broken")
+            self.assertEqual(refill.store_room(d, T0 + 60 * H, f), [])            # a bad file never stops the refill
+
+
 class FailedTransaction(unittest.TestCase):
     def test_cli_reports_metadata_failure(self):
         from unittest.mock import patch

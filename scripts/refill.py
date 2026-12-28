@@ -264,14 +264,51 @@ def first_day_checks(data: dict, at: dt.datetime) -> list:
         return []
 
 
+STORE_STATUS = pathlib.Path.home() / ".config" / "studio-kanban" / "watch_storage.json"
+STORE_CLEAR_AT = 6_400_000_000   # of 7 GB: about four films' phone copies of room left
+STORE_CLEAR_EVERY_H = 24
+STORE_BODY = """The board plays Ben's films from a small video store that takes no new copy past 7 GB, so his next film would only open iCloud Drive (28 Dec 2026). Clear old copies the way J6794 did, under the same Chief ruling of 23 Dec 2026 (the four rules at the top of scripts/watch_retire.py). It deletes copies in the store only: never the NAS, iCloud or YouTube. GBP 0.
+1. On an updated main checkout, list the bucket fresh: inventory() in scripts/watch_storage.mjs with the keys watch_upload.mjs reads. Save {"objects":[{key,size,mod}]} under ~/_desk.
+2. Dry run: scripts/watch_retire.py --inventory <list> --board <today's board.json from the board-data branch> --nas /Volumes/data/mac-mini-archive --nas /Volumes/data/studio-live --target-bytes 5500000000. Read every RETIRE row. No copy of a cut still waiting on Ben, or of a film not yet Public, may be on it. If one is, stop and park for the Chief.
+3. The same command with --apply. List the bucket again.
+4. Check every card waiting on Ben still answers on its Play link (scripts/board_check.py --no-post).
+Report the size before and after and how many copies went. If it cannot get under 6.4 GB, park for the Chief with the biggest copies kept and why."""
+
+
+def store_room(data: dict, at: dt.datetime, status: pathlib.Path = STORE_STATUS) -> list:
+    """Queue a clear-out of the board's video store before it is full (Ben, 28 Dec 2026: "No longer playing here").
+    One live job at a time, at most one a day. A fault here must never stop the refill."""
+    try:
+        used = int(json.loads(status.read_text()).get("bytes") or 0)
+        if used < STORE_CLEAR_AT:
+            return []
+        for j in data.get("jobs", []):
+            if j.get("storeRoom") and (j.get("status") in LIVE or
+                                       at - studio.parse(j["created_at"]) < dt.timedelta(hours=STORE_CLEAR_EVERY_H)):
+                return []
+        job = jobs.do_add(data, title="Board video store: clear finished films' copies before it is full", needs="mini",
+                          body=STORE_BODY, by="refill", at=at, repo=channels.default(), eta_min=30, kind="assembly",
+                          action="Clear old phone copies from the board's video store and check waiting films still play",
+                          due=studio.iso(at + dt.timedelta(hours=12)))
+        job.update(storeRoom=True, mini_only=True,
+                   plain="Clearing old video copies from the dashboard so your next films can play there")
+        return [job["id"]]
+    except FileNotFoundError:
+        return []
+    except Exception as e:  # noqa: BLE001
+        print(f"store clear-out not queued: {e}", file=sys.stderr)
+        return []
+
+
 def top_up(data: dict, items: list, at: dt.datetime, min_ready: int = MIN_READY) -> list:
-    """One refill tick: refresh flat-plan pace (once the file is stale), the first-day checks, then the backlog."""
+    """One refill tick: refresh flat-plan pace (once the file is stale), the first-day checks, room in the board's video
+    store, then the backlog."""
     try:
         import plan_pace
         plan_pace.refresh_if_stale(at)
     except Exception as exc:  # noqa: BLE001 — a pace miss must not stop the refill
         print(f"plan pace not refreshed: {exc}", file=sys.stderr)
-    return first_day_checks(data, at) + do_refill(data, items, at, min_ready)
+    return first_day_checks(data, at) + store_room(data, at) + do_refill(data, items, at, min_ready)
 
 
 def run(cmd: str, git: bool, min_ready: int = MIN_READY, hours: float = STALE_H) -> list:
