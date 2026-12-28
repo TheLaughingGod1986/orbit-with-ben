@@ -295884,13 +295884,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-28T01:14Z",
-      "eta": "2026-12-28T02:14Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7268-wt codex/J7268-opening",
       "history": [
         {
           "at": "2026-12-28T00:03Z",
@@ -295951,6 +295951,11 @@
           "at": "2026-12-28T01:28Z",
           "by": "codex",
           "what": "step 3 of 4 done: Candidate delivered to NAS and UAT with matching hash ab784f82; finished records committed as ww2 76b9a195 on codex/J7268-opening. Automatic approval review refused the push; handing completed publication to Claude Code as instructed."
+        },
+        {
+          "at": "2026-12-28T01:28Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7268-wt codex/J7268-opening"
         }
       ],
       "remaining_action": "Publish the completed review branch through Claude Code, then obtain independent review",
@@ -295972,7 +295977,12 @@
       },
       "taskKeys": [
         "WW2:028"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7268-wt codex/J7268-opening",
+        "check_at": "2026-12-28T07:28:55+00:00"
+      }
     },
     {
       "id": "J7269",
