@@ -335,3 +335,10 @@ Ben asked whether the film score can be checked quickly against clicks and watch
 - **The recipe works** if 5 or more of the eight films from Liberty Ships (26 Dec) to Typhoon (19 Jan) are hits. By luck alone that happens about 1 time in 17. Two or more of the first four happens by luck about 1 time in 3, three or more about 1 in 12: encouraging, not proof.
 - **The scores work** is a separate question: the higher-scored films must also beat the lower-scored ones. All eight were passed at about 8 or more, so there is little spread to test, and eight hits would still not show it.
 - Films out between 26 Dec and 2 Jan are read as slightly flattered by the holiday. Read on 2 February (J6212).
+
+## 28 Dec 2026: what we learnt, and what it changed (Ben: "how are we improving our two score systems based on what we have learnt")
+
+- **Added, film score:** the first look, a must-pass with no points. Read on seven dated films: three passed, four failed (WW2 013, 022, 028, OWB 029), all four marked 9 or 10 out of 10 before it. Their openings are being changed.
+- **Added, both scores:** each mark sits beside the viewer number it should move (`viewers`).
+- **Tested and dropped, first score:** guessing the better thumbnail blind (`J7265`, 37 of 70, chance 35).
+- **Not changed:** the points, the 8 out of 10 cut-offs, and the 2 February reading. No single film moves a mark; eight films decide.
