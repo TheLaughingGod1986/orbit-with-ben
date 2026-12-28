@@ -296593,6 +296593,11 @@
           "at": "2026-12-28T05:55Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Opened PR #2366 (gemini/J7271-029-v04b-recheck) with jobs/reviews/J7271/REVIEW_v04b.md and 05_Analytics/scorecard/film_scores.json (OWB:029 v04b 9/10 ready, subjectSeen=0, subjectNamed=0, 17/17 tests OK)"
+        },
+        {
+          "at": "2026-12-28T05:55Z",
+          "by": "gemini",
+          "what": "waits on Ben: Watch the first half minute of OWB 029 Betelgeuse v04b. Only the opening pictures changed, 0:00 to 0:06.10 (frames 0 to 183): Betelgeuse itself (Gemini speckle observation) is now on screen and labelled from the first frame, with the full NOIRLab credit in the bottom left. Sound, captions, and every frame from 0:06.13 to the end are identical to the trimmed cut already scheduled on YouTube. OK means the Chief swaps the scheduled upload to v04b. (by 2027-01-03 12:00 London)"
         }
       ],
       "remaining_action": "Arming Ben watch via jobs.py awaits, closing J7271, and posting studio thread report",
@@ -296626,6 +296631,16 @@
           "Set Ben awaits & report"
         ],
         "note": "Opened PR #2366 (gemini/J7271-029-v04b-recheck) with jobs/reviews/J7271/REVIEW_v04b.md and 05_Analytics/scorecard/film_s"
+      },
+      "awaits_ben": {
+        "what": "Watch the first half minute of OWB 029 Betelgeuse v04b. Only the opening pictures changed, 0:00 to 0:06.10 (frames 0 to 183): Betelgeuse itself (Gemini speckle observation) is now on screen and labelled from the first frame, with the full NOIRLab credit in the bottom left. Sound, captions, and every frame from 0:06.13 to the end are identical to the trimmed cut already scheduled on YouTube. OK means the Chief swaps the scheduled upload to v04b.",
+        "file": "OWB UAT/029_Betelgeuse_full_rough_v04b_PHONE.mp4",
+        "version": "v04b",
+        "due": "2027-01-03T12:00Z",
+        "airs": "2027-01-06T18:00Z",
+        "ifNot": "The trimmed cut already scheduled as vP1BbqZ_dnM for 6 January 18:00 airs unchanged.",
+        "card": "OWB:029",
+        "type": "long"
       }
     },
     {
