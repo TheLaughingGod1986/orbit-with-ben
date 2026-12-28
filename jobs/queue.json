@@ -300099,9 +300099,14 @@
           "at": "2026-12-28T15:52Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T15:54Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Starting J7309: verified ball_turret_cut_v03.mp4 SHA ab784f82... (785.083 s) and thumb 028_J7040_A_v02.png SHA 5d294f37...; checking channel uploads and live eOd1zoUkyTM."
         }
       ],
-      "remaining_action": "Upload the approved version, finish it in Studio, then move the release time to it",
+      "remaining_action": "Verify assets, check channel uploads, and reload live eOd1zoUkyTM via Data API and Studio 9222",
       "due": "2026-12-31T18:00:00Z",
       "kind": "studio",
       "plain": "Puts the approved new version of The Turret Built to Fold a Gunner Into a Ball on YouTube, private, ready for 9 January",
@@ -300122,12 +300127,22 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-28T15:52Z",
+        "of": 6,
+        "at": "2026-12-28T15:54Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify files and read live v02",
+          "Build PACKAGE_MANIFEST_v03.json",
+          "Dry-run and upload v03 Private",
+          "Finish v03 Studio details",
+          "Swap scheduled slot",
+          "Commit WW2 PR and post thread"
+        ],
+        "note": "Starting J7309: verified ball_turret_cut_v03.mp4 SHA ab784f82... (785.083 s) and thumb 028_J7040_A_v02.png SHA 5d294f37."
+      },
+      "taskKeys": [
+        "WW2:028"
+      ]
     },
     {
       "id": "J7310",
