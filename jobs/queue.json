@@ -296573,9 +296573,14 @@
           "at": "2026-12-28T05:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T05:46Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7271 follow-up for v04b per Chief 04:44Z note"
         }
       ],
-      "remaining_action": "Check the corrected first six seconds, then give Ben the card",
+      "remaining_action": "Verifying v04b sound, frame hashes from 184 onward, and checking frames 0-183",
       "due": "2027-01-01T20:00:00Z",
       "kind": "qa",
       "plain": "Checks the new opening of \"Betelgeuse Supernova: How Long Does It Have Left?\" before Ben sees it",
@@ -296596,11 +296601,16 @@
       "for": "gemini",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-28T05:45Z",
+        "of": 4,
+        "at": "2026-12-28T05:46Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify v04b hashes & sound",
+          "Inspect frames 0-183 & credit",
+          "Update film_scores.json",
+          "Set Ben awaits & report"
+        ],
+        "note": "Claimed J7271 follow-up for v04b per Chief 04:44Z note"
       }
     },
     {
