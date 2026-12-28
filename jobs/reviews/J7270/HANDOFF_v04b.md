@@ -12,7 +12,7 @@ The source, crop, constant two-pixel-per-frame pan, gamma and 2.333× enlargemen
 
 `v04b/integrity.json` proves identical AAC packets and all 15,624 decoded frames from frame 184 onward against v04. Changed frames are 0–183 (0.000–6.100 s); first unchanged frame is 6.133333 s. The master remains 526.933333 s / 15,808 frames, including J7073’s existing Studio trim. Captions, chapters and end screen retain v04 timing. The phone copy is a compressed viewing file and is not the picture-parity reference.
 
-Completed verification receipts are retained under `v04b/`. Private copy receipts are still pending. Media stays outside git. The prior v04 evidence and files are preserved.
+Completed verification receipts are retained under `v04b/`. All four private video copies completed with matching SHA-256; receipts are in `v04b/copies.json`. NAS still hashes also match `v04b/stills.json`. Media stays outside git. The prior v04 evidence and files are preserved.
 
 Next: independent non-builder J7271 rechecks the corrected opening and parity, then records the first-look score and arranges Ben’s watch by 3 January 12:00 London. The remainder of J7271’s v04 check stands under Claude’s 04:44Z ruling. No UAT approval or film score is claimed by this builder. Scheduled vP1BbqZ_dnM remains untouched as the 6 January 18:00Z fallback. No upload, Studio change or spend.
 
@@ -33,3 +33,5 @@ The first copy attempt exited 1 before writing any media: an existing tmux serve
 After exit 0: (1) copy the build’s `copies.json` into this pack’s `v04b/`; (2) verify its four receipts, and the NAS still hashes against `v04b/stills.json`; (3) copy the new picture JSON/report and phone-check receipt to the same NAS folder if absent, preserving existing files; (4) update this handoff with confirmed completion, commit, and open a new PR to `main` with only J7270’s v04b files; (5) close completed construction to release the existing independent J7271 dependency, or park only if a required review/publication step remains. Do not claim film PASS, update scores or arm Ben’s watch as the builder. No unfinished-checkpoint push or publication is needed.
 
 Render, full gates and phone encoding all exited 0. Phone audio packet SHA matches the master, duration is 526.933333 s, 15,808 frames, and its size is under 120 MB. Master SHA-256 is `9a6eb3e01cc32ef44eff40a08f751fb92ba26af33f42e26f39324ee22f4578f4`. The full credit fits one line; the opening and end stills were inspected directly. No further render or gate rerun is needed unless something changes.
+
+Completion checked 28 December 2026: retry exit 0; four video receipt sizes verified, NAS still hashes independently verified, picture and phone receipts present on NAS. Construction complete; independent J7271 recheck remains required.
