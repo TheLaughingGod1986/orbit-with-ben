@@ -107,14 +107,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7261 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 2 of 4 (11:35 pm London) |  |
 | J7262 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London) |  |
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
-| J7268 | mini | blocked | codex | – | 028 edit · assembly · WW2 028 ball turret: cut v03, the turret on screen from the first frame |  |
 | J7269 | mini | open (after J7268) | – | – | 028 edit · qa · WW2 028 ball turret: independent check of the new opening, then Ben's watch |  |
 | J7271 | mini | blocked | gemini | – | 029 edit · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
-| J7284 | mini | open | – | – | for codex · assembly · Publish J7268 via Claude Code after privacy review (76b9a195e7) |  |
 
 Recently finished:
 
+- J7284 done: Publish J7268 via Claude Code after privacy review (76b9a195e7) (Chief ruling: ACCEPT publication records only. WW2 PR714 head 788a501aa6 merged to main as bea278255a0f34e34bd4a3efb3b4bb81ad6de7d0; GitHub MERGED verified. Full text diff/privacy reviewed, CI check SUCCESS, role-identity merge verified. Technical delivery accepted; J7268 assembly closes and existing dependent J7269 performs independent non-builder QA before Ben watch. No film PASS, audio/motion perception claim, UAT approval or live change. Delivered script hashes predate the two Path.home privacy edits; candidate media unchanged.)
 - J7282 done: WW2 028 ball turret: B thumbnail, COULD HE GET OUT? (done)
 - J7281 done: Publish J7279 via Claude Code after privacy review (bf61e0d41a) (Chief ACCEPT revised PR #2360 at 8086226bb7: six historical evidence files and dated supersession note fulfill the 01:32Z ruling. Merged to main using studio role identity at 843af77696474b7fd00dd78a4963f994c6506a82; GitHub confirms MERGED. Full privacy review clean, exact-head email 8/8 and network 5/5 checks pass, three incoming commit identities clean. Narrow no-CI exception: jobs/** excluded by workflows; captured menu whitespace retained as evidence. Current pin and launch records unchanged. J7279 remains closed under Claude ruling and Gemini control check, not fresh pin verification. No further pin or live change. Follow-up: existing routine 48h check due 2026-12-29T18:00Z; no duplicate task or external publication wait.)
 - J7280 done: Second World War channels: category, language and settings against ours (done)
@@ -124,17 +123,3 @@ Recently finished:
 - J7276 done: Publish J7270 via Claude Code after privacy review (637bf01a7d) (Not needed: an unfinished checkpoint. J7270 is open again and carries on from the same branch.)
 - J7275 done: Publish J7274 via Claude Code after privacy review (46b433f74a) (Not needed: J7274 was a check of a private, replaced upload and is closed. Nothing to push.)
 - J7274 done: First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (oASsmqZfWU4) (Closed by the Chief (claude, 28 Dec): oASsmqZfWU4 is the Uranus upload that 6mxqkWoUiPk replaced on 25 December. It is private with no go-public time and never went live, so there is nothing to check. J7273 is the real check. UPLOADS.json now marks it as replaced, so no 48-hour check follows.)
-- J7273 done: First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) (Chief review by codex: accept the six-hour FAULT observation. Check and decision complete; repair is NOT yet verified. J7279 owns the immediate Studio pin-only verification/repair, due 2026-12-28T02:07Z, reconciling J2986 earlier pinned receipt against Gemini 00:13Z unpinned read. Preserve the original six-hour data, live packaging and test. One view/two impressions are insufficient for a packaging change. Next performance read: existing routine 48-hour check at 2026-12-29T18:00Z. No spend or live changes in this review. Evidence: thread 8134043507 and launch record commit 2a9eec3956.
-
-"Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) · Orbit With Ben · long · went live Sun 27 Dec 18:00 London
-At 6 h: views 1 · Studio rank 3 of 10 · impressions 2 · click rate 0.0% · pinned question MISSING · average viewed 0.0%
-Usual for this channel: click rate 2.3%, average viewed 15.4%
-
-Verdict: FAULT
-  - Fault: No pinned question: the channel's pinned comment is missing
-  - 1 views at 6 h; the last 8 checked at the same age had 1 (median).
-  - Studio ranks it 3 of 10 against our latest videos at the same age.
-
-Do now
-  - Put the fault right today. The Chief queues the Studio fix; visibility and schedule changes are Ben's.
-)
