@@ -342,3 +342,4 @@ Ben asked whether the film score can be checked quickly against clicks and watch
 - **Added, both scores:** each mark sits beside the viewer number it should move (`viewers`).
 - **Tested and dropped, first score:** guessing the better thumbnail blind (`J7265`, 37 of 70, chance 35).
 - **Not changed:** the points, the 8 out of 10 cut-offs, and the 2 February reading. No single film moves a mark; eight films decide.
+- **To test at the next audit: YouTube's own search suggestions.** How many ways YouTube finishes the subject's name when it is typed. It was the signal that held up best on the six channels our rules were not built from (+0.165, five of six), and the score does not use it. Already recorded for six Field Order History films in `BREAKOUT_SCORE_2026-12.json` (Higgins 10, B-29 10, Atlantic 10, Mulberry 6, St Nazaire 3, Mark 14 3); add the later films. B-29 had 10 and still flopped, so it earns points only on the usual test.
