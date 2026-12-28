@@ -84,6 +84,6 @@ A claim past its ETA counts as stalled; the Mini's watchdog posts it to the thre
 
 | Film | Stage | By | Since (UTC) | ETA (UTC) | Note |
 |---|---|---|---|---|---|
-| 029 | edit | codex | 2026-12-28T06:04Z | 2026-12-28T08:03Z | J7290 OWB 029: reconcile v04b review records and decide PR2366 |
+| 029 | edit | codex | 2026-12-28T06:05Z | 2026-12-28T06:25Z | - |
 
 Stages: topic, script, sources, vo, shots, picture, edit, thumbs, upload.
