@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7268 | mini | blocked | codex | – | 028 edit · assembly · WW2 028 ball turret: cut v03, the turret on screen from the first frame |  |
 | J7269 | mini | open (after J7268) | – | – | 028 edit · qa · WW2 028 ball turret: independent check of the new opening, then Ben's watch |  |
 | J7271 | mini | blocked | gemini | – | 029 edit · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
-| J7281 | mini | blocked | claudecode | – | for claudecode · assembly · `mini-claude-opus-5-5` · Publish J7279 via Claude Code after privacy review (bf61e0d41a) |  |
+| J7281 | mini | open | – | – | for codex · assembly · `gpt-6.1-sol` · Publish J7279 via Claude Code after privacy review (bf61e0d41a) |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 | J7284 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7268 via Claude Code after privacy review (76b9a195e7) |  |
 
