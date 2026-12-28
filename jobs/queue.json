@@ -296263,9 +296263,14 @@
           "at": "2026-12-28T01:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T01:46Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Independent non-builder: review v04 motion and phone-size opening, verify parity and labels, score, then arrange Ben watch by 3 January noon. See J7270 ruling; PR2361 merged.",
+      "remaining_action": "Verifying audio and post-opening frame hashes against approved v04-preview baseline",
       "due": "2027-01-01T20:00:00Z",
       "kind": "qa",
       "plain": "Checks the new opening of \"Betelgeuse Supernova: How Long Does It Have Left?\" before Ben sees it",
@@ -296282,12 +296287,20 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-28T01:44Z",
+        "of": 5,
+        "at": "2026-12-28T01:46Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify audio and frame hashes",
+          "Watch opening and phone stills",
+          "Check labels, dates and narration",
+          "Run independent gates",
+          "Record QA result and handoff"
+        ]
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     },
     {
       "id": "J7272",
