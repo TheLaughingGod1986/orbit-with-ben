@@ -295150,13 +295150,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-28T00:47Z",
-      "eta": "2026-12-28T02:17Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T23:46Z",
-      "result": "",
+      "result": "parked for Chief: v05 candidate delivered, ww2 PR #708. Exact audio/captions and 26638 tail frames match; NAS/UAT checksums verified. Raw gates remain FAIL with existing findings plus three job-authorised reuse counts. J7259 independent review and Chief disposition required; v04 stays scheduled.",
       "history": [
         {
           "at": "2026-12-27T23:46Z",
@@ -295227,9 +295227,19 @@
           "at": "2026-12-28T00:49Z",
           "by": "codex",
           "what": "step 2 of 3 done: Resumed prior 2/3 plan; detached finish exited 0. Exact audio/captions and 26638 tail frames match; NAS and WW2 UAT copies verified. Raw gate failures remain disclosed."
+        },
+        {
+          "at": "2026-12-28T00:51Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Final receipts committed as 8154f13b; ww2 PR #708 opened. Both delivery copies rehashed successfully. J7259 owns independent review; raw picture/polish failures documented, no PASS claimed."
+        },
+        {
+          "at": "2026-12-28T00:51Z",
+          "by": "codex",
+          "what": "blocked: parked for Chief: v05 candidate delivered, ww2 PR #708. Exact audio/captions and 26638 tail frames match; NAS/UAT checksums verified. Raw gates remain FAIL with existing findings plus three job-authorised reuse counts. J7259 independent review and Chief disposition required; v04 stays scheduled."
         }
       ],
-      "remaining_action": "Commit the completed checks and open the rubber-tank cut review",
+      "remaining_action": "Chief and independent reviewer check the delivered v05 candidate",
       "due": "2026-12-28T17:00:00Z",
       "kind": "assembly",
       "plain": "Changes the first pictures of the rubber tanks film so a rubber tank is on screen straight away",
@@ -295238,16 +295248,16 @@
       ],
       "for": "codex",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-28T00:49Z",
+        "at": "2026-12-28T00:51Z",
         "by": "codex",
         "plan": [
           "Build picture-only opening",
           "Verify and deliver candidate",
           "Publish receipts and hand off review"
         ],
-        "note": "Resumed prior 2/3 plan; detached finish exited 0. Exact audio/captions and 26638 tail frames match; NAS and WW2 UAT copi"
+        "note": "Final receipts committed as 8154f13b; ww2 PR #708 opened. Both delivery copies rehashed successfully. J7259 owns indepen"
       }
     },
     {
@@ -295675,15 +295685,41 @@
           "at": "2026-12-28T00:34Z",
           "by": "claudecode",
           "what": "done: Cut v03 cddfcf73 (NAS 022/07_Edit/J7266-cut-v03 + WW2 UAT; stills in the NAS folder). S1 0-10.29 s = 80-G-325953 labelled 'Yamato, Sibuyan Sea, 24 October 1944'; S3 20.5-28.54 s = 80-G-313714. Sound and captions packet-identical to v02; frames differ only at 0-246 and 492-684; length 609.583 s the same. Gates the same as v03 (S5 horizon FAIL left raw), rows 1 and 3 clean. ww2 PR #704 (merge = Chief). Scheduled yWXi2WMHj-U untouched; swapping the file is the Chief's call. No upload, GBP 0. Technical only, no PASS."
+        },
+        {
+          "at": "2026-12-28T00:52Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T00:53Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-28T00:53Z",
+          "by": "codex",
+          "what": "released: Source and 360px crop inspected; no render started. Isolated clean worktree /Volumes/MiniWork/scratch/J7266-v03b-wt branch codex/J7266-v03b at 625d3781. Existing build /Volumes/MiniWork/scratch/J7266-build contains v03, concat.txt and shots. Requested crop shows Yamato near top; narrow paper border visible in source top strip. Remaining: choose border-free crop, replace S003 only, verify unchanged frames/audio/captions, gates and NAS/UAT copies, PR. Scheduled upload untouched."
         }
       ],
-      "remaining_action": "Done; PR waits for the Chief",
+      "remaining_action": "Inspect the source photograph and existing cut",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Puts the subject on screen from the first second of \"The Battleship Built to Win a Gun Battle\"",
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-28T00:53Z",
+        "by": "codex",
+        "plan": [
+          "Inspect source and crop",
+          "Build corrected shot",
+          "Verify and hand over"
+        ]
+      }
     },
     {
       "id": "J7267",
@@ -295887,10 +295923,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-28T00:55Z",
+      "eta": "2026-12-28T01:55Z",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
       "result": "",
@@ -295919,15 +295955,38 @@
           "at": "2026-12-28T00:30Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7270-worktree codex/j7270-betelgeuse-v04"
+        },
+        {
+          "at": "2026-12-28T00:55Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T00:55Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: Resuming existing branch after Claude clarified that later unchanged pictures stay as approved."
         }
       ],
-      "remaining_action": "Resolve the conflict between unchanged later frames and the whole-film picture limits",
+      "remaining_action": "Verify the existing master and exact Studio trim before building the new opening",
       "due": "2026-12-31T20:00:00Z",
       "kind": "assembly",
       "plain": "Puts the subject on screen from the first second of \"Betelgeuse Supernova: How Long Does It Have Left?\"",
       "taskKeys": [
         "OWB:029"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 4,
+        "at": "2026-12-28T00:55Z",
+        "by": "codex",
+        "plan": [
+          "Verify source and trim",
+          "Build changed opening",
+          "Check picture sound and captions",
+          "Copy and submit for review"
+        ],
+        "note": "Resuming existing branch after Claude clarified that later unchanged pictures stay as approved."
+      }
     },
     {
       "id": "J7271",
@@ -296423,17 +296482,27 @@
           "at": "2026-12-28T00:47Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Downloaded 923/1,020 thumbnails from i.ytimg.com; 97 return HTTP 404 across all sizes (all 88 Military Studio + 9 WW2 Combat Files, videos removed since 17 Nov)."
+        },
+        {
+          "at": "2026-12-28T00:51Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Two-model blind pass on 100 stratified thumbnails done (Gemini Neon High vs Codex gpt-6-astra): 94.0% exact word match (97.0% Jaccard>=0.8), 97.0% binary asks agreement (kappa=0.896), 81.0% 5-way kind agreement (kappa=0.752, 100% on none)."
+        },
+        {
+          "at": "2026-12-28T00:51Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Benchmarked Apple Vision OCR vs 100-thumb vision ground truth: only 73% exact match (red bars read as '1', map/hull text noise, missed stylized fonts), so switching to 100% direct VLM vision reading across 42 contact sheets using clarified rubric."
         }
       ],
-      "remaining_action": "Wait for Apple Vision OCR on 923 downloaded thumbnails and build 100-thumbnail validation contact sheets",
+      "remaining_action": "Read and classify all 823 remaining thumbnails directly via high-res vision contact sheets",
       "due": "2026-12-31T18:00:00Z",
       "for": "gemini",
       "kind": "facts",
       "plain": "Checking on 1,020 war-history thumbnails whether words that ask a question go with more views",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-28T00:47Z",
+        "at": "2026-12-28T00:51Z",
         "by": "gemini",
         "plan": [
           "Download thumbnails",
@@ -296443,7 +296512,7 @@
           "Analyse by channel and title",
           "Update files and open PR"
         ],
-        "note": "Downloaded 923/1,020 thumbnails from i.ytimg.com; 97 return HTTP 404 across all sizes (all 88 Military Studio + 9 WW2 Co"
+        "note": "Benchmarked Apple Vision OCR vs 100-thumb vision ground truth: only 73% exact match (red bars read as '1', map/hull text"
       }
     },
     {

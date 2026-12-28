@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7253 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch-morning rival check |  |
 | J7254 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch readback, pinned comment and Facebook link |  |
 | J7255 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: 48-hour Studio read |  |
-| J7258 | mini | claimed | codex | 2026-12-28T02:17Z | 013 edit · for codex · assembly · WW2 013 rubber tanks: cut v05, a rubber tank on screen from the first frame |  |
+| J7258 | mini | blocked | codex | – | 013 edit · for codex · assembly · WW2 013 rubber tanks: cut v05, a rubber tank on screen from the first frame |  |
 | J7259 | mini | open (after J7258) | – | – | 013 edit · qa · WW2 013 rubber tanks: independent check of v05, then Ben's watch |  |
 | J7260 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 1 of 4 (9 pm London) |  |
 | J7261 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 2 of 4 (11:35 pm London) |  |
@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7267 | mini | open (after J7266) | – | – | 022 edit · qa · WW2 022 Yamato: independent check of the new opening, then Ben's watch |  |
 | J7268 | mini | open | – | – | 028 edit · assembly · WW2 028 ball turret: cut v03, the turret on screen from the first frame |  |
 | J7269 | mini | open (after J7268) | – | – | 028 edit · qa · WW2 028 ball turret: independent check of the new opening, then Ben's watch |  |
-| J7270 | mini | open | – | – | 029 edit · assembly · OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |  |
+| J7270 | mini | claimed | codex | 2026-12-28T01:55Z | 029 edit · assembly · OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |  |
 | J7271 | mini | open (after J7270) | – | – | 029 edit · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
 | J7278 | any | claimed | gemini | 2026-12-28T02:45Z | for gemini · facts · Second World War thumbnails: do words that ask beat labels and numbers? |  |
 | J7279 | mini | open | – | – | 033 upload · studio · Verify and repair the Uranus pinned question after its six-hour check | 8134043507 |
