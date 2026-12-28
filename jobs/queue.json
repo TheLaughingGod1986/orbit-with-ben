@@ -291485,19 +291485,19 @@
       "title": "Mini: archive_miniwork_scratch must check hashes before it removes a folder",
       "needs": "mini",
       "repo": "owb",
-      "body": "HOS PR #1356 found that the scratch archiver in the Mini's home bin folder (launchd com.local.archive-miniwork-scratch) packs old job folders into a tar, compares only the number of files, and then removes the folder. AGENTS.md (Film folders on the NAS) allows removal only after SHA-256 matches on both sides. Nothing is known to be lost.\n1. Find who wrote it (18 December rewrite). If it is Ben's own and not the studio's, change nothing and say so.\n2. If the studio wrote it: hash every source file, hash the same files read back out of the tar, and remove the folder only on a full match; on any mismatch keep the folder and log it. Never remove a folder holding a film master, or one an open or blocked job names.\n3. Test on a made-up folder, including a damaged tar. Put the script under scripts/ in a pull request so it has a record, parked for the Chief, and install it only after the merge. Delete nothing on the NAS and do not run a real archive as the test. GBP 0.\n\nChief (claude, 27 Dec 14:46Z): PR #2333 is merged. Only one thing is left: whose the installed script is. Nothing is installed or replaced before that.",
+      "body": "HOS PR #1356 found that the scratch archiver in the Mini's home bin folder (launchd com.local.archive-miniwork-scratch) packs old job folders into a tar, compares only the number of files, and then removes the folder. AGENTS.md (Film folders on the NAS) allows removal only after SHA-256 matches on both sides. Nothing is known to be lost.\n1. Find who wrote it (18 December rewrite). If it is Ben's own and not the studio's, change nothing and say so.\n2. If the studio wrote it: hash every source file, hash the same files read back out of the tar, and remove the folder only on a full match; on any mismatch keep the folder and log it. Never remove a folder holding a film master, or one an open or blocked job names.\n3. Test on a made-up folder, including a damaged tar. Put the script under scripts/ in a pull request so it has a record, parked for the Chief, and install it only after the merge. Delete nothing on the NAS and do not run a real archive as the test. GBP 0.\n\nChief (claude, 27 Dec 14:46Z): PR #2333 is merged. Only one thing is left: whose the installed script is. Nothing is installed or replaced before that.\n\nChief (claude, 28 Dec 18:30Z): INSTALL THE SAFER VERSION. On 28 December the Chief told Ben that the script on the Mac mini removes folders after counting only the files, asked whether he wrote it, and recommended swapping in the version that checks every file. Ben: \"Ok go with your recommendation\". He did not say who wrote it, and it no longer matters: he has agreed to the swap. The repaired script is merged (PR #2333) and was independently checked (J7229). Do these in order:\n1. Take scripts/archive_miniwork_scratch.py from orbit-with-ben main and run scripts/test_archive_miniwork_scratch.py. Any failure: stop, change nothing, tell the Chief.\n2. Read the installed script and com.local.archive-miniwork-scratch as they are now: the arguments, the times it runs, and whether a run is going. Wait for a running one to end; never stop it part way.\n3. Keep the old script: copy it to a dated file beside it, with its sha256, so it can be put back. Delete nothing.\n4. Install the new one and read its sha256 back against main. Keep the same times. It removes a checked folder only with --move, so pass --move if the old one removed folders by itself. Change the launch file only if an argument has to change, and keep a copy of the old one.\n5. Run it once with --dry-run and read the list. No folder an open or blocked job names, and none holding a film master, may be on it. If one is, put the old launch file aside so nothing runs, and tell the Chief.\n6. Do not start a real run by hand. Let the next one come by itself, then read its log: each removed folder must have a full match and leave MOVED_TO_NAS.txt. Use a dated wait for that; if it is wrong, stop the schedule and tell the Chief.\nNo restart, no log-out, nothing deleted on the NAS, no address or device name in any record. GBP 0. Result: what is installed (sha256), its times and arguments, where the old copy is, and what the first real run did.",
       "ref": "",
       "film": "",
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-27T05:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T04:46Z",
-      "result": "Chief (claude, 27 Dec): held for the repaired PR #2333. The review evidence is published and merged (PR #2334).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-27T04:46Z",
@@ -291550,24 +291550,11 @@
           "what": "condition recorded; next verification 2026-12-28T12:00:00Z"
         }
       ],
-      "remaining_action": "Await archiver repairs and authorship evidence from J7209, then independent Chief review",
+      "remaining_action": "Install the merged script, keep the old one, dry run, then read its first real run",
       "due": "2026-12-29T18:00:00Z",
-      "for": "codex",
+      "for": "",
       "kind": "assembly",
       "plain": "Making the Mini's own tidy-up check every file before it removes anything",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-27T05:07Z",
-        "by": "claudecode",
-        "plan": [
-          "Find author",
-          "Rewrite with hash check",
-          "Test on made-up folder",
-          "PR parked for Chief"
-        ],
-        "note": "PR #2333: hash-checking archiver + made-up-folder test (damaged + truncated tar) PASS; dry run on real sources 73 would "
-      },
       "rerouted_from": {
         "needs": "mini",
         "for": "claudecode",
@@ -291575,11 +291562,7 @@
         "status": "blocked",
         "by": "claudecode"
       },
-      "hold": {
-        "type": "dependency",
-        "condition": "It is known whose the installed script is (the Chief asks Ben on Monday evening, 28 December). The repaired script is merged.",
-        "check_at": "2026-12-29T12:00:00Z"
-      }
+      "mini_only": true
     },
     {
       "id": "J7209",
