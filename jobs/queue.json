@@ -296116,13 +296116,13 @@
       "stage": "edit",
       "after": "J7268",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-28T02:08Z",
-      "eta": "2026-12-28T02:38Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
-      "result": "",
+      "result": "Independent non-builder QA of WW2 028 v03 (ab784f82, built by codex J7268): no miss on the four brief checks. (1) My own decode: audio and subtitle stream md5 match v02 cd0f4774, SRT byte-identical, full framemd5 on 18,842 frames: only frames 0-190 (0-7.958 s) differ, all 18,651 later frames identical. (2) At 480 px: ball turret + BALL TURRET title on screen from frame 0, so subjectSeen 0, subjectNamed 0 (written; not spoken in the first 10 s). (3) Credit 'T/Sgt Robert Dawson at a B-17 ball turret' matches NARA naId 204843552 / 51240AC title; source sha matches; sharp at full size (downscaled 0.497). (4) Changed holds 3.33/4.63 s; N06315 next use 203.6 s, 3 uses (brief allows 4); CODE_M1 gutter FAIL inherited from v02; low-detail WARNs only in unchanged stretches. No audio/motion perception claimed: push and joins judged from stills and hashes only. OWB PR #2364 (jobs/reviews/J7269/REVIEW.md + film_scores WW2:028 cut v03, 10/10 ready, first look yes) parked for Chief merge. awaits set: Ben watches 0:00-0:30 by 3 Jan 12:00 London; with no OK, scheduled v02 eOd1zoUkyTM airs 9 Jan 17:00. YouTube untouched, GBP 0.",
       "history": [
         {
           "at": "2026-12-28T00:03Z",
@@ -296163,6 +296163,11 @@
           "at": "2026-12-28T02:12Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: Parity by own decode: audio/subtitle stream md5 identical, frames 191-18841 identical (only 0-7.958 s differ); first look 0 s/0 s; NARA label true; no new gate failures in scope; score + awaits set; PR #2364"
+        },
+        {
+          "at": "2026-12-28T02:12Z",
+          "by": "claudecode",
+          "what": "done: Independent non-builder QA of WW2 028 v03 (ab784f82, built by codex J7268): no miss on the four brief checks. (1) My own decode: audio and subtitle stream md5 match v02 cd0f4774, SRT byte-identical, full framemd5 on 18,842 frames: only frames 0-190 (0-7.958 s) differ, all 18,651 later frames identical. (2) At 480 px: ball turret + BALL TURRET title on screen from frame 0, so subjectSeen 0, subjectNamed 0 (written; not spoken in the first 10 s). (3) Credit 'T/Sgt Robert Dawson at a B-17 ball turret' matches NARA naId 204843552 / 51240AC title; source sha matches; sharp at full size (downscaled 0.497). (4) Changed holds 3.33/4.63 s; N06315 next use 203.6 s, 3 uses (brief allows 4); CODE_M1 gutter FAIL inherited from v02; low-detail WARNs only in unchanged stretches. No audio/motion perception claimed: push and joins judged from stills and hashes only. OWB PR #2364 (jobs/reviews/J7269/REVIEW.md + film_scores WW2:028 cut v03, 10/10 ready, first look yes) parked for Chief merge. awaits set: Ben watches 0:00-0:30 by 3 Jan 12:00 London; with no OK, scheduled v02 eOd1zoUkyTM airs 9 Jan 17:00. YouTube untouched, GBP 0."
         }
       ],
       "remaining_action": "Chief merges PR #2364; Ben watches 0:00-0:30 by 3 Jan 12:00 London",
