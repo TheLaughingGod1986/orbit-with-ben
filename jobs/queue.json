@@ -295891,24 +295891,29 @@
           "at": "2026-12-28T00:18Z",
           "by": "codex",
           "what": "step 2 of 3 done: Cloudflare deployment 0b20bb68 completed; build version 414527f9129ae4cc."
+        },
+        {
+          "at": "2026-12-28T00:19Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Live board.oppti.dev version 42bda7982e707cce matches the clean worktree build (earlier progress cited the shared checkout version by mistake). Routes /, /tracker, /ai and studio_app.js return 200; First seconds present; anonymous same-origin GET checks reports ben=false. Yamato subject-too-late and Stuka viewer metrics verified in browser; no test tap submitted."
         }
       ],
-      "remaining_action": "Verify the live score cards and disabled open taps",
+      "remaining_action": "Deployment verified; record completion",
       "due": "2026-12-28T12:00:00Z",
       "kind": "assembly",
       "plain": "Updates the dashboard so each film shows its first seconds check and what viewers did",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-28T00:18Z",
+        "at": "2026-12-28T00:19Z",
         "by": "codex",
         "plan": [
           "Build dashboard",
           "Deploy dashboard",
           "Verify live score cards"
         ],
-        "note": "Cloudflare deployment 0b20bb68 completed; build version 414527f9129ae4cc."
+        "note": "Live board.oppti.dev version 42bda7982e707cce matches the clean worktree build (earlier progress cited the shared checko"
       }
     },
     {
