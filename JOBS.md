@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7261 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 2 of 4 (11:35 pm London) |  |
 | J7262 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London) |  |
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
-| J7265 | mini | open | – | – | review · All channels: can we pick the better thumbnail blind? A test on other channels' hits and flops |  |
+| J7265 | mini | claimed | claudecode | 2026-12-28T01:00Z | review · All channels: can we pick the better thumbnail blind? A test on other channels' hits and flops |  |
 
 Recently finished:
 
