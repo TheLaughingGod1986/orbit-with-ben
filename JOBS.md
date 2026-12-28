@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7314 | mini | open (after J7313) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Liberty Ships: How America Built One in 4 Days" (K3N5lNolnPs) |  |
 | J7315 | mini | open | – | – | 012 upload · review · Field Order History rules review K3N5lNolnPs 48h |  |
 | J7316 | mini | open | – | – | 012 upload · studio · WW2 012 Liberty Ships: post-T068 48-hour clean read and 48h Studio import |  |
+| J7317 | mini | open | – | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
 
 Recently finished:
 

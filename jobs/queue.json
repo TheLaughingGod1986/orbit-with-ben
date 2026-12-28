@@ -1,5 +1,5 @@
 {
-  "next_id": 7317,
+  "next_id": 7318,
   "jobs": [
     {
       "id": "J0886",
@@ -300677,6 +300677,35 @@
       "remaining_action": "Wait until 2026-12-30T08:30Z, then import K3N5lNolnPs 48h Pacific window into studio_read.json and read clean post-T068 days (28-29 Dec PT)",
       "kind": "studio",
       "plain": "Read two clean post-T068 Pacific days for Liberty Ships and import the 48h window once API settles"
+    },
+    {
+      "id": "J7317",
+      "title": "WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "7-day performance read for WW2 012 Liberty Ships (K3N5lNolnPs, published 2026-12-26T17:00:01Z; 7d Pacific window 2026-12-26..2027-01-01) and day-7 readback of thumbnail-only Test & Compare T068 (started 2026-12-27T19:18:25Z, earliest call 2027-01-03T19:18:25Z). Confirm channel UCu94mInMFosxu3W0H6jlI6Q on CDP 9222. Rule 8: pair settled API 7d totals with dated Studio stranger impressions/CTR/AVD/views/engaged views, source split (with Home what-to-watch engaged split), top 10 search terms, US search rank, retention curve checkpoints, Earn qualified watch hours, and T068 shares/winner (update THUMB_LEDGER.json if decided; park any call/swap for Chief). Import 7d window via field-order-studio-import.ts and queue Rule-12 7d rules review. GBP 0.",
+      "ref": "",
+      "film": "012",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-28T17:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T17:32Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait until 2027-01-03T19:20Z, then run full 7-day Rule 8 read, import 7d Studio window, check T068 day-7 status, and queue Rule-12 7d review",
+      "kind": "studio",
+      "plain": "Read Liberty Ships' first seven days and check T068 thumbnail test at day 7"
     }
   ],
   "focus": [
