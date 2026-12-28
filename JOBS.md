@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7270 | mini | open | – | – | 029 edit · for codex · assembly · OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |  |
 | J7271 | mini | open (after J7270) | – | – | 029 edit · for gemini · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
-| J7285 | mini | open | – | – | 013 upload · studio · WW2 013 rubber tanks v05: upload as a new Private video and swap the 29 December slot |  |
+| J7285 | mini | claimed | gemini | 2026-12-28T06:15Z | 013 upload · studio · WW2 013 rubber tanks v05: upload as a new Private video and swap the 29 December slot |  |
 
 Recently finished:
 
