@@ -295272,13 +295272,13 @@
       "stage": "edit",
       "after": "J7258",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-28T01:00Z",
-      "eta": "2026-12-28T01:45Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T23:46Z",
-      "result": "",
+      "result": "KEEP (ww2-channel PR #710; subjectSeen=0.0s, subjectNamed=0.4s, all 53,249 AAC / 546 subtitle packets & 26,638 decoded tail frames match v04, 0 new gate fails beyond 3 Chief-allowed reuse flags, Shot 1 left edge clean, all 6 opening shots verified). Ben's watch card WW2:013 v05 is armed via jobs.py awaits and live in Ready for OK, but parked for Mini/Chief to restore browser playback (/api/watch): at 01:13:30Z kanban_snapshot.auto_upload probed watch_upload.mjs --check-only with the 1.44 GB master (6.22 GB + 1.44 GB > 7.00 GB R2 hold), falling back to iCloud Files; MacBook has no R2 keys. Run watch_phone_copy.py on Mini (~180 MB proxy fits under 7 GB, or watch_retire.py first) and verify /api/watch HTTP 302. No YouTube upload before Ben's OK; v04 stays scheduled fallback.",
       "history": [
         {
           "at": "2026-12-27T23:46Z",
@@ -295319,6 +295319,11 @@
           "at": "2026-12-28T01:09Z",
           "by": "macbook-2",
           "what": "step 5 of 5 done"
+        },
+        {
+          "at": "2026-12-28T01:16Z",
+          "by": "macbook-2",
+          "what": "blocked: KEEP (ww2-channel PR #710; subjectSeen=0.0s, subjectNamed=0.4s, all 53,249 AAC / 546 subtitle packets & 26,638 decoded tail frames match v04, 0 new gate fails beyond 3 Chief-allowed reuse flags, Shot 1 left edge clean, all 6 opening shots verified). Ben's watch card WW2:013 v05 is armed via jobs.py awaits and live in Ready for OK, but parked for Mini/Chief to restore browser playback (/api/watch): at 01:13:30Z kanban_snapshot.auto_upload probed watch_upload.mjs --check-only with the 1.44 GB master (6.22 GB + 1.44 GB > 7.00 GB R2 hold), falling back to iCloud Files; MacBook has no R2 keys. Run watch_phone_copy.py on Mini (~180 MB proxy fits under 7 GB, or watch_retire.py first) and verify /api/watch HTTP 302. No YouTube upload before Ben's OK; v04 stays scheduled fallback."
         }
       ],
       "remaining_action": "PR #710 open; waiting for Mini board publish to verify watch page Play link",
@@ -295355,6 +295360,11 @@
         "airs": "2026-12-29T17:00Z",
         "ifNot": "v04, the version you passed on 26 December, goes out as planned",
         "card": "WW2:013"
+      },
+      "hold": {
+        "type": "ben",
+        "condition": "KEEP (ww2-channel PR #710; subjectSeen=0.0s, subjectNamed=0.4s, all 53,249 AAC / 546 subtitle packets & 26,638 decoded tail frames match v04, 0 new gate fails beyond 3 Chief-allowed reuse flags, Shot 1 left edge clean, all 6 opening shots verified). Ben's watch card WW2:013 v05 is armed via jobs.py awaits and live in Ready for OK, but parked for Mini/Chief to restore browser playback (/api/watch): at 01:13:30Z kanban_snapshot.auto_upload probed watch_upload.mjs --check-only with the 1.44 GB master (6.22 GB + 1.44 GB > 7.00 GB R2 hold), falling back to iCloud Files; MacBook has no R2 keys. Run watch_phone_copy.py on Mini (~180 MB proxy fits under 7 GB, or watch_retire.py first) and verify /api/watch HTTP 302. No YouTube upload before Ben's OK; v04 stays scheduled fallback.",
+        "check_at": "2026-12-28T07:16:26+00:00"
       }
     },
     {
