@@ -295866,21 +295866,33 @@
           "at": "2026-12-28T00:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T00:09Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Reading OWB 033 upload package and inspecting 6mxqkWoUiPk in Studio",
       "due": "2026-12-28T02:07:00Z",
       "kind": "studio",
       "launch": "6mxqkWoUiPk@6",
       "plain": "Check how \"Uranus Facts: What Knocked This Planet Onto Its Side?\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-28T00:08Z",
+        "of": 4,
+        "at": "2026-12-28T00:09Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check upload package",
+          "Inspect Studio Content, Details & Comments",
+          "Read Studio Analytics",
+          "Record figures & run judge"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J7274",
