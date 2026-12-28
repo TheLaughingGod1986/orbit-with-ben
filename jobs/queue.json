@@ -251627,13 +251627,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-28T10:13Z",
-      "eta": "2026-12-28T12:13Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T19:38Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J6749-close codex/J6749-close-1228",
       "history": [
         {
           "at": "2026-12-22T19:38Z",
@@ -251964,6 +251964,11 @@
           "at": "2026-12-28T10:15Z",
           "by": "codex",
           "what": "step 2 of 3 done: 028 saved and title-screened; 909 units used, day total 1223. 026 legacy migration refused because reviewed phrases omit current row phrase akutan zero."
+        },
+        {
+          "at": "2026-12-28T10:15Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J6749-close codex/J6749-close-1228"
         }
       ],
       "remaining_action": "Record bounded results and the Zero configuration mismatch for review",
@@ -251985,6 +251990,11 @@
           "Review and record results"
         ],
         "note": "028 saved and title-screened; 909 units used, day total 1223. 026 legacy migration refused because reviewed phrases omit"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/J6749-close codex/J6749-close-1228",
+        "check_at": "2026-12-28T16:15:45+00:00"
       }
     },
     {
