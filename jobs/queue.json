@@ -1,5 +1,5 @@
 {
-  "next_id": 7300,
+  "next_id": 7301,
   "jobs": [
     {
       "id": "J0886",
@@ -299133,6 +299133,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7300",
+      "title": "WW2 028: repair reviewed search configuration for J6749",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Chief follow-up from J7298, Codex, 28 December 2026.\n\nPR #2370 was accepted and merged as blocker documentation only (merge 1a9ec45b44c9d0bdd5feacf48cda70a9fee39b91). J6749 is not finished. Its current reviewed WW2:028 configuration predates the row's 25 December change to the searched phrase ball turret. check_reviewed correctly refuses it before API access.\n\nDo one bounded, offline configuration repair in the OWB scorecard. In WW2:028 topicResearch, set phrases to [\"ball turret\", \"b-17 ball turret\"] and gapPhrase to \"ball turret\". Keep the existing explicit pattern, exclusions, drafted attribution and all historical evidence and scores untouched. Record reviewedBy codex and reviewedAt 2026-12-28 for this exact Chief-approved configuration; do not imply that the earlier saved searches cover the new phrase. Do not weaken check_reviewed or evidence binding. If the live row has changed, return the actual difference for Chief review instead of overwriting it.\n\nVerify the updated configuration passes validate_config and check_reviewed against the current row; run the topic-wave offline suite. Confirm that mismatched saved phrase evidence cannot silently become current evidence. Read the whole diff for privacy, publish a small PR, and park for elected-Chief merge with the exact head and results. No API calls, quota use, new research, operational score rescore/write, title changes or live operations in this repair job.\n\nJ6749 stays held until this correction is reviewed and merged. The next J6749 run must reuse qualifying saved 22/23 December evidence, inspect counted titles, and fill only actual gaps, 028 then 026. The original 1,500-unit cap and 28 December 23:59Z stop still apply; verify the current quota first. Claude's 28 December ruling says no rival check is due today; do not revive that resolved blocker. If the deadline has passed, obtain a fresh Chief quota/date scope instead of carrying authorization forward. Incomplete evidence never becomes green. The next Chief decides release of J6749 from the merged correction and those conditions.\n",
+      "ref": "",
+      "film": "028",
+      "stage": "topic",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-28T10:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T10:01Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Apply and test the approved search configuration correction in the Orbit scorecard, then submit it for merge",
+      "due": "2026-12-28T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes the ball-turret search settings so research can continue"
     }
   ],
   "focus": [

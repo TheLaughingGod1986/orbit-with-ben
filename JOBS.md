@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 | J7296 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7298 | mini | claimed | codex | 2026-12-28T10:30Z | for codex · assembly · Publish J6749 via Claude Code after privacy review (6a95b470e2) |  |
+| J7300 | any | open | – | – | 028 topic · assembly · WW2 028: repair reviewed search configuration for J6749 |  |
 
 Recently finished:
 
