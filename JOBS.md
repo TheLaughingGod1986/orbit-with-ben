@@ -114,7 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7270 | mini | open | – | – | 029 edit · assembly · OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |  |
 | J7271 | mini | open (after J7270) | – | – | 029 edit · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
 | J7281 | mini | open | – | – | for claudecode · assembly · Publish J7279 via Claude Code after privacy review (bf61e0d41a) |  |
-| J7282 | mini | open | – | – | 028 thumbs · thumb · WW2 028 ball turret: B thumbnail, COULD HE GET OUT? |  |
+| J7282 | mini | claimed | gemini | 2026-12-28T01:58Z | 028 thumbs · thumb · WW2 028 ball turret: B thumbnail, COULD HE GET OUT? |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 
 Recently finished:
