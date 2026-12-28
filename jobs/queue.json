@@ -299289,13 +299289,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-28T10:24Z",
-      "eta": "2026-12-28T10:54Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-28T10:15Z",
-      "result": "",
+      "result": "ACCEPT evidence-only PR 2372 at d9672660a3; verified merged to main as 0ec9cd384a5ef040951ee78506e05d821cd5e47a. Full five-file privacy/schema review; raw rows and provenance unchanged; exact offline rescore and both reports reproduce. 73 topic-wave, 8 email and 5 network tests pass; merge privacy/identity counters zero. Narrow absent-CI exception recorded in review step 2: jobs-only paths excluded, no failed/pending check waived. Research not approved as complete: J6749 remains held on J7302 reviewed configuration merge, verification 2026-12-28T12:00Z. J7302 is offline only and due noon; parent retains daily task cap, at most 591 remaining units, and 28 December 23:59Z stop. No research requests, score writes, spend or live changes in this review.",
       "history": [
         {
           "at": "2026-12-28T10:15Z",
@@ -299326,6 +299326,11 @@
           "at": "2026-12-28T10:24Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T10:24Z",
+          "by": "codex",
+          "what": "done: ACCEPT evidence-only PR 2372 at d9672660a3; verified merged to main as 0ec9cd384a5ef040951ee78506e05d821cd5e47a. Full five-file privacy/schema review; raw rows and provenance unchanged; exact offline rescore and both reports reproduce. 73 topic-wave, 8 email and 5 network tests pass; merge privacy/identity counters zero. Narrow absent-CI exception recorded in review step 2: jobs-only paths excluded, no failed/pending check waived. Research not approved as complete: J6749 remains held on J7302 reviewed configuration merge, verification 2026-12-28T12:00Z. J7302 is offline only and due noon; parent retains daily task cap, at most 591 remaining units, and 28 December 23:59Z stop. No research requests, score writes, spend or live changes in this review."
         }
       ],
       "remaining_action": "Privacy-review and publish J6749's commit, then park the PR for merge",
@@ -299347,7 +299352,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2372"
     },
     {
       "id": "J7302",
