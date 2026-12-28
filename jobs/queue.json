@@ -292973,13 +292973,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-27T09:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-27T09:12Z",
-      "result": "Waiting for: Daily Orbit With Ben comments check starts at 09:00 London (GMT) on 28 December 2026",
+      "result": "",
       "history": [
         {
           "at": "2026-12-27T09:12Z",
@@ -293000,25 +293000,16 @@
           "at": "2026-12-27T09:13Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-28T09:00:00Z"
+        },
+        {
+          "at": "2026-12-28T09:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-28T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Check Orbit With Ben YouTube Studio comments for the last 14 days at 09:00 London on 28 Dec 2026",
       "kind": "studio",
-      "plain": "Read new Orbit With Ben comments and answer simple questions and thanks",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-27T09:13Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily Orbit With Ben comments check starts at 09:00 London (GMT) on 28 December 2026",
-        "check_at": "2026-12-28T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read new Orbit With Ben comments and answer simple questions and thanks"
     },
     {
       "id": "J7228",
