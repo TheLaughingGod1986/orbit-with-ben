@@ -297712,13 +297712,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-28T05:16Z",
-      "eta": "2026-12-28T07:16Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-28T05:15Z",
-      "result": "",
+      "result": "Condition NOT met: J7286 (F08 six labels + F01 opening candidate) still open, no delivery. J5669 kept waiting (type input, recheck J7287 recorded), next check 2026-12-28T13:00Z. J4643/J4644 stay held.",
       "history": [
         {
           "at": "2026-12-28T05:15Z",
@@ -297734,6 +297734,11 @@
           "at": "2026-12-28T05:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T05:16Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met: J7286 (F08 six labels + F01 opening candidate) still open, no delivery. J5669 kept waiting (type input, recheck J7287 recorded), next check 2026-12-28T13:00Z. J4643/J4644 stay held."
         }
       ],
       "remaining_action": "Verify readiness: Await J7286 label repairs and smoke-free opening assessment, then independently recheck",
