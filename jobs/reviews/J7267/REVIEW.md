@@ -1,5 +1,7 @@
 # J7267 Independent Non-Builder QA: WW2 022 *Yamato* Cut v03
 
+> **Update (2026-12-28):** The Shot 3 crop FIX below was upheld by the Chief (`00:50Z`), rebuilt as **`v03b`** (`e7e03266...`, `ww2` PR `#713`), and independently verified with a **PASS recommendation** in [`REVIEW_v03b.md`](REVIEW_v03b.md).
+
 - **Date:** 2026-12-28
 - **Reviewer:** `macbook-2` (Gemini Neon High; independent of cut builder `claudecode` in `J7266`)
 - **Film / Card:** `WW2:022` (`022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go`), scheduled `2027-01-05 17:00Z` as `yWXi2WMHj-U` (untouched fallback = `v02`)
