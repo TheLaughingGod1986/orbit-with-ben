@@ -251608,10 +251608,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-28T09:37Z",
+      "eta": "2026-12-28T11:37Z",
       "created_by": "claude",
       "created_at": "2026-12-22T19:38Z",
       "result": "",
@@ -251865,6 +251865,11 @@
           "at": "2026-12-28T09:34Z",
           "by": "codex",
           "what": "released: Checkpoint: quota on 2026-12-28 is 314/3000. Today rival-check completion not verified; no API reads or score writes. Reuse saved 22/23 December reads; fill gaps 028 then 026 only after rival checks. Startup channel reads incomplete; no approval claimed."
+        },
+        {
+          "at": "2026-12-28T09:37Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Hold rollout step 2 reads until J6949 fixes PR #2270 and Chief stamps reviewedBy/reviewedAt and merges",
