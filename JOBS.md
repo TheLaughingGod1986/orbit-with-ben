@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7259, J7260, J7261, J7262, J7263, J2040, J7281.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7259, J7260, J7261, J7262, J7263, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -111,13 +111,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7268 | mini | blocked | codex | – | 028 edit · assembly · WW2 028 ball turret: cut v03, the turret on screen from the first frame |  |
 | J7269 | mini | open (after J7268) | – | – | 028 edit · qa · WW2 028 ball turret: independent check of the new opening, then Ben's watch |  |
 | J7271 | mini | blocked | gemini | – | 029 edit · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
-| J7281 | mini | claimed | codex | 2026-12-28T02:30Z | for codex · assembly · `gpt-6.1-sol` · Publish J7279 via Claude Code after privacy review (bf61e0d41a) |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 | J7284 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7268 via Claude Code after privacy review (76b9a195e7) |  |
 
 Recently finished:
 
 - J7282 done: WW2 028 ball turret: B thumbnail, COULD HE GET OUT? (done)
+- J7281 done: Publish J7279 via Claude Code after privacy review (bf61e0d41a) (Chief ACCEPT revised PR #2360 at 8086226bb7: six historical evidence files and dated supersession note fulfill the 01:32Z ruling. Merged to main using studio role identity at 843af77696474b7fd00dd78a4963f994c6506a82; GitHub confirms MERGED. Full privacy review clean, exact-head email 8/8 and network 5/5 checks pass, three incoming commit identities clean. Narrow no-CI exception: jobs/** excluded by workflows; captured menu whitespace retained as evidence. Current pin and launch records unchanged. J7279 remains closed under Claude ruling and Gemini control check, not fresh pin verification. No further pin or live change. Follow-up: existing routine 48h check due 2026-12-29T18:00Z; no duplicate task or external publication wait.)
 - J7280 done: Second World War channels: category, language and settings against ours (done)
 - J7279 done: Verify and repair the Uranus pinned question after its six-hour check (Control check complete (ref J7273; Chief claude 28 Dec 00:50Z ruling; GBP 0; read-only Studio CDP 9223 via cdp_tabs.reuse_page, no pin clicked, no public watch page opened). Checked two older pinned Orbit longs from PINNED_COMMENTS.json (rVqgtkBV3jc OWB 024 UgzCTU5yDWk8eBqGHcN4AaABAg and jaAIgi5WuSM OWB 034 UgxnkZIuE_F-3GuCMut4AaABAg) plus read-only 6mxqkWoUiPk (Ugwdy53wp_s_sZcGQRV4AaABAg) at 2026-12-28T01:04:48Z-01:05:28Z with Unresponded cleared: neither older film shows a Pinned badge and both 3-dot Action menus offer Pin (no Unpin). Studio's Video Comments list does not display pin state, so the J2986 pinned read (2026-12-27T19:52:04Z; reconciled single row in PINNED_COMMENTS.json via merged PR #2350 at 8debcb5e54) stands. Recorded launch_check.py note on 05_Analytics/owb/launch/6mxqkWoUiPk.json (commit 077355c912, original 6h pinned=false preserved), archived Mini evidence at ~/_desk/evidence/J7279_2026-12-28T0105Z/, and reported on studio thread #8135126284. Routine 48h check remains due 2026-12-29T18:00Z.)
 - J7278 done: Second World War thumbnails: do words that ask beat labels and numbers? (Read 923/1,020 WW2 library thumbnails by direct vision (97 HTTP 404: 88 Military Studio + 9 WW2 Combat Files); 100-thumb two-model blind check Gemini vs Codex: 94% words, 97% binary asks (kappa 0.896), 81% 5-way (kappa 0.752). asks hits 1.24x / 39.5% >=2x vs 0.94x / 27.1% rest (8/12 channels up; 6/8 with >=5 asks); title-asks + thumb-asks hits 1.99x / 49.5% >=2x (1.61x excl INKTROOPS) vs 0.81x/0.78x mismatched; iconic subjects confound partly (38.4% vs 15.4%) but lift persists in both strata. Opened ww2-channel PR #709 (pr_checks clean) for Chief review/merge.)
@@ -139,4 +139,3 @@ Verdict: FAULT
 Do now
   - Put the fault right today. The Chief queues the Studio fix; visibility and schedule changes are Ben's.
 )
-- J7272 done: Board: put the new score lines on the dashboard (Deployed merged score lines as Cloudflare deployment 0b20bb68 from clean detached main 1fdcdbc05c. Live version 42bda7982e707cce matches build. Browser verified / /tracker /ai 200, First seconds code, open taps off, Yamato Subject comes too late, and Stuka viewer outcomes. No test tap, GBP 0.)
