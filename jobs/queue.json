@@ -297047,25 +297047,29 @@
           "at": "2026-12-28T01:45Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T01:45Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Chief: rule on PR #2360",
+      "remaining_action": "Merge current main into PR #2360 branch, keeping main's pin and launch files",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@bf61e0d41a",
       "mini_only": true,
       "progress": {
-        "step": 4,
+        "step": 0,
         "of": 4,
-        "at": "2026-12-28T01:24Z",
+        "at": "2026-12-28T01:45Z",
         "by": "claudecode",
         "plan": [
-          "Read J7279 and check origin/PRs",
-          "Privacy review of full diff",
-          "Push branch and open PR",
-          "Park merge for Chief"
-        ],
-        "note": "Pushed codex/j7279-pin (no force), opened PR #2360."
+          "Merge main into PR branch",
+          "Supersession note in receipt",
+          "Privacy review of diff",
+          "Push and park for Chief"
+        ]
       },
       "taskKeys": [
         "OWB:033"
