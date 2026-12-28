@@ -2,8 +2,10 @@
 """Tests for scripts/daily_growth.py: the December figures, late watch hours, missing mornings and deleted films."""
 from __future__ import annotations
 
+import json
 import pathlib
 import sys
+import tempfile
 import unittest
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -51,22 +53,44 @@ class DailyGrowthTest(unittest.TestCase):
         self.assertNotIn("own count", dg.render("X", {"2026-12-01": snap(a=1)}, {}, {}))
         self.assertGreaterEqual(dg.load(dg.channels.analytics_dir("ww2"))[2]["qualifying"]["hours"], 81)
 
-    def test_live_puts_watch_hours_beside_the_views(self):
+    def hours(self, through, **minutes):
         s = snap(a=100, b=10, new=5)
-        s["analytics"] = {"through": "2026-12-25", "lifetime": {"a": {"views": 90, "minutes": 900}, "b": {"views": 10, "minutes": 30}}}
+        s["analytics"] = {"through": through, "lifetime": {i: {"views": 9, "minutes": m} for i, m in minutes.items()}}
+        return s
+
+    def test_live_puts_watch_hours_and_the_hours_gained_beside_the_views(self):
+        snaps = {"2026-12-26": self.hours("2026-12-24", a=600, b=36), "2026-12-27": self.hours("2026-12-25", a=900, b=30)}
         now = {"a": {"title": "Film a", "views": 130}, "b": {"title": "Film b", "views": 9}, "new": {"title": "Film new", "views": 50}}
         board = {"qualifying": {"hours": 81, "readAt": "2026-12-25T08:21:19Z"}, "targets": [{"name": "Watch hours", "target": 3000}]}
-        text = dg.live("X", {"2026-12-27": s}, now, board)
-        self.assertIn("Views: 190 (+75). Watch hours: 15.5.", text)
-        self.assertIn("Hours run to Fri 25 Dec.", text)
-        self.assertIn("| Film new | 50 | +45 | not in yet | - |", text)   # too new for YouTube's hours, never 0
-        self.assertIn("| Film a | 130 | +30 | 15.0 | 10.0 |", text)
-        self.assertIn("| Film b | 10 | 0 | 0.5 | 3.0 |", text)   # a feed that lags never takes views away
+        reads = dg.readings(pathlib.Path("/nowhere"), snaps)
+        text = dg.live("X", snaps, now, board, reads)
+        self.assertIn("Views: 190 (+75 since the count of 2026-12-27 at 06:40 UTC).", text)
+        self.assertIn("Watch hours: 15.5 (+4.9).", text)
+        self.assertIn("| Hours gained, Fri 25 Dec |", text)               # the hours name their own day, never the views' one
+        self.assertIn("| Film new | 50 | +45 | not in yet | not in yet |", text)   # too new for YouTube's hours, never 0
+        self.assertIn("| Film a | 130 | +30 | 15.0 | +5.0 |", text)
+        self.assertIn("| Film b | 10 | 0 | 0.5 | -0.1 |", text)           # a lagging feed takes no views away; a correction shows
         self.assertIn("goal: 81 of 3,000, read Fri 25 Dec.", text)
-        text = dg.live("X", {"2026-12-27": s}, now, {}, {"new": 4.0})
-        self.assertIn("| Film new | 50 | +45 | 4.0* | - |", text)
-        self.assertIn("Watch hours: 19.5.", text)
+        at = dg.dt.datetime(2026, 12, 27, 19, 5, tzinfo=dg.dt.timezone.utc)
+        text = dg.live("X", snaps, now, {}, reads + [dg.studio_reading(at, {"new": 4.0})])
+        self.assertIn("| Film new | 50 | +45 | 4.0 | +4.0* |", text)
+        self.assertIn("* since launch, to Sun 27 Dec, 19:05 UTC.", text)
         self.assertEqual(dg.live("X", {}, now, {}), "X: no daily counts found.")
+
+    def test_daily_studio_reads_give_the_gain_between_them(self):
+        with tempfile.TemporaryDirectory() as d:
+            films = lambda n: {"a": {"watchHours": n, "views": 1}, "b": {"watchHours": None, "views": None}}  # noqa: E731
+            (pathlib.Path(d) / "film_hours.json").write_text(json.dumps({"channelId": "UC", "reads": [
+                {"readAt": "2026-12-28T06:50:00Z", "films": films(16)}, {"readAt": "2026-12-29T06:50:00Z", "films": films(18.5)},
+                {"readAt": "2026-12-29T09:00:00Z", "films": films(19)}]}))
+            got = dg.hours_gained(dg.readings(pathlib.Path(d), {"2026-12-28": self.hours("2026-12-26", a=900, b=30)}))
+        self.assertEqual(got["a"]["gained"], 3)        # against the read a day before, not the one two hours before
+        self.assertEqual((got["a"]["since"], got["a"]["to"]), ("Mon 28 Dec, 06:50 UTC", "Tue 29 Dec, 09:00 UTC"))
+        self.assertEqual(got["b"]["hours"], 0.5)       # hidden in Studio: YouTube's own figure stands
+
+    def test_a_year_end_day_is_still_one_day(self):
+        self.assertEqual(dg._span("Thu 31 Dec", "Fri 1 Jan"), "Fri 1 Jan")
+        self.assertEqual(dg._span("Thu 24 Dec", "Sun 27 Dec"), "after Thu 24 Dec, to Sun 27 Dec")
 
 
 if __name__ == "__main__":
