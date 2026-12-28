@@ -300641,10 +300641,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "macbook",
-      "since": "2026-12-28T17:33Z",
-      "eta": "2026-12-28T19:33Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-28T17:31Z",
       "result": "",
@@ -300658,6 +300658,11 @@
           "at": "2026-12-28T17:33Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T17:33Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-28T19:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Check Liberty Ships 48h numbers against studio/RULES.md and open studio/LEARNINGS.md predictions and update same day per Rule 12",
@@ -300670,7 +300675,15 @@
         "by": "macbook",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "claimed",
+        "by": "macbook"
+      },
+      "open_claim": true
     },
     {
       "id": "J7316",
