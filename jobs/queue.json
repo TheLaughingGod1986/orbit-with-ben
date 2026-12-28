@@ -296499,17 +296499,22 @@
           "at": "2026-12-28T00:51Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Benchmarked Apple Vision OCR vs 100-thumb vision ground truth: only 73% exact match (red bars read as '1', map/hull text noise, missed stylized fonts), so switching to 100% direct VLM vision reading across 42 contact sheets using clarified rubric."
+        },
+        {
+          "at": "2026-12-28T00:57Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Visually read and classified all 923/923 available thumbnails directly from contact sheets (97 missing thumbnails are 404 on i.ytimg.com: all 88 Military Studio + 9 WW2 Combat Files)."
         }
       ],
-      "remaining_action": "Read and classify all 823 remaining thumbnails directly via high-res vision contact sheets",
+      "remaining_action": "Audit edge cases, run channel-by-channel and title-split analysis, and write PACKAGING_FINDINGS.md + PACKAGING_LIBRARY.json PR",
       "due": "2026-12-31T18:00:00Z",
       "for": "gemini",
       "kind": "facts",
       "plain": "Checking on 1,020 war-history thumbnails whether words that ask a question go with more views",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-28T00:51Z",
+        "at": "2026-12-28T00:57Z",
         "by": "gemini",
         "plan": [
           "Download thumbnails",
@@ -296519,7 +296524,7 @@
           "Analyse by channel and title",
           "Update files and open PR"
         ],
-        "note": "Benchmarked Apple Vision OCR vs 100-thumb vision ground truth: only 73% exact match (red bars read as '1', map/hull text"
+        "note": "Visually read and classified all 923/923 available thumbnails directly from contact sheets (97 missing thumbnails are 40"
       }
     },
     {
