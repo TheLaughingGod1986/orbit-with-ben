@@ -156007,9 +156007,14 @@
           "at": "2026-12-28T19:54Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-28T19:55Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: J7319 is done, but HOS PR #1375 is OPEN with mergedAt null at head 071751d29e868e6c670f989c244697c047fbf1ac; its repair folder is absent from synced main. Publication prerequisite is unmet; no new media verdict."
         }
       ],
-      "remaining_action": "Verify the opening repair is published before its independent review",
+      "remaining_action": "Await publication of the opening repair, then inspect both shots and the join",
       "due": "2026-12-30T20:00:00Z",
       "kind": "review",
       "plain": "Independently check the repaired surgery scenes, labels and credits",
@@ -156029,13 +156034,14 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-28T19:54Z",
+        "at": "2026-12-28T19:55Z",
         "by": "codex",
         "plan": [
           "Verify published opening repair",
           "Inspect frames and milestones",
           "Record independent verdict"
-        ]
+        ],
+        "note": "J7319 is done, but HOS PR #1375 is OPEN with mergedAt null at head 071751d29e868e6c670f989c244697c047fbf1ac; its repair "
       }
     },
     {
