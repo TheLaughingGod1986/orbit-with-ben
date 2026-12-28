@@ -297475,9 +297475,14 @@
           "at": "2026-12-28T04:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T04:45Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Upload the new version, finish it in Studio, then move the 29 December slot to it",
+      "remaining_action": "Verify v05 master hash, check for prior v05 uploads, take lock, and read live gRPEyD3GFkg",
       "due": "2026-12-28T18:00:00Z",
       "kind": "studio",
       "plain": "Puts the new version of The Rubber Tanks Built to Fool Germany on YouTube, private, ready for Tuesday 5 pm",
@@ -297498,12 +297503,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-28T04:45Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check master & live v04",
+          "Build v05 manifest & dry run",
+          "Upload v05 Private",
+          "Finish Studio settings",
+          "Swap 29 Dec 17:00Z slot",
+          "Commit WW2 PR & report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     }
   ],
   "focus": [
