@@ -156027,6 +156027,11 @@
           "at": "2026-12-28T19:55Z",
           "by": "relay",
           "what": "condition verification queued: J7320"
+        },
+        {
+          "at": "2026-12-28T19:57Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-28T23:00:00Z"
         }
       ],
       "remaining_action": "Publish the opening repair records, then resume the independent opening check",
@@ -156046,10 +156051,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J7319 opening repair records must be published on HOS main. PR #1375 was verified OPEN with mergedAt null at head 071751d29e868e6c670f989c244697c047fbf1ac on 28 December. Then inspect both shots frame by frame, their join, and 5/8-second milestones. Six label KEEPs and resolved v02 findings stand; no full-set acceptance yet.",
-        "check_at": "2026-12-28T20:55:53+00:00",
-        "recheck_task": "J7320"
+        "type": "input",
+        "condition": "J7319 two-shot opening records (HOS PR #1375, head 071751d29e868e6c670f989c244697c047fbf1ac) must be merged to history-of-science main; at 2026-12-28T19:57Z it is still OPEN, mergedAt null, checks green, awaiting Chief merge. Then: both shots frame by frame, join, 5/8 s milestones.",
+        "check_at": "2026-12-28T23:00:00Z",
+        "last_recheck": "J7320",
+        "checked_at": "2026-12-28T19:57:10+00:00",
+        "checked_by": "claudecode"
       },
       "progress": {
         "step": 0,
