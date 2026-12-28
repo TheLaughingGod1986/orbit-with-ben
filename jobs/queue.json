@@ -300728,10 +300728,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-28T17:33Z",
+      "eta": "2026-12-28T19:33Z",
       "created_by": "gemini",
       "created_at": "2026-12-28T17:32Z",
       "result": "",
@@ -300740,11 +300740,24 @@
           "at": "2026-12-28T17:32Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-28T17:33Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait until 2027-01-03T19:20Z, then run full 7-day Rule 8 read, import 7d Studio window, check T068 day-7 status, and queue Rule-12 7d review",
       "kind": "studio",
-      "plain": "Read Liberty Ships' first seven days and check T068 thumbnail test at day 7"
+      "plain": "Read Liberty Ships' first seven days and check T068 thumbnail test at day 7",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-28T17:33Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
