@@ -251586,13 +251586,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-28T09:45Z",
-      "eta": "2026-12-28T11:45Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T19:38Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J6749-final codex/J6749-final",
       "history": [
         {
           "at": "2026-12-22T19:38Z",
@@ -251888,6 +251888,11 @@
           "at": "2026-12-28T09:46Z",
           "by": "codex",
           "what": "step 1 of 3 done: Saved reads inspected; fresh 028 read refused before API: reviewed phrases omit row phrase ball turret. Zero API units consumed."
+        },
+        {
+          "at": "2026-12-28T09:46Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J6749-final codex/J6749-final"
         }
       ],
       "remaining_action": "Chief review needed for invalid reviewed 028 search configuration",
@@ -251909,6 +251914,11 @@
           "Rescore and report"
         ],
         "note": "Saved reads inspected; fresh 028 read refused before API: reviewed phrases omit row phrase ball turret. Zero API units c"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/J6749-final codex/J6749-final",
+        "check_at": "2026-12-28T15:46:53+00:00"
       }
     },
     {
