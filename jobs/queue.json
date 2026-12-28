@@ -299177,19 +299177,27 @@
           "at": "2026-12-28T10:04Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T10:05Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Apply and test the approved search configuration correction in the Orbit scorecard, then submit it for merge",
+      "remaining_action": "Repair reviewed configuration",
       "due": "2026-12-28T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the ball-turret search settings so research can continue",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-28T10:04Z",
+        "at": "2026-12-28T10:05Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check configuration",
+          "Validate offline",
+          "Publish for Chief"
+        ]
       }
     }
   ],
