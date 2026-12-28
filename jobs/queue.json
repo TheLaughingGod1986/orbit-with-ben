@@ -296293,13 +296293,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-28T05:32Z",
-      "eta": "2026-12-28T06:32Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7270-worktree codex/j7270-betelgeuse-v04",
       "history": [
         {
           "at": "2026-12-28T00:03Z",
@@ -296460,6 +296460,11 @@
           "at": "2026-12-28T05:33Z",
           "by": "codex",
           "what": "step 3 of 3 done: Copy retry exit 0; four video receipts and NAS still hashes verified. Completed commit 9b3679b1db. Publication rejected by automatic sandbox review."
+        },
+        {
+          "at": "2026-12-28T05:33Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7270-worktree codex/j7270-betelgeuse-v04"
         }
       ],
       "remaining_action": "Publish completed v04b evidence for independent review",
@@ -296482,6 +296487,11 @@
           "Copy and hand off"
         ],
         "note": "Copy retry exit 0; four video receipts and NAS still hashes verified. Completed commit 9b3679b1db. Publication rejected "
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7270-worktree codex/j7270-betelgeuse-v04",
+        "check_at": "2026-12-28T11:33:47+00:00"
       }
     },
     {
