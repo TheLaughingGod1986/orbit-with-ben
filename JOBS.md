@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 | J7293 | mini | blocked | gemini | – | studio · Field Order History channel audience read 2026-12-28 |  |
 | J7294 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-28 |  |
-| J7295 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J7295 | mini | claimed | gemini | 2026-12-28T07:52Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
