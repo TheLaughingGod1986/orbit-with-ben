@@ -251608,13 +251608,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-28T09:40Z",
-      "eta": "2026-12-28T11:40Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-22T19:38Z",
-      "result": "",
+      "result": "Waiting for: Verify 28 December rival checks have completed and remaining shared quota before any gap-only API calls (028 then 026). J6934/J6894 are completed older checks; current-day completion not established. Reuse saved 22/23 December evidence; no repeat full reads.",
       "history": [
         {
           "at": "2026-12-22T19:38Z",
@@ -251885,9 +251885,19 @@
           "at": "2026-12-28T09:41Z",
           "by": "codex",
           "what": "step 1 of 3 done: Confirmed merged tool and pattern rollout; saved 22/23 December reads exist. J6934 and J6894 completed previously, but completion of 28 December rival checks is not established. No API calls or score writes."
+        },
+        {
+          "at": "2026-12-28T09:41Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Verify 28 December rival checks have completed and remaining shared quota before any gap-only API calls (028 then 026). J6934/J6894 are completed older checks; current-day completion not established. Reuse saved 22/23 December evidence; no repeat full reads."
+        },
+        {
+          "at": "2026-12-28T09:41Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-28T12:00:00Z"
         }
       ],
-      "remaining_action": "Verify completion of today rival checks before filling missing topic coverage",
+      "remaining_action": "Verify today rival-check completion, then fill only missing coverage and review saved titles",
       "due": "2026-12-30T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds a free tool that spots which subjects are getting popular on YouTube",
@@ -251910,6 +251920,11 @@
           "Rescore complete evidence and submit review"
         ],
         "note": "Confirmed merged tool and pattern rollout; saved 22/23 December reads exist. J6934 and J6894 completed previously, but c"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Verify 28 December rival checks have completed and remaining shared quota before any gap-only API calls (028 then 026). J6934/J6894 are completed older checks; current-day completion not established. Reuse saved 22/23 December evidence; no repeat full reads.",
+        "check_at": "2026-12-28T12:00:00Z"
       }
     },
     {
