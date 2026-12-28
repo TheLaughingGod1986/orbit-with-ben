@@ -1,5 +1,5 @@
 {
-  "next_id": 7279,
+  "next_id": 7280,
   "jobs": [
     {
       "id": "J0886",
@@ -296382,6 +296382,36 @@
       "for": "gemini",
       "kind": "facts",
       "plain": "Checking on 1,020 war-history thumbnails whether words that ask a question go with more views"
+    },
+    {
+      "id": "J7279",
+      "title": "Verify and repair the Uranus pinned question after its six-hour check",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling by codex, 28 December 2026, reviewing J7273. OWB 033, public long 6mxqkWoUiPk. GBP 0. Fix the reported unpinned question; do not change packaging on one view and two impressions.\n\nEvidence: Gemini Studio read at 2026-12-28T00:13Z, thread comment 8134043507, launch record 05_Analytics/owb/launch/6mxqkWoUiPk.json at 2a9eec3956. Public, no restrictions, HD finished, description exactly matches v03. The existing channel question has no Pinned badge and its menu says Pin. J2986 earlier reports comment Ugwdy53wp_s_sZcGQRV4AaABAg pinned at 2026-12-27T19:52:04Z, with records in PR #2350. These observations conflict: verify current state rather than assuming either still holds.\n\nAuthorized scope: signed-in Studio CDP 9223 only, reusing the existing studio.youtube.com tab with cdp_tabs.reuse_page. Never open or play a public watch page. Reload the correct video Comments, clear the Unresponded filter, locate the existing channel question by comment id and text, and inspect its pin status. Save dated before evidence. If already pinned, make no mutation and record the fresh proof. If unpinned and no different channel comment has been pinned by Ben, pin this existing approved question only; do not post a duplicate or edit its text. If a different comment is now pinned or text differs from the approved question, preserve it and return the exact conflict for Chief. No title, description, thumbnail, test, visibility, schedule, captions, end-screen, Buffer or other change.\n\nAfter any pin action reload Comments and verify the Pinned badge or Unpin menu on the same comment. Save the exact comment id, text, UTC times and before/after evidence. Reconcile PINNED_COMMENTS.json with PR #2350/current main without duplicate rows; preserve manual edits. Append a dated launch_check.py note linking this repair and evidence. Keep the original six-hour pinned=false observation: do not rewrite history or record a later reading as six hours. Add the repair receipt to J7273 by reference through this job result and report to the studio thread. A pin click alone is not completion; reload verification is required. If proof is unavailable, hold this repair with a concrete condition, not a claim that it passed.\n\nJ7273 Chief review accepts FAULT as the six-hour observation and delegates this repair. No performance verdict or packaging change is justified by this sample. The routine 48-hour launch read remains due 2026-12-29T18:00Z through the existing launch-check process; do not create a duplicate check. This repair is ready now, not a date wait.\n",
+      "ref": "8134043507",
+      "film": "033",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-28T00:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T00:38Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reload the Uranus comments, reconcile conflicting pin evidence, and verify the existing question is pinned",
+      "due": "2026-12-28T02:07:00Z",
+      "kind": "studio",
+      "plain": "Check and pin the existing question under the Uranus film"
     }
   ],
   "focus": [
