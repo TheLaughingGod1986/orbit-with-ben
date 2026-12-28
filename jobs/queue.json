@@ -295304,6 +295304,11 @@
           "at": "2026-12-28T01:06Z",
           "by": "macbook-2",
           "what": "step 3 of 5 done"
+        },
+        {
+          "at": "2026-12-28T01:06Z",
+          "by": "macbook-2",
+          "what": "waits on Ben: Only the first 26 seconds have new pictures; the sound is the same. Watch the first half minute (by 2026-12-29 12:00 London)"
         }
       ],
       "remaining_action": "Waiting for full decoded tail hash check, writing QA report, arming Ben watch card",
@@ -295331,6 +295336,15 @@
           "Write independent QA report and verdict",
           "Arm watch card (if KEEP), open PR, and post"
         ]
+      },
+      "awaits_ben": {
+        "what": "Only the first 26 seconds have new pictures; the sound is the same. Watch the first half minute",
+        "file": "WW2 UAT/013_WW2-Ghost-Army-Inflatable-Tanks/ghost_army_v05.mp4",
+        "version": "v05",
+        "due": "2026-12-29T12:00Z",
+        "airs": "2026-12-29T17:00Z",
+        "ifNot": "v04, the version you passed on 26 December, goes out as planned",
+        "card": "WW2:013"
       }
     },
     {
