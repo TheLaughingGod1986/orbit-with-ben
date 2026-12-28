@@ -1,5 +1,5 @@
 {
-  "next_id": 7321,
+  "next_id": 7322,
   "jobs": [
     {
       "id": "J0886",
@@ -301183,6 +301183,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J7321",
+      "title": "Read each film's exact watch time from Studio by itself, every three hours",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben, 28 December 2026: \"With these reports, can we show the increase in watch hours too? For example, plus 0.02 hours or something.\" The report now can (scripts/daily_growth.py), but it needs exact, fresh readings. The daily read rounds to one decimal, and its table for older films stops two days back.\n\n1. Write scripts/film_hours_read.py --channel <slug>. It names no channel; it takes the ids from channels/. It uses the channel's own signed-in Studio window through scripts/cdp_tabs.py (reuse_page, one tab, never closes Chrome), takes the same Studio lock the other jobs take, and stops quietly if the lock is held, the window is down, or the channel id on the page is not the channel's.\n2. For every public video in the newest snapshot, Shorts included: open its own Analytics page in Studio, period Since published, and take EXTERNAL_WATCH_TIME (milliseconds) and EXTERNAL_VIEWS from the figures the page itself loads. J6850 read them this way (ww2-channel, 02_Video-Projects/012_*/12_Analytics/READ_48H_2026-12-28.json). Hours = milliseconds / 3,600,000, four decimals. Studio Analytics pages only: never open or play a video, never save a setting, never sign in or switch account. A figure that does not load is null, never zero.\n3. Write it through addFilmRead in 07_Content-Ops/scripts/field-order-studio-import.ts, or the same shape and the same 120-read limit raised to 400, into channels/<slug>/05_Analytics/film_hours.json. Leave studio_read.json, board.json and READS.md alone. Commit only that file from a clean detached worktree of main and push; on a clash, fetch and try again, at most three times. No raw page data, account name or address is stored.\n4. Tests on a saved, cleaned example: exact figure, missing figure, wrong channel, held lock, unchanged numbers (still recorded, since the time matters).\n5. Take the first real reading tonight and compare it with the 28 December 17:25 UTC figures already in film_hours.json for the four big films: none may be lower by more than a minute or two. Then run python3 scripts/daily_growth.py --channel ww2 --live and paste the table into the result.\n6. A LaunchAgent on the Mini that runs it at 06:30, 09:30, 12:30, 15:30, 18:30, 21:30 and 23:30 London, and is skipped while a Studio job holds the lock. Install it only after the pull request is merged. If macOS refuses launchd the browser or the worktree, say so and stop; do not work round it.\nOpen one pull request with the script, the tests, the LaunchAgent file and the first reading. GBP 0. Nothing on YouTube changes.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-28T22:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T22:24Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write the small reader, take the first reading tonight, open the pull request",
+      "due": "2026-12-29T07:30:00Z",
+      "kind": "assembly",
+      "plain": "Read every Field Order History film's exact watch time several times a day, so the reports show small gains",
+      "mini_only": true
     }
   ],
   "focus": [
