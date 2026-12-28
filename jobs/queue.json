@@ -296588,9 +296588,14 @@
           "at": "2026-12-28T05:54Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Independent v04b parity PASS: audio ADTS SHA-256 matches v04/v04-preview across master & phone; full 15,808-frame framemd5 confirms only frames 0-183 differ and all 15,624 frames from 184 onward are bit-identical; local/NAS/UAT hashes match (master 9a6eb3e0, phone de62c3e1 89.0 MB). Frames 0-183, 4fps motion, audio, and 360px phone look PASS."
+        },
+        {
+          "at": "2026-12-28T05:55Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Opened PR #2366 (gemini/J7271-029-v04b-recheck) with jobs/reviews/J7271/REVIEW_v04b.md and 05_Analytics/scorecard/film_scores.json (OWB:029 v04b 9/10 ready, subjectSeen=0, subjectNamed=0, 17/17 tests OK)"
         }
       ],
-      "remaining_action": "Opening PR for REVIEW_v04b.md + film_scores.json, then arming Ben awaits and posting report",
+      "remaining_action": "Arming Ben watch via jobs.py awaits, closing J7271, and posting studio thread report",
       "due": "2027-01-01T20:00:00Z",
       "kind": "qa",
       "plain": "Checks the new opening of \"Betelgeuse Supernova: How Long Does It Have Left?\" before Ben sees it",
@@ -296610,9 +296615,9 @@
       ],
       "for": "gemini",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-28T05:54Z",
+        "at": "2026-12-28T05:55Z",
         "by": "gemini",
         "plan": [
           "Verify v04b hashes & sound",
@@ -296620,7 +296625,7 @@
           "Update film_scores.json",
           "Set Ben awaits & report"
         ],
-        "note": "Independent v04b parity PASS: audio ADTS SHA-256 matches v04/v04-preview across master & phone; full 15,808-frame framem"
+        "note": "Opened PR #2366 (gemini/J7271-029-v04b-recheck) with jobs/reviews/J7271/REVIEW_v04b.md and 05_Analytics/scorecard/film_s"
       }
     },
     {
