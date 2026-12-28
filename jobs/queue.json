@@ -298181,6 +298181,11 @@
           "at": "2026-12-28T06:11Z",
           "by": "relay",
           "what": "condition verification queued: J7291"
+        },
+        {
+          "at": "2026-12-28T06:13Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-28T13:15:00Z"
         }
       ],
       "remaining_action": "Completed: review accepted, records merged, existing Ben watch retained",
@@ -298204,10 +298209,12 @@
         "OWB:029"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7290-worktree codex/j7290-review-records",
-        "check_at": "2026-12-28T07:11:50+00:00",
-        "recheck_task": "J7291"
+        "type": "input",
+        "condition": "J7290 commit 44adbefb1cd267e4173d6c087ca22f933ad3a5d8 (branch codex/j7290-review-records, worktree /Volumes/MiniWork/scratch/J7290-worktree) not yet published: no origin branch, no PR (checked 28 Dec ~07:15Z); publish job J7292 still open. Met when J7292 has pushed it and opened a PR parked for Chief merge.",
+        "check_at": "2026-12-28T13:15:00Z",
+        "last_recheck": "J7291",
+        "checked_at": "2026-12-28T06:13:17+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
