@@ -1,0 +1,10 @@
+{
+  "equivalent_for_picture_and_polish": true,
+  "actual_gate_cutlist": "cuts_v04.json",
+  "delivered_cutlist": "cuts_v04b.json",
+  "differences_only": [
+    "row 1 exact credit text",
+    "row 1 credit_layout metadata"
+  ],
+  "note": "Both full gates ran on the v04b video with the existing cut-list geometry. Final version records credit metadata only; source, crop, upscale, timings and all 82 row identities are identical. verify_v04b.py now uses the final metadata file."
+}
