@@ -106,7 +106,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7261 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 2 of 4 (11:35 pm London) |  |
 | J7262 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London) |  |
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
-| J7270 | mini | claimed | codex | 2026-12-28T06:44Z | 029 edit · for codex · assembly · OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |  |
 | J7271 | mini | open (after J7270) | – | – | 029 edit · for gemini · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 
