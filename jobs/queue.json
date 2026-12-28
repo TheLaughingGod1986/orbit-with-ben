@@ -296423,17 +296423,22 @@
           "at": "2026-12-28T00:47Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Downloaded 923/1,020 thumbnails from i.ytimg.com; 97 return HTTP 404 across all sizes (all 88 Military Studio + 9 WW2 Combat Files, videos removed since 17 Nov)."
+        },
+        {
+          "at": "2026-12-28T00:51Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Two-model blind pass on 100 stratified thumbnails done (Gemini Neon High vs Codex gpt-6-astra): 94.0% exact word match (97.0% Jaccard>=0.8), 97.0% binary asks agreement (kappa=0.896), 81.0% 5-way kind agreement (kappa=0.752, 100% on none)."
         }
       ],
-      "remaining_action": "Wait for Apple Vision OCR on 923 downloaded thumbnails and build 100-thumbnail validation contact sheets",
+      "remaining_action": "Compare Apple Vision OCR against 100-thumbnail vision ground truth and extract/verify exact cover words for all 923 thumbnails",
       "due": "2026-12-31T18:00:00Z",
       "for": "gemini",
       "kind": "facts",
       "plain": "Checking on 1,020 war-history thumbnails whether words that ask a question go with more views",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-28T00:47Z",
+        "at": "2026-12-28T00:51Z",
         "by": "gemini",
         "plan": [
           "Download thumbnails",
@@ -296443,7 +296448,7 @@
           "Analyse by channel and title",
           "Update files and open PR"
         ],
-        "note": "Downloaded 923/1,020 thumbnails from i.ytimg.com; 97 return HTTP 404 across all sizes (all 88 Military Studio + 9 WW2 Co"
+        "note": "Two-model blind pass on 100 stratified thumbnails done (Gemini Neon High vs Codex gpt-6-astra): 94.0% exact word match ("
       }
     },
     {
