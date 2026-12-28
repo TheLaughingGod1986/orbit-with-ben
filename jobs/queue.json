@@ -300119,9 +300119,14 @@
           "at": "2026-12-28T15:59Z",
           "by": "gemini",
           "what": "step 3 of 6 done: NEW VIDEO ID: bYbwBevNCek (https://youtu.be/bYbwBevNCek). Uploaded ball_turret_cut_v03.mp4 (SHA ab784f82...) once via youtube:package --skip-comment as Private with publishAt=null, thumb 028_J7040_A_v02.png set, added to PLPPi-oWEDYtA, Buffer skipped. Old eOd1zoUkyTM still scheduled 2027-01-09T17:00:00Z."
+        },
+        {
+          "at": "2026-12-28T16:04Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: bYbwBevNCek Studio finish hard-reload verified: HD+SD DONE (PT13M6S), thumb 028_J7040_A_v02.png maxres verified (diff 1.3px, no T&C), en-GB v01 captions serving (AUieDaYSF4yeZOWaZjTSBPQAuYE8FpVXx3HuCF0kv7DoFYT4), PLPPi-oWEDYtA pos 15, AI=Yes, not MFK, 0 claims, end screen 12:45.083-13:05.083 (aW1cF9DPcY8 + 9YeKm3e2xto + Subscribe, exact copy of live eOd1zoUkyTM), card 11:55 aW1cF9DPcY8 'Next: the St Nazaire raid' (715074 ms)."
         }
       ],
-      "remaining_action": "Wait for HD processing on bYbwBevNCek, insert en-GB captions, set playlist pos 15, and complete Studio finish (end screen + card + checks)",
+      "remaining_action": "Atomically swap live go-public time from eOd1zoUkyTM to bYbwBevNCek and read back both",
       "due": "2026-12-31T18:00:00Z",
       "kind": "studio",
       "plain": "Puts the approved new version of The Turret Built to Fold a Gunner Into a Ball on YouTube, private, ready for 9 January",
@@ -300141,9 +300146,9 @@
         "okRef": "board check, 28 Dec 12:07Z"
       },
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-28T15:59Z",
+        "at": "2026-12-28T16:04Z",
         "by": "gemini",
         "plan": [
           "Verify files and read live v02",
@@ -300153,7 +300158,7 @@
           "Swap scheduled slot",
           "Commit WW2 PR and post thread"
         ],
-        "note": "NEW VIDEO ID: bYbwBevNCek (https://youtu.be/bYbwBevNCek). Uploaded ball_turret_cut_v03.mp4 (SHA ab784f82...) once via yo"
+        "note": "bYbwBevNCek Studio finish hard-reload verified: HD+SD DONE (PT13M6S), thumb 028_J7040_A_v02.png maxres verified (diff 1."
       },
       "taskKeys": [
         "WW2:028"
