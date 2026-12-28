@@ -887,10 +887,14 @@
       },
       "registeredAt": "2026-10-25T02:57:29.370Z",
       "privacyStatus": "private",
-      "publishAt": "2027-01-06T18:00:00Z",
-      "bufferStatus": "rescheduled_2026-12-30",
-      "readbackAt": "2026-12-23T10:36:58Z",
-      "rescheduledBy": "J6866"
+      "publishAt": null,
+      "bufferStatus": "cancelled_superseded_by_abbYNWegm8M",
+      "readbackAt": "2026-12-28T16:19:15Z",
+      "rescheduledBy": "J6866",
+      "previousPublishAt": "2027-01-06T18:00:00Z",
+      "unscheduledAt": "2026-12-28T16:19:15Z",
+      "supersededBy": "abbYNWegm8M",
+      "note": "J7310 (28 Dec 2026, gemini, worker; Ben OK'd v04b on board 28 Dec 12:06 London, check OWB-029): superseded by v04b upload abbYNWegm8M; go-public time 2027-01-06T18:00:00Z removed via Data API at 2026-12-28T16:19:15Z after abbYNWegm8M was verified scheduled; stays Private with publishAt null (unscheduledAt set so no launch check runs on it), T010 left untouched in Studio, never deleted."
     },
     "OVLv9dxTcpE": {
       "packageDir": "02_Video-Projects/027_What-If-Earth-Stopped-Spinning/10_Shorts/lift_sudden_air/11_Upload-Package",
@@ -2748,6 +2752,37 @@
       "bufferStatus": "social_only_deferred_gt_7d",
       "uploadJob": "J2895",
       "readbackAt": "2026-12-27T20:08:42Z"
+    },
+    "abbYNWegm8M": {
+      "title": "Betelgeuse Supernova: How Long Does It Have Left?",
+      "packageDir": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/11_Upload-Package",
+      "sha256": "9a6eb3e01cc32ef44eff40a08f751fb92ba26af33f42e26f39324ee22f4578f4",
+      "kind": "long",
+      "version": "v04b",
+      "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/09_Final-Export/J7270_v04b/029_Betelgeuse_full_rough_v04b.mp4",
+      "thumb": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/08_Thumbnail/abc_v01/betelgeuse_thumb_A.jpg",
+      "trailer": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/11_Upload-Package/Trailer/betelgeuse_trailer_v01.mp4",
+      "social": {
+        "hook": "The orange star on Orion’s shoulder is dying — and when Betelgeuse explodes, it will shine as brightly as the half-Moon for months.",
+        "question": "If Betelgeuse went supernova in our lifetime, where would you go to watch it?",
+        "alt": "ESO VLT/SPHERE view of the red supergiant Betelgeuse beside the First Quarter Moon with the caption BRIGHT AS MOON.",
+        "trailer": "Trailer/betelgeuse_trailer_v01.mp4"
+      },
+      "registeredAt": "2026-12-28T15:40:55.164Z",
+      "privacyStatus": "private",
+      "publishAt": "2027-01-06T18:00:00Z",
+      "supersedes": "vP1BbqZ_dnM",
+      "uploadJob": "J7310",
+      "captionsLanguage": "en-GB",
+      "captionId": "AUieDabMsAkuS0m0GRlSS2aIy5GYNG10K3fhmY2onvxHAy0xjk4pCtkB__8eKLkOUSFCYF9myOFgvg-YaeA",
+      "duration": "PT8M47S",
+      "readbackAt": "2026-12-28T16:19:12Z",
+      "bufferStatus": "scheduled_2027-01-06",
+      "bufferPosts": {
+        "instagram": "6b328cae342c77b8813756bd",
+        "facebook": "meta:1194204523014363",
+        "threads": "6b328cc4308dc3a0c62b7dc5"
+      }
     }
   }
 }
