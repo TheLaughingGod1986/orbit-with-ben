@@ -301212,21 +301212,36 @@
           "at": "2026-12-28T22:26Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T22:26Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Write the small reader, take the first reading tonight, open the pull request",
+      "remaining_action": "Inspect the existing Studio watch-time reader and lock",
       "due": "2026-12-29T07:30:00Z",
       "kind": "assembly",
       "plain": "Read every Field Order History film's exact watch time several times a day, so the reports show small gains",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-28T22:26Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect Studio read paths",
+          "Build reader and tests",
+          "Take and verify readings",
+          "Publish and install schedule"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012",
+        "WW2:018",
+        "WW2:006",
+        "WW2:015"
+      ]
     }
   ],
   "focus": [
