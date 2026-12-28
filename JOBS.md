@@ -27,7 +27,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, no date |  |
 | J5220 | mini | blocked | – | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
 | J5435 | cloud | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
-| J5669 | mini | blocked | codex | – | 011 picture · for codex · review · HOS 011: Independently accept corrected windows and combined cues | J4643 |
+| J5669 | mini | open (after J7297) | – | – | 011 picture · for codex · review · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5869 | cloud | blocked | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the formula films and report to Ben |  |
@@ -38,7 +38,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6702 | mini | blocked | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | cloud | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
-| J6749 | mini | blocked | codex | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
+| J6749 | mini | open | – | – | assembly · Topic research: read recent hits, rivals and page one with the official YouTube Data API |  |
 | J6771 | mini | blocked | – | – | 013 scheduled · review · HOS 013: 29 December pre-air lane check |  |
 | J6772 | mini | blocked | – | – | 013 upload · review · HOS 013: 6-hour launch read |  |
 | J6773 | mini | blocked | – | – | 013 upload · review · HOS 013: 48-hour launch read |  |
@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 | J7296 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7297 | mini | open | – | – | 011 picture · for claudecode · video · HOS 011 P1:01: one more opening take with clear air (5 credits at most) |  |
 
 Recently finished:
 
