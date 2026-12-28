@@ -299695,19 +299695,28 @@
           "at": "2026-12-28T13:53Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T13:53Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Set the trailer, featured film and About text",
+      "remaining_action": "Inspecting repo records and live Studio state on port 9222",
       "due": "2026-12-29T12:00:00Z",
       "kind": "studio",
       "plain": "Fills in the Field Order History channel page: a trailer for new visitors, a featured film and a clearer About text",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-28T13:53Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read live Studio state and repo records",
+          "Update trailer, featured video, and About text",
+          "Clean dead/retired entries from main playlist",
+          "Reload, verify, and open ww2 PR with records"
+        ]
       }
     },
     {
