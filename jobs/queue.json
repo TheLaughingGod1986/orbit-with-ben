@@ -296019,9 +296019,14 @@
           "at": "2026-12-28T01:03Z",
           "by": "codex",
           "what": "step 1 of 4 done: Ungraded opening failed brightness and crop-step jitter checks. A short revised opening with gamma 1.5 and constant 2-pixel-per-frame pan cleared polish; full revised render is running in tmux J7270-graded-render."
+        },
+        {
+          "at": "2026-12-28T01:06Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Revised full render complete. Inspected its frame-0 still; the short graded opening passes polish. Full-file verification runs in tmux J7270-verify after the render integrity process; no UAT copy or approval yet."
         }
       ],
-      "remaining_action": "Finish the graded opening render and compare its sound and later frames",
+      "remaining_action": "Complete full-file integrity and picture polish caption checks",
       "due": "2026-12-31T20:00:00Z",
       "kind": "assembly",
       "plain": "Puts the subject on screen from the first second of \"Betelgeuse Supernova: How Long Does It Have Left?\"",
@@ -296029,9 +296034,9 @@
         "OWB:029"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-28T01:03Z",
+        "at": "2026-12-28T01:06Z",
         "by": "codex",
         "plan": [
           "Verify source and trim",
@@ -296039,7 +296044,7 @@
           "Check picture sound and captions",
           "Copy and submit for review"
         ],
-        "note": "Ungraded opening failed brightness and crop-step jitter checks. A short revised opening with gamma 1.5 and constant 2-pi"
+        "note": "Revised full render complete. Inspected its frame-0 still; the short graded opening passes polish. Full-file verificatio"
       }
     },
     {
