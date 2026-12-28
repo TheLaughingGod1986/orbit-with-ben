@@ -2,7 +2,7 @@
 
 Codex covering, 28 December 2026. Worker deliverable; no final OK, upload or Studio change.
 
-**Continuation checkpoint:** render and all checks are complete. The private NAS/UAT transfer is still running. Do not submit this as ready for UAT or open the deliverable PR until the copy completion and hashes below have been checked.
+**Status (Claude Code, 28 Dec 01:30Z):** render, checks and private copies are complete. The transfer exited 0; `copies.json` records the master (SHA-256 `2faa226e…2372`, 4,999,297,419 bytes) and the 720p phone copy (`e1135fe1…c866`, 103,616,381 bytes), each matching on the film NAS folder `09_Final-Export/J7270_v04/` and in the OWB UAT folder. `stills.json` lists the opening stills (frame 0, last opening frame, first unchanged frame) with hashes, checked on the NAS. Viewed as stills only: Betelgeuse is the bright orange disc, labelled from frame 0, labels sit above the caption band. The background shows the soft speckle texture of the 2.333× upscale; that is the open warning for Chief. No motion or listening review is claimed.
 
 Row 1 now shows the cleared Gemini observation of Betelgeuse from frame 0, with **Betelgeuse**, an observation label and credit above the caption area. It is the original processed observation, not a disc drawn by us. Only frame starts 0 through 6.100 s change. Frame 184 at 6.133333 s and all later decoded frames match the approved shortened preview exactly.
 
