@@ -295834,13 +295834,13 @@
       "stage": "edit",
       "after": "J7266",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-28T01:56Z",
-      "eta": "2026-12-28T02:26Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
-      "result": "parked for Chief: brief says 'someone other than the builder', and claudecode built the v03b under check (J7266 done by claudecode, ww2 PR #713, cut e7e03266). Please reroute the v03b recheck to gemini (macbook-2 did the v03 check), codex or Claude cloud. Scope per Chief 00:50Z: frames 492-684 only, Yamato visible at 360 px, clean top edge, true label; then film_scores row + awaits. Nothing done on it here.",
+      "result": "Independent non-builder QA of WW2 022 Yamato cut v03b (e7e03266, ww2 PR #713) complete: PASS recommendation (OWB PR #2363 open for Chief merge: jobs/reviews/J7267/REVIEW_v03b.md + film_scores.json WW2:022 v03b 9/10 ready, subjectSeen=0, subjectNamed=0 on screen / 0.1 spoken). Full 14,630-frame framemd5 diff vs v03 confirms only frames 492-684 (20.500-28.542 s, Shot 3) differ; audio/captions/SRT bit-identical to v03 & v02; Yamato plainly readable at 360 px in Shot 3 top crop (0,18,5734,3243) with clean top edge and honest 7 Apr 1945 photo; 0 new gate fails. jobs.py awaits armed on card WW2:022 v03b (due 2027-01-03 12:00 London, airs 2027-01-05 17:00 London, fallback = scheduled v02 yWXi2WMHj-U). Parked for Chief merge of OWB PR #2363 and ww2 PR #713; no upload before Ben's OK; GBP 0.",
       "history": [
         {
           "at": "2026-12-28T00:03Z",
@@ -295946,6 +295946,11 @@
           "at": "2026-12-28T02:03Z",
           "by": "macbook-2",
           "what": "waits on Ben: Only the opening pictures changed (0:00-0:10 and 0:20-0:29); the sound and the rest of the film are identical. Watch the first half minute (by 2027-01-03 12:00 London)"
+        },
+        {
+          "at": "2026-12-28T02:03Z",
+          "by": "macbook-2",
+          "what": "done: Independent non-builder QA of WW2 022 Yamato cut v03b (e7e03266, ww2 PR #713) complete: PASS recommendation (OWB PR #2363 open for Chief merge: jobs/reviews/J7267/REVIEW_v03b.md + film_scores.json WW2:022 v03b 9/10 ready, subjectSeen=0, subjectNamed=0 on screen / 0.1 spoken). Full 14,630-frame framemd5 diff vs v03 confirms only frames 492-684 (20.500-28.542 s, Shot 3) differ; audio/captions/SRT bit-identical to v03 & v02; Yamato plainly readable at 360 px in Shot 3 top crop (0,18,5734,3243) with clean top edge and honest 7 Apr 1945 photo; 0 new gate fails. jobs.py awaits armed on card WW2:022 v03b (due 2027-01-03 12:00 London, airs 2027-01-05 17:00 London, fallback = scheduled v02 yWXi2WMHj-U). Parked for Chief merge of OWB PR #2363 and ww2 PR #713; no upload before Ben's OK; GBP 0."
         }
       ],
       "remaining_action": "Arming Ben watch (awaits), closing J7267, and posting studio thread report",
