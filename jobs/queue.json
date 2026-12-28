@@ -296293,10 +296293,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-28T05:18Z",
-      "eta": "2026-12-28T06:18Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
       "result": "",
@@ -296445,6 +296445,11 @@
           "at": "2026-12-28T05:25Z",
           "by": "codex",
           "what": "step 2 of 3 done: All v04b gates and parity checks pass; 13 privacy checks pass. Dedicated copy server tmux -L J7270-v04b-private-copy, session J7270-v04b-copy, is transferring to NAS/UAT. Read J7270-v04b-copy-retry.done before restarting. Continuation in HANDOFF_v04b.md; no unfinished-checkpoint publication needed."
+        },
+        {
+          "at": "2026-12-28T05:25Z",
+          "by": "codex",
+          "what": "released: Detached private transfer continues in tmux -L J7270-v04b-private-copy, session J7270-v04b-copy; log /Users/benjaminoats/_desk/logs/J7270-v04b-copy-retry.log; completion /Users/benjaminoats/_desk/logs/J7270-v04b-copy-retry.done. Missing means still running: never duplicate. v04b render, all gates, phone encoding, audio parity and 15624 later-frame parity pass. Read jobs/reviews/J7270/HANDOFF_v04b.md in /Volumes/MiniWork/scratch/J7270-worktree, branch codex/j7270-betelgeuse-v04. Finish receipts/still hashes and PR only after copy exit 0. Local checkpoint needs no publication. Scheduled fallback untouched."
         }
       ],
       "remaining_action": "Finish detached private copies, verify receipts and open the review pull request",
