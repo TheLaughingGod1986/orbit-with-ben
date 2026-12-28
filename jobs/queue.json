@@ -296153,6 +296153,11 @@
           "at": "2026-12-28T02:10Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Opening frames read: ball turret and BALL TURRET title on screen from frame 0 (seen 0.0 s, named 0.0 s on screen); St Nazaire aerial 3.33-7.96 s, unchanged turret shot from 7.96 s. Credit matches NARA 51240AC title. Parity decode running in tmux J7269-parity."
+        },
+        {
+          "at": "2026-12-28T02:12Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Watch the first half minute of WW2 028 ball turret v03. Only the opening pictures changed, 0:00 to 0:08: a ball turret gunner at his turret with BALL TURRET on screen from the first frame (0:00-0:03), then the St Nazaire aerial, now shorter (0:03-0:08). Sound, captions and every frame from 0:08 to the end are identical to the v02 you passed. OK means the Chief swaps the scheduled upload to v03. (by 2027-01-03 12:00 London)"
         }
       ],
       "remaining_action": "Finish hash parity and check gates in scope",
@@ -296183,7 +296188,17 @@
       },
       "taskKeys": [
         "WW2:028"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch the first half minute of WW2 028 ball turret v03. Only the opening pictures changed, 0:00 to 0:08: a ball turret gunner at his turret with BALL TURRET on screen from the first frame (0:00-0:03), then the St Nazaire aerial, now shorter (0:03-0:08). Sound, captions and every frame from 0:08 to the end are identical to the v02 you passed. OK means the Chief swaps the scheduled upload to v03.",
+        "file": "WW2 UAT/028_B-17-Ball-Turret-Gunner/ball_turret_cut_v03.mp4",
+        "version": "v03",
+        "due": "2027-01-03T12:00Z",
+        "airs": "2027-01-09T17:00Z",
+        "ifNot": "The v02 already scheduled for 9 January 17:00 airs unchanged.",
+        "card": "WW2:028",
+        "type": "long"
+      }
     },
     {
       "id": "J7270",
