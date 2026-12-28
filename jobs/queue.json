@@ -299867,23 +299867,29 @@
           "at": "2026-12-28T14:46Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-28T14:47Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Clean detached main build succeeded; open taps config remains 0."
         }
       ],
-      "remaining_action": "Build and deploy the Scores page update",
+      "remaining_action": "Deploy the built Scores page update",
       "due": "2026-12-28T20:00:00Z",
       "kind": "assembly",
       "plain": "Updates the dashboard so every live film shows how well it holds viewers and where they lose interest",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-28T14:46Z",
+        "at": "2026-12-28T14:47Z",
         "by": "codex",
         "plan": [
           "Build clean board",
           "Deploy board",
           "Verify live scores"
-        ]
+        ],
+        "note": "Clean detached main build succeeded; open taps config remains 0."
       }
     }
   ],
