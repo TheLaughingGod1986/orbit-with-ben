@@ -299038,13 +299038,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-28T09:55Z",
-      "eta": "2026-12-28T11:55Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-28T09:54Z",
-      "result": "",
+      "result": "Condition unmet: HOS PR 1372 (J7297 P1:01 t02) OPEN, mergedAt null at 09:56Z 28 Dec; no J7297 folder on HOS origin/main. J5669 kept waiting (type input, --recheck J7299), next check 2026-12-28T15:56Z. No upload, spend or schedule change.",
       "history": [
         {
           "at": "2026-12-28T09:54Z",
@@ -299065,6 +299065,11 @@
           "at": "2026-12-28T09:55Z",
           "by": "claudecode",
           "what": "step 0 of 2 done"
+        },
+        {
+          "at": "2026-12-28T09:55Z",
+          "by": "claudecode",
+          "what": "done: Condition unmet: HOS PR 1372 (J7297 P1:01 t02) OPEN, mergedAt null at 09:56Z 28 Dec; no J7297 folder on HOS origin/main. J5669 kept waiting (type input, --recheck J7299), next check 2026-12-28T15:56Z. No upload, spend or schedule change."
         }
       ],
       "remaining_action": "Checking HOS PR 1372 merge state",
