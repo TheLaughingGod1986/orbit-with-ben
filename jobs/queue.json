@@ -298555,23 +298555,29 @@
           "at": "2026-12-28T07:08Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-28T07:10Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: OWB read complete: 26 longs + 112 Shorts"
         }
       ],
-      "remaining_action": "Inspect Studio channel ports and read OWB lifetime metrics",
+      "remaining_action": "Read HOS Studio lifetime metrics via CDP 9460",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-28T07:08Z",
+        "at": "2026-12-28T07:10Z",
         "by": "gemini",
         "plan": [
           "Read OWB Studio metrics",
           "Read HOS Studio metrics",
           "Run morning reach + rebuild tracker & board",
           "Commit, push, report"
-        ]
+        ],
+        "note": "OWB read complete: 26 longs + 112 Shorts"
       }
     }
   ],
