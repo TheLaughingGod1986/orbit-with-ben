@@ -296222,10 +296222,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-28T04:45Z",
+      "eta": "2026-12-28T05:45Z",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
       "result": "",
@@ -296334,6 +296334,11 @@
           "at": "2026-12-28T01:39Z",
           "by": "codex",
           "what": "done: Chief review complete: build accepted for independent QA, PR2361 merged at a6ff366ae5b2201d1d8f2548e89b5e50874d7c7e. Accept exact master 2faa226e1cfa8610427ef8f6c5d96b0d23775f8c93d45561a2ad77097fd02372 and its 2.333x opening warning: subject/name visible from frame 0, labelled observation, below 2.35x, clear caption area. Evidence: picture 0 failures/7 warnings, polish 0/4, 169 valid captions; matching AAC hash and 15624 later decoded frame hashes; NAS/UAT copy receipts. This is completed construction, not final film PASS, motion review or Ben approval. J7271 is the existing independent non-builder QA dependency released by this completion; moving_video_input required, verify opening and phone read, record score, then arrange Ben watch by 3 Jan 12:00 London. Only 0-6.133s pictures changed; scheduled vP1BbqZ_dnM stays untouched fallback. GBP 0."
+        },
+        {
+          "at": "2026-12-28T04:45Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Move and complete the picture credit in the first six seconds, then hand it to the check",
@@ -296344,7 +296349,15 @@
         "OWB:029"
       ],
       "done_ref": "a6ff366ae5b2201d1d8f2548e89b5e50874d7c7e",
-      "for": "codex"
+      "for": "codex",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-28T04:45Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7271",
