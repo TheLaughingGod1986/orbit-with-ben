@@ -301222,17 +301222,22 @@
           "at": "2026-12-28T22:27Z",
           "by": "codex",
           "what": "step 1 of 4 done: Confirmed registry-driven ports, Studio flock path and film-hours schema; configured FOH port previously showed a different channel, which must cause a safe skip."
+        },
+        {
+          "at": "2026-12-28T22:29Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Reader, isolated 400-read publisher, cleaned-fixture regression tests and seven-time LaunchAgent built; 9 tests pass. Live run safely skipped: configured port 9224 currently verifies HOS, not FOH. No first read or installation claimed."
         }
       ],
-      "remaining_action": "Build the read-only collector, isolated publisher and regression tests",
+      "remaining_action": "Verify a first reading once the configured Studio browser has the correct channel, then merge and install",
       "due": "2026-12-29T07:30:00Z",
       "kind": "assembly",
       "plain": "Read every Field Order History film's exact watch time several times a day, so the reports show small gains",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-28T22:27Z",
+        "at": "2026-12-28T22:29Z",
         "by": "codex",
         "plan": [
           "Inspect Studio read paths",
@@ -301240,7 +301245,7 @@
           "Take and verify readings",
           "Publish and install schedule"
         ],
-        "note": "Confirmed registry-driven ports, Studio flock path and film-hours schema; configured FOH port previously showed a differ"
+        "note": "Reader, isolated 400-read publisher, cleaned-fixture regression tests and seven-time LaunchAgent built; 9 tests pass. Li"
       },
       "taskKeys": [
         "WW2:012",
