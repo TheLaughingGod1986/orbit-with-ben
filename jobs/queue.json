@@ -295630,20 +295630,34 @@
           "at": "2026-12-28T00:19Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T00:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Change the opening pictures only and pass the gates",
+      "remaining_action": "Building the v04 shot list with shots 1 and 3 swapped",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Puts the subject on screen from the first second of \"The Battleship Built to Win a Gun Battle\"",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-28T00:19Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Swap shots 1 and 3 in a v04 cut list",
+          "Render picture v04",
+          "Gates and frame checks",
+          "Mux unchanged sound and captions",
+          "NAS + UAT copies and stills",
+          "Pull request and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     },
     {
       "id": "J7267",
