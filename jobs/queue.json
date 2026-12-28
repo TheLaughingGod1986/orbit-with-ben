@@ -155735,13 +155735,13 @@
       "stage": "picture",
       "after": "J7297",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-28T15:15Z",
-      "eta": "2026-12-28T17:15Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:50Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5669-review-v03 codex/j5669-review-v03",
       "history": [
         {
           "at": "2026-12-12T22:50Z",
@@ -155987,6 +155987,11 @@
           "at": "2026-12-28T15:18Z",
           "by": "codex",
           "what": "step 3 of 3 done: Review committed 0bb170b4: six labels KEEP; F01 remains Chief choice, t02 conservative f0-35 prefix; push refused, Claude Code publication required."
+        },
+        {
+          "at": "2026-12-28T15:18Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5669-review-v03 codex/j5669-review-v03"
         }
       ],
       "remaining_action": "Publish completed review through Claude Code; Chief decides opening exception",
@@ -156016,6 +156021,11 @@
           "Record findings for Chief"
         ],
         "note": "Review committed 0bb170b4: six labels KEEP; F01 remains Chief choice, t02 conservative f0-35 prefix; push refused, Claud"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5669-review-v03 codex/j5669-review-v03",
+        "check_at": "2026-12-28T21:18:55+00:00"
       }
     },
     {
