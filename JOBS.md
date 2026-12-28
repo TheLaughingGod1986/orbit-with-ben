@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7296 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7309 | mini | open | – | – | 028 upload · studio · WW2 028 ball turret v03: upload as a new Private video and swap the 9 January slot |  |
 | J7310 | mini | claimed | gemini | 2026-12-28T16:59Z | 029 upload · studio · OWB 029 Betelgeuse v04b: upload as a new Private video and swap the 6 January slot |  |
-| J7312 | mini | open | – | – | 011 picture · assembly · HOS 011: scope a clean opening edit using existing footage |  |
+| J7312 | mini | claimed | macbook | 2026-12-28T17:34Z | 011 picture · assembly · HOS 011: scope a clean opening edit using existing footage |  |
 
 Recently finished:
 
