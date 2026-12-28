@@ -1,5 +1,5 @@
 {
-  "next_id": 7266,
+  "next_id": 7273,
   "jobs": [
     {
       "id": "J0886",
@@ -295572,6 +295572,217 @@
         ],
         "note": "70 pairs fixed with seed 20261228 (30 on held-out channels); 14 sheets built at 168x94; markers running in tmux J7265-*"
       }
+    },
+    {
+      "id": "J7266",
+      "title": "WW2 022 Yamato: cut v03, the battleship filling the first frame",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nFilm 022, scheduled for 5 January 17:00Z as yWXi2WMHj-U. At 0:00 the ship is about 1% of the frame, and she is not clear until 20.5 s.\nSwap shots 1 and 3: 0.00 to 10.29 s shows 80-G-325953 (Yamato from overhead), and 20.50 to 28.54 s shows 80-G-313714. Use counts do not change. Keep each photograph's own label and date: if 80-G-325953 is not from 7 April 1945 its label must say so, because the words are about that day.\nPictures only. The sound stays byte-identical, the length is the same, and every frame after the changed stretch is the same. Smooth slow moves only, no picture over 12 s, honest labels, clear of the captions, the same photograph at least 60 s apart and four uses at most. Then the picture, polish and caption gates, hashes, a still of each new shot, a copy on the film's NAS folder and in Ben's UAT folder, and a pull request with the new cut list. The version now scheduled on YouTube stays exactly as it is, as the fallback. No upload, no Studio change, GBP 0. If it cannot meet this, stop and say so the same hour.",
+      "ref": "",
+      "film": "022",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-28T00:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T00:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Change the opening pictures only and pass the gates",
+      "due": "2026-12-30T20:00:00Z",
+      "kind": "assembly",
+      "plain": "Puts the subject on screen from the first second of \"The Battleship Built to Win a Gun Battle\""
+    },
+    {
+      "id": "J7267",
+      "title": "WW2 022 Yamato: independent check of the new opening, then Ben's watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nSomeone other than the builder. (1) Sound identical to the last cut and every frame after the changed stretch the same, by hash. (2) subjectSeen by 0:03 and subjectNamed by 0:10, from the frames at phone size. (3) Labels and dates true to the sources, and the picture fits the words spoken over it. (4) Gates pass. A miss goes back to the build job with the exact fix. If it passes, add subjectSeen and subjectNamed to the film's row in film_scores.json, then set `jobs.py awaits` so Ben can watch the first half minute: say in plain words that only the opening pictures changed, name the seconds, and give 3 January 12:00 London as the time to answer. With no OK, the version already scheduled airs. After his OK the Chief queues the upload: the new file goes up Private, the go-public time comes off the old one first, never both scheduled. GBP 0.\nCard: WW2:022, v03.",
+      "ref": "",
+      "film": "022",
+      "stage": "edit",
+      "after": "J7266",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-28T00:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T00:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check sound, frames and labels, then ask Ben to watch the opening",
+      "due": "2026-12-31T20:00:00Z",
+      "kind": "qa",
+      "plain": "Checks the new opening of \"The Battleship Built to Win a Gun Battle\" before Ben sees it"
+    },
+    {
+      "id": "J7268",
+      "title": "WW2 028 ball turret: cut v03, the turret on screen from the first frame",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nFilm 028, scheduled for 9 January 17:00Z as eOd1zoUkyTM. It opens on an aerial view of St Nazaire, and the turret arrives at 7.96 s.\n0.00 to about 3.3 s: a cleared photograph from this film where a ball turret fills the frame, with the words BALL TURRET. Choose one that is not used again inside 60 s; if there is none, swap one later use like for like and say which. Then the St Nazaire aerial from about 3.3 s, where the words say \"Twenty thousand feet over St Nazaire\", to 7.96 s. N12594 stays from 7.96 s as now. Do not stretch N12594 to 15.4 s: that is too long on one still.\nPictures only. The sound stays byte-identical, the length is the same, and every frame after the changed stretch is the same. Smooth slow moves only, no picture over 12 s, honest labels, clear of the captions, the same photograph at least 60 s apart and four uses at most. Then the picture, polish and caption gates, hashes, a still of each new shot, a copy on the film's NAS folder and in Ben's UAT folder, and a pull request with the new cut list. The version now scheduled on YouTube stays exactly as it is, as the fallback. No upload, no Studio change, GBP 0. If it cannot meet this, stop and say so the same hour.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-28T00:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T00:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Change the opening pictures only and pass the gates",
+      "due": "2026-12-31T20:00:00Z",
+      "kind": "assembly",
+      "plain": "Puts the subject on screen from the first second of \"The Turret Built to Fold a Gunner Into a Ball\""
+    },
+    {
+      "id": "J7269",
+      "title": "WW2 028 ball turret: independent check of the new opening, then Ben's watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nSomeone other than the builder. (1) Sound identical to the last cut and every frame after the changed stretch the same, by hash. (2) subjectSeen by 0:03 and subjectNamed by 0:10, from the frames at phone size. (3) Labels and dates true to the sources, and the picture fits the words spoken over it. (4) Gates pass. A miss goes back to the build job with the exact fix. If it passes, add subjectSeen and subjectNamed to the film's row in film_scores.json, then set `jobs.py awaits` so Ben can watch the first half minute: say in plain words that only the opening pictures changed, name the seconds, and give 3 January 12:00 London as the time to answer. With no OK, the version already scheduled airs. After his OK the Chief queues the upload: the new file goes up Private, the go-public time comes off the old one first, never both scheduled. GBP 0.\nCard: WW2:028, v03.",
+      "ref": "",
+      "film": "028",
+      "stage": "edit",
+      "after": "J7268",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-28T00:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T00:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check sound, frames and labels, then ask Ben to watch the opening",
+      "due": "2027-01-01T20:00:00Z",
+      "kind": "qa",
+      "plain": "Checks the new opening of \"The Turret Built to Fold a Gunner Into a Ball\" before Ben sees it"
+    },
+    {
+      "id": "J7270",
+      "title": "OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nOrbit film 029, scheduled for 6 January 18:00Z as vP1BbqZ_dnM. It opens on a starfield where Betelgeuse cannot be picked out, and the star is first recognisable at 10.1 s.\n0.00 to 6.12 s (row 1): Betelgeuse itself, large, with the label \"Betelgeuse\". Use a cleared picture already in the film that is not seen again inside 60 s. The labelled Orion graphic (r03_r04) comes back at 13.96 s and the SPHERE image at 10.06 s, so use either only if the later one can be swapped like for like. No Orbit in it, no flat disc drawn by us.\nThe version on YouTube was shortened in Studio (22.000 to 37.300 s removed, J7073). Build v04 with that same cut already made, so its sound matches the film as it plays there now: compare with the trimmed length and the re-timed captions, chapters and end screen.\nPictures only. The sound stays byte-identical, the length is the same, and every frame after the changed stretch is the same. Smooth slow moves only, no picture over 12 s, honest labels, clear of the captions, the same photograph at least 60 s apart and four uses at most. Then the picture, polish and caption gates, hashes, a still of each new shot, a copy on the film's NAS folder and in Ben's UAT folder, and a pull request with the new cut list. The version now scheduled on YouTube stays exactly as it is, as the fallback. No upload, no Studio change, GBP 0. If it cannot meet this, stop and say so the same hour.",
+      "ref": "",
+      "film": "029",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-28T00:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T00:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Change the opening pictures only and pass the gates",
+      "due": "2026-12-31T20:00:00Z",
+      "kind": "assembly",
+      "plain": "Puts the subject on screen from the first second of \"Betelgeuse Supernova: How Long Does It Have Left?\""
+    },
+    {
+      "id": "J7271",
+      "title": "OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben, 27 December: \"should not all films pass this\". The thing the title names must be on screen by 0:03 (05_Analytics/scorecard/README.md). Measured in jobs/reviews/J7264/FIRST_PICTURES.md (orbit-with-ben).\nSomeone other than the builder. (1) Sound identical to the last cut and every frame after the changed stretch the same, by hash. (2) subjectSeen by 0:03 and subjectNamed by 0:10, from the frames at phone size. (3) Labels and dates true to the sources, and the picture fits the words spoken over it. (4) Gates pass. A miss goes back to the build job with the exact fix. If it passes, add subjectSeen and subjectNamed to the film's row in film_scores.json, then set `jobs.py awaits` so Ben can watch the first half minute: say in plain words that only the opening pictures changed, name the seconds, and give 3 January 12:00 London as the time to answer. With no OK, the version already scheduled airs. After his OK the Chief queues the upload: the new file goes up Private, the go-public time comes off the old one first, never both scheduled. GBP 0.\nCard: OWB:029, v04.",
+      "ref": "",
+      "film": "029",
+      "stage": "edit",
+      "after": "J7270",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-28T00:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T00:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check sound, frames and labels, then ask Ben to watch the opening",
+      "due": "2027-01-01T20:00:00Z",
+      "kind": "qa",
+      "plain": "Checks the new opening of \"Betelgeuse Supernova: How Long Does It Have Left?\" before Ben sees it"
+    },
+    {
+      "id": "J7272",
+      "title": "Board: put the new score lines on the dashboard",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "PR #2356 (merged) adds two lines to the score card: First seconds, and What viewers did.\n1. Clean detached worktree of orbit-with-ben main. python3 05_Analytics/kanban/board_site/build.py, then from that folder npx wrangler pages deploy dist --project-name studio-kanban --branch main.\n2. The live version.json matches the build, /, /tracker and /ai answer 200, open taps stay off, and the live studio_app.js contains \"First seconds:\".\n3. On the Score tab, the Yamato film reads \"Subject comes too late\" and the Stuka film shows what viewers did. Post no test tap as Ben.\nGBP 0. No other change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-28T00:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T00:03Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build and deploy the board page, then read it back",
+      "due": "2026-12-28T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Updates the dashboard so each film shows its first seconds check and what viewers did",
+      "mini_only": true
     }
   ],
   "focus": [
