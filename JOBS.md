@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7276 | mini | open | – | – | for claudecode · assembly · Publish J7270 via Claude Code after privacy review (637bf01a7d) |  |
 | J7277 | mini | claimed | gemini | 2026-12-28T01:36Z | WW2:013 thumbs · thumb · WW2 013, 022 and 028: B thumbnails, same photo, words that ask |  |
 | J7278 | any | open | – | – | for gemini · facts · Second World War thumbnails: do words that ask beat labels and numbers? |  |
-| J7279 | mini | open | – | – | 033 upload · studio · Verify and repair the Uranus pinned question after its six-hour check | 8134043507 |
+| J7279 | mini | claimed | codex | 2026-12-28T02:41Z | 033 upload · studio · Verify and repair the Uranus pinned question after its six-hour check | 8134043507 |
 
 Recently finished:
 
