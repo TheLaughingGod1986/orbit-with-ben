@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7296 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7316 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: post-T068 48-hour clean read and 48h Studio import |  |
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
-| J7319 | mini | open | – | – | HOS:011 edit · for claudecode · assembly · HOS 011: build the opening from the takes already made |  |
+| J7319 | mini | claimed | claudecode | 2026-12-28T20:24Z | HOS:011 edit · for claudecode · assembly · HOS 011: build the opening from the takes already made |  |
 
 Recently finished:
 
