@@ -296618,9 +296618,14 @@
           "at": "2026-12-28T01:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T01:03Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Publish the repair evidence for review and obtain proof that the pin persists",
+      "remaining_action": "Inspecting prior J7279 reads and selecting an older pinned Orbit long from PINNED_COMMENTS.json",
       "due": "2026-12-28T18:00:00Z",
       "kind": "studio",
       "plain": "Check and pin the existing question under the Uranus film",
@@ -296629,11 +296634,15 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-28T01:02Z",
+        "of": 4,
+        "at": "2026-12-28T01:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J7279 context",
+          "Check older Orbit long in Studio Comments",
+          "Record dated evidence and launch note",
+          "Post thread report and close J7279"
+        ]
       }
     },
     {
