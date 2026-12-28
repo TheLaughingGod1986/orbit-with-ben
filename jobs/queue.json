@@ -300169,20 +300169,29 @@
           "at": "2026-12-28T15:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T15:20Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J5669's commit, then park the PR for merge",
+      "remaining_action": "Read J5669 and check commit not already pushed",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "hos@0bb170b4fc",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-28T15:20Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J5669 state",
+          "Privacy review diff",
+          "Push + PR",
+          "Park for Chief"
+        ]
       }
     }
   ],
