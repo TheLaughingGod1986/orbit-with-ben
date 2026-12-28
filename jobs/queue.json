@@ -296583,9 +296583,14 @@
           "at": "2026-12-28T05:49Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Frames 0-183 directly inspected at 1080p, 360px phone, 720p phone copy, and 4fps video + 12s audio: full mandatory NOIRLab credit sits bottom-left y=1041..1063 clear of captions and star (343px clearance), upper-left labels clear of halo (156px clearance), subjectSeen=0.0s, subjectNamed=0.0s on screen / 6.5s spoken. Full NAS/UAT SHA-256 and 15,808-frame framemd5 parity running."
+        },
+        {
+          "at": "2026-12-28T05:54Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Independent v04b parity PASS: audio ADTS SHA-256 matches v04/v04-preview across master & phone; full 15,808-frame framemd5 confirms only frames 0-183 differ and all 15,624 frames from 184 onward are bit-identical; local/NAS/UAT hashes match (master 9a6eb3e0, phone de62c3e1 89.0 MB). Frames 0-183, 4fps motion, audio, and 360px phone look PASS."
         }
       ],
-      "remaining_action": "Finishing independent SHA-256, audio packet, and 15,808-frame decoded framemd5 parity checks on v04b",
+      "remaining_action": "Opening PR for REVIEW_v04b.md + film_scores.json, then arming Ben awaits and posting report",
       "due": "2027-01-01T20:00:00Z",
       "kind": "qa",
       "plain": "Checks the new opening of \"Betelgeuse Supernova: How Long Does It Have Left?\" before Ben sees it",
@@ -296605,9 +296610,9 @@
       ],
       "for": "gemini",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-28T05:49Z",
+        "at": "2026-12-28T05:54Z",
         "by": "gemini",
         "plan": [
           "Verify v04b hashes & sound",
@@ -296615,7 +296620,7 @@
           "Update film_scores.json",
           "Set Ben awaits & report"
         ],
-        "note": "Frames 0-183 directly inspected at 1080p, 360px phone, 720p phone copy, and 4fps video + 12s audio: full mandatory NOIRL"
+        "note": "Independent v04b parity PASS: audio ADTS SHA-256 matches v04/v04-preview across master & phone; full 15,808-frame framem"
       }
     },
     {
