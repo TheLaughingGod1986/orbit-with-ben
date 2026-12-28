@@ -295854,15 +295854,20 @@
           "at": "2026-12-28T00:17Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-28T00:17Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Clean detached origin/main build completed."
         }
       ],
-      "remaining_action": "Build the dashboard with the new score lines",
+      "remaining_action": "Deploy the built dashboard",
       "due": "2026-12-28T12:00:00Z",
       "kind": "assembly",
       "plain": "Updates the dashboard so each film shows its first seconds check and what viewers did",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-28T00:17Z",
         "by": "codex",
@@ -295870,7 +295875,8 @@
           "Build dashboard",
           "Deploy dashboard",
           "Verify live score cards"
-        ]
+        ],
+        "note": "Clean detached origin/main build completed."
       }
     },
     {
