@@ -299619,9 +299619,14 @@
           "at": "2026-12-28T12:22Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T12:23Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Resuming checkpoint 1699a687; input tools inspected, no audio or motion claims."
         }
       ],
-      "remaining_action": "Recover exact source thumbnails, then build and independently review question variants",
+      "remaining_action": "Verify the original thumbnails and make question variants",
       "due": "2027-01-05T12:00:00Z",
       "kind": "thumb",
       "plain": "Makes two new thumbnails that ask the same question as the film title, for the Mosquito and Higgins Boat films",
@@ -299632,10 +299637,14 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-28T12:22Z",
+        "at": "2026-12-28T12:23Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify source images and narration",
+          "Build question thumbnails",
+          "Independent review and pull request"
+        ],
+        "note": "Resuming checkpoint 1699a687; input tools inspected, no audio or motion claims."
       }
     }
   ],
