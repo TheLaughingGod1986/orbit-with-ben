@@ -295977,10 +295977,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-28T00:55Z",
-      "eta": "2026-12-28T01:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
       "result": "",
@@ -296044,6 +296044,11 @@
           "at": "2026-12-28T01:12Z",
           "by": "codex",
           "what": "step 3 of 4 done: Local checkpoint 175ac82f56 on codex/j7270-betelgeuse-v04 in /Volumes/MiniWork/scratch/J7270-worktree. All render/integrity/picture/polish/caption checks succeeded. Private transfer runs in dedicated tmux server J7270-copy, session J7270-copy; log /Users/benjaminoats/_desk/logs/J7270-copy.log and completion /Users/benjaminoats/_desk/logs/J7270-copy.done. Missing completion means still running: do not duplicate. Full continuation in jobs/reviews/J7270/HANDOFF.md."
+        },
+        {
+          "at": "2026-12-28T01:13Z",
+          "by": "codex",
+          "what": "released: Detached private copy continues: tmux -L J7270-copy, session J7270-copy; /Users/benjaminoats/_desk/logs/J7270-copy.log; /Users/benjaminoats/_desk/logs/J7270-copy.done. Read completion first, never duplicate. Render and all checks succeeded; clean local checkpoint 175ac82f56, /Volumes/MiniWork/scratch/J7270-worktree, branch codex/j7270-betelgeuse-v04. Finish copies.json and still hashes, then PR and Chief review. No checkpoint publication needed; scheduled YouTube fallback untouched. HANDOFF.md has exact paths and steps."
         }
       ],
       "remaining_action": "Wait for the existing private copy to finish, verify hashes, then open the deliverable PR",
