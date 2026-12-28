@@ -1,0 +1,23 @@
+validate_config + check_reviewed: OK ['akutan zero', 'japanese zero'] akutan zero
+ pattern matches 'akutan zero' True
+ pattern matches 'japanese zero' True
+
+ api_runs/WW2-026.json phrases ['japanese zero'] gapPhrase None complete True coverageComplete None readAt None
+   bind_evidence REFUSED: saved search phrases do not match reviewed configuration; fresh read required
+   migrate_evidence REFUSED: ValueError saved read is incomplete or has no raw rows
+   gap-relabel only REFUSED: saved search phrases do not match reviewed configuration; fresh read required
+
+ api_runs_2026-12-23/WW2-026.json phrases ['japanese zero'] gapPhrase japanese zero complete True coverageComplete False readAt 2026-12-23T08:10:08Z
+   bind_evidence REFUSED: saved search phrases do not match reviewed configuration; fresh read required
+   migrate_evidence REFUSED: ValueError saved search phrases do not match reviewed configuration; fresh read required
+   gap-relabel only REFUSED: saved search phrases do not match reviewed configuration; fresh read required
+
+ api_runs_2026-12-23/WW2-026-pages2.json phrases ['japanese zero'] gapPhrase japanese zero complete True coverageComplete False readAt 2026-12-23T08:12:18Z
+   searched 'japanese zero' viewCount medium pages 2 hasMore(last) True
+   searched 'japanese zero' viewCount long pages 2 hasMore(last) True
+   searched 'japanese zero' date medium pages 2 hasMore(last) False
+   searched 'japanese zero' date long pages 2 hasMore(last) False
+   searched 'japanese zero' relevance any pages 1 hasMore(last) True
+   bind_evidence REFUSED: saved search phrases do not match reviewed configuration; fresh read required
+   migrate_evidence REFUSED: ValueError saved search phrases do not match reviewed configuration; fresh read required
+   gap-relabel only REFUSED: saved search phrases do not match reviewed configuration; fresh read required
