@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 | J7290 | mini | blocked | codex | – | 029 edit · chief · OWB 029: reconcile v04b review records and decide PR2366 | J7289 |
 | J7291 | mini | open | – | – | review · Verify condition for J7290 |  |
+| J7292 | mini | open | – | – | for claudecode · assembly · Publish J7290 via Claude Code after privacy review (44adbefb1c) |  |
 
 Recently finished:
 
