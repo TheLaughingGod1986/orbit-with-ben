@@ -251608,10 +251608,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-28T09:34Z",
+      "eta": "2026-12-28T11:34Z",
       "created_by": "claude",
       "created_at": "2026-12-22T19:38Z",
       "result": "",
@@ -251855,6 +251855,11 @@
           "at": "2026-12-28T09:31Z",
           "by": "codex",
           "what": "released: Clean checkpoint: tool and pattern rollout already merged per brief; saved 22/23 December reads must be reused. No API calls, score writes or code changes this run. Remaining: verify current-day lane checks and quota before filling only missing coverage, 028 then 026; inspect counted titles and rescore complete components. Startup incomplete; no approval claimed."
+        },
+        {
+          "at": "2026-12-28T09:34Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Hold rollout step 2 reads until J6949 fixes PR #2270 and Chief stamps reviewedBy/reviewedAt and merges",
