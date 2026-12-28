@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7269 | mini | open (after J7268) | – | – | 028 edit · qa · WW2 028 ball turret: independent check of the new opening, then Ben's watch |  |
 | J7270 | mini | blocked | codex | – | 029 edit · assembly · OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |  |
 | J7271 | mini | open (after J7270) | – | – | 029 edit · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
-| J7273 | mini | blocked | gemini | – | studio · First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) |  |
+| J7273 | mini | open | – | – | studio · First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) |  |
 | J7274 | mini | blocked | codex | – | studio · First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (oASsmqZfWU4) |  |
 | J7275 | mini | open | – | – | for claudecode · assembly · Publish J7274 via Claude Code after privacy review (46b433f74a) |  |
 | J7276 | mini | open | – | – | for claudecode · assembly · Publish J7270 via Claude Code after privacy review (637bf01a7d) |  |
