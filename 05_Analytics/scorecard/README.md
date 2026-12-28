@@ -60,7 +60,19 @@ Ben: *"once a film is built, we can then qualify the film is correct and improve
   1. **The script, before a word is recorded.** Opening, question held, someone to follow, and planted and paid off are marked from the script, timed at the narrator's pace, with the second opinion below. It needs 6 of those 8 points and no 0, or it is rewritten and marked again. The recording job waits on this mark (`--after`), from now on: a rewrite costs nothing. This is the mark that matters most: after recording, only cuts, order and pictures can change.
   2. **The title and thumbnail,** when they are chosen, against the script's first 30 seconds.
   3. **The finished cut,** all five checks, before Ben's watch. Below the mark, it goes back with the fixes on its row: a better-matched thumbnail, whole-sentence cuts, a reordered passage or new pictures, never new narration without the voice rules. The new cut is marked again. A row is never changed after launch.
+- **The opening is a must-pass, on every channel (Ben, 27 Dec 2026: *"should not all films pass this"*).** The thing the title names is on screen, readable at phone size, by 0:03, and its name is spoken or written on screen by 0:10 (`measured.subjectSeen` and `subjectNamed`, read from the frames, not the shot list). It carries no points, so scores stay comparable: a 10 out of 10 that misses it still goes back. Films marked from 28 December need it to be ready; older marks show "Not checked yet" until read. Why: 109 of Liberty Ships' 448 home-page views stayed, most had not clicked a thumbnail, and The Rubber Tanks film scored 10 with no rubber tank on screen for 19 seconds. **Not proven:** none of our four best films says its subject's name aloud in the first ten seconds, so the naming half is a cheap bet. After six films with it, compare the share of home-page viewers who stay with the films before; if there is no difference, it becomes advice.
 - **Second opinion** (`second`): an independent marker reads only the script, with no views and none of our marks, and says out of 10 how much a viewer would want to keep watching. It never changes the score. Where it is 2 or more below ours, trust the lower one and look for the fix it names.
+- **What viewers did** (`viewers`, Ben, 27 Dec 2026: *"what can we bring into the score system based on what we know"*). Each mark is a guess about one thing viewers do, so each is read against that thing and not against views, which mostly depend on how often YouTube shows a film:
+
+  | We mark | Viewers answer with |
+  |---|---|
+  | Title and thumbnail | Share who click when shown it (`clicked`, `shown`) |
+  | First look | Share of home-page views that stay (`homeStayed`, engaged views over views, `homeViews`) |
+  | Opening | Share still watching at 1:00 (`at1`, `watchers`) |
+  | Question held, someone to follow, pictures | Share still watching at 10:00 (`at10`) |
+
+  The score audit fills it from the 48-hour and 7-day Studio reads, dated in `at`. It is the one thing added to a row after launch, and it changes no mark. Under 1,000 showings or 100 viewers it reads "small sample". A check that does not follow its own number across eight films is reworded or dropped.
+- **Waiting to be tested before it can earn a place:** a blind thumbnail line-up (`J7265`), and how soon hits on other channels name their subject and ask their question (`J6703`).
 - **Sleep films** (`format: calm`) are not marked: they are meant to be slow.
 - **Still a theory under test.** The cut-off is set, but the five film checks are not proven. They came from three films that took off and four that did not: Stuka has the most views and its film scores 6, because its reach came from where YouTube placed it. Design and back-test: `ww2-channel` `05_Analytics/FILM_SCORE_DRAFT_2026-12-22.md`.
 - **Keep improving it:** every film's 7-day and 28-day result goes beside its scores. A mark changes only when films that were not used to set it agree.

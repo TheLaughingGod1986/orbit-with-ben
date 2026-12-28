@@ -89,6 +89,51 @@ class FilmScore(unittest.TestCase):
                 self.assertTrue(all(c["why"] for c in g["packaging"]["checks"]))
 
 
+class FirstLook(unittest.TestCase):
+    """The title's subject is seen by 0:03 and named by 0:10 (Ben, 27 Dec 2026)."""
+
+    def mark(self, at="2026-12-28", **measured):
+        return film_score.grade({**film(**measured), "markedAt": at})
+
+    def test_a_film_that_shows_and_names_its_subject_at_once_is_ready(self):
+        g = self.mark(subjectSeen=3, subjectNamed=10)
+        self.assertEqual((g["firstLook"]["ok"], g["ready"], g["fixes"]), (True, True, []))
+
+    def test_a_late_subject_holds_a_ten_out_of_ten_and_names_the_fix(self):
+        g = self.mark(at="2026-12-22", subjectSeen=19.3, subjectNamed=19.3)
+        self.assertEqual((g["total"], g["ready"]), (10, False))
+        self.assertIn("0:19", g["fixes"][0])
+        self.assertEqual(len(g["fixes"]), 2)
+        self.assertFalse(self.mark(subjectSeen=0, subjectNamed=11)["ready"])
+        self.assertFalse(self.mark(subjectSeen=4)["ready"], "late on either is a miss, even with the other unread")
+
+    def test_not_checked_is_unknown_from_the_day_it_began_and_leaves_older_marks_alone(self):
+        self.assertIsNone(self.mark()["ready"])
+        self.assertIsNone(self.mark(subjectSeen=0)["ready"])
+        old = self.mark(at="2026-12-27")
+        self.assertEqual((old["ready"], old["firstLook"]["ok"]), (True, None))
+
+    def test_it_adds_no_points_and_never_lifts_a_weak_film(self):
+        self.assertFalse(self.mark(subjectSeen=0, subjectNamed=0, payoffs=[])["ready"])
+        self.assertEqual(self.mark(subjectSeen=0, subjectNamed=0)["outOf"], 10)
+
+
+class Viewers(unittest.TestCase):
+    """What viewers did sits beside the marks and never changes them."""
+
+    def test_it_never_changes_a_mark(self):
+        g = film_score.grade({**GOOD, "viewers": {"clicked": 0.2, "shown": 5000, "homeStayed": 5, "homeViews": 900}})
+        self.assertEqual((g["total"], g["ready"]), (10, True))
+        self.assertEqual(g["viewers"]["small"], [])
+
+    def test_thin_readings_say_so_and_an_empty_one_is_nothing(self):
+        v = film_score.viewers({"viewers": {"clicked": 2.3, "shown": 700, "at1": 91, "at10": 68, "watchers": 129}})
+        self.assertEqual((v["small"], v["at1"], v["homeStayed"]), (["clicked"], 91, None))
+        self.assertEqual(film_score.viewers({"viewers": {"clicked": 2.0}})["small"], ["clicked"], "no size is a thin reading")
+        for none in ({}, {"viewers": None}, {"viewers": {}}, {"viewers": {"shown": 400}}):
+            self.assertIsNone(film_score.viewers(none))
+
+
 class SecondOpinion(unittest.TestCase):
     def test_it_sits_beside_the_score_and_never_changes_it(self):
         film = {"id": "X", "seconds": 1000, "measured": {"storyStarts": 5, "questionAsked": True, "answeredAt": 900,

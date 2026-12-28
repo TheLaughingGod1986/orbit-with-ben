@@ -2743,11 +2743,20 @@
     const topicOk = it.total != null && it.total >= ((first || {}).topicMark || 5), firstOk = firstScoreOk(it);
     const firstState = firstOk == null ? "Not fully marked" : firstOk ? "Strong" : topicOk ? "Title or thumbnail to fix" : "Topic below its mark";
     const filmState = f.ready == null ? "Not fully marked" : f.ready ? (live ? "Well made" : "Ready to go live") : live ? "Below the mark" : "Fix before it goes live";
+    // A must-pass with no points (Ben, 27 Dec 2026): the title's subject is seen by 0:03 and named by 0:10.
+    const look = f.firstLook;
+    const lookLine = !look ? "" : `<p class="meta"><b>First seconds:</b> <span class="tag ${look.ok ? "green" : look.ok === false ? "red" : ""}">${look.ok ? "Shows its subject at once" : look.ok === false ? "Subject comes too late" : "Not checked yet"}</span></p>`;
     const fixes = live ? [] : [...((pack || {}).fixes || []), ...(f.fixes || [])];
     const all = [...((pack || {}).checks || []), ...(f.checks || [])];
+    const v = f.viewers, thin = k => (((v || {}).small) || []).includes(k) ? " (small sample)" : "";
+    const did = !v ? [] : [["clicked", n => `${n}% clicked when shown it`], ["homeStayed", n => `${n}% of home-page views stayed`],
+      ["at1", n => `${n}% still watching at 1 minute`], ["at10", n => `${n}% at 10 minutes`]].filter(([k]) => v[k] != null).map(([k, say]) => esc(say(v[k])) + thin(k));
+    const didLine = did.length ? `<p class="meta"><b>What viewers did:</b> ${did.join(" · ")}</p>` : "";
     return `<div class="film-score">
       ${first ? line(1, "Topic, title and thumbnail", first.total, first.outOf, firstOk, firstState) : ""}
       ${line(first ? 2 : 1, "The film", f.total, f.outOf, f.ready, filmState)}
+      ${look && (!live || look.ok != null) ? lookLine : ""}
+      ${didLine}
       ${f.second ? `<p class="meta"><b>Second opinion: ${esc(f.second.mark)}/${esc(f.second.outOf)}</b>${f.total != null && f.total - f.second.mark >= 2 ? " Lower than ours. Trust the lower one." : ""}</p>` : ""}
       ${fixes.length ? `<p class="meta score-fix"><b>To fix:</b> ${fixes.map(esc).join(" ")}</p>` : ""}
       <details data-disclosure="marked-${esc(it.id)}"><summary>How it was marked</summary><div class="flags score-gates">${all.map(chip).join("")}</div>
@@ -3000,7 +3009,7 @@
       ${scoreCh === "all" || scoreCh === "ww2" ? filmRecords(sc.filmScores) : ""}
       ${scoreCalibration(sc.calibration, sc.working)}`;
     return `<div class="top"><h1>Score</h1></div>
-      <p class="meta"><b>Two scores out of 10, on every channel.</b> The first marks the topic, the title and the thumbnail. The second marks the finished film. Each needs 8 out of 10. Anything weak is listed on the card, so it can be fixed before the film goes live.${(sc.filmScores || {}).provisional ? " The pass marks are still being tested." : ""}</p>
+      <p class="meta"><b>Two scores out of 10, on every channel.</b> The first marks the topic, the title and the thumbnail. The second marks the finished film. Each needs 8 out of 10, and every film must show its subject in the first 3 seconds and name it in the first 10. Anything weak is listed on the card, so it can be fixed before the film goes live.${(sc.filmScores || {}).provisional ? " The pass marks are still being tested." : ""}</p>
       <details class="score-numbers" data-disclosure="score-how"><summary>How a topic is scored</summary><p class="meta"><b class="green">Pass 6/6</b> goes ahead. <b class="amber">Amber</b> is one point short and can often be fixed. <b class="red">Fail</b> is shelved. New topics need 6/6 on every channel; Orbit and History of Science keep a finished film's date at 4/6 or better. Scores are re-checked every Monday, and 7 days, 2 days and on the morning before air.</p></details>
       <div class="chips mkt-chips" role="group" aria-label="Filter by channel">${chips}</div>
       <div class="chips mkt-chips" role="group" aria-label="View">${viewChips}</div>
