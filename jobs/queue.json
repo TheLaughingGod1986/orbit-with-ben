@@ -295150,10 +295150,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-28T00:00Z",
-      "eta": "2026-12-28T01:30Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T23:46Z",
       "result": "",
@@ -295207,6 +295207,11 @@
           "at": "2026-12-28T00:14Z",
           "by": "codex",
           "what": "step 2 of 3 done: Corrected v05 built. One detached finish process PID 98800 is verifying exact AAC/subtitle packets and all 26,638 tail frames, then gates, full decode and checksum-verified NAS/UAT copies. Worktree /private/tmp/j7258-v05; branch codex/j7258-v05, commit 3ef3ad66. Log and exit marker: ~/_desk/logs/J7258-finish.log and J7258-finish.done. J7259 remains independent review; no upload or approval."
+        },
+        {
+          "at": "2026-12-28T00:14Z",
+          "by": "codex",
+          "what": "released: Long verification/delivery is running detached as PID 98800. Do not start another copy. First read ~/_desk/logs/J7258-finish.done (absent means running; inspect PID), then J7258-finish.log. Worktree /private/tmp/j7258-v05, branch codex/j7258-v05, commit 3ef3ad66. Corrected candidate /Volumes/MiniWork/scratch/J7258/ghost_army_v05.mp4. Finish script writes exact-media, gate comparison and checksum-verified NAS/UAT delivery receipts. Remaining: inspect results, commit final receipts, open ww2 PR, finish J7258 for independent J7259. v04 unchanged and scheduled; no upload; GBP 0."
         }
       ],
       "remaining_action": "Read the final verifier marker, compare gates, confirm delivery copies and open the pull request",
