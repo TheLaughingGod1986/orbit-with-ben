@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7274 | mini | blocked | codex | – | studio · First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (oASsmqZfWU4) |  |
 | J7275 | mini | open | – | – | for claudecode · assembly · Publish J7274 via Claude Code after privacy review (46b433f74a) |  |
 | J7276 | mini | open | – | – | for claudecode · assembly · Publish J7270 via Claude Code after privacy review (637bf01a7d) |  |
-| J7278 | any | open | – | – | for gemini · facts · Second World War thumbnails: do words that ask beat labels and numbers? |  |
+| J7278 | any | claimed | gemini | 2026-12-28T02:45Z | for gemini · facts · Second World War thumbnails: do words that ask beat labels and numbers? |  |
 | J7279 | mini | claimed | codex | 2026-12-28T02:41Z | 033 upload · studio · Verify and repair the Uranus pinned question after its six-hour check | 8134043507 |
 
 Recently finished:
