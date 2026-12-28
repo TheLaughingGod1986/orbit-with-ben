@@ -470,6 +470,16 @@ Tools:
 
 Set 27 Sep 2026. **Buffer is the only way anything reaches social.** The old Mac LaunchAgents and Chrome posting scripts are in `_archive/00_Brand/Channel-Setup/{Meta,Threads,TikTok,social}/`, and the hosted ops app, whose worker once posted to social, was retired the same day.
 
+**Distribution rules for Orbit and History of Science (Ben, 28 Dec 2026).** These replace anything below that disagrees, and `07_Content-Ops/src/lib/publishing/social-rules.ts` enforces them. Field Order History keeps its own playbook.
+- One post a day at most on each account. Never an extra one to catch up.
+- No film or topic twice on an account within 14 days, and never the same caption opening or the same clip again. A post that breaks this is listed as `held` in the daily check: move its time in `SOCIAL_ONLY.json`.
+- Captions are the hook, the question, the AI-voice line (Facebook) and the hashtags: under 400 characters, fewer than 6 hashtags, no link and no description paragraph.
+- The full film's link is the **first comment**. The check prints it as `firstComment`. Buffer's free plan refuses first comments, so until that changes a person adds it after the post is out.
+- `social.hook` is required, in Ben's first-person, curious voice, using only facts the film's sources support. No promised films or dates.
+- Instagram and Threads go first; Facebook follows two hours later, as the test surface until a Reel passes 250 views again.
+- Judge a Reel by average % viewed, not views.
+- A post already waiting in Buffer from before these rules is taken down and made again by the next check.
+
 **The rule:** every video uploaded and scheduled on YouTube gets a post in Buffer on Instagram, Facebook and Threads, **for exactly the time it goes public on YouTube.** The text is built from the live YouTube record, never retyped:
 
 1. the video's **hook** (a line written for the feed), or its YouTube title when it has none;

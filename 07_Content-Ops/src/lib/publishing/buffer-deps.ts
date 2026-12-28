@@ -136,6 +136,12 @@ export function createMirrorDeps(opts: { channelIds?: ChannelIds; ledgerFile?: s
     networks: profile.networks,
     shortsOnly: profile.shortsOnly,
     mediaPrefix: profile.mediaPrefix,
+    rules: profile.socialRules
+      ? (videoId) => {
+          const row = loadRegistry(files.uploads).videos[videoId];
+          return { film: row?.long, hook: row?.social?.hook };
+        }
+      : undefined,
     foreignMedia: (pathname) => ownedByOtherProfile(pathname, profile),
     refuseChannel: (id) => refuseChannel(profile, id),
     findMedia: (videoId) =>

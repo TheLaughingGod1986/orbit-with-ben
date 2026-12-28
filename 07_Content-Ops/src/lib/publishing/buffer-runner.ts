@@ -13,6 +13,7 @@ import { PostMayBeSentError } from "@/lib/publishing/meta-api";
 import type { BufferStore } from "@/lib/publishing/buffer-store";
 import { isOwnMediaUrl, type HostFile, type StoredMedia } from "@/lib/publishing/media-host";
 import type { MediaHint } from "@/lib/publishing/media-finder";
+import { HELD } from "@/lib/publishing/social-rules";
 import { videoIdFromMediaPath } from "@/lib/publishing/buffer-profile";
 import {
   type Ledger,
@@ -23,6 +24,7 @@ import {
   type Plan,
   type PlanAction,
   type SocialCopy,
+  type SubjectOf,
   type YouTubeVideo,
   clipId,
   MEDIA_MAX_AGE_MS,
@@ -66,6 +68,8 @@ export type MirrorDeps = {
   foreignMedia?: (pathname: string) => boolean;
   /** `meta:<Page id>` when Facebook video posts go through Meta (its AI label) instead of Buffer. */
   facebookReels?: string;
+  /** Set for a channel under the social rules (social-rules.ts): what each ledger video is about. */
+  rules?: SubjectOf;
   /** Why a create to this Buffer channel id is refused (not the profile's org), or null. */
   refuseChannel?: (channelId: unknown) => string | null;
 };
@@ -118,7 +122,7 @@ export type MirrorOutcome = { plan: Plan; results: ActionResult[]; sent: boolean
 const DRY_HOST = "https://dry-run.invalid/social";
 
 export async function executeActions(
-  plan: Pick<Plan, "videoId" | "kind" | "title" | "timing" | "actions" | "clip">,
+  plan: Pick<Plan, "videoId" | "kind" | "title" | "timing" | "actions" | "clip" | "rules">,
   client: BufferClient,
   store: BufferStore,
   refuseChannel?: MirrorDeps["refuseChannel"],
@@ -210,6 +214,7 @@ export async function mirrorVideo(req: MirrorRequest, deps: MirrorDeps): Promise
       channels: deps.networks,
       facebookReels: deps.facebookReels,
       shortsOnly: deps.shortsOnly,
+      rules: deps.rules,
     });
 
   // Plan once with stand-in URLs, so a refused video never gets its files uploaded.
@@ -328,7 +333,9 @@ export type CheckOutcome = {
   checked: number;
   changes: { videoId: string; kind: "short" | "long"; title: string; timing: Plan["timing"]; actions: PlanAction[]; results: ActionResult[] }[];
   /** Scheduled uploads that weren't in Buffer and were mirrored (or, dry, would be) by this run. */
-  autoMirrored: { videoId: string; title: string; source: string; sent: boolean; results: ActionResult[]; warnings: string[] }[];
+  autoMirrored: { videoId: string; title: string; source: string; sent: boolean; results: ActionResult[]; warnings: string[]; firstComment?: string }[];
+  /** Not sent because a social rule held it (a repeat, or a second post that day). Not a fault: move its time. */
+  held: { videoId: string; title: string; publishAt: string | null; reason: string }[];
   /** Scheduled uploads beyond the 7-day window: left for a later daily check (not a fault). */
   deferred: { videoId: string; title: string; publishAt: string | null }[];
   /** Waiting posts whose media no longer loads, taken down to be re-created on the current media host. */
@@ -422,7 +429,7 @@ async function cleanMedia(
 }
 
 /**
- * A post still waiting in Buffer whose media no longer loads (the Vercel Blob store was suspended on 15 Oct and now
+ * A post still waiting in Buffer whose captions predate the social rules, or whose media no longer loads (the Vercel Blob store was suspended on 15 Oct and now
  * answers 403) would fail when Buffer fetches it. Take its posts down, so the scheduled-upload pass below creates them
  * again on the current host. Only when the local file is known, so a post is never removed that can't be re-made.
  */
@@ -432,7 +439,8 @@ async function takeDownBrokenMedia(deps: MirrorDeps, now: Date, send: boolean): 
   for (const [id, entry] of Object.entries(ledger.videos)) {
     if (entry.mode !== "customScheduled" || !entry.dueAt || Date.parse(entry.dueAt) <= now.getTime()) continue;
     for (const url of entryMedia(entry)) {
-      const problem = await deps.checkUrl(url, /\.(mp4|mov)$/i.test(new URL(url).pathname) ? "video" : "image");
+      const stale = deps.rules && !entry.rules && !entry.clip ? "its captions are from before the social rules" : null;
+      const problem = stale ?? (await deps.checkUrl(url, /\.(mp4|mov)$/i.test(new URL(url).pathname) ? "video" : "image"));
       if (!problem) continue;
       const row = { videoId: id, title: entry.title, url, problem };
       // A clip is never re-made by this check, so its posts are never taken down here: a person re-posts it.
@@ -472,7 +480,7 @@ export async function runBufferCheck(deps: MirrorDeps, opts: { dryRun?: boolean 
   for (const id of ids) {
     const entry = ledger.videos[id];
     const video = videos.get(entry.clip?.long ?? id) ?? null;
-    const actions = reconcileEntry(id, entry, video, now);
+    const actions = reconcileEntry(id, entry, video, now, Boolean(deps.rules));
     if (!actions.length) continue;
     const timing: Plan["timing"] =
       !entry.clip && video?.privacyStatus === "private" && video.publishAt
@@ -489,6 +497,7 @@ export async function runBufferCheck(deps: MirrorDeps, opts: { dryRun?: boolean 
   const autoMirrored: CheckOutcome["autoMirrored"] = [];
   const unmirrored: CheckOutcome["unmirrored"] = [];
   const deferred: CheckOutcome["deferred"] = [];
+  const held: CheckOutcome["held"] = [];
   const mirrorFound = async (v: YouTubeVideo, needsRegistry: boolean) => {
     const miss = (reason: string) => unmirrored.push({ videoId: v.id, title: v.title, publishAt: v.publishAt, reason });
     if (v.privacyStatus === "private" && v.publishAt && Date.parse(v.publishAt)-now.getTime() > BUFFER_WINDOW_MS) {
@@ -523,11 +532,15 @@ export async function runBufferCheck(deps: MirrorDeps, opts: { dryRun?: boolean 
         deferred.push({ videoId: v.id, title: v.title, publishAt: v.publishAt });
         return;
       }
+      if (outcome.plan.errors.length && outcome.plan.errors.every((e) => e.startsWith(HELD))) {
+        held.push({ videoId: v.id, title: v.title, publishAt: v.publishAt, reason: outcome.plan.errors.join("; ") });
+        return;
+      }
       if (outcome.plan.errors.length) {
         miss(`${outcome.plan.errors.join("; ")} (from ${hint.source})`);
         return;
       }
-      autoMirrored.push({ videoId: v.id, title: v.title, source: hint.source, sent: outcome.sent, results: outcome.results, warnings: outcome.plan.warnings });
+      autoMirrored.push({ videoId: v.id, title: v.title, source: hint.source, sent: outcome.sent, results: outcome.results, warnings: outcome.plan.warnings, ...(outcome.plan.firstComment ? { firstComment: outcome.plan.firstComment } : {}) });
     } catch (e) {
       miss((e as Error).message);
     }
@@ -552,5 +565,5 @@ export async function runBufferCheck(deps: MirrorDeps, opts: { dryRun?: boolean 
   // A copy that no longer loads can't be deleted through its old host either: just forget it.
   const mediaCleaned = await cleanMedia(ledger, deps, now, send, new Set(rehosted.map((r) => r.url)));
 
-  return { checked: ids.length, changes, autoMirrored, deferred, rehosted, unmirrored, mediaCleaned, sent: send };
+  return { checked: ids.length, changes, autoMirrored, held, deferred, rehosted, unmirrored, mediaCleaned, sent: send };
 }

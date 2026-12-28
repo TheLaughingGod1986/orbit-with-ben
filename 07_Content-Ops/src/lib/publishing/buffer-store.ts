@@ -9,7 +9,7 @@ import { recordPost, setEntryMedia, type BufferChannel, type Ledger, type Plan }
 export interface BufferStore {
   load(): Promise<Ledger>;
   /** postId null removes the channel's entry; `remake` marks it to be sent again by the next check. */
-  record(plan: Pick<Plan, "videoId" | "kind" | "title" | "timing" | "clip">, channel: BufferChannel, postId: string | null, opts?: { remake?: boolean }): Promise<void>;
+  record(plan: Pick<Plan, "videoId" | "kind" | "title" | "timing" | "clip" | "rules">, channel: BufferChannel, postId: string | null, opts?: { remake?: boolean }): Promise<void>;
   /** Remember the Blob copies behind a video; an empty list forgets them. */
   setMedia(videoId: string, urls: string[]): Promise<void>;
 }

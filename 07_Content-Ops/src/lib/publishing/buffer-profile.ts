@@ -48,6 +48,8 @@ export type BufferProfile = {
   clips?: boolean;
   /** Plan only until BUFFER_CHANNELS.json firstClipWatch records Ben's pass of the first clip. */
   firstClipGate?: boolean;
+  /** Under Ben's distribution rules of 28 Dec 2026 (social-rules.ts). */
+  socialRules?: boolean;
   /** Look for uploads in 02_Video-Projects records too (Orbit's own films only). */
   scanProjects: boolean;
 };
@@ -68,6 +70,7 @@ export const PROFILES: Record<ProfileId, BufferProfile> = {
     youtubeChannelId: null,
     socialDir: SOCIAL,
     mediaPrefix: "social/",
+    socialRules: true,
     scanProjects: true,
   },
   hos: {
@@ -83,6 +86,7 @@ export const PROFILES: Record<ProfileId, BufferProfile> = {
     youtubeChannelId: "UCXp7HkBIl1LgaznXuZHJyRg",
     socialDir: `${SOCIAL}/hos`,
     mediaPrefix: "social/hos/",
+    socialRules: true,
     scanProjects: false,
   },
   ww2: {
