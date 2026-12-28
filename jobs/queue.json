@@ -296578,9 +296578,14 @@
           "at": "2026-12-28T05:46Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J7271 follow-up for v04b per Chief 04:44Z note"
+        },
+        {
+          "at": "2026-12-28T05:49Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Frames 0-183 directly inspected at 1080p, 360px phone, 720p phone copy, and 4fps video + 12s audio: full mandatory NOIRLab credit sits bottom-left y=1041..1063 clear of captions and star (343px clearance), upper-left labels clear of halo (156px clearance), subjectSeen=0.0s, subjectNamed=0.0s on screen / 6.5s spoken. Full NAS/UAT SHA-256 and 15,808-frame framemd5 parity running."
         }
       ],
-      "remaining_action": "Verifying v04b sound, frame hashes from 184 onward, and checking frames 0-183",
+      "remaining_action": "Finishing independent SHA-256, audio packet, and 15,808-frame decoded framemd5 parity checks on v04b",
       "due": "2027-01-01T20:00:00Z",
       "kind": "qa",
       "plain": "Checks the new opening of \"Betelgeuse Supernova: How Long Does It Have Left?\" before Ben sees it",
@@ -296600,9 +296605,9 @@
       ],
       "for": "gemini",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-28T05:46Z",
+        "at": "2026-12-28T05:49Z",
         "by": "gemini",
         "plan": [
           "Verify v04b hashes & sound",
@@ -296610,7 +296615,7 @@
           "Update film_scores.json",
           "Set Ben awaits & report"
         ],
-        "note": "Claimed J7271 follow-up for v04b per Chief 04:44Z note"
+        "note": "Frames 0-183 directly inspected at 1080p, 360px phone, 720p phone copy, and 4fps video + 12s audio: full mandatory NOIRL"
       }
     },
     {
