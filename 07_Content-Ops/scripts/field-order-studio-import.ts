@@ -11,7 +11,8 @@ export const studioSchema=z.object({
   channelId:z.string().regex(/^UC[\w-]{22}$/),readAt:z.iso.datetime(),eligibleWatchHours:count.optional(),eligibleWatchHoursReadAt:z.iso.datetime().optional(),missing:missing.optional(),whenViewersTimezone:z.string().min(1).max(80).optional(),
   channelTotals:z.object({subscribers:count.nullable(),watchHours:count.nullable()}).strict().optional(),channelTotalsReadAt:z.iso.datetime().optional(),
   // Each public film's own watch hours, so a report can show the gain between two reads (Ben, 28 Dec 2026).
-  filmTotals:z.record(z.string().regex(/^[\w-]{11}$/),z.object({watchHours:count.nullable(),views:count.nullable()}).strict()).optional(),
+  // `through`: the last day the figure covers, when Studio's table stops short of the read (Lifetime runs about two days late).
+  filmTotals:z.record(z.string().regex(/^[\w-]{11}$/),z.object({watchHours:count.nullable(),views:count.nullable(),through:date.optional()}).strict()).optional(),
   whenViewers:z.array(z.object({day:z.number().int().min(0).max(6),hour:z.number().int().min(0).max(23),viewers:count}).strict()).optional(),
   videos:z.record(z.string().regex(/^[\w-]{11}$/),z.object({
     chapters:z.array(count).optional(),
@@ -24,7 +25,7 @@ export const studioSchema=z.object({
     }).strict()).optional()
   }).strict())
 }).strict().refine(v=>!v.whenViewers || !!v.whenViewersTimezone, 'Viewer activity needs its displayed timezone');
-type FilmTotals=Record<string,{watchHours:number|null;views:number|null}>;
+type FilmTotals=Record<string,{watchHours:number|null;views:number|null;through?:string}>;
 export type FilmHours={channelId:string;reads:{readAt:string;films:FilmTotals}[]};
 /** Every read is kept, oldest first (the last 120): scripts/daily_growth.py takes one from the next to show hours gained. */
 export function addFilmRead(old:FilmHours|null, channelId:string, readAt:string, films:FilmTotals):FilmHours {

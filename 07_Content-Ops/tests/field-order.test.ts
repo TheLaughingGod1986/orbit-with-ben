@@ -88,6 +88,8 @@ describe('Studio import contract',()=>{
   const s=(filmTotals:unknown)=>studioSchema.safeParse({channelId:id,readAt:'2026-12-28T06:50:00Z',videos:{},filmTotals}).success;
   expect(s({abcdefghijk:{watchHours:24.4,views:552}})).toBe(true);
   expect(s({abcdefghijk:{watchHours:null,views:null}})).toBe(true);
+  expect(s({abcdefghijk:{watchHours:90,views:484,through:'2026-12-26'}})).toBe(true);
+  expect(s({abcdefghijk:{watchHours:90,views:484,through:'Saturday'}})).toBe(false);
   expect(s({abcdefghijk:{watchHours:-1,views:1}})).toBe(false);
   expect(s({abcdefghijk:{watchHours:1,views:1,email:'x'}})).toBe(false);
   const one=addFilmRead(null,id,'2026-12-28T06:50:00Z',{abcdefghijk:{watchHours:24.4,views:552}});

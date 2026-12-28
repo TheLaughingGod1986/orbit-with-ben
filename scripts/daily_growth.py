@@ -6,7 +6,8 @@
   python3 scripts/daily_growth.py --channel <slug> --live      # right now, film by film, with watch hours beside the views
       [--studio <video id>=<hours>]                            # a newer watch-hour figure read in Studio for one film
 
-`--live` also shows the hours each film gained between its two newest readings: YouTube's own, or the daily Studio read.
+`--live` also shows the hours each film gained, to the minute where both readings are exact: today's in the evening,
+yesterday's in the morning, from the Studio readings, or else YouTube's own newest day.
 
 Views and subscribers come from the public counts in the 06:40 daily snapshots. Watch hours come from YouTube
 Analytics (`channel_daily.json`), which runs about two days late. A figure that has not arrived says "not in yet",
@@ -171,8 +172,17 @@ def readings(folder: pathlib.Path, snaps: dict) -> list[dict]:
     except (OSError, ValueError, KeyError):
         reads = []
     for r in reads:
-        out[r["readAt"]] = studio_reading(dt.datetime.fromisoformat(r["readAt"].replace("Z", "+00:00")),
-                                          {i: v["watchHours"] for i, v in r["films"].items() if isinstance(v.get("watchHours"), (int, float))})
+        # A figure from a table that stops short of the read counts from the end of the day it covers, not from the read.
+        ends: dict[str | None, dict[str, float]] = {}
+        for i, v in r["films"].items():
+            if isinstance(v.get("watchHours"), (int, float)):
+                ends.setdefault(v.get("through"), {})[i] = v["watchHours"]
+        for end, films in ends.items():
+            day = dt.date.fromisoformat(end) if end else None
+            at = (dt.datetime.combine(day + dt.timedelta(days=1), dt.time(8), dt.timezone.utc) if day
+                  else dt.datetime.fromisoformat(r["readAt"].replace("Z", "+00:00")))
+            got = studio_reading(at, films)
+            out[r["readAt"] + (end or "")] = {**got, "label": f"the end of {day:%a} {day.day} {day:%b}"} if day else got
     return sorted(out.values(), key=lambda r: r["at"])
 
 
@@ -180,18 +190,33 @@ def studio_reading(at: dt.datetime, films: dict[str, float]) -> dict:
     return {"at": at, "label": f"{at:%a} {at.day} {at:%b, %H:%M} UTC", "studio": True, "films": films}
 
 
+def _rounded(hours: float) -> bool:
+    """Studio's screens show one decimal. The figure behind them, and YouTube's own minutes, are finer."""
+    return abs(hours * 10 - round(hours * 10)) < 1e-6
+
+
 def hours_gained(reads: list[dict]) -> dict[str, dict]:
-    """Per film: its newest hours, the hours in the reading about a day before, and the two dates. Hours are never
-    guessed from views: tried on 28 Dec 2026, a day's guess was out by two to six times, either way."""
+    """Per film: its newest hours, and the gain since the first reading of an earlier morning or day, at least six hours
+    before, so a check in the evening shows today and a check in the morning shows yesterday. Studio and YouTube's daily
+    figures count the same film slightly differently (Higgins Boat, 26 Dec 2026: 65.0 and 64.2 hours), so a gain never
+    sets one against the other. Hours are never guessed from views: tried on 28 Dec 2026, a day's guess was out by two
+    to six times, either way."""
     out = {}
     for film in {i for r in reads for i in r["films"]}:
         mine = [r for r in reads if film in r["films"]]
-        new = mine[-1]
-        before = [r for r in mine if new["at"] - r["at"] >= dt.timedelta(hours=20)]
-        same = [r for r in before if r["studio"] == new["studio"]]
-        old = (same or before or [None])[-1]
-        out[film] = {"hours": new["films"][film], "gained": new["films"][film] - (old["films"][film] if old else 0),
-                     "since": old["label"] if old else "launch", "to": new["label"], "studio": new["studio"]}
+        newest = mine[-1]
+        old = new = None
+        for studio in (newest["studio"], not newest["studio"]):
+            same = [r for r in mine if r["studio"] == studio]
+            firsts = {r["at"].date(): r for r in reversed(same)}
+            before = [r for d, r in sorted(firsts.items()) if same and same[-1]["at"] - r["at"] >= dt.timedelta(hours=6)]
+            if before:
+                old, new = before[-1], same[-1]
+                break
+        a, b = (old["films"][film] if old else 0, (new or newest)["films"][film])
+        out[film] = {"hours": newest["films"][film], "gained": b - a, "since": old["label"] if old else "launch",
+                     "to": (new or newest)["label"], "studio": newest["studio"],
+                     "exact": not (new or newest)["studio"] or not (_rounded(b) or (old and _rounded(a)))}
     return out
 
 
@@ -206,8 +231,11 @@ def _span(since: str, to: str) -> str:
         return f"{since} to {to}"
 
 
-def _hours(n: float) -> str:
-    return "0" if abs(n) < 0.05 else f"{n:+.1f}"
+def _hours(n: float, exact: bool = False, watched: bool = False) -> str:
+    """Two decimals when both readings are exact; one when Studio only gave a rounded figure, where a small gain hides."""
+    if exact:
+        return "0" if abs(n) < 0.005 else f"{n:+.2f}"
+    return ("under 0.1" if watched else "0") if abs(n) < 0.05 else f"{n:+.1f}"
 
 
 def live(name: str, snaps: dict, now: dict[str, dict], board: dict, reads: list[dict] | None = None) -> str:
@@ -229,18 +257,19 @@ def live(name: str, snaps: dict, now: dict[str, dict], board: dict, reads: list[
         rows.append({"gained": views - old.get(i, 0), "views": views, "title": f["title"], "time": timed.get(i)})
     rows.sort(key=lambda r: (-r["gained"], -r["views"]))
     known = [r["time"] for r in rows if r["time"]]
+    spans = [(r["since"], r["to"]) for r in known]
+    whole = f" ({_hours(sum(t['gained'] for t in known), all(t['exact'] for t in known))})" if len(set(spans)) == 1 else ""
     lines = [f"{name}, live now", "",
              f"Views: {sum(r['views'] for r in rows):,} ({_signed(sum(r['gained'] for r in rows))} since the count of {max(snaps)} at 06:40 UTC).",
-             f"Watch hours: {sum(t['hours'] for t in known):.1f} ({_hours(sum(t['gained'] for t in known))}).", "",
+             f"Watch hours: {sum(t['hours'] for t in known):.1f}{whole}.", "",
              ""]
     # Views and hours never cover the same stretch, so the heading names the hours' own. Films read over another stretch are starred.
-    spans = [(r["since"], r["to"]) for r in known]
     usual = max(spans, key=spans.count) if spans else None
     others = {k: "*" * n for n, k in enumerate(dict.fromkeys(s for s in spans if s != usual), 1)}
     lines[-1:] = [f"| Film | Views | Views gained | Watch hours | Hours gained{', ' + _span(*usual) if usual else ''} |", "|---|---|---|---|---|"]
     for r in rows:
         t = r["time"]
-        shown = (f"{t['hours']:.1f}", _hours(t["gained"]) + others.get((t["since"], t["to"]), "")) if t else (WAIT, WAIT)
+        shown = (f"{t['hours']:.1f}", _hours(t["gained"], t["exact"], r["gained"] > 0) + others.get((t["since"], t["to"]), "")) if t else (WAIT, WAIT)
         lines.append(f"| {_short(r['title'])} | {r['views']:,} | {_signed(r['gained'])} | {shown[0]} | {shown[1]} |")
     lines += [""] * bool(others) + [f"{star} {_span(*k)}." for k, star in others.items()]
     own = board.get("qualifying") or {}

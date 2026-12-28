@@ -76,11 +76,11 @@ class DailyGrowthTest(unittest.TestCase):
         reads = dg.readings(pathlib.Path("/nowhere"), snaps)
         text = dg.live("X", snaps, now, board, reads)
         self.assertIn("Views: 190 (+75 since the count of 2026-12-27 at 06:40 UTC).", text)
-        self.assertIn("Watch hours: 15.5 (+4.9).", text)
+        self.assertIn("Watch hours: 15.5 (+4.90).", text)
         self.assertIn("| Hours gained, Fri 25 Dec |", text)               # the hours name their own day, never the views' one
         self.assertIn("| Film new | 50 | +45 | not in yet | not in yet |", text)   # too new for YouTube's hours, never 0
-        self.assertIn("| Film a | 130 | +30 | 15.0 | +5.0 |", text)
-        self.assertIn("| Film b | 10 | 0 | 0.5 | -0.1 |", text)           # a lagging feed takes no views away; a correction shows
+        self.assertIn("| Film a | 130 | +30 | 15.0 | +5.00 |", text)
+        self.assertIn("| Film b | 10 | 0 | 0.5 | -0.10 |", text)           # a lagging feed takes no views away; a correction shows
         self.assertIn("goal: 81 of 3,000, read Fri 25 Dec.", text)
         at = dg.dt.datetime(2026, 12, 27, 19, 5, tzinfo=dg.dt.timezone.utc)
         text = dg.live("X", snaps, now, {}, reads + [dg.studio_reading(at, {"new": 4.0})])
@@ -98,6 +98,35 @@ class DailyGrowthTest(unittest.TestCase):
         self.assertEqual(got["a"]["gained"], 3)        # against the read a day before, not the one two hours before
         self.assertEqual((got["a"]["since"], got["a"]["to"]), ("Mon 28 Dec, 06:50 UTC", "Tue 29 Dec, 09:00 UTC"))
         self.assertEqual(got["b"]["hours"], 0.5)       # hidden in Studio: YouTube's own figure stands
+
+    def test_a_gain_compares_like_with_like_and_shows_small_ones(self):
+        """Ben, 28 Dec 2026: "can we show the increase in watch hours too? For example, plus 0.02 hours"."""
+        api = {"2026-12-27": self.hours("2026-12-25", a=5400, h=3785), "2026-12-28": self.hours("2026-12-26", a=5401, h=3853)}
+        with tempfile.TemporaryDirectory() as d:
+            def got(*reads):
+                (pathlib.Path(d) / "film_hours.json").write_text(json.dumps({"channelId": "UC", "reads": [
+                    {"readAt": at, "films": films} for at, films in reads]}))
+                return dg.hours_gained(dg.readings(pathlib.Path(d), api))
+            table = ("2026-12-28T07:03:55Z", {"a": {"watchHours": 90, "views": 1, "through": "2026-12-26"},
+                                              "h": {"watchHours": 65, "views": 1, "through": "2026-12-26"}})
+            one = got(table)
+            self.assertEqual(one["h"]["hours"], 65)                       # Studio's own figure is shown ...
+            self.assertAlmostEqual(one["h"]["gained"], 68 / 60)           # ... but never set against YouTube's 64.2
+            self.assertEqual(dg._hours(one["a"]["gained"], one["a"]["exact"]), "+0.02")
+            two = got(table, ("2026-12-28T17:25:00Z", {"a": {"watchHours": 90.8771, "views": 1}}))
+            self.assertEqual((two["a"]["since"], two["a"]["to"]), ("the end of Sat 26 Dec", "Mon 28 Dec, 17:25 UTC"))
+            self.assertEqual(dg._hours(two["a"]["gained"], two["a"]["exact"]), "+0.9")     # one side was rounded
+            exact = got(("2026-12-28T06:50:00Z", {"a": {"watchHours": 90.8571, "views": 1}}),
+                        ("2026-12-28T20:00:00Z", {"a": {"watchHours": 90.8771, "views": 1}}))
+            self.assertEqual(dg._hours(exact["a"]["gained"], exact["a"]["exact"]), "+0.02")   # today, seen the same evening
+        self.assertEqual((dg._hours(0.01, False, True), dg._hours(0, False), dg._hours(0.001, True)), ("under 0.1", "0", "0"))
+
+    def test_the_total_gain_shows_only_when_every_film_covers_the_same_time(self):
+        at = lambda h: dg.dt.datetime(2026, 12, 28, h, tzinfo=dg.dt.timezone.utc)  # noqa: E731
+        day = [dg.studio_reading(at(6), {"a": 1.01, "b": 2.01}), dg.studio_reading(at(20), {"a": 1.51, "b": 2.03})]
+        self.assertIn("Watch hours: 3.5 (+0.52).", dg.live("X", {"2026-12-28": snap(a=1, b=1)}, {}, {}, day))
+        mixed = [dg.studio_reading(at(6), {"a": 1.01}), dg.studio_reading(at(20), {"a": 1.51, "b": 2.03})]
+        self.assertIn("Watch hours: 3.5.", dg.live("X", {"2026-12-28": snap(a=1, b=1)}, {}, {}, mixed))
 
     def test_a_year_end_day_is_still_one_day(self):
         self.assertEqual(dg._span("Thu 31 Dec", "Fri 1 Jan"), "Fri 1 Jan")
