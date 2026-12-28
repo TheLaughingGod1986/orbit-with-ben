@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-26",
+ "updatedAt": "2026-12-28",
  "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
  "rules": {
   "searchPass": 10000,
@@ -3047,13 +3047,44 @@
      "b-17 ball turret"
     ],
     "pattern": "ball turret|\\bb[- ]?17(?![0-9])|flying fortress",
-    "exclude": [],
+    "exclude": [
+     "1zbYOih1YXg",
+     "Rxd1Sm5-kPA"
+    ],
     "gapPhrase": "ball turret",
     "draftedBy": "gemini",
     "draftedAt": "2026-12-24",
     "reviewedBy": "codex",
     "reviewedAt": "2026-12-28"
-   }
+   },
+   "apiGap": {
+    "phrase": "ball turret",
+    "weak": 5,
+    "at": "2026-12-28",
+    "basis": "YouTube Data API relevance top 10 (topic_wave.py): 2:small, 3:old/small, 5:old/small, 8:old/small, 9:small."
+   },
+   "strikeOuts": [
+    {
+     "id": "1zbYOih1YXg",
+     "title": "Build and Hide to Survive Seeker Ball Turret Tutorial (Roblox B.A.H.T.S)",
+     "channel": "H0lyx_ToXiN",
+     "subs": 1510,
+     "evidence": "jobs/reviews/J6749/close_2026-12-28/WW2-028-final.json",
+     "sha256": "2495ff0fcb4e79070586aac00a267fd7f438aa3b93236107c4ced3d67c7813be",
+     "pattern": "ball turret|\\bb[- ]?17(?![0-9])|flying fortress",
+     "readAt": "2026-12-28"
+    },
+    {
+     "id": "Rxd1Sm5-kPA",
+     "title": "[STOCK] SUPER BOMBER in War Thunder 💥💥💥 2x23mm BALL TURRET 😱😱😱 One HUGE 3000KG BOMB 💣💣💣",
+     "channel": "Steel Guru",
+     "subs": 346000,
+     "evidence": "jobs/reviews/J6749/close_2026-12-28/WW2-028-final.json",
+     "sha256": "2495ff0fcb4e79070586aac00a267fd7f438aa3b93236107c4ced3d67c7813be",
+     "pattern": "ball turret|\\bb[- ]?17(?![0-9])|flying fortress",
+     "readAt": "2026-12-28"
+    }
+   ]
   },
   {
    "id": "WW2:029",
