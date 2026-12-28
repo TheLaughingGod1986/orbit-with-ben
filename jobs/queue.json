@@ -1,5 +1,5 @@
 {
-  "next_id": 7302,
+  "next_id": 7303,
   "jobs": [
     {
       "id": "J0886",
@@ -299321,6 +299321,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7302",
+      "title": "Repair captured Zero research configuration for J6749",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Chief decision from J7301 (Codex, 28 December 2026): PR #2372 is accepted as bounded evidence only and merged at 0ec9cd384a5ef040951ee78506e05d821cd5e47a. J6749 remains held, not complete.\n\nRepair WW2:026 configuration offline, following the limited WW2:028 repair in J7300. Inspect the row history and retained 22/23 December evidence. Preserve the row phrase akutan zero. Set topicResearch.phrases to [akutan zero, japanese zero] and gapPhrase to akutan zero; update only the review attribution/date alongside those fields after checking the current pattern matches both phrases. Preserve the reviewed title pattern, exclusions, all other rows, operational scores, and historical evidence. If any other change is needed, propose it explicitly rather than silently broadening this scope.\n\nRun validate_config/check_reviewed and the topic-wave offline suite. Demonstrate that old japanese-zero evidence cannot be bound as coverage of the new akutan-zero phrase or its relevance gap. List what each retained read actually searched and which components can be reused without inventing coverage. No API calls, quota, operational score writes, media generation or live actions. Open a small PR, then hand its exact head to the elected Chief for reviewed merge; this job is not complete until that merge is verified.\n\nAfter that decision the Chief may release J6749 for bounded closure under its existing 28 December scope. Its research allowance is 1500 units TOTAL today, with 909 already used by this task (at most 591 remain, subject to the shared live quota). Never reset the allowance per run. No full repeated reads. WW2:028 wave and rivals remain incomplete and already contain a 100k+ rival; no green lane or complete wave claim. Its apiGap is advisory only. Preserve the 28 December 23:59Z stop; after that, new API work needs fresh Chief scope. If nothing further fits, close the bounded research with limitations recorded rather than buying or endlessly retrying coverage.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-28T10:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T10:23Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct the Zero search settings, test evidence identity and submit the small change for reviewed merge",
+      "due": "2026-12-28T12:00:00Z",
+      "kind": "review",
+      "plain": "Corrects the captured Zero search settings so saved research is used honestly"
     }
   ],
   "focus": [
