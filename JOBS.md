@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7271 | mini | open (after J7270) | – | – | 029 edit · for gemini · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 | J7285 | mini | claimed | gemini | 2026-12-28T06:15Z | 013 upload · studio · WW2 013 rubber tanks v05: upload as a new Private video and swap the 29 December slot |  |
-| J7286 | mini | claimed | macbook-2 | 2026-12-28T07:17Z | 011 picture · for claudecode · assembly · HOS 011: Move six labels and resolve smoke-free opening source | J5669 |
+| J7286 | mini | blocked | macbook-2 | – | 011 picture · for claudecode · assembly · HOS 011: Move six labels and resolve smoke-free opening source | J5669 |
 
 Recently finished:
 
