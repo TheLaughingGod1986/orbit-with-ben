@@ -297585,9 +297585,14 @@
           "at": "2026-12-28T05:08Z",
           "by": "gemini",
           "what": "step 5 of 6 done: Schedule swap verified 05:08:22Z: SgOLz79Yc6E Private publishAt 2026-12-29T17:00:00Z; gRPEyD3GFkg Private with publishAt removed (null). Channel-wide check confirms only SgOLz79Yc6E scheduled for 29 Dec 17:00Z."
+        },
+        {
+          "at": "2026-12-28T05:13Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Commit WW2 PR (UPLOADS.json, status.json, manifest, result, readback), post studio thread record, and finish J7285",
+      "remaining_action": "Verify v05 master/thumb hashes, check for existing v05 uploads, and read live gRPEyD3GFkg via API and Studio 9222",
       "due": "2026-12-28T18:00:00Z",
       "kind": "studio",
       "plain": "Puts the new version of The Rubber Tanks Built to Fool Germany on YouTube, private, ready for Tuesday 5 pm",
@@ -297607,19 +297612,18 @@
         "okRef": "studio thread, [Ben] OK WW2 013 v05, 28 Dec 01:13Z"
       },
       "progress": {
-        "step": 5,
+        "step": 0,
         "of": 6,
-        "at": "2026-12-28T05:08Z",
+        "at": "2026-12-28T05:13Z",
         "by": "gemini",
         "plan": [
-          "Check master & live v04",
-          "Build v05 manifest & dry run",
-          "Upload v05 Private",
-          "Finish Studio settings",
-          "Swap 29 Dec 17:00Z slot",
-          "Commit WW2 PR & report"
-        ],
-        "note": "Schedule swap verified 05:08:22Z: SgOLz79Yc6E Private publishAt 2026-12-29T17:00:00Z; gRPEyD3GFkg Private with publishAt"
+          "Verify files and read live v04",
+          "Build PACKAGE_MANIFEST_v05.json",
+          "Dry-run and upload v05 Private",
+          "Finish v05 Studio details",
+          "Swap 29 Dec 17:00Z schedule",
+          "Commit WW2 PR and post thread"
+        ]
       },
       "taskKeys": [
         "WW2:013"
