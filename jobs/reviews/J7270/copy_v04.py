@@ -8,7 +8,7 @@ from pathlib import Path
 BUILD=Path('/Volumes/MiniWork/scratch/J7270-build-graded')
 PACK=Path(__file__).resolve().parent
 NAS=Path('/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/09_Final-Export/J7270_v04')
-UAT=Path('/Users/benjaminoats/Library/Mobile Documents/com~apple~CloudDocs/OWB UAT')
+UAT=Path.home()/('Library/Mobile Documents/com~apple~CloudDocs/OWB UAT')
 
 def sha(path):
     h=hashlib.sha256()
@@ -19,7 +19,7 @@ def sha(path):
 def main():
     deadline=time.monotonic()+300
     for job in ['J7270-verify','J7270-phone']:
-        done=Path('/Users/benjaminoats/_desk/logs')/(job+'.done')
+        done=Path.home()/('_desk/logs')/(job+'.done')
         while not done.exists():
             assert time.monotonic()<deadline, 'Verification still running; read logs before resuming'
             time.sleep(5)

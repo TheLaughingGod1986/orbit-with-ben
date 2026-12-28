@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 PACK = Path(__file__).resolve().parent
 BUILD = Path('/Volumes/MiniWork/scratch/J7270-build-graded')
-DONE = Path('/Users/benjaminoats/_desk/logs/J7270-graded-render.done')
+DONE = Path.home()/('_desk/logs/J7270-graded-render.done')
 
 def main():
     deadline = time.monotonic()+900
