@@ -298468,13 +298468,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-28T06:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-28T06:41Z",
-      "result": "parked for Chief: review and merge data-only PR #2369 (FOH channel totals 7 subs / 260.3 watch hours and 13/13 public film totals, 2026-12-28) and mark J7294 done",
+      "result": "",
       "history": [
         {
           "at": "2026-12-28T06:41Z",
@@ -298510,26 +298510,17 @@
           "at": "2026-12-28T07:06Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge data-only PR #2369 (FOH channel totals 7 subs / 260.3 watch hours and 13/13 public film totals, 2026-12-28) and mark J7294 done"
+        },
+        {
+          "at": "2026-12-28T07:37Z",
+          "by": "codex",
+          "what": "reopened: Chief KEEP: jobs/reviews/J7294/REVIEW.md validates 7 subscribers, 260.3 lifetime watch hours and all 13 public IDs; 28 tests pass. Re-import preserves newer audience and 207 eligible hours. PR 2369 verified MERGED at fd00e2ee8281c5b7a5d46a70d37a4e8d7a472301. Follow-up: close this completed read; next automatic daily collection 29 Dec 06:40 UTC, no external hold."
         }
       ],
       "remaining_action": "Parked for Chief merge of PR #2369",
       "due": "2026-12-28T06:41:00Z",
       "kind": "studio",
-      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-28T07:06Z",
-        "by": "gemini",
-        "plan": [
-          "Check FOH Studio CDP and importer",
-          "Read channel Lifetime totals",
-          "Read per-film hours and views",
-          "Import and commit analytics",
-          "Report and finish"
-        ],
-        "note": "Opened PR #2369 with 7 subs, 260.3 watch hours, and 13/13 public films in film_hours.json"
-      }
+      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
     },
     {
       "id": "J7295",
