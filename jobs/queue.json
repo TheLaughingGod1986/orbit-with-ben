@@ -299624,9 +299624,14 @@
           "at": "2026-12-28T12:23Z",
           "by": "codex",
           "what": "step 0 of 3 done: Resuming checkpoint 1699a687; input tools inspected, no audio or motion claims."
+        },
+        {
+          "at": "2026-12-28T12:24Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Both exact source JPGs verified against ledger hashes. T063 and T064 still have no recorded leader. Disk offload already running; no duplicate started."
         }
       ],
-      "remaining_action": "Verify the original thumbnails and make question variants",
+      "remaining_action": "Build the question variants and check them at phone size",
       "due": "2027-01-05T12:00:00Z",
       "kind": "thumb",
       "plain": "Makes two new thumbnails that ask the same question as the film title, for the Mosquito and Higgins Boat films",
@@ -299635,16 +299640,16 @@
         "WW2:015"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-28T12:23Z",
+        "at": "2026-12-28T12:24Z",
         "by": "codex",
         "plan": [
           "Verify source images and narration",
           "Build question thumbnails",
           "Independent review and pull request"
         ],
-        "note": "Resuming checkpoint 1699a687; input tools inspected, no audio or motion claims."
+        "note": "Both exact source JPGs verified against ledger hashes. T063 and T064 still have no recorded leader. Disk offload already"
       }
     }
   ],
