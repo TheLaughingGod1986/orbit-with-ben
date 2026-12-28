@@ -296442,9 +296442,14 @@
           "at": "2026-12-28T00:41Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T00:41Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Reload the Uranus comments, reconcile conflicting pin evidence, and verify the existing question is pinned",
+      "remaining_action": "Check the Uranus question in Studio and repair its pin if needed",
       "due": "2026-12-28T02:07:00Z",
       "kind": "studio",
       "plain": "Check and pin the existing question under the Uranus film",
@@ -296453,9 +296458,15 @@
         "of": 3,
         "at": "2026-12-28T00:41Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify current comment",
+          "Repair and reload proof",
+          "Reconcile records and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
