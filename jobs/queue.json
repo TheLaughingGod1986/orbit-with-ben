@@ -291568,9 +291568,14 @@
           "at": "2026-12-28T18:33Z",
           "by": "codex",
           "what": "step 2 of 4 done: Preserved dated script/plist backups and SHA256 sidecars; installed exact merged hash e28a13a09296b6596edcea06e5b6088947f2f9adafdae390b7c6e5c52a796f30. Same 03:30/15:30 schedule; added --move; service idle."
+        },
+        {
+          "at": "2026-12-28T18:36Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Dry run exit 0: 2075 kept, 3 done-job candidates independently traversed; no masters or live-job references. Receipt committed locally at 09cf51cb7a; direct publication rejected by auto-review, Claude Code publication required. First scheduled run is 29 Dec 03:30 UTC."
         }
       ],
-      "remaining_action": "Inspect the installed archiver dry run and record the scheduled verification",
+      "remaining_action": "Check the first scheduled run and publish the installation receipt through Claude Code",
       "due": "2026-12-29T18:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -291584,9 +291589,9 @@
       },
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-28T18:33Z",
+        "at": "2026-12-28T18:36Z",
         "by": "codex",
         "plan": [
           "Verify merged tests",
@@ -291594,7 +291599,7 @@
           "Install and inspect dry run",
           "Check first scheduled run"
         ],
-        "note": "Preserved dated script/plist backups and SHA256 sidecars; installed exact merged hash e28a13a09296b6596edcea06e5b6088947"
+        "note": "Dry run exit 0: 2075 kept, 3 done-job candidates independently traversed; no masters or live-job references. Receipt com"
       }
     },
     {
