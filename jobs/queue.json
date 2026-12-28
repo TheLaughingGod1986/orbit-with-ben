@@ -300012,9 +300012,14 @@
           "at": "2026-12-28T15:26Z",
           "by": "gemini",
           "what": "step 5 of 6 done: Step 5 done: swapped 2027-01-05T17:00:00Z slot atomically -> B_5aWvJpdrQ Private+scheduled (15:25:30Z) and yWXi2WMHj-U Private+publishAt null (15:25:34Z); verified via Data API (20 uploads, only B_5aWvJpdrQ on 5 Jan) and Studio 9222 hard reload of both videos"
+        },
+        {
+          "at": "2026-12-28T15:27Z",
+          "by": "gemini",
+          "what": "step 6 of 6 done: Step 6 done: opened ww2 PR #720 (e548d64b) with UPLOADS.json, status.json, PACKAGE_MANIFEST_v03b.json, upload result, and readback; posted both YouTube state changes (B_5aWvJpdrQ and yWXi2WMHj-U) on studio thread"
         }
       ],
-      "remaining_action": "Commit records, open ww2 PR, post state changes on studio thread, and close job",
+      "remaining_action": "Completed all steps; closing J7308",
       "due": "2026-12-30T14:00:00Z",
       "kind": "studio",
       "plain": "Puts the approved new version of The Battleship Built to Win a Gun Battle on YouTube, private, ready for 5 January",
@@ -300033,9 +300038,9 @@
         "okRef": "board check, 28 Dec 12:06Z"
       },
       "progress": {
-        "step": 5,
+        "step": 6,
         "of": 6,
-        "at": "2026-12-28T15:26Z",
+        "at": "2026-12-28T15:27Z",
         "by": "gemini",
         "plan": [
           "Check channel and reload yWXi2WMHj-U",
@@ -300045,7 +300050,7 @@
           "Atomically swap 5 Jan schedule",
           "Open ww2 PR and post thread"
         ],
-        "note": "Step 5 done: swapped 2027-01-05T17:00:00Z slot atomically -> B_5aWvJpdrQ Private+scheduled (15:25:30Z) and yWXi2WMHj-U P"
+        "note": "Step 6 done: opened ww2 PR #720 (e548d64b) with UPLOADS.json, status.json, PACKAGE_MANIFEST_v03b.json, upload result, an"
       },
       "taskKeys": [
         "WW2:022"
