@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 | J7296 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7308 | mini | open | – | – | 022 upload · studio · WW2 022 Yamato v03b: upload as a new Private video and swap the 5 January slot |  |
+| J7308 | mini | claimed | gemini | 2026-12-28T16:44Z | 022 upload · studio · WW2 022 Yamato v03b: upload as a new Private video and swap the 5 January slot |  |
 | J7309 | mini | open | – | – | 028 upload · studio · WW2 028 ball turret v03: upload as a new Private video and swap the 9 January slot |  |
 | J7310 | mini | open | – | – | 029 upload · studio · OWB 029 Betelgeuse v04b: upload as a new Private video and swap the 6 January slot |  |
 

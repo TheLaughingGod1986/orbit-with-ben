@@ -299918,10 +299918,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 90,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-28T15:14Z",
+      "eta": "2026-12-28T16:44Z",
       "created_by": "claude",
       "created_at": "2026-12-28T15:13Z",
       "result": "",
@@ -299935,6 +299935,11 @@
           "at": "2026-12-28T15:13Z",
           "by": "claude",
           "what": "approved by Ben: Only the opening pictures changed (0:00-0:10 and 0:20-0:29); the sound and the rest of the film are identical. Watch the first half minute v03b (asked in J7267)"
+        },
+        {
+          "at": "2026-12-28T15:14Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Upload the approved version, finish it in Studio, then move the release time to it",
@@ -299954,6 +299959,14 @@
         "job": "J7267",
         "okAt": "2026-12-28T12:06Z",
         "okRef": "board check, 28 Dec 12:06Z"
+      },
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-28T15:14Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
       }
     },
     {
