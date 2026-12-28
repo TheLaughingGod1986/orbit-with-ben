@@ -1,0 +1,11 @@
+# J7321 implementation checkpoint — not ready for installation
+
+Codex covering, 28 December 2026. This is implementation evidence, not a live-reading PASS.
+
+The registry-driven reader uses the configured Studio port and its shared studio-<port>.lock. It reuses the existing Studio tab, checks the signed-in channel before navigation and after each film, opens Analytics Since published only, captures exact response totals in memory and writes only the film-hours schema. Missing figures stay null. Each timestamp is retained even when values are unchanged, up to 400 reads. The optional publisher uses a clean detached origin/main worktree, stages only film_hours.json and retries concurrent remote advances at most three times. Raw responses, headers and account information are never stored.
+
+Nine unittest checks pass: exact milliseconds, missing/zero distinction, rounded-text rejection, wrong identity, held lock, unchanged values, retention/order, totals versus chart rows and output scope. The fixture is a representative cleaned key-card payload using the existing Studio response shape; it has not yet been validated against a successful live collection by this new reader. The LaunchAgent parses and carries the seven requested calendar times. It has NOT been installed.
+
+Live preflight: configured FOH port 9224 returned HOS's registered channel identity. A full collector attempt subsequently encountered an execution-context navigation, now handled as a quiet safe skip; the repeated attempt skipped with exit 0. No first reading was written. No sign-in, account switch, setting save, video playback or YouTube mutation was performed. The 17:25 baseline comparison is therefore still outstanding. LIVE_REPORT.md is the existing daily_growth report, not a fresh film-hours collection.
+
+Next: resolve the configured browser/channel mapping without switching accounts; validate one real Since published collection and its exact response format, compare the four large-film totals against the 28 December 17:25 baseline, update the live report, finish review/merge, and only then install the LaunchAgent. No permission from Ben is requested for that internal configuration investigation. Money spent: GBP 0.
