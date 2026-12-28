@@ -295746,9 +295746,14 @@
           "at": "2026-12-28T00:32Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T00:32Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Claimed and read the exact edit brief; no media changed."
         }
       ],
-      "remaining_action": "Change the opening pictures only and pass the gates",
+      "remaining_action": "Inspect the source cut and select a cleared turret photograph",
       "due": "2026-12-31T20:00:00Z",
       "kind": "assembly",
       "plain": "Puts the subject on screen from the first second of \"The Turret Built to Fold a Gunner Into a Ball\"",
@@ -295757,9 +295762,16 @@
         "of": 3,
         "at": "2026-12-28T00:32Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect source and select photograph",
+          "Build opening and verify unchanged remainder",
+          "Run gates and deliver copies"
+        ],
+        "note": "Claimed and read the exact edit brief; no media changed."
+      },
+      "taskKeys": [
+        "WW2:028"
+      ]
     },
     {
       "id": "J7269",
