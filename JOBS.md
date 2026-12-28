@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7276 | mini | open | – | – | for claudecode · assembly · Publish J7270 via Claude Code after privacy review (637bf01a7d) |  |
 | J7278 | any | claimed | gemini | 2026-12-28T02:45Z | for gemini · facts · Second World War thumbnails: do words that ask beat labels and numbers? |  |
 | J7279 | mini | blocked | codex | – | 033 upload · studio · Verify and repair the Uranus pinned question after its six-hour check | 8134043507 |
-| J7280 | mini | claimed | macbook | 2026-12-28T01:32Z | facts · Second World War channels: category, language and settings against ours |  |
+| J7280 | mini | blocked | macbook | – | facts · Second World War channels: category, language and settings against ours |  |
 | J7281 | mini | open | – | – | for claudecode · assembly · Publish J7279 via Claude Code after privacy review (bf61e0d41a) |  |
 
 Recently finished:
