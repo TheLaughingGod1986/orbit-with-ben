@@ -295528,9 +295528,14 @@
           "at": "2026-12-28T00:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T00:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Build 70 blind thumbnail pairs and have two markers choose",
+      "remaining_action": "Fixing 70 pairs from 14 channels with a written seed",
       "due": "2026-12-30T20:00:00Z",
       "kind": "review",
       "plain": "Tests whether we can tell a hit thumbnail from a flop without seeing the views",
@@ -295544,11 +295549,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-28T00:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fix pairs with seed",
+          "Build blind sheets",
+          "Run two markers",
+          "Score and write report",
+          "Open PR"
+        ]
       }
     }
   ],
