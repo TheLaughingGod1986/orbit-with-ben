@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 | J7296 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7302 | mini | open | – | – | review · Repair captured Zero research configuration for J6749 |  |
+| J7302 | mini | claimed | claudecode | 2026-12-28T12:26Z | review · Repair captured Zero research configuration for J6749 |  |
 
 Recently finished:
 
