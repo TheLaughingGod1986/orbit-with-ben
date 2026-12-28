@@ -299940,9 +299940,14 @@
           "at": "2026-12-28T15:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T15:15Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Verified master v03b SHA e7e03266..., 238348576 bytes, 609.583s"
         }
       ],
-      "remaining_action": "Upload the approved version, finish it in Studio, then move the release time to it",
+      "remaining_action": "Check channel uploads and reload live yWXi2WMHj-U in Studio and Data API",
       "due": "2026-12-30T14:00:00Z",
       "kind": "studio",
       "plain": "Puts the approved new version of The Battleship Built to Win a Gun Battle on YouTube, private, ready for 5 January",
@@ -299962,12 +299967,22 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-28T15:14Z",
+        "of": 6,
+        "at": "2026-12-28T15:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check channel and reload yWXi2WMHj-U",
+          "Write PACKAGE_MANIFEST_v03b.json and verify assets",
+          "Dry-run and upload v03b Private",
+          "Finish HD, thumb, captions, playlist, Studio",
+          "Atomically swap 5 Jan schedule",
+          "Open ww2 PR and post thread"
+        ],
+        "note": "Verified master v03b SHA e7e03266..., 238348576 bytes, 609.583s"
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     },
     {
       "id": "J7309",
