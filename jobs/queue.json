@@ -291578,9 +291578,14 @@
           "at": "2026-12-28T18:36Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7208-install-record codex/j7208-install-record"
+        },
+        {
+          "at": "2026-12-28T18:37Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-29T04:00:00Z"
         }
       ],
-      "remaining_action": "Check the first scheduled run and publish the installation receipt through Claude Code",
+      "remaining_action": "Verify the first scheduled archive run and the privacy-reviewed installation receipt",
       "due": "2026-12-29T18:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -291607,9 +291612,9 @@
         "note": "Dry run exit 0: 2075 kept, 3 done-job candidates independently traversed; no masters or live-job references. Receipt com"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7208-install-record codex/j7208-install-record",
-        "check_at": "2026-12-29T00:36:58+00:00"
+        "type": "date",
+        "condition": "After the 29 Dec 03:30 UTC scheduled archiver run, inspect the new log section and every moved folder: full tar-content hashes must match its manifest and SHA256 sidecar, and MOVED_TO_NAS.txt must remain. Confirm installed hash and schedule. If active, leave it running and recheck; if wrong, stop the idle schedule and report. Also confirm privacy-reviewed receipt publication; publication alone does not complete J7208.",
+        "check_at": "2026-12-29T04:00:00Z"
       }
     },
     {
