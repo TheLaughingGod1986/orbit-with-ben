@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7262 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London) |  |
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
-| J7293 | mini | blocked | gemini | – | studio · Field Order History channel audience read 2026-12-28 |  |
+| J7293 | mini | open | – | – | studio · Field Order History channel audience read 2026-12-28 |  |
 | J7294 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-28 |  |
 
 Recently finished:
