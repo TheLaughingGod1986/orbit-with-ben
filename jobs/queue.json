@@ -155735,13 +155735,13 @@
       "stage": "picture",
       "after": "J7319",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-28T19:54Z",
-      "eta": "2026-12-28T21:54Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:50Z",
-      "result": "",
+      "result": "Waiting for: J7319 opening repair records must be published on HOS main. PR #1375 was verified OPEN with mergedAt null at head 071751d29e868e6c670f989c244697c047fbf1ac on 28 December. Then inspect both shots frame by frame, their join, and 5/8-second milestones. Six label KEEPs and resolved v02 findings stand; no full-set acceptance yet.",
       "history": [
         {
           "at": "2026-12-12T22:50Z",
@@ -156012,9 +156012,19 @@
           "at": "2026-12-28T19:55Z",
           "by": "codex",
           "what": "step 0 of 3 done: J7319 is done, but HOS PR #1375 is OPEN with mergedAt null at head 071751d29e868e6c670f989c244697c047fbf1ac; its repair folder is absent from synced main. Publication prerequisite is unmet; no new media verdict."
+        },
+        {
+          "at": "2026-12-28T19:55Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J7319 opening repair records must be published on HOS main. PR #1375 was verified OPEN with mergedAt null at head 071751d29e868e6c670f989c244697c047fbf1ac on 28 December. Then inspect both shots frame by frame, their join, and 5/8-second milestones. Six label KEEPs and resolved v02 findings stand; no full-set acceptance yet."
+        },
+        {
+          "at": "2026-12-28T19:55Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-28T21:00:00Z"
         }
       ],
-      "remaining_action": "Await publication of the opening repair, then inspect both shots and the join",
+      "remaining_action": "Publish the opening repair records, then resume the independent opening check",
       "due": "2026-12-30T20:00:00Z",
       "kind": "review",
       "plain": "Independently check the repaired surgery scenes, labels and credits",
@@ -156030,7 +156040,11 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": null,
+      "hold": {
+        "type": "dependency",
+        "condition": "J7319 opening repair records must be published on HOS main. PR #1375 was verified OPEN with mergedAt null at head 071751d29e868e6c670f989c244697c047fbf1ac on 28 December. Then inspect both shots frame by frame, their join, and 5/8-second milestones. Six label KEEPs and resolved v02 findings stand; no full-set acceptance yet.",
+        "check_at": "2026-12-28T21:00:00Z"
+      },
       "progress": {
         "step": 0,
         "of": 3,
