@@ -296025,13 +296025,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-28T00:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-28T00:07Z",
-      "result": "parked for Chief: spurious 6 h check on superseded Private v05 upload oASsmqZfWU4 (replaced by Public 6mxqkWoUiPk in J6920, checked in J7273); cancel J7274 and clear oASsmqZfWU4 publishAt / set supersededBy 6mxqkWoUiPk in UPLOADS.json before 48 h checks queue",
+      "result": "",
       "history": [
         {
           "at": "2026-12-28T00:07Z",
@@ -296072,6 +296072,11 @@
           "at": "2026-12-28T00:24Z",
           "by": "codex",
           "what": "remaining action: Chief ruling: cancel false old-upload check after Claude Code publishes 46b433f74a registry fix; keep J7273 for real launch. Review: jobs/reviews/J7274/REVIEW.md."
+        },
+        {
+          "at": "2026-12-28T00:25Z",
+          "by": "codex",
+          "what": "reopened: Chief decision recorded: false launch check; claim only to hand completed correction 46b433f74a to Claude Code for publication, then cancel after main verification."
         }
       ],
       "remaining_action": "Chief ruling: cancel false old-upload check after Claude Code publishes 46b433f74a registry fix; keep J7273 for real launch. Review: jobs/reviews/J7274/REVIEW.md.",
@@ -296079,19 +296084,6 @@
       "kind": "studio",
       "launch": "oASsmqZfWU4@6",
       "plain": "Check how \"Uranus Facts: What Knocked This Planet Onto Its Side?\" is doing 6 hours after it went live",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-28T00:18Z",
-        "by": "gemini",
-        "plan": [
-          "Verify upload package and live video IDs",
-          "Inspect Studio Content, Details, and Comments",
-          "Read Studio Analytics figures",
-          "Record findings and run launch_check judge"
-        ],
-        "note": "Verified read-only in Studio (CDP 9223): oASsmqZfWU4 is Private (18 Nov 2026 Uploaded, no schedule, 0 views/likes, 0 com"
-      },
       "taskKeys": [
         "OWB:033"
       ]
