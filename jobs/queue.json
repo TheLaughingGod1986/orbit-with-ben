@@ -295533,9 +295533,14 @@
           "at": "2026-12-28T00:00Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-28T00:02Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: 70 pairs fixed with seed 20261228 (30 on held-out channels); 14 sheets built at 168x94; markers running in tmux J7265-*"
         }
       ],
-      "remaining_action": "Fixing 70 pairs from 14 channels with a written seed",
+      "remaining_action": "Two blind markers (Gemini, Codex) marking 70 pairs in two versions",
       "due": "2026-12-30T20:00:00Z",
       "kind": "review",
       "plain": "Tests whether we can tell a hit thumbnail from a flop without seeing the views",
@@ -295548,9 +295553,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-28T00:00Z",
+        "at": "2026-12-28T00:02Z",
         "by": "claudecode",
         "plan": [
           "Fix pairs with seed",
@@ -295558,7 +295563,8 @@
           "Run two markers",
           "Score and write report",
           "Open PR"
-        ]
+        ],
+        "note": "70 pairs fixed with seed 20261228 (30 on held-out channels); 14 sheets built at 168x94; markers running in tmux J7265-*"
       }
     }
   ],
