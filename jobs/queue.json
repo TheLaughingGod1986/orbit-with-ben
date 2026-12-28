@@ -155932,6 +155932,11 @@
           "at": "2026-12-28T05:15Z",
           "by": "relay",
           "what": "condition verification queued: J7287"
+        },
+        {
+          "at": "2026-12-28T05:16Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-28T13:00:00Z"
         }
       ],
       "remaining_action": "Await J7286 label repairs and smoke-free opening assessment, then independently recheck",
@@ -155964,10 +155969,12 @@
         "note": "Completed review commit 0c7eddb9 pushed to codex/j5669-final-recheck. All checks pass; overall FIX. Automatic approval r"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling: uphold v02 FIX (0c7eddb9), opening smoke F01 and six label collisions F08. J7286 must deliver repaired composites and a compliant existing opening candidate or concrete no-candidate proposal; independent recheck required before acceptance. J4643/J4644 remain held. Prior review publication rejection remains unresolved; no retry authorized.",
-        "check_at": "2026-12-28T06:15:14+00:00",
-        "recheck_task": "J7287"
+        "type": "input",
+        "condition": "J7286 (F08 six-label repair + F01 smoke-free opening candidate or no-candidate proposal) is still open and unclaimed with no delivered composites or hashes; independent codex recheck of that delivery not yet possible. J4643/J4644 stay held.",
+        "check_at": "2026-12-28T13:00:00Z",
+        "last_recheck": "J7287",
+        "checked_at": "2026-12-28T05:16:28+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
