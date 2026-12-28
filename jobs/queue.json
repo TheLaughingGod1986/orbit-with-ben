@@ -295936,16 +295936,21 @@
           "at": "2026-12-28T01:21Z",
           "by": "codex",
           "what": "step 2 of 4 done: First full comparison passed: 18,651 later frames identical, compressed audio and subtitles byte-identical. Final credit-position refinement now receiving the same parity check. Correct archive ID is 342-FH-3A06315-51240AC (earlier progress note had a transcription error)."
+        },
+        {
+          "at": "2026-12-28T01:24Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Final decoded parity passed. Removed a 4-tick concat rounding offset without transcoding; all 18,651 tail packets now match v02 payload, PTS, DTS and duration exactly; full 18,842-frame duration restored. Final gates nearing completion."
         }
       ],
-      "remaining_action": "Finish final parity and gate checks, then copy the review candidate",
+      "remaining_action": "Finish the raw gates and deliver the verified candidate for independent review",
       "due": "2026-12-31T20:00:00Z",
       "kind": "assembly",
       "plain": "Puts the subject on screen from the first second of \"The Turret Built to Fold a Gunner Into a Ball\"",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-28T01:21Z",
+        "at": "2026-12-28T01:24Z",
         "by": "codex",
         "plan": [
           "Inspect approved cut and archive",
@@ -295953,7 +295958,7 @@
           "Verify parity and gates",
           "Deliver copies and pull request"
         ],
-        "note": "First full comparison passed: 18,651 later frames identical, compressed audio and subtitles byte-identical. Final credit"
+        "note": "Final decoded parity passed. Removed a 4-tick concat rounding offset without transcoding; all 18,651 tail packets now ma"
       },
       "taskKeys": [
         "WW2:028"
