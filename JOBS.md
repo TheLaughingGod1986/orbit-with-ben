@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7261 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 2 of 4 (11:35 pm London) |  |
 | J7262 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London) |  |
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
-| J7266 | mini | claimed | codex | 2026-12-28T01:52Z | 022 edit · assembly · WW2 022 Yamato: cut v03, the battleship filling the first frame |  |
+| J7266 | mini | open | – | – | 022 edit · assembly · WW2 022 Yamato: cut v03, the battleship filling the first frame |  |
 | J7267 | mini | open (after J7266) | – | – | 022 edit · qa · WW2 022 Yamato: independent check of the new opening, then Ben's watch |  |
 | J7268 | mini | open | – | – | 028 edit · assembly · WW2 028 ball turret: cut v03, the turret on screen from the first frame |  |
 | J7269 | mini | open (after J7268) | – | – | 028 edit · qa · WW2 028 ball turret: independent check of the new opening, then Ben's watch |  |
