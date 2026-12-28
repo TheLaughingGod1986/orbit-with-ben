@@ -286,7 +286,7 @@
     },
     {
       "id": "T010",
-      "status": "running",
+      "status": "never-aired",
       "started": "2026-10-25",
       "channel": "owb",
       "video": "vP1BbqZ_dnM",
@@ -310,9 +310,9 @@
       "experiment_id": 1,
       "experiment_state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
       "arm_count": 3,
-      "readBack": "2027-01-13",
-      "studio_read_utc": "2026-12-18T10:07:44Z",
-      "note": "J6352 Studio check (2026-12-18T10:07:44Z, CDP 9223, read-only): experimentId=1 CREATOR_EXPERIMENT_STATE_INITIALIZED (ineligibilityReasons: CREATOR_EXPERIMENT_INELIGIBILITY_REASON_TYPE_NOT_PUBLIC; modal 'Test hasn\\'t started yet' / 'Your test will start once your video is eligible'; 3-arm thumbnail-only: A BRIGHT AS MOON, B PAST MARS, C IT WAS DUST). Video vP1BbqZ_dnM is VIDEO_PRIVACY_PRIVATE scheduled for 2026-12-30T18:00:00Z (1798653600, moved in J6155). Left armed/running untouched per J6352 step 3; 14-day readback due ~2027-01-13. Evidence: jobs/reviews/J6352/REPORT.md."
+      "readBack": null,
+      "studio_read_utc": "2026-12-28T16:19:40Z",
+      "note": "J6352 Studio check (2026-12-18T10:07:44Z, CDP 9223, read-only): experimentId=1 CREATOR_EXPERIMENT_STATE_INITIALIZED (ineligibilityReasons: CREATOR_EXPERIMENT_INELIGIBILITY_REASON_TYPE_NOT_PUBLIC; modal 'Test hasn\\'t started yet' / 'Your test will start once your video is eligible'; 3-arm thumbnail-only: A BRIGHT AS MOON, B PAST MARS, C IT WAS DUST). Video vP1BbqZ_dnM is VIDEO_PRIVACY_PRIVATE scheduled for 2026-12-30T18:00:00Z (1798653600, moved in J6155). Left armed/running untouched per J6352 step 3; 14-day readback due ~2027-01-13. Evidence: jobs/reviews/J6352/REPORT.md. | J7310 (2026-12-28, gemini): NEVER AIRED. vP1BbqZ_dnM is replaced by v04b upload abbYNWegm8M (Ben OK 28 Dec 12:06 London, check OWB-029); its go-public time 2027-01-06T18:00:00Z was removed in the J7310 slot swap at 16:19:15Z, so this test never starts. Test left untouched in Studio as briefed. No result; out of maker counts. Successor row T069."
     },
     {
       "id": "T011",
@@ -3423,6 +3423,38 @@
       },
       "evidence": "ww2-channel/02_Video-Projects/012_Liberty-Ships-Built-In-Four-Days/11_Upload-Package/J7233_THUMBNAIL_TEST_READBACK.json",
       "note": "J7233 (gemini, GBP 0): FOH 012 Liberty Ships (K3N5lNolnPs, public since 26 Dec 17:00Z) early-evening Studio read at 19:05Z (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q): 0 hand edits, 7 views in 16:00-19:00Z (4, 1, 2; <30) and 1.8% CTR on 5,149 impr since release (Browse 3,339 @ 1.7%, Suggested 1,779 @ 1.9%, Search 30 @ 0%, Playlists 1 @ 0%; 552 views / 181 engaged). Armed 2-way Thumbnail-only Test & Compare via Experiments > A/B test > Thumbnail only: Arm 1 live J6742 B v01 (codex, d9311a8c...) vs Arm 2 J7175 A v01 Peary FOUR DAYS (claudecode, 365374ec..., US federal PD — no licence credit needed); Arm 3 empty. Hard-reload verified 19:18:28Z: experimentId 1, CREATOR_EXPERIMENT_STATE_STARTED at 2026-12-27T19:18:25Z, 2 arms, hasThumbnails=true, hasTitles=false; title, description, end screen and card untouched. Not called before day 7 (2027-01-03) or Studio winner."
+    },
+    {
+      "id": "T069",
+      "status": "armed",
+      "started": null,
+      "channel": "owb",
+      "film": "OWB:029",
+      "video": "abbYNWegm8M",
+      "title": "Betelgeuse Supernova: How Long Does It Have Left?",
+      "job": "J7310",
+      "a": {
+        "maker": "house",
+        "file": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/08_Thumbnail/abc_v01/betelgeuse_thumb_A.jpg",
+        "sha256": "afe16aa6bd9c75e2415d0acdc6ca97493f25be603dc672379a92656a6a9f728e",
+        "text": "BRIGHT AS MOON"
+      },
+      "b": {
+        "maker": "gemini",
+        "file": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/08_Thumbnail/j6731_v01/029_betelgeuse_j6731_v01_TIME-RUNNING-OUT_vP1BbqZ_dnM.jpg",
+        "sha256": "a3517f2998259142eb74f794a419029ff00814266ce653849bf7f9bca8a446aa",
+        "text": "TIME RUNNING OUT"
+      },
+      "result": null,
+      "type": "thumbnail_only",
+      "test_type": "thumbnail_only",
+      "experiment_id": 1,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
+      "arm_count": 2,
+      "armedAt": "2026-12-28T15:55:00Z",
+      "readBack": "2027-01-20",
+      "studio_read_utc": "2026-12-28T16:19:40Z",
+      "note": "Armed by J7310 (gemini) on new v04b upload abbYNWegm8M (supersedes vP1BbqZ_dnM / T010; Private scheduled 2027-01-06T18:00:00Z): thumbnail-only 2-arm Test & Compare in Orbit Studio (CDP 9223). Arm 1 = live A BRIGHT AS MOON (betelgeuse_thumb_A.jpg, house); Arm 2 = J6731 Chief-accepted B TIME RUNNING OUT (029_betelgeuse_j6731_v01_TIME-RUNNING-OUT_vP1BbqZ_dnM.jpg, gemini). Hard-reload Studio verification 16:19:40Z confirms experimentId=1 CREATOR_EXPERIMENT_STATE_INITIALIZED, armCount=2, hasThumbnails=true, hasTitles=false; both arm images visually verified. Starts when abbYNWegm8M goes public 2027-01-06T18:00:00Z; 14-day readback due ~2027-01-20."
     }
   ]
 }
