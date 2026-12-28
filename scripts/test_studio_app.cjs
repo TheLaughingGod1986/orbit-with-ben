@@ -2071,6 +2071,12 @@ print(json.dumps({'jobStates': k.job_state_records(jobs), 'done': k.completed_jo
   const did = t.scoreTab(bd([watched]), NOWT);
   assert(did.includes('1.8% clicked when shown it · 72% still watching at 1 minute (small sample) · 49% at 10 minutes') && !did.includes('home-page views stayed'), 'what viewers did, with thin readings named and missing ones left out');
   assert(!aired.includes('What viewers did'), 'a film with no reading shows no line');
+  watched.numbers = {watching: {views: 487, at: '2026-12-28', m1: 79, m10: 56, small: false, low: {at: 681, behind: 68}}};
+  const held = t.scoreTab(bd([watched]), NOWT);
+  assert(held.includes('79% still there at 1 minute · 56% at 10 minutes · weakest around 11:21, where 68 of 100 videos this long do better'), 'the morning curve says how the film holds people and where it sags');
+  assert(held.includes('1.8% clicked when shown it') && !held.includes('72% still watching at 1 minute'), 'and it replaces the hand-read shares, not the click rate');
+  watched.numbers.watching = {views: 40, m1: 62, m10: null, small: true, low: null};
+  assert(t.scoreTab(bd([watched]), NOWT).includes('62% still there at 1 minute (small sample)'), 'a few viewers are called a small sample');
   t.setScoreView('upcoming');
   const wave = (w, o = {}) => { t.setScoreView('making'); const h = t.scoreTab(bd([mk('WW2:007', {stage: 'making', making: 2, air: '', wave: w, ...o}), mk('WW2:008', {stage: 'making', making: 1, air: ''})]), NOWT); t.setScoreView('upcoming'); return h; };
   const busyWave = wave({hits: 3, views: 991224, small: 3, days: 90, level: 'strong'});

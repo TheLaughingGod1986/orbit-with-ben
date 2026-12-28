@@ -2727,6 +2727,15 @@
   // the video itself"): the topic with its title and thumbnail, then the finished cut, with what to fix while it still can be.
   // Both scores need 8 of 10, the first with 5 of its 6 topic points (Ben, 23 Dec 2026). scripts/film_score.py decides.
   const firstScoreOk = it => (it.firstScore || {}).ready ?? null;
+  // How a live film holds people, read each morning (scorecard.watching). Ben, 28 Dec 2026.
+  function watchLine(w) {
+    if (!w || (w.m1 == null && w.m10 == null)) return "";
+    const clock = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+    const bits = [w.m1 != null ? `${esc(w.m1)}% still there at 1 minute` : "", w.m10 != null ? `${esc(w.m10)}% at 10 minutes` : "",
+      w.low ? `weakest around ${clock(w.low.at)}, where ${esc(w.low.behind)} of 100 videos this long do better` : ""].filter(Boolean);
+    return `<p class="meta"><b>Watching:</b> ${bits.join(" · ")}${w.small ? " (small sample)" : ""}</p>`;
+  }
+
   function filmScoreBlock(it, meta) {
     const f = it.filmScore;
     const covered = ((meta || {}).channels || []).includes(it.channel);
@@ -2748,15 +2757,17 @@
     const lookLine = !look ? "" : `<p class="meta"><b>First seconds:</b> <span class="tag ${look.ok ? "green" : look.ok === false ? "red" : ""}">${look.ok ? "Shows its subject at once" : look.ok === false ? "Subject comes too late" : "Not checked yet"}</span></p>`;
     const fixes = live ? [] : [...((pack || {}).fixes || []), ...(f.fixes || [])];
     const all = [...((pack || {}).checks || []), ...(f.checks || [])];
+    const watch = watchLine((it.numbers || {}).watching);   // the morning reading replaces the hand-read 1 and 10 minute shares
     const v = f.viewers, thin = k => (((v || {}).small) || []).includes(k) ? " (small sample)" : "";
     const did = !v ? [] : [["clicked", n => `${n}% clicked when shown it`], ["homeStayed", n => `${n}% of home-page views stayed`],
-      ["at1", n => `${n}% still watching at 1 minute`], ["at10", n => `${n}% at 10 minutes`]].filter(([k]) => v[k] != null).map(([k, say]) => esc(say(v[k])) + thin(k));
+      ["at1", n => `${n}% still watching at 1 minute`], ["at10", n => `${n}% at 10 minutes`]].filter(([k]) => v[k] != null && !(watch && k.startsWith("at"))).map(([k, say]) => esc(say(v[k])) + thin(k));
     const didLine = did.length ? `<p class="meta"><b>What viewers did:</b> ${did.join(" · ")}</p>` : "";
     return `<div class="film-score">
       ${first ? line(1, "Topic, title and thumbnail", first.total, first.outOf, firstOk, firstState) : ""}
       ${line(first ? 2 : 1, "The film", f.total, f.outOf, f.ready, filmState)}
       ${look && (!live || look.ok != null) ? lookLine : ""}
       ${didLine}
+      ${watch}
       ${f.second ? `<p class="meta"><b>Second opinion: ${esc(f.second.mark)}/${esc(f.second.outOf)}</b>${f.total != null && f.total - f.second.mark >= 2 ? " Lower than ours. Trust the lower one." : ""}</p>` : ""}
       ${fixes.length ? `<p class="meta score-fix"><b>To fix:</b> ${fixes.map(esc).join(" ")}</p>` : ""}
       <details data-disclosure="marked-${esc(it.id)}"><summary>How it was marked</summary><div class="flags score-gates">${all.map(chip).join("")}</div>
@@ -2943,6 +2954,7 @@
         ${score}
       </div>
       ${nums ? `<div class="mkt-stats">${nums}</div>` : ""}
+      ${watchLine(r.watching)}
     </article>`;
   }
 

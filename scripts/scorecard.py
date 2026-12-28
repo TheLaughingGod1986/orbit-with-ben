@@ -94,6 +94,33 @@ def snapshot_dirs(root: pathlib.Path, slug: str) -> list[pathlib.Path]:
     return [root / f"channels/{slug}/05_Analytics/snapshots", root / f"05_Analytics/{slug}/snapshots"]
 
 
+def watching(root: pathlib.Path, slug: str, video: str, cache: dict | None = None) -> dict | None:
+    """How a live film holds the people who open it, from the newest daily snapshot with its curve (Ben, 28 Dec 2026:
+    "optimise ... the dashboard ... higher click and watch"). `m1` and `m10` are the share still watching. `low` is the
+    weakest stretch between the first minute and the outro, and out of 100 videos of the same length on YouTube, how many
+    hold people better there. Under 100 views it is a small sample, and no weakest stretch is named."""
+    cache = {} if cache is None else cache
+    if slug not in cache:
+        cache[slug] = [snap for folder in snapshot_dirs(root, slug)
+                       for snap in (_read(f) for f in sorted(folder.glob("20*.json"), reverse=True)[:7]) if isinstance(snap, dict)]
+    for snap in cache[slug]:
+        curve = [c for c in ((snap.get("analytics") or {}).get("retention") or {}).get(video) or []
+                 if _num(c.get("at")) is not None and _num(c.get("watching")) is not None]
+        row = next((v for v in snap.get("videos") or [] if v.get("id") == video), {})
+        length, views = _num(row.get("seconds")), _num(row.get("views"))
+        if not (curve and length and views):
+            continue
+        share = lambda sec: round(100 * min(curve, key=lambda c: abs(c["at"] * length - sec))["watching"])  # noqa: E731
+        out = {"views": views, "at": snap.get("date", ""), "m1": share(60) if length > 90 else None,
+               "m10": share(600) if length > 660 else None, "small": views < 100, "low": None}
+        middle = [c for c in curve if 60 <= c["at"] * length <= 0.92 * length and _num(c.get("relative")) is not None]
+        if not out["small"] and len(middle) >= 5:
+            window = min((middle[i:i + 5] for i in range(len(middle) - 4)), key=lambda w: sum(c["relative"] for c in w))
+            out["low"] = {"at": round(window[2]["at"] * length), "behind": round(100 * (1 - sum(c["relative"] for c in window) / 5))}
+        return out
+    return None
+
+
 def _when(value) -> dt.datetime | None:
     """A timestamp in UTC; None for a bare date or anything unreadable (the hour matters here)."""
     if "T" not in str(value or ""):
@@ -609,6 +636,11 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | 
         if it:
             it["numbers"] = row
             row.update(scoredId=it["id"], total=it["total"], verdict=it["verdict"])
+    curves: dict = {}
+    for row in pub:
+        row["watching"] = watching(root, row["channel"], row["videoId"], curves)
+        if row["watching"] and row.get("views") is None:
+            row["views"] = row["watching"]["views"]
     films = film_score.build(root)   # how well the finished film is made, beside how good its topic is (Ben, 22 Dec)
     for it in items:
         it["filmScore"] = films["films"].get(it["id"])

@@ -13,6 +13,35 @@ import scorecard  # noqa: E402
 R = scorecard.RULES
 
 
+class Watching(unittest.TestCase):
+    """The morning curve beside each live film (Ben, 28 Dec 2026)."""
+
+    def read(self, views, relative=lambda i: 0.2 if 48 <= i <= 52 else 0.6, seconds=1200):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = pathlib.Path(tmp) / "channels/x/05_Analytics/snapshots"
+            folder.mkdir(parents=True)
+            curve = [{"at": i / 100, "watching": 1 - i / 200, "relative": relative(i)} for i in range(1, 101)]
+            (folder / "2026-12-27.json").write_text(json.dumps({"date": "2026-12-27", "analytics": {"retention": {"v": curve}},
+                                                                "videos": [{"id": "v", "seconds": seconds, "views": views}]}))
+            (folder / "2026-12-28.json").write_text(json.dumps({"date": "2026-12-28", "analytics": None, "videos": []}))
+            return scorecard.watching(pathlib.Path(tmp), "x", "v"), scorecard.watching(pathlib.Path(tmp), "x", "other")
+
+    def test_shares_and_the_weakest_stretch_come_from_the_newest_curve(self):
+        got, other = self.read(200)
+        self.assertEqual((got["m1"], got["m10"], got["at"]), (98, 75, "2026-12-27"))
+        self.assertEqual(got["low"], {"at": 600, "behind": 80})
+        self.assertIsNone(other)
+
+    def test_the_opening_and_the_outro_are_not_called_the_weakest_stretch(self):
+        got, _ = self.read(200, lambda i: 0.1 if i < 5 or i > 92 else 0.4 if 30 <= i <= 34 else 0.7)
+        self.assertEqual(got["low"], {"at": 384, "behind": 60})
+
+    def test_a_small_sample_names_no_weak_stretch(self):
+        got, _ = self.read(40)
+        self.assertTrue(got["small"])
+        self.assertIsNone(got["low"])
+
+
 class Gates(unittest.TestCase):
     def test_points(self):
         self.assertEqual(scorecard.gates({"searchMonthly": 20000, "competition": 45, "busyPerDay": 3}, R),
