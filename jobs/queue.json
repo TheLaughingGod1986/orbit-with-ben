@@ -300007,9 +300007,14 @@
           "at": "2026-12-28T15:24Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Step 4 done: B_5aWvJpdrQ HD/SD done, thumb A v03 (RGB diff 0.65), en-GB captions serving, PLPPi-oWEDYtA pos 12, AI use Yes, not MFK, 0 claims, end screen 589583ms (Subscribe + 54sAav3iMQw + Best for viewer) and card 560970ms (54sAav3iMQw) hard-reload verified"
+        },
+        {
+          "at": "2026-12-28T15:26Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Step 5 done: swapped 2027-01-05T17:00:00Z slot atomically -> B_5aWvJpdrQ Private+scheduled (15:25:30Z) and yWXi2WMHj-U Private+publishAt null (15:25:34Z); verified via Data API (20 uploads, only B_5aWvJpdrQ on 5 Jan) and Studio 9222 hard reload of both videos"
         }
       ],
-      "remaining_action": "Atomically swap the 5 January go-public time from yWXi2WMHj-U to B_5aWvJpdrQ and verify both",
+      "remaining_action": "Commit records, open ww2 PR, post state changes on studio thread, and close job",
       "due": "2026-12-30T14:00:00Z",
       "kind": "studio",
       "plain": "Puts the approved new version of The Battleship Built to Win a Gun Battle on YouTube, private, ready for 5 January",
@@ -300028,9 +300033,9 @@
         "okRef": "board check, 28 Dec 12:06Z"
       },
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-28T15:24Z",
+        "at": "2026-12-28T15:26Z",
         "by": "gemini",
         "plan": [
           "Check channel and reload yWXi2WMHj-U",
@@ -300040,7 +300045,7 @@
           "Atomically swap 5 Jan schedule",
           "Open ww2 PR and post thread"
         ],
-        "note": "Step 4 done: B_5aWvJpdrQ HD/SD done, thumb A v03 (RGB diff 0.65), en-GB captions serving, PLPPi-oWEDYtA pos 12, AI use Y"
+        "note": "Step 5 done: swapped 2027-01-05T17:00:00Z slot atomically -> B_5aWvJpdrQ Private+scheduled (15:25:30Z) and yWXi2WMHj-U P"
       },
       "taskKeys": [
         "WW2:022"
