@@ -295941,16 +295941,21 @@
           "at": "2026-12-28T01:24Z",
           "by": "codex",
           "what": "step 2 of 4 done: Final decoded parity passed. Removed a 4-tick concat rounding offset without transcoding; all 18,651 tail packets now match v02 payload, PTS, DTS and duration exactly; full 18,842-frame duration restored. Final gates nearing completion."
+        },
+        {
+          "at": "2026-12-28T01:27Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Parity, caption checks and scoped picture limits verified. Raw gates show only inherited CODE_M1 seam and OWB two-use rule (this brief permits four; N06315 used three). Changed shots have no pixel failures. Final timestamp-normalized opening check running before delivery."
         }
       ],
-      "remaining_action": "Finish the raw gates and deliver the verified candidate for independent review",
+      "remaining_action": "Copy and hash the candidate on NAS and UAT, then open its review pull request",
       "due": "2026-12-31T20:00:00Z",
       "kind": "assembly",
       "plain": "Puts the subject on screen from the first second of \"The Turret Built to Fold a Gunner Into a Ball\"",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-28T01:24Z",
+        "at": "2026-12-28T01:27Z",
         "by": "codex",
         "plan": [
           "Inspect approved cut and archive",
@@ -295958,7 +295963,7 @@
           "Verify parity and gates",
           "Deliver copies and pull request"
         ],
-        "note": "Final decoded parity passed. Removed a 4-tick concat rounding offset without transcoding; all 18,651 tail packets now ma"
+        "note": "Parity, caption checks and scoped picture limits verified. Raw gates show only inherited CODE_M1 seam and OWB two-use ru"
       },
       "taskKeys": [
         "WW2:028"
