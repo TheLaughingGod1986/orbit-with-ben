@@ -296474,13 +296474,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-28T00:41Z",
-      "eta": "2026-12-28T02:41Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-28T00:38Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/j7279-wt codex/j7279-pin",
       "history": [
         {
           "at": "2026-12-28T00:38Z",
@@ -296506,6 +296506,11 @@
           "at": "2026-12-28T00:46Z",
           "by": "codex",
           "what": "step 2 of 3 done: Pin confirmed at 00:44:59Z, but reload at 00:45:04Z still offers Pin. No verified repair. Reconciled one existing-comment row and appended launch note; evidence committed bf61e0d41a. Push rejected by automatic review."
+        },
+        {
+          "at": "2026-12-28T00:46Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/j7279-wt codex/j7279-pin"
         }
       ],
       "remaining_action": "Publish the repair evidence for review and obtain proof that the pin persists",
@@ -296526,7 +296531,12 @@
       },
       "taskKeys": [
         "OWB:033"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/j7279-wt codex/j7279-pin",
+        "check_at": "2026-12-28T06:46:27+00:00"
+      }
     },
     {
       "id": "J7280",
