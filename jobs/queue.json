@@ -295859,24 +295859,29 @@
           "at": "2026-12-28T00:17Z",
           "by": "codex",
           "what": "step 1 of 3 done: Clean detached origin/main build completed."
+        },
+        {
+          "at": "2026-12-28T00:18Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Cloudflare deployment 0b20bb68 completed; build version 414527f9129ae4cc."
         }
       ],
-      "remaining_action": "Deploy the built dashboard",
+      "remaining_action": "Verify the live score cards and disabled open taps",
       "due": "2026-12-28T12:00:00Z",
       "kind": "assembly",
       "plain": "Updates the dashboard so each film shows its first seconds check and what viewers did",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-28T00:17Z",
+        "at": "2026-12-28T00:18Z",
         "by": "codex",
         "plan": [
           "Build dashboard",
           "Deploy dashboard",
           "Verify live score cards"
         ],
-        "note": "Clean detached origin/main build completed."
+        "note": "Cloudflare deployment 0b20bb68 completed; build version 414527f9129ae4cc."
       }
     },
     {
