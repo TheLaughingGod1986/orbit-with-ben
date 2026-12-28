@@ -17,12 +17,8 @@
 	<array>
 		<string>/bin/zsh</string>
 		<string>-lc</string>
-		<string>cd "$HOME/YouTube/orbit-with-ben" &amp;&amp; python3 scripts/film_hours_read.py --channel ww2 --publish</string>
+		<string>cd "$HOME/YouTube/orbit-with-ben" &amp;&amp; python3 scripts/film_hours_read.py --channel ww2 --publish &gt;&gt; "$HOME/_desk/logs/film-hours.log" 2&gt;&amp;1</string>
 	</array>
-	<key>StandardErrorPath</key>
-	<string>/Users/benjaminoats/_desk/logs/film-hours.log</string>
-	<key>StandardOutPath</key>
-	<string>/Users/benjaminoats/_desk/logs/film-hours.log</string>
 	<key>StartCalendarInterval</key>
 	<array>
 		<dict>
