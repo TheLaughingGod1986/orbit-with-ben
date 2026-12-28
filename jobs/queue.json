@@ -251608,10 +251608,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-28T09:31Z",
+      "eta": "2026-12-28T11:31Z",
       "created_by": "claude",
       "created_at": "2026-12-22T19:38Z",
       "result": "",
@@ -251845,6 +251845,11 @@
           "at": "2026-12-28T09:30Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-28T09:30:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-28T09:31Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Hold rollout step 2 reads until J6949 fixes PR #2270 and Chief stamps reviewedBy/reviewedAt and merges",
@@ -251858,7 +251863,15 @@
         "WW2:027",
         "WW2:028",
         "WW2:029"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-28T09:31Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6750",
