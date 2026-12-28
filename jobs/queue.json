@@ -299366,10 +299366,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-28T10:33Z",
+      "eta": "2026-12-28T12:33Z",
       "created_by": "codex",
       "created_at": "2026-12-28T10:23Z",
       "result": "",
@@ -299413,6 +299413,11 @@
           "at": "2026-12-28T10:33Z",
           "by": "codex",
           "what": "reopened: Chief KEEP exact head 984e502876; merge verified on remote main dcdcc16a702062cdca2b3159aace2ba883472893. 73 tests and binding demo pass; no hosted checks reported, local validation accepted for data-only repair."
+        },
+        {
+          "at": "2026-12-28T10:33Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief reviewed merge of PR #2373 at head 984e502876",
@@ -299429,7 +299434,15 @@
       "open_claim": true,
       "taskKeys": [
         "WW2:026"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-28T10:33Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
