@@ -296278,9 +296278,14 @@
           "at": "2026-12-28T01:52Z",
           "by": "gemini",
           "what": "step 4 of 5 done: All independent gates complete: picture_qa PASS (0 fail, 7 warn) and polish_gate PASS (0 fail, 4 warn, row 1 0 fail/0 warn). Criterion (3) MISS on mandatory NOIRLab credit omitting 'International' + upper-left credit clipping star halo at 6.10s"
+        },
+        {
+          "at": "2026-12-28T01:53Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: PR #2362 opened with full independent QA review (jobs/reviews/J7271/REVIEW.md); parking J7271 for Chief ruling on Row 1 NOIRLab credit and halo-clearance fix"
         }
       ],
-      "remaining_action": "Writing independent QA review PR, parking FIX recommendation for Chief, and posting thread report",
+      "remaining_action": "Parked for Chief ruling on PR #2362 FIX recommendation",
       "due": "2027-01-01T20:00:00Z",
       "kind": "qa",
       "plain": "Checks the new opening of \"Betelgeuse Supernova: How Long Does It Have Left?\" before Ben sees it",
@@ -296296,9 +296301,9 @@
         "moving_video_input"
       ],
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-28T01:52Z",
+        "at": "2026-12-28T01:53Z",
         "by": "gemini",
         "plan": [
           "Verify audio and frame hashes",
@@ -296307,7 +296312,7 @@
           "Run independent gates",
           "Record QA result and handoff"
         ],
-        "note": "All independent gates complete: picture_qa PASS (0 fail, 7 warn) and polish_gate PASS (0 fail, 4 warn, row 1 0 fail/0 wa"
+        "note": "PR #2362 opened with full independent QA review (jobs/reviews/J7271/REVIEW.md); parking J7271 for Chief ruling on Row 1 "
       },
       "taskKeys": [
         "OWB:029"
