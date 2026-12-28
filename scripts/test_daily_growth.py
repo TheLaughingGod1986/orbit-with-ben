@@ -36,6 +36,17 @@ class DailyGrowthTest(unittest.TestCase):
         self.assertEqual([r["views"] for r in dg.report(snaps, {}, 7)], [None, None])
         self.assertIn("missing count", dg.render("X", snaps, {}, {}))
 
+    def test_new_comments_name_the_film_and_a_missing_morning_says_nothing(self):
+        one, two = snap(a=1, b=1), snap(a=1, b=1, new=1)
+        for s, counts in ((one, (1, 0)), (two, (3, 0, 1))):
+            for v, n in zip(s["videos"], counts):
+                v["comments"] = n
+        self.assertEqual(dg.new_comments({"2026-12-01": one, "2026-12-02": two}), [("Film a", 2), ("Film new", 1)])
+        self.assertIn("2 on Film a; 1 on Film new", dg.render("X", {"2026-12-01": one, "2026-12-02": two}, {}, {}))
+        self.assertIn("morning before: none.", dg.render("X", {"2026-12-01": one, "2026-12-02": one}, {}, {}))
+        self.assertIsNone(dg.new_comments({"2026-12-01": one, "2026-12-03": two}))
+        self.assertNotIn("New comments", dg.render("X", {"2026-12-01": one, "2026-12-03": two}, {}, {}))
+
     def test_deleted_film_is_not_lost_viewers_and_a_correction_shows(self):
         snaps = {"2026-12-01": snap(a=10, gone=50), "2026-12-02": snap(a=9, new=2)}
         row = dg.report(snaps, {}, 1)[0]

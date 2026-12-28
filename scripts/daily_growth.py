@@ -83,6 +83,16 @@ def report(snaps: dict[str, dict], rows: dict[str, dict], days: int = 7) -> list
     return out
 
 
+def new_comments(snaps: dict[str, dict]) -> list[tuple[str, int]] | None:
+    """Films with more comments than the morning before, most first; None when a morning is missing. Ben, 28 Dec 2026:
+    viewers' comments get an answer. YouTube's count includes our own pinned question and replies."""
+    if not snaps or (before := (dt.date.fromisoformat(max(snaps)) - dt.timedelta(days=1)).isoformat()) not in snaps:
+        return None
+    old = {v["id"]: v.get("comments") or 0 for v in snaps[before]["videos"]}
+    rises = [(v.get("title", ""), (v.get("comments") or 0) - old.get(v["id"], 0)) for v in snaps[max(snaps)]["videos"]]
+    return sorted((r for r in rises if r[1] > 0), key=lambda r: -r[1])
+
+
 def _signed(n: int | None) -> str:
     return "missing count" if n is None else f"{n:+d}" if n else "0"
 
@@ -122,6 +132,10 @@ def render(name: str, snaps: dict, rows: dict, board: dict, days: int = 7) -> st
     if timed:
         lines.append(f"Watch hours so far for {len(timed)} of those days: {sum(r['hours'] for r in timed):.1f}. "
                      "YouTube sends them about two days late.")
+    said = new_comments(snaps)
+    if said is not None:
+        lines.append("New comments since the morning before: " + ("; ".join(f"{n} on {_short(t)}" for t, n in said)
+                     + ". A new film's first one is usually our own pinned question." if said else "none."))
     return "\n".join(lines)
 
 
