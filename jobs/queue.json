@@ -299872,24 +299872,29 @@
           "at": "2026-12-28T14:47Z",
           "by": "codex",
           "what": "step 1 of 3 done: Clean detached main build succeeded; open taps config remains 0."
+        },
+        {
+          "at": "2026-12-28T14:48Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Cloudflare production deploy completed: 98bb89a9.studio-kanban.pages.dev."
         }
       ],
-      "remaining_action": "Deploy the built Scores page update",
+      "remaining_action": "Verify the live Scores page and retention data",
       "due": "2026-12-28T20:00:00Z",
       "kind": "assembly",
       "plain": "Updates the dashboard so every live film shows how well it holds viewers and where they lose interest",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-28T14:47Z",
+        "at": "2026-12-28T14:48Z",
         "by": "codex",
         "plan": [
           "Build clean board",
           "Deploy board",
           "Verify live scores"
         ],
-        "note": "Clean detached main build succeeded; open taps config remains 0."
+        "note": "Cloudflare production deploy completed: 98bb89a9.studio-kanban.pages.dev."
       }
     }
   ],
