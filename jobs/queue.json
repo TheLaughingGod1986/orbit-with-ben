@@ -295728,9 +295728,14 @@
           "at": "2026-12-28T00:38Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T00:39Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check sound, frames and labels, then ask Ben to watch the opening",
+      "remaining_action": "Read J7266 build notes, provenance, captions and PR #704",
       "due": "2026-12-31T20:00:00Z",
       "kind": "qa",
       "plain": "Checks the new opening of \"The Battleship Built to Win a Gun Battle\" before Ben sees it",
@@ -295743,12 +295748,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-28T00:38Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-28T00:39Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read v03 build & sources",
+          "Verify audio & frame hashes",
+          "Inspect opening frames",
+          "Check labels, narration & gates",
+          "Score, PR & Ben's watch"
+        ]
       }
     },
     {
