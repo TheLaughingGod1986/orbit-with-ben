@@ -155735,10 +155735,10 @@
       "stage": "picture",
       "after": "J7319",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-28T19:54Z",
+      "eta": "2026-12-28T21:54Z",
       "created_by": "codex",
       "created_at": "2026-12-12T22:50Z",
       "result": "",
@@ -155997,6 +155997,11 @@
           "at": "2026-12-28T15:32Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-28T21:30:00Z"
+        },
+        {
+          "at": "2026-12-28T19:54Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Check the two-shot opening; KEEP means the whole set is accepted",
@@ -156015,7 +156020,15 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": null
+      "hold": null,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-28T19:54Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5670",
