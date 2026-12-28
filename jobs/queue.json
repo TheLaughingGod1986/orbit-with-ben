@@ -295834,9 +295834,9 @@
       "stage": "edit",
       "after": "J7266",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-28T01:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
@@ -295906,6 +295906,11 @@
           "at": "2026-12-28T01:43Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: brief says 'someone other than the builder', and claudecode built the v03b under check (J7266 done by claudecode, ww2 PR #713, cut e7e03266). Please reroute the v03b recheck to gemini (macbook-2 did the v03 check), codex or Claude cloud. Scope per Chief 00:50Z: frames 492-684 only, Yamato visible at 360 px, clean top edge, true label; then film_scores row + awaits. Nothing done on it here."
+        },
+        {
+          "at": "2026-12-28T01:54Z",
+          "by": "codex",
+          "what": "rerouted to gemini: Chief ruling: uphold reviewer independence; delegate scoped v03b recheck to Gemini. Claude Code built it; earlier Codex inspected the crop. Evidence read: J7267 REVIEW.md, J7266 history, WW2 PR 713 (open), NAS CUT_v03b.md and PICTURE_GATES_v05.json. Check e7e03266 frames 492-684 (20.500-28.542 s): Yamato readable at 360 px, clean top edge, honest date/picture; verify other frames and sound/captions unchanged. Existing accepted findings stand. No new media PASS or merge granted. On pass, film_scores and awaits for WW2:022 v03b due 2027-01-03 12:00 London; v02 scheduled fallback stays. On failure return exact fix to J7266. J7266 dependency is done; available Gemini takes ready work, no external wait or invented retry date."
         }
       ],
       "remaining_action": "Review posted in OWB PR #2359; parking J7267 for Chief FIX ruling on S3 crop",
@@ -295927,7 +295932,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "for": "gemini"
     },
     {
       "id": "J7268",
