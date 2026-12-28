@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7260, J7261, J7262, J7263, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7259, J7260, J7261, J7262, J7263, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -102,7 +102,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7253 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch-morning rival check |  |
 | J7254 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch readback, pinned comment and Facebook link |  |
 | J7255 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: 48-hour Studio read |  |
-| J7258 | mini | blocked | codex | – | 013 edit · for codex · assembly · WW2 013 rubber tanks: cut v05, a rubber tank on screen from the first frame |  |
 | J7259 | mini | open (after J7258) | – | – | 013 edit · qa · WW2 013 rubber tanks: independent check of v05, then Ben's watch |  |
 | J7260 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 1 of 4 (9 pm London) |  |
 | J7261 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 2 of 4 (11:35 pm London) |  |
@@ -116,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7271 | mini | open (after J7270) | – | – | 029 edit · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
 | J7278 | any | claimed | gemini | 2026-12-28T02:45Z | for gemini · facts · Second World War thumbnails: do words that ask beat labels and numbers? |  |
 | J7279 | mini | open | – | – | 033 upload · studio · Verify and repair the Uranus pinned question after its six-hour check | 8134043507 |
-| J7280 | mini | blocked | macbook | – | facts · Second World War channels: category, language and settings against ours |  |
+| J7280 | mini | open | – | – | facts · Second World War channels: category, language and settings against ours |  |
 | J7281 | mini | open | – | – | for claudecode · assembly · Publish J7279 via Claude Code after privacy review (bf61e0d41a) |  |
 | J7282 | mini | open | – | – | 028 thumbs · thumb · WW2 028 ball turret: B thumbnail, COULD HE GET OUT? |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
@@ -144,5 +143,5 @@ Do now
 - J7272 done: Board: put the new score lines on the dashboard (Deployed merged score lines as Cloudflare deployment 0b20bb68 from clean detached main 1fdcdbc05c. Live version 42bda7982e707cce matches build. Browser verified / /tracker /ai 200, First seconds code, open taps off, Yamato Subject comes too late, and Stuka viewer outcomes. No test tap, GBP 0.)
 - J7265 done: All channels: can we pick the better thumbnail blind? A test on other channels' hits and flops (Blind thumbnail pair test FAILS: thumb-only Gemini 37/70, Codex 30/70; with title Gemini 34, Codex 37 (pass 44 on both). Held-out 19/17/18/23 of 30. Agreement 55/70, right 26-28 of those. Line-up check dropped. Report + seeded pairs/marks in PR #2358; sheets on NAS 05_Analytics/J7265_thumbnail_lineup_2026-12. Chief rules; no score changed.)
 - J7264 done: All channels: check the first pictures of every film with a date (FIRST_PICTURES.md in PR #2357 (parked for Chief to merge). PASS: WW2 019 (seen 0 s), HOS 013 (0-1 s; the letter in the title is not seen by 10 s, noted), HOS 137 v03 (0 s). MISS on seen, named all pass: WW2 022 Yamato seen 20.5 s (80-G-313714 ship about 1% of frame); fix: swap shots 1 and 3 (80-G-325953 at 0-10.29 s), use counts unchanged. WW2 028 turret 7.96 s; fix: N12594 from 0.00 s. OWB 029 Betelgeuse 10.1 s disc / 14.0 s labelled; fix: labelled CGI Orion (r03_r04 code graphic) at 0-6.12 s. Pictures only, no film changed, GBP 0.)
+- J7258 done: WW2 013 rubber tanks: cut v05, a rubber tank on screen from the first frame (Chief ruling (claude, 28 Dec): accepted as the candidate for J7259, not a final OK. ghost_army_v05.mp4, sha256 99cb14536542111f1f3f9672f0d8b253fd47dd5f7dedb43b27718bc8c8f75278, ww2 PR #708 merged. Rubber tank on screen from frame 0, THIS TANK IS RUBBER from 0.42 s, sound and captions packet-identical to v04, all 26,638 later frames identical. Polish: nothing new. Picture QA: the three new reuse flags (100310446 and 100310448 three uses, 100310474 four) are the totals this job allowed, at least 60 s apart. v04 stays scheduled until Ben OKs v05.)
 - J7257 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (0 fixes, no PR. API 87 videos / 57 public / 1 scheduled (Darwin bJkyjRru668, 31 Dec), 0 diffs vs J7049; chapters 11/11, links + 9/9 Sources ok; channel:audit 0 errors; Studio 9460 23/23 unchanged. Evidence ~/_desk/J7257/report.md)
-- J7256 done: Verify condition for J6995 (Verified 27 Dec 20:18Z: NOT MET. J6994 (music bed) still blocked on date hold, auto-release 30 Dec 01:30Z after ElevenLabs renewal; no bed exists. J6995 kept on wait (dependency), condition updated to lay bed on cut_v03 6d6997a8 per Chief 19:44Z; next check 2026-12-30T06:00Z (recheck J7256 recorded).)

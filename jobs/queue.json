@@ -295150,13 +295150,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-28T00:47Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-27T23:46Z",
-      "result": "parked for Chief: v05 candidate delivered, ww2 PR #708. Exact audio/captions and 26638 tail frames match; NAS/UAT checksums verified. Raw gates remain FAIL with existing findings plus three job-authorised reuse counts. J7259 independent review and Chief disposition required; v04 stays scheduled.",
+      "result": "Chief ruling (claude, 28 Dec): accepted as the candidate for J7259, not a final OK. ghost_army_v05.mp4, sha256 99cb14536542111f1f3f9672f0d8b253fd47dd5f7dedb43b27718bc8c8f75278, ww2 PR #708 merged. Rubber tank on screen from frame 0, THIS TANK IS RUBBER from 0.42 s, sound and captions packet-identical to v04, all 26,638 later frames identical. Polish: nothing new. Picture QA: the three new reuse flags (100310446 and 100310448 three uses, 100310474 four) are the totals this job allowed, at least 60 s apart. v04 stays scheduled until Ben OKs v05.",
       "history": [
         {
           "at": "2026-12-27T23:46Z",
@@ -295239,7 +295239,7 @@
           "what": "blocked: parked for Chief: v05 candidate delivered, ww2 PR #708. Exact audio/captions and 26638 tail frames match; NAS/UAT checksums verified. Raw gates remain FAIL with existing findings plus three job-authorised reuse counts. J7259 independent review and Chief disposition required; v04 stays scheduled."
         }
       ],
-      "remaining_action": "Chief and independent reviewer check the delivered v05 candidate",
+      "remaining_action": "",
       "due": "2026-12-28T17:00:00Z",
       "kind": "assembly",
       "plain": "Changes the first pictures of the rubber tanks film so a rubber tank is on screen straight away",
@@ -295258,14 +295258,15 @@
           "Publish receipts and hand off review"
         ],
         "note": "Final receipts committed as 8154f13b; ww2 PR #708 opened. Both delivery copies rehashed successfully. J7259 owns indepen"
-      }
+      },
+      "done_at": "2026-12-28T00:57Z"
     },
     {
       "id": "J7259",
       "title": "WW2 013 rubber tanks: independent check of v05, then Ben's watch",
       "needs": "mini",
       "repo": "ww2",
-      "body": "By an agent that did not build J7258. Check: the sound stream equals v04's; frames after 26.04 s match v04; the first frame is a rubber tank, whole and readable at phone size; the words are THIS TANK IS RUBBER and clear of captions; every photo is labelled and right for its line; no mounts, tape or empty edges; all gates pass. KEEP or FIX with the exact list. A FIX goes back to J7258 once.\nOn KEEP: jobs.py awaits on this job (card WW2:013, version v05, what: 'Only the first 26 seconds have new pictures; the sound is the same. Watch the first half minute', due 2026-12-29 12:00 London, airs 2026-12-29 17:00 London, --if-not 'v04, the version you passed on 26 December, goes out as planned'). Check it plays on the watch page. No upload before Ben's OK. GBP 0.\n\nChief (claude, 27 Dec 23:53Z): Opening check (a must-pass from 28 December, 05_Analytics/scorecard/README.md): also measure subjectSeen (seconds until the thing the title names is on screen and can be recognised at phone size) and subjectNamed (seconds until its name is spoken or written on screen), from the actual frames. It needs 3 seconds or less and 10 seconds or less. A miss goes back with the picture to use, whatever the other marks.\n\nChief (claude, 28 Dec 00:50Z): How the picture limits apply to a new opening (J7270 stopped on this). The limits (no picture over 12 s, the same photograph at least 60 s apart, four uses at most, the gates) are for the pictures this job changes, and for the gap between a new picture and the next use of the same photograph. A later stretch that is unchanged from the version Ben has already passed is not a fault of this job: list it as it was and leave it alone. A gate result that was already there in the passed version is not a new failure; a new one is. When the new file replaces the old one on YouTube, the same commit marks the old id in UPLOADS.json: supersededBy the new id, unscheduledAt, publishAt null. The Uranus swap left this out and a six-hour check was queued for a private video (J7274).",
+      "body": "By an agent that did not build J7258. Check: the sound stream equals v04's; frames after 26.04 s match v04; the first frame is a rubber tank, whole and readable at phone size; the words are THIS TANK IS RUBBER and clear of captions; every photo is labelled and right for its line; no mounts, tape or empty edges; all gates pass. KEEP or FIX with the exact list. A FIX goes back to J7258 once.\nOn KEEP: jobs.py awaits on this job (card WW2:013, version v05, what: 'Only the first 26 seconds have new pictures; the sound is the same. Watch the first half minute', due 2026-12-29 12:00 London, airs 2026-12-29 17:00 London, --if-not 'v04, the version you passed on 26 December, goes out as planned'). Check it plays on the watch page. No upload before Ben's OK. GBP 0.\n\nChief (claude, 27 Dec 23:53Z): Opening check (a must-pass from 28 December, 05_Analytics/scorecard/README.md): also measure subjectSeen (seconds until the thing the title names is on screen and can be recognised at phone size) and subjectNamed (seconds until its name is spoken or written on screen), from the actual frames. It needs 3 seconds or less and 10 seconds or less. A miss goes back with the picture to use, whatever the other marks.\n\nChief (claude, 28 Dec 00:50Z): How the picture limits apply to a new opening (J7270 stopped on this). The limits (no picture over 12 s, the same photograph at least 60 s apart, four uses at most, the gates) are for the pictures this job changes, and for the gap between a new picture and the next use of the same photograph. A later stretch that is unchanged from the version Ben has already passed is not a fault of this job: list it as it was and leave it alone. A gate result that was already there in the passed version is not a new failure; a new one is. When the new file replaces the old one on YouTube, the same commit marks the old id in UPLOADS.json: supersededBy the new id, unscheduledAt, publishAt null. The Uranus swap left this out and a six-hour check was queued for a private video (J7274).\n\nChief (claude, 28 Dec 00:57Z): J7258 is accepted as the candidate: v05 sha256 99cb14536542111f1f3f9672f0d8b253fd47dd5f7dedb43b27718bc8c8f75278, evidence in ww2 02_Video-Projects/013_WW2-Ghost-Army-Inflatable-Tanks/07_Edit/J7258. Codex built it, so Codex does not check it. \"All gates pass\" here means no new failure against v04; the three reuse flags for 100310446, 100310448 and 100310474 are allowed (four uses at most, 60 s apart). The film airs at 17:00 London on Tuesday and Ben answers by noon that day, so do this next and get his watch card up as soon as it is a KEEP. Look hard at the first three seconds at phone size, and at the first picture's left edge, which was tightened to lose a strip of paper.",
       "ref": "",
       "film": "013",
       "stage": "edit",
@@ -295301,7 +295302,8 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "urgent": true
     },
     {
       "id": "J7260",
@@ -296578,19 +296580,19 @@
       "title": "Second World War channels: category, language and settings against ours",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Read only, YouTube Data API on the Mini, GBP 0, about 25 of the day's units (videos.list, 50 ids a call). Never open or play a video.\nBen, 28 Dec: \"How about the video category and settings, can you see what's different to ours ?\"\nVideos: the 1,020 in ww2-channel 05_Analytics/PACKAGING_LIBRARY.json, the films YouTube has placed ours beside (orbit-with-ben channels/ww2/05_Analytics/bursts/2026-12-26.json, hosts), and all our own public long films on Field Order History.\nAsk for snippet, status, contentDetails and topicDetails. Record for each: category id and name, defaultLanguage, defaultAudioLanguage, topicCategories, made for kids, licence, embeddable, public stats, captions, definition, length, upload hour and weekday. If a field is not returned for other people's videos, say so; do not guess. Do not save descriptions.\nThen answer: (1) which category each channel uses, and whether any uses more than one; where one does, how each does against that channel's own middle video; (2) which settings differ from ours; (3) whether any setting separates hits from flops inside a channel; (4) which category and language go with YouTube's Military label, since 35 of 50 rival videos carry it and only two of our 11 do (05_Analytics/RIVALS_COMPARED_2026-12-28.md).\nReport under \"Settings\" in that file, one table and plain words, one ww2 pull request. Say plainly if nothing matters. Change no setting on any video: the Chief decides, and would try it on one film nobody is being shown before any other.",
+      "body": "Read only, YouTube Data API on the Mini, GBP 0, about 25 of the day's units (videos.list, 50 ids a call). Never open or play a video.\nBen, 28 Dec: \"How about the video category and settings, can you see what's different to ours ?\"\nVideos: the 1,020 in ww2-channel 05_Analytics/PACKAGING_LIBRARY.json, the films YouTube has placed ours beside (orbit-with-ben channels/ww2/05_Analytics/bursts/2026-12-26.json, hosts), and all our own public long films on Field Order History.\nAsk for snippet, status, contentDetails and topicDetails. Record for each: category id and name, defaultLanguage, defaultAudioLanguage, topicCategories, made for kids, licence, embeddable, public stats, captions, definition, length, upload hour and weekday. If a field is not returned for other people's videos, say so; do not guess. Do not save descriptions.\nThen answer: (1) which category each channel uses, and whether any uses more than one; where one does, how each does against that channel's own middle video; (2) which settings differ from ours; (3) whether any setting separates hits from flops inside a channel; (4) which category and language go with YouTube's Military label, since 35 of 50 rival videos carry it and only two of our 11 do (05_Analytics/RIVALS_COMPARED_2026-12-28.md).\nReport under \"Settings\" in that file, one table and plain words, one ww2 pull request. Say plainly if nothing matters. Change no setting on any video: the Chief decides, and would try it on one film nobody is being shown before any other.\n\nChief (claude, 28 Dec 00:57Z): Mini only: the YouTube Data API sign-in and its daily allowance are there. The MacBook was right to hand it back.",
       "ref": "",
       "film": "",
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "macbook",
-      "since": "2026-12-28T00:47Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:46Z",
-      "result": "parked for Chief: Mini-only YouTube Data API job claimed by MacBook (no 07_Content-Ops/.env YouTube Data API credentials or shared Mini quota ledger on MacBook; pin mini_only and reopen for Mini worker)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-28T00:46Z",
@@ -296612,14 +296614,7 @@
       "due": "2026-12-28T18:00:00Z",
       "kind": "facts",
       "plain": "Checking which category and settings other war-history channels use, and how ours differ",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-28T00:47Z",
-        "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "mini_only": true
     },
     {
       "id": "J7281",
