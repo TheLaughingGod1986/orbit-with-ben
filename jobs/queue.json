@@ -155962,6 +155962,11 @@
           "at": "2026-12-28T09:54Z",
           "by": "relay",
           "what": "condition verification queued: J7299"
+        },
+        {
+          "at": "2026-12-28T09:55Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-28T15:56:00Z"
         }
       ],
       "remaining_action": "After opening records merge, review F01 and six F08 label composites; require draw_label_at in assembly",
@@ -155989,10 +155994,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J7297 records must be published on HOS main before the required combined F01/F08 acceptance pass. GitHub PR 1372 verified OPEN with mergedAt null on 28 December; J7297 folder absent from synced main. Producer reports possible tube/apparatus drift; not independently reviewed. Existing v02 findings stand; J4643/J4644 remain held.",
-        "check_at": "2026-12-28T10:54:39+00:00",
-        "recheck_task": "J7299"
+        "type": "input",
+        "condition": "J7297 records must be published on HOS main before the combined F01/F08 acceptance pass: HOS PR 1372 (j7297-p1-01-t02) re-verified OPEN, mergedAt null at 09:56Z 28 Dec; no J7297 folder on HOS origin/main. Producer-reported tube/apparatus drift still unreviewed; v02 findings stand; J4643/J4644 held.",
+        "check_at": "2026-12-28T15:56:00Z",
+        "last_recheck": "J7299",
+        "checked_at": "2026-12-28T09:55:47+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
