@@ -299016,13 +299016,25 @@
           "at": "2026-12-28T10:00Z",
           "by": "codex",
           "what": "reopened: Elected Chief taking the requested publication review; J6749 remains held."
+        },
+        {
+          "at": "2026-12-28T10:00Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication worker finished; elected Chief takes the explicitly prioritized merge review."
         }
       ],
       "remaining_action": "Privacy-review and publish J6749's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@6a95b470e2",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J7299",
