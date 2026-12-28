@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7270 | mini | open | – | – | 029 edit · for codex · assembly · OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |  |
 | J7271 | mini | open (after J7270) | – | – | 029 edit · for gemini · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
-| J7286 | mini | blocked | macbook-2 | – | 011 picture · for claudecode · assembly · HOS 011: Move six labels and resolve smoke-free opening source | J5669 |
+| J7286 | mini | open | – | – | 011 picture · for claudecode · assembly · `mini-claude-opus-5-5` · HOS 011: Move six labels and resolve smoke-free opening source | J5669 |
 
 Recently finished:
 
