@@ -113,7 +113,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7269 | mini | open (after J7268) | – | – | 028 edit · qa · WW2 028 ball turret: independent check of the new opening, then Ben's watch |  |
 | J7270 | mini | blocked | codex | – | 029 edit · assembly · OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |  |
 | J7271 | mini | open (after J7270) | – | – | 029 edit · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
-| J7273 | mini | claimed | codex | 2026-12-28T00:59Z | studio · First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) |  |
 | J7274 | mini | blocked | codex | – | studio · First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (oASsmqZfWU4) |  |
 | J7275 | mini | open | – | – | for claudecode · assembly · Publish J7274 via Claude Code after privacy review (46b433f74a) |  |
 | J7276 | mini | open | – | – | for claudecode · assembly · Publish J7270 via Claude Code after privacy review (637bf01a7d) |  |
@@ -123,6 +122,20 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J7273 done: First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) (Chief review by codex: accept the six-hour FAULT observation. Check and decision complete; repair is NOT yet verified. J7279 owns the immediate Studio pin-only verification/repair, due 2026-12-28T02:07Z, reconciling J2986 earlier pinned receipt against Gemini 00:13Z unpinned read. Preserve the original six-hour data, live packaging and test. One view/two impressions are insufficient for a packaging change. Next performance read: existing routine 48-hour check at 2026-12-29T18:00Z. No spend or live changes in this review. Evidence: thread 8134043507 and launch record commit 2a9eec3956.
+
+"Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) · Orbit With Ben · long · went live Sun 27 Dec 18:00 London
+At 6 h: views 1 · Studio rank 3 of 10 · impressions 2 · click rate 0.0% · pinned question MISSING · average viewed 0.0%
+Usual for this channel: click rate 2.3%, average viewed 15.4%
+
+Verdict: FAULT
+  - Fault: No pinned question: the channel's pinned comment is missing
+  - 1 views at 6 h; the last 8 checked at the same age had 1 (median).
+  - Studio ranks it 3 of 10 against our latest videos at the same age.
+
+Do now
+  - Put the fault right today. The Chief queues the Studio fix; visibility and schedule changes are Ben's.
+)
 - J7272 done: Board: put the new score lines on the dashboard (Deployed merged score lines as Cloudflare deployment 0b20bb68 from clean detached main 1fdcdbc05c. Live version 42bda7982e707cce matches build. Browser verified / /tracker /ai 200, First seconds code, open taps off, Yamato Subject comes too late, and Stuka viewer outcomes. No test tap, GBP 0.)
 - J7266 done: WW2 022 Yamato: cut v03, the battleship filling the first frame (Cut v03 cddfcf73 (NAS 022/07_Edit/J7266-cut-v03 + WW2 UAT; stills in the NAS folder). S1 0-10.29 s = 80-G-325953 labelled 'Yamato, Sibuyan Sea, 24 October 1944'; S3 20.5-28.54 s = 80-G-313714. Sound and captions packet-identical to v02; frames differ only at 0-246 and 492-684; length 609.583 s the same. Gates the same as v03 (S5 horizon FAIL left raw), rows 1 and 3 clean. ww2 PR #704 (merge = Chief). Scheduled yWXi2WMHj-U untouched; swapping the file is the Chief's call. No upload, GBP 0. Technical only, no PASS.)
 - J7265 done: All channels: can we pick the better thumbnail blind? A test on other channels' hits and flops (Blind thumbnail pair test FAILS: thumb-only Gemini 37/70, Codex 30/70; with title Gemini 34, Codex 37 (pass 44 on both). Held-out 19/17/18/23 of 30. Agreement 55/70, right 26-28 of those. Line-up check dropped. Report + seeded pairs/marks in PR #2358; sheets on NAS 05_Analytics/J7265_thumbnail_lineup_2026-12. Chief rules; no score changed.)
@@ -132,4 +145,3 @@ Recently finished:
 - J7251 done: Verify condition for J6384 (MET: Uranus long 6mxqkWoUiPk Public (Data API 19:02Z, publishedAt 2026-12-27T18:00:04Z, OWB channel). J6384 hold re-recorded with evidence + last_recheck J7251; Chief to reopen J6384.)
 - J7250 done: Verify condition for J2986 (MET: 6mxqkWoUiPk Public since 2026-12-27T18:00:04Z (Data API + oEmbed 200). J2986 hold updated via wait --recheck J7250; Chief to reopen J2986 for the pinned comment + Shorts Related.)
 - J7249 done: Verify condition for J2895 (MET: 6mxqkWoUiPk Public at 2026-12-27T18:12Z (signed-out oEmbed 200 + top of public channel RSS, published 18:00:04Z). Recorded on J2895 via wait --type input --recheck J7249 (commit 7a656e53ae). Chief to reopen J2895 (jobs.py reopen J2895); per 24 Dec Chief note it is Private upload no publish time + SOCIAL_ONLY.json for 22 Jan 2027, after new package/dry-run.)
-- J7248 done: Verify condition for J5023 (Condition MET at 2026-12-27T18:07:19Z (J7246 Mini Data API, thread #2283 issuecomment-8127043110) & corroborated 18:10:51Z (MacBook live public oEmbed): 6mxqkWoUiPk (OWB 033 Uranus v07b, UPLOADS.json sha256 a30e773f, J6920 PR #2299 merged 9c4d7bbc27b, Ben OK 23 Dec OWB-J6736.1) is PUBLIC on UC_esArsDKd3GJvOkeO0DUog (publishedAt=2026-12-27T18:00:04Z, publishAt=null, title='Uranus Facts: What Knocked This Planet Onto Its Side?'; oEmbed 200; replaced oASsmqZfWU4 Private/403). jaAIgi5WuSM (OWB 034 Pluto) is PUBLIC on UC_esArsDKd3GJvOkeO0DUog (2026-12-27T06:40:09Z Data API snapshot + J7174 + 18:10:51Z oEmbed 200). Approvals valid (J5022 PR #1784, J6375 Ben OK PR #2106 008cda579c, J6920 PR #2299). MacBook has no 07_Content-Ops/.env or CDP 9223; Mini Studio worker still does fresh Studio+API read of jaAIgi5WuSM before editing. Flagged two Chief notes for reopen: (1) confirm J6375 line 7 and 4,653-char/4,677-byte after-hash c39e6c57daf5b0729d44f9f6ee0bbfa4a10f69c33110f734fbaeedf03f5be2ae (body still names 6 Dec title/6291ec48 & 7 Dec footer 21-Year Winters); (2) clarify whether J5023 stays description-only (preserving J5265 Best for viewer) or restores Pluto end-screen video tile to 6mxqkWoUiPk. Reopen is Chief-only (Chief: codex; worker macbook cannot reopen): recorded wait J5023 --type public --recheck J7248 (check-at 2026-12-27T19:50:00Z) and posted thread #2283 issuecomment-8127109917. Read-only, GBP 0, no PR needed, checkout clean on main.)
