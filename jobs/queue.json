@@ -296273,9 +296273,14 @@
           "at": "2026-12-28T01:51Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Audio and all 15,624 post-opening decoded frames verified bit-identical to v04-preview; subjectSeen=0.0s and subjectNamed=0.0s at 360px; found mandatory NOIRLab credit omits International and clips star halo at 6.1s; picture_qa PASS (0 fail, 7 warn)"
+        },
+        {
+          "at": "2026-12-28T01:52Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: All independent gates complete: picture_qa PASS (0 fail, 7 warn) and polish_gate PASS (0 fail, 4 warn, row 1 0 fail/0 warn). Criterion (3) MISS on mandatory NOIRLab credit omitting 'International' + upper-left credit clipping star halo at 6.10s"
         }
       ],
-      "remaining_action": "Completing independent polish_gate check and writing QA report",
+      "remaining_action": "Writing independent QA review PR, parking FIX recommendation for Chief, and posting thread report",
       "due": "2027-01-01T20:00:00Z",
       "kind": "qa",
       "plain": "Checks the new opening of \"Betelgeuse Supernova: How Long Does It Have Left?\" before Ben sees it",
@@ -296291,9 +296296,9 @@
         "moving_video_input"
       ],
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-28T01:51Z",
+        "at": "2026-12-28T01:52Z",
         "by": "gemini",
         "plan": [
           "Verify audio and frame hashes",
@@ -296302,7 +296307,7 @@
           "Run independent gates",
           "Record QA result and handoff"
         ],
-        "note": "Audio and all 15,624 post-opening decoded frames verified bit-identical to v04-preview; subjectSeen=0.0s and subjectName"
+        "note": "All independent gates complete: picture_qa PASS (0 fail, 7 warn) and polish_gate PASS (0 fail, 4 warn, row 1 0 fail/0 wa"
       },
       "taskKeys": [
         "OWB:029"
