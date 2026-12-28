@@ -295962,21 +295962,33 @@
           "at": "2026-12-28T00:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T00:15Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Checking UPLOADS.json, latest snapshot, and queue for oASsmqZfWU4 vs replacement 6mxqkWoUiPk",
       "due": "2026-12-28T02:07:00Z",
       "kind": "studio",
       "launch": "oASsmqZfWU4@6",
       "plain": "Check how \"Uranus Facts: What Knocked This Planet Onto Its Side?\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-28T00:14Z",
+        "of": 4,
+        "at": "2026-12-28T00:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify upload package and live video IDs",
+          "Inspect Studio Content, Details, and Comments",
+          "Read Studio Analytics figures",
+          "Record findings and run launch_check judge"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
