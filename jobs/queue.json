@@ -296025,13 +296025,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-28T00:25Z",
-      "eta": "2026-12-28T00:45Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-28T00:07Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j7274-review codex/j7274-review",
       "history": [
         {
           "at": "2026-12-28T00:07Z",
@@ -296082,6 +296082,11 @@
           "at": "2026-12-28T00:25Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T00:25Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j7274-review codex/j7274-review"
         }
       ],
       "remaining_action": "Chief ruling: cancel false old-upload check after Claude Code publishes 46b433f74a registry fix; keep J7273 for real launch. Review: jobs/reviews/J7274/REVIEW.md.",
@@ -296099,6 +296104,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j7274-review codex/j7274-review",
+        "check_at": "2026-12-28T06:25:14+00:00"
       }
     }
   ],
