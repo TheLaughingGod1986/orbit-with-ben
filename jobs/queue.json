@@ -298146,20 +298146,32 @@
           "at": "2026-12-28T06:04Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T06:05Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Correct v04b score records, review PR2366 and record the edit decision",
+      "remaining_action": "Read the independent review and reconcile the v04b score record",
       "due": "2027-01-01T20:00:00Z",
       "kind": "chief",
       "plain": "Resolve the Betelgeuse opening review and correct its film record before approval",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-28T06:04Z",
+        "of": 4,
+        "at": "2026-12-28T06:05Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read exact review evidence",
+          "Reconcile score history",
+          "Validate and decide PR",
+          "Update film handoff and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     }
   ],
   "focus": [
