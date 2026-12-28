@@ -300124,9 +300124,14 @@
           "at": "2026-12-28T16:04Z",
           "by": "gemini",
           "what": "step 4 of 6 done: bYbwBevNCek Studio finish hard-reload verified: HD+SD DONE (PT13M6S), thumb 028_J7040_A_v02.png maxres verified (diff 1.3px, no T&C), en-GB v01 captions serving (AUieDaYSF4yeZOWaZjTSBPQAuYE8FpVXx3HuCF0kv7DoFYT4), PLPPi-oWEDYtA pos 15, AI=Yes, not MFK, 0 claims, end screen 12:45.083-13:05.083 (aW1cF9DPcY8 + 9YeKm3e2xto + Subscribe, exact copy of live eOd1zoUkyTM), card 11:55 aW1cF9DPcY8 'Next: the St Nazaire raid' (715074 ms)."
+        },
+        {
+          "at": "2026-12-28T16:05Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Schedule swap verified 16:05:43Z: bYbwBevNCek Private publishAt 2027-01-09T17:00:00Z (read back 16:05:39Z); eOd1zoUkyTM Private with publishAt removed/null (read back 16:05:42Z, never deleted). Channel-wide check (21 uploads) confirms only bYbwBevNCek scheduled for 9 Jan 17:00Z."
         }
       ],
-      "remaining_action": "Atomically swap live go-public time from eOd1zoUkyTM to bYbwBevNCek and read back both",
+      "remaining_action": "Write readback, update UPLOADS.json/status.json/manifest, open WW2 PR, and post on studio thread",
       "due": "2026-12-31T18:00:00Z",
       "kind": "studio",
       "plain": "Puts the approved new version of The Turret Built to Fold a Gunner Into a Ball on YouTube, private, ready for 9 January",
@@ -300146,9 +300151,9 @@
         "okRef": "board check, 28 Dec 12:07Z"
       },
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-28T16:04Z",
+        "at": "2026-12-28T16:05Z",
         "by": "gemini",
         "plan": [
           "Verify files and read live v02",
@@ -300158,7 +300163,7 @@
           "Swap scheduled slot",
           "Commit WW2 PR and post thread"
         ],
-        "note": "bYbwBevNCek Studio finish hard-reload verified: HD+SD DONE (PT13M6S), thumb 028_J7040_A_v02.png maxres verified (diff 1."
+        "note": "Schedule swap verified 16:05:43Z: bYbwBevNCek Private publishAt 2027-01-09T17:00:00Z (read back 16:05:39Z); eOd1zoUkyTM "
       },
       "taskKeys": [
         "WW2:028"
