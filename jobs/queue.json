@@ -299160,13 +299160,13 @@
       "stage": "topic",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-28T10:11Z",
-      "eta": "2026-12-28T12:11Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-28T10:01Z",
-      "result": "",
+      "result": "Chief ACCEPT configuration repair only. PR 2371 verified MERGED at 99b0e47004cedd1cdac66c93f2f3331ce2bc1cd2, exact reviewed head ba864c2fccc9009df36feaed4bf57df13c4ce509. Only four authorized fields changed; all historical evidence and other rows preserved. validate_config/check_reviewed pass; legacy mismatch rejects; 73 offline tests and 5 privacy tests pass. Role-identity merge privacy counters zero. Absent-CI data-path exception recorded in history; no failed gate waived. Follow-up: release J6749 for qualifying saved-read reuse, counted-title inspection and actual gaps 028 then 026; quota recheck required (314/3000 observed), maximum 1500 units today, stop 28 December 23:59Z. No rival check due today. No research acceptance, API use, operational score writes or live changes in this review.",
       "history": [
         {
           "at": "2026-12-28T10:01Z",
@@ -299222,6 +299222,11 @@
           "at": "2026-12-28T10:11Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T10:11Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT configuration repair only. PR 2371 verified MERGED at 99b0e47004cedd1cdac66c93f2f3331ce2bc1cd2, exact reviewed head ba864c2fccc9009df36feaed4bf57df13c4ce509. Only four authorized fields changed; all historical evidence and other rows preserved. validate_config/check_reviewed pass; legacy mismatch rejects; 73 offline tests and 5 privacy tests pass. Role-identity merge privacy counters zero. Absent-CI data-path exception recorded in history; no failed gate waived. Follow-up: release J6749 for qualifying saved-read reuse, counted-title inspection and actual gaps 028 then 026; quota recheck required (314/3000 observed), maximum 1500 units today, stop 28 December 23:59Z. No rival check due today. No research acceptance, API use, operational score writes or live changes in this review."
         }
       ],
       "remaining_action": "PR 2371 open; elected Chief merge required",
@@ -299235,7 +299240,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "99b0e47004cedd1cdac66c93f2f3331ce2bc1cd2"
     }
   ],
   "focus": [
