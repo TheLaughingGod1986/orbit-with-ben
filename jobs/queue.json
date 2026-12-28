@@ -295294,9 +295294,14 @@
           "at": "2026-12-28T01:00Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T01:01Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check v05 against v04 and put it up for Ben",
+      "remaining_action": "Verifying v05 hashes, audio stream, tail frames, and gates against v04",
       "due": "2026-12-28T20:00:00Z",
       "kind": "qa",
       "plain": "Checks the new opening of the rubber tanks film, then puts it up for you to watch",
@@ -295310,12 +295315,17 @@
       "open_claim": true,
       "urgent": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-28T01:00Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-28T01:01Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify audio, tail frames, and gates",
+          "Inspect opening frames, crops, and labels",
+          "Measure subjectSeen and subjectNamed",
+          "Write independent QA report and verdict",
+          "Arm watch card (if KEEP), open PR, and post"
+        ]
       }
     },
     {
