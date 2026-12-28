@@ -296430,9 +296430,14 @@
           "at": "2026-12-28T05:18Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T05:19Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Existing v04b render exited 0; audio packets and 15,624 frames from frame 184 match v04. Continuing gates without rerendering."
         }
       ],
-      "remaining_action": "Wait for detached v04b render, then verify and copy",
+      "remaining_action": "Verify corrected opening, then copy and hand off",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Puts the subject on screen from the first second of \"Betelgeuse Supernova: How Long Does It Have Left?\"",
@@ -296444,14 +296449,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-28T04:46Z",
+        "at": "2026-12-28T05:19Z",
         "by": "codex",
         "plan": [
           "Correct opening credits",
           "Render and verify parity",
           "Copy and hand off"
         ],
-        "note": "Corrected full credit at (38,1036), 25 px; rendering from v04, frames 184 onward and copied audio must match. tmux J7270"
+        "note": "Existing v04b render exited 0; audio packets and 15,624 frames from frame 184 match v04. Continuing gates without rerend"
       }
     },
     {
