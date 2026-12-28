@@ -300670,10 +300670,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-28T17:33Z",
+      "eta": "2026-12-28T19:33Z",
       "created_by": "gemini",
       "created_at": "2026-12-28T17:31Z",
       "result": "",
@@ -300682,11 +300682,24 @@
           "at": "2026-12-28T17:31Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-28T17:33Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait until 2026-12-30T08:30Z, then import K3N5lNolnPs 48h Pacific window into studio_read.json and read clean post-T068 days (28-29 Dec PT)",
       "kind": "studio",
-      "plain": "Read two clean post-T068 Pacific days for Liberty Ships and import the 48h window once API settles"
+      "plain": "Read two clean post-T068 Pacific days for Liberty Ships and import the 48h window once API settles",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-28T17:33Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7317",
