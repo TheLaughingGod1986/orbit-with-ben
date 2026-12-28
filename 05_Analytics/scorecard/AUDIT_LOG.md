@@ -343,3 +343,30 @@ Ben asked whether the film score can be checked quickly against clicks and watch
 - **Tested and dropped, first score:** guessing the better thumbnail blind (`J7265`, 37 of 70, chance 35).
 - **Not changed:** the points, the 8 out of 10 cut-offs, and the 2 February reading. No single film moves a mark; eight films decide.
 - **To test at the next audit: YouTube's own search suggestions.** How many ways YouTube finishes the subject's name when it is typed. It was the signal that held up best on the six channels our rules were not built from (+0.165, five of six), and the score does not use it. Already recorded for six Field Order History films in `BREAKOUT_SCORE_2026-12.json` (Higgins 10, B-29 10, Atlantic 10, Mulberry 6, St Nazaire 3, Mark 14 3); add the later films. B-29 had 10 and still flopped, so it earns points only on the usual test.
+
+## 28 Dec 2026, 11:32: search suggestions tested; no change to either score
+
+- **New reads since 25 Dec:** Dambusters reached 7 days with 34 views. The B-29 (21) and Franklin's kite (26) reached 28 days. No new 48-hour read: Liberty Ships gets its own at 17:00Z today, Uranus tomorrow. A change needs three new films, so none was possible today.
+- **Liberty Ships** had 550 views at 38 hours, so it is a hit by the rule written on 26 December (200 in 14 days). That is 1 of 1 towards the 5 of 8. It was marked 10 for the topic, title and thumbnail and 9 for the film.
+- **Benchmark, same method as 25 Dec:**
+
+  | Topic score against | Films | Rank correlation | One film left out | 25 Dec |
+  |---|---|---|---|---|
+  | 48 h impressions | 43 | +0.40 | +0.36 to +0.46 | +0.40 |
+  | 7-day views | 30 | +0.42 | +0.38 to +0.50 | +0.39 |
+  | 28-day views | 22 | +0.18 | +0.08 to +0.32 | +0.14 |
+
+  By channel, 48 h: Orbit +0.55 (24), Field Order History +0.34 (10), History of Science -0.30 (9). Search is still the only part that follows 7-day views (+0.43). Competition does not (-0.06).
+- **Input tested, YouTube's search suggestions** (how many ways YouTube finishes the subject's name; counts already on file from 11 December, nothing read today). Three ways of adding it were tried; one point for 6 or more did best:
+
+  | Against | Films | Now | With it | One film left out | A shuffled column does as well |
+  |---|---|---|---|---|---|
+  | 48 h impressions | 43 | +0.40 | +0.46 | +0.04 to +0.08 better | 1 time in 40 |
+  | 7-day views | 30 | +0.42 | +0.49 | +0.05 to +0.08 better | 1 time in 33 |
+  | 28-day views | 22 | +0.18 | +0.22 | +0.02 to +0.06 better | 1 time in 4 |
+
+- **Why it is not added:** (1) It mostly repeats the search point. Seven films have fewer than 6 suggestions, and six of those already get 0 for search. (2) With one film left out, the gain drops under the 0.05 we ask for. (3) On ten other channels, subjects with 6 or more did better on only six, no better than a coin. (4) Thirty of our 43 films have the full 10, B-29 included, so it cannot tell our good topics apart. **Dropped.** What it does confirm: a subject hardly anyone searches for starts with almost nothing (6 impressions in 48 h at the middle, against 28).
+- **Viewer numbers:** nothing new is ready. Liberty Ships' retention graph comes with its 48-hour read tonight (`J6850`), the first fair test of an opening mark.
+- **Corrected:** the README said Stuka's film scores 6. It is 8; Mosquito's is 6.
+- **Change:** none to `scorecard.py` or `film_score.py`. No dated film's verdict flipped. 0 vidIQ credits.
+- **Next (Wed 30 Dec):** Liberty Ships at 48 h beside its marks, the Rubber Tanks' first night, Every Planet at 14 days. vidIQ renews that night. **To test then:** whether search should count for more and competition for less, since only search follows later views; fixed in advance as search out of 3 and competition out of 1, against 7-day views, and changed only if films from 26 December agree.
