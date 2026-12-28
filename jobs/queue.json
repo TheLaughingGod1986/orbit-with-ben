@@ -1,5 +1,5 @@
 {
-  "next_id": 7316,
+  "next_id": 7317,
   "jobs": [
     {
       "id": "J0886",
@@ -300648,6 +300648,35 @@
       "remaining_action": "Check Liberty Ships 48h numbers against studio/RULES.md and open studio/LEARNINGS.md predictions and update same day per Rule 12",
       "kind": "review",
       "plain": "Update Field Order History rules from what Liberty Ships' first 48 hours taught us"
+    },
+    {
+      "id": "J7316",
+      "title": "WW2 012 Liberty Ships: post-T068 48-hour clean read and 48h Studio import",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up to J6850 (ww2 PR #722). Once two complete post-T068 Pacific days (28-29 Dec 2026) have closed and channels/ww2/05_Analytics/detail.json has settled through >=2026-12-27: (1) import K3N5lNolnPs 48h Pacific window (2026-12-26..2026-12-27) into studio_read.json via 07_Content-Ops/scripts/field-order-studio-import.ts; (2) read fresh Studio stranger impressions/CTR/views/engaged views for clean post-T068 Pacific days 28-29 Dec and check T068 status on CDP 9222 (channel UCu94mInMFosxu3W0H6jlI6Q). Do NOT call or stop T068 before 2027-01-03T19:18Z or Studio winner; under Rule 8 if >=100 post-change stranger impr stay under 2% CTR, park Chief-reviewed direct title edit keeping T068 intact. GBP 0.",
+      "ref": "",
+      "film": "012",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-28T17:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-28T17:31Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait until 2026-12-30T08:30Z, then import K3N5lNolnPs 48h Pacific window into studio_read.json and read clean post-T068 days (28-29 Dec PT)",
+      "kind": "studio",
+      "plain": "Read two clean post-T068 Pacific days for Liberty Ships and import the 48h window once API settles"
     }
   ],
   "focus": [
