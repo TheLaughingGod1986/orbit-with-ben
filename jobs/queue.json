@@ -282605,9 +282605,14 @@
           "at": "2026-12-28T08:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T08:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Read AIR 81/21461 once Discovery is back",
+      "remaining_action": "Reading AIR 81/21461 on Discovery",
       "due": "2026-12-29T12:00:00Z",
       "for": "claudecode",
       "kind": "facts",
@@ -282619,10 +282624,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-28T08:01Z",
+        "at": "2026-12-28T08:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read Discovery record",
+          "Write SOURCES.md",
+          "Open ww2 PR"
+        ]
       }
     },
     {
