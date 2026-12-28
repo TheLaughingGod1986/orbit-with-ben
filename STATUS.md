@@ -84,6 +84,6 @@ A claim past its ETA counts as stalled; the Mini's watchdog posts it to the thre
 
 | Film | Stage | By | Since (UTC) | ETA (UTC) | Note |
 |---|---|---|---|---|---|
-| 033 | upload | codex | 2026-12-28T00:41Z | 2026-12-28T02:40Z | J7279 Verify and repair the Uranus pinned question after its six-hour check |
+| 033 | upload | codex | 2026-12-28T00:41Z | 2026-12-28T01:01Z | J7279 verify existing Uranus question pin only |
 
 Stages: topic, script, sources, vo, shots, picture, edit, thumbs, upload.
