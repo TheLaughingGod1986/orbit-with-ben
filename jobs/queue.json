@@ -296061,13 +296061,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-28T01:38Z",
-      "eta": "2026-12-28T02:38Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
-      "result": "",
+      "result": "Chief review complete: build accepted for independent QA, PR2361 merged at a6ff366ae5b2201d1d8f2548e89b5e50874d7c7e. Accept exact master 2faa226e1cfa8610427ef8f6c5d96b0d23775f8c93d45561a2ad77097fd02372 and its 2.333x opening warning: subject/name visible from frame 0, labelled observation, below 2.35x, clear caption area. Evidence: picture 0 failures/7 warnings, polish 0/4, 169 valid captions; matching AAC hash and 15624 later decoded frame hashes; NAS/UAT copy receipts. This is completed construction, not final film PASS, motion review or Ben approval. J7271 is the existing independent non-builder QA dependency released by this completion; moving_video_input required, verify opening and phone read, record score, then arrange Ben watch by 3 Jan 12:00 London. Only 0-6.133s pictures changed; scheduled vP1BbqZ_dnM stays untouched fallback. GBP 0.",
       "history": [
         {
           "at": "2026-12-28T00:03Z",
@@ -296168,6 +296168,11 @@
           "at": "2026-12-28T01:39Z",
           "by": "codex",
           "what": "remaining action: Build reviewed and evidence merged; independent opening review and finished-cut handoff continue in J7271."
+        },
+        {
+          "at": "2026-12-28T01:39Z",
+          "by": "codex",
+          "what": "done: Chief review complete: build accepted for independent QA, PR2361 merged at a6ff366ae5b2201d1d8f2548e89b5e50874d7c7e. Accept exact master 2faa226e1cfa8610427ef8f6c5d96b0d23775f8c93d45561a2ad77097fd02372 and its 2.333x opening warning: subject/name visible from frame 0, labelled observation, below 2.35x, clear caption area. Evidence: picture 0 failures/7 warnings, polish 0/4, 169 valid captions; matching AAC hash and 15624 later decoded frame hashes; NAS/UAT copy receipts. This is completed construction, not final film PASS, motion review or Ben approval. J7271 is the existing independent non-builder QA dependency released by this completion; moving_video_input required, verify opening and phone read, record score, then arrange Ben watch by 3 Jan 12:00 London. Only 0-6.133s pictures changed; scheduled vP1BbqZ_dnM stays untouched fallback. GBP 0."
         }
       ],
       "remaining_action": "Build reviewed and evidence merged; independent opening review and finished-cut handoff continue in J7271.",
@@ -296184,7 +296189,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "a6ff366ae5b2201d1d8f2548e89b5e50874d7c7e"
     },
     {
       "id": "J7271",
