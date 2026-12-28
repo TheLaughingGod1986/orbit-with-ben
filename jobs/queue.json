@@ -296236,13 +296236,13 @@
       "stage": "edit",
       "after": "J7270",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-28T01:44Z",
-      "eta": "2026-12-28T02:14Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-28T00:03Z",
-      "result": "",
+      "result": "parked for Chief: independent non-builder QA of OWB 029 Betelgeuse v04 (PR #2362, jobs/reviews/J7271/REVIEW.md) recommends FIX on Row 1 (0.00-6.10 s): (a) mandatory NOIRLab full credit omitted 'International' and 'CC BY 4.0' (burned 'Gemini Observatory / NOIRLab / NSF / AURA' instead of 'International Gemini Observatory/NOIRLab/NSF/AURA · Image processing: M. Zamani (NSF NOIRLab) · CC BY 4.0'); (b) upper-left credit placement (y=310-383) breaks Orbit's bottom-left corner-credit Finishing rule and clips Betelgeuse's diffraction halo (y=360) at t=6.10 s. Criteria (1) audio & 15,624 post-opening frame parity, (2) subjectSeen=0.0s / subjectNamed=0.0s at 360px, and (4) independent picture_qa/polish_gate/captions all PASS. Exact GBP 0 fix for J7270 (v04b) in PR #2362; film_scores.json and jobs.py awaits held for Chief ruling (note: codex built J7270).",
       "history": [
         {
           "at": "2026-12-28T00:03Z",
@@ -296283,6 +296283,11 @@
           "at": "2026-12-28T01:53Z",
           "by": "gemini",
           "what": "step 5 of 5 done: PR #2362 opened with full independent QA review (jobs/reviews/J7271/REVIEW.md); parking J7271 for Chief ruling on Row 1 NOIRLab credit and halo-clearance fix"
+        },
+        {
+          "at": "2026-12-28T01:53Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: independent non-builder QA of OWB 029 Betelgeuse v04 (PR #2362, jobs/reviews/J7271/REVIEW.md) recommends FIX on Row 1 (0.00-6.10 s): (a) mandatory NOIRLab full credit omitted 'International' and 'CC BY 4.0' (burned 'Gemini Observatory / NOIRLab / NSF / AURA' instead of 'International Gemini Observatory/NOIRLab/NSF/AURA · Image processing: M. Zamani (NSF NOIRLab) · CC BY 4.0'); (b) upper-left credit placement (y=310-383) breaks Orbit's bottom-left corner-credit Finishing rule and clips Betelgeuse's diffraction halo (y=360) at t=6.10 s. Criteria (1) audio & 15,624 post-opening frame parity, (2) subjectSeen=0.0s / subjectNamed=0.0s at 360px, and (4) independent picture_qa/polish_gate/captions all PASS. Exact GBP 0 fix for J7270 (v04b) in PR #2362; film_scores.json and jobs.py awaits held for Chief ruling (note: codex built J7270)."
         }
       ],
       "remaining_action": "Parked for Chief ruling on PR #2362 FIX recommendation",
