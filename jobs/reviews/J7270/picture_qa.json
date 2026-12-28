@@ -1,0 +1,1154 @@
+{
+  "verdict": "PASS",
+  "terminal_loop": null,
+  "video": "/Volumes/MiniWork/scratch/J7270-build-graded/029_Betelgeuse_full_rough_v04.mp4",
+  "rules": {
+    "kind_fail": "computer[- ]?(reconstruction|model|generated|simulation|graphic)|\\bsimulation\\b|\\bdiagram|\\bchart\\b|\\bgraph\\b|\\bschematic|\\bannotated\\b|\\blabell?ed\\b|\\bscreen ?shot|\\bwireframe|\\bcad\\b|\\binfographic",
+    "kind_warn": "\\bartist|\\billustration|\\bconcept\\b|\\brender|\\banimation\\b|\\bmap\\b|\\bmosaic\\b|\\bcomposite\\b",
+    "upscale_fail": 2.35,
+    "upscale_warn": 2.0,
+    "max_reuse": 2,
+    "max_stretches": 5,
+    "same_stretch": 10.0,
+    "pixels": "scripts/polish_gate.py"
+  },
+  "failed": [],
+  "warn": [
+    {
+      "cut": 0,
+      "row": "1",
+      "source": "companion_speckle.jpg",
+      "title": "Betelgeuse and Its Stellar Companion (noirlab2523c clean speckle observation)",
+      "t": 3.06,
+      "at": "0:03",
+      "fail": [],
+      "warn": [
+        "sharpness: upscaled 2.33x, may look soft"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 2,
+      "row": "2",
+      "source": "sphere_jan.jpg",
+      "title": "SPHERE's view of Betelgeuse in January 2019",
+      "t": 12.01,
+      "at": "0:12",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.003 < film p5 0.0036"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 7,
+      "row": "6",
+      "source": "sphere_jan.jpg",
+      "title": "SPHERE's view of Betelgeuse in January 2019",
+      "t": 43.25,
+      "at": "0:43",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.003 < film p5 0.0036"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 18,
+      "row": "14",
+      "source": "dust_impression.jpg",
+      "title": "Betelgeuse's Dust Cloud (Artist's Impression)",
+      "t": 125.03,
+      "at": "2:05",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'Betelgeuse's Dust Cloud (Artist's Impression)' (artist), look at it full size"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 19,
+      "row": "14",
+      "source": "dust_impression.jpg",
+      "title": "Betelgeuse's Dust Cloud (Artist's Impression)",
+      "t": 129.93,
+      "at": "2:10",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'Betelgeuse's Dust Cloud (Artist's Impression)' (artist), look at it full size"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 26,
+      "row": "18",
+      "source": "sphere_dec.jpg",
+      "title": "SPHERE's view of Betelgeuse in December 2019",
+      "t": 172.19,
+      "at": "2:52",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.003 < film p5 0.0036"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 59,
+      "row": "32",
+      "source": "sphere_dec.jpg",
+      "title": "SPHERE's view of Betelgeuse in December 2019",
+      "t": 366.58,
+      "at": "6:07",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.003 < film p5 0.0036"
+      ],
+      "offset": null,
+      "reviewed_ok": {
+        "note": "J0828 Chief brief: sphere_dec.jpg crop push used as 3.26s cut-away at 185.86-189.12s inside r17_r20_shells alongside r05_surface and r32_sphere_dec.",
+        "passed": [
+          "reuse: appears 3 times (limit 2)"
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "1",
+      "source": "companion_speckle.jpg",
+      "title": "Betelgeuse and Its Stellar Companion (noirlab2523c clean speckle observation)",
+      "t": 3.06,
+      "at": "0:03",
+      "fail": [],
+      "warn": [
+        "sharpness: upscaled 2.33x, may look soft"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 1,
+      "row": "2",
+      "source": "orion_over_paranal.mp4",
+      "title": "Orion over Paranal",
+      "t": 8.09,
+      "at": "0:08",
+      "fail": [],
+      "warn": [],
+      "offset": 0.45
+    },
+    {
+      "cut": 2,
+      "row": "2",
+      "source": "sphere_jan.jpg",
+      "title": "SPHERE's view of Betelgeuse in January 2019",
+      "t": 12.01,
+      "at": "0:12",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.003 < film p5 0.0036"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 3,
+      "row": "3",
+      "source": "code_graphic_029_r03_r04_promise_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 17.98,
+      "at": "0:18",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 4,
+      "row": "5",
+      "source": "sphere_dec.jpg",
+      "title": "SPHERE's view of Betelgeuse in December 2019",
+      "t": 24.3,
+      "at": "0:24",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 5,
+      "row": "5",
+      "source": "code_graphic_029_r05_scale_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 29.94,
+      "at": "0:30",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 6,
+      "row": "6",
+      "source": "lasilla_startrails.mp4",
+      "title": "Time-lapse over La Silla",
+      "t": 36.49,
+      "at": "0:36",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 7,
+      "row": "6",
+      "source": "sphere_jan.jpg",
+      "title": "SPHERE's view of Betelgeuse in January 2019",
+      "t": 43.25,
+      "at": "0:43",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.003 < film p5 0.0036"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 8,
+      "row": "7",
+      "source": "sdo_hmi_continuum.jpg",
+      "title": "SDO/HMI continuum intensitygram, 2024-06-01 00:00 UTC",
+      "t": 49.5,
+      "at": "0:50",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 9,
+      "row": "7",
+      "source": "sphere_jan.jpg",
+      "title": "SPHERE's view of Betelgeuse in January 2019",
+      "t": 55.12,
+      "at": "0:55",
+      "fail": [],
+      "warn": [],
+      "offset": null,
+      "reviewed_ok": {
+        "note": "J0353 Chief ruling #1 + PLATE_BOARDS_v03: r02_surface -> sphere_jan.jpg (eso2003b) alongside r06_sphere_jan and r07_sphere_jan (3 distinct framings).",
+        "passed": [
+          "reuse: appears 3 times (limit 2)"
+        ]
+      }
+    },
+    {
+      "cut": 10,
+      "row": "8",
+      "source": "westerlund.jpg",
+      "title": "Westerlund 2 \u2014 Hubble's 25th anniversary image",
+      "t": 61.47,
+      "at": "1:01",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 11,
+      "row": "8",
+      "source": "westerlund.jpg",
+      "title": "Westerlund 2 \u2014 Hubble's 25th anniversary image",
+      "t": 67.75,
+      "at": "1:08",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 12,
+      "row": "8",
+      "source": "tarantula.jpg",
+      "title": "Symphony of colours in the Tarantula",
+      "t": 74.12,
+      "at": "1:14",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 13,
+      "row": "9",
+      "source": "code_graphic_029_r09_finder_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 83.9,
+      "at": "1:24",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 14,
+      "row": "10",
+      "source": "lasilla_startrails.mp4",
+      "title": "Time-lapse over La Silla",
+      "t": 92.19,
+      "at": "1:32",
+      "fail": [],
+      "warn": [],
+      "offset": 6.5,
+      "reviewed_ok": {
+        "note": "PLATE_BOARDS_v03 + J0808 KEEP: 28.05s ESO La Silla star-trails clip partitioned across 5 non-overlapping stretches/crops (0.0s, 6.5s, 11.0s, 13.1s, 22.0s).",
+        "passed": [
+          "reuse: same stretch as 0:36 (give it a new stretch, or a new render)"
+        ]
+      }
+    },
+    {
+      "cut": 15,
+      "row": "10",
+      "source": "code_graphic_029_r10_r11_dip_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 101.03,
+      "at": "1:41",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 16,
+      "row": "12",
+      "source": "sun_orbit_row67_omni_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 111.49,
+      "at": "1:51",
+      "fail": [],
+      "warn": [],
+      "offset": 1.8
+    },
+    {
+      "cut": 17,
+      "row": "13",
+      "source": "code_graphic_029_r13_compare_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 118.81,
+      "at": "1:59",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 18,
+      "row": "14",
+      "source": "dust_impression.jpg",
+      "title": "Betelgeuse's Dust Cloud (Artist's Impression)",
+      "t": 125.03,
+      "at": "2:05",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'Betelgeuse's Dust Cloud (Artist's Impression)' (artist), look at it full size"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 19,
+      "row": "14",
+      "source": "dust_impression.jpg",
+      "title": "Betelgeuse's Dust Cloud (Artist's Impression)",
+      "t": 129.93,
+      "at": "2:10",
+      "fail": [],
+      "warn": [
+        "kind of picture: 'Betelgeuse's Dust Cloud (Artist's Impression)' (artist), look at it full size"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 20,
+      "row": "15",
+      "source": "lasilla_startrails.mp4",
+      "title": "Time-lapse over La Silla",
+      "t": 134.9,
+      "at": "2:15",
+      "fail": [],
+      "warn": [],
+      "offset": 11.0,
+      "reviewed_ok": {
+        "note": "PLATE_BOARDS_v03 + J0808 KEEP: 28.05s ESO La Silla star-trails clip partitioned across 5 non-overlapping stretches/crops (0.0s, 6.5s, 11.0s, 13.1s, 22.0s).",
+        "passed": [
+          "reuse: same stretch as 1:32 (give it a new stretch, or a new render)"
+        ]
+      }
+    },
+    {
+      "cut": 21,
+      "row": "15",
+      "source": "code_graphic_029_r15_dip_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 139.98,
+      "at": "2:20",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 22,
+      "row": "16",
+      "source": "lasilla_startrails.mp4",
+      "title": "Time-lapse over La Silla",
+      "t": 145.3,
+      "at": "2:25",
+      "fail": [],
+      "warn": [],
+      "offset": 22.0
+    },
+    {
+      "cut": 23,
+      "row": "16",
+      "source": "visir_flames.jpg",
+      "title": "The flames of Betelgeuse",
+      "t": 151.16,
+      "at": "2:31",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 24,
+      "row": "17",
+      "source": "sdo_hmi_continuum.jpg",
+      "title": "SDO/HMI continuum intensitygram, 2024-06-01 00:00 UTC",
+      "t": 157.15,
+      "at": "2:37",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 25,
+      "row": "17",
+      "source": "code_graphic_029_r17_r20_shells_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 165.33,
+      "at": "2:45",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 26,
+      "row": "18",
+      "source": "sphere_dec.jpg",
+      "title": "SPHERE's view of Betelgeuse in December 2019",
+      "t": 172.19,
+      "at": "2:52",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.003 < film p5 0.0036"
+      ],
+      "offset": null
+    },
+    {
+      "cut": 27,
+      "row": "18",
+      "source": "code_graphic_029_r17_r20_shells_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 178.97,
+      "at": "2:59",
+      "fail": [],
+      "warn": [],
+      "offset": 13.72
+    },
+    {
+      "cut": 28,
+      "row": "19",
+      "source": "tarantula.jpg",
+      "title": "Symphony of colours in the Tarantula",
+      "t": 186.6,
+      "at": "3:07",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 29,
+      "row": "19",
+      "source": "code_graphic_029_r17_r20_shells_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 194.83,
+      "at": "3:15",
+      "fail": [],
+      "warn": [],
+      "offset": 28.97
+    },
+    {
+      "cut": 30,
+      "row": "20",
+      "source": "casa.jpg",
+      "title": "Cassiopeia A: Death Becomes Her",
+      "t": 201.75,
+      "at": "3:22",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 31,
+      "row": "20",
+      "source": "code_graphic_029_r17_r20_shells_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 205.81,
+      "at": "3:26",
+      "fail": [],
+      "warn": [],
+      "offset": 42.8
+    },
+    {
+      "cut": 32,
+      "row": "20",
+      "source": "crab.jpg",
+      "title": "Most detailed image of the Crab Nebula",
+      "t": 211.19,
+      "at": "3:31",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 33,
+      "row": "21",
+      "source": "code_graphic_029_r21_hero_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 215.68,
+      "at": "3:36",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 34,
+      "row": "21",
+      "source": "crab.jpg",
+      "title": "Most detailed image of the Crab Nebula",
+      "t": 220.35,
+      "at": "3:40",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 35,
+      "row": "21",
+      "source": "code_graphic_029_r21_bh_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 225.1,
+      "at": "3:45",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 36,
+      "row": "22",
+      "source": "gemini_night.jpg",
+      "title": "A Bright Night over Gemini North",
+      "t": 229.75,
+      "at": "3:50",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 37,
+      "row": "23",
+      "source": "code_graphic_029_r23_paranal_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 235.9,
+      "at": "3:56",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 38,
+      "row": "24",
+      "source": "chajnantor_mw.m4v",
+      "title": "Milky Way over Chajnantor",
+      "t": 242.74,
+      "at": "4:03",
+      "fail": [],
+      "warn": [],
+      "offset": 3.25
+    },
+    {
+      "cut": 39,
+      "row": "24",
+      "source": "dscovr_epic.jpg",
+      "title": "NASA Captures EPIC Earth Image",
+      "t": 248.82,
+      "at": "4:09",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 40,
+      "row": "24",
+      "source": "chajnantor_mw.m4v",
+      "title": "Milky Way over Chajnantor",
+      "t": 255.24,
+      "at": "4:15",
+      "fail": [],
+      "warn": [],
+      "offset": 6.1,
+      "reviewed_ok": {
+        "note": "J0808 Chief brief + J0885 end screen: skip ESO logo bumpers on Chajnantor (3.25-13.30s clean sky window); used on r24_superk (4:18), r24_superk_2 (4:30, 1.80x core crop), and r41_end_screen_c (8:59 post-VO closing end-screen tail with 1.65x crop and 1.5s fade-out).",
+        "passed": [
+          "reuse: same stretch as 4:03 (give it a new stretch, or a new render)"
+        ]
+      }
+    },
+    {
+      "cut": 41,
+      "row": "25",
+      "source": "code_graphic_029_r25_orion_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 262.84,
+      "at": "4:23",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 42,
+      "row": "26",
+      "source": "orbit_thumb_omni_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 268.82,
+      "at": "4:29",
+      "fail": [],
+      "warn": [],
+      "offset": 1.5
+    },
+    {
+      "cut": 43,
+      "row": "26",
+      "source": "half_moon.jpg",
+      "title": "First Quarter Moon",
+      "t": 273.23,
+      "at": "4:33",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 44,
+      "row": "27",
+      "source": "code_graphic_029_r27_orion_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 280.14,
+      "at": "4:40",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 45,
+      "row": "27",
+      "source": "m42.jpg",
+      "title": "Hubble's sharpest view of the Orion Nebula",
+      "t": 286.31,
+      "at": "4:46",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 46,
+      "row": "27",
+      "source": "code_graphic_029_r27_orion_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 291.09,
+      "at": "4:51",
+      "fail": [],
+      "warn": [],
+      "offset": 12.34
+    },
+    {
+      "cut": 47,
+      "row": "28",
+      "source": "dscovr_epic.jpg",
+      "title": "NASA Captures EPIC Earth Image",
+      "t": 297.17,
+      "at": "4:57",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 48,
+      "row": "28",
+      "source": "lasilla_mw.mp4",
+      "title": "La Silla Milky Way time-lapse",
+      "t": 302.78,
+      "at": "5:03",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 49,
+      "row": "28",
+      "source": "gemini_earth_sky.jpg",
+      "title": "Caught Between Earth and Sky",
+      "t": 308.33,
+      "at": "5:08",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 50,
+      "row": "29",
+      "source": "code_graphic_029_r29_span_astrolabe_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 314.55,
+      "at": "5:15",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 51,
+      "row": "29",
+      "source": "jwst_pillars.jpg",
+      "title": "Webb Takes a Stunning, Star-Filled Portrait of the Pillars of Creation (Cropped)",
+      "t": 319.72,
+      "at": "5:20",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 52,
+      "row": "29",
+      "source": "code_graphic_029_r29_span_astrolabe_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 324.42,
+      "at": "5:24",
+      "fail": [],
+      "warn": [],
+      "offset": 10.34
+    },
+    {
+      "cut": 53,
+      "row": "29",
+      "source": "gemini_dome.jpg",
+      "title": "Circumpolar Laser Tests at Gemini North",
+      "t": 328.65,
+      "at": "5:29",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 54,
+      "row": "29",
+      "source": "code_graphic_029_r29_span_astrolabe_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 332.63,
+      "at": "5:33",
+      "fail": [],
+      "warn": [],
+      "offset": 18.8,
+      "reviewed_ok": {
+        "note": "J0828 Chief brief: r29_span_astrolabe split into 3 non-overlapping code stretches (0.00-6.58s, 10.34-15.98s, 18.80-23.94s) separated by jwst_pillars.jpg and gemini_dome.jpg cut-aways.",
+        "passed": [
+          "reuse: same stretch as 5:24 (give it a new stretch, or a new render)"
+        ]
+      }
+    },
+    {
+      "cut": 55,
+      "row": "30",
+      "source": "lasilla_startrails.mp4",
+      "title": "Time-lapse over La Silla",
+      "t": 339.63,
+      "at": "5:40",
+      "fail": [],
+      "warn": [],
+      "offset": 13.1,
+      "reviewed_ok": {
+        "note": "PLATE_BOARDS_v03 + J0808 KEEP: 28.05s ESO La Silla star-trails clip partitioned across 5 non-overlapping stretches/crops (0.0s, 6.5s, 11.0s, 13.1s, 22.0s).",
+        "passed": [
+          "reuse: same stretch as 1:32 (give it a new stretch, or a new render)"
+        ]
+      }
+    },
+    {
+      "cut": 56,
+      "row": "31",
+      "source": "code_graphic_029_r31_shells_twins_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 349.19,
+      "at": "5:49",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 57,
+      "row": "31",
+      "source": "hl_tau.jpg",
+      "title": "ALMA image of the protoplanetary disc around HL Tauri",
+      "t": 355.51,
+      "at": "5:56",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 58,
+      "row": "31",
+      "source": "code_graphic_029_r31_shells_twins_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 359.85,
+      "at": "6:00",
+      "fail": [],
+      "warn": [],
+      "offset": 12.64
+    },
+    {
+      "cut": 59,
+      "row": "32",
+      "source": "sphere_dec.jpg",
+      "title": "SPHERE's view of Betelgeuse in December 2019",
+      "t": 366.58,
+      "at": "6:07",
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.003 < film p5 0.0036"
+      ],
+      "offset": null,
+      "reviewed_ok": {
+        "note": "J0828 Chief brief: sphere_dec.jpg crop push used as 3.26s cut-away at 185.86-189.12s inside r17_r20_shells alongside r05_surface and r32_sphere_dec.",
+        "passed": [
+          "reuse: appears 3 times (limit 2)"
+        ]
+      }
+    },
+    {
+      "cut": 60,
+      "row": "32",
+      "source": "visir_flames.jpg",
+      "title": "The flames of Betelgeuse",
+      "t": 373.73,
+      "at": "6:14",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 61,
+      "row": "33",
+      "source": "companion_speckle.jpg",
+      "title": "Betelgeuse and Its Stellar Companion (noirlab2523c clean speckle observation)",
+      "t": 382.5,
+      "at": "6:22",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 62,
+      "row": "33",
+      "source": "gemini_earth_sky.jpg",
+      "title": "Caught Between Earth and Sky",
+      "t": 389.5,
+      "at": "6:30",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 63,
+      "row": "33",
+      "source": "companion_speckle.jpg",
+      "title": "Betelgeuse and Its Stellar Companion (noirlab2523c clean speckle observation)",
+      "t": 394.65,
+      "at": "6:35",
+      "fail": [],
+      "warn": [],
+      "offset": null,
+      "reviewed_ok": {
+        "note": "J7270 Chief-authored brief explicitly permits four uses at most; insertion makes three. This records the task-specific reuse limit only; no new picture-quality waiver or review approval.",
+        "passed": [
+          "reuse: appears 3 times (limit 2)"
+        ]
+      }
+    },
+    {
+      "cut": 64,
+      "row": "34",
+      "source": "gemini_night.jpg",
+      "title": "A Bright Night over Gemini North",
+      "t": 401.18,
+      "at": "6:41",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 65,
+      "row": "34",
+      "source": "orion_over_paranal.mp4",
+      "title": "Orion over Paranal",
+      "t": 407.09,
+      "at": "6:47",
+      "fail": [],
+      "warn": [],
+      "offset": 0.45,
+      "reviewed_ok": {
+        "note": "J0353 Chief ruling #8 + PLATE_BOARDS_v03 + J0885 closing card: 9.04s ESO clip used on r02_orion_b (0:08), r34_pair (7:02), r36_orion_b (7:36, 1.25x upper-sky Orion crop), and r40_closing_card (8:39 post-VO closing card with 1.15x crop).",
+        "passed": [
+          "reuse: same stretch as 0:08 (give it a new stretch, or a new render)"
+        ]
+      }
+    },
+    {
+      "cut": 66,
+      "row": "34",
+      "source": "gemini_dome.jpg",
+      "title": "Circumpolar Laser Tests at Gemini North",
+      "t": 413.56,
+      "at": "6:54",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 67,
+      "row": "35",
+      "source": "code_graphic_029_r35_song_v01.mp4",
+      "title": "our own clip or graphic",
+      "t": 422.0,
+      "at": "7:02",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 68,
+      "row": "35",
+      "source": "crab.jpg",
+      "title": "Most detailed image of the Crab Nebula",
+      "t": 432.2,
+      "at": "7:12",
+      "fail": [],
+      "warn": [],
+      "offset": null,
+      "reviewed_ok": {
+        "note": "J0353 Chief ruling #9 + PLATE_BOARDS_v03: r21_neutron -> crab.jpg (heic0515a tight pulsar crop) between r21_hero and r21_bh so no two code graphics run back-to-back, alongside r20_crab and r35_crab.",
+        "passed": [
+          "reuse: appears 3 times (limit 2)"
+        ]
+      }
+    },
+    {
+      "cut": 69,
+      "row": "36",
+      "source": "orion_over_paranal.mp4",
+      "title": "Orion over Paranal",
+      "t": 441.0,
+      "at": "7:21",
+      "fail": [],
+      "warn": [],
+      "offset": 2.4,
+      "reviewed_ok": {
+        "note": "J0353 Chief ruling #8 + PLATE_BOARDS_v03 + J0885 closing card: 9.04s ESO clip used on r02_orion_b (0:08), r34_pair (7:02), r36_orion_b (7:36, 1.25x upper-sky Orion crop), and r40_closing_card (8:39 post-VO closing card with 1.15x crop).",
+        "passed": [
+          "reuse: same stretch as 0:08 (give it a new stretch, or a new render)"
+        ]
+      }
+    },
+    {
+      "cut": 70,
+      "row": "36",
+      "source": "visir_flames.jpg",
+      "title": "The flames of Betelgeuse",
+      "t": 447.67,
+      "at": "7:28",
+      "fail": [],
+      "warn": [],
+      "offset": null,
+      "reviewed_ok": {
+        "note": "J0353 Chief ruling #5 + PLATE_BOARDS_v03: r32_ejection -> visir_flames.jpg (eso1121a) alongside r16_visir and r36_visir (3 distinct framings).",
+        "passed": [
+          "reuse: appears 3 times (limit 2)"
+        ]
+      }
+    },
+    {
+      "cut": 71,
+      "row": "37",
+      "source": "casa.jpg",
+      "title": "Cassiopeia A: Death Becomes Her",
+      "t": 455.88,
+      "at": "7:36",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 72,
+      "row": "37",
+      "source": "jwst_pillars.jpg",
+      "title": "Webb Takes a Stunning, Star-Filled Portrait of the Pillars of Creation (Cropped)",
+      "t": 465.24,
+      "at": "7:45",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 73,
+      "row": "38",
+      "source": "m42.jpg",
+      "title": "Hubble's sharpest view of the Orion Nebula",
+      "t": 473.9,
+      "at": "7:54",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 74,
+      "row": "38",
+      "source": "alma_orion_set.mp4",
+      "title": "ALMA dish and the setting Orion Nebula",
+      "t": 479.83,
+      "at": "8:00",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 75,
+      "row": "39",
+      "source": "hl_tau.jpg",
+      "title": "ALMA image of the protoplanetary disc around HL Tauri",
+      "t": 485.2,
+      "at": "8:05",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 76,
+      "row": "39",
+      "source": "blue_marble.jpg",
+      "title": "View of the Earth as seen by the Apollo 17 crew (AS17-148-22727)",
+      "t": 491.38,
+      "at": "8:11",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 77,
+      "row": "39",
+      "source": "lasilla_mw.mp4",
+      "title": "La Silla Milky Way time-lapse",
+      "t": 497.95,
+      "at": "8:18",
+      "fail": [],
+      "warn": [],
+      "offset": 9.5,
+      "reviewed_ok": {
+        "note": "PLATE_BOARDS_v03 + J0808 KEEP: 17.64s ESO Milky Way clip used at 0.00-5.23s (r28_mw) and 9.50-17.51s (r39_return, non-overlapping 9.5s offset).",
+        "passed": [
+          "reuse: same stretch as 5:03 (give it a new stretch, or a new render)"
+        ]
+      }
+    },
+    {
+      "cut": 78,
+      "row": "40",
+      "source": "orion_over_paranal.mp4",
+      "title": "Orion over Paranal",
+      "t": 504.46,
+      "at": "8:24",
+      "fail": [],
+      "warn": [],
+      "offset": 0.45,
+      "reviewed_ok": {
+        "note": "J0353 Chief ruling #8 + PLATE_BOARDS_v03 + J0885 closing card: 9.04s ESO clip used on r02_orion_b (0:08), r34_pair (7:02), r36_orion_b (7:36, 1.25x upper-sky Orion crop), and r40_closing_card (8:39 post-VO closing card with 1.15x crop).",
+        "passed": [
+          "reuse: same stretch as 0:08 (give it a new stretch, or a new render)"
+        ]
+      }
+    },
+    {
+      "cut": 79,
+      "row": "41",
+      "source": "orion_rise_vlt.mp4",
+      "title": "VLT Auxiliary Telescopes time-lapse (Orion rising)",
+      "t": 510.29,
+      "at": "8:30",
+      "fail": [],
+      "warn": [],
+      "offset": 0.0
+    },
+    {
+      "cut": 80,
+      "row": "41",
+      "source": "blue_marble.jpg",
+      "title": "View of the Earth as seen by the Apollo 17 crew (AS17-148-22727)",
+      "t": 516.95,
+      "at": "8:37",
+      "fail": [],
+      "warn": [],
+      "offset": null
+    },
+    {
+      "cut": 81,
+      "row": "41",
+      "source": "chajnantor_mw.m4v",
+      "title": "Milky Way over Chajnantor",
+      "t": 523.61,
+      "at": "8:44",
+      "fail": [],
+      "warn": [],
+      "offset": 3.25,
+      "reviewed_ok": {
+        "note": "J0808 Chief brief + J0885 end screen: skip ESO logo bumpers on Chajnantor (3.25-13.30s clean sky window); used on r24_superk (4:18), r24_superk_2 (4:30, 1.80x core crop), and r41_end_screen_c (8:59 post-VO closing end-screen tail with 1.65x crop and 1.5s fade-out).",
+        "passed": [
+          "reuse: same stretch as 4:03 (give it a new stretch, or a new render)"
+        ]
+      }
+    }
+  ],
+  "polish": {
+    "edge_floor": 0.0036,
+    "low_detail_floor": {
+      "std": 13.44,
+      "edge": 0.0259,
+      "calibration": {
+        "video": "025_MarsRobot_full_rough_v02d.mp4",
+        "factor": 1.2,
+        "frames": [
+          {
+            "source": "PIA22223.jpg",
+            "t": 201.0,
+            "std": 12.1,
+            "edge": 0.0223
+          },
+          {
+            "source": "PIA22223.jpg",
+            "t": 216.3,
+            "std": 11.2,
+            "edge": 0.0216
+          },
+          {
+            "source": "PIA22929.jpg",
+            "t": 297.4,
+            "std": 26.54,
+            "edge": 0.5735
+          }
+        ]
+      }
+    }
+  }
+}

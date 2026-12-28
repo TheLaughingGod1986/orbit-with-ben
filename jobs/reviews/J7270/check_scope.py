@@ -19,7 +19,7 @@ for row in trimmed:
         if 0.001 < gap < 60:
             repeats.append({'source': row['source'], 'previous_start': old['timeline_in'], 'previous_end': old['timeline_out'], 'next_start': row['timeline_in'], 'next_end': row['timeline_out'], 'gap_s': gap})
     previous[row['source']] = row
-result = {'basis': str(SOURCE.relative_to(ROOT)), 'trim_removed_s': [22, 37.3], 'changed_opening_end_s': 6.12, 'long_holds': long_holds, 'photo_repeats_under_60_s': repeats, 'verdict': 'SCOPE_CONFLICT: later-picture fixes require changes outside the opening'}
+result = {'basis': str(SOURCE.relative_to(ROOT)), 'trim_removed_s': [22, 37.3], 'changed_opening_end_s': 6.12, 'long_holds': long_holds, 'photo_repeats_under_60_s': repeats, 'verdict': 'BASELINE ONLY: Claude clarified 28 December 00:50Z that these unchanged later stretches remain as approved; do not change them in J7270'}
 HERE = Path(__file__).resolve().parent
 (HERE / 'scope_check.json').write_text(json.dumps(result, indent=2)+'\n')
 (HERE / 'existing_trim_cut_list.json').write_text(json.dumps(trimmed, indent=2)+'\n')

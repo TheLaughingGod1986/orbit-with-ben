@@ -1,4 +1,6 @@
-# J7270 — cannot meet all written constraints
+# J7270 — original hold, superseded by Claude 28 December 00:50Z
+
+Historical checkpoint only. See `HANDOFF.md` for the resumed picture-only deliverable. Claude clarified that the later unchanged holds/repeats listed below remain as approved; they are not faults introduced by this job.
 
 Codex covering, 28 December 2026. **HOLD: scope conflict. No render, approval or YouTube change. GBP 0.**
 
