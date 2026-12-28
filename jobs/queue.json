@@ -295972,13 +295972,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-28T00:14Z",
-      "eta": "2026-12-28T00:34Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-28T00:07Z",
-      "result": "",
+      "result": "parked for Chief: spurious 6 h check on superseded Private v05 upload oASsmqZfWU4 (replaced by Public 6mxqkWoUiPk in J6920, checked in J7273); cancel J7274 and clear oASsmqZfWU4 publishAt / set supersededBy 6mxqkWoUiPk in UPLOADS.json before 48 h checks queue",
       "history": [
         {
           "at": "2026-12-28T00:07Z",
@@ -296009,6 +296009,11 @@
           "at": "2026-12-28T00:18Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Verified read-only in Studio (CDP 9223): oASsmqZfWU4 is Private (18 Nov 2026 Uploaded, no schedule, 0 views/likes, 0 comments, Analytics Not enough data); replaced by Public 6mxqkWoUiPk (checked in J7273)"
+        },
+        {
+          "at": "2026-12-28T00:18Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: spurious 6 h check on superseded Private v05 upload oASsmqZfWU4 (replaced by Public 6mxqkWoUiPk in J6920, checked in J7273); cancel J7274 and clear oASsmqZfWU4 publishAt / set supersededBy 6mxqkWoUiPk in UPLOADS.json before 48 h checks queue"
         }
       ],
       "remaining_action": "Parking J7274 for Chief to cancel spurious check and fix stale UPLOADS.json publishAt on oASsmqZfWU4 (no bogus launch_check record written)",
