@@ -276370,7 +276370,7 @@
       "stage": "upload",
       "after": "",
       "eta_min": 45,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -276382,19 +276382,18 @@
           "at": "2026-12-24T20:03Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-28T08:05Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-28T08:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Forecast files for both films before 29 December 17:00",
       "due": "2026-12-29T12:00:00Z",
       "kind": "studio",
       "plain": "Write down what we expect from the Ghost Army and P-38 films before they go out",
-      "mini_only": true,
-      "hold": {
-        "type": "date",
-        "condition": "Fresh daily search allowance on 28 December",
-        "check_at": "2026-12-28T08:05:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J7030",
