@@ -299053,9 +299053,14 @@
           "at": "2026-12-28T09:55Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T09:55Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: After opening records merge, review F01 and six F08 label composites; require draw_label_at in assembly",
+      "remaining_action": "Checking HOS PR 1372 merge state",
       "kind": "review",
       "recheck_of": "J5669",
       "due": "2026-12-28T10:54:39+00:00",
@@ -299070,12 +299075,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-28T09:55Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check PR 1372 and J7297 records on HOS main",
+          "Record wait on J5669 and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
