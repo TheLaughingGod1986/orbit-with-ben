@@ -296435,9 +296435,14 @@
           "at": "2026-12-28T05:19Z",
           "by": "codex",
           "what": "step 1 of 3 done: Existing v04b render exited 0; audio packets and 15,624 frames from frame 184 match v04. Continuing gates without rerendering."
+        },
+        {
+          "at": "2026-12-28T05:23Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: v04b render and packet/frame parity verified; picture, polish and 169-cue caption gates all exited 0. Phone copy also has matching audio and duration, under 120 MB. Private copy process is running."
         }
       ],
-      "remaining_action": "Verify corrected opening, then copy and hand off",
+      "remaining_action": "Verify private copies and prepare the review pull request",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Puts the subject on screen from the first second of \"Betelgeuse Supernova: How Long Does It Have Left?\"",
@@ -296447,16 +296452,16 @@
       "done_ref": "a6ff366ae5b2201d1d8f2548e89b5e50874d7c7e",
       "for": "codex",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-28T05:19Z",
+        "at": "2026-12-28T05:23Z",
         "by": "codex",
         "plan": [
           "Correct opening credits",
           "Render and verify parity",
           "Copy and hand off"
         ],
-        "note": "Existing v04b render exited 0; audio packets and 15,624 frames from frame 184 match v04. Continuing gates without rerend"
+        "note": "v04b render and packet/frame parity verified; picture, polish and 169-cue caption gates all exited 0. Phone copy also ha"
       }
     },
     {
