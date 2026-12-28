@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
 | J7296 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7297 | mini | claimed | claudecode | 2026-12-28T10:25Z | 011 picture · for claudecode · video · HOS 011 P1:01: one more opening take with clear air (5 credits at most) |  |
+| J7298 | mini | open | – | – | for claudecode · assembly · Publish J6749 via Claude Code after privacy review (6a95b470e2) |  |
 
 Recently finished:
 
