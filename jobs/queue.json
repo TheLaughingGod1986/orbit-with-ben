@@ -300681,18 +300681,28 @@
           "at": "2026-12-28T17:34Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T17:34Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check Liberty Ships 48h numbers against studio/RULES.md and open studio/LEARNINGS.md predictions and update same day per Rule 12",
+      "remaining_action": "Reading RULES.md, LEARNINGS.md, and 012 48h analytics",
       "kind": "review",
       "plain": "Update Field Order History rules from what Liberty Ships' first 48 hours taught us",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-28T17:33Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-28T17:34Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules and 48h data",
+          "Audit open predictions and Rule 12 triggers",
+          "Update LEARNINGS.md and RULES.md",
+          "Commit push and open PR",
+          "Post report and close job"
+        ]
       },
       "rerouted_from": {
         "needs": "mini",
