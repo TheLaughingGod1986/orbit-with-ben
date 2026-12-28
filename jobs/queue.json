@@ -298290,13 +298290,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-28T06:21Z",
-      "eta": "2026-12-28T06:51Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-28T06:12Z",
-      "result": "",
+      "result": "Chief ACCEPT: PR2367 head 44adbefb1c merged e1161b00d32e5d8e5b3f5e3388a55cb3481bf045; GitHub confirms merged. Full diff clean; 30 score/privacy tests, status and diff checks pass; board check 9 cards, HTTP 200. Data-only CI exclusions accepted with passed local checks. Internal edit completion only; J7271 v04b Ben watch stays pending for 3 January noon. Follow-up: verify and close parent J7290 publication hold. No live change or spend.",
       "history": [
         {
           "at": "2026-12-28T06:12Z",
@@ -298327,6 +298327,11 @@
           "at": "2026-12-28T06:21Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T06:21Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT: PR2367 head 44adbefb1c merged e1161b00d32e5d8e5b3f5e3388a55cb3481bf045; GitHub confirms merged. Full diff clean; 30 score/privacy tests, status and diff checks pass; board check 9 cards, HTTP 200. Data-only CI exclusions accepted with passed local checks. Internal edit completion only; J7271 v04b Ben watch stays pending for 3 January noon. Follow-up: verify and close parent J7290 publication hold. No live change or spend."
         }
       ],
       "remaining_action": "Privacy-review and publish J7290's commit, then park the PR for merge",
@@ -298348,7 +298353,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "e1161b00d32e5d8e5b3f5e3388a55cb3481bf045"
     }
   ],
   "focus": [
