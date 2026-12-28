@@ -299862,9 +299862,14 @@
           "at": "2026-12-28T14:46Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T14:46Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Build and release the board, then check the new Watching line on the Scores page",
+      "remaining_action": "Build and deploy the Scores page update",
       "due": "2026-12-28T20:00:00Z",
       "kind": "assembly",
       "plain": "Updates the dashboard so every live film shows how well it holds viewers and where they lose interest",
@@ -299874,8 +299879,11 @@
         "of": 3,
         "at": "2026-12-28T14:46Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Build clean board",
+          "Deploy board",
+          "Verify live scores"
+        ]
       }
     }
   ],
