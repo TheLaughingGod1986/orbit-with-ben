@@ -51,6 +51,23 @@ class DailyGrowthTest(unittest.TestCase):
         self.assertNotIn("own count", dg.render("X", {"2026-12-01": snap(a=1)}, {}, {}))
         self.assertGreaterEqual(dg.load(dg.channels.analytics_dir("ww2"))[2]["qualifying"]["hours"], 81)
 
+    def test_live_puts_watch_hours_beside_the_views(self):
+        s = snap(a=100, b=10, new=5)
+        s["analytics"] = {"through": "2026-12-25", "lifetime": {"a": {"views": 90, "minutes": 900}, "b": {"views": 10, "minutes": 30}}}
+        now = {"a": {"title": "Film a", "views": 130}, "b": {"title": "Film b", "views": 9}, "new": {"title": "Film new", "views": 50}}
+        board = {"qualifying": {"hours": 81, "readAt": "2026-12-25T08:21:19Z"}, "targets": [{"name": "Watch hours", "target": 3000}]}
+        text = dg.live("X", {"2026-12-27": s}, now, board)
+        self.assertIn("Views: 190 (+75). Watch hours: 15.5.", text)
+        self.assertIn("Hours run to Fri 25 Dec.", text)
+        self.assertIn("| Film new | 50 | +45 | not in yet | - |", text)   # too new for YouTube's hours, never 0
+        self.assertIn("| Film a | 130 | +30 | 15.0 | 10.0 |", text)
+        self.assertIn("| Film b | 10 | 0 | 0.5 | 3.0 |", text)   # a feed that lags never takes views away
+        self.assertIn("goal: 81 of 3,000, read Fri 25 Dec.", text)
+        text = dg.live("X", {"2026-12-27": s}, now, {}, {"new": 4.0})
+        self.assertIn("| Film new | 50 | +45 | 4.0* | - |", text)
+        self.assertIn("Watch hours: 19.5.", text)
+        self.assertEqual(dg.live("X", {}, now, {}), "X: no daily counts found.")
+
 
 if __name__ == "__main__":
     unittest.main()

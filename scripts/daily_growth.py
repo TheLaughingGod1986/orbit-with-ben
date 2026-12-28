@@ -3,10 +3,12 @@
 
   python3 scripts/daily_growth.py                              # every channel, the last seven days
   python3 scripts/daily_growth.py --channel <slug> --days 14   # one channel, as named in channels/
+  python3 scripts/daily_growth.py --channel <slug> --live      # right now, film by film, with watch hours beside the views
+      [--studio <video id>=<hours>]                            # a newer watch-hour figure read in Studio for one film
 
 Views and subscribers come from the public counts in the 06:40 daily snapshots. Watch hours come from YouTube
 Analytics (`channel_daily.json`), which runs about two days late. A figure that has not arrived says "not in yet",
-never zero. Read only: it changes nothing and needs no network.
+never zero. Read only: it changes nothing, and only `--live` uses the network (the channel's public feed).
 """
 from __future__ import annotations
 
@@ -15,6 +17,8 @@ import datetime as dt
 import json
 import pathlib
 import sys
+import urllib.request
+import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import channels  # noqa: E402
@@ -119,16 +123,80 @@ def render(name: str, snaps: dict, rows: dict, board: dict, days: int = 7) -> st
     return "\n".join(lines)
 
 
+FEED = "https://www.youtube.com/feeds/videos.xml?channel_id="
+NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
+
+
+def feed(channel_id: str) -> dict[str, dict]:
+    """The channel's public feed: its fifteen newest videos with their view counts now. It plays nothing."""
+    with urllib.request.urlopen(FEED + channel_id, timeout=20) as r:
+        root = ET.fromstring(r.read())
+    out = {}
+    for e in root.findall("a:entry", NS):
+        stat = e.find(".//m:statistics", NS)
+        if stat is not None:
+            out[e.findtext("yt:videoId", "", NS)] = {"title": e.findtext("a:title", "", NS), "views": int(stat.get("views", 0))}
+    return out
+
+
+def live(name: str, snaps: dict, now: dict[str, dict], board: dict, studio: dict[str, float] | None = None) -> str:
+    """Views now against the last morning count, with each film's watch hours beside them. Ben, 28 Dec 2026: "Can we
+    start to report watch hours in these number reports to". YouTube's hours stop about two days back, so a film too
+    new to have any says "not in yet" unless a Studio figure is given."""
+    if not snaps:
+        return f"{name}: no daily counts found."
+    studio = studio or {}
+    last = snaps[max(snaps)]
+    old = counts(last)
+    got = last.get("analytics") or {}
+    timed = {i: v["minutes"] / 60 for i, v in (got.get("lifetime") or {}).items() if isinstance(v.get("minutes"), (int, float))}
+    films = {v["id"]: {"title": v.get("title", ""), "views": v["views"]} for v in last["videos"]
+             if v["id"] in old and v.get("privacy", "public") == "public"}
+    films.update(now)
+    rows = []
+    for i, f in films.items():
+        hours, then = studio.get(i, timed.get(i)), ((got.get("lifetime") or {}).get(i) or {}).get("views")
+        # Minutes a view needs both figures from the same day, so it is left out beside a newer Studio figure.
+        each = hours * 60 / then if hours is not None and then and i not in studio else None
+        # The public feed can lag behind the morning count; a count never goes down here.
+        views = max(f["views"], old.get(i, 0))
+        rows.append({"gained": views - old.get(i, 0), "views": views, "title": f["title"], "hours": hours, "each": each,
+                     "star": "*" if i in studio else ""})
+    rows.sort(key=lambda r: (-r["gained"], -r["views"]))
+    asof = f"{dt.date.fromisoformat(got['through']):%a %-d %b}" if got.get("through") else "no date"
+    lines = [f"{name}, live now against the count of {max(snaps)} at 06:40 UTC", "",
+             f"Views: {sum(r['views'] for r in rows):,} ({_signed(sum(r['gained'] for r in rows))}). "
+             f"Watch hours: {sum(r['hours'] or 0 for r in rows):.1f}.",
+             f"Hours run to {asof}" + ("; * = read in Studio since then." if studio else "."), "",
+             "| Film | Views | Gained | Watch hours | Minutes a view |", "|---|---|---|---|---|"]
+    for r in rows:
+        shown = WAIT if r["hours"] is None else f"{r['hours']:.1f}{r['star']}"
+        lines.append(f"| {_short(r['title'])} | {r['views']:,} | {_signed(r['gained'])} | {shown} | "
+                     f"{'-' if r['each'] is None else format(r['each'], '.1f')} |")
+    own = board.get("qualifying") or {}
+    if isinstance(own.get("hours"), (int, float)) and own.get("readAt"):
+        read = dt.date.fromisoformat(own["readAt"][:10])
+        goal = next((t["target"] for t in board.get("targets") or [] if "hour" in t.get("name", "").lower() and t.get("target")), None)
+        lines += ["", f"YouTube's own count towards the watch-hour goal: {own['hours']:,}" + (f" of {goal:,}" if goal else "")
+                  + f", read {read:%a} {read.day} {read:%b}."]
+    return "\n".join(lines)
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--channel", choices=channels.slugs(), help="one channel; every channel when left out")
     ap.add_argument("--days", type=int, default=7)
+    ap.add_argument("--live", action="store_true", help="views now, film by film, with watch hours")
+    ap.add_argument("--studio", action="append", default=[], metavar="ID=HOURS", help="a newer Studio watch-hour figure (with --live)")
     args = ap.parse_args(argv)
     missing = 0
+    newer = {i: float(h) for i, h in (x.rsplit("=", 1) for x in args.studio)}
     for n, slug in enumerate([args.channel] if args.channel else channels.slugs()):
         snaps, rows, board = load(channels.analytics_dir(slug))
         missing += not snaps
-        print(("\n" if n else "") + render(channels.name(slug), snaps, rows, board, max(1, args.days)))
+        text = (live(channels.name(slug), snaps, feed(channels.youtube_id(slug)), board, newer) if args.live
+                else render(channels.name(slug), snaps, rows, board, max(1, args.days)))
+        print(("\n" if n else "") + text)
     return 1 if missing else 0
 
 
