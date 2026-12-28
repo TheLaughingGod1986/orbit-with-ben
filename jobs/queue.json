@@ -295921,9 +295921,14 @@
           "at": "2026-12-28T01:56Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T01:57Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Gemini independently checks the corrected Yamato shot; if it passes, update the film score and send the opening to Ben for his watch.",
+      "remaining_action": "Verifying v03b hashes, audio/captions parity, and frame diff against v03",
       "due": "2026-12-31T20:00:00Z",
       "kind": "qa",
       "plain": "Checks the new opening of \"The Battleship Built to Win a Gun Battle\" before Ben sees it",
@@ -295936,12 +295941,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-28T01:43Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-28T01:57Z",
+        "by": "macbook-2",
+        "plan": [
+          "Verify v03b hashes and frames 492-684",
+          "Inspect Shot 3 crop, edges, and label",
+          "Update review and film_scores.json",
+          "Open PR, set awaits, and post thread report"
+        ]
       },
       "for": "gemini"
     },
