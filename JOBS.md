@@ -116,12 +116,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7274 | mini | blocked | codex | – | studio · First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (oASsmqZfWU4) |  |
 | J7275 | mini | open | – | – | for claudecode · assembly · Publish J7274 via Claude Code after privacy review (46b433f74a) |  |
 | J7276 | mini | open | – | – | for claudecode · assembly · Publish J7270 via Claude Code after privacy review (637bf01a7d) |  |
-| J7277 | mini | claimed | gemini | 2026-12-28T01:36Z | WW2:013 thumbs · thumb · WW2 013, 022 and 028: B thumbnails, same photo, words that ask |  |
 | J7278 | any | open | – | – | for gemini · facts · Second World War thumbnails: do words that ask beat labels and numbers? |  |
 | J7279 | mini | claimed | codex | 2026-12-28T02:41Z | 033 upload · studio · Verify and repair the Uranus pinned question after its six-hour check | 8134043507 |
 
 Recently finished:
 
+- J7277 done: WW2 013, 022 and 028: B thumbnails, same photo, words that ask (done)
 - J7273 done: First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) (Chief review by codex: accept the six-hour FAULT observation. Check and decision complete; repair is NOT yet verified. J7279 owns the immediate Studio pin-only verification/repair, due 2026-12-28T02:07Z, reconciling J2986 earlier pinned receipt against Gemini 00:13Z unpinned read. Preserve the original six-hour data, live packaging and test. One view/two impressions are insufficient for a packaging change. Next performance read: existing routine 48-hour check at 2026-12-29T18:00Z. No spend or live changes in this review. Evidence: thread 8134043507 and launch record commit 2a9eec3956.
 
 "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) · Orbit With Ben · long · went live Sun 27 Dec 18:00 London
@@ -144,4 +144,3 @@ Do now
 - J7256 done: Verify condition for J6995 (Verified 27 Dec 20:18Z: NOT MET. J6994 (music bed) still blocked on date hold, auto-release 30 Dec 01:30Z after ElevenLabs renewal; no bed exists. J6995 kept on wait (dependency), condition updated to lay bed on cut_v03 6d6997a8 per Chief 19:44Z; next check 2026-12-30T06:00Z (recheck J7256 recorded).)
 - J7251 done: Verify condition for J6384 (MET: Uranus long 6mxqkWoUiPk Public (Data API 19:02Z, publishedAt 2026-12-27T18:00:04Z, OWB channel). J6384 hold re-recorded with evidence + last_recheck J7251; Chief to reopen J6384.)
 - J7250 done: Verify condition for J2986 (MET: 6mxqkWoUiPk Public since 2026-12-27T18:00:04Z (Data API + oEmbed 200). J2986 hold updated via wait --recheck J7250; Chief to reopen J2986 for the pinned comment + Shorts Related.)
-- J7249 done: Verify condition for J2895 (MET: 6mxqkWoUiPk Public at 2026-12-27T18:12Z (signed-out oEmbed 200 + top of public channel RSS, published 18:00:04Z). Recorded on J2895 via wait --type input --recheck J7249 (commit 7a656e53ae). Chief to reopen J2895 (jobs.py reopen J2895); per 24 Dec Chief note it is Private upload no publish time + SOCIAL_ONLY.json for 22 Jan 2027, after new package/dry-run.)
