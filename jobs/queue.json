@@ -300478,21 +300478,34 @@
           "at": "2026-12-28T17:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T17:02Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "remaining_action": "Inspecting 012 Liberty Ships upload package and existing 6h launch record",
       "due": "2026-12-28T19:00:00Z",
       "kind": "studio",
       "launch": "K3N5lNolnPs@48",
       "plain": "Check how \"Liberty Ships: How America Built One in 4 Days\" is doing 48 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-28T17:01Z",
+        "of": 5,
+        "at": "2026-12-28T17:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check upload package and 6h record",
+          "Check Studio Content, Details, Comments",
+          "Read Studio Analytics Since published",
+          "Store 48h record and run judge",
+          "Post report and finish or park"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J7314",
