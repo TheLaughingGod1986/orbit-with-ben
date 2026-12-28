@@ -300622,9 +300622,14 @@
           "at": "2026-12-28T17:34Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T17:34Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7314 for FOH Liberty Ships (K3N5lNolnPs)"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on K3N5lNolnPs, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/K3N5lNolnPs_48h.md",
+      "remaining_action": "Inspecting 48h RSI, funnel metrics and locating master MP4",
       "due": "2026-12-29T05:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -300636,11 +300641,17 @@
       "plain": "Analyse why viewers stayed or left on \"Liberty Ships: How America Built One in 4 Days\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-28T17:34Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect metrics and funnel",
+          "Cut and watch drop clips",
+          "Check Studio metrics and search data",
+          "Write autopsy report and learnings",
+          "Commit, push and post report"
+        ],
+        "note": "Claimed J7314 for FOH Liberty Ships (K3N5lNolnPs)"
       }
     },
     {
