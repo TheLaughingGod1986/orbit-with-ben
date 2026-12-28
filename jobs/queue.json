@@ -300728,13 +300728,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-28T17:33Z",
-      "eta": "2026-12-28T19:33Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-28T17:32Z",
-      "result": "",
+      "result": "Waiting for: Wait for 7-day Pacific window (2026-12-26..2027-01-01) API settle and T068 day-7 earliest call time (2027-01-03T19:18:25Z)",
       "history": [
         {
           "at": "2026-12-28T17:32Z",
@@ -300745,9 +300745,19 @@
           "at": "2026-12-28T17:33Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-28T17:33Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Wait for 7-day Pacific window (2026-12-26..2027-01-01) API settle and T068 day-7 earliest call time (2027-01-03T19:18:25Z)"
+        },
+        {
+          "at": "2026-12-28T17:33Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-03T19:20:00Z"
         }
       ],
-      "remaining_action": "Wait until 2027-01-03T19:20Z, then run full 7-day Rule 8 read, import 7d Studio window, check T068 day-7 status, and queue Rule-12 7d review",
+      "remaining_action": "Waiting until 2027-01-03T19:20Z for 7d API settle and T068 day-7 readback",
       "kind": "studio",
       "plain": "Read Liberty Ships' first seven days and check T068 thumbnail test at day 7",
       "progress": {
@@ -300757,6 +300767,12 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Wait for 7-day Pacific window (2026-12-26..2027-01-01) API settle and T068 day-7 earliest call time (2027-01-03T19:18:25Z)",
+        "check_at": "2027-01-03T19:20:00Z",
+        "release": "auto"
       }
     }
   ],
