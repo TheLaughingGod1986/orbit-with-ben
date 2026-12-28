@@ -299577,10 +299577,10 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-28T12:22Z",
+      "eta": "2026-12-28T13:22Z",
       "created_by": "claude",
       "created_at": "2026-12-28T12:15Z",
       "result": "",
@@ -299614,6 +299614,11 @@
           "at": "2026-12-28T12:19Z",
           "by": "codex",
           "what": "reopened: Current verification: shell session 8446 completed exit 0 and listed ww2_006_thumb_C_v01.jpg and ww2_015_thumb_D1_wooden_boat_v01.jpg in the exact NAS 10_Thumbnail directories. Transient listing hang resolved. Hash verification remains next; checkpoint 1699a687 /private/tmp/j7304-wt."
+        },
+        {
+          "at": "2026-12-28T12:22Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Recover exact source thumbnails, then build and independently review question variants",
@@ -299623,7 +299628,15 @@
       "taskKeys": [
         "WW2:006",
         "WW2:015"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-28T12:22Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
