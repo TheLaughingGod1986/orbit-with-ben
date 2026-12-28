@@ -251627,10 +251627,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-28T10:34Z",
+      "eta": "2026-12-28T12:34Z",
       "created_by": "claude",
       "created_at": "2026-12-22T19:38Z",
       "result": "",
@@ -251979,6 +251979,11 @@
           "at": "2026-12-28T10:33Z",
           "by": "codex",
           "what": "reopened: Current verification: J7302 KEEP recorded; PR 2373 merged at dcdcc16a702062cdca2b3159aace2ba883472893 verified on remote main. Dependency satisfied. Resume bounded closure now; old Zero reads provide no akutan-zero coverage. Preserve 1500 daily task cap, 909 used, at most 591 remain subject to shared quota. No repeated full reads. WW2:028 wave/rivals incomplete, large rival observed, apiGap advisory only. Stop API work 2026-12-28T23:59Z; close with limitations if no read fits. No green incomplete scores; release is not research acceptance."
+        },
+        {
+          "at": "2026-12-28T10:34Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for the reviewed Zero configuration repair, then close bounded research with missing coverage stated",
@@ -251988,7 +251993,15 @@
       "taskKeys": [
         "WW2:028",
         "WW2:026"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-28T10:34Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6750",
