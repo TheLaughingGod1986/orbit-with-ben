@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7267 | mini | open (after J7266) | – | – | 022 edit · qa · WW2 022 Yamato: independent check of the new opening, then Ben's watch |  |
 | J7268 | mini | open | – | – | 028 edit · assembly · WW2 028 ball turret: cut v03, the turret on screen from the first frame |  |
 | J7269 | mini | open (after J7268) | – | – | 028 edit · qa · WW2 028 ball turret: independent check of the new opening, then Ben's watch |  |
-| J7270 | mini | claimed | codex | 2026-12-28T01:27Z | 029 edit · assembly · OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |  |
+| J7270 | mini | blocked | codex | – | 029 edit · assembly · OWB 029 Betelgeuse: cut v04, the star on screen and labelled from the first frame |  |
 | J7271 | mini | open (after J7270) | – | – | 029 edit · qa · OWB 029 Betelgeuse: independent check of the new opening, then Ben's watch |  |
 | J7273 | mini | blocked | gemini | – | studio · First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) |  |
 | J7274 | mini | blocked | codex | – | studio · First-day check at 6 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (oASsmqZfWU4) |  |
