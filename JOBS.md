@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7316 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: post-T068 48-hour clean read and 48h Studio import |  |
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
 | J7321 | mini | blocked | codex | – | assembly · Read each film's exact watch time from Studio by itself, every three hours |  |
-| J7322 | mini | claimed | claudecode | 2026-12-28T23:01Z | for claudecode · assembly · Publish J7321 via Claude Code after privacy review (d1c1fbdc61) |  |
+| J7322 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7321 via Claude Code after privacy review (d1c1fbdc61) |  |
 
 Recently finished:
 
