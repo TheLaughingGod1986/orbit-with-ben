@@ -3,10 +3,14 @@
 
   python3 scripts/daily_growth.py                              # every channel, the last seven days
   python3 scripts/daily_growth.py --channel <slug> --days 14   # one channel, as named in channels/
+  python3 scripts/daily_growth.py --channel <slug> --live      # right now, film by film, with watch hours beside the views
+      [--studio <video id>=<hours>]                            # a newer watch-hour figure read in Studio for one film
+
+`--live` also shows the hours each film gained between its two newest readings: YouTube's own, or the daily Studio read.
 
 Views and subscribers come from the public counts in the 06:40 daily snapshots. Watch hours come from YouTube
 Analytics (`channel_daily.json`), which runs about two days late. A figure that has not arrived says "not in yet",
-never zero. Read only: it changes nothing and needs no network.
+never zero. Read only: it changes nothing, and only `--live` uses the network (the channel's public feed).
 """
 from __future__ import annotations
 
@@ -15,6 +19,8 @@ import datetime as dt
 import json
 import pathlib
 import sys
+import urllib.request
+import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import channels  # noqa: E402
@@ -119,16 +125,137 @@ def render(name: str, snaps: dict, rows: dict, board: dict, days: int = 7) -> st
     return "\n".join(lines)
 
 
+FEED = "https://www.youtube.com/feeds/videos.xml?channel_id="
+NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
+
+
+def feed(channel_id: str) -> dict[str, dict]:
+    """The channel's public feed: its fifteen newest videos with their view counts now. It plays nothing."""
+    with urllib.request.urlopen(FEED + channel_id, timeout=20) as r:
+        root = ET.fromstring(r.read())
+    out = {}
+    for e in root.findall("a:entry", NS):
+        stat = e.find(".//m:statistics", NS)
+        if stat is not None:
+            out[e.findtext("yt:videoId", "", NS)] = {"title": e.findtext("a:title", "", NS), "views": int(stat.get("views", 0))}
+    return out
+
+
+def readings(folder: pathlib.Path, snaps: dict) -> list[dict]:
+    """Every dated reading of the films' lifetime watch hours, oldest first: YouTube's own (in the snapshots, closing a
+    Pacific day about two days back) and the daily Studio reads (`film_hours.json`), which are fresher."""
+    out = {}
+    for snap in snaps.values():
+        got = snap.get("analytics") or {}
+        films = {i: v["minutes"] / 60 for i, v in (got.get("lifetime") or {}).items() if isinstance(v.get("minutes"), (int, float))}
+        if films and got.get("through"):
+            day = dt.date.fromisoformat(got["through"])
+            out[got["through"]] = {"at": dt.datetime.combine(day + dt.timedelta(days=1), dt.time(8), dt.timezone.utc),
+                                   "label": f"{day:%a} {day.day} {day:%b}", "studio": False, "films": films}
+    try:
+        reads = json.loads((folder / "film_hours.json").read_text(encoding="utf-8"))["reads"]
+    except (OSError, ValueError, KeyError):
+        reads = []
+    for r in reads:
+        out[r["readAt"]] = studio_reading(dt.datetime.fromisoformat(r["readAt"].replace("Z", "+00:00")),
+                                          {i: v["watchHours"] for i, v in r["films"].items() if isinstance(v.get("watchHours"), (int, float))})
+    return sorted(out.values(), key=lambda r: r["at"])
+
+
+def studio_reading(at: dt.datetime, films: dict[str, float]) -> dict:
+    return {"at": at, "label": f"{at:%a} {at.day} {at:%b, %H:%M} UTC", "studio": True, "films": films}
+
+
+def hours_gained(reads: list[dict]) -> dict[str, dict]:
+    """Per film: its newest hours, the hours in the reading about a day before, and the two dates. Hours are never
+    guessed from views: tried on 28 Dec 2026, a day's guess was out by two to six times, either way."""
+    out = {}
+    for film in {i for r in reads for i in r["films"]}:
+        mine = [r for r in reads if film in r["films"]]
+        new = mine[-1]
+        before = [r for r in mine if new["at"] - r["at"] >= dt.timedelta(hours=20)]
+        same = [r for r in before if r["studio"] == new["studio"]]
+        old = (same or before or [None])[-1]
+        out[film] = {"hours": new["films"][film], "gained": new["films"][film] - (old["films"][film] if old else 0),
+                     "since": old["label"] if old else "launch", "to": new["label"], "studio": new["studio"]}
+    return out
+
+
+def _span(since: str, to: str) -> str:
+    """"Fri 25 Dec" for one of YouTube's own days, "since launch, to ..." or "... to ..." for anything longer."""
+    if since == "launch":
+        return f"since launch, to {to}"
+    try:
+        a, b = (dt.datetime.strptime(x + " 2028", "%a %d %b %Y") for x in (since, to))
+        return to if (b - a).days in (1, -365, -364) else f"after {since}, to {to}"
+    except ValueError:
+        return f"{since} to {to}"
+
+
+def _hours(n: float) -> str:
+    return "0" if abs(n) < 0.05 else f"{n:+.1f}"
+
+
+def live(name: str, snaps: dict, now: dict[str, dict], board: dict, reads: list[dict] | None = None) -> str:
+    """Views now against the last morning count, with each film's watch hours and hours gained beside them. Ben,
+    28 Dec 2026: "Can we start to report watch hours in these number reports to" and "The FOH gains please show for
+    time to". YouTube's hours stop about two days back, so a film too new to have any says "not in yet"."""
+    if not snaps:
+        return f"{name}: no daily counts found."
+    last = snaps[max(snaps)]
+    old = counts(last)
+    timed = hours_gained(reads or [])
+    films = {v["id"]: {"title": v.get("title", ""), "views": v["views"]} for v in last["videos"]
+             if v["id"] in old and v.get("privacy", "public") == "public"}
+    films.update(now)
+    rows = []
+    for i, f in films.items():
+        # The public feed can lag behind the morning count; a count never goes down here.
+        views = max(f["views"], old.get(i, 0))
+        rows.append({"gained": views - old.get(i, 0), "views": views, "title": f["title"], "time": timed.get(i)})
+    rows.sort(key=lambda r: (-r["gained"], -r["views"]))
+    known = [r["time"] for r in rows if r["time"]]
+    lines = [f"{name}, live now", "",
+             f"Views: {sum(r['views'] for r in rows):,} ({_signed(sum(r['gained'] for r in rows))} since the count of {max(snaps)} at 06:40 UTC).",
+             f"Watch hours: {sum(t['hours'] for t in known):.1f} ({_hours(sum(t['gained'] for t in known))}).", "",
+             ""]
+    # Views and hours never cover the same stretch, so the heading names the hours' own. Films read over another stretch are starred.
+    spans = [(r["since"], r["to"]) for r in known]
+    usual = max(spans, key=spans.count) if spans else None
+    others = {k: "*" * n for n, k in enumerate(dict.fromkeys(s for s in spans if s != usual), 1)}
+    lines[-1:] = [f"| Film | Views | Views gained | Watch hours | Hours gained{', ' + _span(*usual) if usual else ''} |", "|---|---|---|---|---|"]
+    for r in rows:
+        t = r["time"]
+        shown = (f"{t['hours']:.1f}", _hours(t["gained"]) + others.get((t["since"], t["to"]), "")) if t else (WAIT, WAIT)
+        lines.append(f"| {_short(r['title'])} | {r['views']:,} | {_signed(r['gained'])} | {shown[0]} | {shown[1]} |")
+    lines += [""] * bool(others) + [f"{star} {_span(*k)}." for k, star in others.items()]
+    own = board.get("qualifying") or {}
+    if isinstance(own.get("hours"), (int, float)) and own.get("readAt"):
+        read = dt.date.fromisoformat(own["readAt"][:10])
+        goal = next((t["target"] for t in board.get("targets") or [] if "hour" in t.get("name", "").lower() and t.get("target")), None)
+        lines += ["", f"YouTube's own count towards the watch-hour goal: {own['hours']:,}" + (f" of {goal:,}" if goal else "")
+                  + f", read {read:%a} {read.day} {read:%b}."]
+    return "\n".join(lines)
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--channel", choices=channels.slugs(), help="one channel; every channel when left out")
     ap.add_argument("--days", type=int, default=7)
+    ap.add_argument("--live", action="store_true", help="views now, film by film, with watch hours")
+    ap.add_argument("--studio", action="append", default=[], metavar="ID=HOURS", help="a newer Studio watch-hour figure (with --live)")
     args = ap.parse_args(argv)
     missing = 0
+    newer = {i: float(h) for i, h in (x.rsplit("=", 1) for x in args.studio)}
+    clock = dt.datetime.now(dt.timezone.utc)
     for n, slug in enumerate([args.channel] if args.channel else channels.slugs()):
         snaps, rows, board = load(channels.analytics_dir(slug))
         missing += not snaps
-        print(("\n" if n else "") + render(channels.name(slug), snaps, rows, board, max(1, args.days)))
+        folder = channels.analytics_dir(slug)
+        reads = readings(folder, snaps) + ([studio_reading(clock, newer)] if newer else [])
+        text = (live(channels.name(slug), snaps, feed(channels.youtube_id(slug)), board, reads) if args.live
+                else render(channels.name(slug), snaps, rows, board, max(1, args.days)))
+        print(("\n" if n else "") + text)
     return 1 if missing else 0
 
 

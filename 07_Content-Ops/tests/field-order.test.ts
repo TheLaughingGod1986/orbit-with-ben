@@ -82,6 +82,20 @@ describe('Studio import contract',()=>{
   expect(studioSchema.safeParse(t([{term:'',views:1}])).success).toBe(false);
   expect(studioSchema.safeParse(t(Array.from({length:11},(_, i)=>({term:'t'+i,views:1})))).success).toBe(false);
  });
+ it('keeps every dated read of the films\' own watch hours, so the gain between two can be shown',async()=>{
+  const {studioSchema,addFilmRead}=await import('../scripts/field-order-studio-import');
+  const id='UC'+'a'.repeat(22);
+  const s=(filmTotals:unknown)=>studioSchema.safeParse({channelId:id,readAt:'2026-12-28T06:50:00Z',videos:{},filmTotals}).success;
+  expect(s({abcdefghijk:{watchHours:24.4,views:552}})).toBe(true);
+  expect(s({abcdefghijk:{watchHours:null,views:null}})).toBe(true);
+  expect(s({abcdefghijk:{watchHours:-1,views:1}})).toBe(false);
+  expect(s({abcdefghijk:{watchHours:1,views:1,email:'x'}})).toBe(false);
+  const one=addFilmRead(null,id,'2026-12-28T06:50:00Z',{abcdefghijk:{watchHours:24.4,views:552}});
+  const two=addFilmRead(one,id,'2026-12-29T06:50:00Z',{abcdefghijk:{watchHours:26,views:560}});
+  expect(two.reads.map(r=>r.films.abcdefghijk.watchHours)).toEqual([24.4,26]);
+  expect(addFilmRead(two,id,'2026-12-29T06:50:00Z',{abcdefghijk:{watchHours:27,views:560}}).reads).toHaveLength(2);
+  expect(addFilmRead(two,'UC'+'b'.repeat(22),'2026-12-30T06:50:00Z',{}).reads).toHaveLength(1);
+ });
  it('stamps channel totals with their own read time and keeps them across later reads',async()=>{
   const {mergeStudio}=await import('../scripts/field-order-studio-import');
   const id='UC'+'a'.repeat(22);
@@ -112,6 +126,7 @@ describe('Unattended Studio dispatch and merging',()=>{
   expect(planReads(s,new Date('2026-11-22T16:59:00Z')).map(j=>j.title)).toEqual(['Field Order History channel audience read 2026-11-16']);
   const titles=planReads(s,new Date('2026-11-23T06:40:00Z')).map(j=>j.title);
   expect(titles).toContain('Field Order History channel totals read 2026-11-23');
+  expect(planReads(s,new Date('2026-11-23T06:40:00Z')).find(j=>j.title.includes('totals'))!.body).toContain('filmTotals');
   expect(planReads(s,new Date('2026-11-24T06:40:00Z')).map(j=>j.title)).toContain('Field Order History channel totals read 2026-11-24');
  });
  it('preserves earlier films and windows on import',async()=>{

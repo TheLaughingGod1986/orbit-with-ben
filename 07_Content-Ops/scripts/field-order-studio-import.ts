@@ -10,6 +10,8 @@ const missing=z.record(z.string().max(60),z.string().min(1).max(240));
 export const studioSchema=z.object({
   channelId:z.string().regex(/^UC[\w-]{22}$/),readAt:z.iso.datetime(),eligibleWatchHours:count.optional(),eligibleWatchHoursReadAt:z.iso.datetime().optional(),missing:missing.optional(),whenViewersTimezone:z.string().min(1).max(80).optional(),
   channelTotals:z.object({subscribers:count.nullable(),watchHours:count.nullable()}).strict().optional(),channelTotalsReadAt:z.iso.datetime().optional(),
+  // Each public film's own watch hours, so a report can show the gain between two reads (Ben, 28 Dec 2026).
+  filmTotals:z.record(z.string().regex(/^[\w-]{11}$/),z.object({watchHours:count.nullable(),views:count.nullable()}).strict()).optional(),
   whenViewers:z.array(z.object({day:z.number().int().min(0).max(6),hour:z.number().int().min(0).max(23),viewers:count}).strict()).optional(),
   videos:z.record(z.string().regex(/^[\w-]{11}$/),z.object({
     chapters:z.array(count).optional(),
@@ -22,6 +24,13 @@ export const studioSchema=z.object({
     }).strict()).optional()
   }).strict())
 }).strict().refine(v=>!v.whenViewers || !!v.whenViewersTimezone, 'Viewer activity needs its displayed timezone');
+type FilmTotals=Record<string,{watchHours:number|null;views:number|null}>;
+export type FilmHours={channelId:string;reads:{readAt:string;films:FilmTotals}[]};
+/** Every read is kept, oldest first (the last 120): scripts/daily_growth.py takes one from the next to show hours gained. */
+export function addFilmRead(old:FilmHours|null, channelId:string, readAt:string, films:FilmTotals):FilmHours {
+  const reads=(old?.channelId===channelId?old.reads:[]).filter(r=>r.readAt!==readAt);
+  return {channelId,reads:[...reads,{readAt,films}].sort((a,b)=>a.readAt.localeCompare(b.readAt)).slice(-120)};
+}
 export function mergeStudio(old:StudioRead|null, fresh:StudioRead):StudioRead {
   if(fresh.eligibleWatchHours!==undefined)fresh={...fresh,eligibleWatchHoursReadAt:fresh.readAt};
   if(fresh.channelTotals!==undefined)fresh={...fresh,channelTotalsReadAt:fresh.readAt};
@@ -31,7 +40,7 @@ export function mergeStudio(old:StudioRead|null, fresh:StudioRead):StudioRead {
   return merged;
 }
 export function importStudio(file:string,dir:string) {
-  const fresh=studioSchema.parse(JSON.parse(fs.readFileSync(file,'utf8')));
+  const {filmTotals,...fresh}=studioSchema.parse(JSON.parse(fs.readFileSync(file,'utf8')));
   let old:StudioRead|null=null;
   if(fs.existsSync(path.join(dir,'studio_read.json')))old=studioSchema.parse(JSON.parse(fs.readFileSync(path.join(dir,'studio_read.json'),'utf8')));
   if(old && Date.parse(fresh.readAt)<Date.parse(old.readAt))throw Error('Stale Studio read; nothing written');
@@ -45,6 +54,11 @@ export function importStudio(file:string,dir:string) {
     if(w.endDate<w.startDate || w.endDate>studio.readAt.slice(0,10))throw Error('Invalid Studio reporting period; nothing written');
   }
   const report=buildFieldOrder(detail,studio);
+  if(filmTotals) {
+    const at=path.join(dir,'film_hours.json');
+    const old:FilmHours|null=fs.existsSync(at)?JSON.parse(fs.readFileSync(at,'utf8')):null;
+    fs.writeFileSync(at,JSON.stringify(addFilmRead(old,fresh.channelId,fresh.readAt,filmTotals),null,2)+'\n');
+  }
   fs.writeFileSync(path.join(dir,'studio_read.json'),JSON.stringify(studio,null,2)+'\n');
   fs.writeFileSync(path.join(dir,'board.json'),JSON.stringify(report,null,2)+'\n');
   fs.writeFileSync(path.join(dir,'READS.md'),renderReads(report));
