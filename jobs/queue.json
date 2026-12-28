@@ -296268,9 +296268,14 @@
           "at": "2026-12-28T01:46Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-28T01:51Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Audio and all 15,624 post-opening decoded frames verified bit-identical to v04-preview; subjectSeen=0.0s and subjectNamed=0.0s at 360px; found mandatory NOIRLab credit omits International and clips star halo at 6.1s; picture_qa PASS (0 fail, 7 warn)"
         }
       ],
-      "remaining_action": "Verifying audio and post-opening frame hashes against approved v04-preview baseline",
+      "remaining_action": "Completing independent polish_gate check and writing QA report",
       "due": "2027-01-01T20:00:00Z",
       "kind": "qa",
       "plain": "Checks the new opening of \"Betelgeuse Supernova: How Long Does It Have Left?\" before Ben sees it",
@@ -296286,9 +296291,9 @@
         "moving_video_input"
       ],
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-28T01:46Z",
+        "at": "2026-12-28T01:51Z",
         "by": "gemini",
         "plan": [
           "Verify audio and frame hashes",
@@ -296296,7 +296301,8 @@
           "Check labels, dates and narration",
           "Run independent gates",
           "Record QA result and handoff"
-        ]
+        ],
+        "note": "Audio and all 15,624 post-opening decoded frames verified bit-identical to v04-preview; subjectSeen=0.0s and subjectName"
       },
       "taskKeys": [
         "OWB:029"
