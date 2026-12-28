@@ -1,0 +1,3 @@
+You are shown 7 sheet images (titled_sheet1.png .. titled_sheet7.png) in this folder. Each sheet has 10 rows, pairs P01..P70 in order. Each row shows two YouTube videos, A (left) and B (right): each thumbnail at real phone size (168x94 px) with its title under it. For each pair, choose the one a stranger browsing YouTube would be more likely to click, and give one short reason (max 15 words). You have no other information; judge thumbnail and title together. Do not skip any pair.
+Open every sheet image file with your file/image reading tool and look at it before answering.
+Reply with ONLY a JSON array of 70 objects, no other text: [{"pair":"P01","pick":"A","reason":"..."}, ...]
