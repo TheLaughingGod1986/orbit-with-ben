@@ -303248,9 +303248,14 @@
           "at": "2026-12-29T19:56Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J7334; confirmed HOS PR #1379 merged master_v05 and v05_checks"
+        },
+        {
+          "at": "2026-12-29T19:57Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified master_v05 SHA-256 cb0543d9... matches SAFETY_COPY_v05.json and FINAL_GATES_v05.json; read Chief rulings, HANDOFF_v04/v05, cuts.json, SFX_CUES_v01.json, scores.json"
         }
       ],
-      "remaining_action": "Read v05 assembly records, Chief rulings, and verify NAS master_v05 SHA-256",
+      "remaining_action": "Verify moving video and audio capabilities on master_v05 slices and stems",
       "for": "gemini",
       "kind": "qa",
       "plain": "Check the finished anesthesia film and identify any fixes before Ben watches",
@@ -303262,9 +303267,9 @@
         "moving_video_input"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-29T19:56Z",
+        "at": "2026-12-29T19:57Z",
         "by": "gemini",
         "plan": [
           "Read v05 records and verify master hash",
@@ -303274,7 +303279,7 @@
           "Check packaging, opening, and compute both scores",
           "Record review, scores, and report findings"
         ],
-        "note": "Claimed J7334; confirmed HOS PR #1379 merged master_v05 and v05_checks"
+        "note": "Verified master_v05 SHA-256 cb0543d9... matches SAFETY_COPY_v05.json and FINAL_GATES_v05.json; read Chief rulings, HANDO"
       }
     },
     {
