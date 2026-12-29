@@ -61004,13 +61004,13 @@
       "stage": "edit",
       "after": "J4643",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook",
-      "since": "2026-12-29T01:41Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "NAS file stat stalled and was interrupted; accepted media cannot be verified. No render started. Resume with responsive studio-live access.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -61146,34 +61146,20 @@
           "at": "2026-12-29T01:46Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-29T02:30:00Z"
+        },
+        {
+          "at": "2026-12-29T01:51Z",
+          "by": "codex",
+          "what": "reopened: J7325 Chief ruling 29 Dec: NAS condition satisfied. Codex independently SHA256-verified 89/89 accepted picture rows plus derivative VO from studio-live on Mini in 34.9 seconds, corroborating claudecode 01:45Z verification including locked VO. J4643 done. Resume on Mac Mini only, not MacBook NAS lane. Next: implement assembler from J4644_assembly_v01 inputs/handoff (HOS PR1377), then detached render. Preserve amended 521.38s scope, label placements, final gates, independent review and Ben watch. No new generation, spend, upload or scheduling."
         }
       ],
       "remaining_action": "Check accepted assembly inputs and local media",
       "due": "2027-01-24T12:00:00Z",
       "kind": "assembly",
       "plain": "Build and check the finished anesthesia film for Ben",
-      "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-29T01:39Z",
-        "by": "macbook",
-        "plan": [
-          "Check inputs",
-          "Assemble and verify",
-          "Publish evidence and handoff"
-        ]
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET 29 Dec 01:45Z (J7325, Mac mini): studio-live responsive; all 89 accepted picture rows, VO derivative abb6d94b and locked VO d873f1d0 re-hashed OK from the Mini (269 MB, 48 s). The stall was on the MacBook's NAS read; job needs mini. Chief to reopen J4644 for the Mini.",
-        "check_at": "2026-12-29T02:30:00Z",
-        "last_recheck": "J7325",
-        "checked_at": "2026-12-29T01:46:25+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J4645",
