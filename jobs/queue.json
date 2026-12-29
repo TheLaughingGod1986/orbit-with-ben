@@ -306005,13 +306005,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-29T21:48Z",
-      "eta": "2026-12-29T22:48Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-29T21:32Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7366-chief-review codex/J7366-chief-review",
       "history": [
         {
           "at": "2026-12-29T21:32Z",
@@ -306057,6 +306057,11 @@
           "at": "2026-12-29T21:48Z",
           "by": "codex",
           "what": "step 0 of 1 done: Review work complete in d340b973a1; separate Chief review progress is 2/3. Worker audit history retained. This single step tracks publication only."
+        },
+        {
+          "at": "2026-12-29T21:49Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7366-chief-review codex/J7366-chief-review"
         }
       ],
       "remaining_action": "Publish the FIX ruling and await the corrected listing audit from J7368",
@@ -306075,6 +306080,11 @@
           "Publish completed Chief ruling"
         ],
         "note": "Review work complete in d340b973a1; separate Chief review progress is 2/3. Worker audit history retained. This single st"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7366-chief-review codex/J7366-chief-review",
+        "check_at": "2026-12-30T03:49:16+00:00"
       }
     },
     {
