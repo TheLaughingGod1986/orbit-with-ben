@@ -157,6 +157,36 @@ class CurrentApprovalBlocker(unittest.TestCase):
         self.assertEqual(source['approved_from']['version'],'v07')
 
 
+class NewestApprovalWins(unittest.TestCase):
+    """29 Dec 2026: Ben OK'd v02 of a long, then v03. v03 was the one scheduled, but its card still said v02."""
+
+    def entry(self, job, version, ok_at, **kw):
+        return {"id": job, "job": job, "askJob": job, "askId": job, "card": "WW2:028", "channel": "WW2", "number": "028",
+                "type": "long", "version": version, "file": f"UAT/ball_turret_{version}.mp4", "okAt": ok_at,
+                "airs": "2027-01-09T17:00Z", "jobStatus": "done", "result": "done", "destination": "youtube", **kw}
+
+    def card(self):
+        return {"key": "WW2:028", "channel": "WW2", "number": "028", "type": "long", "title": "A long", "lane": "progress",
+                "version": "v03", "youtube": None, "flags": [], "jobs": [], "check": {"verdict": "ok", "version": "v03"}}
+
+    def test_older_ok_cannot_relabel_the_card(self):
+        old, new = self.entry("J1", "v02", "2026-12-27T10:33Z"), self.entry("J2", "v03", "2026-12-28T12:07Z")
+        now = datetime(2026, 12, 29, 15, 30, tzinfo=timezone.utc)
+        for order in ([old, new], [new, old]):
+            card = self.card()
+            vt.add_approved([card], [dict(e) for e in order], {}, now)
+            self.assertEqual(card["version"], "v03")
+
+    def test_what_is_kept(self):
+        old, new = self.entry("J1", "v02", "2026-12-27T10:33Z"), self.entry("J2", "v03", "2026-12-28T12:07Z")
+        keep = lambda *e: [x["job"] for x in vt.newest_approvals(list(e))]
+        self.assertEqual(keep(old, new), ["J2"])
+        self.assertEqual(keep(old, {**new, "jobStatus": "cancelled"}), ["J1", "J2"])   # a cancelled job replaces nothing
+        self.assertEqual(keep(old, {**new, "destination": "social"}), ["J1", "J2"])    # a different delivery
+        self.assertEqual(keep(old, {**new, "card": "WW2:029"}), ["J1", "J2"])          # a different film
+        self.assertEqual(keep(old, {**new, "version": "v02"}), ["J1", "J2"])           # two jobs for the same cut
+
+
 class RealYouTubeState(unittest.TestCase):
     """Board must match YouTube (Ben, 24 Oct 23:23): public read wins, old films and Shorts get real titles."""
     NOW = datetime(2026, 10, 24, 22, 0, tzinfo=timezone.utc)

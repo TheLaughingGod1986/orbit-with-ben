@@ -1169,10 +1169,30 @@ def approved_card(e: dict) -> dict:
             "title": "", "by": e.get("by") or "", "kind": ""}], "check": None, "shortId": "", "parent": "", "collapsed": False}
 
 
+def newest_approvals(entries: list[dict]) -> list[dict]:
+    """Ben's latest OK wins: an OK on an older cut is dropped once he has OK'd a later version of the same card for
+    the same destination (29 Dec 2026: a long's card said v02 while the v03 he OK'd a day later was the one scheduled)."""
+    last: dict[tuple, dict] = {}
+    name = lambda e: (e.get("card") or "", e.get("destination") or "")
+    for e in entries or []:
+        if e.get("card") and e.get("version") and _parse_iso(e.get("okAt")) and e.get("jobStatus") != "cancelled":
+            cur = last.get(name(e))
+            if cur is None or _parse_iso(e["okAt"]) > _parse_iso(cur["okAt"]):
+                last[name(e)] = e
+    out = []
+    for e in entries or []:
+        top, ok = last.get(name(e)), _parse_iso(e.get("okAt"))
+        if top is not None and top is not e and ok and e.get("version") and e["version"] != top["version"] \
+                and ok < _parse_iso(top["okAt"]):
+            continue
+        out.append(e)
+    return out
+
+
 def add_approved(videos: list[dict], entries: list[dict], jobs_by_id: dict, now: datetime,
                  files: dict | None = None) -> None:
     by_key = card_names(videos)
-    for e in entries or []:
+    for e in newest_approvals(entries):
         if e.get("jobStatus") == "cancelled":
             # shown with a warning for 2 days (or until it would have aired), so Ben sees it didn't go ahead
             gone, airs = _parse_iso(e.get("cancelledAt")), _parse_iso(e.get("airs"))
