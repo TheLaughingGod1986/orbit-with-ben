@@ -109,11 +109,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7342 | mini | blocked | – | – | for gemini · studio · FOH: turn on automatic dubbing, manual publishing only |  |
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
-| J7345 | mini | claimed | gemini | 2026-12-29T17:16Z | 024 picture · for gemini · qa · WW2 024: independent review of photographic cutaway v02 |  |
 | J7346 | mini | open | – | – | 024 picture · for claudecode · qa · WW2 024 P-39: second reader for the 16 archive film clips |  |
 
 Recently finished:
 
+- J7345 done: WW2 024: independent review of photographic cutaway v02 (done)
 - J7341 done: WW2 024 P-39: independent cutaway shape and placement review (done)
 - J7336 done: WW2 024 P-39: harvest public-domain moving film (ww2 PR #727 opened: 16 verified Bell P-39 clips (138.79s, 4 hero first-10s, 0 P-63, 0 Rule 13 issues) stored on NAS harvest_film_v01 as CANDIDATE for second-reader & Chief sign-off (0 copyright renewals verified in 1970/1971 LoC CCE Vols 24-25 for AF-110/M14337). Step 5 Hawker Typhoon 025: NO (<8 free PD clips; NARA 15820 sole direct MP4, IWM reels commercial-licensed). GBP 0.)
 - J7335 done: Verify condition for J4644 (Condition NOT met: J7334 independent review still blocked (stills part in PR #2387 with 3 FIX rows for J4644; audio/score/motion/combined cues/both scores still need an audio+moving-video reviewer, not codex). Recorded wait on J4644 with --recheck J7335, next check 2026-12-29T16:30Z. No reopen, upload, spend or date change.)
@@ -123,4 +123,3 @@ Recently finished:
 - J7328 done: Field Order History analytics read K3N5lNolnPs 48h (Chief KEEP; full diff and dated evidence reviewed; PR #2383 merged 084b1158 with checks/privacy scan OK. Missing fields null and API preserved. J7316 clean post-change read retry 2026-12-30T08:30Z; J7317 T068 day-7 read retry 2027-01-03T19:20Z. Existing holds retained. Check rising freeze before packaging; no live change authorized.)
 - J7327 done: Verify condition for J7208 (Chief ACCEPT. Independently repeated all 11 archive checks: 41 files match manifests and SHA256 sidecars, every MOVED_TO_NAS receipt remains, no media/masters. Scheduled run exited 0; installed hash matches main and 03:30/15:30 --move schedule unchanged. Receipt PR 2380 merged and privacy accepted in J7318. J7208 hold released with full evidence note; next worker only closes out J7208, no new archive or installation. No external wait remains; no spend or live changes.)
 - J7326 done: Verify condition for J4644 (Condition unmet: HOS 011 score bed still absent (no 05_Music in HOS repo or studio-live; no HOS commit or Chief music ruling since the 02:58Z block). J4644 kept blocked with wait --type input --recheck J7326, next check 2026-12-29T09:05Z. Needs Chief: scope music generation or name an approved existing bed.)
-- J7325 done: Verify condition for J4644 (Chief review complete. Independent Mini rehash: 89/89 picture rows and derivative VO matched in 34.9s. J4644 reopened with evidence and Mini-only assembler/render follow-up. All final-film gates and Ben watch retained.)
