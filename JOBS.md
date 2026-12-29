@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7367 | mini | open | – | – | for codex · chief · Independent review of J7365 voice billing repairs in PR 2395 | PR 2395 |
 | J7368 | mini | claimed | claudecode | 2026-12-29T23:48Z | assembly · J7366: correct listing audit evidence and exclude YouTube watch URLs |  |
 | J7369 | mini | open (after J7366) | – | – | studio · OWB: correct two private Short description lines from J7366 |  |
+| J7370 | mini | open | – | – | for claudecode · assembly · Publish J7366 via Claude Code after privacy review (d340b973a1) |  |
 
 Recently finished:
 
