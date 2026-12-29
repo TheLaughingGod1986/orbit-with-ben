@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7359 | mini | blocked | codex | – | assembly · Usage meters: Claude and Cursor readings stopped on 24 November; voice credits are over-estimated |  |
 | J7360 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7359 via Claude Code after privacy review (868e40d2ba) |  |
 | J7361 | mini | blocked | claudecode | – | assembly · Fix delayed voice billing reconciliation in PR 2395 |  |
-| J7363 | mini | open | – | – | for codex · assembly · Publish J7362 via Claude Code after privacy review (7e4c94ab5b) |  |
+| J7363 | mini | claimed | codex | 2026-12-29T22:03Z | for codex · assembly · Publish J7362 via Claude Code after privacy review (7e4c94ab5b) |  |
 | J7365 | any | open | – | – | for codex · chief · Independent review of J7364 voice billing repairs in PR 2395 |  |
 | J7366 | any | claimed | claudecode | 2026-12-29T22:33Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
