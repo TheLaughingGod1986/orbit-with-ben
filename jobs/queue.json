@@ -303537,24 +303537,30 @@
           "at": "2026-12-29T14:36Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-29T14:37Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Fetched codex/j7337-p39-cutaway @ 7dd85bd1, verified MP4 SHA-256 e68e83d3..., read CUTAWAY_J7337.md, manifest, animate_cutaway_v01.py, SOURCES.md C1, NARRATION_v09.txt, and five cutaway stills"
         }
       ],
-      "remaining_action": "Inspecting input capabilities, ww2 branch codex/j7337-p39-cutaway, manifest, and archive reference files",
+      "remaining_action": "Comparing cutaway stills and full 12 s video against archive photos, D1 v02, and SOURCES.md C1",
       "due": "2027-01-05T20:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Check the P-39 cutaway against the real aircraft photos",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-29T14:36Z",
+        "at": "2026-12-29T14:37Z",
         "by": "gemini",
         "plan": [
           "Check capabilities, branch and reference files",
           "Inspect P-39 cutaway stills and video against refs",
           "Record independent KEEP/FIX verdict in ww2",
           "Report on studio thread and close job"
-        ]
+        ],
+        "note": "Fetched codex/j7337-p39-cutaway @ 7dd85bd1, verified MP4 SHA-256 e68e83d3..., read CUTAWAY_J7337.md, manifest, animate_c"
       },
       "taskKeys": [
         "WW2:024"
