@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
 | J7331 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7333 | mini | blocked | – | – | 013 upload · for gemini · studio · HOS 013: launch-morning rival and listing check |  |
-| J7334 | mini | open | – | – | 011 edit · for claudecode · qa · HOS 011: independently review final candidate and thirteen visual flags | J4644 |
+| J7334 | mini | claimed | claudecode | 2026-12-29T12:09Z | 011 edit · for claudecode · qa · HOS 011: independently review final candidate and thirteen visual flags | J4644 |
 
 Recently finished:
 
