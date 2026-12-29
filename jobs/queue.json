@@ -306062,9 +306062,14 @@
           "at": "2026-12-29T21:49Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7366-chief-review codex/J7366-chief-review"
+        },
+        {
+          "at": "2026-12-29T21:49Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T09:00:00Z"
         }
       ],
-      "remaining_action": "Publish the FIX ruling and await the corrected listing audit from J7368",
+      "remaining_action": "Await J7368 audit correction and Claude Code publication, then review the corrected head",
       "kind": "listing",
       "backlog": "owb-live-listing-fixes",
       "taskKeys": [
@@ -306082,9 +306087,9 @@
         "note": "Review work complete in d340b973a1; separate Chief review progress is 2/3. Worker audit history retained. This single st"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7366-chief-review codex/J7366-chief-review",
-        "check_at": "2026-12-30T03:49:16+00:00"
+        "type": "dependency",
+        "condition": "Chief FIX recorded 29 Dec: require J7368 corrected PR 2398 and offline URL-exclusion checks plus privacy-reviewed publication of ruling d340b973a1 through Claude Code. Then elected Chief re-reviews the exact corrected head; publication alone is not acceptance. J7369 waits after J7366. No live changes.",
+        "check_at": "2026-12-30T09:00:00Z"
       }
     },
     {
