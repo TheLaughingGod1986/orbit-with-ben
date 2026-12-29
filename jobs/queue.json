@@ -1,5 +1,5 @@
 {
-  "next_id": 7342,
+  "next_id": 7344,
   "jobs": [
     {
       "id": "J0886",
@@ -303534,6 +303534,73 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Check the P-39 cutaway against the real aircraft photos"
+    },
+    {
+      "id": "J7342",
+      "title": "FOH: turn on automatic dubbing, manual publishing only",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben's yes, 29 December 2026: \"Yeah, sure. Sounds good. Let's run the test.\" Plan: ww2 05_Analytics/DUBBING_TEST_2026-12-29.md. Field Order History only. Orbit and History of Science stay off.\n1. Studio, the window whose page shows channel id UCu94mInMFosxu3W0H6jlI6Q (go by the id, never the port). Reload. Settings, then the automatic dubbing option (Channel, Advanced settings, or Content). Screenshot before.\n2. Choose manual publishing (also shown as review dubs before publishing) in the same step as turning it on, before saving. If manual publishing cannot be chosen, do not save: leave it off and park this for the Chief with a screenshot.\n3. Reload and read back: on, manual publishing, nothing published. Screenshot. Change nothing else on the page.\n4. Read only, the Languages page of every long film, public and scheduled: the original language (should be English, United Kingdom), and any dub listed with its state. Start with RqYjADxvJy8. Publish, delete and edit nothing.\n5. If RqYjADxvJy8 offers a way to ask for a dub and it is free, ask for Japanese and German only, unpublished.\n6. Also record today's Earn page qualified hours and the B-29 film's views, hours and average watch time, as the before figures.\nRecords pull request on ww2 with a dated note under the plan. One line on the studio thread: the setting, before and after, and that Ben OK'd it. Never open or play a public video. GBP 0, no paid dubbing.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-29T14:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T14:35Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Set dubbing to manual publishing and record what YouTube offers",
+      "due": "2026-12-30T14:00:00Z",
+      "for": "gemini",
+      "kind": "studio",
+      "plain": "Turn on dubbing for Field Order History with nothing published until it is approved",
+      "hold": {
+        "type": "date",
+        "condition": "After the Rubber Tanks launch night, so nothing on the channel changes during it",
+        "check_at": "2026-12-30T08:30:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J7343",
+      "title": "FOH B-29: check dub translations and write translated titles",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Plan: ww2 05_Analytics/DUBBING_TEST_2026-12-29.md. Read the dub states on RqYjADxvJy8 in Studio (channel id UCu94mInMFosxu3W0H6jlI6Q). If Japanese and German dubs are there, copy each written transcript to the film's NAS folder and compare it line by line with the English captions (11_Upload-Package/ww2_003_en-GB_v02.srt, or the live ones if they differ): names, numbers, units, aircraft and engine names, places, dates, and anything that would offend a Japanese or German viewer. List every fault with its time. Two different models read it; neither may see the other's list first. KEEP or REJECT for each language, whole dub only, because a dub cannot be edited.\nAlso draft a title and description in both languages, plain and matching the English. Same two checks.\nIf there is no dub yet, use jobs.py wait with a check every two days until 11 January. After that date, tell the Chief: the test moves to the Zero film (026).\nPublish nothing. The Chief publishes, by a separate job, after reading both lists. Say plainly that nobody checked how the voice sounds. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J7342",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-29T14:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T14:35Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Compare the dub transcripts with our narration",
+      "due": "2027-01-04T20:00:00Z",
+      "kind": "review",
+      "plain": "Check the Japanese and German versions of the B-29 film for mistakes before they go out"
     }
   ],
   "focus": [
