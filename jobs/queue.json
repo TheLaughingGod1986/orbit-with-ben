@@ -61056,16 +61056,21 @@
           "at": "2026-12-29T01:25Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-29T01:30Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Step 1 done: 89/89 rows hash-verified (J5669 v02 + J7319 opening afd8cdab), VO abb6d94b + locked WAV d873f1d0 verified, end 521.38s; no 011 music bed exists, use the GBP0 own-synth route; HOS PR #1377"
         }
       ],
-      "remaining_action": "Inventory the accepted corrected inputs and the existing HOS 011 assembler",
+      "remaining_action": "Adapt the HOS 013 assembler to 011 (rows, v07 cues, J7286 labels, own-synth score, SFX kit) and start the detached render",
       "due": "2027-01-24T12:00:00Z",
       "kind": "assembly",
       "plain": "Build and check the finished anesthesia film for Ben",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-29T01:25Z",
+        "at": "2026-12-29T01:30Z",
         "by": "claudecode",
         "plan": [
           "Inventory accepted inputs and assembler",
@@ -61073,7 +61078,8 @@
           "Detached render",
           "Run film gates and checks",
           "Checksum copy, queue review and watch staging"
-        ]
+        ],
+        "note": "Step 1 done: 89/89 rows hash-verified (J5669 v02 + J7319 opening afd8cdab), VO abb6d94b + locked WAV d873f1d0 verified, "
       },
       "taskKeys": [
         "HOS:011"
