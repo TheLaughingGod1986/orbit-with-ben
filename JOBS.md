@@ -99,7 +99,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7262 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London) |  |
 | J7263 | mini | blocked | – | – | 013 upload · studio · WW2 013 rubber tanks: first-night check 4 of 4 (3:20 am London) |  |
 | J7283 | any | open (after J7263) | – | – | chief · Field Order History: launch-night checks for the next three films |  |
-| J7296 | mini | claimed | gemini | 2026-12-29T11:03Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7316 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: post-T068 48-hour clean read and 48h Studio import |  |
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
 | J7331 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
