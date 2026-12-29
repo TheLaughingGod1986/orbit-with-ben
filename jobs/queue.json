@@ -305552,22 +305552,27 @@
           "at": "2026-12-29T20:59Z",
           "by": "codex",
           "what": "step 1 of 3 done: Exact head confirmed; all 37 voice tests and 74 spend tests pass offline. Full diff inspected; Gemini review running."
+        },
+        {
+          "at": "2026-12-29T21:00Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Offline reproduction: one mocked paid call persists its chapter receipt, conversion fails before ledger write, cached retry records settled zero spend. Required 111 tests still pass; Gemini review pending."
         }
       ],
-      "remaining_action": "Waiting for the independent code review before ruling",
+      "remaining_action": "Checking a reproduced interrupted-run accounting defect with the independent review",
       "kind": "chief",
       "plain": "Check that delayed voice charges are corrected once and safely",
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-29T20:59Z",
+        "at": "2026-12-29T21:00Z",
         "by": "codex",
         "plan": [
           "Inspect exact change and tests",
           "Obtain independent review",
           "Rule and update linked jobs"
         ],
-        "note": "Exact head confirmed; all 37 voice tests and 74 spend tests pass offline. Full diff inspected; Gemini review running."
+        "note": "Offline reproduction: one mocked paid call persists its chapter receipt, conversion fails before ledger write, cached re"
       }
     }
   ],
