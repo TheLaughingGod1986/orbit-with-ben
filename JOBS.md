@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7296 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7316 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: post-T068 48-hour clean read and 48h Studio import |  |
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
-| J7324 | mini | claimed | claudecode | 2026-12-29T02:20Z | qa · Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) |  |
 
 Recently finished:
 
+- J7324 done: Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) (Since J7080 (26 Dec): OWB 029 Betelgeuse v04b had picture_qa+polish_gate from its build (exit 0) but no music_gate; ran it now on the NAS master: PASS (bed 542.3 s >= cut 526.9 s, 75 BPM inside 68-78, 0 matches; 13 WARNs are unreadable iCloud UAT placeholders already cleared in J3128). HOS 136 cut_v03c PASS 0/148 with REVIEWED_OK_CUT_J6884_v01, HOS 137 cut_v03 PASS 0/129, HOS 011 J7319 opening v01 PASS 0/4: all gated on the new render. HOS silent beds wait for music builds J6883/J6996 before music_gate. 0 FAIL, no fix jobs, zero spend. Output ~/_desk/J7324/out. Report #2283 8170339543)
 - J7323 done: Publish J5669 via Claude Code after privacy review (494bfc6085) (Chief ruling: privacy clean; five required CI checks green; HOS PR1376 merged as 6046c58f at reviewed head 494bfc6085. Accept bounded v04 review. Follow-up: close publication hold J5669 to release J4643; J4644 retains mandatory draw_label_at integration and final-film checks.)
 - J7322 done: Publish J7321 via Claude Code after privacy review (d1c1fbdc61) (PR #2381 merged to main after a full read: privacy clean, tests pass. The Chief added three things: the window is found by the channel id on the page, not the port; a film is read from its launch evening; the shared record keeps 400 reads.)
 - J7321 done: Read each film's exact watch time from Studio by itself, every three hours (done)
@@ -131,4 +131,3 @@ Do now
 
 Carry forward
   - A strong start is a lesson too: note what is different about this one.)
-- J7312 done: HOS 011: scope a clean opening edit using existing footage (Scoped constraint finding: HOS PR #1374 (6bee1696). The permitted 1.5 s prefix conflicts with 011's 4–6 s picture rule; exact source hashes, conditional timeline and alternatives documented. No compliant candidate or join acceptance claimed; Chief scoping required. J4643/J4644 remain held. HOS returned to main; no spend or live changes.)
