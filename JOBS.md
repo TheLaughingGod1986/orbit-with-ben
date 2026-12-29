@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7369 | mini | open (after J7366) | – | – | studio · OWB: correct two private Short description lines from J7366 |  |
 | J7371 | mini | blocked | codex | – | assembly · J7368: close encoded-host gap in listing URL guard |  |
 | J7372 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7371 via Claude Code after privacy review (6c18bcbbe2) |  |
+| J7373 | mini | open | – | – | studio · First-day check at 6 h: "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) |  |
 
 Recently finished:
 
