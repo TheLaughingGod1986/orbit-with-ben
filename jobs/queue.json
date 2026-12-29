@@ -303542,17 +303542,22 @@
           "at": "2026-12-29T14:37Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Fetched codex/j7337-p39-cutaway @ 7dd85bd1, verified MP4 SHA-256 e68e83d3..., read CUTAWAY_J7337.md, manifest, animate_cutaway_v01.py, SOURCES.md C1, NARRATION_v09.txt, and five cutaway stills"
+        },
+        {
+          "at": "2026-12-29T14:39Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified all 6 NAS hashes + script SHA-256, confirmed 02_Voiceover absent, compared exterior/key_01..04 and full 12 s video (via read_file VideoOptions) against 04_Signal_Corps_C-878, 10_NMUSAF_2000539662, 32_NASA_GRC-1944-C-07064, N7, N11, D1 v02 and SOURCES.md C1; verdict is FIX"
         }
       ],
-      "remaining_action": "Comparing cutaway stills and full 12 s video against archive photos, D1 v02, and SOURCES.md C1",
+      "remaining_action": "Writing independent FIX review verdict and repair list to ww2 worktree PR",
       "due": "2027-01-05T20:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Check the P-39 cutaway against the real aircraft photos",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-29T14:37Z",
+        "at": "2026-12-29T14:39Z",
         "by": "gemini",
         "plan": [
           "Check capabilities, branch and reference files",
@@ -303560,7 +303565,7 @@
           "Record independent KEEP/FIX verdict in ww2",
           "Report on studio thread and close job"
         ],
-        "note": "Fetched codex/j7337-p39-cutaway @ 7dd85bd1, verified MP4 SHA-256 e68e83d3..., read CUTAWAY_J7337.md, manifest, animate_c"
+        "note": "Verified all 6 NAS hashes + script SHA-256, confirmed 02_Voiceover absent, compared exterior/key_01..04 and full 12 s vi"
       },
       "taskKeys": [
         "WW2:024"
