@@ -354,13 +354,34 @@ def recover_call_billing(parts: Path, stem: str) -> None:
         log_billing_spend(event["billing"]["spend_credits"], event)
 
 
+def recover_billing_only(out: Path, stem: str) -> int:
+    """Accounting-only recovery: no token, balance, retake order or TAKE needed."""
+    parts = out / "parts" / stem
+    if not parts.is_dir():
+        return 0
+    with (out / f"{stem}_TAKE.billing.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        recover_call_billing(parts, stem)
+    return 0
+
+
 def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = None) -> int:
     """GET history only. Retry-safe across crashes between either ledger and TAKE."""
     path = out / f"{stem}_TAKE.json"
     with path.with_suffix(".billing.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
-        take = json.loads(path.read_text())
-        current_id = take.get("billing_event_id") or billing_identity(take)
+        has_take = path.exists()
+        if has_take:
+            take = json.loads(path.read_text())
+            current_id = take.get("billing_event_id") or billing_identity(take)
+        else:
+            # A crash before TAKE leaves only chapter receipts; reconcile from those.
+            if not event_id:
+                raise ValueError("No TAKE receipt; pass --billing-event <voice-ledger id>")
+            receipts = sorted((out / "parts" / stem).glob("ch*_CALL.json"))
+            take = {"chapters": [{"history_item_id": json.loads(r.read_text()).get("history_item_id")}
+                                 for r in receipts], "api_calls": []}
+            current_id = None
         event_id = event_id or current_id
         rows = [json.loads(line) for line in LEDGER.read_text().splitlines() if line.strip()]
         originals = [r for r in rows if r.get("kind") != "billing_reconciliation"
@@ -370,10 +391,15 @@ def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = 
         original = originals[0]
         if original["stem"] != stem:
             raise ValueError("Billing event belongs to a different take")
-        billing = original["billing"]
+        billing = original.get("billing")
+        if (not isinstance(billing, dict) or type(billing.get("settled")) is not bool
+                or any(type(billing.get(k)) is not int or billing[k] < 0 for k in ("spend_credits", "submitted_chars"))):
+            raise ValueError("Matching billing event has malformed billing amounts")
         original_calls = original.get("new_api_calls", original.get("api_calls"))
         if not isinstance(original_calls, list) or any(not isinstance(c, dict) for c in original_calls):
             raise ValueError("Matching billing event has malformed request allocation")
+        if not original_calls and not billing["settled"] and billing["spend_credits"]:
+            raise ValueError("Unsettled billing has no request allocation; cannot settle provisional spend to zero")
         if billing["settled"]:
             if original.get("id"):
                 log_billing_spend(billing["spend_credits"], original)
@@ -383,11 +409,25 @@ def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = 
         # Only migrate when the original invocation submitted every chapter.
         if "new_api_calls" not in original and billing["submitted_chars"] != original["chars"]:
             raise ValueError("Legacy mixed cached/new take lacks request allocation; cannot guess billing")
-        saved_adjustments = [r for r in rows if r.get("id") == event_id + ":settled"]
-        calls = (saved_adjustments[0]["api_calls"] if saved_adjustments
-                 else original.get("new_api_calls", original.get("api_calls")))
-        if not isinstance(calls, list) or any(not isinstance(c, dict) for c in calls):
-            raise ValueError("Matching billing event has malformed request allocation")
+        saved_adjustments = [r for r in rows if r.get("id") == event_id + ":settled"
+                             or (r.get("kind") == "billing_reconciliation" and r.get("original_event_id") == event_id)]
+        if len(saved_adjustments) > 1:
+            raise ValueError("Duplicate settlements for one billing event")
+        if saved_adjustments:
+            saved = saved_adjustments[0]
+            if (saved.get("id") != event_id + ":settled" or saved.get("kind") != "billing_reconciliation"
+                    or saved.get("original_event_id") != event_id or saved.get("stem") != stem):
+                raise ValueError("Saved settlement is not a correctly typed reconciliation of this event")
+            calls = saved.get("api_calls")
+            if not isinstance(calls, list) or any(not isinstance(c, dict) for c in calls):
+                raise ValueError("Saved settlement has malformed request allocation")
+            # The settlement must cover exactly the original request set: no substitution or drops.
+            def request_key(c):
+                return (c.get("history_item_id"), c.get("request_id"))
+            if sorted(map(request_key, calls), key=repr) != sorted(map(request_key, original_calls), key=repr):
+                raise ValueError("Saved settlement does not match the original request set")
+        else:
+            calls = original_calls
         ids = [c.get("history_item_id") for c in calls]
         if not all(ids) or len(set(ids)) != len(ids):
             raise ValueError("Original requests need unique history identities")
@@ -405,7 +445,8 @@ def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = 
         for call in take.get("api_calls") or []:
             if call.get("history_item_id") in by_id:
                 call.update(by_id[call["history_item_id"]])
-        # Persist read-back to the exact chapter receipt, including pending reads.
+        # Validate every chapter receipt before writing any of them.
+        pending_writes = []
         for i, chapter in enumerate(take["chapters"]):
             ident = chapter.get("history_item_id")
             if ident not in by_id:
@@ -414,6 +455,13 @@ def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = 
             saved = json.loads(receipt.read_text())
             if saved.get("history_item_id") != ident:
                 raise ValueError("Chapter receipt no longer matches original request")
+            want = by_id[ident].get("request_id")
+            if saved.get("request_id") and want and saved["request_id"] != want:
+                raise ValueError("Chapter receipt request identity mismatch")
+            pending_writes.append((i, chapter, receipt, saved))
+        # Persist read-back to the exact chapter receipt, including pending reads.
+        for i, chapter, receipt, saved in pending_writes:
+            ident = chapter["history_item_id"]
             saved.update({k: v for k, v in by_id[ident].items() if v is not None})
             write_json(receipt, saved)
             chapter.update(history_char_delta=saved.get("history_char_delta"),
@@ -422,13 +470,14 @@ def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = 
         if billed is None:
             if event_id == current_id:
                 take["new_api_calls"] = calls
-            write_json(path, take)
+            if has_take:
+                write_json(path, take)
             print("Billing still pending; no spend correction recorded")
             return 0
         settled = {**billing, "billed_credits": billed, "spend_credits": billed,
                    "settled": True, "basis": "request_history_counter"}
         film = re.search(r"02_Video-Projects/(\d{3})_", str(out.resolve()))
-        film_key = original.get("film") or (f"{take['channel'].upper()}:{film.group(1)}" if film else "")
+        film_key = original.get("film") or (f"{take.get('channel', '').upper()}:{film.group(1)}" if film else "")
         adjustment = {"id": event_id + ":settled", "kind": "billing_reconciliation",
                       "original_event_id": event_id, "at": original["at"],
                       "stem": stem, "chars": billing["submitted_chars"],
@@ -450,7 +499,8 @@ def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = 
             take.update(billing=settled, billing_event_id=event_id, new_api_calls=calls)
         else:
             take.setdefault("billing_reconciliations", {})[event_id] = settled
-        write_json(path, take)
+        if has_take:
+            write_json(path, take)
         print("Billing settled; append-only adjustment recorded")
         return 0
 
@@ -471,17 +521,29 @@ def estimate_credits(chars: int, ledger: Path | None = None) -> dict:
                 rows.append(row)
         except ValueError:
             continue
-    corrected = {r["original_event_id"]: r for r in rows if r.get("kind") == "billing_reconciliation"}
+    corrections = {}
+    for r in rows:
+        if r.get("kind") == "billing_reconciliation" and isinstance(r.get("original_event_id"), str):
+            corrections.setdefault(r["original_event_id"], []).append(r)
+    # Duplicate corrections are ambiguous; neither is used as a sample.
+    corrected = {k: v[0] for k, v in corrections.items() if len(v) == 1}
+    ambiguous = {k for k, v in corrections.items() if len(v) > 1}
     for original in rows:
         if original.get("kind") == "billing_reconciliation":
             continue
         try:
             ident = original.get("id") or (billing_identity(original) if "stem" in original else None)
+            if ident in ambiguous:
+                continue
             row = corrected.get(ident, original)
+            if not isinstance(row.get("at", ""), str) or not isinstance(row.get("billing", {}), dict):
+                continue
             n = row.get("billing", {}).get("submitted_chars", row.get("chars"))
             if type(n) is not int or n <= 0:
                 continue
             calls = row.get("new_api_calls", row.get("api_calls")) or []
+            if not isinstance(calls, list) or any(not isinstance(c, dict) for c in calls):
+                continue
             count = len(calls) if "new_api_calls" in row or row.get("kind") == "billing_reconciliation" else row.get("chapter_count", len(calls))
             delta = billed_calls(calls, count) if calls else None
             if delta is not None and delta > 0:
@@ -649,10 +711,16 @@ def main(argv=None) -> int:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--rescore", action="store_true", help="re-measure loudness + verdict of an existing --stem; no spend")
     ap.add_argument("--reconcile-billing", action="store_true", help="GET-only settlement of an existing take; no TTS, Scribe or audio work")
+    ap.add_argument("--recover-billing", action="store_true",
+                    help="accounting-only: export paid chapter CALL receipts to both ledgers; no API, TTS or audio work")
     ap.add_argument("--billing-event", help="original voice-ledger event id, when a cached retry superseded its TAKE receipt")
     a = ap.parse_args(argv)
     if a.billing_event and not a.reconcile_billing:
         ap.error("--billing-event requires --reconcile-billing")
+    if a.recover_billing:
+        if a.reconcile_billing or a.rescore or a.dry_run or a.script or a.text is not None or a.text_file or a.retake or a.sample:
+            ap.error("--recover-billing only accepts an existing --out and --stem")
+        return recover_billing_only(a.out, a.stem)
     if a.reconcile_billing:
         if a.rescore or a.dry_run or a.script or a.text is not None or a.text_file or a.retake or a.sample:
             ap.error("--reconcile-billing only accepts an existing --out and --stem")
@@ -712,6 +780,9 @@ def main(argv=None) -> int:
         return 2
     mp3, wav = a.out / f"{a.stem}.mp3", a.out / f"{a.stem}.wav"
     if (mp3.exists() or wav.exists()) and not a.retake:
+        if not a.dry_run:
+            # The output guard blocks generation, not accounting for calls already paid.
+            recover_billing_only(a.out, a.stem)
         print(f"vo_take: {a.stem} already exists; one take only (pass --retake <Claude id> if cleared)", file=sys.stderr)
         return 2
     estimate = estimate_credits(chars)
@@ -722,6 +793,8 @@ def main(argv=None) -> int:
         print("dry run: nothing spent")
         return 0
 
+    # Account for earlier paid calls before any balance gate: recovery never needs budget.
+    recover_billing_only(a.out, a.stem)
     from el_auth import load_token
     token, mode = load_token(prefer_api_key=True)
     before = credits(token, mode)
@@ -825,7 +898,7 @@ def main(argv=None) -> int:
         take["vo_check"] = "REVIEW (chapter check; retake weak chapter once)"
     film = re.search(r"02_Video-Projects/(\d{3})_", str(a.out.resolve()))
     take["billing_event_id"] = allocation["id"]
-    (a.out / f"{a.stem}_TAKE.json").write_text(json.dumps(take, indent=2, ensure_ascii=False) + "\n")
+    write_json(a.out / f"{a.stem}_TAKE.json", take)
     if voice_test:
         consume_voice_test()
     ledger_row = {"at": take["made_at"], "stem": a.stem, "chars": chars, "orders": a.order,

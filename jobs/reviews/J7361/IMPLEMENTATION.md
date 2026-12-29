@@ -69,3 +69,15 @@ Python compilation and diff whitespace checks pass. All provider, generation,
 Scribe and audio operations in the new regressions are mocked; no live request,
 spend, sign-in or video change was made. Independent review of the new exact
 head remains required; this implementation note is not approval.
+
+## J7364 FIX repairs (Claude Code worker, 29 Dec 2026)
+
+Three bounded fixes from J7364 (PR 2397), on top of ce759b17a9:
+
+1. Accounting-only recovery. New `--recover-billing --out --stem` exports paid chapter CALL receipts to both ledgers with no token, balance read, retake order or TAKE. The same recovery now runs (outside dry runs) when the existing-output guard refuses generation, and before the balance gate, so a late failure after final WAV/MP3 (Scribe, loudness, balance or history read) or an empty balance no longer strands paid calls. Output guards for generation are unchanged. TAKE is written atomically (`write_json`). Reconciliation works without TAKE when given `--billing-event`, reading chapter receipts.
+2. Saved settlements are validated: exactly one, correctly typed (`kind`, `id`, `original_event_id`, `stem`), and its request set (history item + request ids) must equal the original event's. Every chapter receipt's history and request identity is validated before any receipt is written.
+3. Matching billing amounts must be non-negative ints with a boolean `settled`; an unsettled event with nonzero provisional spend and an empty request allocation refuses to settle to zero. The estimator skips corrections without a string identity, duplicate corrections, non-string dates and null/non-list allocations.
+
+New regressions (11): late Scribe failure recovered without retake/budget and reconciled with no TAKE; insufficient balance still recovers; TAKE-before-ledger crash recovers and reconciles; substituted, dropped, duplicate and wrongly typed settlements rejected with spend unchanged; later chapter mismatch leaves earlier receipt bytes unchanged; empty unsettled requests; malformed amounts; malformed unrelated estimator rows.
+
+Validation: 57 offline voice tests, 74 spend tests, 8 email-ratchet and 5 private-network tests pass; compile and `git diff --check` pass. The J7364 reproduce_output_guard.py now fails its "recovery not called" assertion, which is the defect being fixed. No generation, provider reads, paid calls, login or live video changes.

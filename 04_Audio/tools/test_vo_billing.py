@@ -407,5 +407,167 @@ class Reconciliation(unittest.TestCase):
         self.assertEqual(len(self.rows(self.spend)), 1)
 
 
+    # ---- J7364 FIX regressions ----
+    def late_failure_run(self, fail_at):
+        """Generate one chapter, then fail at a late boundary after final output exists."""
+        def speak(token, mode, text, dest, voice_settings):
+            dest.write_bytes(b'x' * 10001)
+            return {'history_item_id': 'new', 'request_id': 'request-new',
+                    'settings_sent': voice_settings, 'history_char_delta': None}
+        def ff(*args, **kwargs):
+            pathlib.Path(args[-1]).write_bytes(b'audio')
+        def scribe(*a, **k):
+            if fail_at == 'scribe':
+                raise RuntimeError('late failure')
+            return 'Hello'
+        real_append = vo_take.append_billing
+        def append(row):
+            if fail_at == 'ledger':
+                raise RuntimeError('late failure')
+            return real_append(row)
+        args = ['--text', 'Hello', '--out', str(self.out), '--stem', 'take',
+                '--order', 'test', '--voice-preset', 'legacy']
+        with patch.object(vo_take, 'speak', side_effect=speak), \
+             patch.object(vo_take, 'ff', side_effect=ff), \
+             patch.object(vo_take, 'scribe', side_effect=scribe), \
+             patch.object(vo_take, 'append_billing', side_effect=append), \
+             patch.object(vo_take, 'duration', return_value=1), \
+             patch.object(vo_take, 'loudness', return_value={'lufs_integrated': -20}), \
+             patch.object(vo_take, 'credits', return_value={'remaining': 20000, 'used': 0}), \
+             patch.object(vo_take.time, 'strftime', return_value='2026-11-30T23:00:00Z'), \
+             contextlib.redirect_stdout(io.StringIO()):
+            with self.assertRaisesRegex(RuntimeError, 'late failure'):
+                vo_take.main(args)
+        self.assertTrue((self.out / 'take.wav').exists())
+        return args, json.loads((self.out / 'parts/take/ch00_CALL.json').read_text())['billing_allocation']['id']
+
+    def test_late_failure_recovers_without_retake_or_budget(self):
+        args, original_id = self.late_failure_run('scribe')
+        self.assertFalse(self.voice.exists())
+        self.assertFalse((self.out / 'take_TAKE.json').exists())
+        # Normal retry: output guard still refuses generation, but accounting is recovered.
+        with patch.object(vo_take, 'credits', side_effect=AssertionError('no balance read')), \
+             contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(vo_take.main(args), 2)
+            self.assertEqual(vo_take.main(args), 2)
+            self.assertEqual(vo_take.main(['--recover-billing', '--out', str(self.out), '--stem', 'take']), 0)
+        self.assertEqual([r['id'] for r in self.rows(self.voice)], [original_id])
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 5)
+        # No TAKE: reconciliation works from chapter receipts with the original event id.
+        self.pending = False
+        for _ in range(2):
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(vo_take.main(['--reconcile-billing', '--out', str(self.out), '--stem', 'take',
+                                               '--billing-event', original_id]), 0)
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 44)
+        self.assertFalse((self.out / 'take_TAKE.json').exists())
+
+    def test_insufficient_balance_still_recovers_paid_calls(self):
+        args, original_id = self.late_failure_run('scribe')
+        with patch.object(vo_take, 'credits', return_value={'remaining': 0, 'used': 0}), \
+             contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(vo_take.main(args + ['--retake', 'test']), 3)
+        self.assertEqual([r['id'] for r in self.rows(self.voice)], [original_id])
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 5)
+
+    def test_take_before_ledger_crash_recovers_and_reconciles(self):
+        args, original_id = self.late_failure_run('ledger')
+        take = json.loads((self.out / 'take_TAKE.json').read_text())
+        self.assertEqual(take['billing_event_id'], original_id)
+        self.assertFalse(self.voice.exists())
+        with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(vo_take.main(args), 2)
+        self.pending = False
+        self.invoke()
+        self.invoke()
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 44)
+        self.assertEqual(json.loads((self.out / 'take_TAKE.json').read_text())['billing']['billed_credits'], 44)
+
+    def settle_then_tamper(self, mutate):
+        self.seed()
+        self.pending = False
+        self.invoke()
+        rows = self.rows(self.voice)
+        mutate(rows)
+        self.voice.write_text(''.join(json.dumps(r) + '\n' for r in rows))
+        spend = self.spend.read_bytes()
+        with self.assertRaises(ValueError):
+            self.invoke()
+        self.assertEqual(self.spend.read_bytes(), spend)
+
+    def test_saved_settlement_substituted_request_rejected(self):
+        def mutate(rows):
+            rows[1]['api_calls'][0]['history_item_id'] = 'other'
+        self.settle_then_tamper(mutate)
+
+    def test_saved_settlement_dropped_request_rejected(self):
+        def mutate(rows):
+            rows[1]['api_calls'] = []
+        self.settle_then_tamper(mutate)
+
+    def test_duplicate_settlements_rejected(self):
+        def mutate(rows):
+            rows.append({**rows[1], 'id': 'copy'})
+        self.settle_then_tamper(mutate)
+
+    def test_wrongly_typed_settlement_rejected(self):
+        def mutate(rows):
+            rows[1]['kind'] = 'spend'
+        self.settle_then_tamper(mutate)
+
+    def test_later_chapter_mismatch_leaves_earlier_receipts_unchanged(self):
+        self.seed()
+        # Two new requests; the second chapter receipt has been swapped.
+        rows = self.rows(self.voice)
+        second = {'history_item_id': 'new2', 'request_id': 'request-new2', 'history_model_id': vo_take.MODEL_ID,
+                  'history_char_delta': 3}
+        rows[0]['new_api_calls'].append(second)
+        self.voice.write_text(json.dumps(rows[0]) + '\n')
+        take = json.loads((self.out / 'take_TAKE.json').read_text())
+        take['chapters'].append({'history_item_id': 'new2'})
+        vo_take.write_json(self.out / 'take_TAKE.json', take)
+        vo_take.write_json(self.out / 'parts/take/ch01_CALL.json', {**second, 'request_id': 'swapped'})
+        first = (self.out / 'parts/take/ch00_CALL.json').read_bytes()
+        self.pending = False
+        with self.assertRaisesRegex(ValueError, 'request identity'):
+            self.invoke()
+        self.assertEqual((self.out / 'parts/take/ch00_CALL.json').read_bytes(), first)
+
+    def test_empty_unsettled_requests_do_not_settle_to_zero(self):
+        self.seed()
+        rows = self.rows(self.voice)
+        rows[0]['new_api_calls'] = []
+        self.voice.write_text(json.dumps(rows[0]) + '\n')
+        with self.assertRaisesRegex(ValueError, 'cannot settle'):
+            self.invoke()
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 100)
+
+    def test_malformed_matching_amounts_rejected(self):
+        for bad in (None, '100', -1):
+            with self.subTest(bad=bad):
+                self.seed() if not self.voice.exists() else None
+                rows = self.rows(self.voice)
+                rows[0]['billing']['spend_credits'] = bad
+                self.voice.write_text(json.dumps(rows[0]) + '\n')
+                with self.assertRaisesRegex(ValueError, 'malformed billing'):
+                    self.invoke()
+
+    def test_estimator_tolerates_malformed_unrelated_rows(self):
+        good = {'id': 'g', 'stem': 's', 'at': '2026-11-01', 'chars': 100,
+                'billing': {'submitted_chars': 100},
+                'new_api_calls': [{'history_item_id': 'h', 'history_model_id': vo_take.MODEL_ID,
+                                   'history_char_delta': 50}]}
+        junk = [{'kind': 'billing_reconciliation'},                      # missing correction identity
+                {'kind': 'billing_reconciliation', 'original_event_id': 7},
+                {**good, 'id': 'd', 'at': 12345},                         # non-string date
+                {**good, 'id': 'n', 'new_api_calls': None},               # null allocation
+                {**good, 'id': 'x', 'new_api_calls': 'bad'},              # non-list allocation
+                {**good, 'id': 'b', 'billing': None}]
+        self.voice.write_text(''.join(json.dumps(r) + '\n' for r in [good, *junk]))
+        est = vo_take.estimate_credits(100)
+        self.assertEqual(est['samples'], 1)
+        self.assertEqual(est['median_credits_per_char'], .5)
+
+
 if __name__ == '__main__':
     unittest.main()
