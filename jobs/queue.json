@@ -292127,9 +292127,14 @@
           "at": "2026-12-29T04:12Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read installation receipt and accepted J7327 verification; 33 fixture tests pass. No reinstall or real archive required."
+        },
+        {
+          "at": "2026-12-29T04:13Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: All 11 moved folders reverified: complete tar entries and 41 file hashes match manifests and sidecars; receipts intact, no masters. Scheduled run exit 0, no failures, idle; installed hash and both rollback hashes match."
         }
       ],
-      "remaining_action": "Verify the scheduled archive results and close the installation task",
+      "remaining_action": "Record final completion of the verified scratch archiver installation",
       "due": "2026-12-29T18:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -292143,16 +292148,16 @@
       },
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-29T04:12Z",
+        "at": "2026-12-29T04:13Z",
         "by": "codex",
         "plan": [
           "Check accepted installation evidence",
           "Verify scheduled run and rollback copies",
           "Record final completion"
         ],
-        "note": "Read installation receipt and accepted J7327 verification; 33 fixture tests pass. No reinstall or real archive required."
+        "note": "All 11 moved folders reverified: complete tar entries and 41 file hashes match manifests and sidecars; receipts intact, "
       }
     },
     {
