@@ -305596,19 +305596,29 @@
           "at": "2026-12-29T21:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T21:31Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: All three J7364 fixes done; PR 2395 head ffe66bcfd8; 57 voice, 74 spend, 8 email-ratchet, 5 private-network tests pass"
         }
       ],
-      "remaining_action": "Await independent review J7364 of repaired PR 2395",
+      "remaining_action": "Await independent review J7365 and Chief ruling on PR 2395",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Correcting estimated voice spend once the final billed counter arrives",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-29T21:28Z",
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-29T21:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J7364 FIX and code",
+          "Fix 1 accounting-only recovery",
+          "Fixes 2-3 validation",
+          "Tests and publish"
+        ],
+        "note": "All three J7364 fixes done; PR 2395 head ffe66bcfd8; 57 voice, 74 spend, 8 email-ratchet, 5 private-network tests pass"
       }
     },
     {
