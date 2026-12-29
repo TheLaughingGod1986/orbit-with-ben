@@ -301304,9 +301304,14 @@
           "at": "2026-12-29T01:09Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T01:09Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Chief review completed separately at 3/3. PR 2382 merged as c5500d6238; validated published reading d10128a0fd. Restoring the existing worker milestones, not claiming new installation work."
         }
       ],
-      "remaining_action": "Merge the corrected reader, then install and verify the scheduled run",
+      "remaining_action": "Install and verify the scheduled watch-hours reader, then report live growth",
       "due": "2026-12-29T07:30:00Z",
       "kind": "assembly",
       "plain": "Read every Field Order History film's exact watch time several times a day, so the reports show small gains",
@@ -301319,12 +301324,17 @@
       ],
       "for": "",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 2,
+        "of": 4,
         "at": "2026-12-29T01:09Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Validate reader and baseline",
+          "Publish exact reading",
+          "Install and check schedule",
+          "Report live growth"
+        ],
+        "note": "Chief review completed separately at 3/3. PR 2382 merged as c5500d6238; validated published reading d10128a0fd. Restorin"
       }
     },
     {
