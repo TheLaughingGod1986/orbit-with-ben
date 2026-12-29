@@ -27,10 +27,10 @@ export const studioSchema=z.object({
 }).strict().refine(v=>!v.whenViewers || !!v.whenViewersTimezone, 'Viewer activity needs its displayed timezone');
 type FilmTotals=Record<string,{watchHours:number|null;views:number|null;through?:string}>;
 export type FilmHours={channelId:string;reads:{readAt:string;films:FilmTotals}[]};
-/** Every read is kept, oldest first (the last 120): scripts/daily_growth.py takes one from the next to show hours gained. */
+/** Every read is kept, oldest first (the last 400: about two months at seven a day): scripts/daily_growth.py takes one from the next to show hours gained. */
 export function addFilmRead(old:FilmHours|null, channelId:string, readAt:string, films:FilmTotals):FilmHours {
   const reads=(old?.channelId===channelId?old.reads:[]).filter(r=>r.readAt!==readAt);
-  return {channelId,reads:[...reads,{readAt,films}].sort((a,b)=>a.readAt.localeCompare(b.readAt)).slice(-120)};
+  return {channelId,reads:[...reads,{readAt,films}].sort((a,b)=>a.readAt.localeCompare(b.readAt)).slice(-400)};
 }
 export function mergeStudio(old:StudioRead|null, fresh:StudioRead):StudioRead {
   if(fresh.eligibleWatchHours!==undefined)fresh={...fresh,eligibleWatchHoursReadAt:fresh.readAt};
