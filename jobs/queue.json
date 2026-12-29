@@ -1,5 +1,5 @@
 {
-  "next_id": 7347,
+  "next_id": 7348,
   "jobs": [
     {
       "id": "J0886",
@@ -61621,6 +61621,11 @@
           "at": "2026-12-29T15:32Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4644-codex-wt codex/J4644-final-assembly"
+        },
+        {
+          "at": "2026-12-29T15:32Z",
+          "by": "relay",
+          "what": "condition verification queued: J7347"
         }
       ],
       "remaining_action": "Publish completed gate records via Claude Code; independent review follows",
@@ -61647,7 +61652,8 @@
       "hold": {
         "type": "dependency",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4644-codex-wt codex/J4644-final-assembly",
-        "check_at": "2026-12-29T21:32:12+00:00"
+        "check_at": "2026-12-29T16:32:32+00:00",
+        "recheck_task": "J7347"
       }
     },
     {
@@ -304040,6 +304046,38 @@
       "taskKeys": [
         "WW2:024"
       ]
+    },
+    {
+      "id": "J7347",
+      "title": "Verify condition for J4644",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4644: publish via Claude Code: /Volumes/MiniWork/scratch/J4644-codex-wt codex/J4644-final-assembly. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4644 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-29T15:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T15:32Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish completed gate records via Claude Code; independent review follows",
+      "kind": "review",
+      "recheck_of": "J4644",
+      "mini_only": true,
+      "due": "2026-12-29T16:32:32+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
 | J7346 | mini | claimed | claudecode | 2026-12-29T16:07Z | 024 picture · for claudecode · qa · WW2 024 P-39: second reader for the 16 archive film clips |  |
+| J7347 | mini | open | – | – | review · Verify condition for J4644 |  |
 
 Recently finished:
 
