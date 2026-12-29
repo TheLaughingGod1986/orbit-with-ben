@@ -302462,14 +302462,19 @@
           "at": "2026-12-29T06:55Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Read Overview Lifetime (7 subscribers, 263.9 watch hours at 06:53:43Z) and 13/13 public videos via film_hours_read.py at 06:54:43Z"
+        },
+        {
+          "at": "2026-12-29T06:55Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Imported dated read in clean worktree (studio_read.json, film_hours.json, board.json); test_daily_growth 12/12 passed"
         }
       ],
-      "remaining_action": "Import dated Studio read into clean worktree and verify generated analytics",
+      "remaining_action": "Commit and push PR from clean worktree, post studio thread report, and park for Chief merge",
       "due": "2026-12-29T06:41:04Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
         "at": "2026-12-29T06:55Z",
         "by": "gemini",
@@ -302479,7 +302484,7 @@
           "Import Studio read and rebuild reports",
           "Commit from clean worktree and report"
         ],
-        "note": "Read Overview Lifetime (7 subscribers, 263.9 watch hours at 06:53:43Z) and 13/13 public videos via film_hours_read.py at"
+        "note": "Imported dated read in clean worktree (studio_read.json, film_hours.json, board.json); test_daily_growth 12/12 passed"
       }
     }
   ],
