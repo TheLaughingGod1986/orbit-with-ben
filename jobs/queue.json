@@ -305773,23 +305773,28 @@
           "at": "2026-12-29T21:20Z",
           "by": "codex",
           "what": "step 1 of 3 done: Exact requested head verified; 46 voice and 74 spend tests passed offline."
+        },
+        {
+          "at": "2026-12-29T21:23Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Offline reproduction confirms final-output guard blocks recovery before TAKE is written; Gemini reviewing full diff."
         }
       ],
-      "remaining_action": "Await independent Gemini findings and check recovery edge cases",
+      "remaining_action": "Await Gemini independent review before recording bounded fixes",
       "due": "2027-01-02T18:00:00Z",
       "kind": "chief",
       "plain": "Check that interrupted and delayed voice charges are counted once",
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-29T21:20Z",
+        "at": "2026-12-29T21:23Z",
         "by": "codex",
         "plan": [
           "Inspect exact change and run tests",
           "Obtain independent Gemini review",
           "Record Chief decision"
         ],
-        "note": "Exact requested head verified; 46 voice and 74 spend tests passed offline."
+        "note": "Offline reproduction confirms final-output guard blocks recovery before TAKE is written; Gemini reviewing full diff."
       }
     }
   ],
