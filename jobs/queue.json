@@ -304824,19 +304824,32 @@
           "at": "2026-12-29T18:26Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T18:26Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7355 and initialized 4-step plan"
         }
       ],
-      "remaining_action": "Restore and verify the missing Related video link",
+      "remaining_action": "Inspecting J7353/J7354 evidence and OWB:033 local records",
       "kind": "studio",
       "plain": "Link the existing private Uranus Short to its full film",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-29T18:26Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J7353 evidence and OWB 033 records",
+          "Reload 69v9sLTwkMI in Studio and audit fields",
+          "Restore Related link to 6mxqkWoUiPk if None and reload-verify",
+          "Update local records via clean worktree PR and report"
+        ],
+        "note": "Claimed J7355 and initialized 4-step plan"
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
