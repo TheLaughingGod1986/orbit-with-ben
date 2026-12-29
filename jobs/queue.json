@@ -302348,13 +302348,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-29T06:41Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-29T06:41Z",
-      "result": "parked for Chief: review and merge data-only PR #2383 (FOH 012 K3N5lNolnPs 48h 26-27 Dec 2026 PT Studio read imported into studio_read.json, board.json, READS.md) and mark J7328 done",
+      "result": "",
       "history": [
         {
           "at": "2026-12-29T06:41Z",
@@ -302395,26 +302395,17 @@
           "at": "2026-12-29T06:49Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge data-only PR #2383 (FOH 012 K3N5lNolnPs 48h 26-27 Dec 2026 PT Studio read imported into studio_read.json, board.json, READS.md) and mark J7328 done"
+        },
+        {
+          "at": "2026-12-29T07:03Z",
+          "by": "codex",
+          "what": "reopened: Chief KEEP recorded: PR #2383 merged 084b1158. Review complete; reopen solely to claim and close. Follow-ups J7316 2026-12-30T08:30Z and J7317 2027-01-03T19:20Z; preserve rising freeze before any packaging."
         }
       ],
       "remaining_action": "Parked for Chief review and merge of PR #2383",
       "due": "2026-12-28T17:00:01Z",
       "kind": "studio",
       "plain": "Read how Liberty Ships: How America Built One in 4 Days performed in its first two days",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-29T06:49Z",
-        "by": "gemini",
-        "plan": [
-          "Verify FOH Studio CDP and channel",
-          "Read 26-27 Dec PT metrics and T068",
-          "Import dated read and rebuild reports",
-          "Commit in clean worktree and open PR",
-          "Post evidence report and finish job"
-        ],
-        "note": "Opened PR #2383 (commit 7cc56aa293) and posted evidence report on thread; parking for Chief merge"
-      },
       "taskKeys": [
         "WW2:012"
       ]

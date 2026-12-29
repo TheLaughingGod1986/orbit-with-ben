@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7296 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7316 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: post-T068 48-hour clean read and 48h Studio import |  |
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
-| J7328 | mini | blocked | gemini | – | studio · Field Order History analytics read K3N5lNolnPs 48h |  |
+| J7328 | mini | open | – | – | studio · Field Order History analytics read K3N5lNolnPs 48h |  |
 | J7329 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-29 |  |
 
 Recently finished:
