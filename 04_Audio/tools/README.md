@@ -126,3 +126,16 @@ New receipts explicitly identify `new_api_calls`, so mixed cached/new takes only
 charge the new requests. Legacy all-new takes can be reconciled; legacy mixed
 takes lack that allocation and stop rather than guess. Reconciliation is an
 explicit follow-up command, not a background polling job.
+
+J7361 interrupted-call recovery: chapter CALL receipts now carry the original
+billing allocation, original date and submitted characters before conversion or
+Scribe. A retry exports orphaned allocations once before audio processing; an
+already-accounted allocation only retries its stable shared-ledger export. The
+normal take records only its newly submitted calls. Reconcile an older recovered
+allocation with `--billing-event` after the retry produces its TAKE receipt.
+Legacy receipts without allocation are not inferred to be new spend.
+
+History reads reject returned history/request identity mismatches. HTTP 401/403,
+429 and service failures stop with an actionable error and preserve existing
+receipts. HTTP 400/404 mean history is not yet visible: bounded retries leave
+billing pending and preserve captured metadata. No automatic polling is added.

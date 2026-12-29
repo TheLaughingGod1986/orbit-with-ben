@@ -23,6 +23,7 @@ class Reconciliation(unittest.TestCase):
         self.out = pathlib.Path(self.tmp.name)
         self.voice = self.out / 'voice.jsonl'
         self.spend = self.out / 'spend.jsonl'
+        self.real_speak = vo_take.speak
         self.patchers = [patch.object(vo_take, 'LEDGER', self.voice),
                          patch.object(ai_spend, 'LEDGER', self.spend),
                          patch.dict(sys.modules, {'el_auth': types.SimpleNamespace(load_token=lambda **kw: ('test', 'test')),
@@ -233,6 +234,170 @@ class Reconciliation(unittest.TestCase):
         self.assertFalse(self.voice.exists())
         self.assertFalse(self.spend.exists())
         self.assertEqual(self.gets, [])
+
+    def test_unrelated_sparse_rows_and_null_calls_do_not_break_reconciliation(self):
+        self.seed()
+        with self.voice.open('a') as f:
+            for row in ({'at': 'old', 'kind': 'audit'}, {'stem': 'other', 'at': 'old', 'api_calls': None}):
+                f.write(json.dumps(row) + '\n')
+        self.pending = False
+        self.assertEqual(self.invoke(), 0)
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 44)
+
+    def test_recovery_retries_interrupted_shared_export_once(self):
+        parts = self.out / 'parts/take'
+        parts.mkdir(parents=True)
+        allocation = {'id': 'orphan', 'stem': 'take', 'at': '2026-11-30T23:00:00Z', 'film': ''}
+        call = {'history_item_id': 'new', 'history_model_id': vo_take.MODEL_ID,
+                'history_char_delta': 2, 'submitted_chars': 5, 'billing_allocation': allocation}
+        vo_take.write_json(parts / 'ch00_CALL.json', call)
+        with patch.object(vo_take, 'log_billing_spend', side_effect=RuntimeError('export interrupted')):
+            with self.assertRaisesRegex(RuntimeError, 'export interrupted'):
+                vo_take.recover_call_billing(parts, 'take')
+        self.assertEqual(len(self.rows(self.voice)), 1)
+        with contextlib.redirect_stdout(io.StringIO()):
+            vo_take.recover_call_billing(parts, 'take')
+            vo_take.recover_call_billing(parts, 'take')
+        self.assertEqual(len(self.rows(self.voice)), 1)
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 2)
+
+    def test_matching_null_allocation_fails_closed(self):
+        self.seed()
+        event = self.rows(self.voice)[0]
+        event['new_api_calls'] = None
+        self.voice.write_text(json.dumps(event) + '\n')
+        with self.assertRaisesRegex(ValueError, 'malformed request allocation'):
+            self.invoke()
+        self.assertEqual(self.gets, [])
+
+    def test_provider_identity_mismatches_are_rejected(self):
+        self.seed()
+        for field, value in [('history_item_id', 'WRONG'), ('request_id', 'WRONG')]:
+            with self.subTest(field=field):
+                original = (self.out / 'parts/take/ch00_CALL.json').read_bytes()
+                data = {'history_item_id': 'new', 'request_id': 'request-new',
+                        'model_id': vo_take.MODEL_ID, 'character_count_change_from': 0,
+                        'character_count_change_to': 44, field: value}
+                with patch('el_client.request', return_value=(200, json.dumps(data).encode(), {})):
+                    with self.assertRaisesRegex(ValueError, 'identity mismatch'):
+                        self.invoke()
+                self.assertEqual((self.out / 'parts/take/ch00_CALL.json').read_bytes(), original)
+                self.assertEqual(len(self.rows(self.voice)), 1)
+
+    def test_provider_errors_preserve_good_receipts_and_are_actionable(self):
+        self.seed()
+        receipt = self.out / 'parts/take/ch00_CALL.json'
+        call = json.loads(receipt.read_text())
+        call.update(history_model_id=vo_take.MODEL_ID, applied_settings={'speed': .98},
+                    history_record={'model_id': vo_take.MODEL_ID, 'settings': {'speed': .98}})
+        vo_take.write_json(receipt, call)
+        for status in (401, 403, 429, 500):
+            with self.subTest(status=status), patch('el_client.request', return_value=(status, b'{}', {})):
+                before = receipt.read_bytes()
+                with self.assertRaisesRegex(RuntimeError, f'HTTP {status}'):
+                    self.invoke()
+                self.assertEqual(receipt.read_bytes(), before)
+                self.assertEqual(len(self.rows(self.voice)), 1)
+
+    def test_not_yet_visible_history_preserves_metadata_and_stays_pending(self):
+        self.seed()
+        for status in (400, 404):
+            call = {'history_item_id': 'new', 'history_model_id': vo_take.MODEL_ID,
+                    'applied_settings': {'speed': .98}, 'history_record': {'model_id': vo_take.MODEL_ID}}
+            before = json.loads(json.dumps(call))
+            with self.subTest(status=status), patch('el_client.request', return_value=(status, b'{}', {})):
+                vo_take.refresh_call(call, 'test', 'test')
+                self.assertEqual(call, before)
+                self.assertEqual(self.invoke(), 0)
+                self.assertEqual(len(self.rows(self.voice)), 1)
+
+    def test_interrupted_paid_call_recovered_once_with_original_date(self):
+        attempts = []
+        failed = False
+        def speak(token, mode, text, dest, voice_settings):
+            attempts.append(text)
+            dest.write_bytes(b'x' * 10001)
+            return {'history_item_id': 'new', 'request_id': 'request-new',
+                    'settings_sent': voice_settings, 'history_char_delta': None}
+        def ff(*args, **kwargs):
+            nonlocal failed
+            if args[0] == '-i' and not failed:
+                failed = True
+                raise RuntimeError('interrupted after saved CALL')
+            pathlib.Path(args[-1]).write_bytes(b'audio')
+        args = ['--text', 'Hello', '--out', str(self.out), '--stem', 'take',
+                '--order', 'test', '--voice-preset', 'legacy']
+        with patch.object(vo_take, 'speak', side_effect=speak), \
+             patch.object(vo_take, 'ff', side_effect=ff), \
+             patch.object(vo_take, 'scribe', return_value='Hello'), \
+             patch.object(vo_take, 'duration', return_value=1), \
+             patch.object(vo_take, 'loudness', return_value={'lufs_integrated': -20}), \
+             patch.object(vo_take, 'credits', return_value={'remaining': 20000, 'used': 0}), \
+             contextlib.redirect_stdout(io.StringIO()):
+            with patch.object(vo_take.time, 'strftime', return_value='2026-11-30T23:00:00Z'):
+                with self.assertRaisesRegex(RuntimeError, 'saved CALL'):
+                    vo_take.main(args)
+            call = json.loads((self.out / 'parts/take/ch00_CALL.json').read_text())
+            original_id = call['billing_allocation']['id']
+            self.assertFalse(self.voice.exists())
+            self.assertEqual(vo_take.main(args), 0)
+            self.assertEqual(vo_take.main(args + ['--retake', 'test']), 0)
+        self.assertEqual(attempts, ['Hello'])
+        originals = [r for r in self.rows(self.voice) if r['id'] == original_id]
+        self.assertEqual(len(originals), 1)
+        self.assertEqual(originals[0]['at'], '2026-11-30T23:00:00Z')
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 5)
+        self.pending = False
+        for _ in range(2):
+            with contextlib.redirect_stdout(io.StringIO()):
+                vo_take.main(['--reconcile-billing', '--out', str(self.out), '--stem', 'take',
+                              '--billing-event', original_id])
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 44)
+        # Re-exporting the original allocation after settlement does not count it twice.
+        with contextlib.redirect_stdout(io.StringIO()):
+            vo_take.recover_call_billing(self.out / 'parts/take', 'take')
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 44)
+
+    def test_mixed_accounted_orphaned_calls_recover_idempotently(self):
+        parts = self.out / 'parts/take'
+        parts.mkdir(parents=True)
+        for i, cost in enumerate((2, 3)):
+            allocation = {'id': f'event-{i}', 'stem': 'take', 'at': '2026-11-30T23:00:00Z', 'film': 'WW2:099'}
+            call = {'history_item_id': f'paid-{i}', 'history_model_id': vo_take.MODEL_ID,
+                    'history_char_delta': cost, 'submitted_chars': 10, 'billing_allocation': allocation}
+            vo_take.write_json(parts / f'ch{i:02d}_CALL.json', call)
+            if i == 0:
+                with contextlib.redirect_stdout(io.StringIO()):
+                    vo_take.recover_call_billing(parts, 'take')
+        # First allocation is already in both ledgers; second is an orphan.
+        for _ in range(3):
+            with contextlib.redirect_stdout(io.StringIO()):
+                vo_take.recover_call_billing(parts, 'take')
+        self.assertEqual(len(self.rows(self.voice)), 2)
+        self.assertEqual(len(self.rows(self.spend)), 2)
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 5)
+        self.assertTrue(all(r['at'] == '2026-11-30T23:00:00Z' for r in self.rows(self.voice)))
+
+    def test_history_error_after_paid_response_keeps_recoverable_allocation(self):
+        # Exercise the real speak persistence boundary with only POST/GET transport mocked.
+        parts = self.out / 'parts/take'
+        parts.mkdir(parents=True)
+        receipt = parts / 'ch00_CALL.json'
+        allocation = {'id': 'paid-before-get', 'stem': 'take', 'at': '2026-11-30T23:00:00Z', 'film': ''}
+        vo_take.write_json(receipt, {'billing_allocation': allocation})
+        def request(method, *args, **kw):
+            return (200, b'x' * 10001, {'history-item-id': 'new', 'request-id': 'request-new'}) if method == 'POST' else (401, b'{}', {})
+        with patch('el_client.request', side_effect=request), \
+             patch.object(vo_take, 'speak', new=self.real_speak):
+            with self.assertRaisesRegex(RuntimeError, 'HTTP 401'):
+                vo_take.speak('test', 'test', 'Hello', parts / 'ch00.mp3')
+        saved = json.loads(receipt.read_text())
+        self.assertEqual(saved['billing_allocation'], allocation)
+        self.assertEqual(saved['history_item_id'], 'new')
+        with contextlib.redirect_stdout(io.StringIO()):
+            vo_take.recover_call_billing(parts, 'take')
+            vo_take.recover_call_billing(parts, 'take')
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 5)
 
     def test_conflicting_idempotency_identity_fails_closed(self):
         self.seed()

@@ -40,3 +40,32 @@ Validation (offline synthetic fixtures only):
 No live reconciliation was executed, no credits spent and no sign-in attempted.
 Usage-meter login remains separate. This is implementation evidence, not an
 independent approval or merge decision.
+
+## J7362 FIX follow-up (29 December 2026)
+
+Implemented all four bounded defects from the independent review of `3e86ebcf9a`:
+
+- Each newly paid chapter carries a durable invocation allocation and original
+  date in its CALL receipt before history GET, conversion or Scribe can fail.
+  Retry recovers unaccounted allocations and exports existing allocations with
+  the same stable receipt ID. Accounted cached calls are not charged again.
+  Recovered pending allocations remain selectable by `--billing-event` after
+  the completed retry writes TAKE. Ambiguous legacy receipts are not guessed.
+- Returned provider history IDs are verified rather than replaced; mismatching
+  request IDs also fail closed before reconciliation writes the receipt.
+- Unrelated sparse ledger identities and null call lists do not crash selection.
+  A malformed matching request allocation is explicitly rejected.
+- Failed history reads retain good receipt metadata. Auth, rate-limit and service
+  errors raise actionable failures. Bounded HTTP 400/404 reads remain pending;
+  they do not replace captured settings/model metadata with an error stub.
+
+Validation: 46 offline voice tests and 74 spend tests pass. New regressions cover
+failure after persisted paid CALL followed by cached retry/repeated retry and
+settlement, mixed accounted/orphaned calls, original billing date, interrupted
+recovery export, paid POST followed by failed GET, both identity mismatches,
+sparse/null rows, HTTP 401/403/429/500 failures and pending 400/404 behavior.
+Existing reserve/no-overage and between-ledger settlement recovery tests pass.
+Python compilation and diff whitespace checks pass. All provider, generation,
+Scribe and audio operations in the new regressions are mocked; no live request,
+spend, sign-in or video change was made. Independent review of the new exact
+head remains required; this implementation note is not approval.
