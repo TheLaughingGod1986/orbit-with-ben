@@ -81,3 +81,14 @@ Three bounded fixes from J7364 (PR 2397), on top of ce759b17a9:
 New regressions (11): late Scribe failure recovered without retake/budget and reconciled with no TAKE; insufficient balance still recovers; TAKE-before-ledger crash recovers and reconciles; substituted, dropped, duplicate and wrongly typed settlements rejected with spend unchanged; later chapter mismatch leaves earlier receipt bytes unchanged; empty unsettled requests; malformed amounts; malformed unrelated estimator rows.
 
 Validation: 57 offline voice tests, 74 spend tests, 8 email-ratchet and 5 private-network tests pass; compile and `git diff --check` pass. The J7364 reproduce_output_guard.py now fails its "recovery not called" assertion, which is the defect being fixed. No generation, provider reads, paid calls, login or live video changes.
+
+## J7365 FIX repairs (claudecode, 29 Dec 2026)
+
+1. No-TAKE reconciliation keeps each matched `ch<N>_CALL.json` path, sorted by chapter number (not text), so a lone `ch01_CALL.json` after a legacy cached `ch00` (no CALL file) no longer reads `ch00_CALL.json`, and three-digit chapters stay aligned. The film key is only built as `CHANNEL:NNN` when the take names its channel; otherwise it stays empty (never `:NNN`).
+2. A saved settlement row is validated completely before any baseline export, provider read or chapter receipt write: its request set must match, every saved call must be settled (int, non-negative delta and the current model) and the rebuilt adjustment (amounts, billing, date, film) must equal the saved row. Unsettled, wrong-model or conflicting saved rows now raise `ValueError` and leave both ledgers, TAKE and every chapter receipt byte-identical, with no new GET. Chapter receipt identity checks also run before export.
+3. Every empty unsettled request allocation is rejected, including zero provisional spend.
+4. Removed the redundant unlocked `recover_call_billing` after the locked pre-balance `recover_billing_only`.
+
+New regressions (all fail on ffe66bcfd8, pass now): no-TAKE sparse receipts across pending then settled then repeated runs; three-digit chapter ordering; no bare film key; unsettled saved settlement (null, negative, non-int delta) and wrong model fail closed with no writes or GET; conflicting saved delta, spend_delta, film, at and billing leave receipts and ledgers unchanged; zero-spend empty allocation rejected.
+
+Validation: 64 offline voice tests, 74 spend tests, 8 email-ratchet and 5 private-network tests pass; compile and `git diff --check` pass. No generation, provider reads, paid calls, login or live video changes.

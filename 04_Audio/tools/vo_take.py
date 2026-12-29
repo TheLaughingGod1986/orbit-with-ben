@@ -371,6 +371,7 @@ def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = 
     with path.with_suffix(".billing.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         has_take = path.exists()
+        receipt_paths = None
         if has_take:
             take = json.loads(path.read_text())
             current_id = take.get("billing_event_id") or billing_identity(take)
@@ -378,9 +379,17 @@ def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = 
             # A crash before TAKE leaves only chapter receipts; reconcile from those.
             if not event_id:
                 raise ValueError("No TAKE receipt; pass --billing-event <voice-ledger id>")
-            receipts = sorted((out / "parts" / stem).glob("ch*_CALL.json"))
+            # Keep each receipt's own path: earlier chapters may be legacy cached
+            # (no CALL file) and chapter numbers may exceed two digits.
+            numbered = []
+            for r in (out / "parts" / stem).glob("ch*_CALL.json"):
+                m = re.fullmatch(r"ch(\d+)_CALL\.json", r.name)
+                if m:
+                    numbered.append((int(m.group(1)), r))
+            numbered.sort()
+            receipt_paths = [r for _, r in numbered]
             take = {"chapters": [{"history_item_id": json.loads(r.read_text()).get("history_item_id")}
-                                 for r in receipts], "api_calls": []}
+                                 for r in receipt_paths], "api_calls": []}
             current_id = None
         event_id = event_id or current_id
         rows = [json.loads(line) for line in LEDGER.read_text().splitlines() if line.strip()]
@@ -398,7 +407,7 @@ def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = 
         original_calls = original.get("new_api_calls", original.get("api_calls"))
         if not isinstance(original_calls, list) or any(not isinstance(c, dict) for c in original_calls):
             raise ValueError("Matching billing event has malformed request allocation")
-        if not original_calls and not billing["settled"] and billing["spend_credits"]:
+        if not original_calls and not billing["settled"]:
             raise ValueError("Unsettled billing has no request allocation; cannot settle provisional spend to zero")
         if billing["settled"]:
             if original.get("id"):
@@ -434,24 +443,14 @@ def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = 
         chapter_ids = {c.get("history_item_id") for c in take["chapters"]}
         if not set(ids) <= chapter_ids:
             raise ValueError("Original requests are absent from this take; use its original receipt")
-        # New events have a retry-safe baseline receipt. Repair a failed initial
-        # export before applying its delta. Legacy exports have no such identity.
-        if original.get("id"):
-            log_billing_spend(billing["spend_credits"], original)
-        if not saved_adjustments:
-            for call in calls:
-                refresh_call(call, token, mode)
         by_id = {c["history_item_id"]: c for c in calls}
-        for call in take.get("api_calls") or []:
-            if call.get("history_item_id") in by_id:
-                call.update(by_id[call["history_item_id"]])
-        # Validate every chapter receipt before writing any of them.
+        # Validate every chapter receipt before any export or write.
         pending_writes = []
         for i, chapter in enumerate(take["chapters"]):
             ident = chapter.get("history_item_id")
             if ident not in by_id:
                 continue
-            receipt = out / "parts" / stem / f"ch{i:02d}_CALL.json"
+            receipt = receipt_paths[i] if receipt_paths is not None else out / "parts" / stem / f"ch{i:02d}_CALL.json"
             saved = json.loads(receipt.read_text())
             if saved.get("history_item_id") != ident:
                 raise ValueError("Chapter receipt no longer matches original request")
@@ -459,6 +458,40 @@ def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = 
             if saved.get("request_id") and want and saved["request_id"] != want:
                 raise ValueError("Chapter receipt request identity mismatch")
             pending_writes.append((i, chapter, receipt, saved))
+        film = re.search(r"02_Video-Projects/(\d{3})_", str(out.resolve()))
+        film_key = original.get("film") or (
+            f"{take['channel'].upper()}:{film.group(1)}" if film and take.get("channel") else "")
+
+        def build_adjustment(billed: int) -> tuple[dict, dict]:
+            settled = {**billing, "billed_credits": billed, "spend_credits": billed,
+                       "settled": True, "basis": "request_history_counter"}
+            return settled, {"id": event_id + ":settled", "kind": "billing_reconciliation",
+                             "original_event_id": event_id, "at": original["at"],
+                             "stem": stem, "chars": billing["submitted_chars"],
+                             "api_calls": calls, "billing": settled,
+                             "prior_spend_credits": billing["spend_credits"],
+                             "spend_delta": billed - billing["spend_credits"],
+                             "film": film_key}
+
+        if saved_adjustments:
+            # A saved settlement is trusted only if it is complete and self-consistent;
+            # check it fully before any receipt mutation or ledger export.
+            billed = billed_calls(calls, len(calls))
+            if billed is None:
+                raise ValueError("Saved settlement is not fully settled; resolve the corrupt reconciliation row")
+            settled, adjustment = build_adjustment(billed)
+            if any(saved_adjustments[0].get(k) != v for k, v in adjustment.items()):
+                raise ValueError("Settled billing conflicts with previous reconciliation")
+        # New events have a retry-safe baseline receipt. Repair a failed initial
+        # export before applying its delta. Legacy exports have no such identity.
+        if original.get("id"):
+            log_billing_spend(billing["spend_credits"], original)
+        if not saved_adjustments:
+            for call in calls:
+                refresh_call(call, token, mode)
+        for call in take.get("api_calls") or []:
+            if call.get("history_item_id") in by_id:
+                call.update(by_id[call["history_item_id"]])
         # Persist read-back to the exact chapter receipt, including pending reads.
         for i, chapter, receipt, saved in pending_writes:
             ident = chapter["history_item_id"]
@@ -474,17 +507,7 @@ def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = 
                 write_json(path, take)
             print("Billing still pending; no spend correction recorded")
             return 0
-        settled = {**billing, "billed_credits": billed, "spend_credits": billed,
-                   "settled": True, "basis": "request_history_counter"}
-        film = re.search(r"02_Video-Projects/(\d{3})_", str(out.resolve()))
-        film_key = original.get("film") or (f"{take.get('channel', '').upper()}:{film.group(1)}" if film else "")
-        adjustment = {"id": event_id + ":settled", "kind": "billing_reconciliation",
-                      "original_event_id": event_id, "at": original["at"],
-                      "stem": stem, "chars": billing["submitted_chars"],
-                      "api_calls": calls, "billing": settled,
-                      "prior_spend_credits": billing["spend_credits"],
-                      "spend_delta": billed - billing["spend_credits"],
-                      "film": film_key}
+        settled, adjustment = build_adjustment(billed)
         # Reuse the durable adjustment on retry (including its observed time).
         existing = [r for r in rows if r.get("id") == adjustment["id"]]
         if existing:
@@ -805,7 +828,6 @@ def main(argv=None) -> int:
 
     parts = a.out / "parts" / a.stem
     parts.mkdir(parents=True, exist_ok=True)
-    recover_call_billing(parts, a.stem)
     original_at = time.strftime("%Y-%m-%dT%H:%M:%S%z")
     film = re.search(r"02_Video-Projects/(\d{3})_", str(a.out.resolve()))
     allocation = {"id": "vo:" + uuid.uuid4().hex, "at": original_at, "stem": a.stem,

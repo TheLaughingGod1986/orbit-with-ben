@@ -542,6 +542,118 @@ class Reconciliation(unittest.TestCase):
             self.invoke()
         self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 100)
 
+    def reconcile_no_take(self, event_id):
+        with contextlib.redirect_stdout(io.StringIO()):
+            return vo_take.main(['--reconcile-billing', '--out', str(self.out), '--stem', 'take',
+                                 '--billing-event', event_id])
+
+    def test_no_take_sparse_receipts_use_their_own_paths(self):
+        # Legacy cached ch00 has audio but no CALL; only ch01 was newly paid before a crash pre-TAKE.
+        event = self.seed()
+        parts = self.out / 'parts/take'
+        (parts / 'ch00_CALL.json').rename(parts / 'ch01_CALL.json')
+        (self.out / 'take_TAKE.json').unlink()
+        self.assertEqual(self.reconcile_no_take(event['id']), 0)  # pending, no crash
+        self.pending = False
+        self.assertEqual(self.reconcile_no_take(event['id']), 0)
+        self.assertEqual(self.reconcile_no_take(event['id']), 0)
+        self.assertFalse((parts / 'ch00_CALL.json').exists())
+        self.assertEqual(json.loads((parts / 'ch01_CALL.json').read_text())['history_char_delta'], 44)
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 44)
+        self.assertEqual(len(self.rows(self.voice)), 2)
+
+    def test_no_take_three_digit_chapter_numbers_sort_numerically(self):
+        event = self.seed()
+        parts = self.out / 'parts/take'
+        new = json.loads((parts / 'ch00_CALL.json').read_text())
+        (parts / 'ch00_CALL.json').unlink()
+        # Lexicographic order would put ch100 before ch11 and misalign the receipts.
+        for n in (11, 100):
+            vo_take.write_json(parts / f'ch{n:02d}_CALL.json',
+                               {'history_item_id': f'cached{n}', 'history_char_delta': 5,
+                                'history_model_id': vo_take.MODEL_ID})
+        vo_take.write_json(parts / 'ch101_CALL.json', new)
+        (self.out / 'take_TAKE.json').unlink()
+        self.pending = False
+        self.assertEqual(self.reconcile_no_take(event['id']), 0)
+        self.assertEqual(json.loads((parts / 'ch101_CALL.json').read_text())['history_char_delta'], 44)
+        self.assertEqual(sum(r['amount'] for r in self.rows(self.spend)), 44)
+
+    def test_no_take_without_channel_never_builds_bare_film_key(self):
+        base = pathlib.Path(self.tmp.name) / '02_Video-Projects' / '099_Test'
+        base.mkdir(parents=True)
+        self.out = base
+        self.voice = base / 'voice.jsonl'
+        patch.object(vo_take, 'LEDGER', self.voice).start()
+        event = self.seed()
+        rows = self.rows(self.voice)
+        del rows[0]['film']
+        self.voice.write_text(json.dumps(rows[0]) + '\n')
+        self.spend.unlink()  # baseline export never happened; reconciliation replays it
+        (self.out / 'take_TAKE.json').unlink()
+        self.pending = False
+        self.assertEqual(self.reconcile_no_take(event['id']), 0)
+        settled = [r for r in self.rows(self.voice) if r.get('kind') == 'billing_reconciliation']
+        self.assertEqual(len(settled), 1)
+        self.assertEqual(settled[0]['film'], '')
+        self.assertFalse(any(str(r.get('film', '')).startswith(':') for r in self.rows(self.spend)))
+
+    def test_unsettled_saved_settlement_fails_closed_before_any_write(self):
+        for bad in (None, -3, 'x'):
+            with self.subTest(bad=bad):
+                self.tearDown_reset()
+                def mutate(rows):
+                    rows[1]['api_calls'][0]['history_char_delta'] = bad
+                self.tampered_settlement_unchanged(mutate, 'not fully settled')
+
+    def test_wrong_model_saved_settlement_fails_closed(self):
+        def mutate(rows):
+            rows[1]['api_calls'][0]['history_model_id'] = 'other_model'
+        self.tampered_settlement_unchanged(mutate, 'not fully settled')
+
+    def test_conflicting_saved_settlement_leaves_receipts_and_ledgers_unchanged(self):
+        cases = {'delta': lambda r: r[1]['api_calls'][0].__setitem__('history_char_delta', 999),
+                 'spend_delta': lambda r: r[1].__setitem__('spend_delta', 7),
+                 'film': lambda r: r[1].__setitem__('film', 'OWB:001'),
+                 'at': lambda r: r[1].__setitem__('at', '2026-12-01T00:00:00Z'),
+                 'billing': lambda r: r[1]['billing'].__setitem__('billed_credits', 1)}
+        for name, mutate in cases.items():
+            with self.subTest(case=name):
+                self.tearDown_reset()
+                self.tampered_settlement_unchanged(mutate, 'conflicts')
+
+    def tearDown_reset(self):
+        for f in (self.voice, self.spend, self.out / 'take_TAKE.json'):
+            f.unlink(missing_ok=True)
+        import shutil
+        shutil.rmtree(self.out / 'parts', ignore_errors=True)
+
+    def tampered_settlement_unchanged(self, mutate, message):
+        self.seed()
+        self.pending = False
+        self.invoke()
+        rows = self.rows(self.voice)
+        mutate(rows)
+        self.voice.write_text(''.join(json.dumps(r) + '\n' for r in rows))
+        before = {p: p.read_bytes() for p in (self.voice, self.spend, self.out / 'take_TAKE.json',
+                                               self.out / 'parts/take/ch00_CALL.json')}
+        gets = len(self.gets)
+        with self.assertRaisesRegex(ValueError, message):
+            self.invoke()
+        self.assertEqual({p: p.read_bytes() for p in before}, before)
+        self.assertEqual(len(self.gets), gets)  # no provider refresh masks a corrupt settlement
+
+    def test_empty_unsettled_zero_spend_allocation_rejected(self):
+        self.seed()
+        rows = self.rows(self.voice)
+        rows[0]['new_api_calls'] = []
+        rows[0]['billing']['spend_credits'] = 0
+        self.voice.write_text(json.dumps(rows[0]) + '\n')
+        before = self.voice.read_bytes()
+        with self.assertRaisesRegex(ValueError, 'no request allocation'):
+            self.invoke()
+        self.assertEqual(self.voice.read_bytes(), before)
+
     def test_malformed_matching_amounts_rejected(self):
         for bad in (None, '100', -1):
             with self.subTest(bad=bad):
