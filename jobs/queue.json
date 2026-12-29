@@ -301233,9 +301233,14 @@
           "at": "2026-12-29T00:55Z",
           "by": "codex",
           "what": "step 0 of 4 done: Corrected current Studio navigation, hourly and daily totals, and late default-period response contamination. Twelve regression tests pass; corrected full read is running. PR 2382 awaits Chief merge before schedule installation."
+        },
+        {
+          "at": "2026-12-29T00:56Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Full corrected read completed at 00:55:42Z: 11 of 13 films loaded exact totals, two are null. All four baseline comparisons pass within 0.03 hours. Running the authorized publish pass."
         }
       ],
-      "remaining_action": "Finish full live validation and publish the exact watch hours",
+      "remaining_action": "Publish the validated exact watch hours",
       "due": "2026-12-29T07:30:00Z",
       "kind": "assembly",
       "plain": "Read every Field Order History film's exact watch time several times a day, so the reports show small gains",
@@ -301249,9 +301254,9 @@
       "for": "",
       "hold": null,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-29T00:55Z",
+        "at": "2026-12-29T00:56Z",
         "by": "codex",
         "plan": [
           "Validate reader and baseline",
@@ -301259,7 +301264,7 @@
           "Install and check schedule",
           "Report live growth"
         ],
-        "note": "Corrected current Studio navigation, hourly and daily totals, and late default-period response contamination. Twelve reg"
+        "note": "Full corrected read completed at 00:55:42Z: 11 of 13 films loaded exact totals, two are null. All four baseline comparis"
       }
     },
     {
