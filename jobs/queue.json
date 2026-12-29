@@ -306376,13 +306376,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-29T22:15Z",
-      "eta": "2026-12-29T23:15Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-29T22:05Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7371-chief-review codex/J7371-chief-review",
       "history": [
         {
           "at": "2026-12-29T22:05Z",
@@ -306408,6 +306408,11 @@
           "at": "2026-12-29T22:15Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T22:15Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7371-chief-review codex/J7371-chief-review"
         }
       ],
       "remaining_action": "Block encoded YouTube hosts before direct and redirected HTTP requests, then submit the corrected PR for review",
@@ -306420,6 +306425,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7371-chief-review codex/J7371-chief-review",
+        "check_at": "2026-12-30T04:15:57+00:00"
       }
     }
   ],
