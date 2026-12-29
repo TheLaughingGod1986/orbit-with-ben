@@ -1,5 +1,5 @@
 {
-  "next_id": 7361,
+  "next_id": 7362,
   "jobs": [
     {
       "id": "J0886",
@@ -305426,6 +305426,36 @@
         ],
         "note": "PR #2395 opened"
       }
+    },
+    {
+      "id": "J7361",
+      "title": "Fix delayed voice billing reconciliation in PR 2395",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief review J7360: FIX on PR #2395 head 868e40d2ba. Original J7359 stays held. The implementation retries missing history counters once, then permanently records provisional characters. It has no later reconciliation route when counters settle, contrary to the parent requirement to log billed spend when settled. Cached retries record zero but do not correct a prior provisional entry. Add a read-only, idempotent reconciliation path keyed to the original requests/take; preserve an audit trail and avoid double counting. Persist refreshed chapter receipts. Test pending then settled across separate invocations, repeated reconciliation, mixed cached/new chapters, and unchanged reserve/no-overage. Update PR #2395 and return for independent Chief review. No generation, paid calls, sign-in or live video changes. Ben login requirement for usage meters remains separate; do not block this code fix on login. Completion evidence must name new head and tests.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-29T20:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T20:44Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fix delayed voice billing reconciliation in PR 2395",
+      "due": "2027-01-02T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Correcting estimated voice spend once the final billed counter arrives"
     }
   ],
   "focus": [
