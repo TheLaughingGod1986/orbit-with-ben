@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
 | J7359 | mini | blocked | codex | – | assembly · Usage meters: Claude and Cursor readings stopped on 24 November; voice credits are over-estimated |  |
 | J7360 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7359 via Claude Code after privacy review (868e40d2ba) |  |
-| J7361 | mini | open | – | – | assembly · Fix delayed voice billing reconciliation in PR 2395 |  |
+| J7361 | mini | claimed | claudecode | 2026-12-29T23:44Z | assembly · Fix delayed voice billing reconciliation in PR 2395 |  |
 | J7366 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
