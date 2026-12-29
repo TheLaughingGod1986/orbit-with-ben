@@ -104,10 +104,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7296 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7316 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: post-T068 48-hour clean read and 48h Studio import |  |
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
-| J7325 | mini | claimed | codex | 2026-12-29T03:52Z | review · Verify condition for J4644 |  |
 
 Recently finished:
 
+- J7325 done: Verify condition for J4644 (Chief review complete. Independent Mini rehash: 89/89 picture rows and derivative VO matched in 34.9s. J4644 reopened with evidence and Mini-only assembler/render follow-up. All final-film gates and Ben watch retained.)
 - J7324 done: Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) (Since J7080 (26 Dec): OWB 029 Betelgeuse v04b had picture_qa+polish_gate from its build (exit 0) but no music_gate; ran it now on the NAS master: PASS (bed 542.3 s >= cut 526.9 s, 75 BPM inside 68-78, 0 matches; 13 WARNs are unreadable iCloud UAT placeholders already cleared in J3128). HOS 136 cut_v03c PASS 0/148 with REVIEWED_OK_CUT_J6884_v01, HOS 137 cut_v03 PASS 0/129, HOS 011 J7319 opening v01 PASS 0/4: all gated on the new render. HOS silent beds wait for music builds J6883/J6996 before music_gate. 0 FAIL, no fix jobs, zero spend. Output ~/_desk/J7324/out. Report #2283 8170339543)
 - J7323 done: Publish J5669 via Claude Code after privacy review (494bfc6085) (Chief ruling: privacy clean; five required CI checks green; HOS PR1376 merged as 6046c58f at reviewed head 494bfc6085. Accept bounded v04 review. Follow-up: close publication hold J5669 to release J4643; J4644 retains mandatory draw_label_at integration and final-film checks.)
 - J7322 done: Publish J7321 via Claude Code after privacy review (d1c1fbdc61) (PR #2381 merged to main after a full read: privacy clean, tests pass. The Chief added three things: the window is found by the channel id on the page, not the port; a film is read from its launch evening; the shared record keeps 400 reads.)
@@ -117,17 +117,3 @@ Recently finished:
 - J7318 done: Publish J7208 via Claude Code after privacy review (09cf51cb7a) (Chief accepted whole-diff privacy-clean installation receipt; PR #2380 merged ac4b04ca75 through safe_pr_merge with documentation-only no-CI exception. Installed hash matches main. Parent J7208 stays held at 3/4 until 2026-12-29T04:00:00Z for first scheduled run, archive hashes and MOVED_TO_NAS verification. Report #8160613369.)
 - J7315 done: Field Order History rules review K3N5lNolnPs 48h (ww2-channel PR #723 opened (branch macbook/J7315; checkout back on main). Rule-12 48h review of WW2 012 Liberty Ships (K3N5lNolnPs) from J6850 (ww2 PR #722) & Earn 209h (OWB PR #2378): sharpened Rule 8 to compare engaged-view share and watch time source-with-source (Home 16.7%-25.0% vs Suggested 86.1%-92.5%; 012 Home 24.5% beat Stuka 18.3% & Higgins 16.7%, Suggested 86.1% / 54.2% AVD), updated Rule 1 & Rule 2 data notes (162 lines), logged Row #74 and updated predictions #6, #12, #19, #27, #33, #35, #57, #68, #70, #71 in studio/LEARNINGS.md. Zero live YouTube edits, T068 kept intact (12v, 0 complete post-change PT days; J7314/J7316/J7317 already queued), pr_checks.py privacy scan clean, GBP 0.)
 - J7314 done: Retention autopsy (48h): "Liberty Ships: How America Built One in 4 Days" (K3N5lNolnPs) (done)
-- J7313 done: First-day check at 48 h: "Liberty Ships: How America Built One in 4 Days" (K3N5lNolnPs) ("Liberty Ships: How America Built One in 4 Days" (K3N5lNolnPs) · Field Order History · long · went live Sat 26 Dec 17:00 London
-At 48 h: views 564 · Studio rank 1 of 10 · impressions 5306 · click rate 1.8% · pinned question there · average viewed 37.0%
-
-Verdict: AHEAD
-  - 564 views at 48 h; the last 10 checked at the same age had 7 (median).
-  - 564 views at 48 h; Studio says the usual for us at this age is 20.
-  - Studio ranks it 1 of 10 against our latest videos at the same age.
-  - By the next morning it had 415 views; the 10 before it had 2 (median).
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.)
