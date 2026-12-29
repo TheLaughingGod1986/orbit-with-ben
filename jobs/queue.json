@@ -301218,9 +301218,14 @@
           "at": "2026-12-29T00:44Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T00:45Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Take the first real reading, check it, then switch on the seven daily readings",
+      "remaining_action": "Validate the reader against the saved watch hours",
       "due": "2026-12-29T07:30:00Z",
       "kind": "assembly",
       "plain": "Read every Field Order History film's exact watch time several times a day, so the reports show small gains",
@@ -301235,11 +301240,15 @@
       "hold": null,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-29T00:44Z",
+        "of": 4,
+        "at": "2026-12-29T00:45Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Validate reader and baseline",
+          "Publish exact reading",
+          "Install and check schedule",
+          "Report live growth"
+        ]
       }
     },
     {
