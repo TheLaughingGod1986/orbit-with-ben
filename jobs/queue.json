@@ -303169,9 +303169,14 @@
           "at": "2026-12-29T14:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T14:45Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Harvest and review P-39 archive footage in a session with demonstrated moving-video input",
+      "remaining_action": "Searching NARA, LoC, DVIDS and USAF Museum for wartime P-39/P-400 moving film",
       "due": "2027-01-04T20:00:00Z",
       "kind": "image",
       "plain": "Find real moving wartime film of the P-39 fighter, free to use",
@@ -303179,12 +303184,22 @@
       "for": "gemini",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-29T14:44Z",
+        "of": 6,
+        "at": "2026-12-29T14:45Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Search PD archives for P-39 film",
+          "Download source films to NAS",
+          "Inspect and verify P-39 clips",
+          "Cut, dedupe, clean and generate stills",
+          "Write JSON, provenance, PR on ww2",
+          "20-min Hawker Typhoon 025 film check"
+        ]
+      },
+      "taskKeys": [
+        "WW2:024",
+        "WW2:025"
+      ]
     },
     {
       "id": "J7337",
