@@ -292107,6 +292107,11 @@
           "at": "2026-12-29T04:00Z",
           "by": "relay",
           "what": "condition verification queued: J7327"
+        },
+        {
+          "at": "2026-12-29T04:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-29T16:00:00Z"
         }
       ],
       "remaining_action": "Verify the first scheduled archive run and the privacy-reviewed installation receipt",
@@ -292136,10 +292141,12 @@
         "note": "Dry run exit 0: 2075 kept, 3 done-job candidates independently traversed; no masters or live-job references. Receipt com"
       },
       "hold": {
-        "type": "date",
-        "condition": "After the 29 Dec 03:30 UTC scheduled archiver run, inspect the new log section and every moved folder: full tar-content hashes must match its manifest and SHA256 sidecar, and MOVED_TO_NAS.txt must remain. Confirm installed hash and schedule. If active, leave it running and recheck; if wrong, stop the idle schedule and report. Also confirm privacy-reviewed receipt publication; publication alone does not complete J7208.",
-        "check_at": "2026-12-29T05:00:11+00:00",
-        "recheck_task": "J7327"
+        "type": "input",
+        "condition": "MET (J7327, 29 Dec 04:10Z): scheduled 03:30Z run exited 0, moved 11 desk-jobs folders (J6269 J6547 J6547cc J6556 J6559 J6573 J6580 J6590 J6593 J6597 J6612, all done jobs, no media/masters); independent tarfile re-hash of every member matches manifest entries and SHA256 sidecar (macOS ._ members skipped as the reviewed script does); each source holds only MOVED_TO_NAS.txt; installed sha e28a13a0 = main; launchd 03:30/15:30 with --move, idle. Receipt PR #2380 merged 28 Dec 18:44Z. Chief to reopen and finish J7208.",
+        "check_at": "2026-12-29T16:00:00Z",
+        "last_recheck": "J7327",
+        "checked_at": "2026-12-29T04:03:01+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
