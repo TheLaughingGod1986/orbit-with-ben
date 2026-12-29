@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7296 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7316 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: post-T068 48-hour clean read and 48h Studio import |  |
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
-| J7330 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J7330 | mini | claimed | gemini | 2026-12-29T07:54Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
