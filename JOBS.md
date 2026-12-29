@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7359 | mini | blocked | codex | – | assembly · Usage meters: Claude and Cursor readings stopped on 24 November; voice credits are over-estimated |  |
 | J7360 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7359 via Claude Code after privacy review (868e40d2ba) |  |
 | J7361 | mini | blocked | codex | – | assembly · Fix delayed voice billing reconciliation in PR 2395 |  |
-| J7362 | any | open | – | – | chief · Independent review of delayed voice billing fix in PR 2395 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2395 |
+| J7362 | any | claimed | codex | 2026-12-29T22:57Z | chief · Independent review of delayed voice billing fix in PR 2395 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2395 |
 
 Recently finished:
 
