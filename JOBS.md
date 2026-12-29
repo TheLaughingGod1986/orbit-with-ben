@@ -21,7 +21,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3962 | mini | blocked | – | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
 | J4155 | mini | blocked | – | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
-| J4644 | mini | blocked | codex | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
+| J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
 | J4776 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, no date |  |
 | J5220 | mini | blocked | – | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
@@ -64,7 +64,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
 | J7038 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: launch readback, pinned comment and Facebook link |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
-| J7102 | mini | blocked | claudecode | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: read the National Archives record AIR 81/21461 |  |
 | J7105 | mini | blocked | – | – | 026 vo · vo · WW2 026 captured Zero: narration in Ben's voice from the final script |  |
 | J7106 | mini | blocked | – | – | 024 vo · vo · WW2 024 P-39: narration in Ben's voice from the final script |  |
 | J7107 | mini | blocked | – | – | 025 vo · vo · WW2 025 Hawker Typhoon: narration in Ben's voice from the final script |  |
@@ -101,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7316 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: post-T068 48-hour clean read and 48h Studio import |  |
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
 | J7331 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7333 | mini | blocked | – | – | 013 upload · for gemini · studio · HOS 013: launch-morning rival and listing check |  |
 
 Recently finished:
 

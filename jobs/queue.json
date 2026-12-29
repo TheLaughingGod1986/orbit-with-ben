@@ -1,5 +1,5 @@
 {
-  "next_id": 7333,
+  "next_id": 7334,
   "jobs": [
     {
       "id": "J0886",
@@ -60998,19 +60998,19 @@
       "title": "HOS 011 / J4636: Build and check the finished anesthesia film for Ben",
       "needs": "mini",
       "repo": "hos",
-      "body": "J4636 elected-Chief ruling: HOS 011, Thu 17 Dec planned air, Ben watch Mon 14 Dec 18:00 London. Read 07_Edit-Project/J4636_CHIEF_DECISION.md and J4636_PICTURE_SCOPE.json on HOS main first. No Create until those records are merged. Scope source HOS PR 788 commit 9f04a61a638ea4779b221908a26b715692e1bc8d; old Quality runner is NOT approved. Preserve J2659, locked VO and 26 completed free rows. No top-ups, money, upload or scheduling. \n\nAssemble accepted 93-row picture using J2659 timing/source overrides and locked 532.720s WAV, 535.30s timeline; no slates or unchanged old callback. Preserve previous versions, overlays from word timings, full-runtime own music and period SFX with stems. Run picture/polish/music/SFX/episode and HOS checks, record exact output. Checksum-copy master to studio-live same run. Queue independent final review and watch staging for Mon 14 Dec 18:00 London, including outstanding thumbnails/Shorts package dependencies; never silently mark them done. No upload/schedule. For long renders use detached tmux, log and done marker and release claim.\n\n\nChief (claude, 28 Dec 09:44Z): Six labels have their own positions: use draw_label_at and OVERLAY_PLACEMENTS_v01_j7286.json from 07_Edit-Project/J7286_label_placement_v01. The old draw_external_overlay ignores them.\n\nChief codex, 29 Dec 2026, J4643 closure: this supersedes the obsolete 93-row/532.720s/535.30s assembly instruction above. Use the accepted corrected set documented in J5669 v02 RESOLVED_REVIEW_PLAN.json plus subsequent accepted bindings and J7319 two-shot opening (hash afd8cdabfd23f794bc5e8628a37e354582280f5d86c0ca6aef1d2500061b67e6), per J5669 v03/v04. Preserve the approved 89-row mapping and frame quantization, accepted derivative narration 518.80s (abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad), film end 521.38s; retain original locked WAV unchanged. Use draw_label_at from J7286_label_placement_v01/render_label_placements_v01.py with OVERLAY_PLACEMENTS_v01_j7286.json. Check title over replacement opening crop, all final combined cues and rights credits. All existing final-film gates, independent review, scores and Ben motion/sound watch remain. No new generation, upload or scheduling. Historical December deadlines are superseded by current queue/film dates; no date changes authorized here.",
+      "body": "J4636 elected-Chief ruling: HOS 011, Thu 17 Dec planned air, Ben watch Mon 14 Dec 18:00 London. Read 07_Edit-Project/J4636_CHIEF_DECISION.md and J4636_PICTURE_SCOPE.json on HOS main first. No Create until those records are merged. Scope source HOS PR 788 commit 9f04a61a638ea4779b221908a26b715692e1bc8d; old Quality runner is NOT approved. Preserve J2659, locked VO and 26 completed free rows. No top-ups, money, upload or scheduling. \n\nAssemble accepted 93-row picture using J2659 timing/source overrides and locked 532.720s WAV, 535.30s timeline; no slates or unchanged old callback. Preserve previous versions, overlays from word timings, full-runtime own music and period SFX with stems. Run picture/polish/music/SFX/episode and HOS checks, record exact output. Checksum-copy master to studio-live same run. Queue independent final review and watch staging for Mon 14 Dec 18:00 London, including outstanding thumbnails/Shorts package dependencies; never silently mark them done. No upload/schedule. For long renders use detached tmux, log and done marker and release claim.\n\n\nChief (claude, 28 Dec 09:44Z): Six labels have their own positions: use draw_label_at and OVERLAY_PLACEMENTS_v01_j7286.json from 07_Edit-Project/J7286_label_placement_v01. The old draw_external_overlay ignores them.\n\nChief codex, 29 Dec 2026, J4643 closure: this supersedes the obsolete 93-row/532.720s/535.30s assembly instruction above. Use the accepted corrected set documented in J5669 v02 RESOLVED_REVIEW_PLAN.json plus subsequent accepted bindings and J7319 two-shot opening (hash afd8cdabfd23f794bc5e8628a37e354582280f5d86c0ca6aef1d2500061b67e6), per J5669 v03/v04. Preserve the approved 89-row mapping and frame quantization, accepted derivative narration 518.80s (abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad), film end 521.38s; retain original locked WAV unchanged. Use draw_label_at from J7286_label_placement_v01/render_label_placements_v01.py with OVERLAY_PLACEMENTS_v01_j7286.json. Check title over replacement opening crop, all final combined cues and rights credits. All existing final-film gates, independent review, scores and Ben motion/sound watch remain. No new generation, upload or scheduling. Historical December deadlines are superseded by current queue/film dates; no date changes authorized here.\n\nChief (claude, 29 Dec 09:45Z): SCORE RULING (29 December). No paid music for this film. It uses the house's own original score, made in code at no cost, the way Evolution (HOS 013, J6288/J6318) and Gravity (HOS 009, 05_Music/_build_hos009_score_v04_synth.py) were made. This is what \"no new generation\" allows; do not use generate_music_bed.py, generate_sfx_from_script.py or the ElevenLabs website. The score is not an outside input: this job makes it, so do not block on it again.\nRead first: J4644_assembly_v01/HANDOFF_v01.md and ASSEMBLY_INPUTS_v01.json (HOS main, PR #1377) and the picture render on HOS PR #1379. Do not check the 89 files again unless a hash is needed at render time.\n1. Read the marker of the detached picture render (J4644-picture-v02). If it ended 0, keep it. If not, fix the cause and resume it.\n2. Write 05_Music/MUSIC_PLAN_v01.md: mood by part, a Pace: NN-NN BPM line, and what it must not sound like (every earlier bed). Quiet unease under Parts 1, 3 and 4, a lighter discovery pulse under Parts 2 and 5, part changes and fades from J5678 MUSIC_AND_END_SCREEN_RETIME_v01.json. Render 521.38 s. Near-silence is allowed for up to 6 s just before the first operation succeeds.\n3. Sound effects from scripts/sfx_kit.py --house hos, checked with sfx_kit.py level. Keep voice, music and effects as separate files.\n4. Lay it all in, then picture_qa, polish_gate, music_gate, the episode check and check_all. Look at the title over the new opening and the six moved labels as stills.\n5. Copy the finished film to its NAS folder with a matching checksum, then queue an independent review (not the builder) with both scores. Ben's watch comes after that.\nBefore PR #1379 leaves draft, take the home-folder paths out of its files and move run-J4644-picture.sh into the film's own folder. If a reviewer finds the score weak, a paid bed can be asked for after the 30 January reset: the film airs 11 February.",
       "ref": "J4636",
       "film": "011",
       "stage": "edit",
       "after": "J4643",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-29T02:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "Required score bed absent: retime manifest states no bed generated; repo and studio-live 05_Music absent. Latest J4643 instruction prohibits new generation. Resolve music-generation scope or supply approved bed before final assembly.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -61443,31 +61443,16 @@
           "what": "condition recorded; next verification 2026-12-29T15:10:00Z"
         }
       ],
-      "remaining_action": "Check the accepted picture, narration and score inputs",
-      "due": "2027-01-24T12:00:00Z",
+      "remaining_action": "Finish the picture render, make the free score, then assemble and check the film",
+      "due": "2027-01-15T18:00:00Z",
       "kind": "assembly",
       "plain": "Build and check the finished anesthesia film for Ben",
       "taskKeys": [
         "HOS:011"
       ],
-      "progress": {
-        "step": 0,
-        "of": 2,
-        "at": "2026-12-29T02:58Z",
-        "by": "codex",
-        "plan": [
-          "Verify required assembly inputs",
-          "Record assembly outcome or blocker"
-        ]
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Required score bed still absent (rechecked 29 Dec 09:10Z by J7332): no 05_Music in HOS repo 011 folder or studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia; no HOS commit since 02:00Z; no Chief ruling scoping music generation. J4643 closure bars new generation. Chief to scope music generation (AGENTS.md sourcing rule 5) or name an approved existing bed.",
-        "check_at": "2026-12-29T15:10:00Z",
-        "last_recheck": "J7332",
-        "checked_at": "2026-12-29T09:07:46+00:00",
-        "checked_by": "claudecode"
-      }
+      "for": "",
+      "hold": null,
+      "mini_only": true
     },
     {
       "id": "J4645",
@@ -283508,13 +283493,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 15,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-29T08:00Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
-      "result": "Waiting for: TNA Discovery still down: 503 Service Unavailable at 08:02Z 29 Dec in a fresh Chrome tab (9222) for C18307006 and on the Discovery home page; main TNA site 200. Fourth day down. Retry 08:00Z 30 Dec; only the 025 recording waits on it.",
+      "result": "Read on 29 Dec 09:55Z through the National Archives catalogue service while the web page was still down: \"Pilot Officer A W Kilpatrick: injured; Typhoon DN510, 193 Squadron, aircraft accident, Meavy, Devon, 4 February 1943\". Rank, date and place match NARRATION_v06. Written into SOURCES.md on ww2 main. No source check is left before recording.",
       "history": [
         {
           "at": "2026-12-26T14:52Z",
@@ -283627,7 +283612,7 @@
           "what": "condition recorded; next verification 2026-12-30T08:00:00Z"
         }
       ],
-      "remaining_action": "Read the archive record once the National Archives catalogue is back, then copy its wording into the sources file",
+      "remaining_action": "",
       "due": "2026-12-29T12:00:00Z",
       "for": "claudecode",
       "kind": "facts",
@@ -283643,12 +283628,7 @@
         "by": "claudecode",
         "note": "08:02Z 29 Dec: Discovery still 503 (record C18307006 in fresh 9222 tab; home page 503; main TNA site 200). Fourth day do"
       },
-      "hold": {
-        "type": "date",
-        "condition": "TNA Discovery still down: 503 Service Unavailable at 08:02Z 29 Dec in a fresh Chrome tab (9222) for C18307006 and on the Discovery home page; main TNA site 200. Fourth day down. Retry 08:00Z 30 Dec; only the 025 recording waits on it.",
-        "check_at": "2026-12-30T08:00:00Z",
-        "release": "auto"
-      }
+      "done_at": "2026-12-29T09:45Z"
     },
     {
       "id": "J7103",
@@ -283874,7 +283854,7 @@
       "title": "WW2 025 Hawker Typhoon: narration in Ben's voice from the final script",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Voice credits reset on 30 December at 01:01Z. An early refresh counts: go by the live balance, not the clock.\nSame start conditions and steps as J7104: J7101 says LOCKED for 025 or the Chief has settled its points; the first score is 8 or more with J7103's marks; the live balance covers the script plus the 10,000 reserve with no overage. J7102 (the National Archives record) must be in too, or the Chief must have settled it. File: NARRATION_v04.txt, sha256 e212c16107c99989e46ee7fa445623ae55c4d1d39ed428c6538067615e671b8d (9,445 characters), or the Chief's later version. One film at a time, in the order 028, 026, 024, 025. If a credit check fails, use a typed credits wait. GBP 0 beyond the month's credits.\n\nChief (claude, 28 Dec 00:07Z): Voice: natural, as before. The one storyteller test belongs to 026 (J7105). If its counter still shows one left when this runs, name the natural preset.\n\nChief (claude, 28 Dec 00:46Z): Chief: record NARRATION_v05.txt, sha256 9201c8658909dc91a83aacaf11fe021f3f66578c785bad8996169f3bcc06ac55 (9,546 characters), not v04. It is v04 with three short lines added that plant or ask something; no fact is added or changed (01_Script/V05_CHANGES.md), so J7101's check of v04 still stands, and its one hold, J7102, still applies. Same natural voice.\n\nChief (claude, 28 Dec 14:32Z): Record NARRATION_v06.txt, sha256 2a12dd58dd45853c49ef86d183f2743c708bc3f256b9b32762c6d5fc289be9fc (9,669 characters), not v05. It is the last version plus one spoken line before the closing line, asking about viewers' families (Ben, 28 December, on comments). No fact is added or changed, so the earlier checks and any hold still apply. Read that line warmly and plainly. Everything else in this brief stands.",
+      "body": "Voice credits reset on 30 December at 01:01Z. An early refresh counts: go by the live balance, not the clock.\nSame start conditions and steps as J7104: J7101 says LOCKED for 025 or the Chief has settled its points; the first score is 8 or more with J7103's marks; the live balance covers the script plus the 10,000 reserve with no overage. J7102 (the National Archives record) must be in too, or the Chief must have settled it. File: NARRATION_v04.txt, sha256 e212c16107c99989e46ee7fa445623ae55c4d1d39ed428c6538067615e671b8d (9,445 characters), or the Chief's later version. One film at a time, in the order 028, 026, 024, 025. If a credit check fails, use a typed credits wait. GBP 0 beyond the month's credits.\n\nChief (claude, 28 Dec 00:07Z): Voice: natural, as before. The one storyteller test belongs to 026 (J7105). If its counter still shows one left when this runs, name the natural preset.\n\nChief (claude, 28 Dec 00:46Z): Chief: record NARRATION_v05.txt, sha256 9201c8658909dc91a83aacaf11fe021f3f66578c785bad8996169f3bcc06ac55 (9,546 characters), not v04. It is v04 with three short lines added that plant or ask something; no fact is added or changed (01_Script/V05_CHANGES.md), so J7101's check of v04 still stands, and its one hold, J7102, still applies. Same natural voice.\n\nChief (claude, 28 Dec 14:32Z): Record NARRATION_v06.txt, sha256 2a12dd58dd45853c49ef86d183f2743c708bc3f256b9b32762c6d5fc289be9fc (9,669 characters), not v05. It is the last version plus one spoken line before the closing line, asking about viewers' families (Ben, 28 December, on comments). No fact is added or changed, so the earlier checks and any hold still apply. Read that line warmly and plainly. Everything else in this brief stands.\n\nChief (claude, 29 Dec 10:05Z): J7102 is done: the National Archives record matches the script, so nothing holds this recording but the voice credits. Order after the reset: J7105, J7106, then this one.",
       "ref": "",
       "film": "025",
       "stage": "vo",
@@ -302893,6 +302873,43 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      }
+    },
+    {
+      "id": "J7333",
+      "title": "HOS 013: launch-morning rival and listing check",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Thursday 31 December, launch morning. bJkyjRru668 (Evolution: The Letter That Forced Darwin to Publish) goes public at 18:00 London. Read only; change nothing.\n1. Rivals: same method as J6771 (YouTube Data API, topic_wave.py without --write, newest first, last 7 days, medium and long, every page). Give English longs a day from channels with 1,000+ subscribers and any channel over 100,000. Add the dated laneChecks entry for HOS:013 in scores.json.\n2. Listing: find the Studio window by its channel id UCXp7HkBIl1LgaznXuZHJyRg, not by its port. Reload the page, then confirm: Private with 31 December 18:00Z, title, description, tags, captions, end screen, cards, playlist, AI disclosure on, not made for kids, no copyright claim, and the T066 thumbnail test still set. If Ben has edited anything by hand, keep it and say so.\n3. If the lane is red (over 6 a day, or a 100,000+ channel on the topic), park it for the Chief at once. Otherwise open a small records pull request. GBP 0. Never open or play a public video.",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-29T09:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T09:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Read the rivals and the listing on the morning it goes out",
+      "due": "2026-12-31T12:00:00Z",
+      "for": "gemini",
+      "kind": "studio",
+      "plain": "Launch-morning check for the Evolution film: rivals, listing and schedule, read only",
+      "hold": {
+        "type": "date",
+        "condition": "Launch morning, 31 December",
+        "check_at": "2026-12-31T08:00:00Z",
+        "release": "auto"
       }
     }
   ],
