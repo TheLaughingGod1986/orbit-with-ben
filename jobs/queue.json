@@ -305208,13 +305208,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-29T20:33Z",
-      "eta": "2026-12-29T21:33Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-29T19:59Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7359-final codex/J7359-final",
       "history": [
         {
           "at": "2026-12-29T19:59Z",
@@ -305330,6 +305330,11 @@
           "at": "2026-12-29T20:38Z",
           "by": "codex",
           "what": "step 2 of 3 done: Implementation and tests complete at 868e40d2ba on codex/J7359-final. Auto-review refused push due to public export of code/internal sign-in details to an unverified destination; no PR exists. 74 usage tests and 39 audio tests (one skip), core/channel checks pass. Required publication handoff follows."
+        },
+        {
+          "at": "2026-12-29T20:38Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7359-final codex/J7359-final"
         }
       ],
       "remaining_action": "Publish the finished branch through Claude Code privacy review, open its PR and obtain independent Chief review",
@@ -305347,6 +305352,11 @@
           "Test and submit review PR"
         ],
         "note": "Implementation and tests complete at 868e40d2ba on codex/J7359-final. Auto-review refused push due to public export of c"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7359-final codex/J7359-final",
+        "check_at": "2026-12-30T02:38:43+00:00"
       }
     }
   ],
