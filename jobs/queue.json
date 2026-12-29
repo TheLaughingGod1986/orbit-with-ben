@@ -61004,13 +61004,13 @@
       "stage": "edit",
       "after": "J4643",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-29T15:29Z",
-      "eta": "2026-12-29T17:29Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J4644-codex-wt codex/J4644-final-assembly",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -61616,6 +61616,11 @@
           "at": "2026-12-29T15:32Z",
           "by": "codex",
           "what": "step 3 of 3 done: Both gates exit 0 on unchanged master_v05; local handoff prepared. Direct push rejected by automatic review."
+        },
+        {
+          "at": "2026-12-29T15:32Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J4644-codex-wt codex/J4644-final-assembly"
         }
       ],
       "remaining_action": "Publish completed gate records via Claude Code; independent review follows",
@@ -61638,6 +61643,11 @@
           "Record results and close assembly"
         ],
         "note": "Both gates exit 0 on unchanged master_v05; local handoff prepared. Direct push rejected by automatic review."
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4644-codex-wt codex/J4644-final-assembly",
+        "check_at": "2026-12-29T21:32:12+00:00"
       }
     },
     {
