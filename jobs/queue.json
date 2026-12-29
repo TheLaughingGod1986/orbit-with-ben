@@ -1,5 +1,5 @@
 {
-  "next_id": 7358,
+  "next_id": 7359,
   "jobs": [
     {
       "id": "J0886",
@@ -305061,6 +305061,39 @@
       "taskKeys": [
         "OWB:033"
       ]
+    },
+    {
+      "id": "J7358",
+      "title": "WW2 024: independent look at cutaway version 3",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-maker review of J7337 version 3. Codex made it; route to Gemini as prior reviewer. Inspect film 024 NAS 03_Picture/cutaway_j7337_v03/p39_cutaway_v03.mp4 and all cue frames at full and phone sizes. Verify 0.25-second label crossfades, nearby antialiased leaders with no propeller crossing, tapered rear tint, cleaner spinner and credit readability. Compare J7345 review and v03 renderer in ww2 branch codex/j7337-photo-v03. 38 NAS files checksum verified; ffmpeg full decode passed. No producer motion claim. Stand-in cues only; final sync waits for J7106/J7138. Record findings for elected Chief; no live changes.",
+      "ref": "",
+      "film": "024",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-29T19:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T19:58Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Review version 3 motion and transition frames",
+      "for": "gemini",
+      "kind": "qa",
+      "required_capabilities": [
+        "moving_video_input"
+      ],
+      "plain": "Check the smoother labels and pointers in the P-39 animation"
     }
   ],
   "focus": [
