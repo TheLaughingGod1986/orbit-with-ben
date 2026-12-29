@@ -305928,22 +305928,27 @@
           "at": "2026-12-29T21:40Z",
           "by": "codex",
           "what": "step 1 of 3 done: 144 offline tests pass. Required independent review is running with the full diff supplied directly and no tool permission grant; no verdict returned yet."
+        },
+        {
+          "at": "2026-12-29T21:42Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Independent Gemini FIX confirmed by offline reproductions; all 144 existing tests pass. Review published; J7361 reopened, J7359 held, implementation unmerged."
         }
       ],
-      "remaining_action": "Wait for independent Gemini code verdict",
+      "remaining_action": "Review complete; billing repairs returned for fixes",
       "for": "codex",
       "kind": "chief",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-29T21:40Z",
+        "at": "2026-12-29T21:42Z",
         "by": "codex",
         "plan": [
           "Inspect exact repair and independent review",
           "Run offline checks and rule",
           "Record decision and close handoff"
         ],
-        "note": "144 offline tests pass. Required independent review is running with the full diff supplied directly and no tool permissi"
+        "note": "Independent Gemini FIX confirmed by offline reproductions; all 144 existing tests pass. Review published; J7361 reopened"
       }
     },
     {
