@@ -304339,9 +304339,14 @@
           "at": "2026-12-29T17:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T17:02Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7350 (WW2:010 vmGsNriZV4g 7d retention autopsy); initial retention_autopsy.py inspect run complete (19 API views, 25.71% Avg%, 0 subs; Showings/CTR/0:30 unmeasured in snapshot)."
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on vmGsNriZV4g, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/vmGsNriZV4g_7d.md",
+      "remaining_action": "Inspecting 7d metrics, Studio Reach/Engagement, and locating uploaded master MP4",
       "due": "2026-12-30T05:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -304353,12 +304358,21 @@
       "plain": "Analyse why viewers stayed or left on \"Britain Forced Out Its Best Tank General. Then It Needed\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-29T17:01Z",
+        "of": 5,
+        "at": "2026-12-29T17:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect metrics & Studio Reach",
+          "Diagnose funnel & cut watch clips",
+          "Watch clips with video+audio",
+          "Write 7d autopsy & learnings",
+          "Commit, verify & report"
+        ],
+        "note": "Claimed J7350 (WW2:010 vmGsNriZV4g 7d retention autopsy); initial retention_autopsy.py inspect run complete (19 API view"
+      },
+      "taskKeys": [
+        "WW2:010"
+      ]
     }
   ],
   "focus": [
