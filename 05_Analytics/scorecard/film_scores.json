@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "provisional": false,
   "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it, except for `viewers`, what viewers did once it was out; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views. `blind` rows were marked without knowing the views (J6714), and replace the earlier marks made after the results were known.",
   "channels": [
@@ -519,6 +519,55 @@
       },
       "packFixes": [],
       "note": "Independent audiovisual review and film score by gemini (J7214, jobs/reviews/J7214/REVIEW.md) on exact NAS silent-bed cut_v02 (hos137_cut_v02_silent_bed.mp4, sha256 d389ee7a..., HOS PR #1361). Score 8/10 fix first (opening=0 due to leftover P1:OV03 'FIVE PREPARED MINDS' on screen at 10.40-13.60 s); 3 concrete zero-spend edit fixes named for builder claudecode. Music bed held until after 30 Dec."
+    },
+    {
+      "id": "HOS:011",
+      "cut": "v05",
+      "seconds": 521,
+      "markedAt": "2026-12-29",
+      "markedBy": "gemini",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 0.1,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 477,
+        "followed": "all through",
+        "payoffs": [
+          "Robert Liston and surgical speed, 0:22 and 5:56 (London ether trial, fastest knife no longer needed to be fast)",
+          "A gas, a bag, and a globe, 0:04 and Parts 2-3 plus 8:30 closing callback (row 87)",
+          "October 1846 Boston demonstration and rival credit fight, 0:31/0:50 and Parts 3-4 (Ether Dome, Letheon patent, nameless monument)",
+          "Answer written down nearly fifty years earlier, 1:07 and Part 2 Davy 1800 plus 42-year and 53-year timelines"
+        ],
+        "longestPicture": 8.0,
+        "subjectSeen": 0,
+        "subjectNamed": 1
+      },
+      "why": {
+        "opening": "Title question and stakes begin at 0:00-0:04; 0:31-0:43 introduces the public Boston turning point without naming Morton/Warren, settling credit, or answering how anesthesia transformed surgery",
+        "question": "How anesthesia changed surgery from a race against pain (0:00-0:04) is fully answered at 7:57-8:12 (477 s, 91.5% of 521.4 s); secondary minute-1 credit question settles at 5:35-5:46 (nameless monument)",
+        "people": "One continuous mission with urgent human stakes — ending surgical pain — carried sequentially through Davy, Long, Wells, Morton, Warren, Holmes, Jackson, Liston, Simpson, Snow, and modern anaesthetists",
+        "payoff": "Four concrete planted-and-paid-off threads: Liston speed, gas/bag/globe, 1846 Boston credit dispute, and Davy's 1800 note",
+        "pictures": "Longest row 8.00 s (P3:05a and P3:05b); all 89 rows move continuously with zero blank cards and zero brown-card banding after v05 grain"
+      },
+      "fixes": [],
+      "packaging": {
+        "title": "Anesthesia: The Day Surgery Stopped Hurting",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": null,
+        "thumbSameStory": null,
+        "why": {
+          "title": "Names the subject plainly (anesthesia / surgery) with a clear turning-point hook (The Day Surgery Stopped Hurting) matching the opening",
+          "thumbnail": "Unrendered: 08_Thumbnail contains only locked pre-build brief THUMBNAIL_BRIEF_v01.md (PACKAGE_MANIFEST.json thumbnail=null). Generate and check real 168x94 images before Ben's watch; prefer Concept B (ETHER / 1846) and Concept A (WIDE / AWAKE without pocket watch) over Concept C (pocket-watch timing was removed in J5675 v06)."
+        }
+      },
+      "packFixes": [
+        "Generate rendered thumbnails (£0 Flow Nano Banana 2) from 08_Thumbnail/THUMBNAIL_BRIEF_v01.md, verify at 168x94 (thumb_preview.py + style_sheet.py), and mark the real images to complete Score 1 before Ben's watch.",
+        "Prefer Concept B (ETHER / 1846 glass globe, matching frame 0) and Concept A (WIDE / AWAKE strapped chair, omitting the surgeon's pocket watch); retire Concept C (TIMED BY / WATCH), whose pocket-watch timing anecdote was removed in J5675 v06.",
+        "Resolve or consciously defer J5435 (human-story test title, blocked on cloud Claude for vidIQ) before upload package lock."
+      ],
+      "note": "Independent moving-video and audio review by gemini (J7334, jobs/reviews/J7334/REVIEW_v05.md) on exact NAS master_v05 (hos011_master_v05_CANDIDATE.mp4, sha256 cb0543d9..., HOS PR #1379). Film score 10/10 ready, First Look PASS (0s/1s); all 4 repaired rows (48, 59, 77, 87), 25/25 SFX-to-visual combined cues, original score tempo (58-76 BPM by ear; 109.1 BPM confirmed counting error), and sparse SFX verified. Score 1 remains incomplete until rendered thumbnails exist (topic 4/6 grandfathered pre-23-Dec + title 2/2 + thumb unread). Parked for Chief ruling."
     },
     {
       "id": "WW2:018",
