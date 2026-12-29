@@ -1,5 +1,5 @@
 {
-  "next_id": 7369,
+  "next_id": 7370,
   "jobs": [
     {
       "id": "J0886",
@@ -306121,6 +306121,35 @@
       "remaining_action": "Correct the audit counts and URL filter, then return the updated report for review",
       "kind": "assembly",
       "plain": "Correcting the listing audit and preventing watch-page link checks"
+    },
+    {
+      "id": "J7369",
+      "title": "OWB: correct two private Short description lines from J7366",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief-approved description-only corrections from J7366. Start after J7366 is accepted. Use Orbit Studio CDP 9223, desk lock and cdp_tabs.reuse_page. Reload each video and read its current listing and privacy/schedule before editing. Require both Shorts still private and unscheduled and both parent targets public on Orbit; otherwise return the observed difference for Chief. Preserve Ben edits; if line 1 conflicts with the expected stale version in the J7366 report, stop that item and present both versions. Do not overwrite other text.\n\n69v9sLTwkMI: replace only line 1 with:\nWatch the full film: Uranus Facts: What Knocked This Planet Onto Its Side? https://youtu.be/6mxqkWoUiPk\n\nEGSkSBCdQX8: replace only line 1 with:\nWhy is Venus 464°C while Uranus drops to −224°C? Full tour: Solar System Explained: Every Planet in 12 Minutes — https://youtu.be/7WOH8YGkPgU\n\nBefore save, confirm each target title still matches; if changed, seek a fresh ruling. Read back both changes through API and reload Studio, verify the description tails and privacy/schedule are unchanged. Record before/after text and hashes, and sync corresponding package/status/upload listing records in a clean worktree while preserving uploaded media manifests. Report the exact changes on the studio thread. No titles, Related pills, thumbnails, tests, publication, scheduling, Buffer changes or media work. Shorts remain paused. Existing J4340 and all unrelated holds are unchanged. £0.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J7366",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-29T21:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T21:47Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reload the two private listings and correct only their first description lines",
+      "kind": "studio",
+      "plain": "Fixing the film links in two private Short descriptions"
     }
   ],
   "focus": [
