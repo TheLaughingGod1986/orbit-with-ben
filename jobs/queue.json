@@ -304349,9 +304349,14 @@
           "at": "2026-12-29T17:06Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Ran retention_autopsy.py inspect (19 API views, 25.71% Avg%, 0 API subs, retention=[]); verified v03 master SHA ab762316 (1:1 live), cut 4 proxy clips, watched all 4 via read_file (audio_input+moving_video_input logged); Studio Overview shows 247 impr, 1.6% CTR, 19 views, 11 engaged, 1.2h, +1 sub, 6:16 (26%) AVD."
+        },
+        {
+          "at": "2026-12-29T17:09Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Read FOH Studio 9222 (245 impr 22-28 Dec PT / 246 since pub, 1.6% CTR, 19 views, 11 engaged, 1.2h, +1 sub, 6:16/26% AVD, live n=11 100-pt retention curve: 0:30=54.55%, 0:43=45.45%, 1:54=36.36%, 6:12-6:26 +18.19pp spike, 8:21=27.27%, 10:15-23:36 flat 18.18%). Watched 8 clips (all 4 proxies + all 4 Studio curve drops) via read_file moving video+audio."
         }
       ],
-      "remaining_action": "Reading Studio Reach/Engagement/Advanced Mode tables and checking retention curve",
+      "remaining_action": "Writing 7d autopsy report (orbit-with-ben) and LEARNINGS Row #78 (ww2) in clean worktrees",
       "due": "2026-12-30T05:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -304362,9 +304367,9 @@
       "autopsy": "vmGsNriZV4g@7d",
       "plain": "Analyse why viewers stayed or left on \"Britain Forced Out Its Best Tank General. Then It Needed\" (7d) and write up to 3 fixes",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-29T17:06Z",
+        "at": "2026-12-29T17:09Z",
         "by": "gemini",
         "plan": [
           "Inspect metrics & Studio Reach",
@@ -304373,7 +304378,7 @@
           "Write 7d autopsy & learnings",
           "Commit, verify & report"
         ],
-        "note": "Ran retention_autopsy.py inspect (19 API views, 25.71% Avg%, 0 API subs, retention=[]); verified v03 master SHA ab762316"
+        "note": "Read FOH Studio 9222 (245 impr 22-28 Dec PT / 246 since pub, 1.6% CTR, 19 views, 11 engaged, 1.2h, +1 sub, 6:16/26% AVD,"
       },
       "taskKeys": [
         "WW2:010"
