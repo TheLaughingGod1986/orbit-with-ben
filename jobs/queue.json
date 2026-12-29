@@ -306005,10 +306005,10 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-29T21:48Z",
+      "eta": "2026-12-29T22:48Z",
       "created_by": "refill",
       "created_at": "2026-12-29T21:32Z",
       "result": "",
@@ -306047,6 +306047,11 @@
           "at": "2026-12-29T21:48Z",
           "by": "codex",
           "what": "reopened: Chief FIX on PR 2398 at e6794a329d3dd1e51ccb365038ffb57987d21467: 13 youtu.be entries were counted as non-YouTube; correct to 37 (34 HTTP 200, 3 known DOI 403), record request deviation and enforce parsed-host exclusions. J7368 owns correction and exact-head re-review. No live fixes authorized; two private line corrections follow acceptance in a dependent Studio job. Review committed d340b973a1 on codex/J7366-chief-review; push rejected, taking ownership solely to record standing Claude Code publication hold. Worker evidence retained in history; no acceptance or merge."
+        },
+        {
+          "at": "2026-12-29T21:48Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief: merge PR #2398",
@@ -306054,7 +306059,15 @@
       "backlog": "owb-live-listing-fixes",
       "taskKeys": [
         "OWB:033"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-29T21:48Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7367",
