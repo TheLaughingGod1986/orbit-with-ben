@@ -61636,6 +61636,11 @@
           "at": "2026-12-29T15:40Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-29T19:45:00Z"
+        },
+        {
+          "at": "2026-12-29T15:43Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-29T19:45:00Z"
         }
       ],
       "remaining_action": "Await J7349 records correction and Chief merge decision; preserve master_v05 for J7334",
@@ -61661,8 +61666,11 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Chief J7348 review: retain assembly hold pending J7349 record reconciliation and elected-Chief merge decision on HOS PR1379. J7334 independent audiovisual review and scores remain required; no film approval.",
-        "check_at": "2026-12-29T19:45:00Z"
+        "condition": "J7347 Chief verification: publication succeeded, but subsequent J7348 ruling requires J7349 gate-record reconciliation and elected-Chief merge decision on HOS PR1379. Keep assembly held; J7334 independent review and scores remain outstanding.",
+        "check_at": "2026-12-29T19:45:00Z",
+        "last_recheck": "J7347",
+        "checked_at": "2026-12-29T15:43:02+00:00",
+        "checked_by": "codex"
       }
     },
     {
