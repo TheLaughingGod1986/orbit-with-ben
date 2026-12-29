@@ -304213,6 +304213,11 @@
           "at": "2026-12-29T15:40Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-29T19:45:00Z"
+        },
+        {
+          "at": "2026-12-29T16:35Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await J7349 corrected delivery records, then review exact PR head for merge",
@@ -304232,7 +304237,8 @@
         "type": "dependency",
         "condition": "Chief ruling: request changes before merge. J7349 must reconcile final rerun summary and film status, publish checked head on PR1379, then elected Chief reviews merge. Publication of 21cd475ed4 verified; no film PASS.",
         "check_at": "2026-12-29T19:45:00Z"
-      }
+      },
+      "escalated_at": "2026-12-29T16:35Z"
     },
     {
       "id": "J7349",
