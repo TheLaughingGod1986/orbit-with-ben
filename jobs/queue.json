@@ -61004,10 +61004,10 @@
       "stage": "edit",
       "after": "J4643",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-29T15:29Z",
+      "eta": "2026-12-29T17:29Z",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
       "result": "",
@@ -61596,6 +61596,11 @@
           "at": "2026-12-29T15:17Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: v05 (HOS PR #1379 @ 8757f25b, HANDOFF_v04.md, v05_checks/) fixes rows 48/59/77/87, adds card grain and lists the nine J7334 reviewed_ok rows; 109 BPM was a counting error, so the score stays. Candidate cb0543d998bd on studio-live master_v05, checksum verified. sfx_level 0, music_gate 0, check_all 0. picture_qa and polish_gate fail only on the four repaired rows, on detector kinds the review called false positives elsewhere (48/59 credit-band gutter or seam; 77/87 house-card low detail/near-black). Needs reviewed_ok rulings for those four, plus confirmation that 52/81/89 still stand after the grain-only change; then rerun the two gates with no rerender and close. J7334 listen follows. Desk 8190173095."
+        },
+        {
+          "at": "2026-12-29T15:29Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief ruling on four repaired-row gate flags",
@@ -61606,7 +61611,15 @@
         "HOS:011"
       ],
       "for": "",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-29T15:29Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4645",
