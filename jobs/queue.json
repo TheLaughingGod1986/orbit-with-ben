@@ -61166,9 +61166,14 @@
           "at": "2026-12-29T01:55Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T01:55Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Check accepted assembly inputs and local media",
+      "remaining_action": "Verify accepted assembly inputs and existing render state",
       "due": "2027-01-24T12:00:00Z",
       "kind": "assembly",
       "plain": "Build and check the finished anesthesia film for Ben",
@@ -61178,10 +61183,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-29T01:52Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "at": "2026-12-29T01:55Z",
+        "by": "codex",
+        "plan": [
+          "Verify accepted inputs",
+          "Assemble corrected film",
+          "Run gates and hand off"
+        ]
       }
     },
     {
