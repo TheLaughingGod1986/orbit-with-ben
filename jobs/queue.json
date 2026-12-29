@@ -304636,13 +304636,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-29T18:14Z",
-      "eta": "2026-12-29T20:14Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-29T18:12Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J7353-wt codex/J7353-uranus-followup",
       "history": [
         {
           "at": "2026-12-29T18:12Z",
@@ -304673,6 +304673,11 @@
           "at": "2026-12-29T18:17Z",
           "by": "codex",
           "what": "step 3 of 3 done: Completed evidence and report at ef767f4324; diff check clean. Push rejected by automatic review; handing finished branch to Claude Code."
+        },
+        {
+          "at": "2026-12-29T18:17Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J7353-wt codex/J7353-uranus-followup"
         }
       ],
       "remaining_action": "Publish completed Uranus verification evidence via Claude Code",
@@ -304692,7 +304697,12 @@
       },
       "taskKeys": [
         "OWB:033"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/J7353-wt codex/J7353-uranus-followup",
+        "check_at": "2026-12-30T00:17:59+00:00"
+      }
     }
   ],
   "focus": [
