@@ -305407,9 +305407,14 @@
           "at": "2026-12-29T20:40Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2395 (head 868e40d2ba, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-29T20:45Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T12:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief merge",
+      "remaining_action": "Await J7361 billing correction, then review updated PR 2395",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@868e40d2ba",
@@ -305425,6 +305430,11 @@
           "Push + open PR"
         ],
         "note": "PR #2395 opened"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling FIX on PR 2395 head 868e40d2ba: delayed settlement never reconciles provisional spend. J7361 must complete reconciliation and tests, then Chief reviews updated head before merge.",
+        "check_at": "2026-12-30T12:00:00Z"
       }
     },
     {
