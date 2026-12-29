@@ -151,6 +151,6 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [What Is a Leyden Jar?](https://youtu.be/WRbU25M0joY) | 13 d | 76 | 50.0% | too few to judge | 62.4% | too few to judge |
+| [What Is a Leyden Jar?](https://youtu.be/WRbU25M0joY) | 13 d | 77 | 50.7% | too few to judge | 67.0% | too few to judge |
 
 Stayed to watch: 0 of 0 judged Shorts at 60%+. Average viewed: 0 of 0 at 70%+.
