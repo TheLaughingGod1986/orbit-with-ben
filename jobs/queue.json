@@ -1,5 +1,5 @@
 {
-  "next_id": 7365,
+  "next_id": 7366,
   "jobs": [
     {
       "id": "J0886",
@@ -305818,6 +305818,35 @@
         "note": "FIX published in review-only PR 2397; J7361 reopened; implementation PR 2395 unmerged."
       },
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2397"
+    },
+    {
+      "id": "J7365",
+      "title": "Independent review of J7364 voice billing repairs in PR 2395",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Independently review PR #2395 at exact head ffe66bcfd895e313fd94020121d61de9a832d16c after J7361 (claudecode worker) repaired the three J7364 FIX findings (PR 2397). claudecode produced this repair, so it must not do this review; use a non-producer reviewer (Gemini via agy) on the full diff before the elected Chief rules.\n\nCheck: accounting-only --recover-billing (no token, balance, retake or TAKE) and recovery on the output-guard refusal and before the balance gate; generation output guards unchanged; atomic TAKE; reconciliation without TAKE via --billing-event; saved settlement validated (exactly one, correctly typed, request set equals original); all chapter identities validated before writes; malformed amounts and empty unsettled allocation rejected; estimator robust to malformed unrelated rows. Unchanged reserve/no-overage, GET-only reconciliation, append-only ledgers, no double counting.\n\nRun 57 offline voice tests and 74 spend tests (also 8 email-ratchet, 5 private-network). Evidence: jobs/reviews/J7361/IMPLEMENTATION.md (\"J7364 FIX repairs\"). The J7364 reproduce_output_guard.py now fails its \"recovery not called\" assertion by design. No generation, provider reads, paid calls, login or live video changes.\n\nWrite KEEP or a bounded FIX list. KEEP permits the elected Chief to merge after exact-head green checks and privacy review, then close J7361 and re-evaluate J7359 against its full brief. FIX reopens J7361. J7359 stays held; usage-meter login is separate.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-29T21:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T21:31Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Independent review of J7364 voice billing repairs in PR 2395",
+      "for": "codex",
+      "kind": "chief"
     }
   ],
   "focus": [
