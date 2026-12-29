@@ -61004,13 +61004,13 @@
       "stage": "edit",
       "after": "J4643",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-29T15:06Z",
-      "eta": "2026-12-29T17:06Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "",
+      "result": "parked for Chief: v05 (HOS PR #1379 @ 8757f25b, HANDOFF_v04.md, v05_checks/) fixes rows 48/59/77/87, adds card grain and lists the nine J7334 reviewed_ok rows; 109 BPM was a counting error, so the score stays. Candidate cb0543d998bd on studio-live master_v05, checksum verified. sfx_level 0, music_gate 0, check_all 0. picture_qa and polish_gate fail only on the four repaired rows, on detector kinds the review called false positives elsewhere (48/59 credit-band gutter or seam; 77/87 house-card low detail/near-black). Needs reviewed_ok rulings for those four, plus confirmation that 52/81/89 still stand after the grain-only change; then rerun the two gates with no rerender and close. J7334 listen follows. Desk 8190173095.",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -61591,6 +61591,11 @@
           "at": "2026-12-29T15:17Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: v05 built, NAS copy verified (cb0543d9); sfx/music/check_all pass; picture_qa+polish fail only rows 48/59/77/87 (credit-band gutter, house-card low detail)"
+        },
+        {
+          "at": "2026-12-29T15:17Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: v05 (HOS PR #1379 @ 8757f25b, HANDOFF_v04.md, v05_checks/) fixes rows 48/59/77/87, adds card grain and lists the nine J7334 reviewed_ok rows; 109 BPM was a counting error, so the score stays. Candidate cb0543d998bd on studio-live master_v05, checksum verified. sfx_level 0, music_gate 0, check_all 0. picture_qa and polish_gate fail only on the four repaired rows, on detector kinds the review called false positives elsewhere (48/59 credit-band gutter or seam; 77/87 house-card low detail/near-black). Needs reviewed_ok rulings for those four, plus confirmation that 52/81/89 still stand after the grain-only change; then rerun the two gates with no rerender and close. J7334 listen follows. Desk 8190173095."
         }
       ],
       "remaining_action": "Chief ruling on four repaired-row gate flags",
