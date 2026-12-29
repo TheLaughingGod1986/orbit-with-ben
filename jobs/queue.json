@@ -305470,19 +305470,27 @@
           "at": "2026-12-29T20:46Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T20:47Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Fix delayed voice billing reconciliation in PR 2395",
+      "remaining_action": "Fix delayed voice billing reconciliation",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Correcting estimated voice spend once the final billed counter arrives",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-29T20:46Z",
+        "at": "2026-12-29T20:47Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect billing and receipts",
+          "Add reconciliation and tests",
+          "Verify and return for review"
+        ]
       }
     }
   ],
