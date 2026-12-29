@@ -61626,9 +61626,14 @@
           "at": "2026-12-29T15:32Z",
           "by": "relay",
           "what": "condition verification queued: J7347"
+        },
+        {
+          "at": "2026-12-29T15:37Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-29T16:35:00Z"
         }
       ],
-      "remaining_action": "Publish completed gate records via Claude Code; independent review follows",
+      "remaining_action": "Elected Chief to release J4644 hold / close J4644 (PR #1379 at 21cd475ed4, v05 gates PASS), so J7334 independent review starts on master_v05",
       "due": "2027-01-15T18:00:00Z",
       "kind": "assembly",
       "plain": "Build and check the finished anesthesia film for Ben",
@@ -61651,9 +61656,11 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J4644-codex-wt codex/J4644-final-assembly",
-        "check_at": "2026-12-29T16:32:32+00:00",
-        "recheck_task": "J7347"
+        "condition": "Verified MET by J7347 (worker gemini): J7348 pushed 21cd475ed4 to origin/codex/J4644-final-assembly (HOS PR #1379) after clean privacy review; awaiting elected Chief hold release",
+        "check_at": "2026-12-29T16:35:00Z",
+        "last_recheck": "J7347",
+        "checked_at": "2026-12-29T15:37:23+00:00",
+        "checked_by": "gemini"
       }
     },
     {
