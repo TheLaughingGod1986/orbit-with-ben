@@ -21,14 +21,14 @@ It always:
 - runs Scribe and diffs the transcript against the script words.
 - writes one `<stem>_TAKE.json` (take, loudness, Scribe diff, vo_check verdict and credits) next to the audio, plus
   `stt/<stem>/`. Audio stays out of git.
-- appends one line to `04_Audio/elevenlabs_ledger.jsonl` with the characters this take spent, so the account
+- appends one line to `04_Audio/elevenlabs_ledger.jsonl` with submitted characters and verified billed credits (or a provisional character budget), so the account
   counter's lag never hides spend.
 
 Run it under the pool lock on the Mini: `desk-lock elevenlabs -- python3 04_Audio/tools/vo_take.py …`.
 """
 from __future__ import annotations
 
-import argparse, hashlib, json, re, subprocess, sys, time, unicodedata
+import argparse, hashlib, json, math, re, statistics, subprocess, sys, time, unicodedata
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -204,6 +204,57 @@ def spend_check(remaining: int | None, chars: int, floor: int) -> str | None:
     if remaining - chars < floor:
         return f"STOP: {remaining} left, this take needs {chars}, floor is {floor}"
     return None
+
+
+def billed_calls(calls: list[dict], expected_calls: int) -> int | None:
+    """Only a complete set of request-specific history counters proves TTS billing.
+
+    The subscription counter can lag, reset, or include Scribe/other requests.
+    A response header alone is not a settled history receipt.
+    """
+    if len(calls) != expected_calls:
+        return None
+    if not expected_calls:
+        return 0
+    ids = [c.get("history_item_id") for c in calls]
+    if not all(ids) or len(set(ids)) != len(ids):
+        return None
+    values = [c.get("history_char_delta") for c in calls]
+    if any(type(v) is not int or v < 0 for v in values):
+        return None
+    if any(c.get("history_model_id") != MODEL_ID for c in calls):
+        return None
+    return sum(values)
+
+
+def estimate_credits(chars: int, ledger: Path | None = None) -> dict:
+    """Median credit/character ratio of the latest ten verified takes, +10%."""
+    ledger = ledger or LEDGER
+    samples = []
+    try:
+        lines = ledger.read_text().splitlines()
+    except FileNotFoundError:
+        lines = []
+    for line in lines:
+        try:
+            row = json.loads(line)
+            n = row.get("chars")
+            if type(n) is not int or n <= 0:
+                continue
+            calls = row.get("api_calls") or []
+            # Old rows have request history counters but no aggregate billing field.
+            delta = billed_calls(calls, row.get("chapter_count", len(calls))) if calls else None
+            if delta is not None and delta > 0:
+                samples.append((row.get("at", ""), delta / n))
+        except (ValueError, TypeError, AttributeError):
+            continue
+    ratios = [ratio for _, ratio in sorted(samples, key=lambda v: v[0])[-10:]]
+    ratio = statistics.median(ratios) if ratios else None
+    return {"expected_billed_credits": math.ceil(chars * ratio * 1.10) if ratios else chars,
+            "samples": len(ratios), "median_credits_per_char": ratio, "margin_pct": 10,
+            "basis": "request_history_counter" if ratios else "conservative_characters",
+            # Keep the existing no-overage hard stop, including caller's reserve.
+            "hard_stop_credits": max(chars, math.ceil(chars * ratio * 1.10)) if ratios else chars}
 
 
 # ---------- audio and API ----------
@@ -410,6 +461,10 @@ def main(argv=None) -> int:
     if (mp3.exists() or wav.exists()) and not a.retake:
         print(f"vo_take: {a.stem} already exists; one take only (pass --retake <Claude id> if cleared)", file=sys.stderr)
         return 2
+    estimate = estimate_credits(chars)
+    print(f"Expected billed credits: {estimate['expected_billed_credits']} "
+          f"({estimate['samples']} settled takes, 10% margin; {estimate['basis']}); "
+          f"hard-stop budget: {estimate['hard_stop_credits']}, reserve: {a.floor}")
     if a.dry_run:
         print("dry run: nothing spent")
         return 0
@@ -417,7 +472,7 @@ def main(argv=None) -> int:
     from el_auth import load_token
     token, mode = load_token(prefer_api_key=True)
     before = credits(token, mode)
-    stop = spend_check(before["remaining"], chars, a.floor)
+    stop = spend_check(before["remaining"], estimate["hard_stop_credits"], a.floor)
     if stop:
         print(f"vo_take: {stop}", file=sys.stderr)
         return 3
@@ -428,6 +483,9 @@ def main(argv=None) -> int:
     ff("-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", str(a.gap), "-c:a", "pcm_s16le", str(gap))
     pieces, meta = [], []
     api_calls = []
+    new_calls = []
+    submitted_chars = 0
+    new_call_count = 0
     for i, c in enumerate(chapters):
         cm, cw = parts / f"ch{i:02d}.mp3", parts / f"ch{i:02d}.wav"
         receipt = parts / f"ch{i:02d}_CALL.json"
@@ -441,6 +499,9 @@ def main(argv=None) -> int:
                 raise SystemExit("Cached chapter has no settings receipt; use legacy or a new stem")
         else:
             call_meta = speak(token, mode, c["text"], cm, voice_settings=active_settings)
+            new_calls.append(call_meta)
+            submitted_chars += len(c["text"])
+            new_call_count += 1
             call_meta["text_sha256"] = text_sha
             receipt.write_text(json.dumps(call_meta, indent=2) + "\n")
         if call_meta:
@@ -470,6 +531,18 @@ def main(argv=None) -> int:
     loud = loudness(wav)
     time.sleep(4)
     after = credits(token, mode)
+    # Retry only missing request receipts, read-only; never regenerate audio.
+    for call in new_calls:
+        if call.get("history_char_delta") is None and call.get("history_item_id"):
+            history = fetch_applied_settings(token, mode, call["history_item_id"])
+            call["history_record"] = history
+            call["history_char_delta"] = history.get("character_count_change")
+            call["history_model_id"] = history.get("model_id")
+    billed = billed_calls(new_calls, new_call_count)
+    spend_amount = billed if billed is not None else submitted_chars
+    billing = {"billed_credits": billed, "spend_credits": spend_amount,
+               "settled": billed is not None, "submitted_chars": submitted_chars,
+               "basis": "request_history_counter" if billed is not None else "provisional_characters"}
     applied_list = [c["applied_settings"] for c in api_calls if c.get("applied_settings") is not None]
     applied_summary = applied_list[0] if len(applied_list) == 1 else (applied_list or None)
     take = {
@@ -478,6 +551,7 @@ def main(argv=None) -> int:
         "settings_applied": applied_summary, "v3_accepted_stability_values": list(V3_STABILITY_VALUES),
         "api_calls": api_calls,
         "orders": a.order, "retake_of": a.retake, "chapters": meta, "gap_s": a.gap,
+        "credit_estimate": estimate, "billing": billing,
         "spoken_chars": chars, "words": len(expected_for_scribe.split()), "duration_s": round(duration(wav), 3),
         "loudness": loud, "sha256_mp3": hashlib.sha256(mp3.read_bytes()).hexdigest(),
         "scribe": {"transcript": heard, "audio_tags_stripped": tagged, **diff},
@@ -492,6 +566,7 @@ def main(argv=None) -> int:
     if voice_test:
         consume_voice_test()
     ledger_row = {"at": take["made_at"], "stem": a.stem, "chars": chars, "orders": a.order,
+                  "billing": billing, "chapter_count": len(chapters), "credit_estimate": estimate,
                   "remaining_before": before["remaining"], "voice_preset": preset_name, "channel": channel,
                   "settings_sent": active_settings, "settings_applied": applied_summary, "api_calls": api_calls, "voice_test": voice_test}
     if a.sample:
@@ -502,10 +577,10 @@ def main(argv=None) -> int:
     film = re.search(r"02_Video-Projects/(\d{3})_", str(a.out.resolve()))
     what = f"VO sample ({a.sample}) {a.stem}" if a.sample else f"VO take {a.stem}"
     subprocess.run([sys.executable, str(TOOLS.parents[1] / "scripts" / "ai_spend.py"), "spend", "--pool", "elevenlabs",
-                    "--amount", str(chars), "--film", f"{channel.upper()}:{film.group(1)}" if film else "",
-                    "--what", what, "--by", "vo_take"])
+                    "--amount", str(spend_amount), "--film", f"{channel.upper()}:{film.group(1)}" if film else "",
+                    "--what", what + (" (settled TTS billing)" if billed is not None else " (provisional character budget; counter pending)"), "--by", "vo_take"])
     print(f"{take['vo_check']}: {a.stem} {take['duration_s']} s, LUFS {loud['lufs_integrated']}, "
-          f"Scribe {diff['match_rate_pct']}% ({len(diff['mismatches'])} mismatch runs), {chars} chars spent")
+          f"Scribe {diff['match_rate_pct']}% ({len(diff['mismatches'])} mismatch runs), {spend_amount} credits ({billing['basis']}), {chars} submitted chars")
     return 0 if take["vo_check"] == "PASS" else 1
 
 

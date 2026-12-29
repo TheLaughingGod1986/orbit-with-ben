@@ -601,8 +601,6 @@ class CodexReadsEveryRunInTheWindow(unittest.TestCase):
         self.assertIn("lines with rate_limits: 1; none holds a limit window", str(cm.exception))
 
 
-if __name__ == "__main__":
-    unittest.main()
 
 
 class CursorSignInRegression(unittest.TestCase):
@@ -610,3 +608,7 @@ class CursorSignInRegression(unittest.TestCase):
         with mock.patch.object(ai_spend_daily, "_page_text", return_value="Log into your account"), mock.patch.dict(ai_spend_daily.SEEN, {"url": "https://accounts.x.ai/sign-in"}):
             with self.assertRaisesRegex(RuntimeError, "signed out"):
                 ai_spend_daily.read_cursor()
+
+
+if __name__ == "__main__":
+    unittest.main()
