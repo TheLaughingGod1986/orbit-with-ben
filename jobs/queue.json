@@ -304575,9 +304575,14 @@
           "at": "2026-12-29T18:13Z",
           "by": "gemini",
           "what": "step 0 of 5 done: RSI inspected: 10 showings, 0.0% CTR, 1 view, 0.9% avg viewed, curve suppressed; Step 1 Showings primary bottleneck"
+        },
+        {
+          "at": "2026-12-29T18:15Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified master v07b SHA a30e773f (590.75s = live PT9M51S) and cut 3x40s source-timeline proxy clips; live Data API + YTA verified (1 view, 0 YTA rows, 0 curve points)"
         }
       ],
-      "remaining_action": "Locating master MP4 and cutting 3 watch clips",
+      "remaining_action": "Watching 3 source-proxy clips with moving video and audio",
       "due": "2026-12-30T06:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -304588,9 +304593,9 @@
       "autopsy": "6mxqkWoUiPk@48h",
       "plain": "Analyse why viewers stayed or left on \"Uranus Facts: What Knocked This Planet Onto Its Side?\" (48h) and write up to 3 fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-29T18:13Z",
+        "at": "2026-12-29T18:15Z",
         "by": "gemini",
         "plan": [
           "Inspect RSI & funnel",
@@ -304599,7 +304604,7 @@
           "Write 48h autopsy & learnings",
           "Commit & verify"
         ],
-        "note": "RSI inspected: 10 showings, 0.0% CTR, 1 view, 0.9% avg viewed, curve suppressed; Step 1 Showings primary bottleneck"
+        "note": "Verified master v07b SHA a30e773f (590.75s = live PT9M51S) and cut 3x40s source-timeline proxy clips; live Data API + YT"
       },
       "taskKeys": [
         "OWB:033"
