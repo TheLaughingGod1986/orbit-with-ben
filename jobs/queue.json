@@ -60651,13 +60651,13 @@
       "stage": "picture",
       "after": "J5669",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-29T01:14Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-29T01:24Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "parked for Chief: close J4643 as done and release J4644. J4643's review is finished: Codex's FIX audit J4643_review_v01 (HOS PR1032 08161e50) led to repairs J5661-J5663/J7286/J7319, and Codex's independent J5669 v01-v04 review accepted the full corrected set (HOS PR1376 6046c58f, ratified in J7323). claudecode produced the J4642 plates and the J5678 set, so it cannot add a verdict of its own, and nothing else is left to do. J5669's brief leaves closing J4643 to the elected Chief. Suggested result: full corrected picture set accepted per J5669 v04 (PR1376 6046c58f); J4644 must use draw_label_at from J7286_label_placement_v01/render_label_placements_v01.py with OVERLAY_PLACEMENTS_v01_j7286.json, and must check the title over the new opening crop and all final combined cues. No picture PASS, UAT, upload or scheduling. Ben keeps the motion/sound watch. 0 credits, GBP 0, no files changed.",
+      "result": "Chief codex: accepted corrected input set per independent J5669 v01-v04, HOS PR1376 merge 6046c58f (verified on main), ratified J7323. Close J4643; J4644 may assemble. No final-film picture PASS, UAT, upload or scheduling. Ben retains motion/sound watch. Follow-up: Chief codex, 29 Dec 2026, J4643 closure: this supersedes the obsolete 93-row/532.720s/535.30s assembly instruction above. Use the accepted corrected set documented in J5669 v02 RESOLVED_REVIEW_PLAN.json plus subsequent accepted bindings and J7319 two-shot opening (hash afd8cdabfd23f794bc5e8628a37e354582280f5d86c0ca6aef1d2500061b67e6), per J5669 v03/v04. Preserve the approved 89-row mapping and frame quantization, accepted derivative narration 518.80s (abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad), film end 521.38s; retain original locked WAV unchanged. Use draw_label_at from J7286_label_placement_v01/render_label_placements_v01.py with OVERLAY_PLACEMENTS_v01_j7286.json. Check title over replacement opening crop, all final combined cues and rights credits. All existing final-film gates, independent review, scores and Ben motion/sound watch remain. No new generation, upload or scheduling. Historical December deadlines are superseded by current queue/film dates; no date changes authorized here.",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -60948,9 +60948,24 @@
           "at": "2026-12-29T01:15Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: close J4643 as done and release J4644. J4643's review is finished: Codex's FIX audit J4643_review_v01 (HOS PR1032 08161e50) led to repairs J5661-J5663/J7286/J7319, and Codex's independent J5669 v01-v04 review accepted the full corrected set (HOS PR1376 6046c58f, ratified in J7323). claudecode produced the J4642 plates and the J5678 set, so it cannot add a verdict of its own, and nothing else is left to do. J5669's brief leaves closing J4643 to the elected Chief. Suggested result: full corrected picture set accepted per J5669 v04 (PR1376 6046c58f); J4644 must use draw_label_at from J7286_label_placement_v01/render_label_placements_v01.py with OVERLAY_PLACEMENTS_v01_j7286.json, and must check the title over the new opening crop and all final combined cues. No picture PASS, UAT, upload or scheduling. Ben keeps the motion/sound watch. 0 credits, GBP 0, no files changed."
+        },
+        {
+          "at": "2026-12-29T01:24Z",
+          "by": "codex",
+          "what": "reopened: Chief codex: accepted corrected input set per independent J5669 v01-v04, HOS PR1376 merge 6046c58f (verified on main), ratified J7323. Close J4643; J4644 may assemble. No final-film picture PASS, UAT, upload or scheduling. Ben retains motion/sound watch."
+        },
+        {
+          "at": "2026-12-29T01:24Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T01:24Z",
+          "by": "codex",
+          "what": "done: Chief codex: accepted corrected input set per independent J5669 v01-v04, HOS PR1376 merge 6046c58f (verified on main), ratified J7323. Close J4643; J4644 may assemble. No final-film picture PASS, UAT, upload or scheduling. Ben retains motion/sound watch. Follow-up: Chief codex, 29 Dec 2026, J4643 closure: this supersedes the obsolete 93-row/532.720s/535.30s assembly instruction above. Use the accepted corrected set documented in J5669 v02 RESOLVED_REVIEW_PLAN.json plus subsequent accepted bindings and J7319 two-shot opening (hash afd8cdabfd23f794bc5e8628a37e354582280f5d86c0ca6aef1d2500061b67e6), per J5669 v03/v04. Preserve the approved 89-row mapping and frame quantization, accepted derivative narration 518.80s (abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad), film end 521.38s; retain original locked WAV unchanged. Use draw_label_at from J7286_label_placement_v01/render_label_placements_v01.py with OVERLAY_PLACEMENTS_v01_j7286.json. Check title over replacement opening crop, all final combined cues and rights credits. All existing final-film gates, independent review, scores and Ben motion/sound watch remain. No new generation, upload or scheduling. Historical December deadlines are superseded by current queue/film dates; no date changes authorized here."
         }
       ],
-      "remaining_action": "Hand the close of J4643 to the Chief",
+      "remaining_action": "Review decision recorded; corrected inputs released to J4644 assembly",
       "due": "2027-01-20T12:00:00Z",
       "kind": "qa",
       "plain": "Review all anesthesia scenes before the final edit",
@@ -60975,14 +60990,15 @@
           "Hand the close to the Chief"
         ],
         "note": "J5669 v04 (Codex, independent) accepted the full corrected set; merged as HOS PR1376 6046c58f. No review work left for J"
-      }
+      },
+      "done_ref": "6046c58f"
     },
     {
       "id": "J4644",
       "title": "HOS 011 / J4636: Build and check the finished anesthesia film for Ben",
       "needs": "mini",
       "repo": "hos",
-      "body": "J4636 elected-Chief ruling: HOS 011, Thu 17 Dec planned air, Ben watch Mon 14 Dec 18:00 London. Read 07_Edit-Project/J4636_CHIEF_DECISION.md and J4636_PICTURE_SCOPE.json on HOS main first. No Create until those records are merged. Scope source HOS PR 788 commit 9f04a61a638ea4779b221908a26b715692e1bc8d; old Quality runner is NOT approved. Preserve J2659, locked VO and 26 completed free rows. No top-ups, money, upload or scheduling. \n\nAssemble accepted 93-row picture using J2659 timing/source overrides and locked 532.720s WAV, 535.30s timeline; no slates or unchanged old callback. Preserve previous versions, overlays from word timings, full-runtime own music and period SFX with stems. Run picture/polish/music/SFX/episode and HOS checks, record exact output. Checksum-copy master to studio-live same run. Queue independent final review and watch staging for Mon 14 Dec 18:00 London, including outstanding thumbnails/Shorts package dependencies; never silently mark them done. No upload/schedule. For long renders use detached tmux, log and done marker and release claim.\n\n\nChief (claude, 28 Dec 09:44Z): Six labels have their own positions: use draw_label_at and OVERLAY_PLACEMENTS_v01_j7286.json from 07_Edit-Project/J7286_label_placement_v01. The old draw_external_overlay ignores them.",
+      "body": "J4636 elected-Chief ruling: HOS 011, Thu 17 Dec planned air, Ben watch Mon 14 Dec 18:00 London. Read 07_Edit-Project/J4636_CHIEF_DECISION.md and J4636_PICTURE_SCOPE.json on HOS main first. No Create until those records are merged. Scope source HOS PR 788 commit 9f04a61a638ea4779b221908a26b715692e1bc8d; old Quality runner is NOT approved. Preserve J2659, locked VO and 26 completed free rows. No top-ups, money, upload or scheduling. \n\nAssemble accepted 93-row picture using J2659 timing/source overrides and locked 532.720s WAV, 535.30s timeline; no slates or unchanged old callback. Preserve previous versions, overlays from word timings, full-runtime own music and period SFX with stems. Run picture/polish/music/SFX/episode and HOS checks, record exact output. Checksum-copy master to studio-live same run. Queue independent final review and watch staging for Mon 14 Dec 18:00 London, including outstanding thumbnails/Shorts package dependencies; never silently mark them done. No upload/schedule. For long renders use detached tmux, log and done marker and release claim.\n\n\nChief (claude, 28 Dec 09:44Z): Six labels have their own positions: use draw_label_at and OVERLAY_PLACEMENTS_v01_j7286.json from 07_Edit-Project/J7286_label_placement_v01. The old draw_external_overlay ignores them.\n\nChief codex, 29 Dec 2026, J4643 closure: this supersedes the obsolete 93-row/532.720s/535.30s assembly instruction above. Use the accepted corrected set documented in J5669 v02 RESOLVED_REVIEW_PLAN.json plus subsequent accepted bindings and J7319 two-shot opening (hash afd8cdabfd23f794bc5e8628a37e354582280f5d86c0ca6aef1d2500061b67e6), per J5669 v03/v04. Preserve the approved 89-row mapping and frame quantization, accepted derivative narration 518.80s (abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad), film end 521.38s; retain original locked WAV unchanged. Use draw_label_at from J7286_label_placement_v01/render_label_placements_v01.py with OVERLAY_PLACEMENTS_v01_j7286.json. Check title over replacement opening crop, all final combined cues and rights credits. All existing final-film gates, independent review, scores and Ben motion/sound watch remain. No new generation, upload or scheduling. Historical December deadlines are superseded by current queue/film dates; no date changes authorized here.",
       "ref": "J4636",
       "film": "011",
       "stage": "edit",
@@ -61025,9 +61041,14 @@
           "at": "2026-12-22T19:46Z",
           "by": "claude",
           "what": "due moved to match the 11 February air date"
+        },
+        {
+          "at": "2026-12-29T01:24Z",
+          "by": "codex",
+          "what": "Chief codex, 29 Dec 2026, J4643 closure: this supersedes the obsolete 93-row/532.720s/535.30s assembly instruction above. Use the accepted corrected set documented in J5669 v02 RESOLVED_REVIEW_PLAN.json plus subsequent accepted bindings and J7319 two-shot opening (hash afd8cdabfd23f794bc5e8628a37e354582280f5d86c0ca6aef1d2500061b67e6), per J5669 v03/v04. Preserve the approved 89-row mapping and frame quantization, accepted derivative narration 518.80s (abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad), film end 521.38s; retain original locked WAV unchanged. Use draw_label_at from J7286_label_placement_v01/render_label_placements_v01.py with OVERLAY_PLACEMENTS_v01_j7286.json. Check title over replacement opening crop, all final combined cues and rights credits. All existing final-film gates, independent review, scores and Ben motion/sound watch remain. No new generation, upload or scheduling. Historical December deadlines are superseded by current queue/film dates; no date changes authorized here."
         }
       ],
-      "remaining_action": "Wait for J5661/J5662/J5663 corrections and independent picture acceptance; J4643 publication alone does not release assembly.",
+      "remaining_action": "Assemble accepted corrected anesthesia inputs; verify final title, labels, credits and all film gates",
       "due": "2027-01-24T12:00:00Z",
       "kind": "assembly",
       "plain": "Build and check the finished anesthesia film for Ben"
