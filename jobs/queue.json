@@ -303016,13 +303016,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-29T10:09Z",
-      "eta": "2026-12-29T12:09Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-29T10:08Z",
-      "result": "",
+      "result": "Waiting for: claudecode session has still-image input only (frames read via Read tool); no audio or moving-video perception. Stills part done: PR #2387 jobs/reviews/J7334/REVIEW.md (3 FIX for J4644: rows 48 P4:03a, 59 P4:08b, 77 P5:09b; minor 87 P5:16a; 9 false positives). Remaining: SFX/score listening (109 vs 58-76 BPM), combined cues, motion, both scores; reviewer must not be codex",
       "history": [
         {
           "at": "2026-12-29T10:08Z",
@@ -303048,6 +303048,16 @@
           "at": "2026-12-29T10:13Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: Stills part done (PR #2387); parking on capability hold"
+        },
+        {
+          "at": "2026-12-29T10:13Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: claudecode session has still-image input only (frames read via Read tool); no audio or moving-video perception. Stills part done: PR #2387 jobs/reviews/J7334/REVIEW.md (3 FIX for J4644: rows 48 P4:03a, 59 P4:08b, 77 P5:09b; minor 87 P5:16a; 9 false positives). Remaining: SFX/score listening (109 vs 58-76 BPM), combined cues, motion, both scores; reviewer must not be codex"
+        },
+        {
+          "at": "2026-12-29T10:13Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-29T16:15:00Z"
         }
       ],
       "remaining_action": "Listening/motion review and both scores by an audio+video-capable non-codex reviewer",
@@ -303069,6 +303079,19 @@
       },
       "taskKeys": [
         "HOS:011"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "claudecode session has still-image input only (frames read via Read tool); no audio or moving-video perception. Stills part done: PR #2387 jobs/reviews/J7334/REVIEW.md (3 FIX for J4644: rows 48 P4:03a, 59 P4:08b, 77 P5:09b; minor 87 P5:16a; 9 false positives). Remaining: SFX/score listening (109 vs 58-76 BPM), combined cues, motion, both scores; reviewer must not be codex",
+        "check_at": "2026-12-29T16:15:00Z",
+        "requires": [
+          "audio_input",
+          "moving_video_input"
+        ]
+      },
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
       ]
     }
   ],
