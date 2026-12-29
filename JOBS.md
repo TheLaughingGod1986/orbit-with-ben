@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7360 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7359 via Claude Code after privacy review (868e40d2ba) |  |
 | J7361 | mini | open | – | – | assembly · Fix delayed voice billing reconciliation in PR 2395 |  |
 | J7362 | any | blocked | codex | – | chief · Independent review of delayed voice billing fix in PR 2395 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2395 |
+| J7363 | mini | open | – | – | for claudecode · assembly · Publish J7362 via Claude Code after privacy review (7e4c94ab5b) |  |
 
 Recently finished:
 
