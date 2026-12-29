@@ -305632,16 +305632,21 @@
           "at": "2026-12-29T21:45Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Code fixes 1-4 applied in vo_take.py; existing 57 voice tests pass"
+        },
+        {
+          "at": "2026-12-29T21:47Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: PR 2395 head 584be659d0; 64 voice, 74 spend, 8 email-ratchet, 5 private-network tests pass"
         }
       ],
-      "remaining_action": "Add regressions, run suites, push PR 2395",
+      "remaining_action": "Parked for independent review J7367",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Correcting estimated voice spend once the final billed counter arrives",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-29T21:45Z",
+        "at": "2026-12-29T21:47Z",
         "by": "claudecode",
         "plan": [
           "Read J7365 FIX and code",
@@ -305649,7 +305654,7 @@
           "Fix saved-settlement validation order + empty alloc + redundant call",
           "Tests and publish"
         ],
-        "note": "Code fixes 1-4 applied in vo_take.py; existing 57 voice tests pass"
+        "note": "PR 2395 head 584be659d0; 64 voice, 74 spend, 8 email-ratchet, 5 private-network tests pass"
       }
     },
     {
