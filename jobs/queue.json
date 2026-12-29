@@ -305622,19 +305622,28 @@
           "at": "2026-12-29T21:44Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T21:44Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Await independent review J7365 and Chief ruling on PR 2395",
+      "remaining_action": "Repair the four J7365 findings in PR 2395",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Correcting estimated voice spend once the final billed counter arrives",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-29T21:44Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J7365 FIX and code",
+          "Fix no-TAKE receipt paths + film key",
+          "Fix saved-settlement validation order + empty alloc + redundant call",
+          "Tests and publish"
+        ]
       }
     },
     {
