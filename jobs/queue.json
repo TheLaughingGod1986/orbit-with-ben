@@ -302365,20 +302365,34 @@
           "at": "2026-12-29T06:41Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T06:43Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7328 for WW2:012 (K3N5lNolnPs); confirmed detail.json 48h window 2026-12-26..2026-12-27 is populated"
         }
       ],
-      "remaining_action": "Read how Liberty Ships: How America Built One in 4 Days performed in its first two days",
+      "remaining_action": "Inspecting prior FOH 48h Studio import format and verifying FOH Studio CDP browser",
       "due": "2026-12-28T17:00:01Z",
       "kind": "studio",
       "plain": "Read how Liberty Ships: How America Built One in 4 Days performed in its first two days",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-29T06:41Z",
+        "of": 5,
+        "at": "2026-12-29T06:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify FOH Studio CDP and channel",
+          "Read 26-27 Dec PT metrics and T068",
+          "Import dated read and rebuild reports",
+          "Commit in clean worktree and open PR",
+          "Post evidence report and finish job"
+        ],
+        "note": "Claimed J7328 for WW2:012 (K3N5lNolnPs); confirmed detail.json 48h window 2026-12-26..2026-12-27 is populated"
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J7329",
