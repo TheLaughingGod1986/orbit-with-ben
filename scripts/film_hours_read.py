@@ -41,6 +41,25 @@ def totals(payload, video_id=None):
 
     Never sum chart rows or accept a rounded, formatted display string.
     """
+    if video_id is not None:
+        selected = []
+        def select(v):
+            if isinstance(v, dict):
+                if v.get('key') in ('0__SINCE_PUBLISH_HOURLY_TOTALS_QUERY', '0__SINCE_PUBLISH_DAILY_TOTALS_QUERY'):
+                    table = v.get('value', {}).get('resultTable', {})
+                    dims = table.get('dimensionColumns', [])
+                    if (len(dims) == 1 and dims[0].get('dimension', {}).get('type') == 'VIDEO'
+                            and dims[0].get('strings', {}).get('values') == [video_id]):
+                        selected.append({'key': '0__TOTALS_SUMS_QUERY_KEY',
+                                         'value': {'metricColumns': table.get('metricColumns', [])}})
+                    return
+                for child in v.values():
+                    select(child)
+            elif isinstance(v, list):
+                for child in v:
+                    select(child)
+        select(payload)
+        return totals(selected)
     found = {}
     def walk(v, sums=False):
         if isinstance(v, list):
@@ -52,14 +71,6 @@ def totals(payload, video_id=None):
                 n = number(primary.get('total'))
                 if n is not None:
                     found[primary['metric']] = n
-            if v.get('key') in ('0__SINCE_PUBLISH_HOURLY_TOTALS_QUERY', '0__SINCE_PUBLISH_DAILY_TOTALS_QUERY'):
-                table = v.get('value', {}).get('resultTable', {})
-                dims = table.get('dimensionColumns', [])
-                if (len(dims) == 1 and dims[0].get('dimension', {}).get('type') == 'VIDEO'
-                        and dims[0].get('strings', {}).get('values') == [video_id]):
-                    # This totals row is video-dimensional, unlike a chart's time rows.
-                    walk({'key': '0__TOTALS_SUMS_QUERY_KEY', 'value': {'metricColumns': table.get('metricColumns', [])}})
-                return
             sums = sums or v.get('key') == '0__TOTALS_SUMS_QUERY_KEY'
             if sums and not v.get('dimensionColumns'):
                 for col in v.get('metricColumns', []):
