@@ -61426,6 +61426,11 @@
           "at": "2026-12-29T02:59Z",
           "by": "relay",
           "what": "condition verification queued: J7326"
+        },
+        {
+          "at": "2026-12-29T03:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-29T09:05:00Z"
         }
       ],
       "remaining_action": "Check the accepted picture, narration and score inputs",
@@ -61446,10 +61451,12 @@
         ]
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Required score bed absent: retime manifest states no bed generated; repo and studio-live 05_Music absent. Latest J4643 instruction prohibits new generation. Resolve music-generation scope or supply approved bed before final assembly.",
-        "check_at": "2026-12-29T03:59:19+00:00",
-        "recheck_task": "J7326"
+        "type": "input",
+        "condition": "Required score bed still absent (rechecked 29 Dec 03:05Z by J7326): no 05_Music in HOS repo or studio-live 02_Video-Projects/011_Surgery-Before-Anaesthesia; no HOS commit since 02:00Z; no Chief ruling scoping music generation. J4643 closure bars new generation. Chief to scope music generation (AGENTS.md sourcing rule 5) or name an approved existing bed.",
+        "check_at": "2026-12-29T09:05:00Z",
+        "last_recheck": "J7326",
+        "checked_at": "2026-12-29T03:03:32+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
