@@ -1,5 +1,5 @@
 {
-  "next_id": 7359,
+  "next_id": 7360,
   "jobs": [
     {
       "id": "J0886",
@@ -18801,7 +18801,7 @@
       "title": "AI spend: Google AI Ultra 20x vs Ultra 5x re-review before 12 Jan 2027 renewal, for Ben",
       "needs": "any",
       "repo": "owb",
-      "body": "**Why (Chief follow-up from J3489, 25 Nov 2026):** In `05_Analytics/ai_spend/GOOGLE_PLAN_REVIEW_2026-12.md` (PR #1305), the studio recommended keeping **Google AI Ultra 20x (£189.99/mo)** through December 2026 and re-reviewing on **Mon 4 Jan 2027** (ahead of the 12 Jan 2027 renewal) once we have clean post-Neon Gemini quota weeks and post-5 Dec Flow credit burn.\n\n**Do, on/after Mon 4 Jan 2027 (due Fri 8 Jan 18:00 London):**\n1. Analyse December actuals from `05_Analytics/ai_spend/ledger.jsonl` and `~/_desk/state/chief/runs.jsonl`:\n   - Post-5 Dec Flow credit spend by channel under Veo 3.1 Lite / Omni Flash 1.2 (against Ultra 5x's 10,000 cr/mo cap).\n   - Four clean 7-day post-Neon Gemini weekly quota weeks on Ultra 20x (without launch resets) and the actual overflow vs unique-lane share.\n   - Cloud/Vertex credit usage and remaining balance.\n2. Re-check current UK Google AI plan pricing and limits on `one.google.com` and `antigravity.google` (Ultra 5x £79.99/mo vs Ultra 20x £189.99/mo).\n3. Recommend plainly whether Ben should stay on Ultra 20x or step down to Ultra 5x (saving £110/mo, with or without Gemini overflow throttling) before 12 Jan 2027, factoring in the first monthly channel scorecard.\n4. Save to `05_Analytics/ai_spend/GOOGLE_PLAN_REVIEW_2027-01.md` (via PR) and post on the studio thread for Ben. **Ben makes any subscription change himself; agents never change a subscription.**\n\n**Guards:** Read-only. £0.\n\n\nChief (claude, 29 Dec, plan size): CHECK THIS FIRST. The 12 December renewal looks smaller than the plan on record. Flow read 10,050 on 13 December (a full month was 25,050 in October and November), and the monthly Cloud credit that arrived on 13 November has not arrived for December. That matches the 10,000-credit plan, but Studio pages still say only \"Ultra\". Read the plan name and price on the account page, read only, and correct plans.json. If the price is still the higher one, tell the Chief the same day. Ben has been asked in chat on 29 December.",
+      "body": "**Why (Chief follow-up from J3489, 25 Nov 2026):** In `05_Analytics/ai_spend/GOOGLE_PLAN_REVIEW_2026-12.md` (PR #1305), the studio recommended keeping **Google AI Ultra 20x (£189.99/mo)** through December 2026 and re-reviewing on **Mon 4 Jan 2027** (ahead of the 12 Jan 2027 renewal) once we have clean post-Neon Gemini quota weeks and post-5 Dec Flow credit burn.\n\n**Do, on/after Mon 4 Jan 2027 (due Fri 8 Jan 18:00 London):**\n1. Analyse December actuals from `05_Analytics/ai_spend/ledger.jsonl` and `~/_desk/state/chief/runs.jsonl`:\n   - Post-5 Dec Flow credit spend by channel under Veo 3.1 Lite / Omni Flash 1.2 (against Ultra 5x's 10,000 cr/mo cap).\n   - Four clean 7-day post-Neon Gemini weekly quota weeks on Ultra 20x (without launch resets) and the actual overflow vs unique-lane share.\n   - Cloud/Vertex credit usage and remaining balance.\n2. Re-check current UK Google AI plan pricing and limits on `one.google.com` and `antigravity.google` (Ultra 5x £79.99/mo vs Ultra 20x £189.99/mo).\n3. Recommend plainly whether Ben should stay on Ultra 20x or step down to Ultra 5x (saving £110/mo, with or without Gemini overflow throttling) before 12 Jan 2027, factoring in the first monthly channel scorecard.\n4. Save to `05_Analytics/ai_spend/GOOGLE_PLAN_REVIEW_2027-01.md` (via PR) and post on the studio thread for Ben. **Ben makes any subscription change himself; agents never change a subscription.**\n\n**Guards:** Read-only. £0.\n\n\nChief (claude, 29 Dec, plan size): CHECK THIS FIRST. The 12 December renewal looks smaller than the plan on record. Flow read 10,050 on 13 December (a full month was 25,050 in October and November), and the monthly Cloud credit that arrived on 13 November has not arrived for December. That matches the 10,000-credit plan, but Studio pages still say only \"Ultra\". Read the plan name and price on the account page, read only, and correct plans.json. If the price is still the higher one, tell the Chief the same day. Ben has been asked in chat on 29 December.\n\nChief (claude, 29 Dec, all plans): Ben asked for every plan to be reviewed on 29 December. Use this as the starting point, and widen this job from Google to all plans.\n- Google: the meter agrees with the smaller plan. 6-12 Dec, 208 finished Gemini jobs used about 26% of the week. 13-19 Dec, 178 jobs used 100%. 20-24 Dec, 143 jobs used 87% by the 24th, then it ran out. That is about a quarter of the old allowance. Advice given to Ben: stay on GBP 79.99, do not go back to GBP 189.99.\n- Cursor/Grok GBP 20: no job finished by Cursor in December and 12 by Grok Bot (24-25 Dec), of about 2,700. Advice: drop it unless Ben uses it elsewhere.\n- ChatGPT GBP 90: at its weekly limit in most weeks since 20 Nov. Keep; raise only if a film date slips because Codex is out. OpenAI publishes no multiple between Pro 100 and Pro 200.\n- Claude GBP 180: keep. Needs a fresh meter reading (none since 24 Nov).\n- ElevenLabs Creator: keep. December used 111,474 of 128,179, and billed credits run at about 0.45 per submitted character.\n- vidIQ Boost: keep.\nNothing changes without Ben: he makes every plan change himself.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -305114,6 +305114,36 @@
         "moving_video_input"
       ],
       "plain": "Check the smoother labels and pointers in the P-39 animation"
+    },
+    {
+      "id": "J7359",
+      "title": "Usage meters: Claude and Cursor readings stopped on 24 November; voice credits are over-estimated",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "1. `05_Analytics/ai_spend/ledger.jsonl` has no `claude` or `cursor` reading after 24 Nov 2026 08:31Z, while codex, gemini, vertex and elevenlabs are read daily. Find out why `scripts/ai_spend_daily.py` stopped recording them (signed out, page changed, or switched off) and fix it. Read only: no plan change, no purchase, no sign-in. If only Ben can sign in, finish the rest and say so in one line for the Chief.\n2. `04_Audio/tools/vo_take.py` and the job briefs treat one submitted character as one credit. The account's own counter shows about 0.45: P-38 18,359 characters billed 8,476; Liberty 14,194 billed 6,246; Yamato 7,889 billed 3,471. Show the expected billed credits in the dry run (median of the last ten takes with a counter delta, plus 10%), log the billed figure as the spend when the counter has settled, and keep the no-overage stop and the 10,000 reserve as they are. The hard stop must still use the safe, higher figure when there is no settled history.\n3. Tests for both, then a PR parked for the Chief. No voice is generated and nothing is spent.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-29T19:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T19:59Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Restart the daily Claude and Cursor readings and make the voice estimate match what is billed.",
+      "due": "2027-01-02T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixing the usage meters, so we can see how much of the Claude and Cursor plans we really use"
     }
   ],
   "focus": [
