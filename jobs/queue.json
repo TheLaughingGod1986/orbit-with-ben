@@ -303033,20 +303033,33 @@
           "at": "2026-12-29T10:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T10:12Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: 13 flags read from candidate sha 12c2494d (verified on NAS): 2 real picture failures (P5:09b 4.1 s blank of 7.3 s; P4:03a mismatched double-exposure dissolve), 1 crop fix (P4:08b), rest detector false positives on house layout"
         }
       ],
-      "remaining_action": "Inspect the finished candidate, adjudicate visual flags and score film and packaging",
+      "remaining_action": "Write the review note with frame evidence and the fixes for J4644",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Check the finished anesthesia film and identify any fixes before Ben watches",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-29T10:09Z",
+        "step": 2,
+        "of": 4,
+        "at": "2026-12-29T10:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read handoff and gate outputs",
+          "Adjudicate 13 flags + credits from candidate frames",
+          "Write review with fixes",
+          "Park listening/motion part on capability hold"
+        ],
+        "note": "13 flags read from candidate sha 12c2494d (verified on NAS): 2 real picture failures (P5:09b 4.1 s blank of 7.3 s; P4:03"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
