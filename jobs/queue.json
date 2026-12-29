@@ -305135,9 +305135,14 @@
           "at": "2026-12-29T20:09Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T20:10Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7358; reading J7345 review, v03 manifest, and v03 renderer"
         }
       ],
-      "remaining_action": "Review version 3 motion and transition frames",
+      "remaining_action": "Verifying NAS checksums, ffmpeg decode, and v03 renderer diff against J7345",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -305146,12 +305151,21 @@
       "plain": "Check the smoother labels and pointers in the P-39 animation",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-29T20:09Z",
+        "of": 5,
+        "at": "2026-12-29T20:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify NAS checksums, decode and v03 code diff",
+          "Inspect full-size key and exterior frames",
+          "Inspect 0.25s cue transition frames",
+          "Inspect phone-size frames and credit readability",
+          "Inspect moving video playback, write review PR and report"
+        ],
+        "note": "Claimed J7358; reading J7345 review, v03 manifest, and v03 renderer"
+      },
+      "taskKeys": [
+        "WW2:024"
+      ]
     },
     {
       "id": "J7359",
