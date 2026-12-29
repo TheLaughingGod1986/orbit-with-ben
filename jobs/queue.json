@@ -305776,23 +305776,28 @@
           "at": "2026-12-29T21:25Z",
           "by": "codex",
           "what": "step 2 of 3 done: Gemini independently returned FIX; Chief adopts three bounded recovery and validation fixes."
+        },
+        {
+          "at": "2026-12-29T21:26Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: FIX published in review-only PR 2397; J7361 reopened; implementation PR 2395 unmerged."
         }
       ],
-      "remaining_action": "Publish FIX decision and reopen billing repair",
+      "remaining_action": "Review complete: implementation repairs queued in J7361",
       "due": "2027-01-02T18:00:00Z",
       "kind": "chief",
       "plain": "Check that interrupted and delayed voice charges are counted once",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-29T21:25Z",
+        "at": "2026-12-29T21:26Z",
         "by": "codex",
         "plan": [
           "Inspect exact change and run tests",
           "Obtain independent Gemini review",
           "Record Chief decision"
         ],
-        "note": "Gemini independently returned FIX; Chief adopts three bounded recovery and validation fixes."
+        "note": "FIX published in review-only PR 2397; J7361 reopened; implementation PR 2395 unmerged."
       }
     }
   ],
