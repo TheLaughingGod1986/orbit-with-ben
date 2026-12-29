@@ -305485,23 +305485,28 @@
           "at": "2026-12-29T20:53Z",
           "by": "codex",
           "what": "step 2 of 3 done: Added GET-only reconciliation, durable request identities, append-only corrections, refreshed chapter receipts and retry-safe spend export. Offline suites: 37 voice tests and 74 spend tests pass."
+        },
+        {
+          "at": "2026-12-29T20:55Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Published PR 2395 head 3e86ebcf9ae38b879f3e7d6169fc05cd62c98254; 37 voice and 74 spend tests passed; J7362 owns independent review and Chief ruling."
         }
       ],
-      "remaining_action": "Verify and publish the billing fix for independent review",
+      "remaining_action": "Await independent review of the completed billing fix",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Correcting estimated voice spend once the final billed counter arrives",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-29T20:53Z",
+        "at": "2026-12-29T20:55Z",
         "by": "codex",
         "plan": [
           "Inspect billing and receipts",
           "Add reconciliation and tests",
           "Verify and return for review"
         ],
-        "note": "Added GET-only reconciliation, durable request identities, append-only corrections, refreshed chapter receipts and retry"
+        "note": "Published PR 2395 head 3e86ebcf9ae38b879f3e7d6169fc05cd62c98254; 37 voice and 74 spend tests passed; J7362 owns independ"
       }
     },
     {
