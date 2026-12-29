@@ -306134,19 +306134,31 @@
           "at": "2026-12-29T21:48Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T21:49Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Correct the audit counts and URL filter, then return the updated report for review",
+      "remaining_action": "Correct J7366 report, evidence and URL filter",
       "kind": "assembly",
       "plain": "Correcting the listing audit and preventing watch-page link checks",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-29T21:48Z",
+        "of": 4,
+        "at": "2026-12-29T21:49Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read ruling and evidence",
+          "Add tested YouTube host exclusion helper",
+          "Correct report and evidence JSON",
+          "Push PR update and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J7369",
