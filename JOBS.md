@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
 | J7348 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4644 via Claude Code after privacy review (21cd475ed4) |  |
 | J7353 | mini | blocked | codex | – | studio · First-day follow-up: Uranus processing and existing discovery links |  |
-| J7354 | mini | claimed | claudecode | 2026-12-29T18:49Z | for claudecode · assembly · Publish J7353 via Claude Code after privacy review (ef767f4324) |  |
+| J7354 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7353 via Claude Code after privacy review (ef767f4324) |  |
 
 Recently finished:
 
