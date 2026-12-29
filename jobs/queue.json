@@ -303243,9 +303243,14 @@
           "at": "2026-12-29T19:55Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T19:56Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J7334; confirmed HOS PR #1379 merged master_v05 and v05_checks"
         }
       ],
-      "remaining_action": "Listening/motion review and both scores by an audio+video-capable non-codex reviewer",
+      "remaining_action": "Read v05 assembly records, Chief rulings, and verify NAS master_v05 SHA-256",
       "for": "gemini",
       "kind": "qa",
       "plain": "Check the finished anesthesia film and identify any fixes before Ben watches",
@@ -303258,11 +303263,18 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-29T19:55Z",
+        "of": 6,
+        "at": "2026-12-29T19:56Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read v05 records and verify master hash",
+          "Verify moving video and audio capabilities",
+          "Watch repaired rows and dissolves in motion",
+          "Listen to score, SFX, and combined cues",
+          "Check packaging, opening, and compute both scores",
+          "Record review, scores, and report findings"
+        ],
+        "note": "Claimed J7334; confirmed HOS PR #1379 merged master_v05 and v05_checks"
       }
     },
     {
