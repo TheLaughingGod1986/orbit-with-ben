@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7361 | mini | claimed | claudecode | 2026-12-29T23:44Z | assembly · Fix delayed voice billing reconciliation in PR 2395 |  |
 | J7366 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J7367 | mini | open | – | – | for codex · chief · Independent review of J7365 voice billing repairs in PR 2395 | PR 2395 |
+| J7368 | mini | open | – | – | assembly · J7366: correct listing audit evidence and exclude YouTube watch URLs |  |
 
 Recently finished:
 
