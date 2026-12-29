@@ -254347,12 +254347,25 @@
           "at": "2026-12-29T09:00Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-29T09:00:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-29T09:01Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 258 min (heartbeat 2026-12-29T04:42:11Z)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Recheck the Darwin release lane two days before release",
       "kind": "review",
       "plain": "Recheck the Darwin release lane two days before release",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J6772",
