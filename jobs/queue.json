@@ -302452,23 +302452,29 @@
           "at": "2026-12-29T06:51Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-29T06:53Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified FOH channel UCu94mInMFosxu3W0H6jlI6Q on Studio port 9222 (9224/9223 hold other channels, untouched)"
         }
       ],
-      "remaining_action": "Verify configured Studio tab and channel identity for Field Order History",
+      "remaining_action": "Read Overview Lifetime channel totals and per-film watch hours on port 9222",
       "due": "2026-12-29T06:41:04Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-29T06:51Z",
+        "at": "2026-12-29T06:53Z",
         "by": "gemini",
         "plan": [
           "Verify Studio tab and identity",
           "Read channel Lifetime totals and per-film hours",
           "Import Studio read and rebuild reports",
           "Commit from clean worktree and report"
-        ]
+        ],
+        "note": "Verified FOH channel UCu94mInMFosxu3W0H6jlI6Q on Studio port 9222 (9224/9223 hold other channels, untouched)"
       }
     }
   ],
