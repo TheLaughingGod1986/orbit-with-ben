@@ -292132,9 +292132,14 @@
           "at": "2026-12-29T04:13Z",
           "by": "codex",
           "what": "step 2 of 3 done: All 11 moved folders reverified: complete tar entries and 41 file hashes match manifests and sidecars; receipts intact, no masters. Scheduled run exit 0, no failures, idle; installed hash and both rollback hashes match."
+        },
+        {
+          "at": "2026-12-29T04:13Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Final closeout agrees with accepted J7327 and merged installation receipt PR 2380. All required tests, schedule, installed hash, rollback copies and first-run evidence verified; no further installation or manual archive needed."
         }
       ],
-      "remaining_action": "Record final completion of the verified scratch archiver installation",
+      "remaining_action": "Installation and first scheduled-run verification complete",
       "due": "2026-12-29T18:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -292148,7 +292153,7 @@
       },
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
         "at": "2026-12-29T04:13Z",
         "by": "codex",
@@ -292157,7 +292162,7 @@
           "Verify scheduled run and rollback copies",
           "Record final completion"
         ],
-        "note": "All 11 moved folders reverified: complete tar entries and 41 file hashes match manifests and sidecars; receipts intact, "
+        "note": "Final closeout agrees with accepted J7327 and merged installation receipt PR 2380. All required tests, schedule, install"
       }
     },
     {
