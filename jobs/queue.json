@@ -1,5 +1,5 @@
 {
-  "next_id": 7360,
+  "next_id": 7361,
   "jobs": [
     {
       "id": "J0886",
@@ -305358,6 +305358,37 @@
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7359-final codex/J7359-final",
         "check_at": "2026-12-30T02:38:43+00:00"
       }
+    },
+    {
+      "id": "J7360",
+      "title": "Publish J7359 via Claude Code after privacy review (868e40d2ba)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Codex finished J7359 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Volumes/MiniWork/scratch/J7359-final\nbranch: codex/J7359-final\ncommit: 868e40d2ba3c09e5e42ff2db106c1e8c0f27433f\nrepo: owb (treat it as PUBLIC)\n1. Read J7359. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-29T20:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T20:39Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish J7359's commit, then park the PR for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "owb@868e40d2ba",
+      "mini_only": true
     }
   ],
   "focus": [

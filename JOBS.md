@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
 | J7359 | mini | blocked | codex | – | assembly · Usage meters: Claude and Cursor readings stopped on 24 November; voice credits are over-estimated |  |
+| J7360 | mini | open | – | – | for claudecode · assembly · Publish J7359 via Claude Code after privacy review (868e40d2ba) |  |
 
 Recently finished:
 
