@@ -63,6 +63,7 @@ LONG_MIN_SECONDS = 240  # strictly over 4 minutes (> 240 s)
 DAILY_VIEWS_WINDOW_DAYS = 60
 DAILY_VIEWS_MAX_PLAYLIST_PAGES = 10
 DAILY_VIEWS_HEADER = ("date", "video_id", "channel_id", "published_at", "seconds", "views")
+DAILY_CHANNELS_HEADER = ("date", "channel_id", "subscribers", "total_views", "videos")
 BREAKOUT_MULTIPLE = 3.0
 SMALL_CHANNEL_SUBS = 20_000
 SMALL_BREAKOUT_VIEWS = 100_000
@@ -988,6 +989,40 @@ def load_daily_view_panel(watchlist: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def load_peer_channels(watchlist: dict[str, Any]) -> list[dict[str, Any]]:
+    """Every channel named in watchlist.json `peer_groups` (Ben's weekly comparison, scripts/peers_week.py), once each."""
+    out: dict[str, dict[str, Any]] = {}
+    for group in watchlist.get("peer_groups") or []:
+        for ch in group.get("channels") or []:
+            cid = str(ch.get("id") or "").strip()
+            if cid:
+                out.setdefault(cid, dict(ch))
+    return list(out.values())
+
+
+def write_channel_totals(folder: pathlib.Path, today_str: str, items: list[dict[str, Any]]) -> pathlib.Path | None:
+    """Save today's public channel totals to `daily_channels/YYYY-MM.csv`; a second run replaces today's rows."""
+    today: dict[str, list[str]] = {}
+    for it in items:
+        cid, st = str(it.get("id") or ""), it.get("statistics") or {}
+        if cid and not st.get("hiddenSubscriberCount"):
+            cells = [parse_view_count(st.get(k)) for k in ("subscriberCount", "viewCount", "videoCount")]
+            today[cid] = [today_str, cid, *("" if c is None else str(c) for c in cells)]
+    if not today:
+        return None
+    folder.mkdir(parents=True, exist_ok=True)
+    path = folder / f"{today_str[:7]}.csv"
+    kept: list[list[str]] = []
+    if path.is_file():
+        with path.open("r", encoding="utf-8", newline="") as fh:
+            kept = [r for r in list(csv.reader(fh))[1:] if r and r[0] != today_str]
+    with path.open("w", encoding="utf-8", newline="") as fh:
+        writer = csv.writer(fh, lineterminator="\n")
+        writer.writerow(DAILY_CHANNELS_HEADER)
+        writer.writerows(sorted(kept + list(today.values())))
+    return path
+
+
 def load_daily_view_rows(
     daily_views_dir: pathlib.Path = DAILY_VIEWS_DIR,
     min_month: str | None = None,
@@ -1207,6 +1242,9 @@ def run_daily(
     channels = watchlist.get("channels") or []
     panel = load_daily_view_panel(watchlist)
     panel_channels = panel["channels"]
+    fixed_ids = {c["id"] for c in panel_channels}
+    # The weekly comparison's channels are counted the same way. The fixed panel itself stays as locked.
+    panel_channels = panel_channels + [c for c in load_peer_channels(watchlist) if c["id"] not in fixed_ids]
     panel_ids = {c["id"] for c in panel_channels}
     panel_window_days = panel["window_days"]
     panel_min_seconds = panel["min_duration_seconds"]
@@ -1235,7 +1273,9 @@ def run_daily(
     by_cid = {c["id"]: dict(c) for c in channels if c.get("id")}
     if by_cid and quota.remaining >= 4:
         try:
-            for it in yt.channels_by_ids(list(by_cid.keys())):
+            totals = yt.channels_by_ids(list(dict.fromkeys([*by_cid, *(c["id"] for c in panel_channels)])))
+            write_channel_totals(market_dir / "daily_channels", today_str, totals)
+            for it in totals:
                 cid = it.get("id")
                 if cid in by_cid:
                     st = it.get("statistics") or {}
