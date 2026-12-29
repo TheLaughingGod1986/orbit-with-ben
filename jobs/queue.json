@@ -304483,21 +304483,34 @@
           "at": "2026-12-29T18:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T18:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7351 for OWB:033 (6mxqkWoUiPk); verified CDP 9223 alive and read upload package"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "remaining_action": "Inspect Studio Content, Details, and Comments for 6mxqkWoUiPk on CDP 9223",
       "due": "2026-12-29T20:00:00Z",
       "kind": "studio",
       "launch": "6mxqkWoUiPk@48",
       "plain": "Check how \"Uranus Facts: What Knocked This Planet Onto Its Side?\" is doing 48 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-29T18:01Z",
+        "of": 4,
+        "at": "2026-12-29T18:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Studio Content, Details & Comments",
+          "Read Studio Analytics 48h metrics",
+          "Record metrics & run judge verdict",
+          "Close or park J7351 & post report"
+        ],
+        "note": "Claimed J7351 for OWB:033 (6mxqkWoUiPk); verified CDP 9223 alive and read upload package"
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J7352",
