@@ -305453,13 +305453,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-29T20:46Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-29T20:44Z",
-      "result": "parked for Chief: implementation complete on PR 2395 head 3e86ebcf9ae38b879f3e7d6169fc05cd62c98254; independent non-producer review and ruling queued as J7362. Original J7359 remains held. 37 voice and 74 spend tests passed; no generation or live actions.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-29T20:44Z",
@@ -305495,24 +305495,17 @@
           "at": "2026-12-29T20:55Z",
           "by": "codex",
           "what": "blocked: parked for Chief: implementation complete on PR 2395 head 3e86ebcf9ae38b879f3e7d6169fc05cd62c98254; independent non-producer review and ruling queued as J7362. Original J7359 remains held. 37 voice and 74 spend tests passed; no generation or live actions."
+        },
+        {
+          "at": "2026-12-29T21:06Z",
+          "by": "codex",
+          "what": "reopened: J7362 independent Gemini FIX at 3e86ebcf9ae38b879f3e7d6169fc05cd62c98254. Four bounded repairs: preserve durable allocation for paid CALL receipts before downstream failure so cached retry cannot silently log zero; validate returned provider history ID instead of replacing it with requested ID and test both history/request mismatches; guard unrelated sparse historical ledger identities and null calls while failing closed on malformed matching events; preserve good receipt metadata on failed GETs and distinguish auth/rate-limit/server errors from pending settlement. Add offline regressions for each, including repeated mixed accounted/orphaned retries and original billing date. Existing 37 voice and 74 spend tests pass but miss these paths. Exact reproductions and independent review committed in local branch codex/J7362-verdict, publication handed to Claude Code. PR 2395 remains unmerged; J7359 stays held."
         }
       ],
       "remaining_action": "Await independent review of the completed billing fix",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
-      "plain": "Correcting estimated voice spend once the final billed counter arrives",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-29T20:55Z",
-        "by": "codex",
-        "plan": [
-          "Inspect billing and receipts",
-          "Add reconciliation and tests",
-          "Verify and return for review"
-        ],
-        "note": "Published PR 2395 head 3e86ebcf9ae38b879f3e7d6169fc05cd62c98254; 37 voice and 74 spend tests passed; J7362 owns independ"
-      }
+      "plain": "Correcting estimated voice spend once the final billed counter arrives"
     },
     {
       "id": "J7362",
