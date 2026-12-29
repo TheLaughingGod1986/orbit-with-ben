@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7342 | mini | blocked | – | – | for gemini · studio · FOH: turn on automatic dubbing, manual publishing only |  |
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
-| J7347 | mini | open | – | – | review · Verify condition for J4644 |  |
+| J7347 | mini | claimed | gemini | 2026-12-29T17:33Z | review · Verify condition for J4644 |  |
 | J7348 | mini | open | – | – | for claudecode · assembly · Publish J4644 via Claude Code after privacy review (21cd475ed4) |  |
 
 Recently finished:
