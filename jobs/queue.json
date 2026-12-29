@@ -1,5 +1,5 @@
 {
-  "next_id": 7341,
+  "next_id": 7342,
   "jobs": [
     {
       "id": "J0886",
@@ -303488,6 +303488,37 @@
         "check_at": "2026-12-30T23:30:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J7341",
+      "title": "WW2 024 P-39: independent cutaway shape and placement review",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Independent non-maker review of J7337 P-39 turning cutaway. Codex made this candidate; reviewer must be someone else. Review ww2 branch codex/j7337-p39-cutaway at 7dd85bd15b6461f136bffb6935205586825ee3ba and 024/03_Picture/CUTAWAY_J7337.md plus CUTAWAY_J7337_MANIFEST.json.\nNAS: /Volumes/data/studio-live/ww2/02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/03_Picture/cutaway_j7337_v01. Clip p39_cutaway_v01.mp4 SHA-256 e68e83d3f9d0e30b6bef8beee2338a46a24eb7d5172c810288d68d1d8436812c; exterior.png and key_01..04.png. 12 seconds, 1920x1080, 30 fps, silent picture insert.\nCompare with kept 04_Signal_Corps_C-878.jpg, 32_NASA_GRC-1944-C-07064.jpg, 10_NMUSAF_2000539662.jpg, D1_mid_engine_layout v02 and SOURCES.md C1. Judge P-39 recognition, wing/fin proportions, car door, nosewheel, scoop, spinner, engine behind pilot, shaft below seat, nose gearbox and cannon through hub. Simplified original mesh has approximate width/wing geometry; inspect rather than inheriting D1's KEEP. Review moving transparency/depth sorting if the session can actually perceive moving video; never infer it from stills. Mark motion input honestly and use the capability-hold mechanism if required.\nImportant remaining production dependency: reveal cues 1.4/4.0/6.5/8.7 seconds are provisional. No voiceover directory existed at delivery. J7138 must map to the passed take's Scribe cues and rerender a new version; whole paragraph 11 cannot be squeezed into twelve seconds. No rewriting narration. Do not grant final synced-asset approval from provisional timing.\nReturn KEEP/FIX with precise repairs. Keep J7337 held and J7338 dependent until accepted; J7138 must not insert an unapproved candidate. If shape remains unsuitable by 5 January, the original brief allows a clean side-on version. GBP 0; no spend, upload or live change. Record verdict in ww2 and report on studio thread.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/725",
+      "film": "024",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-29T14:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T14:34Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Check aircraft shape and component placement; record remaining motion and narration checks",
+      "due": "2027-01-05T20:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Check the P-39 cutaway against the real aircraft photos"
     }
   ],
   "focus": [
