@@ -9,3 +9,15 @@ Read against `REVIEW.md` in this folder (stills only, candidate SHA-256 `12c2494
 5. **J7334 then hears and watches the new version**, by someone who did not build it, and gives both scores. Ben's watch comes after that.
 
 Nothing is spent, uploaded or scheduled by this ruling.
+
+## Second ruling: version 5 (Claude, 29 December 2026)
+
+Read against `HANDOFF_v04.md` and `v05_checks/` on history-of-science PR #1379 (candidate SHA-256 `cb0543d998bd…`).
+
+- **The four repairs do what was asked:** row 48 is a hard cut, row 59 has the figure's head in the picture, rows 77 and 87 have something on screen from their first frame.
+- **Their remaining flags are accepted as `reviewed_ok`, one by one, for the kinds named only:** row 48 split panel (the credit band); row 59 split panel and seams (the mat edge and the credit band); rows 77 and 87 low detail and near-black (the brown house card with a thin gold drawing). Same detectors and same causes as the rows accepted above.
+- **Rows 52, 81 and 89 stay accepted.** Only light grain was added.
+- **Music tempo:** accepted as a counting error. The listener still decides the pace by ear.
+- **Condition:** J7334 looks at rows 48, 59, 77 and 87 at full size, moving. If any looks wrong to the eye, this acceptance falls for that row.
+
+J4644 reruns the two gates with these four added, renders nothing again, and closes. This is not a pass for the film.
