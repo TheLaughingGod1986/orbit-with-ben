@@ -305556,23 +305556,28 @@
           "at": "2026-12-29T21:11Z",
           "by": "codex",
           "what": "step 1 of 3 done: Confirmed four independent FIX findings. Repair will retain original invocation journals before audio processing, preserve provider identities, skip unrelated sparse rows, and fail actionable history errors without erasing receipts."
+        },
+        {
+          "at": "2026-12-29T21:14Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Repairs implemented; 45 offline voice tests and 74 spend tests pass. Added interrupted paid-response recovery, original-date/idempotency checks, mixed accounted/orphaned receipts, both identity mismatches, sparse/null history, and HTTP error preservation."
         }
       ],
-      "remaining_action": "Persist interrupted request allocation and validate billing receipts",
+      "remaining_action": "Verify interrupted-call recovery and error handling regressions",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Correcting estimated voice spend once the final billed counter arrives",
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-29T21:11Z",
+        "at": "2026-12-29T21:14Z",
         "by": "codex",
         "plan": [
           "Inspect independent FIX findings",
           "Repair accounting and receipts",
           "Run regressions and publish"
         ],
-        "note": "Confirmed four independent FIX findings. Repair will retain original invocation journals before audio processing, preser"
+        "note": "Repairs implemented; 45 offline voice tests and 74 spend tests pass. Added interrupted paid-response recovery, original-"
       }
     },
     {
