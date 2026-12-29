@@ -305140,9 +305140,14 @@
           "at": "2026-12-29T20:10Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J7358; reading J7345 review, v03 manifest, and v03 renderer"
+        },
+        {
+          "at": "2026-12-29T20:11Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: 37/37 SHA256SUMS OK (38 NAS files incl. manifest/checksums), ffprobe 1920x1080 30fps 19.0s silent H.264, ffmpeg full decode OK, v02->v03 diff reviewed"
         }
       ],
-      "remaining_action": "Verifying NAS checksums, ffmpeg decode, and v03 renderer diff against J7345",
+      "remaining_action": "Inspecting full-size exterior and key_01..04 frames",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -305150,9 +305155,9 @@
       ],
       "plain": "Check the smoother labels and pointers in the P-39 animation",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-29T20:10Z",
+        "at": "2026-12-29T20:11Z",
         "by": "gemini",
         "plan": [
           "Verify NAS checksums, decode and v03 code diff",
@@ -305161,7 +305166,7 @@
           "Inspect phone-size frames and credit readability",
           "Inspect moving video playback, write review PR and report"
         ],
-        "note": "Claimed J7358; reading J7345 review, v03 manifest, and v03 renderer"
+        "note": "37/37 SHA256SUMS OK (38 NAS files incl. manifest/checksums), ffprobe 1920x1080 30fps 19.0s silent H.264, ffmpeg full dec"
       },
       "taskKeys": [
         "WW2:024"
