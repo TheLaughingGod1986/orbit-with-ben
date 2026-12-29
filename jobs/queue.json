@@ -305542,18 +305542,26 @@
           "at": "2026-12-29T20:57Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T20:58Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Obtain independent code review and rule on the billing fix",
+      "remaining_action": "Reviewing the delayed voice billing fix independently",
       "kind": "chief",
       "plain": "Check that delayed voice charges are corrected once and safely",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-29T20:57Z",
+        "at": "2026-12-29T20:58Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect exact change and tests",
+          "Obtain independent review",
+          "Rule and update linked jobs"
+        ]
       }
     }
   ],
