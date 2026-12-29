@@ -303462,13 +303462,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-29T19:53Z",
-      "eta": "2026-12-29T21:53Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-29T13:55Z",
-      "result": "",
+      "result": "Await J7358 independent review of v03 and Chief decision on ww2 PR 734; final sync remains J7106 then J7138.",
       "history": [
         {
           "at": "2026-12-29T13:55Z",
@@ -303694,6 +303694,11 @@
           "at": "2026-12-29T19:58Z",
           "by": "codex",
           "what": "step 3 of 3 done: WW2 PR 734 opened; non-maker moving-video review queued as J7358. Candidate only; final sync remains held."
+        },
+        {
+          "at": "2026-12-29T19:58Z",
+          "by": "codex",
+          "what": "blocked: Await J7358 independent review of v03 and Chief decision on ww2 PR 734; final sync remains J7106 then J7138."
         }
       ],
       "remaining_action": "Await independent review and Chief decision",
@@ -303715,6 +303720,11 @@
           "Open pull request and request review"
         ],
         "note": "WW2 PR 734 opened; non-maker moving-video review queued as J7358. Candidate only; final sync remains held."
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Await J7358 independent review of v03 and Chief decision on ww2 PR 734; final sync remains J7106 then J7138.",
+        "check_at": "2026-12-30T01:58:30+00:00"
       }
     },
     {
