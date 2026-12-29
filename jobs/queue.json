@@ -304839,15 +304839,20 @@
           "at": "2026-12-29T18:28Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Fresh hard-reload confirmed 69v9sLTwkMI is Private/unscheduled with Related video None (videoLinkageShortsAttribution=null, descriptionSha256 dbd04bb1...)"
+        },
+        {
+          "at": "2026-12-29T18:29Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Set Related video on 69v9sLTwkMI to 6mxqkWoUiPk (metadata_update 200 at 18:28:57Z) and verified via hard reload at 18:29:02Z; Private/unscheduled and all other fields/descriptionSha256 preserved"
         }
       ],
-      "remaining_action": "Setting Related video on 69v9sLTwkMI to 6mxqkWoUiPk in Studio, saving, and hard-reloading to verify",
+      "remaining_action": "Updating local records in a clean worktree, running checks, opening PR, and reporting evidence",
       "kind": "studio",
       "plain": "Link the existing private Uranus Short to its full film",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-29T18:28Z",
+        "at": "2026-12-29T18:29Z",
         "by": "gemini",
         "plan": [
           "Inspect J7353 evidence and OWB 033 records",
@@ -304855,7 +304860,7 @@
           "Restore Related link to 6mxqkWoUiPk if None and reload-verify",
           "Update local records via clean worktree PR and report"
         ],
-        "note": "Fresh hard-reload confirmed 69v9sLTwkMI is Private/unscheduled with Related video None (videoLinkageShortsAttribution=nu"
+        "note": "Set Related video on 69v9sLTwkMI to 6mxqkWoUiPk (metadata_update 200 at 18:28:57Z) and verified via hard reload at 18:29"
       },
       "taskKeys": [
         "OWB:033"
