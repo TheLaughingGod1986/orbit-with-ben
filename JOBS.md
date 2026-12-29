@@ -36,7 +36,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6702 | mini | blocked | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | cloud | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
-| J6771 | mini | blocked | claudecode | – | 013 scheduled · review · HOS 013: 29 December pre-air lane check |  |
+| J6771 | mini | open | – | – | 013 scheduled · review · HOS 013: 29 December pre-air lane check |  |
 | J6772 | mini | blocked | – | – | 013 upload · review · HOS 013: 6-hour launch read |  |
 | J6773 | mini | blocked | – | – | 013 upload · review · HOS 013: 48-hour launch read |  |
 | J6774 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 post-public start confirmation |  |

@@ -254330,13 +254330,13 @@
       "stage": "scheduled",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-29T09:01Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T22:40Z",
-      "result": "parked for Chief: HOS 013 lane GREEN at 2026-12-29T09:02Z (Data API, read-only): rivals searches complete (the 24 Dec empty long search returned 1 result), 1 counted (ZornScience 1,180 subs, 28 Dec) = 0.1/day, no 100k+ channel in window. API readback 09:03Z: bJkyjRru668 Private, publishAt 2026-12-31T18:00Z, processed, en-GB + ASR captions serving, in playlist; end screen/cards not re-read (J6769 accepted evidence stands). Review jobs/reviews/J6771/LANE_CHECK_2026-12-29.md, OWB PR 2386 @a981f5fe31 (data-only, no CI). GBP 0, quota 906.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-22T22:40Z",
@@ -254387,6 +254387,11 @@
           "at": "2026-12-29T09:04Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS 013 lane GREEN at 2026-12-29T09:02Z (Data API, read-only): rivals searches complete (the 24 Dec empty long search returned 1 result), 1 counted (ZornScience 1,180 subs, 28 Dec) = 0.1/day, no 100k+ channel in window. API readback 09:03Z: bJkyjRru668 Private, publishAt 2026-12-31T18:00Z, processed, en-GB + ASR captions serving, in playlist; end screen/cards not re-read (J6769 accepted evidence stands). Review jobs/reviews/J6771/LANE_CHECK_2026-12-29.md, OWB PR 2386 @a981f5fe31 (data-only, no CI). GBP 0, quota 906."
+        },
+        {
+          "at": "2026-12-29T09:11Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Chief reviews PR 2386",
@@ -254401,19 +254406,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-29T09:04Z",
-        "by": "claudecode",
-        "plan": [
-          "Read 24 Dec method",
-          "Run lane read",
-          "Verify schedule + finishing",
-          "Write review + park for Chief"
-        ],
-        "note": "Review jobs/reviews/J6771/LANE_CHECK_2026-12-29.md on PR 2386 (a981f5fe31)"
-      },
       "taskKeys": [
         "HOS:013"
       ]
