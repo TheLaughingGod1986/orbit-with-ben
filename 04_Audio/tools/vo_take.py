@@ -11,6 +11,8 @@
 
   add --dry-run to print the plan and character count and spend nothing.
   --rescore --out <dir> --stem <stem> re-measures an existing take's loudness and verdict (no API call).
+  --reconcile-billing --out <dir> --stem <stem> reads request history and corrects pending billing;
+  use --billing-event <voice-ledger id> to select an original event after a cached retry.
 
 It always:
 - uses the locked voice from `orbit_voice.py` (Ben Orbit Narrator, eleven_v3; channel long preset or legacy speed 1.04). There is no voice option.
@@ -28,7 +30,7 @@ Run it under the pool lock on the Mini: `desk-lock elevenlabs -- python3 04_Audi
 """
 from __future__ import annotations
 
-import argparse, hashlib, json, math, re, statistics, subprocess, sys, time, unicodedata
+import argparse, fcntl, hashlib, json, math, os, re, statistics, subprocess, sys, time, unicodedata
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -227,33 +229,202 @@ def billed_calls(calls: list[dict], expected_calls: int) -> int | None:
     return sum(values)
 
 
+def billing_identity(row: dict) -> str:
+    """A take invocation and its requests, independent of output location."""
+    calls = row.get("new_api_calls", row.get("api_calls", []))
+    key = [row["stem"], row.get("at") or row["made_at"],
+           sorted(c.get("history_item_id") or c.get("request_id") or c.get("text_sha256", "") for c in calls)]
+    return "vo:" + hashlib.sha256(json.dumps(key).encode()).hexdigest()
+
+
+def append_billing(row: dict) -> None:
+    """Append once under the audio ledger lock; never rewrite historical spend."""
+    LEDGER.parent.mkdir(parents=True, exist_ok=True)
+    with LEDGER.with_suffix(".lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        data = LEDGER.read_text() if LEDGER.exists() else ""
+        if data and not data.endswith("\n"):
+            raise ValueError("Torn voice ledger; resolve before appending")
+        rows = [json.loads(line) for line in data.splitlines() if line.strip()]
+        prior = [r for r in rows if row.get("id") and r.get("id") == row["id"]]
+        if prior:
+            if len(prior) == 1 and prior[0] == row:
+                return
+            raise ValueError("Conflicting voice billing identity")
+        with LEDGER.open("a") as handle:
+            handle.write(json.dumps(row) + "\n")
+            handle.flush()
+            os.fsync(handle.fileno())
+
+
+def refresh_call(call: dict, token, mode) -> None:
+    if billed_calls([call], 1) is not None or not call.get("history_item_id"):
+        return
+    history = fetch_applied_settings(token, mode, call["history_item_id"])
+    if history.get("history_item_id", call["history_item_id"]) != call["history_item_id"]:
+        raise ValueError("History receipt identity mismatch")
+    if history.get("request_id") and call.get("request_id") and history["request_id"] != call["request_id"]:
+        raise ValueError("Request receipt identity mismatch")
+    call.update(history_record=history, history_char_delta=history.get("character_count_change"),
+                history_model_id=history.get("model_id"))
+    if history.get("settings") is not None:
+        call["applied_settings"] = history["settings"]
+
+
+def write_json(path: Path, row: dict) -> None:
+    temp = path.with_name(path.name + ".tmp")
+    with temp.open("w") as handle:
+        handle.write(json.dumps(row, indent=2, ensure_ascii=False) + "\n")
+        handle.flush()
+        os.fsync(handle.fileno())
+    temp.replace(path)
+
+
+def log_billing_spend(amount: int, event: dict, *, correction: bool = False) -> None:
+    ident = event.get("id") or billing_identity(event)
+    args = [sys.executable, str(TOOLS.parents[1] / "scripts" / "ai_spend.py"), "spend",
+            "--pool", "elevenlabs", "--amount", str(amount), "--film", event.get("film", ""),
+            "--what", "VO billing " + ident, "--by", "vo_take",
+            "--receipt-id", ident, "--at", event["at"]]
+    if correction:
+        args += ["--corrects", event["original_event_id"]]
+    subprocess.run(args, check=True)
+
+
+def reconcile_billing(out: Path, stem: str, token, mode, event_id: str | None = None) -> int:
+    """GET history only. Retry-safe across crashes between either ledger and TAKE."""
+    path = out / f"{stem}_TAKE.json"
+    with path.with_suffix(".billing.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        take = json.loads(path.read_text())
+        current_id = take.get("billing_event_id") or billing_identity(take)
+        event_id = event_id or current_id
+        rows = [json.loads(line) for line in LEDGER.read_text().splitlines() if line.strip()]
+        originals = [r for r in rows if r.get("kind") != "billing_reconciliation"
+                     and (r.get("id") or billing_identity(r)) == event_id]
+        if len(originals) != 1:
+            raise ValueError("Need one original ledger event; ambiguous billing cannot be reconciled")
+        original = originals[0]
+        if original["stem"] != stem:
+            raise ValueError("Billing event belongs to a different take")
+        billing = original["billing"]
+        if billing["settled"]:
+            if original.get("id"):
+                log_billing_spend(billing["spend_credits"], original)
+            print("Original billing already settled; no correction needed")
+            return 0
+        # Older receipts did not identify which chapters were newly submitted.
+        # Only migrate when the original invocation submitted every chapter.
+        if "new_api_calls" not in original and billing["submitted_chars"] != original["chars"]:
+            raise ValueError("Legacy mixed cached/new take lacks request allocation; cannot guess billing")
+        saved_adjustments = [r for r in rows if r.get("id") == event_id + ":settled"]
+        calls = (saved_adjustments[0]["api_calls"] if saved_adjustments
+                 else original.get("new_api_calls", original["api_calls"]))
+        ids = [c.get("history_item_id") for c in calls]
+        if not all(ids) or len(set(ids)) != len(ids):
+            raise ValueError("Original requests need unique history identities")
+        chapter_ids = {c.get("history_item_id") for c in take["chapters"]}
+        if not set(ids) <= chapter_ids:
+            raise ValueError("Original requests are absent from this take; use its original receipt")
+        # New events have a retry-safe baseline receipt. Repair a failed initial
+        # export before applying its delta. Legacy exports have no such identity.
+        if original.get("id"):
+            log_billing_spend(billing["spend_credits"], original)
+        if not saved_adjustments:
+            for call in calls:
+                refresh_call(call, token, mode)
+        by_id = {c["history_item_id"]: c for c in calls}
+        for call in take["api_calls"]:
+            if call.get("history_item_id") in by_id:
+                call.update(by_id[call["history_item_id"]])
+        # Persist read-back to the exact chapter receipt, including pending reads.
+        for i, chapter in enumerate(take["chapters"]):
+            ident = chapter.get("history_item_id")
+            if ident not in by_id:
+                continue
+            receipt = out / "parts" / stem / f"ch{i:02d}_CALL.json"
+            saved = json.loads(receipt.read_text())
+            if saved.get("history_item_id") != ident:
+                raise ValueError("Chapter receipt no longer matches original request")
+            saved.update(by_id[ident])
+            write_json(receipt, saved)
+            chapter.update(history_char_delta=saved.get("history_char_delta"),
+                           applied_settings=saved.get("applied_settings"))
+        billed = billed_calls(calls, len(calls))
+        if billed is None:
+            if event_id == current_id:
+                take["new_api_calls"] = calls
+            write_json(path, take)
+            print("Billing still pending; no spend correction recorded")
+            return 0
+        settled = {**billing, "billed_credits": billed, "spend_credits": billed,
+                   "settled": True, "basis": "request_history_counter"}
+        film = re.search(r"02_Video-Projects/(\d{3})_", str(out.resolve()))
+        film_key = original.get("film") or (f"{take['channel'].upper()}:{film.group(1)}" if film else "")
+        adjustment = {"id": event_id + ":settled", "kind": "billing_reconciliation",
+                      "original_event_id": event_id, "at": original["at"],
+                      "stem": stem, "chars": billing["submitted_chars"],
+                      "api_calls": calls, "billing": settled,
+                      "prior_spend_credits": billing["spend_credits"],
+                      "spend_delta": billed - billing["spend_credits"],
+                      "film": film_key}
+        # Reuse the durable adjustment on retry (including its observed time).
+        existing = [r for r in rows if r.get("id") == adjustment["id"]]
+        if existing:
+            if any(existing[0].get(k) != v for k, v in adjustment.items()):
+                raise ValueError("Settled billing conflicts with previous reconciliation")
+            adjustment = existing[0]
+        else:
+            adjustment["observed_at"] = time.strftime("%Y-%m-%dT%H:%M:%S%z")
+        append_billing(adjustment)
+        log_billing_spend(adjustment["spend_delta"], adjustment, correction=True)
+        if event_id == current_id:
+            take.update(billing=settled, billing_event_id=event_id, new_api_calls=calls)
+        else:
+            take.setdefault("billing_reconciliations", {})[event_id] = settled
+        write_json(path, take)
+        print("Billing settled; append-only adjustment recorded")
+        return 0
+
+
 def estimate_credits(chars: int, ledger: Path | None = None) -> dict:
-    """Median credit/character ratio of the latest ten verified takes, +10%."""
+    """Median of the latest ten settled invocations, +10%; no duplicate corrections."""
     ledger = ledger or LEDGER
     samples = []
     try:
         lines = ledger.read_text().splitlines()
     except FileNotFoundError:
         lines = []
+    rows = []
     for line in lines:
         try:
             row = json.loads(line)
-            n = row.get("chars")
+            if isinstance(row, dict):
+                rows.append(row)
+        except ValueError:
+            continue
+    corrected = {r["original_event_id"]: r for r in rows if r.get("kind") == "billing_reconciliation"}
+    for original in rows:
+        if original.get("kind") == "billing_reconciliation":
+            continue
+        try:
+            ident = original.get("id") or (billing_identity(original) if "stem" in original else None)
+            row = corrected.get(ident, original)
+            n = row.get("billing", {}).get("submitted_chars", row.get("chars"))
             if type(n) is not int or n <= 0:
                 continue
-            calls = row.get("api_calls") or []
-            # Old rows have request history counters but no aggregate billing field.
-            delta = billed_calls(calls, row.get("chapter_count", len(calls))) if calls else None
+            calls = row.get("new_api_calls", row.get("api_calls")) or []
+            count = len(calls) if "new_api_calls" in row or row.get("kind") == "billing_reconciliation" else row.get("chapter_count", len(calls))
+            delta = billed_calls(calls, count) if calls else None
             if delta is not None and delta > 0:
                 samples.append((row.get("at", ""), delta / n))
-        except (ValueError, TypeError, AttributeError):
+        except (ValueError, TypeError, AttributeError, KeyError):
             continue
     ratios = [ratio for _, ratio in sorted(samples, key=lambda v: v[0])[-10:]]
     ratio = statistics.median(ratios) if ratios else None
     return {"expected_billed_credits": math.ceil(chars * ratio * 1.10) if ratios else chars,
             "samples": len(ratios), "median_credits_per_char": ratio, "margin_pct": 10,
             "basis": "request_history_counter" if ratios else "conservative_characters",
-            # Keep the existing no-overage hard stop, including caller's reserve.
             "hard_stop_credits": max(chars, math.ceil(chars * ratio * 1.10)) if ratios else chars}
 
 
@@ -338,7 +509,7 @@ def fetch_applied_settings(token, mode, history_item_id: str, *, retries: int = 
                 "output_format": item.get("output_format"),
                 "settings": item.get("settings"),
                 "character_count_change": None
-                if None in (chg_from, chg_to)
+                if type(chg_from) is not int or type(chg_to) is not int or chg_from < 0 or chg_to < chg_from
                 else chg_to - chg_from,
             }
         if code in (400, 404) and attempt + 1 < retries:
@@ -405,7 +576,17 @@ def main(argv=None) -> int:
     ap.add_argument("--voice-preset", choices=("long", "legacy", "storyteller", "natural", "warm_slower"), help="explicit pace override")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--rescore", action="store_true", help="re-measure loudness + verdict of an existing --stem; no spend")
+    ap.add_argument("--reconcile-billing", action="store_true", help="GET-only settlement of an existing take; no TTS, Scribe or audio work")
+    ap.add_argument("--billing-event", help="original voice-ledger event id, when a cached retry superseded its TAKE receipt")
     a = ap.parse_args(argv)
+    if a.billing_event and not a.reconcile_billing:
+        ap.error("--billing-event requires --reconcile-billing")
+    if a.reconcile_billing:
+        if a.rescore or a.dry_run or a.script or a.text is not None or a.text_file or a.retake or a.sample:
+            ap.error("--reconcile-billing only accepts an existing --out and --stem")
+        from el_auth import load_token
+        token, mode = load_token(prefer_api_key=True)
+        return reconcile_billing(a.out, a.stem, token, mode, a.billing_event)
 
     if a.rescore:
         return rescore(a.out, a.stem)
@@ -531,13 +712,14 @@ def main(argv=None) -> int:
     loud = loudness(wav)
     time.sleep(4)
     after = credits(token, mode)
-    # Retry only missing request receipts, read-only; never regenerate audio.
-    for call in new_calls:
-        if call.get("history_char_delta") is None and call.get("history_item_id"):
-            history = fetch_applied_settings(token, mode, call["history_item_id"])
-            call["history_record"] = history
-            call["history_char_delta"] = history.get("character_count_change")
-            call["history_model_id"] = history.get("model_id")
+    # Refresh cached and new receipts, but account only for this invocation's new requests.
+    for call in api_calls:
+        refresh_call(call, token, mode)
+    for i, row in enumerate(meta):
+        call = next((c for c in api_calls if row.get("history_item_id") and c.get("history_item_id") == row["history_item_id"]), None)
+        if call:
+            write_json(parts / f"ch{i:02d}_CALL.json", call)
+            row.update(history_char_delta=call.get("history_char_delta"), applied_settings=call.get("applied_settings"))
     billed = billed_calls(new_calls, new_call_count)
     spend_amount = billed if billed is not None else submitted_chars
     billing = {"billed_credits": billed, "spend_credits": spend_amount,
@@ -549,7 +731,7 @@ def main(argv=None) -> int:
         "stem": a.stem, "channel": channel, "voice_preset": preset_name, "voice": VOICE_NAME, "voice_id": VOICE_ID, "model_id": MODEL_ID,
         "voice_test": voice_test, "sample_preset": a.sample, "settings": active_settings, "settings_sent": active_settings,
         "settings_applied": applied_summary, "v3_accepted_stability_values": list(V3_STABILITY_VALUES),
-        "api_calls": api_calls,
+        "api_calls": api_calls, "new_api_calls": new_calls,
         "orders": a.order, "retake_of": a.retake, "chapters": meta, "gap_s": a.gap,
         "credit_estimate": estimate, "billing": billing,
         "spoken_chars": chars, "words": len(expected_for_scribe.split()), "duration_s": round(duration(wav), 3),
@@ -562,6 +744,8 @@ def main(argv=None) -> int:
     }
     if storyteller and any(row["vo_check"] != "PASS" for row in meta):
         take["vo_check"] = "REVIEW (chapter check; retake weak chapter once)"
+    film = re.search(r"02_Video-Projects/(\d{3})_", str(a.out.resolve()))
+    take["billing_event_id"] = billing_identity(take)
     (a.out / f"{a.stem}_TAKE.json").write_text(json.dumps(take, indent=2, ensure_ascii=False) + "\n")
     if voice_test:
         consume_voice_test()
@@ -572,13 +756,10 @@ def main(argv=None) -> int:
     if a.sample:
         ledger_row["sample_preset"] = a.sample
         ledger_row["settings_applied"] = applied_summary
-    with LEDGER.open("a") as f:
-        f.write(json.dumps(ledger_row) + "\n")
-    film = re.search(r"02_Video-Projects/(\d{3})_", str(a.out.resolve()))
-    what = f"VO sample ({a.sample}) {a.stem}" if a.sample else f"VO take {a.stem}"
-    subprocess.run([sys.executable, str(TOOLS.parents[1] / "scripts" / "ai_spend.py"), "spend", "--pool", "elevenlabs",
-                    "--amount", str(spend_amount), "--film", f"{channel.upper()}:{film.group(1)}" if film else "",
-                    "--what", what + (" (settled TTS billing)" if billed is not None else " (provisional character budget; counter pending)"), "--by", "vo_take"])
+    ledger_row.update(id=take["billing_event_id"], new_api_calls=new_calls,
+                      film=f"{channel.upper()}:{film.group(1)}" if film else "")
+    append_billing(ledger_row)
+    log_billing_spend(spend_amount, ledger_row)
     print(f"{take['vo_check']}: {a.stem} {take['duration_s']} s, LUFS {loud['lufs_integrated']}, "
           f"Scribe {diff['match_rate_pct']}% ({len(diff['mismatches'])} mismatch runs), {spend_amount} credits ({billing['basis']}), {chars} submitted chars")
     return 0 if take["vo_check"] == "PASS" else 1
