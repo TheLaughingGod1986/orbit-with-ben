@@ -283378,13 +283378,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 15,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-29T08:00Z",
-      "eta": "2026-12-29T08:15Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
-      "result": "",
+      "result": "Waiting for: TNA Discovery still down: 503 Service Unavailable at 08:02Z 29 Dec in a fresh Chrome tab (9222) for C18307006 and on the Discovery home page; main TNA site 200. Fourth day down. Retry 08:00Z 30 Dec; only the 025 recording waits on it.",
       "history": [
         {
           "at": "2026-12-26T14:52Z",
@@ -283485,6 +283485,16 @@
           "at": "2026-12-29T08:02Z",
           "by": "claudecode",
           "what": "step 0 of 3 done: 08:02Z 29 Dec: Discovery still 503 (record C18307006 in fresh 9222 tab; home page 503; main TNA site 200). Fourth day down."
+        },
+        {
+          "at": "2026-12-29T08:02Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: TNA Discovery still down: 503 Service Unavailable at 08:02Z 29 Dec in a fresh Chrome tab (9222) for C18307006 and on the Discovery home page; main TNA site 200. Fourth day down. Retry 08:00Z 30 Dec; only the 025 recording waits on it."
+        },
+        {
+          "at": "2026-12-29T08:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T08:00:00Z"
         }
       ],
       "remaining_action": "Read the archive record once the National Archives catalogue is back, then copy its wording into the sources file",
@@ -283502,6 +283512,12 @@
         "at": "2026-12-29T08:02Z",
         "by": "claudecode",
         "note": "08:02Z 29 Dec: Discovery still 503 (record C18307006 in fresh 9222 tab; home page 503; main TNA site 200). Fourth day do"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "TNA Discovery still down: 503 Service Unavailable at 08:02Z 29 Dec in a fresh Chrome tab (9222) for C18307006 and on the Discovery home page; main TNA site 200. Fourth day down. Retry 08:00Z 30 Dec; only the 025 recording waits on it.",
+        "check_at": "2026-12-30T08:00:00Z",
+        "release": "auto"
       }
     },
     {
