@@ -111,11 +111,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7361 | mini | blocked | claudecode | – | assembly · Fix delayed voice billing reconciliation in PR 2395 |  |
 | J7366 | any | blocked | codex | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J7369 | mini | open (after J7366) | – | – | studio · OWB: correct two private Short description lines from J7366 |  |
-| J7370 | mini | claimed | codex | 2026-12-29T22:41Z | for codex · assembly · Publish J7366 via Claude Code after privacy review (d340b973a1) |  |
 | J7371 | mini | blocked | claudecode | – | assembly · J7368: close encoded-host gap in listing URL guard |  |
 
 Recently finished:
 
+- J7370 done: Publish J7366 via Claude Code after privacy review (d340b973a1) (Chief accepted publication only. PR 2400 head 75db25a613 merged as 064f2628e255; full diff privacy clean, role identity verified. Absent CI exception for documentation recorded. J7366 remains held on J7371 correction and Chief acceptance, check 2026-12-30T09:00:00Z; J7369 stays dependent. No film changes.)
 - J7368 done: J7366: correct listing audit evidence and exclude YouTube watch URLs (Chief FIX at e030ed15; not accepted or merged. Evidence corrections verified; six offline cases expose encoded-host bypass. Remaining correction delegated to J7371; J7366 remains held and J7369 dependent. Ruling aad79478c8 in PR 2402.)
 - J7367 done: Independent review of J7365 voice billing repairs in PR 2395 (KEEP: independent Gemini review and Codex Chief approval; 151 offline tests pass; PR 2395 merged at 2d086331458a9ed7d467df2ed29927b97004cba2. Evidence PR 2401. J7359 stays held.)
 - J7365 done: Independent review of J7364 voice billing repairs in PR 2395 (FIX: independent Gemini review and Codex offline reproductions identify sparse no-TAKE paths and saved-settlement validation-before-write defects. Review on codex/J7365-review; J7361 reopened. PR2395 unmerged; J7359 held.)
@@ -125,4 +125,3 @@ Recently finished:
 - J7358 done: WW2 024: independent look at cutaway version 3 (done)
 - J7357 done: OWB 033 Uranus: end screen and description point to Pluto (done)
 - J7356 done: WW2 024 P-39: was "Flying the P-39" ever registered for copyright? (FOUND: Flying the P-39 registered MU16507 (unpublished class), 14 Nov 1945. Sources: cumulative 1940-49, and 1945 vol 18 entry 6216. Renewal NOT FOUND in the 1969-1973 motion-picture renewal lists. I added 1972-73 because the term of an unpublished registration runs from its date, so renewal was due Nov 72 to Nov 73. Neighbouring numbers are listed. Also: Introduction to the P-39 is MU14337 (unpublished too). ww2 PR #733, merge and ruling are the Chief's.)
-- J7355 done: Restore existing Uranus Short Related link (PR #2392 (3ab974da8d): Restored Related video on existing Private/unscheduled Uranus Short 69v9sLTwkMI from None to 6mxqkWoUiPk after fresh hard reload (18:28:02Z), saved (metadata_update 200 at 18:28:57Z), and hard-reload verified (18:29:02Z, targetExternalVideoId=6mxqkWoUiPk). Preserved Private/unscheduled state, title, 7 tags, description SHA-256 dbd04bb11cc79d56b6497be9709c498357126d4e8f55fa4dafd9ee0e87c1de8c (note: live desc line 1 still cites oASsmqZfWU4, untouched per scope), alteredContent=YES, MFK=NOT_MFK, experiment={}. Updated UPLOADS.json + jobs/reviews/J7355/{EVIDENCE.json,REPORT.md}; 20/20 privacy/email/network tests passed; open for Chief review/merge. £0, no schedule/publish/social action.)
