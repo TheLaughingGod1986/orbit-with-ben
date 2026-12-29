@@ -305468,6 +305468,11 @@
           "at": "2026-12-29T20:45Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-30T12:00:00Z"
+        },
+        {
+          "at": "2026-12-29T21:41Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await J7361 billing correction, then review updated PR 2395",
@@ -305491,7 +305496,8 @@
         "type": "dependency",
         "condition": "Chief ruling FIX on PR 2395 head 868e40d2ba: delayed settlement never reconciles provisional spend. J7361 must complete reconciliation and tests, then Chief reviews updated head before merge.",
         "check_at": "2026-12-30T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-29T21:41Z"
     },
     {
       "id": "J7361",
