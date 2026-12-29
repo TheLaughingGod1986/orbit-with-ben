@@ -302549,16 +302549,21 @@
           "at": "2026-12-29T07:09Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-29T07:11Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified 2026-12-29 snapshots exist and both Studio CDP browsers are live (9223 OWB, 9460 HOS)"
         }
       ],
-      "remaining_action": "Inspecting existing Studio reader tools and CDP browsers",
+      "remaining_action": "Reading OWB Studio lifetime metrics (26 longs + 112 Shorts) on CDP 9223",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-29T07:09Z",
+        "at": "2026-12-29T07:11Z",
         "by": "gemini",
         "plan": [
           "Check browsers and existing reader script",
@@ -302566,7 +302571,8 @@
           "Read HOS Studio metrics",
           "Run studio_reach morning and rebuild tracker",
           "Commit and publish"
-        ]
+        ],
+        "note": "Verified 2026-12-29 snapshots exist and both Studio CDP browsers are live (9223 OWB, 9460 HOS)"
       }
     }
   ],
