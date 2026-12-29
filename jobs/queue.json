@@ -305300,22 +305300,28 @@
           "at": "2026-12-29T20:28Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-29T20:30Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Diagnosed both meters as signed out; fixed Cursor login classification; 47 tests pass. Checkpoint b8238fde4f in /private/tmp/J7359-usage-credits on codex/J7359-usage-credits. Voice accounting remains unchanged."
         }
       ],
-      "remaining_action": "Diagnose stale usage readings and inspect voice credit records",
+      "remaining_action": "Implement settled voice credit estimates and accounting, test, then prepare review PR",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the usage meters, so we can see how much of the Claude and Cursor plans we really use",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-29T20:28Z",
+        "at": "2026-12-29T20:30Z",
         "by": "codex",
         "plan": [
           "Diagnose usage readers",
           "Correct voice credit accounting",
           "Test and prepare review PR"
-        ]
+        ],
+        "note": "Diagnosed both meters as signed out; fixed Cursor login classification; 47 tests pass. Checkpoint b8238fde4f in /private"
       }
     }
   ],
