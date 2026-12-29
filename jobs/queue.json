@@ -303606,7 +303606,7 @@
     {
       "id": "J7343",
       "title": "FOH B-29: check dub translations and write translated titles",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Plan: ww2 05_Analytics/DUBBING_TEST_2026-12-29.md. Read the dub states on RqYjADxvJy8 in Studio (channel id UCu94mInMFosxu3W0H6jlI6Q). If Japanese and German dubs are there, copy each written transcript to the film's NAS folder and compare it line by line with the English captions (11_Upload-Package/ww2_003_en-GB_v02.srt, or the live ones if they differ): names, numbers, units, aircraft and engine names, places, dates, and anything that would offend a Japanese or German viewer. List every fault with its time. Two different models read it; neither may see the other's list first. KEEP or REJECT for each language, whole dub only, because a dub cannot be edited.\nAlso draft a title and description in both languages, plain and matching the English. Same two checks.\nIf there is no dub yet, use jobs.py wait with a check every two days until 11 January. After that date, tell the Chief: the test moves to the Zero film (026).\nPublish nothing. The Chief publishes, by a separate job, after reading both lists. Say plainly that nobody checked how the voice sounds. GBP 0.",
       "ref": "",
@@ -303626,12 +303626,25 @@
           "at": "2026-12-29T14:35Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-29T14:37Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-29T14:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Compare the dub transcripts with our narration",
       "due": "2027-01-04T20:00:00Z",
       "kind": "review",
-      "plain": "Check the Japanese and German versions of the B-29 film for mistakes before they go out"
+      "plain": "Check the Japanese and German versions of the B-29 film for mistakes before they go out",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
