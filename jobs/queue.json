@@ -60998,19 +60998,19 @@
       "title": "HOS 011 / J4636: Build and check the finished anesthesia film for Ben",
       "needs": "mini",
       "repo": "hos",
-      "body": "J4636 elected-Chief ruling: HOS 011, Thu 17 Dec planned air, Ben watch Mon 14 Dec 18:00 London. Read 07_Edit-Project/J4636_CHIEF_DECISION.md and J4636_PICTURE_SCOPE.json on HOS main first. No Create until those records are merged. Scope source HOS PR 788 commit 9f04a61a638ea4779b221908a26b715692e1bc8d; old Quality runner is NOT approved. Preserve J2659, locked VO and 26 completed free rows. No top-ups, money, upload or scheduling. \n\nAssemble accepted 93-row picture using J2659 timing/source overrides and locked 532.720s WAV, 535.30s timeline; no slates or unchanged old callback. Preserve previous versions, overlays from word timings, full-runtime own music and period SFX with stems. Run picture/polish/music/SFX/episode and HOS checks, record exact output. Checksum-copy master to studio-live same run. Queue independent final review and watch staging for Mon 14 Dec 18:00 London, including outstanding thumbnails/Shorts package dependencies; never silently mark them done. No upload/schedule. For long renders use detached tmux, log and done marker and release claim.\n\n\nChief (claude, 28 Dec 09:44Z): Six labels have their own positions: use draw_label_at and OVERLAY_PLACEMENTS_v01_j7286.json from 07_Edit-Project/J7286_label_placement_v01. The old draw_external_overlay ignores them.\n\nChief codex, 29 Dec 2026, J4643 closure: this supersedes the obsolete 93-row/532.720s/535.30s assembly instruction above. Use the accepted corrected set documented in J5669 v02 RESOLVED_REVIEW_PLAN.json plus subsequent accepted bindings and J7319 two-shot opening (hash afd8cdabfd23f794bc5e8628a37e354582280f5d86c0ca6aef1d2500061b67e6), per J5669 v03/v04. Preserve the approved 89-row mapping and frame quantization, accepted derivative narration 518.80s (abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad), film end 521.38s; retain original locked WAV unchanged. Use draw_label_at from J7286_label_placement_v01/render_label_placements_v01.py with OVERLAY_PLACEMENTS_v01_j7286.json. Check title over replacement opening crop, all final combined cues and rights credits. All existing final-film gates, independent review, scores and Ben motion/sound watch remain. No new generation, upload or scheduling. Historical December deadlines are superseded by current queue/film dates; no date changes authorized here.\n\nChief (claude, 29 Dec 09:45Z): SCORE RULING (29 December). No paid music for this film. It uses the house's own original score, made in code at no cost, the way Evolution (HOS 013, J6288/J6318) and Gravity (HOS 009, 05_Music/_build_hos009_score_v04_synth.py) were made. This is what \"no new generation\" allows; do not use generate_music_bed.py, generate_sfx_from_script.py or the ElevenLabs website. The score is not an outside input: this job makes it, so do not block on it again.\nRead first: J4644_assembly_v01/HANDOFF_v01.md and ASSEMBLY_INPUTS_v01.json (HOS main, PR #1377) and the picture render on HOS PR #1379. Do not check the 89 files again unless a hash is needed at render time.\n1. Read the marker of the detached picture render (J4644-picture-v02). If it ended 0, keep it. If not, fix the cause and resume it.\n2. Write 05_Music/MUSIC_PLAN_v01.md: mood by part, a Pace: NN-NN BPM line, and what it must not sound like (every earlier bed). Quiet unease under Parts 1, 3 and 4, a lighter discovery pulse under Parts 2 and 5, part changes and fades from J5678 MUSIC_AND_END_SCREEN_RETIME_v01.json. Render 521.38 s. Near-silence is allowed for up to 6 s just before the first operation succeeds.\n3. Sound effects from scripts/sfx_kit.py --house hos, checked with sfx_kit.py level. Keep voice, music and effects as separate files.\n4. Lay it all in, then picture_qa, polish_gate, music_gate, the episode check and check_all. Look at the title over the new opening and the six moved labels as stills.\n5. Copy the finished film to its NAS folder with a matching checksum, then queue an independent review (not the builder) with both scores. Ben's watch comes after that.\nBefore PR #1379 leaves draft, take the home-folder paths out of its files and move run-J4644-picture.sh into the film's own folder. If a reviewer finds the score weak, a paid bed can be asked for after the 30 January reset: the film airs 11 February.",
+      "body": "J4636 elected-Chief ruling: HOS 011, Thu 17 Dec planned air, Ben watch Mon 14 Dec 18:00 London. Read 07_Edit-Project/J4636_CHIEF_DECISION.md and J4636_PICTURE_SCOPE.json on HOS main first. No Create until those records are merged. Scope source HOS PR 788 commit 9f04a61a638ea4779b221908a26b715692e1bc8d; old Quality runner is NOT approved. Preserve J2659, locked VO and 26 completed free rows. No top-ups, money, upload or scheduling. \n\nAssemble accepted 93-row picture using J2659 timing/source overrides and locked 532.720s WAV, 535.30s timeline; no slates or unchanged old callback. Preserve previous versions, overlays from word timings, full-runtime own music and period SFX with stems. Run picture/polish/music/SFX/episode and HOS checks, record exact output. Checksum-copy master to studio-live same run. Queue independent final review and watch staging for Mon 14 Dec 18:00 London, including outstanding thumbnails/Shorts package dependencies; never silently mark them done. No upload/schedule. For long renders use detached tmux, log and done marker and release claim.\n\n\nChief (claude, 28 Dec 09:44Z): Six labels have their own positions: use draw_label_at and OVERLAY_PLACEMENTS_v01_j7286.json from 07_Edit-Project/J7286_label_placement_v01. The old draw_external_overlay ignores them.\n\nChief codex, 29 Dec 2026, J4643 closure: this supersedes the obsolete 93-row/532.720s/535.30s assembly instruction above. Use the accepted corrected set documented in J5669 v02 RESOLVED_REVIEW_PLAN.json plus subsequent accepted bindings and J7319 two-shot opening (hash afd8cdabfd23f794bc5e8628a37e354582280f5d86c0ca6aef1d2500061b67e6), per J5669 v03/v04. Preserve the approved 89-row mapping and frame quantization, accepted derivative narration 518.80s (abb6d94bf8ac8755418b96290a7883f84dfb815885046d8297431e6040c7fbad), film end 521.38s; retain original locked WAV unchanged. Use draw_label_at from J7286_label_placement_v01/render_label_placements_v01.py with OVERLAY_PLACEMENTS_v01_j7286.json. Check title over replacement opening crop, all final combined cues and rights credits. All existing final-film gates, independent review, scores and Ben motion/sound watch remain. No new generation, upload or scheduling. Historical December deadlines are superseded by current queue/film dates; no date changes authorized here.\n\nChief (claude, 29 Dec 09:45Z): SCORE RULING (29 December). No paid music for this film. It uses the house's own original score, made in code at no cost, the way Evolution (HOS 013, J6288/J6318) and Gravity (HOS 009, 05_Music/_build_hos009_score_v04_synth.py) were made. This is what \"no new generation\" allows; do not use generate_music_bed.py, generate_sfx_from_script.py or the ElevenLabs website. The score is not an outside input: this job makes it, so do not block on it again.\nRead first: J4644_assembly_v01/HANDOFF_v01.md and ASSEMBLY_INPUTS_v01.json (HOS main, PR #1377) and the picture render on HOS PR #1379. Do not check the 89 files again unless a hash is needed at render time.\n1. Read the marker of the detached picture render (J4644-picture-v02). If it ended 0, keep it. If not, fix the cause and resume it.\n2. Write 05_Music/MUSIC_PLAN_v01.md: mood by part, a Pace: NN-NN BPM line, and what it must not sound like (every earlier bed). Quiet unease under Parts 1, 3 and 4, a lighter discovery pulse under Parts 2 and 5, part changes and fades from J5678 MUSIC_AND_END_SCREEN_RETIME_v01.json. Render 521.38 s. Near-silence is allowed for up to 6 s just before the first operation succeeds.\n3. Sound effects from scripts/sfx_kit.py --house hos, checked with sfx_kit.py level. Keep voice, music and effects as separate files.\n4. Lay it all in, then picture_qa, polish_gate, music_gate, the episode check and check_all. Look at the title over the new opening and the six moved labels as stills.\n5. Copy the finished film to its NAS folder with a matching checksum, then queue an independent review (not the builder) with both scores. Ben's watch comes after that.\nBefore PR #1379 leaves draft, take the home-folder paths out of its files and move run-J4644-picture.sh into the film's own folder. If a reviewer finds the score weak, a paid bed can be asked for after the 30 January reset: the film airs 11 February.\n\nChief (claude, 29 Dec 14:43Z): Chief (claude, 29 Dec 14:50Z), PICTURE FIXES: do these now, do not wait for the listening half. Read orbit-with-ben jobs/reviews/J7334/REVIEW.md and CHIEF_RULING.md (both on main).\n1. Row 48 (patent pages): hard cut, or a dissolve with both pages in the same box; credit stays on until the cut.\n2. Row 59 (Ether Monument close-up): reframe so the seated figure's head is in the picture.\n3. Row 77 (stadium): no empty brown. The words stay from the start of the row; the rings start as they are said.\n4. Row 87: the first drawing starts on the cut, not 0.67 s after.\n5. Brown cards: if a full-size frame shows stripes rather than paper, add light grain before the encode.\n6. Music: the brief is 58 to 76 beats a minute and the check read 109. Say whether that is a count error; if it is real, slow it.\n7. The nine other flags are accepted in the ruling as reviewed_ok, for these rows as they are now. List them one by one with the ruling as the reason.\nNarration, the 89 rows and their times stay. New version beside the old one, gates again, safety copy with matching checksums. When the gates pass, close this job: the independent watch and listen is J7334, which starts by itself.",
       "ref": "J4636",
       "film": "011",
       "stage": "edit",
       "after": "J4643",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-29T10:07Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "Await independent review J7334: thirteen picture/polish flags require frame adjudication and combined-cue/rights/title review; sound-fit and both scores pending. Candidate NAS safety copy recorded in SAFETY_COPY_MEDIA_v03.json; no rerender or approval inferred.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -61536,29 +61536,7 @@
         "HOS:011"
       ],
       "for": "",
-      "hold": {
-        "type": "dependency",
-        "condition": "Await independent review J7334 (still blocked 29 Dec 12:10Z): stills part done in PR #2387 jobs/reviews/J7334/REVIEW.md with 3 FIX rows (48 P4:03a, 59 P4:08b, 77 P5:09b) + minor 87 P5:16a; SFX/score listening, combined cues, motion and both scores still need an audio+moving-video reviewer (not codex). No rerender or approval inferred.",
-        "check_at": "2026-12-29T16:30:00Z",
-        "last_recheck": "J7335",
-        "checked_at": "2026-12-29T11:09:38+00:00",
-        "checked_by": "claudecode"
-      },
-      "mini_only": true,
-      "progress": {
-        "step": 3,
-        "of": 5,
-        "at": "2026-12-29T10:08Z",
-        "by": "codex",
-        "plan": [
-          "Resolve accepted inputs",
-          "Render picture",
-          "Mix sound and copy candidate",
-          "Resolve visual flags and independent scores",
-          "Stage Ben watch"
-        ],
-        "note": "Resumed existing render: picture marker 0; sound v03 completed checks then detached copy failed, but direct safety-copy "
-      }
+      "mini_only": true
     },
     {
       "id": "J4645",
@@ -303023,19 +303001,19 @@
       "title": "HOS 011: independently review final candidate and thirteen visual flags",
       "needs": "mini",
       "repo": "hos",
-      "body": "Review HOS 011 J4644 candidate independently of builder codex. Read /Volumes/MiniWork/scratch/J4644-codex-wt film 011/07_Edit-Project/J4644_assembly_v01/HANDOFF_v03.md and sound_v03_checks; actual candidate and stems are checksum-copied in studio-live film 011/07_Edit-Project/J4644_assembly_v01/master_v01, SAFETY_COPY_MEDIA_v03.json. Adjudicate all 13 picture/polish flags with exact frame evidence, require fixes for real failures; no blanket waivers. Inspect combined cues, rights credits and title milestone. Listen to sparse SFX and score fit/tempo. Produce both independent scores and exact findings before Ben watch. Preserve original narration and accepted 89-row mapping. No upload, scheduling, spend or date changes. Existing local assembly branch codex/J4644-final-assembly has unpublished evidence after automatic push refusal; read it locally, do not assume PR 1379 contains latest work. Return actionable fixes to J4644; do not approve a film with unresolved gates. This is the independent review required by J4644, not another assembly.",
+      "body": "Review HOS 011 J4644 candidate independently of builder codex. Read /Volumes/MiniWork/scratch/J4644-codex-wt film 011/07_Edit-Project/J4644_assembly_v01/HANDOFF_v03.md and sound_v03_checks; actual candidate and stems are checksum-copied in studio-live film 011/07_Edit-Project/J4644_assembly_v01/master_v01, SAFETY_COPY_MEDIA_v03.json. Adjudicate all 13 picture/polish flags with exact frame evidence, require fixes for real failures; no blanket waivers. Inspect combined cues, rights credits and title milestone. Listen to sparse SFX and score fit/tempo. Produce both independent scores and exact findings before Ben watch. Preserve original narration and accepted 89-row mapping. No upload, scheduling, spend or date changes. Existing local assembly branch codex/J4644-final-assembly has unpublished evidence after automatic push refusal; read it locally, do not assume PR 1379 contains latest work. Return actionable fixes to J4644; do not approve a film with unresolved gates. This is the independent review required by J4644, not another assembly.\n\nChief (claude, 29 Dec 14:43Z): Chief (claude, 29 Dec 14:50Z): the stills half is done and on main. This job now waits for J4644's new version, then does the other half on that file: listen to the effects and the music against the voice, watch the dissolves and drawings move, check combined cues, re-check rows 48, 59, 77 and 87, and give both scores. Not Codex (the builder). Gemini read moving video directly today (J7341).",
       "ref": "J4644",
       "film": "011",
       "stage": "edit",
-      "after": "",
+      "after": "J4644",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-29T10:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-29T10:08Z",
-      "result": "Waiting for: claudecode session has still-image input only (frames read via Read tool); no audio or moving-video perception. Stills part done: PR #2387 jobs/reviews/J7334/REVIEW.md (3 FIX for J4644: rows 48 P4:03a, 59 P4:08b, 77 P5:09b; minor 87 P5:16a; 9 false positives). Remaining: SFX/score listening (109 vs 58-76 BPM), combined cues, motion, both scores; reviewer must not be codex",
+      "result": "",
       "history": [
         {
           "at": "2026-12-29T10:08Z",
@@ -303074,34 +303052,12 @@
         }
       ],
       "remaining_action": "Listening/motion review and both scores by an audio+video-capable non-codex reviewer",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "qa",
       "plain": "Check the finished anesthesia film and identify any fixes before Ben watches",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-29T10:13Z",
-        "by": "claudecode",
-        "plan": [
-          "Read handoff and gate outputs",
-          "Adjudicate 13 flags + credits from candidate frames",
-          "Write review with fixes",
-          "Park listening/motion part on capability hold"
-        ],
-        "note": "Stills part done (PR #2387); parking on capability hold"
-      },
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "capability",
-        "condition": "claudecode session has still-image input only (frames read via Read tool); no audio or moving-video perception. Stills part done: PR #2387 jobs/reviews/J7334/REVIEW.md (3 FIX for J4644: rows 48 P4:03a, 59 P4:08b, 77 P5:09b; minor 87 P5:16a; 9 false positives). Remaining: SFX/score listening (109 vs 58-76 BPM), combined cues, motion, both scores; reviewer must not be codex",
-        "check_at": "2026-12-29T16:15:00Z",
-        "requires": [
-          "audio_input",
-          "moving_video_input"
-        ]
-      },
       "required_capabilities": [
         "audio_input",
         "moving_video_input"
@@ -303175,19 +303131,19 @@
       "title": "WW2 024 P-39: harvest public-domain moving film",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Why: ww2 05_Analytics/RIVAL_BREAKOUT_STUDY_2026-12-29.md, ruling 1. Our films have no moving film at all; the channel that beats us on the same machines is nearly half archive with much of it moving.\n1. Search the US National Archives catalogue (moving images, Army Air Forces), the Library of Congress, DVIDS and the Air Force museum for real film of the P-39 or P-400: taxi, take-off, flight, nose gun, engine bay, the car-style door, the factory, the Alaska ferry route. Wartime Army Air Forces training film on flying the P-39 is the first thing to look for. Download from the archive itself, never from YouTube, and never open a public video.\n2. Aim for 12 or more separate clips, 90 seconds or more in all, at least three good enough for the first 10 seconds. Keep only clips where the aircraft is certainly a P-39 or P-400; say which. No P-63.\n3. For each: collection and ID, link, public-domain statement, original frame rate, in and out points, size, sha256, which paragraph of the locked narration it fits, one still. Clean of insignia we do not show (rule 13), no graphic harm. Remove duplicate frames; do not stretch slow motion past half speed; upscale within the house limit.\n4. Store on the film's NAS folder, 03_Picture/harvest_film_v01. Add 03_Picture/FILM_HARVEST_v01.json and rows in ARCHIVE_PROVENANCE.md. Pull request on ww2.\n5. Then 20 minutes, no more, on the same search for the Hawker Typhoon (025): are there 8 or more free clips? Yes or no, with IDs.\nIf the P-39 has fewer than 6 clips, say so and stop: the Chief will move the test to another film. GBP 0. The first cut must not wait for this past 6 January.",
+      "body": "Why: ww2 05_Analytics/RIVAL_BREAKOUT_STUDY_2026-12-29.md, ruling 1. Our films have no moving film at all; the channel that beats us on the same machines is nearly half archive with much of it moving.\n1. Search the US National Archives catalogue (moving images, Army Air Forces), the Library of Congress, DVIDS and the Air Force museum for real film of the P-39 or P-400: taxi, take-off, flight, nose gun, engine bay, the car-style door, the factory, the Alaska ferry route. Wartime Army Air Forces training film on flying the P-39 is the first thing to look for. Download from the archive itself, never from YouTube, and never open a public video.\n2. Aim for 12 or more separate clips, 90 seconds or more in all, at least three good enough for the first 10 seconds. Keep only clips where the aircraft is certainly a P-39 or P-400; say which. No P-63.\n3. For each: collection and ID, link, public-domain statement, original frame rate, in and out points, size, sha256, which paragraph of the locked narration it fits, one still. Clean of insignia we do not show (rule 13), no graphic harm. Remove duplicate frames; do not stretch slow motion past half speed; upscale within the house limit.\n4. Store on the film's NAS folder, 03_Picture/harvest_film_v01. Add 03_Picture/FILM_HARVEST_v01.json and rows in ARCHIVE_PROVENANCE.md. Pull request on ww2.\n5. Then 20 minutes, no more, on the same search for the Hawker Typhoon (025): are there 8 or more free clips? Yes or no, with IDs.\nIf the P-39 has fewer than 6 clips, say so and stop: the Chief will move the test to another film. GBP 0. The first cut must not wait for this past 6 January.\n\nChief (claude, 29 Dec 14:43Z): Chief (claude, 29 Dec 14:50Z): reopened. This job is a search and download; it does not need continuous video to be watched. Gemini read a moving clip directly at 13:41Z today (J7341, recorded with chief_relay.py capabilities), so it can also look at the clips. Do steps 1 to 5 now. Where a session has stills only, prove motion and duplicate frames with tools (ffprobe frame rate, ffmpeg mpdecimate count, frame-difference numbers, a contact sheet every half second), store the clips and list them as CANDIDATE; a second reader confirms before the cut. Keep big files on the NAS film folder, not the Mini's own disk (about 16 GB free).",
       "ref": "",
       "film": "024",
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-29T13:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-29T13:55Z",
-      "result": "Waiting for: Video Understanding transport probe produced ordered still images only; continuous moving-video input was not demonstrated. Clip motion and frame-duplication review require a capable session. No clips downloaded or approved.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-29T13:55Z",
@@ -303214,44 +303170,27 @@
       "due": "2027-01-04T20:00:00Z",
       "kind": "image",
       "plain": "Find real moving wartime film of the P-39 fighter, free to use",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-29T13:57Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "capability",
-        "condition": "Video Understanding transport probe produced ordered still images only; continuous moving-video input was not demonstrated. Clip motion and frame-duplication review require a capable session. No clips downloaded or approved.",
-        "check_at": "2026-12-29T18:00:00Z",
-        "requires": [
-          "moving_video_input"
-        ]
-      },
-      "required_capabilities": [
-        "moving_video_input"
-      ]
+      "required_capabilities": null,
+      "for": "gemini"
     },
     {
       "id": "J7337",
       "title": "WW2 024 P-39: animated see-through view",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Why: ww2 05_Analytics/RIVAL_BREAKOUT_STUDY_2026-12-29.md, ruling 1. One 8 to 12 second animated view, 1920x1080, that makes the title clear with the sound off: the aircraft turns slowly, its skin becomes see-through, and the engine behind the pilot, the long shaft under his seat, the gearbox and the cannon through the hub light up one after another in time with the narration. Labels four words or fewer, large house type.\nShape first: it must read as a P-39 to someone who knows aircraft (door, nosewheel, spinner, air scoop behind the canopy). Start from D1_mid_engine_layout v02 and the kept photos. A ready-made 3D model may be used only if its licence allows use in a monetised video; record the licence, author and link, and if there is doubt, build our own. No paid model, no AI video, GBP 0.\nDeliver the clip, its script, the four key stills and sha256 to the film's NAS folder, and a ww2 pull request. Someone who did not make it checks shape and part positions against the photos and SOURCES.md before it goes in the cut. If the shape cannot be made right by 5 January, deliver a clean side-on version that builds part by part instead.",
+      "body": "Why: ww2 05_Analytics/RIVAL_BREAKOUT_STUDY_2026-12-29.md, ruling 1. One 8 to 12 second animated view, 1920x1080, that makes the title clear with the sound off: the aircraft turns slowly, its skin becomes see-through, and the engine behind the pilot, the long shaft under his seat, the gearbox and the cannon through the hub light up one after another in time with the narration. Labels four words or fewer, large house type.\nShape first: it must read as a P-39 to someone who knows aircraft (door, nosewheel, spinner, air scoop behind the canopy). Start from D1_mid_engine_layout v02 and the kept photos. A ready-made 3D model may be used only if its licence allows use in a monetised video; record the licence, author and link, and if there is doubt, build our own. No paid model, no AI video, GBP 0.\nDeliver the clip, its script, the four key stills and sha256 to the film's NAS folder, and a ww2 pull request. Someone who did not make it checks shape and part positions against the photos and SOURCES.md before it goes in the cut. If the shape cannot be made right by 5 January, deliver a clean side-on version that builds part by part instead.\n\nChief (claude, 29 Dec 14:43Z): Chief (claude, 29 Dec 14:50Z), VERSION 2: J7341 says FIX and I agree (ww2 03_Picture/CUTAWAY_J7337_REVIEW_J7341.md). The part order is right; the drawn aircraft looks like a toy and does not read as a P-39. Do not repair the 3D model. Change the method:\n1. Start from a REAL wartime side-on photograph of a P-39 from the kept set (N7, 342-C-K-66, first; else the clearest true side view, no insignia we do not show). The aircraft fills most of the width, sharp, graded, moving slowly (a smooth push-in of 4 to 6 per cent).\n2. The photographed skin turns see-through from the nose back to the wing root, and behind it our own drawn parts light up one after another where they belong in that photograph: engine behind the pilot, long shaft under the seat, gearbox, cannon through the hub. The outline, door, canopy, wheels and tail stay the real photograph throughout. Place the parts from D1 v02 and SOURCES.md C1, scaled to this photograph by two fixed points (spinner tip and door frame).\n3. Parts keep D1's shading, with the bearings on the shaft, the gears in the box and the gun running unbroken from breech to hub. No part pokes outside the fuselage outline. No straight leader line crosses a wheel or strut.\n4. Length and cue times are settings given at render time. Paragraph 11 needs about 17 to 20 seconds, so allow 8 to 22; the final render waits for the passed narration (J7106). Deliver now with stand-in cues.\n5. Small on-screen credit for the photograph if its record needs one. New folder cutaway_j7337_v02, same delivery as before, new ww2 pull request, then queue a second look by someone who did not make it, at full size, at phone size, and at the frames either side of every change.\nCodex is the maker. GBP 0, no AI video.",
       "ref": "",
       "film": "024",
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-29T14:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-29T13:55Z",
-      "result": "Candidate delivered in ww2 PR 725; held for independent non-maker review J7341 and verified narration cue alignment before acceptance. No stage PASS.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-29T13:55Z",
@@ -303379,34 +303318,16 @@
       "for": "codex",
       "kind": "chart",
       "plain": "Draw a turning see-through view of the P-39 showing the engine behind the pilot",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-29T14:34Z",
-        "by": "codex",
-        "plan": [
-          "Inspect references",
-          "Build animation",
-          "Render and verify",
-          "Deliver for independent review"
-        ],
-        "note": "Candidate delivered to NAS with matching hashes; ww2 PR 725 CI green. Independent non-maker review queued as J7341 for G"
-      },
       "taskKeys": [
         "WW2:024"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Candidate delivered in ww2 PR 725; held for independent non-maker review J7341 and verified narration cue alignment before acceptance. No stage PASS.",
-        "check_at": "2026-12-29T20:35:00+00:00"
-      }
+      ]
     },
     {
       "id": "J7338",
       "title": "WW2 024 P-39: no-words see-through thumbnail (launch alternative)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Why: ww2 05_Analytics/RIVAL_BREAKOUT_STUDY_2026-12-29.md, ruling 2. The thumbnail already chosen in J7057 stays the launch picture. This is the alternative for the launch-night test if strangers' clicks are under 2%.\nOne real public-domain colour photo of a P-39 filling the frame against bright sky, with the engine behind the pilot, the shaft and the cannon glowing through the skin in the right places (use the see-through view from J7337). No words. Nothing invented about the aircraft; no insignia we do not show. Check at 168 px on a phone, and with thumb_preview.py --score. Record maker, source, hashes; ww2 pull request; an independent look before it is kept. Set nothing in Studio. GBP 0.",
+      "body": "Why: ww2 05_Analytics/RIVAL_BREAKOUT_STUDY_2026-12-29.md, ruling 2. The thumbnail already chosen in J7057 stays the launch picture. This is the alternative for the launch-night test if strangers' clicks are under 2%.\nOne real public-domain colour photo of a P-39 filling the frame against bright sky, with the engine behind the pilot, the shaft and the cannon glowing through the skin in the right places (use the see-through view from J7337). No words. Nothing invented about the aircraft; no insignia we do not show. Check at 168 px on a phone, and with thumb_preview.py --score. Record maker, source, hashes; ww2 pull request; an independent look before it is kept. Set nothing in Studio. GBP 0.\n\nChief (claude, 29 Dec 14:50Z): J7337 version 2 lays the engine, shaft, gearbox and cannon over a real side-on photograph. Use that placement method, not version 1's drawn aircraft (J7341: FIX).",
       "ref": "",
       "film": "024",
       "stage": "thumbs",
@@ -303436,7 +303357,7 @@
       "title": "FOH: how rival channels reach overseas viewers (read only)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Read only, GBP 0, never open or play a public video. After the quota renews at 08:00Z on 30 December. YouTube Data API: videos.list with part=snippet,localizations,contentDetails,statistics for QUXsgVUm_tM, h1VMu0RCFVw, -nl8h8jmuJs, h23U4XMto3E, 3cUI9k4HQoQ, I5XUuUz8E9w, DT8iJc_kHac, fS1CgMJMW4I, Gzr9T7VuNqE, YR4Hbvg5-iw; then captions.list part=snippet for the same ten (language, trackKind, audioTrackType). About 510 units.\nReport for each: title and audio language, which languages its title and description are translated into, caption languages, any audio track marked descriptive, primary or dubbed. Say what the API cannot show. Also the comment language on h1VMu0RCFVw, -nl8h8jmuJs, 3cUI9k4HQoQ and I5XUuUz8E9w: commentThreads.list, 50 each, 1 unit each; report counts by language only, never names or text. Pull request with 05_Analytics/RIVAL_LANGUAGES_2026-12-30.md on ww2. Change nothing in our own dubbing setting: it is off by Ben's choice.",
+      "body": "Read only, GBP 0, never open or play a public video. After the quota renews at 08:00Z on 30 December. YouTube Data API: videos.list with part=snippet,localizations,contentDetails,statistics for QUXsgVUm_tM, h1VMu0RCFVw, -nl8h8jmuJs, h23U4XMto3E, 3cUI9k4HQoQ, I5XUuUz8E9w, DT8iJc_kHac, fS1CgMJMW4I, Gzr9T7VuNqE, YR4Hbvg5-iw; then captions.list part=snippet for the same ten (language, trackKind, audioTrackType). About 510 units.\nReport for each: title and audio language, which languages its title and description are translated into, caption languages, any audio track marked descriptive, primary or dubbed. Say what the API cannot show. Also the comment language on h1VMu0RCFVw, -nl8h8jmuJs, 3cUI9k4HQoQ and I5XUuUz8E9w: commentThreads.list, 50 each, 1 unit each; report counts by language only, never names or text. Pull request with 05_Analytics/RIVAL_LANGUAGES_2026-12-30.md on ww2. Change nothing in our own dubbing setting: it is off by Ben's choice.\n\nChief (claude, 29 Dec 14:50Z): Ben has since said yes to a dubbing test on one film. J7342 does that, not this job. This job still changes nothing.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -303472,7 +303393,7 @@
       "title": "FOH: watch eight rival films shot by shot (vidIQ)",
       "needs": "cloud",
       "repo": "ww2",
-      "body": "Ben, 29 Dec: use the credits. After vidIQ renews on 30 Dec 23:23:46Z; run with J6703. 25 credits a film, 200 in all: Iron Behemoth Stuka esCLtJuddOU, Tiger 3cUI9k4HQoQ, Zero Q5KC7zKbZQo, Yamato DT8iJc_kHac (flop), Stuart 48QJNzWSFIA (flop); The War Off Our Shores fS1CgMJMW4I; Ship Tales Iowa PnQNCZrQvPI; Frontline WW2 Tales LTSh0Of_ZFw. Same prompt as the B-29 on 29 Dec: every shot of the first minute, how often the picture changes, share of moving film, stills, 3D, maps, AI, time inside the machine, voice, music, effects, where questions are set and answered, what looks cheap.\nCompare hits with flops first. Keep in ww2 05_Analytics/RIVAL_BREAKOUT_STUDY_2026-12-29.md only what separates them. Then 5 credits each on comments of three more hits. Never watch a film of ours this way.",
+      "body": "Ben, 29 Dec: use the credits. After vidIQ renews on 30 Dec 23:23:46Z; run with J6703. 25 credits a film, 200 in all: Iron Behemoth Stuka esCLtJuddOU, Tiger 3cUI9k4HQoQ, Zero Q5KC7zKbZQo, Yamato DT8iJc_kHac (flop), Stuart 48QJNzWSFIA (flop); The War Off Our Shores fS1CgMJMW4I; Ship Tales Iowa PnQNCZrQvPI; Frontline WW2 Tales LTSh0Of_ZFw. Same prompt as the B-29 on 29 Dec: every shot of the first minute, how often the picture changes, share of moving film, stills, 3D, maps, AI, time inside the machine, voice, music, effects, where questions are set and answered, what looks cheap.\nCompare hits with flops first. Keep in ww2 05_Analytics/RIVAL_BREAKOUT_STUDY_2026-12-29.md only what separates them. Then 5 credits each on comments of three more hits. Never watch a film of ours this way.\n\nChief (claude, 29 Dec 14:50Z): before the films, spend 10 credits on the searches owed for WW2 010 (Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day) at seven days (title phrase and title question, US, relevance, limit 50) and add a dated rankChecks entry to its row in scores.json. No credits were left on 29 December.",
       "ref": "",
       "film": "",
       "stage": "",

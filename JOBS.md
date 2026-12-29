@@ -21,7 +21,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3962 | mini | blocked | – | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
 | J4155 | mini | blocked | – | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
-| J4644 | mini | blocked | codex | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
+| J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
 | J4776 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, no date |  |
 | J5220 | mini | blocked | – | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
@@ -101,9 +101,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
 | J7331 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7333 | mini | blocked | – | – | 013 upload · for gemini · studio · HOS 013: launch-morning rival and listing check |  |
-| J7334 | mini | blocked | claudecode | – | 011 edit · for claudecode · qa · HOS 011: independently review final candidate and thirteen visual flags | J4644 |
-| J7336 | mini | blocked | codex | – | 024 picture · image · WW2 024 P-39: harvest public-domain moving film |  |
-| J7337 | mini | blocked | codex | – | 024 picture · for codex · chart · WW2 024 P-39: animated see-through view |  |
+| J7334 | mini | open (after J4644) | – | – | 011 edit · for gemini · qa · HOS 011: independently review final candidate and thirteen visual flags | J4644 |
+| J7336 | mini | open | – | – | 024 picture · for gemini · image · WW2 024 P-39: harvest public-domain moving film |  |
+| J7337 | mini | open | – | – | 024 picture · for codex · chart · WW2 024 P-39: animated see-through view |  |
 | J7338 | mini | open (after J7337) | – | – | 024 thumbs · thumb · WW2 024 P-39: no-words see-through thumbnail (launch alternative) |  |
 | J7339 | mini | blocked | – | – | facts · FOH: how rival channels reach overseas viewers (read only) |  |
 | J7340 | cloud | blocked | – | – | for claude · review · FOH: watch eight rival films shot by shot (vidIQ) |  |
