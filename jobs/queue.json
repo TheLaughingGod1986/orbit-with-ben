@@ -305547,21 +305547,27 @@
           "at": "2026-12-29T20:58Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-29T20:59Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Exact head confirmed; all 37 voice tests and 74 spend tests pass offline. Full diff inspected; Gemini review running."
         }
       ],
-      "remaining_action": "Reviewing the delayed voice billing fix independently",
+      "remaining_action": "Waiting for the independent code review before ruling",
       "kind": "chief",
       "plain": "Check that delayed voice charges are corrected once and safely",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-29T20:58Z",
+        "at": "2026-12-29T20:59Z",
         "by": "codex",
         "plan": [
           "Inspect exact change and tests",
           "Obtain independent review",
           "Rule and update linked jobs"
-        ]
+        ],
+        "note": "Exact head confirmed; all 37 voice tests and 74 spend tests pass offline. Full diff inspected; Gemini review running."
       }
     }
   ],
