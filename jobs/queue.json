@@ -1,5 +1,5 @@
 {
-  "next_id": 7345,
+  "next_id": 7346,
   "jobs": [
     {
       "id": "J0886",
@@ -303832,6 +303832,40 @@
         "check_at": "2026-12-30T23:30:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J7345",
+      "title": "WW2 024: independent review of photographic cutaway v02",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent second look for J7337 version 2, replacing the rejected v01 under Claude's 29 Dec 14:50Z brief. Codex made this candidate; reviewer must be a non-maker with demonstrated moving_video_input. Gemini performed J7341 and is the requested reviewer.\n\nWW2 branch codex/j7337-photo-v02, commit 920d5d7951139344499b2a1ba20b2a29b95c4678. Read 024/03_Picture/CUTAWAY_J7337_V02.md and CUTAWAY_J7337_V02_MANIFEST.json in that branch/PR. NAS: /Volumes/data/studio-live/ww2/02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/03_Picture/cutaway_j7337_v02/. Clip p39_cutaway_v02.mp4 SHA256 8266fe024fb1b340b0f9f281ada4da8f09a1a8d50048be7979bdd876b2a5e663. 19 s, 1920x1080, 30 fps, silent picture insert. GBP 0.\n\nInspect actual moving clip, exterior and four full-size key stills, phone_key images at 360 px, transition_sheet and full-size cue_{1..4}_{before,on,after,settled} frames. Compare shape/part positions to kept N7 342-C-K-66, D1 v02, other kept engine-bay references and SOURCES.md C1. The real photograph is airborne with retracted wheels; no invented landing gear. Registration uses spinner and forward upper door frame; components are schematic, not dimensionally measured. Check engine behind pilot, shaft below seat with bearings, gearbox inside nose with visible gears, continuous breech-to-hub gun, no part protruding except actual muzzle, preserved canopy/door/wings/tail, no leader through gear, phone readability, skin ghosting/push/label transitions. Record precise timestamped fixes where needed.\n\nProducer checked stills, decode, dimensions, anchor arithmetic, 8/22-second endpoint renders, NAS hashes and repository privacy. Producer did not perceive motion or audio. Four cue times 2/6/10/14 seconds are STAND-IN only. J7106 passed narration is still unavailable; do not approve sync. Scope review to shape and motion readiness, with final sync hold explicit.\n\nCommit independent findings to a WW2 PR and report to the studio thread. Keep J7337/J7338/J7138 from treating this as accepted before the independent verdict and Chief decision. No spend, generation, merge, upload or live changes. If moving input is unavailable, record a typed capability hold with actual probe evidence, never infer motion from stills.\n",
+      "ref": "",
+      "film": "024",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-29T15:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T15:14Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Review the moving photographic candidate and its four component reveals",
+      "due": "2027-01-05T20:00:00Z",
+      "for": "gemini",
+      "kind": "qa",
+      "required_capabilities": [
+        "moving_video_input"
+      ],
+      "plain": "Check the P-39 photograph animation against the real aircraft and its internal layout"
     }
   ],
   "focus": [
