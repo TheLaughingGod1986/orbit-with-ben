@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-28",
+ "updatedAt": "2026-12-29",
  "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
  "rules": {
   "searchPass": 10000,
@@ -705,6 +705,14 @@
      "bigChannel": false,
      "lane": "green",
      "basis": "vidIQ 'ghost army ww2', US, newest first: medium 24 Dec 19:19Z to 27 Dec 14:28Z (100 results) and long 17-26 Dec (50). English on-topic longs from 1k+ channels: 4 in 2.8 days (Etched In War 3.3k, Fizz of Facts 10.6k, Unbroken Legacy 23.1k, Turns Out 22.9k) plus 1 over 20 minutes in 7 days (Valor & Victory 2.9k). No 100k+ channel in what was read; medium videos 20-24 Dec not read (J7030 reads every page on 29 Dec). Hook check: 39 titles in ten days use the rubber-tank idea, 37 from channels under 1k subscribers, none over 23 views. Title kept."
+    },
+    {
+     "at": "2026-12-29",
+     "daysBefore": 0,
+     "busyRealPerDay": 1.29,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "YouTube Data API (J7030, 29 Dec 08:08Z, launch morning): 'ghost army ww2' and 'ghost army', newest first, last 7 days (from 2026-12-22T08:08:44Z), medium and long, every result page read across the full 7-day window via overlapping publishedBefore continuation (0 pages left), 448 unique videos (0 missing metadata): 9 English longs 4 min+ from 1k+ channels counted to be safe (7 direct Ghost Army/rubber tanks + 2 Fortitude/D-Day fake army; 1.29/day). Largest on-topic channel 28.6k (Osorio TV) / 23.1k (Unbroken Legacy). No on-topic 100k+ long (all 4 100k+ rows struck off-topic). Worker reading, not a Chief ruling."
     }
    ],
    "score_previous": {
