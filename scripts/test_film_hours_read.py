@@ -13,6 +13,16 @@ class FilmHours(unittest.TestCase):
     def test_exact_unrounded_milliseconds(self):
         self.assertEqual(reader.totals(self.example), {'watchHours': 25.5626, 'views': 564})
 
+    def test_live_since_published_video_totals(self):
+        example = json.loads((Path(__file__).parent / 'fixtures/film_hours_since_publish_clean.json').read_text())
+        self.assertEqual(reader.totals(example, 'K3N5lNolnPs'), {'watchHours': 25.4885, 'views': 570})
+        self.assertEqual(reader.totals(example, 'anotherfilm'), {'watchHours': None, 'views': None})
+        table = example['results'][0]['value']['resultTable']
+        table['metricColumns'][1]['undefinedValueIndices'] = [0]
+        self.assertIsNone(reader.totals(example, 'K3N5lNolnPs')['watchHours'])
+        table['dimensionColumns'][0]['dimension']['type'] = 'NTH_HOUR'
+        self.assertIsNone(reader.totals(example, 'K3N5lNolnPs')['views'])
+
     def test_missing_is_null_not_zero(self):
         self.assertEqual(reader.totals({}), {'watchHours': None, 'views': None})
         self.assertEqual(reader.totals({'primaryContent': {'metric': 'EXTERNAL_WATCH_TIME', 'total': 0}})['watchHours'], 0)

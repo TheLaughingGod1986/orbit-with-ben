@@ -36,8 +36,8 @@ def number(value):
         return None
 
 
-def totals(payload):
-    """Only exact key-card totals or dimensionless totals-query columns.
+def totals(payload, video_id=None):
+    """Only exact key-card totals, totals queries, or the selected video totals row.
 
     Never sum chart rows or accept a rounded, formatted display string.
     """
@@ -52,6 +52,14 @@ def totals(payload):
                 n = number(primary.get('total'))
                 if n is not None:
                     found[primary['metric']] = n
+            if v.get('key') == '0__SINCE_PUBLISH_HOURLY_TOTALS_QUERY':
+                table = v.get('value', {}).get('resultTable', {})
+                dims = table.get('dimensionColumns', [])
+                if (len(dims) == 1 and dims[0].get('dimension', {}).get('type') == 'VIDEO'
+                        and dims[0].get('strings', {}).get('values') == [video_id]):
+                    # This totals row is video-dimensional, unlike a chart's time rows.
+                    walk({'key': '0__TOTALS_SUMS_QUERY_KEY', 'value': {'metricColumns': table.get('metricColumns', [])}})
+                return
             sums = sums or v.get('key') == '0__TOTALS_SUMS_QUERY_KEY'
             if sums and not v.get('dimensionColumns'):
                 for col in v.get('metricColumns', []):
@@ -169,18 +177,20 @@ def _read_window(port, channel_id, videos):
                             pass
                 page.on('response', response)
                 try:
-                    url = (f'https://studio.youtube.com/video/{video_id}/analytics/tab-overview/period-default/explore?'
+                    url = (f'https://studio.youtube.com/video/{video_id}/analytics/hub_overview/explore?'
                            f'entity_type=VIDEO&entity_id={video_id}&time_period=since_publish&explore_type=TABLE_AND_CHART'
-                           '&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME')
+                           '&metrics_computation_type=DELTA&metric=EXTERNAL_VIEWS&granularity=DAY'
+                           '&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&dimension=VIDEO'
+                           '&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC')
                     page.goto(url, wait_until='domcontentloaded', timeout=45000)
                     for _ in range(20):
                         page.wait_for_timeout(500)
-                        result = totals(captured)
+                        result = totals(captured, video_id)
                         if all(v is not None for v in result.values()):
                             break
                     if not channel_matches(page, channel_id):
                         return None  # discard entire read if identity changes
-                    films[video_id] = totals(captured)
+                    films[video_id] = totals(captured, video_id)
                 except Error:
                     if not channel_matches(page, channel_id):
                         return None
