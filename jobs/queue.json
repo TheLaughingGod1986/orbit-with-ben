@@ -301766,13 +301766,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-29T01:44Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-29T01:43Z",
-      "result": "parked for Chief: condition MET. Mac mini re-hashed all 89 accepted HOS 011 picture rows + VO derivative abb6d94b + locked VO d873f1d0 from studio-live at 01:45Z (269 MB in 48 s, no stall). The stall was the MacBook's NAS read (J4644 needs mini, but macbook claimed it 6 times 01:30-01:41Z). Chief run: python3 scripts/jobs.py reopen J4644 --agent <chief> --reason 'J7325: inputs verified from the Mini' --git (consider keeping it off the MacBook lane).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-29T01:43Z",
@@ -301803,6 +301803,11 @@
           "at": "2026-12-29T01:46Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: condition MET. Mac mini re-hashed all 89 accepted HOS 011 picture rows + VO derivative abb6d94b + locked VO d873f1d0 from studio-live at 01:45Z (269 MB in 48 s, no stall). The stall was the MacBook's NAS read (J4644 needs mini, but macbook claimed it 6 times 01:30-01:41Z). Chief run: python3 scripts/jobs.py reopen J4644 --agent <chief> --reason 'J7325: inputs verified from the Mini' --git (consider keeping it off the MacBook lane)."
+        },
+        {
+          "at": "2026-12-29T01:51Z",
+          "by": "codex",
+          "what": "reopened: Chief review evidence complete: independently verified all accepted picture hashes and derivative VO; J4644 reopened with ruling and follow-up. Reopen verification solely to claim and close it."
         }
       ],
       "remaining_action": "Record the result on the held build job",
@@ -301818,18 +301823,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-29T01:46Z",
-        "by": "claudecode",
-        "plan": [
-          "Read job and evidence",
-          "Test studio-live access to HOS 011 media",
-          "Record result on the held job"
-        ],
-        "note": "Mini read of studio-live at 01:45Z: 89/89 picture rows + VO derivative abb6d94b re-hashed OK (269 MB in 48 s), locked VO"
-      },
       "taskKeys": [
         "HOS:011"
       ]
