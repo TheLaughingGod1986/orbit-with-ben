@@ -303316,13 +303316,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-29T15:06Z",
-      "eta": "2026-12-29T17:06Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-29T13:55Z",
-      "result": "",
+      "result": "Photographic v02 delivered in ww2 PR 728; awaiting independent non-maker review J7345 and passed-narration cue alignment from J7106 before acceptance. Candidate only; no stage PASS.",
       "history": [
         {
           "at": "2026-12-29T13:55Z",
@@ -303518,6 +303518,11 @@
           "at": "2026-12-29T15:14Z",
           "by": "codex",
           "what": "step 3 of 3 done: Delivered photographic v02, 19s/1080p/30fps, to new NAS folder with matching SHA-256. Full decode and 8/22s frame checks clean. PR 728 opened; non-maker motion/shape review queued as J7345 for Gemini. Candidate only, no stage PASS."
+        },
+        {
+          "at": "2026-12-29T15:14Z",
+          "by": "codex",
+          "what": "blocked: Photographic v02 delivered in ww2 PR 728; awaiting independent non-maker review J7345 and passed-narration cue alignment from J7106 before acceptance. Candidate only; no stage PASS."
         }
       ],
       "remaining_action": "Await independent review and passed-narration cue alignment",
@@ -303539,6 +303544,11 @@
           "Render and deliver for independent review"
         ],
         "note": "Delivered photographic v02, 19s/1080p/30fps, to new NAS folder with matching SHA-256. Full decode and 8/22s frame checks"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Photographic v02 delivered in ww2 PR 728; awaiting independent non-maker review J7345 and passed-narration cue alignment from J7106 before acceptance. Candidate only; no stage PASS.",
+        "check_at": "2026-12-29T21:14:34+00:00"
       }
     },
     {
