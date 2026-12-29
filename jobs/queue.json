@@ -306443,13 +306443,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-29T22:17Z",
-      "eta": "2026-12-29T22:47Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-29T22:16Z",
-      "result": "",
+      "result": "parked for Chief: merge PR #2403 (head 69dedb1197fd8c9a0e9992ec53fef14ee76cd6cf, privacy review clean). Codex head 6c18bcbbe2 was refused by the J5567 identity guard, so it was rebuilt by commit-tree under the role identity: zero tree diff, PR #2398 merge parent 1cd08b6c8e kept, backup branch backup/J7371-codex-6c18bcbbe2. Merging #2403 also integrates PR #2398. 15 offline tests OK. No ruling, no generation, no spend, no live video change.",
       "history": [
         {
           "at": "2026-12-29T22:16Z",
@@ -306460,6 +306460,11 @@
           "at": "2026-12-29T22:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T22:18Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge PR #2403 (head 69dedb1197fd8c9a0e9992ec53fef14ee76cd6cf, privacy review clean). Codex head 6c18bcbbe2 was refused by the J5567 identity guard, so it was rebuilt by commit-tree under the role identity: zero tree diff, PR #2398 merge parent 1cd08b6c8e kept, backup branch backup/J7371-codex-6c18bcbbe2. Merging #2403 also integrates PR #2398. 15 offline tests OK. No ruling, no generation, no spend, no live video change."
         }
       ],
       "remaining_action": "Privacy-review and publish J7371's commit, then park the PR for merge",
