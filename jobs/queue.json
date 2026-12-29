@@ -305627,23 +305627,29 @@
           "at": "2026-12-29T21:44Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-29T21:45Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Code fixes 1-4 applied in vo_take.py; existing 57 voice tests pass"
         }
       ],
-      "remaining_action": "Repair the four J7365 findings in PR 2395",
+      "remaining_action": "Add regressions, run suites, push PR 2395",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Correcting estimated voice spend once the final billed counter arrives",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-29T21:44Z",
+        "at": "2026-12-29T21:45Z",
         "by": "claudecode",
         "plan": [
           "Read J7365 FIX and code",
           "Fix no-TAKE receipt paths + film key",
           "Fix saved-settlement validation order + empty alloc + redundant call",
           "Tests and publish"
-        ]
+        ],
+        "note": "Code fixes 1-4 applied in vo_take.py; existing 57 voice tests pass"
       }
     },
     {
