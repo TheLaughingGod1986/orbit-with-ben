@@ -304267,23 +304267,29 @@
           "at": "2026-12-29T15:42Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-29T15:44Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Rerun exits verified in Codex rollout: picture_qa 0 (15:31:15Z), polish_gate 0 (15:31:05Z), reviewed_ok sha d6bf9d13 = PR file; master sha unchanged cb0543d9"
         }
       ],
-      "remaining_action": "Reading the PR #1379 gate records and rerun logs",
+      "remaining_action": "Writing final rerun summary and correcting status records",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Correct the assembly records so review uses the right film and checks",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-29T15:42Z",
+        "at": "2026-12-29T15:44Z",
         "by": "claudecode",
         "plan": [
           "Read PR records and logs",
           "Write final rerun summary + status fixes",
           "Run checks and privacy diff read",
           "Push PR and hand back to Chief"
-        ]
+        ],
+        "note": "Rerun exits verified in Codex rollout: picture_qa 0 (15:31:15Z), polish_gate 0 (15:31:05Z), reviewed_ok sha d6bf9d13 = P"
       },
       "taskKeys": [
         "HOS:011"
