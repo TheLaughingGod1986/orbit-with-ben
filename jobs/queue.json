@@ -1,5 +1,5 @@
 {
-  "next_id": 7349,
+  "next_id": 7350,
   "jobs": [
     {
       "id": "J0886",
@@ -304202,6 +304202,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7349",
+      "title": "HOS 011: reconcile final assembly gate records before PR merge",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling, Codex, 29 Dec 2026: J7348 publication is verified at HOS PR #1379 head 21cd475ed433a0c55634617eb77a1fc5440bda3a; CI active checks pass. Request changes before merge: final machine-readable GATE_EXITS_v05.json still reports picture_qa=1 and polish_gate=1 although HANDOFF_v05 and rerun reports say PASS. Preserve historical files and NAS receipt; add a separately named final rerun summary bound to unchanged master SHA cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334, exact reviewed_ok file and rerun reports. Verify results from logs, do not invent process exits. Update status.json and production-status.md to accurately say assembly built, mechanical reruns passed, independent J7334 motion/audio review and both scores outstanding. No stage PASS or Ben-watch readiness. Use clean isolated worktree on existing branch; preserve existing media and old receipts. No render, generation, spend or live action. Read full diff for privacy and code correctness, run required checks, publish updated PR without force, and return exact head to elected Chief for merge. J4644 stays held until that ruling. J7334 must remain independent of Codex builder and review master_v05, not obsolete master_v01. This follow-up fixes contradictory delivery records only; it does not grant film approval.",
+      "ref": "J7348",
+      "film": "011",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-29T15:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T15:40Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "HOS 011: reconcile final assembly gate records before PR merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Correct the assembly records so review uses the right film and checks"
     }
   ],
   "focus": [
