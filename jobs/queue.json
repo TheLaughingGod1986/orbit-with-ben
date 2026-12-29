@@ -61004,13 +61004,13 @@
       "stage": "edit",
       "after": "J4643",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-29T10:07Z",
-      "eta": "2026-12-29T12:07Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "",
+      "result": "Await independent review J7334: thirteen picture/polish flags require frame adjudication and combined-cue/rights/title review; sound-fit and both scores pending. Candidate NAS safety copy recorded in SAFETY_COPY_MEDIA_v03.json; no rerender or approval inferred.",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -61511,6 +61511,11 @@
           "at": "2026-12-29T10:08Z",
           "by": "codex",
           "what": "step 3 of 5 done: Resumed existing render: picture marker 0; sound v03 completed checks then detached copy failed, but direct safety-copy manifest confirms NAS copy. SFX/music/episode/check_all pass; picture/polish fail. No rerender needed to read results."
+        },
+        {
+          "at": "2026-12-29T10:08Z",
+          "by": "codex",
+          "what": "blocked: Await independent review J7334: thirteen picture/polish flags require frame adjudication and combined-cue/rights/title review; sound-fit and both scores pending. Candidate NAS safety copy recorded in SAFETY_COPY_MEDIA_v03.json; no rerender or approval inferred."
         }
       ],
       "remaining_action": "Resolve thirteen picture flags and obtain independent review before staging the film",
@@ -61521,7 +61526,11 @@
         "HOS:011"
       ],
       "for": "",
-      "hold": null,
+      "hold": {
+        "type": "dependency",
+        "condition": "Await independent review J7334: thirteen picture/polish flags require frame adjudication and combined-cue/rights/title review; sound-fit and both scores pending. Candidate NAS safety copy recorded in SAFETY_COPY_MEDIA_v03.json; no rerender or approval inferred.",
+        "check_at": "2026-12-29T16:08:58+00:00"
+      },
       "mini_only": true,
       "progress": {
         "step": 3,
