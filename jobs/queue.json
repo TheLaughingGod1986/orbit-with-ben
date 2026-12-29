@@ -61411,9 +61411,14 @@
           "at": "2026-12-29T02:58Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T02:58Z",
+          "by": "codex",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify accepted assembly inputs and local media",
+      "remaining_action": "Check the accepted picture, narration and score inputs",
       "due": "2027-01-24T12:00:00Z",
       "kind": "assembly",
       "plain": "Build and check the finished anesthesia film for Ben",
@@ -61422,11 +61427,13 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-29T02:58Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify required assembly inputs",
+          "Record assembly outcome or blocker"
+        ]
       }
     },
     {
