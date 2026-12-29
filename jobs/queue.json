@@ -301238,9 +301238,14 @@
           "at": "2026-12-29T00:56Z",
           "by": "codex",
           "what": "step 1 of 4 done: Full corrected read completed at 00:55:42Z: 11 of 13 films loaded exact totals, two are null. All four baseline comparisons pass within 0.03 hours. Running the authorized publish pass."
+        },
+        {
+          "at": "2026-12-29T00:57Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Published the exact reading to main from a clean detached worktree. All 13 videos returned exact totals; baseline passed. LaunchAgent remains uninstalled until Chief merges PR 2382."
         }
       ],
-      "remaining_action": "Publish the validated exact watch hours",
+      "remaining_action": "Merge the reader correction, then install and verify its schedule",
       "due": "2026-12-29T07:30:00Z",
       "kind": "assembly",
       "plain": "Read every Field Order History film's exact watch time several times a day, so the reports show small gains",
@@ -301254,9 +301259,9 @@
       "for": "",
       "hold": null,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-29T00:56Z",
+        "at": "2026-12-29T00:57Z",
         "by": "codex",
         "plan": [
           "Validate reader and baseline",
@@ -301264,7 +301269,7 @@
           "Install and check schedule",
           "Report live growth"
         ],
-        "note": "Full corrected read completed at 00:55:42Z: 11 of 13 films loaded exact totals, two are null. All four baseline comparis"
+        "note": "Published the exact reading to main from a clean detached worktree. All 13 videos returned exact totals; baseline passed"
       }
     },
     {
