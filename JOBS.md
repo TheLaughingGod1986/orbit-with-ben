@@ -66,7 +66,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
 | J7038 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: launch readback, pinned comment and Facebook link |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
-| J7102 | mini | blocked | claudecode | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: read the National Archives record AIR 81/21461 |  |
+| J7102 | mini | open | – | – | 025 script · for claudecode · facts · WW2 025 Hawker Typhoon: read the National Archives record AIR 81/21461 |  |
 | J7105 | mini | blocked | – | – | 026 vo · vo · WW2 026 captured Zero: narration in Ben's voice from the final script |  |
 | J7106 | mini | blocked | – | – | 024 vo · vo · WW2 024 P-39: narration in Ben's voice from the final script |  |
 | J7107 | mini | blocked | – | – | 025 vo · vo · WW2 025 Hawker Typhoon: narration in Ben's voice from the final script |  |

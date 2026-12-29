@@ -283378,13 +283378,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 15,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-28T08:01Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
-      "result": "Waiting for: TNA Discovery still down: 503 Service Unavailable at 08:04Z 28 Dec in a fresh Chrome tab (9222) for C18307006 and on the Discovery home page; new catalogue URLs on www.nationalarchives.gov.uk give 404. Third day down. Retry 08:00Z 29 Dec; only the 025 recording waits on it.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-26T14:52Z",
@@ -283470,6 +283470,11 @@
           "at": "2026-12-28T08:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-29T08:00:00Z"
+        },
+        {
+          "at": "2026-12-29T08:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-29T08:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read AIR 81/21461 once Discovery is back",
@@ -283480,25 +283485,7 @@
       "mini_only": true,
       "taskKeys": [
         "WW2:025"
-      ],
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-28T08:03Z",
-        "by": "claudecode",
-        "plan": [
-          "Read Discovery record",
-          "Write SOURCES.md",
-          "Open ww2 PR"
-        ],
-        "note": "08:04Z 28 Dec: Discovery still 503 (record C18307006 in fresh 9222 tab, home page); new TNA catalogue URLs 404. Third da"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "TNA Discovery still down: 503 Service Unavailable at 08:04Z 28 Dec in a fresh Chrome tab (9222) for C18307006 and on the Discovery home page; new catalogue URLs on www.nationalarchives.gov.uk give 404. Third day down. Retry 08:00Z 29 Dec; only the 025 recording waits on it.",
-        "check_at": "2026-12-29T08:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J7103",
