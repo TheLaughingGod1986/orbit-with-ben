@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7360 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7359 via Claude Code after privacy review (868e40d2ba) |  |
 | J7361 | mini | blocked | claudecode | – | assembly · Fix delayed voice billing reconciliation in PR 2395 |  |
 | J7365 | any | claimed | codex | 2026-12-29T23:35Z | for codex · chief · Independent review of J7364 voice billing repairs in PR 2395 |  |
-| J7366 | any | claimed | claudecode | 2026-12-29T22:33Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J7366 | any | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
