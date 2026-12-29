@@ -156037,9 +156037,14 @@
           "at": "2026-12-29T00:59Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T01:00Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Check the two-shot opening; KEEP means the whole set is accepted",
+      "remaining_action": "Check the repaired two-shot opening",
       "due": "2026-12-30T20:00:00Z",
       "kind": "review",
       "plain": "Independently check the repaired surgery scenes, labels and credits",
@@ -156059,10 +156064,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-29T00:59Z",
+        "at": "2026-12-29T01:00Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify opening inputs",
+          "Inspect frames and milestones",
+          "Record decision"
+        ]
       }
     },
     {
