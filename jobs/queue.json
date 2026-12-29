@@ -306185,13 +306185,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-29T22:06Z",
-      "eta": "2026-12-30T00:06Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-29T21:47Z",
-      "result": "",
+      "result": "Chief FIX at e030ed15; not accepted or merged. Evidence corrections verified; six offline cases expose encoded-host bypass. Remaining correction delegated to J7371; J7366 remains held and J7369 dependent. Ruling aad79478c8 in PR 2402.",
       "history": [
         {
           "at": "2026-12-29T21:47Z",
@@ -306227,6 +306227,11 @@
           "at": "2026-12-29T22:06Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T22:06Z",
+          "by": "codex",
+          "what": "done: Chief FIX at e030ed15; not accepted or merged. Evidence corrections verified; six offline cases expose encoded-host bypass. Remaining correction delegated to J7371; J7366 remains held and J7369 dependent. Ruling aad79478c8 in PR 2402."
         }
       ],
       "remaining_action": "Rules check CI running on e030ed15; park for Chief re-review",
@@ -306242,7 +306247,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "aad79478c8"
     },
     {
       "id": "J7369",
