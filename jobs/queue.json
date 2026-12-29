@@ -303864,10 +303864,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-29T15:16Z",
+      "eta": "2026-12-29T17:16Z",
       "created_by": "codex",
       "created_at": "2026-12-29T15:14Z",
       "result": "",
@@ -303876,6 +303876,11 @@
           "at": "2026-12-29T15:14Z",
           "by": "codex",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-29T15:16Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Review the moving photographic candidate and its four component reveals",
@@ -303885,7 +303890,15 @@
       "required_capabilities": [
         "moving_video_input"
       ],
-      "plain": "Check the P-39 photograph animation against the real aircraft and its internal layout"
+      "plain": "Check the P-39 photograph animation against the real aircraft and its internal layout",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-29T15:16Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
