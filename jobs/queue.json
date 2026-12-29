@@ -61521,6 +61521,11 @@
           "at": "2026-12-29T11:08Z",
           "by": "relay",
           "what": "condition verification queued: J7335"
+        },
+        {
+          "at": "2026-12-29T11:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-29T16:30:00Z"
         }
       ],
       "remaining_action": "Resolve thirteen picture flags and obtain independent review before staging the film",
@@ -61533,9 +61538,11 @@
       "for": "",
       "hold": {
         "type": "dependency",
-        "condition": "Await independent review J7334: thirteen picture/polish flags require frame adjudication and combined-cue/rights/title review; sound-fit and both scores pending. Candidate NAS safety copy recorded in SAFETY_COPY_MEDIA_v03.json; no rerender or approval inferred.",
-        "check_at": "2026-12-29T12:08:01+00:00",
-        "recheck_task": "J7335"
+        "condition": "Await independent review J7334 (still blocked 29 Dec 12:10Z): stills part done in PR #2387 jobs/reviews/J7334/REVIEW.md with 3 FIX rows (48 P4:03a, 59 P4:08b, 77 P5:09b) + minor 87 P5:16a; SFX/score listening, combined cues, motion and both scores still need an audio+moving-video reviewer (not codex). No rerender or approval inferred.",
+        "check_at": "2026-12-29T16:30:00Z",
+        "last_recheck": "J7335",
+        "checked_at": "2026-12-29T11:09:38+00:00",
+        "checked_by": "claudecode"
       },
       "mini_only": true,
       "progress": {
