@@ -537,6 +537,26 @@ def is_macbook(agent: str) -> bool:
     return bool(re.fullmatch(r"macbook(?:-\d+)?", str(agent or "")))
 
 
+MACBOOK_SPINS, MACBOOK_REST = 3, dt.timedelta(hours=12)
+
+
+def macbook_spinning(job: dict, at: dt.datetime) -> bool:
+    """The MacBook has handed this Mini job back three times running with no further step done: leave it to the Mini for
+    12 hours. (29 Dec 2026: J4644 was claimed 16 times in one night and re-checked the same files each time; J7027,
+    J7152 and J6540 had gone the same way.) A new step, or the job being reopened, starts the count again."""
+    spins, best, last = 0, 0, None
+    for entry in job.get("history") or []:
+        what = str(entry.get("what") or "")
+        step = re.match(r"step (\d+) of \d+ done", what)
+        if what.startswith("reopened"):
+            spins, best = 0, 0
+        elif step and int(step.group(1)) > best:
+            spins, best = 0, int(step.group(1))
+        elif what.startswith("released") and is_macbook(entry.get("by")):
+            spins, last = spins + 1, workflow.timestamp(entry.get("at"))
+    return spins >= MACBOOK_SPINS and last is not None and at - last < MACBOOK_REST
+
+
 def claimable(data: dict, job: dict, can: set[str], at: dt.datetime, agent: str = "", memo: dict | None = None) -> bool:
     # J6383: only open and (stalled) claimed rows can ever be claimed (workflow.claimable). Say no to the rest before
     # the Chief election, the leases and the capability reports are read: a done Chief row used to re-read the 36 MB
@@ -559,7 +579,7 @@ def claimable(data: dict, job: dict, can: set[str], at: dt.datetime, agent: str 
         chain = chief_relay.job_chain(job) or None
         acted = once(("acting", chain), lambda: chief_relay.acting(at, chain, data))
         chief = agent if chief_relay.elected_for(agent, at, job, data, acted) else ""
-    if is_macbook(agent) and "macbook" in can and macbook_portable(job, data):
+    if is_macbook(agent) and "macbook" in can and macbook_portable(job, data) and not macbook_spinning(job, at):
         # Same checks as any claim, with the job seen as a MacBook job; an addressed job runs that agent's CLI there.
         job = {k: v for k, v in job.items() if k != "for"} | {"needs": "macbook"}
     elif job.get("open_claim") and not is_macbook(agent):

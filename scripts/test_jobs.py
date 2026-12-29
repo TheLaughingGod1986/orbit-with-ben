@@ -540,6 +540,31 @@ class MiniOnlyPin(unittest.TestCase):
 
 
 
+class MacBookSpinning(unittest.TestCase):
+    """29 Dec 2026: the MacBook claimed and released one job 16 times in a night without a new step."""
+
+    def job(self, *whats, by="macbook"):
+        return {"id": "J9", "needs": "mini", "kind": "review", "repo": "owb", "status": "open", "title": "Review a script",
+                "body": "Read the script.", "history": [{"at": f"2026-12-29T02:{i:02}Z", "by": by, "what": w} for i, w in enumerate(whats)]}
+
+    def test_three_hand_backs_with_no_new_step_leave_it_to_the_mini(self):
+        at = dt.datetime(2026, 12, 29, 3, 0, tzinfo=dt.timezone.utc)
+        lap = ("claimed", "step 1 of 3 done", "released: preflight only")
+        spun = self.job(*lap, *lap, *lap)
+        self.assertFalse(jobs.macbook_spinning(self.job(*lap, *lap), at))
+        self.assertTrue(jobs.macbook_spinning(spun, at))
+        for agent, can, wanted in (("macbook", {"macbook", "any"}, False), ("codex", jobs.MINI_NEEDS, True)):
+            self.assertEqual(jobs.claimable({"jobs": [spun]}, spun, can, at, agent), wanted, agent)
+        self.assertFalse(jobs.macbook_spinning(spun, at + dt.timedelta(hours=12)))   # rested: it may try again
+
+    def test_progress_a_new_brief_or_another_worker_does_not_count(self):
+        at = dt.datetime(2026, 12, 29, 3, 0, tzinfo=dt.timezone.utc)
+        moving = [w for k in (1, 2, 3, 4) for w in ("claimed", f"step {k} of 5 done", "released")]
+        self.assertFalse(jobs.macbook_spinning(self.job(*moving), at))
+        self.assertFalse(jobs.macbook_spinning(self.job(*["released"] * 5, "reopened: new brief", "released"), at))
+        self.assertFalse(jobs.macbook_spinning(self.job(*["released"] * 5, by="codex"), at))
+
+
 class OnlyBensCalls(unittest.TestCase):
     """Ben, 5 Nov 2026: "Nothing should need me apart from watching the video." J1755 had parked a private watch-copy
     upload for him."""
