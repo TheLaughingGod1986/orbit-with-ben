@@ -61051,20 +61051,33 @@
           "at": "2026-12-29T01:25Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T01:25Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Assemble accepted corrected anesthesia inputs; verify final title, labels, credits and all film gates",
+      "remaining_action": "Inventory the accepted corrected inputs and the existing HOS 011 assembler",
       "due": "2027-01-24T12:00:00Z",
       "kind": "assembly",
       "plain": "Build and check the finished anesthesia film for Ben",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-29T01:25Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inventory accepted inputs and assembler",
+          "Build assembly plan and render script",
+          "Detached render",
+          "Run film gates and checks",
+          "Checksum copy, queue review and watch staging"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J4645",
