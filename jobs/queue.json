@@ -305576,23 +305576,28 @@
           "at": "2026-12-29T21:14Z",
           "by": "codex",
           "what": "step 2 of 3 done: Four repairs complete; 46 voice tests and 74 spend tests pass offline, including recovery after interrupted shared-ledger export. No provider or generation calls executed."
+        },
+        {
+          "at": "2026-12-29T21:16Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Published PR 2395 head ce759b17a95a9194ccaf8414e57e89e3c95df15a. 46 voice, 74 spend, 8 email-ratchet and 5 private-network tests pass. Follow-up J7364 owns independent review and Chief ruling; J7359 remains held."
         }
       ],
-      "remaining_action": "Commit completed fixes and return updated PR for independent review",
+      "remaining_action": "Await independent review J7364 of repaired PR 2395",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Correcting estimated voice spend once the final billed counter arrives",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-29T21:14Z",
+        "at": "2026-12-29T21:16Z",
         "by": "codex",
         "plan": [
           "Inspect independent FIX findings",
           "Repair accounting and receipts",
           "Run regressions and publish"
         ],
-        "note": "Four repairs complete; 46 voice tests and 74 spend tests pass offline, including recovery after interrupted shared-ledge"
+        "note": "Published PR 2395 head ce759b17a95a9194ccaf8414e57e89e3c95df15a. 46 voice, 74 spend, 8 email-ratchet and 5 private-netwo"
       }
     },
     {
