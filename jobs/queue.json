@@ -292010,10 +292010,10 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-29T04:11Z",
+      "eta": "2026-12-29T04:56Z",
       "created_by": "claude",
       "created_at": "2026-12-27T04:46Z",
       "result": "",
@@ -292117,6 +292117,11 @@
           "at": "2026-12-29T04:08Z",
           "by": "codex",
           "what": "reopened: Chief ACCEPT J7327: independently re-ran reviewed verifier on all 11 moved folders (41 files), matching complete tar entries, manifest and SHA256 sidecar; all local MOVED_TO_NAS receipts intact, no media/masters, all source jobs done. Scheduled run exit 0 and idle; installed e28a13a09296b6596edcea06e5b6088947f2f9adafdae390b7c6e5c52a796f30 matches main; same 03:30/15:30 schedule with --move. Privacy receipt PR 2380 merged ac4b04ca75, accepted in J7318. Ben swap approval remains valid. Condition satisfied; follow-up is final J7208 closeout against this evidence, no further archive run or installation needed."
+        },
+        {
+          "at": "2026-12-29T04:11Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify the first scheduled archive run and the privacy-reviewed installation receipt",
@@ -292131,7 +292136,15 @@
         "status": "blocked",
         "by": "claudecode"
       },
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-29T04:11Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7209",
