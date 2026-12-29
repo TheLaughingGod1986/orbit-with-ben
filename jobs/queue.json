@@ -292122,9 +292122,14 @@
           "at": "2026-12-29T04:11Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T04:12Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read installation receipt and accepted J7327 verification; 33 fixture tests pass. No reinstall or real archive required."
         }
       ],
-      "remaining_action": "Verify the first scheduled archive run and the privacy-reviewed installation receipt",
+      "remaining_action": "Verify the scheduled archive results and close the installation task",
       "due": "2026-12-29T18:00:00Z",
       "for": "",
       "kind": "assembly",
@@ -292138,12 +292143,16 @@
       },
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-29T04:11Z",
+        "at": "2026-12-29T04:12Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check accepted installation evidence",
+          "Verify scheduled run and rollback copies",
+          "Record final completion"
+        ],
+        "note": "Read installation receipt and accepted J7327 verification; 33 fixture tests pass. No reinstall or real archive required."
       }
     },
     {
