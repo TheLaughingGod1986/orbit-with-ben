@@ -306185,13 +306185,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-29T21:48Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-29T21:47Z",
-      "result": "parked for Chief: exact-head re-review of PR #2398 at e030ed15eb3fe98034a9404223bbd7f6654a4673 (report deviation + 37/34/3/13 counts, evidence classes + reviewed xlinks, scripts/youtube_hosts.py with 8 offline tests OK, Rules check 52621723280 success). Not merged; J7366 stays held.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-29T21:47Z",
@@ -306217,24 +306217,16 @@
           "at": "2026-12-29T21:55Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: exact-head re-review of PR #2398 at e030ed15eb3fe98034a9404223bbd7f6654a4673 (report deviation + 37/34/3/13 counts, evidence classes + reviewed xlinks, scripts/youtube_hosts.py with 8 offline tests OK, Rules check 52621723280 success). Not merged; J7366 stays held."
+        },
+        {
+          "at": "2026-12-29T22:06Z",
+          "by": "codex",
+          "what": "reopened: Chief review completed: FIX at e030ed15, ruling aad79478c8 / PR 2402. Remaining implementation transferred to J7371. Reopen only to claim and close this reviewed attempt with its ruling; parent J7366 remains held."
         }
       ],
       "remaining_action": "Rules check CI running on e030ed15; park for Chief re-review",
       "kind": "assembly",
       "plain": "Correcting the listing audit and preventing watch-page link checks",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-29T21:53Z",
-        "by": "claudecode",
-        "plan": [
-          "Read ruling and evidence",
-          "Add tested YouTube host exclusion helper",
-          "Correct report and evidence JSON",
-          "Push PR update and park for Chief"
-        ],
-        "note": "Pushed e030ed15 to PR #2398: report deviation section + 37/34/3/13 counts, evidence url classes + reviewed xlinks, scrip"
-      },
       "taskKeys": [
         "OWB:033"
       ]
