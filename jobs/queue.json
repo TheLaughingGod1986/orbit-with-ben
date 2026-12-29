@@ -305541,19 +305541,28 @@
           "at": "2026-12-29T21:10Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T21:11Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Resuming reopened J7361; previous implementation is published at 3e86ebcf9a. Reading J7362 exact defects before changes."
         }
       ],
-      "remaining_action": "Await independent review of the completed billing fix",
+      "remaining_action": "Repair four billing defects identified by independent review",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Correcting estimated voice spend once the final billed counter arrives",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-29T21:10Z",
+        "at": "2026-12-29T21:11Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect independent FIX findings",
+          "Repair accounting and receipts",
+          "Run regressions and publish"
+        ],
+        "note": "Resuming reopened J7361; previous implementation is published at 3e86ebcf9a. Reading J7362 exact defects before changes."
       }
     },
     {
