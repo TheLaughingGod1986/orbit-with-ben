@@ -304570,9 +304570,14 @@
           "at": "2026-12-29T18:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T18:13Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: RSI inspected: 10 showings, 0.0% CTR, 1 view, 0.9% avg viewed, curve suppressed; Step 1 Showings primary bottleneck"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on 6mxqkWoUiPk, watch 3 steepest drop windows with video+audio, write 05_Analytics/owb/autopsy/6mxqkWoUiPk_48h.md",
+      "remaining_action": "Locating master MP4 and cutting 3 watch clips",
       "due": "2026-12-30T06:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -304584,12 +304589,21 @@
       "plain": "Analyse why viewers stayed or left on \"Uranus Facts: What Knocked This Planet Onto Its Side?\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-29T18:13Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI & funnel",
+          "Cut & watch 3 clips with audio",
+          "Diagnose & check live listing/tests",
+          "Write 48h autopsy & learnings",
+          "Commit & verify"
+        ],
+        "note": "RSI inspected: 10 showings, 0.0% CTR, 1 view, 0.9% avg viewed, curve suppressed; Step 1 Showings primary bottleneck"
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J7353",
