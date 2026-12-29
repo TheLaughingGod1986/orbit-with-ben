@@ -303532,21 +303532,33 @@
           "at": "2026-12-29T14:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T14:36Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check aircraft shape and component placement; record remaining motion and narration checks",
+      "remaining_action": "Inspecting input capabilities, ww2 branch codex/j7337-p39-cutaway, manifest, and archive reference files",
       "due": "2027-01-05T20:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Check the P-39 cutaway against the real aircraft photos",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-29T14:36Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check capabilities, branch and reference files",
+          "Inspect P-39 cutaway stills and video against refs",
+          "Record independent KEEP/FIX verdict in ww2",
+          "Report on studio thread and close job"
+        ]
+      },
+      "taskKeys": [
+        "WW2:024"
+      ]
     },
     {
       "id": "J7342",
