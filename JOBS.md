@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7366 | any | blocked | codex | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J7369 | mini | open (after J7366) | – | – | studio · OWB: correct two private Short description lines from J7366 |  |
 | J7370 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7366 via Claude Code after privacy review (d340b973a1) |  |
-| J7371 | mini | open | – | – | assembly · J7368: close encoded-host gap in listing URL guard |  |
+| J7371 | mini | claimed | claudecode | 2026-12-29T23:09Z | assembly · J7368: close encoded-host gap in listing URL guard |  |
 
 Recently finished:
 
