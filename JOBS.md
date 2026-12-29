@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7338 | mini | open (after J7337) | – | – | 024 thumbs · thumb · WW2 024 P-39: no-words see-through thumbnail (launch alternative) |  |
 | J7339 | mini | blocked | – | – | facts · FOH: how rival channels reach overseas viewers (read only) |  |
 | J7340 | cloud | blocked | – | – | for claude · review · FOH: watch eight rival films shot by shot (vidIQ) |  |
-| J7341 | any | open | – | – | 024 picture · for gemini · review · WW2 024 P-39: independent cutaway shape and placement review | https://github.com/TheLaughingGod1986/ww2-channel/pull/725 |
+| J7341 | any | claimed | gemini | 2026-12-29T16:36Z | 024 picture · for gemini · review · WW2 024 P-39: independent cutaway shape and placement review | https://github.com/TheLaughingGod1986/ww2-channel/pull/725 |
 | J7342 | mini | blocked | – | – | for gemini · studio · FOH: turn on automatic dubbing, manual publishing only |  |
 | J7343 | any | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 
