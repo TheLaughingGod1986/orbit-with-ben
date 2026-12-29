@@ -277252,10 +277252,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-29T08:06Z",
+      "eta": "2026-12-29T08:36Z",
       "created_by": "claude",
       "created_at": "2026-12-24T20:03Z",
       "result": "",
@@ -277269,13 +277269,26 @@
           "at": "2026-12-29T08:06Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-29T08:05:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-29T08:06Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read the last 7 days of rival uploads",
       "due": "2026-12-29T12:00:00Z",
       "kind": "studio",
       "plain": "Check whether big channels have just posted on the same subject as Ghost Army",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-29T08:06Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7031",
