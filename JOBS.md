@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
 | J7348 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4644 via Claude Code after privacy review (21cd475ed4) |  |
-| J7351 | mini | open | – | – | studio · First-day check at 48 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) |  |
+| J7351 | mini | claimed | gemini | 2026-12-29T18:21Z | studio · First-day check at 48 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) |  |
 | J7352 | mini | open (after J7351) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) |  |
 
 Recently finished:
