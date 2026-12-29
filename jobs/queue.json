@@ -302240,13 +302240,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-29T04:01Z",
-      "eta": "2026-12-29T06:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-29T04:00Z",
-      "result": "",
+      "result": "parked for Chief: J7208 condition MET (recheck recorded 722c4f7ffe). 11 moved folders all hash-verified vs manifest+sidecar, MOVED_TO_NAS.txt left, installed sha e28a13a0 = main, schedule unchanged, receipt PR #2380 merged. Worker reopen refused. Chief run: python3 scripts/jobs.py reopen J7208 --reason 'J7327 verified first real run' --git, then done J7327. Verifier: ~/_desk/J7327cc/verify.py",
       "history": [
         {
           "at": "2026-12-29T04:00Z",
@@ -302262,6 +302262,11 @@
           "at": "2026-12-29T04:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T04:03Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J7208 condition MET (recheck recorded 722c4f7ffe). 11 moved folders all hash-verified vs manifest+sidecar, MOVED_TO_NAS.txt left, installed sha e28a13a0 = main, schedule unchanged, receipt PR #2380 merged. Worker reopen refused. Chief run: python3 scripts/jobs.py reopen J7208 --reason 'J7327 verified first real run' --git, then done J7327. Verifier: ~/_desk/J7327cc/verify.py"
         }
       ],
       "remaining_action": "Verify readiness: Verify the first scheduled archive run and the privacy-reviewed installation receipt",
