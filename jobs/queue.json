@@ -305320,23 +305320,28 @@
           "at": "2026-12-29T20:34Z",
           "by": "codex",
           "what": "step 1 of 3 done: Resumed clean existing branch b8238fde4f; usage-reader diagnosis and 47 tests already complete. No film-specific production work."
+        },
+        {
+          "at": "2026-12-29T20:36Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Added median-of-last-ten plus 10% dry-run estimate, request-history billed spend, conservative provisional fallback and cached-call zero spend. 28 VO tests and 47 usage-reader tests pass; no live VO/API generation."
         }
       ],
-      "remaining_action": "Correct voice credit estimates and settled spend records, then test and submit review PR",
+      "remaining_action": "Finish regression checks and publish the usage-meter and billing fixes for independent Chief review",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the usage meters, so we can see how much of the Claude and Cursor plans we really use",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-29T20:34Z",
+        "at": "2026-12-29T20:36Z",
         "by": "codex",
         "plan": [
           "Diagnose usage readers",
           "Correct voice credit accounting",
           "Test and submit review PR"
         ],
-        "note": "Resumed clean existing branch b8238fde4f; usage-reader diagnosis and 47 tests already complete. No film-specific product"
+        "note": "Added median-of-last-ten plus 10% dry-run estimate, request-history billed spend, conservative provisional fallback and "
       }
     }
   ],
