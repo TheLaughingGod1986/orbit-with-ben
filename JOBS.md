@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
 | J7356 | any | open | – | – | 024 sources · facts · WW2 024 P-39: was "Flying the P-39" ever registered for copyright? |  |
-| J7357 | mini | open | – | – | 033 upload · studio · OWB 033 Uranus: end screen and description point to Pluto |  |
+| J7357 | mini | claimed | gemini | 2026-12-29T20:05Z | 033 upload · studio · OWB 033 Uranus: end screen and description point to Pluto |  |
 
 Recently finished:
 
