@@ -61004,10 +61004,10 @@
       "stage": "edit",
       "after": "J4643",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-29T01:25Z",
-      "eta": "2026-12-29T03:25Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
       "result": "",
@@ -61061,6 +61061,11 @@
           "at": "2026-12-29T01:30Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Step 1 done: 89/89 rows hash-verified (J5669 v02 + J7319 opening afd8cdab), VO abb6d94b + locked WAV d873f1d0 verified, end 521.38s; no 011 music bed exists, use the GBP0 own-synth route; HOS PR #1377"
+        },
+        {
+          "at": "2026-12-29T01:30Z",
+          "by": "claudecode",
+          "what": "released: Step 1 of 5 done: inputs resolved and hash-verified, build recipe in HOS PR #1377 (J4644_assembly_v01/HANDOFF_v01.md, ASSEMBLY_INPUTS_v01.json). Next: adapt HOS 013 _assemble_cut_v01/v02.py to 011, build the GBP0 own-synth score (009/013 NumPy route; ElevenLabs tools excluded, no new generation), SFX kit, then detached tmux render. Worktree /Volumes/MiniWork/scratch/j4644-inputs. No render started; no media made. GBP 0, 0 credits."
         }
       ],
       "remaining_action": "Adapt the HOS 013 assembler to 011 (rows, v07 cues, J7286 labels, own-synth score, SFX kit) and start the detached render",
