@@ -303202,18 +303202,23 @@
           "at": "2026-12-29T14:45Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-29T14:49Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Searched NARA catalog (found NAID 39043 Unrestricted Alaska-Russia Sky Route, NAID 2663369 Pearl Harbor P-39, NAID 64609/68596/65523/64545/66827 RG 342, NAID 2774 18-AF-110 metadata-only), LoC/DVIDS/USAF Museum (403/WAF), NASA (0 P-39 vids), IA (FlyingTheP-39 & IntroductionToTheP-39)"
         }
       ],
-      "remaining_action": "Searching NARA, LoC, DVIDS and USAF Museum for wartime P-39/P-400 moving film",
+      "remaining_action": "Checking metadata of NARA Moving Images & USAAF training films, downloading primary PD sources to NAS",
       "due": "2027-01-04T20:00:00Z",
       "kind": "image",
       "plain": "Find real moving wartime film of the P-39 fighter, free to use",
       "required_capabilities": null,
       "for": "gemini",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-29T14:45Z",
+        "at": "2026-12-29T14:49Z",
         "by": "gemini",
         "plan": [
           "Search PD archives for P-39 film",
@@ -303222,7 +303227,8 @@
           "Cut, dedupe, clean and generate stills",
           "Write JSON, provenance, PR on ww2",
           "20-min Hawker Typhoon 025 film check"
-        ]
+        ],
+        "note": "Searched NARA catalog (found NAID 39043 Unrestricted Alaska-Russia Sky Route, NAID 2663369 Pearl Harbor P-39, NAID 64609"
       },
       "taskKeys": [
         "WW2:024",
