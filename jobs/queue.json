@@ -301800,9 +301800,14 @@
           "at": "2026-12-29T01:44Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-29T01:46Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Mini read of studio-live at 01:45Z: 89/89 picture rows + VO derivative abb6d94b re-hashed OK (269 MB in 48 s), locked VO d873f1d0 OK"
         }
       ],
-      "remaining_action": "Test whether the NAS film folder for the anaesthesia film responds",
+      "remaining_action": "Record the result on the held build job",
       "kind": "review",
       "recheck_of": "J4644",
       "due": "2026-12-29T02:43:03+00:00",
@@ -301816,15 +301821,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-29T01:44Z",
+        "at": "2026-12-29T01:46Z",
         "by": "claudecode",
         "plan": [
           "Read job and evidence",
           "Test studio-live access to HOS 011 media",
           "Record result on the held job"
-        ]
+        ],
+        "note": "Mini read of studio-live at 01:45Z: 89/89 picture rows + VO derivative abb6d94b re-hashed OK (269 MB in 48 s), locked VO"
       },
       "taskKeys": [
         "HOS:011"
