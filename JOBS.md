@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7348 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4644 via Claude Code after privacy review (21cd475ed4) |  |
 | J7351 | mini | blocked | gemini | – | studio · First-day check at 48 h: "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) |  |
 | J7352 | mini | open (after J7351) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Uranus Facts: What Knocked This Planet Onto Its Side?" (6mxqkWoUiPk) |  |
+| J7353 | mini | open | – | – | studio · First-day follow-up: Uranus processing and existing discovery links |  |
 
 Recently finished:
 
