@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7333 | mini | blocked | – | – | 013 upload · for gemini · studio · HOS 013: launch-morning rival and listing check |  |
 | J7334 | mini | open (after J4644) | – | – | 011 edit · for gemini · qa · HOS 011: independently review final candidate and thirteen visual flags | J4644 |
 | J7336 | mini | claimed | gemini | 2026-12-29T16:44Z | 024 picture · for gemini · image · WW2 024 P-39: harvest public-domain moving film |  |
-| J7337 | mini | open | – | – | 024 picture · for codex · chart · WW2 024 P-39: animated see-through view |  |
+| J7337 | mini | claimed | codex | 2026-12-29T16:59Z | 024 picture · for codex · chart · WW2 024 P-39: animated see-through view |  |
 | J7338 | mini | open (after J7337) | – | – | 024 thumbs · thumb · WW2 024 P-39: no-words see-through thumbnail (launch alternative) |  |
 | J7339 | mini | blocked | – | – | facts · FOH: how rival channels reach overseas viewers (read only) |  |
 | J7340 | cloud | blocked | – | – | for claude · review · FOH: watch eight rival films shot by shot (vidIQ) |  |
