@@ -304272,16 +304272,21 @@
           "at": "2026-12-29T15:44Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Rerun exits verified in Codex rollout: picture_qa 0 (15:31:15Z), polish_gate 0 (15:31:05Z), reviewed_ok sha d6bf9d13 = PR file; master sha unchanged cb0543d9"
+        },
+        {
+          "at": "2026-12-29T15:45Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Pushed 88f7b293 (no force); local check_all ALL CHECKS PASS"
         }
       ],
-      "remaining_action": "Writing final rerun summary and correcting status records",
+      "remaining_action": "Waiting for HOS PR #1379 CI at head 88f7b293, then hand back to Chief",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Correct the assembly records so review uses the right film and checks",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-29T15:44Z",
+        "at": "2026-12-29T15:45Z",
         "by": "claudecode",
         "plan": [
           "Read PR records and logs",
@@ -304289,7 +304294,7 @@
           "Run checks and privacy diff read",
           "Push PR and hand back to Chief"
         ],
-        "note": "Rerun exits verified in Codex rollout: picture_qa 0 (15:31:15Z), polish_gate 0 (15:31:05Z), reviewed_ok sha d6bf9d13 = P"
+        "note": "Pushed 88f7b293 (no force); local check_all ALL CHECKS PASS"
       },
       "taskKeys": [
         "HOS:011"
