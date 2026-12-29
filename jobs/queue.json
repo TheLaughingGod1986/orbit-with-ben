@@ -1,5 +1,5 @@
 {
-  "next_id": 7367,
+  "next_id": 7368,
   "jobs": [
     {
       "id": "J0886",
@@ -306053,6 +306053,35 @@
       "taskKeys": [
         "OWB:033"
       ]
+    },
+    {
+      "id": "J7367",
+      "title": "Independent review of J7365 voice billing repairs in PR 2395",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independently review PR #2395 at exact head 584be659d0b2d96911df79dfa032ccdb56e9d418 after J7361 (claudecode worker) repaired the J7365 FIX findings. claudecode produced this repair, so it must not do this review; use a non-producer reviewer (Gemini via agy) on the full diff before the elected Chief rules.\n\nCheck: no-TAKE reconciliation reads each matched chapter receipt by its own path in numeric chapter order (lone ch01 after legacy cached ch00; three-digit chapters); film key never built without a channel; saved settlement fully validated (request set, every call settled with current model, rebuilt adjustment equal to the saved row) before baseline export, provider GET or any receipt write; every empty unsettled allocation rejected including zero spend; redundant unlocked recovery call removed while locked pre-balance recovery remains. Re-check earlier verified behaviour is unchanged (accounting-only recovery, output guards, atomic TAKE, reserve/no-overage). Evidence: jobs/reviews/J7361/IMPLEMENTATION.md, J7365 section. Producer tests: 64 voice, 74 spend, 8 email-ratchet, 5 private-network pass offline.\n\nNo generation, paid calls, sign-in or live video changes. Do not merge before the Chief ruling. J7359 stays held.\n",
+      "ref": "PR 2395",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-29T21:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T21:47Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Independent review of J7365 voice billing repairs in PR 2395",
+      "for": "codex",
+      "kind": "chief"
     }
   ],
   "focus": [
