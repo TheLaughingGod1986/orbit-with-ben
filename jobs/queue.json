@@ -61004,13 +61004,13 @@
       "stage": "edit",
       "after": "J4643",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-29T02:58Z",
-      "eta": "2026-12-29T04:58Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "",
+      "result": "Required score bed absent: retime manifest states no bed generated; repo and studio-live 05_Music absent. Latest J4643 instruction prohibits new generation. Resolve music-generation scope or supply approved bed before final assembly.",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -61416,6 +61416,11 @@
           "at": "2026-12-29T02:58Z",
           "by": "codex",
           "what": "step 0 of 2 done"
+        },
+        {
+          "at": "2026-12-29T02:59Z",
+          "by": "codex",
+          "what": "blocked: Required score bed absent: retime manifest states no bed generated; repo and studio-live 05_Music absent. Latest J4643 instruction prohibits new generation. Resolve music-generation scope or supply approved bed before final assembly."
         }
       ],
       "remaining_action": "Check the accepted picture, narration and score inputs",
@@ -61434,6 +61439,11 @@
           "Verify required assembly inputs",
           "Record assembly outcome or blocker"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Required score bed absent: retime manifest states no bed generated; repo and studio-live 05_Music absent. Latest J4643 instruction prohibits new generation. Resolve music-generation scope or supply approved bed before final assembly.",
+        "check_at": "2026-12-29T08:59:01+00:00"
       }
     },
     {
