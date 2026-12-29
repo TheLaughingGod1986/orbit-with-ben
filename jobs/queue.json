@@ -277921,7 +277921,7 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -277933,19 +277933,18 @@
           "at": "2026-12-24T20:03Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-29T17:13Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-29T17:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read back Public, pin the comment, book the link post",
       "due": "2026-12-29T18:30:00Z",
       "kind": "studio",
       "plain": "Check the Ghost Army film went live correctly and pin its comment",
-      "mini_only": true,
-      "hold": {
-        "type": "date",
-        "condition": "Ghost Army goes public on 29 December 17:00Z",
-        "check_at": "2026-12-29T17:05:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J7039",
