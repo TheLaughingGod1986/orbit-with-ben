@@ -301586,23 +301586,35 @@
           "at": "2026-12-29T01:20Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-29T01:21Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Inventory since J7080: OWB 029 v04b, HOS 136 cut_v03c, HOS 137 cut_v03, HOS 011 J7319 opening v01 all carry picture_qa+polish_gate run on the new render (PASS, reviewed-ok files where approved). Only gap: no music_gate on 029 v04b."
         }
       ],
-      "remaining_action": "Inventory packs rendered since J7080",
+      "remaining_action": "Run music_gate on OWB 029 v04b",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-29T01:20Z",
+        "at": "2026-12-29T01:21Z",
         "by": "claudecode",
         "plan": [
           "Inventory packs since J7080",
           "Run gates on ungated packs",
           "Add fix jobs for FAILs",
           "Report"
-        ]
-      }
+        ],
+        "note": "Inventory since J7080: OWB 029 v04b, HOS 136 cut_v03c, HOS 137 cut_v03, HOS 011 J7319 opening v01 all carry picture_qa+p"
+      },
+      "taskKeys": [
+        "OWB:029",
+        "HOS:136",
+        "HOS:137",
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
