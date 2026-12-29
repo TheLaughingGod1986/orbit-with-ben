@@ -303268,9 +303268,14 @@
           "at": "2026-12-29T20:01Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Listened to full mix plus isolated score (58-76 BPM confirmed by ear; 109 BPM is counting error) and SFX stems (all 21 ink ticks and 4 chapter whooshes present and clean)"
+        },
+        {
+          "at": "2026-12-29T20:03Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Verified 25/25 SFX-to-visual cues (0.000s delta, 0 overlaps), 14 archive credits, all 6 J7286 labels, First Look PASS (0s/1s), Film Score 10/10 ready, Score 1 partial (topic 4/6 + title 2/2, thumbs unrendered)"
         }
       ],
-      "remaining_action": "Verify combined cues, rights credits, spoken milestones, and compute both independent scores",
+      "remaining_action": "Write REVIEW_v05.md and HOS:011 film_scores.json in clean worktree, run tests, push PR, and report",
       "for": "gemini",
       "kind": "qa",
       "plain": "Check the finished anesthesia film and identify any fixes before Ben watches",
@@ -303282,9 +303287,9 @@
         "moving_video_input"
       ],
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-29T20:01Z",
+        "at": "2026-12-29T20:03Z",
         "by": "gemini",
         "plan": [
           "Read v05 records and verify master hash",
@@ -303294,7 +303299,7 @@
           "Check packaging, opening, and compute both scores",
           "Record review, scores, and report findings"
         ],
-        "note": "Listened to full mix plus isolated score (58-76 BPM confirmed by ear; 109 BPM is counting error) and SFX stems (all 21 i"
+        "note": "Verified 25/25 SFX-to-visual cues (0.000s delta, 0 overlaps), 14 archive credits, all 6 J7286 labels, First Look PASS (0"
       }
     },
     {
