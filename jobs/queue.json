@@ -61004,10 +61004,10 @@
       "stage": "edit",
       "after": "J4643",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-29T14:53Z",
-      "eta": "2026-12-29T16:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
       "result": "",
@@ -61551,9 +61551,19 @@
           "at": "2026-12-29T14:54Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-29T14:56Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read J7334 ruling and existing isolated assembly; started bounded stadium/callback graphics repair in established graphics venv. Archive repairs, tempo validation, combined render and gates remain."
+        },
+        {
+          "at": "2026-12-29T14:56Z",
+          "by": "codex",
+          "what": "released: Checkpoint d7175b9e on codex/J4644-final-assembly in /Volumes/MiniWork/scratch/J4644-codex-wt. Detached tmux J4644-graphics-v04; log /Users/benjaminoats/_desk/logs/J4644-graphics-v04.log; marker /Users/benjaminoats/_desk/logs/J4644-graphics-v04.done. Check marker before restarting. Renders only stadium/callback replacements. Patent transition, monument reframe, banding inspection, tempo validation, combined encode, gates and checksum NAS copy remain. No approval or final candidate claimed."
         }
       ],
-      "remaining_action": "Locate current assembly runner and apply four picture fixes",
+      "remaining_action": "Finish four picture repairs, validate tempo, assemble and gate new candidate",
       "due": "2027-01-15T18:00:00Z",
       "kind": "assembly",
       "plain": "Build and check the finished anesthesia film for Ben",
@@ -61563,15 +61573,16 @@
       "for": "",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-29T14:54Z",
+        "at": "2026-12-29T14:56Z",
         "by": "codex",
         "plan": [
           "Read current repair inputs",
           "Repair and render new candidate",
           "Run gates and copy deliverable"
-        ]
+        ],
+        "note": "Read J7334 ruling and existing isolated assembly; started bounded stadium/callback graphics repair in established graphi"
       }
     },
     {
@@ -303220,18 +303231,23 @@
           "at": "2026-12-29T14:52Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Downloaded 5 primary PD source films to NAS (IA_FlyingTheP-39.avi 720x576, IA_IntroductionToTheP-39.avi 720x576, NARA_2663369 428-NPC-47631 720x480 color, NARA_64609 342-USAF-12543-r1 720x480, NARA_39043 208-UN-136); also completed Typhoon 025 NARA/IWM/IA search"
+        },
+        {
+          "at": "2026-12-29T14:56Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Verified zero 1970/1971 copyright renewals in Library of Congress CCE Vols 24-25 for USAAF/Bell P-39 training films AF-110 (NARA 18-AF-110 / NAID 2774) and M14337; rejected NARA 428-NPC-47631 (twin-engine B-26s, tiny unidentifiable fighters) and NARA 208-UN-136 (1945 P-63 Kingcobras, 320x240); selected 15 crisp Bell P-39 Airacobra clips (~125s total, 4 hero opening shots)"
         }
       ],
-      "remaining_action": "Inspecting downloaded NARA & USAAF training films via contact sheets and direct video reads",
+      "remaining_action": "Cutting 15 verified P-39 clips, removing telecine duplicate frames, exporting stills and motion metrics to NAS",
       "due": "2027-01-04T20:00:00Z",
       "kind": "image",
       "plain": "Find real moving wartime film of the P-39 fighter, free to use",
       "required_capabilities": null,
       "for": "gemini",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-29T14:52Z",
+        "at": "2026-12-29T14:56Z",
         "by": "gemini",
         "plan": [
           "Search PD archives for P-39 film",
@@ -303241,7 +303257,7 @@
           "Write JSON, provenance, PR on ww2",
           "20-min Hawker Typhoon 025 film check"
         ],
-        "note": "Downloaded 5 primary PD source films to NAS (IA_FlyingTheP-39.avi 720x576, IA_IntroductionToTheP-39.avi 720x576, NARA_26"
+        "note": "Verified zero 1970/1971 copyright renewals in Library of Congress CCE Vols 24-25 for USAAF/Bell P-39 training films AF-1"
       },
       "taskKeys": [
         "WW2:024",
