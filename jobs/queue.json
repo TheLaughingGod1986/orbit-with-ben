@@ -305637,13 +305637,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-29T21:32Z",
-      "eta": "2026-12-29T23:32Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-29T20:55Z",
-      "result": "",
+      "result": "Completed independent FIX review evidence accepted and merged via J7363 in PR 2396, merge 9880f9709652eef835b1533d00788cc6291523cf. Publication hold resolved. Newer J7364 FIX governs active J7361 repairs; J7359 stays held for repair and independent acceptance. No implementation approval.",
       "history": [
         {
           "at": "2026-12-29T20:55Z",
@@ -305699,6 +305699,11 @@
           "at": "2026-12-29T21:32Z",
           "by": "codex",
           "what": "step 3 of 3 done: Original three-step independent FIX review completed earlier; J7363 now verified publication merged in PR 2396. No new implementation approval."
+        },
+        {
+          "at": "2026-12-29T21:33Z",
+          "by": "codex",
+          "what": "done: Completed independent FIX review evidence accepted and merged via J7363 in PR 2396, merge 9880f9709652eef835b1533d00788cc6291523cf. Publication hold resolved. Newer J7364 FIX governs active J7361 repairs; J7359 stays held for repair and independent acceptance. No implementation approval."
         }
       ],
       "remaining_action": "Review complete and evidence merged",
@@ -305715,7 +305720,8 @@
           "Rule and update linked jobs"
         ],
         "note": "Original three-step independent FIX review completed earlier; J7363 now verified publication merged in PR 2396. No new i"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2396"
     },
     {
       "id": "J7363",
