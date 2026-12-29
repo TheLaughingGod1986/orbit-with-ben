@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7331 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7333 | mini | blocked | – | – | 013 upload · for gemini · studio · HOS 013: launch-morning rival and listing check |  |
 | J7334 | mini | blocked | claudecode | – | 011 edit · for claudecode · qa · HOS 011: independently review final candidate and thirteen visual flags | J4644 |
+| J7335 | mini | open | – | – | review · Verify condition for J4644 |  |
 
 Recently finished:
 
