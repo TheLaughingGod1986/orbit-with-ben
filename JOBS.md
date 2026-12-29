@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7316 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: post-T068 48-hour clean read and 48h Studio import |  |
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
 | J7321 | mini | open | – | – | assembly · Read each film's exact watch time from Studio by itself, every three hours |  |
-| J7323 | mini | claimed | codex | 2026-12-29T01:43Z | for codex · assembly · Publish J5669 via Claude Code after privacy review (494bfc6085) |  |
 
 Recently finished:
 
+- J7323 done: Publish J5669 via Claude Code after privacy review (494bfc6085) (Chief ruling: privacy clean; five required CI checks green; HOS PR1376 merged as 6046c58f at reviewed head 494bfc6085. Accept bounded v04 review. Follow-up: close publication hold J5669 to release J4643; J4644 retains mandatory draw_label_at integration and final-film checks.)
 - J7322 done: Publish J7321 via Claude Code after privacy review (d1c1fbdc61) (PR #2381 merged to main after a full read: privacy clean, tests pass. The Chief added three things: the window is found by the channel id on the page, not the port; a film is read from its launch evening; the shared record keeps 400 reads.)
 - J7320 done: Verify condition for J5669 (Condition not met. HOS PR #1375 (J7319 two-shot opening, head 071751d29e868e6c670f989c244697c047fbf1ac) is still OPEN at 2026-12-28T19:57Z, mergedAt null, all CI checks green, waiting for the Chief to merge. HOS main last merge is e17c2062 (PR #1374). J5669 is kept blocked on a typed input wait with --recheck J7320 and a check at 23:00Z. Not reopened. After the merge: check both shots frame by frame, the join, and the 5 s and 8 s milestones.)
 - J7319 done: HOS 011: build the opening from the takes already made (Option a used and clean: shot 1 t02 f0-35 whole frame (0-1.50); shot 2 t02 f36-100 crop 818x460 at (0,0), upper gallery of watching doctors, 2.347x, no globe/tube/mouth in any frame. picture_qa and polish_gate on 0-14.2 with P1:02/P1:03: both PASS 0 fail (WARN: 2.35x soft, P1:02 low detail unchanged). NAS 07_Edit-Project/J7319_opening_v01 (opening afd8cdab, strip ed4f36a1, sheets, join). Record HOS PR #1375 (not merged, maker does not accept). J5669 non-maker review next: full-size every frame + motion + title over shot 2. GBP 0.)
@@ -133,4 +133,3 @@ Carry forward
   - A strong start is a lesson too: note what is different about this one.)
 - J7312 done: HOS 011: scope a clean opening edit using existing footage (Scoped constraint finding: HOS PR #1374 (6bee1696). The permitted 1.5 s prefix conflicts with 011's 4–6 s picture rule; exact source hashes, conditional timeline and alternatives documented. No compliant candidate or join acceptance claimed; Chief scoping required. J4643/J4644 remain held. HOS returned to main; no spend or live changes.)
 - J7311 done: Publish J5669 via Claude Code after privacy review (0bb170b4fc) (PR1373 merged dde046714e5d20c644ea8e8430530d81b844aec6; privacy and CI clean. Ruling desk 8155316378. F01 FIX; J7312 repair scope queued. J5669 held until approved repair, check 21:30Z. J4643/J4644 held.)
-- J7310 done: OWB 029 Betelgeuse v04b: upload as a new Private video and swap the 6 January slot (done)
