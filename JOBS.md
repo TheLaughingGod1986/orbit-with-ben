@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7361 | mini | blocked | claudecode | – | assembly · Fix delayed voice billing reconciliation in PR 2395 |  |
 | J7366 | any | blocked | codex | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J7369 | mini | open (after J7366) | – | – | studio · OWB: correct two private Short description lines from J7366 |  |
-| J7371 | mini | blocked | claudecode | – | assembly · J7368: close encoded-host gap in listing URL guard |  |
+| J7371 | mini | open | – | – | assembly · J7368: close encoded-host gap in listing URL guard |  |
 
 Recently finished:
 
