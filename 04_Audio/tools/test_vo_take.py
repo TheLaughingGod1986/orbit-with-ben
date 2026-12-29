@@ -353,5 +353,97 @@ class SettingsReceipts(unittest.TestCase):
             self.assertEqual(row["settings_applied"], {"speed": .98, "stability": .5})
             self.assertEqual(take["settings_applied"], row["settings_applied"])
 
+
+class CreditAccounting(unittest.TestCase):
+    @staticmethod
+    def call(delta=44, ident="history"):
+        return {"history_item_id": ident, "history_char_delta": delta,
+                "history_model_id": vo_take.MODEL_ID}
+
+    def test_last_ten_median_margin_and_no_history_fallback(self):
+        import json, tempfile
+        with tempfile.TemporaryDirectory() as d:
+            ledger = pathlib.Path(d) / "ledger.jsonl"
+            self.assertEqual(vo_take.estimate_credits(100, ledger)["hard_stop_credits"], 100)
+            rows = [{"at": f"2026-12-{i:02d}", "chars": 100,
+                     "api_calls": [self.call(100 if i == 1 else 44, str(i))]}
+                    for i in range(1, 12)]
+            # A missing/reset/header-only/partial receipt never trains the estimator.
+            rows += [{"at": "2026-12-30", "chars": 100, "api_calls": [self.call(-10)]},
+                     {"at": "2026-12-30", "chars": 100, "chapter_count": 2,
+                      "api_calls": [self.call(90)]}]
+            ledger.write_text("\n".join(json.dumps(r) for r in reversed(rows)) + "\ninvalid\n")
+            estimate = vo_take.estimate_credits(100, ledger)
+            self.assertEqual(estimate["samples"], 10)
+            self.assertEqual(estimate["expected_billed_credits"], 49)
+            self.assertEqual(estimate["hard_stop_credits"], 100)
+            self.assertIn("STOP", vo_take.spend_check(10099, estimate["hard_stop_credits"], 10000))
+            self.assertIsNone(vo_take.spend_check(10100, estimate["hard_stop_credits"], 10000))
+
+    def test_incomplete_reset_duplicate_and_wrong_model_not_settled(self):
+        self.assertEqual(vo_take.billed_calls([self.call(44)], 1), 44)
+        self.assertEqual(vo_take.billed_calls([], 0), 0)
+        for calls, count in (([self.call(None)], 1), ([self.call(-1)], 1),
+                             ([self.call(True)], 1), ([self.call()], 2),
+                             ([self.call(), self.call()], 2),
+                             ([{**self.call(), "history_model_id": "other"}], 1),
+                             ([{"character_cost_header": "44"}], 1)):
+            self.assertIsNone(vo_take.billed_calls(calls, count))
+
+    def test_dry_run_never_loads_auth_and_prints_billing(self):
+        import contextlib, io, tempfile
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as d, patch.object(vo_take, "credits", side_effect=AssertionError("API")):
+            ledger = pathlib.Path(d) / "empty.jsonl"
+            with patch.object(vo_take, "LEDGER", ledger), contextlib.redirect_stdout(io.StringIO()) as output:
+                self.assertEqual(vo_take.main(["--text", "Hello", "--out", d, "--stem", "test",
+                                               "--order", "J7359", "--floor", "10000", "--dry-run"]), 0)
+            self.assertIn("Expected billed credits: 5", output.getvalue())
+            self.assertIn("reserve: 10000", output.getvalue())
+            self.assertFalse(ledger.exists())
+
+    def test_real_path_logs_settled_or_provisional_and_cached_zero(self):
+        import contextlib, io, json, tempfile, types
+        from unittest.mock import patch
+        for scenario in ("settled", "pending", "cached", "late"):
+            with self.subTest(scenario=scenario), tempfile.TemporaryDirectory() as d:
+                out = pathlib.Path(d)
+                ledger = out / "ledger.jsonl"
+                settings = vo_take.LEGACY_VOICE_SETTINGS
+                def fake_speak(token, mode, text, dest, voice_settings):
+                    dest.write_bytes(b"x" * 10001)
+                    return {**self.call(2 if scenario == "settled" else None),
+                            "settings_sent": settings}
+                def fake_ff(*args, **kwargs):
+                    pathlib.Path(args[-1]).write_bytes(b"audio")
+                if scenario == "cached":
+                    parts = out / "parts" / "new"
+                    parts.mkdir(parents=True)
+                    (parts / "ch00.mp3").write_bytes(b"x" * 10001)
+                    (parts / "ch00_CALL.json").write_text(json.dumps({
+                        **self.call(2), "settings_sent": settings,
+                        "text_sha256": vo_take.hashlib.sha256(b"Hello").hexdigest()}))
+                with patch.dict(sys.modules, {"el_auth": types.SimpleNamespace(load_token=lambda **kw: ("unused", "unused"))}), \
+                     patch.object(vo_take, "speak", side_effect=fake_speak) as speak, \
+                     patch.object(vo_take, "credits", return_value={"remaining": 20000, "used": 0, "limit": 20000}), \
+                     patch.object(vo_take, "fetch_applied_settings", return_value={"character_count_change": 2, "model_id": vo_take.MODEL_ID} if scenario == "late" else {}), \
+                     patch.object(vo_take, "ff", side_effect=fake_ff), \
+                     patch.object(vo_take, "scribe", return_value="Hello"), \
+                     patch.object(vo_take, "duration", return_value=1.0), \
+                     patch.object(vo_take, "loudness", return_value={"lufs_integrated": -20}), \
+                     patch.object(vo_take.time, "sleep"), \
+                     patch.object(vo_take.subprocess, "run") as run, \
+                     patch.object(vo_take, "LEDGER", ledger), contextlib.redirect_stdout(io.StringIO()):
+                    self.assertEqual(vo_take.main(["--text", "Hello", "--out", d, "--stem", "new", "--order", "J7359", "--floor", "10000"]), 0)
+                billing = json.loads((out / "new_TAKE.json").read_text())["billing"]
+                expected = {"settled": 2, "pending": 5, "cached": 0, "late": 2}[scenario]
+                self.assertEqual(billing["spend_credits"], expected)
+                self.assertEqual(billing["settled"], scenario != "pending")
+                self.assertEqual(json.loads(ledger.read_text())["billing"], billing)
+                command = run.call_args.args[0]
+                self.assertEqual(command[command.index("--amount") + 1], str(expected))
+                if scenario == "cached":
+                    speak.assert_not_called()
+
 if __name__ == "__main__":
     unittest.main()

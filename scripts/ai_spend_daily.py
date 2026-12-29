@@ -336,7 +336,7 @@ def _cursor_settle(page, text: str) -> str:
 
 def read_cursor() -> dict:
     text = _page_text(CURSOR_URL, None, settle_ms=8000, then=_cursor_settle)
-    if re.search(r"\bsign in\b|\blog in\b", text[:2000], re.I) and not re.search(r"\d{1,3}%\s+used", text, re.I):
+    if (re.search(r"accounts\.x\.ai/sign-in", SEEN["url"], re.I) or re.search(r"\bsign in\b|\blog in\b|\blog into your account\b", text[:2000], re.I)) and not re.search(r"\d{1,3}%\s+used", text, re.I):
         raise RuntimeError("Cursor dashboard is signed out in the CDP Chrome")
     r = parse_cursor(text)
     return {"left": r["left"], "total": r["total"],

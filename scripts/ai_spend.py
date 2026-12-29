@@ -284,7 +284,7 @@ def load() -> list[dict]:
     return [json.loads(line) for line in LEDGER.read_text().splitlines() if line.strip()]
 
 
-def append(row: dict, git: bool) -> None:
+def append(row: dict, git: bool, *, idempotent: bool = False) -> None:
     from engine_guard import require_active
     require_active(ROOT)
     # Same destination lock as SharedFlowAccounting.export_ai_spend. Resolve
@@ -303,7 +303,10 @@ def append(row: dict, git: bool) -> None:
         if len(ids) != len(set(ids)):
             raise ValueError("duplicate ai_spend receipt identity")
         if "id" in row and row["id"] in ids:
-            raise ValueError("ai_spend receipt identity already exists")
+            prior = next(item for item in existing if item.get("id") == row["id"])
+            if idempotent and prior == row:
+                return
+            raise ValueError("ai_spend receipt identity already exists or conflicts")
         with target.open("ab") as handle:
             handle.write((json.dumps(row, ensure_ascii=False) + "\n").encode())
             handle.flush()
@@ -429,6 +432,9 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--what", default="")
     s.add_argument("--by", required=True)
     s.add_argument("--git", action="store_true")
+    s.add_argument("--receipt-id", help="stable identity for retry-safe voice billing")
+    s.add_argument("--at", help="original spend time (required with --receipt-id)")
+    s.add_argument("--corrects", help="original voice billing event identity")
     sub.add_parser("report")
     sub.add_parser("doc")
     a = ap.parse_args(argv)
@@ -441,7 +447,17 @@ def main(argv: list[str] | None = None) -> int:
     elif a.cmd == "spend":
         if a.film and ":" not in a.film:
             ap.error("--film is CHANNEL:NNN: the channel's label, a colon, three digits")
-        append({"at": now(), "kind": "spend", "pool": a.pool, "amount": a.amount, "film": a.film, "what": a.what, "by": a.by}, a.git)
+        if bool(a.receipt_id) != bool(a.at) or (a.at and not _parse_iso(a.at)):
+            ap.error("--receipt-id requires a valid original --at, and vice versa")
+        if a.corrects and not a.receipt_id:
+            ap.error("--corrects requires --receipt-id")
+        row = {"at": a.at or now(), "kind": "spend", "pool": a.pool, "amount": a.amount,
+               "film": a.film, "what": a.what, "by": a.by}
+        if a.receipt_id:
+            row["id"] = a.receipt_id
+        if a.corrects:
+            row["corrects"] = a.corrects
+        append(row, a.git, idempotent=bool(a.receipt_id))
     elif a.cmd == "doc":
         print(json.dumps(build_doc(load()), ensure_ascii=False, indent=1))
     else:
