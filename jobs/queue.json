@@ -305475,22 +305475,28 @@
           "at": "2026-12-29T20:47Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-29T20:48Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Confirmed provisional spend has no later correction path; new receipts need stable request identities and append-only adjustments in both ledgers."
         }
       ],
-      "remaining_action": "Fix delayed voice billing reconciliation",
+      "remaining_action": "Add read-only billing corrections and regression tests",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Correcting estimated voice spend once the final billed counter arrives",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-29T20:47Z",
+        "at": "2026-12-29T20:48Z",
         "by": "codex",
         "plan": [
           "Inspect billing and receipts",
           "Add reconciliation and tests",
           "Verify and return for review"
-        ]
+        ],
+        "note": "Confirmed provisional spend has no later correction path; new receipts need stable request identities and append-only ad"
       }
     }
   ],
