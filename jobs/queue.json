@@ -301361,9 +301361,14 @@
           "at": "2026-12-29T01:17Z",
           "by": "codex",
           "what": "step 1 of 3 done: All four baseline films pass: deltas +0.0044, 0, 0, 0 hours; 12 reader tests pass. Missing film figures remain null."
+        },
+        {
+          "at": "2026-12-29T01:19Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Published 75cf619c50, film_hours.json only. LaunchAgent installed and kickstarted; checking its run."
         }
       ],
-      "remaining_action": "Publish validated reading and verify commit identity",
+      "remaining_action": "Verify LaunchAgent log and resulting commit",
       "due": "2026-12-29T07:30:00Z",
       "kind": "assembly",
       "plain": "Read every Field Order History film's exact watch time several times a day, so the reports show small gains",
@@ -301373,16 +301378,16 @@
       ],
       "for": "",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-29T01:17Z",
+        "at": "2026-12-29T01:19Z",
         "by": "codex",
         "plan": [
           "Verify exact readings",
           "Publish validated reading",
           "Install and verify timer"
         ],
-        "note": "All four baseline films pass: deltas +0.0044, 0, 0, 0 hours; 12 reader tests pass. Missing film figures remain null."
+        "note": "Published 75cf619c50, film_hours.json only. LaunchAgent installed and kickstarted; checking its run."
       }
     },
     {
