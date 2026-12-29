@@ -303181,13 +303181,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-29T13:57Z",
-      "eta": "2026-12-29T15:57Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-29T13:55Z",
-      "result": "",
+      "result": "Waiting for: Video Understanding transport probe produced ordered still images only; continuous moving-video input was not demonstrated. Clip motion and frame-duplication review require a capable session. No clips downloaded or approved.",
       "history": [
         {
           "at": "2026-12-29T13:55Z",
@@ -303198,9 +303198,19 @@
           "at": "2026-12-29T13:57Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T13:57Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Video Understanding transport probe produced ordered still images only; continuous moving-video input was not demonstrated. Clip motion and frame-duplication review require a capable session. No clips downloaded or approved."
+        },
+        {
+          "at": "2026-12-29T13:57Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-29T18:00:00Z"
         }
       ],
-      "remaining_action": "Find, check and store moving film clips of the P-39",
+      "remaining_action": "Harvest and review P-39 archive footage in a session with demonstrated moving-video input",
       "due": "2027-01-04T20:00:00Z",
       "kind": "image",
       "plain": "Find real moving wartime film of the P-39 fighter, free to use",
@@ -303211,7 +303221,18 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "hold": {
+        "type": "capability",
+        "condition": "Video Understanding transport probe produced ordered still images only; continuous moving-video input was not demonstrated. Clip motion and frame-duplication review require a capable session. No clips downloaded or approved.",
+        "check_at": "2026-12-29T18:00:00Z",
+        "requires": [
+          "moving_video_input"
+        ]
+      },
+      "required_capabilities": [
+        "moving_video_input"
+      ]
     },
     {
       "id": "J7337",
