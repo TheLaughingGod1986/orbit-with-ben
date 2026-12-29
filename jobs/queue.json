@@ -61141,6 +61141,11 @@
           "at": "2026-12-29T01:43Z",
           "by": "relay",
           "what": "condition verification queued: J7325"
+        },
+        {
+          "at": "2026-12-29T01:46Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-29T02:30:00Z"
         }
       ],
       "remaining_action": "Check accepted assembly inputs and local media",
@@ -61162,10 +61167,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "NAS file stat stalled and was interrupted; accepted media cannot be verified. No render started. Resume with responsive studio-live access.",
-        "check_at": "2026-12-29T02:43:03+00:00",
-        "recheck_task": "J7325"
+        "type": "input",
+        "condition": "MET 29 Dec 01:45Z (J7325, Mac mini): studio-live responsive; all 89 accepted picture rows, VO derivative abb6d94b and locked VO d873f1d0 re-hashed OK from the Mini (269 MB, 48 s). The stall was on the MacBook's NAS read; job needs mini. Chief to reopen J4644 for the Mini.",
+        "check_at": "2026-12-29T02:30:00Z",
+        "last_recheck": "J7325",
+        "checked_at": "2026-12-29T01:46:25+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
