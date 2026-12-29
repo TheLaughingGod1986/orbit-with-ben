@@ -17,6 +17,7 @@ class FilmHours(unittest.TestCase):
         example = json.loads((Path(__file__).parent / 'fixtures/film_hours_since_publish_clean.json').read_text())
         self.assertEqual(reader.totals(example, 'K3N5lNolnPs'), {'watchHours': 25.4885, 'views': 570})
         self.assertEqual(reader.totals(example, 'anotherfilm'), {'watchHours': None, 'views': None})
+        self.assertEqual(reader.totals(example, 'qfc6EBStOfo'), {'watchHours': 6.4839, 'views': 89})
         table = example['results'][0]['value']['resultTable']
         table['metricColumns'][1]['undefinedValueIndices'] = [0]
         self.assertIsNone(reader.totals(example, 'K3N5lNolnPs')['watchHours'])

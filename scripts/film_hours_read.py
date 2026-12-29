@@ -52,7 +52,7 @@ def totals(payload, video_id=None):
                 n = number(primary.get('total'))
                 if n is not None:
                     found[primary['metric']] = n
-            if v.get('key') == '0__SINCE_PUBLISH_HOURLY_TOTALS_QUERY':
+            if v.get('key') in ('0__SINCE_PUBLISH_HOURLY_TOTALS_QUERY', '0__SINCE_PUBLISH_DAILY_TOTALS_QUERY'):
                 table = v.get('value', {}).get('resultTable', {})
                 dims = table.get('dimensionColumns', [])
                 if (len(dims) == 1 and dims[0].get('dimension', {}).get('type') == 'VIDEO'
@@ -177,12 +177,16 @@ def _read_window(port, channel_id, videos):
                             pass
                 page.on('response', response)
                 try:
-                    url = (f'https://studio.youtube.com/video/{video_id}/analytics/hub_overview/explore?'
-                           f'entity_type=VIDEO&entity_id={video_id}&time_period=since_publish&explore_type=TABLE_AND_CHART'
-                           '&metrics_computation_type=DELTA&metric=EXTERNAL_VIEWS&granularity=DAY'
-                           '&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&dimension=VIDEO'
-                           '&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC')
-                    page.goto(url, wait_until='domcontentloaded', timeout=45000)
+                    # Enter through Studio's own navigation: a cold deep link can
+                    # fail for older films even when its URL matches the UI link.
+                    page.goto(f'https://studio.youtube.com/video/{video_id}/analytics/tab-overview/period-default',
+                              wait_until='domcontentloaded', timeout=45000)
+                    page.get_by_text('Advanced mode', exact=True).click()
+                    page.wait_for_url('**/explore?**', timeout=30000)
+                    if 'time_period=since_publish&' not in page.url:
+                        page.get_by_text('Last 28 days', exact=True).click()
+                        captured.clear()  # Never mix the default 28-day figures into this read.
+                        page.locator('ytcp-text-menu').get_by_text('Since published', exact=True).click()
                     for _ in range(20):
                         page.wait_for_timeout(500)
                         result = totals(captured, video_id)
