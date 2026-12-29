@@ -305325,23 +305325,28 @@
           "at": "2026-12-29T20:36Z",
           "by": "codex",
           "what": "step 2 of 3 done: Added median-of-last-ten plus 10% dry-run estimate, request-history billed spend, conservative provisional fallback and cached-call zero spend. 28 VO tests and 47 usage-reader tests pass; no live VO/API generation."
+        },
+        {
+          "at": "2026-12-29T20:38Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Implementation and tests complete at 868e40d2ba on codex/J7359-final. Auto-review refused push due to public export of code/internal sign-in details to an unverified destination; no PR exists. 74 usage tests and 39 audio tests (one skip), core/channel checks pass. Required publication handoff follows."
         }
       ],
-      "remaining_action": "Finish regression checks and publish the usage-meter and billing fixes for independent Chief review",
+      "remaining_action": "Publish the finished branch through Claude Code privacy review, open its PR and obtain independent Chief review",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the usage meters, so we can see how much of the Claude and Cursor plans we really use",
       "progress": {
         "step": 2,
         "of": 3,
-        "at": "2026-12-29T20:36Z",
+        "at": "2026-12-29T20:38Z",
         "by": "codex",
         "plan": [
           "Diagnose usage readers",
           "Correct voice credit accounting",
           "Test and submit review PR"
         ],
-        "note": "Added median-of-last-ten plus 10% dry-run estimate, request-history billed spend, conservative provisional fallback and "
+        "note": "Implementation and tests complete at 868e40d2ba on codex/J7359-final. Auto-review refused push due to public export of c"
       }
     }
   ],
