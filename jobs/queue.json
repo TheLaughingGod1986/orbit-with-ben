@@ -305480,23 +305480,28 @@
           "at": "2026-12-29T20:48Z",
           "by": "codex",
           "what": "step 1 of 3 done: Confirmed provisional spend has no later correction path; new receipts need stable request identities and append-only adjustments in both ledgers."
+        },
+        {
+          "at": "2026-12-29T20:53Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Added GET-only reconciliation, durable request identities, append-only corrections, refreshed chapter receipts and retry-safe spend export. Offline suites: 37 voice tests and 74 spend tests pass."
         }
       ],
-      "remaining_action": "Add read-only billing corrections and regression tests",
+      "remaining_action": "Verify and publish the billing fix for independent review",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Correcting estimated voice spend once the final billed counter arrives",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-29T20:48Z",
+        "at": "2026-12-29T20:53Z",
         "by": "codex",
         "plan": [
           "Inspect billing and receipts",
           "Add reconciliation and tests",
           "Verify and return for review"
         ],
-        "note": "Confirmed provisional spend has no later correction path; new receipts need stable request identities and append-only ad"
+        "note": "Added GET-only reconciliation, durable request identities, append-only corrections, refreshed chapter receipts and retry"
       }
     }
   ],
