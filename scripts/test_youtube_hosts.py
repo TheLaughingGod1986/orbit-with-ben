@@ -69,6 +69,19 @@ ALLOWED = [
 ]
 
 
+# J7371: urlsplit keeps percent escapes but urllib.request.Request decodes them for transport (Chief FIX on J7368).
+ENCODED = [
+    "https://%79outube.com/watch?v=x",
+    "https://www%2eyoutube.com/watch?v=x",
+    "https://youtu%2ebe/x",
+]
+AMBIGUOUS = ENCODED + [
+    "https://%65xample.org/x",          # encoded but harmless host: still refused, never guessed
+    "https://youtu.be\\@example.org/x",
+    "https://youtube\u3002com/watch?v=x",  # ideographic full stop (IDNA maps it to '.')
+]
+
+
 class Hosts(unittest.TestCase):
     def test_excluded(self):
         for u in EXCLUDED:
@@ -84,6 +97,23 @@ class Hosts(unittest.TestCase):
         old = [u for u in EXCLUDED if "youtube.com" not in u]
         self.assertIn("https://youtu.be/-jmMROGoZCM", old)
         self.assertTrue(all(yh.is_excluded_url(u) for u in old))
+
+    def test_encoded_and_ambiguous_hosts_excluded(self):
+        for u in AMBIGUOUS:
+            with self.subTest(u=u):
+                self.assertTrue(yh.is_excluded_url(u))
+                self.assertTrue(yh.is_ambiguous_url(u))
+
+    def test_ordinary_hosts_not_ambiguous(self):
+        for u in ALLOWED + EXCLUDED:
+            with self.subTest(u=u):
+                self.assertFalse(yh.is_ambiguous_url(u))
+
+    def test_encoded_cases_decode_to_youtube_in_transport(self):
+        # The reason these must be refused: Request reports the decoded YouTube host.
+        for u, host in zip(ENCODED, ("youtube.com", "www.youtube.com", "youtu.be")):
+            with self.subTest(u=u):
+                self.assertEqual(urllib.request.Request(u).host, host)
 
 
 class NoRequest(unittest.TestCase):
@@ -115,6 +145,34 @@ class NoRequest(unittest.TestCase):
         with self.assertRaises(yh.ExcludedTarget):
             yh.http_status("https://a.example/1", opener=_opener(fake))
         self.assertEqual(fake.seen, ["https://a.example/1", "https://b.example/2"])
+
+    def test_encoded_host_direct_never_requested(self):
+        for u in ENCODED:
+            fake = _Fake()
+            with self.subTest(u=u), self.assertRaises(yh.AmbiguousTarget):
+                yh.http_status(u, opener=_opener(fake))
+            self.assertEqual(fake.seen, [])
+
+    def test_encoded_host_redirect_refused_before_following(self):
+        for dest in ENCODED:
+            fake = _Fake({"https://source.example/start": dest})
+            with self.subTest(dest=dest), self.assertRaises(yh.AmbiguousTarget):
+                yh.http_status("https://source.example/start", opener=_opener(fake))
+            self.assertEqual(fake.seen, ["https://source.example/start"])
+
+    def test_transport_guard_checks_decoded_host(self):
+        # Even if a caller bypasses guarded_open, the opener's pre-request hook refuses the decoded host.
+        for u in ENCODED:
+            fake = _Fake()
+            with self.subTest(u=u), self.assertRaises(yh.ExcludedTarget):
+                _opener(fake).open(urllib.request.Request(u))
+            self.assertEqual(fake.seen, [])
+
+    def test_transport_guard_on_ordinary_excluded_host(self):
+        fake = _Fake()
+        with self.assertRaises(yh.ExcludedTarget):
+            _opener(fake).open(urllib.request.Request("https://youtu.be/x"))
+        self.assertEqual(fake.seen, [])
 
     def test_allowed_redirect_followed(self):
         fake = _Fake({"https://doi.org/10.1/x": "https://publisher.example/x"})
