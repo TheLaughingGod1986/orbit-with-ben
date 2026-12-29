@@ -1,5 +1,5 @@
 {
-  "next_id": 7362,
+  "next_id": 7363,
   "jobs": [
     {
       "id": "J0886",
@@ -305503,6 +305503,35 @@
         ],
         "note": "Added GET-only reconciliation, durable request identities, append-only corrections, refreshed chapter receipts and retry"
       }
+    },
+    {
+      "id": "J7362",
+      "title": "Independent review of delayed voice billing fix in PR 2395",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Review PR #2395 at exact head 3e86ebcf9ae38b879f3e7d6169fc05cd62c98254 after J7361 fixed the J7360 delayed-billing defect. Obtain an independent non-producer review (Gemini via agy is available) of the complete diff and new reconciliation tests before the elected Chief rules. Do not treat the producer Codex's implementation evidence as independent approval.\n\nCheck: GET-only reconciliation; original request/take identity; no double counting across pending/settled and repeat invocations; mixed cached/new allocation; cached retry original-event selection; persisted chapter CALL receipts; append-only audit trail in both ledgers; original billing date; recovery between ledger exports; unchanged reserve/no-overage. Run 37 voice tests and 74 spend tests, inspect CI and exact PR head. Evidence: jobs/reviews/J7361/IMPLEMENTATION.md. No generation, paid requests, login or live video changes. Legacy mixed receipts without request allocation fail closed; this limit is documented.\n\nWrite the review verdict. If KEEP, the elected Chief may merge when checks are green and the head remains exact, then close J7361 and re-evaluate original J7359 against its complete brief (usage-meter login remains separate). If FIX, reopen J7361 with an exact bounded defect list. J7359 stays held until that independent ruling.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2395",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-29T20:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-29T20:55Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Obtain independent code review and rule on the billing fix",
+      "kind": "chief",
+      "plain": "Check that delayed voice charges are corrected once and safely"
     }
   ],
   "focus": [
