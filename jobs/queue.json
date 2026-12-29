@@ -296856,9 +296856,14 @@
           "at": "2026-12-29T21:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T21:08Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "WW2 013 rubber tanks: first-night check 1 of 4 (9 pm London)",
+      "remaining_action": "Check J7277 result, UPLOADS.json, and Liberty Ships baseline",
       "due": "2026-12-29T22:30:00Z",
       "kind": "studio",
       "plain": "Checks how the rubber tanks film is doing at 9 pm on its first night, and acts if few people click",
@@ -296866,12 +296871,19 @@
       "urgent": 2,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-29T21:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J7277 and baseline files",
+          "Read Studio analytics on port 9222",
+          "Arm thumbnail test if triggered",
+          "Write report, commit and post"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J7261",
