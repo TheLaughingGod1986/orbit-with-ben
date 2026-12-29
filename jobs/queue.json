@@ -303881,9 +303881,14 @@
           "at": "2026-12-29T15:16Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-29T15:16Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Review the moving photographic candidate and its four component reveals",
+      "remaining_action": "Fetching branch codex/j7337-photo-v02, verifying NAS clip SHA256, and reading v02 docs and references",
       "due": "2027-01-05T20:00:00Z",
       "for": "gemini",
       "kind": "qa",
@@ -303893,12 +303898,20 @@
       "plain": "Check the P-39 photograph animation against the real aircraft and its internal layout",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-29T15:16Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Fetch v02 branch, verify NAS files and read v02 docs/references",
+          "Inspect moving video clip directly and log moving_video_input capability",
+          "Inspect key stills, transition sheet, cue frames, phone views and references",
+          "Write independent v02 review and open WW2 PR",
+          "Post studio thread report and complete J7345"
+        ]
+      },
+      "taskKeys": [
+        "WW2:024"
+      ]
     }
   ],
   "focus": [
