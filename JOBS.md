@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7490 | mini | open | – | – | review · Verify condition for J7485 |  |
 | J7491 | mini | open | – | – | assembly · Board video store: clear finished films' copies before it is full |  |
 | J7492 | mini | claimed | macbook | 2026-12-30T23:47Z | 136 edit · assembly · HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary) |  |
+| J7493 | mini | open | – | – | review · Verify condition for J6885 |  |
 
 Recently finished:
 
