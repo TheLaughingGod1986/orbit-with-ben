@@ -310077,9 +310077,14 @@
           "at": "2026-12-30T04:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T04:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 024 independently review natural narration",
+      "remaining_action": "Reading the J7106 take report and files",
       "kind": "qa",
       "plain": "Independently review WW2 024 P-39 narration take before Chief VO decision",
       "rerouted_from": {
@@ -310092,12 +310097,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-30T04:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read take report",
+          "Decode + loudness checks",
+          "Transcript vs script",
+          "Write review",
+          "PR + park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:024"
+      ]
     },
     {
       "id": "J7417",
