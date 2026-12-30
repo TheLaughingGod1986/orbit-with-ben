@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7445 | mini | blocked | codex | – | review · Verify condition for J6994 |  |
 | J7449 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6883 Chief review after privacy review |  |
 | J7450 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7445 via Claude Code after privacy review (3a22ef74d4) |  |
+| J7451 | mini | open (after J7448) | – | – | 136 edit · chief · HOS 136: rule on independent Trinity music review and delivery |  |
 
 Recently finished:
 
