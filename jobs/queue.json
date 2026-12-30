@@ -284127,6 +284127,11 @@
           "at": "2026-12-30T01:10Z",
           "by": "relay",
           "what": "condition verification queued: J7380"
+        },
+        {
+          "at": "2026-12-30T01:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T03:15:00Z"
         }
       ],
       "remaining_action": "Record the narration after the voice credits reset on 30 December",
@@ -284136,9 +284141,11 @@
       "mini_only": true,
       "hold": {
         "type": "credits",
-        "condition": "The live voice balance covers this script plus the 10,000 reserve (the monthly reset is 30 December 01:01Z; an early refresh counts)",
-        "check_at": "2026-12-30T02:10:39+00:00",
-        "recheck_task": "J7380"
+        "condition": "Live voice balance at 01:14:50Z on 30 Dec (GET /v1/user/subscription): 111,474 of 128,179 used = 16,705 left; the counter still shows next reset 01:01:43Z, so the monthly reset has not applied yet. 024 needs NARRATION_v09 (10,912 chars) + 10,000 reserve = 20,912, and 026 (J7105) records first in the order 028, 026, 024, 025, so after the reset re-read the balance after J7105's take is charged. Recheck when the live balance covers it.",
+        "check_at": "2026-12-30T03:15:00Z",
+        "last_recheck": "J7380",
+        "checked_at": "2026-12-30T01:14:55+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
