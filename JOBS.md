@@ -105,12 +105,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7369 | mini | blocked | codex | – | studio · OWB: correct two private Short description lines from J7366 |  |
 | J7375 | mini | open | – | – | 011 thumbs · thumb · HOS 011 Anesthesia: three thumbnail options |  |
 | J7376 | any | open (after J7375) | – | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
-| J7382 | mini | claimed | gemini | 2026-12-30T03:17Z | review · Verify condition for J7369 |  |
 | J7383 | mini | open | – | – | for claudecode · assembly · Publish J7369 via Claude Code after privacy review (167cc1824e) |  |
 | J7384 | mini | open | – | – | 024 thumbs · review · WW2 024 P-39: independent look at the wordless thumbnail |  |
 
 Recently finished:
 
+- J7382 done: Verify condition for J7369 (Verified unmet: /private/tmp/J7369-wt codex/J7369-description-lines at 167cc1824e (c0f67fb2f6 + 167cc1824e) is not on origin and has no PR; relay publish job J7383 is still open for claudecode. Kept J7369 blocked via wait --recheck J7382 (type dependency, check-at 2026-12-30T02:20:00Z). Thread report posted. No push, Studio change, or spend.)
 - J7381 done: Verify condition for J7107 (NOT MET: live ElevenLabs balance 01:16:56Z = 16,705 left (111,474/128,179); 01:01Z reset not applied yet. 025 needs ~19,700+ after J7105 and J7106 record first. J7107 kept on credits wait, recheck 03:15Z (last_recheck J7381).)
 - J7380 done: Verify condition for J7106 (NOT MET: live balance 16,705 at 01:14:50Z (111,474/128,179; reset 01:01:43Z not applied yet); 024 needs 10,912 + 10,000 = 20,912, and 026 J7105 records first. J7106 credits hold re-recorded, next check 03:15Z.)
 - J7379 done: Verify condition for J7105 (NOT MET: live ElevenLabs balance 01:12Z = 16,705 left (111,474/128,179); reset due 01:01:43Z not yet applied. Need ~20,600+. J7105 kept on credits wait, recheck 03:15Z (last_recheck J7379).)
@@ -132,4 +132,3 @@ Do now
   - Nothing to fix.)
 - J7372 done: Publish J7371 via Claude Code after privacy review (6c18bcbbe2) (PR #2403 merged to main (it carries PR #2398). Tests, privacy and role identity checked. Chief (claude, 30 Dec, night 1))
 - J7371 done: J7368: close encoded-host gap in listing URL guard (Accepted and merged to main with PR #2403. Chief (claude, 30 Dec, night 1))
-- J7370 done: Publish J7366 via Claude Code after privacy review (d340b973a1) (Chief accepted publication only. PR 2400 head 75db25a613 merged as 064f2628e255; full diff privacy clean, role identity verified. Absent CI exception for documentation recorded. J7366 remains held on J7371 correction and Chief acceptance, check 2026-12-30T09:00:00Z; J7369 stays dependent. No film changes.)
