@@ -278030,17 +278030,22 @@
           "at": "2026-12-30T08:43Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Complete 7-day API read finished (2026-12-30T08:43:39Z): medium 5 pages (233), long 3 pages (117), all continuations exhausted; 350/350 metadata fetched, 0 missing; 814 units spent (1,324/3,000 today)."
+        },
+        {
+          "at": "2026-12-30T08:46Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Hand-audited all 54 English 1k+ rows (and 46 other-lang 1k+ rows): 24 counted (15 direct Yamato, 5 Battle off Samar incl. Dark Seas 468k aLie15u-uuc on 28 Dec -> bigChannelUntil 2027-01-04, 4 tangential multi-ship = 3.43/day), 30 struck off-topic. Conservative verdict RED (3.29/day AMBER if Chief rules aLie15u-uuc off-topic); zero YouTube changes."
         }
       ],
-      "remaining_action": "Inspect all 350 rows by hand and classify lane verdict",
+      "remaining_action": "Write review PR in clean worktree, validate scores.json, and park for Chief",
       "due": "2026-12-30T16:00:00Z",
       "kind": "studio",
       "plain": "Check whether big channels have just posted on the same subject as Yamato",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-30T08:43Z",
+        "at": "2026-12-30T08:46Z",
         "by": "gemini",
         "plan": [
           "Verify active video id and quota",
@@ -278048,7 +278053,7 @@
           "Review titles and classify lane verdict",
           "Commit review PR and report to Chief"
         ],
-        "note": "Complete 7-day API read finished (2026-12-30T08:43:39Z): medium 5 pages (233), long 3 pages (117), all continuations exh"
+        "note": "Hand-audited all 54 English 1k+ rows (and 46 other-lang 1k+ rows): 24 counted (15 direct Yamato, 5 Battle off Samar incl"
       },
       "taskKeys": [
         "WW2:022"
