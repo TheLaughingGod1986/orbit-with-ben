@@ -284448,17 +284448,22 @@
           "at": "2026-12-30T05:02Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Start conditions verified (NARRATION_v06.txt sha256 match, first score 9/10, J7102 closed, live balance 127,277 remaining, 6-chapter dry-run 9,658 chars / est 4,675 credits)"
+        },
+        {
+          "at": "2026-12-30T05:06Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Recorded single natural take hawker_typhoon_vo_v01 (746.7s, -19.7 LUFS, Scribe 96.75%, 4,249 settled credits, vo_take tool PASS)"
         }
       ],
-      "remaining_action": "Recording single natural VO take via vo_take.py and running Scribe/audio checks",
+      "remaining_action": "Verifying measurements, copying audio to local and NAS with SHA-256 manifest, and writing reports",
       "due": "2026-12-31T20:00:00Z",
       "kind": "vo",
       "plain": "Record the Hawker Typhoon film's narration",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-30T05:02Z",
+        "at": "2026-12-30T05:06Z",
         "by": "gemini",
         "plan": [
           "Verify start conditions, chapter file, and live balance",
@@ -284467,7 +284472,7 @@
           "Open ww2 and ledger PRs",
           "Queue independent review and Chief decision"
         ],
-        "note": "Start conditions verified (NARRATION_v06.txt sha256 match, first score 9/10, J7102 closed, live balance 127,277 remainin"
+        "note": "Recorded single natural take hawker_typhoon_vo_v01 (746.7s, -19.7 LUFS, Scribe 96.75%, 4,249 settled credits, vo_take to"
       },
       "taskKeys": [
         "WW2:025"
