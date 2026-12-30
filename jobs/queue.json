@@ -310584,9 +310584,14 @@
           "at": "2026-12-30T05:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T05:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Running independent Scribe, loudness, decode, and proper-noun review of WW2 025 narration",
+      "remaining_action": "Verifying NAS take hashes, loudness, peaks and joins",
       "kind": "qa",
       "plain": "Independently check WW2 025 Hawker Typhoon natural narration take before Chief decision",
       "rerouted_from": {
@@ -310599,12 +310604,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T05:17Z",
+        "of": 5,
+        "at": "2026-12-30T05:18Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read take records",
+          "Integrity + loudness + joins",
+          "Transcript vs script + names",
+          "Write review PR",
+          "Report to Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:025"
+      ]
     },
     {
       "id": "J7419",
