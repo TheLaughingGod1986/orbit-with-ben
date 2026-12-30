@@ -312605,9 +312605,14 @@
           "at": "2026-12-30T09:03Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected J7136 handoff v07, AUDIO_MIX_CANDIDATE_v02 (3 WAV hashes match), NAS receipt v04 (192 verified files, exit 0), J7387 VO PASS, J7149/J7157 picture PASS, and capabilities.json (codex & gemini passed 08:50Z audio probes)"
+        },
+        {
+          "at": "2026-12-30T09:06Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified audio_input PROVEN MET: codex (08:50:11Z) & gemini (08:50:02Z) passed relay audio probes; direct session read_file AudioOptions listening on 9 slices of zero_mix_candidate_v02.wav confirmed clean cold-open, 5 loop seams, 379.56s & 722.94s joins, and closing fade (no masking/clicks). Upstream PRs #740/#744/#746/#666/#667/#669 all merged."
         }
       ],
-      "remaining_action": "Verify audio_input capability, probe candidate audio, and check J7136 reopen authority/gates",
+      "remaining_action": "Record Chief reopen recommendation and park protected hold release for Chief",
       "kind": "review",
       "recheck_of": "J7136",
       "required_capabilities": [
@@ -312616,9 +312621,9 @@
       "due": "2026-12-30T10:01:36+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-30T09:03Z",
+        "at": "2026-12-30T09:06Z",
         "by": "gemini",
         "plan": [
           "Inspect J7136 handoff and gates",
@@ -312626,7 +312631,7 @@
           "Decide reopen or wait for J7136",
           "Update queue and post report"
         ],
-        "note": "Inspected J7136 handoff v07, AUDIO_MIX_CANDIDATE_v02 (3 WAV hashes match), NAS receipt v04 (192 verified files, exit 0),"
+        "note": "Verified audio_input PROVEN MET: codex (08:50:11Z) & gemini (08:50:02Z) passed relay audio probes; direct session read_f"
       },
       "taskKeys": [
         "WW2:026"
