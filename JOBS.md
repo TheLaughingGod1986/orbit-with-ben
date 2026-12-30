@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7458 | any | claimed | macbook-2 | 2026-12-30T16:37Z | assembly · Push guard: close the two gaps J7435 found |  |
 | J7459 | mini | open | – | – | assembly · Mini: free disk space and look at the stuck archive move |  |
 | J7461 | mini | open | – | – | review · Verify condition for J6863 |  |
+| J7462 | mini | open | – | – | for claudecode · assembly · Publish J6863 via Claude Code after privacy review (8066f92869) |  |
 
 Recently finished:
 
