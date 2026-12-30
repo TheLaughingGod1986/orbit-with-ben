@@ -309110,13 +309110,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-30T03:20Z",
-      "eta": "2026-12-30T05:20Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-30T03:14Z",
-      "result": "",
+      "result": "Verified WW2 main 9751b9b6 contains recording, independent review and J7387 KEEP; OWB ledger merge 79a6976cc3 matches receipt and consumed test counter, duplicate stash absent. Closed J7105 at 6/6 with hold removed. Read-only next --id J7136 --peek confirmed assembly eligible; recorded J7387 caption/join/UAT requirements in handoff action and thread 8208489242. No TTS rerun, spend or live change. One assigned closure job completed.",
       "history": [
         {
           "at": "2026-12-30T03:14Z",
@@ -309157,6 +309157,11 @@
           "at": "2026-12-30T03:21Z",
           "by": "codex",
           "what": "step 3 of 3 done: J7105 done; J7136 eligibility verified by peek, handoff action updated, closure report posted as studio thread comment 8208489242."
+        },
+        {
+          "at": "2026-12-30T03:21Z",
+          "by": "codex",
+          "what": "done: Verified WW2 main 9751b9b6 contains recording, independent review and J7387 KEEP; OWB ledger merge 79a6976cc3 matches receipt and consumed test counter, duplicate stash absent. Closed J7105 at 6/6 with hold removed. Read-only next --id J7136 --peek confirmed assembly eligible; recorded J7387 caption/join/UAT requirements in handoff action and thread 8208489242. No TTS rerun, spend or live change. One assigned closure job completed."
         }
       ],
       "remaining_action": "Complete: narration closed and first-cut handoff recorded",
@@ -309177,7 +309182,8 @@
       },
       "taskKeys": [
         "WW2:026"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2283#issuecomment-8208489242"
     },
     {
       "id": "J7402",
