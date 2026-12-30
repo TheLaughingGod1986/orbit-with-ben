@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7488, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -41,7 +41,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6775 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 14-day result |  |
 | J6776 | mini | blocked | – | – | 013 upload · studio · HOS 013: public pinned question |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
-| J6863 | mini | blocked | gemini | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
 | J6885 | mini | open (after J7477) | – | – | 136 edit · for gemini · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
@@ -100,6 +99,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7484 | mini | open (after J7483) | – | – | 024 edit · qa · WW2 024 P-39: check v09 and put it on the watch page |  |
 | J7485 | mini | blocked | codex | – | 025 edit · assembly · WW2 025 Typhoon: v08, opening pictures and its own music |  |
 | J7486 | mini | open (after J7485) | – | – | 025 edit · qa · WW2 025 Typhoon: check v08 and put it on the watch page |  |
+| J7488 | mini | open | – | – | 128 edit · for codex · assembly · HOS 128 Edison and Tesla: build cut v07 (opening trim and two new backgrounds) |  |
+| J7489 | mini | open (after J7488) | – | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch |  |
 
 Recently finished:
 

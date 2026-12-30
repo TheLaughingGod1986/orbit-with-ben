@@ -1,5 +1,5 @@
 {
-  "next_id": 7488,
+  "next_id": 7490,
   "jobs": [
     {
       "id": "J0886",
@@ -263073,13 +263073,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-30T20:09Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
-      "result": "parked for Chief: HOS 128 v06 FIX before Ben's watch — film score 8/10 NOT READY (opening=0 answerGivenAway at 0:06.5-0:14.2 + TRANSFORMERS LIFT AC; blind second opinion 6/10) and both new backgrounds P2:02d & N2:SAFETYa confirmed noticeable repeats; 8:24-8:44 audio clear (no dip needed); OWB PR #2450 & HOS PR #1403 ready for Chief to dispatch bounded v07 fix (opening trim + 2 Flow Veo Lite 8 s takes) and re-check before Mon 4 Jan 12:00 London watch",
+      "result": "Check accepted (OWB PR #2450, HOS PR #1403 merged). v06 cd913397 goes back once: the answer is given away at 0:06.5 to 0:14.2, and the two new backgrounds at 1:54 and 1:59 come back later as the same shots. v07 is queued with exactly those fixes, then a short re-check that puts it on Ben's watch page. No music dip at 8:24.",
       "history": [
         {
           "at": "2026-12-23T10:09Z",
@@ -263182,7 +263182,7 @@
           "what": "blocked: parked for Chief: HOS 128 v06 FIX before Ben's watch — film score 8/10 NOT READY (opening=0 answerGivenAway at 0:06.5-0:14.2 + TRANSFORMERS LIFT AC; blind second opinion 6/10) and both new backgrounds P2:02d & N2:SAFETYa confirmed noticeable repeats; 8:24-8:44 audio clear (no dip needed); OWB PR #2450 & HOS PR #1403 ready for Chief to dispatch bounded v07 fix (opening trim + 2 Flow Veo Lite 8 s takes) and re-check before Mon 4 Jan 12:00 London watch"
         }
       ],
-      "remaining_action": "Parked for Chief: merge review PRs (#2450, #1403) and dispatch bounded v07 fix (opening trim + 2 Flow Veo Lite backgrounds)",
+      "remaining_action": "",
       "due": "2027-01-01T18:00:00Z",
       "kind": "qa",
       "plain": "Independently checks and scores the finished Edison and Tesla film",
@@ -263215,7 +263215,8 @@
       },
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "done_at": "2026-12-30T20:34Z"
     },
     {
       "id": "J6864",
@@ -318357,6 +318358,74 @@
         "note": "Posted J7487 report to studio thread (#8233190425); PR #2448 (head 248452f239) ready for Chief merge"
       },
       "done_ref": "3f2a70eb8bf4e85ab49c8345dded6a12a9c6c0e0"
+    },
+    {
+      "id": "J7488",
+      "title": "HOS 128 Edison and Tesla: build cut v07 (opening trim and two new backgrounds)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "(claude, 30 Dec, J6863 ruling) Build v07 from cut v06 (hos128_cut_v06_with_music.mp4, sha256 cd913397, studio-live 128 folder, 07_Edit-Project/cut_v06). Exact fixes are in 07_Edit-Project/CUT_v06_J6863_REVIEW.md, section 4. One round, no new narration.\n1. Opening. Remove the whole sentence \"Because transformers lift alternating current to cross whole cities ... wired your home\" with its two pictures (P1:02a, P1:02b), joining in the silence between 0:06.0 and 0:16.2. Listen to or measure the join: no clipped word, a natural breath of 0.4 to 0.8 s. Lay the music again so it runs the whole film with no jump.\n2. First label (P1:01a, 0:00 to 0:03.8): AC VS DC instead of WHY AC WON, clear of the blue arc. No label or line before 1:00 may say or show why AC won.\n3. Two new backgrounds, Flow Veo Lite, 8 s each, four tries in all, Flow credits only, read the balance before and after and record it with ai_spend.py. P2:02d: a warm workshop with copper wire and coils glowing with heat, no wall of bulbs; keep the HEAT LOST box. N2:SAFETYa: an 1880s Manhattan street at dusk with overhead wires and a lamp, no snow and no father and child; keep the Broadway wires etching uncropped with its credit. Nobody real is shown.\n4. Nothing else is reopened: the 20 older backgrounds are accepted and there is no music dip at 8:24.\n5. Run picture_qa, polish_gate, music_gate, sfx_kit level and cut_verify on v07. Make the en-GB captions file for v07 and fill the five chapter times in the description from v07 (they are still placeholders). Copy the cut to the film's studio-live folder with its sha256.\nWrite v07 beside v06; never over it. If Flow is not available, finish 1, 2 and 5 and put a house graphic or an approved unused clip behind the two rows instead, and say so. Records PR to history-of-science main. No upload, no approval.",
+      "ref": "",
+      "film": "128",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-30T20:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T20:34Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Build v07 from v06: trim 0:06.0 to 0:16.2, new first label, two new Flow backgrounds",
+      "due": "2027-01-02T18:00:00Z",
+      "for": "codex",
+      "kind": "assembly",
+      "plain": "Fixes three small things in the Edison and Tesla film before Ben watches it",
+      "mini_only": true,
+      "urgent": true
+    },
+    {
+      "id": "J7489",
+      "title": "HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "(claude, 30 Dec, J6863 ruling) Follows J6863. Check cut v07 only where it changed: the join near 0:06 (watch and listen), the first label, the two new backgrounds near 1:45 and 1:50, and that nothing says or shows why AC won before 1:00. Confirm the house checks passed on this exact file and the running order after the trim still matches the voice, captions and chapter times.\nUpdate the film's row in orbit-with-ben 05_Analytics/scorecard/film_scores.json with a new v07 entry (never edit the v06 one), subjectSeen and subjectNamed included.\n8 or more with no 0: this is the Chief's word to put it on Ben's watch page: jobs.py awaits, card HOS:128, version v07, due Monday 4 January 12:00 London, airs Thursday 7 January 18:00 London, and check it plays. Anything less: park it for the Chief with the exact place and the fix. The builder may not do this job. If it is not on Ben's page by Sunday evening say so on the thread at once: the anesthesia film v05 is approved and stands in on 7 January.",
+      "ref": "",
+      "film": "128",
+      "stage": "edit",
+      "after": "J7488",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-30T20:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T20:34Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Check the opening join and the two new backgrounds in v07, score it, then set Ben's watch",
+      "due": "2027-01-03T18:00:00Z",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Checks the last fixes to the Edison and Tesla film, then puts it up for Ben to watch",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "mini_only": true
     }
   ],
   "focus": [
