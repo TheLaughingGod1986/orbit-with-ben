@@ -288198,9 +288198,14 @@
           "at": "2026-12-30T12:59Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: cut v06 b550a1facdd7 adds the two person-and-record bars (shot 4 from 37.70 s, shot 14 from 139.86 s); NAS copy verified; ww2 PR #755 commit cf6ef868, handoff v10. Still needed: the Chief's ruling on the CH 9251/9252 stripes and the diagram layout hits; a non-maker look at D5/D6 and the bars; then J7141 independent check. Gates not rerun on v06 (only shots 4 and 14 changed)."
+        },
+        {
+          "at": "2026-12-30T13:42Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T10:00:00Z"
         }
       ],
-      "remaining_action": "Chief rulings + non-maker check on cut v06",
+      "remaining_action": "Await J7452 independent picture evidence, then resolve for J7141 finished-cut review",
       "kind": "assembly",
       "plain": "Build the first full version of the Hawker Typhoon film",
       "due": "2027-01-10T20:00:00Z",
@@ -288218,6 +288223,11 @@
           "Hand off for independent check"
         ],
         "note": "Cut v06 b550a1fa (17,969 frames, NAS verified), bars on shots 4/14, handoff v10 on PR #755 (cf6ef868)"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief review: HOLD cut v06; no blanket stripe/layout waiver. J7452 must return independent D5/D6 and quote-bar inspection, dated stripe evidence and exact-v06 gate results. Then Chief resolves fixes before existing J7141 whole-cut review. Cap-four ruling stands; no film PASS.",
+        "check_at": "2026-12-31T10:00:00Z"
       }
     },
     {
