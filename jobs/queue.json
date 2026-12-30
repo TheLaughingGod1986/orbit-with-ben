@@ -284138,9 +284138,14 @@
           "at": "2026-12-30T02:14Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-30T08:20:00Z"
+        },
+        {
+          "at": "2026-12-30T02:21Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T08:20:00Z"
         }
       ],
-      "remaining_action": "Publish both committed record branches through Claude Code, then independent review",
+      "remaining_action": "Await J7387 narration ruling and record merges; keep first-cut J7136 dependent on J7105",
       "due": "2026-12-30T20:00:00Z",
       "kind": "vo",
       "plain": "Record the captured Zero film's narration",
@@ -284164,12 +284169,9 @@
         "WW2:026"
       ],
       "hold": {
-        "type": "input",
-        "condition": "Publication MET (J7393, 02:2xZ): ww2 PR #740 (codex/J7105, head 8dfb1bab7b) is pushed and open, check SUCCESS, CLEAN; OWB ledger PR #2406 (head 6497e999ea) open, check SUCCESS. UNMET: Chief merge of #740 and #2406, then drop OWB stash b7d6aa6918 (not apply) and complete J7105. No TTS rerun, GBP 0.",
-        "check_at": "2026-12-30T08:20:00Z",
-        "last_recheck": "J7393",
-        "checked_at": "2026-12-30T02:14:30+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J7388 ruling: publication is delivered in ww2 PR 740 at 8dfb1bab7b15575e8d3cb72514a50b54fd767590. Await J7387, already actionable after completed J7386: decide the spoken article substitution and join correction from PR 744; settle ww2 PRs 740/744 and OWB ledger PR 2406, verify ledger/counter and duplicate stash, then explicitly decide narration acceptance and J7105 completion. Publication alone never releases J7136. No TTS rerun or stage PASS authorized here.",
+        "check_at": "2026-12-30T08:20:00Z"
       }
     },
     {
