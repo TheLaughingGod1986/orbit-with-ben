@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
 | J7433 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7440 | any | open (after J6542) | – | – | 031 topic · facts · WW2 031 Willow Run: check the true story, sources and photographs |  |
-| J7441 | mini | open | – | – | facts · FOH: real records for films told through somebody's eyes (interviews, test reports, crew accounts) |  |
+| J7441 | mini | claimed | macbook-2 | 2026-12-30T12:36Z | facts · FOH: real records for films told through somebody's eyes (interviews, test reports, crew accounts) |  |
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
 
 Recently finished:
