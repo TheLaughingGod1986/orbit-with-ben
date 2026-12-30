@@ -312679,20 +312679,30 @@
           "at": "2026-12-30T09:54Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T09:54Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Extend the push guard, test it, and install it on every studio checkout",
+      "remaining_action": "Reading the identity guard and installer",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Stop agents from putting private or leftover files on the public repos by accident",
       "urgent": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-30T09:54Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read guard code",
+          "Build checks",
+          "Tests",
+          "Install + count",
+          "PR + report"
+        ]
       }
     },
     {
