@@ -286901,10 +286901,10 @@
       "stage": "edit",
       "after": "J7106",
       "eta_min": 240,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-30T06:28Z",
-      "eta": "2026-12-30T10:28Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
       "result": "",
@@ -287068,6 +287068,11 @@
           "at": "2026-12-30T06:33Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Edge check of the 16 stills used after 89 s done: 16/16 clean edges, no head cut, N9 snow borderline, 12 is a 1.505x upscale. ww2 PR #757 head 6d8a3be9 (CROPS_REST_J7138_v01.json, EDGE_CHECK_REST_J7138_v01.md, tools/crop_check_rest_j7138.py)."
+        },
+        {
+          "at": "2026-12-30T06:33Z",
+          "by": "claudecode",
+          "what": "released: Clean stop at 1/4 (step 2 part-done). ww2 PR #757 (codex/j7138-preflight-20261230) head 6d8a3be9 adds the full-size crop and edge check for the 16 stills after 89 s that the first-90 check did not cover: 04_Edit/CROPS_REST_J7138_v01.json (source-pixel boxes), EDGE_CHECK_REST_J7138_v01.md, tools/crop_check_rest_j7138.py. 16/16 clean edges (mounts, stamps, negative borders, film-edge text and the USMC 1 light leak cropped out); no head cut. N9 (white snow) borderline; 12 is a 1.505x upscale. The other 6 stills after 89 s reuse CROPS_FIRST90. Next: extend build_opening_j7138.py into a whole-film builder that reads SHOTLIST_FULL_J7138_v02.json + both CROPS files + diagrams_v02 + cutaway v04 (render detached), then check the clip intervals on the render, unused bed, captions, mix to -14 LUFS / -1 dBTP, gates. Still open: 118 s type-footage GAP (P17-19, P27-31, P48 Pokryshkin) and the N3 identity flag. Nothing running detached. GBP 0."
         }
       ],
       "remaining_action": "Render the whole film from SHOTLIST_FULL v02 with both CROPS files, then bed, captions, mix and gates",
