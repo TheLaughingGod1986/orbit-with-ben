@@ -284282,6 +284282,11 @@
           "at": "2026-12-30T03:15Z",
           "by": "relay",
           "what": "condition verification queued: J7402"
+        },
+        {
+          "at": "2026-12-30T03:23Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T04:00:00Z"
         }
       ],
       "remaining_action": "Record the narration after the voice credits reset on 30 December",
@@ -284291,12 +284296,11 @@
       "mini_only": true,
       "hold": {
         "type": "credits",
-        "condition": "Live voice balance at 01:14:50Z on 30 Dec (GET /v1/user/subscription): 111,474 of 128,179 used = 16,705 left; the counter still shows next reset 01:01:43Z, so the monthly reset has not applied yet. 024 needs NARRATION_v09 (10,912 chars) + 10,000 reserve = 20,912, and 026 (J7105) records first in the order 028, 026, 024, 025, so after the reset re-read the balance after J7105's take is charged. Recheck when the live balance covers it.",
-        "check_at": "2026-12-30T04:15:13+00:00",
-        "last_recheck": "J7380",
-        "checked_at": "2026-12-30T01:14:55+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J7402"
+        "condition": "MET at 03:23:19Z on 30 Dec (GET /v1/user/subscription via 04_Audio/tools el_auth+vo_take.credits): monthly reset applied, 0 of 132,316 used = 132,316 left. 024 NARRATION_v09 (10,912 chars) + 10,000 reserve = 20,912, covered with no overage. 026 (J7105) is done (4,894 credits settled before the reset); 028 (J7104) done, so 024 is next in order. J7101 LOCKED 024 v06 (v09 Chief text-only changes since). Chief to reopen J7106.",
+        "check_at": "2026-12-30T04:00:00Z",
+        "last_recheck": "J7402",
+        "checked_at": "2026-12-30T03:23:29+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
