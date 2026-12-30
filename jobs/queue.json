@@ -307748,13 +307748,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-30T01:59Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-30T01:30Z",
-      "result": "parked for Chief: PR #2406 (codex/J7105-ledger) head 6497e999ea = Codex 90113824c2 + merge of origin/main (ai_spend ledger conflict, both rows kept in time order). Diff vs main: 3 files +7/-1, privacy read clean. Chief merge needed; then drop the shared-checkout stash 'J7105 vo_take WW2:026 ledger rows' (b7d6aa6918) instead of applying it, and complete J7105. No TTS rerun, GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-30T01:30Z",
@@ -307810,10 +307810,15 @@
           "at": "2026-12-30T03:03Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-30T03:14Z",
+          "by": "gemini",
+          "what": "rerouted to gemini on gemini-argon: Delegated Chief for J7385 only (from codex, J4146): PR #2406 merged at 79a6976cc30302fc19ae3940e3e1529ee92c0167 and duplicate stash b7d6aa6918 dropped; closing J7385."
         }
       ],
       "remaining_action": "Park PR #2406 for Chief and report",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "assembly",
       "plain": "Publish the captured Zero voice billing and used voice test for review",
       "progress": {
@@ -307835,7 +307840,7 @@
         "status": "blocked",
         "by": "macbook-2"
       },
-      "model": "mini-claude-opus-5-5",
+      "model": "gemini-argon",
       "mini_only": true,
       "taskKeys": [
         "WW2:026"
