@@ -313913,6 +313913,11 @@
           "at": "2026-12-30T12:56Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-31T11:00:00Z"
+        },
+        {
+          "at": "2026-12-30T13:30Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "After J5435 title clearance, merge complete package and upload approved v05 Private for 11 February; verify NAS hash and live schedule.",
@@ -313957,7 +313962,8 @@
         "type": "dependency",
         "condition": "Chief ruling 30 Dec: retain approved v05 cut cb0543d998bd. Supersede auto-created brief title/date: air remains 2027-02-11T18:00Z, not 7 Jan (HOS 128). No upload with provisional near-copy title. Wait for J5435 replacement title scoring, fresh uniqueness/pair review and re-scoring, and Chief package merge. Preserve J5435 cloud-only and existing hold. Then studio worker completes package, verifies NAS full master SHA against J7396, uploads new HOS id Private for 11 Feb, reads back and registers. Existing Ben cut approval stands; unchanged cut needs no new watch. All other gates remain.",
         "check_at": "2026-12-31T11:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-30T13:30Z"
     },
     {
       "id": "J7444",
