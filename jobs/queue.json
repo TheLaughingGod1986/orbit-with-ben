@@ -312684,17 +312684,22 @@
           "at": "2026-12-30T09:54Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-30T09:55Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Guard read: identity-only in git_identity.py + .sh hook; not core files, no HOS sync"
         }
       ],
-      "remaining_action": "Reading the identity guard and installer",
+      "remaining_action": "Writing the address, network and bulk checks",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Stop agents from putting private or leftover files on the public repos by accident",
       "urgent": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-30T09:54Z",
+        "at": "2026-12-30T09:55Z",
         "by": "claudecode",
         "plan": [
           "Read guard code",
@@ -312702,7 +312707,8 @@
           "Tests",
           "Install + count",
           "PR + report"
-        ]
+        ],
+        "note": "Guard read: identity-only in git_identity.py + .sh hook; not core files, no HOS sync"
       }
     },
     {
