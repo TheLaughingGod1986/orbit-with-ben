@@ -312804,13 +312804,13 @@
       "stage": "",
       "after": "",
       "eta_min": 90,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-30T09:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T09:51Z",
-      "result": "parked for Chief: PR #2419 (guard + 12 tests + Mini install count 12/12 clones, 184 checkouts) needs review by an agent other than claudecode, then Chief merge; MacBook install steps in jobs/reviews/J7434/ROLLOUT.md for its worker after merge",
+      "result": "",
       "history": [
         {
           "at": "2026-12-30T09:51Z",
@@ -312841,32 +312841,18 @@
           "at": "2026-12-30T10:14Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-30T20:00:00Z"
+        },
+        {
+          "at": "2026-12-30T10:33Z",
+          "by": "codex",
+          "what": "reopened: J7436 independent Chief KEEP recorded and PR #2419 confirmed merged at 241bd1b4551d336ee14400876a7ad664b2968bb5; release verified repair dependency and close implementation so existing J7435 can run."
         }
       ],
       "remaining_action": "Await J7436 guard repair and independent re-review before merging",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Stop agents from putting private or leftover files on the public repos by accident",
-      "urgent": true,
-      "progress": {
-        "step": 1,
-        "of": 5,
-        "at": "2026-12-30T09:55Z",
-        "by": "claudecode",
-        "plan": [
-          "Read guard code",
-          "Build checks",
-          "Tests",
-          "Install + count",
-          "PR + report"
-        ],
-        "note": "Guard read: identity-only in git_identity.py + .sh hook; not core files, no HOS sync"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX on PR #2419 head 0b9a3f18e656: both hooks accepted merge-only email, merge-only 101 files, NUL text and header-like added text. CI has two failing gates. Await J7436 repair with regression tests, green CI and rollout evidence, then independent Chief re-review. Ruling: codex/J7434-ruling jobs/reviews/J7434/CHIEF_REVIEW.md. No merge or PASS; preserve downstream J7435.",
-        "check_at": "2026-12-30T20:00:00Z"
-      }
+      "urgent": true
     },
     {
       "id": "J7435",
