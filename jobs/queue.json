@@ -315362,9 +315362,14 @@
           "at": "2026-12-30T15:36Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-30T20:00:00Z"
+        },
+        {
+          "at": "2026-12-30T15:53Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T20:00:00Z"
         }
       ],
-      "remaining_action": "Verify installation receipts from the Mini and MacBook before closing the repair",
+      "remaining_action": "Obtain independent Chief acceptance of the Mini installation receipt; MacBook receipt accepted",
       "due": "2027-01-01T20:00:00Z",
       "kind": "assembly",
       "plain": "Close two gaps in the check that stops private details reaching GitHub",
@@ -315382,7 +315387,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J7463 Mini and J7464 MacBook rollout receipts both available and accepted by elected Chief; verify installed guard hashes and default-environment local-remote refusal probes before closing J7458. Code KEEP and PR 2432 merge 4f17a4c1f488 recorded; PR 2435 holds review evidence.",
+        "condition": "MacBook J7464 accepted and closed: receipt PR 2436 and Chief ruling PR 2439 merged. Mini J7463 / PR 2437 still requires independent elected-Chief acceptance before J7458 closes. Review installed hashes and local-remote probe receipt; do not accept the Mini receipt from its producer.",
         "check_at": "2026-12-30T20:00:00Z"
       }
     },
