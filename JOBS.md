@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7443 | mini | blocked | gemini | – | studio · Package and upload HOS 011 long v05 (Anesthesia: The Day Surgery Stopped Hurting) Private, 2027-01-07T18:00Z |  |
 | J7471 | macbook | open | – | – | 137 edit · for macbook-2 · qa · HOS 137: independent joined music acceptance before lay-in |  |
 | J7477 | mini | claimed | claudecode | 2026-12-30T23:05Z | 136 edit · assembly · HOS 136 Trinity: cut_v05 fixes from film score |  |
-| J7484 | mini | open (after J7483) | – | – | 024 edit · qa · WW2 024 P-39: check v09 and put it on the watch page |  |
+| J7484 | mini | claimed | gemini | 2026-12-30T22:00Z | 024 edit · qa · WW2 024 P-39: check v09 and put it on the watch page |  |
 | J7485 | mini | blocked | codex | – | 025 edit · assembly · WW2 025 Typhoon: v08, opening pictures and its own music |  |
 | J7486 | mini | open (after J7485) | – | – | 025 edit · qa · WW2 025 Typhoon: check v08 and put it on the watch page |  |
 | J7488 | mini | open | – | – | 128 edit · for codex · assembly · HOS 128 Edison and Tesla: build cut v07 (opening trim and two new backgrounds) |  |
