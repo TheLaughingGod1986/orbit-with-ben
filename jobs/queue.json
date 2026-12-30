@@ -284317,17 +284317,22 @@
           "at": "2026-12-30T03:44Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-30T03:47Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Prerequisites verified: J7104 (028) and J7105 (026) done; J7101 LOCKED; NARRATION_v09.txt sha256 matched (10,912 chars); first score 10/10 (topic 6 + J7103 title 2 + thumb 2); live balance 132,316 remaining (0 used, reset landed; covers 10,912 + 10,000 reserve); voice_tests.json remaining=0"
         }
       ],
-      "remaining_action": "Checking 028/026 completion, J7101/J7103 gates, script hash, and live ElevenLabs balance",
+      "remaining_action": "Building API chapter script, verifying dry-run, and recording natural VO take under elevenlabs lock",
       "due": "2026-12-31T12:00:00Z",
       "kind": "vo",
       "plain": "Record the P-39 film's narration",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-30T03:44Z",
+        "at": "2026-12-30T03:47Z",
         "by": "gemini",
         "plan": [
           "Check prerequisites and balance",
@@ -284335,7 +284340,8 @@
           "Run Scribe and loudness checks",
           "Commit VO logs and update status",
           "Post report and finish"
-        ]
+        ],
+        "note": "Prerequisites verified: J7104 (028) and J7105 (026) done; J7101 LOCKED; NARRATION_v09.txt sha256 matched (10,912 chars);"
       },
       "taskKeys": [
         "WW2:024"
