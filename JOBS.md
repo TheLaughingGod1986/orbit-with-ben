@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7456 | any | open (after J7455) | – | – | 024 edit · qa · WW2 024 P-39: check the changed shots in v08 |  |
 | J7457 | mini | open | – | – | 128 edit · listing · HOS 128: publish the J6861 music records through a privacy check |  |
 | J7458 | any | claimed | macbook-2 | 2026-12-30T16:20Z | assembly · Push guard: close the two gaps J7435 found |  |
-| J7459 | mini | claimed | codex | 2026-12-30T15:50Z | assembly · Mini: free disk space and look at the stuck archive move |  |
+| J7459 | mini | open | – | – | assembly · Mini: free disk space and look at the stuck archive move |  |
 
 Recently finished:
 
