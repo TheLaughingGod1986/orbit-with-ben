@@ -274428,13 +274428,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook",
-      "since": "2026-12-30T04:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:20Z",
-      "result": "parked for Chief: HOS AGENTS.md restricts ElevenLabs spend to Mac Mini; route generation there. No spend or media changes. Checkouts on main.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T12:20Z",
@@ -274485,6 +274485,11 @@
           "at": "2026-12-30T04:50Z",
           "by": "macbook",
           "what": "blocked: parked for Chief: HOS AGENTS.md restricts ElevenLabs spend to Mac Mini; route generation there. No spend or media changes. Checkouts on main."
+        },
+        {
+          "at": "2026-12-30T05:49Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6.1-sol: Chief ruling: machine-routing hold resolved; resume on Mac Mini only, never MacBook. Next run measures current cut plus 3 s tail (600 s maximum), writes plan, and follows HOS docs/reviews/J7400/CHIEF_RULING.md using OWB generate_music_bed.py. FOH narration priority; shared lock, live balance above 60000 and zero extra usage before spend; one take only, 10000 film cap, no retries after ambiguous or short output. Check balance and both ledgers afterward; music_gate and independent listening remain required. No bed or film PASS granted. Other holds unchanged."
         }
       ],
       "remaining_action": "Verify cut, shared lock and balance before one music take",
@@ -274505,7 +274510,16 @@
           "Generate and check",
           "Open records PR"
         ]
-      }
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "blocked",
+        "by": "macbook"
+      },
+      "for": "codex",
+      "model": "gpt-6.1-sol"
     },
     {
       "id": "J6995",
