@@ -315162,9 +315162,14 @@
           "at": "2026-12-30T15:35Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: KEEP on WW2:024 P-39 v08 (a5dab2ef); OWB PR #2434 & ww2 PR #766 ready to merge and arm Ben's watch by Tue 12 Jan (airs Sat 16 Jan 17:00 London)"
+        },
+        {
+          "at": "2026-12-30T15:56Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T16:00:00Z"
         }
       ],
-      "remaining_action": "Parking J7456 for Chief to merge PR #2434 + ww2 PR #766 and put WW2:024 v08 on Ben's watch by Tue 12 Jan",
+      "remaining_action": "Resolve repeat-rule discrepancy through J7465, then obtain bounded Chief ruling for v08 watch",
       "due": "2027-01-08T20:00:00Z",
       "kind": "qa",
       "plain": "Check the fixed pictures in the 37mm cannon fighter film before Ben watches it",
@@ -315192,7 +315197,12 @@
       },
       "taskKeys": [
         "WW2:024"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief HOLD 30 Dec: J7465 must resolve reported source coverage 3-4 against the same-stretch twice-at-most ruling, with exact intervals and minimal repairs or corrected measurements. No merge of OWB 2434 or WW2 766 and no Ben watch until evidence is accepted.",
+        "check_at": "2026-12-31T16:00:00Z"
+      }
     },
     {
       "id": "J7457",
