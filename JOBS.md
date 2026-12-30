@@ -103,7 +103,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
 | J7369 | mini | blocked | codex | – | studio · OWB: correct two private Short description lines from J7366 |  |
-| J7375 | mini | claimed | gemini | 2026-12-30T03:11Z | 011 thumbs · thumb · HOS 011 Anesthesia: three thumbnail options |  |
 | J7376 | mini | open (after J7375) | – | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7383 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7369 via Claude Code after privacy review (167cc1824e) |  |
 | J7384 | mini | blocked | claudecode | – | 024 thumbs · review · WW2 024 P-39: independent look at the wordless thumbnail |  |
@@ -122,6 +121,7 @@ Recently finished:
 - J7379 done: Verify condition for J7105 (NOT MET: live ElevenLabs balance 01:12Z = 16,705 left (111,474/128,179); reset due 01:01:43Z not yet applied. Need ~20,600+. J7105 kept on credits wait, recheck 03:15Z (last_recheck J7379).)
 - J7378 done: Publish J7338 via Claude Code after privacy review (5080871aba) (ww2 PR #737 merged to main. Chief (claude, 30 Dec, night 2))
 - J7377 done: Verify condition for J7338 (NOT MET: J7338 commit 5080871aba not pushed to ww2 remote, no PR; publish job J7378 open. Hold re-recorded on J7338 (type input, check_at 03:00Z, last_recheck J7377).)
+- J7375 done: HOS 011 Anesthesia: three thumbnail options (Built 3 1280x720 HOS 011 thumbnail options (A WIDE/AWAKE, B ETHER/1846, C FEEL/NOTHING?) on Flow Nano Banana 2.1 (16:9 x1 High) at 0 Flow credits (7932->7932; 4 mints, B reminted plate02 for Explorer glasses) and GBP 0. Verified thumb_preview, style_sheet, 8:41 badge, and best-performers 168x94 sheets; copied all masters/plates/sheets with SHA-256 verification to NAS 011_Surgery-Before-Anaesthesia/08_Thumbnail/; opened HOS PR #1380 (records only, zero media) and posted HOS desk report. Not self-marked; no upload or test set. Ready for J7376 non-maker marking and Chief pick. (Stashed duplicate J7105 ledger diff in OWB main under named stash to unblock metadata --git; rows preserved in stash and J7385 commit 90113824c2.))
 - J7374 done: WW2 024 P-39: look at the scanned renewal pages for both Bell films (Visually inspected archive.org scanned pages across all 8 semiannual CCE Parts 12-13 issues (1970-1973): Introduction to the P-39 (MU14337) and Flying the P-39 (MU16507) not renewed; Bell Aircraft absent in all 8 index sections; all target pages readable. Committed 03_Picture/RENEWAL_PAGES_SEEN.md in ww2 PR #738 (7ce65924, pr_checks clean). GBP 0.)
 - J7373 done: First-day check at 6 h: "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) ("The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) · Field Order History · long · went live Tue 29 Dec 17:00 London
 At 6 h: views 1 · Studio rank 4 of 10 · impressions 85 · click rate 1.2% · pinned question there · average viewed 2.0%
@@ -137,4 +137,3 @@ What is different about this one
 Do now
   - Nothing to fix.)
 - J7372 done: Publish J7371 via Claude Code after privacy review (6c18bcbbe2) (PR #2403 merged to main (it carries PR #2398). Tests, privacy and role identity checked. Chief (claude, 30 Dec, night 1))
-- J7371 done: J7368: close encoded-host gap in listing URL guard (Accepted and merged to main with PR #2403. Chief (claude, 30 Dec, night 1))
