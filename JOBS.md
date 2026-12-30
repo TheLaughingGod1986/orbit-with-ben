@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7414 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 3 of 4 (1:20 am London) |  |
 | J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
 | J7433 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7438 | mini | open | – | – | 128 edit · for gemini · review · HOS128: independently listen to the completed chapter music |  |
+| J7438 | mini | claimed | gemini | 2026-12-30T12:54Z | 128 edit · for gemini · review · HOS128: independently listen to the completed chapter music |  |
 | J7439 | mini | open | – | – | for claudecode · assembly · Publish J6861 completed music ledger through Claude Code privacy review |  |
 
 Recently finished:

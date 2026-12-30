@@ -313175,10 +313175,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-30T10:54Z",
+      "eta": "2026-12-30T12:54Z",
       "created_by": "codex",
       "created_at": "2026-12-30T10:49Z",
       "result": "",
@@ -313187,6 +313187,11 @@
           "at": "2026-12-30T10:49Z",
           "by": "codex",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-30T10:54Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "HOS128: independently listen to the completed chapter music",
@@ -313196,7 +313201,15 @@
       "required_capabilities": [
         "audio_input"
       ],
-      "plain": "Checks that the Edison and Tesla music fits the story and joins cleanly"
+      "plain": "Checks that the Edison and Tesla music fits the story and joins cleanly",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T10:54Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7439",
