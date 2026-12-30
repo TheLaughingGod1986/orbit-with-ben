@@ -43,7 +43,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6790 | mini | blocked | claudecode | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6854 | any | blocked | gemini | – | 021 edit · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
-| J6861 | mini | claimed | codex | 2026-12-30T11:25Z | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
+| J6861 | mini | blocked | codex | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
 | J6862 | mini | blocked | gemini | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
 | J6883 | mini | open | – | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
