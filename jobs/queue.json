@@ -318985,10 +318985,10 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-30T21:55Z",
+      "eta": "2026-12-30T22:25Z",
       "created_by": "refill",
       "created_at": "2026-12-30T21:33Z",
       "result": "",
@@ -319032,6 +319032,11 @@
           "at": "2026-12-30T21:47Z",
           "by": "codex",
           "what": "released: Detached read-only source scan in tmux J7491-dry. Read /Users/benjaminoats/_desk/logs/J7491-dry.done first: absent means still running, do not start another. Log /Users/benjaminoats/_desk/logs/J7491-dry.log; output /Users/benjaminoats/_desk/J7491-dry.json. Next: refresh inventory and board, review every RETIRE row; stop and park if any awaiting-Ben or nonpublic cut appears. Only then apply and verify. No copies deleted; 6423928659 bytes before and at handoff. All 7 expected board entries pass."
+        },
+        {
+          "at": "2026-12-30T21:55Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for the detached source scan, then review every proposed removal",
