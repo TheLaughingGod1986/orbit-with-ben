@@ -1,5 +1,5 @@
 {
-  "next_id": 7379,
+  "next_id": 7382,
   "jobs": [
     {
       "id": "J0886",
@@ -284073,6 +284073,11 @@
           "at": "2026-12-26T14:52Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T01:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J7379"
         }
       ],
       "remaining_action": "Record the narration after the voice credits reset on 30 December",
@@ -284083,7 +284088,8 @@
       "hold": {
         "type": "credits",
         "condition": "The live voice balance covers this script plus the 10,000 reserve (the monthly reset is 30 December 01:01Z; an early refresh counts)",
-        "check_at": "2026-12-30T01:10:00Z"
+        "check_at": "2026-12-30T02:10:39+00:00",
+        "recheck_task": "J7379"
       }
     },
     {
@@ -284109,6 +284115,11 @@
           "at": "2026-12-26T14:52Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T01:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J7380"
         }
       ],
       "remaining_action": "Record the narration after the voice credits reset on 30 December",
@@ -284119,7 +284130,8 @@
       "hold": {
         "type": "credits",
         "condition": "The live voice balance covers this script plus the 10,000 reserve (the monthly reset is 30 December 01:01Z; an early refresh counts)",
-        "check_at": "2026-12-30T01:10:00Z"
+        "check_at": "2026-12-30T02:10:39+00:00",
+        "recheck_task": "J7380"
       }
     },
     {
@@ -284145,6 +284157,11 @@
           "at": "2026-12-26T14:52Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T01:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J7381"
         }
       ],
       "remaining_action": "Record the narration after the voice credits reset on 30 December",
@@ -284155,7 +284172,8 @@
       "hold": {
         "type": "credits",
         "condition": "The live voice balance covers this script plus the 10,000 reserve (the monthly reset is 30 December 01:01Z; an early refresh counts)",
-        "check_at": "2026-12-30T01:10:00Z"
+        "check_at": "2026-12-30T02:10:39+00:00",
+        "recheck_task": "J7381"
       }
     },
     {
@@ -306978,6 +306996,102 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7379",
+      "title": "Verify condition for J7105",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7105: The live voice balance covers this script plus the 10,000 reserve (the monthly reset is 30 December 01:01Z; an early refresh counts). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7105 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T01:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T01:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Record the narration after the voice credits reset on 30 December",
+      "kind": "review",
+      "recheck_of": "J7105",
+      "mini_only": true,
+      "due": "2026-12-30T02:10:39+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J7380",
+      "title": "Verify condition for J7106",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7106: The live voice balance covers this script plus the 10,000 reserve (the monthly reset is 30 December 01:01Z; an early refresh counts). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7106 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T01:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T01:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Record the narration after the voice credits reset on 30 December",
+      "kind": "review",
+      "recheck_of": "J7106",
+      "mini_only": true,
+      "due": "2026-12-30T02:10:39+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J7381",
+      "title": "Verify condition for J7107",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7107: The live voice balance covers this script plus the 10,000 reserve (the monthly reset is 30 December 01:01Z; an early refresh counts). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7107 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T01:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T01:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Record the narration after the voice credits reset on 30 December",
+      "kind": "review",
+      "recheck_of": "J7107",
+      "mini_only": true,
+      "due": "2026-12-30T02:10:39+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
