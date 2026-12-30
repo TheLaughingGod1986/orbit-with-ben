@@ -287147,9 +287147,14 @@
           "at": "2026-12-30T11:46Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Full cut v01 rendered and muxed (109 shots, 19458 frames @ 24fps, 810.75s, 153180272 B, sha256 79158a23..., decode 0 errors, caption round-trip exact match, -14.2 LUFS / -1.2 dBFS true peak). Running polish_gate, picture_qa, and NAS safety copy."
+        },
+        {
+          "at": "2026-12-30T11:55Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: First cut v01 assembled, house-gated, SHA-256 verified on NAS cut_v01/ (11 files), and ww2 PR #764 opened."
         }
       ],
-      "remaining_action": "Finish house gates, verify NAS copy, write cut note, and open WW2 PR",
+      "remaining_action": "Chief ruling on Dido bed collision with 024, polish_gate zoompan/navy findings, and independent non-maker QA",
       "kind": "assembly",
       "plain": "Build the first full version of the captured Zero film",
       "due": "2027-01-03T20:00:00Z",
@@ -287160,9 +287165,9 @@
         "audio_input"
       ],
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-30T11:46Z",
+        "at": "2026-12-30T11:55Z",
         "by": "gemini",
         "plan": [
           "Verify inputs",
@@ -287171,7 +287176,7 @@
           "Run gates and independent review",
           "Verify NAS and submit PR"
         ],
-        "note": "Full cut v01 rendered and muxed (109 shots, 19458 frames @ 24fps, 810.75s, 153180272 B, sha256 79158a23..., decode 0 err"
+        "note": "First cut v01 assembled, house-gated, SHA-256 verified on NAS cut_v01/ (11 files), and ww2 PR #764 opened."
       }
     },
     {
