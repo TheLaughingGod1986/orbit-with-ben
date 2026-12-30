@@ -265271,13 +265271,13 @@
       "stage": "edit",
       "after": "J7204",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T15:24Z",
-      "eta": "2026-12-30T17:24Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
-      "result": "",
+      "result": "Waiting for: Video Understanding mock-media probe returned: audio content omitted because you do not support audio input. Required listening check of Part 4 voice/music balance cannot be performed by this session. Route to a worker with demonstrated audio perception; no film PASS or listening claimed.",
       "history": [
         {
           "at": "2026-12-23T13:47Z",
@@ -265453,9 +265453,19 @@
           "at": "2026-12-30T15:25Z",
           "by": "codex",
           "what": "step 0 of 3 done: Confirmed latest brief and v03c records. Media probe explicitly reports audio input unsupported; listening-dependent balance check cannot be performed in this session."
+        },
+        {
+          "at": "2026-12-30T15:25Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Video Understanding mock-media probe returned: audio content omitted because you do not support audio input. Required listening check of Part 4 voice/music balance cannot be performed by this session. Route to a worker with demonstrated audio perception; no film PASS or listening claimed."
+        },
+        {
+          "at": "2026-12-30T15:25Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T18:00:00Z"
         }
       ],
-      "remaining_action": "Lay accepted music into cut v03c and verify the voice balance",
+      "remaining_action": "Mix accepted score into v03c with an audio-capable worker and run final gates",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Assembles the 610.765 s first cut of the Trinity Test film",
@@ -265473,7 +265483,18 @@
           "Run final gates and hand over"
         ],
         "note": "Confirmed latest brief and v03c records. Media probe explicitly reports audio input unsupported; listening-dependent bal"
-      }
+      },
+      "hold": {
+        "type": "capability",
+        "condition": "Video Understanding mock-media probe returned: audio content omitted because you do not support audio input. Required listening check of Part 4 voice/music balance cannot be performed by this session. Route to a worker with demonstrated audio perception; no film PASS or listening claimed.",
+        "check_at": "2026-12-30T18:00:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      },
+      "required_capabilities": [
+        "audio_input"
+      ]
     },
     {
       "id": "J6885",
