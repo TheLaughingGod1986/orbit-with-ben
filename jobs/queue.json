@@ -315327,13 +315327,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-30T15:19Z",
-      "eta": "2026-12-30T17:19Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T15:18Z",
-      "result": "",
+      "result": "Verified J6863 waiting condition UNMET at 2026-12-30T15:23Z. Local worktree /Volumes/MiniWork/scratch/J6863-chief-review is clean on codex/J6863-chief-review at HEAD 8066f9286928e6db6b2f0f5f69101b51d75622d3 (2 commits: 4c53d5b981 REVIEW.md/FOLLOWUP.md/queue.json + 8066f92869 queue.json), but branch is not on origin (git ls-remote empty), no OWB PR exists, jobs/reviews/J6863 is absent on origin/main, and relay publish job J7462 (for claudecode, owb@8066f92869) is still open/unclaimed. Kept J6863 blocked via jobs.py wait --type input --recheck J7461 --check-at 2026-12-30T17:30:00Z. Flagged ID collision for Chief merge: branch commit 4c53d5b981 added the HOS 128 v05 repair job as J7461, which now collides with main J7461 (this check) and J7462 (publish job). No upload, spend, schedule change, or protected action taken; GBP 0.",
       "history": [
         {
           "at": "2026-12-30T15:18Z",
@@ -315369,6 +315369,11 @@
           "at": "2026-12-30T15:22Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded UNMET hold on J6863 (--type input, --recheck J7461, --check-at 2026-12-30T17:30:00Z)"
+        },
+        {
+          "at": "2026-12-30T15:22Z",
+          "by": "gemini",
+          "what": "done: Verified J6863 waiting condition UNMET at 2026-12-30T15:23Z. Local worktree /Volumes/MiniWork/scratch/J6863-chief-review is clean on codex/J6863-chief-review at HEAD 8066f9286928e6db6b2f0f5f69101b51d75622d3 (2 commits: 4c53d5b981 REVIEW.md/FOLLOWUP.md/queue.json + 8066f92869 queue.json), but branch is not on origin (git ls-remote empty), no OWB PR exists, jobs/reviews/J6863 is absent on origin/main, and relay publish job J7462 (for claudecode, owb@8066f92869) is still open/unclaimed. Kept J6863 blocked via jobs.py wait --type input --recheck J7461 --check-at 2026-12-30T17:30:00Z. Flagged ID collision for Chief merge: branch commit 4c53d5b981 added the HOS 128 v05 repair job as J7461, which now collides with main J7461 (this check) and J7462 (publish job). No upload, spend, schedule change, or protected action taken; GBP 0."
         }
       ],
       "remaining_action": "Complete J7461 and post studio thread report",
