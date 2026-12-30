@@ -314014,9 +314014,14 @@
           "at": "2026-12-30T13:15Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T13:15Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Chief review complete; J6994 sequencing hold cleared with all original safeguards. Local ruling committed; automatic push rejection requires privacy review before publication."
         }
       ],
-      "remaining_action": "Verify readiness: Generate the 137 Part 2-5 pieces once J6883 is done",
+      "remaining_action": "Publish the completed ruling after privacy review",
       "kind": "review",
       "recheck_of": "J6994",
       "mini_only": true,
@@ -314031,13 +314036,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
         "at": "2026-12-30T13:15Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check authority and inputs",
+          "Review evidence and rule",
+          "Record ruling and follow-up"
+        ],
+        "note": "Chief review complete; J6994 sequencing hold cleared with all original safeguards. Local ruling committed; automatic pus"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J7446",
