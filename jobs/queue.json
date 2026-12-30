@@ -287466,6 +287466,11 @@
           "at": "2026-12-30T16:53Z",
           "by": "relay",
           "what": "condition verification queued: J7469"
+        },
+        {
+          "at": "2026-12-30T16:55Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T22:55:00Z"
         }
       ],
       "remaining_action": "Restore disk headroom, then build Zero cut v02 with the five Chief fixes",
@@ -287495,12 +287500,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "System disk must have at least 20 GB free before assembly. Rechecked 30 Dec 15:14Z (J7460): 4827 MB free (df -m /). Final scan PID 76456 has exited. mini-cleanup NAS offload PID 74412 (nas_offload.py --apply --target-gb 30 --max-gb 60, started 15:08Z by the hourly mini-cleanup) is still running and holds the lock; do not duplicate or interrupt. v01 preserved; v02 not started.",
-        "check_at": "2026-12-30T17:53:57+00:00",
-        "last_recheck": "J7460",
-        "checked_at": "2026-12-30T15:12:41+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J7469"
+        "condition": "MET 30 Dec 16:56Z (J7469): df -m / shows 23833 MB free (>= 20 GB). Earlier offload PID 74412 and scan PID 76456 have exited; a new hourly mini-cleanup nas_offload.py (PID 52445, --target-gb 30) is running and only frees more; do not interrupt it. v01 preserved; v02 not started. The v02 4K-move render will use disk, so recheck df -m / right before starting it. Chief: python3 scripts/jobs.py reopen J7136 --reason 'disk condition met (J7469: 23833 MB free)' --git",
+        "check_at": "2026-12-30T22:55:00Z",
+        "last_recheck": "J7469",
+        "checked_at": "2026-12-30T16:55:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
