@@ -370,3 +370,39 @@ Ben asked whether the film score can be checked quickly against clicks and watch
 - **Corrected:** the README said Stuka's film scores 6. It is 8; Mosquito's is 6.
 - **Change:** none to `scorecard.py` or `film_score.py`. No dated film's verdict flipped. 0 vidIQ credits.
 - **Next (Wed 30 Dec):** Liberty Ships at 48 h beside its marks, the Rubber Tanks' first night, Every Planet at 14 days. vidIQ renews that night. **To test then:** whether search should count for more and competition for less, since only search follows later views; fixed in advance as search out of 3 and competition out of 1, against 7-day views, and changed only if films from 26 December agree.
+
+## 30 Dec 2026, 11:32: search up, competition down passes on the old films; it waits for new ones
+
+- **New reads since 28 Dec:** Liberty Ships at 48 hours (5,240 impressions), Uranus at 48 hours (10), Stuka at 14 days (492 views). Rubber Tanks had 2 views at its first night. Every Planet reaches 14 days at 18:00Z tonight (`J6916`).
+- **Benchmark, same method as 28 Dec:**
+
+  | Topic score against | Films | Rank correlation | One film left out | 28 Dec |
+  |---|---|---|---|---|
+  | 48 h impressions | 45 | +0.44 | +0.41 to +0.51 | +0.40 |
+  | 7-day views | 31 | +0.38 | +0.33 to +0.46 | +0.42 |
+  | 14-day views | 30 | +0.39 | +0.34 to +0.48 | +0.34 |
+  | 28-day views | 24 | +0.21 | +0.13 to +0.32 | +0.18 |
+
+  By channel, 48 h: Orbit +0.57 (25), Field Order History +0.40 (11), History of Science -0.30 (9). Search follows later views (+0.39 at 7 days, +0.46 at 14, +0.33 at 28). Competition follows none of them (-0.08, -0.02, +0.03). Busy only follows the first 48 hours (+0.35).
+- **Change tested, fixed on 28 December before looking:** search out of 3 and competition out of 1, busy still out of 2.
+
+  | Against | Films | Now | Changed | One film left out |
+  |---|---|---|---|---|
+  | 7-day views | 31 | +0.38 | +0.46 | +0.05 to +0.11 better |
+  | 14-day views | 30 | +0.39 | +0.50 | +0.08 to +0.14 better |
+  | 28-day views | 24 | +0.21 | +0.34 | +0.09 to +0.18 better |
+  | 48 h impressions | 45 | +0.44 | +0.40 | 0.02 to 0.06 worse |
+
+  Orbit gains most (7-day +0.29 to +0.45). Field Order History barely moves (+0.47 to +0.48), because its films mostly have full marks for both.
+- **Why it is not made today:** the idea came from these same films, so doing well on them proves little. The rule set on 28 December was that films from 26 December must agree, and none of them is a week old. Ben was also told that points and cut-offs stay as they are until the title trial is read on 2 February.
+- **What decides it.** The two versions disagree on films already dated, which makes a fair test:
+
+  | Film | Out | Now | Changed |
+  |---|---|---|---|
+  | The Fighter Built Too Fast for Its Own Controls | 2 Jan | 4, fails | 5, passes |
+  | His Hawker Typhoon Lost Its Tail at 27,000 Feet | 19 Jan | 5, passes | 4.5, fails |
+
+  Written before either is out: the change is made on 2 February if the 7-day gain over every film with a 7-day read, those from 26 December included, is still 0.05 or more with any one film left out, and the first film beats the second at 7 days. Otherwise it is dropped. It would also let two parked subjects through (Operation Pedestal, the Catalina that found the Bismarck).
+- **New input noted, not testable here:** today's study of 100 small war channels (ww2 `05_Analytics/SMALL_CHANNEL_BREAKOUTS_2026-12-30.md`) found films told through somebody's eyes break out 41% of the time against 16% for the same channels' other films. None of our own aired titles is that kind, so there is nothing to benchmark. It runs as a film test, not a score point.
+- **Change:** none to `scorecard.py` or `film_score.py`. No dated film's verdict flipped. 0 vidIQ credits.
+- **Next (Fri 1 Jan):** Every Planet at 14 days, Rubber Tanks at 48 hours, and the February subjects scored tonight, with both versions shown side by side.
