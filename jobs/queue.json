@@ -308854,9 +308854,14 @@
           "at": "2026-12-30T03:02Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T03:03Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Add J6883 music to accepted cut_v03c (571.015 s), using its matching assembler/cut-list; save a new version and run final gates. HOS PR #1366 ruling; existing 30 ",
+      "remaining_action": "Inspect J6884, J6883, and HOS 136 music status",
       "kind": "review",
       "recheck_of": "J6884",
       "due": "2026-12-30T04:01:38+00:00",
@@ -308870,12 +308875,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-30T03:02Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-30T03:03Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J6884 and J6883 records",
+          "Verify HOS 136 music evidence",
+          "Reopen or re-wait J6884",
+          "Post studio thread report"
+        ]
       }
     }
   ],
