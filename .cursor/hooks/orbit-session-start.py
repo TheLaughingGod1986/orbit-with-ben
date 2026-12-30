@@ -15,13 +15,13 @@ Read `AGENTS.md` at the repo root first. Docs in force, highest first:
 4. `YOUTUBE_GROWTH_AND_POLICY.md`
 5. `CHANNEL_AUTHORITY.md`
 6. `YOUTUBE_FRAME_SIZES.md`
-7. `IMPROVEMENTS_BACKLOG.md`
 Everything in `_archive/` is superseded — ignore it unless Ben asks.
 
-- Week: one 8–9 min long, Sunday 18:00 UK, normal publish (no Premiere); three 22–27 s Shorts, Mon/Wed/Fri 11:30 UK.
+- How many films and when: `AGENTS.md`, *Locked weekly targets*. Orbit's new long films rest until 2 February 2027; Shorts are paused on YouTube (social only). Field Order History comes first.
+- Two scores before any film goes live, both 8 out of 10 (`05_Analytics/scorecard/README.md`).
 - Before VO or picture spend: pre-build vidIQ audit, `npm run review:script` ≥90, `npm run gate:episode` PASS.
 - Every Short export: `gate_shorts_open.py check` PASS, then watch it once on a phone with sound on.
-- Stop for Ben's OK: topic · long script · Short scripts · voice · moving picture · thumbnails · anything going public.
+- Ben only watches finished cuts. Everything else is the Chief's call; real money and anything that can't be undone stay with Ben (`AGENTS.md`, *Stop and ask Ben*).
 """.strip()
 
 

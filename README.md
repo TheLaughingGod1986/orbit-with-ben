@@ -6,13 +6,15 @@ Production repo for **Orbit With Ben** ([@OrbitWithBen](https://www.youtube.com/
 
 | Need | Go to |
 |---|---|
-| What to make, the week, hooks, the four-week test | `00_Brand/Channel-Setup/FAMILIAR_DANGER_STRATEGY.md` |
+| What to make, and the hooks | `00_Brand/Channel-Setup/FAMILIAR_DANGER_STRATEGY.md` |
 | How to build and ship a long or a Short | `00_Brand/Channel-Setup/STUDIO_PLAYBOOK.md` |
 | Titles and thumbnails | `00_Brand/Channel-Setup/THUMBNAIL_AND_TITLE_RULES.md` |
-| Latest numbers | `00_Brand/Channel-Setup/audits/weekly/<date>/REPORT.md` (every Monday) |
+| How many films, and when | `AGENTS.md`, *Locked weekly targets* |
+| Latest numbers | `05_Analytics/owb/REPORT.md` (every morning) |
+| The plans | `studio/plan.json`, shown on the studio board |
 | Why views were low, and the fixes | `00_Brand/Channel-Setup/audits/CHANNEL_AUDIT_2026-09-24/AUDIT.md` |
-| Housekeeping and what's next | `00_Brand/Channel-Setup/IMPROVEMENTS_BACKLOG.md` |
-| Old docs, rules, scripts and audits | `_archive/` (history only) |
+| What lives outside git | `HANDOVER.md` |
+| Old plans, docs, rules, scripts, audits and film ideas | `_archive/` (history only) |
 
 ## Repo map
 
@@ -20,16 +22,16 @@ Production repo for **Orbit With Ben** ([@OrbitWithBen](https://www.youtube.com/
 AGENTS.md                     Start here (any agent)
 00_Brand/
   Brand-Guidelines/           Brand voice and look
-  Channel-Setup/              Docs in force, templates, ideas, backlog
+  Channel-Setup/              Docs in force, templates, ideas
     tools/                    Shorts ship gate, thumbnail builders + preview, weekly audit
-    could-orbit-survive/      Wednesday test format + test log
+    could-orbit-survive/      A finished Shorts test, kept as a record
     audits/                   Current audits, weekly reports, gate data
     social/                   Buffer mirror: channel ids, saved plans (TikTok paused)
 01_Orbit-Character/           Canonical Orbit stills and animation masters
 02_Video-Projects/NNN_Slug/   One folder per film (start from _template_NNN_Episode-Slug)
 04_Audio/tools/               VO settings (orbit_voice.py), Veo helper
 07_Content-Ops/               Local CLIs: script review, episode gate, YouTube upload, retitle, Buffer mirror
-docs/                         Tech notes (Veo CG, analytics, playback fixes)
+docs/                         Tech notes (analytics, queue, board, reviews)
 scripts/                      Desktop Studio helpers for Studio-only jobs
 _archive/                     Superseded material, kept for history
 ```

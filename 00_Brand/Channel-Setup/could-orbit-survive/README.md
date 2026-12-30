@@ -1,6 +1,6 @@
 # Could Orbit Survive…? (test format)
 
-Started 24 Sep 2026. It runs in the Wednesday Short slot for three test weeks. See the four-week test plan in [FAMILIAR_DANGER_STRATEGY.md](../FAMILIAR_DANGER_STRATEGY.md#four-week-test-plan-12-oct--6-nov).
+**Finished (closed 30 Dec 2026).** This was a test format for the Wednesday Shorts of October 2026. Shorts are now paused on YouTube, so it is kept as a record, not a series to make. Readings: `TEST_LOG.md`. The test plan is in `_archive/00_Brand/Channel-Setup/FAMILIAR_DANGER_STRATEGY_2026-09-23.md`.
 
 ## Why
 

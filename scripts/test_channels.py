@@ -380,7 +380,8 @@ class TrackerAsksTheLoader(unittest.TestCase):
             self.assertEqual(channels.studio_slug(), channels.home())     # a third channel does not move it
 
     def test_planned_shorts_is_each_channels_own_setting(self):
-        self.assertEqual((channels.planned_shorts("owb"), channels.planned_shorts("hos")), (2, 4))   # Ben, 7 Nov 2026
+        # None while Shorts are paused on YouTube (Ben, 22 Dec 2026); it was 2 and 4.
+        self.assertEqual((channels.planned_shorts("owb"), channels.planned_shorts("hos")), (0, 0))
         with self.sky(shorts={"planned_per_long": 3}):
             self.assertEqual(channels.planned_shorts("sky"), 3)
             self.assertEqual(channels.planned_shorts("SKY"), 3)
@@ -391,7 +392,8 @@ class TrackerAsksTheLoader(unittest.TestCase):
         # The Mini's checkout of a channel can sit on an old branch whose channel.json has no `shorts` yet. The board
         # must not lose that channel's planned Shorts for it.
         stale = tuple({k: v for k, v in c.items() if k != "shorts"} if c["slug"] == "hos" else c for c in channels._load())
-        with mock.patch.object(channels, "_load", lambda directory=None: stale):
+        with mock.patch.object(channels, "_load", lambda directory=None: stale), \
+                mock.patch.object(channels, "_cached", lambda slug: {"slug": slug, "shorts": {"planned_per_long": 4}}):
             self.assertEqual(channels.planned_shorts("hos"), 4)
 
     def test_a_third_channel_plans_its_own_shorts_from_its_own_document(self):

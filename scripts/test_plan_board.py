@@ -23,6 +23,13 @@ def video(key, **youtube):
     return {"key": key, "number": key.split(":")[-1], "jobs": [], "youtube": youtube or None}
 
 
+def real_plans():
+    """The plans the board shows now, after the finished November one (retired 30 Dec 2026, kept in the archive), so
+    these checks still run on real words and dates."""
+    done = json.loads((ROOT / "_archive" / "studio" / "plan_longs-2026-11.json").read_text())
+    return done + json.loads((ROOT / "studio" / "plan.json").read_text())
+
+
 def every_job(plans, overrides=()):
     """A queue holding every job the plans name, with the given jobs' states."""
     given = {item["id"]: item for item in overrides}
@@ -32,7 +39,7 @@ def every_job(plans, overrides=()):
 
 class PlanBoardTest(unittest.TestCase):
     def test_real_plan_jobs_exist_and_dates_parse(self):
-        plans = json.loads((ROOT / "studio" / "plan.json").read_text())
+        plans = real_plans()
         queue = queue_store.load(ROOT / "jobs" / "queue.json")   # a plan step may name a job that is now archived
         plan_board.validate(plans, {row["id"] for row in queue["jobs"]})
         block = plan_board.section(plans, queue["jobs"], [], None, "2026-11-14T23:00:00Z", now=NOW)
@@ -90,7 +97,7 @@ class PlanBoardTest(unittest.TestCase):
         self.assertEqual(len(hos["steps"]), 14)
 
     def test_stands_from_jobs_and_the_tracker(self):
-        plans = json.loads((ROOT / "studio" / "plan.json").read_text())
+        plans = real_plans()
         jobs = [
             job("J2859", "done", "listing"),
             job("J2857", "open", "studio"),
@@ -212,7 +219,7 @@ class PlanBoardTest(unittest.TestCase):
         self.assertEqual(private["steps"][0]["stand"], "Uploaded, private")
 
     def test_a_quiet_publish_keeps_the_same_block(self):
-        plans = json.loads((ROOT / "studio" / "plan.json").read_text())
+        plans = real_plans()
         jobs = every_job(plans)
         first = plan_board.section(plans, jobs, [], None, "2026-11-14T23:00:00Z", now=NOW)
         second = plan_board.section(plans, jobs, [], None, "2026-11-14T23:05:00Z", previous=first, now=NOW)
@@ -223,7 +230,7 @@ class PlanBoardTest(unittest.TestCase):
         self.assertNotEqual(moved["updatedAt"], first["updatedAt"])
 
     def test_a_second_plan_needs_no_new_code(self):
-        plans = json.loads((ROOT / "studio" / "plan.json").read_text())
+        plans = real_plans()
         other = json.loads(json.dumps(plans[0]))
         other["id"] = "later"
         other["title"] = "A second plan"
@@ -233,7 +240,7 @@ class PlanBoardTest(unittest.TestCase):
                          ["Plan: getting our long videos seen", "Plan: a second plan"])
 
     def test_a_missing_job_or_a_bad_date_is_an_error(self):
-        plans = json.loads((ROOT / "studio" / "plan.json").read_text())
+        plans = real_plans()
         with self.assertRaises(plan_board.PlanError):
             plan_board.validate(plans, set())
         broken = json.loads(json.dumps(plans))

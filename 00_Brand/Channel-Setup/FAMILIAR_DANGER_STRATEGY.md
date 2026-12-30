@@ -6,18 +6,9 @@ The lane is a familiar thing, and what space does to it. Moon leaving. A star yo
 
 ## The week
 
-Three Shorts and one long. Not eight or nine uploads.
+The weekly numbers and dates are in `AGENTS.md` → *Locked weekly targets*, never here. Today: Orbit's new long films rest until 2 February 2027, then at most one a month, and Shorts go to social only (Ben, 22, 23 and 30 Dec 2026).
 
-The Shorts in a week promote more than one film. Past videos that already won stay in the week. The new long is one of the films being promoted, not the only one. Each Short points at the long it is about.
-
-| Day | Type | Job |
-|---|---|---|
-| Mon | Short | Promotes one film, new or already out |
-| Wed | Short | Promotes a different film |
-| Fri | Short | Promotes a third film |
-| Sun | Long, about 8–9 min | The new full film. One of the week’s Shorts teases this one. |
-
-Week one (23 Sep) is archived at `_archive/00_Brand/Channel-Setup/WEEK_PLAN_3_SHORTS_1_LONG_2026-09-23.md`. Monday promotes the new Moon film. Wednesday promotes the Last Star long. Friday promotes the Neutron Star long.
+What stays true whenever a Short is made: it promotes the film it is about, and films that already won stay in the mix.
 
 ## Short hook
 
@@ -26,8 +17,6 @@ Same two-line shape every time. New words for each film. No greeting. No buildup
 Line 1 is the title's one question (Keeper score, 26 Oct 2026: *Could a Robot Survive Touching the Sun?* 883 views, *Why Does a Day on Mercury Last Two of Its Years?* 849; statement titles like *Saturn's Rings Are on a Clock* got 12). The familiar thing in danger. Spoken in the first second. **The danger fills the frame and is already moving at 0 seconds. Orbit is not in the 0-second frame.** (Changed 24 Sep 2026, per `audits/CHANNEL_AUDIT_2026-09-24/AUDIT.md`. The two Orbit-first opens measured so far got 0% Shorts-feed traffic. `gate_shorts_open.py` fails Orbit at 0 s.)
 
 Line 2 is the stay line. What they get if they stay. Orbit arrives from about 1.5 seconds, caught up in the danger (pulled, tipping, freezing), and reacts while it is said. Orbit caught in the danger is the reason to stay. Orbit looking at the camera over a still frame reads as a channel ident.
-
-**The Orbit-first test.** Three Shorts built to the 23 Sep version (Orbit looking at the camera at 0 s) are already scheduled: Fri 2 Oct (`Ih2zhZTbIR0`), Mon 5 Oct (the Moon cover Short) and Wed 7 Oct (`pL339HhjDwo`). Let them air as a labelled test. Do not re-edit them. Compare their stayed-to-watch at 48 hours with the world-first Andromeda Shorts (25 Sep–1 Oct). If the Orbit-first Shorts hold more, bring the open back. If not, it stays retired.
 
 ### The first two seconds (added 24 Sep 2026)
 
@@ -48,7 +37,7 @@ Two days after posting, read the Short's retention graph in Studio:
 - a steady slope means the middle is slow, so cut words;
 - an end above 100% means the loop works.
 
-Change one thing a week across all three Shorts, and log the stayed-to-watch number next to the 0 s frame.
+Change one thing at a time, and log the stayed-to-watch number next to the 0 s frame.
 
 The Moon week lines, not to be rewritten:
 
@@ -61,7 +50,7 @@ Then one hard fact. The film that Short promotes is named on screen around 9–1
 
 The spoken Short is 22–27 seconds. The two lines are the opening. They are not stretched into a minute.
 
-Captions cover every line. Studio Related points at the long that Short is promoting, once that film has an id. A Moon Short points at the Moon film. A Neutron Short points at the Neutron film. Do not send the whole week to one long. No new Short pin. No `/go/`. The thumb is the picture, yellow on the hook words and white on the rest. Orbit is not on the thumb.
+Captions cover every line. Studio Related points at the long that Short is promoting, once that film has an id. A Moon Short points at the Moon film. A Neutron Short points at the Neutron film. No new Short pin. No `/go/`. The thumb is the picture, yellow on the hook words and white on the rest. Orbit is not on the thumb.
 
 The voice is Ben Orbit Narrator. The video model does not speak.
 
@@ -85,37 +74,16 @@ The title is one concrete promise. A higher score does not win if the title is f
 - Never give a new upload the title of an existing public video, even for a "part 2". Two identical titles compete for the same search and look like a re-upload.
 - The long title is the phrase people search, in the question shape that worked (*What Happens When the Last Star Dies?*). Not *Everything you need to know about…*.
 - The long thumbnail makes the same promise as its title, in the channel's own lane: wonder, not a threat.
-- Longs go out as a normal publish, not a Premiere, until subscribers are in the hundreds.
+- Longs go out as a normal publish, never a Premiere.
 
-## Measure (set 24 Sep 2026, runs to 6 Nov)
+## Measure
 
-This strategy holds unchanged until the four-week test below ends on 6 Nov. No new "locked" strategy doc before then. The weekly review asks one question: did stayed-to-watch go up?
-
-- Record stayed-to-watch for every Short in Studio at 48 hours, next to its first frame.
-- Aim for more than 45% by mid-October and 60% after that. The 10 Sep channel figure was 31.7%.
-- A Short under 35% goes in the log as a note on its first two seconds. It is not re-uploaded or remade.
-- Views are the result, not the target. A good week has one Short still getting views on day three.
-- A new long is only made on a topic whose Short already cleared 200 views and 40% stayed.
+- Record stayed-to-watch for every Short at 48 hours, next to its first frame. Aim for more than 45%, then 60%. The 10 Sep 2026 channel figure was 31.7%.
+- A Short under 35% gets a note on its first two seconds. It is not re-uploaded or remade.
+- Views are the result, not the target.
 - Nothing already public is re-uploaded, remade or replaced. Fix it before it goes out. The four silent Moon Shorts re-uploaded on 24 Sep got 2–6 views, against 100–290 for the Moon Shorts that went out with a voice.
 
-## Four-week test plan (12 Oct – 6 Nov)
-
-The Shorts already scheduled up to 7 Oct were made before the opening rules. The test starts with the first week built under them. Each week changes **one thing** for all three Shorts, and keeps the earlier changes that won. Every Wednesday is a [*Could Orbit Survive…?*](could-orbit-survive/README.md) Short. It is compared against that week's Monday and Friday Shorts.
-
-| Week | Shorts (Mon / Wed / Fri, 11:30 UK) | The one change this week | What decides it |
-|---|---|---|---|
-| 1 | 12 / 14 / 16 Oct | Baseline: the six opening rules. The end card is spoken as today. Wed: [Jupiter](could-orbit-survive/01_JUPITER.md). | Stayed-to-watch at 48 h, against the 31.7% of 10 Sep |
-| 2 | 19 / 21 / 23 Oct | **End on the payoff.** No spoken "Watch the full film". The film is named on screen and through Related. The last line runs into line 1. Wed: [Europa](could-orbit-survive/02_EUROPA.md). | Whether the retention graph ends above 100%, and stayed-to-watch against week 1 |
-| 3 | 26 / 28 / 30 Oct | **Narrator delivery** about 10% faster, with weight on the key word of each line. Wed: [Neutron Star](could-orbit-survive/03_NEUTRON_STAR.md). | Stayed-to-watch and average view duration against week 2 |
-| 4 | 2 / 4 / 6 Nov | **Ben's own voice** on the Friday Short. Mon and Wed keep the narrator. | Stayed-to-watch and comments, Friday against Mon/Wed |
-
-Rules for the test:
-
-- Log every Short in the week's row: 0 s frame, stayed-to-watch at 48 h, average view duration, whether the graph ends above 100%, subscribers gained, comments.
-- A change "won" if the week's median stayed-to-watch beats the previous week's by 3 points or more. Keep a change that won. Drop one that didn't.
-- The *Could Orbit Survive…?* format becomes a standing Wednesday series if it beats both same-week Shorts in two of its three weeks. If it loses all three, stop it.
-- Reply to every comment during the test (as Ben or in character as Orbit), and log how many there were.
-- Nothing is re-uploaded to rescue a test Short. A weak Short is a result.
+The four-week Shorts test (12 Oct – 6 Nov 2026), the Orbit-first test and the September week plan are finished. Their wording is kept in `_archive/00_Brand/Channel-Setup/FAMILIAR_DANGER_STRATEGY_2026-09-23.md`, and the readings in `could-orbit-survive/TEST_LOG.md`.
 
 ## Before anything is filmed
 
@@ -130,6 +98,6 @@ The Monday Moon script now lives with its film: `02_Video-Projects/013_Why-The-M
 1. Name the familiar thing and the danger.
 2. Write line 1 in 5 to 7 words.
 3. Write the stay line.
-4. Pick the three films this week’s Shorts will promote. Include past videos that already won, and the new long.
+4. Pick the film each Short will promote. Include past videos that already won.
 5. Write the long’s first 30 seconds, with the payoff named.
-6. Keep the week shape above. Each Short names its own film on screen.
+6. Each Short names its own film on screen.

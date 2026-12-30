@@ -1,0 +1,126 @@
+[
+  {
+    "id": "longs-2026-11",
+    "channel": "owb",
+    "title": "Getting our long videos seen",
+    "agreed": "2026-11-14",
+    "goal": "Long videos to thousands of views each.",
+    "why": [
+      "All 16 long videos together were shown about 4,050 times in three and a half months.",
+      "About 2% of the people who saw one clicked it.",
+      "Viewers watched 15% to 25% of a film on average.",
+      "The Shorts feed hands every Short its viewers. A long gets no such start on a channel with 19 subscribers."
+    ],
+    "baseline": {
+      "bestLongViews": 230,
+      "longShowingsTotal": 4050,
+      "longs": 16,
+      "readAt": "2026-11-12"
+    },
+    "steps": [
+      {
+        "id": "journey",
+        "name": "Journey film (58 minutes)",
+        "what": "A calm documentary from Earth to the dying star Betelgeuse, made from seven finished films.",
+        "when": "2026-12-08T18:00Z",
+        "film": "J01",
+        "jobs": [
+          "J2859",
+          "J2857"
+        ],
+        "test": {
+          "days": 14,
+          "keep": 500,
+          "drop": 230
+        }
+      },
+      {
+        "id": "sleep",
+        "name": "Sleep film (1 hour 48 minutes)",
+        "what": "A slow space documentary to fall asleep to, from the Moon to Andromeda, titled and tagged from research on channels that do this.",
+        "when": "2026-12-12T21:00Z",
+        "jobs": [
+          "J2860",
+          "J2859",
+          "J2861"
+        ],
+        "test": {
+          "days": 14,
+          "keep": 500,
+          "drop": 230
+        }
+      },
+      {
+        "id": "planets",
+        "name": "Every planet explained in 10 minutes",
+        "what": "A new kind of long video: a complete tour with a number in the title, the kind that gets views for channels our size.",
+        "when": "2026-12-16T18:00Z",
+        "jobs": [
+          "J2863",
+          "J3011",
+          "J3020",
+          "J3021",
+          "J3022",
+          "J3023"
+        ],
+        "test": {
+          "days": 14,
+          "keep": 500,
+          "drop": 230
+        },
+        "film": "064"
+      },
+      {
+        "id": "pause",
+        "name": "Pause on single-question long videos",
+        "what": "The already-dated single-question films finish with Pluto on Sun 6 Dec (J4749 lane-check swap), Uranus on Sun 20 Dec (J5240), and Betelgeuse on Wed 6 Jan 2027 18:00 London (moved from 13 Dec to 23 Dec in J5759, to 30 Dec in J6155 and to 6 Jan in J6866 on red lane checks). No new single-question long is made until one of the format tests has its result.",
+        "when": "2027-01-06",
+        "jobs": [
+          "J2864"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "at": "2026-11-14",
+        "by": "Ben",
+        "text": "Titles, descriptions and tags come from research on channels that offer this."
+      },
+      {
+        "at": "2026-11-14",
+        "by": "Ben",
+        "text": "Journey film on Tue 8 Dec at 18:00, sleep film on Sat 12 Dec at 21:00."
+      },
+      {
+        "at": "2026-11-14",
+        "by": "Ben",
+        "text": "Pause new single-question long videos after the Pluto film until a new format has been tested."
+      },
+      {
+        "at": "2026-11-17",
+        "by": "Ben",
+        "text": "Lock the every-planet film (a 10-minute tour of all eight planets), Wed 16 Dec at 18:00."
+      },
+      {
+        "at": "2026-12-04",
+        "by": "codex",
+        "text": "Pluto moved up to Sun 6 Dec and Betelgeuse back to Sun 13 Dec, both at 18:00, because Betelgeuse's topic got too busy that week (lane check, 4 Dec). The format tests and the pause stay as planned."
+      },
+      {
+        "at": "2026-12-16",
+        "by": "claude",
+        "text": "Betelgeuse long (vP1BbqZ_dnM) moved a week back from Wed 23 Dec to Wed 30 Dec at 18:00 London on the 7-day red lane check (J6155: Cosmicus 103k long within 7 days; 5 English longs from 1k+ channels in 1.89 days). Pre-30 Dec Betelgeuse Shorts moved after the long (emKN9xjDswI -> Sat 23 Jan 2027, BXSoBnyiTNg -> Fri 29 Jan 2027)."
+      },
+      {
+        "at": "2026-12-23",
+        "by": "claude",
+        "text": "Betelgeuse long (vP1BbqZ_dnM) moved a week back again, from Wed 30 Dec to Wed 6 Jan 2027 at 18:00 London, staying Private, on the 7-day red lane check (J6853: 6.6 English longs a day from 1k+ channels, three from channels over 100,000). Moved and read back by J6866. 7-day lane check 30 Dec, 2-day 4 Jan."
+      },
+      {
+        "at": "2026-12-30",
+        "by": "claude",
+        "text": "All three format tests are read: Journey 23, sleep 15 and every planet 24 views in 14 days, against 230. All dropped. The pause on single-question long videos stays."
+      }
+    ]
+  }
+]

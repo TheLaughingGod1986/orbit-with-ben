@@ -381,6 +381,14 @@ class SnapshotOverlay(unittest.TestCase):
 
 class PlannedShortsBacklog(unittest.TestCase):
     """Upcoming longs get cadence Short cards on Videos → Backlog (Ben, 7 Nov 2026)."""
+
+    def setUp(self):
+        # Every channel's own setting is 0 while Shorts are paused on YouTube (Ben, 22 Dec 2026). These check the machinery
+        # with the numbers it had before (2 for the board's channel, 4 for the other), for the day they come back.
+        patch = mock.patch.object(vt.channels, "planned_shorts", lambda slug: {"OWB": 2, "HOS": 4}.get(str(slug).upper(), 0))
+        patch.start()
+        self.addCleanup(patch.stop)
+
     NOW = datetime(2026, 11, 7, 10, 0, tzinfo=timezone.utc)
 
     def build(self, **kw):

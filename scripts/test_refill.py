@@ -132,10 +132,11 @@ class NeverEmpty(unittest.TestCase):
         self.assertEqual(len(refill.do_refill(d, items, T0)), 2)
         for j in d["jobs"]:
             j["status"] = "done"
-        # Even when nothing is ready (have == 0), neither listing check churns at 6 h or 48 h.
-        self.assertEqual(refill.do_refill(d, items, T0 + 6 * H), [])
-        self.assertEqual(refill.do_refill(d, items, T0 + 48 * H), [])
-        self.assertEqual(len(refill.do_refill(d, items, T0 + 73 * H)), 2)
+        # Even when nothing is ready (have == 0), neither listing check churns before its own time is up. Every two weeks
+        # since 30 Dec 2026: the last runs all found nothing, and a new video gets its first-day check.
+        for h in (6, 48, 73, items[0]["every_h"] - 1):
+            self.assertEqual(refill.do_refill(d, items, T0 + h * H), [])
+        self.assertEqual(len(refill.do_refill(d, items, T0 + (max(it["every_h"] for it in items) + 1) * H)), 2)
 
     def test_nothing_ready_and_every_key_busy_adds_nothing(self):
         d = empty()
@@ -150,11 +151,13 @@ class NeverEmpty(unittest.TestCase):
         refill.do_refill(d, items, T0)
         self.assertEqual({j["backlog"] for j in d["jobs"]}, {"b"})
 
-    def test_backlog_has_weekly_audits_and_ideas_for_both_channels(self):
+    def test_backlog_has_the_weekly_audits_and_the_search_research(self):
         keys = {it["key"]: it for it in refill.load_backlog()}
-        for k in ("owb-weekly-audit", "hos-weekly-audit", "owb-ideas", "hos-ideas"):
+        for k in ("owb-weekly-audit", "hos-weekly-audit", "search-research", "hos-search-research"):
             self.assertIn(k, keys)
         self.assertEqual(keys["owb-weekly-audit"]["every_h"], 168)
+        # 30 Dec 2026: the paused ideas, script, Shorts and plate fillers were archived; none may come back as filler.
+        self.assertFalse([k for k in keys if k.endswith(("-ideas", "-next-script", "-short-from-locked"))])
         for it in refill.load_backlog():
             self.assertNotIn(it["kind"], ("video", "vo"))  # never spends on generation or TTS
 

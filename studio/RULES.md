@@ -10,26 +10,26 @@ Read `AGENTS.md` first. It holds the studio's rules, which are the same for ever
 
 When two docs disagree, the one higher in this list wins. Anything not listed here, and everything in `_archive/`, is history only. Don't follow it.
 
-1. `00_Brand/Channel-Setup/FAMILIAR_DANGER_STRATEGY.md`: what to make, the week, Short and long hooks, the first two seconds, the four-week test (12 Oct – 6 Nov 2026).
+1. `00_Brand/Channel-Setup/FAMILIAR_DANGER_STRATEGY.md`: what to make, Short and long hooks, the first two seconds.
 2. `00_Brand/Channel-Setup/THUMBNAIL_AND_TITLE_RULES.md`: title shapes, thumbnail rules, frame 0 as the Shorts thumbnail.
 3. `00_Brand/Channel-Setup/STUDIO_PLAYBOOK.md`: how to build and ship: topic, script, voice, picture, Orbit, assembly, upload, measure, affiliate, social, sign-offs.
 4. `docs/ORBIT_PLAYBOOK_LESSONS.md`: **standing lessons for Cursor + Claude** (neighbour rule, v03b edit locks, Omni/Vertex/KEEP locks, PR #99 thread protocol). Read with the playbook when building or answering on the thread.
 5. `00_Brand/Channel-Setup/YOUTUBE_GROWTH_AND_POLICY.md`: retention, CTR and policy basics.
 6. `00_Brand/Channel-Setup/CHANNEL_AUTHORITY.md`: picture matches the words, same Orbit, voice present, weekly promise.
 7. `00_Brand/Channel-Setup/YOUTUBE_FRAME_SIZES.md`: sizes.
-8. `00_Brand/Channel-Setup/IMPROVEMENTS_BACKLOG.md`: housekeeping to do now, and what waits until after the test.
 
 ## Where things live (this channel's folders)
 
 | Path | What |
 |---|---|
-| `00_Brand/Channel-Setup/` | The docs above, `VIDEO_BACKLOG.json`, `PINNED_COMMENTS.json`, `PRE_BUILD_VIDIQ_AUDIT_TEMPLATE.md`, `templates/` (incl. `SUBSCRIBE_BEAT_LINES.md`), `ideas/`, channel description and keywords |
+| `00_Brand/Channel-Setup/` | The docs above, `PINNED_COMMENTS.json`, `PRE_BUILD_VIDIQ_AUDIT_TEMPLATE.md`, `templates/` (incl. `SUBSCRIBE_BEAT_LINES.md`), `ideas/`, channel description and keywords |
 | `00_Brand/Channel-Setup/tools/` | `gate_shorts_open.py` (Shorts ship gate), `thumb_preview.py`, `weekly_public_audit.py`, thumbnail builders |
-| `00_Brand/Channel-Setup/could-orbit-survive/` | The Wednesday test format, three scripts, `TEST_LOG.md` |
+| `00_Brand/Channel-Setup/could-orbit-survive/` | A finished Shorts test (October 2026): scripts and `TEST_LOG.md`, kept as a record |
 | `00_Brand/Channel-Setup/audits/` | Current audits, `weekly/` reports, `shorts_open_library/` (gate data) |
 | `00_Brand/Channel-Setup/social/` | Buffer mirror: `BUFFER_CHANNELS.json` (channel ids), `UPLOADS.json` (YouTube id → local file and long), `BUFFER_POSTS.json` (what was posted), `buffer-plans/`. Buffer is the only route to social. TikTok is paused. |
 | `01_Orbit-Character/` | Canonical Orbit stills (`05_Seedance-References/orbit-seedance-reference-16x9-v01.png`) |
 | `02_Video-Projects/NNN_Slug/` | One folder per film in the git checkout (template + status). **Working media** for live films lives on the NAS under `studio-live` (see **Film folders on the NAS** below), not in git. |
+| `_archive/02_Video-Projects/ideas_2026/` | 49 film ideas from October and November 2026, set aside on 30 Dec 2026. One comes back only if it passes the search-led check below |
 | `04_Audio/tools/` | `orbit_voice.py` (VO settings), `orbit_gemini_veo.py` |
 | `docs/ORBIT_PLAYBOOK_LESSONS.md` | Tonight's standing rules (neighbour, edit, production locks, thread protocol) |
 | `studio/plan.json` | The plan for this channel's long videos: the words, the dates and the decisions. The Chief keeps it current. The board shows it. |
@@ -72,9 +72,9 @@ Lessons 3, 4 and 6 are the studio's and stay in `AGENTS.md`.
 
 ## The plan on the board (Ben, 14 Nov 2026)
 
-Ben, 14 Nov 2026: the plan for Orbit's long videos sits on the studio board, as a card on Overview and a page at `#plan`. The words and the dates live in one file, `studio/plan.json`. The Chief changes that file when a date or a decision changes. The pause on new single-question longs (J2864) stays in step with that file: do not keep a second copy of those dates.
+Ben, 14 Nov 2026: the plan for each channel sits on the studio board, on Overview and at `#plan`. The words and the dates live in one file, `studio/plan.json`. The Chief changes that file when a date or a decision changes; nothing keeps a second copy. A plan whose work is finished moves to `_archive/studio/`.
 
-- **Pause on new single-question Orbit longs (Ben, 14 Nov 2026, *"Sounds good"* · `J2864`, `05_Analytics/LEARNINGS.md` rule 34):** every film that has a date in `studio/plan.json` and on the board keeps it (the dated longs through the 034 Pluto film, the Journey film `J01`, and the sleep film), and their Shorts go out as planned. After the Pluto film, no new single-question Orbit long (one subject, about ten minutes, *"What happens if"* or *"Why"*) is locked, scripted or built until a format test in `studio/plan.json` (the every-planet explainer if locked by Ben, the sleep film, or the Journey film) has its 14-day result (**500+ views** in 14 days = keep format; **under 230** = drop or change; **230–499** = one more film before deciding; report showings and click rate beside views). Shorts through January come from finished longs `021–034`, the dated-event Shorts, and the test films; if supply runs short before a test readout, tell Ben with the date it runs out rather than restarting single-question longs. Backlog topics stay in the backlog unlocked (and may be recast into a passing format). History of Science is not covered.
+- **Orbit rests until 2 February 2027** (Ben, 30 Dec 2026; `AGENTS.md`, *Locked weekly targets*). The November plan, *Getting our long videos seen*, is finished: the Journey film, the sleep film and the every-planet film all missed 230 views in 14 days (23, 15 and 24). It paused new single-question longs (`05_Analytics/LEARNINGS.md` rule 34); the rest covers that now. What Orbit makes next is Ben's choice on 2 February.
 
 ## Teach on screen (Ben, 11 Oct 2026)
 
@@ -128,7 +128,7 @@ Ben, 11 Oct 2026 22:17, sent Astrum's *What Is It Like on the Surface of a Black
   - a subtle tick when a label, line, bar or timeline marker appears.
 - **Source: our own house kit.** Run `python3 scripts/sfx_kit.py make --out-dir <film>/06_Sound-Effects/kit_v01`. It synthesises the sounds itself, so there are no samples, no licence to track and no spend. The Mac mini has no licensed SFX library (checked 11 Oct: no Apple Loops or sample packs; macOS alert sounds aren't for video).
   - A free library may be added only if its licence allows commercial YouTube use with no attribution. Record it in the film's `06_Sound-Effects/SOURCES.md`. Nothing is bought.
-  - ElevenLabs SFX spends the shared credit, so it waits for the 30 Oct reset and Chief's OK.
+  - ElevenLabs SFX spends the shared credit, so it needs the Chief's OK.
   - Never use a video model's own audio as SFX (silent picture).
 - **Restraint:** no whoosh on plain cuts or on every card, at most one tick every 0.5 s, and no cartoon whooshes or comedy stings. Environment honesty still applies (water sounds only underwater).
 - **Level rule.** SFX sit under the VO, like the bed. Assemblers keep VO, music and SFX as separate stems in the pack, and `python3 scripts/sfx_kit.py level --vo <vo stem> --sfx <sfx stem> --bed <music stem> --minutes <length>` must PASS:
@@ -141,7 +141,7 @@ Ben, 11 Oct 2026 22:17, sent Astrum's *What Is It Like on the Surface of a Black
 
 **2. Music by chapter (longs).**
 - The score follows the chapters: an ambient drone under awe sections (reveals, scale, "what it's like"), and a light rhythmic or arpeggiated cue under explain and physics sections. Claude marks each chapter `awe` or `explain` in the music prompt, which keeps its `Pace:` line and NOT list.
-- **Credit hold:** until the 30 Oct reset, no new bed starts without Chief's OK. So the free way is one bed whose prompt asks for both moods, with its drone and pulse sections laid at the chapter cards. A second cue counts as a new bed.
+- The cheapest way is one bed whose prompt asks for both moods, with its drone and pulse sections laid at the chapter cards. A second cue counts as a new bed.
 - The music changes at a chapter card with a 2–4 s crossfade, never a dip. `music_gate.py` still runs on the laid score: own music, a Pace and NOT brief for every cue, nothing that sounds like another film's bed, no gap, the whole runtime. The bed stays at least 10 LU under the VO.
 - Shorts keep one bed.
 

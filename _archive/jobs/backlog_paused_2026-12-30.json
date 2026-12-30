@@ -1,0 +1,137 @@
+{
+  "_about": "Fill-in jobs that had been paused for weeks, taken out of jobs/backlog.json on 30 Dec 2026. New topics come from the weekly search research; Shorts are paused on YouTube; new scripts and pictures start from a real film, not as filler.",
+  "items": [
+    {
+      "key": "owb-dated-short",
+      "repo": "owb",
+      "needs": "mini",
+      "kind": "script",
+      "eta": 120,
+      "every_h": 168,
+      "title": "Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief",
+      "body": "Weekly dated-event Short test (Ben's go, 4 Nov 2026; LEARNINGS rule 16; evidence 05_Analytics/owb/FACEBOOK_APOPHIS_2026-10-30.md). Pick ONE real dated sky or space event 10-21 days ahead (flyby, eclipse, meteor shower peak, launch, conjunction, notable anniversary) that is not already covered by an open, scheduled or live Short (check UPLOADS.json, film_briefs.json and the AR cohort J1356). Facts first from NASA/ESA/IAU or an official source, with the exact date and time in UTC. Write one 17-20 s, 44-52 word script in the Apophis mould: subject named + surprise claim inside 1 s (rule 8: moving subject at frame 0, no meta-promise), one everyday scale comparison, the answer by about 13 s, a 'you can see it / look up / will it hit us' payoff whose last line runs back into line 1. Title as a plain question naming the subject and the date hook. Picture plan from existing or free-licensed footage only. Target publish 3-7 days before the event; say the slot. Record the pick, sources and slot in 02_Video-Projects/_dated_shorts/<YYYY-MM-DD>_<slug>.md. Spend nothing: no TTS, no picture generation, no Studio or publish change in this job. End with jobs.py block <id> --reason \"parked for Chief: dated-event Short script + slot\" --git.",
+      "remaining_action": "Draft this week's dated-event Short script and slot for the Chief",
+      "paused": "Shorts are paused on YouTube (Ben, 22 Dec 2026); 18 finished Orbit Shorts are going to social until 29 Jan. Resume only when Ben lifts the pause or the finished ones run out."
+    },
+    {
+      "key": "owb-ideas",
+      "repo": "owb",
+      "needs": "any",
+      "kind": "script",
+      "eta": 90,
+      "every_h": 24,
+      "title": "OWB: learn from our data, add two new films to the backlog",
+      "body": "Orbit With Ben daily topic job.\n\nLEARN FROM OUR DATA FIRST (Ben, 5 Nov 2026: 'learn off past data what works well and build the videos around the data'). Read 05_Analytics/owb/channel_daily.json, 05_Analytics/owb/studio_ctr.json, 05_Analytics/owb/REPORT.md, the newest 05_Analytics/owb/snapshots/ and 05_Analytics/LEARNINGS.md (rules 1-22). Rank our own longs and Shorts by views per day since publish, CTR, average % viewed and Shorts 'stayed'. Write down the 3 best and 3 worst with the numbers and what they share (subject, title shape, opening, thumbnail concept, length).\nTHEN ADD TWO NEW FILMS TO THE BACKLOG (every day; Ben: 'one or two new a day ... a healthy big full backlog so we're never short'). For each: a working title in the shape that wins for us, one-line hook, why it should work (name the past winners it resembles, with their numbers, and the LEARNINGS rules it follows), a neighbour pass (three big videos on the subject with views), and two Short angles from it. Never repeat a topic already in 02_Video-Projects, the ideas folder or WIP. Create its project folder from the template with this as TOPIC.md, and append it to jobs/WIP.json `next` (rule G: it starts only when a place frees up). Queue its rule-E topic review as a kind:review job. Spend nothing: existing subscriptions and free tools only, no paid API, TTS or picture generation; no Studio or publish change. Finish with jobs.py done <id> --result listing the two topics and the data line behind each.",
+      "paused": "Orbit rests until the 2 February 2027 reading (Ben, 30 Dec 2026): no new Orbit long is chosen, scripted or built. Do not unpause before Ben has chosen.",
+      "remaining_action": "Pick two data-backed Orbit topics and add them to the waiting line"
+    },
+    {
+      "key": "hos-ideas",
+      "repo": "hos",
+      "needs": "any",
+      "kind": "script",
+      "eta": 90,
+      "every_h": 24,
+      "title": "HOS: learn from our data, add two new films to the backlog",
+      "body": "History of Science daily topic job: discovery stories with a person, a date and a twist.\n\nLEARN FROM OUR DATA FIRST (Ben, 5 Nov 2026: 'learn off past data what works well and build the videos around the data'). Read 05_Analytics/hos/channel_daily.json, 05_Analytics/hos/studio_ctr.json, 05_Analytics/hos/REPORT.md, the newest 05_Analytics/hos/snapshots/ and 05_Analytics/LEARNINGS.md (rules 1-22). Rank our own longs and Shorts by views per day since publish, CTR, average % viewed and Shorts 'stayed'. Write down the 3 best and 3 worst with the numbers and what they share (subject, title shape, opening, thumbnail concept, length).\nTHEN ADD TWO NEW FILMS TO THE BACKLOG (every day; Ben: 'one or two new a day ... a healthy big full backlog so we're never short'). For each: a working title in the shape that wins for us, one-line hook, why it should work (name the past winners it resembles, with their numbers, and the LEARNINGS rules it follows), a neighbour pass (three big videos on the subject with views), and two Short angles from it. Never repeat a topic already in 02_Video-Projects, the ideas folder or WIP. Create its project folder from the template with this as TOPIC.md, and append it to jobs/WIP.json `next_hos` (rule G: it starts only when a place frees up). Queue its rule-E topic review as a kind:review job. Spend nothing: existing subscriptions and free tools only, no paid API, TTS or picture generation; no Studio or publish change. Finish with jobs.py done <id> --result listing the two topics and the data line behind each. HOS films are written in the history-of-science repo; the WIP line and the review job live in orbit-with-ben.",
+      "remaining_action": "Pick two data-backed History of Science topics and add them to the waiting line",
+      "paused": "Ben's OK to the HOS 2027 search-led plan, 24 Nov 2026 (J3495): new HOS topics now come from the weekly hos-search-research, so the daily data-only ideas stop growing unused topics (Orbit did the same on 20 Nov). Claude, 24 Nov."
+    },
+    {
+      "key": "owb-short-from-locked",
+      "repo": "owb",
+      "needs": "mini",
+      "kind": "assembly",
+      "eta": 120,
+      "every_h": 12,
+      "title": "Backlog OWB: next Short cut from a locked long (existing VO + picture only)",
+      "body": "Pick the locked or live OWB long with the fewest Shorts built (STATUS.md, 10_Shorts/). Lift one self-contained 22-27 s stretch of its own VO and picture, reframe 9:16 the house way, house SFX kit only. Every Short rule applies (frame-0 named thing, hook caption, exact long title at 9-14 s, captions, loop, custom cover). Teach on screen: a number object or timeline call-out in frame. gate_shorts_open.py check must PASS. Spend nothing. Post the cut, contact sheet and gate output on #99, then block 'parked for Chief: Short PASS'. Never upload.",
+      "remaining_action": "Prepare the next Orbit Short from approved existing material",
+      "paused": "Shorts are paused on YouTube (Ben, 22 Dec 2026); 18 finished Orbit Shorts are going to social until 29 Jan. Resume only when Ben lifts the pause or the finished ones run out."
+    },
+    {
+      "key": "hos-short-from-locked",
+      "repo": "hos",
+      "needs": "mini",
+      "kind": "assembly",
+      "eta": 120,
+      "every_h": 12,
+      "title": "Backlog HOS: next search-titled Short cut from a locked long (existing VO + picture only)",
+      "body": "Test B rule (HOS PR #261): two search-titled Shorts per film. Pick the locked HOS long (004, 005, then the next locked) with the fewest built Shorts. Lift one stretch of its own VO and picture, 9:16, person card or date call-out on screen, captions throughout, search-shaped title draft. Spend nothing. Post on desk #180, then block 'parked for Chief: Short PASS'. Never upload.",
+      "remaining_action": "Prepare the next HOS Short from approved existing material",
+      "paused": "Shorts are paused on YouTube (Ben, 22 Dec 2026). No Short to build: every locked HOS long (004-009) already meets Test B; 010 and 011 are not locked yet. Resume when the next HOS long locks (J4793 + J5030, Claude, 7 Dec 2026)."
+    },
+    {
+      "key": "owb-thumb-b",
+      "repo": "owb",
+      "needs": "mini",
+      "kind": "chart",
+      "eta": 90,
+      "every_h": 24,
+      "title": "Backlog OWB: thumbnail B variant for one live long with no Test & Compare on record",
+      "body": "From 00_Brand/Channel-Setup/audits/ and the *_test_compare.json files, pick a live long with no test running or on record. Build B from existing plates only (no image-model spend, never inpaint), Packaging section 2.B. thumb_preview.py long <A> <B> --out <sheet> --score must PASS. Post the sheet on #99, block 'parked for Chief: thumb B review'. Never touch an armed test.",
+      "paused": "every live OWB long has a test running or a B on record until the 25-26 Oct tests end (J0293; Claude, 21 Oct)",
+      "remaining_action": "Prepare an Orbit thumbnail alternative for review"
+    },
+    {
+      "key": "hos-thumb-b",
+      "repo": "hos",
+      "needs": "mini",
+      "kind": "chart",
+      "eta": 90,
+      "every_h": 24,
+      "title": "Backlog HOS: thumbnail B variant for one live or scheduled film with no test",
+      "body": "Pick a HOS film with no Test & Compare on record (never 004's armed test). Build B from existing plates only, no spend, score it, post the sheet on desk #180, block 'parked for Chief: thumb B review'.",
+      "paused": "HOS 001/002/005 already have post-11-Oct B variants waiting to arm (Claude, 21 Oct)",
+      "remaining_action": "Prepare a HOS thumbnail alternative for review"
+    },
+    {
+      "key": "owb-teach-overlays",
+      "repo": "owb",
+      "needs": "mini",
+      "kind": "chart",
+      "eta": 120,
+      "every_h": 12,
+      "title": "Backlog OWB: teaching overlays for the newest unlocked long (number objects, timeline call-outs, person cards)",
+      "body": "AGENTS.md Reference lessons item 6 (Chief ruling 12 Oct: a to-scale graphic with no numeral does NOT count as NUMBER). For the newest long not yet uploaded, take the next chapter with no numeral-bearing object and render overlay rows: the VO's own words, 4 words or fewer, numbers checked against 01_Script/SOURCES.md. Overlays only on VO-locked films. picture_qa must PASS. Post the before/after stills on #99, block 'parked for Chief: overlay PASS'.",
+      "paused": "Orbit rests until the 2 February 2027 reading (Ben, 30 Dec 2026): no new Orbit long is chosen, scripted or built. Do not unpause before Ben has chosen.",
+      "remaining_action": "Prepare teaching graphics for the next Orbit video"
+    },
+    {
+      "key": "owb-next-script",
+      "repo": "owb",
+      "needs": "any",
+      "kind": "script",
+      "eta": 120,
+      "every_h": 24,
+      "title": "Backlog OWB: next script draft for the earliest film without a locked script",
+      "body": "From STATUS.md pick the earliest OWB film whose script isn't locked (else the top idea in the ideas sort). Draft or revise the script with SOURCES.md, marking for each chapter its number object and any timeline or person-card call-out. Spend nothing. Post on #99, block 'parked for Chief: script review'.",
+      "paused": "Orbit rests until the 2 February 2027 reading (Ben, 30 Dec 2026): no new Orbit long is chosen, scripted or built. Do not unpause before Ben has chosen.",
+      "remaining_action": "Draft the earliest Orbit script still needed"
+    },
+    {
+      "key": "hos-next-script",
+      "repo": "hos",
+      "needs": "any",
+      "kind": "script",
+      "eta": 120,
+      "every_h": 24,
+      "title": "Backlog HOS: next script or opening draft (009/010 first)",
+      "body": "Advance the earliest HOS film whose script or opening isn't passed (009 and 010 openings first, then the next idea). Person cards, dates and timeline call-outs marked per beat, SOURCES.md filled. Spend nothing. Post on desk #180, block 'parked for Chief: script review'.",
+      "paused": "pipeline full: 015-038 drafts wait for topic lock (Claude, 21 Oct)",
+      "remaining_action": "Draft the next HOS script or opening"
+    },
+    {
+      "key": "hos-plate-prep",
+      "repo": "hos",
+      "needs": "mini",
+      "kind": "assembly",
+      "eta": 90,
+      "every_h": 24,
+      "title": "Backlog HOS: picture plan prep for the next film (boards and prompts only, no mint)",
+      "body": "For the next HOS film whose picture plan isn't done, write the plate board rows (prompt, reference, Flow quality, price) from the locked VO. Mint nothing. Commit in a HOS PR and block 'parked for Chief: price pass'.",
+      "paused": "boards exist through 038 on HOS PR #348; nothing to mint until a price pass (Claude, 21 Oct)",
+      "remaining_action": "Prepare the next HOS picture plan for review"
+    }
+  ]
+}
