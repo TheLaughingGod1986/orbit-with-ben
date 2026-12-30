@@ -287776,9 +287776,14 @@
           "at": "2026-12-30T10:37Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: Step 3 done: allocation v03 max 4 uses, all assertions pass (ALLOCATION_CHECK_v03, PR #755 0538a6de). Render under nohup: log ~/_desk/logs/J7140-cut-v04.log, done file J7140-cut-v04.done"
+        },
+        {
+          "at": "2026-12-30T10:44Z",
+          "by": "claudecode",
+          "what": "step 5 of 7 done: Cut v04 6549c5d1 (17,969 frames, NAS verified), gates raw: polish 14 FAIL (new: D6 near-black), picture_qa reuse>2 flags set aside by Chief cap 4; handoff v08 PR #755 273d7c8e"
         }
       ],
-      "remaining_action": "Render v03 picture and cut v04 running detached; then house checks",
+      "remaining_action": "Lighten D6 (polish near-black), re-render; then non-maker diagram look, independent check and score",
       "kind": "assembly",
       "plain": "Build the first full version of the Hawker Typhoon film",
       "due": "2027-01-10T20:00:00Z",
@@ -287786,19 +287791,20 @@
         "WW2:025"
       ],
       "progress": {
-        "step": 3,
-        "of": 6,
-        "at": "2026-12-30T10:37Z",
+        "step": 5,
+        "of": 7,
+        "at": "2026-12-30T10:44Z",
         "by": "claudecode",
         "plan": [
           "Recheck CH 9251/9252 v02",
           "Two word-cued diagrams",
           "Allocation v03 at reuse cap 4/3",
-          "Detached render",
+          "Render cut v04",
           "House checks on finished file",
+          "Fix D6 darkness and re-render",
           "Independent check + score"
         ],
-        "note": "Step 3 done: allocation v03 max 4 uses, all assertions pass (ALLOCATION_CHECK_v03, PR #755 0538a6de). Render under nohup"
+        "note": "Cut v04 6549c5d1 (17,969 frames, NAS verified), gates raw: polish 14 FAIL (new: D6 near-black), picture_qa reuse>2 flags"
       }
     },
     {
