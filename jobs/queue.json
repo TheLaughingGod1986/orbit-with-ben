@@ -316253,17 +316253,22 @@
           "at": "2026-12-30T16:43Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Step 1: safetya source sha 8f7fdcf5 = CLIPS_MANIFEST silent_sha256; P1:03a re-render PSNR 48 dB vs v04 (same clip+label). Lead check: 19 cuts planned in VO silence land on speech in v04 (lead up to 0.31 s); v05 re-times every row to its cut-list frame."
+        },
+        {
+          "at": "2026-12-30T16:48Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: v05 picture built: 18981 frames / 632.700 s. P1:03a 16.800-19.900 s (label fades out by 19.75 s), safetya 19.900-22.167 s. Measured cut positions: v04 lead 0-9 frames with 19 cuts on speech; v05 148/149 clear cuts at lead 0, 0 on speech."
         }
       ],
-      "remaining_action": "v05 picture encode + checks running detached (tmux J7467-v05)",
+      "remaining_action": "Gates (picture_qa, polish, music_gate, loudness) and SHA-verified copies running under nohup; then HOS PR",
       "due": "2026-12-31T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Adds the approved missing opening shot and verifies the corrected cut",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-30T16:43Z",
+        "at": "2026-12-30T16:48Z",
         "by": "claudecode",
         "plan": [
           "Find v04 inputs and verify safetya source",
@@ -316272,7 +316277,7 @@
           "Check late-film picture lead",
           "Save SHA-verified copies and open HOS PR"
         ],
-        "note": "Step 1: safetya source sha 8f7fdcf5 = CLIPS_MANIFEST silent_sha256; P1:03a re-render PSNR 48 dB vs v04 (same clip+label)"
+        "note": "v05 picture built: 18981 frames / 632.700 s. P1:03a 16.800-19.900 s (label fades out by 19.75 s), safetya 19.900-22.167 "
       },
       "taskKeys": [
         "HOS:128"
