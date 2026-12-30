@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7395 | mini | open | – | – | 011 thumbs · thumb · HOS 011: one return for chair cover and explicit pain wording |  |
 | J7396 | mini | open (after J7395) | – | – | 011 thumbs · review · HOS 011: review corrected covers and place approved cut on watch |  |
 | J7397 | mini | open | – | – | for claudecode · assembly · Publish J7376 via Claude Code after privacy review (a38bea9553) |  |
+| J7398 | mini | open | – | – | review · Verify condition for J7376 |  |
 
 Recently finished:
 
