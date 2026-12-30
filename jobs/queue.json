@@ -1,5 +1,5 @@
 {
-  "next_id": 7491,
+  "next_id": 7492,
   "jobs": [
     {
       "id": "J0886",
@@ -318848,6 +318848,38 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J7491",
+      "title": "Board video store: clear finished films' copies before it is full",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "The board plays Ben's films from a small video store that takes no new copy past 7 GB, so his next film would only open iCloud Drive (28 Dec 2026). Clear old copies the way J6794 did, under the same Chief ruling of 23 Dec 2026 (the four rules at the top of scripts/watch_retire.py). It deletes copies in the store only: never the NAS, iCloud or YouTube. GBP 0.\n1. On an updated main checkout, list the bucket fresh: inventory() in scripts/watch_storage.mjs with the keys watch_upload.mjs reads. Save {\"objects\":[{key,size,mod}]} under ~/_desk.\n2. Dry run: scripts/watch_retire.py --inventory <list> --board <today's board.json from the board-data branch> --nas /Volumes/data/mac-mini-archive --nas /Volumes/data/studio-live --target-bytes 5500000000. Read every RETIRE row. No copy of a cut still waiting on Ben, or of a film not yet Public, may be on it. If one is, stop and park for the Chief.\n3. The same command with --apply. List the bucket again.\n4. Check every card waiting on Ben still answers on its Play link (scripts/board_check.py --no-post).\nReport the size before and after and how many copies went. If it cannot get under 6.4 GB, park for the Chief with the biggest copies kept and why.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "refill",
+      "created_at": "2026-12-30T21:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T21:33Z",
+          "by": "refill",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Clear old phone copies from the board's video store and check waiting films still play",
+      "due": "2026-12-31T09:33:00Z",
+      "kind": "assembly",
+      "storeRoom": true,
+      "mini_only": true,
+      "plain": "Clearing old video copies from the dashboard so your next films can play there"
     }
   ],
   "focus": [
