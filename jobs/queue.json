@@ -308711,9 +308711,14 @@
           "at": "2026-12-30T03:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T03:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Review corrected covers, then verify the private watch card",
+      "remaining_action": "Reading Chief ruling and corrected cover evidence",
       "due": "2027-01-15T18:00:00Z",
       "kind": "review",
       "plain": "Checking the corrected covers and putting anesthesia on your watch list",
@@ -308727,12 +308732,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-30T03:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J7376 ruling + J7395 evidence",
+          "Review covers A/B/C full + 168x94",
+          "Record hashes, status, index, scorecard, film_score",
+          "Record PR",
+          "Stage private watch + Play check",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J7397",
