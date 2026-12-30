@@ -315045,9 +315045,14 @@
           "at": "2026-12-30T15:26Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T15:27Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Look at every changed shot, prove the sound is unchanged, say KEEP or FIX",
+      "remaining_action": "Inspecting PR #766 and locating v07/v08 files",
       "due": "2027-01-08T20:00:00Z",
       "kind": "qa",
       "plain": "Check the fixed pictures in the 37mm cannon fighter film before Ben watches it",
@@ -315061,12 +315066,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T15:26Z",
+        "of": 5,
+        "at": "2026-12-30T15:27Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect v08 PR and files",
+          "Verify v07 audio and captions",
+          "Inspect changed shots full and phone size",
+          "Check film_score.py and ledger",
+          "Open PR and report to Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:024"
+      ]
     },
     {
       "id": "J7457",
