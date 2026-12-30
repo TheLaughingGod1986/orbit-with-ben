@@ -314909,9 +314909,14 @@
           "at": "2026-12-30T14:50Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T14:50Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Find what is stuck and what fills the disk, free safe space, report the biggest folders",
+      "remaining_action": "Check archive activity and recover disk space",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Free up space on the Mac mini and sort out a stuck file move",
@@ -314922,8 +314927,11 @@
         "of": 3,
         "at": "2026-12-30T14:50Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect archive move",
+          "Clear rebuildable caches",
+          "Inventory and safely move scratch"
+        ]
       }
     }
   ],
