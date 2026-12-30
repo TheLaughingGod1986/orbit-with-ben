@@ -311258,18 +311258,26 @@
           "at": "2026-12-30T06:31Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T06:32Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Check the supported duration request and propose a bounded repair without spending credits",
+      "remaining_action": "Inspect preserved receipts and duration contract",
       "kind": "assembly",
       "plain": "Find why the music service returned only part of the requested score",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-30T06:31Z",
+        "at": "2026-12-30T06:32Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect evidence",
+          "Diagnose and propose guards",
+          "Validate and open PR"
+        ]
       }
     }
   ],
