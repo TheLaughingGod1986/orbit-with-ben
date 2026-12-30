@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7433 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7434 | mini | blocked | claudecode | – | assembly · Push guard: refuse addresses, home network details and bulk adds |  |
 | J7435 | mini | open (after J7434) | – | – | review · Independent review: push guard |  |
-| J7436 | mini | claimed | claudecode | 2026-12-30T12:14Z | assembly · Repair push guard gaps found in J7434 Chief review |  |
+| J7436 | mini | blocked | claudecode | – | assembly · Repair push guard gaps found in J7434 Chief review |  |
 
 Recently finished:
 

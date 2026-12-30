@@ -312887,13 +312887,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-30T10:14Z",
-      "eta": "2026-12-30T12:14Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-30T10:13Z",
-      "result": "",
+      "result": "parked for Chief: independent re-review of PR #2419 at 8a36f30a47 (fixes at df4dfbe4aa, CI check green run 52729908709). All 4 FIX cases now refused by both hooks, 10 new regressions, CI gates fixed via channel registry; Mini 13/13 reinstalled 4fd1495899ee/720c955ac0a2 -> f1e267efd1bc, 0 refusals; evidence jobs/reviews/J7434/ROLLOUT.md 'J7436 repair'. J7434 held, J7435 untouched, no merge/PASS. MacBook rollout after approval (needs git >= 2.36).",
       "history": [
         {
           "at": "2026-12-30T10:13Z",
@@ -312919,6 +312919,11 @@
           "at": "2026-12-30T10:25Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: CI check green at df4dfbe4aa; Mini 13/13 reinstalled f1e267efd1bc; evidence 8a36f30a47"
+        },
+        {
+          "at": "2026-12-30T10:26Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: independent re-review of PR #2419 at 8a36f30a47 (fixes at df4dfbe4aa, CI check green run 52729908709). All 4 FIX cases now refused by both hooks, 10 new regressions, CI gates fixed via channel registry; Mini 13/13 reinstalled 4fd1495899ee/720c955ac0a2 -> f1e267efd1bc, 0 refusals; evidence jobs/reviews/J7434/ROLLOUT.md 'J7436 repair'. J7434 held, J7435 untouched, no merge/PASS. MacBook rollout after approval (needs git >= 2.36)."
         }
       ],
       "remaining_action": "Park for independent Chief re-review",
