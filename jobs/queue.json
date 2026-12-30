@@ -317239,9 +317239,14 @@
           "at": "2026-12-30T18:17Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-30T18:19Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Pool audit done: no unused KEEP moving plate; 3 spare t01 takes are FIX-rejected; 20 inherited = real offset-0 replays of archive backdrops"
         }
       ],
-      "remaining_action": "Reading J7472 report and physical reuse audit",
+      "remaining_action": "Writing allocation note and opening HOS PR",
       "due": "2026-12-31T12:00:00Z",
       "kind": "review",
       "plain": "Checks repeated background footage and chooses a compliant repair for the Edison and Tesla film",
@@ -317254,16 +317259,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-30T18:17Z",
+        "at": "2026-12-30T18:19Z",
         "by": "claudecode",
         "plan": [
           "Read J7472 report + audit",
           "Search source allocation",
           "Write allocation + note PR",
           "Update J7472 and finish"
-        ]
+        ],
+        "note": "Pool audit done: no unused KEEP moving plate; 3 spare t01 takes are FIX-rejected; 20 inherited = real offset-0 replays o"
       },
       "taskKeys": [
         "HOS:128"
