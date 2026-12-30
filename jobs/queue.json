@@ -319382,13 +319382,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T22:36Z",
-      "eta": "2026-12-30T23:06Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T22:05Z",
-      "result": "",
+      "result": "KEEP PR 2454 head 00717ab431; privacy clean documentation only. Automatic approval review rejected public-main safe_merge citing Never list. Approval required before merge; no bypass. J7490 held pending verified merge; J7486 independent QA unchanged.",
       "history": [
         {
           "at": "2026-12-30T22:05Z",
@@ -319419,6 +319419,11 @@
           "at": "2026-12-30T22:36Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T22:36Z",
+          "by": "codex",
+          "what": "blocked: KEEP PR 2454 head 00717ab431; privacy clean documentation only. Automatic approval review rejected public-main safe_merge citing Never list. Approval required before merge; no bypass. J7490 held pending verified merge; J7486 independent QA unchanged."
         }
       ],
       "remaining_action": "Privacy-review and publish J7490's commit, then park the PR for merge",
@@ -319440,6 +319445,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "KEEP PR 2454 head 00717ab431; privacy clean documentation only. Automatic approval review rejected public-main safe_merge citing Never list. Approval required before merge; no bypass. J7490 held pending verified merge; J7486 independent QA unchanged.",
+        "check_at": "2026-12-31T04:36:35+00:00"
       }
     }
   ],
