@@ -307241,15 +307241,20 @@
           "at": "2026-12-30T01:20Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Verified unmet: /private/tmp/J7369-wt codex/J7369-description-lines at 167cc1824e (clean, 2 local commits) is not on origin, has no PR, and relay publish job J7383 is still open for claudecode"
+        },
+        {
+          "at": "2026-12-30T01:20Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Updated J7369 dependency hold with --recheck J7382; next check 2026-12-30T02:20:00Z"
         }
       ],
-      "remaining_action": "Record unmet condition hold on J7369 with --recheck J7382",
+      "remaining_action": "Post studio thread report and close J7382",
       "kind": "review",
       "recheck_of": "J7369",
       "due": "2026-12-30T02:15:21+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-12-30T01:20Z",
         "by": "gemini",
@@ -307258,7 +307263,7 @@
           "Record unmet wait hold on J7369",
           "Close J7382 and post thread report"
         ],
-        "note": "Verified unmet: /private/tmp/J7369-wt codex/J7369-description-lines at 167cc1824e (clean, 2 local commits) is not on ori"
+        "note": "Updated J7369 dependency hold with --recheck J7382; next check 2026-12-30T02:20:00Z"
       },
       "taskKeys": [
         "OWB:033",
