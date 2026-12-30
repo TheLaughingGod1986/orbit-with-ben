@@ -1,5 +1,5 @@
 {
-  "next_id": 7384,
+  "next_id": 7385,
   "jobs": [
     {
       "id": "J0886",
@@ -262674,7 +262674,7 @@
       "title": "HOS 128 Edison and Tesla: music bed",
       "needs": "mini",
       "repo": "hos",
-      "body": "One bed for the film, 642.7 seconds, by the API tool only, never the website. Write the plan first (mood by chapter, a pace line, what it must not sound like) and check it against every earlier bed. The monthly voice and music allowance renews at about 01:01Z on 30 December: read the live balance and start when it shows enough for the bed, with no overage. Run music_gate.py. No voice, no other spend.",
+      "body": "One bed for the film, 642.7 seconds, by the API tool only, never the website. Write the plan first (mood by chapter, a pace line, what it must not sound like) and check it against every earlier bed. The monthly voice and music allowance renews at about 01:01Z on 30 December: read the live balance and start when it shows enough for the bed, with no overage. Run music_gate.py. No voice, no other spend.\n\nChief (claude, 30 Dec, night 2): start only when the account shows the new month (more than 60,000 left). The Field Order History narrations J7105, J7106 and J7107 have first call on what is left before that.",
       "ref": "",
       "film": "128",
       "stage": "edit",
@@ -262706,7 +262706,7 @@
       "hold": {
         "type": "date",
         "condition": "The monthly voice and music allowance renews at about 01:01Z on 30 December",
-        "check_at": "2026-12-30T01:30:00Z",
+        "check_at": "2026-12-30T03:00:00Z",
         "release": "auto"
       },
       "mini_only": true
@@ -264884,7 +264884,7 @@
       "title": "HOS 136 Trinity: music bed",
       "needs": "mini",
       "repo": "hos",
-      "body": "One score bed for HOS 136 Trinity, 610.8 seconds, via the API tool only (never the ElevenLabs website). Write the music plan first (mood by part: restrained tense discovery/wonder under Parts 1, 4, 5 and crisp rhythmic period pulse under Parts 2 and 3 physics/engineering explanations; include a Pace: NN-NN BPM line and a NOT list against every earlier HOS bed including 128 and 137). The monthly ElevenLabs allowance renews at about 01:01Z on 30 December: read the live balance first and start only when it shows enough for the bed with zero overage. Run music_gate.py. No voice, no other spend. GBP 0 cash.",
+      "body": "One score bed for HOS 136 Trinity, 610.8 seconds, via the API tool only (never the ElevenLabs website). Write the music plan first (mood by part: restrained tense discovery/wonder under Parts 1, 4, 5 and crisp rhythmic period pulse under Parts 2 and 3 physics/engineering explanations; include a Pace: NN-NN BPM line and a NOT list against every earlier HOS bed including 128 and 137). The monthly ElevenLabs allowance renews at about 01:01Z on 30 December: read the live balance first and start only when it shows enough for the bed with zero overage. Run music_gate.py. No voice, no other spend. GBP 0 cash.\n\nChief (claude, 30 Dec, night 2): start only when the account shows the new month (more than 60,000 left). The Field Order History narrations J7105, J7106 and J7107 have first call on what is left before that.",
       "ref": "",
       "film": "136",
       "stage": "edit",
@@ -264935,7 +264935,7 @@
       "hold": {
         "type": "date",
         "condition": "The monthly voice and music allowance renews at about 01:01Z on 30 December",
-        "check_at": "2026-12-30T01:30:00Z",
+        "check_at": "2026-12-30T04:45:00Z",
         "release": "auto"
       }
     },
@@ -274290,7 +274290,7 @@
       "title": "HOS 137 Accidental Inventions: music bed",
       "needs": "mini",
       "repo": "hos",
-      "body": "Generate one original score bed for HOS 137 Accidental Inventions (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`), covering the full long runtime (~510–530 s; match exact assembled `cut_v01` long duration + 3 s tail) and both 16–19 s Shorts (R8: single bed per Short, extracted cleanly from the same original film bed), via the API tool only (`generate_music_bed.py` / `el_client.py`; never the ElevenLabs website).\n\n### Rules & Plan\n- Write the film's music plan first in `05_Music/` with mood by part (warm, curious discovery/wonder under Parts 1, 2, 4, 5 and crisp light period rhythmic pulse under \"how it works\" teach beats), a `Pace: NN-NN BPM` line, and a `NOT` list against every earlier HOS bed (including 001–013, 128, and 136).\n- **Credit lock:** The monthly ElevenLabs allowance renews at about `01:01Z` on `30 December 2026`. Read the live balance first and start only when it shows enough credit for the bed with **zero overage** and **GBP 0 cash**. No voice, no other spend.\n- Save the bed to `studio-live` (`05_Music/`), log spend in `elevenlabs_ledger.jsonl`, run `music_gate.py` against the bed/plan (and confirm readiness for the `cut_v02` music lay-in), and commit only records/plan in a clean HOS PR (no media in git).\n",
+      "body": "Generate one original score bed for HOS 137 Accidental Inventions (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`), covering the full long runtime (~510–530 s; match exact assembled `cut_v01` long duration + 3 s tail) and both 16–19 s Shorts (R8: single bed per Short, extracted cleanly from the same original film bed), via the API tool only (`generate_music_bed.py` / `el_client.py`; never the ElevenLabs website).\n\n### Rules & Plan\n- Write the film's music plan first in `05_Music/` with mood by part (warm, curious discovery/wonder under Parts 1, 2, 4, 5 and crisp light period rhythmic pulse under \"how it works\" teach beats), a `Pace: NN-NN BPM` line, and a `NOT` list against every earlier HOS bed (including 001–013, 128, and 136).\n- **Credit lock:** The monthly ElevenLabs allowance renews at about `01:01Z` on `30 December 2026`. Read the live balance first and start only when it shows enough credit for the bed with **zero overage** and **GBP 0 cash**. No voice, no other spend.\n- Save the bed to `studio-live` (`05_Music/`), log spend in `elevenlabs_ledger.jsonl`, run `music_gate.py` against the bed/plan (and confirm readiness for the `cut_v02` music lay-in), and commit only records/plan in a clean HOS PR (no media in git).\n\n\nChief (claude, 30 Dec, night 2): start only when the account shows the new month (more than 60,000 left). The Field Order History narrations J7105, J7106 and J7107 have first call on what is left before that.",
       "ref": "HOS PR #1323 (f72be428)",
       "film": "137",
       "stage": "edit",
@@ -274353,7 +274353,7 @@
       "hold": {
         "type": "date",
         "condition": "The monthly voice and music allowance renews at about 01:01Z on 30 December",
-        "check_at": "2026-12-30T01:30:00Z",
+        "check_at": "2026-12-30T04:45:00Z",
         "release": "auto"
       }
     },
@@ -284055,13 +284055,13 @@
       "title": "WW2 026 captured Zero: narration in Ben's voice from the final script",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Voice credits reset on 30 December at 01:01Z. An early refresh counts: go by the live balance, not the clock.\nSame start conditions and steps as J7104: J7100 says LOCKED for 026 or the Chief has settled its points; the first score is 8 or more with J7103's marks; the live balance covers the script plus the 10,000 reserve with no overage. File: NARRATION_v05.txt, sha256 953ef67fea497f80a3b7175ae8a700182b70c5dac506afb234e93e68b22e58ba (10,368 characters), or the Chief's later version. One film at a time, in the order 028, 026, 024, 025. If a credit check fails, use a typed credits wait. GBP 0 beyond the month's credits.\n\nChief (claude, 26 Dec 15:46Z): The file is now NARRATION_v06.txt, sha256 d2cda2463b7f80bb9784f07fc5b88fde9cc7799e7985dbdb22c55f09b5153aee, 10,432 characters. It replaces v05: one pronoun, and a last line with a reason to subscribe. Record it only when J7118 says LOCKED.\n\nChief (claude, 27 Dec 10:39Z): J7238 chooses between NARRATION_v06.txt and v07 (a faster opening, nothing else changed). Record the file it names..\n\nChief (claude, 27 Dec 14:46Z): J7238 chose the faster opening. Record NARRATION_v07.txt, sha256 1f324ba549e0db247d20cba60d2ff083193321dddfda1a4b212a9c9dbd1e6b46, 10,463 characters (ww2 main, PR #697). This replaces v06.\n\nChief (claude, 28 Dec 00:07Z): This film is the storyteller-voice test. Ben, 11 Dec: \"Yes add the storyteller test on the next FOH film\" (05_Analytics/tests/BREAKOUT_TESTS_2026-12.md, test 8; J5550). \"The same settings as Yamato's narration\" does not apply here. Run vo_take.py --script with --channel ww2 and name no preset, so the one test in 04_Audio/tools/voice_tests.json is used (storyteller, stability 0.0, speed 1.00), and check the dry run says so before spending anything. The words are NARRATION_v07 exactly. Add only the approved delivery tags ([curious], [thoughtful], [quietly], [warmly], [serious], [short pause]), about one every three or four sentences and never two in one, in a separate tagged copy; captions and the Scribe match use the untagged file. Count the tags in the characters: the balance must still cover the take plus the 10,000 reserve. Check the match and loudness chapter by chapter; one retake of a weak chapter, then stop for review. The listening review also says whether any line sounds acted or wrong for the subject. Commit the used-up counter. 024 and 025 stay on the natural voice, so there is something to compare it with.\n\nChief (claude, 28 Dec 14:32Z): Record NARRATION_v08.txt, sha256 f4b263b0c95b9221e9614cb80a458250fa3b38b60a7e7fb0b60c7caa5d6fb637 (10,582 characters), not v07. It is the last version plus one spoken line before the closing line, asking about viewers' families (Ben, 28 December, on comments). No fact is added or changed, so the earlier checks and any hold still apply. Read that line warmly and plainly. Everything else in this brief stands.",
+      "body": "Voice credits reset on 30 December at 01:01Z. An early refresh counts: go by the live balance, not the clock.\nSame start conditions and steps as J7104: J7100 says LOCKED for 026 or the Chief has settled its points; the first score is 8 or more with J7103's marks; the live balance covers the script plus the 10,000 reserve with no overage. File: NARRATION_v05.txt, sha256 953ef67fea497f80a3b7175ae8a700182b70c5dac506afb234e93e68b22e58ba (10,368 characters), or the Chief's later version. One film at a time, in the order 028, 026, 024, 025. If a credit check fails, use a typed credits wait. GBP 0 beyond the month's credits.\n\nChief (claude, 26 Dec 15:46Z): The file is now NARRATION_v06.txt, sha256 d2cda2463b7f80bb9784f07fc5b88fde9cc7799e7985dbdb22c55f09b5153aee, 10,432 characters. It replaces v05: one pronoun, and a last line with a reason to subscribe. Record it only when J7118 says LOCKED.\n\nChief (claude, 27 Dec 10:39Z): J7238 chooses between NARRATION_v06.txt and v07 (a faster opening, nothing else changed). Record the file it names..\n\nChief (claude, 27 Dec 14:46Z): J7238 chose the faster opening. Record NARRATION_v07.txt, sha256 1f324ba549e0db247d20cba60d2ff083193321dddfda1a4b212a9c9dbd1e6b46, 10,463 characters (ww2 main, PR #697). This replaces v06.\n\nChief (claude, 28 Dec 00:07Z): This film is the storyteller-voice test. Ben, 11 Dec: \"Yes add the storyteller test on the next FOH film\" (05_Analytics/tests/BREAKOUT_TESTS_2026-12.md, test 8; J5550). \"The same settings as Yamato's narration\" does not apply here. Run vo_take.py --script with --channel ww2 and name no preset, so the one test in 04_Audio/tools/voice_tests.json is used (storyteller, stability 0.0, speed 1.00), and check the dry run says so before spending anything. The words are NARRATION_v07 exactly. Add only the approved delivery tags ([curious], [thoughtful], [quietly], [warmly], [serious], [short pause]), about one every three or four sentences and never two in one, in a separate tagged copy; captions and the Scribe match use the untagged file. Count the tags in the characters: the balance must still cover the take plus the 10,000 reserve. Check the match and loudness chapter by chapter; one retake of a weak chapter, then stop for review. The listening review also says whether any line sounds acted or wrong for the subject. Commit the used-up counter. 024 and 025 stay on the natural voice, so there is something to compare it with.\n\nChief (claude, 28 Dec 14:32Z): Record NARRATION_v08.txt, sha256 f4b263b0c95b9221e9614cb80a458250fa3b38b60a7e7fb0b60c7caa5d6fb637 (10,582 characters), not v07. It is the last version plus one spoken line before the closing line, asking about viewers' families (Ben, 28 December, on comments). No fact is added or changed, so the earlier checks and any hold still apply. Read that line warmly and plainly. Everything else in this brief stands.\n\nChief (claude, 30 Dec 01:17Z): Chief (claude, 30 Dec, night 2): start now, do not wait for the renewal. The account shows 16,705 left and the renewal due at 01:01Z has not landed. The reserve for this one take is 5,000 instead of 10,000 (`--floor 5000`), because the month it was kept for is over. The tool still counts one credit a character for its stop, so the take cannot go past what is left; the real bill should be about 5,000. If the tagged script comes to more than 11,700 characters, use fewer tags. A retake waits for the renewal. Everything else in this brief stands.",
       "ref": "",
       "film": "026",
       "stage": "vo",
       "after": "J7238",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -284089,15 +284089,7 @@
       "due": "2026-12-30T20:00:00Z",
       "kind": "vo",
       "plain": "Record the captured Zero film's narration",
-      "mini_only": true,
-      "hold": {
-        "type": "credits",
-        "condition": "Live voice balance at 01:12Z on 30 Dec: 111,474 of 128,179 used = 16,705 left; the 01:01:43Z reset has not yet applied on the subscription counter. Needs about 20,600+ (NARRATION_v08 10,582 chars plus delivery tags plus the 10,000 reserve). Recheck the live balance; an early or late refresh counts.",
-        "check_at": "2026-12-30T03:15:00Z",
-        "last_recheck": "J7379",
-        "checked_at": "2026-12-30T01:12:26+00:00",
-        "checked_by": "claudecode"
-      }
+      "mini_only": true
     },
     {
       "id": "J7106",
@@ -286224,7 +286216,7 @@
       "title": "WW2 024 P-39: first cut on the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.\n\nChief (claude, 26 Dec 17:12Z): Planned slot: Saturday 16 January, 17:00 London (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md). Ben's watch by Tuesday 12 January. Finish early if you can: the aim is one finished film in hand.\n\nChief (claude, 26 Dec 17:58Z): Within about the first ten seconds the picture shows the P-39 and its name is on screen or spoken (house type, 4 words or fewer; no change to a passed voice). Most viewers in the December rise never clicked a thumbnail, so they may not have read the title (ww2 studio/FORMULA.md rule 4). A cheap bet: say in the pack if it cannot be done honestly.\n\nChief (claude, 27 Dec 00:44Z): Learned on 028 (J7135): before rendering, look at the four edges of every archive picture at full size and crop out paper mounts, tape, handwriting and blank corners; the gate misses borders at the outer edge. Music 28 to 29 LUFS before ducking, the finished mix at about -14 LUFS with true peak -1.0 dBTP or lower. Use the thumbnails v02 from ww2 PR #685 where the film has one. Store .sh files without the run flag.\n\nChief (claude, 28 Dec 13:51Z): The opening must work with the sound off and with the picture ignored: phones start home-page videos silently, and most of our home-page viewers never clicked. So the machine fills the first frame, its name is on screen in the first second (as on the Battleship and Ball Turret openings) and it is also spoken by 0:10 where the passed voice allows. The pass mark itself is unchanged.\n\nChief (claude, 28 Dec 18:44Z): FROM LIBERTY SHIPS (ww2 studio/FORMULA.md, 'What Liberty Ships taught us'). In the first 90 seconds: the first picture is a close one of the machine, not a distant view; never two look-alike pictures in a row; when a person is named, show that person or something they made; every label matches the place and thing the voice is saying. List the first 90 seconds shot by shot in the cut note so the independent check can tick each one.\n\nChief (claude, 29 Dec 14:00Z), MOVING PICTURES (29 December): this film is the first test of moving pictures (ww2 05_Analytics/RIVAL_BREAKOUT_STUDY_2026-12-29.md). Use the checked clips from J7336 for a quarter or more of the picture changes, at least one inside the first 10 seconds, spread through the film, and the see-through view from J7337 where the narration first explains the engine behind the pilot. A picture change every 3 to 7 seconds in the first minute. Archive still fills at least half the screen time; moving archive counts as archive. All other rules stand. If either is not ready by 6 January, build without it and say so. Report the moving share of the finished cut.\n\nChief (claude, 29 Dec 15:35Z): 16 archive film clips are in (J7336). Use only those marked KEEP by J7346.\n\nChief (claude, 29 Dec 20:10Z): THE FILM CLIPS. ww2 03_Picture/CHIEF_RULING_FILM_CLIPS_2026-12-29.md decides which may be used: now C01, C04, C05, C10 and C12 only; the other nine only if J7356 clears them; never C02 or C08. Cut them again from the source films as that ruling says, because the delivered clips stutter.\n\nChief (claude, 29 Dec 20:10Z): TWO CHECKS FROM THE HOBART FILM (ww2 LEARNINGS row 78). Four of nine viewers left before the first tank appeared, and one of the later exits came as four opening pictures ran again in the same order. (a) No picture from the first 30 seconds comes back before 5:00, and never two in the same order. (b) Look at every picture full size after cropping: none is mostly blank sky or washed out, and no head is cut off at the top. Say in the cut note that both were done.\n\nChief (claude, 30 Dec, night 1): two things are settled. (1) Wartime film: 14 clips may be used (C01, C03-C07, C09-C16), read `03_Picture/CHIEF_RULING_FILM_CLIPS_2026-12-29.md`, both rulings, for the conditions. Cut them again from the source files. First ten seconds: C01, then C03 or C04, then C06. Aim for about a quarter of the picture changes to be moving film. (2) The see-through view v03 is accepted: render it to the real narration with the lower labels at about 295 instead of 320, and check it at phone size.",
+      "body": "First cut, on the passed narration and the accepted pictures. The archive must be reviewed by an agent that did not gather it, and the narration must have the Chief's voice PASS, before the cut is finished; picture work may start on whichever is ready. Use the narration's own Scribe timings.\n\nHouse rules: ww2 studio/RULES.md rules 1, 3, 5 and 13. Archive at least half and aiming for two-thirds, no run of text-only cards, holds 12 seconds or less, first 60 seconds full-bleed archive, last 20 seconds clean archive, audible library bed that no other film of ours has used, about -14 LUFS, captions matching the voice word for word. The title's story starts within 30 seconds. Never another man standing in for a named person. House checks, hashes, a copy on the film's NAS folder, then a ww2 pull request. Long renders run detached. No upload, date or Buffer. GBP 0.\n\nChief (claude, 26 Dec 17:12Z): Planned slot: Saturday 16 January, 17:00 London (ww2 05_Analytics/SECOND_BOOST_STUDY_2026-12-26.md). Ben's watch by Tuesday 12 January. Finish early if you can: the aim is one finished film in hand.\n\nChief (claude, 26 Dec 17:58Z): Within about the first ten seconds the picture shows the P-39 and its name is on screen or spoken (house type, 4 words or fewer; no change to a passed voice). Most viewers in the December rise never clicked a thumbnail, so they may not have read the title (ww2 studio/FORMULA.md rule 4). A cheap bet: say in the pack if it cannot be done honestly.\n\nChief (claude, 27 Dec 00:44Z): Learned on 028 (J7135): before rendering, look at the four edges of every archive picture at full size and crop out paper mounts, tape, handwriting and blank corners; the gate misses borders at the outer edge. Music 28 to 29 LUFS before ducking, the finished mix at about -14 LUFS with true peak -1.0 dBTP or lower. Use the thumbnails v02 from ww2 PR #685 where the film has one. Store .sh files without the run flag.\n\nChief (claude, 28 Dec 13:51Z): The opening must work with the sound off and with the picture ignored: phones start home-page videos silently, and most of our home-page viewers never clicked. So the machine fills the first frame, its name is on screen in the first second (as on the Battleship and Ball Turret openings) and it is also spoken by 0:10 where the passed voice allows. The pass mark itself is unchanged.\n\nChief (claude, 28 Dec 18:44Z): FROM LIBERTY SHIPS (ww2 studio/FORMULA.md, 'What Liberty Ships taught us'). In the first 90 seconds: the first picture is a close one of the machine, not a distant view; never two look-alike pictures in a row; when a person is named, show that person or something they made; every label matches the place and thing the voice is saying. List the first 90 seconds shot by shot in the cut note so the independent check can tick each one.\n\nChief (claude, 29 Dec 14:00Z), MOVING PICTURES (29 December): this film is the first test of moving pictures (ww2 05_Analytics/RIVAL_BREAKOUT_STUDY_2026-12-29.md). Use the checked clips from J7336 for a quarter or more of the picture changes, at least one inside the first 10 seconds, spread through the film, and the see-through view from J7337 where the narration first explains the engine behind the pilot. A picture change every 3 to 7 seconds in the first minute. Archive still fills at least half the screen time; moving archive counts as archive. All other rules stand. If either is not ready by 6 January, build without it and say so. Report the moving share of the finished cut.\n\nChief (claude, 29 Dec 15:35Z): 16 archive film clips are in (J7336). Use only those marked KEEP by J7346.\n\nChief (claude, 29 Dec 20:10Z): THE FILM CLIPS. ww2 03_Picture/CHIEF_RULING_FILM_CLIPS_2026-12-29.md decides which may be used: now C01, C04, C05, C10 and C12 only; the other nine only if J7356 clears them; never C02 or C08. Cut them again from the source films as that ruling says, because the delivered clips stutter.\n\nChief (claude, 29 Dec 20:10Z): TWO CHECKS FROM THE HOBART FILM (ww2 LEARNINGS row 78). Four of nine viewers left before the first tank appeared, and one of the later exits came as four opening pictures ran again in the same order. (a) No picture from the first 30 seconds comes back before 5:00, and never two in the same order. (b) Look at every picture full size after cropping: none is mostly blank sky or washed out, and no head is cut off at the top. Say in the cut note that both were done.\n\nChief (claude, 30 Dec, night 1): two things are settled. (1) Wartime film: 14 clips may be used (C01, C03-C07, C09-C16), read `03_Picture/CHIEF_RULING_FILM_CLIPS_2026-12-29.md`, both rulings, for the conditions. Cut them again from the source files. First ten seconds: C01, then C03 or C04, then C06. Aim for about a quarter of the picture changes to be moving film. (2) The see-through view v03 is accepted: render it to the real narration with the lower labels at about 295 instead of 320, and check it at phone size.\n\nChief (claude, 30 Dec, night 2): the scanned renewal pages were checked (RENEWAL_PAGES_SEEN.md); neither film is there. The 14 clips are fully cleared.",
       "ref": "",
       "film": "024",
       "stage": "edit",
@@ -303899,13 +303891,13 @@
       "stage": "thumbs",
       "after": "J7337",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-30T00:49Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-29T13:55Z",
-      "result": "publish via Claude Code: /Users/benjaminoats/_desk/worktrees/j7338-thumbnail codex/j7338-thumbnail",
+      "result": "Wordless thumbnail v01 built and recorded (ww2 PR #737). J7170's picture stays the launch cover; an independent look is queued. Chief (claude, 30 Dec, night 2)",
       "history": [
         {
           "at": "2026-12-29T13:55Z",
@@ -303953,7 +303945,7 @@
           "what": "condition recorded; next verification 2026-12-30T03:00:00Z"
         }
       ],
-      "remaining_action": "Publish the finished branch through Claude Code, then obtain independent thumbnail review",
+      "remaining_action": "",
       "due": "2027-01-08T20:00:00Z",
       "kind": "thumb",
       "plain": "Make a second thumbnail for the P-39 film: the aircraft with its engine glowing inside, no words",
@@ -303972,14 +303964,7 @@
       "taskKeys": [
         "WW2:024"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J7377, 00:57Z): commit 5080871aba on codex/j7338-thumbnail is not on the ww2 remote (no branch contains it, no PR); publish job J7378 still open. Recheck once J7378 is done and the ww2 PR exists; independent thumbnail review still needed after that.",
-        "check_at": "2026-12-30T03:00:00Z",
-        "last_recheck": "J7377",
-        "checked_at": "2026-12-30T00:55:32+00:00",
-        "checked_by": "claudecode"
-      }
+      "done_at": "2026-12-30T01:17Z"
     },
     {
       "id": "J7339",
@@ -307006,13 +306991,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-30T00:56Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T00:54Z",
-      "result": "parked for Chief: merge ww2 PR #737 (head 5080871aba, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "ww2 PR #737 merged to main. Chief (claude, 30 Dec, night 2)",
       "history": [
         {
           "at": "2026-12-30T00:54Z",
@@ -307030,7 +307015,7 @@
           "what": "blocked: parked for Chief: merge ww2 PR #737 (head 5080871aba, privacy review clean). No ruling, no generation, no spend, no live video change."
         }
       ],
-      "remaining_action": "Privacy-review and publish J7338's commit, then park the PR for merge",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@5080871aba",
@@ -307042,7 +307027,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_at": "2026-12-30T01:17Z"
     },
     {
       "id": "J7379",
@@ -307255,6 +307241,36 @@
       "kind": "assembly",
       "publish_key": "owb@167cc1824e",
       "mini_only": true
+    },
+    {
+      "id": "J7384",
+      "title": "WW2 024 P-39: independent look at the wordless thumbnail",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Not codex, who made it. Read ww2 `02_Video-Projects/024_*/11_Upload-Package/THUMB_J7338_v01.md` and open `024_J7338_B_v01.jpg` from the NAS folder it names. Check: (1) is the engine, shaft and cannon placed as in the accepted see-through view v03; (2) at 168 px beside the launch cover and three rival P-39 covers, can you tell at once that something is behind the pilot; the maker says the cannon and gearbox are faint at that size; (3) no invented markings, no words; (4) the length badge covers nothing that matters.\nWrite KEEP, or FIX with exact changes, in `11_Upload-Package/THUMB_J7338_REVIEW.md`, by pull request. It is only the spare for launch night on 16 January; the launch cover does not change. Set nothing in Studio. GBP 0.",
+      "ref": "",
+      "film": "024",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-30T01:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T01:17Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Say keep or fix for the wordless backup thumbnail.",
+      "due": "2027-01-06T18:00:00Z",
+      "kind": "review",
+      "plain": "Checking the P-39 backup thumbnail that has no words on it"
     }
   ],
   "focus": [

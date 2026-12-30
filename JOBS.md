@@ -62,7 +62,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7036 | mini | blocked | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
 | J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
-| J7105 | mini | blocked | – | – | 026 vo · vo · WW2 026 captured Zero: narration in Ben's voice from the final script |  |
+| J7105 | mini | open (after J7238) | – | – | 026 vo · vo · WW2 026 captured Zero: narration in Ben's voice from the final script |  |
 | J7106 | mini | blocked | – | – | 024 vo · vo · WW2 024 P-39: narration in Ben's voice from the final script |  |
 | J7107 | mini | blocked | – | – | 025 vo · vo · WW2 025 Hawker Typhoon: narration in Ben's voice from the final script |  |
 | J7113 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch-morning rival check |  |
@@ -97,7 +97,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
 | J7331 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7333 | mini | blocked | – | – | 013 upload · for gemini · studio · HOS 013: launch-morning rival and listing check |  |
-| J7338 | mini | blocked | codex | – | 024 thumbs · thumb · WW2 024 P-39: no-words see-through thumbnail (launch alternative) |  |
 | J7339 | mini | blocked | – | – | facts · FOH: how rival channels reach overseas viewers (read only) |  |
 | J7340 | cloud | blocked | – | – | for claude · review · FOH: watch eight rival films shot by shot (vidIQ) |  |
 | J7342 | mini | blocked | – | – | for gemini · studio · FOH: turn on automatic dubbing, manual publishing only |  |
@@ -106,15 +105,16 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7369 | mini | blocked | codex | – | studio · OWB: correct two private Short description lines from J7366 |  |
 | J7375 | mini | blocked | codex | – | 011 thumbs · thumb · HOS 011 Anesthesia: three thumbnail options |  |
 | J7376 | any | open (after J7375) | – | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
-| J7378 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7338 via Claude Code after privacy review (5080871aba) |  |
 | J7382 | mini | open | – | – | review · Verify condition for J7369 |  |
 | J7383 | mini | open | – | – | for claudecode · assembly · Publish J7369 via Claude Code after privacy review (167cc1824e) |  |
+| J7384 | mini | open | – | – | 024 thumbs · review · WW2 024 P-39: independent look at the wordless thumbnail |  |
 
 Recently finished:
 
 - J7381 done: Verify condition for J7107 (NOT MET: live ElevenLabs balance 01:16:56Z = 16,705 left (111,474/128,179); 01:01Z reset not applied yet. 025 needs ~19,700+ after J7105 and J7106 record first. J7107 kept on credits wait, recheck 03:15Z (last_recheck J7381).)
 - J7380 done: Verify condition for J7106 (NOT MET: live balance 16,705 at 01:14:50Z (111,474/128,179; reset 01:01:43Z not applied yet); 024 needs 10,912 + 10,000 = 20,912, and 026 J7105 records first. J7106 credits hold re-recorded, next check 03:15Z.)
 - J7379 done: Verify condition for J7105 (NOT MET: live ElevenLabs balance 01:12Z = 16,705 left (111,474/128,179); reset due 01:01:43Z not yet applied. Need ~20,600+. J7105 kept on credits wait, recheck 03:15Z (last_recheck J7379).)
+- J7378 done: Publish J7338 via Claude Code after privacy review (5080871aba) (ww2 PR #737 merged to main. Chief (claude, 30 Dec, night 2))
 - J7377 done: Verify condition for J7338 (NOT MET: J7338 commit 5080871aba not pushed to ww2 remote, no PR; publish job J7378 open. Hold re-recorded on J7338 (type input, check_at 03:00Z, last_recheck J7377).)
 - J7374 done: WW2 024 P-39: look at the scanned renewal pages for both Bell films (Visually inspected archive.org scanned pages across all 8 semiannual CCE Parts 12-13 issues (1970-1973): Introduction to the P-39 (MU14337) and Flying the P-39 (MU16507) not renewed; Bell Aircraft absent in all 8 index sections; all target pages readable. Committed 03_Picture/RENEWAL_PAGES_SEEN.md in ww2 PR #738 (7ce65924, pr_checks clean). GBP 0.)
 - J7373 done: First-day check at 6 h: "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) ("The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) · Field Order History · long · went live Tue 29 Dec 17:00 London
@@ -133,4 +133,3 @@ Do now
 - J7372 done: Publish J7371 via Claude Code after privacy review (6c18bcbbe2) (PR #2403 merged to main (it carries PR #2398). Tests, privacy and role identity checked. Chief (claude, 30 Dec, night 1))
 - J7371 done: J7368: close encoded-host gap in listing URL guard (Accepted and merged to main with PR #2403. Chief (claude, 30 Dec, night 1))
 - J7370 done: Publish J7366 via Claude Code after privacy review (d340b973a1) (Chief accepted publication only. PR 2400 head 75db25a613 merged as 064f2628e255; full diff privacy clean, role identity verified. Absent CI exception for documentation recorded. J7366 remains held on J7371 correction and Chief acceptance, check 2026-12-30T09:00:00Z; J7369 stays dependent. No film changes.)
-- J7368 done: J7366: correct listing audit evidence and exclude YouTube watch URLs (Chief FIX at e030ed15; not accepted or merged. Evidence corrections verified; six offline cases expose encoded-host bypass. Remaining correction delegated to J7371; J7366 remains held and J7369 dependent. Ruling aad79478c8 in PR 2402.)
