@@ -286568,10 +286568,10 @@
       "stage": "edit",
       "after": "J7105",
       "eta_min": 240,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-30T05:50Z",
-      "eta": "2026-12-30T09:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
       "result": "",
@@ -286790,6 +286790,11 @@
           "at": "2026-12-30T06:12Z",
           "by": "codex",
           "what": "step 1 of 5 done: Checkpoint 0296ba00: 106 decoded picture parts; 26 Scribe-timed cards; corrected audio candidate 810.76s, -14.1 LUFS/-1.2 dBTP, bed -28.5 and exact opening silence. NAS copy detached in tmux server J7136-nas-copy/session J7136-checkpoint-copy; log and done in _desk/logs/J7136-checkpoint-copy.*. No full cut or film PASS."
+        },
+        {
+          "at": "2026-12-30T06:13Z",
+          "by": "codex",
+          "what": "released: Clean continuation checkpoint 0296ba00, codex/J7136-zero-first-cut, /Volumes/MiniWork/scratch/J7136-wt; read 07_Edit/J7136_HANDOFF_v07.md. 106 picture parts rendered and decoded, 26 source-Scribe cards, ch05 derivative fade and corrected 810.76s audio mix (-14.1 LUFS, -1.2 dBTP; bed -28.5 with exact 3.15s silence). Full cut unfinished: shots 4/13/46, archive quote overlays, caption mux, whole-cut checks and independent review remain. No full-film render running. Frozen 192-file NAS checkpoint copy is detached: tmux -L J7136-nas-copy, session J7136-checkpoint-copy; /Users/benjaminoats/_desk/logs/J7136-checkpoint-copy.log and .done. Check current log/session: stale done 1 from the restricted first attempt may persist until the retry finishes; success writes 0 and PREPARATION_NAS_RECEIPT_v04.json. Do not start another copy or claim NAS verified before that receipt. GBP 0; no live change or film PASS."
         }
       ],
       "remaining_action": "Resolve three held picture slots and archive quote overlays, then assemble and review the complete cut",
