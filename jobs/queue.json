@@ -286998,10 +286998,10 @@
       "stage": "edit",
       "after": "J7106",
       "eta_min": 240,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-30T08:17Z",
-      "eta": "2026-12-30T12:17Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
       "result": "",
@@ -287300,6 +287300,11 @@
           "at": "2026-12-30T08:25Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Pulled LoC master of row 18 (Soviet pilots at Ladd, 5000x4068; 0.44x at 900p, edges clean, NAS hashes matched) to replace the Cleveland engine under the Ladd line; Langley XP-39 re-searched, still none usable. PR 757 a9858dc1 v10 note"
+        },
+        {
+          "at": "2026-12-30T08:25Z",
+          "by": "claudecode",
+          "what": "released: Still 2/4. WW2 PR 757 commit a9858dc1 adds 04_Edit/PICTURE_CORRECTIONS_J7138_v10.md on codex/j7138-preflight-20261230 (worktree /Volumes/MiniWork/scratch/J7138-preflight-wt). Found a replacement for row 34 under 'At Ladd, Soviet pilots were taught...' (v07 row index 88, 561.6 s): harvest row 18 pulled as the LoC master TIFF (5000x4068). Crop x780 y740 3610x2031, label 'Ladd Field, Alaska, 1943'. NAS 03_Picture/harvest_loc_master_J7138, 3 SHA-256 hashes matched. Needs an independent check: claudecode gathered this file. Langley XP-39 re-searched (Commons categories, NARA); only a 550 px SDASM copy exists, so it is still a gap with options listed. Next: apply the swap in revise_pictures_j7138.py, rebuild the shot, re-run the 900p gates detached. Nothing rendered or started; no spend or live action."
         }
       ],
       "remaining_action": "Apply the row 88 swap to Ladd row 18, rebuild that shot, re-run 900p gates; Langley/June-1942/Pokryshkin gaps open",
