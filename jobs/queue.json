@@ -307203,6 +307203,11 @@
           "at": "2026-12-30T02:54Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-30T10:00:00Z"
+        },
+        {
+          "at": "2026-12-30T03:03Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Ruling complete; publish privacy-reviewed branch, then Chief checks deliverable. Corrections J7395, watch J7396.",
@@ -307241,7 +307246,8 @@
         "last_recheck": "J7398",
         "checked_at": "2026-12-30T02:54:39+00:00",
         "checked_by": "claudecode"
-      }
+      },
+      "escalated_at": "2026-12-30T03:03Z"
     },
     {
       "id": "J7377",
@@ -307768,6 +307774,11 @@
           "at": "2026-12-30T02:01Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR #2406 (codex/J7105-ledger) head 6497e999ea = Codex 90113824c2 + merge of origin/main (ai_spend ledger conflict, both rows kept in time order). Diff vs main: 3 files +7/-1, privacy read clean. Chief merge needed; then drop the shared-checkout stash 'J7105 vo_take WW2:026 ledger rows' (b7d6aa6918) instead of applying it, and complete J7105. No TTS rerun, GBP 0."
+        },
+        {
+          "at": "2026-12-30T03:03Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Park PR #2406 for Chief and report",
@@ -307797,7 +307808,8 @@
       "mini_only": true,
       "taskKeys": [
         "WW2:026"
-      ]
+      ],
+      "escalated_at": "2026-12-30T03:03Z"
     },
     {
       "id": "J7386",
