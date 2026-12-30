@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
 | J7421 | mini | blocked | codex | – | 136 edit · assembly · HOS 136: diagnose short music response before retry |  |
 | J7422 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7421 via Claude Code after privacy review (c02c3adee2) |  |
-| J7423 | mini | open | – | – | review · Verify condition for J6995 |  |
+| J7423 | mini | claimed | claudecode | 2026-12-30T08:14Z | review · Verify condition for J6995 |  |
 
 Recently finished:
 
