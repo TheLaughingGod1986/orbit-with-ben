@@ -309435,13 +309435,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-30T03:24Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T03:15Z",
-      "result": "parked for Chief: MET. Live ElevenLabs balance 03:25:05Z 30 Dec = 132,316 of 132,316 left (reset applied); covers 024 (J7106, first) and 025 v06 (9,669 chars, sha 2a12dd58, still latest) + tags + 10,000 reserve, about 32,000. J7107 hold updated (last_recheck J7403). Chief run: python3 scripts/jobs.py reopen J7107 --agent <chief> --git, after reopening J7106.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-30T03:15Z",
@@ -309462,6 +309462,11 @@
           "at": "2026-12-30T03:25Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: MET. Live ElevenLabs balance 03:25:05Z 30 Dec = 132,316 of 132,316 left (reset applied); covers 024 (J7106, first) and 025 v06 (9,669 chars, sha 2a12dd58, still latest) + tags + 10,000 reserve, about 32,000. J7107 hold updated (last_recheck J7403). Chief run: python3 scripts/jobs.py reopen J7107 --agent <chief> --git, after reopening J7106."
+        },
+        {
+          "at": "2026-12-30T03:38Z",
+          "by": "codex",
+          "what": "reopened: Chief review complete: live credit reset verified; J7107 ruling recorded as dependency wait on J7106 with 04:00Z retry and exact v06 natural-preset follow-up. Reopen verification only to claim and close this review."
         }
       ],
       "remaining_action": "Verify readiness: Record the narration after the voice credits reset on 30 December",
@@ -309477,15 +309482,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-30T03:24Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "open_claim": true
     },
     {
       "id": "J7404",
