@@ -77,7 +77,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7137 | macbook | open (after J7136) | – | – | 026 edit · qa · WW2 026 captured Zero: independent check and film score of the first cut |  |
 | J7138 | mini | open (after J7106) | – | – | 024 edit · assembly · WW2 024 P-39: first cut on the passed narration |  |
 | J7139 | macbook | open (after J7138) | – | – | 024 edit · qa · WW2 024 P-39: independent check and film score of the first cut |  |
-| J7140 | mini | open (after J7107) | – | – | 025 edit · assembly · WW2 025 Hawker Typhoon: first cut on the passed narration |  |
+| J7140 | mini | claimed | claudecode | 2026-12-30T16:05Z | 025 edit · assembly · WW2 025 Hawker Typhoon: first cut on the passed narration |  |
 | J7141 | macbook | open (after J7140) | – | – | 025 edit · qa · WW2 025 Hawker Typhoon: independent check and film score of the first cut |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
