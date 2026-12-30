@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
 | J7443 | mini | blocked | gemini | – | studio · Package and upload HOS 011 long v05 (Anesthesia: The Day Surgery Stopped Hurting) Private, 2027-01-07T18:00Z |  |
 | J7471 | macbook | open | – | – | 137 edit · for macbook-2 · qa · HOS 137: independent joined music acceptance before lay-in |  |
-| J7477 | mini | open | – | – | 136 edit · assembly · HOS 136 Trinity: cut_v05 fixes from film score |  |
+| J7477 | mini | claimed | codex | 2026-12-30T22:34Z | 136 edit · assembly · HOS 136 Trinity: cut_v05 fixes from film score |  |
 | J7483 | mini | open | – | – | 024 edit · assembly · WW2 024 P-39: v09, the seven picture changes |  |
 | J7484 | mini | open (after J7483) | – | – | 024 edit · qa · WW2 024 P-39: check v09 and put it on the watch page |  |
 | J7485 | mini | blocked | codex | – | 025 edit · assembly · WW2 025 Typhoon: v08, opening pictures and its own music |  |
