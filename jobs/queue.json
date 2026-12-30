@@ -318351,6 +318351,11 @@
           "at": "2026-12-30T21:29Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Updated WW2:024 in film_scores.json to v09 (8/10 ready, fixes cleared, 17/17 tests pass), staged p39_mix_v09.mp4 to iCloud WW2 UAT (sha256 ac4823dc), and uploaded 720p faststart watch copy to R2 (ww2-024-v09-db173fa75c7dfef3b1e6)"
+        },
+        {
+          "at": "2026-12-30T21:30Z",
+          "by": "gemini",
+          "what": "waits on Ben: Watch the P-39 Airacobra cut v09 (13:18, 8/10 ready). This is the first film with real wartime moving footage and the see-through view of the engine behind the pilot. OK means the Chief locks the cut for the Saturday 16 January 17:00 slot. (by 2027-01-12 18:00 London)"
         }
       ],
       "remaining_action": "Arming Ben's watch page via jobs.py awaits, verifying live playback, and opening OWB review PR",
@@ -318381,7 +318386,17 @@
       },
       "taskKeys": [
         "WW2:024"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch the P-39 Airacobra cut v09 (13:18, 8/10 ready). This is the first film with real wartime moving footage and the see-through view of the engine behind the pilot. OK means the Chief locks the cut for the Saturday 16 January 17:00 slot.",
+        "file": "WW2 UAT/024_P-39-Airacobra-Engine-Behind-The-Pilot/p39_mix_v09.mp4",
+        "version": "v09",
+        "due": "2027-01-12T18:00Z",
+        "airs": "2027-01-16T17:00Z",
+        "ifNot": "Held off the Saturday 16 January 17:00 slot until Ben approves.",
+        "card": "WW2:024",
+        "type": "long"
+      }
     },
     {
       "id": "J7485",
