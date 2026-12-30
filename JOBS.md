@@ -91,7 +91,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
 | J7331 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7333 | mini | blocked | – | – | 013 upload · for gemini · studio · HOS 013: launch-morning rival and listing check |  |
-| J7339 | mini | claimed | gemini | 2026-12-30T08:38Z | facts · FOH: how rival channels reach overseas viewers (read only) |  |
 | J7340 | cloud | blocked | – | – | for claude · review · FOH: watch eight rival films shot by shot (vidIQ) |  |
 | J7342 | mini | blocked | – | – | for gemini · studio · FOH: turn on automatic dubbing, manual publishing only |  |
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
