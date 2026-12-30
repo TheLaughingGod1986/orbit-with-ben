@@ -307229,15 +307229,20 @@
           "at": "2026-12-30T01:20Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J7382; verifying J7369 publication hold for OWB:033 and OWB:064"
+        },
+        {
+          "at": "2026-12-30T01:20Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Verified unmet: /private/tmp/J7369-wt codex/J7369-description-lines at 167cc1824e (clean, 2 local commits) is not on origin, has no PR, and relay publish job J7383 is still open for claudecode"
         }
       ],
-      "remaining_action": "Check J7369 publication state in local worktree, origin, GitHub PRs and queue",
+      "remaining_action": "Record unmet condition hold on J7369 with --recheck J7382",
       "kind": "review",
       "recheck_of": "J7369",
       "due": "2026-12-30T02:15:21+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-30T01:20Z",
         "by": "gemini",
@@ -307246,7 +307251,7 @@
           "Record unmet wait hold on J7369",
           "Close J7382 and post thread report"
         ],
-        "note": "Claimed J7382; verifying J7369 publication hold for OWB:033 and OWB:064"
+        "note": "Verified unmet: /private/tmp/J7369-wt codex/J7369-description-lines at 167cc1824e (clean, 2 local commits) is not on ori"
       },
       "taskKeys": [
         "OWB:033",
