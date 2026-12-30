@@ -1,5 +1,5 @@
 {
-  "next_id": 7416,
+  "next_id": 7417,
   "jobs": [
     {
       "id": "J0886",
@@ -310002,6 +310002,35 @@
         "check_at": "2027-01-10T03:20:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J7416",
+      "title": "WW2 024 independently review natural narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independently review J7106 WW2 024 P-39 Airacobra narration take `p39_airacobra_vo_v01` (recorded by `gemini`, so no `gemini` agent may review it). Read ww2 PR #748 (`gemini/J7106`) and `02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/02_Voiceover/J7106_RECORDING_REPORT.md` for exact source, local, and NAS paths/hashes (`J7106_NAS_MANIFEST.json`, 28/28 verified). Source is locked `01_Script/NARRATION_v09.txt` (SHA-256 `8d27939fe0538bc4cd1c61243c372756d576b6a94779d5a784c4bf89d3078cbf`, 10,912 chars), natural preset (`stability 0.5`, `speed 0.98`, 6 chapters, no v3 delivery tags). Compare Scribe v2 (`98.79%`, 23 mismatch runs) against `NARRATION_v09.txt`; verify loudness (`-19.8 LUFS`), peaks (`-3.6 dBFS`), decode integrity, missing words, proper-noun pronunciation (especially `Suehr` transcribed as `Sewall` on the first two mentions in `ch03` and `Suer` six times, `Sakyo Kikuchi`, `Airacobra`, `Port Moresby`, `Lae`, `Salamaua`, `Pokryshkin`, `Guadalcanal`, `de Havilland`), the five 0.7 s chapter joins, and the family-comments closing passage. State your actual audio-input capability honestly; never claim to hear from transcripts or measurements. Under the standing 4 November rule, absence of hearing alone is not a hold: run all tool checks and send demonstrated evidence to Chief, with subjective listening reserved for Ben's finished-cut UAT. No new TTS/retake, no spend, no spoken-word edits, no stage PASS. Write `02_Voiceover/LISTENING_REVIEW.md` in a ww2 PR, then Chief decides. GBP 0.\n",
+      "ref": "ww2#748",
+      "film": "024",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-30T03:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T03:57Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 024 independently review natural narration",
+      "kind": "qa",
+      "plain": "Independently review WW2 024 P-39 narration take before Chief VO decision"
     }
   ],
   "focus": [
