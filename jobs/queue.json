@@ -316906,23 +316906,29 @@
           "at": "2026-12-30T18:04Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-30T18:05Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Recovered caec6553 checkpoint and completed render; both prior continuations failed at NAS mkdir before gates. Resuming verification only, with no duplicate render."
         }
       ],
-      "remaining_action": "Inspect the accepted HOS cut and the archive replacement recipe",
+      "remaining_action": "Verify the completed v06 render and save its gate evidence",
       "due": "2026-12-31T12:00:00Z",
       "kind": "assembly",
       "plain": "Replaces repeated safety footage and separates two consecutive diagrams in the Edison and Tesla film",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-30T18:04Z",
+        "at": "2026-12-30T18:05Z",
         "by": "codex",
         "plan": [
           "Inspect accepted cut and sources",
           "Build corrected picture",
           "Run gates and preserve copies",
           "Commit evidence and hand off"
-        ]
+        ],
+        "note": "Recovered caec6553 checkpoint and completed render; both prior continuations failed at NAS mkdir before gates. Resuming "
       },
       "taskKeys": [
         "HOS:128"
