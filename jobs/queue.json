@@ -312959,9 +312959,14 @@
           "at": "2026-12-30T10:26Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independent re-review of PR #2419 at 8a36f30a47 (fixes at df4dfbe4aa, CI check green run 52729908709). All 4 FIX cases now refused by both hooks, 10 new regressions, CI gates fixed via channel registry; Mini 13/13 reinstalled 4fd1495899ee/720c955ac0a2 -> f1e267efd1bc, 0 refusals; evidence jobs/reviews/J7434/ROLLOUT.md 'J7436 repair'. J7434 held, J7435 untouched, no merge/PASS. MacBook rollout after approval (needs git >= 2.36)."
+        },
+        {
+          "at": "2026-12-30T10:32Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T20:00:00Z"
         }
       ],
-      "remaining_action": "Park for independent Chief re-review",
+      "remaining_action": "Confirm the approved repair merge and release independent acceptance",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Close four gaps in the guard that protects public repositories",
@@ -312978,6 +312983,11 @@
           "Park for Chief re-review"
         ],
         "note": "CI check green at df4dfbe4aa; Mini 13/13 reinstalled f1e267efd1bc; evidence 8a36f30a47"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief KEEP at PR #2419 head 8a36f30a47: 59 guard/identity/install and 279 broader tests passed, original four probes refused by both hooks without leaks, 13/13 installed hash f1e267efd1bc. Ruling codex/J7436-review jobs/reviews/J7436/CHIEF_REVIEW.md. Approved for role-identity merge after exact-head and green-CI recheck; keep held until confirmed merge. Existing J7435 follows parent closure.",
+        "check_at": "2026-12-30T20:00:00Z"
       }
     }
   ],
