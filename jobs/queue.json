@@ -287362,24 +287362,29 @@
           "at": "2026-12-30T07:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T07:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: v03 chain: all 87 shots rendered, NAS mkdir hit the known tmux EPERM; finisher and gates never ran"
         }
       ],
-      "remaining_action": "Inspect v03 render receipts and gates, then obtain independent sound and motion review",
+      "remaining_action": "Picture v02 rendered; NAS copy failed under tmux (EPERM); finishing it outside tmux",
       "kind": "assembly",
       "plain": "Build the first full version of the Hawker Typhoon film",
       "due": "2027-01-10T20:00:00Z",
       "progress": {
-        "step": 3,
+        "step": 0,
         "of": 4,
-        "at": "2026-12-30T06:49Z",
-        "by": "codex",
+        "at": "2026-12-30T07:18Z",
+        "by": "claudecode",
         "plan": [
-          "Picture gates on cut v02",
-          "Look at flagged frames",
-          "Chapters + handoff",
-          "Commit, NAS, release"
+          "Copy picture v02 to NAS + receipt",
+          "Lay v02 sound and captions on v03",
+          "House gates on v03",
+          "Commit, release"
         ],
-        "note": "Sequence repair committed and pushed as 5cfbfb04 on draft ww2 PR #755. Detached J7140-cut-v03 reached shot 84/87; follow"
+        "note": "v03 chain: all 87 shots rendered, NAS mkdir hit the known tmux EPERM; finisher and gates never ran"
       },
       "taskKeys": [
         "WW2:025"
