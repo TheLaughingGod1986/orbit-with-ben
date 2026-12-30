@@ -265278,13 +265278,13 @@
       "stage": "edit",
       "after": "J7204",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-30T15:24Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
-      "result": "Waiting for: Video Understanding mock-media probe returned: audio content omitted because you do not support audio input. Required listening check of Part 4 voice/music balance cannot be performed by this session. Route to a worker with demonstrated audio perception; no film PASS or listening claimed.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T13:47Z",
@@ -265480,6 +265480,11 @@
           "at": "2026-12-30T18:05Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-30T19:00:00Z"
+        },
+        {
+          "at": "2026-12-30T18:23Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling on J7474: condition MET for Gemini. Owner-authored evidence 8230028034 and 8230028420 plus capabilities record prove native audio perception in Gemini; this Codex session fails the audio probe. Fresh NAS SHA256 checks match accepted bed 0cc5c4484cd1ace5dda5299bc1b89c31a1d2e24972cdd81b9d71910adf686f08 and cut f4e4ba30bb5d57e38addd4d7dd28ccfde1a5fc1ed80f7da6b30a818a2972fa6d. J6883/J7204 remain done; J7448 review commit is in HOS main. Resume on Gemini only with fresh-session audio proof; lay existing bed into v03c 571.015 s as a new version, listen to mixed Part 4 6:05-8:33, and pass music_gate with actual video, loudness, stem parity, picture and polish. Keep J6885 after J6884 with a non-builder reviewer. No generation, spend, film PASS or publishing authorised by this ruling."
         }
       ],
       "remaining_action": "Chief: reopen J6884 and reroute to gemini, then lay bed v02 into cut_v03c, ear-check Part 4, and run final gates",
@@ -265489,26 +265494,6 @@
       "taskKeys": [
         "HOS:136"
       ],
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-30T15:25Z",
-        "by": "codex",
-        "plan": [
-          "Verify accepted inputs",
-          "Mix score and measure levels",
-          "Run final gates and hand over"
-        ],
-        "note": "Confirmed latest brief and v03c records. Media probe explicitly reports audio input unsupported; listening-dependent bal"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET 30 Dec 18:06Z (J7474): audio_input worker proven live (gemini: relay probe 17:48:40Z PASS 1.00 + live read_file AudioOptions 4/4 blind non-speech MP3 probe sha 24acbdd8 + Part 4 bed listen) and all inputs verified (bed v02 sha 0cc5c448, cut_v03c sha f4e4ba30, HOS PRs #1365/#1366/#1393/#1394 merged, 22,588 MB free on /). Routing warning: J6884 is kind=assembly (primary codex), but codex worker sessions lack audio_input despite app-server probe; Chief should reopen J6884 and reroute --to gemini.",
-        "check_at": "2026-12-30T19:00:00Z",
-        "last_recheck": "J7474",
-        "checked_at": "2026-12-30T18:05:58+00:00",
-        "checked_by": "gemini"
-      },
       "required_capabilities": [
         "audio_input"
       ]
