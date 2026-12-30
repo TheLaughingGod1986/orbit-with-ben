@@ -310889,13 +310889,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T05:44Z",
-      "eta": "2026-12-30T07:44Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-30T05:42Z",
-      "result": "",
+      "result": "publish via Claude Code: /Users/benjaminoats/_desk/J7421 codex/J7421",
       "history": [
         {
           "at": "2026-12-30T05:42Z",
@@ -310921,6 +310921,11 @@
           "at": "2026-12-30T05:46Z",
           "by": "codex",
           "what": "step 3 of 3 done: Completed evidence c02c3ade in /Users/benjaminoats/_desk/J7421 branch codex/J7421; diff check passed; push refused by automatic approval review. No production approval."
+        },
+        {
+          "at": "2026-12-30T05:46Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/J7421 codex/J7421"
         }
       ],
       "remaining_action": "Publish committed diagnosis for Chief review",
@@ -310941,7 +310946,12 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/J7421 codex/J7421",
+        "check_at": "2026-12-30T11:46:53+00:00"
+      }
     }
   ],
   "focus": [
