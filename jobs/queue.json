@@ -274844,9 +274844,14 @@
           "at": "2026-12-30T16:17Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Heartbeat: Part 3 reconciled whole (115.827s, 1,593 cr, 96,331 left, film total 5,103, overage 0, copied+verified to NAS). Part 4 composed (rc=0) and in 2-min balance read; Part 5 next."
+        },
+        {
+          "at": "2026-12-30T16:20Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Generated Parts 3-5 whole under lock: P3 115.827s/1593cr, P4 139.128s/1913cr, P5 133.433s/1834cr. Film total 8,850/11,500; 3-film 30,216/33,000; 92,584 left; overage 0; all copied+verified to NAS."
         }
       ],
-      "remaining_action": "Finish Parts 4 and 5 generation and 2-minute balance reconciliation under elevenlabs desk-lock",
+      "remaining_action": "Join v01 and Parts 3-5 at card midpoints and run music_gate on cut_v03",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate",
@@ -274866,9 +274871,9 @@
       ],
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-30T16:17Z",
+        "at": "2026-12-30T16:20Z",
         "by": "gemini",
         "plan": [
           "Ear and level check on v01 plus card timings",
@@ -274878,7 +274883,7 @@
           "Run music_gate on cut_v03 against all earlier beds",
           "Open clean HOS and OWB ledger PRs and report"
         ],
-        "note": "Heartbeat: Part 3 reconciled whole (115.827s, 1,593 cr, 96,331 left, film total 5,103, overage 0, copied+verified to NAS"
+        "note": "Generated Parts 3-5 whole under lock: P3 115.827s/1593cr, P4 139.128s/1913cr, P5 133.433s/1834cr. Film total 8,850/11,50"
       }
     },
     {
