@@ -102,7 +102,18 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7376 | mini | blocked | claudecode | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7396 | mini | blocked | claudecode | – | 011 thumbs · review · HOS 011: review corrected covers and place approved cut on watch |  |
 | J7403 | mini | blocked | claudecode | – | review · Verify condition for J7107 |  |
-| J7404 | mini | open | – | – | 019 upload · studio · WW2 019 P-38: first-night check 1 of 4 (9 pm London) |  |
+| J7404 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: first-night check 1 of 4 (9 pm London) |  |
+| J7405 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: first-night check 2 of 4 (11:35 pm London) |  |
+| J7406 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: first-night check 3 of 4 (1:20 am London) |  |
+| J7407 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: first-night check 4 of 4 (3:20 am London) |  |
+| J7408 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: first-night check 1 of 4 (9 pm London) |  |
+| J7409 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: first-night check 2 of 4 (11:35 pm London) |  |
+| J7410 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: first-night check 3 of 4 (1:20 am London) |  |
+| J7411 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: first-night check 4 of 4 (3:20 am London) |  |
+| J7412 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 1 of 4 (9 pm London) |  |
+| J7413 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 2 of 4 (11:35 pm London) |  |
+| J7414 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 3 of 4 (1:20 am London) |  |
+| J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
 
 Recently finished:
 
