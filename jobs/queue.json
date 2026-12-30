@@ -1,5 +1,5 @@
 {
-  "next_id": 7404,
+  "next_id": 7405,
   "jobs": [
     {
       "id": "J0886",
@@ -309476,6 +309476,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7404",
+      "title": "WW2 019 P-38: first-night check 1 of 4 (9 pm London)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "The film is 'The Fighter Built Too Fast for Its Own Controls', public 2 January 17:00Z: QiNeRPm4tsI, or whatever replaced it (read UPLOADS.json in ww2; if it is not Public, record that and stop). Studio for Field Order History is the browser on port 9222; confirm the channel id UCu94mInMFosxu3W0H6jlI6Q first. Never play the video. GBP 0.\nWhy: the same four first-night checks as the Rubber Tanks (J7260 to J7263, 05_Analytics/RUBBER_TANKS_FIRST_NIGHT.md), queued by J7283. Liberty Ships got most of its first showings from midnight to 5 in the morning; the Rubber Tanks got no night push at all (118 showings in 10 hours, 11 from the home page), so neither trigger fired and the thumbnail idea was not tested. Two more films decide it.\nRead since publishing, by source: showings, click rate, views, engaged views; and the hourly bars. Write them in one dated file, 05_Analytics/P38_FIRST_NIGHT.md, one section a check, and keep all four checks in ONE pull request (check 1 opens it, checks 2 to 4 add to it). Put the JSON receipt beside it as before.\nRULE. If a test is already running, only record. Otherwise start a thumbnail-only Test & Compare at once when either is true: 500 or more home-page showings with a home-page click rate under 2%; or 1,000 or more showings from home page, suggested and search together with a click rate under 2%. A = the live thumbnail LOCKED DIVE (019_J6204_B_locked_dive_v01.jpg, sha256 fd1e8e184e806522bbb819c20f9a6d08580b49c5ed9906033e87a0ba3620b84c). B = the spare WON'T PULL UP, read from its folder: /Volumes/data/studio-live/ww2/02_Video-Projects/019_P38-Lightning-Twin-Booms-Compressibility-Dive/08_Thumbs/J7236_v01/019_J7236_spare_wont_pull_up_v01.jpg (1280x720, sha256 24c455299ace63c5468ce1758c4ffe4ca155a2bc3e28ca409491e6cc5e980b95; kept in J7236 for exactly this use, a timed check with fresh Studio numbers). It is a different photo, so this pair tests the picture, not words that ask. Check B's hash before you use it. Reload first; if Ben changed anything by hand, leave it and say so. Record it in the thumbnail ledger and on the thread. Do not touch the title, description, end screen or card. Neither true: change nothing. This is the Chief's decision in advance (J7283, 30 December); no further OK is needed.\nCompare with Liberty Ships (05_Analytics/LIBERTY_SHIPS_STUDIO_READ_2026-12-27_1000Z.md: 1.7% home-page clicks, 24% of home-page viewers stayed) and with the Rubber Tanks at the same age (05_Analytics/RUBBER_TANKS_FIRST_NIGHT.md). Say in one line whether a night home-page push came.\n",
+      "ref": "",
+      "film": "019",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-30T03:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T03:34Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read first-night numbers at 9 pm London",
+      "due": "2027-01-02T22:30:00Z",
+      "kind": "studio",
+      "plain": "Checks how the P-38 film is doing at 9 pm on its first night, and starts a thumbnail test if few people click",
+      "mini_only": true
     }
   ],
   "focus": [
