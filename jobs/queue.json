@@ -274699,9 +274699,14 @@
           "at": "2026-12-30T13:17Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T13:18Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: Read J7424 and reconciled first-take receipt. Current-session synthetic audio probe is omitted by the runtime; earlier-session listening capability cannot be reused as evidence."
         }
       ],
-      "remaining_action": "Check live allowance and lock, then complete the authorised 137 music pieces and independent review",
+      "remaining_action": "Verify retained take through the Part 3 card with an audio-capable listener before further music production",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate",
@@ -274720,11 +274725,16 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T13:17Z",
+        "of": 4,
+        "at": "2026-12-30T13:18Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify retained take and cut",
+          "Generate authorised part cues",
+          "Join long bed and extract Shorts",
+          "Run gates and hand off independent listening"
+        ],
+        "note": "Read J7424 and reconciled first-take receipt. Current-session synthetic audio probe is omitted by the runtime; earlier-s"
       }
     },
     {
