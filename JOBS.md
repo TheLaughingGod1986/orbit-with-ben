@@ -43,7 +43,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6790 | mini | blocked | claudecode | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6854 | any | blocked | gemini | – | 021 edit · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
-| J6863 | mini | claimed | gemini | 2026-12-30T22:09Z | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
+| J6863 | mini | blocked | gemini | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
 | J6885 | mini | open (after J7477) | – | – | 136 edit · for gemini · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
