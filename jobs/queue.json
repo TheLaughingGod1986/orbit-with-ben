@@ -1,5 +1,5 @@
 {
-  "next_id": 7385,
+  "next_id": 7386,
   "jobs": [
     {
       "id": "J0886",
@@ -307366,6 +307366,36 @@
       "due": "2027-01-06T18:00:00Z",
       "kind": "review",
       "plain": "Checking the P-39 backup thumbnail that has no words on it"
+    },
+    {
+      "id": "J7385",
+      "title": "Publish J7105 narration ledger through Claude Code",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Publish via Claude Code: /private/tmp/J7105-owb codex/J7105-ledger. Original job J7105. Read the complete diff for privacy before publishing; no merge or approval is delegated. Commit 90113824c2 records only one completed WW2:026 ElevenLabs TTS billing row, its corresponding ai_spend row, and storyteller remaining=0. Direct Codex push was refused by automatic review; do not substitute another publisher or bypass review. Open the PR for the Chief. There is no personal email, credential or payment/revenue figure in the intended diff. Preserve all existing rows. The shared main has these same generated local changes; after publication coordinate their safe settlement with Chief. Do not rerun TTS. GBP 0.\n",
+      "ref": "",
+      "film": "026",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T01:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T01:30Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Read the complete diff for privacy, push branch and open a Chief-review PR",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Publish the captured Zero voice billing and used voice test for review"
     }
   ],
   "focus": [
