@@ -104,7 +104,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
 | J7369 | mini | claimed | codex | 2026-12-30T02:58Z | studio · OWB: correct two private Short description lines from J7366 |  |
-| J7374 | any | claimed | gemini | 2026-12-30T01:27Z | 024 sources · for gemini · facts · WW2 024 P-39: look at the scanned renewal pages for both Bell films |  |
 | J7375 | mini | blocked | codex | – | 011 thumbs · thumb · HOS 011 Anesthesia: three thumbnail options |  |
 | J7376 | any | open (after J7375) | – | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7378 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7338 via Claude Code after privacy review (5080871aba) |  |
@@ -112,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 Recently finished:
 
 - J7377 done: Verify condition for J7338 (NOT MET: J7338 commit 5080871aba not pushed to ww2 remote, no PR; publish job J7378 open. Hold re-recorded on J7338 (type input, check_at 03:00Z, last_recheck J7377).)
+- J7374 done: WW2 024 P-39: look at the scanned renewal pages for both Bell films (Visually inspected archive.org scanned pages across all 8 semiannual CCE Parts 12-13 issues (1970-1973): Introduction to the P-39 (MU14337) and Flying the P-39 (MU16507) not renewed; Bell Aircraft absent in all 8 index sections; all target pages readable. Committed 03_Picture/RENEWAL_PAGES_SEEN.md in ww2 PR #738 (7ce65924, pr_checks clean). GBP 0.)
 - J7373 done: First-day check at 6 h: "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) ("The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) · Field Order History · long · went live Tue 29 Dec 17:00 London
 At 6 h: views 1 · Studio rank 4 of 10 · impressions 85 · click rate 1.2% · pinned question there · average viewed 2.0%
 
@@ -132,4 +132,3 @@ Do now
 - J7367 done: Independent review of J7365 voice billing repairs in PR 2395 (KEEP: independent Gemini review and Codex Chief approval; 151 offline tests pass; PR 2395 merged at 2d086331458a9ed7d467df2ed29927b97004cba2. Evidence PR 2401. J7359 stays held.)
 - J7366 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Audit accepted and on main: no live fixes needed. J7369 makes the two private Short corrections. Chief (claude, 30 Dec, night 1))
 - J7365 done: Independent review of J7364 voice billing repairs in PR 2395 (FIX: independent Gemini review and Codex offline reproductions identify sparse no-TAKE paths and saved-settlement validation-before-write defects. Review on codex/J7365-review; J7361 reopened. PR2395 unmerged; J7359 held.)
-- J7364 done: Independent review of repaired voice billing recovery in PR 2395 (FIX: independent Gemini review plus offline reproduction; three bounded fixes in PR 2397. J7361 reopened, J7359 remains held, PR 2395 not merged. 46 voice, 74 spend, 13 privacy tests passed.)
