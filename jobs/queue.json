@@ -274505,9 +274505,14 @@
           "at": "2026-12-30T06:23Z",
           "by": "codex",
           "what": "step 2 of 4 done: Measured cut_v03 596.180 s; target 599.180 s including tail. Live allowance 117031, extra usage zero, extensions disabled. Original five-part plan and prior-bed NOT inventory written."
+        },
+        {
+          "at": "2026-12-30T06:28Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: One take returned 255.269 s of 599.180 s; music_gate FAIL length. 3510 included credits, no overage. Records: HOS PR 1389; OWB PR 2412."
         }
       ],
-      "remaining_action": "Generate the single authorised music take under the shared lock and reconcile credit use",
+      "remaining_action": "Resolve the music provider duration failure before another authorised take",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate",
@@ -274515,9 +274520,9 @@
         "HOS:137"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-30T06:23Z",
+        "at": "2026-12-30T06:28Z",
         "by": "codex",
         "plan": [
           "Check cut and credit guards",
@@ -274525,7 +274530,7 @@
           "Generate and reconcile one take",
           "Gate and publish records"
         ],
-        "note": "Measured cut_v03 596.180 s; target 599.180 s including tail. Live allowance 117031, extra usage zero, extensions disable"
+        "note": "One take returned 255.269 s of 599.180 s; music_gate FAIL length. 3510 included credits, no overage. Records: HOS PR 138"
       },
       "rerouted_from": {
         "needs": "mini",
