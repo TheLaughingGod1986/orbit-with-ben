@@ -315337,9 +315337,14 @@
           "at": "2026-12-30T15:19Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T15:20Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: HOS 128 Edison and Tesla: independent cut review and film score",
+      "remaining_action": "Inspect J6863 history, scratch worktree, and related publish/repair jobs",
       "kind": "review",
       "recheck_of": "J6863",
       "due": "2026-12-30T16:18:23+00:00",
@@ -315355,11 +315360,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-30T15:19Z",
+        "at": "2026-12-30T15:20Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J6863 state, publish job and worktree",
+          "Verify whether J6863 waiting condition is met",
+          "Update J6863 wait/reopen and finish J7461"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J7462",
