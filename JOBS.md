@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7458 | any | blocked | macbook-2 | – | assembly · Push guard: close the two gaps J7435 found |  |
 | J7462 | mini | claimed | claudecode | 2026-12-30T16:59Z | for claudecode · assembly · Publish J6863 via Claude Code after privacy review (8066f92869) |  |
 | J7463 | mini | blocked | codex | – | assembly · J7458: reinstall repaired push guard on the Mini | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2432 |
+| J7467 | mini | open (after J6862) | – | – | 128 edit · for claudecode · assembly · HOS 128: restore the required opening picture change before final review |  |
 
 Recently finished:
 

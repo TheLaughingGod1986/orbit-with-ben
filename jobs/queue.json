@@ -1,5 +1,5 @@
 {
-  "next_id": 7467,
+  "next_id": 7468,
   "jobs": [
     {
       "id": "J0886",
@@ -263084,7 +263084,7 @@
       "ref": "",
       "film": "128",
       "stage": "edit",
-      "after": "J6862",
+      "after": "J7467",
       "eta_min": 120,
       "status": "blocked",
       "by": "codex",
@@ -263092,7 +263092,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6863-chief-review codex/J6863-chief-review",
+      "result": "Chief ruling FIX (codex, 30 Dec): v04 omitted the adopted J6962 opening split at 19.900 s. J7467 restores it and verifies v05. Independent final review, listening, first-look and film score remain pending; no KEEP or watch approval. Dependency hold recheck 30 Dec 20:00Z. See jobs/reviews/J6863/REVIEW.md.",
       "history": [
         {
           "at": "2026-12-23T10:09Z",
@@ -263138,9 +263138,19 @@
           "at": "2026-12-30T15:22Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-30T17:30:00Z"
+        },
+        {
+          "at": "2026-12-30T15:16Z",
+          "by": "codex",
+          "what": "Chief ruling FIX (codex, 30 Dec): v04 omitted the adopted J6962 opening split at 19.900 s. J7467 restores it and verifies v05. Independent final review, listening, first-look and film score remain pending; no KEEP or watch approval. Dependency hold recheck 30 Dec 20:00Z. See jobs/reviews/J6863/REVIEW.md."
+        },
+        {
+          "at": "2026-12-30T16:30Z",
+          "by": "claudecode",
+          "what": "J7462 publication repair: Chief ruling applied on current main; repair job allocated as J7467 (branch ID J7461 collided with main); dependency hold set"
         }
       ],
-      "remaining_action": "Wait for J7462 to publish codex/J6863-chief-review (8066f92869) and Chief merge of FIX ruling, then run independent HOS 128 cut review",
+      "remaining_action": "Wait for the missing opening-shot fix, then independently review and score the corrected film",
       "due": "2027-01-01T18:00:00Z",
       "kind": "qa",
       "plain": "Independently checks and scores the finished Edison and Tesla film",
@@ -263161,12 +263171,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6863-chief-review codex/J6863-chief-review (J7462 still open for claudecode; branch not on origin, no OWB PR, jobs/reviews/J6863 absent on main; note 4c53d5b981 uses local ID J7461 which collides with main J7461/J7462 and will need queue.json ID reconciliation at Chief merge)",
-        "check_at": "2026-12-30T17:30:00Z",
-        "last_recheck": "J7461",
-        "checked_at": "2026-12-30T15:22:17+00:00",
-        "checked_by": "gemini"
+        "type": "dependency",
+        "condition": "Chief ruling FIX: J7467 must deliver the omitted J6962 opening shot change and verified cut v05. Then an independent non-builder must review actual cut, 11 warnings, joins, first-look and film score with blind script second opinion. claudecode built v04 and gemini built v03: neither is the final independent marker. Codex produced the bed and has no demonstrated audio/motion input this session. Use independent Claude when available (usage reset 30 Dec 19:41Z) or another demonstrably capable non-producer; verify capability at dispatch. No KEEP/watch until all evidence passes. Read jobs/reviews/J6863/REVIEW.md.",
+        "check_at": "2026-12-30T20:00:00Z"
       }
     },
     {
@@ -316172,6 +316179,37 @@
       "taskKeys": [
         "WW2:024"
       ]
+    },
+    {
+      "id": "J7467",
+      "title": "HOS 128: restore the required opening picture change before final review",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling by codex, 30 Dec 2026, J6863: FIX before independent review.\n\nImplement the still-outstanding J6962 adopted edit: split P1:03a at 19.900 s, use the already-kept flow_n2_safetya for 19.900-22.172 s, and retain WAR OF CURRENTS on the first half only. The word gap is 19.632-20.172 s. This was an adopted Chief fix, not optional; J6862's later music lay-in instruction did not rescind it. Read HOS PR #1396 at f681e07c362c1ed62fb98ae9cb41b986168b207d and CUT_v04_J6862_REPORT.md. Preserve v04 and produce v05 with the same accepted narration and music; no generation or new spend. Keep the J6962 repeated-sentence deletion.\n\nVerify source identity/hash and inspect the actual inserted frames at phone/full size. Recheck picture/polish, music_gate --video, loudness, cut list, duration and SHA-verified studio-live/archive copies. Check the reported roughly 0.25 s late-film picture lead against spoken labels; document actual evidence and fix a demonstrated mismatch with timing edits, not new narration. Record exact final hashes and evidence paths in a HOS PR. Keep the same audio unless an independent listener instructs the already-authorised 3 dB dip at 504-524 s; measurements alone cannot decide this.\n\nBefore rendering, follow the under-20-GB disk rule; the existing NAS offload was already running on 30 Dec, do not duplicate it. Long work runs detached with log and exit file. No KEEP, watch-page staging, upload or schedule in this job. Return to J6863 for independent final review, opening subjectSeen <=3 s / subjectNamed <=10 s, film score >=8 with no zero, and blind script second opinion. Film-review deadline remains 1 Jan 18:00Z; watch due 4 Jan 12:00 London.\n",
+      "ref": "",
+      "film": "128",
+      "stage": "edit",
+      "after": "J6862",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-30T16:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T16:29Z",
+          "by": "claudecode",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Restore the approved picture change at 19.90 seconds and verify cut v05",
+      "due": "2026-12-31T12:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Adds the approved missing opening shot and verifies the corrected cut"
     }
   ],
   "focus": [
