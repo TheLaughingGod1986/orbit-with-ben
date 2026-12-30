@@ -274500,9 +274500,14 @@
           "at": "2026-12-30T06:21Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-30T06:23Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Measured cut_v03 596.180 s; target 599.180 s including tail. Live allowance 117031, extra usage zero, extensions disabled. Original five-part plan and prior-bed NOT inventory written."
         }
       ],
-      "remaining_action": "Check the exact cut duration and live credit guards before writing the score plan",
+      "remaining_action": "Generate the single authorised music take under the shared lock and reconcile credit use",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate",
@@ -274510,16 +274515,17 @@
         "HOS:137"
       ],
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-30T06:21Z",
+        "at": "2026-12-30T06:23Z",
         "by": "codex",
         "plan": [
           "Check cut and credit guards",
           "Write original score plan",
           "Generate and reconcile one take",
           "Gate and publish records"
-        ]
+        ],
+        "note": "Measured cut_v03 596.180 s; target 599.180 s including tail. Live allowance 117031, extra usage zero, extensions disable"
       },
       "rerouted_from": {
         "needs": "mini",
