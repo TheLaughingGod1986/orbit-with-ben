@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7376 | mini | blocked | claudecode | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7396 | mini | blocked | claudecode | – | 011 thumbs · review · HOS 011: review corrected covers and place approved cut on watch |  |
 | J7402 | mini | blocked | claudecode | – | review · Verify condition for J7106 |  |
-| J7403 | mini | open | – | – | review · Verify condition for J7107 |  |
+| J7403 | mini | claimed | claudecode | 2026-12-30T05:24Z | review · Verify condition for J7107 |  |
 
 Recently finished:
 
