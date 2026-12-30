@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7385 | mini | blocked | claudecode | – | 026 vo · for claudecode · assembly · `mini-claude-opus-5-5` · Publish J7105 narration ledger through Claude Code |  |
 | J7387 | cloud | open (after J7386) | – | – | 026 vo · chief · WW2 026 Chief narration decision after independent review |  |
 | J7388 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7105 via Claude Code after privacy review (fe1036c396) |  |
-| J7392 | mini | claimed | claudecode | 2026-12-30T04:17Z | 024 thumbs · for claudecode · review · WW2 024: independent look at revised wordless spare |  |
+| J7392 | mini | blocked | claudecode | – | 024 thumbs · for claudecode · review · WW2 024: independent look at revised wordless spare |  |
 
 Recently finished:
 
