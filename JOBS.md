@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7374 | any | claimed | gemini | 2026-12-30T01:27Z | 024 sources · for gemini · facts · WW2 024 P-39: look at the scanned renewal pages for both Bell films |  |
 | J7375 | mini | blocked | codex | – | 011 thumbs · thumb · HOS 011 Anesthesia: three thumbnail options |  |
 | J7376 | any | open (after J7375) | – | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
+| J7377 | mini | open | – | – | review · Verify condition for J7338 |  |
 
 Recently finished:
 
