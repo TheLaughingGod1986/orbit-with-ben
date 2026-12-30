@@ -316932,16 +316932,21 @@
           "at": "2026-12-30T18:05Z",
           "by": "codex",
           "what": "step 2 of 4 done: Recovered caec6553 checkpoint and completed render; both prior continuations failed at NAS mkdir before gates. Resuming verification only, with no duplicate render."
+        },
+        {
+          "at": "2026-12-30T18:09Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Picture 0/151 FAIL, polish 0/151 FAIL, music and SFX PASS. Supplemental physical-source audit exposes 22 reuse findings, including both newly introduced backgrounds; composite-ID PASS is insufficient. Loudness, timing and verified copies still running."
         }
       ],
-      "remaining_action": "Verify the completed v06 render and save its gate evidence",
+      "remaining_action": "Finish exact-cut gates and document the underlying footage reuse failures",
       "due": "2026-12-31T12:00:00Z",
       "kind": "assembly",
       "plain": "Replaces repeated safety footage and separates two consecutive diagrams in the Edison and Tesla film",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-30T18:05Z",
+        "at": "2026-12-30T18:09Z",
         "by": "codex",
         "plan": [
           "Inspect accepted cut and sources",
@@ -316949,7 +316954,7 @@
           "Run gates and preserve copies",
           "Commit evidence and hand off"
         ],
-        "note": "Recovered caec6553 checkpoint and completed render; both prior continuations failed at NAS mkdir before gates. Resuming "
+        "note": "Picture 0/151 FAIL, polish 0/151 FAIL, music and SFX PASS. Supplemental physical-source audit exposes 22 reuse findings,"
       },
       "taskKeys": [
         "HOS:128"
