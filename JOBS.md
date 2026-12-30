@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7375 | mini | open | – | – | 011 thumbs · thumb · HOS 011 Anesthesia: three thumbnail options |  |
 | J7376 | any | open (after J7375) | – | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7383 | mini | open | – | – | for claudecode · assembly · Publish J7369 via Claude Code after privacy review (167cc1824e) |  |
-| J7384 | mini | open | – | – | 024 thumbs · review · WW2 024 P-39: independent look at the wordless thumbnail |  |
+| J7384 | mini | claimed | claudecode | 2026-12-30T02:03Z | 024 thumbs · review · WW2 024 P-39: independent look at the wordless thumbnail |  |
 | J7385 | mini | blocked | macbook-2 | – | 026 vo · for claudecode · assembly · Publish J7105 narration ledger through Claude Code |  |
 | J7386 | gemini | open | – | – | 026 vo · for gemini · qa · `gemini-argon` · WW2 026 independently review storyteller narration |  |
 | J7387 | cloud | open (after J7386) | – | – | 026 vo · chief · WW2 026 Chief narration decision after independent review |  |
