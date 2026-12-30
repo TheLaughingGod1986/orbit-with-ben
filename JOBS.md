@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7444 | mini | open | – | – | review · Verify condition for J6862 |  |
 | J7445 | mini | open | – | – | review · Verify condition for J6994 |  |
 | J7446 | mini | open | – | – | review · Verify condition for J6995 |  |
-| J7447 | mini | open | – | – | review · Verify condition for J7396 |  |
+| J7447 | mini | claimed | macbook | 2026-12-30T14:46Z | review · Verify condition for J7396 |  |
 
 Recently finished:
 
