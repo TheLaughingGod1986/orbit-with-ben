@@ -32,6 +32,61 @@
   ],
   "films": [
     {
+      "id": "HOS:128",
+      "cut": "v06",
+      "seconds": 633,
+      "markedAt": "2026-12-30",
+      "markedBy": "gemini (mini)",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 0.0,
+        "answerGivenAway": true,
+        "questionAsked": true,
+        "answeredAt": 525,
+        "followed": "all through",
+        "payoffs": [
+          "Wall socket AC vs DC, 0:00 and 8:52-9:25",
+          "Surprise twist putting direct current inside your phone today, 0:22 and 9:25-9:42",
+          "Pearl Street's under-1-mile DC reach vs Niagara's 22-mile line to Buffalo, 1:00 and 8:35-8:45",
+          "Deadly high-voltage overhead wire risks, 0:19 and 1:59 / 5:45-6:22"
+        ],
+        "longestPicture": 7.54,
+        "subjectSeen": 0.0,
+        "subjectNamed": 0.0
+      },
+      "why": {
+        "opening": "Wall socket, glowing AC arc, and title question open at 0:00, but sentence 2 (0:06.5-0:14.2: 'Because transformers lift alternating current to cross whole cities...') and P1:02a on-screen label 'TRANSFORMERS LIFT AC' (0:07.1-0:11.9) directly give away the title's answer before 1:00 (27 Dec rule -> opening=0)",
+        "question": "Title question 'Why does every wall socket use alternating current instead of Edison's direct current?' (0:00-0:05.3) is fully settled (transformers + Tesla polyphase motor + Chicago 1893 & Niagara's 22-mile transmission to Buffalo) at 8:45 (525 s, 83.0% of 632.7 s), closing with the modern AC/DC synthesis at 10:13 (96.9%)",
+        "people": "The AC vs DC electrical-grid battle and Edison vs Westinghouse/Tesla stakes run continuously from the 0:00 wall socket across all six parts to 10:13 ('found room for both')",
+        "payoff": "Four concrete planted-and-paid-off threads: wall socket AC vs DC, DC inside your phone charger, Pearl Street's <1-mile reach vs Niagara's 22 miles, and high-voltage safety risks",
+        "pictures": "Longest single cut is P5:02c at 7.54 s (<=12 s; 149/151 cuts <=5.98 s); however, direct full-size and moving-video audit confirmed both new J7472 backgrounds (P2:02d at 1:54 vs P2:04a at 2:37, and N2:SAFETYa at 1:59 vs P2:09a at 3:34) are clearly noticeable repeats",
+        "firstLook": "J6863 (gemini mini, independent non-builder), hos128_cut_v06_with_music.mp4 cd913397: native 1920x1080 and 168x94 frames at 0.0-3.0 s show modern wall socket + pulsing blue-gold electric current arc to overhead pole transformer from 0:00.0 (subjectSeen 0.0 s); 'AC' is written on screen at 0:00.0 ('WHY AC WON', to become 'AC VS DC') and 'alternating current' / 'Edison's direct current' spoken at 0:02.5-0:05.3 (subjectNamed 0.0 s written / 2.5 s spoken)"
+      },
+      "fixes": [
+        "Opening spoiler (opening 0 -> 2, zero narration): cut the whole answer sentence at 0:06.5-0:15.5 ('Because transformers lift alternating current to cross whole cities \u2014 and that physics sparked the battle that wired your home.') and P1:02a/P1:02b ('TRANSFORMERS LIFT AC'), splicing cleanly in silence from 0:06.0 to 0:16.2; replace 'WHY AC WON' on P1:01a (0:00-0:03.8) with 'AC VS DC' clear of the blue arc.",
+        "Replace noticeable new background P2:02d (1:54.6-1:59.6, repeats P2:04a bulb wall at 2:37.2): mint 1 unique 8 s Flow Veo Lite warm 3D workshop wire/heat plate under Chief's 30 Dec allowance (keep HEAT LOST comparison overlay).",
+        "Replace noticeable new background N2:SAFETYa (1:59.6-2:05.2, repeats P2:09a snowy street + father/child at 3:34.6): mint 1 unique 8 s Flow Veo Lite 1880s Manhattan street/lamp dusk backdrop under Chief's 30 Dec allowance (keep approved uncropped Broadway wires etching 3f0ffbca and credit)."
+      ],
+      "packaging": {
+        "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": true,
+        "why": {
+          "title": "States the subject plainly (Why Do We Use AC Instead of DC?) with a clear rivalry hook (Edison vs Tesla)",
+          "thumbnail": "Chief-picked launch A (hos_128_thumb_A_wasted_as_heat_v01.jpg, 08_Thumbnail/CHIEF_PICK_v01.md) verified at 168x94: crisp cream/gold serif 'WASTED AS HEAT', Explorer lower-left, glowing overheated copper conductors + brass transformer clear at phone size and matched to the title"
+        }
+      },
+      "packFixes": [],
+      "second": {
+        "mark": 6,
+        "by": "gemini cold script subagent (c7ba2bd3, script v03 only)",
+        "at": "2026-12-30"
+      },
+      "note": "Independent audiovisual cut review and film score by gemini (J6863, jobs/reviews/J6863/REVIEW.md) on exact studio-live cut_v06 hos128_cut_v06_with_music.mp4 (sha256 cd913397, 632.714 s). Demonstrated direct audio_input and moving_video_input across full 10:32.7 runtime: 8:24-8:44 Niagara swell is completely clear by ear (no dip needed); all 22 reuse pairs checked at 100% 1920x1080 and in motion \u2014 both new backgrounds (P2:02d and N2:SAFETYa) are clearly noticeable repeats, while the 20 inherited archive backdrops remain accepted per Chief's 30 Dec ruling. Film score 8/10 FIX FIRST (opening=0 due to answerGivenAway at 0:06.5-0:14.2 + TRANSFORMERS LIFT AC; First Look PASS 0.0 s / 0.0 s; packaging 4/4; blind second opinion 6/10). Held off Ben's watch pending bounded v07 fix (opening trim + 2 Flow Veo Lite takes) and spot re-check."
+    },
+    {
       "id": "WW2:025",
       "cut": "v07",
       "seconds": 749,
@@ -114,7 +169,7 @@
         "people": "Robert Woods (1:07-3:10), Dick Suehr (5:10-7:48, returning 12:14-12:46) and Alexander Pokryshkin (10:08-10:36) anchor separate acts around the aircraft, while the Langley and Alaska ferry passages carry no named person",
         "payoff": "Four concrete planted-and-paid-off threads: the 1937 brief, the summer 1944 top ace, Suehr's 'down below us' fight, and losing the turbo above 12,000 feet",
         "pictures": "Longest single shot remains s028 CW at 19.0 s (animated 5-beat see-through cutaway changing every 2-5 s, strictly recorded as 19.0 s; all 122 other shots <= 11.67 s; 86.4% archive, 30.9% moving-clip picture changes / 24.1% moving screen time). All four v07 defects were verified fixed in v08 (J7456), but J7465 confirmed genuine Chief Ruling 1 >2x source-stretch repeats on C03/C04/C05/C11/C14 (depth 3) and C12 (depth 4) totaling 4.998 s rendered; 7-shot minimal picture-only v09 repair list named",
-        "firstLook": "Unchanged from v07 (98e9e6e2): J7456 decoded video framemd5 proves frames 0-1283 (0:00.0-0:53.5) of p39_mix_v08.mp4 (a5dab2ef) are 100% bit-identical to v07, re-verified at 360 px — moving wartime clip C01 (P-39 nose, spinning prop, 37 mm cannon through hub) with gold 'P-39 AIRACOBRA' on screen at 0:00.0 and spoken at 0:00.1-0:03.6"
+        "firstLook": "Unchanged from v07 (98e9e6e2): J7456 decoded video framemd5 proves frames 0-1283 (0:00.0-0:53.5) of p39_mix_v08.mp4 (a5dab2ef) are 100% bit-identical to v07, re-verified at 360 px \u2014 moving wartime clip C01 (P-39 nose, spinning prop, 37 mm cannon through hub) with gold 'P-39 AIRACOBRA' on screen at 0:00.0 and spoken at 0:00.1-0:03.6"
       },
       "fixes": [
         "C12 depth 4 (rendered src [5.470, 5.958], 0.488 s across s019/s049/s072/s113): shift s019 (1:24.67-1:29.46) C12 off 1.00 -> 0.00 and swap s072 (7:13.50-7:18.83) to cleared 0-use C13 @ 0.00 with 'US training film' label (drops C12 to max depth 2, 0 source frames >2).",
@@ -477,7 +532,7 @@
         }
       },
       "packFixes": [
-        "Use the finished thumbnail C, 97.77° SIDEWAYS: it tells the same story as the title."
+        "Use the finished thumbnail C, 97.77\u00b0 SIDEWAYS: it tells the same story as the title."
       ],
       "second": {
         "mark": 5,
@@ -610,7 +665,7 @@
       "why": {
         "opening": "Title question and apparatus open at 0:00-0:01 and the spoken opening answer was cut, but leftover overlay P1:OV03 (10.40-13.60 s) still flashes 'FIVE PREPARED MINDS' on screen inside the first minute (violating the 27 Dec 'say or show' rule and mismatching the spoken 'five lab mistakes saved millions')",
         "question": "How five lab mistakes survived the bin and remade the world (0:00-0:05) is fully answered in the closing synthesis at 9:20-9:39 (578.9 s, 97.1% of 596.18 s)",
-        "people": "One continuous through-line idea with real stakes — turning lab accidents into breakthroughs through disciplined investigation — carried consecutively by Greatbatch, Goodyear, Benedictus, Fleming/Oxford, and Silver/Fry",
+        "people": "One continuous through-line idea with real stakes \u2014 turning lab accidents into breakthroughs through disciplined investigation \u2014 carried consecutively by Greatbatch, Goodyear, Benedictus, Fleming/Oxford, and Silver/Fry",
         "payoff": "Four concrete planted-and-paid-off threads: the rubbish-bin motif, shatterproof glass, life-saving mould, and the Buffalo heartbeat circuit",
         "pictures": "Longest picture 6.49 s (P1:04b.2, 26.20-32.69 s) passes the 12 s rubric threshold, but exceeds HOS's 4-6 s house pacing cap via a 2.06 s dead-frozen cloned tail (30.63-32.69 s) at the 0:30 mark"
       },
@@ -627,7 +682,7 @@
         "thumbSameStory": true,
         "why": {
           "title": "States the subject plainly (accidental inventions) with a concrete count-and-turn hook (5 mistakes that worked)",
-          "thumbnail": "WRONG RESISTOR (launch arm B v01, hos_137_thumb_B_wrong_resistor_v01.jpg, Chief-picked in J6257): verified at 168x94 — crisp serif lettering, Explorer looking at the 1 MOhm resistor beside the pulsing green oscilloscope, matching the title and frame 0"
+          "thumbnail": "WRONG RESISTOR (launch arm B v01, hos_137_thumb_B_wrong_resistor_v01.jpg, Chief-picked in J6257): verified at 168x94 \u2014 crisp serif lettering, Explorer looking at the 1 MOhm resistor beside the pulsing green oscilloscope, matching the title and frame 0"
         }
       },
       "packFixes": [],
@@ -659,7 +714,7 @@
       "why": {
         "opening": "Title question and stakes begin at 0:00-0:04; 0:31-0:43 introduces the public Boston turning point without naming Morton/Warren, settling credit, or answering how anesthesia transformed surgery",
         "question": "How anesthesia changed surgery from a race against pain (0:00-0:04) is fully answered at 7:57-8:12 (477 s, 91.5% of 521.4 s); secondary minute-1 credit question settles at 5:35-5:46 (nameless monument)",
-        "people": "One continuous mission with urgent human stakes — ending surgical pain — carried sequentially through Davy, Long, Wells, Morton, Warren, Holmes, Jackson, Liston, Simpson, Snow, and modern anaesthetists",
+        "people": "One continuous mission with urgent human stakes \u2014 ending surgical pain \u2014 carried sequentially through Davy, Long, Wells, Morton, Warren, Holmes, Jackson, Liston, Simpson, Snow, and modern anaesthetists",
         "payoff": "Four concrete planted-and-paid-off threads: Liston speed, gas/bag/globe, 1846 Boston credit dispute, and Davy's 1800 note",
         "pictures": "Longest row 8.00 s (P3:05a and P3:05b); all 89 rows move continuously with zero blank cards and zero brown-card banding after v05 grain"
       },
