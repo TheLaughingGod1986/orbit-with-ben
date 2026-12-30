@@ -313977,13 +313977,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-30T12:47Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T12:44Z",
-      "result": "parked for Chief: J6994 condition MET in substance, job dependency not done. 128 and 136 have both finished generating (136: Parts 2-5 whole, 10,215 of 11,500 credits, overage 0, music_gate PASS). J6883 is still blocked on HOS PR #1393 + OWB PR #2425 (both OPEN) and a non-maker listen. ElevenLabs lock free. Recorded on J6994 (last_recheck J7445, check 16:00Z). Chief run if generation order is enough: python3 scripts/jobs.py reopen J6994 --reason \"J7445: 136 generation finished, lock free\" --git",
+      "result": "",
       "history": [
         {
           "at": "2026-12-30T12:44Z",
@@ -314004,6 +314004,11 @@
           "at": "2026-12-30T12:48Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J6994 condition MET in substance, job dependency not done. 128 and 136 have both finished generating (136: Parts 2-5 whole, 10,215 of 11,500 credits, overage 0, music_gate PASS). J6883 is still blocked on HOS PR #1393 + OWB PR #2425 (both OPEN) and a non-maker listen. ElevenLabs lock free. Recorded on J6994 (last_recheck J7445, check 16:00Z). Chief run if generation order is enough: python3 scripts/jobs.py reopen J6994 --reason \"J7445: 136 generation finished, lock free\" --git"
+        },
+        {
+          "at": "2026-12-30T13:14Z",
+          "by": "codex",
+          "what": "reopened: Chief decision completed: sequencing condition met and original J6994 reopened with its existing safeguards. Reopen this verification only to record completed ruling publication handoff after automatic push rejection; no additional production task."
         }
       ],
       "remaining_action": "Verify readiness: Generate the 137 Part 2-5 pieces once J6883 is done",
@@ -314019,15 +314024,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-30T12:47Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "open_claim": true
     },
     {
       "id": "J7446",
