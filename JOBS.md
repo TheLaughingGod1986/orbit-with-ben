@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7484 | mini | open (after J7483) | – | – | 024 edit · qa · WW2 024 P-39: check v09 and put it on the watch page |  |
 | J7485 | mini | open | – | – | 025 edit · assembly · WW2 025 Typhoon: v08, opening pictures and its own music |  |
 | J7486 | mini | open (after J7485) | – | – | 025 edit · qa · WW2 025 Typhoon: check v08 and put it on the watch page |  |
-| J7487 | mini | claimed | gemini | 2026-12-30T20:18Z | 064 upload · studio · OWB 064 Every Planet: read the finished thumbnail test (T045) |  |
+| J7487 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Every Planet: read the finished thumbnail test (T045) |  |
 
 Recently finished:
 
