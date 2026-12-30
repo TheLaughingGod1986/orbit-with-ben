@@ -1,5 +1,5 @@
 {
-  "next_id": 7480,
+  "next_id": 7481,
   "jobs": [
     {
       "id": "J0886",
@@ -317787,6 +317787,37 @@
       "taskKeys": [
         "HOS:128"
       ]
+    },
+    {
+      "id": "J7480",
+      "title": "Field Order History: point the endings of the next three films at our strongest films",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 30 Dec 2026: \"let's implement things each day to try to improve incrementally.\" This is the first one (05_Analytics/improvements.json, I001). £0.\n\nWhy: the next three films end by sending viewers to films hardly anyone watches: B-29 (21 views), Torpedoes (2) and St Nazaire (22). Their descriptions were pointed at the strong films on 28 December (J7306); the end screens were left as they were.\n\nIn YouTube Studio for Field Order History. Confirm the channel id UCu94mInMFosxu3W0H6jlI6Q on the page first; never trust the port. All three are Private and scheduled. Reload each and read what is there (lesson 8): if Ben changed an end screen or card by hand, keep his and say so.\n\n1. QiNeRPm4tsI, The Fighter Built Too Fast for Its Own Controls (airs Sat 2 January 17:00 London): fixed video tile RqYjADxvJy8 -> 9YeKm3e2xto (De Havilland Mosquito). Subscribe and Best for viewer stay, same places and times. The card at 15:47 already goes to the dive bomber: leave it.\n2. B_5aWvJpdrQ, The Battleship Built to Win a Gun Battle (airs Tue 5 January): fixed video tile 54sAav3iMQw -> K3N5lNolnPs (Liberty Ships). Card at 9:20: same change, message \"Next: the Liberty ships\".\n3. bYbwBevNCek, The Turret Built to Fold a Gunner Into a Ball (airs Sat 9 January): the St Nazaire tile aW1cF9DPcY8 -> YR4Hbvg5-iw (the dive bomber). The Mosquito tile and Subscribe stay. Leave the St Nazaire card at 11:55: that is where the story happens.\n\nChange nothing else: no title, description, thumbnail, captions, playlist, privacy or schedule. Do not touch any public film; Liberty Ships is rising and only gets pointed at. Save, reload, read back. Do film 1 first; it airs on Saturday. If a film is already Public when you get there, still make the change (an end screen is an allowed listing fix), unless scripts/rising.py flags it.\n\nRecord: a receipt in ww2 05_Analytics/, each film's status.json end screen line and package manifest endScreenPair, one line on the studio thread. Read on 23 January: views passed on for every 100 views, against 2 in 987 for our older films.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-30T19:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T19:40Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Change one end tile on each of three Private films, and one card; read back after reload.",
+      "due": "2027-01-01T20:00:00Z",
+      "kind": "studio",
+      "plain": "Making the end of the next three war films lead viewers to our most watched films.",
+      "mini_only": false
     }
   ],
   "focus": [
