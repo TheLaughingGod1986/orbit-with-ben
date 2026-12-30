@@ -318304,13 +318304,13 @@
       "stage": "edit",
       "after": "J7483",
       "eta_min": 40,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-30T21:20Z",
-      "eta": "2026-12-30T22:00Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T20:02Z",
-      "result": "",
+      "result": "Independent non-builder QA of WW2 024 P-39 cut v09 (p39_mix_v09.mp4, sha256 ac4823dc, built by codex J7483 / ww2 PR #769) complete: 7/7 changed shots (s019, s052, s061, s066, s072, s103, s107) PASS at 1600x900, 360/168 px phone size, all 4 edges, and 2 fps moving video + audio against narration; audio (ADTS/pkt/PCM), captions (pkt/SRT), and opening frames 0..1283 proved byte-identical to v08 (a5dab2ef); all 14 moving clips independently proved <=2x continuous and decoded source-frame coverage (0 frames >2). Updated WW2:024 in film_scores.json to v09 (8/10 ready, no 0s, First Look PASS, fixes cleared) in OWB PR #2452 (jobs/reviews/J7484/REVIEW.md). Per Chief's word in J7484, staged to Ben's watch page via jobs.py awaits (card WW2:024, due Tue 12 Jan 2027 18:00 London, airs Sat 16 Jan 2027 17:00 London, noting first film with real wartime moving footage and see-through view of the engine behind the pilot), uploaded 720p fast-start R2 watch copy (ww2-024-v09-db173fa75c7dfef3b1e6, 46.2 MB, 798.000 s), and verified live playback (HTTP 302 -> 206 video/mp4, ffprobe exit 0). Parked for Chief merge of OWB PR #2452 and ww2 PR #769. GBP 0.",
       "history": [
         {
           "at": "2026-12-30T20:02Z",
@@ -318361,6 +318361,11 @@
           "at": "2026-12-30T21:32Z",
           "by": "gemini",
           "what": "step 5 of 5 done: OWB PR #2452 opened (film_scores.json v09 8/10 ready + jobs/reviews/J7484/REVIEW.md), Ben watch armed via jobs.py awaits on WW2:024 (due Tue 12 Jan 18:00 London, airs Sat 16 Jan 17:00 London), live R2 playback verified HTTP 302->206 video/mp4 798.000s"
+        },
+        {
+          "at": "2026-12-30T21:32Z",
+          "by": "gemini",
+          "what": "done: Independent non-builder QA of WW2 024 P-39 cut v09 (p39_mix_v09.mp4, sha256 ac4823dc, built by codex J7483 / ww2 PR #769) complete: 7/7 changed shots (s019, s052, s061, s066, s072, s103, s107) PASS at 1600x900, 360/168 px phone size, all 4 edges, and 2 fps moving video + audio against narration; audio (ADTS/pkt/PCM), captions (pkt/SRT), and opening frames 0..1283 proved byte-identical to v08 (a5dab2ef); all 14 moving clips independently proved <=2x continuous and decoded source-frame coverage (0 frames >2). Updated WW2:024 in film_scores.json to v09 (8/10 ready, no 0s, First Look PASS, fixes cleared) in OWB PR #2452 (jobs/reviews/J7484/REVIEW.md). Per Chief's word in J7484, staged to Ben's watch page via jobs.py awaits (card WW2:024, due Tue 12 Jan 2027 18:00 London, airs Sat 16 Jan 2027 17:00 London, noting first film with real wartime moving footage and see-through view of the engine behind the pilot), uploaded 720p fast-start R2 watch copy (ww2-024-v09-db173fa75c7dfef3b1e6, 46.2 MB, 798.000 s), and verified live playback (HTTP 302 -> 206 video/mp4, ffprobe exit 0). Parked for Chief merge of OWB PR #2452 and ww2 PR #769. GBP 0."
         }
       ],
       "remaining_action": "Closing J7484 and verifying Ready for OK on published board",
