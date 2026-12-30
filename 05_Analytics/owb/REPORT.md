@@ -255,6 +255,6 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 | [Is Titan Just a Dry Desert?](https://youtu.be/yDwDH-MV2wc) | 8 d | 1249 | 33.9% | MISS | 61.8% | WATCH |
 | [Is a Star Really Coming Towards Us?](https://youtu.be/v6euXX2omz4) | 10 d | 1254 | 47.7% | WATCH | 72.8% | PASS |
 | [How Would You Light a Fire on Titan?](https://youtu.be/McBNig_XScA) | 11 d | 1274 | 37.5% | MISS | 93.5% | PASS |
-| [What Happens When Gliese 710 Passes Through the Oort Cloud?](https://youtu.be/f17XCtUmN-g) | 13 d | 321 | 37.1% | MISS | 77.0% | PASS |
+| [What Happens When Gliese 710 Passes Through the Oort Cloud?](https://youtu.be/f17XCtUmN-g) | 13 d | 323 | 37.3% | MISS | 77.9% | PASS |
 
 Stayed to watch: 0 of 4 judged Shorts at 60%+. Average viewed: 3 of 4 at 70%+.
