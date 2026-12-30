@@ -284327,17 +284327,22 @@
           "at": "2026-12-30T03:52Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Recorded p39_airacobra_vo_v01 (natural, 6 chapters, 793.98 s, -19.8 LUFS, Scribe 98.79%, 23 mismatch runs, 4,796 settled billed credits, vo_take tool PASS)"
+        },
+        {
+          "at": "2026-12-30T03:56Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Verified 28/28 NAS files byte-for-byte & SHA-256 (J7106_NAS_MANIFEST.json), clean ffmpeg decode on WAV/MP3, per-chapter LUFS -20.7 to -18.3, true peak -3.6 dBFS, and 0 home-folder paths in records"
         }
       ],
-      "remaining_action": "Inspecting Scribe mismatches, chapter loudness/peaks, ffmpeg decode, and verifying NAS copy",
+      "remaining_action": "Committing OWB spend ledger PR and WW2 VO records PR from clean worktrees",
       "due": "2026-12-31T12:00:00Z",
       "kind": "vo",
       "plain": "Record the P-39 film's narration",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-30T03:52Z",
+        "at": "2026-12-30T03:56Z",
         "by": "gemini",
         "plan": [
           "Check prerequisites and balance",
@@ -284346,7 +284351,7 @@
           "Commit VO logs and update status",
           "Post report and finish"
         ],
-        "note": "Recorded p39_airacobra_vo_v01 (natural, 6 chapters, 793.98 s, -19.8 LUFS, Scribe 98.79%, 23 mismatch runs, 4,796 settled"
+        "note": "Verified 28/28 NAS files byte-for-byte & SHA-256 (J7106_NAS_MANIFEST.json), clean ffmpeg decode on WAV/MP3, per-chapter "
       },
       "taskKeys": [
         "WW2:024"
