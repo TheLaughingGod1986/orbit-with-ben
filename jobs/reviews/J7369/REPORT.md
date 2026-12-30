@@ -27,3 +27,7 @@ Current listing sidecars beside each upload package, the two parent status recor
 Operational note: an empty unheld legacy file occupied the directory-style Studio lock path. After lsof showed no holder and nonblocking flock succeeded, it was preserved locally and the standard desk lock acquired. Initial editor attempts failed before Save; after saving Uranus, API verification caught a save-response endpoint mismatch. Final verification uses exact API and fresh Studio reads for both. Unresponsive Studio tabs were recovered without closing Chrome. Required disk offload found an existing running instance; no duplicate started.
 
 Next: Chief review and merge of these records. No production or publication approval is claimed.
+
+Validation: first-line-only/tail/hash/link checks passed for both listings; unchanged upload manifests verified by SHA-256; core_sync check passed (63 shared files); 4 weekly-public-audit tests, 8 email-ratchet tests and 5 private-network tests passed; git diff --check clean.
+
+Publication limitation: automatic approval review rejected the branch push, citing external egress to an unverified remote and the prescribed Claude Code publication route. No retry or alternate push was attempted. The completed branch is retained locally for the standard publication handoff; Chief review remains required.
