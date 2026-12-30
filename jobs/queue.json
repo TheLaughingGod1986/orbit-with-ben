@@ -314206,9 +314206,14 @@
           "at": "2026-12-30T13:09Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T13:10Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Listen to the whole Trinity score and complete comparison evidence",
+      "remaining_action": "Verify candidate file, prove session audio input, and read PR #1393, J7424, and J7438 evidence",
       "due": "2026-12-30T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -314218,12 +314223,20 @@
       "plain": "Checks the Trinity music and its joins before it goes into the film",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T13:09Z",
+        "of": 5,
+        "at": "2026-12-30T13:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Prove audio input & read refs",
+          "Listen to full 571s bed & joins",
+          "Full-length windowed comparison",
+          "Repair PR1393 script portability",
+          "Write verdict & publish report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J7449",
