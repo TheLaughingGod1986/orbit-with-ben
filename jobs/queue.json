@@ -318918,9 +318918,14 @@
           "at": "2026-12-30T21:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T21:51Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J7490 to verify waiting condition for J7485 (WW2:025 Typhoon v08)"
         }
       ],
-      "remaining_action": "Verify readiness: Resume the saved preparation with a worker that demonstrates audio input; audition and licence-check the unused music before completing v08",
+      "remaining_action": "Inspect J7485 hold, saved worktree, approvals, and audio_input capability probes",
       "kind": "review",
       "recheck_of": "J7485",
       "required_capabilities": [
@@ -318941,9 +318946,16 @@
         "of": 3,
         "at": "2026-12-30T21:51Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J7485 state and approvals",
+          "Verify audio_input and music options",
+          "Update J7485 and finish J7490"
+        ],
+        "note": "Claimed J7490 to verify waiting condition for J7485 (WW2:025 Typhoon v08)"
+      },
+      "taskKeys": [
+        "WW2:025"
+      ]
     },
     {
       "id": "J7491",
