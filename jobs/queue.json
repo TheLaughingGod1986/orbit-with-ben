@@ -265690,9 +265690,14 @@
           "at": "2026-12-30T21:37Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T21:38Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J6885 to re-mark HOS 136 cut_v05 delivered by J7477"
         }
       ],
-      "remaining_action": "Re-mark cut_v05 after J7477: cut stills, captions, audio sync, score, then Ben's watch on KEEP",
+      "remaining_action": "Inspecting cut_v05 assets, J7477 build logs and prior J6885 review",
       "due": "2027-01-07T20:00:00Z",
       "kind": "qa",
       "plain": "Reviews and scores the finished Trinity Test cut before Ben watches it",
@@ -265713,11 +265718,18 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T21:37Z",
+        "of": 6,
+        "at": "2026-12-30T21:38Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect cut_v05 and gates",
+          "Listen to joins and rms_scan words",
+          "Inspect frames, captions and credits",
+          "Score title, thumbnail and film",
+          "Commit review and scorecard",
+          "Publish watch page and report"
+        ],
+        "note": "Claimed J6885 to re-mark HOS 136 cut_v05 delivered by J7477"
       }
     },
     {
