@@ -274572,13 +274572,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T13:17Z",
-      "eta": "2026-12-30T15:17Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:20Z",
-      "result": "",
+      "result": "Waiting for: Current session video_tool_mock_media audio transport test returned: audio content omitted because you do not support audio input. J7424 requires hearing the retained HOS137 take through 247.7 s to decide Part 2 retention, and independent listening after assembly. Resume with demonstrated audio_input; no new take or spend made in this run.",
       "history": [
         {
           "at": "2026-12-24T12:20Z",
@@ -274704,9 +274704,19 @@
           "at": "2026-12-30T13:18Z",
           "by": "codex",
           "what": "step 0 of 4 done: Read J7424 and reconciled first-take receipt. Current-session synthetic audio probe is omitted by the runtime; earlier-session listening capability cannot be reused as evidence."
+        },
+        {
+          "at": "2026-12-30T13:19Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Current session video_tool_mock_media audio transport test returned: audio content omitted because you do not support audio input. J7424 requires hearing the retained HOS137 take through 247.7 s to decide Part 2 retention, and independent listening after assembly. Resume with demonstrated audio_input; no new take or spend made in this run."
+        },
+        {
+          "at": "2026-12-30T13:19Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T14:00:00Z"
         }
       ],
-      "remaining_action": "Verify retained take through the Part 3 card with an audio-capable listener before further music production",
+      "remaining_action": "An audio-capable worker checks the retained take through 247.7 seconds, then completes the authorised chapter music",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate",
@@ -274735,7 +274745,18 @@
           "Run gates and hand off independent listening"
         ],
         "note": "Read J7424 and reconciled first-take receipt. Current-session synthetic audio probe is omitted by the runtime; earlier-s"
-      }
+      },
+      "hold": {
+        "type": "capability",
+        "condition": "Current session video_tool_mock_media audio transport test returned: audio content omitted because you do not support audio input. J7424 requires hearing the retained HOS137 take through 247.7 s to decide Part 2 retention, and independent listening after assembly. Resume with demonstrated audio_input; no new take or spend made in this run.",
+        "check_at": "2026-12-30T14:00:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      },
+      "required_capabilities": [
+        "audio_input"
+      ]
     },
     {
       "id": "J6995",
