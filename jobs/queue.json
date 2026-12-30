@@ -316721,13 +316721,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T18:04Z",
-      "eta": "2026-12-30T20:04Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-30T17:15Z",
-      "result": "",
+      "result": "Waiting for: J7475 independent source-allocation review must supply a compliant repair for two new background reuse findings and disposition twenty inherited findings. HOS PR #1400 records v06 exact-cut gate PASSes and physical-reuse FIX; no waiver or film PASS.",
       "history": [
         {
           "at": "2026-12-30T17:15Z",
@@ -316953,9 +316953,19 @@
           "at": "2026-12-30T18:13Z",
           "by": "codex",
           "what": "step 3 of 4 done: All exact-cut gates finished; original v06 and audit supplement SHA256-verified on studio-live and archive. Repo checks pass. Supplemental audit retains FIX: 22 physical-source reuse findings vs 21 on v05; two newly introduced backgrounds require repair."
+        },
+        {
+          "at": "2026-12-30T18:15Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J7475 independent source-allocation review must supply a compliant repair for two new background reuse findings and disposition twenty inherited findings. HOS PR #1400 records v06 exact-cut gate PASSes and physical-reuse FIX; no waiver or film PASS."
+        },
+        {
+          "at": "2026-12-30T18:15Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T19:00:00Z"
         }
       ],
-      "remaining_action": "Publish the verified v06 evidence and queue source-reuse repair review",
+      "remaining_action": "Use J7475 source-allocation review to repair underlying footage reuse before final film review",
       "due": "2026-12-31T12:00:00Z",
       "kind": "assembly",
       "plain": "Replaces repeated safety footage and separates two consecutive diagrams in the Edison and Tesla film",
@@ -316974,7 +316984,12 @@
       },
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J7475 independent source-allocation review must supply a compliant repair for two new background reuse findings and disposition twenty inherited findings. HOS PR #1400 records v06 exact-cut gate PASSes and physical-reuse FIX; no waiver or film PASS.",
+        "check_at": "2026-12-30T19:00:00Z"
+      }
     },
     {
       "id": "J7473",
