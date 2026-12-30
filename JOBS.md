@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7488 | mini | blocked | codex | – | 128 edit · for codex · assembly · HOS 128 Edison and Tesla: build cut v07 (opening trim and two new backgrounds) |  |
 | J7489 | mini | open (after J7488) | – | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch |  |
 | J7490 | mini | open | – | – | review · Verify condition for J7485 |  |
-| J7491 | mini | open | – | – | assembly · Board video store: clear finished films' copies before it is full |  |
+| J7491 | mini | claimed | codex | 2026-12-30T22:04Z | assembly · Board video store: clear finished films' copies before it is full |  |
 
 Recently finished:
 
