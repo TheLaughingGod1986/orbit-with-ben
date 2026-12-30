@@ -310087,9 +310087,14 @@
           "at": "2026-12-30T04:02Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Hashes 28/28 + script hash match; decode clean; WAV -19.8 LUFS/-3.6 dBTP (MP3 -20.2/-3.8); joins 0.7 s digital silence; ch03/ch04/ch05 end mid-sound (last 50 ms -34 to -47 dB) then hard cut"
+        },
+        {
+          "at": "2026-12-30T04:03Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Scribe diff reproduced 98.79%/23 runs; local faster-whisper small.en 95.90% (2 skipped spans Scribe has); Suehr: whisper hears all 5 ch03 mentions as 'sewer', 3 ch05 as 'sur'"
         }
       ],
-      "remaining_action": "Comparing the two transcripts with the locked script",
+      "remaining_action": "Writing LISTENING_REVIEW.md and opening the ww2 PR",
       "kind": "qa",
       "plain": "Independently review WW2 024 P-39 narration take before Chief VO decision",
       "rerouted_from": {
@@ -310101,9 +310106,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-30T04:02Z",
+        "at": "2026-12-30T04:03Z",
         "by": "claudecode",
         "plan": [
           "Read take report",
@@ -310112,7 +310117,7 @@
           "Write review",
           "PR + park for Chief"
         ],
-        "note": "Hashes 28/28 + script hash match; decode clean; WAV -19.8 LUFS/-3.6 dBTP (MP3 -20.2/-3.8); joins 0.7 s digital silence; "
+        "note": "Scribe diff reproduced 98.79%/23 runs; local faster-whisper small.en 95.90% (2 skipped spans Scribe has); Suehr: whisper"
       },
       "taskKeys": [
         "WW2:024"
