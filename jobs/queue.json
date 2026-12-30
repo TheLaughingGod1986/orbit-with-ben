@@ -284312,24 +284312,30 @@
           "at": "2026-12-30T03:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T03:44Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Restore safe disk space before recording the locked P-39 script",
+      "remaining_action": "Checking 028/026 completion, J7101/J7103 gates, script hash, and live ElevenLabs balance",
       "due": "2026-12-31T12:00:00Z",
       "kind": "vo",
       "plain": "Record the P-39 film's narration",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T03:34Z",
-        "by": "codex",
+        "of": 5,
+        "at": "2026-12-30T03:44Z",
+        "by": "gemini",
         "plan": [
-          "Verify script and disk readiness",
-          "Record natural narration",
-          "Check and preserve take"
-        ],
-        "note": "Claimed exact v09 narration job; disk has 9.3 GiB free, below required 20 GB floor."
+          "Check prerequisites and balance",
+          "Record VO parts",
+          "Run Scribe and loudness checks",
+          "Commit VO logs and update status",
+          "Post report and finish"
+        ]
       },
       "taskKeys": [
         "WW2:024"
