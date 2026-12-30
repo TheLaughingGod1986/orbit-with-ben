@@ -33,10 +33,10 @@
   "films": [
     {
       "id": "WW2:024",
-      "cut": "v07",
+      "cut": "v08",
       "seconds": 798,
       "markedAt": "2026-12-30",
-      "markedBy": "gemini (macbook-2)",
+      "markedBy": "gemini (macbook-2, v07 full check); gemini (mini, J7456 v08 changed shots); gemini (macbook-2, J7465 repeat-interval audit)",
       "knewResult": false,
       "measured": {
         "storyStarts": 0,
@@ -59,14 +59,17 @@
         "question": "'So why did America give up on the plane that summer's top Allied ace flew?' (0:37) is answered at 10:43 (643 s, 80.6% of 798 s: 'The P-39 was built for a low war, and America sent it to a high one')",
         "people": "Robert Woods (1:07-3:10), Dick Suehr (5:10-7:48, returning 12:14-12:46) and Alexander Pokryshkin (10:08-10:36) anchor separate acts around the aircraft, while the Langley and Alaska ferry passages carry no named person",
         "payoff": "Four concrete planted-and-paid-off threads: the 1937 brief, the summer 1944 top ace, Suehr's 'down below us' fight, and losing the turbo above 12,000 feet",
-        "pictures": "Longest single shot is s028 CW at 19.0 s (animated 5-beat see-through cutaway changing every 2-5 s, strictly recorded as 19.0 s; all 122 other shots <= 11.67 s, 87.6% archive, 32.5% moving clips); four zero-narration picture/ruling fixes named for v08",
-        "firstLook": "J7139 (gemini macbook-2, independent of builder claudecode), p39_mix_v07.mp4 98e9e6e2: frame 0 read at 1600x900, 360 px and 168 px phone size shows moving wartime clip C01 (P-39 nose, spinning propeller, 37 mm cannon barrel through the hub) with crisp gold 'P-39 AIRACOBRA' on screen from 0:00.0 and spoken at 0:00.1-0:03.6"
+        "pictures": "Longest single shot remains s028 CW at 19.0 s (animated 5-beat see-through cutaway changing every 2-5 s, strictly recorded as 19.0 s; all 122 other shots <= 11.67 s; 86.4% archive, 30.9% moving-clip picture changes / 24.1% moving screen time). All four v07 defects were verified fixed in v08 (J7456), but J7465 confirmed genuine Chief Ruling 1 >2x source-stretch repeats on C03/C04/C05/C11/C14 (depth 3) and C12 (depth 4) totaling 4.998 s rendered; 7-shot minimal picture-only v09 repair list named",
+        "firstLook": "Unchanged from v07 (98e9e6e2): J7456 decoded video framemd5 proves frames 0-1283 (0:00.0-0:53.5) of p39_mix_v08.mp4 (a5dab2ef) are 100% bit-identical to v07, re-verified at 360 px — moving wartime clip C01 (P-39 nose, spinning prop, 37 mm cannon through hub) with gold 'P-39 AIRACOBRA' on screen at 0:00.0 and spoken at 0:00.1-0:03.6"
       },
       "fixes": [
-        "Crop ~24-30 px off the right edge of N3 (P39-42-18802 cockpit crop, shots 14 at 0:54.6 and 119 at 12:43.0) to remove the ~19 px vertical white paper print border (x=1581..1599, luma 206; Chief 27 Dec 4-edge rule & Ruling 8).",
-        "Resolve Chief Ruling 1 3-way clip-stretch overlaps on C01 (s053/s063/s078 all replay src [2.00, 4.00]) and C06 (s003/s075/s090 all replay src [2.00, 3.67]), and replace s053 (5:06.9) and s063 (6:15.0) soft blank-fuselage C01 @0.0 s frames + wrong opening-only top-left gold label boxes with clean P-39 shots and standard bottom-left white labels.",
-        "Swap s100 (10:26.8-10:36.0) from unlabelled Guadalcanal US-star shark-mouth P-400s (1) over 'Nine other Soviet aces... in Lend-Lease Airacobras' to an under-cap Lend-Lease / Alaska handover or neutral flight P-39 shot.",
-        "Crop ~14 px off C10's right edge (dark film-edge rolloff at x=1590..1599, shots 17 and 40) and move the 'March 1937' card on s017 (1:14.4) off the blurry wartime pilot (5 s after Robert J. Woods) onto a clean aircraft/air-to-air clip."
+        "C12 depth 4 (rendered src [5.470, 5.958], 0.488 s across s019/s049/s072/s113): shift s019 (1:24.67-1:29.46) C12 off 1.00 -> 0.00 and swap s072 (7:13.50-7:18.83) to cleared 0-use C13 @ 0.00 with 'US training film' label (drops C12 to max depth 2, 0 source frames >2).",
+        "C04 depth 3 (rendered src [7.500, 8.458], 0.958 s across s002/s052/s105): shift s052 (5:00.50-5:06.92) C04 off 7.50 -> 0.42 (past C04's 0.375 s cut, 0.094 s clear of s105 @ 6.931; max depth 2).",
+        "C03 depth 3 (rendered src [6.219, 6.333], 0.114 s across s006/s061/s094; mathematically unpackable with all 4 shots): swap s061 (6:04.00-6:08.00) to C06 @ 4.80 with 'US training film' label (C03 and C06 both max depth 2, 3/4 uses, >=92.6 s gaps).",
+        "C11 depth 3 (rendered src [4.968, 5.417], 0.449 s across s024/s042/s066): shift s066 (6:31.21-6:35.62) C11 off 1.00 -> 0.00 (0.551 s clear of s024/s042 @ 4.968; max depth 2).",
+        "C05 depth 3 (rendered src [4.761, 7.167], 2.406 s across s011/s046/s103; mathematically unpackable as all 3 shots > L/2): swap s103 (10:54.50-10:59.92) to under-cap archive still N12 unlabelled (N12 3/4 uses, 361 s gap; C05 down to 2 uses, max depth 2).",
+        "C14 depth 3 (rendered src [6.000, 6.583], 0.583 s across s036/s057/s107): shift s107 (11:26.00-11:31.00) C14 off 6.00 -> 6.80 (0.217 s clear of s057 @ 6.583; max depth 2).",
+        "Enforce strict source-coverage depth <= 2 across ALL clips on rendered source_offset_s (post 2/24 s tail clamp) in the v09 shotlist/repeat audit rather than pairwise >50% overlap, while keeping v07/v08 audio, captions, timings and opening frames 0-1283 byte-identical."
       ],
       "packaging": {
         "title": "The Fighter Built Around a 37mm Cannon",
@@ -85,7 +88,7 @@
         "by": "gemini (macbook, J7101 cold read on NARRATION_v06)",
         "at": "2026-12-26"
       },
-      "note": "Independent picture, 4-edge, motion, full-runtime audio listen (00:00-13:18, all J7417 tails and 8 Suehr mentions PASS), caption QA (0 diffs vs new.srt and NARRATION_v09) and film score on first cut v07 (p39_mix_v07.mp4, sha256 98e9e6e2, J7138 / ww2 PR #765) in jobs/reviews/J7139/REVIEW.md. Film score 8/10 ready (no 0s; First Look PASS 0 s / 0 s; First score 10/10; second opinion 7/10). Recommends FIX for a fast zero-spend, zero-narration v08 picture-only pass on 4 concrete defects (N3 right white paper border, C01/C06 3-way stretch & s053/s063 blank-fuselage/gold-label fix, s100 Soviet-aces mismatch, s017/C10 right edge + March 1937 swap) ahead of Ben's watch by Tue 12 Jan (slot Sat 16 Jan 17:00 London)."
+      "note": "v08 (p39_mix_v08.mp4, sha256 a5dab2ef...9e2f, J7455 / ww2 PR #766) verified in J7456 (OWB PR #2434) for all 4 v07 picture fixes plus byte-identical audio, captions and opening frames 0-1283, but HELD by Chief Codex (30 Dec, #8226503518) pending J7465 repeat-rule reconciliation. J7465 (jobs/reviews/J7465/REVIEW.md) proved the reported depth-3/depth-4 overlaps on C03/C04/C05/C11/C12/C14 are real (4.998 s rendered >2x coverage masked by repeat_audit's pairwise >50% overlap check) and delivered the proven mathematical-minimum 7-shot picture-only v09 repair list (s019/s052/s061/s066/s072/s103/s107; 0 source frames >2 across all 14 clips, audio/captions/timings/opening preserved). v08, OWB PR #2434 and WW2 PR #766 remain HELD pending Chief bounded decision and v09 assembly + spot QA before Ben's watch target Tue 12 Jan (slot Sat 16 Jan 17:00 London)."
     },
     {
       "id": "WW2:028",
