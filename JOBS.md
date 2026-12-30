@@ -105,7 +105,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7369 | mini | blocked | codex | – | studio · OWB: correct two private Short description lines from J7366 |  |
 | J7376 | mini | blocked | claudecode | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7383 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7369 via Claude Code after privacy review (167cc1824e) |  |
-| J7384 | mini | claimed | codex | 2026-12-30T02:36Z | 024 thumbs · review · WW2 024 P-39: independent look at the wordless thumbnail |  |
 | J7385 | mini | blocked | claudecode | – | 026 vo · for claudecode · assembly · `mini-claude-opus-5-5` · Publish J7105 narration ledger through Claude Code |  |
 | J7386 | gemini | open | – | – | 026 vo · for gemini · qa · `gemini-argon` · WW2 026 independently review storyteller narration |  |
 | J7387 | cloud | open (after J7386) | – | – | 026 vo · chief · WW2 026 Chief narration decision after independent review |  |
@@ -116,6 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 Recently finished:
 
 - J7389 done: WW2 013 Rubber Tanks: spare thumbnail with the words GHOST ARMY (Built word-only GHOST ARMY spare, SHA-256 ea901c76477f96f51cc94cc27a35497c7427c0b3ea1fd794a693f0d48d8be934; six-cover 168px sheet and all images hash-verified on NAS. Photo pixels identical to A v04. Records and recipe in WW2 PR 741 at ff1e1589; local privacy, record and channel checks pass. Candidate for Chief review, no editorial PASS or Studio change; GBP 0.)
+- J7384 done: WW2 024 P-39: independent look at the wordless thumbnail (Chief FIX accepted. Independent PR #739 merged d1372f34a3f7. J7391 owns v02 and non-maker re-review due 6 January. Candidate not approved; launch unchanged; no Studio change or spend.)
 - J7382 done: Verify condition for J7369 (Verified unmet: /private/tmp/J7369-wt codex/J7369-description-lines at 167cc1824e (c0f67fb2f6 + 167cc1824e) is not on origin and has no PR; relay publish job J7383 is still open for claudecode. Kept J7369 blocked via wait --recheck J7382 (type dependency, check-at 2026-12-30T02:20:00Z). Thread report posted. No push, Studio change, or spend.)
 - J7381 done: Verify condition for J7107 (NOT MET: live ElevenLabs balance 01:16:56Z = 16,705 left (111,474/128,179); 01:01Z reset not applied yet. 025 needs ~19,700+ after J7105 and J7106 record first. J7107 kept on credits wait, recheck 03:15Z (last_recheck J7381).)
 - J7380 done: Verify condition for J7106 (NOT MET: live balance 16,705 at 01:14:50Z (111,474/128,179; reset 01:01:43Z not applied yet); 024 needs 10,912 + 10,000 = 20,912, and 026 J7105 records first. J7106 credits hold re-recorded, next check 03:15Z.)
@@ -124,16 +124,3 @@ Recently finished:
 - J7377 done: Verify condition for J7338 (NOT MET: J7338 commit 5080871aba not pushed to ww2 remote, no PR; publish job J7378 open. Hold re-recorded on J7338 (type input, check_at 03:00Z, last_recheck J7377).)
 - J7375 done: HOS 011 Anesthesia: three thumbnail options (Built 3 1280x720 HOS 011 thumbnail options (A WIDE/AWAKE, B ETHER/1846, C FEEL/NOTHING?) on Flow Nano Banana 2.1 (16:9 x1 High) at 0 Flow credits (7932->7932; 4 mints, B reminted plate02 for Explorer glasses) and GBP 0. Verified thumb_preview, style_sheet, 8:41 badge, and best-performers 168x94 sheets; copied all masters/plates/sheets with SHA-256 verification to NAS 011_Surgery-Before-Anaesthesia/08_Thumbnail/; opened HOS PR #1380 (records only, zero media) and posted HOS desk report. Not self-marked; no upload or test set. Ready for J7376 non-maker marking and Chief pick. (Stashed duplicate J7105 ledger diff in OWB main under named stash to unblock metadata --git; rows preserved in stash and J7385 commit 90113824c2.))
 - J7374 done: WW2 024 P-39: look at the scanned renewal pages for both Bell films (Visually inspected archive.org scanned pages across all 8 semiannual CCE Parts 12-13 issues (1970-1973): Introduction to the P-39 (MU14337) and Flying the P-39 (MU16507) not renewed; Bell Aircraft absent in all 8 index sections; all target pages readable. Committed 03_Picture/RENEWAL_PAGES_SEEN.md in ww2 PR #738 (7ce65924, pr_checks clean). GBP 0.)
-- J7373 done: First-day check at 6 h: "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) ("The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) · Field Order History · long · went live Tue 29 Dec 17:00 London
-At 6 h: views 1 · Studio rank 4 of 10 · impressions 85 · click rate 1.2% · pinned question there · average viewed 2.0%
-
-Verdict: USUAL
-  - 1 views at 6 h; the last 10 checked at the same age had 1 (median).
-  - Studio ranks it 4 of 10 against our latest videos at the same age.
-
-What is different about this one
-  - "Built" was in the title of 3 earlier longs: they had 7 views by the next morning (median), against 3 for all longs.
-  - It is a second upload of the same video (it replaced gRPEyD3GFkg).
-
-Do now
-  - Nothing to fix.)
