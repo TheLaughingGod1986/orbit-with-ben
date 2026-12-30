@@ -1,5 +1,5 @@
 {
-  "next_id": 7387,
+  "next_id": 7388,
   "jobs": [
     {
       "id": "J0886",
@@ -307427,6 +307427,35 @@
       "kind": "qa",
       "model": "gemini-argon",
       "plain": "Check the captured Zero narration and storyteller delivery independently"
+    },
+    {
+      "id": "J7387",
+      "title": "WW2 026 Chief narration decision after independent review",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "Review J7105 WW2:026 narration after the independent review. The recording worker is codex and has no approval authority. Completed take akutan_zero_vo_v01 is 810.76 s, full Scribe 98.09%, -19.6 LUFS, sample peak -3.7 dBFS, all seven chapters tool PASS, 4894 verified billed TTS credits. Account after is 11564, not 11811 (the latter was never successfully recorded to the board). Exact v08 words were submitted with approved tags, no retake. Two ASR word flags: a/the salvage party and round/around; most other differences are normalization. Review the recording report, take receipt, chapter results, Scribe and hash-verified NAS manifest. Worker did not claim hearing. Rule of 4 November puts final hearing on Ben's finished-cut UAT if direct input is unavailable, but Chief decides from the demonstrated evidence. Retakes await renewal. Chief owns VO approval, stage movement and merges; neither publication nor a tool PASS grants them. Codex direct ledger push was refused by automatic review; both named local branches go through Claude Code privacy-reviewed publication. Shared main has the same generated ledger/counter changes; preserve and settle them after the ledger PR is merged. GBP 0 beyond authorized monthly credits.\n",
+      "ref": "",
+      "film": "026",
+      "stage": "vo",
+      "after": "J7386",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T01:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T01:30Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read independent review, decide narration and settle both record PRs",
+      "kind": "chief",
+      "plain": "Decide whether the captured Zero narration is ready for the edit"
     }
   ],
   "focus": [

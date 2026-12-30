@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7384 | mini | open | – | – | 024 thumbs · review · WW2 024 P-39: independent look at the wordless thumbnail |  |
 | J7385 | mini | open | – | – | 026 vo · for claudecode · assembly · Publish J7105 narration ledger through Claude Code |  |
 | J7386 | gemini | open | – | – | 026 vo · for gemini · qa · `gemini-argon` · WW2 026 independently review storyteller narration |  |
+| J7387 | cloud | open (after J7386) | – | – | 026 vo · chief · WW2 026 Chief narration decision after independent review |  |
 
 Recently finished:
 
