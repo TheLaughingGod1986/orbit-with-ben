@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7489 | mini | open (after J7488) | – | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch |  |
 | J7490 | mini | blocked | codex | – | review · Verify condition for J7485 |  |
 | J7492 | mini | blocked | macbook | – | 136 edit · assembly · HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary) |  |
-| J7494 | mini | claimed | claudecode | 2026-12-30T22:43Z | for claudecode · assembly · Publish J7490 via Claude Code after privacy review (00717ab431) |  |
+| J7494 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7490 via Claude Code after privacy review (00717ab431) |  |
 
 Recently finished:
 
