@@ -287063,16 +287063,21 @@
           "at": "2026-12-30T06:29Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Resumed from codex timing checkpoint 42d84358 (ww2 PR #757, SHOTLIST_FULL v02)."
+        },
+        {
+          "at": "2026-12-30T06:33Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Edge check of the 16 stills used after 89 s done: 16/16 clean edges, no head cut, N9 snow borderline, 12 is a 1.505x upscale. ww2 PR #757 head 6d8a3be9 (CROPS_REST_J7138_v01.json, EDGE_CHECK_REST_J7138_v01.md, tools/crop_check_rest_j7138.py)."
         }
       ],
-      "remaining_action": "Full-size edge check of the stills chosen for 89-798 s, then render from the shot list",
+      "remaining_action": "Render the whole film from SHOTLIST_FULL v02 with both CROPS files, then bed, captions, mix and gates",
       "kind": "assembly",
       "plain": "Build the first full version of the P-39 film",
       "due": "2027-01-07T20:00:00Z",
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-30T06:29Z",
+        "at": "2026-12-30T06:33Z",
         "by": "claudecode",
         "plan": [
           "Check accepted inputs",
@@ -287080,7 +287085,7 @@
           "Render and run checks",
           "Deliver cut and pull request"
         ],
-        "note": "Resumed from codex timing checkpoint 42d84358 (ww2 PR #757, SHOTLIST_FULL v02)."
+        "note": "Edge check of the 16 stills used after 89 s done: 16/16 clean edges, no head cut, N9 snow borderline, 12 is a 1.505x ups"
       },
       "taskKeys": [
         "WW2:024"
