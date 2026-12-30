@@ -318666,13 +318666,13 @@
       "stage": "edit",
       "after": "J7485",
       "eta_min": 50,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-30T22:32Z",
-      "eta": "2026-12-30T23:22Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T20:02Z",
-      "result": "",
+      "result": "parked for Chief: J7486 requires a non-builder agent that can hear, but v08 (J7485, ww2 PR #770, c59a57b5) was built by gemini (rerouted from codex in J7490). Releasing without reroute/exclusion would re-dispatch to gemini (preferred gemini + audio_input). Please route J7486 to an eligible non-builder reviewer with audio capability (e.g. codex if session audio works — 22:33Z relay probe passed audio_input, video failed — or decide the non-builder hearing route; claudecode has no audio_input, claude down until 00:41Z, cursor down until 12:12Z). No self-review performed; film_scores.json and watch page untouched.",
       "history": [
         {
           "at": "2026-12-30T20:02Z",
@@ -318693,6 +318693,11 @@
           "at": "2026-12-30T22:34Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Stopped at step 0 before any review: J7485 (WW2 025 v08, ww2 PR #770, c59a57b5) was built by gemini, disqualifying gemini under the brief and studio rules."
+        },
+        {
+          "at": "2026-12-30T22:34Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: J7486 requires a non-builder agent that can hear, but v08 (J7485, ww2 PR #770, c59a57b5) was built by gemini (rerouted from codex in J7490). Releasing without reroute/exclusion would re-dispatch to gemini (preferred gemini + audio_input). Please route J7486 to an eligible non-builder reviewer with audio capability (e.g. codex if session audio works — 22:33Z relay probe passed audio_input, video failed — or decide the non-builder hearing route; claudecode has no audio_input, claude down until 00:41Z, cursor down until 12:12Z). No self-review performed; film_scores.json and watch page untouched."
         }
       ],
       "remaining_action": "Parked for Chief: route J7486 to a non-builder agent that can hear (gemini built v08 in J7485)",
