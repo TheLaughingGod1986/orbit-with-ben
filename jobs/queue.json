@@ -315632,9 +315632,14 @@
           "at": "2026-12-30T15:39Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T15:39Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Install the merged guard across Mini clones and verify installed hooks",
+      "remaining_action": "Inventory the Mini clones and verify the canonical repaired guard",
       "due": "2027-01-01T20:00:00Z",
       "kind": "assembly",
       "plain": "Install and test the repaired privacy check in every studio copy on the Mini",
@@ -315644,8 +315649,11 @@
         "of": 3,
         "at": "2026-12-30T15:39Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inventory canonical guard and clones",
+          "Install and probe hooks",
+          "Publish installation receipt"
+        ]
       }
     },
     {
