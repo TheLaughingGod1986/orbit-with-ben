@@ -262869,13 +262869,13 @@
       "stage": "edit",
       "after": "J6860",
       "eta_min": 240,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-30T14:50Z",
-      "eta": "2026-12-30T18:50Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
-      "result": "",
+      "result": "cut_v04 with music saved: 07_Edit-Project/cut_v04/hos128_cut_v04_with_music.mp4 (sha 8025c7ba, 632.714 s) on studio-live and the NAS archive, SHA-256 verified on both. J6962 repeat removed (N6:AC_WAVEd+e, 545.652-555.672 s, ASR-confirmed). Accepted bed v03 (5b191fca) laid with gain only: -18 dB base (-40.6 LUFS), the Chief's -3 dB from 9:04, six short 4-6 dB dips. Picture QA PASS 0/150, polish PASS, music_gate --video PASS, sfx_kit level PASS, loudness -19.1 LUFS / TP -2.8. The 8:24 voice passes the level rule (at least 10.3 LU under) but sits closest to the narration; J6863's listener decides on a -3 dB dip at 504-524 s (remux only). I measured, did not listen. Records in HOS PR #1396, parked for Chief merge. Next: J6863.",
       "history": [
         {
           "at": "2026-12-23T10:09Z",
@@ -263046,6 +263046,11 @@
           "at": "2026-12-30T15:08Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: cut_v04 saved and SHA-verified on studio-live + NAS; HOS PR #1396"
+        },
+        {
+          "at": "2026-12-30T15:09Z",
+          "by": "claudecode",
+          "what": "done: cut_v04 with music saved: 07_Edit-Project/cut_v04/hos128_cut_v04_with_music.mp4 (sha 8025c7ba, 632.714 s) on studio-live and the NAS archive, SHA-256 verified on both. J6962 repeat removed (N6:AC_WAVEd+e, 545.652-555.672 s, ASR-confirmed). Accepted bed v03 (5b191fca) laid with gain only: -18 dB base (-40.6 LUFS), the Chief's -3 dB from 9:04, six short 4-6 dB dips. Picture QA PASS 0/150, polish PASS, music_gate --video PASS, sfx_kit level PASS, loudness -19.1 LUFS / TP -2.8. The 8:24 voice passes the level rule (at least 10.3 LU under) but sits closest to the narration; J6863's listener decides on a -3 dB dip at 504-524 s (remux only). I measured, did not listen. Records in HOS PR #1396, parked for Chief merge. Next: J6863."
         }
       ],
       "remaining_action": "Hand over to J6863",
