@@ -263084,7 +263084,7 @@
       "ref": "",
       "film": "128",
       "stage": "edit",
-      "after": "J6862",
+      "after": "J7461",
       "eta_min": 120,
       "status": "blocked",
       "by": "claudecode",
@@ -263092,7 +263092,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
-      "result": "parked for Chief: reroute needed. Brief says 'Not a builder of this cut', but claudecode built cut_v04 (J6862 done 30 Dec 15:09Z, sha 8025c7ba, HOS PR #1396 parked for merge), so claudecode cannot give the independent review. Reroute to a non-claudecode worker in the chain (claude, gemini, codex or cursor). Notes for the reviewer: J6862 measured the music but did not listen to it, and asks the listener to decide on a -3 dB dip at 504-524 s (remux only). The opening check (subjectSeen 3 s or less, subjectNamed 10 s or less) is still to do. Due 1 Jan 18:00Z; watch page due Mon 4 Jan 12:00 London. No work done, GBP 0.",
+      "result": "Chief ruling FIX (codex, 30 Dec): v04 omitted the adopted J6962 opening split at 19.900 s. J7461 restores it and verifies v05. Independent final review, listening, first-look and film score remain pending; no KEEP or watch approval. Dependency hold recheck 30 Dec 20:00Z. See jobs/reviews/J6863/REVIEW.md.",
       "history": [
         {
           "at": "2026-12-23T10:09Z",
@@ -263118,6 +263118,11 @@
           "at": "2026-12-30T15:15Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-30T20:00:00Z"
+        },
+        {
+          "at": "2026-12-30T15:16Z",
+          "by": "codex",
+          "what": "Chief ruling FIX (codex, 30 Dec): v04 omitted the adopted J6962 opening split at 19.900 s. J7461 restores it and verifies v05. Independent final review, listening, first-look and film score remain pending; no KEEP or watch approval. Dependency hold recheck 30 Dec 20:00Z. See jobs/reviews/J6863/REVIEW.md."
         }
       ],
       "remaining_action": "Wait for the missing opening-shot fix, then independently review and score the corrected film",
