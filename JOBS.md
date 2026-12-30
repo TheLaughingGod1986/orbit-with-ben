@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7456 | mini | blocked | gemini | – | 024 edit · qa · WW2 024 P-39: check the changed shots in v08 |  |
 | J7458 | any | blocked | macbook-2 | – | assembly · Push guard: close the two gaps J7435 found |  |
 | J7463 | mini | blocked | codex | – | assembly · J7458: reinstall repaired push guard on the Mini | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2432 |
-| J7467 | mini | open (after J6862) | – | – | 128 edit · for claudecode · assembly · HOS 128: restore the required opening picture change before final review |  |
+| J7467 | mini | claimed | claudecode | 2026-12-30T18:38Z | 128 edit · for claudecode · assembly · HOS 128: restore the required opening picture change before final review |  |
 
 Recently finished:
 
