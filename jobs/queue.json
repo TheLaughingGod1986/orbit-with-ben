@@ -284373,20 +284373,25 @@
           "at": "2026-12-30T03:25Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-30T04:00:00Z"
+        },
+        {
+          "at": "2026-12-30T03:38Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T04:00:00Z"
         }
       ],
-      "remaining_action": "Record the narration after the voice credits reset on 30 December",
+      "remaining_action": "Record the Typhoon narration after the P-39 narration finishes and disk space is ready",
       "due": "2026-12-31T20:00:00Z",
       "kind": "vo",
       "plain": "Record the Hawker Typhoon film's narration",
       "mini_only": true,
       "hold": {
-        "type": "credits",
-        "condition": "MET at 03:25:05Z on 30 Dec (GET /v1/user/subscription via ai_spend_daily.read_elevenlabs): monthly reset applied, 0 of 132,316 used = 132,316 left. Need after J7106 (024 v09, 10,912 chars + tags) is 025 NARRATION_v06 (sha 2a12dd58..., 9,669 chars, still the latest file in ww2 main) + tags + 10,000 reserve: about 32,000 in total, covered with no overage. J7105 (026) done; J7102 done; Chief 29 Dec 10:05Z: only credits held this. Order: J7106 first, then J7107. Chief to reopen J7107.",
+        "type": "dependency",
+        "condition": "J7403 Chief ruling: CREDIT CONDITION MET at 2026-12-30T03:37:35Z, GET subscription 0 used of 132316, 132316 remaining. Approved 025 v06 SHA256 2a12dd58dd45853c49ef86d183f2743c708bc3f256b9b32762c6d5fc289be9fc is 9669 chars; topic 5 plus independent J7103 packaging 4 = 9/10; J7101 check and J7102 closure plus later Chief amendments stand. Remaining dependency: J7106 must finish before J7107, per approved recording order. J7106 is open, released for low disk; existing NAS offload is running. Recheck J7106 completion at 04:00Z and then reopen J7107 with fresh disk and live-credit evidence; record exact v06 natural preset under the single-recorder lock with delivery tags plus 10000 reserve covered and no overage. No spend or stage PASS in this review.",
         "check_at": "2026-12-30T04:00:00Z",
         "last_recheck": "J7403",
-        "checked_at": "2026-12-30T03:25:22+00:00",
-        "checked_by": "claudecode"
+        "checked_at": "2026-12-30T03:38:23+00:00",
+        "checked_by": "codex"
       }
     },
     {
