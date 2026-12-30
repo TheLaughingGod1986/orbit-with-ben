@@ -315050,9 +315050,14 @@
           "at": "2026-12-30T15:27Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-30T15:28Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Inspected ww2 PR #766 (claudecode/j7455-v08), PICTURE_FIXES_J7455_v08.md, J7455 brief, and NAS J7138_mix_v07 / J7455_mix_v08"
         }
       ],
-      "remaining_action": "Inspecting PR #766 and locating v07/v08 files",
+      "remaining_action": "Proving v08 audio and captions are byte-for-byte identical to v07 (98e9e6e2) and mapping exact changed frames",
       "due": "2027-01-08T20:00:00Z",
       "kind": "qa",
       "plain": "Check the fixed pictures in the 37mm cannon fighter film before Ben watches it",
@@ -315065,9 +315070,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-30T15:27Z",
+        "at": "2026-12-30T15:28Z",
         "by": "gemini",
         "plan": [
           "Inspect v08 PR and files",
@@ -315075,7 +315080,8 @@
           "Inspect changed shots full and phone size",
           "Check film_score.py and ledger",
           "Open PR and report to Chief"
-        ]
+        ],
+        "note": "Inspected ww2 PR #766 (claudecode/j7455-v08), PICTURE_FIXES_J7455_v08.md, J7455 brief, and NAS J7138_mix_v07 / J7455_mix"
       },
       "taskKeys": [
         "WW2:024"
