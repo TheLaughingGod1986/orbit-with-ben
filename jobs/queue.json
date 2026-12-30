@@ -317536,10 +317536,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-30T20:34Z",
-      "eta": "2026-12-30T22:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-30T18:47Z",
       "result": "",
@@ -317668,6 +317668,11 @@
           "at": "2026-12-30T20:37Z",
           "by": "codex",
           "what": "step 0 of 4 done: Verified v04 SHA256 05065e66a5bb97f349b71b15c5ecc848545d0bd7e3cc24a97b8fd70faf7d3e5b; identified approximate transcript windows and credit-duration issue. Preparation only, no rendered change. Checkpoint b60ca3c1 at /private/tmp/j7477-v05 branch codex/j7477-v05."
+        },
+        {
+          "at": "2026-12-30T20:37Z",
+          "by": "codex",
+          "what": "released: Unfinished preparation checkpoint b60ca3c1, /private/tmp/j7477-v05 branch codex/j7477-v05. Verified source hash and transcript search windows; no v05 or render running. Resume waveform boundary checks, timeline implementation, credits, captions, chapters, render and all gates. No capability hold: Claude explicitly permits waveform/transcript build with independent listening in J6885."
         }
       ],
       "remaining_action": "Finish source-row and waveform verification, then build cut_v05 and run join checks and gates",
