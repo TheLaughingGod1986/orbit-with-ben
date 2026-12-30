@@ -274829,9 +274829,14 @@
           "at": "2026-12-30T16:10Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J6994; listened directly to hos137_score_bed_v01.mp3 (0-255.3s), checked card midpoints in cut_v03 (596.18s), verified live EL balance 97,924 remaining with extensions off and overage 0."
+        },
+        {
+          "at": "2026-12-30T16:12Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Ear+level check PASS on hos137_score_bed_v01.mp3: holds level through Part 1 (I=-21.9 LUFS) and Part 2 (I=-20.2 LUFS) through P3:01 card midpoint 245.37s (243.87-246.87s I=-16.5 LUFS, audible warm cadence through 247.7s I=-24.0 LUFS); keeping v01 for Parts 1+2 and generating 3 new pieces (Parts 3-5). Worktrees ready on MiniWork."
         }
       ],
-      "remaining_action": "Finish ear/level verification on v01 and lock check before writing J7424 plan",
+      "remaining_action": "Write J7424 music plan, piece definitions, and generation runner",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate",
@@ -274851,9 +274856,9 @@
       ],
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-30T16:10Z",
+        "at": "2026-12-30T16:12Z",
         "by": "gemini",
         "plan": [
           "Ear and level check on v01 plus card timings",
@@ -274863,7 +274868,7 @@
           "Run music_gate on cut_v03 against all earlier beds",
           "Open clean HOS and OWB ledger PRs and report"
         ],
-        "note": "Claimed J6994; listened directly to hos137_score_bed_v01.mp3 (0-255.3s), checked card midpoints in cut_v03 (596.18s), ve"
+        "note": "Ear+level check PASS on hos137_score_bed_v01.mp3: holds level through Part 1 (I=-21.9 LUFS) and Part 2 (I=-20.2 LUFS) th"
       }
     },
     {
