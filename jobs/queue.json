@@ -265158,9 +265158,14 @@
           "at": "2026-12-30T12:28Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS 136 music made by J7424. Parts 2-5 each made once and came back whole (Part 2 late-reconciled to 2,154 credits, Parts 3-5 2,079/2,214/939). Film total 10,215 of 11,500, extra use off, overage 0. Joined bed hos136_joined_score_bed_v02.wav (571.015 s, sha 0cc5c448) on studio-live 136 05_Music, 3 s crossfades at the cards, parts level-matched. music_gate PASS on cut_v03c; 15 evicted iCloud UAT files unread. Needs: merge HOS PR #1393 (receipts) and OWB PR #2425 (ledgers), a non-maker listen, then lay-in. No listening claim (claudecode has no audio input)."
+        },
+        {
+          "at": "2026-12-30T13:06Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T18:00:00Z"
         }
       ],
-      "remaining_action": "Non-maker listening of the joined bed, then lay-in (Chief to route)",
+      "remaining_action": "Await independent Trinity music review J7448 before lay-in",
       "due": "2027-01-05T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the 610.8 s music score bed for the Trinity Test film",
@@ -265183,6 +265188,11 @@
           "Queue non-maker listening"
         ],
         "note": "Parts 3-5 whole (2,079/2,214/939 credits); film total 10,215 of 11,500, overage 0. Joined hos136_joined_score_bed_v02.wa"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 30 Dec: retain verified 571.015s candidate, no new spend; await J7448 Gemini non-maker full-runtime listening, complete reuse comparison and HOS PR1393 path correction. OWB PR2425 merged. No lay-in or film PASS until evidence reviewed; then J6884 lay-in and J6885 film review.",
+        "check_at": "2026-12-30T18:00:00Z"
       }
     },
     {
