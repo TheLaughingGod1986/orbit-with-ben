@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7376 | mini | blocked | claudecode | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7385 | mini | blocked | claudecode | – | 026 vo · for claudecode · assembly · `mini-claude-opus-5-5` · Publish J7105 narration ledger through Claude Code |  |
 | J7396 | mini | open (after J7395) | – | – | 011 thumbs · review · HOS 011: review corrected covers and place approved cut on watch |  |
-| J7399 | mini | open | – | – | review · Verify condition for J6884 |  |
+| J7399 | mini | claimed | macbook-2 | 2026-12-30T05:02Z | review · Verify condition for J6884 |  |
 
 Recently finished:
 
