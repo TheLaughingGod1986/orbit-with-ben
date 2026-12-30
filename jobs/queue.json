@@ -306525,13 +306525,13 @@
       "stage": "",
       "after": "J7366",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-30T00:58Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-29T21:47Z",
-      "result": "publish via Claude Code: /private/tmp/J7369-wt codex/J7369-description-lines",
+      "result": "Chief ACCEPT (J7383 review): exact PR #2404 head 167cc1824e reviewed and merged to main at b2c8e6083ff3552c9d6ec73a6e961fc3b7b0752a. Whole diff privacy clean; CI rules check successful; role-identity merge verified by GitHub. Independently verified both description hashes, first-line-only changes, unchanged tails, listing/upload cross-references and unchanged uploaded manifests. J7369 deliverable accepted. Both jobs closed; no external wait or Studio rework remains. Shorts pause and J4340/unrelated holds unchanged.",
       "history": [
         {
           "at": "2026-12-29T21:47Z",
@@ -306597,9 +306597,19 @@
           "at": "2026-12-30T02:27Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-30T08:30:00Z"
+        },
+        {
+          "at": "2026-12-30T02:39Z",
+          "by": "codex",
+          "what": "Chief ruling recorded: accept reviewed deliverable and verified PR #2404 merge; assume closure only, preserve worker progress"
+        },
+        {
+          "at": "2026-12-30T02:39Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT (J7383 review): exact PR #2404 head 167cc1824e reviewed and merged to main at b2c8e6083ff3552c9d6ec73a6e961fc3b7b0752a. Whole diff privacy clean; CI rules check successful; role-identity merge verified by GitHub. Independently verified both description hashes, first-line-only changes, unchanged tails, listing/upload cross-references and unchanged uploaded manifests. J7369 deliverable accepted. Both jobs closed; no external wait or Studio rework remains. Shorts pause and J4340/unrelated holds unchanged."
         }
       ],
-      "remaining_action": "Chief review and merge PR #2404 (head 167cc1824e, parked on J7383), then close J7369 and J7383",
+      "remaining_action": "None: accepted and merged; review complete",
       "kind": "studio",
       "plain": "Fixing the film links in two private Short descriptions",
       "progress": {
@@ -306618,14 +306628,7 @@
         "OWB:033",
         "OWB:064"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Publication MET via J7383: codex/J7369-description-lines pushed to origin at 167cc1824e6a6bd76a7e231fd45f73aebc2e2e4f and PR #2404 is OPEN, MERGEABLE/CLEAN, Rules check SUCCESS. Still awaiting elected Chief review and merge of PR #2404 (parked on J7383) and closure of J7369/J7383. Do not reopen J7369 for Studio rework: all 3/3 Studio and record steps are already committed in PR #2404.",
-        "check_at": "2026-12-30T08:30:00Z",
-        "last_recheck": "J7394",
-        "checked_at": "2026-12-30T02:27:57+00:00",
-        "checked_by": "macbook-2"
-      }
+      "done_ref": "b2c8e6083ff3552c9d6ec73a6e961fc3b7b0752a"
     },
     {
       "id": "J7370",
@@ -307526,13 +307529,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
+      "status": "done",
+      "by": "codex",
       "since": "2026-12-30T01:41Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T01:15Z",
-      "result": "parked for Chief: merge PR #2404 (head 167cc1824e, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "Chief ACCEPT (J7383 review): exact PR #2404 head 167cc1824e reviewed and merged to main at b2c8e6083ff3552c9d6ec73a6e961fc3b7b0752a. Whole diff privacy clean; CI rules check successful; role-identity merge verified by GitHub. Independently verified both description hashes, first-line-only changes, unchanged tails, listing/upload cross-references and unchanged uploaded manifests. J7369 deliverable accepted. Both jobs closed; no external wait or Studio rework remains. Shorts pause and J4340/unrelated holds unchanged.",
       "history": [
         {
           "at": "2026-12-30T01:15Z",
@@ -307548,9 +307551,19 @@
           "at": "2026-12-30T01:42Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2404 (head 167cc1824e, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-30T02:39Z",
+          "by": "codex",
+          "what": "Chief ruling recorded: accept reviewed deliverable and verified PR #2404 merge; assume closure only, preserve worker progress"
+        },
+        {
+          "at": "2026-12-30T02:39Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT (J7383 review): exact PR #2404 head 167cc1824e reviewed and merged to main at b2c8e6083ff3552c9d6ec73a6e961fc3b7b0752a. Whole diff privacy clean; CI rules check successful; role-identity merge verified by GitHub. Independently verified both description hashes, first-line-only changes, unchanged tails, listing/upload cross-references and unchanged uploaded manifests. J7369 deliverable accepted. Both jobs closed; no external wait or Studio rework remains. Shorts pause and J4340/unrelated holds unchanged."
         }
       ],
-      "remaining_action": "Privacy-review and publish J7369's commit, then park the PR for merge",
+      "remaining_action": "None: accepted and merged; review complete",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@167cc1824e",
@@ -307562,7 +307575,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "b2c8e6083ff3552c9d6ec73a6e961fc3b7b0752a"
     },
     {
       "id": "J7384",
