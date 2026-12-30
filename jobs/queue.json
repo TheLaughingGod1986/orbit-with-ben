@@ -317816,21 +317816,38 @@
           "at": "2026-12-30T19:42Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T19:43Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J7480; confirmed rising.py only flags Liberty Ships (public, untouched)"
         }
       ],
-      "remaining_action": "Change one end tile on each of three Private films, and one card; read back after reload.",
+      "remaining_action": "Verify Field Order History channel ID in Studio and inspect current live end screens/cards on 019, 022 and 028",
       "due": "2027-01-01T20:00:00Z",
       "kind": "studio",
       "plain": "Making the end of the next three war films lead viewers to our most watched films.",
       "mini_only": false,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T19:42Z",
+        "of": 6,
+        "at": "2026-12-30T19:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify Studio channel & read live 019/022/028",
+          "Update 019 QiNeRPm4tsI end screen & verify",
+          "Update 022 B_5aWvJpdrQ end screen & 9:20 card",
+          "Update 028 bYbwBevNCek end screen & verify",
+          "Write receipt, manifests & status.json in worktree",
+          "Push branch/PR & post studio thread report"
+        ],
+        "note": "Claimed J7480; confirmed rising.py only flags Liberty Ships (public, untouched)"
+      },
+      "taskKeys": [
+        "WW2:019",
+        "WW2:022",
+        "WW2:028"
+      ]
     }
   ],
   "focus": [
