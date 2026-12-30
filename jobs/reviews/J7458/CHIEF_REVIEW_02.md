@@ -17,3 +17,9 @@ Independent tests on the exact PR head: `test_push_content_guard`, `test_git_ide
 Merge the unchanged reviewed head using the studio role identity and recheck authority, head and checks immediately before push. Then queue separate Mini and MacBook installation tasks, ready immediately after merge, using the merged canonical installer. Both must inventory every studio clone, preserve/chains existing hooks, record installed guard hashes/counts and run real local-bare-remote installed-hook probes with the forcing variable unset. Include normal clean success, added email, rename-split email, private-network detail, bulk refusal, the formerly failing empty nested filename and stdout/stderr redaction. Publish no matched values or private inventory paths.
 
 J7458 remains held until both installation receipts are reviewed. The earlier J7437 completion does not prove installation of this revision. Record the two follow-up job IDs and a concrete dependency recheck on J7458. If a machine is unavailable, its worker records a typed condition and retry; no sign-in, spend or live-video action is authorized by this ruling.
+
+## Recorded execution
+
+PR #2432 merged at `4f17a4c1f488ccafd5b182ed5b61ba4e0300bdf2` with zero identity/privacy matches in the merge receipt. Ready installation tasks: **J7463 (Mini)** and **J7464 (MacBook)**. J7458 now has a dependency hold for both accepted installation receipts, recheck **30 December 2026 20:00 UTC**; its worker progress has not been reused as review progress.
+
+**Chief CI exception for this review record only (PR #2435):** the sole changed path is `jobs/reviews/J7458/CHIEF_REVIEW_02.md`. Both workflow path filters explicitly exclude `jobs/**`, so no checks are expected or reported. The complete prose diff was reviewed for privacy; merge via safe_merge with this recorded exception. This does not waive any code test or extend to PR #2432, whose Rules check succeeded.
