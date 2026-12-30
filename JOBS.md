@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7378 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7338 via Claude Code after privacy review (5080871aba) |  |
 | J7381 | mini | open | – | – | review · Verify condition for J7107 |  |
 | J7382 | mini | open | – | – | review · Verify condition for J7369 |  |
+| J7383 | mini | open | – | – | for claudecode · assembly · Publish J7369 via Claude Code after privacy review (167cc1824e) |  |
 
 Recently finished:
 
