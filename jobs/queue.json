@@ -318013,10 +318013,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 15,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-30T20:03Z",
+      "eta": "2026-12-30T20:18Z",
       "created_by": "claude",
       "created_at": "2026-12-30T20:02Z",
       "result": "",
@@ -318025,12 +318025,25 @@
           "at": "2026-12-30T20:02Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T20:03Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read T045 once Studio shows it finished, and record the result.",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
-      "plain": "Read the finished thumbnail test on the solar system film."
+      "plain": "Read the finished thumbnail test on the solar system film.",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T20:03Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
