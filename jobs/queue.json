@@ -287709,9 +287709,14 @@
           "at": "2026-12-30T20:39Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Step 3 done: all 109 4K->1080p parts rendered (19458 frames), Bach Air on the G String audio mix v03 built (-14.1 LUFS, -1.2 dBFS; cold open & 3 loop joins auditioned clean), cut v02 muxed with 0 decode errors."
+        },
+        {
+          "at": "2026-12-30T20:59Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Resumed from prior run Step 3/5: cut v02 and polish_gate PASS (0/123) + picture_qa complete; NAS copy was interrupted mid-file on zero_voice_levelled_v03.wav. Verifying v02 & completing NAS copy and PR."
         }
       ],
-      "remaining_action": "Running polish_gate, picture_qa, and NAS SHA-256 copy on assembled cut v02",
+      "remaining_action": "Verifying v02 gates & visuals, finishing NAS SHA-256 copy, running CI checks and opening ww2 PR",
       "kind": "assembly",
       "plain": "Build the first full version of the captured Zero film",
       "due": "2027-01-03T20:00:00Z",
@@ -287725,7 +287730,7 @@
       "progress": {
         "step": 3,
         "of": 5,
-        "at": "2026-12-30T20:39Z",
+        "at": "2026-12-30T20:59Z",
         "by": "gemini",
         "plan": [
           "Pick & blind-audition new music bed",
@@ -287734,7 +287739,7 @@
           "Run gates & spot-check v02",
           "Save NAS with hashes & open PR"
         ],
-        "note": "Step 3 done: all 109 4K->1080p parts rendered (19458 frames), Bach Air on the G String audio mix v03 built (-14.1 LUFS, "
+        "note": "Resumed from prior run Step 3/5: cut v02 and polish_gate PASS (0/123) + picture_qa complete; NAS copy was interrupted mi"
       }
     },
     {
