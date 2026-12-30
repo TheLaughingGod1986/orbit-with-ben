@@ -265135,9 +265135,14 @@
           "at": "2026-12-30T03:01Z",
           "by": "relay",
           "what": "condition verification queued: J7399"
+        },
+        {
+          "at": "2026-12-30T03:05Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-30T06:45:00Z"
         }
       ],
-      "remaining_action": "Add J6883 music to accepted cut_v03c (571.015 s), using its matching assembler/cut-list; save a new version and run final gates. HOS PR #1366 ruling; existing 30 Dec hold stays.",
+      "remaining_action": "Add J6883 music to accepted cut_v03c (571.015 s), using its matching assembler/cut-list; save a new version and run final gates. HOS PR #1366 ruling; wait for J6883.",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Assembles the 610.765 s first cut of the Trinity Test film",
@@ -265161,12 +265166,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "The music (J6883) is made after the monthly voice and music allowance renews at about 01:01Z on 30 December. Everything else is ready: use REVIEWED_OK_CUT_J6884_v01.json.",
-        "check_at": "2026-12-30T04:01:38+00:00",
-        "last_recheck": "J6955",
-        "checked_at": "2026-12-24T02:22:58+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J7399"
+        "condition": "HOS 136 Trinity music bed (J6883) is not made yet: J6883 remains blocked until 2026-12-30T04:45:00Z (and requires live ElevenLabs balance >60,000 after FOH J7105-J7107), and no 05_Music bed/plan exists in HOS repo (main 59c6af99) or studio-live NAS. Everything else is ready: lay J6883 music into accepted cut_v03c (571.015 s, f4e4ba30, HOS PR #1366) using REVIEWED_OK_CUT_J6884_v01.json.",
+        "check_at": "2026-12-30T06:45:00Z",
+        "last_recheck": "J7399",
+        "checked_at": "2026-12-30T03:05:35+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
