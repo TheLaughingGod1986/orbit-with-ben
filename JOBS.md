@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
 | J7369 | mini | blocked | codex | – | studio · OWB: correct two private Short description lines from J7366 |  |
-| J7376 | mini | open (after J7375) | – | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
+| J7376 | mini | claimed | claudecode | 2026-12-30T02:55Z | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7383 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7369 via Claude Code after privacy review (167cc1824e) |  |
 | J7384 | mini | blocked | claudecode | – | 024 thumbs · review · WW2 024 P-39: independent look at the wordless thumbnail |  |
 | J7385 | mini | open | – | – | 026 vo · for claudecode · assembly · `mini-claude-opus-5-5` · Publish J7105 narration ledger through Claude Code |  |
