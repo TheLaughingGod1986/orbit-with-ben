@@ -314488,8 +314488,8 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-30T13:23Z",
       "eta": "",
       "created_by": "relay",
@@ -314510,6 +314510,11 @@
           "at": "2026-12-30T13:24Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2427 (head 3a22ef74d4, privacy review clean)"
+        },
+        {
+          "at": "2026-12-30T13:50Z",
+          "by": "codex",
+          "what": "cancelled: Chief review FIX REQUIRED: PR2427 head 3a22ef74d4 repeats unchanged material covered by prior automatic-publication rejection and thread 8222075534. Do not merge it or its ancestry. Superseded by J7454 assigned to claudecode for a fresh minimal replacement and elected-Chief merge review. J7445 stays held on J7454 plus merge verification, check 2026-12-30T16:00Z. Existing sequencing ruling and J6994 capability hold preserved. Cancelled as superseded, not completed publication."
         }
       ],
       "remaining_action": "Privacy-review and publish J7445's commit, then park the PR for merge",
