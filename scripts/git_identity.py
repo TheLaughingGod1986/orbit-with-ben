@@ -246,6 +246,50 @@ def _shown(path):
     return "(a file whose name holds an address)" if any(line_flags(path)) else path
 
 
+def _unquote_git_path(name: str):
+    """Unquote a `+++ ` diff header path (after stripping git's trailing tab) and drop its `b/` prefix."""
+    if len(name) >= 2 and name[0] == '"' and name[-1] == '"':
+        esc = {"a": 7, "b": 8, "f": 12, "n": 10, "r": 13, "t": 9, "v": 11, "\\": 92, '"': 34}
+        out, s, i = bytearray(), name[1:-1], 0
+        while i < len(s):
+            if s[i] == "\\" and i + 1 < len(s):
+                nxt = s[i + 1]
+                if nxt in esc:
+                    out.append(esc[nxt]); i += 2; continue
+                if i + 3 < len(s) and all(c in "01234567" for c in s[i + 1:i + 4]):
+                    out.append(int(s[i + 1:i + 4], 8)); i += 4; continue
+            out.extend(s[i].encode("utf-8", "replace"))
+            i += 1
+        name = out.decode("utf-8", "replace")
+    return name[2:] if name.startswith("b/") else (None if name == "/dev/null" else name)
+
+
+def destination_paths(raw: bytes):
+    """Destination paths from `git log --diff-filter=ACR --name-status -z --format=`.
+    Each record is `A\\0<dst>\\0`, `R<score>\\0<src>\\0<dst>\\0`, or `C<score>\\0<src>\\0<dst>\\0`.
+    Raises ReadFailed on malformed records."""
+    if not raw:
+        return
+    if not raw.endswith(b"\x00"):
+        raise ReadFailed("the outgoing file names could not be parsed")
+    tokens = raw[:-1].split(b"\x00")
+    i, n = 0, len(tokens)
+    while i < n:
+        status = tokens[i].decode("utf-8", "replace")
+        if status == "A":
+            if i + 1 >= n:
+                raise ReadFailed("the outgoing file names could not be parsed")
+            yield tokens[i + 1].decode("utf-8", "replace")
+            i += 2
+        elif re.fullmatch(r"[RC][0-9]*", status):
+            if i + 2 >= n:
+                raise ReadFailed("the outgoing file names could not be parsed")
+            yield tokens[i + 2].decode("utf-8", "replace")
+            i += 3
+        else:
+            raise ReadFailed("the outgoing file names could not be parsed")
+
+
 def added_lines(patch: bytes):
     """(path, text) for every added line of a `git log -p -U0` patch. Headers are read only between hunks and each
     hunk's lines are counted from its @@ header, so an added line that looks like a header is still an added line.
@@ -273,19 +317,11 @@ def added_lines(patch: bytes):
             raise ReadFailed("the lines to be pushed could not be parsed")
         elif raw.startswith(b"diff --git ") or raw.startswith(b"@@C "):
             path = None
-            header_path = raw.decode("utf-8", "replace").rsplit(" b/", 1)[-1]
-        elif raw.startswith(b"new file mode "):
-            if any(line_flags(header_path)):
-                yield header_path, header_path
-        elif raw.startswith(b"rename to "):
-            name = raw[10:].decode("utf-8", "replace")
-            if any(line_flags(name)):
-                yield name, name
         elif raw.startswith(b"+++ "):
-            name = raw[4:].decode("utf-8", "replace").rstrip("\t")
-            path = name[2:] if name.startswith("b/") else (None if name == "/dev/null" else name)
-            if path and any(line_flags(path)):
-                yield path, path
+            name = raw[4:].decode("utf-8", "replace")
+            if name.endswith("\t"):
+                name = name[:-1]
+            path = _unquote_git_path(name)
         elif raw.startswith(b"Binary files ") or raw.startswith(b"GIT binary patch"):
             raise ReadFailed("a pushed file could not be read as text")
     if old or new:
@@ -294,9 +330,9 @@ def added_lines(patch: bytes):
 
 def content_problems(repo, lines, dest=None, env=None):
     """Messages (file names and counts only, never matched text) for what a push would add: an email address or a
-    private network address in a line new to a registry-listed destination, or any commit (merges included: only
-    what the merge itself adds) adding more than BULK_LIMIT new files without STUDIO_BULK_OK=J<id>. ReadFailed when
-    anything is unreadable."""
+    private network address in a line or destination file name new to a registry-listed destination, or any commit
+    (merges included: only what the merge itself adds) adding more than BULK_LIMIT new files without
+    STUDIO_BULK_OK=J<id>. ReadFailed when anything is unreadable."""
     env = os.environ if env is None else env
     ranges = outgoing_ranges(repo, lines, dest)
     problems = []
@@ -323,8 +359,18 @@ def content_problems(repo, lines, dest=None, env=None):
                                 "name the job with STUDIO_BULK_OK=J<id> if this is meant")
     if not content_scanned(dest):
         return problems
+    path_hits = [0, 0]
     hits = {}
     for rng in ranges:
+        r = subprocess.run(["git", "-C", str(repo), *LOG, "--diff-filter=ACR", "--name-status", "-z", "--format=", *rng],
+                           capture_output=True)
+        if r.returncode:
+            raise ReadFailed("the outgoing file names could not be read")
+        for dst in destination_paths(r.stdout):
+            mail, net = line_flags(dst)
+            if mail or net:
+                path_hits[0] += mail
+                path_hits[1] += net
         r = subprocess.run(["git", "-C", str(repo), *LOG, "-p", "-U0", "--text", "--src-prefix=a/", "--dst-prefix=b/",
                             "--format=@@C %H", *rng], capture_output=True)
         if r.returncode:
@@ -335,6 +381,10 @@ def content_problems(repo, lines, dest=None, env=None):
                 h = hits.setdefault(_shown(path or "(unnamed file)"), [0, 0])
                 h[0] += mail
                 h[1] += net
+    if path_hits[0] or path_hits[1]:
+        kinds = ", ".join(k for k, n in ((f"{path_hits[0]} file name(s) with an email address", path_hits[0]),
+                                        (f"{path_hits[1]} file name(s) with a private network address", path_hits[1])) if n)
+        problems.append(f"(a file whose name holds an address): {kinds}")
     for path, (mail, net) in sorted(hits.items()):
         kinds = ", ".join(k for k, n in ((f"{mail} line(s) with an email address", mail),
                                         (f"{net} line(s) with a private network address", net)) if n)
