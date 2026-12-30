@@ -318413,9 +318413,14 @@
           "at": "2026-12-30T20:39Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T20:39Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: Claimed and read exact J6863 section 4 fixes; no media changed."
         }
       ],
-      "remaining_action": "Build v07 from v06: trim 0:06.0 to 0:16.2, new first label, two new Flow backgrounds",
+      "remaining_action": "Inspect v06 assembly inputs, then build and verify v07",
       "due": "2027-01-02T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
@@ -318424,12 +318429,20 @@
       "urgent": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-30T20:39Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect v06 assets and assembly",
+          "Build opening and background fixes",
+          "Render and run gates",
+          "Captions chapters and records PR"
+        ],
+        "note": "Claimed and read exact J6863 section 4 fixes; no media changed."
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J7489",
