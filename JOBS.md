@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7342 | mini | blocked | – | – | for gemini · studio · FOH: turn on automatic dubbing, manual publishing only |  |
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
-| J7369 | mini | open (after J7366) | – | – | studio · OWB: correct two private Short description lines from J7366 |  |
+| J7369 | mini | claimed | codex | 2026-12-30T02:58Z | studio · OWB: correct two private Short description lines from J7366 |  |
 | J7374 | any | claimed | gemini | 2026-12-30T01:27Z | 024 sources · for gemini · facts · WW2 024 P-39: look at the scanned renewal pages for both Bell films |  |
 | J7375 | mini | blocked | codex | – | 011 thumbs · thumb · HOS 011 Anesthesia: three thumbnail options |  |
 | J7376 | any | open (after J7375) | – | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
