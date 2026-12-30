@@ -286991,9 +286991,14 @@
           "at": "2026-12-30T10:07Z",
           "by": "codex",
           "what": "step 1 of 5 done: Retained handoff v07 and 106 rendered parts. Safe repair completed; 9442 MB free remains below mandatory 20 GB. Existing NAS offload PID 83217 has rsync children; second offload refused its lock, so no duplicate started. No film media changed."
+        },
+        {
+          "at": "2026-12-30T10:08Z",
+          "by": "codex",
+          "what": "step 1 of 5 done: Repair done; 9.4 GB free. Existing NAS offload owns lock; no duplicate. Cut remains unfinished; handoff v07 retained."
         }
       ],
-      "remaining_action": "Resume three held pictures and final assembly after disk headroom recovers",
+      "remaining_action": "Finish held pictures and assembly after the running NAS offload restores disk headroom",
       "kind": "assembly",
       "plain": "Build the first full version of the captured Zero film",
       "due": "2027-01-03T20:00:00Z",
@@ -287006,9 +287011,16 @@
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-12-30T10:07Z",
+        "at": "2026-12-30T10:08Z",
         "by": "codex",
-        "note": "Retained handoff v07 and 106 rendered parts. Safe repair completed; 9442 MB free remains below mandatory 20 GB. Existing"
+        "plan": [
+          "Verify inputs",
+          "Finish pictures and captions",
+          "Render full cut",
+          "Run gates and independent review",
+          "Verify NAS and submit PR"
+        ],
+        "note": "Repair done; 9.4 GB free. Existing NAS offload owns lock; no duplicate. Cut remains unfinished; handoff v07 retained."
       }
     },
     {
