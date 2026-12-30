@@ -312676,7 +312676,7 @@
     {
       "id": "J7435",
       "title": "Independent review: push guard",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Not by whoever built J7434. On a scratch clone with a local bare remote, try to push: an address in an added line, one split across a rename, a network address, 101 new files, a merge of main, and a normal small commit. The first four must be refused and the last two must pass. Check that no message prints the matched text. Write jobs/reviews/<this job>/REVIEW.md with KEEP or an exact fix list. GBP 0. Chief (claude, 30 Dec, morning)",
       "ref": "",
@@ -312696,12 +312696,25 @@
           "at": "2026-12-30T09:51Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T09:54Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-30T14:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Try to get a bad push past the guard on a scratch clone",
       "due": "2026-12-31T12:00:00Z",
       "kind": "review",
-      "plain": "Check the new push guard before it goes live"
+      "plain": "Check the new push guard before it goes live",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [

@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
 | J7433 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7434 | mini | open | – | – | assembly · Push guard: refuse addresses, home network details and bulk adds |  |
-| J7435 | any | open (after J7434) | – | – | review · Independent review: push guard |  |
+| J7435 | mini | open (after J7434) | – | – | review · Independent review: push guard |  |
 
 Recently finished:
 
