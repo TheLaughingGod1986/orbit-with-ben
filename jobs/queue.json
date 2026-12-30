@@ -307180,6 +307180,11 @@
           "at": "2026-12-30T02:51Z",
           "by": "relay",
           "what": "condition verification queued: J7398"
+        },
+        {
+          "at": "2026-12-30T02:54Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T10:00:00Z"
         }
       ],
       "remaining_action": "Ruling complete; publish privacy-reviewed branch, then Chief checks deliverable. Corrections J7395, watch J7396.",
@@ -307212,10 +307217,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7376-chief-review codex/J7376-chief-review",
-        "check_at": "2026-12-30T03:51:56+00:00",
-        "recheck_task": "J7398"
+        "type": "input",
+        "condition": "PART MET: Codex Chief ruling a38bea95 pushed to codex/J7376-chief-review, draft PR #2407 (supersedes #2405). UNMET: Chief merge of #2407; then Chief completes J7376 (follow-ups J7395, J7396).",
+        "check_at": "2026-12-30T10:00:00Z",
+        "last_recheck": "J7398",
+        "checked_at": "2026-12-30T02:54:39+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
