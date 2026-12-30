@@ -1,5 +1,5 @@
 {
-  "next_id": 7400,
+  "next_id": 7401,
   "jobs": [
     {
       "id": "J0886",
@@ -308949,6 +308949,36 @@
           "Post studio thread report"
         ]
       }
+    },
+    {
+      "id": "J7400",
+      "title": "Repair the guarded music API route for full-length HOS beds",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J6861 established that the ElevenLabs month renewed (more than 60000 credits remain, extension/overage disabled), but the required HOS music API route cannot serve the film. Scope: no-spend investigation and a reviewed repair proposal only. No activation, account mutation, generation, synthesis, provider substitution or spend in this job.\n\nRead HOS branch codex/J6861-music-plan, 128/05_Music/MUSIC_PLAN_v01_J6861.md and TOOL_PREFLIGHT_J6861.json. generate_music_bed.py caps length at 600000 ms; hos009_score_flight.from_generator only accepts 180000 ms, ACTIVATION_AUTHORIZED=False, and the pinned billing guard is proposal-only/unbound. J6861 needs one continuous 632714 ms bed; J6883 also exceeds 600000 ms and J6994 uses the same closed route. Do not turn on the HOS009 flight or reuse its single-use state for another film.\n\nDetermine a supported one-original-bed API recipe for the exact runtime and current enforceable subscription-credit/GBP 0 billing limits. Preserve one recorder, shared pending-spend ledger, pause controls, live preflight, strict no-overage, single bounded take, receipts, no retries after ambiguous spend, and all music_gate checks. Current price and duration evidence must come from authoritative documentation; an account balance alone is insufficient. If no supported one-bed recipe or enforceable zero-cash bound can be established, document the exact remaining limitation and concrete alternatives for Chief to decide without spending.\n\nDeliver a narrow code/test PR and evidence, or a specific unsupported-route finding. Chief review must precede activation/generation. The original J6861 plan is prepared, not a passed bed; J6862/J6863 remain held. Once the repair is accepted, update J6861 to resume generation after re-reading the actual cut_v04 duration and live allowance. J6861 remains the production job; do not generate music in this repair job.\n",
+      "ref": "",
+      "film": "128",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T03:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T03:06Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Prove full-length one-bed support and zero-cash billing, then submit a guarded repair for review",
+      "due": "2026-12-30T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Find and repair what stops the film music tool from making a complete score safely"
     }
   ],
   "focus": [
