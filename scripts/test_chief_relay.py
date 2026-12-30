@@ -1699,7 +1699,11 @@ class TheBriefIsBuiltFromTheChannelFiles(TodaysLayout):
                                          # 23 Nov 2026 (Ben: show which steps are left): workers name their steps.
                                          .replace("update that action as the remaining work changes. Use k=0",
                                                   "update that action as the remaining work changes.\n   On the first report (and whenever n changes) "
-                                                  "add --plan \"<step 1> | <step 2> | ...\" with n short plain names, so Ben sees which steps are left. Use k=0"))
+                                                  "add --plan \"<step 1> | <step 2> | ...\" with n short plain names, so Ben sees which steps are left. Use k=0")
+                                         # 30 Dec 2026 (J7434, Chief): a shared checkout is never bulk-added or pushed to main.
+                                         .replace("moves main under the shared checkout), never spend",
+                                                  "moves main under the shared checkout). Commit only files you name. Never git add -A "
+                                                  "or git add . in a shared checkout, and never push from it straight to main (J7434). Never spend"))
 
     def test_the_sentence_a_worker_gets_is_the_old_one(self):
         self.assertEqual(cr.worker_only_steps(),
