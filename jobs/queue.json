@@ -306986,7 +306986,7 @@
     {
       "id": "J7376",
       "title": "HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Not by whoever made them. Look at each at full size and at 168x94 beside three rival covers on the same subject. For each: does it read at phone size, does it tell the same story as the title, does it name the subject or dare the viewer. Finish the packaging marks in HOS:011 of orbit-with-ben 05_Analytics/scorecard/film_scores.json (thumbReads, thumbSameStory) for the lead cover and run film_score.py. Say which leads and which two go into the test. Any that fails goes back once with exact changes.\nThen park for the Chief with the NAS paths of `master_v05/hos011_master_v05_CANDIDATE.mp4` (SHA-256 cb0543d998bd) and the lead cover, so the Chief can put it on Ben's watch by 15 January. GBP 0. Nothing is uploaded.",
       "ref": "",
@@ -307006,12 +307006,25 @@
           "at": "2026-12-30T00:45Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T01:43Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-30T04:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Mark the thumbnails, pick the lead, and hand the film to the Chief for Ben to watch.",
       "due": "2027-01-12T18:00:00Z",
       "kind": "review",
-      "plain": "Checking the three anesthesia thumbnails and getting the film ready for you to watch"
+      "plain": "Checking the three anesthesia thumbnails and getting the film ready for you to watch",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J7377",
