@@ -265633,6 +265633,11 @@
           "at": "2026-12-30T18:48Z",
           "by": "relay",
           "what": "condition verification queued: J7478"
+        },
+        {
+          "at": "2026-12-30T18:49Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T23:00:00Z"
         }
       ],
       "remaining_action": "Re-mark cut_v05 after J7477: cut stills, captions, audio sync, score, then Ben's watch on KEEP",
@@ -265664,10 +265669,12 @@
         "HOS:136"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Film score round 1 sent the cut back (7/10 with a 0, opening must-pass failed). Re-mark waits for J7477 cut_v05 fixes; see OWB PR #2447 jobs/reviews/J6885/REVIEW.md. The re-mark needs a reviewer with demonstrated audio input for the rms_scan sync check.",
-        "check_at": "2026-12-30T19:48:19+00:00",
-        "recheck_task": "J7478"
+        "type": "input",
+        "condition": "NOT MET (checked 30 Dec 18:50Z by claudecode): J7477 cut_v05 fixes is still claimed by macbook-2 (until 20:48Z), not done; no cut_v05 to re-mark yet. Re-mark also needs a reviewer with demonstrated audio input for the rms_scan sync check (see OWB PR #2447 jobs/reviews/J6885/REVIEW.md).",
+        "check_at": "2026-12-30T23:00:00Z",
+        "last_recheck": "J7478",
+        "checked_at": "2026-12-30T18:49:37+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
