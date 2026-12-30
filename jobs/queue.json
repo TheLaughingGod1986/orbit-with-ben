@@ -318244,16 +318244,21 @@
           "at": "2026-12-30T21:16Z",
           "by": "codex",
           "what": "step 2 of 4 done: Final ac4823dc candidate copied to new NAS J7483_mix_v09_verified_g; SHA-256 matches. Native-size start/middle/end inspection completed for all seven shots. House checks rerunning with installed NumPy environment."
+        },
+        {
+          "at": "2026-12-30T21:17Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Preservation and strict repeats PASS; all seven changed-shot stills inspected; NAS master hash verified. Full house tools completed: polish 10 unchanged failing rows, picture QA 63 flagged cuts; raw failures retained for independent review, no waiver or film PASS."
         }
       ],
-      "remaining_action": "Finish house diagnostics, commit the verified NAS delivery and open its review PR",
+      "remaining_action": "Commit the exact candidate, diagnostic comparison and NAS receipt, then publish its review PR",
       "due": "2027-01-04T20:00:00Z",
       "kind": "assembly",
       "plain": "Seven small picture swaps in the 37mm cannon fighter film, then it is ready for a last check.",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-30T21:16Z",
+        "at": "2026-12-30T21:17Z",
         "by": "codex",
         "plan": [
           "Inspect v08 inputs",
@@ -318261,7 +318266,7 @@
           "Render and verify v09",
           "Deliver records and pull request"
         ],
-        "note": "Final ac4823dc candidate copied to new NAS J7483_mix_v09_verified_g; SHA-256 matches. Native-size start/middle/end inspe"
+        "note": "Preservation and strict repeats PASS; all seven changed-shot stills inspected; NAS master hash verified. Full house tool"
       },
       "taskKeys": [
         "WW2:024"
