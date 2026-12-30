@@ -268568,16 +268568,21 @@
           "at": "2026-12-30T18:08Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-30T18:12Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Captured read-only 14d Studio CDP 9223 + Data API + YTA API at 18:10-18:11Z: 24 views, 184 impr (185 overview), 7.6% CTR (7.1% funnel), 0.6h watch time, 1:24/12% AVD (1:28/12% retention card), T045 still STARTED at 18:10:50Z (not prematurely recorded)"
         }
       ],
-      "remaining_action": "Inspecting studio rules, plan.json, J6378 baseline, and CDP 9223",
+      "remaining_action": "Scoring OWB 064 against December format-test bar and re-checking T045 completion",
       "due": "2026-12-30T20:05:00Z",
       "kind": "studio",
       "plain": "Read back finished thumbnail test T045 and score OWB 064's 14-day December format-test result",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-30T18:08Z",
+        "at": "2026-12-30T18:12Z",
         "by": "gemini",
         "plan": [
           "Read T045 state and ledger",
@@ -268585,7 +268590,8 @@
           "Score 064 against December format-test bar",
           "Write evidence and open PR",
           "Park for Chief ruling and report"
-        ]
+        ],
+        "note": "Captured read-only 14d Studio CDP 9223 + Data API + YTA API at 18:10-18:11Z: 24 views, 184 impr (185 overview), 7.6% CTR"
       },
       "taskKeys": [
         "OWB:064"
