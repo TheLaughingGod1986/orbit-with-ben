@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7434, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -104,12 +104,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7414 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 3 of 4 (1:20 am London) |  |
 | J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
 | J7433 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7434 | mini | claimed | codex | 2026-12-30T12:03Z | assembly · Push guard: refuse addresses, home network details and bulk adds |  |
 | J7435 | mini | open (after J7434) | – | – | review · Independent review: push guard |  |
 
 Recently finished:
 
 - J7436 done: Repair push guard gaps found in J7434 Chief review (Chief KEEP. Independently reviewed 8a36f30a47; 59 guard/identity/install and 279 broader tests passed; original four probes reject without leaks; fresh 13/13 installed hash f1e267efd1bc. PR #2419 confirmed merged at 241bd1b4551d336ee14400876a7ad664b2968bb5 using role identity. Ruling: codex/J7436-review jobs/reviews/J7436/CHIEF_REVIEW.md. Release parent J7434; existing J7435 still owns separate acceptance, then MacBook rollout.)
+- J7434 done: Push guard: refuse addresses, home network details and bulk adds (Implementation and J7436 repair independently accepted by Chief Codex; PR #2419 confirmed merged at 241bd1b4551d336ee14400876a7ad664b2968bb5 using role identity. Review evidence PR #2421. Mini installed scan 13/13 on f1e267efd1bc. Existing J7435 is now eligible for separate acceptance; MacBook rollout follows that acceptance. No history rewrite or live-video action.)
 - J7432 done: Verify condition for J7136 (Condition met: Codex and Gemini both passed a listening check this morning. J7136 reopened. Chief (claude, 30 Dec, morning))
 - J7431 done: Verify condition for J7427 (Condition NOT satisfied on origin/main at 2026-12-30T07:22Z: channels/ww2/05_Analytics/READS.md 7d row for vmGsNriZV4g is still pending (No matching dated Studio read), board.json impressions/ctr are null, and studio_read.json has only 48h. Predecessor J7426 opened data PR #2413 (6461329747, Rules check SUCCESS) which remains OPEN and parked for Chief Codex merge. Kept J7427 blocked and updated typed dependency hold (--recheck J7431, check_at 2026-12-30T08:25:00Z). Reported on studio thread (#2283). Read-only, £0.)
 - J7430 done: Verify condition for J6884 (Condition NOT met: J6883 music still blocked (205.8 s of 571 s, length FAIL, Chief NOT APPROVED pending J7421). J6884 kept blocked; wait --recheck J7430 recorded, next check 2026-12-30T12:30Z.)
@@ -118,4 +118,3 @@ Recently finished:
 - J7427 done: Field Order History rules review vmGsNriZV4g 7d (ww2-channel PR #758 (head 6f9b2585, Chief merges; read-only on YouTube, £0). Reviewed merged J7426 7d read of FOH 010 vmGsNriZV4g (22-28 Dec PT: 245 total / 242 stranger impr, 1.6% overall / ~1.65% est. stranger CTR, Suggested 174 @ 2.3% / 22.8% AVD, Search 51 @ 0%, Browse 17 @ 0%, 19 views / 11 eng = 57.9%, 1.15 API / 1.2 Studio h, 26.57% API / 26.6% Studio avg viewed, +1 sub, daily impr 110->33->8, settled n=11 API curve 0:30 62.58% vs J7350 Studio 0:29 54.55%). Updated LEARNINGS.md open predictions (#16, #19, #27, #33, #57, #64, #65, #66; 22 Dec <100 views & #66 held; #57/#65 pooled held, inconclusive source-with-source; zero double failures) and added Row #79. Sharpened RULES.md Rule 8 with Row #64 2-3d reach gate + per-source CTR check and updated Rule 2/3/8 data notes (pr_checks.py & channel_check.py PASS). Concrete recommendation on live vmGsNriZV4g: HOLD (no live edits or swap/retitle job now; re-evaluate only if a fresh 2-3d read shows impressions resuming with Suggested CTR <2%).)
 - J7426 done: Field Order History analytics read vmGsNriZV4g 7d (Chief PASS: jobs/reviews/J7426/CHIEF_RULING.md, PR #2413 merged e676a13a5e8738a78d18e25821e22e9a7a7576b1. 245 total/242 stranger impressions, 1.6% CTR, 19 views, 1.15 API hours, strict 22-28 Dec PT. 19 analytics and 13 privacy tests pass; newer channel totals preserved. J7427 dependency verified and reopened for rules/prediction and reach review; packaging unchanged, no live action approved.)
 - J7425 done: Repair HOS PR 1388 privacy check before merge (Repair PR #1391 head c3e8bca91576bc6cdc5de9f1db5ca94f93dc9f93; privacy 5 passed; full suite 550 OK, 3 skips; check_all blocked by existing film 006 email ratchet. No merge; Chief exact-head review required. Checkouts main.)
-- J7424 done: Diagnose short music_v2 responses without spending (No-spend diagnosis complete: HOS PR #1390 for Chief acceptance. Prompt duration failures contrasted with documented structured section enforcement; bounded offline remedy and live credit guards proposed. No generation, activation or production PASS; J6994/J6995 remain held. Check suite only existing film006 email ratchet fails. HOS and OWB on main.)
