@@ -43,7 +43,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6790 | mini | blocked | claudecode | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6854 | any | blocked | gemini | – | 021 edit · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
-| J6861 | mini | blocked | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
+| J6861 | mini | open | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
 | J6862 | mini | blocked | gemini | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
 | J6883 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7376 | mini | blocked | claudecode | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7385 | mini | blocked | claudecode | – | 026 vo · for claudecode · assembly · `mini-claude-opus-5-5` · Publish J7105 narration ledger through Claude Code |  |
 | J7396 | mini | open (after J7395) | – | – | 011 thumbs · review · HOS 011: review corrected covers and place approved cut on watch |  |
+| J7399 | mini | open | – | – | review · Verify condition for J6884 |  |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 7399,
+  "next_id": 7400,
   "jobs": [
     {
       "id": "J0886",
@@ -262685,7 +262685,7 @@
       "stage": "edit",
       "after": "",
       "eta_min": 45,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -262702,18 +262702,17 @@
           "at": "2026-12-24T05:06Z",
           "by": "gemini",
           "what": "remaining action: After 30 Dec 01:01Z reset, generate 632.7 s music bed (cut_v04 trims 10.02 s repeat per J6962 PR #1312) and run music_gate.py"
+        },
+        {
+          "at": "2026-12-30T03:01Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-30T03:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "After 30 Dec 01:01Z reset, generate 632.7 s music bed (cut_v04 trims 10.02 s repeat per J6962 PR #1312) and run music_gate.py",
       "due": "2026-12-30T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the music for the Edison and Tesla film",
-      "hold": {
-        "type": "date",
-        "condition": "The monthly voice and music allowance renews at about 01:01Z on 30 December",
-        "check_at": "2026-12-30T03:00:00Z",
-        "release": "auto"
-      },
       "mini_only": true
     },
     {
@@ -265107,6 +265106,11 @@
           "at": "2026-12-27T10:59Z",
           "by": "codex",
           "what": "remaining action: Add J6883 music to accepted cut_v03c (571.015 s), using its matching assembler/cut-list; save a new version and run final gates. HOS PR #1366 ruling; existing 30 Dec hold stays."
+        },
+        {
+          "at": "2026-12-30T03:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J7399"
         }
       ],
       "remaining_action": "Add J6883 music to accepted cut_v03c (571.015 s), using its matching assembler/cut-list; save a new version and run final gates. HOS PR #1366 ruling; existing 30 Dec hold stays.",
@@ -265134,10 +265138,11 @@
       "hold": {
         "type": "input",
         "condition": "The music (J6883) is made after the monthly voice and music allowance renews at about 01:01Z on 30 December. Everything else is ready: use REVIEWED_OK_CUT_J6884_v01.json.",
-        "check_at": "2026-12-30T03:00:00Z",
+        "check_at": "2026-12-30T04:01:38+00:00",
         "last_recheck": "J6955",
         "checked_at": "2026-12-24T02:22:58+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J7399"
       }
     },
     {
@@ -308790,6 +308795,37 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "done_ref": "a38bea95"
+    },
+    {
+      "id": "J7399",
+      "title": "Verify condition for J6884",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6884: The music (J6883) is made after the monthly voice and music allowance renews at about 01:01Z on 30 December. Everything else is ready: use REVIEWED_OK_CUT_J6884_v01.json.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6884 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T03:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T03:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Add J6883 music to accepted cut_v03c (571.015 s), using its matching assembler/cut-list; save a new version and run final gates. HOS PR #1366 ruling; existing 30 ",
+      "kind": "review",
+      "recheck_of": "J6884",
+      "due": "2026-12-30T04:01:38+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
