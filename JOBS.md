@@ -43,10 +43,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6790 | mini | blocked | claudecode | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6854 | any | blocked | gemini | – | 021 edit · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
-| J6861 | mini | open | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
+| J6861 | mini | blocked | claudecode | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
 | J6862 | mini | blocked | gemini | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
-| J6883 | mini | open | – | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
+| J6883 | mini | blocked | claudecode | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
 | J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
@@ -62,7 +62,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7036 | mini | blocked | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
 | J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
-| J7107 | mini | claimed | gemini | 2026-12-30T05:58Z | 025 vo · vo · WW2 025 Hawker Typhoon: narration in Ben's voice from the final script |  |
 | J7113 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch-morning rival check |  |
 | J7114 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch readback, pinned comment and Facebook link |  |
 | J7115 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: 48-hour Studio read |  |
@@ -76,7 +75,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7126 | macbook | open (after J7125) | – | – | 030 edit · qa · WW2 030 hour film: independent film score, then Ben's watch |  |
 | J7127 | mini | open (after J7126) | – | – | 030 upload · studio · WW2 030 hour film: upload Private after Ben's OK |  |
 | J7128 | cloud | blocked | – | – | 030 upload · review · WW2 030 hour film: 14-day read, monthly or not |  |
-| J7136 | mini | open (after J7105) | – | – | 026 edit · assembly · WW2 026 captured Zero: first cut on the passed narration |  |
+| J7136 | mini | claimed | claudecode | 2026-12-30T09:30Z | 026 edit · assembly · WW2 026 captured Zero: first cut on the passed narration |  |
 | J7137 | macbook | open (after J7136) | – | – | 026 edit · qa · WW2 026 captured Zero: independent check and film score of the first cut |  |
 | J7138 | mini | open (after J7106) | – | – | 024 edit · assembly · WW2 024 P-39: first cut on the passed narration |  |
 | J7139 | macbook | open (after J7138) | – | – | 024 edit · qa · WW2 024 P-39: independent check and film score of the first cut |  |
@@ -110,9 +109,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7413 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 2 of 4 (11:35 pm London) |  |
 | J7414 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 3 of 4 (1:20 am London) |  |
 | J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
+| J7419 | cloud | claimed | codex | 2026-12-30T07:29Z | 025 vo · chief · WW2 025 Chief narration decision after independent review | ww2#752,owb#2409 |
 
 Recently finished:
 
+- J7418 done: WW2 025 independently review natural narration (ww2 PR #754 LISTENING_REVIEW.md (tool evidence only, no hearing). 28/28 NAS hashes OK, decode clean, -19.7 LUFS/-3.3 dBTP confirmed, no missing words, family close verbatim. Flags: Le Mesnil-Tove read with extra '-vay' (2 ASRs agree); pilots/Birza OK on 2nd ASR; Falaise + 2nd Killy's mods mixed; ch00/ch01/ch05 tails end with no decay (final 'War'), ch02 20 ms lead-in, fixable at assembly. No PASS/merge; Chief decides VO stage. GBP 0.)
 - J7417 done: WW2 024 Chief narration decision after independent review (VO PASS for assembly; no retake. ww2 #748/#749/#751 and OWB #2408 merged. J7138 must apply chapter-tail fades in a new stem and preserve explicit tail/Suehr listening flags. No subjective listening PASS, spend or live action.)
 - J7416 done: WW2 024 independently review natural narration (Tool-only review (no audio input) in ww2 PR #749 02_Voiceover/LISTENING_REVIEW.md, parked for Chief VO decision + merge. Clean: script hash, 28/28 manifest, decode, -19.8 LUFS/-3.6 dBTP, Scribe 0 drops. FLAGS: ch03/ch04/ch05 end mid-sound then hard cut to zero (incl. last word of film, J5677 pattern); Suehr read 'sewer' in ch03 vs 'sur' in ch05 by local Whisper (possible inconsistency). No TTS, no edits, GBP 0.)
 - J7403 done: Verify condition for J7107 (Chief ruling: credit condition MET, live GET subscription at 2026-12-30T03:37:35Z shows 0 used of 132316, all available. 025 v06 hash 2a12dd58dd45853c49ef86d183f2743c708bc3f256b9b32762c6d5fc289be9fc / 9669 chars verified; first score 9/10 and script approvals including J7102 stand. J7107 remains held for approved recording order: J7106 first, currently open awaiting disk space with one NAS offload running. Replaced obsolete credit wait with dependency wait, last_recheck J7403, next check 2026-12-30T04:00:00Z. Once J7106 completes, verify disk and fresh balance, reopen J7107 for exact v06 natural preset plus tags and 10000 reserve, under single-recorder lock. No spend, narration, new listening, stage PASS or live changes.)
@@ -122,4 +123,3 @@ Recently finished:
 - J7399 done: Verify condition for J6884 (Condition NOT MET at 2026-12-30T03:05Z: HOS 136 Trinity music bed (J6883) is still blocked until 2026-12-30T04:45:00Z (and requires live ElevenLabs balance >60,000 after FOH J7105-J7107), with no 05_Music bed/plan in HOS repo (main 59c6af99) or studio-live NAS (cut_v03c f4e4ba30 silent bed only) and no open HOS PR for J6883. Kept J6884 blocked and recorded wait --type input --recheck J7399 --check-at 2026-12-30T06:45:00Z. GBP 0 spend. Report #2283 8208170695.)
 - J7398 done: Verify condition for J7376 (Published Codex Chief ruling a38bea95 (exact SHA, privacy-checked) as draft PR #2407, which supersedes #2405. J7376 hold re-recorded PART MET; the Chief needs to merge #2407 and then complete J7376.)
 - J7397 done: Publish J7376 via Claude Code after privacy review (a38bea9553) (No push needed: a38bea9553 is already on origin/codex/J7376-chief-review and is the head of draft PR #2407 (open). Privacy scan of the whole diff vs origin/main (3 files: film_scores.json, jobs/reviews/J7376/REVIEW.md + CHIEF_RULING.md) found no emails, home paths, tokens, keys, channel ids, money or private hosts. Chief: merge #2407 and reconcile #2405 per the ruling. J7376 stays held.)
-- J7395 done: HOS 011: one return for chair cover and explicit pain wording (Delivered A NO/ETHER v02 after two zero-credit Flow attempts and C PAIN/GONE? v02 with original art; B unchanged. Full and true-168 evidence, rival comparison, style/badge sheets and hashes verified on NAS 011/08_Thumbnail/J7395_v02. Records-only HOS PR #1381 (5c4bf178); all local checks pass, CI pending at handoff. Independent non-maker review remains J7396; no self-approval, upload/test, film render or spend.)

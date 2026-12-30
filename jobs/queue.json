@@ -1,5 +1,5 @@
 {
-  "next_id": 7418,
+  "next_id": 7420,
   "jobs": [
     {
       "id": "J0886",
@@ -262685,13 +262685,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-30T05:24Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
-      "result": "",
+      "result": "parked for Chief: piece 1 (Parts 1-3) asked 329.282 s, the API returned 213.838 s (finished piece, fades out from ~200 s); 2,940 credits at 825/min of returned audio, overage 0, balance 117,031. Per the J7400 ruling there was no retry, and piece 2 was not made. Options (a) three pieces at the P3/P5 cards (needs film cap above 10,000), (b) keep piece 1 to ~198 s with an off-card crossfade plus two pieces (~8,940 total), (c) retry piece 1: see HOS PR #1386 05_Music/J6861cc_REPORT.md. OWB elevenlabs ledger PR #2411; ai_spend logged. music_gate NOT RUN; J6862 still held.",
       "history": [
         {
           "at": "2026-12-23T10:09Z",
@@ -262742,9 +262742,29 @@
           "at": "2026-12-30T04:59Z",
           "by": "codex",
           "what": "released: Read J7400 ruling and existing plan. No generation or spend. Remaining: locate and measure adopted cut, hold shared ElevenLabs lock, enforce before/after balance and dual ledgers around two single takes, join and gate. OWB generator is a thin HTTP wrapper: caller must supply the lock and accounting safeguards. No PASS or delivery claimed."
+        },
+        {
+          "at": "2026-12-30T05:24Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T05:26Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Cut: v03 642.734 s minus adopted 10.020 s = 632.714 s; Part 4 card 327.032-328.532 (unchanged by the cut). Pieces 0-329.282 s and 326.282-632.714 s (306.432 s), crossfade 326.282-329.282. Balance before 119,971, overage 0, extensions off. Expected ~8,740 credits."
+        },
+        {
+          "at": "2026-12-30T05:28Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Piece 1 asked 329.282 s, returned 213.838 s (fades out from ~200 s); 2,940 credits (119,971 -> 117,031), overage 0. Piece 2 not made. HOS PR #1386, OWB ledger PR #2411."
+        },
+        {
+          "at": "2026-12-30T05:28Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: piece 1 (Parts 1-3) asked 329.282 s, the API returned 213.838 s (finished piece, fades out from ~200 s); 2,940 credits at 825/min of returned audio, overage 0, balance 117,031. Per the J7400 ruling there was no retry, and piece 2 was not made. Options (a) three pieces at the P3/P5 cards (needs film cap above 10,000), (b) keep piece 1 to ~198 s with an off-card crossfade plus two pieces (~8,940 total), (c) retry piece 1: see HOS PR #1386 05_Music/J6861cc_REPORT.md. OWB elevenlabs ledger PR #2411; ai_spend logged. music_gate NOT RUN; J6862 still held."
         }
       ],
-      "remaining_action": "Check authorized music tool and actual cut before generation",
+      "remaining_action": "Chief ruling on short piece 1 before any further take",
       "due": "2026-12-30T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the music for the Edison and Tesla film",
@@ -262754,14 +262774,16 @@
       ],
       "progress": {
         "step": 1,
-        "of": 3,
-        "at": "2026-12-30T04:58Z",
-        "by": "codex",
+        "of": 4,
+        "at": "2026-12-30T05:28Z",
+        "by": "claudecode",
         "plan": [
-          "Confirm plan and cut",
-          "Generate two pieces and join",
-          "Gate and hand off"
-        ]
+          "Measure cut + two-piece plan",
+          "Make two pieces (one take each)",
+          "Join with 3 s crossfade + music_gate",
+          "Hand J6862 the file"
+        ],
+        "note": "Piece 1 asked 329.282 s, returned 213.838 s (fades out from ~200 s); 2,940 credits (119,971 -> 117,031), overage 0. Piec"
       }
     },
     {
@@ -264943,13 +264965,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-30T05:12Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
-      "result": "",
+      "result": "parked for Chief: one music_v2 take (cut v03c 571.015 s, J7400 one piece) returned 205.8 s of 571 s asked; music_gate FAIL length only (own/brief/reused/gap pass); balance 122,800 before/after, overage 0; ledgers 7,852 est (2,830 on returned). No retry per J7400. Options + credit maths in HOS 05_Music/J6883_REPORT.md (HOS PR #1385, ledgers OWB PR #2410). Bed on NAS 136 05_Music.",
       "history": [
         {
           "at": "2026-12-23T13:47Z",
@@ -264970,13 +264992,49 @@
           "at": "2026-12-23T13:47Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-30T01:30:00Z"
+        },
+        {
+          "at": "2026-12-30T05:12Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T05:13Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Real cut v03c = 571.015 s (under 600 s): J7400 rule 2, one piece. Live balance 122,800 left, overage 0."
+        },
+        {
+          "at": "2026-12-30T05:16Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: One take: asked 571 s, returned 205.8 s; music_gate FAIL length only; records HOS PR #1385, ledgers OWB PR #2410"
+        },
+        {
+          "at": "2026-12-30T05:16Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: one music_v2 take (cut v03c 571.015 s, J7400 one piece) returned 205.8 s of 571 s asked; music_gate FAIL length only (own/brief/reused/gap pass); balance 122,800 before/after, overage 0; ledgers 7,852 est (2,830 on returned). No retry per J7400. Options + credit maths in HOS 05_Music/J6883_REPORT.md (HOS PR #1385, ledgers OWB PR #2410). Bed on NAS 136 05_Music."
         }
       ],
-      "remaining_action": "HOS 136 Trinity: music bed (starts after 30 Dec 01:01Z ElevenLabs reset)",
+      "remaining_action": "Chief decides how to cover the remaining 365 s",
       "due": "2027-01-05T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the 610.8 s music score bed for the Trinity Test film",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 3,
+        "of": 4,
+        "at": "2026-12-30T05:16Z",
+        "by": "claudecode",
+        "plan": [
+          "Measure cut, write plan",
+          "One API take under lock with balance checks",
+          "music_gate + ledgers",
+          "PR and park for Chief"
+        ],
+        "note": "One take: asked 571 s, returned 205.8 s; music_gate FAIL length only; records HOS PR #1385, ledgers OWB PR #2410"
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J6884",
@@ -284396,13 +284454,13 @@
       "stage": "vo",
       "after": "J7101",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-30T04:58Z",
-      "eta": "2026-12-30T05:58Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
-      "result": "",
+      "result": "done",
       "history": [
         {
           "at": "2026-12-26T14:52Z",
@@ -284443,17 +284501,47 @@
           "at": "2026-12-30T05:00Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J7107; verifying NARRATION_v06.txt, first score 9/10, J7102 closed, and live balance"
+        },
+        {
+          "at": "2026-12-30T05:02Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Start conditions verified (NARRATION_v06.txt sha256 match, first score 9/10, J7102 closed, live balance 127,277 remaining, 6-chapter dry-run 9,658 chars / est 4,675 credits)"
+        },
+        {
+          "at": "2026-12-30T05:06Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Recorded single natural take hawker_typhoon_vo_v01 (746.7s, -19.7 LUFS, Scribe 96.75%, 4,249 settled credits, vo_take tool PASS)"
+        },
+        {
+          "at": "2026-12-30T05:09Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Verified 28/28 local-to-NAS byte/SHA-256 copy (J7107_NAS_MANIFEST.json) and wrote J7107_START_NOTES.md + J7107_RECORDING_REPORT.md"
+        },
+        {
+          "at": "2026-12-30T05:09Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Opened ww2 PR #752 (gemini/J7107) and orbit-with-ben ledger PR #2409 (gemini/J7107-ledger)"
+        },
+        {
+          "at": "2026-12-30T05:10Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Queued J7418 (independent QA review) and J7419 (Chief decision after J7418); ww2#752 and owb#2409 open; balance 123,028 remaining"
+        },
+        {
+          "at": "2026-12-30T05:10Z",
+          "by": "gemini",
+          "what": "done: done"
         }
       ],
-      "remaining_action": "Verifying start conditions, live ElevenLabs balance, and API chapter split",
+      "remaining_action": "Completed J7107 recording, PRs, and follow-up review/Chief jobs",
       "due": "2026-12-31T20:00:00Z",
       "kind": "vo",
       "plain": "Record the Hawker Typhoon film's narration",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-30T05:00Z",
+        "at": "2026-12-30T05:10Z",
         "by": "gemini",
         "plan": [
           "Verify start conditions, chapter file, and live balance",
@@ -284462,7 +284550,7 @@
           "Open ww2 and ledger PRs",
           "Queue independent review and Chief decision"
         ],
-        "note": "Claimed J7107; verifying NARRATION_v06.txt, first score 9/10, J7102 closed, and live balance"
+        "note": "Queued J7418 (independent QA review) and J7419 (Chief decision after J7418); ww2#752 and owb#2409 open; balance 123,028 "
       },
       "taskKeys": [
         "WW2:025"
@@ -286441,10 +286529,10 @@
       "stage": "edit",
       "after": "J7105",
       "eta_min": 240,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-30T05:30Z",
+      "eta": "2026-12-30T09:30Z",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
       "result": "",
@@ -286618,17 +286706,27 @@
           "at": "2026-12-30T04:56Z",
           "by": "codex",
           "what": "released: Committed clean continuation checkpoint 2d9bc79d on codex/J7136-zero-first-cut in /Volumes/MiniWork/scratch/J7136-wt. Read 026/07_Edit/J7136_HANDOFF_v05.md: 48 full-size photographic plates reviewed, six corrected, v02 draft removes two misleading stand-ins (82.10% archive), real 90s/2160-frame opening proof decoded and probed, subtitle boundary corrected; NAS 59/59 files verified plus handoff. No full render running. Continue remaining semantic/opening fixes, cards, unused library bed and joins, then full render/gates/independent QA/NAS/PR. First cut remains unfinished; progress 1/5 retained."
+        },
+        {
+          "at": "2026-12-30T05:30Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T05:32Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Resumed from handoff v05. Music: Purcell 'Dido's Lament' (Golden Cut Reborn, NAS _candidates) is not used in any ww2/OWB/HOS record; blind Gemini audition with 3 other unused candidates as controls running in tmux J7136-audition."
         }
       ],
-      "remaining_action": "Resolve remaining picture uses, then build and render the full cut from v02",
+      "remaining_action": "Clear an unused music bed, then finish picture fixes and render the full cut",
       "kind": "assembly",
       "plain": "Build the first full version of the captured Zero film",
       "due": "2027-01-03T20:00:00Z",
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-12-30T04:55Z",
-        "by": "codex",
+        "at": "2026-12-30T05:32Z",
+        "by": "claudecode",
         "plan": [
           "Verify approved inputs",
           "Build timed picture and caption plan",
@@ -286636,7 +286734,7 @@
           "Run checks and independent review",
           "Copy and publish review package"
         ],
-        "note": "48 full-size photographic plates reviewed, six corrected; draft v02 removes two misleading stand-ins (82.10% archive). A"
+        "note": "Resumed from handoff v05. Music: Purcell 'Dido's Lament' (Golden Cut Reborn, NAS _candidates) is not used in any ww2/OWB"
       },
       "taskKeys": [
         "WW2:026"
@@ -286770,25 +286868,54 @@
           "at": "2026-12-30T04:42Z",
           "by": "claudecode",
           "what": "released: Clean stop at 1/5 (step 2 part-done). ww2 PR #750 (codex/J7138-first-cut) now a7f71179, rebased on main: 04_Edit/VO_EDIT_STEM_J7138_v01 (tail-faded stem per J7417, sha 2d7c1b5d, local at STUDIO_SCRATCH/J7138-vo-edit, NAS copy pending), COVERAGE_J7138_v01 (stills are numbered on v06, clips on v09; v09 P40 and P56 are new; 265 s of narration has no archive candidate, longest P48, P08, P19), SHOTLIST_FIRST90_J7138_v01 (candidate), EDGE_CHECK_FIRST90_J7138_v01 + CROPS json. Next: P09-P57 shot list keeping first-30-s IDs out until 5:00, clip in/out edge checks, bed, captions, render. Flag for Chief: the title question lands at 36.9 s in the passed voice (30 s rule). Nothing running detached. Root disk 9 GB, offload PID 83217 still running; MiniWork 160 GB free."
+        },
+        {
+          "at": "2026-12-30T05:02Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T05:02Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-30T05:04Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Accepted voice, unchanged Scribe timing, derived fade stem, cleared clip whitelist and first-90 crop records verified. No duplicate preparation render needed."
+        },
+        {
+          "at": "2026-12-30T05:06Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Detached opening workprint is rendering in tmux J7138-opening-v01. Frame zero and selected full-size cropped stills checked; shifted C04 to its close interval. Full film, music, captions and final checks still unfinished."
+        },
+        {
+          "at": "2026-12-30T05:10Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Built corrected 90-second opening v02: 20 shots, 10 moving archive, 83.875 archive seconds, 2160 decoded frames. All 87 NAS files hash verified. Full timed cut remains unfinished, so step 2 is not complete. Branch codex/j7138-first-cut-20261230, head ee5ec704. No render remains running."
+        },
+        {
+          "at": "2026-12-30T05:11Z",
+          "by": "codex",
+          "what": "released: Opening checkpoint published as ww2 PR #753 at ee5ec704, not a completed cut. Resume in /Volumes/MiniWork/scratch/J7138-cut-20261230-wt on codex/j7138-first-cut-20261230. Corrected opening media in /Volumes/MiniWork/scratch/J7138-opening-v02; verified NAS folder 04_Edit/J7138_opening_workprint_v02. Both opening .done files are 0 and no tmux render is running. Resolve N3 unidentified-man implication and prototype/type-footage treatment, finish from 90 seconds using coverage map and 130-149 s cutaway, then unused bed, captions, mix and full gates. Detailed resume in OPENING_WORKPRINT_J7138_v02.md. Step 1 of 4 retained honestly."
         }
       ],
-      "remaining_action": "Shot list P09-P57 on the same rules, then clip-frame edge checks",
+      "remaining_action": "Resolve opening identity flags and finish the remaining picture cut",
       "kind": "assembly",
       "plain": "Build the first full version of the P-39 film",
       "due": "2027-01-07T20:00:00Z",
       "progress": {
         "step": 1,
-        "of": 5,
-        "at": "2026-12-30T04:42Z",
-        "by": "claudecode",
+        "of": 4,
+        "at": "2026-12-30T05:10Z",
+        "by": "codex",
         "plan": [
-          "Tail-faded VO stem",
-          "Shot list incl. first 90 s",
-          "Bed, captions, mix",
-          "Full render + house gates",
-          "NAS copy + PR"
+          "Check accepted inputs",
+          "Build timed picture cut",
+          "Render and run checks",
+          "Deliver cut and pull request"
         ],
-        "note": "First 90 s shot by shot drafted (20 changes, 10 moving, C01>C04>C06 by 7.9 s, name on frame 0, card only at 74 s), v06->"
+        "note": "Built corrected 90-second opening v02: 20 shots, 10 moving archive, 83.875 archive seconds, 2160 decoded frames. All 87 "
       },
       "taskKeys": [
         "WW2:024"
@@ -286847,12 +286974,58 @@
           "at": "2026-12-26T17:07Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T05:13Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T05:14Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-30T05:16Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: Verified picture reviews J7147/J7159; VO recorded but independent J7418 and Chief J7419 remain open. Preparing reversible picture-only work on Scribe timings."
+        },
+        {
+          "at": "2026-12-30T05:23Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Prepared 87 timed shots / 17,921 frames, 84.87% archive. Viewed all 29 unique cropped frames full size and fixed three crops. Detached picture-only render J7140-picture-v01 started; voice decision still open."
+        },
+        {
+          "at": "2026-12-30T05:25Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Committed b9d77e6c and pushed codex/J7140-first-cut. Detached picture-only render running; source hashes and allocation assertions passed. No voice, motion or final-film PASS."
+        },
+        {
+          "at": "2026-12-30T05:26Z",
+          "by": "codex",
+          "what": "released: Partial checkpoint b9d77e6c in draft ww2 PR #755 (CI check passed). Detached tmux J7140-picture-v01 is running; log ~/_desk/logs/J7140-picture-v01.log, completion ~/_desk/logs/J7140-picture-v01.done. Missing .done means leave running, never duplicate. Worktree /Volumes/MiniWork/scratch/J7140-wt, branch codex/J7140-first-cut. Read J7140_HANDOFF_v01.md; inspect render receipt and NAS copy next, then J7419 voice decision, captions, unused library bed and final house gates. No PASS. GBP 0."
         }
       ],
-      "remaining_action": "Build the first full version",
+      "remaining_action": "Read J7140-picture-v01 completion marker; finish approved voice, captions, bed and house checks",
       "kind": "assembly",
       "plain": "Build the first full version of the Hawker Typhoon film",
-      "due": "2027-01-10T20:00:00Z"
+      "due": "2027-01-10T20:00:00Z",
+      "progress": {
+        "step": 2,
+        "of": 4,
+        "at": "2026-12-30T05:25Z",
+        "by": "codex",
+        "plan": [
+          "Check input status",
+          "Prepare picture edit",
+          "Render and check",
+          "Deliver full cut"
+        ],
+        "note": "Committed b9d77e6c and pushed codex/J7140-first-cut. Detached picture-only render running; source hashes and allocation "
+      },
+      "taskKeys": [
+        "WW2:025"
+      ]
     },
     {
       "id": "J7141",
@@ -310424,6 +310597,149 @@
         "WW2:024"
       ],
       "done_ref": "ww2#751,ww2#748,ww2#749,owb#2408"
+    },
+    {
+      "id": "J7418",
+      "title": "WW2 025 independently review natural narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independently review J7107 WW2 025 Hawker Typhoon narration take `hawker_typhoon_vo_v01` (recorded by `gemini`, so no `gemini` agent may review it). Read ww2 PR #752 (`gemini/J7107`) and `02_Video-Projects/025_Hawker-Typhoon-Tail-Failures/02_Voiceover/J7107_RECORDING_REPORT.md` for exact source, local, and NAS paths/hashes (`J7107_NAS_MANIFEST.json`, 28/28 verified). Source is locked `01_Script/NARRATION_v06.txt` (SHA-256 `2a12dd58dd45853c49ef86d183f2743c708bc3f256b9b32762c6d5fc289be9fc`, 9,669 chars), natural preset (`stability 0.5`, `speed 0.98`, 6 chapters, no v3 delivery tags). Compare Scribe v2 (`96.75%`, 35 mismatch runs: 31 routine numeral/em-dash/spelling normalizations, 4 flagged items) against `NARRATION_v06.txt`; verify loudness (`-19.7 LUFS`), peaks (`-3.3 dBFS`), decode integrity, missing words, proper-noun pronunciation (especially `test pilots soon` -> `test pilot soon` in `ch02`, `Le Mesnil-Tôve` -> `Le Mesnil-Tovay` in `ch05`, `Emil Birza` -> `Buehrzer` on both mentions in `ch05`, plus `Kilpatrick`, `Dartmoor`, `Meavy`, `Harrowbeer`, `Langley`, `Philip Lucas`, `Seth-Smith`, `R7692`, `Focke-Wulf 190`, `Killy's mods`, `Farnborough`, `Mortain`, `Sainte-Croix-sur-Mer`, `Falaise`, `Le Mans`, `Ju 87 Stuka`), the five 0.7 s chapter joins, and the family-comments closing passage. State your actual audio-input capability honestly; never claim to hear from transcripts or measurements. Under the standing 4 November rule, absence of hearing alone is not a hold: run all tool checks and send demonstrated evidence to Chief, with subjective listening reserved for Ben's finished-cut UAT. No new TTS/retake, no spend, no spoken-word edits, no stage PASS. Write `02_Voiceover/LISTENING_REVIEW.md` in a ww2 PR, then Chief decides. GBP 0.\n",
+      "ref": "ww2#752",
+      "film": "025",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-30T05:17Z",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-30T05:10Z",
+      "result": "ww2 PR #754 LISTENING_REVIEW.md (tool evidence only, no hearing). 28/28 NAS hashes OK, decode clean, -19.7 LUFS/-3.3 dBTP confirmed, no missing words, family close verbatim. Flags: Le Mesnil-Tove read with extra '-vay' (2 ASRs agree); pilots/Birza OK on 2nd ASR; Falaise + 2nd Killy's mods mixed; ch00/ch01/ch05 tails end with no decay (final 'War'), ch02 20 ms lead-in, fixable at assembly. No PASS/merge; Chief decides VO stage. GBP 0.",
+      "history": [
+        {
+          "at": "2026-12-30T05:10Z",
+          "by": "gemini",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-30T05:10Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-30T08:12:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-30T05:17Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T05:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-30T05:21Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: 28/28 hashes match on NAS (concat.txt NAS-only); decode clean; -19.7 LUFS / -3.3 dBTP confirmed; no missing words; 3 chapter tails end mid-decay"
+        },
+        {
+          "at": "2026-12-30T05:23Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: LISTENING_REVIEW.md in ww2 PR #754"
+        },
+        {
+          "at": "2026-12-30T05:23Z",
+          "by": "claudecode",
+          "what": "done: ww2 PR #754 LISTENING_REVIEW.md (tool evidence only, no hearing). 28/28 NAS hashes OK, decode clean, -19.7 LUFS/-3.3 dBTP confirmed, no missing words, family close verbatim. Flags: Le Mesnil-Tove read with extra '-vay' (2 ASRs agree); pilots/Birza OK on 2nd ASR; Falaise + 2nd Killy's mods mixed; ch00/ch01/ch05 tails end with no decay (final 'War'), ch02 20 ms lead-in, fixable at assembly. No PASS/merge; Chief decides VO stage. GBP 0."
+        }
+      ],
+      "remaining_action": "Report to Chief on #99",
+      "kind": "qa",
+      "plain": "Independently check WW2 025 Hawker Typhoon natural narration take before Chief decision",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 4,
+        "of": 5,
+        "at": "2026-12-30T05:23Z",
+        "by": "claudecode",
+        "plan": [
+          "Read take records",
+          "Integrity + loudness + joins",
+          "Transcript vs script + names",
+          "Write review PR",
+          "Report to Chief"
+        ],
+        "note": "LISTENING_REVIEW.md in ww2 PR #754"
+      },
+      "taskKeys": [
+        "WW2:025"
+      ]
+    },
+    {
+      "id": "J7419",
+      "title": "WW2 025 Chief narration decision after independent review",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "Review J7107 WW2:025 Hawker Typhoon narration after its independent review. Recording worker was `gemini` (no approval authority). Completed single take `hawker_typhoon_vo_v01` (Ben Orbit Narrator / `eleven_v3` / `natural` preset, stability 0.5, speed 0.98, 6 chapters, untagged `NARRATION_v06.txt` SHA-256 `2a12dd58dd45853c49ef86d183f2743c708bc3f256b9b32762c6d5fc289be9fc`): 746.70 s (12:26.70), full Scribe v2 96.75% (35 mismatch runs; 31 routine numeral/em-dash/spelling normalizations, 4 flagged items — `test pilots soon` -> `test pilot soon` in `ch02`, `Le Mesnil-Tôve` -> `Le Mesnil-Tovay` in `ch05`, and `Emil Birza` -> `Buehrzer` ×2 in `ch05`), integrated loudness -19.7 LUFS, true peak -3.3 dBFS, clean ffmpeg decode on WAV and MP3, `vo_take.py` tool verdict PASS. Billing settled: 4,249 credits (`vo:c0b3f43c45a24c7f90a12d10f9b3d0cf`, `request_history_counter`), live balance 127,277 before -> 123,028 after (`counter_delta: 4,249`; 10,000 reserve preserved). NAS safety copy verified 28/28 byte-for-byte & SHA-256 (`J7107_NAS_MANIFEST.json`). Companion PRs: ww2 PR #752 (`gemini/J7107`), orbit-with-ben ledger PR #2409 (`gemini/J7107-ledger`), plus the independent review PR. Chief owns VO PASS/retake decision, `status.json` stage update, and PR merges. GBP 0 beyond authorized monthly credits.\n",
+      "ref": "ww2#752,owb#2409",
+      "film": "025",
+      "stage": "vo",
+      "after": "J7418",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-30T05:29Z",
+      "eta": "2026-12-30T07:29Z",
+      "created_by": "gemini",
+      "created_at": "2026-12-30T05:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T05:10Z",
+          "by": "gemini",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-30T05:29Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T05:30Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-30T05:32Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Chief accepts v01 for assembly on tool evidence; pronunciation flags remain for finished-cut UAT; no hearing claimed."
+        }
+      ],
+      "remaining_action": "Merge checked evidence and decision PRs and report assembly requirements",
+      "kind": "chief",
+      "plain": "Chief review and VO decision for WW2 025 Hawker Typhoon after independent QA",
+      "progress": {
+        "step": 2,
+        "of": 3,
+        "at": "2026-12-30T05:32Z",
+        "by": "codex",
+        "plan": [
+          "Read independent evidence",
+          "Decide narration disposition",
+          "Record decision and report"
+        ],
+        "note": "Chief accepts v01 for assembly on tool evidence; pronunciation flags remain for finished-cut UAT; no hearing claimed."
+      },
+      "taskKeys": [
+        "WW2:025"
+      ]
     }
   ],
   "focus": [
