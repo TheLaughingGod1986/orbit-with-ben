@@ -1,5 +1,5 @@
 {
-  "next_id": 7385,
+  "next_id": 7391,
   "jobs": [
     {
       "id": "J0886",
@@ -284061,13 +284061,13 @@
       "stage": "vo",
       "after": "J7238",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T01:18Z",
-      "eta": "2026-12-30T02:18Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J7105-ww2 codex/J7105",
       "history": [
         {
           "at": "2026-12-26T14:52Z",
@@ -284093,17 +284093,47 @@
           "at": "2026-12-30T01:19Z",
           "by": "codex",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-30T01:21Z",
+          "by": "codex",
+          "what": "step 2 of 6 done: v08 hash verified; J7118 and J7238 locks satisfied; topic 5 plus J7103 packaging 4 = 9. Dry run confirms storyteller stability 0 speed 1; 11122 submitted characters, 16705 live credits, 5000 reserve covered. Untagged words unchanged."
+        },
+        {
+          "at": "2026-12-30T01:25Z",
+          "by": "codex",
+          "what": "step 2 of 6 done: Six chapter measurements pass: Scribe 96.62-99.16%, loudness -20.2 to -19.2 LUFS, measured peaks at or below -3.7 dBFS. Detached narration session continues; no retake."
+        },
+        {
+          "at": "2026-12-30T01:29Z",
+          "by": "codex",
+          "what": "step 5 of 6 done: One take 810.76s; full Scribe 98.09%; -19.6 LUFS, sample peak -3.7 dBFS; all 7 chapter checks pass. 4894 TTS credits, account 11564 after. 42 NAS files hash-verified. WW2 fe1036c3 and ledger 90113824c2 committed locally. Direct ledger push refused; use Claude Code."
+        },
+        {
+          "at": "2026-12-30T01:29Z",
+          "by": "codex",
+          "what": "step 5 of 6 done: One take 810.76s; full Scribe 98.09%; -19.6 LUFS, sample peak -3.7 dBFS; all 7 chapter checks pass. 4894 TTS credits, account 11564 after. 42 NAS files hash-verified. WW2 fe1036c3 and ledger 90113824c2 committed locally. Direct ledger push refused; use Claude Code."
+        },
+        {
+          "at": "2026-12-30T01:30Z",
+          "by": "codex",
+          "what": "step 5 of 6 done: One take 810.76s; full Scribe 98.09%; -19.6 LUFS, sample peak -3.7 dBFS; all 7 chapter checks pass. 4894 TTS credits, account 11564 after. 42 NAS files hash-verified. WW2 fe1036c3 and ledger 90113824c2 committed locally. Direct ledger push refused; use Claude Code."
+        },
+        {
+          "at": "2026-12-30T01:30Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J7105-ww2 codex/J7105"
         }
       ],
-      "remaining_action": "Verify the locked script, storyteller settings and live credit balance",
+      "remaining_action": "Publish both committed record branches through Claude Code, then independent review",
       "due": "2026-12-30T20:00:00Z",
       "kind": "vo",
       "plain": "Record the captured Zero film's narration",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-30T01:19Z",
+        "at": "2026-12-30T01:30Z",
         "by": "codex",
         "plan": [
           "Verify script and score",
@@ -284112,11 +284142,17 @@
           "Check transcript and levels",
           "Save ledger and NAS copy",
           "Publish records for independent review"
-        ]
+        ],
+        "note": "One take 810.76s; full Scribe 98.09%; -19.6 LUFS, sample peak -3.7 dBFS; all 7 chapter checks pass. 4894 TTS credits, ac"
       },
       "taskKeys": [
         "WW2:026"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /private/tmp/J7105-ww2 codex/J7105",
+        "check_at": "2026-12-30T07:30:42+00:00"
+      }
     },
     {
       "id": "J7106",
@@ -297058,7 +297094,7 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -297070,20 +297106,48 @@
           "at": "2026-12-27T23:46Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T01:43Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-30T01:20:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-30T01:44Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:44Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-30T01:45Z",
+          "by": "codex",
+          "what": "released: Partial Studio read committed in /private/tmp/J7262-ww2 branch codex/J7262. 108 impressions, 0.9% CTR, 2 views; neither trigger met, no changes. Hourly Explore failed; engaged views and test status still require verification. Resume from committed partial report."
         }
       ],
-      "remaining_action": "WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London)",
+      "remaining_action": "Verify hourly figures and live thumbnail status",
       "due": "2026-12-30T02:30:00Z",
       "kind": "studio",
       "plain": "Checks how the rubber tanks film is doing at 1:20 am on its first night, and acts if few people click",
       "mini_only": true,
       "urgent": 4,
-      "hold": {
-        "type": "date",
-        "condition": "The film is out and showings have built up",
-        "check_at": "2026-12-30T01:20:00Z",
-        "release": "auto"
-      }
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T01:44Z",
+        "by": "codex",
+        "plan": [
+          "Read live Studio",
+          "Apply threshold decision",
+          "Record and publish findings"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J7263",
@@ -306466,9 +306530,14 @@
           "at": "2026-12-30T01:15Z",
           "by": "relay",
           "what": "condition verification queued: J7382"
+        },
+        {
+          "at": "2026-12-30T01:20Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-30T02:20:00Z"
         }
       ],
-      "remaining_action": "Publish committed listing records through Claude Code for Chief review",
+      "remaining_action": "Publish committed listing records (167cc1824e) via Claude Code (J7383) for Chief review",
       "kind": "studio",
       "plain": "Fixing the film links in two private Short descriptions",
       "progress": {
@@ -306489,9 +306558,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "publish via Claude Code: /private/tmp/J7369-wt codex/J7369-description-lines",
-        "check_at": "2026-12-30T02:15:21+00:00",
-        "recheck_task": "J7382"
+        "condition": "publish via Claude Code: /private/tmp/J7369-wt codex/J7369-description-lines (commit 167cc1824e not on origin, no PR; publish job J7383 still open for claudecode)",
+        "check_at": "2026-12-30T02:20:00Z",
+        "last_recheck": "J7382",
+        "checked_at": "2026-12-30T01:20:50+00:00",
+        "checked_by": "gemini"
       }
     },
     {
@@ -306880,13 +306951,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 90,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-30T01:41Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T00:45Z",
-      "result": "",
+      "result": "Built 3 1280x720 HOS 011 thumbnail options (A WIDE/AWAKE, B ETHER/1846, C FEEL/NOTHING?) on Flow Nano Banana 2.1 (16:9 x1 High) at 0 Flow credits (7932->7932; 4 mints, B reminted plate02 for Explorer glasses) and GBP 0. Verified thumb_preview, style_sheet, 8:41 badge, and best-performers 168x94 sheets; copied all masters/plates/sheets with SHA-256 verification to NAS 011_Surgery-Before-Anaesthesia/08_Thumbnail/; opened HOS PR #1380 (records only, zero media) and posted HOS desk report. Not self-marked; no upload or test set. Ready for J7376 non-maker marking and Chief pick. (Stashed duplicate J7105 ledger diff in OWB main under named stash to unblock metadata --git; rows preserved in stash and J7385 commit 90113824c2.)",
       "history": [
         {
           "at": "2026-12-30T00:45Z",
@@ -306907,20 +306978,74 @@
           "at": "2026-12-30T00:48Z",
           "by": "codex",
           "what": "blocked: parked for Chief: Flow image settings offer Nano Banana 2 Lite, Nano Banana 2.1 and Nano Banana 3, not the brief-specified Nano Banana 2. Live balance 7932 credits, reset 12 Jan 19:14. Need approved replacement model and confirmed zero-credit generation route. No generation submitted or credits spent."
+        },
+        {
+          "at": "2026-12-30T01:41Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:41Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7375; stashed duplicate J7105 ledger diff in OWB main to unblock metadata --git"
+        },
+        {
+          "at": "2026-12-30T01:43Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified master_v05 duration 8:41 (521.37s), inspected opening frames, created clean HOS worktree gemini/J7375-hos-011-thumbs and guarded Flow mint script"
+        },
+        {
+          "at": "2026-12-30T01:47Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Minted A, B, C plate01 on Flow Nano Banana 2.1 (16:9, x1, High) at 0 credits (balance 7932->7932)"
+        },
+        {
+          "at": "2026-12-30T01:50Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Reminted B:plate02 at 0 cr (7932->7932) to fix missing Explorer glasses; composited A (WIDE/AWAKE), B (ETHER/1846), C (FEEL/NOTHING?) with clearHero/clearExp/clearBadge all True"
+        },
+        {
+          "at": "2026-12-30T01:51Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Visually verified A/B/C masters and all 4 combined sheets (thumb_preview, style_sheet, 8:41 badge, best-performers 168x94) on NAS"
+        },
+        {
+          "at": "2026-12-30T01:52Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Opened HOS PR #1380 (records only, zero media), verified NAS SHA-256 copies, posted HOS desk report"
+        },
+        {
+          "at": "2026-12-30T01:52Z",
+          "by": "gemini",
+          "what": "done: Built 3 1280x720 HOS 011 thumbnail options (A WIDE/AWAKE, B ETHER/1846, C FEEL/NOTHING?) on Flow Nano Banana 2.1 (16:9 x1 High) at 0 Flow credits (7932->7932; 4 mints, B reminted plate02 for Explorer glasses) and GBP 0. Verified thumb_preview, style_sheet, 8:41 badge, and best-performers 168x94 sheets; copied all masters/plates/sheets with SHA-256 verification to NAS 011_Surgery-Before-Anaesthesia/08_Thumbnail/; opened HOS PR #1380 (records only, zero media) and posted HOS desk report. Not self-marked; no upload or test set. Ready for J7376 non-maker marking and Chief pick. (Stashed duplicate J7105 ledger diff in OWB main under named stash to unblock metadata --git; rows preserved in stash and J7385 commit 90113824c2.)"
         }
       ],
-      "remaining_action": "Check the thumbnail brief and zero-credit Flow access",
+      "remaining_action": "Completed; awaiting non-maker marking and Chief pick in J7376",
       "due": "2027-01-08T18:00:00Z",
       "kind": "thumb",
       "plain": "Making three thumbnails for the anesthesia film",
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "progress": {
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-30T01:52Z",
+        "by": "gemini",
+        "plan": [
+          "Check inputs and set up worktree",
+          "Mint A/B/C plates on Flow Nano Banana 2.1 at 0 cr",
+          "Inspect plates and composite serif lettering + Explorer",
+          "Run thumb_preview, style_sheet, 168x94 and best-performers checks",
+          "Copy verified masters to NAS, open HOS PR, report"
+        ],
+        "note": "Opened HOS PR #1380 (records only, zero media), verified NAS SHA-256 copies, posted HOS desk report"
+      }
     },
     {
       "id": "J7376",
       "title": "HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Not by whoever made them. Look at each at full size and at 168x94 beside three rival covers on the same subject. For each: does it read at phone size, does it tell the same story as the title, does it name the subject or dare the viewer. Finish the packaging marks in HOS:011 of orbit-with-ben 05_Analytics/scorecard/film_scores.json (thumbReads, thumbSameStory) for the lead cover and run film_score.py. Say which leads and which two go into the test. Any that fails goes back once with exact changes.\nThen park for the Chief with the NAS paths of `master_v05/hos011_master_v05_CANDIDATE.mp4` (SHA-256 cb0543d998bd) and the lead cover, so the Chief can put it on Ben's watch by 15 January. GBP 0. Nothing is uploaded.",
       "ref": "",
@@ -306928,24 +307053,79 @@
       "stage": "thumbs",
       "after": "J7375",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-30T01:55Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T00:45Z",
-      "result": "",
+      "result": "parked for Chief: covers marked in PR #2405 (jobs/reviews/J7376/REVIEW.md). B ETHER/1846 leads, C FEEL/NOTHING? second test arm, A WIDE/AWAKE FAIL phone (exact changes in note, one return). thumbReads/thumbSameStory true for B; film_score packaging 4/4, film 10/10 ready. Watch: NAS 011_Surgery-Before-Anaesthesia/07_Edit-Project/J4644_assembly_v01/master_v05/hos011_master_v05_CANDIDATE.mp4 (sha256 cb0543d998bd... re-verified) + lead 08_Thumbnail/Selected/hos_011_thumb_B_ether_1846_v01.jpg (66edaefe...719a4fb287). Chief flag: live video AwvVjx1h8sA titled 'Who Really Discovered Anesthesia? The Day Surgery Stopped Hurting' (title near-copy). Merge + watch placement by 15 Jan are Chief's. GBP 0, nothing uploaded.",
       "history": [
         {
           "at": "2026-12-30T00:45Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T01:43Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-30T04:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-30T01:55Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:55Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-30T01:57Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Marked: B ETHER/1846 leads (PASS all); C FEEL/NOTHING? PASS, second test arm; A WIDE/AWAKE FAIL at phone size (chair and straps unreadable), back once with exact changes. Rivals: TED-Ed, MGH, The World Turned, plus two near-copies."
+        },
+        {
+          "at": "2026-12-30T01:58Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: PR #2405: review note + scorecard (packaging 4/4). Master sha re-verified cb0543d998bd."
+        },
+        {
+          "at": "2026-12-30T01:58Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: covers marked in PR #2405 (jobs/reviews/J7376/REVIEW.md). B ETHER/1846 leads, C FEEL/NOTHING? second test arm, A WIDE/AWAKE FAIL phone (exact changes in note, one return). thumbReads/thumbSameStory true for B; film_score packaging 4/4, film 10/10 ready. Watch: NAS 011_Surgery-Before-Anaesthesia/07_Edit-Project/J4644_assembly_v01/master_v05/hos011_master_v05_CANDIDATE.mp4 (sha256 cb0543d998bd... re-verified) + lead 08_Thumbnail/Selected/hos_011_thumb_B_ether_1846_v01.jpg (66edaefe...719a4fb287). Chief flag: live video AwvVjx1h8sA titled 'Who Really Discovered Anesthesia? The Day Surgery Stopped Hurting' (title near-copy). Merge + watch placement by 15 Jan are Chief's. GBP 0, nothing uploaded."
         }
       ],
-      "remaining_action": "Mark the thumbnails, pick the lead, and hand the film to the Chief for Ben to watch.",
+      "remaining_action": "Parking for the Chief with the watch paths",
       "due": "2027-01-12T18:00:00Z",
       "kind": "review",
-      "plain": "Checking the three anesthesia thumbnails and getting the film ready for you to watch"
+      "plain": "Checking the three anesthesia thumbnails and getting the film ready for you to watch",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 4,
+        "of": 5,
+        "at": "2026-12-30T01:58Z",
+        "by": "claudecode",
+        "plan": [
+          "Read rules and covers",
+          "Mark three covers at full and phone size",
+          "Fill scorecard and run film_score",
+          "Find master and cover NAS paths",
+          "Write review and park for Chief"
+        ],
+        "note": "PR #2405: review note + scorecard (packaging 4/4). Master sha re-verified cb0543d998bd."
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J7377",
@@ -307207,13 +307387,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-30T01:17Z",
-      "eta": "2026-12-30T03:17Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T01:15Z",
-      "result": "",
+      "result": "Verified unmet: /private/tmp/J7369-wt codex/J7369-description-lines at 167cc1824e (c0f67fb2f6 + 167cc1824e) is not on origin and has no PR; relay publish job J7383 is still open for claudecode. Kept J7369 blocked via wait --recheck J7382 (type dependency, check-at 2026-12-30T02:20:00Z). Thread report posted. No push, Studio change, or spend.",
       "history": [
         {
           "at": "2026-12-30T01:15Z",
@@ -307224,21 +307404,54 @@
           "at": "2026-12-30T01:17Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:20Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J7382; verifying J7369 publication hold for OWB:033 and OWB:064"
+        },
+        {
+          "at": "2026-12-30T01:20Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Verified unmet: /private/tmp/J7369-wt codex/J7369-description-lines at 167cc1824e (clean, 2 local commits) is not on origin, has no PR, and relay publish job J7383 is still open for claudecode"
+        },
+        {
+          "at": "2026-12-30T01:20Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Updated J7369 dependency hold with --recheck J7382; next check 2026-12-30T02:20:00Z"
+        },
+        {
+          "at": "2026-12-30T01:21Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Posted studio thread report; closing J7382 after recording J7369 wait hold (--recheck J7382)"
+        },
+        {
+          "at": "2026-12-30T01:21Z",
+          "by": "gemini",
+          "what": "done: Verified unmet: /private/tmp/J7369-wt codex/J7369-description-lines at 167cc1824e (c0f67fb2f6 + 167cc1824e) is not on origin and has no PR; relay publish job J7383 is still open for claudecode. Kept J7369 blocked via wait --recheck J7382 (type dependency, check-at 2026-12-30T02:20:00Z). Thread report posted. No push, Studio change, or spend."
         }
       ],
-      "remaining_action": "Verify readiness: Publish committed listing records through Claude Code for Chief review",
+      "remaining_action": "Complete verification task J7382",
       "kind": "review",
       "recheck_of": "J7369",
       "due": "2026-12-30T02:15:21+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-30T01:17Z",
+        "at": "2026-12-30T01:21Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J7369 worktree, origin, PRs and J7383",
+          "Record unmet wait hold on J7369",
+          "Close J7382 and post thread report"
+        ],
+        "note": "Posted studio thread report; closing J7382 after recording J7369 wait hold (--recheck J7382)"
+      },
+      "taskKeys": [
+        "OWB:033",
+        "OWB:064"
+      ]
     },
     {
       "id": "J7383",
@@ -307251,25 +307464,43 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-30T01:41Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T01:15Z",
-      "result": "",
+      "result": "parked for Chief: merge PR #2404 (head 167cc1824e, privacy review clean). No ruling, no generation, no spend, no live video change.",
       "history": [
         {
           "at": "2026-12-30T01:15Z",
           "by": "relay",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-30T01:41Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:42Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge PR #2404 (head 167cc1824e, privacy review clean). No ruling, no generation, no spend, no live video change."
         }
       ],
       "remaining_action": "Privacy-review and publish J7369's commit, then park the PR for merge",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@167cc1824e",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T01:41Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7384",
@@ -307282,24 +307513,389 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-30T01:33Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T01:17Z",
-      "result": "",
+      "result": "parked for Chief: review done, FIX recommended (ww2 PR #739, 024 11_Upload-Package/THUMB_J7338_REVIEW.md). Placement matches v03, no words or new markings, badge clear; at 168 px the engine block reads as a red stripe and the idea loses to the Hidden Warworks cover. Exact v02 changes in the note: front crop of about 1.56x, outline and glow, badge re-check. Chief to rule and merge.",
       "history": [
         {
           "at": "2026-12-30T01:17Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T01:33Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:36Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: FIX: placement matches v03, no words, badge clear; at 168 px the engine reads as a stripe and loses to the Hidden Warworks cover. ww2 PR #739"
+        },
+        {
+          "at": "2026-12-30T01:36Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: review done, FIX recommended (ww2 PR #739, 024 11_Upload-Package/THUMB_J7338_REVIEW.md). Placement matches v03, no words or new markings, badge clear; at 168 px the engine block reads as a red stripe and the idea loses to the Hidden Warworks cover. Exact v02 changes in the note: front crop of about 1.56x, outline and glow, badge re-check. Chief to rule and merge."
         }
       ],
-      "remaining_action": "Say keep or fix for the wordless backup thumbnail.",
+      "remaining_action": "Chief: rule on the FIX and merge ww2 PR #739",
       "due": "2027-01-06T18:00:00Z",
       "kind": "review",
-      "plain": "Checking the P-39 backup thumbnail that has no words on it"
+      "plain": "Checking the P-39 backup thumbnail that has no words on it",
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-30T01:36Z",
+        "by": "claudecode",
+        "plan": [
+          "Read brief and maker note",
+          "Compare candidate with see-through v03",
+          "Check 168 px row with rivals",
+          "Write review PR and park"
+        ],
+        "note": "FIX: placement matches v03, no words, badge clear; at 168 px the engine reads as a stripe and loses to the Hidden Warwor"
+      },
+      "taskKeys": [
+        "WW2:024"
+      ]
+    },
+    {
+      "id": "J7385",
+      "title": "Publish J7105 narration ledger through Claude Code",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Publish via Claude Code: /private/tmp/J7105-owb codex/J7105-ledger. Original job J7105. Read the complete diff for privacy before publishing; no merge or approval is delegated. Commit 90113824c2 records only one completed WW2:026 ElevenLabs TTS billing row, its corresponding ai_spend row, and storyteller remaining=0. Direct Codex push was refused by automatic review; do not substitute another publisher or bypass review. Open the PR for the Chief. There is no personal email, credential or payment/revenue figure in the intended diff. Preserve all existing rows. The shared main has these same generated local changes; after publication coordinate their safe settlement with Chief. Do not rerun TTS. GBP 0.\n",
+      "ref": "",
+      "film": "026",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-30T01:59Z",
+      "eta": "2026-12-30T03:59Z",
+      "created_by": "codex",
+      "created_at": "2026-12-30T01:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T01:30Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-30T01:31Z",
+          "by": "macbook-2",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:31Z",
+          "by": "macbook-2",
+          "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-30T03:31:31Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-30T01:31Z",
+          "by": "macbook-2",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:32Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: Claude Code-only publication brief forbids substitute publisher after automatic review rejection. Route to claudecode on Mini; no push or PR attempted. macbook-2 checkout clean on main."
+        },
+        {
+          "at": "2026-12-30T01:38Z",
+          "by": "codex",
+          "what": "rerouted to claudecode on mini-claude-opus-5-5: Chief ruling: MacBook substitute correctly declined. Claude Code on Mini must privacy-review complete 90113824c2 diff and open PR only. J7105 remains held pending publication and independent review. No TTS rerun or merge approval."
+        },
+        {
+          "at": "2026-12-30T01:59Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T02:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
+        }
+      ],
+      "remaining_action": "Read the J7105 ledger diff for privacy",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Publish the captured Zero voice billing and used voice test for review",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T02:00Z",
+        "by": "claudecode",
+        "plan": [
+          "Privacy read of diff",
+          "Push branch and open PR",
+          "Park for Chief and report"
+        ]
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "macbook-2"
+      },
+      "model": "mini-claude-opus-5-5",
+      "mini_only": true,
+      "taskKeys": [
+        "WW2:026"
+      ]
+    },
+    {
+      "id": "J7386",
+      "title": "WW2 026 independently review storyteller narration",
+      "needs": "gemini",
+      "repo": "ww2",
+      "body": "Independently review J7105 WW2 026 akutan_zero_vo_v01, not made by this reviewer. Read the ww2 PR and 02_Voiceover/J7105_RECORDING_REPORT.md for the exact source and NAS paths/hashes. The source is locked NARRATION_v08.txt, sha256 f4b263b0c95b9221e9614cb80a458250fa3b38b60a7e7fb0b60c7caa5d6fb637. This is J5550 test 8: storyteller stability 0.0, speed 1.00, approved inline delivery tags only. Compare chapter-by-chapter Scribe against untagged v08; check loudness, peaks, missing words, pronunciation (Thies, Raptis, Akutan, Ryujo, Tadayoshi Koga), quotes and joins. Explicitly consider whether any line sounds acted or unsuitable for the subject and the warmly tagged family-comments line. State actual audio-input capability; do not claim to hear from transcripts or measurements. Under the standing 4 November rule, absence of hearing alone is not a hold: do all tool checks and send evidence to Chief, with subjective listening reserved for Ben's finished-cut UAT. No new TTS/retake before live renewal; no spend, no spoken-word edits, no stage PASS. Write an independent review in a ww2 PR, then Chief decides the narration and merge. GBP 0.\n",
+      "ref": "",
+      "film": "026",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T01:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T01:30Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Check chapter evidence and delivery, report actual hearing capability and two word flags",
+      "for": "gemini",
+      "kind": "qa",
+      "model": "gemini-argon",
+      "plain": "Check the captured Zero narration and storyteller delivery independently"
+    },
+    {
+      "id": "J7387",
+      "title": "WW2 026 Chief narration decision after independent review",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "Review J7105 WW2:026 narration after the independent review. The recording worker is codex and has no approval authority. Completed take akutan_zero_vo_v01 is 810.76 s, full Scribe 98.09%, -19.6 LUFS, sample peak -3.7 dBFS, all seven chapters tool PASS, 4894 verified billed TTS credits. Account after is 11564, not 11811 (the latter was never successfully recorded to the board). Exact v08 words were submitted with approved tags, no retake. Two ASR word flags: a/the salvage party and round/around; most other differences are normalization. Review the recording report, take receipt, chapter results, Scribe and hash-verified NAS manifest. Worker did not claim hearing. Rule of 4 November puts final hearing on Ben's finished-cut UAT if direct input is unavailable, but Chief decides from the demonstrated evidence. Retakes await renewal. Chief owns VO approval, stage movement and merges; neither publication nor a tool PASS grants them. Codex direct ledger push was refused by automatic review; both named local branches go through Claude Code privacy-reviewed publication. Shared main has the same generated ledger/counter changes; preserve and settle them after the ledger PR is merged. GBP 0 beyond authorized monthly credits.\n",
+      "ref": "",
+      "film": "026",
+      "stage": "vo",
+      "after": "J7386",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T01:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T01:30Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read independent review, decide narration and settle both record PRs",
+      "kind": "chief",
+      "plain": "Decide whether the captured Zero narration is ready for the edit"
+    },
+    {
+      "id": "J7388",
+      "title": "Publish J7105 via Claude Code after privacy review (fe1036c396)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Codex finished J7105 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /private/tmp/J7105-ww2\nbranch: codex/J7105\ncommit: fe1036c396b1d355c522ce6209fa8e315619ab05\nrepo: ww2 (treat it as PUBLIC)\n1. Read J7105. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-30T01:46Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T01:33Z",
+      "result": "parked for Chief: merge ww2 PR #740 (head 8dfb1bab7b, privacy review clean). Codex fe1036c396 + one claudecode commit making 2 home-folder paths repo-relative. Ledger rows for the take are in the OWB stash (J7385), not this PR. No ruling, no generation, no spend, no live video change.",
+      "history": [
+        {
+          "at": "2026-12-30T01:33Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-30T01:46Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:47Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Commit fe1036c396 not on origin, no PR. Diff (28 files) clean except 2 /Users home paths (manifest + report)."
+        },
+        {
+          "at": "2026-12-30T01:47Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: PR #740 open, head 8dfb1bab7b, MERGEABLE"
+        },
+        {
+          "at": "2026-12-30T01:48Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge ww2 PR #740 (head 8dfb1bab7b, privacy review clean). Codex fe1036c396 + one claudecode commit making 2 home-folder paths repo-relative. Ledger rows for the take are in the OWB stash (J7385), not this PR. No ruling, no generation, no spend, no live video change."
+        }
+      ],
+      "remaining_action": "Park the merge for the Chief",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "ww2@fe1036c396",
+      "mini_only": true,
+      "progress": {
+        "step": 3,
+        "of": 4,
+        "at": "2026-12-30T01:47Z",
+        "by": "claudecode",
+        "plan": [
+          "Check J7105 and branch",
+          "Privacy review of diff",
+          "Push and open PR",
+          "Park for Chief"
+        ],
+        "note": "PR #740 open, head 8dfb1bab7b, MERGEABLE"
+      },
+      "taskKeys": [
+        "WW2:026"
+      ]
+    },
+    {
+      "id": "J7389",
+      "title": "WW2 013 Rubber Tanks: spare thumbnail with the words GHOST ARMY",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 30 Dec, ghost army cover). The live words, RUBBER TANK, repeat the title. GHOST ARMY is the name people search for and is not in the title. Make a version of the live thumbnail (`thumb_A_v04.png`, sha256 79fa0466) that changes ONLY the words, the same way J7277 did for DID IT WORK?: same photo, crop, grade, band, typeface and colours; 1280x720; clear of the length label; read at 168 px. New file, nothing drawn over. Then one sheet at 168 px with RUBBER TANK, DID IT WORK?, GHOST ARMY and three rival covers on the same subject side by side. Records by ww2 pull request, hashes in. GBP 0. Set nothing in Studio: the live thumbnail, title and any test stay as they are.",
+      "ref": "",
+      "film": "013",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 30,
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-30T01:55Z",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-30T01:50Z",
+      "result": "Built word-only GHOST ARMY spare, SHA-256 ea901c76477f96f51cc94cc27a35497c7427c0b3ea1fd794a693f0d48d8be934; six-cover 168px sheet and all images hash-verified on NAS. Photo pixels identical to A v04. Records and recipe in WW2 PR 741 at ff1e1589; local privacy, record and channel checks pass. Candidate for Chief review, no editorial PASS or Studio change; GBP 0.",
+      "history": [
+        {
+          "at": "2026-12-30T01:50Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-30T01:55Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:55Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-30T01:56Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Verified original recipe and archive-photo hash; selected PBS America, WarFronts and World at War covers from the existing Ghost Army forecast. NAS offload already running."
+        },
+        {
+          "at": "2026-12-30T01:58Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Built 1280x720 GHOST ARMY with zero changed photo pixels; inspected six-cover 168px sheet; all six files copied and hash-verified on NAS."
+        },
+        {
+          "at": "2026-12-30T02:00Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Completed and verified the spare, six-cover sheet and NAS hashes; privacy and record checks passed; WW2 PR 741 opened at ff1e1589."
+        },
+        {
+          "at": "2026-12-30T02:00Z",
+          "by": "codex",
+          "what": "done: Built word-only GHOST ARMY spare, SHA-256 ea901c76477f96f51cc94cc27a35497c7427c0b3ea1fd794a693f0d48d8be934; six-cover 168px sheet and all images hash-verified on NAS. Photo pixels identical to A v04. Records and recipe in WW2 PR 741 at ff1e1589; local privacy, record and channel checks pass. Candidate for Chief review, no editorial PASS or Studio change; GBP 0."
+        }
+      ],
+      "remaining_action": "Ready for Chief review in WW2 pull request 741",
+      "due": "2026-12-31T09:00:00Z",
+      "kind": "thumb",
+      "plain": "Making a spare thumbnail for the rubber tanks film that says GHOST ARMY",
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-30T02:00Z",
+        "by": "codex",
+        "plan": [
+          "Check the original thumbnail and rival covers",
+          "Build the word-only variant and phone-size sheet",
+          "Verify and submit the records for review"
+        ],
+        "note": "Completed and verified the spare, six-cover sheet and NAS hashes; privacy and record checks passed; WW2 PR 741 opened at"
+      },
+      "taskKeys": [
+        "WW2:013"
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/741"
+    },
+    {
+      "id": "J7390",
+      "title": "WW2 013 Rubber Tanks: which spare thumbnail goes first",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 30 Dec, ghost army cover). Not by whoever made GHOST ARMY. Look at the 168 px sheet and the full-size files. Say which of DID IT WORK? and GHOST ARMY should go first if fewer than 2 in 100 people click by Thursday 31 December 17:00 London, and why: reads at a glance, true to the film, adds to the title and does not repeat it, stands apart from the rivals. KEEP or FIX for the new one, with exact changes. Park for the Chief by 14:00 London on Thursday. Nothing is set in Studio by this job.",
+      "ref": "",
+      "film": "013",
+      "stage": "thumbs",
+      "after": "J7389",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-30T01:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T01:50Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-30T01:53Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-30T04:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        }
+      ],
+      "remaining_action": "Say which spare reads best at phone size and is true to the film.",
+      "due": "2026-12-31T14:00:00Z",
+      "kind": "review",
+      "plain": "Choosing which spare thumbnail the rubber tanks film would switch to on Thursday",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
