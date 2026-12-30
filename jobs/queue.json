@@ -308736,6 +308736,11 @@
           "at": "2026-12-30T03:04Z",
           "by": "claudecode",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-30T03:09Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Watch the anesthesia film (master v05, lead cover ETHER / 1846) and say OK or what to change. Title is provisional: a replacement is still to come. (by 2027-01-15 18:00 London)"
         }
       ],
       "remaining_action": "Reading Chief ruling and corrected cover evidence",
@@ -308766,7 +308771,16 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch the anesthesia film (master v05, lead cover ETHER / 1846) and say OK or what to change. Title is provisional: a replacement is still to come.",
+        "file": "HOS UAT/011_Surgery-Before-Anaesthesia/hos011_master_v05_CANDIDATE.mp4",
+        "version": "v05",
+        "due": "2027-01-15T18:00Z",
+        "ifNot": "no approval by silence: the film does not air on 11 Feb without your OK",
+        "card": "HOS:011",
+        "type": "long"
+      }
     },
     {
       "id": "J7397",
