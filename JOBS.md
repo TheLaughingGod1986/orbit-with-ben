@@ -104,6 +104,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7376 | mini | blocked | claudecode | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7396 | mini | claimed | claudecode | 2026-12-30T05:04Z | 011 thumbs · review · HOS 011: review corrected covers and place approved cut on watch |  |
 | J7401 | any | open | – | – | 026 vo · chief · WW2 026 Chief closure of J7105 after J7387 PASS and J7385 ledger merge | 79a6976cc30302fc19ae3940e3e1529ee92c0167 |
+| J7402 | mini | open | – | – | review · Verify condition for J7106 |  |
+| J7403 | mini | open | – | – | review · Verify condition for J7107 |  |
 
 Recently finished:
 
