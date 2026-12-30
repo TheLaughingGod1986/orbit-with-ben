@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7470 | mini | blocked | macbook-2 | – | 128 edit · assembly · HOS 128: replace later safety repeat and clear timeline detector hits |  |
 | J7471 | mini | blocked | gemini | – | 137 edit · qa · HOS 137: independent joined music acceptance before lay-in |  |
 | J7472 | mini | claimed | macbook-2 | 2026-12-30T19:18Z | 128 edit · assembly · HOS 128: build the approved archive safety replacement and repair adjacent diagrams |  |
-| J7473 | mini | claimed | macbook | 2026-12-30T19:18Z | review · Verify condition for J7467 |  |
+| J7473 | mini | open | – | – | review · Verify condition for J7467 |  |
 
 Recently finished:
 
