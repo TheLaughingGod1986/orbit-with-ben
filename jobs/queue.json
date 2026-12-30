@@ -263031,9 +263031,14 @@
           "at": "2026-12-30T14:50Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T14:52Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Reading J6962 FIX + J6861 bed v03 (5b191fca, 632.714 s). Deletion = exactly two whole segments."
         }
       ],
-      "remaining_action": "Lay the accepted music into the cut, run the music and loudness checks, save cut v04",
+      "remaining_action": "Cut the repeated sentence (545.652-555.672 s, rows N6:AC_WAVEd+e) from cut_v03 picture and stems",
       "due": "2026-12-31T18:00:00Z",
       "kind": "assembly",
       "plain": "Puts the Edison and Tesla film together",
@@ -263043,11 +263048,16 @@
       "urgent": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T14:50Z",
+        "of": 4,
+        "at": "2026-12-30T14:52Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Cut the 10 s repeat from v03",
+          "Set the music level",
+          "Build cut v04 and run checks",
+          "Save, hash and hand to J6863"
+        ],
+        "note": "Reading J6962 FIX + J6861 bed v03 (5b191fca, 632.714 s). Deletion = exactly two whole segments."
       }
     },
     {
