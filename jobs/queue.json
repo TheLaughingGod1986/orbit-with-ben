@@ -287764,13 +287764,13 @@
       "stage": "edit",
       "after": "J7136",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-30T21:03Z",
-      "eta": "2026-12-30T23:03Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
-      "result": "",
+      "result": "Independent QA & film score complete on WW2:026 Akutan Zero cut v02 (026_akutan_zero_cut_v02.mp4, sha256 c55a2275, J7136 / ww2 PR #768): OWB PR #2451 (macbook/J7137, jobs/reviews/J7137/REVIEW.md + film_scores.json). Film score 10/10 ready (no 0s; First Look PASS 0 s / 0 s; First score 10/10 = topic 6/6 + J7103/J7171 packaging 4/4; second opinion 8/10). 12/12 NAS SHA-256 verified, 0 decode errors, -14.25 LUFS / -1.18 dBTP, 229 captions exact match (1984/1985 vs NARRATION_v08 with J7387 'the salvage party'), 100% direct audio listen clean (cold open, 3 Bach loop joins, 379.56 s & 722.94 s VO joins), 109/109 shots + 4-edge scan clean (polish_gate PASS 0/123). Plain answer on 0:10-1:35 flying boats: Shot 2->3 distinct, but Shots 3/9/11 (plus Shot 13 at 1:36) read largely as the same left-facing Catalina (Shots 9-11 run 3 nose-left Catalinas in a row over 28 s). Parked for Chief merge & Ben's watch decision (due Fri 8 Jan; slot Tue 12 Jan 17:00) on 0:10-1:35 flying boats/holds, 0.05 s ending tail (810.71->810.76 s), and optional Codex Mini audio check if Chief wants a separate model family on the Bach mix. GBP 0.",
       "history": [
         {
           "at": "2026-12-26T17:07Z",
@@ -287816,6 +287816,11 @@
           "at": "2026-12-30T21:11Z",
           "by": "macbook-2",
           "what": "step 5 of 6 done"
+        },
+        {
+          "at": "2026-12-30T21:15Z",
+          "by": "macbook-2",
+          "what": "done: Independent QA & film score complete on WW2:026 Akutan Zero cut v02 (026_akutan_zero_cut_v02.mp4, sha256 c55a2275, J7136 / ww2 PR #768): OWB PR #2451 (macbook/J7137, jobs/reviews/J7137/REVIEW.md + film_scores.json). Film score 10/10 ready (no 0s; First Look PASS 0 s / 0 s; First score 10/10 = topic 6/6 + J7103/J7171 packaging 4/4; second opinion 8/10). 12/12 NAS SHA-256 verified, 0 decode errors, -14.25 LUFS / -1.18 dBTP, 229 captions exact match (1984/1985 vs NARRATION_v08 with J7387 'the salvage party'), 100% direct audio listen clean (cold open, 3 Bach loop joins, 379.56 s & 722.94 s VO joins), 109/109 shots + 4-edge scan clean (polish_gate PASS 0/123). Plain answer on 0:10-1:35 flying boats: Shot 2->3 distinct, but Shots 3/9/11 (plus Shot 13 at 1:36) read largely as the same left-facing Catalina (Shots 9-11 run 3 nose-left Catalinas in a row over 28 s). Parked for Chief merge & Ben's watch decision (due Fri 8 Jan; slot Tue 12 Jan 17:00) on 0:10-1:35 flying boats/holds, 0.05 s ending tail (810.71->810.76 s), and optional Codex Mini audio check if Chief wants a separate model family on the Bach mix. GBP 0."
         }
       ],
       "remaining_action": "Add WW2:026 row to film_scores.json, run film_score.py, and write jobs/reviews/J7137/REVIEW.md",
