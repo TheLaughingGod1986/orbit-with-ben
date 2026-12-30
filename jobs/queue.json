@@ -315060,9 +315060,14 @@
           "at": "2026-12-30T15:31Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Byte-for-byte parity PROVEN vs v07 (98e9e6e2): audio ADTS SHA d8ab22c9, audio pkt/PCM MD5, sub pkt MD5, and embedded+external SRT SHA 2709f370 all match 100%; video framemd5 shows exactly 8 changed shot ranges (1,271/19,152 frames)"
+        },
+        {
+          "at": "2026-12-30T15:32Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Inspected all 8 changed shots (14, 17, 40, 53, 63, 90, 100, 119) at 1600x900, 360px, 168px, 4-edge luma + zooms, and moving clips (s040/s063/s090) against SRT lines: KEEP recommendation with transparent Chief notes"
         }
       ],
-      "remaining_action": "Inspecting changed shots (full size, phone size, 4 edges, motion clips, narration fit)",
+      "remaining_action": "Updating WW2:024 film_scores.json row in a clean worktree, writing J7456 REVIEW.md, and running film_score.py + tests",
       "due": "2027-01-08T20:00:00Z",
       "kind": "qa",
       "plain": "Check the fixed pictures in the 37mm cannon fighter film before Ben watches it",
@@ -315075,9 +315080,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-30T15:31Z",
+        "at": "2026-12-30T15:32Z",
         "by": "gemini",
         "plan": [
           "Inspect v08 PR and files",
@@ -315086,7 +315091,7 @@
           "Check film_score.py and ledger",
           "Open PR and report to Chief"
         ],
-        "note": "Byte-for-byte parity PROVEN vs v07 (98e9e6e2): audio ADTS SHA d8ab22c9, audio pkt/PCM MD5, sub pkt MD5, and embedded+ext"
+        "note": "Inspected all 8 changed shots (14, 17, 40, 53, 63, 90, 100, 119) at 1600x900, 360px, 168px, 4-edge luma + zooms, and mov"
       },
       "taskKeys": [
         "WW2:024"
