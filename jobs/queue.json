@@ -263168,9 +263168,14 @@
           "at": "2026-12-30T20:13Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Verified v06 sha256 cd913397 (632.714s), extracted 62 full-size stills, confirmed audio_input+moving_video_input, received cold second opinion (6/10)"
+        },
+        {
+          "at": "2026-12-30T20:14Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Inspected all 22 reuse pairs at native 1920x1080: both new v06 backgrounds (P2:02d->P2:04a and N2:SAFETYa->P2:09a) are clearly noticeable repeats; 20 inherited archive backdrops audited"
         }
       ],
-      "remaining_action": "Inspecting all 22 reuse pairs at full size and watching full v06 cut",
+      "remaining_action": "Watching full 10:32.7 cut (video+audio) and verifying all 151 cuts, captions, labels, and credits",
       "due": "2027-01-01T18:00:00Z",
       "kind": "qa",
       "plain": "Independently checks and scores the finished Edison and Tesla film",
@@ -263187,9 +263192,9 @@
         "audio_input"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-30T20:13Z",
+        "at": "2026-12-30T20:14Z",
         "by": "gemini",
         "plan": [
           "Check inputs and audit files",
@@ -263199,7 +263204,7 @@
           "Score film, first look, and second opinion",
           "Commit review and stage Ben's watch"
         ],
-        "note": "Verified v06 sha256 cd913397 (632.714s), extracted 62 full-size stills, confirmed audio_input+moving_video_input, receiv"
+        "note": "Inspected all 22 reuse pairs at native 1920x1080: both new v06 backgrounds (P2:02d->P2:04a and N2:SAFETYa->P2:09a) are c"
       },
       "taskKeys": [
         "HOS:128"
