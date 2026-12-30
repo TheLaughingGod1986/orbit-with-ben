@@ -1,5 +1,5 @@
 {
-  "next_id": 7419,
+  "next_id": 7420,
   "jobs": [
     {
       "id": "J0886",
@@ -310492,6 +310492,35 @@
       "remaining_action": "Running independent Scribe, loudness, decode, and proper-noun review of WW2 025 narration",
       "kind": "qa",
       "plain": "Independently check WW2 025 Hawker Typhoon natural narration take before Chief decision"
+    },
+    {
+      "id": "J7419",
+      "title": "WW2 025 Chief narration decision after independent review",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "Review J7107 WW2:025 Hawker Typhoon narration after its independent review. Recording worker was `gemini` (no approval authority). Completed single take `hawker_typhoon_vo_v01` (Ben Orbit Narrator / `eleven_v3` / `natural` preset, stability 0.5, speed 0.98, 6 chapters, untagged `NARRATION_v06.txt` SHA-256 `2a12dd58dd45853c49ef86d183f2743c708bc3f256b9b32762c6d5fc289be9fc`): 746.70 s (12:26.70), full Scribe v2 96.75% (35 mismatch runs; 31 routine numeral/em-dash/spelling normalizations, 4 flagged items — `test pilots soon` -> `test pilot soon` in `ch02`, `Le Mesnil-Tôve` -> `Le Mesnil-Tovay` in `ch05`, and `Emil Birza` -> `Buehrzer` ×2 in `ch05`), integrated loudness -19.7 LUFS, true peak -3.3 dBFS, clean ffmpeg decode on WAV and MP3, `vo_take.py` tool verdict PASS. Billing settled: 4,249 credits (`vo:c0b3f43c45a24c7f90a12d10f9b3d0cf`, `request_history_counter`), live balance 127,277 before -> 123,028 after (`counter_delta: 4,249`; 10,000 reserve preserved). NAS safety copy verified 28/28 byte-for-byte & SHA-256 (`J7107_NAS_MANIFEST.json`). Companion PRs: ww2 PR #752 (`gemini/J7107`), orbit-with-ben ledger PR #2409 (`gemini/J7107-ledger`), plus the independent review PR. Chief owns VO PASS/retake decision, `status.json` stage update, and PR merges. GBP 0 beyond authorized monthly credits.\n",
+      "ref": "ww2#752,owb#2409",
+      "film": "025",
+      "stage": "vo",
+      "after": "J7418",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-30T05:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T05:10Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Deciding VO PASS/retake and merging J7107 PRs after independent review",
+      "kind": "chief",
+      "plain": "Chief review and VO decision for WW2 025 Hawker Typhoon after independent QA"
     }
   ],
   "focus": [

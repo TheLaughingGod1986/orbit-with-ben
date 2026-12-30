@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7414 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 3 of 4 (1:20 am London) |  |
 | J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
 | J7418 | mini | open | – | – | 025 vo · qa · WW2 025 independently review natural narration | ww2#752 |
+| J7419 | cloud | open (after J7418) | – | – | 025 vo · chief · WW2 025 Chief narration decision after independent review | ww2#752,owb#2409 |
 
 Recently finished:
 
