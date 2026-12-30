@@ -312541,10 +312541,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-30T09:02Z",
+      "eta": "2026-12-30T11:02Z",
       "created_by": "relay",
       "created_at": "2026-12-30T09:01Z",
       "result": "",
@@ -312553,6 +312553,11 @@
           "at": "2026-12-30T09:01Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T09:02Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Resolve three held picture slots and archive quote overlays, then assemble and review the complete cut",
@@ -312562,7 +312567,15 @@
         "audio_input"
       ],
       "due": "2026-12-30T10:01:36+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T09:02Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
