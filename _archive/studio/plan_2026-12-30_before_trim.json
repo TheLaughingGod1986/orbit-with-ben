@@ -1,0 +1,595 @@
+[
+  {
+    "id": "orbit-search-2027-01",
+    "channel": "owb",
+    "title": "Orbit from January: films people search for",
+    "agreed": "2026-11-20",
+    "goal": "Long videos found through search by adults in English-speaking countries, building to thousands of views each.",
+    "why": [
+      "Our topics came from subjects big channels already own, and YouTube rarely shows a 19-subscriber channel beside them.",
+      "Space searches with real demand and weak results exist: 'space mysteries' 134,000 a month (competition 43), 'milky way' 96,000 (38), 'documentary for sleep' 123,000 (44).",
+      "Orbit's Shorts get 100 to 1,300 views each, so they keep running and test topics before a long is made. (Superseded 22 Dec: Shorts are paused on YouTube and go to social only.)"
+    ],
+    "baseline": {
+      "bestLongViews": 230,
+      "longShowingsTotal": 4050,
+      "longs": 16,
+      "readAt": "2026-11-12"
+    },
+    "steps": [
+      {
+        "id": "research",
+        "name": "First weekly search research",
+        "what": "The searches, countries, results-page gaps and small-channel breakouts for about 50 space subjects, ranked into clusters. Then every Monday.",
+        "when": "2026-12-07T09:00Z",
+        "jobs": [
+          "J3222"
+        ]
+      },
+      {
+        "id": "pick",
+        "name": "Pick January's films",
+        "what": "No December format reached 230 views in 14 days (23, 15 and 24), so there was no winner to build on. With the 2 February reading, the Chief brings Ben the choice for Orbit.",
+        "when": "2027-02-02T18:00Z",
+        "jobs": [
+          "J3219",
+          "J3251"
+        ]
+      },
+      {
+        "id": "first",
+        "name": "First search-led long, in the illustrated style",
+        "what": "Resting. No new Orbit long is started before the Field Order History results are read on 2 February (Ben, 30 Dec). The Betelgeuse film still goes out on Wed 6 Jan. The first film after that keeps the same bar: 500 views in 14 days keeps it, under 230 drops it.",
+        "when": "2027-02-02T18:00Z",
+        "jobs": [],
+        "test": {
+          "days": 14,
+          "keep": 500,
+          "drop": 230
+        }
+      },
+      {
+        "id": "weekly",
+        "name": "One new long a month; Shorts paused on YouTube",
+        "what": "Corrected 24 Dec (J5436 Chief ruling point 15, J7021) to Ben's 23 Dec decision: one new Orbit long a month, search-led and in a cluster, at the Sunday or Wednesday 18:00 London slot. Films already recorded on 23 Dec (033, 029) keep their dates. Shorts are paused on YouTube (Ben, 22 Dec): finished Shorts stay Private there and go to social only, at most two per new long (social/SOCIAL_ONLY.json). Was: two longs a week plus four Shorts a week.",
+        "when": "2027-01-13T18:00Z",
+        "jobs": []
+      },
+      {
+        "id": "terms",
+        "name": "Our own search terms",
+        "what": "Monthly read of the searches that bring viewers to Orbit; more films in the clusters that grow.",
+        "when": "2027-02-01T09:00Z",
+        "jobs": []
+      },
+      {
+        "id": "review",
+        "name": "Six-week review",
+        "what": "Keep the one-a-month search-led long if search views are growing; if not, options to Ben.",
+        "when": "2027-02-14T18:00Z",
+        "jobs": []
+      }
+    ],
+    "decisions": [
+      {
+        "at": "2026-11-20",
+        "by": "Ben",
+        "text": "From January, choose Orbit films by search demand: English-speaking countries, adult viewers, little competition, weak current results."
+      },
+      {
+        "at": "2026-11-20",
+        "by": "Ben",
+        "text": "The first January long uses the July illustrated style with the Orbit mascot, as a style test."
+      },
+      {
+        "at": "2026-11-20",
+        "by": "Ben",
+        "text": "Run two search-led longs a week from January (Wednesday and Sunday at 18:00 London) plus four Shorts a week."
+      },
+      {
+        "at": "2026-12-16",
+        "by": "Ben",
+        "text": "Kept until the Christmas Eve breakout readout; if the person or surprise hooks win there, this plan is replaced by one based on the 10 Dec audit (hooks, one title formula, one promise)."
+      },
+      {
+        "at": "2026-12-22",
+        "by": "Ben",
+        "text": "Shorts paused on YouTube for Orbit and History of Science: \"let's pause the shorts for a bit ... let's just post the shorts to social media channels and link the full film on YouTube\" (AGENTS.md, Locked weekly targets)."
+      },
+      {
+        "at": "2026-12-23",
+        "by": "Ben",
+        "text": "One new long a month each on Orbit and History of Science: \"Sounds good to me, let's grow FOH I think it has the best opportunity and potential atm\". Films recorded on 23 Dec keep their dates (AGENTS.md, Locked weekly targets)."
+      },
+      {
+        "at": "2026-12-24",
+        "by": "Chief (J5436 ruling point 15)",
+        "text": "Keep this plan's approach (search-led longs). Cadence corrected to one new long a month and Shorts paused on YouTube, Ben's 22-23 Dec decisions (records job J7021)."
+      },
+      {
+        "at": "2026-12-30",
+        "by": "claude",
+        "text": "Every planet film read at 14 days: 24 views against 230, so all three December format tests are dropped (J6916). Its 7.6% click rate was the best of the three, on only 184 showings. Recommendation to Ben: no new Orbit long until the 2 February results; the time goes to Field Order History. Nothing changes direction without his word."
+      },
+      {
+        "at": "2026-12-30",
+        "by": "Ben",
+        "text": "No new long Orbit films until the Field Order History results are read on 2 February; the time goes to Field Order History. \"Ok go with your recommendation.\" Betelgeuse keeps Wed 6 Jan."
+      }
+    ]
+  },
+  {
+    "id": "ww2-breakout-2026-12",
+    "channel": "ww2",
+    "title": "Do what the breakout channels do (Field Order History)",
+    "agreed": "2026-12-10",
+    "goal": "Find the titles and format that get our films shown and clicked. Part one tests hooks against search titles (readout Thu 24 Dec). Part two puts one title formula on six films in a row (readout end of January). This is the only FOH plan (Ben, 16 Dec 2026).",
+    "why": [
+      "Seven channels that started this year and took off (study, 10 Dec) share four things: one title formula on every video; a hook about a person or a surprise, not a search phrase; one sharp promise per channel; film length that fits the format.",
+      "Our 7 long films were shown about 3,770 times in their first week or so. The first two were shown 1,000 to 2,000 times; every film since, under 120.",
+      "About 1 in 100 people shown one of our films clicked it. Healthy is about 4 to 6.",
+      "Part one tests the hook. Part two tests the formula, which needs films in a row. Shorts stay paused; films stay about 25 minutes until the voice plan changes."
+    ],
+    "baseline": {
+      "bestLongViews": 88,
+      "longShowingsTotal": 3770,
+      "longs": 7,
+      "readAt": "2026-12-14"
+    },
+    "decisions": [
+      {
+        "at": "2026-12-10",
+        "by": "Ben",
+        "text": "\"Ok let's do some test\": run the breakout tests from the study."
+      },
+      {
+        "at": "2026-12-10",
+        "by": "Ben",
+        "text": "Mosquito and Stuka are the last test before any change of strategy."
+      },
+      {
+        "at": "2026-12-11",
+        "by": "Ben",
+        "text": "Add the storyteller voice test on the next FOH film."
+      },
+      {
+        "at": "2026-12-16",
+        "by": "Ben",
+        "text": "\"Remember this plan and not another\": no other FOH plan (Shorts restart, new channel, other formats) before the readouts."
+      },
+      {
+        "at": "2026-12-16",
+        "by": "Ben",
+        "text": "Yes to part two: one title formula on six films in a row from 29 Dec, read at the end of January."
+      },
+      {
+        "at": "2026-12-26",
+        "by": "Ben",
+        "text": "Yes to a new goal: 500 subscribers and 3,000 watch hours in a year, YouTube's first partner step (memberships and tips, no ads). It replaces getting ads by 1 February 2027, which was out of reach at 3 subscribers and about 235 hours. The plan, the two films a week and the 8 out of 10 bar do not change."
+      },
+      {
+        "at": "2026-12-26",
+        "by": "Ben",
+        "text": "\"Ok go with your recommendation\": keep two films a week, aim new scripts at about 20 minutes, and make one hour-long film from our three best films, aimed at 7 February."
+      },
+      {
+        "at": "2026-12-26",
+        "by": "Ben",
+        "text": "\"Ok we should aim to trying to get a new boost.\" The Chief's plan from the study that day: no empty slot in January, leave a rising film alone, and one free test that groups the aircraft films as a series. Written odds that one of the next eight films passes 200 views in two weeks: about 55%."
+      }
+    ],
+    "steps": [
+      {
+        "id": "study",
+        "name": "Study of breakout channels",
+        "what": "What seven new channels that took off do differently, and a 10-point breakout score built from it.",
+        "when": "2026-12-10",
+        "jobs": [
+          "J5428",
+          "J5437"
+        ]
+      },
+      {
+        "id": "p1-mosquito",
+        "name": "Part one · Mosquito: search title (the control)",
+        "what": "\"De Havilland Mosquito: Why It Was Made of Wood\". Breakout score 6/10.",
+        "when": "2026-12-12T17:00Z",
+        "film": "WW2:006",
+        "test": {
+          "days": 7,
+          "keep": 100,
+          "drop": 100
+        }
+      },
+      {
+        "id": "p1-stuka",
+        "name": "Part one · Stuka: curiosity title",
+        "what": "\"The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out\"; the search name moved to the description. Breakout score 7/10.",
+        "when": "2026-12-15T17:00Z",
+        "film": "WW2:018",
+        "test": {
+          "days": 7,
+          "keep": 100,
+          "drop": 100
+        }
+      },
+      {
+        "id": "p1-dambusters",
+        "name": "Part one · Dambusters: people-led title",
+        "what": "\"The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles\". Airs Sat 19 Dec if you pass cut v11 by Thu 17 Dec 18:00, otherwise Sat 2 Jan. Breakout score 6/10.",
+        "when": "2026-12-19T17:00Z",
+        "film": "WW2:014",
+        "test": {
+          "days": 7,
+          "keep": 100,
+          "drop": 100
+        }
+      },
+      {
+        "id": "p1-hobart",
+        "name": "Part one · Hobart's Funnies: people-led title",
+        "what": "\"Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day\". Breakout score 5/10.",
+        "when": "2026-12-22T17:00Z",
+        "film": "WW2:010",
+        "test": {
+          "days": 7,
+          "keep": 100,
+          "drop": 100
+        }
+      },
+      {
+        "id": "p1-torpedoes",
+        "name": "Part one · Torpedoes relaunch",
+        "what": "A dead film given a curiosity title and the 12 HITS thumbnail on 11 Dec. Passes with 300+ showings and a 3%+ click rate in the 7 days after.",
+        "when": "2026-12-19T19:00Z",
+        "jobs": [
+          "J5075"
+        ]
+      },
+      {
+        "id": "p1-readout",
+        "name": "Part one readout",
+        "what": "Which hook works, and so which title formula part two uses. A film passes with 300+ showings in 48 hours, a 3%+ click rate or 100+ views in 7 days; 2 of the 3 test films passing changes the title and topic rules.",
+        "when": "2026-12-24T19:00Z",
+        "jobs": [
+          "J5380",
+          "J5436"
+        ]
+      },
+      {
+        "id": "p2-formula",
+        "name": "Part two · One title formula on six films in a row",
+        "what": "Titles in the shape of our best film's, on six films in a row: Ghost Army 29 Dec, P-38 2 Jan, Yamato 5 Jan, B-17 ball turret 9 Jan, captured Zero 12 Jan, P-39 16 Jan. The Hawker Typhoon follows on 19 Jan, so no slot is empty. The last four dates are planned: each film still needs both scores at 8 and your watch.",
+        "when": "2026-12-29T17:00Z",
+        "jobs": [
+          "J6211"
+        ]
+      },
+      {
+        "id": "p2-readout",
+        "name": "Part two readout",
+        "what": "Did the run get shown more with each film? Keep the formula, change it or stop.",
+        "when": "2027-02-02T19:00Z",
+        "jobs": [
+          "J6212"
+        ]
+      },
+      {
+        "id": "hour-film",
+        "name": "One hour-long film, as a test",
+        "what": "Stuka, Higgins Boat and Mosquito told as one 70-minute story, with a new opening and links. An extra, so two normal films a week stay. It becomes monthly only if, 14 days on, it has brought more watch hours than the middle film of the title trial.",
+        "when": "2027-02-07T17:00Z",
+        "jobs": [
+          "J7121",
+          "J7125",
+          "J7127",
+          "J7128"
+        ]
+      },
+      {
+        "id": "voice",
+        "name": "Storyteller voice",
+        "what": "The next FOH film voiced after the 30 Dec credit reset uses the storyteller voice; compared on how many viewers stay to 0:30.",
+        "when": ""
+      },
+      {
+        "id": "length",
+        "name": "Longer normal films",
+        "what": "New scripts aim at about 20 minutes, where the story fills it. Films of 30 to 45 minutes would need a bigger voice plan, which is your money call.",
+        "when": ""
+      }
+    ]
+  },
+  {
+    "id": "hos-search-2027-01",
+    "channel": "hos",
+    "title": "History of Science from January: films English-speaking adults search for",
+    "agreed": "2026-11-20",
+    "goal": "Long videos found through search by adults in the US, UK, Canada and Australia, building to thousands of views each.",
+    "why": [
+      "Full HOS audit (J3223, 20 Nov): all 7 longs together got 2,185 showings and 233 settled views (best long 162 on Periodic Table; the other 6 averaged 12 views).",
+      "Audience is already adult (78.8% aged 25-54, 70.2% male), but reported Anglosphere views are 86% UK (811) with US at only 2.5% (109 lifetime; below threshold in the last 28 days) while school-cram traffic in India and SE Asia outnumbers US+CA+AU by 3.3x.",
+      "Story-first titles and health/vaccine topics failed reach, while US Education long-form pays about $3.42 mid RPM ($2.05-$5.47, vidIQ).",
+      "vidIQ + signed-out US top-10 research (J3224) found 4 clusters with 7/10-10/10 results-page gaps and sub-50k US breakouts (5x-77x): Electricity & Rivalries, Nuclear & Modern Physics, Accidental Inventions, and Breakthrough & Lost Engineering."
+    ],
+    "baseline": {
+      "bestLongViews": 162,
+      "longShowingsTotal": 2185,
+      "longs": 7,
+      "readAt": "2026-11-20"
+    },
+    "steps": [
+      {
+        "id": "ben-ok",
+        "name": "the History of Science 2027 search-led plan",
+        "what": "Ben's OK required (LEARNINGS rule 34 item 7) before any HOS rule, backlog or schedule change takes effect. Approved by Ben in chat on 24 Nov 2026: \"I'll give you okay for that. Please go ahead and start it.\"",
+        "when": "2026-11-24",
+        "needsBen": "Approve the 2027 History of Science search-led plan (4 Anglosphere adult clusters, cadence, first 4 films, and 14-day test bar) before anything changes on HOS",
+        "jobs": [
+          "J3223",
+          "J3224"
+        ]
+      },
+      {
+        "id": "dec-03-009",
+        "name": "Thu 3 Dec: HOS 009 Gravity (finished & scheduled)",
+        "what": "How Isaac Newton Proved Gravity Using the Moon (wiyfRnsTfTY) — Ben OK'd 24 Nov, API-uploaded & scheduled Thu 3 Dec 18:00 London with Shorts Fri 4 & Sat 5 Dec (OhdDVA9kWBk, 9ETHUOUH5-A); only Studio UI extras wait on Ben's login (J3501). Rotated out of active HOS WIP.",
+        "when": "2026-12-03T18:00Z",
+        "film": "009",
+        "jobs": [
+          "J3501"
+        ]
+      },
+      {
+        "id": "dec-10-skip",
+        "name": "Thu 10 Dec: skipped (first Thursday with no film — never rushed)",
+        "what": "No unfinished film can genuinely guarantee Ben's watch by Mon 7 Dec without rushing: 013 is held on J3178 continuous moving-video review of 10 plates + unmerged J2652 + 8 retakes; 011 has 0/66 Flow plates minted; 010 has 0/60 Flow plates minted; 128 waits for the Mon 30 Nov 10:50Z voice reset.",
+        "when": "2026-12-10T18:00Z",
+        "jobs": [
+          "J3734"
+        ]
+      },
+      {
+        "id": "dec-17-011",
+        "name": "Thu 17 Dec: HOS 011 Anaesthesia (VO-locked, closest unblocked film)",
+        "what": "Anesthesia: The Day Surgery Stopped Hurting — long VO locked (532.72 s, £0 new long voice), 26 free rows + rough v11 done (J2563/PR #650), v03 timing accepted (J2659), zero capability holds. Promoted into active HOS WIP; 66 Flow plates price-passed & minted on existing Flow balance; Ben's watch Mon 14 Dec.",
+        "when": "2026-12-17T18:00Z",
+        "film": "011",
+        "jobs": [
+          "J3734"
+        ]
+      },
+      {
+        "id": "dec-24-skip",
+        "name": "Thu 24 Dec: skipped (Christmas Eve)",
+        "what": "Skipped cleanly on the same basis as Field Order History (weak 24-25 Dec first-day CTR; keeps Ben's watch free 24-27 Dec).",
+        "when": "2026-12-24T18:00Z",
+        "jobs": [
+          "J3734"
+        ]
+      },
+      {
+        "id": "dec-31-013",
+        "name": "Thu 31 Dec: HOS 013 Darwin & Wallace (VO + 66 pass-1 plates done)",
+        "what": "Evolution: The Letter That Forced Darwin to Publish — long & Shorts VO locked, 66/66 pass-1 Flow plates minted (48 KEEP / 8 confirmed RETAKE / 10 capability-held in J3178), 35 free renders built (J2652). Non-producer review of J2652 + 8 retakes queued; J3178 escalated to Claude/Ben. Early Ben watch target Tue 22 Dec (hard cutoff Mon 28 Dec). Swap reserve: HOS 010 if J3178 stays blocked past 11 Dec.",
+        "when": "2026-12-31T18:00Z",
+        "film": "013",
+        "jobs": [
+          "J2529",
+          "J2652",
+          "J3178",
+          "J3734"
+        ]
+      },
+      {
+        "id": "research",
+        "name": "Weekly HOS search research",
+        "what": "Run the 8-step Anglosphere adult search method weekly (up to 75 vidIQ credits a run, US/UK/CA/AU top markets, signed-out top-10 gap, <50k subs 5x+ outliers) to keep the 4 clusters ranked and stocked. First run by Mon 7 Dec (J3497).",
+        "when": "2026-12-07T09:00Z",
+        "jobs": [
+          "J3497"
+        ]
+      },
+      {
+        "id": "first",
+        "name": "Search-led Film 1 (Thu 7 Jan): Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+        "what": "Cluster 1 (Electricity & Rivalries) · Thu 7 Jan 2027, 18:00 London (Ben watch Mon 4 Jan). Project HOS:128: script v03, facts, Shorts scripts v03 locked (J3660); £0 picture plan, Flow prompt boards, package & thumb brief pre-built (J3734). First HOS film in voice queue after Mon 30 Nov 10:50Z reset (J3670/J3671). 14-day bar: 500+ keep, 162-499 one more, under 162 drop/change.",
+        "when": "2027-01-07T18:00Z",
+        "film": "128",
+        "jobs": [
+          "J3496",
+          "J3670",
+          "J3671",
+          "J3734"
+        ],
+        "test": {
+          "days": 14,
+          "keep": 500,
+          "drop": 162
+        }
+      },
+      {
+        "id": "film-2",
+        "name": "Search-led Film 2 (Thu 14 Jan): Trinity Test Explained: Could It Ignite the Sky?",
+        "what": "Cluster 2 (Nuclear & Modern Physics) · Thu 14 Jan 2027, 18:00 London (Ben watch Mon 11 Jan). Project HOS:136: script v02, facts, Shorts scripts v02 locked (J3677); £0 picture plan, Flow prompt boards, package & thumb brief pre-built (J3734). Strictly lab physics discovery, no WW2 overlap. Second HOS film in voice queue after 30 Nov reset (J3678/J3679). Same 14-day bar (500 keep / 162 drop).",
+        "when": "2027-01-14T18:00Z",
+        "film": "136",
+        "jobs": [
+          "J3678",
+          "J3679",
+          "J3734"
+        ],
+        "test": {
+          "days": 14,
+          "keep": 500,
+          "drop": 162
+        }
+      },
+      {
+        "id": "film-3",
+        "name": "Search-led Film 3 (Thu 21 Jan): Accidental Inventions: 5 Mistakes That Worked",
+        "what": "Cluster 3 (Accidental Inventions) · Thu 21 Jan 2027, 18:00 London (Ben watch Mon 18 Jan). Project HOS:137: promoted into active HOS WIP (J3734); script v02, facts, Shorts scripts v02 locked (J3687); £0 picture plan, Flow prompt boards, package & thumb brief pre-built (J3734). Third HOS film in voice queue after 30 Nov reset. Same 14-day bar (500 keep / 162 drop).",
+        "when": "2027-01-21T18:00Z",
+        "film": "137",
+        "jobs": [
+          "J3734"
+        ],
+        "test": {
+          "days": 14,
+          "keep": 500,
+          "drop": 162
+        }
+      },
+      {
+        "id": "film-4",
+        "name": "Search-led Film 4 (no date yet): Wright Brothers First Flight: The 1901 Wind Tunnel",
+        "what": "Cluster 4 (Breakthrough & Lost Engineering). Script, facts and Shorts scripts are locked; no voice has been recorded. Its 28 January date came from before Ben's 23 December decision (one new History of Science long a month, only films already recorded keep their dates), so it is taken off (30 Dec). It is first in line for the next free month, March 2027. Same 14-day bar (500 keep / 162 drop).",
+        "when": "",
+        "film": "127",
+        "jobs": [
+          "J3734"
+        ],
+        "test": {
+          "days": 14,
+          "keep": 500,
+          "drop": 162
+        }
+      },
+      {
+        "id": "cadence",
+        "name": "Cadence: one new long a month; Shorts paused on YouTube",
+        "what": "Corrected 24 Dec (J5436 Chief ruling point 15, J7021) to Ben's 23 Dec decision: one new History of Science long a month at the Thursday 18:00 London slot. Films already recorded on 23 Dec (013, 128, 136, 137, 011) keep their dates; after them, one a month. Shorts are paused on YouTube (Ben, 22 Dec): finished Shorts stay Private there and go to Instagram, Facebook and TikTok only, at most two per new long (social/hos/SOCIAL_ONLY.json). Was: one long a week plus four Shorts a week.",
+        "when": "2026-12-18T11:30Z",
+        "jobs": [
+          "J3495",
+          "J3734"
+        ]
+      },
+      {
+        "id": "terms",
+        "name": "Our own search terms and Anglosphere read",
+        "what": "Monthly YouTube Analytics read of HOS search terms and US+UK+CA+AU share; double down on growing adult Anglosphere clusters and drop any cluster after ~3 films below the 162-view bar.",
+        "when": "2027-02-01T09:00Z",
+        "jobs": []
+      },
+      {
+        "id": "review",
+        "name": "Six-week review (after the January search-led films have a 14-day read)",
+        "what": "Read 14-day views, impressions, CTR and US+UK+CA+AU share across the three January search-led longs (7, 14 and 21 Jan; last 14-day read ends 4 Feb). Matches studio-portfolio-2026-12 verdict date (Thu 18 Feb 2027). Keep winning clusters, cut weak ones.",
+        "when": "2027-02-18T18:00Z",
+        "jobs": []
+      }
+    ],
+    "decisions": [
+      {
+        "at": "2026-11-20",
+        "by": "Audit (J3223)",
+        "text": "Full HOS audit completed: 4,352 settled views (94.5% Shorts, 5.4% longs), best long 162 views, 78.8% aged 25-54, US only 2.5% of lifetime views."
+      },
+      {
+        "at": "2026-11-20",
+        "by": "Proposed (J3224)",
+        "text": "Search-led research and proposed 2027 HOS plan added to the board waiting for Ben's OK (LEARNINGS rule 34 item 7). Nothing changes on HOS until Ben says yes."
+      },
+      {
+        "at": "2026-11-24",
+        "by": "Ben",
+        "text": "OK to the 2027 History of Science search-led plan: the four Anglosphere adult clusters, 1 search-led long (Thu 18:00) + 4 Shorts a week, the first four January films and the 14-day test bar (500+ keep, 162-499 one more, under 162 drop or change). \"Please go ahead and start it.\" Films 008-011 and 013 stay untouched through December."
+      },
+      {
+        "at": "2026-11-24",
+        "by": "Ben",
+        "text": "\"That plan is HOS test that could turn around ... definitely worth a look this week. If we can get that one queued up and working straight away.\" All four January films start this week: HOS:128 entered production on 24 Nov (HOS places 4 to 5); films 2-4 topic reviews by 26 Nov and script drafts 28 Nov-2 Dec. Air dates stay 7, 14, 21 and 28 Jan."
+      },
+      {
+        "at": "2026-11-24",
+        "by": "Ben",
+        "text": "\"If we can move it from December to this Thursday, sounds like a good idea. I'll let you do your best call.\" Claude's call: Edison vs Tesla has no script yet, so it can't be made well by Thursday. 008 Franklin (finished, Chief PASS) takes Thu 26 Nov and 009 Gravity Thu 3 Dec, each after Ben's watch (J3500, J3501). The four search-led films move into December: 10, 17, 24 and 31 Dec. One that isn't ready slides a week and a finished older film (010, 011, 013) takes the Thursday. Six-week review moves to 21 Jan."
+      },
+      {
+        "at": "2026-11-25",
+        "by": "Acting Chief (gemini, J3734)",
+        "text": "Unified one HOS line-up across plan.json, status.json and film_briefs.json using what is genuinely closest to finished while voice credits sit at zero until Mon 30 Nov 10:50Z: Thu 3 Dec 009 Gravity (finished/scheduled), Thu 10 Dec SKIPPED (first Thursday with no film; never rushed), Thu 17 Dec 011 Anaesthesia (VO+26 free rows+rough done, 0 capability holds), Thu 24 Dec SKIPPED (Christmas Eve), Thu 31 Dec 013 Darwin & Wallace (VO+66 pass-1 plates done; 010 swap reserve if J3178 stays blocked), then all four search-led films in January — Thu 7 Jan 128 Edison vs Tesla, Thu 14 Jan 136 Trinity, Thu 21 Jan 137 Accidental Inventions, Thu 28 Jan 127 Wright Brothers (six-week review Thu 18 Feb). Finished 009 rotated out of WIP and 010 parked to next_hos (Thu 4 Feb / reserve) so 011 and 137 enter active HOS WIP (5/5). Stale Dec/Jan air dates cleared from unstarted 012/014/015/018."
+      },
+      {
+        "at": "2026-12-16",
+        "by": "Ben",
+        "text": "Kept until the Christmas Eve breakout readout; if the person or surprise hooks win there, this plan is replaced by one based on the 10 Dec audit (hooks, one title formula, one promise)."
+      },
+      {
+        "at": "2026-12-22",
+        "by": "Ben",
+        "text": "Shorts paused on YouTube for Orbit and History of Science: \"let's pause the shorts for a bit ... let's just post the shorts to social media channels and link the full film on YouTube\" (AGENTS.md, Locked weekly targets)."
+      },
+      {
+        "at": "2026-12-23",
+        "by": "Ben",
+        "text": "One new long a month each on Orbit and History of Science: \"Sounds good to me, let's grow FOH I think it has the best opportunity and potential atm\". Films recorded on 23 Dec keep their dates (AGENTS.md, Locked weekly targets)."
+      },
+      {
+        "at": "2026-12-24",
+        "by": "Chief (J5436 ruling point 15)",
+        "text": "Keep this plan's approach (search-led longs). Cadence corrected to one new long a month and Shorts paused on YouTube, Ben's 22-23 Dec decisions (records job J7021)."
+      }
+    ]
+  },
+  {
+    "id": "studio-portfolio-2026-12",
+    "channel": "",
+    "scope": "studio",
+    "title": "Grow what works: a monthly scorecard for every channel",
+    "agreed": "2026-11-24",
+    "goal": "Put the studio's effort where it grows subscribers and watch hours: each channel is kept, grown or faded on its own numbers, month by month.",
+    "why": [
+      "Last 30 days (24 Nov): Orbit With Ben 5 longs (typical 14 views) and 22 Shorts (typical 470), +3 subscribers, 8.6 long watch hours; History of Science 3 longs (typical 7) and 17 Shorts (typical 89), +3 subscribers, 4.1 hours; Field Order History 1 long (about 20 views on its first day), +1 subscriber.",
+      "Shorts bring views but few subscribers (Orbit about 0.3 per 1,000 Shorts views, History of Science about 1.3), and their watch time does not count towards the 4,000 hours.",
+      "Ben, 24 Nov: \"monitor the channels, and channels that are not doing too good, slowly begin to fade them out for the channels that are doing good\"; later: \"I like your idea about fading out weak channels ... let's put that plan into action\", with Orbit's and History of Science's coming tests given their chance first."
+    ],
+    "decisions": [
+      {
+        "at": "2026-11-24",
+        "by": "Ben",
+        "text": "Schedules stay: Orbit With Ben 2 long + 4 Shorts a week, History of Science 1 long + 4 Shorts, Field Order History 3 long (Tue, Thu, Sat) from 1 Dec. A monthly scorecard decides; the weakest channel fades, but never while its own tests are running."
+      }
+    ],
+    "steps": [
+      {
+        "id": "scorecard",
+        "name": "Monthly channel scorecard on the board",
+        "what": "Per channel, last month against the month before: new subscribers, long-film watch hours, Shorts views, subscribers per 1,000 views, films made, and return per film made.",
+        "when": "2026-12-18T18:00Z",
+        "jobs": [
+          "J3490"
+        ]
+      },
+      {
+        "id": "first-review",
+        "name": "First monthly review, after the December push",
+        "what": "Verdicts for Ben, nothing changes without his yes. Shorts keep their number while the typical Short's views rise and the channel gets at least 1 new subscriber per 1,000 Shorts views; otherwise 4 a week becomes 2 or 3. The channel lowest on return per film is recommended to halve its schedule for a month, giving that effort to the top channel; last again the month after, it stops new films (nothing is deleted). Orbit With Ben and History of Science are not cut while their tests run (Orbit's December long-film tests read to 30 Dec, its search-led six-week review is 14 Feb; History of Science's search-led review is 18 Feb); their numbers are still shown.",
+        "when": "2027-01-04T09:00Z",
+        "jobs": []
+      },
+      {
+        "id": "feb-review",
+        "name": "Monthly review",
+        "what": "The same rules, every first Monday. Field Order History's own film-20 check stands.",
+        "when": "2027-02-01T09:00Z",
+        "jobs": []
+      },
+      {
+        "id": "owb-counts",
+        "name": "Orbit With Ben's channel verdict counts from its six-week review",
+        "what": "From Orbit's search-led six-week review on, the fading rule applies to Orbit.",
+        "when": "2027-02-14T18:00Z",
+        "jobs": []
+      },
+      {
+        "id": "hos-counts",
+        "name": "History of Science's channel verdict counts from its six-week review",
+        "what": "From History of Science's search-led six-week review on, the fading rule applies to it.",
+        "when": "2027-02-18T18:00Z",
+        "jobs": []
+      }
+    ]
+  }
+]

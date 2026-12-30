@@ -20,6 +20,7 @@ Files keep their original paths under `_archive/` (for example `_archive/00_Bran
 | **Old plans, cleared out on 30 Dec 2026** (Ben: *"Any plans in the studio that are now legacy plans and not used, let's go through and clean them out"*): the October handover and November pickup note, the monetisation, multi-platform and content-workflow plans, the publish schedule and film backlog of August, the September housekeeping list, the sleep and every-planet film plans, the November repackaging plan, the collab shortlist, the crossover proposal | `AGENTS.md`, `HANDOVER.md`, `studio/plan.json`, `05_Analytics/LEARNINGS.md` |
 | `02_Video-Projects/ideas_2026/` (49 Orbit film ideas, 035–063 and 068–087: topic checks and draft scripts, nothing voiced or filmed) | The search-led topic check (`studio/RULES.md`). An idea comes back only by passing it |
 | `studio/plan_longs-2026-11.json` (the finished November plan and its three format tests) | `studio/plan.json`; readings in `05_Analytics/tests/FORMAT_TESTS_READOUT_2026-12.md` |
+| `studio/plan_2026-12-30_before_trim.json` (every plan with its finished steps, before the 30 Dec trim) | `studio/plan.json` |
 | `AGENTS_2026-12-30.md`, `HANDOVER_2026-10-12.md`, `FAMILIAR_DANGER_STRATEGY_2026-09-23.md` (full copies from before the trim) | The current files |
 | `jobs/backlog_paused_2026-12-30.json` (fill-in jobs that had been paused for weeks) | `jobs/backlog.json` |
 

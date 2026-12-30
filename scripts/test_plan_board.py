@@ -24,10 +24,11 @@ def video(key, **youtube):
 
 
 def real_plans():
-    """The plans the board shows now, after the finished November one (retired 30 Dec 2026, kept in the archive), so
-    these checks still run on real words and dates."""
-    done = json.loads((ROOT / "_archive" / "studio" / "plan_longs-2026-11.json").read_text())
-    return done + json.loads((ROOT / "studio" / "plan.json").read_text())
+    """The studio's real plans as they stood on 30 Dec 2026, with every finished step, so these checks run on real words
+    and dates. They are kept in the archive; the plans on the board today have their own check below."""
+    old = ROOT / "_archive" / "studio"
+    return json.loads((old / "plan_longs-2026-11.json").read_text()) \
+        + json.loads((old / "plan_2026-12-30_before_trim.json").read_text())
 
 
 def every_job(plans, overrides=()):
@@ -95,6 +96,24 @@ class PlanBoardTest(unittest.TestCase):
         self.assertEqual(hos["baseline"]["showings"],
                          "All 7 longs: about 2,185 showings (read 20 Nov)")
         self.assertEqual(len(hos["steps"]), 14)
+
+    def test_todays_plans_build_and_ask_ben_for_nothing_old(self):
+        """The plans on the board now: every one builds, has words, and names only jobs that are in the queue."""
+        plans = json.loads((ROOT / "studio" / "plan.json").read_text())
+        jobs = queue_store.load(ROOT / "jobs" / "queue.json")["jobs"]   # archived jobs count too
+        block = plan_board.section(plans, jobs, [], None, "2026-12-30T21:00:00Z",
+                                   now=dt.datetime(2026, 12, 30, 21, tzinfo=dt.timezone.utc))
+        self.assertEqual([p["id"] for p in block["plans"]], [p["id"] for p in plans])
+        self.assertEqual(len({p["id"] for p in plans}), len(plans))
+        for plan in block["plans"]:
+            self.assertTrue(plan["card"]["title"].startswith("Plan: "), plan["id"])
+            self.assertTrue(plan["steps"], plan["id"])
+            for step in plan["steps"]:
+                self.assertTrue(step["name"] and step["stand"], (plan["id"], step["id"]))
+        for plan in plans:
+            for step in plan["steps"]:
+                if step.get("when"):
+                    dt.datetime.fromisoformat(step["when"].replace("Z", "+00:00"))
 
     def test_stands_from_jobs_and_the_tracker(self):
         plans = real_plans()
