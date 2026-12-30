@@ -284120,10 +284120,10 @@
       "stage": "vo",
       "after": "J7238",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-30T03:19Z",
+      "eta": "2026-12-30T04:19Z",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
       "result": "",
@@ -284202,6 +284202,11 @@
           "at": "2026-12-30T03:18Z",
           "by": "codex",
           "what": "reopened: J7401 elected-Chief verification: WW2 9751b9b6 includes recording 8dfb1bab, independent review 0723609f and decision 9b60c577; OWB main includes ledger merge 79a6976cc3. Receipt and ledgers agree on 11122 submitted characters and 4894 settled credits; storyteller remaining=0; duplicate stash b7d6aa6918 absent. All dependency-hold conditions met. Reopen solely to record completion, no TTS rerun. Existing J7387 KEEP stands."
+        },
+        {
+          "at": "2026-12-30T03:19Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Await J7387 narration ruling and record merges; keep first-cut J7136 dependent on J7105",
@@ -284211,7 +284216,15 @@
       "mini_only": true,
       "taskKeys": [
         "WW2:026"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T03:19Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7106",
