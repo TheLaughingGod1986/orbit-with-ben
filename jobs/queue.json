@@ -319585,13 +319585,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-30T23:37Z",
-      "eta": "2026-12-31T01:37Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T23:37Z",
-      "result": "",
+      "result": "Not verified: the Mac mini claudecode session has no vidIQ tool, so the 30 Dec 23:24Z credit reset can't be read here (the date alone isn't proof). J6542 stays blocked; I ran wait --type input --recheck J7496 (last_recheck set) with check_at 2026-12-31T05:40Z. A Cloud Claude run needs to read the live vidIQ balance before scoring.",
       "history": [
         {
           "at": "2026-12-30T23:37Z",
@@ -319612,6 +319612,11 @@
           "at": "2026-12-30T23:38Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: Checked: this Mini claudecode session has no vidIQ tool (tool search for vidiq: none), so the 30 Dec 23:24Z reset cannot be confirmed here"
+        },
+        {
+          "at": "2026-12-30T23:38Z",
+          "by": "claudecode",
+          "what": "done: Not verified: the Mac mini claudecode session has no vidIQ tool, so the 30 Dec 23:24Z credit reset can't be read here (the date alone isn't proof). J6542 stays blocked; I ran wait --type input --recheck J7496 (last_recheck set) with check_at 2026-12-31T05:40Z. A Cloud Claude run needs to read the live vidIQ balance before scoring."
         }
       ],
       "remaining_action": "Record the recheck on J6542",
