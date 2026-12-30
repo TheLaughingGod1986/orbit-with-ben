@@ -316943,16 +316943,21 @@
           "at": "2026-12-30T18:09Z",
           "by": "codex",
           "what": "step 2 of 4 done: Picture 0/151 FAIL, polish 0/151 FAIL, music and SFX PASS. Supplemental physical-source audit exposes 22 reuse findings, including both newly introduced backgrounds; composite-ID PASS is insufficient. Loudness, timing and verified copies still running."
+        },
+        {
+          "at": "2026-12-30T18:13Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: All exact-cut gates finished; original v06 and audit supplement SHA256-verified on studio-live and archive. Repo checks pass. Supplemental audit retains FIX: 22 physical-source reuse findings vs 21 on v05; two newly introduced backgrounds require repair."
         }
       ],
-      "remaining_action": "Finish exact-cut gates and document the underlying footage reuse failures",
+      "remaining_action": "Publish the verified v06 evidence and queue source-reuse repair review",
       "due": "2026-12-31T12:00:00Z",
       "kind": "assembly",
       "plain": "Replaces repeated safety footage and separates two consecutive diagrams in the Edison and Tesla film",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-30T18:09Z",
+        "at": "2026-12-30T18:13Z",
         "by": "codex",
         "plan": [
           "Inspect accepted cut and sources",
@@ -316960,7 +316965,7 @@
           "Run gates and preserve copies",
           "Commit evidence and hand off"
         ],
-        "note": "Picture 0/151 FAIL, polish 0/151 FAIL, music and SFX PASS. Supplemental physical-source audit exposes 22 reuse findings,"
+        "note": "All exact-cut gates finished; original v06 and audit supplement SHA256-verified on studio-live and archive. Repo checks "
       },
       "taskKeys": [
         "HOS:128"
