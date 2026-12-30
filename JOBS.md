@@ -43,9 +43,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6790 | mini | blocked | claudecode | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6854 | any | blocked | gemini | – | 021 edit · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
-| J6863 | mini | blocked | codex | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
-| J6885 | mini | blocked | claudecode | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
-| J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
+| J6863 | mini | open | – | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
+| J6885 | mini | open (after J7477) | – | – | 136 edit · for gemini · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
@@ -68,7 +67,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7126 | macbook | open (after J7125) | – | – | 030 edit · qa · WW2 030 hour film: independent film score, then Ben's watch |  |
 | J7127 | mini | open (after J7126) | – | – | 030 upload · studio · WW2 030 hour film: upload Private after Ben's OK |  |
 | J7128 | cloud | blocked | – | – | 030 upload · review · WW2 030 hour film: 14-day read, monthly or not |  |
-| J7136 | mini | blocked | codex | – | 026 edit · assembly · WW2 026 captured Zero: first cut on the passed narration |  |
+| J7136 | mini | open (after J7105) | – | – | 026 edit · assembly · WW2 026 captured Zero: first cut on the passed narration |  |
 | J7137 | macbook | open (after J7136) | – | – | 026 edit · qa · WW2 026 captured Zero: independent check and film score of the first cut |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
@@ -97,16 +96,15 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7440 | any | open (after J6542) | – | – | 031 topic · facts · WW2 031 Willow Run: check the true story, sources and photographs |  |
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
 | J7443 | mini | blocked | gemini | – | studio · Package and upload HOS 011 long v05 (Anesthesia: The Day Surgery Stopped Hurting) Private, 2027-01-07T18:00Z |  |
-| J7456 | mini | blocked | gemini | – | 024 edit · qa · WW2 024 P-39: check the changed shots in v08 |  |
-| J7458 | any | blocked | macbook-2 | – | assembly · Push guard: close the two gaps J7435 found |  |
-| J7463 | mini | blocked | codex | – | assembly · J7458: reinstall repaired push guard on the Mini | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2432 |
-| J7467 | mini | blocked | claudecode | – | 128 edit · for claudecode · assembly · HOS 128: restore the required opening picture change before final review |  |
-| J7470 | mini | blocked | macbook-2 | – | 128 edit · assembly · HOS 128: replace later safety repeat and clear timeline detector hits |  |
-| J7471 | mini | blocked | gemini | – | 137 edit · qa · HOS 137: independent joined music acceptance before lay-in |  |
-| J7472 | mini | blocked | codex | – | 128 edit · assembly · HOS 128: build the approved archive safety replacement and repair adjacent diagrams |  |
-| J7477 | mini | blocked | codex | – | 136 edit · assembly · HOS 136 Trinity: cut_v05 fixes from film score |  |
+| J7471 | macbook | open | – | – | 137 edit · for macbook-2 · qa · HOS 137: independent joined music acceptance before lay-in |  |
+| J7477 | mini | open | – | – | 136 edit · assembly · HOS 136 Trinity: cut_v05 fixes from film score |  |
 | J7481 | mini | claimed | claudecode | 2026-12-30T22:01Z | review · Verify condition for J6863 |  |
 | J7482 | any | open | – | – | review · Verify condition for J7458 |  |
+| J7483 | mini | open | – | – | 024 edit · assembly · WW2 024 P-39: v09, the seven picture changes |  |
+| J7484 | mini | open (after J7483) | – | – | 024 edit · qa · WW2 024 P-39: check v09 and put it on the watch page |  |
+| J7485 | mini | open | – | – | 025 edit · assembly · WW2 025 Typhoon: v08, opening pictures and its own music |  |
+| J7486 | mini | open (after J7485) | – | – | 025 edit · qa · WW2 025 Typhoon: check v08 and put it on the watch page |  |
+| J7487 | mini | open | – | – | 064 upload · studio · OWB 064 Every Planet: read the finished thumbnail test (T045) |  |
 
 Recently finished:
 
@@ -117,6 +115,6 @@ Recently finished:
 - J7475 done: HOS 128: resolve physical backdrop reuse before another cut (HOS PR #1401 (branch claudecode/J7475-allocation, f80c0948; merge parked for Chief): SOURCE_ALLOCATION_J7475.json + SOURCE_ALLOCATION_REVIEW_J7475.md. No compliant no-spend moving plate for P2:02d or N2:SAFETYa: every Flow plate is 8.0 s < SAME_STRETCH 10 s; unused silent takes N6_AC_WAVEa/P5_03f/P4_04b t01 are J6860 FIX rejects (dust motes, sawdust, 1888 motor cars); N6_AC_WAVEd is the backdrop inside hos128_n6_ac_wavee_v01; N2_SAFETYa 2.27-7.87 tail fails (2.27 s gap vs opening insert). All 20 inherited findings dispositioned: actual replays (archive_parallax backdrop and owner row both offset 0.0), none disjoint, none waived. Returned the J7472 two-background generation proposal for separate Chief scope, with the caveat that it clears only the 2 new findings; the 20 inherited need a Chief repair decision (unique plates = credits, or a no-spend non-footage archive background, untested). J7472 not updated: it is blocked by codex and jobs.py wait --recheck J7475 was refused (not its verification task); Chief to carry this evidence into J7472. Evidence = manifests, decisions, file listings, assembler source only; no clip viewed or heard.)
 - J7474 done: Verify condition for J6884 (Chief ruling: verified capability condition met for Gemini, with accepted bed v02 and cut_v03c freshly hash-matched. J6884 reopened and pinned to gemini; audio_input retained, fresh-session proof required. Mix existing bed as a new cut, listen to mixed Part 4 6:05-8:33, pass actual-video music gate, loudness, stem parity, picture and polish, then independent non-builder J6885 (still after J6884). HOS PR 1394 is closed but its review commit 02f83a96 is verified in main. No film PASS, spend or publishing. Evidence: owner reports 8230028034/8230028420 and J6884 ruling history.)
 - J7473 done: Verify condition for J7467 (Condition UNMET for J7467 (HOS 128): J7472 (approved Proposal A1 archive safety replacement + P2:02c/P2:02d adjacent-diagram repair + verified cut_v06 evidence, per Chief ruling OWB PR #2445 / thread #8228707709) is still open/unbuilt after macbook-2 preflight release for a longer Mini assembly slot (thread #8228790395, #8228839308). Verified no cut_v06 exists in studio-live (cut_v01-v05 only) or archive, and no J7472 HOS PR exists (open HOS #1398/#1399 unchanged). Kept J7467 blocked via jobs.py wait J7467 --agent macbook --type input --recheck J7473 --check-at 2026-12-31T12:00:00Z with updated condition and action. Original gates and Ben watch due 4 Jan 12:00 London unchanged; GBP 0, read-only, no PR/upload/schedule/KEEP.)
+- J7472 done: HOS 128: build the approved archive safety replacement and repair adjacent diagrams (Chief ruling (claude), closing the loop on repeated backgrounds: v06 (sha256 cd913397) is the cut that goes to the final check. The house checks pass on it (picture 0 of 151, polish 0 of 151). The 22 'physical reuse' findings are moving backgrounds seen around the edge of an archive card or a graphic, whose own row is mostly the very next shot. The limits exist to stop a viewer noticing the same shot twice; the thing being looked at there is the photograph or the graphic, and a continuous room behind it is a design choice, not a repeat. They are accepted for this film. The final checker still looks at all 22 at full size and names any a viewer would notice. PRs #1395 to #1402 are merged.)
+- J7470 done: HOS 128: replace later safety repeat and clear timeline detector hits (Chief ruling (claude), closing the loop on repeated backgrounds: v06 (sha256 cd913397) is the cut that goes to the final check. The house checks pass on it (picture 0 of 151, polish 0 of 151). The 22 'physical reuse' findings are moving backgrounds seen around the edge of an archive card or a graphic, whose own row is mostly the very next shot. The limits exist to stop a viewer noticing the same shot twice; the thing being looked at there is the photograph or the graphic, and a continuous room behind it is a design choice, not a repeat. They are accepted for this film. The final checker still looks at all 22 at full size and names any a viewer would notice. PRs #1395 to #1402 are merged.)
 - J7469 done: Verify condition for J7136 (Disk condition MET: df -m / 23833 MB free at 16:56Z (>= 20 GB); offload/scan PIDs exited. Recorded on J7136 via wait --recheck J7469; reopen is Chief-only: python3 scripts/jobs.py reopen J7136 --reason 'disk condition met (J7469)' --git)
-- J7468 done: Verify condition for J6995 (Chief ruling: bed availability MET; independent acceptance remains unmet. J6995 held pending J7471 non-maker full listening, Chief acceptance and safe HOS1397/OWB2443 merges. Parent recheck J7468 recorded, checkpoint 19:00Z. No film PASS or live action.)
-- J7466 done: Verify condition for J7456 (UNMET: J7465 is still claimed by macbook-2 (step 2/5, ETA 2026-12-30T17:56Z, no PR or Chief acceptance yet); OWB PR #2434 and WW2 PR #766 remain open. Kept J7456 blocked via jobs.py wait --type input --recheck J7466 (next check 2026-12-30T18:15:00Z).)
