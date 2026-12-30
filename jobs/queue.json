@@ -316837,9 +316837,14 @@
           "at": "2026-12-30T18:19Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-30T19:43Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T09:00:00Z"
         }
       ],
-      "remaining_action": "Chief to route J7471 to a non-maker with demonstrated audio_input (not gemini)",
+      "remaining_action": "Route to a non-maker with demonstrated audio input for full joined music listening",
       "kind": "qa",
       "required_capabilities": [
         "audio_input"
@@ -316867,7 +316872,15 @@
       "taskKeys": [
         "HOS:137"
       ],
-      "escalated_at": "2026-12-30T18:19Z"
+      "escalated_at": "2026-12-30T18:19Z",
+      "hold": {
+        "type": "capability",
+        "condition": "Delegated Chief ruling: Gemini made the candidate and remains excluded. Current Codex session inspected tools but has no demonstrated audio perception; prior relay probe cannot establish it. Require a non-maker session to demonstrate audio_input and hear all 596.180 seconds of exact a83ebe31ec2ef5cf3f64fae08183809747ca378242fa0fe41c5ec957b258011a candidate plus joins and comparisons per brief. Retry capability routing at check time; no automatic acceptance. J6995 hold and PR1397/2443 remain unchanged; no merges without independent acceptance, privacy review and green CI.",
+        "check_at": "2026-12-31T09:00:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      }
     },
     {
       "id": "J7472",
