@@ -286357,20 +286357,33 @@
           "at": "2026-12-30T03:26Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T03:27Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: Confirmed J7387 VO PASS: v08 take, 810.76 seconds, Scribe timings; independent archive review J7149 and v02 manifest present. No assembly or render performed."
         }
       ],
-      "remaining_action": "Build first cut on passed v08 take under J7387_CHIEF_DECISION.md: spoken-word captions, chapter-tail polish and Akutan UAT note; retain independent picture review.",
+      "remaining_action": "Build the first cut from the passed narration and reviewed archive",
       "kind": "assembly",
       "plain": "Build the first full version of the captured Zero film",
       "due": "2027-01-03T20:00:00Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T03:26Z",
+        "of": 4,
+        "at": "2026-12-30T03:27Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify passed inputs",
+          "Build timed picture and captions",
+          "Render and check cut",
+          "Copy and submit review"
+        ],
+        "note": "Confirmed J7387 VO PASS: v08 take, 810.76 seconds, Scribe timings; independent archive review J7149 and v02 manifest pre"
+      },
+      "taskKeys": [
+        "WW2:026"
+      ]
     },
     {
       "id": "J7137",
