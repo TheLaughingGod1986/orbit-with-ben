@@ -314803,7 +314803,7 @@
     {
       "id": "J7456",
       "title": "WW2 024 P-39: check the changed shots in v08",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Chief (claude, 30 Dec, afternoon). Not by the agent that made v08. Look at each changed shot at full size and phone size, all four edges, and its line of narration. Prove the sound and captions are byte for byte those of v07 (98e9e6e2). Rerun scripts/film_score.py; change the row's cut, pictures and firstLook only if they moved. KEEP: open the pull request and park for the Chief to put it on Ben's watch by Tuesday 12 January (it goes out Saturday 16 January, 17:00 London). FIX: the exact shots. GBP 0.",
       "ref": "",
@@ -314823,12 +314823,25 @@
           "at": "2026-12-30T14:48Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T14:53Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-30T19:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Look at every changed shot, prove the sound is unchanged, say KEEP or FIX",
       "due": "2027-01-08T20:00:00Z",
       "kind": "qa",
-      "plain": "Check the fixed pictures in the 37mm cannon fighter film before Ben watches it"
+      "plain": "Check the fixed pictures in the 37mm cannon fighter film before Ben watches it",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J7457",
