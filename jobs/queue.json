@@ -1,5 +1,5 @@
 {
-  "next_id": 7448,
+  "next_id": 7449,
   "jobs": [
     {
       "id": "J0886",
@@ -314167,6 +314167,40 @@
           "Report & close J7447"
         ]
       }
+    },
+    {
+      "id": "J7448",
+      "title": "HOS 136 Trinity: independent music listening and comparison",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling, Codex, 30 December 2026: independent non-maker review of the existing HOS 136 Trinity bed only. Parent J6883 stays held. No generation, no credit spend, no narration edits, no film PASS or publication.\n\nRead HOS PR #1393 at 91c5fbdcc51398c1da179d9cb1a86dd673c9b290, J7424 CHIEF_RULING and J7438 listening/comparison evidence. Candidate on studio-live: History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/05_Music/hos136_joined_score_bed_v02.wav. SHA256 0cc5c4484cd1ace5dda5299bc1b89c31a1d2e24972cdd81b9d71910adf686f08, duration 571.015011 seconds independently verified by Codex. Film spend reconciled 10215 of 11500; OWB PR2425 merged as 37ae79c720fd40bc80b9c2f555ef077cfa51b6a8.\n\n1. Demonstrate this session audio input before listening. Listen to the entire candidate, document actual intervals and observations, all four joins at 84.340, 227.995, 366.190, 514.2425 seconds, opening and ending, clean levels/no voices, Part 2/3 rhythmic teaching pulse versus restrained Parts 1/4/5. Compare against MUSIC_PLAN_v02_J6883.md; report every NOT-list drift. The gate estimated 63.2 BPM over a mixed-tempo score; this does not establish the requested 92-96 BPM teaching parts.\n2. Close the comparison gap: current gate only compares first 300 seconds, and reports 15 unreadable iCloud entries. Reuse J7438 archive inventory and classification evidence (14 narration files, one Jupiter music bed with accessible archive copies); verify those classifications and include the accessible Jupiter bed plus earlier archived music, HOS128 and HOS137. Compare whole 571 seconds using windows, and report hashes, inventory, maxima and remaining scope. Do not fetch protected music externally. No waiver by hiding unreadable files.\n3. Repair portability of the submitted evidence scripts before requesting HOS PR1393 merge: reconcile_p2_J6883.py and run_parts_J6883_v03.py use literal Path('~/YouTube/orbit-with-ben'); join_gate_J6883_v02.py passes a literal tilde path to subprocess. Replace with Path.home()/proper expansion, document that historical runner records were sanitized and are not authorization to rerun generation. Check syntax and path resolution without executing any generator or ledger writer. Use an isolated branch and only named files.\n4. Write KEEP or FIX with exact evidence and any required no-spend edits. Publish findings and hand back to elected Chief on J6883. Do not claim parent completion, lay-in or UAT approval. If KEEP and Chief clears J6883, existing J6884 owns lay-in and reruns music_gate against the actual mixed cut plus loudness/parity/picture/polish gates; J6885 remains independent film review. If capability absent, typed capability hold with actual probe and next check; no claimed listening from measurements.\n",
+      "ref": "",
+      "film": "136",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T13:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T13:05Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Listen to the whole Trinity score and complete comparison evidence",
+      "due": "2026-12-30T18:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Checks the Trinity music and its joins before it goes into the film"
     }
   ],
   "focus": [
