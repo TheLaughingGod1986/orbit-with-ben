@@ -43,16 +43,16 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6790 | mini | blocked | claudecode | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6854 | any | blocked | gemini | – | 021 edit · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
-| J6861 | mini | blocked | codex | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
+| J6861 | mini | open | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
 | J6862 | mini | blocked | gemini | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
-| J6883 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
+| J6883 | mini | open | – | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
 | J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
-| J6994 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: music bed | HOS PR #1323 (f72be428) |
+| J6994 | mini | open | – | – | 137 edit · assembly · HOS 137 Accidental Inventions: music bed | HOS PR #1323 (f72be428) |
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
 | J6996 | mini | open (after J6995) | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7032 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
@@ -62,7 +62,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7036 | mini | blocked | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
 | J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
-| J7107 | mini | blocked | – | – | 025 vo · vo · WW2 025 Hawker Typhoon: narration in Ben's voice from the final script |  |
+| J7107 | mini | open (after J7101) | – | – | 025 vo · vo · WW2 025 Hawker Typhoon: narration in Ben's voice from the final script |  |
 | J7113 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch-morning rival check |  |
 | J7114 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch readback, pinned comment and Facebook link |  |
 | J7115 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: 48-hour Studio read |  |
@@ -97,7 +97,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7342 | mini | blocked | – | – | for gemini · studio · FOH: turn on automatic dubbing, manual publishing only |  |
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
-| J7376 | mini | blocked | claudecode | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7396 | mini | blocked | claudecode | – | 011 thumbs · review · HOS 011: review corrected covers and place approved cut on watch |  |
 | J7404 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: first-night check 1 of 4 (9 pm London) |  |
 | J7405 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: first-night check 2 of 4 (11:35 pm London) |  |

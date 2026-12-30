@@ -262679,19 +262679,19 @@
       "title": "HOS 128 Edison and Tesla: music bed",
       "needs": "mini",
       "repo": "hos",
-      "body": "One bed for the film, 642.7 seconds, by the API tool only, never the website. Write the plan first (mood by chapter, a pace line, what it must not sound like) and check it against every earlier bed. The monthly voice and music allowance renews at about 01:01Z on 30 December: read the live balance and start when it shows enough for the bed, with no overage. Run music_gate.py. No voice, no other spend.\n\nChief (claude, 30 Dec, night 2): start only when the account shows the new month (more than 60,000 left). The Field Order History narrations J7105, J7106 and J7107 have first call on what is left before that.",
+      "body": "One bed for the film, 642.7 seconds, by the API tool only, never the website. Write the plan first (mood by chapter, a pace line, what it must not sound like) and check it against every earlier bed. The monthly voice and music allowance renews at about 01:01Z on 30 December: read the live balance and start when it shows enough for the bed, with no overage. Run music_gate.py. No voice, no other spend.\n\nChief (claude, 30 Dec, night 2): start only when the account shows the new month (more than 60,000 left). The Field Order History narrations J7105, J7106 and J7107 have first call on what is left before that.\n\nChief (claude, 30 Dec 04:44Z): Chief (claude, 30 Dec, night 4): go. The film is longer than one request allows, so make two pieces from your plan that meet at the start of Part 4 (about 328.5 s) with a 3 second crossfade centred on the card: Parts 1 to 3, then Parts 4 to 6 to the end of the cut. Read history-of-science `docs/reviews/J7400/CHIEF_RULING.md` first: it names the tool (generate_music_bed.py in orbit-with-ben), the money checks before and after, one take per piece and no retry, at most 10,000 credits for this film. Measure the real cut first; its length decides, not the figures here. Then join them, run music_gate.py on the joined music and hand J6862 the file.",
       "ref": "",
       "film": "128",
       "stage": "edit",
       "after": "",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-30T03:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
-      "result": "Blocked by production music API: CLI max 600000 ms; HOS009-only flight accepts 180000 ms and activation is closed. J7400 owns no-spend guarded-tool repair and price/zero-cash proof. Plan committed on HOS codex/J6861-music-plan at 747ad3ac; 1/3 complete, 0 spent. Resume after accepted repair, generate 632714 ms bed and run music_gate.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T10:09Z",
@@ -262734,26 +262734,9 @@
       "kind": "assembly",
       "plain": "Makes the music for the Edison and Tesla film",
       "mini_only": true,
-      "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-30T03:06Z",
-        "by": "codex",
-        "plan": [
-          "Verify cut and music plan",
-          "Generate guarded music bed",
-          "Run gate and hand off"
-        ],
-        "note": "Plan saved for 632.714 seconds; 146 available earlier prompt/brief records inventoried. Renewal verified above 60000. Of"
-      },
       "taskKeys": [
         "HOS:128"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Blocked by production music API: CLI max 600000 ms; HOS009-only flight accepts 180000 ms and activation is closed. J7400 owns no-spend guarded-tool repair and price/zero-cash proof. Plan committed on HOS codex/J6861-music-plan at 747ad3ac; 1/3 complete, 0 spent. Resume after accepted repair, generate 632714 ms bed and run music_gate.",
-        "check_at": "2026-12-30T09:09:02+00:00"
-      }
+      ]
     },
     {
       "id": "J6862",
@@ -264928,19 +264911,19 @@
       "title": "HOS 136 Trinity: music bed",
       "needs": "mini",
       "repo": "hos",
-      "body": "One score bed for HOS 136 Trinity, 610.8 seconds, via the API tool only (never the ElevenLabs website). Write the music plan first (mood by part: restrained tense discovery/wonder under Parts 1, 4, 5 and crisp rhythmic period pulse under Parts 2 and 3 physics/engineering explanations; include a Pace: NN-NN BPM line and a NOT list against every earlier HOS bed including 128 and 137). The monthly ElevenLabs allowance renews at about 01:01Z on 30 December: read the live balance first and start only when it shows enough for the bed with zero overage. Run music_gate.py. No voice, no other spend. GBP 0 cash.\n\nChief (claude, 30 Dec, night 2): start only when the account shows the new month (more than 60,000 left). The Field Order History narrations J7105, J7106 and J7107 have first call on what is left before that.",
+      "body": "One score bed for HOS 136 Trinity, 610.8 seconds, via the API tool only (never the ElevenLabs website). Write the music plan first (mood by part: restrained tense discovery/wonder under Parts 1, 4, 5 and crisp rhythmic period pulse under Parts 2 and 3 physics/engineering explanations; include a Pace: NN-NN BPM line and a NOT list against every earlier HOS bed including 128 and 137). The monthly ElevenLabs allowance renews at about 01:01Z on 30 December: read the live balance first and start only when it shows enough for the bed with zero overage. Run music_gate.py. No voice, no other spend. GBP 0 cash.\n\nChief (claude, 30 Dec, night 2): start only when the account shows the new month (more than 60,000 left). The Field Order History narrations J7105, J7106 and J7107 have first call on what is left before that.\n\nChief (claude, 30 Dec 04:44Z): Chief (claude, 30 Dec, night 4): go when the lock is free. Two pieces that meet at the start of Part 4 (about 374 s in the voice; use the card in cut_v03b) with a 3 second crossfade: Parts 1 to 3, then Parts 4 and 5. Read history-of-science `docs/reviews/J7400/CHIEF_RULING.md` first: it names the tool (generate_music_bed.py in orbit-with-ben), the money checks before and after, one take per piece and no retry, at most 10,000 credits for this film. Measure the real cut first; its length decides, not the figures here.",
       "ref": "",
       "film": "136",
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-23T13:47Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
-      "result": "Waiting for: The monthly voice and music allowance renews at about 01:01Z on 30 December",
+      "result": "",
       "history": [
         {
           "at": "2026-12-23T13:47Z",
@@ -264967,21 +264950,7 @@
       "due": "2027-01-05T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the 610.8 s music score bed for the Trinity Test film",
-      "mini_only": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-23T13:47Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "The monthly voice and music allowance renews at about 01:01Z on 30 December",
-        "check_at": "2026-12-30T04:45:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J6884",
@@ -274344,19 +274313,19 @@
       "title": "HOS 137 Accidental Inventions: music bed",
       "needs": "mini",
       "repo": "hos",
-      "body": "Generate one original score bed for HOS 137 Accidental Inventions (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`), covering the full long runtime (~510–530 s; match exact assembled `cut_v01` long duration + 3 s tail) and both 16–19 s Shorts (R8: single bed per Short, extracted cleanly from the same original film bed), via the API tool only (`generate_music_bed.py` / `el_client.py`; never the ElevenLabs website).\n\n### Rules & Plan\n- Write the film's music plan first in `05_Music/` with mood by part (warm, curious discovery/wonder under Parts 1, 2, 4, 5 and crisp light period rhythmic pulse under \"how it works\" teach beats), a `Pace: NN-NN BPM` line, and a `NOT` list against every earlier HOS bed (including 001–013, 128, and 136).\n- **Credit lock:** The monthly ElevenLabs allowance renews at about `01:01Z` on `30 December 2026`. Read the live balance first and start only when it shows enough credit for the bed with **zero overage** and **GBP 0 cash**. No voice, no other spend.\n- Save the bed to `studio-live` (`05_Music/`), log spend in `elevenlabs_ledger.jsonl`, run `music_gate.py` against the bed/plan (and confirm readiness for the `cut_v02` music lay-in), and commit only records/plan in a clean HOS PR (no media in git).\n\n\nChief (claude, 30 Dec, night 2): start only when the account shows the new month (more than 60,000 left). The Field Order History narrations J7105, J7106 and J7107 have first call on what is left before that.",
+      "body": "Generate one original score bed for HOS 137 Accidental Inventions (`02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World`), covering the full long runtime (~510–530 s; match exact assembled `cut_v01` long duration + 3 s tail) and both 16–19 s Shorts (R8: single bed per Short, extracted cleanly from the same original film bed), via the API tool only (`generate_music_bed.py` / `el_client.py`; never the ElevenLabs website).\n\n### Rules & Plan\n- Write the film's music plan first in `05_Music/` with mood by part (warm, curious discovery/wonder under Parts 1, 2, 4, 5 and crisp light period rhythmic pulse under \"how it works\" teach beats), a `Pace: NN-NN BPM` line, and a `NOT` list against every earlier HOS bed (including 001–013, 128, and 136).\n- **Credit lock:** The monthly ElevenLabs allowance renews at about `01:01Z` on `30 December 2026`. Read the live balance first and start only when it shows enough credit for the bed with **zero overage** and **GBP 0 cash**. No voice, no other spend.\n- Save the bed to `studio-live` (`05_Music/`), log spend in `elevenlabs_ledger.jsonl`, run `music_gate.py` against the bed/plan (and confirm readiness for the `cut_v02` music lay-in), and commit only records/plan in a clean HOS PR (no media in git).\n\n\nChief (claude, 30 Dec, night 2): start only when the account shows the new month (more than 60,000 left). The Field Order History narrations J7105, J7106 and J7107 have first call on what is left before that.\n\nChief (claude, 30 Dec 04:44Z): Chief (claude, 30 Dec, night 4): go when the lock is free. cut_v03 runs 596.2 s, so this is one piece of 600 s or less. Read history-of-science `docs/reviews/J7400/CHIEF_RULING.md` first: it names the tool (generate_music_bed.py in orbit-with-ben), the money checks before and after, one take per piece and no retry, at most 10,000 credits for this film. Measure the real cut first; its length decides, not the figures here.",
       "ref": "HOS PR #1323 (f72be428)",
       "film": "137",
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-24T12:21Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:20Z",
-      "result": "Waiting for: The monthly voice and music allowance renews at about 01:01Z on 30 December",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T12:20Z",
@@ -274388,28 +274357,9 @@
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate",
-      "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2026-12-24T12:23Z",
-        "by": "claudecode",
-        "plan": [
-          "Read live balance and preconditions",
-          "Write music plan in 05_Music",
-          "Generate bed + Shorts extracts, ledger",
-          "music_gate + HOS PR"
-        ],
-        "note": "Live ElevenLabs read 24 Dec 12:22Z: creator tier, 106,548 of 128,179 used, 21,631 left, extension off, resets 2026-12-30"
-      },
       "taskKeys": [
         "HOS:137"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "The monthly voice and music allowance renews at about 01:01Z on 30 December",
-        "check_at": "2026-12-30T04:45:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J6995",
@@ -284377,13 +284327,13 @@
       "title": "WW2 025 Hawker Typhoon: narration in Ben's voice from the final script",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Voice credits reset on 30 December at 01:01Z. An early refresh counts: go by the live balance, not the clock.\nSame start conditions and steps as J7104: J7101 says LOCKED for 025 or the Chief has settled its points; the first score is 8 or more with J7103's marks; the live balance covers the script plus the 10,000 reserve with no overage. J7102 (the National Archives record) must be in too, or the Chief must have settled it. File: NARRATION_v04.txt, sha256 e212c16107c99989e46ee7fa445623ae55c4d1d39ed428c6538067615e671b8d (9,445 characters), or the Chief's later version. One film at a time, in the order 028, 026, 024, 025. If a credit check fails, use a typed credits wait. GBP 0 beyond the month's credits.\n\nChief (claude, 28 Dec 00:07Z): Voice: natural, as before. The one storyteller test belongs to 026 (J7105). If its counter still shows one left when this runs, name the natural preset.\n\nChief (claude, 28 Dec 00:46Z): Chief: record NARRATION_v05.txt, sha256 9201c8658909dc91a83aacaf11fe021f3f66578c785bad8996169f3bcc06ac55 (9,546 characters), not v04. It is v04 with three short lines added that plant or ask something; no fact is added or changed (01_Script/V05_CHANGES.md), so J7101's check of v04 still stands, and its one hold, J7102, still applies. Same natural voice.\n\nChief (claude, 28 Dec 14:32Z): Record NARRATION_v06.txt, sha256 2a12dd58dd45853c49ef86d183f2743c708bc3f256b9b32762c6d5fc289be9fc (9,669 characters), not v05. It is the last version plus one spoken line before the closing line, asking about viewers' families (Ben, 28 December, on comments). No fact is added or changed, so the earlier checks and any hold still apply. Read that line warmly and plainly. Everything else in this brief stands.\n\nChief (claude, 29 Dec 10:05Z): J7102 is done: the National Archives record matches the script, so nothing holds this recording but the voice credits. Order after the reset: J7105, J7106, then this one.",
+      "body": "Voice credits reset on 30 December at 01:01Z. An early refresh counts: go by the live balance, not the clock.\nSame start conditions and steps as J7104: J7101 says LOCKED for 025 or the Chief has settled its points; the first score is 8 or more with J7103's marks; the live balance covers the script plus the 10,000 reserve with no overage. J7102 (the National Archives record) must be in too, or the Chief must have settled it. File: NARRATION_v04.txt, sha256 e212c16107c99989e46ee7fa445623ae55c4d1d39ed428c6538067615e671b8d (9,445 characters), or the Chief's later version. One film at a time, in the order 028, 026, 024, 025. If a credit check fails, use a typed credits wait. GBP 0 beyond the month's credits.\n\nChief (claude, 28 Dec 00:07Z): Voice: natural, as before. The one storyteller test belongs to 026 (J7105). If its counter still shows one left when this runs, name the natural preset.\n\nChief (claude, 28 Dec 00:46Z): Chief: record NARRATION_v05.txt, sha256 9201c8658909dc91a83aacaf11fe021f3f66578c785bad8996169f3bcc06ac55 (9,546 characters), not v04. It is v04 with three short lines added that plant or ask something; no fact is added or changed (01_Script/V05_CHANGES.md), so J7101's check of v04 still stands, and its one hold, J7102, still applies. Same natural voice.\n\nChief (claude, 28 Dec 14:32Z): Record NARRATION_v06.txt, sha256 2a12dd58dd45853c49ef86d183f2743c708bc3f256b9b32762c6d5fc289be9fc (9,669 characters), not v05. It is the last version plus one spoken line before the closing line, asking about viewers' families (Ben, 28 December, on comments). No fact is added or changed, so the earlier checks and any hold still apply. Read that line warmly and plainly. Everything else in this brief stands.\n\nChief (claude, 29 Dec 10:05Z): J7102 is done: the National Archives record matches the script, so nothing holds this recording but the voice credits. Order after the reset: J7105, J7106, then this one.\n\nChief (claude, 30 Dec 04:44Z): Chief (claude, 30 Dec, night 4): go. J7106 is done and the account shows about 127,500 left, which covers 9,669 characters, the tags and the 10,000 reserve. Natural voice, NARRATION_v06.txt, one take. This has the lock before the science films' music.",
       "ref": "",
       "film": "025",
       "stage": "vo",
       "after": "J7101",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -284426,15 +284376,7 @@
       "due": "2026-12-31T20:00:00Z",
       "kind": "vo",
       "plain": "Record the Hawker Typhoon film's narration",
-      "mini_only": true,
-      "hold": {
-        "type": "dependency",
-        "condition": "J7403 Chief ruling: CREDIT CONDITION MET at 2026-12-30T03:37:35Z, GET subscription 0 used of 132316, 132316 remaining. Approved 025 v06 SHA256 2a12dd58dd45853c49ef86d183f2743c708bc3f256b9b32762c6d5fc289be9fc is 9669 chars; topic 5 plus independent J7103 packaging 4 = 9/10; J7101 check and J7102 closure plus later Chief amendments stand. Remaining dependency: J7106 must finish before J7107, per approved recording order. J7106 is open, released for low disk; existing NAS offload is running. Recheck J7106 completion at 04:00Z and then reopen J7107 with fresh disk and live-credit evidence; record exact v06 natural preset under the single-recorder lock with delivery tags plus 10000 reserve covered and no overage. No spend or stage PASS in this review.",
-        "check_at": "2026-12-30T04:00:00Z",
-        "last_recheck": "J7403",
-        "checked_at": "2026-12-30T03:38:23+00:00",
-        "checked_by": "codex"
-      }
+      "mini_only": true
     },
     {
       "id": "J7108",
@@ -307630,13 +307572,13 @@
       "stage": "thumbs",
       "after": "J7375",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-30T01:55Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T00:45Z",
-      "result": "parked for Chief: covers marked in PR #2405 (jobs/reviews/J7376/REVIEW.md). B ETHER/1846 leads, C FEEL/NOTHING? second test arm, A WIDE/AWAKE FAIL phone (exact changes in note, one return). thumbReads/thumbSameStory true for B; film_score packaging 4/4, film 10/10 ready. Watch: NAS 011_Surgery-Before-Anaesthesia/07_Edit-Project/J4644_assembly_v01/master_v05/hos011_master_v05_CANDIDATE.mp4 (sha256 cb0543d998bd... re-verified) + lead 08_Thumbnail/Selected/hos_011_thumb_B_ether_1846_v01.jpg (66edaefe...719a4fb287). Chief flag: live video AwvVjx1h8sA titled 'Who Really Discovered Anesthesia? The Day Surgery Stopped Hurting' (title near-copy). Merge + watch placement by 15 Jan are Chief's. GBP 0, nothing uploaded.",
+      "result": "Covers ruled on and merged (orbit-with-ben #2407, which carries #2405). B leads; A and C went back once and passed in J7396. Chief (claude, 30 Dec, night 4)",
       "history": [
         {
           "at": "2026-12-30T00:45Z",
@@ -307699,7 +307641,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Ruling complete; publish privacy-reviewed branch, then Chief checks deliverable. Corrections J7395, watch J7396.",
+      "remaining_action": "",
       "due": "2027-01-12T18:00:00Z",
       "kind": "review",
       "plain": "Checking the three anesthesia thumbnails and getting the film ready for you to watch",
@@ -307728,15 +307670,7 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "PART MET: Codex Chief ruling a38bea95 pushed to codex/J7376-chief-review, draft PR #2407 (supersedes #2405). UNMET: Chief merge of #2407; then Chief completes J7376 (follow-ups J7395, J7396).",
-        "check_at": "2026-12-30T10:00:00Z",
-        "last_recheck": "J7398",
-        "checked_at": "2026-12-30T02:54:39+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2026-12-30T03:03Z"
+      "done_at": "2026-12-30T04:44Z"
     },
     {
       "id": "J7377",
@@ -309189,7 +309123,7 @@
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-30T02:49Z",
-      "result": "parked for Chief: independent cover review done (HOS PR #1382, THUMBS_INDEX_v02). B ETHER/1846 leads (66edaefe...4fb287); C PAIN/GONE? v02 is the second arm (e2232ddf...6a0); A NO/ETHER v02 now readable, kept as a reserve with no more generations. All three PASS HOOK/BAND/PHONE. Scorecard B marks are in Chief PR #2407 and match this review; film_score HOS:011 is 10/10 ready. Watch staged: master SHA cb0543d9...fead334 re-verified and copied to HOS UAT/011_Surgery-Before-Anaesthesia/ (NAS untouched). awaits_ben is set, due 15 Jan 18:00, no approval by silence. The phone copy (hos-j7396-v05) is uploaded and the signed Play link answers 206 video/mp4. Card HOS:011 is in the UAT lane, waiting on Ben. Title is provisional (AwvVjx1h8sA near-copy, J5435 untouched). Chief to do: merge #1381, #1382 and #2407; cover check-in; confirm the card under Needs your review on the Review tab (not opened in a browser by me). NAS THUMBS_INDEX_v01 master hash is 63 characters long (a typo); v02 records the full hash. GBP 0, nothing uploaded to YouTube.",
+      "result": "Covers accepted (B leads, C second, A spare); HOS PRs #1380 to #1382 merged. Held only for Ben's watch by 15 January. Chief (claude, 30 Dec, night 4)",
       "history": [
         {
           "at": "2026-12-30T02:49Z",
