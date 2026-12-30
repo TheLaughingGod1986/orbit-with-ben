@@ -274572,13 +274572,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-30T10:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:20Z",
-      "result": "Waiting for: Chief 30 Dec 09:51Z: go after J6883 (J7424 ruling: 128 first, then 136, then 137, under the ElevenLabs lock). At 10:15Z J6861 (128) is open/released by codex mid-run with p3-p6 pieces in the uncommitted ledger, and J6883 (136) is open, not started. No credit spent, nothing generated for 137 this run.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T12:20Z",
@@ -274684,6 +274684,11 @@
           "at": "2026-12-30T12:48Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-30T16:00:00Z"
+        },
+        {
+          "at": "2026-12-30T13:14Z",
+          "by": "codex",
+          "what": "reopened: J7445 verified on 30 December: J6861 completion history and delivery records show generation finished; J6883 reconciled receipts and joined-bed record show generation finished. J7448 owns the separate independent acceptance work. Thread checked through 8221870834, with no conflicting sequencing decision. Condition MET: after J6883 denotes generation order. Resume only existing J7424 scope with fresh live allowance and lock checks, original caps, FOH narration priority and required listening. All film acceptance and lay-in holds remain unchanged."
         }
       ],
       "remaining_action": "Generate the 137 Part 2-5 pieces once J6883 is done",
@@ -274702,23 +274707,7 @@
       },
       "for": "",
       "model": "gpt-6.1-sol",
-      "mini_only": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-30T10:13Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Recheck J7445 (30 Dec 12:48Z): generation order MET, job not done. J6861 (128) and J6883 (136) have both finished generating: 136 Parts 2-5 came back whole, 10,215 of 11,500 credits, overage 0, joined bed v02 passed music_gate. J6883 is still blocked for Chief (merge HOS PR #1393 + OWB PR #2425, both OPEN, then a non-maker listen). The ElevenLabs lock is free (only a stale 0-byte J6883 file). Chief to reopen J6994 if \"after J6883\" means after its generation; otherwise wait for J6883 done. Before any 137 request, follow J7424 point 7: more than 60,000 left, extra use off, overage 0, film cap 11,500, 3,510 already spent on 137.",
-        "check_at": "2026-12-30T16:00:00Z",
-        "last_recheck": "J7445",
-        "checked_at": "2026-12-30T12:48:33+00:00",
-        "checked_by": "claudecode"
-      }
+      "mini_only": true
     },
     {
       "id": "J6995",
