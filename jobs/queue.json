@@ -306420,22 +306420,27 @@
           "at": "2026-12-30T01:08Z",
           "by": "codex",
           "what": "step 1 of 3 done: Preflight complete. Editor attempts failed exact-text checks before Save; no API change observed. Bounded tab recovery in progress; original manifests untouched."
+        },
+        {
+          "at": "2026-12-30T01:13Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Both exact first lines saved and independently read back via authenticated API and fresh Studio reloads; tails, private unscheduled state, title, tags, Related and experiment fields unchanged."
         }
       ],
-      "remaining_action": "Recover Studio editor, save exact first-line corrections, and verify unchanged metadata",
+      "remaining_action": "Commit verified current listing records and hand them to Chief",
       "kind": "studio",
       "plain": "Fixing the film links in two private Short descriptions",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-30T01:08Z",
+        "at": "2026-12-30T01:13Z",
         "by": "codex",
         "plan": [
           "Check live descriptions and targets",
           "Correct and verify two first lines",
           "Sync records and report"
         ],
-        "note": "Preflight complete. Editor attempts failed exact-text checks before Save; no API change observed. Bounded tab recovery i"
+        "note": "Both exact first lines saved and independently read back via authenticated API and fresh Studio reloads; tails, private "
       },
       "taskKeys": [
         "OWB:033",
