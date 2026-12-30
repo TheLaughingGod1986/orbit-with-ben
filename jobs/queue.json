@@ -286681,16 +286681,21 @@
           "at": "2026-12-30T04:33Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Resumed from codex checkpoint (ww2 PR #750, a36e7718). WW2 checkout pulled fine; MiniWork has 160 GB free; earlier nas_offload PID 83217 still running for root disk (9 GB)."
+        },
+        {
+          "at": "2026-12-30T04:34Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Edit VO stem p39_airacobra_vo_v01_edit_v01 (sha 2d7c1b5d) made: 15 ms fades to zero on ch02-ch05 tails; sample-identical to the accepted WAV outside the four windows, so Scribe timings stand; -19.8 LUFS, clean decode. ww2 PR #750 rebased on main, now 3ee55b71."
         }
       ],
-      "remaining_action": "Make the tail-faded narration stem required by the J7417 decision",
+      "remaining_action": "Build the full shot list with the first 90 seconds shot by shot",
       "kind": "assembly",
       "plain": "Build the first full version of the P-39 film",
       "due": "2027-01-07T20:00:00Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-30T04:33Z",
+        "at": "2026-12-30T04:34Z",
         "by": "claudecode",
         "plan": [
           "Tail-faded VO stem",
@@ -286699,7 +286704,7 @@
           "Full render + house gates",
           "NAS copy + PR"
         ],
-        "note": "Resumed from codex checkpoint (ww2 PR #750, a36e7718). WW2 checkout pulled fine; MiniWork has 160 GB free; earlier nas_o"
+        "note": "Edit VO stem p39_airacobra_vo_v01_edit_v01 (sha 2d7c1b5d) made: 15 ms fades to zero on ch02-ch05 tails; sample-identical"
       },
       "taskKeys": [
         "WW2:024"
