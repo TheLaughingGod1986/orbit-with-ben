@@ -314662,16 +314662,21 @@
           "at": "2026-12-30T13:51Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Reran polish_gate and picture_qa on exact cut v06 (b550a1fa...) stored separately in /Volumes/MiniWork/scratch/J7452-v06-checks/: 14/87 polish FAIL (1 WARN), 39/87 picture_qa FAIL (23 WARN), zero new hits from the S004/S014 bars"
+        },
+        {
+          "at": "2026-12-30T13:53Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Enumerated all 14 polish_gate FAILs + 1 WARN and all 39 picture_qa FAILs + 23 WARNs against exact v06 frames and WW2 rules; separated inapplicable Orbit rules (29 rows) and diagram layout false positives (10 rows) from actual defects (CH 9252 pillarbox/label seam, CL 652 vertical over-crop seam, and Rule 5 ARCHIVE_PROVENANCE.md omission for CH 9251/CH 9252)"
         }
       ],
-      "remaining_action": "Enumerating every layout/seam/reuse flag against exact v06 frames and WW2 rules, and drafting the independent review report",
+      "remaining_action": "Writing full independent review report, opening PR from clean worktree, posting studio thread report, and finishing J7452",
       "for": "gemini",
       "kind": "qa",
       "plain": "Check the Typhoon diagrams, quote bars and archive dates, and rerun picture checks",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-30T13:51Z",
+        "at": "2026-12-30T13:53Z",
         "by": "gemini",
         "plan": [
           "Read PR 755, handoff v10, narration & SOURCES",
@@ -314681,7 +314686,7 @@
           "Enumerate every layout/seam/reuse flag vs exact frames & WW2 rules",
           "Write independent review report & update J7452"
         ],
-        "note": "Reran polish_gate and picture_qa on exact cut v06 (b550a1fa...) stored separately in /Volumes/MiniWork/scratch/J7452-v06"
+        "note": "Enumerated all 14 polish_gate FAILs + 1 WARN and all 39 picture_qa FAILs + 23 WARNs against exact v06 frames and WW2 rul"
       },
       "taskKeys": [
         "WW2:025"
