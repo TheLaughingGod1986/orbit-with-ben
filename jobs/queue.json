@@ -284128,6 +284128,11 @@
           "at": "2026-12-30T02:12Z",
           "by": "relay",
           "what": "condition verification queued: J7393"
+        },
+        {
+          "at": "2026-12-30T02:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T08:20:00Z"
         }
       ],
       "remaining_action": "Publish both committed record branches through Claude Code, then independent review",
@@ -284154,10 +284159,12 @@
         "WW2:026"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /private/tmp/J7105-ww2 codex/J7105",
-        "check_at": "2026-12-30T03:12:45+00:00",
-        "recheck_task": "J7393"
+        "type": "input",
+        "condition": "Publication MET (J7393, 02:2xZ): ww2 PR #740 (codex/J7105, head 8dfb1bab7b) is pushed and open, check SUCCESS, CLEAN; OWB ledger PR #2406 (head 6497e999ea) open, check SUCCESS. UNMET: Chief merge of #740 and #2406, then drop OWB stash b7d6aa6918 (not apply) and complete J7105. No TTS rerun, GBP 0.",
+        "check_at": "2026-12-30T08:20:00Z",
+        "last_recheck": "J7393",
+        "checked_at": "2026-12-30T02:14:30+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
