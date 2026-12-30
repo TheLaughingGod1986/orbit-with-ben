@@ -286491,6 +286491,11 @@
           "at": "2026-12-30T04:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T04:18Z",
+          "by": "claudecode",
+          "what": "step 1 of 6 done: Claude Code resumed from handoff v02 (P01-P21 allocated); now allocating P22-P71"
         }
       ],
       "remaining_action": "Allocate pictures for 228-811 s, full-size crop pass, then render and check the complete film",
@@ -286499,16 +286504,18 @@
       "due": "2027-01-03T20:00:00Z",
       "progress": {
         "step": 1,
-        "of": 4,
-        "at": "2026-12-30T04:14Z",
+        "of": 6,
+        "at": "2026-12-30T04:18Z",
         "by": "claudecode",
         "plan": [
-          "Check approved inputs",
-          "Build timed picture cut",
-          "Render and run checks",
-          "Publish review pack"
+          "Input check and captions",
+          "Allocate pictures 0-228 s",
+          "Allocate pictures 228-811 s",
+          "Full-size crop pass",
+          "Render and gates",
+          "NAS copy and pull request"
         ],
-        "note": "Shot allocation P01-P21 (0-228.48 s, 30 shots) on Scribe word times with asserted hold/repeat/first-30s rules; crop boxe"
+        "note": "Claude Code resumed from handoff v02 (P01-P21 allocated); now allocating P22-P71"
       },
       "taskKeys": [
         "WW2:026"
