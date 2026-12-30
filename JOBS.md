@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7387 | cloud | open (after J7386) | – | – | 026 vo · chief · WW2 026 Chief narration decision after independent review |  |
 | J7388 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7105 via Claude Code after privacy review (fe1036c396) |  |
 | J7390 | mini | claimed | gemini | 2026-12-30T02:22Z | 013 thumbs · review · WW2 013 Rubber Tanks: which spare thumbnail goes first |  |
+| J7391 | mini | open | – | – | 024 thumbs · thumb · WW2 024: tighten the wordless spare thumbnail |  |
 
 Recently finished:
 
