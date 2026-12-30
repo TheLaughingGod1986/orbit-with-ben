@@ -274319,10 +274319,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook",
+      "since": "2026-12-30T04:46Z",
+      "eta": "2026-12-30T06:46Z",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:20Z",
       "result": "",
@@ -274351,6 +274351,11 @@
           "at": "2026-12-24T12:23Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-30T01:30:00Z"
+        },
+        {
+          "at": "2026-12-30T04:46Z",
+          "by": "macbook",
+          "what": "claimed"
         }
       ],
       "remaining_action": "After the 30 Dec reset: re-read balance, write 05_Music plan, generate the bed at cut_v01 length + 3 s (J6995) with both Shorts extracts, ledger, music_gate. Music generate also needs the closed score flight (hos009_score_flight ACTIVATION_AUTHORIZED=False) opened by Chief, as for J6861/J6883.",
@@ -274359,7 +274364,15 @@
       "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate",
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T04:46Z",
+        "by": "macbook",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6995",
