@@ -263025,6 +263025,11 @@
           "at": "2026-12-30T12:46Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-30T17:00:00Z"
+        },
+        {
+          "at": "2026-12-30T12:46Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T17:00:00Z"
         }
       ],
       "remaining_action": "In cut_v04 (after J6861 632.7s music): cut 545.652-555.672s repeat (N6:AC_WAVEd+e), split P1:03a at 19.90s (flow_n2_safetya), lay music & run music_gate",
@@ -263050,10 +263055,10 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Recheck J7444 (30 Dec ~14:20Z): NOT MET. J6861 (HOS 128 music bed) is still blocked: its part pieces are made, but the evidence has not been published (hold: \"publish via Claude Code\", check 16:51Z) and the independent listen J7438 is not finished, so no music_gate-passed bed has been handed over yet. Then: assemble_v01_j6862.py --mode render --tag v04 --music <bed> --reuse-segs ... --reviewed-ok REVIEWED_OK_CUT_J6862_v01.json, music_gate.py + ebur128, archive cut_v04, close J6862 for J6863",
+        "condition": "Recheck J7444 (30 Dec 12:46Z): NOT MET. J6861 (HOS 128 music bed) is still blocked, not done. The v03 bed (632.7 s) exists, and its listen (J7438 done, HOS PR #1392) and ledger publish (J7439 done, PR #2424) are finished, but J6861 has not been closed with a music_gate-passed bed handed to J6862 (J6861 hold check 16:51Z). When J6861 is done: assemble_v01_j6862.py --mode render --tag v04 --music <bed> --reuse-segs ... --reviewed-ok REVIEWED_OK_CUT_J6862_v01.json, music_gate.py + ebur128, archive cut_v04, close J6862 for J6863",
         "check_at": "2026-12-30T17:00:00Z",
         "last_recheck": "J7444",
-        "checked_at": "2026-12-30T12:46:37+00:00",
+        "checked_at": "2026-12-30T12:46:50+00:00",
         "checked_by": "claudecode"
       }
     },
