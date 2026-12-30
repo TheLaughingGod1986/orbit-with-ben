@@ -315055,9 +315055,14 @@
           "at": "2026-12-30T15:28Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Inspected ww2 PR #766 (claudecode/j7455-v08), PICTURE_FIXES_J7455_v08.md, J7455 brief, and NAS J7138_mix_v07 / J7455_mix_v08"
+        },
+        {
+          "at": "2026-12-30T15:31Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Byte-for-byte parity PROVEN vs v07 (98e9e6e2): audio ADTS SHA d8ab22c9, audio pkt/PCM MD5, sub pkt MD5, and embedded+external SRT SHA 2709f370 all match 100%; video framemd5 shows exactly 8 changed shot ranges (1,271/19,152 frames)"
         }
       ],
-      "remaining_action": "Proving v08 audio and captions are byte-for-byte identical to v07 (98e9e6e2) and mapping exact changed frames",
+      "remaining_action": "Inspecting changed shots (full size, phone size, 4 edges, motion clips, narration fit)",
       "due": "2027-01-08T20:00:00Z",
       "kind": "qa",
       "plain": "Check the fixed pictures in the 37mm cannon fighter film before Ben watches it",
@@ -315070,9 +315075,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-30T15:28Z",
+        "at": "2026-12-30T15:31Z",
         "by": "gemini",
         "plan": [
           "Inspect v08 PR and files",
@@ -315081,7 +315086,7 @@
           "Check film_score.py and ledger",
           "Open PR and report to Chief"
         ],
-        "note": "Inspected ww2 PR #766 (claudecode/j7455-v08), PICTURE_FIXES_J7455_v08.md, J7455 brief, and NAS J7138_mix_v07 / J7455_mix"
+        "note": "Byte-for-byte parity PROVEN vs v07 (98e9e6e2): audio ADTS SHA d8ab22c9, audio pkt/PCM MD5, sub pkt MD5, and embedded+ext"
       },
       "taskKeys": [
         "WW2:024"
