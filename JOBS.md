@@ -62,7 +62,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7036 | mini | blocked | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
 | J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
-| J7106 | mini | claimed | codex | 2026-12-30T04:34Z | 024 vo · vo · WW2 024 P-39: narration in Ben's voice from the final script |  |
+| J7106 | mini | open (after J7101) | – | – | 024 vo · vo · WW2 024 P-39: narration in Ben's voice from the final script |  |
 | J7107 | mini | blocked | – | – | 025 vo · vo · WW2 025 Hawker Typhoon: narration in Ben's voice from the final script |  |
 | J7113 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch-morning rival check |  |
 | J7114 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch readback, pinned comment and Facebook link |  |

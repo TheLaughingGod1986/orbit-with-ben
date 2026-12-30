@@ -284255,10 +284255,10 @@
       "stage": "vo",
       "after": "J7101",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-30T03:34Z",
-      "eta": "2026-12-30T04:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
       "result": "",
@@ -284302,6 +284302,11 @@
           "at": "2026-12-30T03:34Z",
           "by": "codex",
           "what": "step 0 of 3 done: Claimed exact v09 narration job; disk has 9.3 GiB free, below required 20 GB floor."
+        },
+        {
+          "at": "2026-12-30T03:34Z",
+          "by": "codex",
+          "what": "released: Disk readiness stops recording: 9.3 GiB free, below Ben required 20 GB floor. Existing nas_offload PID 83217 is running; no duplicate started. Resume after offload, recheck free disk and live credits, then record exact v09 natural preset. No narration generated or credits spent."
         }
       ],
       "remaining_action": "Restore safe disk space before recording the locked P-39 script",
