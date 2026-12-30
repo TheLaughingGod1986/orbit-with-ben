@@ -313657,9 +313657,14 @@
           "at": "2026-12-30T12:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T12:29Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Verify HOS 011 master v05, approved covers, title/schedule rulings and package state",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -313683,12 +313688,19 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-30T12:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify cut, covers, rules and schedule",
+          "Build and merge listing package PR",
+          "Upload Private and schedule on YouTube",
+          "Read back and record upload"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
