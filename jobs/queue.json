@@ -287727,13 +287727,13 @@
       "stage": "edit",
       "after": "J7138",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-30T12:43Z",
-      "eta": "2026-12-30T14:43Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
-      "result": "",
+      "result": "Independent check and film score on WW2 024 P-39 first cut v07 (p39_mix_v07.mp4, sha256 98e9e6e2...525cbd, J7138 / ww2 PR #765) complete in orbit-with-ben PR #2426 (macbook/J7139, head b8a79a951e, unmerged, for Chief; 92/92 tests pass). Film score 8/10 ready (no 0s: opening=2, question=2, people=1, payoff=2, pictures=1 [strict 19.0 s on CW; all 122 other shots <=11.67 s]); First Look PASS (subjectSeen=0 s, subjectNamed=0 s, verified at 1600x900, 360 px and 168 px); packaging 4/4 (J7103 + J7170 v02; First score 10/10); second opinion 7/10 (J7101). Sound & captions PASS (100% direct audio listen 00:00-13:18, -14.49 LUFS / -1.82 dBTP, all J7417 tails and 8 Suehr mentions consistent and clean; 147/147 embedded captions 0 diffs vs new.srt and 100.000% vs NARRATION_v09). Recommends FIX for a small zero-spend, zero-narration v08 picture-only pass on 4 concrete defects (N3 right white paper border on s014/s119; Ruling 1 3-way clip-stretch overlaps on C01/C06 + blurry blank-fuselage/wrong gold-label s053/s063; s100 US-star Guadalcanal P-400s over Soviet aces; C10 dark right edge + March 1937 card on blurry pilot at s017) ahead of Ben's watch due Tue 12 Jan. GBP 0.",
       "history": [
         {
           "at": "2026-12-26T17:07Z",
@@ -287779,6 +287779,11 @@
           "at": "2026-12-30T12:50Z",
           "by": "macbook-2",
           "what": "step 5 of 6 done"
+        },
+        {
+          "at": "2026-12-30T12:53Z",
+          "by": "macbook-2",
+          "what": "done: Independent check and film score on WW2 024 P-39 first cut v07 (p39_mix_v07.mp4, sha256 98e9e6e2...525cbd, J7138 / ww2 PR #765) complete in orbit-with-ben PR #2426 (macbook/J7139, head b8a79a951e, unmerged, for Chief; 92/92 tests pass). Film score 8/10 ready (no 0s: opening=2, question=2, people=1, payoff=2, pictures=1 [strict 19.0 s on CW; all 122 other shots <=11.67 s]); First Look PASS (subjectSeen=0 s, subjectNamed=0 s, verified at 1600x900, 360 px and 168 px); packaging 4/4 (J7103 + J7170 v02; First score 10/10); second opinion 7/10 (J7101). Sound & captions PASS (100% direct audio listen 00:00-13:18, -14.49 LUFS / -1.82 dBTP, all J7417 tails and 8 Suehr mentions consistent and clean; 147/147 embedded captions 0 diffs vs new.srt and 100.000% vs NARRATION_v09). Recommends FIX for a small zero-spend, zero-narration v08 picture-only pass on 4 concrete defects (N3 right white paper border on s014/s119; Ruling 1 3-way clip-stretch overlaps on C01/C06 + blurry blank-fuselage/wrong gold-label s053/s063; s100 US-star Guadalcanal P-400s over Soviet aces; C10 dark right edge + March 1937 card on blurry pilot at s017) ahead of Ben's watch due Tue 12 Jan. GBP 0."
         }
       ],
       "remaining_action": "Write J7139 review, update film_scores.json, and run film_score.py and tests",
