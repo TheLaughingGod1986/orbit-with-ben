@@ -307075,9 +307075,14 @@
           "at": "2026-12-30T01:55Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:55Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Mark the thumbnails, pick the lead, and hand the film to the Chief for Ben to watch.",
+      "remaining_action": "Reading the house rules and the three covers",
       "due": "2027-01-12T18:00:00Z",
       "kind": "review",
       "plain": "Checking the three anesthesia thumbnails and getting the film ready for you to watch",
@@ -307091,12 +307096,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-30T01:55Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules and covers",
+          "Mark three covers at full and phone size",
+          "Fill scorecard and run film_score",
+          "Find master and cover NAS paths",
+          "Write review and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J7377",
