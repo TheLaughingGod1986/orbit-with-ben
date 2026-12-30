@@ -311360,19 +311360,27 @@
           "at": "2026-12-30T06:34Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T06:35Z",
+          "by": "macbook",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Correct four storage notes and verify all checks",
+      "remaining_action": "Repair four recovery pointers",
       "due": "2026-12-30T12:00:00Z",
       "kind": "assembly",
       "plain": "Removes private network details from four old storage notes so the music diagnosis can be reviewed",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-30T06:34Z",
+        "at": "2026-12-30T06:35Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Repair pointers",
+          "Run required checks",
+          "Open PR and report"
+        ]
       }
     }
   ],
