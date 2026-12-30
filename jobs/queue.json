@@ -318707,6 +318707,11 @@
           "at": "2026-12-30T22:34Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J7486 requires a non-builder agent that can hear, but v08 (J7485, ww2 PR #770, c59a57b5) was built by gemini (rerouted from codex in J7490). Releasing without reroute/exclusion would re-dispatch to gemini (preferred gemini + audio_input). Please route J7486 to an eligible non-builder reviewer with audio capability (e.g. codex if session audio works — 22:33Z relay probe passed audio_input, video failed — or decide the non-builder hearing route; claudecode has no audio_input, claude down until 00:41Z, cursor down until 12:12Z). No self-review performed; film_scores.json and watch page untouched."
+        },
+        {
+          "at": "2026-12-30T23:38Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Parked for Chief: route J7486 to a non-builder agent that can hear (gemini built v08 in J7485)",
@@ -318738,7 +318743,8 @@
       },
       "taskKeys": [
         "WW2:025"
-      ]
+      ],
+      "escalated_at": "2026-12-30T23:38Z"
     },
     {
       "id": "J7487",
