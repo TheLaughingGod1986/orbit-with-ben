@@ -309097,9 +309097,14 @@
           "at": "2026-12-30T03:17Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T03:17Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify merged WW2 9751b9b6 and OWB 79a6976cc3, close J7105, unblock J7136",
+      "remaining_action": "Verify narration approval and ledger merges before closing the held job",
       "due": "2026-12-30T20:00:00Z",
       "kind": "chief",
       "plain": "Close J7105 after merged VO decision and ledger so WW2 026 edit can start",
@@ -309108,9 +309113,15 @@
         "of": 3,
         "at": "2026-12-30T03:17Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify merged evidence",
+          "Close narration hold",
+          "Confirm assembly handoff and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:026"
+      ]
     },
     {
       "id": "J7402",
