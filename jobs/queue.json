@@ -1,5 +1,5 @@
 {
-  "next_id": 7492,
+  "next_id": 7493,
   "jobs": [
     {
       "id": "J0886",
@@ -318963,6 +318963,36 @@
         ],
         "note": "Read-only scan remains active in directory traversal; bucket untouched, baseline Play checks passed."
       }
+    },
+    {
+      "id": "J7492",
+      "title": "HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS 136 Trinity cut_v05 (sha 21ea82e5, J7477 / HOS PR #1404) passed all automated gates, packaging (4/4, Score 1 = 10/10), opening must-pass (subjectSeen 0.0 s / subjectNamed 0.0 s), all 8 rms_scan words by ear, Joins 1/3/4 by ear, Scherff 2.0 s solo credit, and objective film score (9/10, no 0).\n\nHowever, direct listening in J6885 round 2 caught two joins that sound wrong by ear because rows P2:32a (\"Case closed?\") and P2:33a (\"Not yet.\", showing the Los Alamos wooden shack) moved into Part 5 instead of staying immediately before P2:34a (\"Because in April 1944...\"):\n- Join 2 (2:16.26): \"...bleeds heat straight out of the fireball into the cold sky around it. Because in April 1944, an unexpected mystery inside a quiet wooden shack at Los Alamos suddenly threatened to wreck the entire project.\" (Dangling \"Because\" with no preceding question/clause; coarticulated with \"in\", RMS >= -27.5 dBFS so \"Because\" cannot be trimmed alone. Blind Codex second opinion scored 7/10 and cited this exact sentence as weakest_moment.)\n- Join 5 (8:32.9-8:35.5): \"The sky was safe. Case closed? Not yet. [wooden shack shot] The equations of Bethe, Konopinski, and Teller had held.\" (False cliffhanger + misplaced wooden-shack teaser 20 s before the end card, immediately contradicted by \"The equations... had held.\")\n\nBuild cut_v06 from cut_v04 (sha 05065e66, leaving cut_v04 and cut_v05 untouched as spares), no new narration, GBP 0:\n1. Change the single EDL split boundary in build_v05_j7477.py from 216.73 s to 214.13 s (the pure -91 to -100 dBFS silence at P2:31a | P2:32a):\n   - EDL order from cut_v04: [0.0, 79.81], [83.59, 140.04], [214.13, 404.55], [413.03, 527.79], [140.04, 214.13], [527.79, 571.015].\n   - Result: Part 2 ends \"...into the cold sky around it. [silence] Case closed? Not yet. [original unbroken VO join] Because in April 1944, an unexpected mystery inside a quiet wooden shack...\" (with P2:33a dusk wooden shack flowing straight into P2:34a).\n   - Part 5 runs \"Overhead, the sky remained clear blue.\" -> \"Here was the paradox...\" -> \"...The sky was safe.\" -> [pure -75 to -100 dBFS silence] -> \"The equations of Bethe, Konopinski, and Teller had held.\"\n   - Keep all other v05 fixes intact: P1:01a label TRINITY TEST, 16 JULY 1945 + P1:01a2 COULD IT IGNITE?; P1:14a and P4:55a-b cut; Scherff 2.0 s solo credit on P5:67b; Trinitite credit line in description.\n2. Drop the leftover duplicate \"dropped from ~6 ft\" card on P4:62b (List B item 6, right after \"~6 ft drop\" on P4:62a2).\n3. Fix the \"J. / Robert\" caption line break at 0:23-0:26 (cues 12-13) so \"J. Robert\" stays together on one cue.\n4. Re-time CHAPTERS_v06.txt and the description chapters (Part 3 moves +2.60 s, 2:26 -> 2:29), prove the 2 changed joins with waveform + fresh transcript + levels, rerun all gates (picture_qa, polish_gate, music_gate, sfx_kit level, ebur128), and park PR for Chief.\n\nDo NOT assign to gemini: gemini remains independent non-builder to listen to the two updated joins in J6885 and publish cut_v06 to Ben's watch page once clean.\n",
+      "ref": "",
+      "film": "136",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-30T21:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T21:45Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary)",
+      "due": "2027-01-04T20:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes the two audible join mismatches in Trinity cut_v05 by keeping 'Case closed? Not yet.' before 'Because in April 1944'"
     }
   ],
   "focus": [
