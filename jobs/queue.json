@@ -1,5 +1,5 @@
 {
-  "next_id": 7421,
+  "next_id": 7422,
   "jobs": [
     {
       "id": "J0886",
@@ -310835,6 +310835,36 @@
           "Write recovery plan and PR"
         ]
       }
+    },
+    {
+      "id": "J7421",
+      "title": "HOS 136: diagnose short music response before retry",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling, Codex, 30 December 2026: J6883 is not approved. Investigate without generation or spend why the music_v2 request for 571015 ms returned 205.793 s. Inspect the actual request serialization in generate_music_bed.py and el_client, current official API duration contract, existing response metadata and read-only billing/history. Compare J6861 evidence of another short return. Determine whether duration is advisory, omitted, or requires a composition plan; do not infer a fixed cap from two takes. Reconcile actual charge where possible; otherwise preserve the conservative 7852 credit reservation and 10000 film cap. Provide an exact feasible recovery plan with chapter-card joins, overlap arithmetic, full 571.015 s coverage and worst-case total credits. Current source ends before the 227 s card, so the proposed join there cannot work without missing audio. No loops, stretching, retry, generation, new spend or contacting provider. Return evidence for Chief approval before production resumes. Final gate must cover earlier beds with explicit comparison inventory and independent listening by a demonstrated audio-capable reviewer. Evidence: HOS PR 1385 and docs/reviews/J7400/CHIEF_RULING.md. This is the concrete follow-up to J6883, not music approval.",
+      "ref": "",
+      "film": "136",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T05:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T05:42Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Inspect duration handling and reconcile billing, then propose a complete score within the cap",
+      "due": "2026-12-30T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Checks why the music ended early and plans a repair without spending credits"
     }
   ],
   "focus": [

@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7414 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 3 of 4 (1:20 am London) |  |
 | J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
 | J7420 | mini | claimed | macbook | 2026-12-30T07:41Z | 128 edit · assembly · HOS 128: diagnose short music response and plan recovery without spend |  |
+| J7421 | mini | open | – | – | 136 edit · assembly · HOS 136: diagnose short music response before retry |  |
 
 Recently finished:
 
