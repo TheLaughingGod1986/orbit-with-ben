@@ -1,5 +1,5 @@
 {
-  "next_id": 7438,
+  "next_id": 7439,
   "jobs": [
     {
       "id": "J0886",
@@ -313143,6 +313143,40 @@
           "Record rollout and open PR"
         ]
       }
+    },
+    {
+      "id": "J7438",
+      "title": "HOS128: independently listen to the completed chapter music",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Review the HOS128 music candidate independently under J7424. Do not generate music, spend credits, edit narration or waive a failed gate. Read the completed J6861 handoff on branch codex/J6861-parts in /Volumes/MiniWork/scratch/J6861-hos; publication via Claude Code is separate.\n\nListen to studio-live History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/05_Music/hos128_joined_score_bed_v03.wav (SHA256 5b191fcab648b457211cf21083e6e14003d77eb97f0a7b521a1c8eaaa38c0638), the existing original Part 1, and the flagged OWB026 nearest-star_score_bed_v01.mp3. Check musical fit to the chapter plan, the opening after level balancing, card joins, and whether the flagged resemblance is actual reused musical material or a detector match. Record exact listened intervals and demonstrated audio-input tool. A model name, ASR or level reading is not listening.\n\nRead both music_gate_joined_v02.json and music_gate_joined_v03.json. The level-balanced v03 passes the unchanged gate without a waiver (no reuse match, gap 0.0s, 75 BPM); v02 had failed. Fifteen iCloud inventory entries were unreadable in both runs; separate irrelevant VO entries from missing earlier beds and locate accessible copies of those beds where possible. Keep incomplete comparison scope explicit. Provide KEEP or FIX evidence; only an elected Chief can consider a reused-only waiver. Gap and length cannot be waived. cut_v04 does not exist yet; J6862 must gate the bed against its actual final cut before any PASS or Ben watch. No authority to publish or change YouTube.\n\nPart generation used 11151 of the 11500-credit cap. No further take is authorized by this review. The music-maker must not review its own music. Hand your evidence back to J6861; keep J6862 held while any mandatory gate fails.\n",
+      "ref": "",
+      "film": "128",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T10:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T10:49Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS128: independently listen to the completed chapter music",
+      "due": "2026-12-30T20:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Checks that the Edison and Tesla music fits the story and joins cleanly"
     }
   ],
   "focus": [
