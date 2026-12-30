@@ -11,7 +11,8 @@ The target is 1 a month (Ben, 23 Dec 2026: Field Order History comes first; it w
 
 **Priority:** the channel whose earliest month is short of the target goes first. A month with fewer films
 planned counts as short too, because those films still have to be made (from next month on: this month's aired films
-drop out of the records). If both channels are short in the same
+drop out of the records). A channel that is resting (`resting` in jobs/WIP.json, until a date) owes no film nobody has
+planned, so it never goes first for one. If both channels are short in the same
 month, the one further from the target goes first; if that's equal too, the one whose next unfinished film airs sooner.
 Every credit spend (ElevenLabs, Vertex, Flow) and every job pick follows this. The other channel's work still runs
 when the priority channel has nothing an agent can do right now, so no one sits idle."""
@@ -40,7 +41,16 @@ def months_from(today: dt.date, n: int) -> list[str]:
     return out
 
 
-def tally(films: list[dict], months: list[str]) -> dict:
+def resting(today: dt.date, path: Path = REPO / "jobs" / "WIP.json") -> set[str]:
+    """Channels Ben has rested: no new long is started on them before the date."""
+    try:
+        rest = json.loads(path.read_text(encoding="utf-8")).get("resting") or {}
+    except (OSError, ValueError):
+        return set()
+    return {channels.get(k)["slug"] for k, v in rest.items() if today.isoformat() < v["until"]}
+
+
+def tally(films: list[dict], months: list[str], rest: bool = False) -> dict:
     res = {}
     for mo in months:
         fs = sorted((f for f in films if f["air"].startswith(mo)), key=lambda f: f["air"])
@@ -48,8 +58,8 @@ def tally(films: list[dict], months: list[str]) -> dict:
         # This month's films that already aired drop out of the records, so a gap in the current month counts only
         # when one of its films is still unfinished; a missing film is only planned for from next month on.
         current = mo == months[0]
-        short = max(0, min(TARGET, len(fs)) - done) if current else max(0, TARGET - done)
-        res[mo] = dict(planned=len(fs), complete=done, short=short, unplanned=0 if current else max(0, TARGET - len(fs)),
+        short = max(0, min(TARGET, len(fs)) - done) if current or rest else max(0, TARGET - done)
+        res[mo] = dict(planned=len(fs), complete=done, short=short, unplanned=0 if current or rest else max(0, TARGET - len(fs)),
                        films=[f"{f['id']}{'' if f['complete'] else '*'}" for f in fs])
     return res
 
@@ -65,9 +75,9 @@ def priority(first: list[dict], second: list[dict], today: dt.date, n: int = 3) 
     return priority_all(dict(zip(channels.slugs(), (first, second))), today, n)
 
 
-def priority_all(by_channel: dict, today: dt.date, n: int = 3) -> dict:
+def priority_all(by_channel: dict, today: dt.date, n: int = 3, rest: set[str] = frozenset()) -> dict:
     months = months_from(today, n)
-    t = {ch: tally(fs, months) for ch, fs in by_channel.items()}
+    t = {ch: tally(fs, months, ch in rest) for ch, fs in by_channel.items()}
 
     def key(ch: str, films: list[dict]):
         first = next((i for i, mo in enumerate(months) if t[ch][mo]["short"] > 0), len(months))
@@ -100,7 +110,8 @@ def main(argv=None) -> int:
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
     today = dt.date.fromisoformat(a.today) if a.today else dt.date.today()
-    res = priority_all({c: films_for(c, getattr(a, c, None)) for c in channels.slugs()}, today, a.months)
+    res = priority_all({c: films_for(c, getattr(a, c, None)) for c in channels.slugs()}, today, a.months,
+                       resting(today))
     if a.json:
         print(json.dumps(res, indent=2))
         return 0

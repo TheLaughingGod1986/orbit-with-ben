@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Tests for channel_balance.py: python3 scripts/test_channel_balance.py"""
 import datetime as dt
+import json
 import sys
+import tempfile
 import unittest
 from unittest import mock
 from pathlib import Path
@@ -22,6 +24,21 @@ class OneAMonth(unittest.TestCase):
         one = [f(m, f"2026-{m}-05", True) for m in ("10", "11", "12")]
         extra = one + [f("x", "2026-11-19", False)]            # a second film that month is never a shortfall
         self.assertIn("Both channels have 1 complete", cb.priority(one, extra, T)["why"])
+
+    def test_a_resting_channel_owes_no_unplanned_film(self):   # Ben, 30 Dec 2026
+        one = [f(m, f"2026-{m}-05", True) for m in ("10", "11", "12")]
+        first, second = cb.channels.slugs()[:2]
+        by = {first: one[:1], second: one[:2]}
+        self.assertEqual(cb.priority_all(by, T)["first"], first)
+        r = cb.priority_all(by, T, rest={first})
+        self.assertEqual((r["first"], r["channels"][first]["2026-11"]["short"]), (second, 0))
+        planned = {first: one[:1] + [f("x", "2026-11-19", False)], second: one[:2]}   # a film already planned is still finished
+        self.assertEqual(cb.priority_all(planned, T, rest={first})["channels"][first]["2026-11"]["short"], 1)
+        with tempfile.TemporaryDirectory() as d:
+            wip = Path(d) / "WIP.json"
+            self.assertEqual(cb.resting(T, wip), set())
+            wip.write_text(json.dumps({"resting": {cb.channels.get(first)["label"]: {"until": "2026-10-10"}}}))
+            self.assertEqual((cb.resting(T, wip), cb.resting(dt.date(2026, 10, 10), wip)), ({first}, set()))
 
     def test_a_month_with_none_is_short(self):
         one = [f(m, f"2026-{m}-05", True) for m in ("10", "11", "12")]

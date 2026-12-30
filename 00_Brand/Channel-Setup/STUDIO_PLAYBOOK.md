@@ -629,6 +629,7 @@ Standing production process (WIP cap, job picker, cadence, machine split). Gener
 
 **Orbit and History of Science make one new long film a month each (Ben, 23 Dec 2026: *"Sounds good to me, let's grow FOH I think it has the best opportunity and potential atm"*).** Until Ben changes it, this replaces every "longs a week" number for those two channels in this file and in `STUDIO_PLAYBOOK.md`; the days and times stay as the slots a film may use.
 - Films already recorded on 23 December keep their dates: Orbit 033 and 029, History of Science 013, 128, 136, 137 and 011. After them, one new long a month on each channel.
+- **Orbit rests until 2 February 2027 (Ben, 30 Dec 2026: *"Ok go with your recommendation"*, to no new long Orbit films until the Field Order History results are read).** No new Orbit long is chosen, scripted, voiced or built before then; its Betelgeuse film still goes out on 6 January and films already out keep their checks. All three December format tests missed 230 views in 14 days (23, 15, 24). The Chief brings Ben the choice with the 2 February reading. `jobs/WIP.json` `resting` holds the date.
 - Nothing new enters production from either waiting line in `jobs/WIP.json` beyond that one a month. An empty slot is not filled, and it is never a reason to queue work.
 - The voice characters, the machine time and the weekly research this frees go to Field Order History. Evidence, 23 Dec: its 10 longs average about 113 views, Orbit's 25 about 31 and History of Science's 10 about 33.
 
