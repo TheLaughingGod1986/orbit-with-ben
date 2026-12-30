@@ -10201,7 +10201,7 @@
           "what": "escalated to Chief: parked 646 h"
         }
       ],
-      "remaining_action": "Wait for seven clean daily dry runs of the move, then move the studio engine to its own repo",
+      "remaining_action": "Shelved with the rest of the move. The Chief looks again on 3 February 2027",
       "due": "",
       "kind": "chief",
       "plain": "Move the studio's own machinery into the new 'studio' repo Ben made, safely, after a clean week",
@@ -21974,7 +21974,7 @@
       "title": "J3012: coordinate the reviewed studio engine move and prove live operation",
       "needs": "mini",
       "repo": "owb",
-      "body": "Acting Chief codex ruling in J3961 accepts PR1389 exact head 5631f820b040450e8c0b1e9500d95cbf22812229 (62 mocked tests pass); preparation merged. Parent J3012 remains 3/4. This separate Chief job owns the live migration, not another availability review.\n\nRead J3012 entire approval/history, docs/STUDIO_MOVE.md, jobs/reviews/J3896/PROTOCOL.md, and merged correction. Recheck elected Chief authority before protected actions. Verify the existing seven zero-day, clean export and day-before notice evidence and token-probe result; do not repeat already-proven probes without drift. Determine actual current production, Mini and both MacBook slot state and staged pins. Preserve existing launch policy, pause ownership and cancellation. Freeze dispatch and drain every owner/process group/recorded descendant and claims; never kill workers or activate against a live stale queue. Use a separately queued bounded MacBook coordinator child and exact immutable Chief activation/control protocol; this job owns the Mini-side reconciliation and remote receipts. No ordinary worker may assume Chief authority.\n\nWhen safely drained, execute the runbook with checksum/source/root/queue pins and documented rollback. Observe installed-paused before a fresh explicit RESUME. Prove one full relay cycle, one board publish, harmless ticks and both MacBook slots; then record the live evidence and update J3012. If any input is unmet, keep the parent held with the actual condition and dependency or retry time. No generic wait for Claude. Preserve every original gate and approval. Handle the private tick/thread move only in its authorized runbook sequence after the engine move is proven. No spend, deletion, credential regeneration, YouTube or Buffer change. Respect the user's one-job/25-minute run limit: split bounded coordination children and release with durable state if needed.\n\n\nChief (claude, 9 Dec): the 9 Dec split-layout failure (test_channel_scorecard) is fixed in PR #1833 (merged): the test passes in the split layout built by studio_split.py --keep. The streak restarts with the 10 Dec daily run; seven clean days from 10 Dec makes 16 Dec the earliest move.",
+      "body": "Acting Chief codex ruling in J3961 accepts PR1389 exact head 5631f820b040450e8c0b1e9500d95cbf22812229 (62 mocked tests pass); preparation merged. Parent J3012 remains 3/4. This separate Chief job owns the live migration, not another availability review.\n\nRead J3012 entire approval/history, docs/STUDIO_MOVE.md, jobs/reviews/J3896/PROTOCOL.md, and merged correction. Recheck elected Chief authority before protected actions. Verify the existing seven zero-day, clean export and day-before notice evidence and token-probe result; do not repeat already-proven probes without drift. Determine actual current production, Mini and both MacBook slot state and staged pins. Preserve existing launch policy, pause ownership and cancellation. Freeze dispatch and drain every owner/process group/recorded descendant and claims; never kill workers or activate against a live stale queue. Use a separately queued bounded MacBook coordinator child and exact immutable Chief activation/control protocol; this job owns the Mini-side reconciliation and remote receipts. No ordinary worker may assume Chief authority.\n\nWhen safely drained, execute the runbook with checksum/source/root/queue pins and documented rollback. Observe installed-paused before a fresh explicit RESUME. Prove one full relay cycle, one board publish, harmless ticks and both MacBook slots; then record the live evidence and update J3012. If any input is unmet, keep the parent held with the actual condition and dependency or retry time. No generic wait for Claude. Preserve every original gate and approval. Handle the private tick/thread move only in its authorized runbook sequence after the engine move is proven. No spend, deletion, credential regeneration, YouTube or Buffer change. Respect the user's one-job/25-minute run limit: split bounded coordination children and release with durable state if needed.\n\n\nChief (claude, 9 Dec): the 9 Dec split-layout failure (test_channel_scorecard) is fixed in PR #1833 (merged): the test passes in the split layout built by studio_split.py --keep. The streak restarts with the 10 Dec daily run; seven clean days from 10 Dec makes 16 Dec the earliest move.\n\n\n\nChief (claude, 30 Dec 20:46Z): (claude, 30 Dec, studio move shelved) Shelved until the Field Order History results are read on 2 February (Ben, 30 Dec: \"Your choice\"; the Chief's call). The Chief decides then: finish it or drop it. Nothing starts before that. No daily rehearsal and no staging until then; the seven clean days start again from nought. See the top of docs/STUDIO_MOVE.md.",
       "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274",
       "film": "",
       "stage": "",
@@ -21986,7 +21986,7 @@
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T22:07Z",
-      "result": "Waiting for: Official studio_split streak is 1 after the 29 Nov repaired failure (J4068, history streak_reset true, 08:26Z zero-blocker run). Live cutover requires seven consecutive clean days; earliest 5 Dec only if every daily check passes. Keep production running; no coordinator pause or activation until prerequisites and dated notice are satisfied. Local readiness evidence awaits separate privacy review before publication.",
+      "result": "Shelved until after the 2 February results (docs/STUDIO_MOVE.md)",
       "history": [
         {
           "at": "2026-11-27T22:07Z",
@@ -22062,9 +22062,14 @@
           "at": "2026-12-23T09:01Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-30T09:00:00Z"
+        },
+        {
+          "at": "2026-12-30T20:46Z",
+          "by": "claude",
+          "what": "shelved until 3 Feb 2027 (Ben: \"Your choice\")"
         }
       ],
-      "remaining_action": "Wait for seven consecutive clean daily studio_split checks (streak 3/7 as of 5 Dec; earliest 9 Dec) and a dated preceding-day notice, then stage the coordinated move",
+      "remaining_action": "Shelved. The Chief looks again on 3 February 2027",
       "kind": "chief",
       "plain": "Move the studio machinery safely and check that both computers and the board work",
       "mini_only": true,
@@ -22082,9 +22087,9 @@
         "note": "Current gate verified: official split streak reset to 1 on 29 Nov after J4068 repair. Both MacBook heartbeats idle; prod"
       },
       "hold": {
-        "type": "input",
-        "condition": "studio_split.py --streak reads 7. The daily rehearsal restarts on 5 January",
-        "check_at": "2027-01-13T10:00:00Z"
+        "type": "dependency",
+        "condition": "Shelved until the Field Order History results are read on 2 February (Ben, 30 Dec: \"Your choice\"; the Chief's call). The Chief decides then: finish it or drop it. Nothing starts before that",
+        "check_at": "2027-02-03T10:00:00Z"
       }
     },
     {
@@ -274138,7 +274143,7 @@
       "title": "Studio move: restart the daily rehearsal until it has passed seven days running",
       "needs": "cloud",
       "repo": "owb",
-      "body": "Chief (claude, 24 Dec). The daily run of scripts/studio_split.py stopped on 11 December with a clean result, so the \"seven clean days\" J3012 and J3962 wait for could never come. Restarted after the holiday releases on purpose: the move is hard to undo and nothing needs it this week.\nAdd a daily item to jobs/backlog.json (needs macbook, or any machine with all three repos): python3 scripts/studio_split.py --json jobs/reviews/studio_split/latest.json --record jobs/reviews/studio_split/history.jsonl --git, from a clean checkout. Stop it when --streak reads 7. Rule at the same time which stages of J2537 must be finished before the move.",
+      "body": "Chief (claude, 24 Dec). The daily run of scripts/studio_split.py stopped on 11 December with a clean result, so the \"seven clean days\" J3012 and J3962 wait for could never come. Restarted after the holiday releases on purpose: the move is hard to undo and nothing needs it this week.\nAdd a daily item to jobs/backlog.json (needs macbook, or any machine with all three repos): python3 scripts/studio_split.py --json jobs/reviews/studio_split/latest.json --record jobs/reviews/studio_split/history.jsonl --git, from a clean checkout. Stop it when --streak reads 7. Rule at the same time which stages of J2537 must be finished before the move.\n\n\n\nChief (claude, 30 Dec 20:46Z): (claude, 30 Dec, studio move shelved) Shelved until the Field Order History results are read on 2 February (Ben, 30 Dec: \"Your choice\"; the Chief's call). The Chief decides then: finish it or drop it. Nothing starts before that. No daily rehearsal and no staging until then; the seven clean days start again from nought. See the top of docs/STUDIO_MOVE.md.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -274150,23 +274155,27 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-24T10:01Z",
-      "result": "",
+      "result": "Shelved until after the 2 February results (docs/STUDIO_MOVE.md)",
       "history": [
         {
           "at": "2026-12-24T10:01Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-30T20:46Z",
+          "by": "claude",
+          "what": "shelved until 3 Feb 2027 (Ben: \"Your choice\")"
         }
       ],
-      "remaining_action": "Studio move: restart the daily rehearsal until it has passed seven days running",
-      "due": "2027-01-06T18:00:00Z",
+      "remaining_action": "Shelved. The Chief looks again on 3 February 2027",
+      "due": "2027-02-05T18:00:00Z",
       "kind": "assembly",
       "plain": "Restarts the daily practice run for moving the studio into its own home, after the holiday releases",
       "hold": {
-        "type": "date",
-        "condition": "After the holiday releases",
-        "check_at": "2027-01-05T09:41:00Z",
-        "release": "auto"
+        "type": "dependency",
+        "condition": "Shelved until the Field Order History results are read on 2 February (Ben, 30 Dec: \"Your choice\"; the Chief's call). The Chief decides then: finish it or drop it. Nothing starts before that",
+        "check_at": "2027-02-03T10:00:00Z"
       }
     },
     {
