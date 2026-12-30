@@ -309226,13 +309226,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-30T03:22Z",
-      "eta": "2026-12-30T05:22Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T03:15Z",
-      "result": "",
+      "result": "parked for Chief: J7106 condition MET. Live balance 03:23:19Z 30 Dec (GET /v1/user/subscription): 0 of 132,316 used = 132,316 left, reset applied; 024 needs 20,912 (v09 10,912 + 10,000 reserve). J7104 and J7105 done, so 024 is next. Recheck recorded on J7106 (last_recheck J7402). Chief run: python3 scripts/jobs.py reopen J7106 --reason 'J7402: live balance 132,316 covers 20,912' --git, then done J7402.",
       "history": [
         {
           "at": "2026-12-30T03:15Z",
@@ -309248,6 +309248,11 @@
           "at": "2026-12-30T03:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T03:23Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J7106 condition MET. Live balance 03:23:19Z 30 Dec (GET /v1/user/subscription): 0 of 132,316 used = 132,316 left, reset applied; 024 needs 20,912 (v09 10,912 + 10,000 reserve). J7104 and J7105 done, so 024 is next. Recheck recorded on J7106 (last_recheck J7402). Chief run: python3 scripts/jobs.py reopen J7106 --reason 'J7402: live balance 132,316 covers 20,912' --git, then done J7402."
         }
       ],
       "remaining_action": "Verify readiness: Record the narration after the voice credits reset on 30 December",
