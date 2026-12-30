@@ -1,5 +1,5 @@
 {
-  "next_id": 7418,
+  "next_id": 7419,
   "jobs": [
     {
       "id": "J0886",
@@ -310463,6 +310463,35 @@
         "WW2:024"
       ],
       "done_ref": "ww2#751,ww2#748,ww2#749,owb#2408"
+    },
+    {
+      "id": "J7418",
+      "title": "WW2 025 independently review natural narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independently review J7107 WW2 025 Hawker Typhoon narration take `hawker_typhoon_vo_v01` (recorded by `gemini`, so no `gemini` agent may review it). Read ww2 PR #752 (`gemini/J7107`) and `02_Video-Projects/025_Hawker-Typhoon-Tail-Failures/02_Voiceover/J7107_RECORDING_REPORT.md` for exact source, local, and NAS paths/hashes (`J7107_NAS_MANIFEST.json`, 28/28 verified). Source is locked `01_Script/NARRATION_v06.txt` (SHA-256 `2a12dd58dd45853c49ef86d183f2743c708bc3f256b9b32762c6d5fc289be9fc`, 9,669 chars), natural preset (`stability 0.5`, `speed 0.98`, 6 chapters, no v3 delivery tags). Compare Scribe v2 (`96.75%`, 35 mismatch runs: 31 routine numeral/em-dash/spelling normalizations, 4 flagged items) against `NARRATION_v06.txt`; verify loudness (`-19.7 LUFS`), peaks (`-3.3 dBFS`), decode integrity, missing words, proper-noun pronunciation (especially `test pilots soon` -> `test pilot soon` in `ch02`, `Le Mesnil-Tôve` -> `Le Mesnil-Tovay` in `ch05`, `Emil Birza` -> `Buehrzer` on both mentions in `ch05`, plus `Kilpatrick`, `Dartmoor`, `Meavy`, `Harrowbeer`, `Langley`, `Philip Lucas`, `Seth-Smith`, `R7692`, `Focke-Wulf 190`, `Killy's mods`, `Farnborough`, `Mortain`, `Sainte-Croix-sur-Mer`, `Falaise`, `Le Mans`, `Ju 87 Stuka`), the five 0.7 s chapter joins, and the family-comments closing passage. State your actual audio-input capability honestly; never claim to hear from transcripts or measurements. Under the standing 4 November rule, absence of hearing alone is not a hold: run all tool checks and send demonstrated evidence to Chief, with subjective listening reserved for Ben's finished-cut UAT. No new TTS/retake, no spend, no spoken-word edits, no stage PASS. Write `02_Voiceover/LISTENING_REVIEW.md` in a ww2 PR, then Chief decides. GBP 0.\n",
+      "ref": "ww2#752",
+      "film": "025",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-30T05:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T05:10Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Running independent Scribe, loudness, decode, and proper-noun review of WW2 025 narration",
+      "kind": "qa",
+      "plain": "Independently check WW2 025 Hawker Typhoon natural narration take before Chief decision"
     }
   ],
   "focus": [
