@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7489 | mini | open (after J7488) | – | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch |  |
 | J7490 | mini | claimed | gemini | 2026-12-30T23:51Z | review · Verify condition for J7485 |  |
 | J7491 | mini | open | – | – | assembly · Board video store: clear finished films' copies before it is full |  |
-| J7492 | mini | claimed | macbook | 2026-12-30T23:49Z | 136 edit · assembly · HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary) |  |
+| J7492 | mini | open | – | – | 136 edit · assembly · HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary) |  |
 
 Recently finished:
 
