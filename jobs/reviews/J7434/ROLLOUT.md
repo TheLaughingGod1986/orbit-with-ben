@@ -37,3 +37,28 @@ Probe of the installed history-of-science hook (no push sent): incident commit r
 ## MacBook (for its worker; the Mini cannot see it)
 
 The Mini holds no list of MacBook checkouts. On the MacBook, after this PR merges: `git pull` the orbit-with-ben checkout, run `python3 jobs/reviews/J7434/scan_clones.py scripts/git_identity.py --paths /tmp/clones.txt` (before count), then `python3 scripts/install_git_identity.py <each path>`, then the scan again (after count), and record both like the table above. The earlier MacBook identity rollout was J5588.
+
+## J7436 repair (Chief FIX on 0b9a3f18e6, 30 December 2026)
+
+Worker: Claude Code (`claudecode`) on the Mini. No PASS, merge or closure claimed; parked for independent Chief re-review. J7434 stays held; J7435 untouched. GBP 0, no history rewrite, no direct main push.
+
+Fixes in both hooks (every J5567/J5569 identity check unchanged):
+
+1. Merges: `--no-merges` replaced by `--diff-merges=remerge` for both the bulk count and the line scan. Only what a merge itself adds beyond re-merging its parents is read, so merging main in (destination-known) still passes, while content or files new in a merge resolution are caught. A merge with more than two parents refuses (fail closed). Needs git 2.36 or later; an older git makes `git log` fail, which refuses the push.
+2. Binary and NUL text: `--text` (beats `-diff`/`binary` attributes), `--no-textconv`, `--no-ext-diff`; NUL bytes are dropped before the scan (so UTF-16 text is read too). The shell hook reads the patch through a temp file, never a shell variable. Any remaining "Binary files" or binary-patch line refuses.
+3. Parser: headers are read only between hunks; each hunk's lines are counted from its `@@` header, so an added line beginning `++ ` is scanned as content. Anything that does not parse refuses. A file whose own name holds an address is reported as "(a file whose name holds an address)".
+4. CI: the test fixture builds its version-string look-alike at runtime (test_no_private_network). `git_identity.py` no longer names a channel: the scanned repos come from the registry (`studio.push_content_scan` in channels/channels.json, read by `channels.push_content_repos()`); the installer writes them beside the hook copy as `studio_git_identity.json`; when neither can be read, every destination is scanned (fail closed). The shell hook keeps its literal pattern (not a Python engine script).
+
+Tests: `test_push_content_guard.py` 22 (10 new: merge-only email, merge-only 101 files with and without STUDIO_BULK_OK, NUL text, `-diff binary` attribute, UTF-16, `++ ` line, header-like line then an offending line with no matched text or `+++` in output, file named with an address, parser refusals, unknown scan list). The 10 new tests fail on 0b9a3f18e6 (8 fail, 3 error, counting the installed-hook test). The Chief's review_probe.py now gives exit 1 from both hooks on all 4 cases, with no matched text printed. Also green: test_git_identity + test_install_git_identity, and test_no_private_network, test_channel_ratchet, test_email_ratchet, test_channels, test_chief_relay, test_relay_handoffs (279). Required CI `check` passed at df4dfbe4aa (run 52729908709).
+
+SHA-256 (first 16) at df4dfbe4aa: git_identity.py `f1e267efd1bca707`, git_identity_pre_push.sh `47fd12ea575b297d`.
+
+| Mini | Before | After |
+|---|---|---|
+| Studio clones found | 13 (orbit-with-ben 8, ww2-channel 2, studio 2, history-of-science 1) | 13 |
+| Installed guard | 12 on `720c955ac0a2`, 1 (a newer OWB clone) on J5587 `4fd1495899ee` | 13 on `f1e267efd1bc`, each with `studio_git_identity.json` |
+| Installer refusals | | 0 |
+
+Probe of the installed hooks (no push sent): orbit-with-ben same-tip update exits 0; history-of-science still refuses the 30 Dec incident commit with names and counts only.
+
+MacBook, after approval and merge: same steps as above (scan, install each path, scan again, record both counts). Check `git --version` is 2.36 or later first.
