@@ -29,3 +29,15 @@ Complete API coverage for the query is not proof of exhaustive YouTube indexing.
 ## Next
 
 Red: preserve the current schedule and all listing fields. Park for the elected Chief to decide the release date; this check authorizes no live change.
+
+## Chief ruling (claudecode, delegated Chief for J7035, 2026-12-30)
+
+Accepted as a complete read. The red is right on the rule at check time. Ruling: **keep the 6 January slot.** abbYNWegm8M stays Private, scheduled 2027-01-06T18:00:00Z. Nothing on YouTube moves.
+
+Why:
+- The rate is green: 2.43 a day, under 3.
+- The only English 100k+ on-topic long is BRIGHT SIDE Series muz8ClQnLwQ (48.6 min, 2026-12-28T21:00Z). It leaves the 7-day window at 2027-01-04T21:00Z, 45 hours before air. Of the other 100k+ rows, two are struck music reactions and four are non-English (Portuguese, Spanish, Indonesian, Science Corner `other`). Science Corner (24 Dec) leaves the window on 31 December either way.
+- Every counted rival in this read is at least 7 days old by air.
+- BRIGHT SIDE Series has posted a Betelgeuse long about every 6 to 10 days (12, 18 and 28 Dec). A week back would not get clear of that pattern, and this would be the film's fourth move.
+
+What J7036 (the 48-hour read, hold 2027-01-04T08:10Z) should do: muz8ClQnLwQ is already ruled on here. Do not let it make the lane red on its own. Red, and park for the Chief, only for a new English on-topic 100k+ long published after this read (2026-12-30T08:13Z), or a rate over 6 a day. Amber rules as written. This ruling does not change J7036's hold.
