@@ -265581,13 +265581,13 @@
       "stage": "edit",
       "after": "J6884",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-30T18:42Z",
-      "eta": "2026-12-30T20:42Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
-      "result": "",
+      "result": "Waiting for: Film score round 1 sent the cut back (7/10 with a 0, opening must-pass failed). Re-mark waits for J7477 cut_v05 fixes; see OWB PR #2447 jobs/reviews/J6885/REVIEW.md. The re-mark needs a reviewer with demonstrated audio input for the rms_scan sync check.",
       "history": [
         {
           "at": "2026-12-23T13:47Z",
@@ -265618,9 +265618,19 @@
           "at": "2026-12-30T18:47Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Steps 2-3 done: film 7/10 (opening 2, question held 0, people 1, payoff 2, pictures 2), first look NO (Trinity never named); script-reader second opinion 7/10 with the same fix; Scherff credit on screen ~1 s but missing from the description. Fixes queued as J7477; review + score row in OWB PR #2447"
+        },
+        {
+          "at": "2026-12-30T18:47Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Film score round 1 sent the cut back (7/10 with a 0, opening must-pass failed). Re-mark waits for J7477 cut_v05 fixes; see OWB PR #2447 jobs/reviews/J6885/REVIEW.md. The re-mark needs a reviewer with demonstrated audio input for the rms_scan sync check."
+        },
+        {
+          "at": "2026-12-30T18:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-02T12:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the J7477 fixes, then re-mark the new cut, check every cut still and the audio sync, and stage Ben's watch on KEEP",
+      "remaining_action": "Re-mark cut_v05 after J7477: cut stills, captions, audio sync, score, then Ben's watch on KEEP",
       "due": "2027-01-09T18:00:00Z",
       "kind": "qa",
       "plain": "Reviews and scores the finished Trinity Test cut before Ben watches it",
@@ -265647,7 +265657,12 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Film score round 1 sent the cut back (7/10 with a 0, opening must-pass failed). Re-mark waits for J7477 cut_v05 fixes; see OWB PR #2447 jobs/reviews/J6885/REVIEW.md. The re-mark needs a reviewer with demonstrated audio input for the rms_scan sync check.",
+        "check_at": "2027-01-02T12:00:00Z"
+      }
     },
     {
       "id": "J6886",
