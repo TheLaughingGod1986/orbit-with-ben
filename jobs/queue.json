@@ -314367,20 +314367,32 @@
           "at": "2026-12-30T13:25Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T13:25Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Diff is one new review file (23 lines); not yet published (no branch/PR). Flagged: credit receipt figures, iCloud/NAS path detail, thread message id, commit author/co-author identity."
         }
       ],
-      "remaining_action": "Privacy-review the completed Trinity ruling and publish only a safe version",
+      "remaining_action": "Redact credit/filesystem details, push named branch, open PR",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Checks the Trinity review for private details before sharing it",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-30T13:25Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read diff and rejection",
+          "Redact and publish PR",
+          "Hand head to Chief"
+        ],
+        "note": "Diff is one new review file (23 lines); not yet published (no branch/PR). Flagged: credit receipt figures, iCloud/NAS pa"
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J7450",
