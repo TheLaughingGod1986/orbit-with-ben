@@ -314876,9 +314876,14 @@
           "at": "2026-12-30T14:54Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T14:55Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7457; inspecting merge-base bcbcfa40..4a28ede3 (21 files)"
         }
       ],
-      "remaining_action": "Read the whole branch, publish only the named record files, open a pull request",
+      "remaining_action": "Audit the full J6861 diff in codex/J6861-parts (4a28ede3) against privacy and public-repo rules",
       "due": "2027-01-02T20:00:00Z",
       "kind": "listing",
       "plain": "Put the records of the Edison and Tesla music on GitHub",
@@ -314893,12 +314898,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T14:54Z",
+        "of": 4,
+        "at": "2026-12-30T14:55Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit J6861 diff for privacy",
+          "Clean home paths and verify checks",
+          "Commit on fresh branch and open PR",
+          "Post report and finish job"
+        ],
+        "note": "Claimed J7457; inspecting merge-base bcbcfa40..4a28ede3 (21 files)"
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J7458",
