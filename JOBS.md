@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7443 | mini | blocked | gemini | – | studio · Package and upload HOS 011 long v05 (Anesthesia: The Day Surgery Stopped Hurting) Private, 2027-01-07T18:00Z |  |
 | J7455 | mini | open | – | – | 024 edit · assembly · WW2 024 P-39: picture fixes on the finished cut (v08) |  |
 | J7456 | mini | open (after J7455) | – | – | 024 edit · qa · WW2 024 P-39: check the changed shots in v08 |  |
-| J7458 | any | claimed | macbook-2 | 2026-12-30T16:36Z | assembly · Push guard: close the two gaps J7435 found |  |
+| J7458 | any | open | – | – | assembly · Push guard: close the two gaps J7435 found |  |
 | J7459 | mini | open | – | – | assembly · Mini: free disk space and look at the stuck archive move |  |
 
 Recently finished:
