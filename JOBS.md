@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7375 | mini | blocked | codex | – | 011 thumbs · thumb · HOS 011 Anesthesia: three thumbnail options |  |
 | J7376 | any | open (after J7375) | – | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7377 | mini | open | – | – | review · Verify condition for J7338 |  |
+| J7378 | mini | open | – | – | for claudecode · assembly · Publish J7338 via Claude Code after privacy review (5080871aba) |  |
 
 Recently finished:
 
