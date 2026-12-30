@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7427 | any | blocked | macbook-2 | – | review · Field Order History rules review vmGsNriZV4g 7d |  |
 | J7428 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-30 |  |
 | J7429 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
-| J7430 | mini | open | – | – | review · Verify condition for J6884 |  |
+| J7430 | mini | claimed | claudecode | 2026-12-30T09:10Z | review · Verify condition for J6884 |  |
 
 Recently finished:
 
