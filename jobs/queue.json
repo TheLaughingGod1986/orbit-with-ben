@@ -286729,10 +286729,10 @@
       "stage": "edit",
       "after": "J7105",
       "eta_min": 240,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-30T10:07Z",
+      "eta": "2026-12-30T14:07Z",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
       "result": "",
@@ -286981,6 +286981,11 @@
           "at": "2026-12-30T09:01Z",
           "by": "relay",
           "what": "condition verification queued: J7432"
+        },
+        {
+          "at": "2026-12-30T10:07Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Resolve three held picture slots and archive quote overlays, then assemble and review the complete cut",
@@ -286992,7 +286997,15 @@
       ],
       "required_capabilities": [
         "audio_input"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T10:07Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7137",
