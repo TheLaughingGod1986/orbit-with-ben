@@ -318502,13 +318502,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 110,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-30T20:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T20:02Z",
-      "result": "Waiting for: Video Understanding mock_media returned still frames but explicitly omitted audio because this session does not support audio input. No calm unused bed can be auditioned here. Five moving-plate preparation files and receipt committed at 8c181dd5, branch codex/J7485-typhoon-v08, worktree /Volumes/MiniWork/scratch/J7485-wt; resume there. v08 allocation, music, assembly, house checks, NAS master and PR remain unfinished.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-30T20:02Z",
@@ -318554,6 +318554,11 @@
           "at": "2026-12-30T21:55Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-30T23:00:00Z"
+        },
+        {
+          "at": "2026-12-30T22:04Z",
+          "by": "codex",
+          "what": "rerouted to gemini: J7490 Chief ruling: verified Gemini audio capability; retain hold until explicit release. Resume original 1/4 plan at 8c181dd5. Use only authorized existing music files; no external protected-music fetch, no spend. J7486 remains independent non-builder review after J7485."
         }
       ],
       "remaining_action": "Chief: reopen J7485 and reroute --to gemini (keep audio_input) to fetch/audition fresh unused FOH Studio Audio Library bed and finish v08 from 8c181dd5",
@@ -318589,7 +318594,15 @@
       },
       "required_capabilities": [
         "audio_input"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "blocked",
+        "by": "codex"
+      },
+      "for": "gemini"
     },
     {
       "id": "J7486",
