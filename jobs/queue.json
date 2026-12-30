@@ -317192,9 +317192,14 @@
           "at": "2026-12-30T18:22Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T18:22Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Chief review: evidence accepted for routing only. Fresh master and bed hashes match; J7448 commit 02f83a96 is in HOS main (PR 1394 closed after local integration). Gemini demonstrated native audio; this Codex session did not. No mixed-cut PASS."
         }
       ],
-      "remaining_action": "Chief: reopen J6884, reroute to gemini, and close J7474",
+      "remaining_action": "Record the ruling, release the verified hold, and route the mix to Gemini",
       "kind": "review",
       "recheck_of": "J6884",
       "required_capabilities": [
@@ -317214,12 +317219,16 @@
         "HOS:136"
       ],
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-30T18:22Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check inputs and authority",
+          "Review evidence and rule",
+          "Record ruling and route follow-up"
+        ],
+        "note": "Chief review: evidence accepted for routing only. Fresh master and bed hashes match; J7448 commit 02f83a96 is in HOS mai"
       }
     },
     {
