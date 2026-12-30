@@ -263041,9 +263041,14 @@
           "at": "2026-12-30T14:58Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Steps 1-2 done: removed rows N6:AC_WAVEd+e (repeat sentence confirmed by ASR, both cut points in silence); VO/SFX stems 632.714 s sample-exact; picture re-encoding detached (frames 16362-16662 dropped). Bed laid at -18 dB base (-40.6 LUFS) + Chief's -3 dB from 9:04 + 6 short dips of 4-6 dB: sfx_kit level PASS."
+        },
+        {
+          "at": "2026-12-30T15:08Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: cut_v04 saved and SHA-verified on studio-live + NAS; HOS PR #1396"
         }
       ],
-      "remaining_action": "Mux cut v04 (picture + VO + SFX + laid bed), run picture, polish, music_gate --video and loudness checks",
+      "remaining_action": "Hand over to J6863",
       "due": "2026-12-31T18:00:00Z",
       "kind": "assembly",
       "plain": "Puts the Edison and Tesla film together",
@@ -263052,9 +263057,9 @@
       ],
       "urgent": true,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-30T14:58Z",
+        "at": "2026-12-30T15:08Z",
         "by": "claudecode",
         "plan": [
           "Cut the 10 s repeat from v03",
@@ -263062,7 +263067,7 @@
           "Build cut v04 and run checks",
           "Save, hash and hand to J6863"
         ],
-        "note": "Steps 1-2 done: removed rows N6:AC_WAVEd+e (repeat sentence confirmed by ASR, both cut points in silence); VO/SFX stems "
+        "note": "cut_v04 saved and SHA-verified on studio-live + NAS; HOS PR #1396"
       }
     },
     {
