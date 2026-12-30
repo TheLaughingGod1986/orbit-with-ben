@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7422 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7421 via Claude Code after privacy review (c02c3adee2) |  |
 | J7426 | mini | blocked | gemini | – | studio · Field Order History analytics read vmGsNriZV4g 7d |  |
 | J7427 | any | blocked | macbook-2 | – | review · Field Order History rules review vmGsNriZV4g 7d |  |
-| J7428 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-30 |  |
+| J7428 | mini | claimed | codex | 2026-12-30T09:26Z | studio · Field Order History channel totals read 2026-12-30 |  |
 
 Recently finished:
 
