@@ -265505,9 +265505,14 @@
           "at": "2026-12-30T18:25Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J6884 on Gemini; starting fresh-session audio proof and v03c inspection"
+        },
+        {
+          "at": "2026-12-30T18:27Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Step 1 done: proved fresh-session audio_input (recorded in capabilities), verified exact SHA256s for hos136_joined_score_bed_v02.wav (0cc5c448) and hos136_cut_v03c_silent_bed.mp4 (f4e4ba30), and measured per-part VO (-19.7 LUFS) vs bed (-23.0 LUFS; Part 4 p95=-17.6, max=-15.5)"
         }
       ],
-      "remaining_action": "Prove session audio input, verify SHA256s of cut_v03c and hos136_joined_score_bed_v02.wav, and inspect v03c stems and build tools",
+      "remaining_action": "Inspect house mix gain/ducking pattern, prepare bed stem with Part 4 level control, and mux cut_v04_with_music.mp4",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Assembles the 610.765 s first cut of the Trinity Test film",
@@ -265526,9 +265531,9 @@
       },
       "for": "gemini",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-30T18:25Z",
+        "at": "2026-12-30T18:27Z",
         "by": "gemini",
         "plan": [
           "Prove audio input and inspect v03c stems and bed",
@@ -265537,7 +265542,7 @@
           "Audibly verify mixed Part 4 (6:05-8:33) and mirror v04 to NAS",
           "Open HOS PR, update status.json, and hand over to J6885"
         ],
-        "note": "Claimed J6884 on Gemini; starting fresh-session audio proof and v03c inspection"
+        "note": "Step 1 done: proved fresh-session audio_input (recorded in capabilities), verified exact SHA256s for hos136_joined_score"
       }
     },
     {
