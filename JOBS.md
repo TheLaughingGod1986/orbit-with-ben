@@ -97,21 +97,16 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
 | J7331 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7333 | mini | blocked | – | – | 013 upload · for gemini · studio · HOS 013: launch-morning rival and listing check |  |
-| J7334 | mini | blocked | gemini | – | 011 edit · for gemini · qa · HOS 011: independently review final candidate and thirteen visual flags | J4644 |
-| J7337 | mini | blocked | codex | – | 024 picture · for codex · chart · WW2 024 P-39: animated see-through view |  |
 | J7338 | mini | open (after J7337) | – | – | 024 thumbs · thumb · WW2 024 P-39: no-words see-through thumbnail (launch alternative) |  |
 | J7339 | mini | blocked | – | – | facts · FOH: how rival channels reach overseas viewers (read only) |  |
 | J7340 | cloud | blocked | – | – | for claude · review · FOH: watch eight rival films shot by shot (vidIQ) |  |
 | J7342 | mini | blocked | – | – | for gemini · studio · FOH: turn on automatic dubbing, manual publishing only |  |
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
-| J7359 | mini | blocked | codex | – | assembly · Usage meters: Claude and Cursor readings stopped on 24 November; voice credits are over-estimated |  |
-| J7360 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7359 via Claude Code after privacy review (868e40d2ba) |  |
-| J7361 | mini | blocked | claudecode | – | assembly · Fix delayed voice billing reconciliation in PR 2395 |  |
-| J7366 | any | blocked | codex | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J7369 | mini | open (after J7366) | – | – | studio · OWB: correct two private Short description lines from J7366 |  |
-| J7371 | mini | blocked | codex | – | assembly · J7368: close encoded-host gap in listing URL guard |  |
-| J7372 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7371 via Claude Code after privacy review (6c18bcbbe2) |  |
+| J7374 | any | open | – | – | 024 sources · for gemini · facts · WW2 024 P-39: look at the scanned renewal pages for both Bell films |  |
+| J7375 | mini | open | – | – | 011 thumbs · thumb · HOS 011 Anesthesia: three thumbnail options |  |
+| J7376 | any | open (after J7375) | – | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 
 Recently finished:
 
@@ -128,12 +123,12 @@ What is different about this one
 
 Do now
   - Nothing to fix.)
+- J7372 done: Publish J7371 via Claude Code after privacy review (6c18bcbbe2) (PR #2403 merged to main (it carries PR #2398). Tests, privacy and role identity checked. Chief (claude, 30 Dec, night 1))
+- J7371 done: J7368: close encoded-host gap in listing URL guard (Accepted and merged to main with PR #2403. Chief (claude, 30 Dec, night 1))
 - J7370 done: Publish J7366 via Claude Code after privacy review (d340b973a1) (Chief accepted publication only. PR 2400 head 75db25a613 merged as 064f2628e255; full diff privacy clean, role identity verified. Absent CI exception for documentation recorded. J7366 remains held on J7371 correction and Chief acceptance, check 2026-12-30T09:00:00Z; J7369 stays dependent. No film changes.)
 - J7368 done: J7366: correct listing audit evidence and exclude YouTube watch URLs (Chief FIX at e030ed15; not accepted or merged. Evidence corrections verified; six offline cases expose encoded-host bypass. Remaining correction delegated to J7371; J7366 remains held and J7369 dependent. Ruling aad79478c8 in PR 2402.)
 - J7367 done: Independent review of J7365 voice billing repairs in PR 2395 (KEEP: independent Gemini review and Codex Chief approval; 151 offline tests pass; PR 2395 merged at 2d086331458a9ed7d467df2ed29927b97004cba2. Evidence PR 2401. J7359 stays held.)
+- J7366 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Audit accepted and on main: no live fixes needed. J7369 makes the two private Short corrections. Chief (claude, 30 Dec, night 1))
 - J7365 done: Independent review of J7364 voice billing repairs in PR 2395 (FIX: independent Gemini review and Codex offline reproductions identify sparse no-TAKE paths and saved-settlement validation-before-write defects. Review on codex/J7365-review; J7361 reopened. PR2395 unmerged; J7359 held.)
 - J7364 done: Independent review of repaired voice billing recovery in PR 2395 (FIX: independent Gemini review plus offline reproduction; three bounded fixes in PR 2397. J7361 reopened, J7359 remains held, PR 2395 not merged. 46 voice, 74 spend, 13 privacy tests passed.)
 - J7363 done: Publish J7362 via Claude Code after privacy review (7e4c94ab5b) (KEEP publication only. PR 2396 exact head 7e4c94ab5b merged to main as 9880f9709652eef835b1533d00788cc6291523cf after full privacy review and role-identity checks. CI path exclusions recorded in ruling 8200500006. J7362 closed; newer J7364 FIX governs active J7361 repairs. J7359 dependency hold and 2026-12-30T12:00:00Z recheck retained. No implementation approval.)
-- J7362 done: Independent review of delayed voice billing fix in PR 2395 (Completed independent FIX review evidence accepted and merged via J7363 in PR 2396, merge 9880f9709652eef835b1533d00788cc6291523cf. Publication hold resolved. Newer J7364 FIX governs active J7361 repairs; J7359 stays held for repair and independent acceptance. No implementation approval.)
-- J7358 done: WW2 024: independent look at cutaway version 3 (done)
-- J7357 done: OWB 033 Uranus: end screen and description point to Pluto (done)
