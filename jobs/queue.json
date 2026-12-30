@@ -311025,20 +311025,29 @@
           "at": "2026-12-30T05:57Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T05:57Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J7421's commit, then park the PR for merge",
+      "remaining_action": "Reading J7421 and checking the commit",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "hos@c02c3adee2",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-30T05:57Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J7421",
+          "Privacy review diff",
+          "Push + PR",
+          "Park for Chief"
+        ]
       }
     }
   ],
