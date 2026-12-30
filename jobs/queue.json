@@ -287367,16 +287367,21 @@
           "at": "2026-12-30T07:18Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: v03 chain: all 87 shots rendered, NAS mkdir hit the known tmux EPERM; finisher and gates never ran"
+        },
+        {
+          "at": "2026-12-30T07:20Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Picture v02 (17,921 frames, sha matches receipt) copied to NAS 07_Edit/J7140_picture_v02 with read-back hashes, outside tmux"
         }
       ],
-      "remaining_action": "Picture v02 rendered; NAS copy failed under tmux (EPERM); finishing it outside tmux",
+      "remaining_action": "Lay v02 sound and captions on the v03 picture, then house gates",
       "kind": "assembly",
       "plain": "Build the first full version of the Hawker Typhoon film",
       "due": "2027-01-10T20:00:00Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-30T07:18Z",
+        "at": "2026-12-30T07:20Z",
         "by": "claudecode",
         "plan": [
           "Copy picture v02 to NAS + receipt",
@@ -287384,7 +287389,7 @@
           "House gates on v03",
           "Commit, release"
         ],
-        "note": "v03 chain: all 87 shots rendered, NAS mkdir hit the known tmux EPERM; finisher and gates never ran"
+        "note": "Picture v02 (17,921 frames, sha matches receipt) copied to NAS 07_Edit/J7140_picture_v02 with read-back hashes, outside "
       },
       "taskKeys": [
         "WW2:025"
