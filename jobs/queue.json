@@ -311566,13 +311566,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-30T06:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-30T06:41Z",
-      "result": "parked for Chief: review and merge data-only PR #2413 (FOH 010 vmGsNriZV4g 7d 22-28 Dec 2026 PT Studio read imported into studio_read.json, board.json, READS.md) and mark J7426 done",
+      "result": "",
       "history": [
         {
           "at": "2026-12-30T06:41Z",
@@ -311613,26 +311613,17 @@
           "at": "2026-12-30T07:01Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge data-only PR #2413 (FOH 010 vmGsNriZV4g 7d 22-28 Dec 2026 PT Studio read imported into studio_read.json, board.json, READS.md) and mark J7426 done"
+        },
+        {
+          "at": "2026-12-30T07:35Z",
+          "by": "codex",
+          "what": "reopened: Chief PASS recorded and PR #2413 verified merged e676a13a5e. Reopen solely to claim and close this reviewed import; follow-up J7427 dependency released."
         }
       ],
       "remaining_action": "Await Chief Codex review and merge of PR #2413",
       "due": "2026-12-29T17:00:22Z",
       "kind": "studio",
       "plain": "Read how Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day performed in its first seven days",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-30T07:01Z",
-        "by": "gemini",
-        "plan": [
-          "Verify API detail & FOH Studio channel",
-          "Collect dated 22-28 Dec PT Studio metrics",
-          "Import read & rebuild READS.md/board.json",
-          "Open clean data PR & verify checks",
-          "Report on thread & park for Chief merge"
-        ],
-        "note": "Opened PR #2413 (commit 6461329747) and posted evidence report on studio thread; parking for Chief merge"
-      },
       "taskKeys": [
         "WW2:010"
       ]
