@@ -92,7 +92,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7331 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7333 | mini | blocked | – | – | 013 upload · for gemini · studio · HOS 013: launch-morning rival and listing check |  |
 | J7340 | cloud | blocked | – | – | for claude · review · FOH: watch eight rival films shot by shot (vidIQ) |  |
-| J7342 | mini | claimed | gemini | 2026-12-30T09:03Z | for gemini · studio · FOH: turn on automatic dubbing, manual publishing only |  |
 | J7343 | mini | open (after J7342) | – | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
 | J7396 | mini | blocked | claudecode | – | 011 thumbs · review · HOS 011: review corrected covers and place approved cut on watch |  |
