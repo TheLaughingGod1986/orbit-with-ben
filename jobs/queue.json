@@ -314886,9 +314886,14 @@
           "at": "2026-12-30T14:56Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Audited all 21 files in bcbcfa40..4a28ede3 (no emails, tokens, network addresses, raw exports, or media; <=40 files). Found /Users/<home>/ paths in 3 files (COMPARISON_FILES_J6861_v02.json, J6861_CONTINUATION_v02.md, run_parts_J6861_v02.py) to rewrite as ~/."
+        },
+        {
+          "at": "2026-12-30T14:57Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Rewrote 61 home-folder path occurrences across 3 files to ~/ (COMPARISON_FILES_J6861_v02.json, J6861_CONTINUATION_v02.md, run_parts_J6861_v02.py). Regex privacy scan: 0 hits. check_all.sh: ALL CHECKS PASS."
         }
       ],
-      "remaining_action": "Create fresh branch from main, replace home folder paths with ~/, and run check_all.sh + privacy verification",
+      "remaining_action": "Commit the 21 sanitized record files under the studio role identity on gemini/J7457-hos128-music-records, push the fresh branch, and open a PR",
       "due": "2027-01-02T20:00:00Z",
       "kind": "listing",
       "plain": "Put the records of the Edison and Tesla music on GitHub",
@@ -314902,9 +314907,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-30T14:56Z",
+        "at": "2026-12-30T14:57Z",
         "by": "gemini",
         "plan": [
           "Audit J6861 diff for privacy",
@@ -314912,7 +314917,7 @@
           "Commit on fresh branch and open PR",
           "Post report and finish job"
         ],
-        "note": "Audited all 21 files in bcbcfa40..4a28ede3 (no emails, tokens, network addresses, raw exports, or media; <=40 files). Fo"
+        "note": "Rewrote 61 home-folder path occurrences across 3 files to ~/ (COMPARISON_FILES_J6861_v02.json, J6861_CONTINUATION_v02.md"
       },
       "taskKeys": [
         "HOS:128"
