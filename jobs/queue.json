@@ -307696,13 +307696,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-30T02:08Z",
-      "eta": "2026-12-30T04:08Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-30T01:30Z",
-      "result": "",
+      "result": "Independent review opened in ww2 PR #744 (commit 0723609f, 02_Voiceover/LISTENING_REVIEW.md). Demonstrated direct audio_input across 100% of akutan_zero_vo_v01 (810.76s, 7 chapters + 11 zoom listens) plus full hash/receipt/Scribe/ffmpeg/PCM checks (84/84 local+NAS hashes verified, 0 missing words, 46/46 quotes verbatim, -19.6 LUFS / -3.7 dBTP, 0 clips). Non-binding recommendation: KEEP for Chief J7387 with two minor notes (ch02 real spoken 'the salvage party' vs locked 'a salvage party'; ch05->ch06 tight 20ms tail/-268 sample step at 722.94s fixable with 15-25ms edit-stage fade; ch05 'loop round behind it' confirmed verbatim; no acted lines; warmly line sounds natural). No stage PASS, no merge, £0 spend.",
       "history": [
         {
           "at": "2026-12-30T01:30Z",
@@ -307743,6 +307743,11 @@
           "at": "2026-12-30T02:16Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Opened WW2 PR #744 (02_Voiceover/LISTENING_REVIEW.md) and removed temporary worktree"
+        },
+        {
+          "at": "2026-12-30T02:16Z",
+          "by": "gemini",
+          "what": "done: Independent review opened in ww2 PR #744 (commit 0723609f, 02_Voiceover/LISTENING_REVIEW.md). Demonstrated direct audio_input across 100% of akutan_zero_vo_v01 (810.76s, 7 chapters + 11 zoom listens) plus full hash/receipt/Scribe/ffmpeg/PCM checks (84/84 local+NAS hashes verified, 0 missing words, 46/46 quotes verbatim, -19.6 LUFS / -3.7 dBTP, 0 clips). Non-binding recommendation: KEEP for Chief J7387 with two minor notes (ch02 real spoken 'the salvage party' vs locked 'a salvage party'; ch05->ch06 tight 20ms tail/-268 sample step at 722.94s fixable with 15-25ms edit-stage fade; ch05 'loop round behind it' confirmed verbatim; no acted lines; warmly line sounds natural). No stage PASS, no merge, £0 spend."
         }
       ],
       "remaining_action": "Post studio_thread report and mark J7386 done",
@@ -307766,7 +307771,8 @@
       },
       "taskKeys": [
         "WW2:026"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/744"
     },
     {
       "id": "J7387",
