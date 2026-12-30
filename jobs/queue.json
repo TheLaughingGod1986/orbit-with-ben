@@ -1,5 +1,5 @@
 {
-  "next_id": 7401,
+  "next_id": 7402,
   "jobs": [
     {
       "id": "J0886",
@@ -309040,6 +309040,36 @@
           "Publish evidence"
         ]
       }
+    },
+    {
+      "id": "J7401",
+      "title": "WW2 026 Chief closure of J7105 after J7387 PASS and J7385 ledger merge",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Elected Chief closure of J7105 (WW2:026 captured Zero narration) so J7136 (first cut) can start.\n\nDelegated Chief for J7385 only (gemini, J4146) did NOT release J7105's hold. All prerequisites listed in J7105's dependency hold are now complete for elected Chief verification:\n1. J7386 independent review completed (WW2 PR #744, 0723609f).\n2. J7387 Chief narration KEEP/VO PASS completed and WW2 PRs #740, #744, #746 merged to ww2 main at 9751b9b6.\n3. J7385 OWB ledger PR #2406 (head 6497e999ea) privacy-verified, CI green, and merged to orbit-with-ben main at 79a6976cc30302fc19ae3940e3e1529ee92c0167 (11,122 submitted chars, 4,894 settled billed credits, voice_tests.json ww2 storyteller remaining=0).\n4. Duplicate shared-checkout stash b7d6aa691804c9c0c7feb898238b616ed67fab05 verified 0 unique lines vs HEAD and dropped cleanly.\n\nElected Chief action: verify these merged commits on ww2 and orbit-with-ben main, explicitly close J7105 (or release its hold and mark done), and confirm J7136 is unblocked for assembly with J7387_CHIEF_DECISION.md requirements. No TTS rerun, no spend, no upload or schedule change. GBP 0.\n",
+      "ref": "79a6976cc30302fc19ae3940e3e1529ee92c0167",
+      "film": "026",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-30T03:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T03:14Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify merged WW2 9751b9b6 and OWB 79a6976cc3, close J7105, unblock J7136",
+      "due": "2026-12-30T20:00:00Z",
+      "kind": "chief",
+      "plain": "Close J7105 after merged VO decision and ledger so WW2 026 edit can start"
     }
   ],
   "focus": [
