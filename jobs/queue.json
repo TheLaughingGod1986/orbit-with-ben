@@ -1,5 +1,5 @@
 {
-  "next_id": 7420,
+  "next_id": 7421,
   "jobs": [
     {
       "id": "J0886",
@@ -310770,6 +310770,35 @@
       "taskKeys": [
         "WW2:025"
       ]
+    },
+    {
+      "id": "J7420",
+      "title": "HOS 128: diagnose short music response and plan recovery without spend",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Codex covering: J6861 Chief review, 30 December 2026.\n\nRuling: FIX, not PASS. Keep J6861 and J6862 held. Evidence: HOS PR 1386 report, receipts and plan; J7400 ruling; J6861 history. Requested 329.282 seconds, returned 213.838 seconds; 2940 credits used. The reported fade is a worker measurement, not my listening verdict. No joined bed or music_gate result exists.\n\nConcrete follow-up: diagnose the duration mismatch without generation or spend. Inspect the exact OWB generate_music_bed.py request/response handling and current official provider documentation, plus existing saved response metadata. Determine whether duration is advisory, prompt conflicts exist, or the wrapper omitted a required setting. Do not infer the cause from one short output. Add offline mocked request tests only if fixing a demonstrated defect.\n\nDeliver a recovery plan using the existing piece where possible, with exact cut-relative joins, audible-review requirements, requested lengths and conservative total cost including the 2940 already spent. Preserve the 10000 film and 30000 aggregate caps; no loops, stretching, retry, new take or provider substitution is authorised by this job. Explain whether option B can preserve at least one chapter-card mood change; an off-card splice is not yet approved. If no compliant plan exists, return the precise constraint for Chief decision. Independent listening and music_gate remain required before J6862 receives an approved bed.\n\nThis is a code/plan follow-up, not an external wait. Return findings to the elected Chief for acceptance and explicit generation authority. No Ben approval is needed for this diagnosis.\n",
+      "ref": "",
+      "film": "128",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T05:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T05:39Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Inspect request handling and produce a costed recovery plan without generating music",
+      "kind": "assembly",
+      "plain": "Checks why the music ended early and plans a repair within the existing allowance"
     }
   ],
   "focus": [
