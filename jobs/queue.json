@@ -287288,6 +287288,11 @@
           "at": "2026-12-30T15:11Z",
           "by": "relay",
           "what": "condition verification queued: J7460"
+        },
+        {
+          "at": "2026-12-30T15:12Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T16:45:00Z"
         }
       ],
       "remaining_action": "Restore disk headroom, then build Zero cut v02 with the five Chief fixes",
@@ -287316,10 +287321,12 @@
         "note": "Safe repair reached final disk scan. Existing mini-cleanup owns NAS offload PID 74412; duplicate offload correctly refus"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "System disk must have at least 20 GB free before assembly. Safe mini_repair applied; final scan running as PID 76456. Existing mini-cleanup NAS offload PID 74412 owns lock; duplicate correctly refused. Latest free space 4843 MB. Verify cleanup completion and headroom; do not duplicate or interrupt its copy. v01 preserved; v02 not started.",
-        "check_at": "2026-12-30T16:11:17+00:00",
-        "recheck_task": "J7460"
+        "type": "input",
+        "condition": "System disk must have at least 20 GB free before assembly. Rechecked 30 Dec 15:14Z (J7460): 4827 MB free (df -m /). Final scan PID 76456 has exited. mini-cleanup NAS offload PID 74412 (nas_offload.py --apply --target-gb 30 --max-gb 60, started 15:08Z by the hourly mini-cleanup) is still running and holds the lock; do not duplicate or interrupt. v01 preserved; v02 not started.",
+        "check_at": "2026-12-30T16:45:00Z",
+        "last_recheck": "J7460",
+        "checked_at": "2026-12-30T15:12:41+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
