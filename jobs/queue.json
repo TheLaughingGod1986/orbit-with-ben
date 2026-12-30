@@ -312558,9 +312558,14 @@
           "at": "2026-12-30T09:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T09:03Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7432 condition verification for J7136 (WW2:026)"
         }
       ],
-      "remaining_action": "Verify readiness: Resolve three held picture slots and archive quote overlays, then assemble and review the complete cut",
+      "remaining_action": "Inspect J7136 handoff v07, NAS receipt, capabilities state, and approval history",
       "kind": "review",
       "recheck_of": "J7136",
       "required_capabilities": [
@@ -312570,12 +312575,20 @@
       "due_kind": "condition-verification",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T09:02Z",
+        "of": 4,
+        "at": "2026-12-30T09:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J7136 handoff and gates",
+          "Verify audio capability and candidate state",
+          "Decide reopen or wait for J7136",
+          "Update queue and post report"
+        ],
+        "note": "Claimed J7432 condition verification for J7136 (WW2:026)"
+      },
+      "taskKeys": [
+        "WW2:026"
+      ]
     }
   ],
   "focus": [
