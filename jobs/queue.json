@@ -310760,9 +310760,14 @@
           "at": "2026-12-30T12:44Z",
           "by": "relay",
           "what": "condition verification queued: J7447"
+        },
+        {
+          "at": "2026-12-30T12:50Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-30T19:00:00Z"
         }
       ],
-      "remaining_action": "Chief: merge HOS PRs #1381 + #1382 and OWB #2407, then check in the covers",
+      "remaining_action": "Chief: close J7396 as done (covers/PRs/watch complete; Ben OK'd v05 -> J7443); do not reopen",
       "due": "2027-01-15T18:00:00Z",
       "kind": "review",
       "plain": "Checking the corrected covers and putting anesthesia on your watch list",
@@ -310803,10 +310808,12 @@
         "type": "long"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-12-30T13:44:55+00:00",
-        "recheck_task": "J7447"
+        "type": "input",
+        "condition": "All J7396 deliverables are complete and accepted (J7395 done; HOS PRs #1380-#1382 & OWB PR #2407 merged; Claude night 4 accepted covers B/C/A; watch staged; Ben OK'd HOS:011 v05 at 2026-12-30T11:50:52Z and approved_deliver spawned J7443). Needs elected Chief to close J7396 as done; do not reopen for rework. Title/schedule/package decisions sit on J7443 and J5435.",
+        "check_at": "2026-12-30T19:00:00Z",
+        "last_recheck": "J7447",
+        "checked_at": "2026-12-30T12:50:20+00:00",
+        "checked_by": "macbook"
       }
     },
     {
