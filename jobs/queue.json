@@ -284078,6 +284078,11 @@
           "at": "2026-12-30T01:10Z",
           "by": "relay",
           "what": "condition verification queued: J7379"
+        },
+        {
+          "at": "2026-12-30T01:12Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T03:15:00Z"
         }
       ],
       "remaining_action": "Record the narration after the voice credits reset on 30 December",
@@ -284087,9 +284092,11 @@
       "mini_only": true,
       "hold": {
         "type": "credits",
-        "condition": "The live voice balance covers this script plus the 10,000 reserve (the monthly reset is 30 December 01:01Z; an early refresh counts)",
-        "check_at": "2026-12-30T02:10:39+00:00",
-        "recheck_task": "J7379"
+        "condition": "Live voice balance at 01:12Z on 30 Dec: 111,474 of 128,179 used = 16,705 left; the 01:01:43Z reset has not yet applied on the subscription counter. Needs about 20,600+ (NARRATION_v08 10,582 chars plus delivery tags plus the 10,000 reserve). Recheck the live balance; an early or late refresh counts.",
+        "check_at": "2026-12-30T03:15:00Z",
+        "last_recheck": "J7379",
+        "checked_at": "2026-12-30T01:12:26+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
