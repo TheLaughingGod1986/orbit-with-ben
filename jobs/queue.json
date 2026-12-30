@@ -306582,9 +306582,14 @@
           "at": "2026-12-30T02:23Z",
           "by": "relay",
           "what": "condition verification queued: J7394"
+        },
+        {
+          "at": "2026-12-30T02:27Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-30T08:30:00Z"
         }
       ],
-      "remaining_action": "Publish committed listing records (167cc1824e) via Claude Code (J7383) for Chief review",
+      "remaining_action": "Chief review and merge PR #2404 (head 167cc1824e, parked on J7383), then close J7369 and J7383",
       "kind": "studio",
       "plain": "Fixing the film links in two private Short descriptions",
       "progress": {
@@ -306604,13 +306609,12 @@
         "OWB:064"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /private/tmp/J7369-wt codex/J7369-description-lines (commit 167cc1824e not on origin, no PR; publish job J7383 still open for claudecode)",
-        "check_at": "2026-12-30T03:23:47+00:00",
-        "last_recheck": "J7382",
-        "checked_at": "2026-12-30T01:20:50+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J7394"
+        "type": "input",
+        "condition": "Publication MET via J7383: codex/J7369-description-lines pushed to origin at 167cc1824e6a6bd76a7e231fd45f73aebc2e2e4f and PR #2404 is OPEN, MERGEABLE/CLEAN, Rules check SUCCESS. Still awaiting elected Chief review and merge of PR #2404 (parked on J7383) and closure of J7369/J7383. Do not reopen J7369 for Studio rework: all 3/3 Studio and record steps are already committed in PR #2404.",
+        "check_at": "2026-12-30T08:30:00Z",
+        "last_recheck": "J7394",
+        "checked_at": "2026-12-30T02:27:57+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
