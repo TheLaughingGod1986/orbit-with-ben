@@ -314211,9 +314211,14 @@
           "at": "2026-12-30T13:10Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-30T13:11Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified candidate SHA256 0cc5c448... (571.015s), demonstrated native audio_input via read_file AudioOptions, read PR #1393, J7424 ruling, and J7438 review."
         }
       ],
-      "remaining_action": "Verify candidate file, prove session audio input, and read PR #1393, J7424, and J7438 evidence",
+      "remaining_action": "Listen to full 571.015s HOS 136 joined bed (5 lossless overlapping FLAC slices) and verify all 4 joins, pulse, levels, and NOT-list compliance",
       "due": "2026-12-30T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -314222,9 +314227,9 @@
       ],
       "plain": "Checks the Trinity music and its joins before it goes into the film",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-30T13:10Z",
+        "at": "2026-12-30T13:11Z",
         "by": "gemini",
         "plan": [
           "Prove audio input & read refs",
@@ -314232,7 +314237,8 @@
           "Full-length windowed comparison",
           "Repair PR1393 script portability",
           "Write verdict & publish report"
-        ]
+        ],
+        "note": "Verified candidate SHA256 0cc5c448... (571.015s), demonstrated native audio_input via read_file AudioOptions, read PR #1"
       },
       "taskKeys": [
         "HOS:136"
