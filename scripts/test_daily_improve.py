@@ -86,6 +86,37 @@ class DailyImproveTest(unittest.TestCase):
         self.assertIn("- I004 change 4 (from 2027-01-02)", text)
         self.assertIn("2 waiting for their reading", text)
 
+    def test_a_guess_is_written_once_before_release_and_read_at_day_14(self):
+        snaps = {d: {"videos": [{"id": "v1", "privacy": "public", "publishedAt": "2026-12-10T17:00:00Z", "views": n}]}
+                 for d, n in (("2026-12-23", 90), ("2026-12-24", 120), ("2026-12-30", 400))}
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(di.daily_growth, "load", return_value=(snaps, [], [])), \
+                mock.patch.object(di, "clicks", return_value={"shown": 900, "ctr": 1.5}), \
+                mock.patch.object(di.scorecard, "watching", return_value={"m1": 60}), \
+                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            files = {"path": pathlib.Path(d) / "i.json", "guess_path": pathlib.Path(d) / "g.json", "now": NOW}
+            words = ["--title", "T", "--why", "w", "--views", "60", "--low", "40", "--high", "100", "--clicks", "2", "--first", "70"]
+            self.assertEqual(di.main(["guess", "--channel", SLUG, "--video", "v2", *words], **files), 0)
+            self.assertEqual(di.main(["guess", "--channel", SLUG, "--video", "v2", *words], **files), 2)
+            self.assertEqual(di.main(["guess", "--channel", SLUG, "--video", "v1", *words], **files), 2)
+            guess = di.load_list(files["guess_path"])["items"][0]
+            self.assertIn("Not out yet", di.guess_lines(SLUG, [guess], NOW)[0])
+            line = di.guess_lines(SLUG, [{**guess, "video": "v1"}], NOW)[0]
+            self.assertIn("DUE: it got 120, so the guess was too low. Clicks 1.5% against 2%. At 1:00 60% against 70%.", line)
+            self.assertEqual(di.main(["learned", "G001", "--note", "n"], **files), 0)
+            self.assertEqual(di.guess_lines(SLUG, di.load_list(files["guess_path"])["items"], NOW), [])
+
+    def test_only_new_full_length_hits_on_smaller_channels_are_listed(self):
+        def hit(vid, **kw):
+            return {"video_id": vid, "niche": SLUG, "format": "long", "channel_subscribers": 900, "multiple": 4.0, **kw}
+        with tempfile.TemporaryDirectory() as d:
+            folder = pathlib.Path(d)
+            self.assertEqual(di.breakouts(SLUG, folder), ("", []))
+            (folder / "2026-12-29.json").write_text(json.dumps({"breakouts": [hit("old")]}))
+            (folder / "2026-12-30.json").write_text(json.dumps({"breakouts": [
+                hit("old"), hit("new"), hit("short", format="short"), hit("big", channel_subscribers=600_000), hit("else", niche="other")]}))
+            day, new = di.breakouts(SLUG, folder)
+        self.assertEqual((day, [b["video_id"] for b in new]), ("2026-12-30", ["new"]))
+
     def test_the_real_list_is_sound(self):
         items = di.load_list()["items"]
         self.assertEqual(len({i["id"] for i in items}), len(items))

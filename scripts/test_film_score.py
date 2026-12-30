@@ -86,7 +86,10 @@ class FilmScore(unittest.TestCase):
                 self.assertTrue(f["markedAt"] and f["markedBy"])
                 self.assertIsInstance(f["knewResult"], bool)
                 self.assertTrue(all(c["why"] for c in g["checks"]))
-                self.assertTrue(all(c["why"] for c in g["packaging"]["checks"]))
+                if g["packaging"] is None:  # a cut sent back may wait for its re-mark; a film that passes may not
+                    self.assertTrue(f.get("fixes"), "no title and thumbnail mark, and nothing sent back")
+                else:
+                    self.assertTrue(all(c["why"] for c in g["packaging"]["checks"]))
 
 
 class FirstLook(unittest.TestCase):
