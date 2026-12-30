@@ -318341,9 +318341,14 @@
           "at": "2026-12-30T21:26Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Proved byte-for-byte parity vs v08: audio ADTS/pkt/PCM identical, captions pkt/SRT identical, opening frames 0..1283 decoded bit-identical (and payloads identical, timebase 1/12288->1/24000); all 14 moving clips independently verified <=2x continuous & decoded source-frame depth (0 frames >2)"
+        },
+        {
+          "at": "2026-12-30T21:27Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: All 7 changed shots (s019, s052, s061, s066, s072, s103, s107) inspected at native 1600x900, 360px/168px phone size, and 2fps moving video + audio against narration: 7/7 PASS, 0 edge/label/sync/motion defects; WW2:024 scores 8/10 ready (no 0s, First Look PASS)"
         }
       ],
-      "remaining_action": "Inspecting all 7 changed shots at full size (1600x900), phone size (360px/168px), and in motion with audio against narration",
+      "remaining_action": "Updating film_scores.json, committing J7484 review PR in clean worktree, and staging v09 on Ben's watch page",
       "due": "2027-01-07T20:00:00Z",
       "kind": "qa",
       "plain": "A last look at the 37mm cannon fighter film, then it goes to you to watch.",
@@ -318356,9 +318361,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-30T21:26Z",
+        "at": "2026-12-30T21:27Z",
         "by": "gemini",
         "plan": [
           "Locate v09 files and J7483 notes",
@@ -318367,7 +318372,7 @@
           "Update film_scores.json and commit review",
           "Arm Ben's watch page and verify playback"
         ],
-        "note": "Proved byte-for-byte parity vs v08: audio ADTS/pkt/PCM identical, captions pkt/SRT identical, opening frames 0..1283 dec"
+        "note": "All 7 changed shots (s019, s052, s061, s066, s072, s103, s107) inspected at native 1600x900, 360px/168px phone size, and"
       },
       "taskKeys": [
         "WW2:024"
