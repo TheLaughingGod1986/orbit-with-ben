@@ -233066,6 +233066,11 @@
           "at": "2026-12-30T23:37Z",
           "by": "relay",
           "what": "condition verification queued: J7496"
+        },
+        {
+          "at": "2026-12-30T23:38Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-31T05:40:00Z"
         }
       ],
       "remaining_action": "Wait for 30 Dec vidIQ credit reset and J5436 readout, then run 25+ FOH topic scores on a vidIQ-capable worker and start up to 6 qualifying films by 2 Jan",
@@ -233081,10 +233086,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "credits",
-        "condition": "vidIQ credits renew on 30 December 23:24Z",
-        "check_at": "2026-12-31T00:37:01+00:00",
-        "recheck_task": "J7496"
+        "type": "input",
+        "condition": "vidIQ credit reset (due 30 Dec 23:24Z) not yet verified: checked at 23:40Z from the Mac mini claudecode session, which has no vidIQ tool (vidIQ works only on Cloud Claude, Chief 24 Dec). A Cloud Claude run must read the live credit balance before scoring starts; the date alone is not proof.",
+        "check_at": "2026-12-31T05:40:00Z",
+        "last_recheck": "J7496",
+        "checked_at": "2026-12-30T23:38:39+00:00",
+        "checked_by": "claudecode"
       },
       "cloud_only": true
     },
