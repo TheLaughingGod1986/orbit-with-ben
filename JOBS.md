@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7459 | mini | open | – | – | assembly · Mini: free disk space and look at the stuck archive move |  |
 | J7462 | mini | open | – | – | for claudecode · assembly · Publish J6863 via Claude Code after privacy review (8066f92869) |  |
 | J7463 | mini | claimed | codex | 2026-12-30T17:39Z | assembly · J7458: reinstall repaired push guard on the Mini | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2432 |
-| J7464 | macbook | claimed | macbook-2 | 2026-12-30T17:37Z | assembly · J7458: reinstall repaired push guard on the MacBook | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2432 |
+| J7464 | macbook | blocked | macbook-2 | – | assembly · J7458: reinstall repaired push guard on the MacBook | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2432 |
 
 Recently finished:
 
