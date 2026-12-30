@@ -268526,10 +268526,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-30T18:08Z",
+      "eta": "2026-12-30T18:38Z",
       "created_by": "gemini",
       "created_at": "2026-12-23T18:20Z",
       "result": "",
@@ -268558,12 +268558,25 @@
           "at": "2026-12-30T18:07Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-30T18:05:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-30T18:08Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Run read-only 14-day T045 readback and December format-test readout for OWB 064 (7WOH8YGkPgU)",
       "due": "2026-12-30T20:05:00Z",
       "kind": "studio",
-      "plain": "Read back finished thumbnail test T045 and score OWB 064's 14-day December format-test result"
+      "plain": "Read back finished thumbnail test T045 and score OWB 064's 14-day December format-test result",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T18:08Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6917",
