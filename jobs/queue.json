@@ -316308,9 +316308,14 @@
           "at": "2026-12-30T17:17Z",
           "by": "relay",
           "what": "condition verification queued: J7473"
+        },
+        {
+          "at": "2026-12-30T17:22Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-31T12:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J7472 corrected-cut evidence, then return to independent film review",
+      "remaining_action": "Wait for J7472 cut_v06 archive replacement, P2:02c/P2:02d diagram repair and verified gate evidence, then return to J6863 independent review",
       "due": "2026-12-31T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -316333,10 +316338,12 @@
         "HOS:128"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J7470 Chief review selected A1 archive safety replacement. J7472 must deliver the replacement, adjacent-diagram repair and verified new-cut evidence before this opening repair is cleared; then independent J6863 review. No KEEP or watch staging.",
-        "check_at": "2026-12-30T18:17:11+00:00",
-        "recheck_task": "J7473"
+        "type": "input",
+        "condition": "J7470 Chief review (OWB PR #2445 / thread #8228707709) selected A1 archive safety replacement (New_York_utility_lines_in_1890.jpg) and adjacent-diagram repair (P2:02c/P2:02d). J7472 is still open/unbuilt (released by macbook-2 at 17:19Z for a longer Mini assembly slot; no cut_v06 on studio-live or archive, no J7472 HOS PR). J7472 must deliver the replacement, diagram repair and verified new-cut evidence before J7467 is cleared; then independent J6863 review. No KEEP or watch staging.",
+        "check_at": "2026-12-31T12:00:00Z",
+        "last_recheck": "J7473",
+        "checked_at": "2026-12-30T17:22:05+00:00",
+        "checked_by": "macbook"
       }
     },
     {
