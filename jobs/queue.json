@@ -318932,9 +318932,14 @@
           "at": "2026-12-30T21:39Z",
           "by": "codex",
           "what": "step 1 of 4 done: Dry-run NAS scan still running; baseline board check passed all 7 expected entries. No deletions."
+        },
+        {
+          "at": "2026-12-30T21:43Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Read-only scan remains active in directory traversal; bucket untouched, baseline Play checks passed."
         }
       ],
-      "remaining_action": "Finish source checks and review proposed removals",
+      "remaining_action": "Complete the NAS source scan before reviewing removal candidates",
       "due": "2026-12-31T09:33:00Z",
       "kind": "assembly",
       "storeRoom": true,
@@ -318943,7 +318948,7 @@
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-30T21:39Z",
+        "at": "2026-12-30T21:43Z",
         "by": "codex",
         "plan": [
           "List store and board",
@@ -318951,7 +318956,7 @@
           "Retire copies and relist",
           "Verify watch links and report"
         ],
-        "note": "Dry-run NAS scan still running; baseline board check passed all 7 expected entries. No deletions."
+        "note": "Read-only scan remains active in directory traversal; bucket untouched, baseline Play checks passed."
       }
     }
   ],
