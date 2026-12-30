@@ -315461,13 +315461,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-30T15:53Z",
-      "eta": "2026-12-30T16:53Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T14:48Z",
-      "result": "",
+      "result": "Free 3,328 -> 18,437 MB. Archive move: a new nas_offload run (started 15:48 by Codex J7464) was copying slowly and ended with its parent around 16:00; partial NAS copy, Mini copy kept, no stop or restart needed; old log mismatches look like AppleDouble false fails. Caches +11 MB. 28 done-job folders (~14 GB) moved sha256-checked to /Volumes/MiniWork/scratch/J7459-from-*; kit ~/_desk/J7459cc. Short of 20 GB: 8 unheld Chrome code_sign_clone folders (~17.6 GB logical) are a Chief call (delete or restart Chrome); git worktree prune is needed for moved worktrees.",
       "history": [
         {
           "at": "2026-12-30T14:48Z",
@@ -315533,6 +315533,11 @@
           "at": "2026-12-30T16:04Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Batch 1: 16 done-job folders (~9.9 GB) moved to /Volumes/MiniWork/scratch/J7459-from-*, sha256 matched both sides; free 3,222 -> 14,296 MB. Batch 2 running in tmux J7459-move2"
+        },
+        {
+          "at": "2026-12-30T16:06Z",
+          "by": "claudecode",
+          "what": "done: Free 3,328 -> 18,437 MB. Archive move: a new nas_offload run (started 15:48 by Codex J7464) was copying slowly and ended with its parent around 16:00; partial NAS copy, Mini copy kept, no stop or restart needed; old log mismatches look like AppleDouble false fails. Caches +11 MB. 28 done-job folders (~14 GB) moved sha256-checked to /Volumes/MiniWork/scratch/J7459-from-*; kit ~/_desk/J7459cc. Short of 20 GB: 8 unheld Chrome code_sign_clone folders (~17.6 GB logical) are a Chief call (delete or restart Chrome); git worktree prune is needed for moved worktrees."
         }
       ],
       "remaining_action": "Moving a second batch of done-job folders to MiniWork",
