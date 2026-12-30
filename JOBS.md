@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7385 | mini | blocked | claudecode | – | 026 vo · for claudecode · assembly · `mini-claude-opus-5-5` · Publish J7105 narration ledger through Claude Code |  |
 | J7395 | mini | claimed | codex | 2026-12-30T04:53Z | 011 thumbs · thumb · HOS 011: one return for chair cover and explicit pain wording |  |
 | J7396 | mini | open (after J7395) | – | – | 011 thumbs · review · HOS 011: review corrected covers and place approved cut on watch |  |
-| J7397 | mini | open | – | – | for claudecode · assembly · Publish J7376 via Claude Code after privacy review (a38bea9553) |  |
+| J7397 | mini | claimed | claudecode | 2026-12-30T04:55Z | for claudecode · assembly · Publish J7376 via Claude Code after privacy review (a38bea9553) |  |
 
 Recently finished:
 
