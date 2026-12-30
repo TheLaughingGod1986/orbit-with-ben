@@ -317224,9 +317224,14 @@
           "at": "2026-12-30T18:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T18:17Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review exact source use and choose a compliant background allocation",
+      "remaining_action": "Reading J7472 report and physical reuse audit",
       "due": "2026-12-31T12:00:00Z",
       "kind": "review",
       "plain": "Checks repeated background footage and chooses a compliant repair for the Edison and Tesla film",
@@ -317240,12 +317245,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T18:16Z",
+        "of": 4,
+        "at": "2026-12-30T18:17Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J7472 report + audit",
+          "Search source allocation",
+          "Write allocation + note PR",
+          "Update J7472 and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J7476",
