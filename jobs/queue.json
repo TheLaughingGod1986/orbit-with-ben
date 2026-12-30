@@ -1,5 +1,5 @@
 {
-  "next_id": 7386,
+  "next_id": 7387,
   "jobs": [
     {
       "id": "J0886",
@@ -307396,6 +307396,37 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the captured Zero voice billing and used voice test for review"
+    },
+    {
+      "id": "J7386",
+      "title": "WW2 026 independently review storyteller narration",
+      "needs": "gemini",
+      "repo": "ww2",
+      "body": "Independently review J7105 WW2 026 akutan_zero_vo_v01, not made by this reviewer. Read the ww2 PR and 02_Voiceover/J7105_RECORDING_REPORT.md for the exact source and NAS paths/hashes. The source is locked NARRATION_v08.txt, sha256 f4b263b0c95b9221e9614cb80a458250fa3b38b60a7e7fb0b60c7caa5d6fb637. This is J5550 test 8: storyteller stability 0.0, speed 1.00, approved inline delivery tags only. Compare chapter-by-chapter Scribe against untagged v08; check loudness, peaks, missing words, pronunciation (Thies, Raptis, Akutan, Ryujo, Tadayoshi Koga), quotes and joins. Explicitly consider whether any line sounds acted or unsuitable for the subject and the warmly tagged family-comments line. State actual audio-input capability; do not claim to hear from transcripts or measurements. Under the standing 4 November rule, absence of hearing alone is not a hold: do all tool checks and send evidence to Chief, with subjective listening reserved for Ben's finished-cut UAT. No new TTS/retake before live renewal; no spend, no spoken-word edits, no stage PASS. Write an independent review in a ww2 PR, then Chief decides the narration and merge. GBP 0.\n",
+      "ref": "",
+      "film": "026",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T01:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T01:30Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Check chapter evidence and delivery, report actual hearing capability and two word flags",
+      "for": "gemini",
+      "kind": "qa",
+      "model": "gemini-argon",
+      "plain": "Check the captured Zero narration and storyteller delivery independently"
     }
   ],
   "focus": [
