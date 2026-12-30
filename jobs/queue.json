@@ -274428,13 +274428,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T06:20Z",
-      "eta": "2026-12-30T08:20Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:20Z",
-      "result": "",
+      "result": "Failed music_gate length: one authorised 599.180 s request returned 255.269 s for a 596.180 s cut. No retry authorised. Waiting for no-spend duration diagnosis J7424 and accepted bounded remedy; HOS PR 1389, OWB PR 2412.",
       "history": [
         {
           "at": "2026-12-24T12:20Z",
@@ -274510,6 +274510,11 @@
           "at": "2026-12-30T06:28Z",
           "by": "codex",
           "what": "step 3 of 4 done: One take returned 255.269 s of 599.180 s; music_gate FAIL length. 3510 included credits, no overage. Records: HOS PR 1389; OWB PR 2412."
+        },
+        {
+          "at": "2026-12-30T06:29Z",
+          "by": "codex",
+          "what": "blocked: Failed music_gate length: one authorised 599.180 s request returned 255.269 s for a 596.180 s cut. No retry authorised. Waiting for no-spend duration diagnosis J7424 and accepted bounded remedy; HOS PR 1389, OWB PR 2412."
         }
       ],
       "remaining_action": "Resolve the music provider duration failure before another authorised take",
@@ -274540,7 +274545,12 @@
         "by": "macbook"
       },
       "for": "codex",
-      "model": "gpt-6.1-sol"
+      "model": "gpt-6.1-sol",
+      "hold": {
+        "type": "input",
+        "condition": "Failed music_gate length: one authorised 599.180 s request returned 255.269 s for a 596.180 s cut. No retry authorised. Waiting for no-spend duration diagnosis J7424 and accepted bounded remedy; HOS PR 1389, OWB PR 2412.",
+        "check_at": "2026-12-30T12:29:29+00:00"
+      }
     },
     {
       "id": "J6995",
