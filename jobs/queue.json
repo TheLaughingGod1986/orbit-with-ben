@@ -317734,9 +317734,14 @@
           "at": "2026-12-30T19:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T19:02Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: J7475 done; PR #1401 delivers dispositions but no compliant allocation"
         }
       ],
-      "remaining_action": "Verify readiness: Use J7475 source-allocation review to repair underlying footage reuse before final film review",
+      "remaining_action": "Record J7472 recheck: J7475 found no compliant no-spend repair",
       "kind": "review",
       "recheck_of": "J7472",
       "due": "2026-12-30T20:00:55+00:00",
@@ -317750,13 +317755,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-30T19:01Z",
+        "at": "2026-12-30T19:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J7472 hold + J7475 result",
+          "Check PR #1401 evidence",
+          "Record recheck and finish"
+        ],
+        "note": "J7475 done; PR #1401 delivers dispositions but no compliant allocation"
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     }
   ],
   "focus": [
