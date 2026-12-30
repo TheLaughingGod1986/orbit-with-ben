@@ -308148,20 +308148,32 @@
           "at": "2026-12-30T02:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T02:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review revised spare and recommend keep, fix or retire",
+      "remaining_action": "Reading the v02 thumbnail record",
       "for": "claudecode",
       "kind": "review",
       "plain": "Check whether the enlarged engine thumbnail is clear enough on a phone",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T02:17Z",
+        "of": 4,
+        "at": "2026-12-30T02:18Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v02 record and prior review",
+          "Verify hashes and registration",
+          "Inspect 168px, tiles, badge, crop",
+          "Write review and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:024"
+      ]
     },
     {
       "id": "J7393",
