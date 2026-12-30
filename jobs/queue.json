@@ -315172,9 +315172,14 @@
           "at": "2026-12-30T15:57Z",
           "by": "relay",
           "what": "condition verification queued: J7466"
+        },
+        {
+          "at": "2026-12-30T16:00Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-30T18:15:00Z"
         }
       ],
-      "remaining_action": "Resolve repeat-rule discrepancy through J7465, then obtain bounded Chief ruling for v08 watch",
+      "remaining_action": "Wait for J7465 repeat-rule evidence and Chief acceptance before merging OWB PR #2434 / WW2 PR #766 or arming WW2:024 v08 watch",
       "due": "2027-01-08T20:00:00Z",
       "kind": "qa",
       "plain": "Check the fixed pictures in the 37mm cannon fighter film before Ben watches it",
@@ -315204,10 +315209,12 @@
         "WW2:024"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief HOLD 30 Dec: J7465 must resolve reported source coverage 3-4 against the same-stretch twice-at-most ruling, with exact intervals and minimal repairs or corrected measurements. No merge of OWB 2434 or WW2 766 and no Ben watch until evidence is accepted.",
-        "check_at": "2026-12-30T16:57:32+00:00",
-        "recheck_task": "J7466"
+        "type": "input",
+        "condition": "Chief HOLD 30 Dec: J7465 (claimed by macbook-2, step 2/5, ETA 2026-12-30T17:56Z) must resolve reported source coverage 3-4 for C03/C04/C05/C11/C12/C14 in v08 against the same-stretch twice-at-most ruling, with exact intervals and minimal repairs or corrected measurements, and Chief must accept the evidence. No merge of OWB PR #2434 or WW2 PR #766 and no Ben watch until accepted.",
+        "check_at": "2026-12-30T18:15:00Z",
+        "last_recheck": "J7466",
+        "checked_at": "2026-12-30T16:00:36+00:00",
+        "checked_by": "gemini"
       }
     },
     {
