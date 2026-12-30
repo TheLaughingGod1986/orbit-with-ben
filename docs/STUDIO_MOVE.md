@@ -1,5 +1,11 @@
 # Studio repository move — J3012
 
+**Shelved, 30 December 2026.** Asked whether to shelve the move until after the 2 February results, Ben left it to the
+Chief ("Your choice"), who shelved it. It takes a lot of work and brings no views, and Field Order History comes first.
+Nothing restarts on 5 January: no daily rehearsal, no staging, no cutover, no new repository work. The Chief looks at it
+again on 3 February 2027. If it goes ahead, the seven clean days start from nought and Ben is told the day before.
+Everything below is preparation history until then.
+
 Prepared 18 November 2026. This is the phase 3 execution runbook, not permission to move early.
 The latest J3012 brief supersedes the original history-rewrite dependency: create a clean root commit; do not
 copy Orbit's Git history. J2537's history rewrite is not a prerequisite. The source history remains in Orbit.
