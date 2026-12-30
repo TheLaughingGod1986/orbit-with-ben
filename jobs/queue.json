@@ -316226,13 +316226,13 @@
       "stage": "edit",
       "after": "J6862",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-30T16:38Z",
-      "eta": "2026-12-30T18:38Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-30T16:29Z",
-      "result": "",
+      "result": "parked for Chief: cut_v05 built (HOS PR #1398, sha a44e5fea, SHA-verified studio-live+NAS). P1:03a split with kept safetya done; late lead fixed by re-timing (0 cuts on speech, was 19). Needs Chief rulings before J6863: (1) picture_qa reuse FAIL on flow_n2_safetya, unavoidable since the 8 s clip is under SAME_STRETCH 10 s (waive via REVIEWED_OK kinds reuse, or drop the split); (2) split-panel FAIL on archive_p1_04a + archive_p5_04a = house timeline-strip edge at y 872 (frames in cut_v05/evidence_J7467). Then rerun gates only via tools/post_v05_j7467.sh. Audio unchanged; 504-524 s dip left to the listener.",
       "history": [
         {
           "at": "2026-12-30T16:29Z",
@@ -316263,6 +316263,11 @@
           "at": "2026-12-30T16:53Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: cut_v05 a44e5fea on studio-live + NAS archive, SHA-verified; HOS PR #1398. Lead fixed (0 cuts on speech). music/sfx/loudness PASS; picture_qa 3 FAIL (safetya reuse vs 10 s SAME_STRETCH; 2 timeline-strip split-panel hits)."
+        },
+        {
+          "at": "2026-12-30T16:53Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: cut_v05 built (HOS PR #1398, sha a44e5fea, SHA-verified studio-live+NAS). P1:03a split with kept safetya done; late lead fixed by re-timing (0 cuts on speech, was 19). Needs Chief rulings before J6863: (1) picture_qa reuse FAIL on flow_n2_safetya, unavoidable since the 8 s clip is under SAME_STRETCH 10 s (waive via REVIEWED_OK kinds reuse, or drop the split); (2) split-panel FAIL on archive_p1_04a + archive_p5_04a = house timeline-strip edge at y 872 (frames in cut_v05/evidence_J7467). Then rerun gates only via tools/post_v05_j7467.sh. Audio unchanged; 504-524 s dip left to the listener."
         }
       ],
       "remaining_action": "Parked for Chief: 3 picture_qa hits need rulings",
