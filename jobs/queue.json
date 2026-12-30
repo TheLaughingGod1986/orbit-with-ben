@@ -1,5 +1,5 @@
 {
-  "next_id": 7465,
+  "next_id": 7466,
   "jobs": [
     {
       "id": "J0886",
@@ -315867,6 +315867,36 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2439"
+    },
+    {
+      "id": "J7465",
+      "title": "P-39: resolve remaining repeated clip intervals before watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling by codex, 30 December 2026: J7456 is HOLD for a bounded repeat-rule resolution, not KEEP for Ben watch yet. Independent Gemini evidence in OWB PR 2434 section 3.4 reports source coverage depth 3 for C03/C04/C05/C11/C14 and 4 for C12, although the pairwise >50% overlap audit says PASS. Chief Ruling 1 says the same stretch twice at most. The report has not reconciled these two readings. Resolve this before merging PR 2434 or WW2 PR 766 or arming watch. No new listening claimed by Codex; audio/caption byte parity and the eight-shot QA are accepted as independent evidence, not a personal perception claim.\n\nFollow-up: inspect exact source intervals for C03/C04/C05/C11/C12/C14 in v08 and list shot numbers plus multiply-covered time spans. Apply the literal same-stretch twice-at-most requirement: if any positive-duration span is shown more than twice, give an exact minimal picture-only repair list and route it to assembly, preserving sound/captions/timings and existing repeat/edge rules. If the reported depth is a measurement error, prove that with corrected intervals. Do not waive the rule via pairwise overlap thresholds. Keep v08 and both PRs held, update the scorecard fixes rather than clearing them prematurely. Return the evidence to Chief for a bounded decision. No spend, upload or scheduling. Due 31 December; watch target remains 12 January. This is the concrete follow-up to J7456, not a new full-film QA.\n",
+      "ref": "",
+      "film": "024",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T15:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T15:56Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reconcile source intervals with the twice-at-most ruling and name minimal picture fixes",
+      "due": "2026-12-31T16:00:00Z",
+      "kind": "review",
+      "plain": "Check the remaining repeated footage before approving the fighter film"
     }
   ],
   "focus": [
