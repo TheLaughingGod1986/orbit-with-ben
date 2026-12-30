@@ -287216,16 +287216,21 @@
           "at": "2026-12-30T08:01Z",
           "by": "codex",
           "what": "step 2 of 4 done: Revised shot list has 123 shots: group image once, explicit source labels, no close repeats including N3/3 same-airframe identity, and no pilot stand-in in the Soviet ace passage. Final corrected render running detached as J7138-full-v08. Still 2/4; historical gaps and full gates remain."
+        },
+        {
+          "at": "2026-12-30T08:06Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Checkpoint 55efa32c pushed to WW2 PR 757 (base main). Corrected 798s/123-shot workprint at 1600x900; 50 moving shots, 86.9% archive. Decode, unchanged audio packets and all 147 caption cues verified; NAS 4/4 SHA-256 matches. Raw 1080p polish and picture QA fail, retained unwaived. Context gaps and final checks remain; no render running."
         }
       ],
-      "remaining_action": "Verify revised pictures, complete the context gaps and run the P-39 film checks",
+      "remaining_action": "Resolve historical picture gaps and failed image checks before the independent P-39 review",
       "kind": "assembly",
       "plain": "Build the first full version of the P-39 film",
       "due": "2027-01-07T20:00:00Z",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-30T08:01Z",
+        "at": "2026-12-30T08:06Z",
         "by": "codex",
         "plan": [
           "Check accepted inputs",
@@ -287233,7 +287238,7 @@
           "Render and run checks",
           "Deliver cut and pull request"
         ],
-        "note": "Revised shot list has 123 shots: group image once, explicit source labels, no close repeats including N3/3 same-airframe"
+        "note": "Checkpoint 55efa32c pushed to WW2 PR 757 (base main). Corrected 798s/123-shot workprint at 1600x900; 50 moving shots, 86"
       },
       "taskKeys": [
         "WW2:024"
