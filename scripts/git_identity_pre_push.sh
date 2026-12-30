@@ -101,7 +101,13 @@ while read -r j5567_lref j5567_l j5567_rref j5567_r j5567_extra; do
   if ! git -c core.quotepath=off log --root --diff-merges=remerge --no-color --no-ext-diff --no-textconv -M -p -U0 --text --src-prefix=a/ --dst-prefix=b/ --format='@@C %H' "$@" >"$j7434_tmp" 2>/dev/null </dev/null; then
     rm -f "$j7434_tmp"; j5567_refuse "the lines to be pushed could not be read"; continue
   fi
-  j7434_hits=$(LC_ALL=C tr -d '\000' <"$j7434_tmp" | LC_ALL=C awk '
+  if ! j7434_clean=$(mktemp "${TMPDIR:-/tmp}/j7434.XXXXXX"); then
+    rm -f "$j7434_tmp"; j5567_refuse "scan temporary file unavailable"; continue
+  fi
+  if ! LC_ALL=C tr -d '\000' <"$j7434_tmp" >"$j7434_clean"; then
+    rm -f "$j7434_tmp" "$j7434_clean"; j5567_refuse "content scan failed"; continue
+  fi
+  j7434_hits=$(LC_ALL=C awk '
     function okmail(m) {
       m = tolower(m)
       return m ~ /@([a-z0-9-]+\.)*example\.invalid$/ || m == "noreply@github.com" || m ~ /@users\.noreply\.github\.com$/ ||
@@ -114,11 +120,14 @@ while read -r j5567_lref j5567_l j5567_rref j5567_r j5567_extra; do
       }
       return 0
     }
-    function hasnet(t,   pre, post) {
+    function hasnet(t,   pre, post, ip, oct, i, valid) {
       t = " " t " "
       while (match(t, /(10\.[0-9]+|192\.168|172\.(1[6-9]|2[0-9]|3[01])|169\.254|100\.(6[4-9]|[7-9][0-9]|1[01][0-9]|12[0-7]))\.[0-9]+\.[0-9]+/)) {
         pre = substr(t, RSTART - 1, 1); post = substr(t, RSTART + RLENGTH, 2)
+        ip = substr(t, RSTART, RLENGTH); split(ip, oct, "."); valid = 1
+        for (i = 1; i <= 4; i++) if (oct[i] > 255 || (length(oct[i]) > 1 && substr(oct[i], 1, 1) == "0")) valid = 0
         t = substr(t, RSTART + RLENGTH)
+        if (!valid) continue
         if (pre ~ /[0-9.]/) continue
         if (post ~ /^[0-9]/ || post ~ /^\.[0-9]/) continue
         return 1
@@ -149,8 +158,11 @@ while read -r j5567_lref j5567_l j5567_rref j5567_r j5567_extra; do
       next
     }
     /^@@/ && !/^@@C / {bad()}
-    /^diff --git / || /^@@C / {path = ""; next}
-    /^\+\+\+ / {path = substr($0, 5); if (path == "/dev/null") path = ""; else if (substr(path, 1, 2) == "b/") path = substr(path, 3); next}
+    /^diff --git / {headerpath = $0; sub(/^.* b\//, "", headerpath); path = ""; next}
+    /^@@C / {path = ""; next}
+    /^new file mode / {if (hasmail(headerpath) || hasnet(headerpath)) {p = "(a file whose name holds an address)"; mail[p]++; seen[p] = 1}; next}
+    /^rename to / {p = substr($0, 11); if (hasmail(p) || hasnet(p)) {p = "(a file whose name holds an address)"; mail[p]++; seen[p] = 1}; next}
+    /^\+\+\+ / {path = substr($0, 5); sub(/\t$/, "", path); if (path == "/dev/null") path = ""; else if (substr(path, 1, 2) == "b/") path = substr(path, 3); if (hasmail(path) || hasnet(path)) {p = "(a file whose name holds an address)"; mail[p]++; seen[p] = 1}; next}
     /^Binary files / || /^GIT binary patch/ {bad()}
     END {
       if (failed) exit
@@ -161,9 +173,9 @@ while read -r j5567_lref j5567_l j5567_rref j5567_r j5567_extra; do
         if (net[p]) out = out (mail[p] ? "," : "") " " net[p] " line(s) with a private network address"
         print out
       }
-    }' | sort)
+    }' <"$j7434_clean")
   j7434_rc=$?
-  rm -f "$j7434_tmp"
+  rm -f "$j7434_tmp" "$j7434_clean"
   if [ $j7434_rc -ne 0 ] || printf '%s\n' "$j7434_hits" | grep -q '^@@UNREADABLE$'; then
     j5567_refuse "the lines to be pushed could not be read or parsed"; continue
   fi

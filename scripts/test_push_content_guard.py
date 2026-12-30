@@ -76,6 +76,57 @@ class PushContent(unittest.TestCase):
         for r in results:
             self.assertEqual(r.returncode, 0, r.stderr)
 
+    def test_default_environment_and_non_origin_destination(self):
+        self.env.pop("STUDIO_IDENTITY_GUARD", None)
+        tip = self.commit({"contact.md": MAIL + "\n"})
+        self.assertRefused(self.hooks(tip))
+        self.assertRefused(self.hooks(tip, dest="https://github.com/x/orbit-with-ben.git"))
+
+    def test_default_environment_rename_split(self):
+        self.env.pop("STUDIO_IDENTITY_GUARD", None)
+        self.commit({"old.md": MAIL.split("@")[0]})
+        git(self.work, "mv", "old.md", "new.md")
+        tip = self.commit({"new.md": MAIL})
+        self.assertRefused(self.hooks(tip))
+
+    def test_default_environment_network_and_bulk(self):
+        self.env.pop("STUDIO_IDENTITY_GUARD", None)
+        tip = self.commit({"network.md": NET})
+        self.assertRefused(self.hooks(tip))
+        tip = self.commit({f"bulk/{i}": "clean" for i in range(101)})
+        self.assertRefused(self.hooks(tip), "over 100")
+
+    def test_failed_awk_scan_refuses(self):
+        tip = self.commit({"clean.md": "clean\n"})
+        bindir = pathlib.Path(self.tmp.name) / "bin"
+        bindir.mkdir()
+        real = subprocess.run(["which", "awk"], capture_output=True, text=True, check=True).stdout.strip()
+        wrapper = bindir / "awk"
+        wrapper.write_text('#!/bin/sh\ncase "$1" in *function*) exit 2;; esac\nexec ' + real + ' "$@"\n')
+        wrapper.chmod(0o755)
+        result = self.hooks(tip, PATH=str(bindir) + os.pathsep + self.env["PATH"])[0]
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("fail closed", result.stderr)
+
+    def test_invalid_octets_pass(self):
+        invalid = ".".join(["10", "999", "2", "3"])
+        self.assertPassed(self.hooks(self.commit({"numbers.md": invalid})))
+
+    def test_spaced_path_has_no_trailing_tab(self):
+        results = self.hooks(self.commit({"a spaced file.md": MAIL}))
+        self.assertRefused(results, "a spaced file.md:")
+        for result in results:
+            self.assertNotIn("\t:", result.stderr)
+
+    def test_address_filename_new_and_pure_rename(self):
+        tip = self.commit({MAIL: ""})
+        self.assertRefused(self.hooks(tip), "a file whose name holds an address")
+        git(self.work, "reset", "--hard", self.base)
+        tip = self.commit({"clean.md": "clean"})
+        git(self.work, "mv", "clean.md", MAIL)
+        git(self.work, "commit", "-qm", "rename")
+        self.assertRefused(self.hooks(git(self.work, "rev-parse", "HEAD")), "a file whose name holds an address")
+
     def test_email_address_refused_with_file_name_only(self):
         tip = self.commit({"notes/contact.md": f"write to {MAIL}\n"})
         self.assertRefused(self.hooks(tip), "notes/contact.md", "1 line(s) with an email address")
@@ -240,6 +291,7 @@ class PushContent(unittest.TestCase):
         sys.path.insert(0, str(SCRIPT.parent))
         import install_git_identity
         install_git_identity.install(self.work)
+        self.env.pop("STUDIO_IDENTITY_GUARD", None)
         self.commit({"nas.txt": f"{NET}\n"})
         r = subprocess.run(["git", "-C", str(self.work), "push", "origin", "main"], capture_output=True, text=True,
                            env=self.env)

@@ -273,9 +273,19 @@ def added_lines(patch: bytes):
             raise ReadFailed("the lines to be pushed could not be parsed")
         elif raw.startswith(b"diff --git ") or raw.startswith(b"@@C "):
             path = None
+            header_path = raw.decode("utf-8", "replace").rsplit(" b/", 1)[-1]
+        elif raw.startswith(b"new file mode "):
+            if any(line_flags(header_path)):
+                yield header_path, header_path
+        elif raw.startswith(b"rename to "):
+            name = raw[10:].decode("utf-8", "replace")
+            if any(line_flags(name)):
+                yield name, name
         elif raw.startswith(b"+++ "):
-            name = raw[4:].decode("utf-8", "replace")
+            name = raw[4:].decode("utf-8", "replace").rstrip("\t")
             path = name[2:] if name.startswith("b/") else (None if name == "/dev/null" else name)
+            if path and any(line_flags(path)):
+                yield path, path
         elif raw.startswith(b"Binary files ") or raw.startswith(b"GIT binary patch"):
             raise ReadFailed("a pushed file could not be read as text")
     if old or new:
@@ -288,8 +298,6 @@ def content_problems(repo, lines, dest=None, env=None):
     what the merge itself adds) adding more than BULK_LIMIT new files without STUDIO_BULK_OK=J<id>. ReadFailed when
     anything is unreadable."""
     env = os.environ if env is None else env
-    if not guarded(repo):
-        return []
     ranges = outgoing_ranges(repo, lines, dest)
     problems = []
     bulk_ok = bool(BULK_OK.match(env.get("STUDIO_BULK_OK", "").strip()))
