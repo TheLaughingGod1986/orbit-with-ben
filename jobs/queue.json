@@ -288208,6 +288208,11 @@
           "at": "2026-12-30T13:43Z",
           "by": "relay",
           "what": "condition verification queued: J7453"
+        },
+        {
+          "at": "2026-12-30T13:44Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T21:00:00Z"
         }
       ],
       "remaining_action": "Await J7452 independent picture evidence, then resolve for J7141 finished-cut review",
@@ -288230,10 +288235,12 @@
         "note": "Cut v06 b550a1fa (17,969 frames, NAS verified), bars on shots 4/14, handoff v10 on PR #755 (cf6ef868)"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief review: HOLD cut v06; no blanket stripe/layout waiver. J7452 must return independent D5/D6 and quote-bar inspection, dated stripe evidence and exact-v06 gate results. Then Chief resolves fixes before existing J7141 whole-cut review. Cap-four ruling stands; no film PASS.",
-        "check_at": "2026-12-30T14:43:23+00:00",
-        "recheck_task": "J7453"
+        "type": "input",
+        "condition": "NOT MET (checked 30 Dec by claudecode on J7453): J7452 (independent D5/D6 + person-and-record bar inspection, CH9251/9252 dated stripe evidence, exact-v06 house-check rerun and flag enumeration) is still open, unclaimed, no result. Chief then resolves fixes before J7141. Cap-four ruling stands; no film PASS.",
+        "check_at": "2026-12-30T21:00:00Z",
+        "last_recheck": "J7453",
+        "checked_at": "2026-12-30T13:44:38+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
