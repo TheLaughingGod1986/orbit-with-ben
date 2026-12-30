@@ -286816,10 +286816,10 @@
       "stage": "edit",
       "after": "J7106",
       "eta_min": 240,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-30T05:38Z",
-      "eta": "2026-12-30T09:38Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
       "result": "",
@@ -286948,6 +286948,11 @@
           "at": "2026-12-30T05:43Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Candidate whole-film shot list v01 (89.458-798 s) with rule checker, 0 errors: 122 changes, 48 moving (39%), archive 89%, moving screen 32%, no hold over 11.7 s, no 60-s repeats, no first-30 asset before 5:00, clean last 20 s. 118 s of type-footage GAP (Langley tunnel P17-19, 9 June fight P27-31, Pokryshkin P48). ww2 PR #753 head 8d7954d1."
+        },
+        {
+          "at": "2026-12-30T05:43Z",
+          "by": "claudecode",
+          "what": "released: Clean stop at 1/4 (step 2 part-done). ww2 PR #753 (codex/j7138-first-cut-20261230) head 8d7954d1 adds 04_Edit/SHOTLIST_FULL_J7138_v01.{md,json} + tools/shotlist_rest_j7138.py: candidate shot list 89.458-798 s on v09 Scribe times, checker 0 errors (clip lengths, holds <=12 s, 60-s repeats, first-30 assets out until 5:00, clean last 20 s, J7154 mandatory labels). 122 changes, 48 moving. Gaps on type footage: P17-19 Langley tunnel (NASA LaRC XP-39 tunnel photos recommended), P27-31 the 9 June fight, P48 Pokryshkin (no picture; never a stand-in). Opening N3 identity flag still open. Next: full-size edge checks on chosen frames, extend build_opening_j7138.py to render from the JSON (reuse opening shots), bed, captions, mix, gates. Nothing running detached. GBP 0."
         }
       ],
       "remaining_action": "Edge-check chosen frames, render the whole cut from the shot list, bed, captions, mix and gates",
