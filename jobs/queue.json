@@ -316342,9 +316342,14 @@
           "at": "2026-12-30T16:56Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T16:57Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Render cut_v02 with J6994 bed (assemble_v01_j6995.py --tag v02 --music <bed> --reuse-segs), music_gate + gates, close for independent review",
+      "remaining_action": "Checking whether the J6994 music bed is done",
       "kind": "review",
       "recheck_of": "J6995",
       "due": "2026-12-30T17:53:57+00:00",
@@ -316359,12 +316364,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T16:56Z",
+        "of": 2,
+        "at": "2026-12-30T16:57Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J6994 bed + J6883",
+          "Record recheck"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J7469",
