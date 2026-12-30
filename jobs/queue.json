@@ -286516,16 +286516,21 @@
           "at": "2026-12-30T04:25Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: Full-film allocation done: 109 shots 0-810.76 s, archive 83.4%, all hold/repeat/opening/last-20-s rules asserted; handoff v04"
+        },
+        {
+          "at": "2026-12-30T04:31Z",
+          "by": "claudecode",
+          "what": "step 3 of 6 done: Crop boxes now exist for every allocated source (batches 2+3, 33 sources, sheet-checked); EL-2002-00623 burn-in needs a patch"
         }
       ],
-      "remaining_action": "Check every picture's crop at full size, build insets and cards, then render and check the complete film",
+      "remaining_action": "Full-size four-edge check of every crop, build insets and cards, then render and check the complete film",
       "kind": "assembly",
       "plain": "Build the first full version of the captured Zero film",
       "due": "2027-01-03T20:00:00Z",
       "progress": {
         "step": 3,
         "of": 6,
-        "at": "2026-12-30T04:25Z",
+        "at": "2026-12-30T04:31Z",
         "by": "claudecode",
         "plan": [
           "Input check and captions",
@@ -286535,7 +286540,7 @@
           "Render and gates",
           "NAS copy and pull request"
         ],
-        "note": "Full-film allocation done: 109 shots 0-810.76 s, archive 83.4%, all hold/repeat/opening/last-20-s rules asserted; handof"
+        "note": "Crop boxes now exist for every allocated source (batches 2+3, 33 sources, sheet-checked); EL-2002-00623 burn-in needs a "
       },
       "taskKeys": [
         "WW2:026"
