@@ -318903,13 +318903,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-30T21:51Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T21:33Z",
-      "result": "parked for Chief: J7485 waiting condition PROVEN SATISFIED at 2026-12-30T21:55Z (releasing a verified hold via jobs.py reopen is elected-Chief-only; gemini is a worker). Verified: (1) gemini audio_input proven via fresh relay probe (21:36:18Z, match 1.00, +moving_video_input PASS) AND live-session read_file AudioOptions: blind 4/4 non-speech MP3 probe (sha256 d50df35ff8cc26a9) exact match [low_240hz, high_1760hz, noise, silence] + direct 0-15s listen of Dido's Lament MP3 + VideoOptions 1fps on CH_11578_push_7s.mp4, recorded via chief_relay.py capabilities; (2) routing warning: J7485 is kind=assembly (primary codex), but codex worker sessions omit audio despite the app-server probe in capabilities.json, so reopening without pinning will loop back to codex — Chief should reopen J7485 and reroute --to gemini (same pattern as J7474/J6884); (3) all saved prep & inputs intact: 5/5 motion plates in /Volumes/MiniWork/scratch/J7485-motion-plates match MOTION_PLATES_J7485.json (commit 8c181dd5, /Volumes/MiniWork/scratch/J7485-wt; retry .done=1 only from documented CH 18119 >2.35x skip), v07 master sha 99ad6caf & SRT sha deb6d1ef match, VO edges WAV intact, J7419/J7141/J7485 approvals valid; (4) music note: all 6 MUSIC_LIBRARY tracks used, Air on the G String already used by 026 (PR #768), all remaining _candidates rejected (J7134/J7136/J7140), Studio CDP 9224/9460 reachable (HTTP 200) for fresh no-attribution Audio Library fetch; (5) downstream J7486 note: needs=mini + non-builder hearing QA may need macbook-2 if Mini gemini builds v08; disk / 17.3 GB free, MiniWork 98.7 GB free. Recorded MET recheck on J7485 (--recheck J7490, required_capabilities=[audio_input] preserved); posted studio thread https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2283#issuecomment-8235858581. Chief action: reopen J7485, reroute J7485 --to gemini, close J7490. GBP 0, no render, film PASS, or live change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-30T21:33Z",
@@ -318950,6 +318950,11 @@
           "at": "2026-12-30T21:55Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J7485 waiting condition PROVEN SATISFIED at 2026-12-30T21:55Z (releasing a verified hold via jobs.py reopen is elected-Chief-only; gemini is a worker). Verified: (1) gemini audio_input proven via fresh relay probe (21:36:18Z, match 1.00, +moving_video_input PASS) AND live-session read_file AudioOptions: blind 4/4 non-speech MP3 probe (sha256 d50df35ff8cc26a9) exact match [low_240hz, high_1760hz, noise, silence] + direct 0-15s listen of Dido's Lament MP3 + VideoOptions 1fps on CH_11578_push_7s.mp4, recorded via chief_relay.py capabilities; (2) routing warning: J7485 is kind=assembly (primary codex), but codex worker sessions omit audio despite the app-server probe in capabilities.json, so reopening without pinning will loop back to codex — Chief should reopen J7485 and reroute --to gemini (same pattern as J7474/J6884); (3) all saved prep & inputs intact: 5/5 motion plates in /Volumes/MiniWork/scratch/J7485-motion-plates match MOTION_PLATES_J7485.json (commit 8c181dd5, /Volumes/MiniWork/scratch/J7485-wt; retry .done=1 only from documented CH 18119 >2.35x skip), v07 master sha 99ad6caf & SRT sha deb6d1ef match, VO edges WAV intact, J7419/J7141/J7485 approvals valid; (4) music note: all 6 MUSIC_LIBRARY tracks used, Air on the G String already used by 026 (PR #768), all remaining _candidates rejected (J7134/J7136/J7140), Studio CDP 9224/9460 reachable (HTTP 200) for fresh no-attribution Audio Library fetch; (5) downstream J7486 note: needs=mini + non-builder hearing QA may need macbook-2 if Mini gemini builds v08; disk / 17.3 GB free, MiniWork 98.7 GB free. Recorded MET recheck on J7485 (--recheck J7490, required_capabilities=[audio_input] preserved); posted studio thread https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2283#issuecomment-8235858581. Chief action: reopen J7485, reroute J7485 --to gemini, close J7490. GBP 0, no render, film PASS, or live change."
+        },
+        {
+          "at": "2026-12-30T22:03Z",
+          "by": "codex",
+          "what": "reopened: Elected Chief taking the requested J7490 decision; parent J7485 remains held until ruling recorded."
         }
       ],
       "remaining_action": "Chief (Codex): reopen J7485 and reroute --to gemini (keep audio_input), then close J7490",
@@ -318968,18 +318973,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-30T21:55Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect J7485 state and approvals",
-          "Verify audio_input and music options",
-          "Update J7485 and finish J7490"
-        ],
-        "note": "Recorded MET check on J7485 (--recheck J7490) and posted studio thread #8235858581; parking J7490 for Chief"
-      },
       "taskKeys": [
         "WW2:025"
       ]
