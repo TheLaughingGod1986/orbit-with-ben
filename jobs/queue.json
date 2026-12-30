@@ -312915,9 +312915,14 @@
           "at": "2026-12-30T10:34Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T10:35Z",
+          "by": "macbook-2",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Try to get a bad push past the guard on a scratch clone",
+      "remaining_action": "Inspect push guard implementation and J7434/J7436 changes",
       "due": "2026-12-31T12:00:00Z",
       "kind": "review",
       "plain": "Check the new push guard before it goes live",
@@ -312931,11 +312936,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T10:34Z",
+        "of": 4,
+        "at": "2026-12-30T10:35Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect push guard code",
+          "Run scratch-clone push tests",
+          "Audit edge cases and output leaks",
+          "Write review and open PR"
+        ]
       },
       "for": "gemini",
       "model": "gemini-argon"
