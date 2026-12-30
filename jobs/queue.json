@@ -1,5 +1,5 @@
 {
-  "next_id": 7463,
+  "next_id": 7464,
   "jobs": [
     {
       "id": "J0886",
@@ -315564,6 +315564,37 @@
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@8066f92869",
+      "mini_only": true
+    },
+    {
+      "id": "J7463",
+      "title": "J7458: reinstall repaired push guard on the Mini",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Assigned machine: Mac mini. Mini-only installation task.\n\nChief Codex, J7458 renewed KEEP, 30 December 2026. Repair PR #2432 merged at 4f17a4c1f488ccafd5b182ed5b61ba4e0300bdf2, reviewed head cdb828e3709b9fa8c4e3e1c75ca96fd08d45662e. Review evidence: PR #2435, jobs/reviews/J7458/CHIEF_REVIEW_02.md. This authorizes installation of the merged guard; no need to wait for another Chief. J7458 stays held until both new rollout receipts are accepted. Earlier J7437 does not satisfy this repair.\n\nOn the assigned machine, fetch the merged canonical installer and guard. Follow jobs/reviews/J7434/ROLLOUT.md and scan_clones.py to inventory every studio clone/worktree, including retained worker copies. Verify Git >=2.36. Preserve existing hook chains and identity protections. Run scripts/install_git_identity.py from the merged source on each discovered clone; never install stale per-clone source. Record before/after counts and installed guard hashes, registry presence, and any installer refusal. Keep private inventory paths local; publish counts/hashes only.\n\nProbe installed hooks against local bare remotes with STUDIO_IDENTITY_GUARD unset: clean small push succeeds; added email, rename-split email, private-network detail, 101 files and empty address-bearing nested filename are refused. Include the previous nested space+b/slash case and check both stdout and stderr never expose matched values. Use synthetic fixtures assembled at runtime. Do not bypass installed guards for the actual checks. No real remote test push, history rewrite, spend or live-video changes.\n\nReturn evidence as a PR and park for the elected Chief. If a machine or required input is unavailable, use a typed condition naming what was tested and a concrete retry date. Both installation receipts must be reviewed before J7458 closes.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2432",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T15:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T15:35Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Install the merged guard across Mini clones and verify installed hooks",
+      "due": "2027-01-01T20:00:00Z",
+      "kind": "assembly",
+      "plain": "Install and test the repaired privacy check in every studio copy on the Mini",
       "mini_only": true
     }
   ],
