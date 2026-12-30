@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7385 | mini | open | – | – | 026 vo · for claudecode · assembly · `mini-claude-opus-5-5` · Publish J7105 narration ledger through Claude Code |  |
 | J7386 | gemini | open | – | – | 026 vo · for gemini · qa · `gemini-argon` · WW2 026 independently review storyteller narration |  |
 | J7387 | cloud | open (after J7386) | – | – | 026 vo · chief · WW2 026 Chief narration decision after independent review |  |
-| J7388 | mini | claimed | claudecode | 2026-12-30T02:16Z | for claudecode · assembly · Publish J7105 via Claude Code after privacy review (fe1036c396) |  |
+| J7388 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7105 via Claude Code after privacy review (fe1036c396) |  |
 
 Recently finished:
 
