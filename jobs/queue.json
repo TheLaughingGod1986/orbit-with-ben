@@ -317532,19 +317532,27 @@
           "at": "2026-12-30T18:48Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T18:49Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "HOS 136 Trinity: cut_v05 fixes from film score",
+      "remaining_action": "Inspect source edit and sentence boundaries",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Makes the fixes the Trinity film score asked for before it is re-marked",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-30T18:48Z",
+        "at": "2026-12-30T18:49Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect source",
+          "Build revised cut",
+          "Verify and open PR"
+        ]
       }
     },
     {
