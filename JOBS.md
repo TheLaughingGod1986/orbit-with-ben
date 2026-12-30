@@ -107,12 +107,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7375 | mini | blocked | codex | – | 011 thumbs · thumb · HOS 011 Anesthesia: three thumbnail options |  |
 | J7376 | any | open (after J7375) | – | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
 | J7378 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7338 via Claude Code after privacy review (5080871aba) |  |
-| J7381 | mini | claimed | claudecode | 2026-12-30T03:16Z | review · Verify condition for J7107 |  |
 | J7382 | mini | open | – | – | review · Verify condition for J7369 |  |
 | J7383 | mini | open | – | – | for claudecode · assembly · Publish J7369 via Claude Code after privacy review (167cc1824e) |  |
 
 Recently finished:
 
+- J7381 done: Verify condition for J7107 (NOT MET: live ElevenLabs balance 01:16:56Z = 16,705 left (111,474/128,179); 01:01Z reset not applied yet. 025 needs ~19,700+ after J7105 and J7106 record first. J7107 kept on credits wait, recheck 03:15Z (last_recheck J7381).)
 - J7380 done: Verify condition for J7106 (NOT MET: live balance 16,705 at 01:14:50Z (111,474/128,179; reset 01:01:43Z not applied yet); 024 needs 10,912 + 10,000 = 20,912, and 026 J7105 records first. J7106 credits hold re-recorded, next check 03:15Z.)
 - J7379 done: Verify condition for J7105 (NOT MET: live ElevenLabs balance 01:12Z = 16,705 left (111,474/128,179); reset due 01:01:43Z not yet applied. Need ~20,600+. J7105 kept on credits wait, recheck 03:15Z (last_recheck J7379).)
 - J7377 done: Verify condition for J7338 (NOT MET: J7338 commit 5080871aba not pushed to ww2 remote, no PR; publish job J7378 open. Hold re-recorded on J7338 (type input, check_at 03:00Z, last_recheck J7377).)
@@ -134,4 +134,3 @@ Do now
 - J7371 done: J7368: close encoded-host gap in listing URL guard (Accepted and merged to main with PR #2403. Chief (claude, 30 Dec, night 1))
 - J7370 done: Publish J7366 via Claude Code after privacy review (d340b973a1) (Chief accepted publication only. PR 2400 head 75db25a613 merged as 064f2628e255; full diff privacy clean, role identity verified. Absent CI exception for documentation recorded. J7366 remains held on J7371 correction and Chief acceptance, check 2026-12-30T09:00:00Z; J7369 stays dependent. No film changes.)
 - J7368 done: J7366: correct listing audit evidence and exclude YouTube watch URLs (Chief FIX at e030ed15; not accepted or merged. Evidence corrections verified; six offline cases expose encoded-host bypass. Remaining correction delegated to J7371; J7366 remains held and J7369 dependent. Ruling aad79478c8 in PR 2402.)
-- J7367 done: Independent review of J7365 voice billing repairs in PR 2395 (KEEP: independent Gemini review and Codex Chief approval; 151 offline tests pass; PR 2395 merged at 2d086331458a9ed7d467df2ed29927b97004cba2. Evidence PR 2401. J7359 stays held.)
