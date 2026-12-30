@@ -256001,13 +256001,13 @@
       "stage": "picture",
       "after": "J5436",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-24T19:29Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T00:48Z",
-      "result": "parked for Chief: start condition not met. Brief starts after the 24 Dec review rules on 07_Edit/ORDER_PLAN_v01.md. J5436 CHIEF_RULING.md (4c7bcfc09b) has no 021/Atlantic Wall ruling; its ruling 6 says 'do not rewrite a recorded film'. J6871 Chief ruling (23 Dec) rejected v02/v03 cuts-only reorders and held 021 production until J5436 chose: FORMULA rewrite + re-record (~7,000 cr), shelve/deprioritise, or a waiver allowing minimal v06 trims. The diagram list (code_to_build in PICTURE_PLAN_v07, 24 of 26 under v01) depends on that choice. Chief to rule on 021's direction (J6854 hold checks at 21:00Z), then release J6790 with the order to draw against. Nothing drawn, GBP 0.",
+      "result": "Set aside for good as a job (Ben, 30 Dec 2026: clear out plans that are not used). Atlantic Wall was set aside on 24 Dec, jobs/reviews/J6790/CHIEF_RULING.md. Its folder, voice and pictures stay in ww2-channel; if the film ever comes back it needs a new topic score first, and new jobs.",
       "history": [
         {
           "at": "2026-12-23T00:48Z",
@@ -256060,7 +256060,7 @@
           "what": "condition recorded; next verification 2027-01-31T09:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for a Chief ruling on which 021 order (if any) is kept",
+      "remaining_action": "",
       "kind": "chart",
       "plain": "Draws the maps and diagrams the Atlantic Wall film still needs",
       "progress": {
@@ -256078,15 +256078,7 @@
       "taskKeys": [
         "WW2:021"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Atlantic Wall (WW2 021) set aside by Chief ruling jobs/reviews/J6790/CHIEF_RULING.md (24 Dec): no approved order plan, no rewrite or re-record. Stays blocked until a later Chief decision reopens 021. Checked 24 Dec 21:03Z by J7047: no such decision yet.",
-        "check_at": "2027-01-31T09:00:00Z",
-        "last_recheck": "J7047",
-        "checked_at": "2026-12-24T21:03:11+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2026-12-24T21:02Z"
+      "done_at": "2026-12-30T20:33Z"
     },
     {
       "id": "J6791",
@@ -261721,13 +261713,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 40,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-23T10:09Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-23T10:01Z",
-      "result": "Marks delivered and merged (ww2 #612: 6/10). Film set aside.",
+      "result": "Mark delivered and merged on 24 Dec (6 out of 10). The film was then set aside, jobs/reviews/J6790/CHIEF_RULING.md. Nothing left to do here.",
       "history": [
         {
           "at": "2026-12-23T10:01Z",
@@ -261780,7 +261772,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "After J5436 rules on WW2 021 (rewrite vs shelve/waive), close J6854 or queue approved path",
+      "remaining_action": "",
       "kind": "review",
       "plain": "Gets an outside opinion on the new order of the Atlantic Wall story before Thursday",
       "progress": {
@@ -261799,12 +261791,7 @@
       "taskKeys": [
         "WW2:021"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Atlantic Wall is set aside (jobs/reviews/J6790/CHIEF_RULING.md, 24 December). It stays so until a later Chief decision reopens it; look again at the end of January.",
-        "check_at": "2027-01-31T18:00:00Z"
-      },
-      "escalated_at": "2026-12-23T11:23Z"
+      "done_at": "2026-12-30T20:33Z"
     },
     {
       "id": "J6855",
