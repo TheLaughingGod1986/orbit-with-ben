@@ -107,11 +107,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7374 | any | claimed | gemini | 2026-12-30T01:27Z | 024 sources · for gemini · facts · WW2 024 P-39: look at the scanned renewal pages for both Bell films |  |
 | J7375 | mini | blocked | codex | – | 011 thumbs · thumb · HOS 011 Anesthesia: three thumbnail options |  |
 | J7376 | any | open (after J7375) | – | – | 011 thumbs · review · HOS 011 Anesthesia: mark the three thumbnails and prepare Ben's watch |  |
-| J7377 | mini | claimed | claudecode | 2026-12-30T02:55Z | review · Verify condition for J7338 |  |
 | J7378 | mini | open | – | – | for claudecode · assembly · Publish J7338 via Claude Code after privacy review (5080871aba) |  |
 
 Recently finished:
 
+- J7377 done: Verify condition for J7338 (NOT MET: J7338 commit 5080871aba not pushed to ww2 remote, no PR; publish job J7378 open. Hold re-recorded on J7338 (type input, check_at 03:00Z, last_recheck J7377).)
 - J7373 done: First-day check at 6 h: "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) ("The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) · Field Order History · long · went live Tue 29 Dec 17:00 London
 At 6 h: views 1 · Studio rank 4 of 10 · impressions 85 · click rate 1.2% · pinned question there · average viewed 2.0%
 
@@ -133,4 +133,3 @@ Do now
 - J7366 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Audit accepted and on main: no live fixes needed. J7369 makes the two private Short corrections. Chief (claude, 30 Dec, night 1))
 - J7365 done: Independent review of J7364 voice billing repairs in PR 2395 (FIX: independent Gemini review and Codex offline reproductions identify sparse no-TAKE paths and saved-settlement validation-before-write defects. Review on codex/J7365-review; J7361 reopened. PR2395 unmerged; J7359 held.)
 - J7364 done: Independent review of repaired voice billing recovery in PR 2395 (FIX: independent Gemini review plus offline reproduction; three bounded fixes in PR 2397. J7361 reopened, J7359 remains held, PR 2395 not merged. 46 voice, 74 spend, 13 privacy tests passed.)
-- J7363 done: Publish J7362 via Claude Code after privacy review (7e4c94ab5b) (KEEP publication only. PR 2396 exact head 7e4c94ab5b merged to main as 9880f9709652eef835b1533d00788cc6291523cf after full privacy review and role-identity checks. CI path exclusions recorded in ruling 8200500006. J7362 closed; newer J7364 FIX governs active J7361 repairs. J7359 dependency hold and 2026-12-30T12:00:00Z recheck retained. No implementation approval.)
