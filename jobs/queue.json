@@ -315332,25 +315332,31 @@
           "at": "2026-12-30T15:27Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-30T15:29Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Archive stopped after one SIGTERM; cache repair recovered 17 MB; internal free 4936 MB. Partial inventory saved in _desk/logs/J7459-report.txt; no project media removed."
         }
       ],
-      "remaining_action": "Inspect the archive process and recover internal disk space",
+      "remaining_action": "Complete internal disk inventory and move only hash-verified finished scratch",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Free up space on the Mac mini and sort out a stuck file move",
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-30T15:27Z",
+        "at": "2026-12-30T15:29Z",
         "by": "codex",
         "plan": [
           "Inspect archive process",
           "Clear rebuildable caches",
           "Inventory internal disk",
           "Move verified finished scratch and report"
-        ]
+        ],
+        "note": "Archive stopped after one SIGTERM; cache repair recovered 17 MB; internal free 4936 MB. Partial inventory saved in _desk"
       }
     },
     {
