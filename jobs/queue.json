@@ -265515,9 +265515,14 @@
           "at": "2026-12-30T18:36Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Step 2 done: built bed_v04_laid.wav (gentle soft-knee compression + -12.5 dB base + smooth -1.5 dB Part 4 trim across 3 s card crossfades) and muxed hos136_cut_v04_with_music.mp4 (-c:v copy, 17124 frames, 571.015 s, AAC 256k 48 kHz stereo)"
+        },
+        {
+          "at": "2026-12-30T18:37Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Step 3 done: all 5 gates PASS on hos136_cut_v04_with_music.mp4 (music_gate --video PASS, sfx_kit level PASS with bed_v04_laid.wav, ebur128 -19.3 LUFS / TP -2.9 dBFS, picture_qa PASS 0/148, polish_gate PASS 0/148) and directly listened to 100% of mixed Part 4 (6:04-8:35), opening+Join 1->2 (0:00-1:30), and Part 5+fade (8:32-9:31): clean voice/bed balance, zero masking or pumping"
         }
       ],
-      "remaining_action": "Run music_gate --video, sfx_kit level, ebur128 loudness, picture_qa, and polish_gate on cut_v04, and listen to mixed Part 4 (6:05-8:33)",
+      "remaining_action": "Verify SHA256 checksums on studio-live and mirror cut_v04 to NAS archive, then open HOS PR",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Assembles the 610.765 s first cut of the Trinity Test film",
@@ -265536,9 +265541,9 @@
       },
       "for": "gemini",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-30T18:36Z",
+        "at": "2026-12-30T18:37Z",
         "by": "gemini",
         "plan": [
           "Prove audio input and inspect v03c stems and bed",
@@ -265547,7 +265552,7 @@
           "Audibly verify mixed Part 4 (6:05-8:33) and mirror v04 to NAS",
           "Open HOS PR, update status.json, and hand over to J6885"
         ],
-        "note": "Step 2 done: built bed_v04_laid.wav (gentle soft-knee compression + -12.5 dB base + smooth -1.5 dB Part 4 trim across 3 "
+        "note": "Step 3 done: all 5 gates PASS on hos136_cut_v04_with_music.mp4 (music_gate --video PASS, sfx_kit level PASS with bed_v04"
       }
     },
     {
