@@ -316824,23 +316824,29 @@
           "at": "2026-12-30T17:45Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-30T17:46Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Recovered prior 2/4 checkpoint. Render finished; original runner failed at NAS mkdir. Resumed only identity, copies and gates in tmux J7472-checks; log /Users/benjaminoats/_desk/logs/J7472-checks.log; completion /Users/benjaminoats/_desk/logs/J7472-checks.done. No second render."
         }
       ],
-      "remaining_action": "Inspect the existing edit and approved replacement inputs",
+      "remaining_action": "Collect resumed v06 gates and verify final evidence",
       "due": "2026-12-31T12:00:00Z",
       "kind": "assembly",
       "plain": "Replaces repeated safety footage and separates two consecutive diagrams in the Edison and Tesla film",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-30T17:45Z",
+        "at": "2026-12-30T17:46Z",
         "by": "codex",
         "plan": [
           "Inspect edit inputs",
           "Build archive and diagram fixes",
           "Render and run gates",
           "Record evidence and publish"
-        ]
+        ],
+        "note": "Recovered prior 2/4 checkpoint. Render finished; original runner failed at NAS mkdir. Resumed only identity, copies and "
       },
       "taskKeys": [
         "HOS:128"
