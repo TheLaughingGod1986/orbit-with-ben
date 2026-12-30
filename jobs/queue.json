@@ -314771,13 +314771,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-30T13:51Z",
-      "eta": "2026-12-30T15:51Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-30T13:49Z",
-      "result": "",
+      "result": "parked for Chief: replacement PR https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2430 head 11d11a89facba5ae004ae43610887a06b0ba48c7 adds only jobs/reviews/J7445/REVIEW.md with the exact minimal text, one commit on origin/main, no ancestry from codex/J7445-review; role identity author+committer, git_identity commit check, test_no_private_network and test_email_ratchet pass. PR #2427 has a superseded-by-2430 comment and is closed unmerged; branch codex/J7445-review kept at 3a22ef74. Automatic approval: Claude Code has no automatic approval reviewer (that is a Codex runtime step), so none was requested and none refused; the push passed the role-identity pre-push hook. Not done: recording URL/head on J7445, because J7445 is blocked by codex and jobs.py block/progress refuse a non-owner (_mine). Chief: add 2430/11d11a89 to J7445's record and keep J7445 held until 2430 is merged and checked. Do not merge 2430 before Chief review. No generation, spend, media acceptance or YouTube change; J6994 hold untouched.",
       "history": [
         {
           "at": "2026-12-30T13:49Z",
@@ -314798,6 +314798,11 @@
           "at": "2026-12-30T13:52Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: PR #2430 head 11d11a89 opened (one file, role identity, network/email checks pass); #2427 linked + closed unmerged, branch kept"
+        },
+        {
+          "at": "2026-12-30T13:52Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: replacement PR https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2430 head 11d11a89facba5ae004ae43610887a06b0ba48c7 adds only jobs/reviews/J7445/REVIEW.md with the exact minimal text, one commit on origin/main, no ancestry from codex/J7445-review; role identity author+committer, git_identity commit check, test_no_private_network and test_email_ratchet pass. PR #2427 has a superseded-by-2430 comment and is closed unmerged; branch codex/J7445-review kept at 3a22ef74. Automatic approval: Claude Code has no automatic approval reviewer (that is a Codex runtime step), so none was requested and none refused; the push passed the role-identity pre-push hook. Not done: recording URL/head on J7445, because J7445 is blocked by codex and jobs.py block/progress refuse a non-owner (_mine). Chief: add 2430/11d11a89 to J7445's record and keep J7445 held until 2430 is merged and checked. Do not merge 2430 before Chief review. No generation, spend, media acceptance or YouTube change; J6994 hold untouched."
         }
       ],
       "remaining_action": "Chief: review PR #2430 and record it on J7445",
