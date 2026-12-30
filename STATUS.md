@@ -84,7 +84,6 @@ A claim past its ETA counts as stalled; the Mini's watchdog posts it to the thre
 
 | Film | Stage | By | Since (UTC) | ETA (UTC) | Note |
 |---|---|---|---|---|---|
-| 033 | upload | codex | 2026-12-30T01:01Z | 2026-12-30T01:21Z | - |
 | 064 | upload | codex | 2026-12-30T01:01Z | 2026-12-30T01:21Z | - |
 
 Stages: topic, script, sources, vo, shots, picture, edit, thumbs, upload.
