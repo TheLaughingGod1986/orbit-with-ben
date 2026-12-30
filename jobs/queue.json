@@ -287320,10 +287320,10 @@
       "stage": "edit",
       "after": "J7105",
       "eta_min": 240,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-30T20:20Z",
+      "eta": "2026-12-31T00:20Z",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
       "result": "",
@@ -287692,6 +287692,11 @@
           "at": "2026-12-30T16:55Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-30T22:55:00Z"
+        },
+        {
+          "at": "2026-12-30T20:20Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Restore disk headroom, then build Zero cut v02 with the five Chief fixes",
@@ -287704,7 +287709,15 @@
       "required_capabilities": [
         "audio_input"
       ],
-      "for": ""
+      "for": "",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T20:20Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7137",
