@@ -287064,24 +287064,31 @@
           "at": "2026-12-30T05:45Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T05:46Z",
+          "by": "claudecode",
+          "what": "step 1 of 6 done: Picture-only workprint v01 verified by Codex receipt (17,921 frames, NAS copy hash-checked); J7419 Chief gave VO PASS for assembly."
         }
       ],
-      "remaining_action": "Read J7140-picture-v01 completion marker; finish approved voice, captions, bed and house checks",
+      "remaining_action": "Pick an unused library bed and mix it under the passed narration",
       "kind": "assembly",
       "plain": "Build the first full version of the Hawker Typhoon film",
       "due": "2027-01-10T20:00:00Z",
       "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-30T05:25Z",
-        "by": "codex",
+        "step": 1,
+        "of": 6,
+        "at": "2026-12-30T05:46Z",
+        "by": "claudecode",
         "plan": [
-          "Check input status",
-          "Prepare picture edit",
-          "Render and check",
-          "Deliver full cut"
+          "Picture workprint",
+          "Pick unused library bed",
+          "Mix voice and bed",
+          "Word-for-word captions",
+          "Final mux and house gates",
+          "NAS copy and PR"
         ],
-        "note": "Committed b9d77e6c and pushed codex/J7140-first-cut. Detached picture-only render running; source hashes and allocation "
+        "note": "Picture-only workprint v01 verified by Codex receipt (17,921 frames, NAS copy hash-checked); J7419 Chief gave VO PASS fo"
       },
       "taskKeys": [
         "WW2:025"
