@@ -284443,17 +284443,22 @@
           "at": "2026-12-30T05:00Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J7107; verifying NARRATION_v06.txt, first score 9/10, J7102 closed, and live balance"
+        },
+        {
+          "at": "2026-12-30T05:02Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Start conditions verified (NARRATION_v06.txt sha256 match, first score 9/10, J7102 closed, live balance 127,277 remaining, 6-chapter dry-run 9,658 chars / est 4,675 credits)"
         }
       ],
-      "remaining_action": "Verifying start conditions, live ElevenLabs balance, and API chapter split",
+      "remaining_action": "Recording single natural VO take via vo_take.py and running Scribe/audio checks",
       "due": "2026-12-31T20:00:00Z",
       "kind": "vo",
       "plain": "Record the Hawker Typhoon film's narration",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-30T05:00Z",
+        "at": "2026-12-30T05:02Z",
         "by": "gemini",
         "plan": [
           "Verify start conditions, chapter file, and live balance",
@@ -284462,7 +284467,7 @@
           "Open ww2 and ledger PRs",
           "Queue independent review and Chief decision"
         ],
-        "note": "Claimed J7107; verifying NARRATION_v06.txt, first score 9/10, J7102 closed, and live balance"
+        "note": "Start conditions verified (NARRATION_v06.txt sha256 match, first score 9/10, J7102 closed, live balance 127,277 remainin"
       },
       "taskKeys": [
         "WW2:025"
