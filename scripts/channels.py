@@ -522,6 +522,19 @@ def studio_github() -> str:
     return str(_studio_section().get("github") or re.sub(r"^https://github\.com/|\.git$", "", get(home())["repo"]["url"]))
 
 
+def push_content_repos() -> list[str]:
+    """Repo names (the last part of each GitHub URL, without .git) whose pushes the pre-push guard scans for email
+    and private network addresses (J7436): the channels the registry's `studio.push_content_scan` lists. KeyError
+    when the registry gives no list, so the guard fails closed."""
+    names = []
+    for slug in _studio_section()["push_content_scan"]:
+        url = get(slug)["repo"]["url"]
+        names.append(re.sub(r"\.git$", "", url.rstrip("/").rsplit("/", 1)[-1]))
+    if not names or not all(names):
+        raise KeyError("push_content_scan")
+    return names
+
+
 def home_label() -> str:
     """The label a record gets when it names no channel (the old `or "OWB"`): the default channel's."""
     return label(default())

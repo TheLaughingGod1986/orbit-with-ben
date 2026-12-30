@@ -5,10 +5,15 @@
 # be read. Only history verified to be at the push destination is skipped: the destination tip git reports for an
 # update, or for a new branch the branch and tag tips `git ls-remote <url>` reports now (never local remote-tracking refs, which can
 # be stale or name another remote). Prints hashes only, never an address.
+# J7434 (30 Dec 2026): also refuses, in what the push adds, any commit adding over 100 new files (unless
+# STUDIO_BULK_OK=J<id>) and, for orbit-with-ben / history-of-science, lines holding an email or private network address.
+# J7436 (30 Dec 2026): merge resolutions read (remerge diff), binary/NUL text read or refused, hunk lines counted.
 # Install: copy to <git-dir>/hooks/pre-push (an existing hook is kept as pre-push.before-j5567 and chained).
 J5567_STDIN=$(cat) || exit 1
 J5567_ZERO=0000000000000000000000000000000000000000
 J5567_DEST=${2:-$1}
+J7434_REMOTE=$1
+J7434_URL=$2
 j5567_bad=0
 j5567_tips=
 j5567_tips_read=0
@@ -61,11 +66,114 @@ while read -r j5567_lref j5567_l j5567_rref j5567_r j5567_extra; do
   j5567_hit=$(printf '%s\n' "$j5567_rows" | awk '
     NF != 3 || ($2 != "acct-1060171615b3@example.invalid" && $2 != "noreply@anthropic.com") || ($3 != "acct-1060171615b3@example.invalid" && $3 != "noreply@anthropic.com") {print substr($1,1,12); exit}')
   if [ -n "$j5567_hit" ]; then
-    j5567_refuse "an outgoing commit has an unapproved identity"
+    j5567_refuse "an outgoing commit has an unapproved identity"; continue
+  fi
+  # J7434/J7436: what the push adds. The same range as above (only what the destination lacks). Merge commits are read
+  # as remerge diffs (only what the merge itself adds beyond re-merging its parents), so merging main in does not trip
+  # it but content new in a merge resolution is read. Prints file names and counts only, never the matched text.
+  if [ "$j5567_r" != "$J5567_ZERO" ]; then set -- "$j5567_r..$j5567_l"
+  elif [ -n "$j5567_tips" ]; then
+    # shellcheck disable=SC2086 # commit ids only, split on purpose
+    set -- "$j5567_l" --not $j5567_tips
+  else set -- "$j5567_l"; fi
+  if ! j7434_octo=$(git rev-list --min-parents=3 "$@" 2>/dev/null </dev/null); then
+    j5567_refuse "the outgoing commits could not be read"; continue
+  fi
+  if [ -n "$j7434_octo" ]; then
+    j5567_refuse "an outgoing merge has more than two parents and cannot be checked"; continue
+  fi
+  if ! j7434_added=$(git -c core.quotepath=off log --root --diff-merges=remerge --no-ext-diff --no-textconv -M --format='@@C %H' --diff-filter=A --name-only "$@" 2>/dev/null </dev/null); then
+    j5567_refuse "the outgoing file list could not be read"; continue
+  fi
+  j7434_bulk=$(printf '%s\n' "$j7434_added" | awk '
+    /^@@C / {sha = substr($2, 1, 12); next}
+    NF && sha != "" {n[sha]++}
+    END {for (s in n) if (n[s] > 100) printf "commit %s adds %d new files (over 100)\n", s, n[s]}')
+  if [ -n "$j7434_bulk" ] && ! printf '%s' "${STUDIO_BULK_OK:-}" | grep -Eq '^J[0-9]+$'; then
+    printf >&2 "\nJ7434 push guard: refusing to push:\n%s\nName the job with STUDIO_BULK_OK=J<id> if this is meant.\n\n" "$j7434_bulk"
+    j5567_bad=1; continue
+  fi
+  printf '%s' "$J5567_DEST" | grep -Eiq '(^|[/:])(orbit-with-ben|history-of-science)(\.git)?/?$' || continue
+  # The patch goes through a file, never a shell variable, so NUL bytes reach the scan (they are dropped there).
+  if ! j7434_tmp=$(mktemp "${TMPDIR:-/tmp}/j7434.XXXXXX" 2>/dev/null); then
+    j5567_refuse "the lines to be pushed could not be read"; continue
+  fi
+  if ! git -c core.quotepath=off log --root --diff-merges=remerge --no-color --no-ext-diff --no-textconv -M -p -U0 --text --src-prefix=a/ --dst-prefix=b/ --format='@@C %H' "$@" >"$j7434_tmp" 2>/dev/null </dev/null; then
+    rm -f "$j7434_tmp"; j5567_refuse "the lines to be pushed could not be read"; continue
+  fi
+  j7434_hits=$(LC_ALL=C tr -d '\000' <"$j7434_tmp" | LC_ALL=C awk '
+    function okmail(m) {
+      m = tolower(m)
+      return m ~ /@([a-z0-9-]+\.)*example\.invalid$/ || m == "noreply@github.com" || m ~ /@users\.noreply\.github\.com$/ ||
+             m == "noreply@anthropic.com" || m == "git@github.com"
+    }
+    function hasmail(t,   m) {
+      while (match(t, /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z][A-Za-z]+/)) {
+        m = substr(t, RSTART, RLENGTH); t = substr(t, RSTART + RLENGTH)
+        if (!okmail(m)) return 1
+      }
+      return 0
+    }
+    function hasnet(t,   pre, post) {
+      t = " " t " "
+      while (match(t, /(10\.[0-9]+|192\.168|172\.(1[6-9]|2[0-9]|3[01])|169\.254|100\.(6[4-9]|[7-9][0-9]|1[01][0-9]|12[0-7]))\.[0-9]+\.[0-9]+/)) {
+        pre = substr(t, RSTART - 1, 1); post = substr(t, RSTART + RLENGTH, 2)
+        t = substr(t, RSTART + RLENGTH)
+        if (pre ~ /[0-9.]/) continue
+        if (post ~ /^[0-9]/ || post ~ /^\.[0-9]/) continue
+        return 1
+      }
+      return 0
+    }
+    function bad() { print "@@UNREADABLE"; failed = 1; exit }
+    # Inside a hunk (counted from its @@ header) every line is content, even one that looks like a header.
+    old > 0 || new > 0 {
+      c = substr($0, 1, 1)
+      if (c == "+" && new > 0) {
+        new--; line = substr($0, 2); p = (path == "" ? "(unnamed file)" : path)
+        if (hasmail(p) || hasnet(p)) p = "(a file whose name holds an address)"
+        if (hasmail(line)) mail[p]++
+        if (hasnet(line)) net[p]++
+        if ((p in mail) || (p in net)) seen[p] = 1
+      } else if (c == "-" && old > 0) old--
+      else if (c == " " && old > 0 && new > 0) { old--; new-- }
+      else if (c != "\\") bad()
+      next
+    }
+    /^@@ / {
+      if (!match($0, /^@@ -[0-9]+(,[0-9]+)? \+[0-9]+(,[0-9]+)? @@/)) bad()
+      h = substr($0, 4, RLENGTH - 6); split(h, side, " ")
+      o = substr(side[1], 2); nn = substr(side[2], 2)
+      old = (index(o, ",") ? substr(o, index(o, ",") + 1) : 1) + 0
+      new = (index(nn, ",") ? substr(nn, index(nn, ",") + 1) : 1) + 0
+      next
+    }
+    /^@@/ && !/^@@C / {bad()}
+    /^diff --git / || /^@@C / {path = ""; next}
+    /^\+\+\+ / {path = substr($0, 5); if (path == "/dev/null") path = ""; else if (substr(path, 1, 2) == "b/") path = substr(path, 3); next}
+    /^Binary files / || /^GIT binary patch/ {bad()}
+    END {
+      if (failed) exit
+      if (old > 0 || new > 0) {print "@@UNREADABLE"; exit}
+      for (p in seen) {
+        out = p ":"
+        if (mail[p]) out = out " " mail[p] " line(s) with an email address"
+        if (net[p]) out = out (mail[p] ? "," : "") " " net[p] " line(s) with a private network address"
+        print out
+      }
+    }' | sort)
+  j7434_rc=$?
+  rm -f "$j7434_tmp"
+  if [ $j7434_rc -ne 0 ] || printf '%s\n' "$j7434_hits" | grep -q '^@@UNREADABLE$'; then
+    j5567_refuse "the lines to be pushed could not be read or parsed"; continue
+  fi
+  if [ -n "$j7434_hits" ]; then
+    printf >&2 "\nJ7434 push guard: refusing to push (file names and counts only):\n%s\nRemove the address or network detail and rebuild the commits.\n\n" "$j7434_hits"
+    j5567_bad=1
   fi
 done <<J5567_INPUT
 $J5567_STDIN
 J5567_INPUT
 [ $j5567_bad -eq 0 ] || exit 1
-if [ -x "$(dirname "$0")/pre-push.before-j5567" ]; then printf "%s\n" "$J5567_STDIN" | "$(dirname "$0")/pre-push.before-j5567" "$@"; exit $?; fi
+if [ -x "$(dirname "$0")/pre-push.before-j5567" ]; then printf "%s\n" "$J5567_STDIN" | "$(dirname "$0")/pre-push.before-j5567" "$J7434_REMOTE" "$J7434_URL"; exit $?; fi
 exit 0
