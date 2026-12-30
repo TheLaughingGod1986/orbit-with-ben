@@ -1,5 +1,5 @@
 {
-  "next_id": 7477,
+  "next_id": 7478,
   "jobs": [
     {
       "id": "J0886",
@@ -317477,6 +317477,36 @@
           "Update J7456 wait or reopen & close J7476"
         ]
       }
+    },
+    {
+      "id": "J7477",
+      "title": "HOS 136 Trinity: cut_v05 fixes from film score",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS 136 Trinity cut_v04 went back from its film score (J6885, 7/10 with a 0 and the opening must-pass failed; review in orbit-with-ben PR #2447, jobs/reviews/J6885/REVIEW.md). Make a cut_v05 from cut_v04 (sha 05065e66) with these fixes, no new narration, GBP 0:\n1. Label on P1:01a (0:00-2.95) becomes TRINITY TEST, 16 JULY 1945 (one label at a time); COULD IT IGNITE? may move to P1:01a2.\n2. Move the whole-sentence passage 2:20 \"Here was the paradox at the heart of the physics.\" to 3:35 \"Case closed? Not yet.\" into Part 5, after \"Overhead, the sky remained clear blue.\" and before \"The equations of Bethe, Konopinski, and Teller had held.\" Cut the whole sentences \"Why did the equations rule out an ignited sky?\" (1:20) and \"Bainbridge was furious he knew the math had settled the sky question, and worried Fermi's joke was spooking the guards.\" (6:45-6:52). Check each new join by ear, re-time chapters and captions, rerun all gates. If a join cannot be made clean, park for Chief.\n3. Description: add \"Trinitite sample: User:Scherff (CC BY-SA 3.0), Wikimedia Commons (File:Trinitite_from_Trinity_Site.jpg)\"; hold the on-screen Scherff credit at least 2 s.\n4. Builder's call: cut \"measured with torn paper\" (0:12-0:14) only if the edit point is clean.\nThen J6885 re-marks the new cut (not by this job's builder).\n",
+      "ref": "",
+      "film": "136",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-30T18:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T18:47Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 136 Trinity: cut_v05 fixes from film score",
+      "due": "2027-01-07T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Makes the fixes the Trinity film score asked for before it is re-marked"
     }
   ],
   "focus": [
