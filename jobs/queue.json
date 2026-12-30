@@ -284255,7 +284255,7 @@
       "stage": "vo",
       "after": "J7101",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -284287,21 +284287,18 @@
           "at": "2026-12-30T03:23Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-30T04:00:00Z"
+        },
+        {
+          "at": "2026-12-30T03:32Z",
+          "by": "codex",
+          "what": "reopened: J7402 Chief verification 2026-12-30T03:31:40Z GET subscription: 0 used / 132316 limit, 132316 remaining covers 20912. Exact approved v09 SHA matches, 10912 characters; J7101 LOCKED plus Chief amendments, topic 6 plus independent J7103 packaging 4, J7104/J7105 done. Condition met. Next worker records v09 natural preset with fresh pre-spend balance check and all original review gates."
         }
       ],
       "remaining_action": "Record the narration after the voice credits reset on 30 December",
       "due": "2026-12-31T12:00:00Z",
       "kind": "vo",
       "plain": "Record the P-39 film's narration",
-      "mini_only": true,
-      "hold": {
-        "type": "credits",
-        "condition": "MET at 03:23:19Z on 30 Dec (GET /v1/user/subscription via 04_Audio/tools el_auth+vo_take.credits): monthly reset applied, 0 of 132,316 used = 132,316 left. 024 NARRATION_v09 (10,912 chars) + 10,000 reserve = 20,912, covered with no overage. 026 (J7105) is done (4,894 credits settled before the reset); 028 (J7104) done, so 024 is next in order. J7101 LOCKED 024 v06 (v09 Chief text-only changes since). Chief to reopen J7106.",
-        "check_at": "2026-12-30T04:00:00Z",
-        "last_recheck": "J7402",
-        "checked_at": "2026-12-30T03:23:29+00:00",
-        "checked_by": "claudecode"
-      }
+      "mini_only": true
     },
     {
       "id": "J7107",
