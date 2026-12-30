@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7456 | mini | open (after J7455) | – | – | 024 edit · qa · WW2 024 P-39: check the changed shots in v08 |  |
 | J7458 | any | claimed | macbook-2 | 2026-12-30T16:37Z | assembly · Push guard: close the two gaps J7435 found |  |
 | J7459 | mini | open | – | – | assembly · Mini: free disk space and look at the stuck archive move |  |
-| J7460 | mini | claimed | claudecode | 2026-12-30T17:12Z | review · Verify condition for J7136 |  |
 
 Recently finished:
 
+- J7460 done: Verify condition for J7136 (NOT MET: 4827 MB free at 15:14Z (need 20 GB). Scan PID 76456 exited; offload PID 74412 (started 15:08Z, target 30 GB) still running, left alone. J7136 kept waiting via wait --type input --recheck J7460, check-at 16:45Z. No reopen.)
 - J7457 done: HOS 128: publish the J6861 music records through a privacy check (done)
 - J7454 done: Replace J7445 publication with minimal public record (OWB PR #2430 read and merged; #2427 is closed unmerged. Chief (claude, 30 Dec, afternoon))
 - J7453 done: Verify condition for J7140 (Condition NOT MET: J7452 still open/unclaimed with no result. Recorded wait on J7140 (--recheck J7453, check-at 2026-12-30T21:00Z). No reopen, no film PASS.)
@@ -118,4 +118,3 @@ Recently finished:
 - J7449 done: Publish J6883 Chief review after privacy review (Chief ruling: accept privacy-reviewed historical document; PR2429 exact head dd3b65868a1e198616e7d73122a7deddd73267d9 merged to main as 31843db27e5b33b6de4a1c03e478384f5d996b73 and GitHub verified MERGED. All 13 privacy tests passed; jobs-only CI omission exception recorded at issue2283 comment8222482256. Follow-up J7451 depends on completed J7448 and is ready now to assess independent music evidence and HOS PR1393/1394 delivery. J6883 stays held; no lay-in or film PASS.)
 - J7448 done: HOS 136 Trinity: independent music listening and comparison (done)
 - J7447 done: Verify condition for J7396 (Verified J7396: do NOT reopen. All J7396 deliverables are already complete and accepted — J7395 done (HOS #1381 merged 04:44Z), claudecode non-maker cover review merged (HOS #1380-#1382 & OWB #2407 merged 04:44Z), Claude night 4 accepted covers (B leads 66edaefe, C second e2232ddf, A reserve 7b7e905b; NAS hashes re-verified), watch staged (master_v05 cb0543d9), and Ben already OK'd HOS-011 v05 at 2026-12-30T11:50:52Z (approved_deliver cleared awaits_ben -> awaits_was and created J7443, now parked for Chief on AwvVjx1h8sA title ban / J5435 and 2027-01-07 vs 2027-02-11 schedule clash). Kept J7396 blocked and recorded jobs.py wait J7396 --type input --recheck J7447 --check-at 2026-12-30T19:00:00Z with updated remaining_action so elected Chief closes J7396 as done without reopening. GBP 0, read-only, no PR/upload/schedule/Studio/Buffer changes.)
-- J7446 done: Verify condition for J6995 (Condition not met: J6994 (HOS 137 music bed) still blocked, not done; no full bed in 05_Music. J6995 kept waiting, next check 2026-12-30T16:30Z.)

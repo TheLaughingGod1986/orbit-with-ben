@@ -315195,13 +315195,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-30T15:12Z",
-      "eta": "2026-12-30T17:12Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T15:11Z",
-      "result": "",
+      "result": "NOT MET: 4827 MB free at 15:14Z (need 20 GB). Scan PID 76456 exited; offload PID 74412 (started 15:08Z, target 30 GB) still running, left alone. J7136 kept waiting via wait --type input --recheck J7460, check-at 16:45Z. No reopen.",
       "history": [
         {
           "at": "2026-12-30T15:11Z",
@@ -315217,6 +315217,11 @@
           "at": "2026-12-30T15:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T15:12Z",
+          "by": "claudecode",
+          "what": "done: NOT MET: 4827 MB free at 15:14Z (need 20 GB). Scan PID 76456 exited; offload PID 74412 (started 15:08Z, target 30 GB) still running, left alone. J7136 kept waiting via wait --type input --recheck J7460, check-at 16:45Z. No reopen."
         }
       ],
       "remaining_action": "Verify readiness: Restore disk headroom, then build Zero cut v02 with the five Chief fixes",
