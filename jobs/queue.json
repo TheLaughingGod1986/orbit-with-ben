@@ -315097,13 +315097,13 @@
       "stage": "",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-30T15:07Z",
-      "eta": "2026-12-30T16:37Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T14:48Z",
-      "result": "",
+      "result": "parked for Chief: updated PR #2432 (branch macbook/J7458, head cdb828e3709b) addressing Chief FIX in jobs/reviews/J7458/CHIEF_REVIEW.md and all five J7435 items. Reconciled macbook/J7458 with main (PR diff touches only scripts/git_identity.py, scripts/git_identity_pre_push.sh, scripts/test_push_content_guard.py). Replaced diff-header filename parsing with unambiguous NUL-delimited git log --diff-filter=ACR --name-status -z destination-path scanning in both Python and shell, unquoted C-quoted +++ headers with trailing-tab stripping, kept origin/destination bypass fix, fail-closed tr/awk/sort checks with @@OK sentinel, and strict 0-255 IPv4 octet bounds. Added regressions for empty nested b/ paths, quoted/tab/newline paths, pure renames (in and away), deletes, evil merges, default-env installed hook refusals, and failed tr/awk/sort pipeline steps with stdout+stderr redaction checks. All four requested suites passed (202/202 in 71.7s), plus test_no_private_network (5/5), test_email_ratchet (8/8), and sh -n. Ready for renewed Chief review, merge, and post-merge reinstall on both Macs.",
       "history": [
         {
           "at": "2026-12-30T14:48Z",
@@ -315159,6 +315159,11 @@
           "at": "2026-12-30T15:08Z",
           "by": "macbook-2",
           "what": "step 1 of 4 done"
+        },
+        {
+          "at": "2026-12-30T15:20Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: updated PR #2432 (branch macbook/J7458, head cdb828e3709b) addressing Chief FIX in jobs/reviews/J7458/CHIEF_REVIEW.md and all five J7435 items. Reconciled macbook/J7458 with main (PR diff touches only scripts/git_identity.py, scripts/git_identity_pre_push.sh, scripts/test_push_content_guard.py). Replaced diff-header filename parsing with unambiguous NUL-delimited git log --diff-filter=ACR --name-status -z destination-path scanning in both Python and shell, unquoted C-quoted +++ headers with trailing-tab stripping, kept origin/destination bypass fix, fail-closed tr/awk/sort checks with @@OK sentinel, and strict 0-255 IPv4 octet bounds. Added regressions for empty nested b/ paths, quoted/tab/newline paths, pure renames (in and away), deletes, evil merges, default-env installed hook refusals, and failed tr/awk/sort pipeline steps with stdout+stderr redaction checks. All four requested suites passed (202/202 in 71.7s), plus test_no_private_network (5/5), test_email_ratchet (8/8), and sh -n. Ready for renewed Chief review, merge, and post-merge reinstall on both Macs."
         }
       ],
       "remaining_action": "Patch git_identity.py and git_identity_pre_push.sh for fixes 1-5",
