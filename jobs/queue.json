@@ -275056,9 +275056,14 @@
           "at": "2026-12-30T17:01Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-30T19:00:00Z"
+        },
+        {
+          "at": "2026-12-30T17:07Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T19:00:00Z"
         }
       ],
-      "remaining_action": "Render cut_v02 with J6994 bed (assemble_v01_j6995.py --tag v02 --music <bed> --reuse-segs), music_gate + gates, close for independent review",
+      "remaining_action": "Await J7471 independent music acceptance and record merges, then add bed to unchanged cut_v03",
       "due": "2027-01-13T18:00:00Z",
       "kind": "assembly",
       "plain": "Assemble silent-bed first cut of HOS 137 long + 2 Shorts from 128 cleared clips & 4 code graphics, then lay in music bed",
@@ -275081,12 +275086,12 @@
         "HOS:137"
       ],
       "hold": {
-        "type": "input",
-        "condition": "Recheck J7468 (30 Dec 17:05Z): MET, Chief to reopen. J6994 is done (gemini). The joined bed hos137_joined_score_bed_v02.wav is on studio-live HOS 137 05_Music: 596.180 s (same as cut_v03), sha256 a83ebe31...011a, read again by claudecode and it matches; music_gate PASS on cut_v03. Still open: HOS PR #1397 (CI green) and the OWB ledger PR #2443 are not merged, and the maker asks for a listening check by a non-maker before the lay-in. Chief decides whether that check comes first. When it reopens: lay this bed on cut_v03 (6d6997a8) per Chief 27 Dec 19:44Z, picture unchanged, then music_gate.",
+        "type": "dependency",
+        "condition": "Chief ruling J7468: bed availability MET, but independent acceptance NOT MET. J7471 now owns full non-maker listening and Chief acceptance, followed by safe HOS1397 and OWB2443 merges. Keep J6995 held until those are recorded. Then lay accepted bed on cut_v03 (6d6997a8), picture unchanged, and run mixed-cut gates. No music or film PASS granted.",
         "check_at": "2026-12-30T19:00:00Z",
         "last_recheck": "J7468",
-        "checked_at": "2026-12-30T17:01:35+00:00",
-        "checked_by": "claudecode"
+        "checked_at": "2026-12-30T17:07:12+00:00",
+        "checked_by": "codex"
       }
     },
     {
