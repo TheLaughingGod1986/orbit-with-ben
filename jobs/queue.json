@@ -1,5 +1,5 @@
 {
-  "next_id": 7481,
+  "next_id": 7483,
   "jobs": [
     {
       "id": "J0886",
@@ -263148,6 +263148,11 @@
           "at": "2026-12-30T16:30Z",
           "by": "claudecode",
           "what": "J7462 publication repair: Chief ruling applied on current main; repair job allocated as J7467 (branch ID J7461 collided with main); dependency hold set"
+        },
+        {
+          "at": "2026-12-30T20:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J7481"
         }
       ],
       "remaining_action": "Wait for the missing opening-shot fix, then independently review and score the corrected film",
@@ -263173,7 +263178,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling FIX: J7467 must deliver the omitted J6962 opening shot change and verified cut v05. Then an independent non-builder must review actual cut, 11 warnings, joins, first-look and film score with blind script second opinion. claudecode built v04 and gemini built v03: neither is the final independent marker. Codex produced the bed and has no demonstrated audio/motion input this session. Use independent Claude when available (usage reset 30 Dec 19:41Z) or another demonstrably capable non-producer; verify capability at dispatch. No KEEP/watch until all evidence passes. Read jobs/reviews/J6863/REVIEW.md.",
-        "check_at": "2026-12-30T20:00:00Z"
+        "check_at": "2026-12-30T21:00:54+00:00",
+        "recheck_task": "J7481"
       }
     },
     {
@@ -315703,6 +315709,11 @@
           "at": "2026-12-30T16:21Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-30T20:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J7482"
         }
       ],
       "remaining_action": "Obtain independent Chief acceptance of the Mini installation receipt; MacBook receipt accepted",
@@ -315724,7 +315735,8 @@
       "hold": {
         "type": "dependency",
         "condition": "MacBook J7464 accepted and closed: receipt PR 2436 and Chief ruling PR 2439 merged. Mini J7463 / PR 2437 still requires independent elected-Chief acceptance before J7458 closes. Review installed hashes and local-remote probe receipt; do not accept the Mini receipt from its producer.",
-        "check_at": "2026-12-30T20:00:00Z"
+        "check_at": "2026-12-30T21:00:54+00:00",
+        "recheck_task": "J7482"
       },
       "escalated_at": "2026-12-30T16:21Z"
     },
@@ -317896,6 +317908,68 @@
         "WW2:022",
         "WW2:028"
       ]
+    },
+    {
+      "id": "J7481",
+      "title": "Verify condition for J6863",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6863: Chief ruling FIX: J7467 must deliver the omitted J6962 opening shot change and verified cut v05. Then an independent non-builder must review actual cut, 11 warnings, joins, first-look and film score with blind script second opinion. claudecode built v04 and gemini built v03: neither is the final independent marker. Codex produced the bed and has no demonstrated audio/motion input this session. Use independent Claude when available (usage reset 30 Dec 19:41Z) or another demonstrably capable non-producer; verify capability at dispatch. No KEEP/watch until all evidence passes. Read jobs/reviews/J6863/REVIEW.md.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6863 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T20:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T20:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the missing opening-shot fix, then independently review and score the corrected film",
+      "kind": "review",
+      "recheck_of": "J6863",
+      "due": "2026-12-30T21:00:54+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J7482",
+      "title": "Verify condition for J7458",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7458: MacBook J7464 accepted and closed: receipt PR 2436 and Chief ruling PR 2439 merged. Mini J7463 / PR 2437 still requires independent elected-Chief acceptance before J7458 closes. Review installed hashes and local-remote probe receipt; do not accept the Mini receipt from its producer.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7458 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T20:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T20:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Obtain independent Chief acceptance of the Mini installation receipt; MacBook receipt accepted",
+      "kind": "review",
+      "recheck_of": "J7458",
+      "due": "2026-12-30T21:00:54+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
