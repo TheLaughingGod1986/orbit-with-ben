@@ -262767,9 +262767,14 @@
           "at": "2026-12-30T05:39Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-30T12:00:00Z"
+        },
+        {
+          "at": "2026-12-30T05:40Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T12:00:00Z"
         }
       ],
-      "remaining_action": "Await J7420 diagnosis and Chief acceptance of a repair within the existing allowance",
+      "remaining_action": "FIX: await J7420 duration diagnosis and Chief acceptance before further music generation",
       "due": "2026-12-30T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the music for the Edison and Tesla film",
@@ -262792,7 +262797,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J7420 completed with duration diagnosis and costed recovery plan, then elected Chief accepts plan before any further take. Existing credit caps and no-retry restriction remain.",
+        "condition": "Chief ruling FIX (HOS PR 1386): 213.838 s returned for 329.282 s; incomplete bed, no PASS. J7420 must deliver no-spend diagnosis and costed recovery for Chief acceptance before any new take. 10000 film cap and no retry remain; J6862 held.",
         "check_at": "2026-12-30T12:00:00Z"
       }
     },
