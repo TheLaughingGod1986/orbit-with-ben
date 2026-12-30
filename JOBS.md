@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7490 | mini | blocked | codex | – | review · Verify condition for J7485 |  |
 | J7492 | mini | blocked | macbook | – | 136 edit · assembly · HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary) |  |
 | J7494 | mini | blocked | codex | – | for codex · assembly · Publish J7490 via Claude Code after privacy review (00717ab431) |  |
-| J7495 | mini | blocked | gemini | – | studio · Package and upload WW2 024 long v09 (The Fighter Built Around a 37mm Cannon) Private, 2027-01-16T17:00Z |  |
+| J7495 | mini | open | – | – | studio · Package and upload WW2 024 long v09 (The Fighter Built Around a 37mm Cannon) Private, 2027-01-16T17:00Z |  |
 
 Recently finished:
 
