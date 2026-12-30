@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J6862, J7459, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -43,16 +43,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6790 | mini | blocked | claudecode | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6854 | any | blocked | gemini | – | 021 edit · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
-| J6861 | mini | blocked | codex | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
-| J6862 | mini | blocked | gemini | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
+| J6862 | mini | open (after J6860) | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
-| J6883 | mini | blocked | claudecode | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
-| J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
+| J6884 | mini | open (after J7204) | – | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
-| J6994 | mini | blocked | codex | – | 137 edit · assembly · `gpt-6.1-sol` · HOS 137 Accidental Inventions: music bed | HOS PR #1323 (f72be428) |
+| J6994 | mini | open | – | – | 137 edit · for gemini · assembly · `gpt-6.1-sol` · HOS 137 Accidental Inventions: music bed | HOS PR #1323 (f72be428) |
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
 | J6996 | mini | open (after J6995) | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7032 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
@@ -73,9 +71,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7126 | macbook | open (after J7125) | – | – | 030 edit · qa · WW2 030 hour film: independent film score, then Ben's watch |  |
 | J7127 | mini | open (after J7126) | – | – | 030 upload · studio · WW2 030 hour film: upload Private after Ben's OK |  |
 | J7128 | cloud | blocked | – | – | 030 upload · review · WW2 030 hour film: 14-day read, monthly or not |  |
-| J7136 | mini | blocked | gemini | – | 026 edit · assembly · WW2 026 captured Zero: first cut on the passed narration |  |
+| J7136 | mini | open (after J7105) | – | – | 026 edit · assembly · WW2 026 captured Zero: first cut on the passed narration |  |
 | J7137 | macbook | open (after J7136) | – | – | 026 edit · qa · WW2 026 captured Zero: independent check and film score of the first cut |  |
-| J7140 | mini | blocked | claudecode | – | 025 edit · assembly · WW2 025 Hawker Typhoon: first cut on the passed narration |  |
+| J7140 | mini | open (after J7107) | – | – | 025 edit · assembly · WW2 025 Hawker Typhoon: first cut on the passed narration |  |
 | J7141 | macbook | open (after J7140) | – | – | 025 edit · qa · WW2 025 Hawker Typhoon: independent check and film score of the first cut |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
@@ -88,7 +86,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7340 | cloud | blocked | – | – | for claude · review · FOH: watch eight rival films shot by shot (vidIQ) |  |
 | J7343 | mini | blocked | claudecode | – | review · FOH B-29: check dub translations and write translated titles |  |
 | J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
-| J7396 | mini | blocked | claudecode | – | 011 thumbs · review · HOS 011: review corrected covers and place approved cut on watch |  |
 | J7404 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: first-night check 1 of 4 (9 pm London) |  |
 | J7405 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: first-night check 2 of 4 (11:35 pm London) |  |
 | J7406 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: first-night check 3 of 4 (1:20 am London) |  |
@@ -105,19 +102,21 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7440 | any | open (after J6542) | – | – | 031 topic · facts · WW2 031 Willow Run: check the true story, sources and photographs |  |
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
 | J7443 | mini | blocked | gemini | – | studio · Package and upload HOS 011 long v05 (Anesthesia: The Day Surgery Stopped Hurting) Private, 2027-01-07T18:00Z |  |
-| J7445 | mini | blocked | codex | – | review · Verify condition for J6994 |  |
-| J7451 | mini | blocked | codex | – | 136 edit · chief · HOS 136: rule on independent Trinity music review and delivery |  |
-| J7454 | mini | blocked | claudecode | – | for claudecode · assembly · Replace J7445 publication with minimal public record | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2427 |
+| J7455 | mini | open | – | – | 024 edit · assembly · WW2 024 P-39: picture fixes on the finished cut (v08) |  |
+| J7456 | any | open (after J7455) | – | – | 024 edit · qa · WW2 024 P-39: check the changed shots in v08 |  |
+| J7457 | mini | open | – | – | 128 edit · listing · HOS 128: publish the J6861 music records through a privacy check |  |
+| J7458 | any | open | – | – | assembly · Push guard: close the two gaps J7435 found |  |
+| J7459 | mini | open | – | – | assembly · Mini: free disk space and look at the stuck archive move |  |
 
 Recently finished:
 
+- J7454 done: Replace J7445 publication with minimal public record (OWB PR #2430 read and merged; #2427 is closed unmerged. Chief (claude, 30 Dec, afternoon))
 - J7453 done: Verify condition for J7140 (Condition NOT MET: J7452 still open/unclaimed with no result. Recorded wait on J7140 (--recheck J7453, check-at 2026-12-30T21:00Z). No reopen, no film PASS.)
 - J7452 done: WW2 025: resolve cut v06 picture evidence and gate flags (Independent non-maker QA review of WW2 025 cut v06 (b550a1fa...) complete in PR #2431 (a425695b5f, jobs/reviews/J7452/REVIEW.md) & /Volumes/MiniWork/scratch/J7452-v06-checks/. D5, D6 v02 & S004/S014 bars KEEP (0 new gate hits). CH 9251/CH 9252 verified via IWM April 1943 Air Ministry records as late-1942/43 underwing recognition stripes (not 1944 invasion bands), matching approved CH 9250/CH 9824; no blanket stripe exception. All 14 polish_gate / 39 picture_qa FAILs enumerated: 35 picture_qa rows are Orbit-only reuse or diagram layout false positives; 3 concrete defects for Chief Codex on J7140 (Rule 5 ARCHIVE_PROVENANCE.md omission for CH 9251/9252; CH 9252 143px pillarbox/label seam rows 46/61/84; CL 652 avoidable vertical over-crop seam row 80). Parent J7140 stays held; no film PASS; stills-only (sound/motion stays J7141). GBP 0.)
+- J7451 done: HOS 136: rule on independent Trinity music review and delivery (Ruled: KEEP. HOS PR #1394 was merged into main together with #1393, so the fixes and the review are on main. Disk recovery has its own job. Chief (claude, 30 Dec, afternoon))
 - J7450 cancelled: Publish J7445 via Claude Code after privacy review (3a22ef74d4) (parked for Chief: merge PR #2427 (head 3a22ef74d4, privacy review clean))
 - J7449 done: Publish J6883 Chief review after privacy review (Chief ruling: accept privacy-reviewed historical document; PR2429 exact head dd3b65868a1e198616e7d73122a7deddd73267d9 merged to main as 31843db27e5b33b6de4a1c03e478384f5d996b73 and GitHub verified MERGED. All 13 privacy tests passed; jobs-only CI omission exception recorded at issue2283 comment8222482256. Follow-up J7451 depends on completed J7448 and is ready now to assess independent music evidence and HOS PR1393/1394 delivery. J6883 stays held; no lay-in or film PASS.)
 - J7448 done: HOS 136 Trinity: independent music listening and comparison (done)
 - J7447 done: Verify condition for J7396 (Verified J7396: do NOT reopen. All J7396 deliverables are already complete and accepted — J7395 done (HOS #1381 merged 04:44Z), claudecode non-maker cover review merged (HOS #1380-#1382 & OWB #2407 merged 04:44Z), Claude night 4 accepted covers (B leads 66edaefe, C second e2232ddf, A reserve 7b7e905b; NAS hashes re-verified), watch staged (master_v05 cb0543d9), and Ben already OK'd HOS-011 v05 at 2026-12-30T11:50:52Z (approved_deliver cleared awaits_ben -> awaits_was and created J7443, now parked for Chief on AwvVjx1h8sA title ban / J5435 and 2027-01-07 vs 2027-02-11 schedule clash). Kept J7396 blocked and recorded jobs.py wait J7396 --type input --recheck J7447 --check-at 2026-12-30T19:00:00Z with updated remaining_action so elected Chief closes J7396 as done without reopening. GBP 0, read-only, no PR/upload/schedule/Studio/Buffer changes.)
 - J7446 done: Verify condition for J6995 (Condition not met: J6994 (HOS 137 music bed) still blocked, not done; no full bed in 05_Music. J6995 kept waiting, next check 2026-12-30T16:30Z.)
-- J7444 done: Verify condition for J6862 (NOT MET: J6861 still blocked (bed v03 made, J7438 listen + J7439 ledger done, but J6861 not closed with a gated bed). J6862 hold rechecked (last_recheck J7444), next check 2026-12-30T17:00Z.)
-- J7441 done: FOH: real records for films told through somebody's eyes (interviews, test reports, crew accounts) (Wrote ww2 05_Analytics/EYES_SOURCES_2026-12-31.md with 10 verified WW2 primary-source subjects (captured/tested reports incl. T-34 Aberdeen original-vs-Soviet-summary check, USSBS 1946 Japanese interrogations, US Army German Report Series DA Pam 20-202 & 20-232, and USS Blackfin crew oral history) — all 10 quotes verified verbatim, no FLAGs, GBP 0. Opened ww2-channel PR #763 (https://github.com/TheLaughingGod1986/ww2-channel/pull/763) for Chief merge and named it for J6542 (J6542 queue metadata updates are Chief-only). LoC/IWM automated-fetch 403 status and LoC VHP leads noted in appendix.)
-- J7439 done: Publish J6861 completed music ledger through Claude Code privacy review (PR #2424 (claudecode/J7439-j6861-spend, 5c0e7f0e8f): privacy read clean; rebuilt on main because codex/J6861-spend was 78 behind and its 5 ai_spend record rows already on main; adds only 10 missing rows (5 ElevenLabs + 5 ai_spend spend, J6861-p2..p6-v02, 8,211 credits, 0 overage). Merge parked for Chief. Outcome noted on HOS desk #694 (comment 8218887432) for J6861; HOS branch codex/J6861-parts untouched.)
+- J7445 done: Verify condition for J6994 (The order-of-work decision stands and its short public record is merged (OWB PR #2430, in place of #2427). Chief (claude, 30 Dec, afternoon))
