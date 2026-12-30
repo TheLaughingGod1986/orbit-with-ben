@@ -315364,9 +315364,14 @@
           "at": "2026-12-30T15:21Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verified UNMET: codex/J6863-chief-review (HEAD 8066f92869) is not on origin, no OWB PR exists, jobs/reviews/J6863 absent on main, and publish job J7462 (for claudecode) is still open"
+        },
+        {
+          "at": "2026-12-30T15:22Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Recorded UNMET hold on J6863 (--type input, --recheck J7461, --check-at 2026-12-30T17:30:00Z)"
         }
       ],
-      "remaining_action": "Record unmet waiting condition on J6863 with --recheck J7461, finish J7461, and post report to studio thread",
+      "remaining_action": "Complete J7461 and post studio thread report",
       "kind": "review",
       "recheck_of": "J6863",
       "due": "2026-12-30T16:18:23+00:00",
@@ -315380,16 +315385,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-30T15:21Z",
+        "at": "2026-12-30T15:22Z",
         "by": "gemini",
         "plan": [
           "Inspect J6863 state, publish job and worktree",
           "Verify whether J6863 waiting condition is met",
           "Update J6863 wait/reopen and finish J7461"
         ],
-        "note": "Verified UNMET: codex/J6863-chief-review (HEAD 8066f92869) is not on origin, no OWB PR exists, jobs/reviews/J6863 absent"
+        "note": "Recorded UNMET hold on J6863 (--type input, --recheck J7461, --check-at 2026-12-30T17:30:00Z)"
       },
       "taskKeys": [
         "HOS:128"
