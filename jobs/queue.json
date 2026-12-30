@@ -312914,16 +312914,21 @@
           "at": "2026-12-30T10:21Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Fixed both hooks at df4dfbe4aa: merges via remerge diff, --text + NUL drop, counted hunk parser, registry-driven repo list; 22 guard tests + 279 gate/relay tests green; Chief probe 4/4 now refused"
+        },
+        {
+          "at": "2026-12-30T10:25Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: CI check green at df4dfbe4aa; Mini 13/13 reinstalled f1e267efd1bc; evidence 8a36f30a47"
         }
       ],
-      "remaining_action": "Wait for green CI on PR #2419, reinstall on Mini clones with hashes, park for Chief",
+      "remaining_action": "Park for independent Chief re-review",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Close four gaps in the guard that protects public repositories",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-30T10:21Z",
+        "at": "2026-12-30T10:25Z",
         "by": "claudecode",
         "plan": [
           "Set up worktree on PR branch",
@@ -312932,7 +312937,7 @@
           "Push, get green CI, reinstall with hashes",
           "Park for Chief re-review"
         ],
-        "note": "Fixed both hooks at df4dfbe4aa: merges via remerge diff, --text + NUL drop, counted hunk parser, registry-driven repo li"
+        "note": "CI check green at df4dfbe4aa; Mini 13/13 reinstalled f1e267efd1bc; evidence 8a36f30a47"
       }
     }
   ],
