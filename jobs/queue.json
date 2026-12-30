@@ -317052,9 +317052,14 @@
           "at": "2026-12-30T18:03Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J7474; inspecting J6884 capability hold, inputs, and relay capability records"
+        },
+        {
+          "at": "2026-12-30T18:04Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read J6884, J6883 (done/KEEP), J7204 (done/KEEP), and capabilities.json; now hashing inputs and verifying audio_input"
         }
       ],
-      "remaining_action": "Inspect J6884 history, HOS 136 files, and demonstrated audio_input capability",
+      "remaining_action": "Verify HOS 136 music/cut hashes, audio capability probe, and hold-release rules",
       "kind": "review",
       "recheck_of": "J6884",
       "required_capabilities": [
@@ -317071,9 +317076,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-30T18:03Z",
+        "at": "2026-12-30T18:04Z",
         "by": "gemini",
         "plan": [
           "Inspect J6884 hold and inputs",
@@ -317081,7 +317086,7 @@
           "Check verification/reopen rules and approval history",
           "Record result or park for Chief and report"
         ],
-        "note": "Claimed J7474; inspecting J6884 capability hold, inputs, and relay capability records"
+        "note": "Read J6884, J6883 (done/KEEP), J7204 (done/KEEP), and capabilities.json; now hashing inputs and verifying audio_input"
       },
       "taskKeys": [
         "HOS:136"
