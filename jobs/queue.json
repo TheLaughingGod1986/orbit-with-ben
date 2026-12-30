@@ -286621,13 +286621,13 @@
       "stage": "edit",
       "after": "J7105",
       "eta_min": 240,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T06:36Z",
-      "eta": "2026-12-30T10:36Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
-      "result": "",
+      "result": "Waiting for: Session tool inspection found no demonstrated audio perception. Required candidate listening for loop seams, narration masking and joins at 379.56s and 722.94s cannot be performed from loudness measurements. Handoff v07 retained; three picture slots also remain unresolved. NAS receipt now reports 192 verified preparation files, not a finished cut.",
       "history": [
         {
           "at": "2026-12-26T17:07Z",
@@ -286858,6 +286858,16 @@
           "at": "2026-12-30T06:36Z",
           "by": "codex",
           "what": "step 1 of 5 done: Resumed handoff v07 and existing 106 rendered parts; no full cut complete."
+        },
+        {
+          "at": "2026-12-30T06:36Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Session tool inspection found no demonstrated audio perception. Required candidate listening for loop seams, narration masking and joins at 379.56s and 722.94s cannot be performed from loudness measurements. Handoff v07 retained; three picture slots also remain unresolved. NAS receipt now reports 192 verified preparation files, not a finished cut."
+        },
+        {
+          "at": "2026-12-30T06:36Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T09:00:00Z"
         }
       ],
       "remaining_action": "Resolve three held picture slots and archive quote overlays, then assemble and review the complete cut",
@@ -286880,6 +286890,17 @@
       },
       "taskKeys": [
         "WW2:026"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "Session tool inspection found no demonstrated audio perception. Required candidate listening for loop seams, narration masking and joins at 379.56s and 722.94s cannot be performed from loudness measurements. Handoff v07 retained; three picture slots also remain unresolved. NAS receipt now reports 192 verified preparation files, not a finished cut.",
+        "check_at": "2026-12-30T09:00:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      },
+      "required_capabilities": [
+        "audio_input"
       ]
     },
     {
