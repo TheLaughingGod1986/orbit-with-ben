@@ -111,10 +111,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7388 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7105 via Claude Code after privacy review (fe1036c396) |  |
 | J7390 | mini | blocked | gemini | – | 013 thumbs · review · WW2 013 Rubber Tanks: which spare thumbnail goes first |  |
 | J7392 | mini | open | – | – | 024 thumbs · for claudecode · review · WW2 024: independent look at revised wordless spare |  |
-| J7393 | mini | claimed | claudecode | 2026-12-30T04:13Z | review · Verify condition for J7105 |  |
 
 Recently finished:
 
+- J7393 done: Verify condition for J7105 (Publication MET: ww2 PR #740 (codex/J7105, head 8dfb1bab7b) pushed+open, check SUCCESS, CLEAN; OWB ledger PR #2406 open, check SUCCESS. J7105 kept on input hold (last_recheck J7393, check 08:20Z): Chief to merge #740 + #2406, drop stash b7d6aa6918, complete J7105. No spend.)
 - J7391 done: WW2 024: tighten the wordless spare thumbnail (Delivered revised candidate and hashes in ww2 PR 743 (3b97f02b); 10 NAS assets verified. Independent non-maker review J7392 queued. Launch unchanged; GBP 0.)
 - J7389 done: WW2 013 Rubber Tanks: spare thumbnail with the words GHOST ARMY (Built word-only GHOST ARMY spare, SHA-256 ea901c76477f96f51cc94cc27a35497c7427c0b3ea1fd794a693f0d48d8be934; six-cover 168px sheet and all images hash-verified on NAS. Photo pixels identical to A v04. Records and recipe in WW2 PR 741 at ff1e1589; local privacy, record and channel checks pass. Candidate for Chief review, no editorial PASS or Studio change; GBP 0.)
 - J7384 done: WW2 024 P-39: independent look at the wordless thumbnail (Chief FIX accepted. Independent PR #739 merged d1372f34a3f7. J7391 owns v02 and non-maker re-review due 6 January. Candidate not approved; launch unchanged; no Studio change or spend.)
@@ -124,4 +124,3 @@ Recently finished:
 - J7379 done: Verify condition for J7105 (NOT MET: live ElevenLabs balance 01:12Z = 16,705 left (111,474/128,179); reset due 01:01:43Z not yet applied. Need ~20,600+. J7105 kept on credits wait, recheck 03:15Z (last_recheck J7379).)
 - J7378 done: Publish J7338 via Claude Code after privacy review (5080871aba) (ww2 PR #737 merged to main. Chief (claude, 30 Dec, night 2))
 - J7377 done: Verify condition for J7338 (NOT MET: J7338 commit 5080871aba not pushed to ww2 remote, no PR; publish job J7378 open. Hold re-recorded on J7338 (type input, check_at 03:00Z, last_recheck J7377).)
-- J7375 done: HOS 011 Anesthesia: three thumbnail options (Built 3 1280x720 HOS 011 thumbnail options (A WIDE/AWAKE, B ETHER/1846, C FEEL/NOTHING?) on Flow Nano Banana 2.1 (16:9 x1 High) at 0 Flow credits (7932->7932; 4 mints, B reminted plate02 for Explorer glasses) and GBP 0. Verified thumb_preview, style_sheet, 8:41 badge, and best-performers 168x94 sheets; copied all masters/plates/sheets with SHA-256 verification to NAS 011_Surgery-Before-Anaesthesia/08_Thumbnail/; opened HOS PR #1380 (records only, zero media) and posted HOS desk report. Not self-marked; no upload or test set. Ready for J7376 non-maker marking and Chief pick. (Stashed duplicate J7105 ledger diff in OWB main under named stash to unblock metadata --git; rows preserved in stash and J7385 commit 90113824c2.))
