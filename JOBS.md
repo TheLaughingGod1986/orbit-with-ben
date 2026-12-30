@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7477 | mini | open | – | – | 136 edit · assembly · HOS 136 Trinity: cut_v05 fixes from film score |  |
 | J7483 | mini | open | – | – | 024 edit · assembly · WW2 024 P-39: v09, the seven picture changes |  |
 | J7484 | mini | open (after J7483) | – | – | 024 edit · qa · WW2 024 P-39: check v09 and put it on the watch page |  |
-| J7485 | mini | open | – | – | 025 edit · assembly · WW2 025 Typhoon: v08, opening pictures and its own music |  |
+| J7485 | mini | claimed | codex | 2026-12-30T22:06Z | 025 edit · assembly · WW2 025 Typhoon: v08, opening pictures and its own music |  |
 | J7486 | mini | open (after J7485) | – | – | 025 edit · qa · WW2 025 Typhoon: check v08 and put it on the watch page |  |
 
 Recently finished:
