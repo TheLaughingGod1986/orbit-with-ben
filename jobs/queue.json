@@ -314888,20 +314888,33 @@
           "at": "2026-12-30T15:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T15:14Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Fix the named shots, render v08 with the same sound and captions, rerun the checks",
+      "remaining_action": "Build shot list v10 for the four picture fixes",
       "due": "2027-01-05T20:00:00Z",
       "kind": "assembly",
       "plain": "Fix a few pictures in the 37mm cannon fighter film, with the sound left as it is",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T15:13Z",
+        "of": 5,
+        "at": "2026-12-30T15:14Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Shot list v10 with 4 fixes",
+          "Crops N3 and C10",
+          "Render detached (reuse unchanged shots)",
+          "Gates, repeat audit, hashes, NAS copy",
+          "Changed-shot list + PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:024"
+      ]
     },
     {
       "id": "J7456",
