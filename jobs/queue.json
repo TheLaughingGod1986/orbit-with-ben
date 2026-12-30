@@ -317121,6 +317121,11 @@
           "at": "2026-12-30T19:00Z",
           "by": "relay",
           "what": "condition verification queued: J7479"
+        },
+        {
+          "at": "2026-12-30T19:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-31T01:00:00Z"
         }
       ],
       "remaining_action": "Use J7475 source-allocation review to repair underlying footage reuse before final film review",
@@ -317144,10 +317149,12 @@
         "HOS:128"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J7475 independent source-allocation review must supply a compliant repair for two new background reuse findings and disposition twenty inherited findings. HOS PR #1400 records v06 exact-cut gate PASSes and physical-reuse FIX; no waiver or film PASS.",
-        "check_at": "2026-12-30T20:00:55+00:00",
-        "recheck_task": "J7479"
+        "type": "input",
+        "condition": "NOT MET (J7479 recheck 30 Dec 19:05Z): J7475 is done but HOS PR #1401 (f80c0948, OPEN, unmerged) finds NO compliant no-spend allocation for P2:02d or N2:SAFETYa (all Flow plates 8.0 s < SAME_STRETCH 10 s; spare t01 takes are J6860 FIX rejects). 20 inherited findings dispositioned as real offset-0 replays, none waived. Waiting for elected Chief: merge PR #1401 and rule on repair scope, either the two-background generation proposal (credit spend) plus a fix for the 20 inherited rows (up to 20 Lite takes, or untested no-spend blurred-archive background needing gate run). Film stays FIX; deadline 31 Dec 12:00Z.",
+        "check_at": "2026-12-31T01:00:00Z",
+        "last_recheck": "J7479",
+        "checked_at": "2026-12-30T19:02:43+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
