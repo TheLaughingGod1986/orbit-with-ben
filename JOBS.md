@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7463 | mini | blocked | codex | – | assembly · J7458: reinstall repaired push guard on the Mini | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2432 |
 | J7467 | mini | blocked | claudecode | – | 128 edit · for claudecode · assembly · HOS 128: restore the required opening picture change before final review |  |
 | J7470 | mini | blocked | macbook-2 | – | 128 edit · assembly · HOS 128: replace later safety repeat and clear timeline detector hits |  |
-| J7471 | mini | claimed | gemini | 2026-12-30T19:09Z | 137 edit · qa · HOS 137: independent joined music acceptance before lay-in |  |
+| J7471 | mini | blocked | gemini | – | 137 edit · qa · HOS 137: independent joined music acceptance before lay-in |  |
 
 Recently finished:
 

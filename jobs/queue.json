@@ -316570,13 +316570,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-30T17:09Z",
-      "eta": "2026-12-30T19:09Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-30T17:06Z",
-      "result": "",
+      "result": "parked for Chief: maker conflict — gemini made HOS 137 hos137_joined_score_bed_v02.wav in J6994 (HOS PR #1397 a09bdb58) and J7471 explicitly bars gemini from supplying this independent review. Relay walked qa chain to gemini while claude is out until 2026-12-30T19:41:00Z and claudecode failed the 16:58Z audio_input probe. Chief to reroute J7471 to a non-maker with demonstrated audio_input (codex passed the 16:58Z audio_input relay probe, or wait for claude / record a typed capability hold if no non-maker session has audio_input). No review supplied, no spend, no files altered.",
       "history": [
         {
           "at": "2026-12-30T17:06Z",
@@ -316597,6 +316597,11 @@
           "at": "2026-12-30T17:11Z",
           "by": "gemini",
           "what": "step 1 of 2 done: Confirmed gemini made J6994 bed (HOS PR #1397 a09bdb58); J7471 explicitly bars maker gemini from independent review."
+        },
+        {
+          "at": "2026-12-30T17:11Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: maker conflict — gemini made HOS 137 hos137_joined_score_bed_v02.wav in J6994 (HOS PR #1397 a09bdb58) and J7471 explicitly bars gemini from supplying this independent review. Relay walked qa chain to gemini while claude is out until 2026-12-30T19:41:00Z and claudecode failed the 16:58Z audio_input probe. Chief to reroute J7471 to a non-maker with demonstrated audio_input (codex passed the 16:58Z audio_input relay probe, or wait for claude / record a typed capability hold if no non-maker session has audio_input). No review supplied, no spend, no files altered."
         }
       ],
       "remaining_action": "Chief to route J7471 to a non-maker with demonstrated audio_input (not gemini)",
