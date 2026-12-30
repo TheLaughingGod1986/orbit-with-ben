@@ -264975,21 +264975,34 @@
           "at": "2026-12-30T05:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T05:13Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Real cut v03c = 571.015 s (under 600 s): J7400 rule 2, one piece. Live balance 122,800 left, overage 0."
         }
       ],
-      "remaining_action": "HOS 136 Trinity: music bed (starts after 30 Dec 01:01Z ElevenLabs reset)",
+      "remaining_action": "One 571 s take under the ElevenLabs lock, then music_gate",
       "due": "2027-01-05T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the 610.8 s music score bed for the Trinity Test film",
       "mini_only": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-30T05:12Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-30T05:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Measure cut, write plan",
+          "One API take under lock with balance checks",
+          "music_gate + ledgers",
+          "PR and park for Chief"
+        ],
+        "note": "Real cut v03c = 571.015 s (under 600 s): J7400 rule 2, one piece. Live balance 122,800 left, overage 0."
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     },
     {
       "id": "J6884",
