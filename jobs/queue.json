@@ -307700,21 +307700,34 @@
           "at": "2026-12-30T02:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T02:08Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check chapter evidence and delivery, report actual hearing capability and two word flags",
+      "remaining_action": "Read WW2 PR #740, J7105 recording report, manifest, and narration scripts",
       "for": "gemini",
       "kind": "qa",
       "model": "gemini-argon",
       "plain": "Check the captured Zero narration and storyteller delivery independently",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-30T02:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR #740 and recording files",
+          "Probe audio input and verify hashes",
+          "Compare Scribe transcripts against NARRATION_v08",
+          "Inspect loudness, peaks, joins, and tone",
+          "Open WW2 review PR and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:026"
+      ]
     },
     {
       "id": "J7387",
