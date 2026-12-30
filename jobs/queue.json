@@ -318356,9 +318356,14 @@
           "at": "2026-12-30T21:30Z",
           "by": "gemini",
           "what": "waits on Ben: Watch the P-39 Airacobra cut v09 (13:18, 8/10 ready). This is the first film with real wartime moving footage and the see-through view of the engine behind the pilot. OK means the Chief locks the cut for the Saturday 16 January 17:00 slot. (by 2027-01-12 18:00 London)"
+        },
+        {
+          "at": "2026-12-30T21:32Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: OWB PR #2452 opened (film_scores.json v09 8/10 ready + jobs/reviews/J7484/REVIEW.md), Ben watch armed via jobs.py awaits on WW2:024 (due Tue 12 Jan 18:00 London, airs Sat 16 Jan 17:00 London), live R2 playback verified HTTP 302->206 video/mp4 798.000s"
         }
       ],
-      "remaining_action": "Arming Ben's watch page via jobs.py awaits, verifying live playback, and opening OWB review PR",
+      "remaining_action": "Closing J7484 and verifying Ready for OK on published board",
       "due": "2027-01-07T20:00:00Z",
       "kind": "qa",
       "plain": "A last look at the 37mm cannon fighter film, then it goes to you to watch.",
@@ -318371,9 +318376,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-30T21:29Z",
+        "at": "2026-12-30T21:32Z",
         "by": "gemini",
         "plan": [
           "Locate v09 files and J7483 notes",
@@ -318382,7 +318387,7 @@
           "Update film_scores.json and commit review",
           "Arm Ben's watch page and verify playback"
         ],
-        "note": "Updated WW2:024 in film_scores.json to v09 (8/10 ready, fixes cleared, 17/17 tests pass), staged p39_mix_v09.mp4 to iClo"
+        "note": "OWB PR #2452 opened (film_scores.json v09 8/10 ready + jobs/reviews/J7484/REVIEW.md), Ben watch armed via jobs.py awaits"
       },
       "taskKeys": [
         "WW2:024"
