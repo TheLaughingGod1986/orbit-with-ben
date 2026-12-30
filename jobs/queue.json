@@ -312909,16 +312909,21 @@
           "at": "2026-12-30T10:15Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-30T10:21Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Fixed both hooks at df4dfbe4aa: merges via remerge diff, --text + NUL drop, counted hunk parser, registry-driven repo list; 22 guard tests + 279 gate/relay tests green; Chief probe 4/4 now refused"
         }
       ],
-      "remaining_action": "Fix merge, binary and plus-plus line gaps in both push hooks",
+      "remaining_action": "Wait for green CI on PR #2419, reinstall on Mini clones with hashes, park for Chief",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Close four gaps in the guard that protects public repositories",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-30T10:15Z",
+        "at": "2026-12-30T10:21Z",
         "by": "claudecode",
         "plan": [
           "Set up worktree on PR branch",
@@ -312926,7 +312931,8 @@
           "Add regression tests and fix CI gates",
           "Push, get green CI, reinstall with hashes",
           "Park for Chief re-review"
-        ]
+        ],
+        "note": "Fixed both hooks at df4dfbe4aa: merges via remerge diff, --text + NUL drop, counted hunk parser, registry-driven repo li"
       }
     }
   ],
