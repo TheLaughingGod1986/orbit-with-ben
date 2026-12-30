@@ -114,7 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7426 | mini | blocked | gemini | – | studio · Field Order History analytics read vmGsNriZV4g 7d |  |
 | J7427 | any | blocked | macbook-2 | – | review · Field Order History rules review vmGsNriZV4g 7d |  |
 | J7428 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-30 |  |
-| J7431 | any | open | – | – | review · Verify condition for J7427 |  |
+| J7431 | mini | open | – | – | review · Verify condition for J7427 |  |
 
 Recently finished:
 
