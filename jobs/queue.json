@@ -318239,16 +318239,21 @@
           "at": "2026-12-30T21:11Z",
           "by": "codex",
           "what": "step 2 of 4 done: Recovered the existing isolated J7483 checkpoint and completed render-g; no duplicate render started. Preservation and strict source-frame audits passed; house gates report failures requiring review."
+        },
+        {
+          "at": "2026-12-30T21:16Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Final ac4823dc candidate copied to new NAS J7483_mix_v09_verified_g; SHA-256 matches. Native-size start/middle/end inspection completed for all seven shots. House checks rerunning with installed NumPy environment."
         }
       ],
-      "remaining_action": "Inspect the rendered seven-shot repair, gate failures and NAS delivery",
+      "remaining_action": "Finish house diagnostics, commit the verified NAS delivery and open its review PR",
       "due": "2027-01-04T20:00:00Z",
       "kind": "assembly",
       "plain": "Seven small picture swaps in the 37mm cannon fighter film, then it is ready for a last check.",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-30T21:11Z",
+        "at": "2026-12-30T21:16Z",
         "by": "codex",
         "plan": [
           "Inspect v08 inputs",
@@ -318256,7 +318261,7 @@
           "Render and verify v09",
           "Deliver records and pull request"
         ],
-        "note": "Recovered the existing isolated J7483 checkpoint and completed render-g; no duplicate render started. Preservation and s"
+        "note": "Final ac4823dc candidate copied to new NAS J7483_mix_v09_verified_g; SHA-256 matches. Native-size start/middle/end inspe"
       },
       "taskKeys": [
         "WW2:024"
