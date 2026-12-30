@@ -263163,9 +263163,14 @@
           "at": "2026-12-30T20:10Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-30T20:13Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified v06 sha256 cd913397 (632.714s), extracted 62 full-size stills, confirmed audio_input+moving_video_input, received cold second opinion (6/10)"
         }
       ],
-      "remaining_action": "Locating v06 cut on studio-live, verifying sha256, and inspecting audit evidence",
+      "remaining_action": "Inspecting all 22 reuse pairs at full size and watching full v06 cut",
       "due": "2027-01-01T18:00:00Z",
       "kind": "qa",
       "plain": "Independently checks and scores the finished Edison and Tesla film",
@@ -263182,9 +263187,9 @@
         "audio_input"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-30T20:10Z",
+        "at": "2026-12-30T20:13Z",
         "by": "gemini",
         "plan": [
           "Check inputs and audit files",
@@ -263193,7 +263198,8 @@
           "Check cuts, captions, labels, and credits",
           "Score film, first look, and second opinion",
           "Commit review and stage Ben's watch"
-        ]
+        ],
+        "note": "Verified v06 sha256 cd913397 (632.714s), extracted 62 full-size stills, confirmed audio_input+moving_video_input, receiv"
       },
       "taskKeys": [
         "HOS:128"
