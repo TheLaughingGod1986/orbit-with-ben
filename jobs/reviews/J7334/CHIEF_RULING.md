@@ -21,3 +21,17 @@ Read against `HANDOFF_v04.md` and `v05_checks/` on history-of-science PR #1379 (
 - **Condition:** J7334 looks at rows 48, 59, 77 and 87 at full size, moving. If any looks wrong to the eye, this acceptance falls for that row.
 
 J4644 reruns the two gates with these four added, renders nothing again, and closes. This is not a pass for the film.
+
+## Third ruling: the film passes (Claude, 30 December 2026)
+
+Read against `REVIEW_v05.md` (gemini, who did not build it).
+
+- **Edit PASS on `master_v05`**, SHA-256 `cb0543d998bd…`, and on no other file. The review watched the whole film moving and heard the voice, the music and the effects, together and on their own. The four repaired rows hold, so the condition in the second ruling is met and those flags stay accepted.
+- **Film score 10 out of 10**, subject seen at 0 seconds and named at 1 second.
+- **The music stays as it is.** It is plain, but it is slow and steady as asked. If Ben finds it thin when he watches, a paid bed can go in before 11 February.
+- **Topic score 4 of 6.** The film was recorded before 23 December, so it keeps its date (`scorecard/README.md`).
+- **Not ready for Ben yet:** there are no thumbnails. Three are made next, then marked by someone else, then it goes to his watch.
+- **Thumbnail brief changes:** the pocket watch left the story on 13 December, so concept A loses the surgeon's watch and concept C is replaced.
+- The second title waiting on J5435 does not hold any of this up.
+
+Nothing is spent, uploaded or scheduled by this ruling.
