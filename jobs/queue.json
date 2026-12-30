@@ -317815,24 +317815,33 @@
           "at": "2026-12-30T20:01Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-30T20:02Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Condition met: v06 cd913397 evidence on HOS main (CUT_v06_J7472_REPORT, COPIES_VERIFIED); PRs 1395-1402 merged; Chief sweep 71e37c25d4 already reopened J6863 for gemini"
         }
       ],
-      "remaining_action": "Checking whether J7467 delivered cut v05",
+      "remaining_action": "Close the verification",
       "kind": "review",
       "recheck_of": "J6863",
       "due": "2026-12-30T21:00:54+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-30T20:01Z",
+        "at": "2026-12-30T20:02Z",
         "by": "claudecode",
         "plan": [
           "Read J6863 + J7467 state",
           "Check condition",
           "Record wait/recheck"
-        ]
-      }
+        ],
+        "note": "Condition met: v06 cd913397 evidence on HOS main (CUT_v06_J7472_REPORT, COPIES_VERIFIED); PRs 1395-1402 merged; Chief sw"
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J7482",
