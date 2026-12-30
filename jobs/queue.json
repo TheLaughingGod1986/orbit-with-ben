@@ -288405,19 +288405,29 @@
           "at": "2026-12-30T15:46Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T15:47Z",
+          "by": "macbook-2",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check and score the finished cut",
+      "remaining_action": "Locating v07 cut, provenance, shotlist, and checking builder independence",
       "kind": "qa",
       "plain": "Check and score the Hawker Typhoon film before Ben watches it",
       "due": "2027-01-12T20:00:00Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T15:46Z",
+        "of": 5,
+        "at": "2026-12-30T15:47Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check brief and locate v07",
+          "Run sound, caption and technical checks",
+          "Inspect opening and cut frames",
+          "Score cut and update film_scores.json",
+          "Open PR and post report"
+        ]
       }
     },
     {
