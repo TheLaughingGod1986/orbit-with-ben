@@ -316637,6 +316637,11 @@
           "at": "2026-12-30T17:16Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-31T12:00:00Z"
+        },
+        {
+          "at": "2026-12-30T18:19Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await the approved archive replacement and diagram repair in J7472, then review corrected evidence",
@@ -316659,7 +316664,8 @@
         "type": "dependency",
         "condition": "Chief FIX recorded 30 Dec: Proposal A1 authorised as truthful contextual archive; J7472 must build a new cut, repair adjacent full-frame diagrams, preserve opening/timing/audio, and supply passing checks and hashes. HOS PR 1399 evidence accepted; no film KEEP. Independent J6863 review still required.",
         "check_at": "2026-12-31T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-30T18:19Z"
     },
     {
       "id": "J7471",
@@ -316704,6 +316710,11 @@
           "at": "2026-12-30T17:11Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: maker conflict — gemini made HOS 137 hos137_joined_score_bed_v02.wav in J6994 (HOS PR #1397 a09bdb58) and J7471 explicitly bars gemini from supplying this independent review. Relay walked qa chain to gemini while claude is out until 2026-12-30T19:41:00Z and claudecode failed the 16:58Z audio_input probe. Chief to reroute J7471 to a non-maker with demonstrated audio_input (codex passed the 16:58Z audio_input relay probe, or wait for claude / record a typed capability hold if no non-maker session has audio_input). No review supplied, no spend, no files altered."
+        },
+        {
+          "at": "2026-12-30T18:19Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Chief to route J7471 to a non-maker with demonstrated audio_input (not gemini)",
@@ -316733,7 +316744,8 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "escalated_at": "2026-12-30T18:19Z"
     },
     {
       "id": "J7472",
