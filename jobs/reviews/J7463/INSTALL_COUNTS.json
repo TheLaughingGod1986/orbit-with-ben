@@ -1,0 +1,32 @@
+{
+  "clones": 15,
+  "checkouts_including_worktrees": 209,
+  "before_guard_hashes": {
+    "5dfe7a9942be55b587a9cb04e489c7ad48074dc40f3d9119195506cfe0f3a099": 15
+  },
+  "before_registry_count": 15,
+  "after_guard_hashes": {
+    "5dfe7a9942be55b587a9cb04e489c7ad48074dc40f3d9119195506cfe0f3a099": 15
+  },
+  "after_registry_count": 15,
+  "installer_refusals": 0,
+  "canonical_guard_sha256": "5dfe7a9942be55b587a9cb04e489c7ad48074dc40f3d9119195506cfe0f3a099",
+  "canonical_installer_sha256": "8bfc4d9a616f9f7d41b1d31179203ff3dd6aea64039dc02dcfeb78936ebc246e",
+  "initial_scan": {
+    "clones": 15,
+    "guard_current": 1,
+    "guard_hash_prefix_counts": {
+      "f1e267efd1bc": 13,
+      "absent": 1,
+      "5dfe7a9942be": 1
+    },
+    "by_repo": {
+      "orbit-with-ben": 10,
+      "history-of-science": 1,
+      "ww2-channel": 2,
+      "studio": 2
+    }
+  },
+  "before_guard_hashes_label": "Verification rerun after first installation; initial scan recorded separately.",
+  "harness_note": "The first post-install inventory helper incorrectly treated an unset optional worktreeConfig setting as an error. All 15 installers had completed. The corrected rerun verified all 15 with zero installer refusals."
+}
