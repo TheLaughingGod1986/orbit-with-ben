@@ -288410,16 +288410,21 @@
           "at": "2026-12-30T15:47Z",
           "by": "macbook-2",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-30T15:48Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done: v07 located on NAS; builder independence verified (claudecode/codex vs macbook-2)"
         }
       ],
-      "remaining_action": "Locating v07 cut, provenance, shotlist, and checking builder independence",
+      "remaining_action": "Running independent SHA-256, ffprobe, decode, loudness, caption parity, and full audio listen",
       "kind": "qa",
       "plain": "Check and score the Hawker Typhoon film before Ben watches it",
       "due": "2027-01-12T20:00:00Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-30T15:47Z",
+        "at": "2026-12-30T15:48Z",
         "by": "macbook-2",
         "plan": [
           "Check brief and locate v07",
@@ -288427,7 +288432,8 @@
           "Inspect opening and cut frames",
           "Score cut and update film_scores.json",
           "Open PR and post report"
-        ]
+        ],
+        "note": "v07 located on NAS; builder independence verified (claudecode/codex vs macbook-2)"
       }
     },
     {
