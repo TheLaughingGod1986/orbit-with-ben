@@ -1,5 +1,5 @@
 {
-  "next_id": 7432,
+  "next_id": 7433,
   "jobs": [
     {
       "id": "J0886",
@@ -286972,6 +286972,11 @@
           "at": "2026-12-30T06:36Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-30T09:00:00Z"
+        },
+        {
+          "at": "2026-12-30T09:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J7432"
         }
       ],
       "remaining_action": "Resolve three held picture slots and archive quote overlays, then assemble and review the complete cut",
@@ -286998,10 +287003,11 @@
       "hold": {
         "type": "capability",
         "condition": "Session tool inspection found no demonstrated audio perception. Required candidate listening for loop seams, narration masking and joins at 379.56s and 722.94s cannot be performed from loudness measurements. Handoff v07 retained; three picture slots also remain unresolved. NAS receipt now reports 192 verified preparation files, not a finished cut.",
-        "check_at": "2026-12-30T09:00:00Z",
+        "check_at": "2026-12-30T10:01:36+00:00",
         "requires": [
           "audio_input"
-        ]
+        ],
+        "recheck_task": "J7432"
       },
       "required_capabilities": [
         "audio_input"
@@ -304734,13 +304740,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-29T09:07Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-29T09:06Z",
-      "result": "Waiting for: Daily Orbit With Ben comments check starts at 09:00 London (GMT) on 30 December 2026",
+      "result": "",
       "history": [
         {
           "at": "2026-12-29T09:06Z",
@@ -304761,25 +304767,16 @@
           "at": "2026-12-29T09:07Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-30T09:00:00Z"
+        },
+        {
+          "at": "2026-12-30T09:01Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-30T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
       "kind": "studio",
-      "plain": "Read new Orbit With Ben comments and answer simple questions and thanks",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-29T09:07Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily Orbit With Ben comments check starts at 09:00 London (GMT) on 30 December 2026",
-        "check_at": "2026-12-30T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read new Orbit With Ben comments and answer simple questions and thanks"
     },
     {
       "id": "J7332",
@@ -312532,6 +312529,40 @@
       "taskKeys": [
         "WW2:010"
       ]
+    },
+    {
+      "id": "J7432",
+      "title": "Verify condition for J7136",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7136: Session tool inspection found no demonstrated audio perception. Required candidate listening for loop seams, narration masking and joins at 379.56s and 722.94s cannot be performed from loudness measurements. Handoff v07 retained; three picture slots also remain unresolved. NAS receipt now reports 192 verified preparation files, not a finished cut.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7136 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T09:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T09:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Resolve three held picture slots and archive quote overlays, then assemble and review the complete cut",
+      "kind": "review",
+      "recheck_of": "J7136",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "due": "2026-12-30T10:01:36+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
