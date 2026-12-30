@@ -306955,9 +306955,14 @@
           "at": "2026-12-30T01:41Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:41Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7375; stashed duplicate J7105 ledger diff in OWB main to unblock metadata --git"
         }
       ],
-      "remaining_action": "Check the thumbnail brief and zero-credit Flow access",
+      "remaining_action": "Check HOS 011 master_v05 duration and prepare clean HOS worktree and mint script",
       "due": "2027-01-08T18:00:00Z",
       "kind": "thumb",
       "plain": "Making three thumbnails for the anesthesia film",
@@ -306966,11 +306971,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-30T01:41Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check inputs and set up worktree",
+          "Mint A/B/C plates on Flow Nano Banana 2.1 at 0 cr",
+          "Inspect plates and composite serif lettering + Explorer",
+          "Run thumb_preview, style_sheet, 168x94 and best-performers checks",
+          "Copy verified masters to NAS, open HOS PR, report"
+        ],
+        "note": "Claimed J7375; stashed duplicate J7105 ledger diff in OWB main to unblock metadata --git"
       }
     },
     {
