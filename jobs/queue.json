@@ -307656,21 +307656,34 @@
           "at": "2026-12-30T01:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:47Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Commit fe1036c396 not on origin, no PR. Diff (28 files) clean except 2 /Users home paths (manifest + report)."
         }
       ],
-      "remaining_action": "Privacy-review and publish J7105's commit, then park the PR for merge",
+      "remaining_action": "Strip two home-folder paths, then push and open the PR",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@fe1036c396",
       "mini_only": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-30T01:46Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-30T01:47Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J7105 and branch",
+          "Privacy review of diff",
+          "Push and open PR",
+          "Park for Chief"
+        ],
+        "note": "Commit fe1036c396 not on origin, no PR. Diff (28 files) clean except 2 /Users home paths (manifest + report)."
+      },
+      "taskKeys": [
+        "WW2:026"
+      ]
     }
   ],
   "focus": [
