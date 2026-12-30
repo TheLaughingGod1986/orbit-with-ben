@@ -305781,13 +305781,13 @@
       "stage": "",
       "after": "J7342",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-30T08:44Z",
-      "eta": "2026-12-30T10:14Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-29T14:35Z",
-      "result": "",
+      "result": "Waiting for: No dub yet. Studio read 2026-12-30T08:44Z (FOH CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q confirmed): Languages page for RqYjADxvJy8 shows an empty Translations table and says 'Automatic translation will begin after subtitles have been generated' even though video language is en-GB with en-GB subtitles as the stated source. Recheck every 2 days (kit: ~/_desk/J7343/read.py 'translations|video/RqYjADxvJy8/translations'). When JA and DE dubs appear, continue the brief (transcript checks by two models, translated title/description). If still none on 11 Jan 2027, tell the Chief the test moves to the Zero film (026). Chief may want to confirm 'Publish manually' is set in Studio before dubs arrive (DUBBING_TEST_2026-12-29.md); I did not check or change any setting.",
       "history": [
         {
           "at": "2026-12-29T14:35Z",
@@ -305813,9 +305813,19 @@
           "at": "2026-12-30T08:46Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Studio read 2026-12-30T08:44Z (FOH 9222, channel id matched): Languages page for RqYjADxvJy8 has no translation rows, no Japanese or German dub. Page says: Automatic translation will begin after subtitles have been generated."
+        },
+        {
+          "at": "2026-12-30T08:46Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: No dub yet. Studio read 2026-12-30T08:44Z (FOH CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q confirmed): Languages page for RqYjADxvJy8 shows an empty Translations table and says 'Automatic translation will begin after subtitles have been generated' even though video language is en-GB with en-GB subtitles as the stated source. Recheck every 2 days (kit: ~/_desk/J7343/read.py 'translations|video/RqYjADxvJy8/translations'). When JA and DE dubs appear, continue the brief (transcript checks by two models, translated title/description). If still none on 11 Jan 2027, tell the Chief the test moves to the Zero film (026). Chief may want to confirm 'Publish manually' is set in Studio before dubs arrive (DUBBING_TEST_2026-12-29.md); I did not check or change any setting."
+        },
+        {
+          "at": "2026-12-30T08:46Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-01T09:00:00Z"
         }
       ],
-      "remaining_action": "Wait for YouTube to make the Japanese and German dubs",
+      "remaining_action": "Recheck the B-29 dub state in Studio",
       "due": "2027-01-04T20:00:00Z",
       "kind": "review",
       "plain": "Check the Japanese and German versions of the B-29 film for mistakes before they go out",
@@ -305842,7 +305852,12 @@
       },
       "taskKeys": [
         "WW2:003"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "No dub yet. Studio read 2026-12-30T08:44Z (FOH CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q confirmed): Languages page for RqYjADxvJy8 shows an empty Translations table and says 'Automatic translation will begin after subtitles have been generated' even though video language is en-GB with en-GB subtitles as the stated source. Recheck every 2 days (kit: ~/_desk/J7343/read.py 'translations|video/RqYjADxvJy8/translations'). When JA and DE dubs appear, continue the brief (transcript checks by two models, translated title/description). If still none on 11 Jan 2027, tell the Chief the test moves to the Zero film (026). Chief may want to confirm 'Publish manually' is set in Studio before dubs arrive (DUBBING_TEST_2026-12-29.md); I did not check or change any setting.",
+        "check_at": "2027-01-01T09:00:00Z"
+      }
     },
     {
       "id": "J7344",
