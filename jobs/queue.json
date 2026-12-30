@@ -284341,6 +284341,11 @@
           "at": "2026-12-30T03:15Z",
           "by": "relay",
           "what": "condition verification queued: J7403"
+        },
+        {
+          "at": "2026-12-30T03:25Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T04:00:00Z"
         }
       ],
       "remaining_action": "Record the narration after the voice credits reset on 30 December",
@@ -284350,12 +284355,11 @@
       "mini_only": true,
       "hold": {
         "type": "credits",
-        "condition": "Live voice balance at 01:16:56Z on 30 Dec: 111,474 of 128,179 used = 16,705 left; the 01:01Z monthly reset has not yet applied on the subscription counter. 025 needs NARRATION_v06 (9,669 chars) or the Chief's later version plus delivery tags plus the 10,000 reserve (about 19,700+), and J7105 (026) then J7106 (024) record first, so the balance must also cover those. Recheck the live balance; an early or late refresh counts.",
-        "check_at": "2026-12-30T04:15:13+00:00",
-        "last_recheck": "J7381",
-        "checked_at": "2026-12-30T01:17:03+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J7403"
+        "condition": "MET at 03:25:05Z on 30 Dec (GET /v1/user/subscription via ai_spend_daily.read_elevenlabs): monthly reset applied, 0 of 132,316 used = 132,316 left. Need after J7106 (024 v09, 10,912 chars + tags) is 025 NARRATION_v06 (sha 2a12dd58..., 9,669 chars, still the latest file in ww2 main) + tags + 10,000 reserve: about 32,000 in total, covered with no overage. J7105 (026) done; J7102 done; Chief 29 Dec 10:05Z: only credits held this. Order: J7106 first, then J7107. Chief to reopen J7107.",
+        "check_at": "2026-12-30T04:00:00Z",
+        "last_recheck": "J7403",
+        "checked_at": "2026-12-30T03:25:22+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
