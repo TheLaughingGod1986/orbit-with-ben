@@ -793,6 +793,48 @@
         "at1": 86.1,
         "at10": 72.8
       }
+    },
+    {
+      "id": "HOS:136",
+      "cut": "v04",
+      "seconds": 571,
+      "markedAt": "2026-12-30",
+      "markedBy": "claudecode",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 0.0,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 80.0,
+        "followed": "partly",
+        "payoffs": [
+          "Plutonium flaw, planted 0:05 and paid off 3:37-6:05",
+          "Torn paper, planted 0:12 and paid off 7:34-8:28 (Fermi's yield estimate)",
+          "78% nitrogen, planted 0:15 and paid off 8:48-9:06 (radiative cooling beats nitrogen fusion)"
+        ],
+        "longestPicture": 5.97,
+        "subjectSeen": 0.0,
+        "subjectNamed": 571.0
+      },
+      "why": {
+        "opening": "Title question asked over the Trinity shot tower at 0:00 ('Could the first atomic test in 1945 have ignited Earth's entire sky?'); no answer said or shown before 1:00 (captions and all overlays read). Pictures change every 3.93 s or faster to 0:30.",
+        "question": "The title question is given away at 1:20 ('Why did the equations rule out an ignited sky?'), answered at 2:23-2:43 (safety factor above one, 'frozen lake') and closed at 3:32 ('The sky was safe. Case closed? Not yet.'): 80 s of 571 s, 14%. Part 4's Fermi bet (6:33) and 'he knew the math had settled the sky question' (6:47) then replay a settled question.",
+        "people": "A relay of scientists (Teller asks, Bethe and Konopinski answer, Segre, Oppenheimer, Bainbridge, Fermi), with no single person carried from start to end; the film also swaps its question at 3:34 to the plutonium problem.",
+        "payoff": "Three opening plants each paid off: plutonium flaw, torn paper, 78% nitrogen.",
+        "pictures": "Longest picture 5.97 s (P4:64b at 8:01); no row over 6 s."
+      },
+      "fixes": [
+        "Opening must-pass: the word Trinity is never spoken or written anywhere in the cut (0 of 711 caption lines, 0 of 152 overlays), so subjectNamed fails. Picture to use: P1:01a (the shot tower, 0:00-2.95). Replace its label 'COULD IT IGNITE?' with 'TRINITY TEST, 16 JULY 1945' for 0:00-2.95 (one label at a time), then carry 'COULD IT IGNITE?' on P1:01a2 (2.95-5.29) if wanted. subjectSeen already passes at 0.0 s.",
+        "Question held (0): move the verdict passage 2:20-3:35 (from 'Here was the paradox at the heart of the physics' to 'Case closed? Not yet.') as whole sentences to Part 5, after 'Overhead, the sky remained clear blue.' (8:44) and before 'The equations of Bethe, Konopinski, and Teller had held.' Cut the whole sentence 'Why did the equations rule out an ignited sky?' (1:20) and the whole sentence 'Bainbridge was furious he knew the math had settled the sky question, and worried Fermi's joke was spooking the guards.' (6:45-6:52). Part 2 then ends on the radiation-drains-heat ledger at about 2:20 and hands straight to 'Because in April 1944...'; check that join by ear and re-time chapters. The first plain answer then lands near 8:44 (about 90%). The independent script reader named the same move.",
+        "Description: add the mandatory credit line 'Trinitite sample: User:Scherff (CC BY-SA 3.0), Wikimedia Commons (File:Trinitite_from_Trinity_Site.jpg)' to 11_Upload-Package/Descriptions/trinity_test_long_description_v01.txt (missing now; CHIEF_RULING_PICTURES_v02 item). The on-screen credit is present but fully readable only about 1 s (8:39-8:40); hold it at least 2 s.",
+        "Not a mark, for the builder: the second sentence (0:05-0:14) reads as if the redesign was measured with torn paper; the torn paper measured the yield. Narration cannot change without the voice rules; consider cutting 'measured with torn paper' if the edit point is clean, or leave it."
+      ],
+      "second": {
+        "mark": 7,
+        "by": "gemini (agy gemini-4-neon-high, script only)",
+        "at": "2026-12-30"
+      },
+      "note": "Independent non-builder review by claudecode (J6885, jobs/reviews/J6885/REVIEW.md) of cut_v04 hos136_cut_v04_with_music.mp4 (sha256 05065e66, HOS PR #1402). Film 7/10 with a 0 (question held) and the opening must-pass failed (subjectNamed: never). Goes back with named fixes, round 1 of 2. Picture-and-text review only: this session has no audio input, so no listening claim is made."
     }
   ]
 }
