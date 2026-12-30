@@ -265027,9 +265027,14 @@
           "at": "2026-12-30T05:16Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: one music_v2 take (cut v03c 571.015 s, J7400 one piece) returned 205.8 s of 571 s asked; music_gate FAIL length only (own/brief/reused/gap pass); balance 122,800 before/after, overage 0; ledgers 7,852 est (2,830 on returned). No retry per J7400. Options + credit maths in HOS 05_Music/J6883_REPORT.md (HOS PR #1385, ledgers OWB PR #2410). Bed on NAS 136 05_Music."
+        },
+        {
+          "at": "2026-12-30T05:43Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T12:00:00Z"
         }
       ],
-      "remaining_action": "Chief decides how to cover the remaining 365 s",
+      "remaining_action": "Wait for J7421 diagnosis and Chief-approved recovery plan",
       "due": "2027-01-05T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the 610.8 s music score bed for the Trinity Test film",
@@ -265049,7 +265054,12 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: NOT APPROVED, length gate FAIL (205.793 s versus 571.015 s). Await J7421 no-spend duration/billing investigation and feasible recovery plan, then Chief approval before any retry. Preserve 7852 reserved credits, 10000 cap and no-retry rule. Proposed 227 s join exceeds current source. HOS PR 1385 reviewed; no listening claimed.",
+        "check_at": "2026-12-30T12:00:00Z"
+      }
     },
     {
       "id": "J6884",
