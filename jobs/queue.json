@@ -1,5 +1,5 @@
 {
-  "next_id": 7431,
+  "next_id": 7432,
   "jobs": [
     {
       "id": "J0886",
@@ -311665,6 +311665,11 @@
           "at": "2026-12-30T06:45Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-30T07:15:00Z"
+        },
+        {
+          "at": "2026-12-30T07:19Z",
+          "by": "relay",
+          "what": "condition verification queued: J7431"
         }
       ],
       "remaining_action": "Run FOH 010 vmGsNriZV4g 7d rules review after J7426 imports 22-28 Dec PT Studio read",
@@ -311686,7 +311691,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J7426 (Field Order History analytics read vmGsNriZV4g 7d, open since 2026-12-30T06:41Z) has imported the strict 2026-12-22..2026-12-28 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2026-12-30T06:44Z: READS.md 7d row pending / No matching dated Studio read; board.json impressions/ctr null; studio_read.json has only 48h for vmGsNriZV4g)",
-        "check_at": "2026-12-30T07:15:00Z"
+        "check_at": "2026-12-30T08:19:08+00:00",
+        "recheck_task": "J7431"
       }
     },
     {
@@ -311908,6 +311914,37 @@
       "taskKeys": [
         "HOS:136"
       ]
+    },
+    {
+      "id": "J7431",
+      "title": "Verify condition for J7427",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7427: J7426 (Field Order History analytics read vmGsNriZV4g 7d, open since 2026-12-30T06:41Z) has imported the strict 2026-12-22..2026-12-28 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2026-12-30T06:44Z: READS.md 7d row pending / No matching dated Studio read; board.json impressions/ctr null; studio_read.json has only 48h for vmGsNriZV4g). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7427 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T07:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T07:19Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Run FOH 010 vmGsNriZV4g 7d rules review after J7426 imports 22-28 Dec PT Studio read",
+      "kind": "review",
+      "recheck_of": "J7427",
+      "due": "2026-12-30T05:00:22+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
