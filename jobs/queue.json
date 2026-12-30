@@ -262685,10 +262685,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-30T09:53Z",
+      "eta": "2026-12-30T10:38Z",
       "created_by": "claude",
       "created_at": "2026-12-23T10:09Z",
       "result": "",
@@ -262777,6 +262777,11 @@
           "at": "2026-12-30T06:35Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-30T09:53Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "FIX: await J7420 duration diagnosis and Chief acceptance before further music generation",
@@ -262787,7 +262792,15 @@
       "taskKeys": [
         "HOS:128"
       ],
-      "for": ""
+      "for": "",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T09:53Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6862",
