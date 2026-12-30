@@ -286931,13 +286931,13 @@
       "stage": "edit",
       "after": "J7105",
       "eta_min": 240,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T15:07Z",
-      "eta": "2026-12-30T19:07Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
-      "result": "",
+      "result": "Waiting for: System disk must have at least 20 GB free before assembly. Safe mini_repair applied; final scan running as PID 76456. Existing mini-cleanup NAS offload PID 74412 owns lock; duplicate correctly refused. Latest free space 4843 MB. Verify cleanup completion and headroom; do not duplicate or interrupt its copy. v01 preserved; v02 not started.",
       "history": [
         {
           "at": "2026-12-26T17:07Z",
@@ -287273,9 +287273,19 @@
           "at": "2026-12-30T15:10Z",
           "by": "codex",
           "what": "step 0 of 5 done: Safe repair reached final disk scan. Existing mini-cleanup owns NAS offload PID 74412; duplicate offload correctly refused. System disk still 4843 MB free. v01 unchanged; no v02 render started."
+        },
+        {
+          "at": "2026-12-30T15:11Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: System disk must have at least 20 GB free before assembly. Safe mini_repair applied; final scan running as PID 76456. Existing mini-cleanup NAS offload PID 74412 owns lock; duplicate correctly refused. Latest free space 4843 MB. Verify cleanup completion and headroom; do not duplicate or interrupt its copy. v01 preserved; v02 not started."
+        },
+        {
+          "at": "2026-12-30T15:11Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T16:00:00Z"
         }
       ],
-      "remaining_action": "Wait for verified disk recovery, then prepare v02 picture and music changes",
+      "remaining_action": "Restore disk headroom, then build Zero cut v02 with the five Chief fixes",
       "kind": "assembly",
       "plain": "Build the first full version of the captured Zero film",
       "due": "2027-01-03T20:00:00Z",
@@ -287299,6 +287309,11 @@
           "Verify NAS and hand over"
         ],
         "note": "Safe repair reached final disk scan. Existing mini-cleanup owns NAS offload PID 74412; duplicate offload correctly refus"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "System disk must have at least 20 GB free before assembly. Safe mini_repair applied; final scan running as PID 76456. Existing mini-cleanup NAS offload PID 74412 owns lock; duplicate correctly refused. Latest free space 4843 MB. Verify cleanup completion and headroom; do not duplicate or interrupt its copy. v01 preserved; v02 not started.",
+        "check_at": "2026-12-30T16:00:00Z"
       }
     },
     {
