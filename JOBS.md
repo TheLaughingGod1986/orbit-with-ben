@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
 | J7443 | mini | blocked | gemini | – | studio · Package and upload HOS 011 long v05 (Anesthesia: The Day Surgery Stopped Hurting) Private, 2027-01-07T18:00Z |  |
 | J7445 | mini | blocked | codex | – | review · Verify condition for J6994 |  |
-| J7449 | mini | open | – | – | for claudecode · assembly · Publish J6883 Chief review after privacy review |  |
+| J7449 | mini | open | – | – | for codex · assembly · Publish J6883 Chief review after privacy review |  |
 | J7450 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7445 via Claude Code after privacy review (3a22ef74d4) |  |
 | J7451 | mini | open (after J7448) | – | – | 136 edit · chief · HOS 136: rule on independent Trinity music review and delivery |  |
 
