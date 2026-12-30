@@ -287079,9 +287079,14 @@
           "at": "2026-12-30T10:56Z",
           "by": "codex",
           "what": "step 1 of 5 done: Resumed handoff v07 and 106 existing parts; system disk has 8.5 GiB free, MiniWork 140 GiB. Checking safe repair and NAS offload before further assembly."
+        },
+        {
+          "at": "2026-12-30T10:57Z",
+          "by": "codex",
+          "what": "step 1 of 5 done: System disk remains about 8.4 GiB free. Safe repair is running; existing NAS offload PID 83217 owns the lock and rsync is active. No duplicate copy or render started; existing 106 parts retained."
         }
       ],
-      "remaining_action": "Restore mandatory disk headroom, then finish the three pictures, overlays and captions",
+      "remaining_action": "Finish the three pictures and assembly once disk headroom is restored",
       "kind": "assembly",
       "plain": "Build the first full version of the captured Zero film",
       "due": "2027-01-03T20:00:00Z",
@@ -287094,7 +287099,7 @@
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-12-30T10:56Z",
+        "at": "2026-12-30T10:57Z",
         "by": "codex",
         "plan": [
           "Verify inputs",
@@ -287103,7 +287108,7 @@
           "Run gates and independent review",
           "Verify NAS and submit PR"
         ],
-        "note": "Resumed handoff v07 and 106 existing parts; system disk has 8.5 GiB free, MiniWork 140 GiB. Checking safe repair and NAS"
+        "note": "System disk remains about 8.4 GiB free. Safe repair is running; existing NAS offload PID 83217 owns the lock and rsync i"
       }
     },
     {
