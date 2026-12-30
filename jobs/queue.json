@@ -1,5 +1,5 @@
 {
-  "next_id": 7443,
+  "next_id": 7444,
   "jobs": [
     {
       "id": "J0886",
@@ -310626,6 +310626,11 @@
           "at": "2026-12-30T04:27Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-30T12:14Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J7443"
         }
       ],
       "remaining_action": "Chief: merge HOS PRs #1381 + #1382 and OWB #2407, then check in the covers",
@@ -310658,7 +310663,8 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "awaits_ben": {
+      "escalated_at": "2026-12-30T04:27Z",
+      "awaits_was": {
         "what": "Watch the anesthesia film (master v05, lead cover ETHER / 1846) and say OK or what to change. Title is provisional: a replacement is still to come.",
         "file": "HOS UAT/011_Surgery-Before-Anaesthesia/hos011_master_v05_CANDIDATE.mp4",
         "version": "v05",
@@ -310666,8 +310672,7 @@
         "ifNot": "no approval by silence: the film does not air on 11 Feb without your OK",
         "card": "HOS:011",
         "type": "long"
-      },
-      "escalated_at": "2026-12-30T04:27Z"
+      }
     },
     {
       "id": "J7397",
@@ -313601,6 +313606,59 @@
       "due": "2027-01-11T20:00:00Z",
       "kind": "facts",
       "plain": "Checking the true story, records and photographs for the Korean War jet film"
+    },
+    {
+      "id": "J7443",
+      "title": "Package and upload HOS 011 long v05 (Anesthesia: The Day Surgery Stopped Hurting) Private, 2027-01-07T18:00Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Anesthesia: The Day Surgery Stopped Hurting\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: HOS:011; cut: v05.\nApproval/watch job: J7396.\nWatch file: HOS UAT/011_Surgery-Before-Anaesthesia/hos011_master_v05_CANDIDATE.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T12:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T12:14Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-30T12:14Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v05 (asked in J7396)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "HOS UAT/011_Surgery-Before-Anaesthesia/hos011_master_v05_CANDIDATE.mp4",
+        "version": "v05",
+        "card": "HOS:011",
+        "type": "long",
+        "airs": "2027-01-07T18:00Z",
+        "channel": "HOS",
+        "title": "Package and upload HOS 011 long v05 (Anesthesia: The Day Surgery Stopped Hurting) Private, 2027-01-07T18:00Z",
+        "number": "011",
+        "destination": "youtube",
+        "job": "J7396",
+        "okAt": "2026-12-30T11:50:52.983Z"
+      },
+      "board_ok": {
+        "id": "HOS-011",
+        "at": "2026-12-30T11:50:52.983Z",
+        "version": "v05",
+        "handled": true
+      }
     }
   ],
   "focus": [
