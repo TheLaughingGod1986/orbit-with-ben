@@ -1,5 +1,5 @@
 {
-  "next_id": 7468,
+  "next_id": 7470,
   "jobs": [
     {
       "id": "J0886",
@@ -275046,6 +275046,11 @@
           "at": "2026-12-30T12:49Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-30T16:30:00Z"
+        },
+        {
+          "at": "2026-12-30T16:53Z",
+          "by": "relay",
+          "what": "condition verification queued: J7468"
         }
       ],
       "remaining_action": "Render cut_v02 with J6994 bed (assemble_v01_j6995.py --tag v02 --music <bed> --reuse-segs), music_gate + gates, close for independent review",
@@ -275073,10 +275078,11 @@
       "hold": {
         "type": "input",
         "condition": "Recheck J7446 (30 Dec 12:50Z): NOT MET. Music bed job J6994 is still blocked (not done); its own wait recheck is at 16:00Z (generation order met, Chief to reopen or wait for J6883 done). Only a Part 1 take record exists in HOS 137 05_Music; no full bed for cut_v03 (6d6997a8, 596.18 s). When J6994 is done, lay its bed on cut_v03 per Chief 27 Dec 19:44Z, picture unchanged, then music_gate.",
-        "check_at": "2026-12-30T16:30:00Z",
+        "check_at": "2026-12-30T17:53:57+00:00",
         "last_recheck": "J7446",
         "checked_at": "2026-12-30T12:49:47+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J7468"
       }
     },
     {
@@ -287455,6 +287461,11 @@
           "at": "2026-12-30T15:12Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-30T16:45:00Z"
+        },
+        {
+          "at": "2026-12-30T16:53Z",
+          "by": "relay",
+          "what": "condition verification queued: J7469"
         }
       ],
       "remaining_action": "Restore disk headroom, then build Zero cut v02 with the five Chief fixes",
@@ -287485,10 +287496,11 @@
       "hold": {
         "type": "input",
         "condition": "System disk must have at least 20 GB free before assembly. Rechecked 30 Dec 15:14Z (J7460): 4827 MB free (df -m /). Final scan PID 76456 has exited. mini-cleanup NAS offload PID 74412 (nas_offload.py --apply --target-gb 30 --max-gb 60, started 15:08Z by the hourly mini-cleanup) is still running and holds the lock; do not duplicate or interrupt. v01 preserved; v02 not started.",
-        "check_at": "2026-12-30T16:45:00Z",
+        "check_at": "2026-12-30T17:53:57+00:00",
         "last_recheck": "J7460",
         "checked_at": "2026-12-30T15:12:41+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J7469"
       }
     },
     {
@@ -316292,6 +316304,68 @@
       "taskKeys": [
         "HOS:128"
       ]
+    },
+    {
+      "id": "J7468",
+      "title": "Verify condition for J6995",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6995: Recheck J7446 (30 Dec 12:50Z): NOT MET. Music bed job J6994 is still blocked (not done); its own wait recheck is at 16:00Z (generation order met, Chief to reopen or wait for J6883 done). Only a Part 1 take record exists in HOS 137 05_Music; no full bed for cut_v03 (6d6997a8, 596.18 s). When J6994 is done, lay its bed on cut_v03 per Chief 27 Dec 19:44Z, picture unchanged, then music_gate.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6995 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T16:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T16:53Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Render cut_v02 with J6994 bed (assemble_v01_j6995.py --tag v02 --music <bed> --reuse-segs), music_gate + gates, close for independent review",
+      "kind": "review",
+      "recheck_of": "J6995",
+      "due": "2026-12-30T17:53:57+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J7469",
+      "title": "Verify condition for J7136",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7136: System disk must have at least 20 GB free before assembly. Rechecked 30 Dec 15:14Z (J7460): 4827 MB free (df -m /). Final scan PID 76456 has exited. mini-cleanup NAS offload PID 74412 (nas_offload.py --apply --target-gb 30 --max-gb 60, started 15:08Z by the hourly mini-cleanup) is still running and holds the lock; do not duplicate or interrupt. v01 preserved; v02 not started.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7136 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T16:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T16:53Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Restore disk headroom, then build Zero cut v02 with the five Chief fixes",
+      "kind": "review",
+      "recheck_of": "J7136",
+      "due": "2026-12-30T17:53:57+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
