@@ -110,11 +110,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7386 | gemini | open | – | – | 026 vo · for gemini · qa · `gemini-argon` · WW2 026 independently review storyteller narration |  |
 | J7387 | cloud | open (after J7386) | – | – | 026 vo · chief · WW2 026 Chief narration decision after independent review |  |
 | J7388 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7105 via Claude Code after privacy review (fe1036c396) |  |
-| J7389 | mini | claimed | codex | 2026-12-30T02:25Z | 013 thumbs · thumb · WW2 013 Rubber Tanks: spare thumbnail with the words GHOST ARMY |  |
 | J7390 | mini | open (after J7389) | – | – | 013 thumbs · review · WW2 013 Rubber Tanks: which spare thumbnail goes first |  |
 
 Recently finished:
 
+- J7389 done: WW2 013 Rubber Tanks: spare thumbnail with the words GHOST ARMY (Built word-only GHOST ARMY spare, SHA-256 ea901c76477f96f51cc94cc27a35497c7427c0b3ea1fd794a693f0d48d8be934; six-cover 168px sheet and all images hash-verified on NAS. Photo pixels identical to A v04. Records and recipe in WW2 PR 741 at ff1e1589; local privacy, record and channel checks pass. Candidate for Chief review, no editorial PASS or Studio change; GBP 0.)
 - J7382 done: Verify condition for J7369 (Verified unmet: /private/tmp/J7369-wt codex/J7369-description-lines at 167cc1824e (c0f67fb2f6 + 167cc1824e) is not on origin and has no PR; relay publish job J7383 is still open for claudecode. Kept J7369 blocked via wait --recheck J7382 (type dependency, check-at 2026-12-30T02:20:00Z). Thread report posted. No push, Studio change, or spend.)
 - J7381 done: Verify condition for J7107 (NOT MET: live ElevenLabs balance 01:16:56Z = 16,705 left (111,474/128,179); 01:01Z reset not applied yet. 025 needs ~19,700+ after J7105 and J7106 record first. J7107 kept on credits wait, recheck 03:15Z (last_recheck J7381).)
 - J7380 done: Verify condition for J7106 (NOT MET: live balance 16,705 at 01:14:50Z (111,474/128,179; reset 01:01:43Z not applied yet); 024 needs 10,912 + 10,000 = 20,912, and 026 J7105 records first. J7106 credits hold re-recorded, next check 03:15Z.)
@@ -136,4 +136,3 @@ What is different about this one
 
 Do now
   - Nothing to fix.)
-- J7372 done: Publish J7371 via Claude Code after privacy review (6c18bcbbe2) (PR #2403 merged to main (it carries PR #2398). Tests, privacy and role identity checked. Chief (claude, 30 Dec, night 1))
