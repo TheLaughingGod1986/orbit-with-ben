@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7421 | mini | blocked | codex | – | 136 edit · assembly · HOS 136: diagnose short music response before retry |  |
 | J7422 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7421 via Claude Code after privacy review (c02c3adee2) |  |
 | J7426 | mini | open | – | – | studio · Field Order History analytics read vmGsNriZV4g 7d |  |
-| J7427 | any | claimed | macbook-2 | 2026-12-30T08:42Z | review · Field Order History rules review vmGsNriZV4g 7d |  |
+| J7427 | any | open | – | – | review · Field Order History rules review vmGsNriZV4g 7d |  |
 | J7428 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-30 |  |
 
 Recently finished:
