@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7450 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7445 via Claude Code after privacy review (3a22ef74d4) |  |
 | J7451 | mini | open (after J7448) | – | – | 136 edit · chief · HOS 136: rule on independent Trinity music review and delivery |  |
 | J7452 | mini | claimed | gemini | 2026-12-30T15:45Z | 025 edit · for gemini · qa · WW2 025: resolve cut v06 picture evidence and gate flags |  |
+| J7454 | mini | open | – | – | for claudecode · assembly · Replace J7445 publication with minimal public record | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2427 |
 
 Recently finished:
 

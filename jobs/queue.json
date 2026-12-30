@@ -1,5 +1,5 @@
 {
-  "next_id": 7454,
+  "next_id": 7455,
   "jobs": [
     {
       "id": "J0886",
@@ -314739,6 +314739,36 @@
       "taskKeys": [
         "WW2:025"
       ]
+    },
+    {
+      "id": "J7454",
+      "title": "Replace J7445 publication with minimal public record",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling from J7450: FIX REQUIRED on PR #2427 at 3a22ef74d4. The prior thread ruling (8222075534) expressly prohibited publishing that rejected document unchanged. Do not merge that commit or its ancestry. This job corrects publication only; the existing sequencing decision remains in force.\n\nCreate a fresh branch from current origin/main in a clean worktree. Do not cherry-pick or merge codex/J7445-review. Add only jobs/reviews/J7445/REVIEW.md with this minimal text:\n\n# Sequencing review\n\nThe generation-order condition is satisfied. Earlier generation and independent acceptance are separate steps. Existing authorization and all original safeguards remain in force. This record grants no new spending, media acceptance, or public release approval.\n\nEnd of replacement text. Keep operational evidence in the existing local records; do not copy credit balances, spending details, private paths, or internal operational history into the new document or PR. Review the complete diff and commit ancestry for public disclosure, run the email and private-network checks, and open a replacement PR using the studio role identity. Request automatic approval for this changed, minimized content; if refused, stop publication and record the reason, do not route around it. Link the replacement on PR2427 and close PR2427 as superseded without merging or deleting its branch. Park the replacement for the elected Chief to review; do not merge it. Record the replacement URL/head on J7445 and keep that original job held until the replacement is merged and the Chief checks it. No generation, spend, media acceptance, or live YouTube change. J6994 current capability hold and every other production hold stay unchanged.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2427",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T13:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T13:49Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Prepare a minimal replacement note and submit it for review",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Correct the public review note before it is merged"
     }
   ],
   "focus": [
