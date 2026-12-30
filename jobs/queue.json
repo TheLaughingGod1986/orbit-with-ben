@@ -1,5 +1,5 @@
 {
-  "next_id": 7424,
+  "next_id": 7425,
   "jobs": [
     {
       "id": "J0886",
@@ -311214,6 +311214,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7424",
+      "title": "Diagnose short music_v2 responses without spending",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Diagnose the music_v2 duration shortfall without any generation, spend, account mutation or provider contact. HOS 137 J6994 requested 599180 ms and returned 255.268563 s; HOS 128 J6861 requested 329282 ms and returned 213.838 s. Read HOS PR 1389, J7400 CHIEF_RULING.md and preserved API plans/receipts. Determine the documented supported endpoint/payload and exact-duration guarantees; propose a bounded remedy with live credit guards and no retry after ambiguity. Preserve the one-take limit and rejected files. No loops, stretching, synthetic replacement, provider substitution, further music request or automatic reopening of J6994/J6995. Commit findings in a clean PR for Chief acceptance; any new generation needs separate scope and acceptance. Current take failed length; independent listening cannot waive it. This is the next dependency for J6994, not production approval.",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1389",
+      "film": "137",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T06:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T06:29Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the supported duration request and propose a bounded repair without spending credits",
+      "kind": "assembly",
+      "plain": "Find why the music service returned only part of the requested score"
     }
   ],
   "focus": [
