@@ -303495,19 +303495,31 @@
           "at": "2026-12-30T08:49Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T08:49Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Waiting until 2026-12-30T08:30Z for post-T068 clean Pacific days and 48h API settle",
+      "remaining_action": "Checking detail.json settlement, J6850 context, and import script",
       "kind": "studio",
       "plain": "Read two clean post-T068 Pacific days for Liberty Ships and import the 48h window once API settles",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-30T08:49Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check analytics settlement and prior J6850 report",
+          "Import 48h Pacific window into studio_read.json",
+          "Read clean post-T068 Studio metrics and T068 status",
+          "Commit findings and update board"
+        ]
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J7317",
