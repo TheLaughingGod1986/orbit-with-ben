@@ -15,7 +15,7 @@ export type StudioRead = {
 };
 type Metrics = Record<string, number>;
 type WindowRead = { startDate: string; endDate: string; metrics: Metrics | null; sources?: Record<string, unknown>[] | null };
-type VideoDetail = { title: string; publishedAt?: string | null; seconds: number; chapters?: number[]; windows: Record<string, WindowRead>; suggested?: Record<string, unknown>[] | null; retention: RetentionPoint[] };
+type VideoDetail = { title: string; publishedAt?: string | null; seconds: number; chapters?: number[]; windows: Record<string, WindowRead>; suggested?: Record<string, unknown>[] | null; countries?: Record<string, unknown>[] | null; engaged?: Record<string, unknown> | null; retention: RetentionPoint[] };
 type FilmRead = { id: string; title: string; window: string; startDate: string; endDate: string; metrics: Metrics | null; impressions: number | null; ctr: number | null; viewed: number | null; watchHours: number | null; sources: WindowRead['sources']; suggested: VideoDetail['suggested']; retention: RetentionPoint[]; checkpoints: { seconds: number; ratio: number | null }[]; newViewers: number | null; returningViewers: number | null; studioMissing: Record<string, string>; testCompare: unknown; flags: string[]; medianAvgSeconds?: number | null; avgSecondsVsMedian?: number | null; medianCtr?: number | null; medianViewed?: number | null; ctrVsMedian?: number | null; viewedVsMedian?: number | null };
 export type Detail = { through: string; takenAt?: string; channelId: string; subscribers: number | null; channel: Record<string,unknown>; videos: Record<string, VideoDetail>; failures: string[] };
 export async function collectFieldOrder(s: Snapshot, q: Query): Promise<Detail> {
@@ -43,6 +43,9 @@ export async function collectFieldOrder(s: Snapshot, q: Query): Promise<Detail> 
     for(const row of pace ?? [])longDaily[String(row.day)]=(longDaily[String(row.day)]??0)+Number(row.estimatedMinutesWatched);
     if (year) minutes += Number(year[0]?.estimatedMinutesWatched ?? 0); else complete=false;
     const suggested = await safe(`${v.id}:suggested`,{startDate:published,filters:`${filters};insightTrafficSourceType==RELATED_VIDEO`,dimensions:'insightTrafficSourceDetail',metrics:'views',sort:'-views',maxResults:'25'});
+    // Who is watching each film, and how many stayed past the opening seconds (Ben, 30 Dec 2026).
+    const countries = await safe(`${v.id}:countries`,{startDate:published,filters,dimensions:'country',metrics:'views,estimatedMinutesWatched',sort:'-views',maxResults:'10'});
+    const engaged = await safe(`${v.id}:engaged`,{startDate:published,filters,metrics:'views,engagedViews,estimatedMinutesWatched'});
     const windows: Record<string,WindowRead> = {};
     for (const [label,days] of [['48h',2],['7d',7]] as const) {
       const endDate = addDays(published,days-1);
@@ -51,7 +54,7 @@ export async function collectFieldOrder(s: Snapshot, q: Query): Promise<Detail> 
       const sources = await safe(`${v.id}:${label}:sources`,{startDate:published,endDate,filters,dimensions:'insightTrafficSourceType',metrics:'views'});
       windows[label] = {startDate:published,endDate,metrics:metrics?.[0] as Metrics ?? null,sources};
     }
-    d.videos[v.id] = { title:v.title, publishedAt:v.publishedAt, seconds:v.seconds, chapters:v.chapters ?? [], windows, suggested, retention:s.analytics?.retention?.[v.id] ?? [] };
+    d.videos[v.id] = { title:v.title, publishedAt:v.publishedAt, seconds:v.seconds, chapters:v.chapters ?? [], windows, suggested, countries, engaged:engaged?.[0] ?? null, retention:s.analytics?.retention?.[v.id] ?? [] };
   }
   d.channel.publicLongDaily = complete ? longDaily : null;
   d.channel.publicLongHoursEstimate = complete ? minutes/60 : null;
