@@ -286797,10 +286797,10 @@
       "stage": "edit",
       "after": "J7105",
       "eta_min": 240,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-30T10:55Z",
-      "eta": "2026-12-30T14:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
       "result": "",
@@ -287084,6 +287084,11 @@
           "at": "2026-12-30T10:57Z",
           "by": "codex",
           "what": "step 1 of 5 done: System disk remains about 8.4 GiB free. Safe repair is running; existing NAS offload PID 83217 owns the lock and rsync is active. No duplicate copy or render started; existing 106 parts retained."
+        },
+        {
+          "at": "2026-12-30T10:58Z",
+          "by": "codex",
+          "what": "released: Safe repair completed: 8562 MB free, below mandatory 20 GB. Existing NAS offload PID 83217 owns lock; rsync PID 99844 copying scratch to staging. No duplicate or render started. Resume existing /Volumes/MiniWork/scratch/J7136-wt branch codex/J7136-zero-first-cut, handoff v07, 106 rendered parts, after headroom restored. Remaining shots 4/13/46, archive overlays, captions, render, checks, independent QA and NAS/PR. Progress retained 1/5; no film media changed."
         }
       ],
       "remaining_action": "Finish the three pictures and assembly once disk headroom is restored",
