@@ -1,5 +1,5 @@
 {
-  "next_id": 7436,
+  "next_id": 7437,
   "jobs": [
     {
       "id": "J0886",
@@ -312850,6 +312850,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J7436",
+      "title": "Repair push guard gaps found in J7434 Chief review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief Codex ruling, 30 Dec 2026: FIX on PR #2419 head 0b9a3f18e6564fdc719ef984e2ccab9ea8f0cca9. Parent J7434 stays held; no merge authorized.\n\nRepair both hooks on the existing PR branch in a clean worktree. Independent probes using its local bare remote fixture found both hooks return 0 for: (1) an email introduced only in a merge resolution, (2) 101 new files introduced only in a merge commit, (3) an email in text containing a NUL byte, (4) an email on an added line beginning two plus signs and a space. The patch parsers mistake the last for a file header. Add regression tests for all four in both hooks, plus a header-like line followed by another offending line, asserting output never contains matched text. Preserve destination-known merge exemptions without skipping novel merge content. Binary/unreadable content must not silently count as inspected; handle or fail closed under the brief. Preserve every identity check.\n\nFix CI failures test_no_private_network (test_push_content_guard.py literal fixture) and test_channel_ratchet (git_identity.py hard-coded channel name) without weakening their gates. 49 existing content/identity/install tests passed in this review. Keep them green and obtain green required CI.\n\nInstalled guard is already on 12/12 Mini clones (fresh scan confirmed hash 720c955ac0a2). Leave existing protections in place while repairing; do not roll back or bypass them. Install the corrected version only with recorded before/after hashes and counts, no private paths or values in public evidence. Document MacBook rollout for after approval. No spend, history rewrite or direct main push.\n\nFinish with updated PR/evidence and park for independent Chief re-review. Do not close J7434, claim PASS or merge. Existing J7435 is the downstream independent acceptance job; do not start a duplicate or create a dependency cycle. See review evidence in jobs/reviews/J7434/CHIEF_REVIEW.md on codex/J7434-ruling.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T10:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T10:13Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair both hooks, add regressions and clear failing checks",
+      "due": "2026-12-30T20:00:00Z",
+      "kind": "assembly",
+      "plain": "Close four gaps in the guard that protects public repositories"
     }
   ],
   "focus": [
