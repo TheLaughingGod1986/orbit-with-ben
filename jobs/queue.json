@@ -314509,10 +314509,10 @@
       "stage": "edit",
       "after": "J7448",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-30T13:35Z",
-      "eta": "2026-12-30T15:35Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-30T13:32Z",
       "result": "",
@@ -314536,6 +314536,11 @@
           "at": "2026-12-30T13:37Z",
           "by": "codex",
           "what": "step 0 of 3 done: 5.1 GiB free; existing nas_offload PID 83217 already running. No duplicate launched. Read PR1394 full diff and independent recommendation; no ruling or merge yet."
+        },
+        {
+          "at": "2026-12-30T13:37Z",
+          "by": "codex",
+          "what": "released: Clean checkpoint: disk 5.1 GiB below mandatory 20 GB floor. Existing nas_offload PID 83217 --apply --target-gb 30 --max-gb 60 --json is running; do not duplicate. Resume after headroom restored. PR1394 head 02f83a9673be245669b7b0b6802332b748c7296a targets codex/J6883-parts; full diff read, checks successful, Gemini recommends KEEP. PR1393 full review, candidate verification, guarded delivery to main and parent ruling still unfinished. J6883 held and J6884 unchanged; no spend or public action."
         }
       ],
       "remaining_action": "Restore disk headroom, then finish evidence and stacked PR review",
