@@ -287074,9 +287074,14 @@
           "at": "2026-12-30T10:55Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T10:56Z",
+          "by": "codex",
+          "what": "step 1 of 5 done: Resumed handoff v07 and 106 existing parts; system disk has 8.5 GiB free, MiniWork 140 GiB. Checking safe repair and NAS offload before further assembly."
         }
       ],
-      "remaining_action": "Finish held pictures and assembly after the running NAS offload restores disk headroom",
+      "remaining_action": "Restore mandatory disk headroom, then finish the three pictures, overlays and captions",
       "kind": "assembly",
       "plain": "Build the first full version of the captured Zero film",
       "due": "2027-01-03T20:00:00Z",
@@ -287089,7 +287094,7 @@
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-12-30T10:08Z",
+        "at": "2026-12-30T10:56Z",
         "by": "codex",
         "plan": [
           "Verify inputs",
@@ -287098,7 +287103,7 @@
           "Run gates and independent review",
           "Verify NAS and submit PR"
         ],
-        "note": "Repair done; 9.4 GB free. Existing NAS offload owns lock; no duplicate. Cut remains unfinished; handoff v07 retained."
+        "note": "Resumed handoff v07 and 106 existing parts; system disk has 8.5 GiB free, MiniWork 140 GiB. Checking safe repair and NAS"
       }
     },
     {
