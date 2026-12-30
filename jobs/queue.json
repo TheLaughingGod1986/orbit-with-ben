@@ -284061,13 +284061,13 @@
       "stage": "vo",
       "after": "J7238",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T01:18Z",
-      "eta": "2026-12-30T02:18Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T14:52Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J7105-ww2 codex/J7105",
       "history": [
         {
           "at": "2026-12-26T14:52Z",
@@ -284118,6 +284118,11 @@
           "at": "2026-12-30T01:30Z",
           "by": "codex",
           "what": "step 5 of 6 done: One take 810.76s; full Scribe 98.09%; -19.6 LUFS, sample peak -3.7 dBFS; all 7 chapter checks pass. 4894 TTS credits, account 11564 after. 42 NAS files hash-verified. WW2 fe1036c3 and ledger 90113824c2 committed locally. Direct ledger push refused; use Claude Code."
+        },
+        {
+          "at": "2026-12-30T01:30Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J7105-ww2 codex/J7105"
         }
       ],
       "remaining_action": "Publish both committed record branches through Claude Code, then independent review",
@@ -284142,7 +284147,12 @@
       },
       "taskKeys": [
         "WW2:026"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /private/tmp/J7105-ww2 codex/J7105",
+        "check_at": "2026-12-30T07:30:42+00:00"
+      }
     },
     {
       "id": "J7106",
