@@ -315658,19 +315658,29 @@
           "at": "2026-12-30T15:37Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T15:38Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Install the merged guard across MacBook clones and verify installed hooks",
+      "remaining_action": "Inventorying studio clones/worktrees and verifying Git version",
       "due": "2027-01-01T20:00:00Z",
       "kind": "assembly",
       "plain": "Install and test the repaired privacy check in every studio copy on the MacBook",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-30T15:37Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-30T15:38Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inventory clones and verify Git",
+          "Install canonical guard on clones",
+          "Verify hashes, registry, and chains",
+          "Probe installed hooks on bare remotes",
+          "Commit receipt PR and post thread report"
+        ]
       }
     }
   ],
