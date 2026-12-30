@@ -313967,13 +313967,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-30T12:49Z",
-      "eta": "2026-12-30T14:49Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T12:44Z",
-      "result": "",
+      "result": "Condition not met: J6994 (HOS 137 music bed) still blocked, not done; no full bed in 05_Music. J6995 kept waiting, next check 2026-12-30T16:30Z.",
       "history": [
         {
           "at": "2026-12-30T12:44Z",
@@ -313989,6 +313989,11 @@
           "at": "2026-12-30T12:49Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T12:49Z",
+          "by": "claudecode",
+          "what": "done: Condition not met: J6994 (HOS 137 music bed) still blocked, not done; no full bed in 05_Music. J6995 kept waiting, next check 2026-12-30T16:30Z."
         }
       ],
       "remaining_action": "Verify readiness: Render cut_v02 with J6994 bed (assemble_v01_j6995.py --tag v02 --music <bed> --reuse-segs), music_gate + gates, close for independent review",
