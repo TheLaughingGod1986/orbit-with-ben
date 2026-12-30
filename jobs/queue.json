@@ -318346,9 +318346,14 @@
           "at": "2026-12-30T21:27Z",
           "by": "gemini",
           "what": "step 3 of 5 done: All 7 changed shots (s019, s052, s061, s066, s072, s103, s107) inspected at native 1600x900, 360px/168px phone size, and 2fps moving video + audio against narration: 7/7 PASS, 0 edge/label/sync/motion defects; WW2:024 scores 8/10 ready (no 0s, First Look PASS)"
+        },
+        {
+          "at": "2026-12-30T21:29Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Updated WW2:024 in film_scores.json to v09 (8/10 ready, fixes cleared, 17/17 tests pass), staged p39_mix_v09.mp4 to iCloud WW2 UAT (sha256 ac4823dc), and uploaded 720p faststart watch copy to R2 (ww2-024-v09-db173fa75c7dfef3b1e6)"
         }
       ],
-      "remaining_action": "Updating film_scores.json, committing J7484 review PR in clean worktree, and staging v09 on Ben's watch page",
+      "remaining_action": "Arming Ben's watch page via jobs.py awaits, verifying live playback, and opening OWB review PR",
       "due": "2027-01-07T20:00:00Z",
       "kind": "qa",
       "plain": "A last look at the 37mm cannon fighter film, then it goes to you to watch.",
@@ -318361,9 +318366,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-30T21:27Z",
+        "at": "2026-12-30T21:29Z",
         "by": "gemini",
         "plan": [
           "Locate v09 files and J7483 notes",
@@ -318372,7 +318377,7 @@
           "Update film_scores.json and commit review",
           "Arm Ben's watch page and verify playback"
         ],
-        "note": "All 7 changed shots (s019, s052, s061, s066, s072, s103, s107) inspected at native 1600x900, 360px/168px phone size, and"
+        "note": "Updated WW2:024 in film_scores.json to v09 (8/10 ready, fixes cleared, 17/17 tests pass), staged p39_mix_v09.mp4 to iClo"
       },
       "taskKeys": [
         "WW2:024"
