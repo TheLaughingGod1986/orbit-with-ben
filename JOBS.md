@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7421 | mini | blocked | codex | – | 136 edit · assembly · HOS 136: diagnose short music response before retry |  |
 | J7422 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7421 via Claude Code after privacy review (c02c3adee2) |  |
 | J7432 | mini | claimed | gemini | 2026-12-30T11:02Z | review · Verify condition for J7136 |  |
-| J7433 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7433 | mini | claimed | codex | 2026-12-30T11:06Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
