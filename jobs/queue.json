@@ -318942,9 +318942,14 @@
           "at": "2026-12-30T21:43Z",
           "by": "codex",
           "what": "step 1 of 4 done: Read-only scan remains active in directory traversal; bucket untouched, baseline Play checks passed."
+        },
+        {
+          "at": "2026-12-30T21:47Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: tmux J7491-dry; log /Users/benjaminoats/_desk/logs/J7491-dry.log; completion /Users/benjaminoats/_desk/logs/J7491-dry.done. Original scan stopped before the detached copy started. Store unchanged: 6423928659 bytes, 288 objects; zero deleted. Board check passed 7 expected entries, site 200."
         }
       ],
-      "remaining_action": "Complete the NAS source scan before reviewing removal candidates",
+      "remaining_action": "Wait for the detached source scan, then review every proposed removal",
       "due": "2026-12-31T09:33:00Z",
       "kind": "assembly",
       "storeRoom": true,
@@ -318953,7 +318958,7 @@
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-30T21:43Z",
+        "at": "2026-12-30T21:47Z",
         "by": "codex",
         "plan": [
           "List store and board",
@@ -318961,7 +318966,7 @@
           "Retire copies and relist",
           "Verify watch links and report"
         ],
-        "note": "Read-only scan remains active in directory traversal; bucket untouched, baseline Play checks passed."
+        "note": "tmux J7491-dry; log /Users/benjaminoats/_desk/logs/J7491-dry.log; completion /Users/benjaminoats/_desk/logs/J7491-dry.do"
       }
     },
     {
