@@ -309299,13 +309299,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-30T03:24Z",
-      "eta": "2026-12-30T05:24Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T03:15Z",
-      "result": "",
+      "result": "parked for Chief: MET. Live ElevenLabs balance 03:25:05Z 30 Dec = 132,316 of 132,316 left (reset applied); covers 024 (J7106, first) and 025 v06 (9,669 chars, sha 2a12dd58, still latest) + tags + 10,000 reserve, about 32,000. J7107 hold updated (last_recheck J7403). Chief run: python3 scripts/jobs.py reopen J7107 --agent <chief> --git, after reopening J7106.",
       "history": [
         {
           "at": "2026-12-30T03:15Z",
@@ -309321,6 +309321,11 @@
           "at": "2026-12-30T03:24Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T03:25Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: MET. Live ElevenLabs balance 03:25:05Z 30 Dec = 132,316 of 132,316 left (reset applied); covers 024 (J7106, first) and 025 v06 (9,669 chars, sha 2a12dd58, still latest) + tags + 10,000 reserve, about 32,000. J7107 hold updated (last_recheck J7403). Chief run: python3 scripts/jobs.py reopen J7107 --agent <chief> --git, after reopening J7106."
         }
       ],
       "remaining_action": "Verify readiness: Record the narration after the voice credits reset on 30 December",
