@@ -311084,9 +311084,14 @@
           "at": "2026-12-30T05:46Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/J7421 codex/J7421"
+        },
+        {
+          "at": "2026-12-30T06:34Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T11:46:53Z"
         }
       ],
-      "remaining_action": "Publish committed diagnosis for Chief review",
+      "remaining_action": "Await corrected diagnosis publication and Chief recovery decision",
       "due": "2026-12-30T12:00:00Z",
       "kind": "assembly",
       "plain": "Checks why the music ended early and plans a repair without spending credits",
@@ -311106,9 +311111,9 @@
         "HOS:136"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/J7421 codex/J7421",
-        "check_at": "2026-12-30T11:46:53+00:00"
+        "type": "dependency",
+        "condition": "J7422 Chief review recorded: publication exists as HOS PR 1388 but merge is held on failed privacy test; J7425 repairs four legacy storage pointers. Wait for verified merge through J7422, then separate Chief acceptance of diagnosis and recovery evidence. No music retry, spend, cap increase or production PASS authorized.",
+        "check_at": "2026-12-30T11:46:53Z"
       }
     },
     {
