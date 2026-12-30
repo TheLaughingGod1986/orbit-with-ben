@@ -307170,9 +307170,14 @@
           "at": "2026-12-30T02:50Z",
           "by": "codex",
           "what": "remaining action: Chief ruled B leads, A phone and C hook FIX; corrections J7395 then independent review and watch placement J7396"
+        },
+        {
+          "at": "2026-12-30T02:51Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T10:00:00Z"
         }
       ],
-      "remaining_action": "Chief ruled B leads, A phone and C hook FIX; corrections J7395 then independent review and watch placement J7396",
+      "remaining_action": "Ruling complete; publish privacy-reviewed branch, then Chief checks deliverable. Corrections J7395, watch J7396.",
       "due": "2027-01-12T18:00:00Z",
       "kind": "review",
       "plain": "Checking the three anesthesia thumbnails and getting the film ready for you to watch",
@@ -307200,7 +307205,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7376-chief-review codex/J7376-chief-review",
+        "check_at": "2026-12-30T10:00:00Z"
+      }
     },
     {
       "id": "J7377",
