@@ -263036,9 +263036,14 @@
           "at": "2026-12-30T14:52Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Reading J6962 FIX + J6861 bed v03 (5b191fca, 632.714 s). Deletion = exactly two whole segments."
+        },
+        {
+          "at": "2026-12-30T14:58Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Steps 1-2 done: removed rows N6:AC_WAVEd+e (repeat sentence confirmed by ASR, both cut points in silence); VO/SFX stems 632.714 s sample-exact; picture re-encoding detached (frames 16362-16662 dropped). Bed laid at -18 dB base (-40.6 LUFS) + Chief's -3 dB from 9:04 + 6 short dips of 4-6 dB: sfx_kit level PASS."
         }
       ],
-      "remaining_action": "Cut the repeated sentence (545.652-555.672 s, rows N6:AC_WAVEd+e) from cut_v03 picture and stems",
+      "remaining_action": "Mux cut v04 (picture + VO + SFX + laid bed), run picture, polish, music_gate --video and loudness checks",
       "due": "2026-12-31T18:00:00Z",
       "kind": "assembly",
       "plain": "Puts the Edison and Tesla film together",
@@ -263047,9 +263052,9 @@
       ],
       "urgent": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-30T14:52Z",
+        "at": "2026-12-30T14:58Z",
         "by": "claudecode",
         "plan": [
           "Cut the 10 s repeat from v03",
@@ -263057,7 +263062,7 @@
           "Build cut v04 and run checks",
           "Save, hash and hand to J6863"
         ],
-        "note": "Reading J6962 FIX + J6861 bed v03 (5b191fca, 632.714 s). Deletion = exactly two whole segments."
+        "note": "Steps 1-2 done: removed rows N6:AC_WAVEd+e (repeat sentence confirmed by ASR, both cut points in silence); VO/SFX stems "
       }
     },
     {
