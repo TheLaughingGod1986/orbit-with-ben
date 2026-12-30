@@ -315347,9 +315347,14 @@
           "at": "2026-12-30T18:16Z",
           "by": "relay",
           "what": "condition verification queued: J7476"
+        },
+        {
+          "at": "2026-12-30T18:19Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-30T21:30:00Z"
         }
       ],
-      "remaining_action": "Wait for J7465 repeat-rule evidence and Chief acceptance before merging OWB PR #2434 / WW2 PR #766 or arming WW2:024 v08 watch",
+      "remaining_action": "Wait for Chief review/acceptance of J7465 (OWB PR #2441) and bounded v09 repair ruling before merging PR #2434/#766 or arming WW2:024 watch",
       "due": "2027-01-08T20:00:00Z",
       "kind": "qa",
       "plain": "Check the fixed pictures in the 37mm cannon fighter film before Ben watches it",
@@ -315380,12 +315385,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Chief HOLD 30 Dec: J7465 (claimed by macbook-2, step 2/5, ETA 2026-12-30T17:56Z) must resolve reported source coverage 3-4 for C03/C04/C05/C11/C12/C14 in v08 against the same-stretch twice-at-most ruling, with exact intervals and minimal repairs or corrected measurements, and Chief must accept the evidence. No merge of OWB PR #2434 or WW2 PR #766 and no Ben watch until accepted.",
-        "check_at": "2026-12-30T19:16:01+00:00",
-        "last_recheck": "J7466",
-        "checked_at": "2026-12-30T16:00:36+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J7476"
+        "condition": "Chief HOLD 30 Dec: J7465 complete (OWB PR #2441 open, commit 856e465cb9, thread #8226759019) proving C03/C04/C05/C11/C14 (depth 3) and C12 (depth 4) are real >2x repeats in v08 (4.998 s rendered) and supplying the 7-shot v09 repair list; Chief has not yet reviewed/accepted PR #2441 or ruled on v09 assembly/QA. OWB PR #2434 and WW2 PR #766 remain OPEN/held; no merge and no Ben watch until Chief accepts J7465 evidence and resolves v09.",
+        "check_at": "2026-12-30T21:30:00Z",
+        "last_recheck": "J7476",
+        "checked_at": "2026-12-30T18:19:20+00:00",
+        "checked_by": "macbook-2"
       },
       "escalated_at": "2026-12-30T16:39Z"
     },
