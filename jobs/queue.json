@@ -311257,6 +311257,11 @@
           "at": "2026-12-30T06:34Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-30T12:00:00Z"
+        },
+        {
+          "at": "2026-12-30T07:03Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Wait for J7425 privacy correction, then review green checks and merge diagnosis",
@@ -311284,7 +311289,8 @@
         "type": "dependency",
         "condition": "Chief ruling 30 Dec: do not merge PR 1388 at c02c3adee2; tests fail on four legacy private-network pointers. J7425 must correct the pointers and deliver a privacy-clean exact head with all required checks green; elected Chief then reviews and merges locally with role identity. Publication remains incomplete; no music approval.",
         "check_at": "2026-12-30T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-30T07:03Z"
     },
     {
       "id": "J7423",
