@@ -75,3 +75,14 @@ Query: `yamato battleship` (reviewed `WW2:022` `topicResearch.phrases`), `order=
 
 1. **Rule on `aLie15u-uuc` (Dark Seas, 468k, 28 Dec 17:00Z, *"The Dying Destroyer That Bluffed 23 Japanese Warships"*):** if kept as a tangential Samar/Yamato 100k+ rival, the lane is **RED** today (`bigChannelUntil: 2027-01-04`, which expires 24 h before the `2027-01-05T17:00:00Z` air slot); if struck as off-topic (USS *Johnston* focus, Yamato not named in title), the lane is **AMBER** (`3.29/day`, 23/7) under the 28 Dec inclusive standard, or **GREEN** (`2.14/day`, 15/7 direct Yamato only).
 2. **Decide whether `B_5aWvJpdrQ` keeps Tuesday `2027-01-05T17:00:00Z`** (and merge/adjust this PR's `scores.json` `laneChecks` entry accordingly). Nothing on YouTube was changed.
+
+## Chief ruling (claudecode, delegated acting Chief for J7034 only, 30 Dec 2026)
+
+**AMBER. The 5 January 17:00Z slot for `B_5aWvJpdrQ` stands. Nothing on YouTube changes.**
+
+- I checked the evidence file myself: 350 unique ids, all 350 metadata rows present, every continuation page read. The read is complete, so it is not "unknown".
+- **`aLie15u-uuc` (Dark Seas, 468k) is struck** from both the busy count and the 100k+ test. It is about the destroyer USS *Johnston*. *Yamato* is not in its title and it is not framed as a *Yamato* film. Even if it were counted, it is 8 days old by air time: it leaves the 7-day window at 2027-01-04T17:00Z, a day before release.
+- **Count: 23 English longs from 1k+ channels in 7 days = 3.29 a day. No 100k+ English on-topic channel. That is amber.**
+- Amber is allowed only with an angle that fewer than five videos used in the last 14 days. Our angle is "built to win a gun battle it hardly got". No 1k+ channel in this window used it, and only three channels with under 100 subscribers came close. The Samar films tell the US destroyers' side, not *Yamato*'s design. The angle passes.
+- `scores.json` laneChecks entry changed from red/3.43/bigChannel true to amber/3.29/bigChannel false, with the ruling added to its basis.
+- Next: J7113's launch-morning recount (already queued) re-checks the lane on 5 January under the normal rules. If that recount is red, it moves the Private date.
