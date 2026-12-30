@@ -311675,9 +311675,14 @@
           "at": "2026-12-30T07:19Z",
           "by": "relay",
           "what": "condition verification queued: J7431"
+        },
+        {
+          "at": "2026-12-30T07:22Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-30T08:25:00Z"
         }
       ],
-      "remaining_action": "Run FOH 010 vmGsNriZV4g 7d rules review after J7426 imports 22-28 Dec PT Studio read",
+      "remaining_action": "Run FOH 010 vmGsNriZV4g 7d rules review after Chief merges PR #2413 (J7426) onto main",
       "due": "2026-12-30T05:00:22Z",
       "kind": "review",
       "plain": "Update the channel's rules from what Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day's first seven days taught us",
@@ -311695,9 +311700,11 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J7426 (Field Order History analytics read vmGsNriZV4g 7d, open since 2026-12-30T06:41Z) has imported the strict 2026-12-22..2026-12-28 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2026-12-30T06:44Z: READS.md 7d row pending / No matching dated Studio read; board.json impressions/ctr null; studio_read.json has only 48h for vmGsNriZV4g)",
-        "check_at": "2026-12-30T08:19:08+00:00",
-        "recheck_task": "J7431"
+        "condition": "J7426 data PR #2413 (FOH 010 vmGsNriZV4g strict 2026-12-22..2026-12-28 PT Studio read, commit 6461329747, Rules check SUCCESS) merged by Chief Codex into main so channels/ww2/05_Analytics/READS.md, board.json and studio_read.json carry the 7d read (verified 2026-12-30T07:22Z on main: READS.md 7d pending, board.json impressions/ctr null, studio_read.json 48h only; PR #2413 OPEN, J7426 blocked for Chief)",
+        "check_at": "2026-12-30T08:25:00Z",
+        "last_recheck": "J7431",
+        "checked_at": "2026-12-30T07:22:07+00:00",
+        "checked_by": "gemini"
       }
     },
     {
