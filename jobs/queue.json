@@ -306375,9 +306375,14 @@
           "at": "2026-12-30T00:58Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T00:58Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Reload the two private listings and correct only their first description lines",
+      "remaining_action": "Check both private Shorts and their public parent titles against the approved corrections",
       "kind": "studio",
       "plain": "Fixing the film links in two private Short descriptions",
       "progress": {
@@ -306385,9 +306390,16 @@
         "of": 3,
         "at": "2026-12-30T00:58Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check live descriptions and targets",
+          "Correct and verify two first lines",
+          "Sync records and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031",
+        "OWB:064"
+      ]
     },
     {
       "id": "J7370",
