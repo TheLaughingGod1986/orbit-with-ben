@@ -316758,13 +316758,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-30T17:18Z",
-      "eta": "2026-12-30T19:18Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T17:17Z",
-      "result": "",
+      "result": "Condition UNMET for J7467 (HOS 128): J7472 (approved Proposal A1 archive safety replacement + P2:02c/P2:02d adjacent-diagram repair + verified cut_v06 evidence, per Chief ruling OWB PR #2445 / thread #8228707709) is still open/unbuilt after macbook-2 preflight release for a longer Mini assembly slot (thread #8228790395, #8228839308). Verified no cut_v06 exists in studio-live (cut_v01-v05 only) or archive, and no J7472 HOS PR exists (open HOS #1398/#1399 unchanged). Kept J7467 blocked via jobs.py wait J7467 --agent macbook --type input --recheck J7473 --check-at 2026-12-31T12:00:00Z with updated condition and action. Original gates and Ben watch due 4 Jan 12:00 London unchanged; GBP 0, read-only, no PR/upload/schedule/KEEP.",
       "history": [
         {
           "at": "2026-12-30T17:17Z",
@@ -316805,6 +316805,11 @@
           "at": "2026-12-30T17:21Z",
           "by": "macbook",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-30T17:23Z",
+          "by": "macbook",
+          "what": "done: Condition UNMET for J7467 (HOS 128): J7472 (approved Proposal A1 archive safety replacement + P2:02c/P2:02d adjacent-diagram repair + verified cut_v06 evidence, per Chief ruling OWB PR #2445 / thread #8228707709) is still open/unbuilt after macbook-2 preflight release for a longer Mini assembly slot (thread #8228790395, #8228839308). Verified no cut_v06 exists in studio-live (cut_v01-v05 only) or archive, and no J7472 HOS PR exists (open HOS #1398/#1399 unchanged). Kept J7467 blocked via jobs.py wait J7467 --agent macbook --type input --recheck J7473 --check-at 2026-12-31T12:00:00Z with updated condition and action. Original gates and Ben watch due 4 Jan 12:00 London unchanged; GBP 0, read-only, no PR/upload/schedule/KEEP."
         }
       ],
       "remaining_action": "Record unmet condition hold on J7467 (--recheck J7473) with next check 2026-12-31T12:00:00Z",
