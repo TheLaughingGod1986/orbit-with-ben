@@ -316753,9 +316753,14 @@
           "at": "2026-12-30T17:18Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T17:19Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J7472 corrected-cut evidence, then return to independent film review",
+      "remaining_action": "Inspect J7467, J7470, J7472 records and HOS 128 evidence",
       "kind": "review",
       "recheck_of": "J7467",
       "due": "2026-12-30T18:17:11+00:00",
@@ -316769,12 +316774,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-30T17:18Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-30T17:19Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J7467, J7470, J7472 and HOS 128 state",
+          "Verify evidence, PRs and approval history",
+          "Decide wait or reopen for J7467",
+          "Post studio thread report and finish"
+        ]
       }
     }
   ],
