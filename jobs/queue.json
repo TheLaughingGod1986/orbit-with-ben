@@ -318105,16 +318105,21 @@
           "at": "2026-12-30T20:44Z",
           "by": "codex",
           "what": "step 1 of 4 done: Exact seven-shot list inspected; isolated WW2 branch created; tmux J7483-render running, preserving untouched closed GOPs and losslessly patching repair windows."
+        },
+        {
+          "at": "2026-12-30T20:45Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Seven repair shots rendered and patched; v09 built as 873110f6. Verification running in tmux J7483-verify; no change to v08."
         }
       ],
-      "remaining_action": "Render seven changes and enforce strict source-frame repeat counts",
+      "remaining_action": "Verify frame and stream parity, strict source repeats, and house checks",
       "due": "2027-01-04T20:00:00Z",
       "kind": "assembly",
       "plain": "Seven small picture swaps in the 37mm cannon fighter film, then it is ready for a last check.",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-30T20:44Z",
+        "at": "2026-12-30T20:45Z",
         "by": "codex",
         "plan": [
           "Inspect exact edits and renderer",
@@ -318122,7 +318127,7 @@
           "Verify picture and preserved streams",
           "Save master and open pull request"
         ],
-        "note": "Exact seven-shot list inspected; isolated WW2 branch created; tmux J7483-render running, preserving untouched closed GOP"
+        "note": "Seven repair shots rendered and patched; v09 built as 873110f6. Verification running in tmux J7483-verify; no change to "
       },
       "taskKeys": [
         "WW2:024"
