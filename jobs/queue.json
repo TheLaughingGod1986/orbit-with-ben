@@ -313980,9 +313980,14 @@
           "at": "2026-12-30T12:46Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T12:46Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief: merge HOS PRs #1381 + #1382 and OWB #2407, then check in the covers",
+      "remaining_action": "Inspecting J7396 and its predecessor",
       "kind": "review",
       "recheck_of": "J7396",
       "due": "2026-12-30T13:44:55+00:00",
@@ -313996,12 +314001,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2026-12-30T12:46Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J7396 & predecessor",
+          "Verify gates & approvals",
+          "Update J7396 state",
+          "Report & close J7447"
+        ]
       }
     }
   ],
