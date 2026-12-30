@@ -1,0 +1,59 @@
+[
+  {
+    "input": "https://%79outube.com/watch?v=x",
+    "redirect": false,
+    "synthetic_status": 200,
+    "fake_transport_hosts": [
+      "youtube.com"
+    ],
+    "excluded_host_admitted": true
+  },
+  {
+    "input": "https://%79outube.com/watch?v=x",
+    "redirect": true,
+    "synthetic_status": 200,
+    "fake_transport_hosts": [
+      "source.example",
+      "youtube.com"
+    ],
+    "excluded_host_admitted": true
+  },
+  {
+    "input": "https://www%2eyoutube.com/watch?v=x",
+    "redirect": false,
+    "synthetic_status": 200,
+    "fake_transport_hosts": [
+      "www.youtube.com"
+    ],
+    "excluded_host_admitted": true
+  },
+  {
+    "input": "https://www%2eyoutube.com/watch?v=x",
+    "redirect": true,
+    "synthetic_status": 200,
+    "fake_transport_hosts": [
+      "source.example",
+      "www.youtube.com"
+    ],
+    "excluded_host_admitted": true
+  },
+  {
+    "input": "https://youtu%2ebe/x",
+    "redirect": false,
+    "synthetic_status": 200,
+    "fake_transport_hosts": [
+      "youtu.be"
+    ],
+    "excluded_host_admitted": true
+  },
+  {
+    "input": "https://youtu%2ebe/x",
+    "redirect": true,
+    "synthetic_status": 200,
+    "fake_transport_hosts": [
+      "source.example",
+      "youtu.be"
+    ],
+    "excluded_host_admitted": true
+  }
+]
