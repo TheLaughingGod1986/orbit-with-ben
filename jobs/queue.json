@@ -317302,9 +317302,14 @@
           "at": "2026-12-30T18:16Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T18:17Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J7465 repeat-rule evidence and Chief acceptance before merging OWB PR #2434 / WW2 PR #766 or arming WW2:024 v08 watch",
+      "remaining_action": "Inspecting J7456, J7465, PR #2441/#2434/#766 and studio thread",
       "kind": "review",
       "recheck_of": "J7456",
       "due": "2026-12-30T19:16:01+00:00",
@@ -317318,12 +317323,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-30T18:16Z",
+        "at": "2026-12-30T18:17Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J7456, J7465, PRs and thread",
+          "Verify Chief acceptance & condition",
+          "Update J7456 wait or reopen & close J7476"
+        ]
       }
     }
   ],
