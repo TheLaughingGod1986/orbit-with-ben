@@ -1,5 +1,5 @@
 {
-  "next_id": 7437,
+  "next_id": 7438,
   "jobs": [
     {
       "id": "J0886",
@@ -312997,6 +312997,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7437",
+      "title": "Install approved push guard on the MacBook",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "Chief Codex, J7436 independent KEEP, 30 December 2026. PR #2419 merged at 241bd1b4551d336ee14400876a7ad664b2968bb5. After J7435 independent acceptance is done, install this approved guard on every studio clone on the MacBook using scripts/install_git_identity.py. Follow jobs/reviews/J7434/ROLLOUT.md: verify git >=2.36, scan before and after, keep existing protections until replaced, record clone counts and before/after hashes only, no private paths or values in public evidence. Probe installed hooks against a local bare remote: normal small push succeeds, address and bulk violations fail with no matched text printed. Keep identity checks. Do not rewrite history or bypass hooks. If Git is too old or machine unavailable, record typed condition and concrete retry; no spend. Return rollout evidence and any failures to the elected Chief. Review ruling jobs/reviews/J7436/CHIEF_REVIEW.md on PR #2421 if that is its assigned number; use actual linked review PR from J7436 report. No live-video action.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J7435",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T10:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T10:33Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "After independent acceptance, install and verify the approved guard on MacBook clones",
+      "due": "2026-12-31T20:00:00Z",
+      "kind": "assembly",
+      "plain": "Protect the MacBook repositories from accidental private or bulk uploads"
     }
   ],
   "focus": [
