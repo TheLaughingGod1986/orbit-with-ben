@@ -81,6 +81,10 @@ def install(repo):
             git(repo, 'config', '--worktree', key, value)
     hooks.mkdir(parents=True, exist_ok=True)
     guard.write_text(pathlib.Path(__file__).with_name('git_identity.py').read_text())
+    # J7436: the destinations the guard scans for addresses, from the channel registry (the copy cannot import it).
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    import channels
+    (hooks / 'studio_git_identity.json').write_text(json.dumps({'content_repos': channels.push_content_repos()}) + '\n')
     if hook.exists() and MARKER not in text:
         hook.rename(backup)
     # Save stdin once so both guards receive exactly the same ref updates.
@@ -105,6 +109,6 @@ if __name__ == '__main__':
     for arg in sys.argv[1:]:
         try:
             count += install(pathlib.Path(arg).resolve())
-        except (RuntimeError, subprocess.SubprocessError, OSError, ValueError):
+        except (RuntimeError, subprocess.SubprocessError, OSError, ValueError, KeyError):
             sys.exit('Identity installation refused; no identity values printed')
     print(json.dumps({'checkouts_changed': count}))

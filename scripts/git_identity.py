@@ -180,7 +180,10 @@ def outgoing_ranges(repo, lines, dest=None):
 
 
 # J7434 (30 Dec 2026): the push guard also reads what a push adds, not only who wrote it.
-CONTENT_REPOS = re.compile(r"(^|[/:])(orbit-with-ben|history-of-science)(\.git)?/?$", re.I)
+# Which destinations get the address scan is the channel registry's to say (channels/channels.json, studio section
+# `push_content_scan`), never spelled here: from scripts/ it asks channels.py; an installed copy reads the names the
+# installer wrote beside it (CONTENT_REPOS_FILE). When neither can be read, every destination is scanned (fail closed).
+CONTENT_REPOS_FILE = "studio_git_identity.json"
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
 OK_EMAIL = re.compile(r"(?:[^@\s]+@(?:[A-Za-z0-9-]+\.)*example\.invalid|noreply@github\.com|[^@\s]+@users\.noreply\.github\.com"
                       r"|noreply@anthropic\.com|git@github\.com)$", re.I)
@@ -190,24 +193,100 @@ PRIVATE_NET = re.compile(r"(?<![\d.])(?:10\.{o}\.{o}\.{o}|192\.168\.{o}\.{o}|172
                          .replace("{o}", _OCT))
 BULK_LIMIT = 100
 BULK_OK = re.compile(r"J\d+$")
+HUNK = re.compile(rb"@@ -\d+(?:,(\d+))? \+\d+(?:,(\d+))? @@")
+# Merge commits are read as remerge diffs: only what the merge itself adds beyond re-merging its parents, so merging
+# main in (content the destination has) passes and content new in a merge resolution is read. --text reads binary and
+# NUL-holding files as text even when attributes say -diff; anything git still will not show as lines refuses.
+LOG = ("-c", "core.quotepath=off", "log", "--root", "--diff-merges=remerge", "--no-color", "--no-ext-diff",
+       "--no-textconv", "-M")
+
+
+def content_repo_names():
+    """Repo names (as in a destination URL) whose pushes get the address scan, or None when unknown."""
+    here = pathlib.Path(__file__).resolve().parent
+    try:
+        sys.path.insert(0, str(here))
+        import channels
+        return channels.push_content_repos()
+    except Exception:
+        pass
+    finally:
+        if sys.path and sys.path[0] == str(here):
+            sys.path.pop(0)
+    try:
+        import json
+        names = json.loads((here / CONTENT_REPOS_FILE).read_text())["content_repos"]
+        if isinstance(names, list) and names and all(isinstance(n, str) and n for n in names):
+            return names
+    except Exception:
+        pass
+    return None
 
 
 def content_scanned(dest) -> bool:
-    """Address and network checks apply to pushes to orbit-with-ben or history-of-science (by destination name)."""
-    return bool(dest) and bool(CONTENT_REPOS.search(str(dest).strip()))
+    """Address and network checks apply to pushes whose destination names a registry-listed repo (all, when the list
+    cannot be read)."""
+    names = content_repo_names()
+    if names is None:
+        return True
+    pat = r"(^|[/:])(" + "|".join(re.escape(n) for n in names) + r")(\.git)?/?$"
+    return bool(dest) and bool(re.search(pat, str(dest).strip(), re.I))
 
 
 def line_flags(text):
-    """(email, network) for one added line; allowed addresses are ignored."""
+    """(email, network) for one added line; allowed addresses are ignored. NUL bytes are dropped first, so text with
+    NULs (or UTF-16) is still read."""
+    text = text.replace("\x00", "")
     mail = any(not OK_EMAIL.match(m.group(0)) for m in EMAIL.finditer(text))
     return mail, bool(PRIVATE_NET.search(text))
 
 
+def _shown(path):
+    """A file name safe to print: one whose name itself holds an address is not spelled out."""
+    return "(a file whose name holds an address)" if any(line_flags(path)) else path
+
+
+def added_lines(patch: bytes):
+    """(path, text) for every added line of a `git log -p -U0` patch. Headers are read only between hunks and each
+    hunk's lines are counted from its @@ header, so an added line that looks like a header is still an added line.
+    ReadFailed on binary content or anything that does not parse."""
+    path, old, new = None, 0, 0
+    for raw in patch.split(b"\n"):
+        if old > 0 or new > 0:
+            c = raw[:1]
+            if c == b"+" and new > 0:
+                new -= 1
+                yield path, raw[1:].decode("utf-8", "replace")
+            elif c == b"-" and old > 0:
+                old -= 1
+            elif c == b" " and old > 0 and new > 0:
+                old, new = old - 1, new - 1
+            elif c != b"\\":
+                raise ReadFailed("the lines to be pushed could not be parsed")
+            continue
+        if raw.startswith(b"@@ "):
+            m = HUNK.match(raw)
+            if not m:
+                raise ReadFailed("the lines to be pushed could not be parsed")
+            old, new = int(m.group(1) or 1), int(m.group(2) or 1)
+        elif raw.startswith(b"@@") and not raw.startswith(b"@@C "):
+            raise ReadFailed("the lines to be pushed could not be parsed")
+        elif raw.startswith(b"diff --git ") or raw.startswith(b"@@C "):
+            path = None
+        elif raw.startswith(b"+++ "):
+            name = raw[4:].decode("utf-8", "replace")
+            path = name[2:] if name.startswith("b/") else (None if name == "/dev/null" else name)
+        elif raw.startswith(b"Binary files ") or raw.startswith(b"GIT binary patch"):
+            raise ReadFailed("a pushed file could not be read as text")
+    if old or new:
+        raise ReadFailed("the lines to be pushed could not be parsed")
+
+
 def content_problems(repo, lines, dest=None, env=None):
     """Messages (file names and counts only, never matched text) for what a push would add: an email address or a
-    private network address in a line new to an orbit-with-ben / history-of-science destination, or any commit
-    adding more than BULK_LIMIT new files without STUDIO_BULK_OK=J<id>. Merge commits are skipped: their content
-    is checked through the commits they bring that the destination lacks. ReadFailed when anything is unreadable."""
+    private network address in a line new to a registry-listed destination, or any commit (merges included: only
+    what the merge itself adds) adding more than BULK_LIMIT new files without STUDIO_BULK_OK=J<id>. ReadFailed when
+    anything is unreadable."""
     env = os.environ if env is None else env
     if not guarded(repo):
         return []
@@ -215,8 +294,12 @@ def content_problems(repo, lines, dest=None, env=None):
     problems = []
     bulk_ok = bool(BULK_OK.match(env.get("STUDIO_BULK_OK", "").strip()))
     for rng in ranges:
-        r = _git(repo, "-c", "core.quotepath=off", "log", "--no-merges", "--format=@@C %H",
-                 "--diff-filter=A", "--name-only", *rng)
+        r = _git(repo, "rev-list", "--min-parents=3", *rng)
+        if r.returncode:
+            raise ReadFailed("the outgoing commits could not be read")
+        if r.stdout.strip():
+            raise ReadFailed("an outgoing merge has more than two parents and cannot be checked")
+        r = _git(repo, *LOG, "--format=@@C %H", "--diff-filter=A", "--name-only", *rng)
         if r.returncode:
             raise ReadFailed("the outgoing file list could not be read")
         counts, sha = {}, None
@@ -234,26 +317,16 @@ def content_problems(repo, lines, dest=None, env=None):
         return problems
     hits = {}
     for rng in ranges:
-        r = subprocess.run(["git", "-C", str(repo), "-c", "core.quotepath=off", "log", "--no-merges", "-p", "-U0",
-                            "--no-color", "--no-ext-diff", "--no-textconv", "--format=@@C %H", *rng],
-                           capture_output=True)
+        r = subprocess.run(["git", "-C", str(repo), *LOG, "-p", "-U0", "--text", "--src-prefix=a/", "--dst-prefix=b/",
+                            "--format=@@C %H", *rng], capture_output=True)
         if r.returncode:
             raise ReadFailed("the lines to be pushed could not be read")
-        path = None
-        for raw in r.stdout.split(b"\n"):
-            if raw.startswith(b"+++ "):
-                name = raw[4:].decode("utf-8", "replace")
-                path = name[2:] if name.startswith("b/") else (None if name == "/dev/null" else name)
-                continue
-            if raw.startswith(b"diff --git ") or raw.startswith(b"@@C "):
-                path = None if raw.startswith(b"@@C ") else path
-                continue
-            if path and raw.startswith(b"+"):
-                mail, net = line_flags(raw[1:].decode("utf-8", "replace"))
-                if mail or net:
-                    h = hits.setdefault(path, [0, 0])
-                    h[0] += mail
-                    h[1] += net
+        for path, text in added_lines(r.stdout):
+            mail, net = line_flags(text)
+            if mail or net:
+                h = hits.setdefault(_shown(path or "(unnamed file)"), [0, 0])
+                h[0] += mail
+                h[1] += net
     for path, (mail, net) in sorted(hits.items()):
         kinds = ", ".join(k for k, n in ((f"{mail} line(s) with an email address", mail),
                                         (f"{net} line(s) with a private network address", net)) if n)

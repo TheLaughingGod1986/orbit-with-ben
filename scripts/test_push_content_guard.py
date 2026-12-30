@@ -88,8 +88,8 @@ class PushContent(unittest.TestCase):
 
     def test_allowed_addresses_and_lookalikes_pass(self):
         tip = self.commit({"ok.md": f"{ROLE} noreply@anthropic.com git@github.com 1+x@users.noreply.github.com "
-                                    "noreply@github.com actions/checkout@v4 @types/node 8.8.8.8 v10.2.3.4.5 "
-                                    "172.32.1.1\n"})
+                                    "noreply@github.com actions/checkout@v4 @types/node 8.8.8.8 "
+                                    f"v{'.'.join(['10', '2', '3', '4', '5'])} 172.32.1.1\n"})
         self.assertPassed(self.hooks(tip))
 
     def test_other_repos_skip_the_address_scan(self):
@@ -139,6 +139,83 @@ class PushContent(unittest.TestCase):
             r = subprocess.run([*runner, "origin", str(self.remote)], input=stdin, capture_output=True, text=True,
                                cwd=self.work, env=self.env)
             self.assertEqual(r.returncode, 0, r.stderr)
+
+    # J7436 (Chief review of J7434): merge resolutions, NUL text, binary attributes, header-like added lines.
+    def _evil_merge(self, files):
+        """A topic merged into main where the merge commit itself (not either parent) adds `files`."""
+        git(self.work, "checkout", "-qb", "topic", self.base)
+        self.commit({"topic.md": "work\n"}, "topic")
+        git(self.work, "checkout", "-q", "main")
+        git(self.work, "merge", "-q", "--no-commit", "--no-ff", "topic")
+        for name, text in files.items():
+            p = self.work / name
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(text) if isinstance(text, str) else p.write_bytes(text)
+        git(self.work, "add", *files)
+        git(self.work, "commit", "-qm", "merge topic")
+        merged = git(self.work, "rev-parse", "HEAD")
+        self.assertEqual(len(git(self.work, "rev-list", "--parents", "-1", merged).split()), 3)
+        return merged
+
+    def test_email_only_in_merge_resolution_refused(self):
+        tip = self._evil_merge({"README.md": f"base\nask {MAIL}\n"})
+        self.assertRefused(self.hooks(tip), "README.md", "email address")
+
+    def test_bulk_files_only_in_merge_commit_refused(self):
+        tip = self._evil_merge(self._many(101, "merged"))
+        self.assertRefused(self.hooks(tip), "adds 101 new files")
+        self.assertPassed(self.hooks(tip, STUDIO_BULK_OK="J7436"))
+
+    def test_email_in_nul_text_refused(self):
+        tip = self.commit({"data.bin": "x"})
+        (self.work / "data.bin").write_bytes(b"head\x00\x01 " + MAIL.encode() + b"\n")
+        git(self.work, "add", "data.bin")
+        git(self.work, "commit", "-qm", "nul")
+        self.assertRefused(self.hooks(git(self.work, "rev-parse", "HEAD")), "data.bin", "email address")
+
+    def test_binary_attribute_does_not_hide_lines(self):
+        self.commit({".gitattributes": "*.dat -diff binary\n"})
+        tip = self.commit({"x.dat": f"plain text {NET}\n"})
+        self.assertRefused(self.hooks(tip), "x.dat", "private network address")
+
+    def test_utf16_text_refused(self):
+        (self.work / "u16.txt").write_bytes(f"mail {MAIL}\n".encode("utf-16-le"))
+        git(self.work, "add", "u16.txt")
+        git(self.work, "commit", "-qm", "u16")
+        self.assertRefused(self.hooks(git(self.work, "rev-parse", "HEAD")), "u16.txt", "email address")
+
+    def test_added_line_like_a_file_header_is_scanned(self):
+        tip = self.commit({"pp.md": f"++ {MAIL}\n"})
+        self.assertRefused(self.hooks(tip), "pp.md", "1 line(s) with an email address")
+
+    def test_header_like_line_then_offending_line(self):
+        tip = self.commit({"pp.md": f"++ b/{MAIL}\nat {NET} now\n+++ x\n"})
+        for r in self.hooks(tip):
+            self.assertEqual(r.returncode, 1, r.stderr)
+            self.assertIn("pp.md: 1 line(s) with an email address, 1 line(s) with a private network address", r.stderr)
+            self.assertNotIn(MAIL, r.stderr)
+            self.assertNotIn(NET, r.stderr)
+            self.assertNotIn("+++", r.stderr)
+
+    def test_file_named_with_an_address_is_not_spelled_out(self):
+        tip = self.commit({f"{NET}.md": f"{NET}\n"})
+        self.assertRefused(self.hooks(tip), "a file whose name holds an address")
+
+    def test_parser_refuses_binary_and_broken_patches(self):
+        for patch in (b"@@C x\n\ndiff --git a/b b/b\nBinary files /dev/null and b/b differ\n",
+                      b"@@C x\n\ndiff --git a/b b/b\n+++ b/b\n@@ -0,0 +1,2 @@\n+one\n",
+                      b"@@C x\n\ndiff --git a/b b/b\n+++ b/b\n@@@ -1 -1 +1 @@@\n"):
+            with self.assertRaises(git_identity.ReadFailed):
+                list(git_identity.added_lines(patch))
+        lines = list(git_identity.added_lines(b"diff --git a/b b/b\n+++ b/b\n@@ -0,0 +1,2 @@\n+++ b/zz\n+two\n"))
+        self.assertEqual(lines, [("b", "++ b/zz"), ("b", "two")])
+
+    def test_unknown_scan_list_scans_every_destination(self):
+        tip = self.commit({"nas.txt": f"{NET}\n"})
+        with patch.object(git_identity, "content_repo_names", return_value=None):
+            found = git_identity.content_problems(self.work, [f"refs/heads/main {tip} refs/heads/main {self.base}"],
+                                                  "https://github.com/x/ww2-channel.git", env={})
+        self.assertTrue(any("nas.txt" in f for f in found))
 
     def test_unreadable_range_refused(self):
         tip = self.commit({"a.md": "clean\n"})
