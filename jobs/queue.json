@@ -316258,17 +316258,22 @@
           "at": "2026-12-30T16:48Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: v05 picture built: 18981 frames / 632.700 s. P1:03a 16.800-19.900 s (label fades out by 19.75 s), safetya 19.900-22.167 s. Measured cut positions: v04 lead 0-9 frames with 19 cuts on speech; v05 148/149 clear cuts at lead 0, 0 on speech."
+        },
+        {
+          "at": "2026-12-30T16:53Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: cut_v05 a44e5fea on studio-live + NAS archive, SHA-verified; HOS PR #1398. Lead fixed (0 cuts on speech). music/sfx/loudness PASS; picture_qa 3 FAIL (safetya reuse vs 10 s SAME_STRETCH; 2 timeline-strip split-panel hits)."
         }
       ],
-      "remaining_action": "Gates (picture_qa, polish, music_gate, loudness) and SHA-verified copies running under nohup; then HOS PR",
+      "remaining_action": "Parked for Chief: 3 picture_qa hits need rulings",
       "due": "2026-12-31T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Adds the approved missing opening shot and verifies the corrected cut",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-30T16:48Z",
+        "at": "2026-12-30T16:53Z",
         "by": "claudecode",
         "plan": [
           "Find v04 inputs and verify safetya source",
@@ -316277,7 +316282,7 @@
           "Check late-film picture lead",
           "Save SHA-verified copies and open HOS PR"
         ],
-        "note": "v05 picture built: 18981 frames / 632.700 s. P1:03a 16.800-19.900 s (label fades out by 19.75 s), safetya 19.900-22.167 "
+        "note": "cut_v05 a44e5fea on studio-live + NAS archive, SHA-verified; HOS PR #1398. Lead fixed (0 cuts on speech). music/sfx/loud"
       },
       "taskKeys": [
         "HOS:128"
