@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7462 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6863 via Claude Code after privacy review (8066f92869) |  |
 | J7463 | mini | blocked | codex | – | assembly · J7458: reinstall repaired push guard on the Mini | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2432 |
 | J7465 | mini | claimed | macbook-2 | 2026-12-30T17:56Z | 024 edit · review · P-39: resolve remaining repeated clip intervals before watch |  |
-| J7466 | mini | open | – | – | review · Verify condition for J7456 |  |
+| J7466 | mini | claimed | gemini | 2026-12-30T17:58Z | review · Verify condition for J7456 |  |
 
 Recently finished:
 
