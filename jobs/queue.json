@@ -318119,16 +318119,21 @@
           "at": "2026-12-30T20:45Z",
           "by": "codex",
           "what": "step 2 of 4 done: Seven repair shots rendered and patched; v09 built as 873110f6. Verification running in tmux J7483-verify; no change to v08."
+        },
+        {
+          "at": "2026-12-30T20:49Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Strict actual-source audit PASS: all 14 clips have maximum frame coverage 2 (C13 1); regression tests pass. First assembly rejected for timing; corrected assembly cc273cf0 built at consistent time base and now verifying."
         }
       ],
-      "remaining_action": "Verify frame and stream parity, strict source repeats, and house checks",
+      "remaining_action": "Finish full-frame parity, house checks and final-shot edge review",
       "due": "2027-01-04T20:00:00Z",
       "kind": "assembly",
       "plain": "Seven small picture swaps in the 37mm cannon fighter film, then it is ready for a last check.",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-30T20:45Z",
+        "at": "2026-12-30T20:49Z",
         "by": "codex",
         "plan": [
           "Inspect exact edits and renderer",
@@ -318136,7 +318141,7 @@
           "Verify picture and preserved streams",
           "Save master and open pull request"
         ],
-        "note": "Seven repair shots rendered and patched; v09 built as 873110f6. Verification running in tmux J7483-verify; no change to "
+        "note": "Strict actual-source audit PASS: all 14 clips have maximum frame coverage 2 (C13 1); regression tests pass. First assemb"
       },
       "taskKeys": [
         "WW2:024"
