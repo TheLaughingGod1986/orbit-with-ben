@@ -316243,21 +316243,34 @@
           "at": "2026-12-30T16:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T16:39Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Restore the approved picture change at 19.90 seconds and verify cut v05",
+      "remaining_action": "Finding v04 scratch inputs and the kept flow_n2_safetya clip",
       "due": "2026-12-31T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Adds the approved missing opening shot and verifies the corrected cut",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T16:38Z",
+        "of": 5,
+        "at": "2026-12-30T16:39Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Find v04 inputs and verify safetya source",
+          "Build v05 picture with P1:03a split",
+          "Mux and rerun all checks",
+          "Check late-film picture lead",
+          "Save SHA-verified copies and open HOS PR"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     }
   ],
   "focus": [
