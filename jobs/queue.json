@@ -287981,13 +287981,13 @@
       "stage": "edit",
       "after": "J7107",
       "eta_min": 240,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-30T15:36Z",
-      "eta": "2026-12-30T19:36Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
-      "result": "",
+      "result": "Cut v07 99ad6caf (17,969 frames): CH 9252 crop [14,14,786,456], CL 652 crop [20,78,780,505], CH 9251 rematted, all on RGB(17,21,26) with the label inside the photo; CH 9251/9252 logged in ARCHIVE_PROVENANCE.md (1943 lines only). Audio/captions packet-identical to v02 (-14.4 LUFS/-1.5 dBTP). NAS 07_Edit/J7140-cut-v07 hash-verified. Gates on v07: polish 10 fails, all Chief-accepted diagram flags (was 14); picture_qa fails = reuse <=4 + same diagram flags; order check clean. ww2 PR #755 7242d27d out of draft, CI passed, handoff v11. Next: J7141 independent sound/motion/caption check + score. No PASS, no merge. GBP 0.",
       "history": [
         {
           "at": "2026-12-26T17:07Z",
@@ -288348,6 +288348,11 @@
           "at": "2026-12-30T15:46Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: Handoff v11 pushed 7242d27d; ww2 PR #755 out of draft, CI check passed"
+        },
+        {
+          "at": "2026-12-30T15:46Z",
+          "by": "claudecode",
+          "what": "done: Cut v07 99ad6caf (17,969 frames): CH 9252 crop [14,14,786,456], CL 652 crop [20,78,780,505], CH 9251 rematted, all on RGB(17,21,26) with the label inside the photo; CH 9251/9252 logged in ARCHIVE_PROVENANCE.md (1943 lines only). Audio/captions packet-identical to v02 (-14.4 LUFS/-1.5 dBTP). NAS 07_Edit/J7140-cut-v07 hash-verified. Gates on v07: polish 10 fails, all Chief-accepted diagram flags (was 14); picture_qa fails = reuse <=4 + same diagram flags; order check clean. ww2 PR #755 7242d27d out of draft, CI passed, handoff v11. Next: J7141 independent sound/motion/caption check + score. No PASS, no merge. GBP 0."
         }
       ],
       "remaining_action": "Hand over to J7141",
