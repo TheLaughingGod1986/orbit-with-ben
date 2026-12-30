@@ -316298,9 +316298,14 @@
           "at": "2026-12-30T17:01Z",
           "by": "codex",
           "what": "remaining action: Chief FIX: wait for J7470 replacement of later safety repeat and gate evidence; timeline-strip hits cleared narrowly. Then J6863 final review."
+        },
+        {
+          "at": "2026-12-30T17:16Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T12:00:00Z"
         }
       ],
-      "remaining_action": "Chief FIX: wait for J7470 replacement of later safety repeat and gate evidence; timeline-strip hits cleared narrowly. Then J6863 final review.",
+      "remaining_action": "Wait for J7472 corrected-cut evidence, then return to independent film review",
       "due": "2026-12-31T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -316321,7 +316326,12 @@
       },
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J7470 Chief review selected A1 archive safety replacement. J7472 must deliver the replacement, adjacent-diagram repair and verified new-cut evidence before this opening repair is cleared; then independent J6863 review. No KEEP or watch staging.",
+        "check_at": "2026-12-31T12:00:00Z"
+      }
     },
     {
       "id": "J7468",
