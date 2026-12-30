@@ -318336,9 +318336,14 @@
           "at": "2026-12-30T21:22Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Located v09 (J7483_mix_v09_verified_g/p39_mix_v09.mp4, sha256 ac4823dc), verified J7483 was built by codex (gemini independent), read J7465 repair list and J7483 handoff"
+        },
+        {
+          "at": "2026-12-30T21:26Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Proved byte-for-byte parity vs v08: audio ADTS/pkt/PCM identical, captions pkt/SRT identical, opening frames 0..1283 decoded bit-identical (and payloads identical, timebase 1/12288->1/24000); all 14 moving clips independently verified <=2x continuous & decoded source-frame depth (0 frames >2)"
         }
       ],
-      "remaining_action": "Proving v08 byte parity (audio, captions, frames 0-1283), <=2x source frame depth, and extracting 7 changed shots",
+      "remaining_action": "Inspecting all 7 changed shots at full size (1600x900), phone size (360px/168px), and in motion with audio against narration",
       "due": "2027-01-07T20:00:00Z",
       "kind": "qa",
       "plain": "A last look at the 37mm cannon fighter film, then it goes to you to watch.",
@@ -318351,9 +318356,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-30T21:22Z",
+        "at": "2026-12-30T21:26Z",
         "by": "gemini",
         "plan": [
           "Locate v09 files and J7483 notes",
@@ -318362,7 +318367,7 @@
           "Update film_scores.json and commit review",
           "Arm Ben's watch page and verify playback"
         ],
-        "note": "Located v09 (J7483_mix_v09_verified_g/p39_mix_v09.mp4, sha256 ac4823dc), verified J7483 was built by codex (gemini indep"
+        "note": "Proved byte-for-byte parity vs v08: audio ADTS/pkt/PCM identical, captions pkt/SRT identical, opening frames 0..1283 dec"
       },
       "taskKeys": [
         "WW2:024"
