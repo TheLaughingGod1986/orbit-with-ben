@@ -312904,19 +312904,29 @@
           "at": "2026-12-30T10:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T10:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Repair both hooks, add regressions and clear failing checks",
+      "remaining_action": "Fix merge, binary and plus-plus line gaps in both push hooks",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Close four gaps in the guard that protects public repositories",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T10:14Z",
+        "of": 5,
+        "at": "2026-12-30T10:15Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Set up worktree on PR branch",
+          "Fix merge, binary and header parsing in both hooks",
+          "Add regression tests and fix CI gates",
+          "Push, get green CI, reinstall with hashes",
+          "Park for Chief re-review"
+        ]
       }
     }
   ],
