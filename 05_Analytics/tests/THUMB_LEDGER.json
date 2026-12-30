@@ -2135,7 +2135,7 @@
     },
     {
       "id": "T045",
-      "status": "running",
+      "status": "done",
       "started": "2026-12-01",
       "channel": "owb",
       "film": "064",
@@ -2144,15 +2144,33 @@
       "job": "J4359",
       "test_type": "thumbnail_only",
       "experiment_id": 1,
-      "readBack": "2026-12-01",
+      "readBack": "2026-12-30",
       "tags": [
         "rule14",
         "rule18",
         "rule19",
         "rule26"
       ],
-      "result": null,
-      "note": "Armed 1 Dec 2026 (J4359, after Ben UAT OK 2026-12-01T22:38:44Z via J3023, Chief packaging PASS J3883, independent cut PASS J4299, and J4354 Private upload): 3-way thumbnail-only Test & Compare in YouTube Studio CDP 9223 on 7WOH8YGkPgU (Private scheduled Wed 16 Dec 2026 18:00 London / 18:00Z) with fixed 57-char title 'Every Planet Explained in 12 Minutes (Mercury to Neptune)'. Slot 1 (A): 064_thumb_A_extreme_worlds_v02.jpg (8 EXTREME WORLDS, sha256 bc1b60db); Slot 2 (B): 064_thumb_B_venus_uranus_v02.jpg (464°C / -224°C, sha256 29ea71da); Slot 3 (C): 064_thumb_C_real_nasa_saturn_v02.jpg (REAL NASA PHOTOS, sha256 4ec5544c). No prior test existed. Reloaded Studio edit page verified 3-way split preview (experimentId=1, CREATOR_EXPERIMENT_ARM_COUNT_3, hasThumbnails=true, hasTitles=false, CREATOR_EXPERIMENT_STATE_INITIALIZED / Ineligible until scheduled air), fixed title, description (3914 chars), 18 tags, and Scheduled Private visibility unchanged. Evidence: jobs/readbacks/J4359.json. (Built as J3719_v02 under J3817/J3835 by gemini on --kind thumb fallback.)",
+      "result": {
+        "wt_a": null,
+        "wt_b": null,
+        "wt_c": null,
+        "winner": "draw",
+        "read": "2026-12-30",
+        "views_during_test_period": 24,
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "finished_reason": "CREATOR_EXPERIMENT_FINISHED_REASON_COMPLETED",
+        "winner_arm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "experiment_id": 1,
+        "started_at_utc": "2026-12-16T18:00:10Z",
+        "finished_at_utc": "2026-12-30T18:19:39Z",
+        "studio_read_utc": "2026-12-30T20:05:05Z",
+        "modal_read_utc": "2026-12-30T20:05:45Z",
+        "read_by": "J7487 gemini, Studio A/B test report modal + get_creator_videos videoCreatorExperiment (read-only, CDP 9223)",
+        "evidence": "jobs/reviews/J7487/REPORT.md"
+      },
+      "note": "Armed 1 Dec 2026 (J4359, after Ben UAT OK 2026-12-01T22:38:44Z via J3023, Chief packaging PASS J3883, independent cut PASS J4299, and J4354 Private upload): 3-way thumbnail-only Test & Compare in YouTube Studio CDP 9223 on 7WOH8YGkPgU (Private scheduled Wed 16 Dec 2026 18:00 London / 18:00Z) with fixed 57-char title 'Every Planet Explained in 12 Minutes (Mercury to Neptune)'. Slot 1 (A): 064_thumb_A_extreme_worlds_v02.jpg (8 EXTREME WORLDS, sha256 bc1b60db); Slot 2 (B): 064_thumb_B_venus_uranus_v02.jpg (464°C / -224°C, sha256 29ea71da); Slot 3 (C): 064_thumb_C_real_nasa_saturn_v02.jpg (REAL NASA PHOTOS, sha256 4ec5544c). No prior test existed. Reloaded Studio edit page verified 3-way split preview (experimentId=1, CREATOR_EXPERIMENT_ARM_COUNT_3, hasThumbnails=true, hasTitles=false, CREATOR_EXPERIMENT_STATE_INITIALIZED / Ineligible until scheduled air), fixed title, description (3914 chars), 18 tags, and Scheduled Private visibility unchanged. Evidence: jobs/readbacks/J4359.json. (Built as J3719_v02 under J3817/J3835 by gemini on --kind thumb fallback.) | J7487 finished readback (2026-12-30T20:05:05Z / modal 20:05:45Z, CDP 9223, read-only): experimentId=1 FINISHED (COMPLETED, 2026-12-16T18:00:10Z to 2026-12-30T18:19:39Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', 24 views during test period, all three watch-time shares '—' / null), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / Option A 8 EXTREME WORLDS retained, 'Now visible to all viewers', live maxresdefault sha256 72cd6397...b2307 unchanged), title \"Solar System Explained: Every Planet in 12 Minutes\" and description (3908 chars) unchanged; zero Studio mutations. Recorded as draw via thumb_ledger.py result T045. Evidence: jobs/reviews/J7487/REPORT.md.",
       "a": {
         "maker": "gemini",
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/08_Thumbnail/J3719_v02/064_thumb_A_extreme_worlds_v02.jpg",
@@ -2170,7 +2188,11 @@
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/08_Thumbnail/J3719_v02/064_thumb_C_real_nasa_saturn_v02.jpg",
         "sha256": "4ec5544c4fd9a7e9338bb207be936c90ec2d0683eb307e45d3224aa7458903f1",
         "text": "REAL NASA PHOTOS"
-      }
+      },
+      "started_at_utc": "2026-12-16T18:00:10Z",
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_FINISHED",
+      "arm_count": 3,
+      "readback_job": "J7487"
     },
     {
       "id": "T046",
