@@ -318316,9 +318316,14 @@
           "at": "2026-12-30T21:20Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T21:21Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check the seven changed shots, re-mark the film, put it on the watch page.",
+      "remaining_action": "Locating v09 cut, shotlist, captions, and J7483/J7465 evidence",
       "due": "2027-01-07T20:00:00Z",
       "kind": "qa",
       "plain": "A last look at the 37mm cannon fighter film, then it goes to you to watch.",
@@ -318332,12 +318337,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T21:20Z",
+        "of": 5,
+        "at": "2026-12-30T21:21Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Locate v09 files and J7483 notes",
+          "Verify v08 parity and <=2x repeat depth",
+          "Inspect 7 changed shots at full and phone size",
+          "Update film_scores.json and commit review",
+          "Arm Ben's watch page and verify playback"
+        ]
+      },
+      "taskKeys": [
+        "WW2:024"
+      ]
     },
     {
       "id": "J7485",
