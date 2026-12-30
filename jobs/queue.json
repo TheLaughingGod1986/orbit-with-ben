@@ -313192,9 +313192,14 @@
           "at": "2026-12-30T10:54Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T10:55Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS128: independently listen to the completed chapter music",
+      "remaining_action": "Reading J7424 ruling, chapter plans, and verifying audio files and hashes",
       "due": "2026-12-30T20:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -313204,12 +313209,19 @@
       "plain": "Checks that the Edison and Tesla music fits the story and joins cleanly",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T10:54Z",
+        "of": 4,
+        "at": "2026-12-30T10:55Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read plans and verify audio hashes",
+          "Listen to v03, Part 1, and OWB026",
+          "Audit 15 unreadable inventory entries",
+          "Write review evidence and hand back to J6861"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J7439",
