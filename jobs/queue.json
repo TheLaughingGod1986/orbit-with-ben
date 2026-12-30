@@ -314655,9 +314655,14 @@
           "at": "2026-12-30T13:44Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T13:44Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await J7452 independent picture evidence, then resolve for J7141 finished-cut review",
+      "remaining_action": "Reading J7140 hold and J7452 result",
       "kind": "review",
       "recheck_of": "J7140",
       "due": "2026-12-30T14:43:23+00:00",
@@ -314675,9 +314680,15 @@
         "of": 3,
         "at": "2026-12-30T13:44Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J7140 + J7452 state",
+          "Check condition",
+          "Record wait/recheck and finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:025"
+      ]
     }
   ],
   "focus": [
