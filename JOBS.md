@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7434, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -43,21 +43,20 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6790 | mini | blocked | claudecode | – | 021 picture · chart · WW2 021 Atlantic Wall: draw the remaining code diagrams |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6854 | any | blocked | gemini | – | 021 edit · review · WW2 021 Atlantic Wall: independent mark of the re-ordered story text |  |
-| J6861 | mini | blocked | claudecode | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
+| J6861 | mini | open | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: music bed |  |
 | J6862 | mini | blocked | gemini | – | 128 edit · assembly · HOS 128 Edison and Tesla: first cut |  |
 | J6863 | mini | open (after J6862) | – | – | 128 edit · qa · HOS 128 Edison and Tesla: independent cut review and film score |  |
-| J6883 | mini | blocked | claudecode | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
+| J6883 | mini | open | – | – | 136 edit · assembly · HOS 136 Trinity: music bed |  |
 | J6884 | mini | blocked | gemini | – | 136 edit · assembly · HOS 136 Trinity: first cut |  |
 | J6885 | mini | open (after J6884) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6916 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 14-day T045 readback and December format-test readout | J6378 |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
-| J6994 | mini | blocked | codex | – | 137 edit · for codex · assembly · `gpt-6.1-sol` · HOS 137 Accidental Inventions: music bed | HOS PR #1323 (f72be428) |
+| J6994 | mini | open | – | – | 137 edit · assembly · `gpt-6.1-sol` · HOS 137 Accidental Inventions: music bed | HOS PR #1323 (f72be428) |
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
 | J6996 | mini | open (after J6995) | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7032 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
 | J7033 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
-| J7034 | mini | blocked | gemini | – | 022 upload · studio · WW2 022 Yamato: rival check |  |
 | J7036 | mini | blocked | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
 | J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
@@ -74,11 +73,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7126 | macbook | open (after J7125) | – | – | 030 edit · qa · WW2 030 hour film: independent film score, then Ben's watch |  |
 | J7127 | mini | open (after J7126) | – | – | 030 upload · studio · WW2 030 hour film: upload Private after Ben's OK |  |
 | J7128 | cloud | blocked | – | – | 030 upload · review · WW2 030 hour film: 14-day read, monthly or not |  |
-| J7136 | mini | blocked | codex | – | 026 edit · assembly · WW2 026 captured Zero: first cut on the passed narration |  |
+| J7136 | mini | open (after J7105) | – | – | 026 edit · assembly · WW2 026 captured Zero: first cut on the passed narration |  |
 | J7137 | macbook | open (after J7136) | – | – | 026 edit · qa · WW2 026 captured Zero: independent check and film score of the first cut |  |
-| J7138 | mini | blocked | codex | – | 024 edit · assembly · WW2 024 P-39: first cut on the passed narration |  |
+| J7138 | mini | open (after J7106) | – | – | 024 edit · assembly · WW2 024 P-39: first cut on the passed narration |  |
 | J7139 | macbook | open (after J7138) | – | – | 024 edit · qa · WW2 024 P-39: independent check and film score of the first cut |  |
-| J7140 | mini | blocked | codex | – | 025 edit · assembly · WW2 025 Hawker Typhoon: first cut on the passed narration |  |
+| J7140 | mini | open (after J7107) | – | – | 025 edit · assembly · WW2 025 Hawker Typhoon: first cut on the passed narration |  |
 | J7141 | macbook | open (after J7140) | – | – | 025 edit · qa · WW2 025 Hawker Typhoon: independent check and film score of the first cut |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
@@ -86,7 +85,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7253 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch-morning rival check |  |
 | J7254 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch readback, pinned comment and Facebook link |  |
 | J7255 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: 48-hour Studio read |  |
-| J7316 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: post-T068 48-hour clean read and 48h Studio import |  |
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
 | J7333 | mini | blocked | – | – | 013 upload · for gemini · studio · HOS 013: launch-morning rival and listing check |  |
 | J7340 | cloud | blocked | – | – | for claude · review · FOH: watch eight rival films shot by shot (vidIQ) |  |
@@ -105,13 +103,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7413 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 2 of 4 (11:35 pm London) |  |
 | J7414 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 3 of 4 (1:20 am London) |  |
 | J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
-| J7421 | mini | blocked | codex | – | 136 edit · assembly · HOS 136: diagnose short music response before retry |  |
-| J7422 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7421 via Claude Code after privacy review (c02c3adee2) |  |
-| J7432 | mini | blocked | gemini | – | review · Verify condition for J7136 |  |
 | J7433 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7434 | mini | open | – | – | assembly · Push guard: refuse addresses, home network details and bulk adds |  |
+| J7435 | any | open (after J7434) | – | – | review · Independent review: push guard |  |
 
 Recently finished:
 
+- J7432 done: Verify condition for J7136 (Condition met: Codex and Gemini both passed a listening check this morning. J7136 reopened. Chief (claude, 30 Dec, morning))
 - J7431 done: Verify condition for J7427 (Condition NOT satisfied on origin/main at 2026-12-30T07:22Z: channels/ww2/05_Analytics/READS.md 7d row for vmGsNriZV4g is still pending (No matching dated Studio read), board.json impressions/ctr are null, and studio_read.json has only 48h. Predecessor J7426 opened data PR #2413 (6461329747, Rules check SUCCESS) which remains OPEN and parked for Chief Codex merge. Kept J7427 blocked and updated typed dependency hold (--recheck J7431, check_at 2026-12-30T08:25:00Z). Reported on studio thread (#2283). Read-only, £0.)
 - J7430 done: Verify condition for J6884 (Condition NOT met: J6883 music still blocked (205.8 s of 571 s, length FAIL, Chief NOT APPROVED pending J7421). J6884 kept blocked; wait --recheck J7430 recorded, next check 2026-12-30T12:30Z.)
 - J7429 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (26 OWB + 10 HOS longs, 112 + 46 Shorts (1 zero-view HOS Short OhdDVA9kWBk omitted); CTR hits vs 4%: OWB 5/26 (7WOH8YGkPgU 7.1%, 6bbbvfCx6zY 5.0%, h8HGfyShEHI 5.0%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 14.8%, wiyfRnsTfTY 9.5%, VbPubYd6Fbs 8.1%, YqCWYlv_LCY 7.1%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.1%, uAomPaOBrM8 4.8%); studio_reach morning skipped (30 Dec); analytics-report + board_publish done; commit 172ee8b987.)
@@ -121,4 +119,3 @@ Recently finished:
 - J7425 done: Repair HOS PR 1388 privacy check before merge (Repair PR #1391 head c3e8bca91576bc6cdc5de9f1db5ca94f93dc9f93; privacy 5 passed; full suite 550 OK, 3 skips; check_all blocked by existing film 006 email ratchet. No merge; Chief exact-head review required. Checkouts main.)
 - J7424 done: Diagnose short music_v2 responses without spending (No-spend diagnosis complete: HOS PR #1390 for Chief acceptance. Prompt duration failures contrasted with documented structured section enforcement; bounded offline remedy and live credit guards proposed. No generation, activation or production PASS; J6994/J6995 remain held. Check suite only existing film006 email ratchet fails. HOS and OWB on main.)
 - J7423 done: Verify condition for J6995 (NOT MET 30 Dec 06:15Z: J6994 (music bed) is open but not done; no HOS 137 05_Music bed exists. J6995 kept waiting (input, recheck J7423), next check 30 Dec 12:15Z.)
-- J7420 done: HOS 128: diagnose short music response and plan recovery without spend (No-spend diagnosis and exact conditional option B delivered in HOS PR; branch macbook/J7420, commit cbbc1765. No demonstrated missing duration setting; cause unresolved. Chief off-card approval and enforceable budget required. No audio generated or PASS; J6861/J6862 remain held.)
