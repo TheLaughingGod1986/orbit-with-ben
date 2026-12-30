@@ -315490,18 +315490,23 @@
           "at": "2026-12-30T15:53Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Start: 3.3 GiB free on the internal disk; a new nas_offload --apply (started 15:48Z by another Codex run) is copying J7321-validate"
+        },
+        {
+          "at": "2026-12-30T15:58Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Archive move alive (nas_offload pid 74709, copying J7321-validate 319->325 MB+), left running. Caches: 3,328 -> 3,339 MB free. Found 20 GB in Chrome code_sign_clone (9 x 2.2 GB); only 1 held open by the 4 Chrome instances"
         }
       ],
-      "remaining_action": "Checking the running archive move",
+      "remaining_action": "Listing the 20 biggest folders, then moving finished scratch",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Free up space on the Mac mini and sort out a stuck file move",
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-30T15:53Z",
+        "at": "2026-12-30T15:58Z",
         "by": "claudecode",
         "plan": [
           "Check archive move",
@@ -315509,7 +315514,7 @@
           "List 20 biggest folders",
           "Move finished scratch"
         ],
-        "note": "Start: 3.3 GiB free on the internal disk; a new nas_offload --apply (started 15:48Z by another Codex run) is copying J73"
+        "note": "Archive move alive (nas_offload pid 74709, copying J7321-validate 319->325 MB+), left running. Caches: 3,328 -> 3,339 MB"
       }
     },
     {
