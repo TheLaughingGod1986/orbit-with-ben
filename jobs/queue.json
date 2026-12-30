@@ -312643,13 +312643,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T09:06Z",
-      "eta": "2026-12-30T11:06Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-30T09:05Z",
-      "result": "",
+      "result": "Waiting for: Daily comment check due 31 December at 09:00 London",
       "history": [
         {
           "at": "2026-12-30T09:05Z",
@@ -312660,6 +312660,16 @@
           "at": "2026-12-30T09:06Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T09:06Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Daily comment check due 31 December at 09:00 London"
+        },
+        {
+          "at": "2026-12-30T09:06Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T09:00:00Z"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
@@ -312672,6 +312682,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Daily comment check due 31 December at 09:00 London",
+        "check_at": "2026-12-31T09:00:00Z"
       }
     }
   ],
