@@ -314927,24 +314927,30 @@
           "at": "2026-12-30T14:50Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-30T14:51Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Archive log completed 14:08; no nas_offload or rsync process remains. Cache cleanup completed: 5001 to 5023 MB free."
         }
       ],
-      "remaining_action": "Check archive activity and recover disk space",
+      "remaining_action": "Inventory local folders and identify safely movable finished scratch",
       "due": "2026-12-30T20:00:00Z",
       "kind": "assembly",
       "plain": "Free up space on the Mac mini and sort out a stuck file move",
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-30T14:50Z",
+        "at": "2026-12-30T14:51Z",
         "by": "codex",
         "plan": [
           "Inspect archive move",
           "Clear rebuildable caches",
           "Inventory and safely move scratch"
-        ]
+        ],
+        "note": "Archive log completed 14:08; no nas_offload or rsync process remains. Cache cleanup completed: 5001 to 5023 MB free."
       }
     }
   ],
