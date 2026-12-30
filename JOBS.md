@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7443 | mini | blocked | gemini | – | studio · Package and upload HOS 011 long v05 (Anesthesia: The Day Surgery Stopped Hurting) Private, 2027-01-07T18:00Z |  |
 | J7456 | mini | blocked | gemini | – | 024 edit · qa · WW2 024 P-39: check the changed shots in v08 |  |
 | J7458 | any | blocked | macbook-2 | – | assembly · Push guard: close the two gaps J7435 found |  |
-| J7462 | mini | open | – | – | for claudecode · assembly · Publish J6863 via Claude Code after privacy review (8066f92869) |  |
+| J7462 | mini | claimed | claudecode | 2026-12-30T16:59Z | for claudecode · assembly · Publish J6863 via Claude Code after privacy review (8066f92869) |  |
 | J7463 | mini | blocked | codex | – | assembly · J7458: reinstall repaired push guard on the Mini | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2432 |
 
 Recently finished:
