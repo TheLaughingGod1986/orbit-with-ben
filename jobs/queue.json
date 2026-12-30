@@ -287268,9 +287268,14 @@
           "at": "2026-12-30T15:08Z",
           "by": "codex",
           "what": "step 0 of 5 done: Claimed v02 brief; system disk has 4.8 GiB free, MiniWork 127 GiB. Safe repair started before assembly."
+        },
+        {
+          "at": "2026-12-30T15:10Z",
+          "by": "codex",
+          "what": "step 0 of 5 done: Safe repair reached final disk scan. Existing mini-cleanup owns NAS offload PID 74412; duplicate offload correctly refused. System disk still 4843 MB free. v01 unchanged; no v02 render started."
         }
       ],
-      "remaining_action": "Restore disk headroom, then prepare v02 picture and music changes",
+      "remaining_action": "Wait for verified disk recovery, then prepare v02 picture and music changes",
       "kind": "assembly",
       "plain": "Build the first full version of the captured Zero film",
       "due": "2027-01-03T20:00:00Z",
@@ -287284,7 +287289,7 @@
       "progress": {
         "step": 0,
         "of": 5,
-        "at": "2026-12-30T15:08Z",
+        "at": "2026-12-30T15:10Z",
         "by": "codex",
         "plan": [
           "Verify v01 and prerequisites",
@@ -287293,7 +287298,7 @@
           "Render and run gates",
           "Verify NAS and hand over"
         ],
-        "note": "Claimed v02 brief; system disk has 4.8 GiB free, MiniWork 127 GiB. Safe repair started before assembly."
+        "note": "Safe repair reached final disk scan. Existing mini-cleanup owns NAS offload PID 74412; duplicate offload correctly refus"
       }
     },
     {
