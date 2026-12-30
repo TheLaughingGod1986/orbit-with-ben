@@ -1,5 +1,5 @@
 {
-  "next_id": 7476,
+  "next_id": 7477,
   "jobs": [
     {
       "id": "J0886",
@@ -315327,6 +315327,11 @@
           "at": "2026-12-30T16:39Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-30T18:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J7476"
         }
       ],
       "remaining_action": "Wait for J7465 repeat-rule evidence and Chief acceptance before merging OWB PR #2434 / WW2 PR #766 or arming WW2:024 v08 watch",
@@ -315361,10 +315366,11 @@
       "hold": {
         "type": "input",
         "condition": "Chief HOLD 30 Dec: J7465 (claimed by macbook-2, step 2/5, ETA 2026-12-30T17:56Z) must resolve reported source coverage 3-4 for C03/C04/C05/C11/C12/C14 in v08 against the same-stretch twice-at-most ruling, with exact intervals and minimal repairs or corrected measurements, and Chief must accept the evidence. No merge of OWB PR #2434 or WW2 PR #766 and no Ben watch until accepted.",
-        "check_at": "2026-12-30T18:15:00Z",
+        "check_at": "2026-12-30T19:16:01+00:00",
         "last_recheck": "J7466",
         "checked_at": "2026-12-30T16:00:36+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J7476"
       },
       "escalated_at": "2026-12-30T16:39Z"
     },
@@ -317209,6 +317215,37 @@
       "due": "2026-12-31T12:00:00Z",
       "kind": "review",
       "plain": "Checks repeated background footage and chooses a compliant repair for the Edison and Tesla film"
+    },
+    {
+      "id": "J7476",
+      "title": "Verify condition for J7456",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7456: Chief HOLD 30 Dec: J7465 (claimed by macbook-2, step 2/5, ETA 2026-12-30T17:56Z) must resolve reported source coverage 3-4 for C03/C04/C05/C11/C12/C14 in v08 against the same-stretch twice-at-most ruling, with exact intervals and minimal repairs or corrected measurements, and Chief must accept the evidence. No merge of OWB PR #2434 or WW2 PR #766 and no Ben watch until accepted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7456 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T18:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T18:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J7465 repeat-rule evidence and Chief acceptance before merging OWB PR #2434 / WW2 PR #766 or arming WW2:024 v08 watch",
+      "kind": "review",
+      "recheck_of": "J7456",
+      "due": "2026-12-30T19:16:01+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
