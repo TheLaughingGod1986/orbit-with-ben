@@ -274447,13 +274447,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-30T10:13Z",
-      "eta": "2026-12-30T12:13Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:20Z",
-      "result": "",
+      "result": "Waiting for: Chief 30 Dec 09:51Z: go after J6883 (J7424 ruling: 128 first, then 136, then 137, under the ElevenLabs lock). At 10:15Z J6861 (128) is open/released by codex mid-run with p3-p6 pieces in the uncommitted ledger, and J6883 (136) is open, not started. No credit spent, nothing generated for 137 this run.",
       "history": [
         {
           "at": "2026-12-24T12:20Z",
@@ -274539,9 +274539,19 @@
           "at": "2026-12-30T10:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T10:14Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Chief 30 Dec 09:51Z: go after J6883 (J7424 ruling: 128 first, then 136, then 137, under the ElevenLabs lock). At 10:15Z J6861 (128) is open/released by codex mid-run with p3-p6 pieces in the uncommitted ledger, and J6883 (136) is open, not started. No credit spent, nothing generated for 137 this run."
+        },
+        {
+          "at": "2026-12-30T10:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T12:30:00Z"
         }
       ],
-      "remaining_action": "Resolve the music provider duration failure before another authorised take",
+      "remaining_action": "Generate the 137 Part 2-5 pieces once J6883 is done",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Generate the original ElevenLabs score bed for HOS 137 (after 30 Dec 01:01Z renewal) and pass music_gate",
@@ -274565,6 +274575,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief 30 Dec 09:51Z: go after J6883 (J7424 ruling: 128 first, then 136, then 137, under the ElevenLabs lock). At 10:15Z J6861 (128) is open/released by codex mid-run with p3-p6 pieces in the uncommitted ledger, and J6883 (136) is open, not started. No credit spent, nothing generated for 137 this run.",
+        "check_at": "2026-12-30T12:30:00Z"
       }
     },
     {
