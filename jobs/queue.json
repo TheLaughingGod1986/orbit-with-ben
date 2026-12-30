@@ -313833,9 +313833,14 @@
           "at": "2026-12-30T12:30Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: cannot lock/upload HOS 011 under J7443 as written. (1) Title near-copy banned: Codex Chief ruling J7376 (30 Dec) forbids locking/uploading 'Anesthesia: The Day Surgery Stopped Hurting' (shares hook with live rival Medicalke AwvVjx1h8sA; HOS Never list) and requires J5435 human-story replacement with fresh uniqueness/pair review and scoring before package lock; J7396 watch card explicitly flagged the title provisional, while J7443 was auto-created by approved_deliver.py copying status.json. (2) Schedule clash: J7443 sets 2027-01-07T18:00Z (auto next empty Thu), colliding with HOS:128 locked slot 2027-01-07 and contradicting HOS:011 status.json/PACKAGE_MANIFEST.json/J7376/J7396 air date 2027-02-11 (AGENTS.md: already-recorded films keep their dates). (3) Worker gemini cannot waive Chief rulings, resolve schedule, or merge the step-1 package PR. Verified assets ready once Chief rules: NAS master_v05 SHA cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334 (note iCloud HOS UAT copy is a dataless stub returning empty SHA e3b0c442; upload must use NAS file), lead cover B 66edaefe7d7bc90de839bb95486388bc47d992aefa43e2d283867b719a4fb287, arm C e2232ddf48d94fd3d7cdc1af64e8007abf6f3c1f38a97f1a302b59d89ae876a0, v05 chapter starts 0.0s/72.87s/161.73s/257.97s/352.33s (521.37s), Descriptions/surgery_long_description_v04_j5678.txt + captions_v02_j5678.srt present. Zero spend, zero YouTube/Studio/Buffer changes."
+        },
+        {
+          "at": "2026-12-30T12:56Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T11:00:00Z"
         }
       ],
-      "remaining_action": "Chief ruling needed on J7376/J5435 title replacement and 2027-01-07 vs 2027-02-11 schedule before building/merging package PR and uploading",
+      "remaining_action": "After J5435 title clearance, merge complete package and upload approved v05 Private for 11 February; verify NAS hash and live schedule.",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -313872,7 +313877,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 30 Dec: retain approved v05 cut cb0543d998bd. Supersede auto-created brief title/date: air remains 2027-02-11T18:00Z, not 7 Jan (HOS 128). No upload with provisional near-copy title. Wait for J5435 replacement title scoring, fresh uniqueness/pair review and re-scoring, and Chief package merge. Preserve J5435 cloud-only and existing hold. Then studio worker completes package, verifies NAS full master SHA against J7396, uploads new HOS id Private for 11 Feb, reads back and registers. Existing Ben cut approval stands; unchanged cut needs no new watch. All other gates remain.",
+        "check_at": "2026-12-31T11:00:00Z"
+      }
     },
     {
       "id": "J7444",
