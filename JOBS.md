@@ -58,7 +58,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7032 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
 | J7033 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
 | J7034 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: rival check |  |
-| J7035 | mini | blocked | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
+| J7035 | mini | open | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
 | J7036 | mini | blocked | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
 | J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
 | J7039 | mini | blocked | – | – | 013 upload · studio · WW2 013 Ghost Army: 48-hour Studio read |  |
