@@ -317130,13 +317130,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-30T18:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T18:01Z",
-      "result": "parked for Chief: J6884 waiting condition PROVEN SATISFIED at 2026-12-30T18:06Z (releasing a verified hold via jobs.py reopen is elected-Chief-only; gemini is a worker). Verified: (1) gemini audio_input proven via fresh relay probe (17:48:40Z, match 1.00, plus moving_video_input PASS) AND live-session read_file AudioOptions: blind 4-segment non-speech MP3 probe (sha256 24acbdd81930f33f) passed 4/4 exact order [noise, silence, high_1800hz, low_260hz] plus direct 0-10s native audio/mpeg listen of HOS 136 hos136-p4-j6883_score_bed_v01.mp3, recorded via chief_relay.py capabilities; (2) routing warning: J6884 is kind=assembly (primary codex), but codex worker sessions lack audio_input despite app-server probe in capabilities.json, so reopening without pinning will loop back to codex; Chief should reopen J6884 and reroute --to gemini (same pattern as J6736/J6741); (3) all inputs intact: hos136_joined_score_bed_v02.wav sha 0cc5c448 (J6883 done, HOS PRs #1393/#1394 merged 8697d9a5), cut_v03c sha f4e4ba30 (J7204 done, HOS PRs #1365/#1366 merged), / has 22,588 MB free, MiniWork 107,187 MB free. Recorded MET recheck on J6884 (--recheck J7474, required_capabilities=[audio_input] preserved); posted OWB thread https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2283#issuecomment-8230028034 and HOS desk https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-8230028420. Chief action: reopen J6884, reroute J6884 --to gemini, close J7474. GBP 0, no render, film PASS, or live change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-30T18:01Z",
@@ -317182,6 +317182,11 @@
           "at": "2026-12-30T18:06Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J6884 waiting condition PROVEN SATISFIED at 2026-12-30T18:06Z (releasing a verified hold via jobs.py reopen is elected-Chief-only; gemini is a worker). Verified: (1) gemini audio_input proven via fresh relay probe (17:48:40Z, match 1.00, plus moving_video_input PASS) AND live-session read_file AudioOptions: blind 4-segment non-speech MP3 probe (sha256 24acbdd81930f33f) passed 4/4 exact order [noise, silence, high_1800hz, low_260hz] plus direct 0-10s native audio/mpeg listen of HOS 136 hos136-p4-j6883_score_bed_v01.mp3, recorded via chief_relay.py capabilities; (2) routing warning: J6884 is kind=assembly (primary codex), but codex worker sessions lack audio_input despite app-server probe in capabilities.json, so reopening without pinning will loop back to codex; Chief should reopen J6884 and reroute --to gemini (same pattern as J6736/J6741); (3) all inputs intact: hos136_joined_score_bed_v02.wav sha 0cc5c448 (J6883 done, HOS PRs #1393/#1394 merged 8697d9a5), cut_v03c sha f4e4ba30 (J7204 done, HOS PRs #1365/#1366 merged), / has 22,588 MB free, MiniWork 107,187 MB free. Recorded MET recheck on J6884 (--recheck J7474, required_capabilities=[audio_input] preserved); posted OWB thread https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2283#issuecomment-8230028034 and HOS desk https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-8230028420. Chief action: reopen J6884, reroute J6884 --to gemini, close J7474. GBP 0, no render, film PASS, or live change."
+        },
+        {
+          "at": "2026-12-30T18:22Z",
+          "by": "codex",
+          "what": "reopened: Taking the assigned Chief review. Worker evidence remains in history; J6884 stays held until the Chief ruling is recorded."
         }
       ],
       "remaining_action": "Chief: reopen J6884, reroute to gemini, and close J7474",
@@ -317200,19 +317205,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-30T18:06Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect J6884 hold and inputs",
-          "Verify capability probes and media files",
-          "Check verification/reopen rules and approval history",
-          "Record result or park for Chief and report"
-        ],
-        "note": "Posted OWB thread (#8230028034) and HOS desk (#8230028420); parking J7474 for elected Chief (Codex) to reopen J6884 and "
-      },
       "taskKeys": [
         "HOS:136"
       ]
