@@ -315777,13 +315777,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-30T16:29Z",
-      "eta": "2026-12-30T16:59Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T15:18Z",
-      "result": "",
+      "result": "parked for Chief: merge PR #2444 (head 9709b7bf96, privacy review clean). Rebuilt on main 2ee58fda28 per Chief FIX: repair job allocated fresh as J7467 (was J7461 on #2438), REVIEW.md ids substituted, J6863 kept blocked with after=J7467 + dependency hold 20:00Z, JOBS.md regenerated, unique ids checked, only J6863 changed + J7467 added. PR #2438 superseded, close it. No ruling, generation, spend or live video change.",
       "history": [
         {
           "at": "2026-12-30T15:18Z",
@@ -315814,6 +315814,11 @@
           "at": "2026-12-30T16:29Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-30T16:30Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge PR #2444 (head 9709b7bf96, privacy review clean). Rebuilt on main 2ee58fda28 per Chief FIX: repair job allocated fresh as J7467 (was J7461 on #2438), REVIEW.md ids substituted, J6863 kept blocked with after=J7467 + dependency hold 20:00Z, JOBS.md regenerated, unique ids checked, only J6863 changed + J7467 added. PR #2438 superseded, close it. No ruling, generation, spend or live video change."
         }
       ],
       "remaining_action": "Rebuild J6863 publication on current main with a fresh repair job id",
