@@ -297116,9 +297116,14 @@
           "at": "2026-12-30T01:44Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T01:44Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "WW2 013 rubber tanks: first-night check 3 of 4 (1:20 am London)",
+      "remaining_action": "Verify hourly figures and live thumbnail status",
       "due": "2026-12-30T02:30:00Z",
       "kind": "studio",
       "plain": "Checks how the rubber tanks film is doing at 1:20 am on its first night, and acts if few people click",
@@ -297129,9 +297134,15 @@
         "of": 3,
         "at": "2026-12-30T01:44Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live Studio",
+          "Apply threshold decision",
+          "Record and publish findings"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J7263",
