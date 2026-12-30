@@ -287317,13 +287317,13 @@
       "stage": "edit",
       "after": "J7105",
       "eta_min": 240,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-30T20:20Z",
-      "eta": "2026-12-31T00:20Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
-      "result": "",
+      "result": "WW2 026 cut v02 built (technical only, no film PASS; handed to J7137 independent non-maker QA & film score, not ready for Ben): 026_akutan_zero_cut_v02.mp4 sha256 c55a2275d2ebb73169ac91b6b9439519ed217b1088808f5186692f20e846e950 (150479477 B, 1920x1080 24fps CFR, 19458 frames, 0 decode errors, -14.2 LUFS / -1.2 dBFS, exact mov_text caption round-trip). Implements all 5 Chief 30 Dec 14:48Z v02 fixes: unused Bach Air on the G String bed logged in MUSIC_LIBRARY.md (blind-auditioned clean), 4K->1080p smooth motion (polish_gate PASS 0/123 failed), lifted-navy diagrams_v03 & 26 quote cards, Shot 2 close / Shot 3 wide reframes, Shot 3 & 11 quote overlays. 12/12 files SHA-256 verified on NAS 07_Edit/cut_v02/ (SHA256SUMS.txt). SENT_BACK 5-point check logged in J7136_CUT_V02_NOTE.md (honestly flagging Shots 1-5 & 10 over ~7s kept per 14:48Z picture-order lock). ww2 PR #768 (77f932b7) clean on all local CI checks. GBP 0.",
       "history": [
         {
           "at": "2026-12-26T17:07Z",
@@ -287719,6 +287719,11 @@
           "at": "2026-12-30T21:02Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Step 5 done: all 12 files SHA-256 verified on NAS cut_v02/ (CUT_V02_NAS_RECEIPT.json), diagrams_v03 backed up on NAS, ww2 CI checks clean, PR #768 opened (77f932b7)."
+        },
+        {
+          "at": "2026-12-30T21:02Z",
+          "by": "gemini",
+          "what": "done: WW2 026 cut v02 built (technical only, no film PASS; handed to J7137 independent non-maker QA & film score, not ready for Ben): 026_akutan_zero_cut_v02.mp4 sha256 c55a2275d2ebb73169ac91b6b9439519ed217b1088808f5186692f20e846e950 (150479477 B, 1920x1080 24fps CFR, 19458 frames, 0 decode errors, -14.2 LUFS / -1.2 dBFS, exact mov_text caption round-trip). Implements all 5 Chief 30 Dec 14:48Z v02 fixes: unused Bach Air on the G String bed logged in MUSIC_LIBRARY.md (blind-auditioned clean), 4K->1080p smooth motion (polish_gate PASS 0/123 failed), lifted-navy diagrams_v03 & 26 quote cards, Shot 2 close / Shot 3 wide reframes, Shot 3 & 11 quote overlays. 12/12 files SHA-256 verified on NAS 07_Edit/cut_v02/ (SHA256SUMS.txt). SENT_BACK 5-point check logged in J7136_CUT_V02_NOTE.md (honestly flagging Shots 1-5 & 10 over ~7s kept per 14:48Z picture-order lock). ww2 PR #768 (77f932b7) clean on all local CI checks. GBP 0."
         }
       ],
       "remaining_action": "Handed over to J7137 independent non-maker QA and Chief merge of ww2 PR #768",
@@ -287745,7 +287750,8 @@
           "Save NAS with hashes & open PR"
         ],
         "note": "Step 5 done: all 12 files SHA-256 verified on NAS cut_v02/ (CUT_V02_NAS_RECEIPT.json), diagrams_v03 backed up on NAS, ww"
-      }
+      },
+      "done_ref": "ww2 PR #768 (77f932b7)"
     },
     {
       "id": "J7137",
