@@ -314954,13 +314954,13 @@
       "stage": "",
       "after": "",
       "eta_min": 90,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-30T14:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T14:48Z",
-      "result": "parked for Chief: the MacBook run on codex ended (exit 0) with its work pushed and the job still open. Branch macbook/J7458 in orbit-with-ben is 2 commit(s) ahead of main; pull request https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2432. Review and merge it and close the job, or reopen the job with a note.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-30T14:48Z",
@@ -314976,20 +314976,22 @@
           "at": "2026-12-30T14:55Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: the MacBook run on codex ended (exit 0) with its work pushed and the job still open. Branch macbook/J7458 in orbit-with-ben is 2 commit(s) ahead of main; pull request https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2432. Review and merge it and close the job, or reopen the job with a note."
+        },
+        {
+          "at": "2026-12-30T15:04Z",
+          "by": "codex",
+          "what": "reopened: reopened: Chief FIX on PR 2432 at 090afc7022: original bypasses repaired, but empty file beneath an address-bearing parent ending in space+b/slash is allowed by both hooks (exit 0). Replace ambiguous diff-header filename extraction with unambiguous destination-path parsing in both implementations. Add empty-file nested-path and quoted-path regressions with stdout/stderr redaction assertions; rerun all four requested suites. Update PR 2432 and reconcile its stale queue row with main before renewed Chief review. No merge or rollout until KEEP. Evidence: jobs/reviews/J7458/CHIEF_REVIEW.md."
+        },
+        {
+          "at": "2026-12-30T15:04Z",
+          "by": "codex",
+          "what": "remaining action: Fix ambiguous filename parsing, add regressions, update the repair pull request and return for Chief review"
         }
       ],
-      "remaining_action": "Fix the two gaps with tests, open a pull request, then update every studio copy",
+      "remaining_action": "Fix ambiguous filename parsing, add regressions, update the repair pull request and return for Chief review",
       "due": "2027-01-01T20:00:00Z",
       "kind": "assembly",
-      "plain": "Close two gaps in the check that stops private details reaching GitHub",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-30T14:50Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "plain": "Close two gaps in the check that stops private details reaching GitHub"
     },
     {
       "id": "J7459",
