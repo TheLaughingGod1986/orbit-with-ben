@@ -316334,13 +316334,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-30T16:56Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T16:53Z",
-      "result": "parked for Chief: condition MET. J6994 done; hos137_joined_score_bed_v02.wav is on studio-live 05_Music, 596.180 s (= cut_v03), sha256 a83ebe31...011a read again and it matches; music_gate PASS. HOS PR #1397 (green) and OWB ledger PR #2443 are not merged, and the maker asks for a listening check by a non-maker before the lay-in. Chief run: merge #1397/#2443 (or rule on the order), then python3 scripts/jobs.py reopen J6995 --agent <chief> --git",
+      "result": "",
       "history": [
         {
           "at": "2026-12-30T16:53Z",
@@ -316371,6 +316371,11 @@
           "at": "2026-12-30T17:01Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: condition MET. J6994 done; hos137_joined_score_bed_v02.wav is on studio-live 05_Music, 596.180 s (= cut_v03), sha256 a83ebe31...011a read again and it matches; music_gate PASS. HOS PR #1397 (green) and OWB ledger PR #2443 are not merged, and the maker asks for a listening check by a non-maker before the lay-in. Chief run: merge #1397/#2443 (or rule on the order), then python3 scripts/jobs.py reopen J6995 --agent <chief> --git"
+        },
+        {
+          "at": "2026-12-30T17:07Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded; resume verification solely to close with linked J7471 follow-up."
         }
       ],
       "remaining_action": "Park the reopen of J6995 for Chief",
@@ -316386,17 +316391,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 1,
-        "of": 2,
-        "at": "2026-12-30T17:01Z",
-        "by": "claudecode",
-        "plan": [
-          "Check J6994 bed + J6883",
-          "Record recheck"
-        ],
-        "note": "J6994 done; joined bed 596.180 s sha a83ebe31 checked on studio-live; recheck recorded on J6995"
-      },
       "taskKeys": [
         "HOS:137"
       ]
