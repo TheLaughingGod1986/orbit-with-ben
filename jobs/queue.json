@@ -284322,17 +284322,22 @@
           "at": "2026-12-30T03:47Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Prerequisites verified: J7104 (028) and J7105 (026) done; J7101 LOCKED; NARRATION_v09.txt sha256 matched (10,912 chars); first score 10/10 (topic 6 + J7103 title 2 + thumb 2); live balance 132,316 remaining (0 used, reset landed; covers 10,912 + 10,000 reserve); voice_tests.json remaining=0"
+        },
+        {
+          "at": "2026-12-30T03:52Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Recorded p39_airacobra_vo_v01 (natural, 6 chapters, 793.98 s, -19.8 LUFS, Scribe 98.79%, 23 mismatch runs, 4,796 settled billed credits, vo_take tool PASS)"
         }
       ],
-      "remaining_action": "Building API chapter script, verifying dry-run, and recording natural VO take under elevenlabs lock",
+      "remaining_action": "Inspecting Scribe mismatches, chapter loudness/peaks, ffmpeg decode, and verifying NAS copy",
       "due": "2026-12-31T12:00:00Z",
       "kind": "vo",
       "plain": "Record the P-39 film's narration",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-30T03:47Z",
+        "at": "2026-12-30T03:52Z",
         "by": "gemini",
         "plan": [
           "Check prerequisites and balance",
@@ -284341,7 +284346,7 @@
           "Commit VO logs and update status",
           "Post report and finish"
         ],
-        "note": "Prerequisites verified: J7104 (028) and J7105 (026) done; J7101 LOCKED; NARRATION_v09.txt sha256 matched (10,912 chars);"
+        "note": "Recorded p39_airacobra_vo_v01 (natural, 6 chapters, 793.98 s, -19.8 LUFS, Scribe 98.79%, 23 mismatch runs, 4,796 settled"
       },
       "taskKeys": [
         "WW2:024"
