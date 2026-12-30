@@ -1,5 +1,5 @@
 {
-  "next_id": 7495,
+  "next_id": 7496,
   "jobs": [
     {
       "id": "J0886",
@@ -318449,6 +318449,11 @@
           "at": "2026-12-30T21:32Z",
           "by": "gemini",
           "what": "done: Independent non-builder QA of WW2 024 P-39 cut v09 (p39_mix_v09.mp4, sha256 ac4823dc, built by codex J7483 / ww2 PR #769) complete: 7/7 changed shots (s019, s052, s061, s066, s072, s103, s107) PASS at 1600x900, 360/168 px phone size, all 4 edges, and 2 fps moving video + audio against narration; audio (ADTS/pkt/PCM), captions (pkt/SRT), and opening frames 0..1283 proved byte-identical to v08 (a5dab2ef); all 14 moving clips independently proved <=2x continuous and decoded source-frame coverage (0 frames >2). Updated WW2:024 in film_scores.json to v09 (8/10 ready, no 0s, First Look PASS, fixes cleared) in OWB PR #2452 (jobs/reviews/J7484/REVIEW.md). Per Chief's word in J7484, staged to Ben's watch page via jobs.py awaits (card WW2:024, due Tue 12 Jan 2027 18:00 London, airs Sat 16 Jan 2027 17:00 London, noting first film with real wartime moving footage and see-through view of the engine behind the pilot), uploaded 720p fast-start R2 watch copy (ww2-024-v09-db173fa75c7dfef3b1e6, 46.2 MB, 798.000 s), and verified live playback (HTTP 302 -> 206 video/mp4, ffprobe exit 0). Parked for Chief merge of OWB PR #2452 and ww2 PR #769. GBP 0."
+        },
+        {
+          "at": "2026-12-30T23:27Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J7495"
         }
       ],
       "remaining_action": "Closing J7484 and verifying Ready for OK on published board",
@@ -318480,7 +318485,7 @@
       "taskKeys": [
         "WW2:024"
       ],
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch the P-39 Airacobra cut v09 (13:18, 8/10 ready). This is the first film with real wartime moving footage and the see-through view of the engine behind the pilot. OK means the Chief locks the cut for the Saturday 16 January 17:00 slot.",
         "file": "WW2 UAT/024_P-39-Airacobra-Engine-Behind-The-Pilot/p39_mix_v09.mp4",
         "version": "v09",
@@ -319450,6 +319455,59 @@
         "type": "input",
         "condition": "KEEP PR 2454 head 00717ab431; privacy clean documentation only. Automatic approval review rejected public-main safe_merge citing Never list. Approval required before merge; no bypass. J7490 held pending verified merge; J7486 independent QA unchanged.",
         "check_at": "2026-12-31T04:36:35+00:00"
+      }
+    },
+    {
+      "id": "J7495",
+      "title": "Package and upload WW2 024 long v09 (The Fighter Built Around a 37mm Cannon) Private, 2027-01-16T17:00Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"The Fighter Built Around a 37mm Cannon\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:024; cut: v09.\nApproval/watch job: J7484.\nWatch file: WW2 UAT/024_P-39-Airacobra-Engine-Behind-The-Pilot/p39_mix_v09.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-30T23:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T23:27Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-30T23:27Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v09 (asked in J7484)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "WW2 UAT/024_P-39-Airacobra-Engine-Behind-The-Pilot/p39_mix_v09.mp4",
+        "version": "v09",
+        "airs": "2027-01-16T17:00Z",
+        "card": "WW2:024",
+        "type": "long",
+        "channel": "WW2",
+        "title": "Package and upload WW2 024 long v09 (The Fighter Built Around a 37mm Cannon) Private, 2027-01-16T17:00Z",
+        "number": "024",
+        "destination": "youtube",
+        "job": "J7484",
+        "okAt": "2026-12-30T23:24:48.964Z"
+      },
+      "board_ok": {
+        "id": "WW2-024",
+        "at": "2026-12-30T23:24:48.964Z",
+        "version": "v09",
+        "handled": true
       }
     }
   ],
