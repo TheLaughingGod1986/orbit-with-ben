@@ -1,5 +1,5 @@
 {
-  "next_id": 7425,
+  "next_id": 7426,
   "jobs": [
     {
       "id": "J0886",
@@ -311294,6 +311294,36 @@
           "Validate and open PR"
         ]
       }
+    },
+    {
+      "id": "J7425",
+      "title": "Repair HOS PR 1388 privacy check before merge",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief ruling by elected Codex, 30 December 2026, J7422. HOS PR #1388 at c02c3adee2f5ac7f33057affa843a617228b1d86 is evidence-only and its complete one-file diff is privacy-clean, but merge is NOT approved while CI fails. Run 52690793050 ran 550 tests: one failure, nine skips. test_no_private_network.TheRepo.test_no_tracked_file_holds_a_private_network_address flags four existing pointer files:\n- 02_Video-Projects/001_How-Did-We-Discover-Germs/MOVED_TO_NAS_2026-10-24.txt\n- 02_Video-Projects/003_Invisible-Bones-X-Rays/04_Generated-Clips/MOVED_TO_NAS.txt\n- 02_Video-Projects/003_Invisible-Bones-X-Rays/07_Edit-Project/MOVED_TO_NAS.txt\n- 02_Video-Projects/004_Whats-Really-Inside-An-Atom/MOVED_TO_NAS_2026-10-24.txt\nIn your clean HOS worktree, replace private network addresses/device names in those four text pointers with the NAS and existing non-private mount-relative locations. Preserve recovery meaning. Do not print or reproduce private values in logs, job notes or new documentation. Do not edit the test, weaken its assertions or touch NAS files. Prefer an additive commit on codex/J7421 / PR #1388 after checking the existing head and ownership; no force push. If a shared correction already exists, integrate it without duplicating work. Run the focused test, full Python suite and required check_all; retain sanitized results. Re-read the complete updated PR diff for privacy and report exact head/checks to the elected Chief. No merge by this worker. No music generation, spend, production approval or changes to DIAGNOSIS.md conclusions. J7422 remains held until green exact-head review and safe local role-identity merge; J7421 remains held for separate diagnosis acceptance and funded recovery decision.\n",
+      "ref": "",
+      "film": "136",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-30T06:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-30T06:33Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct four storage notes and verify all checks",
+      "due": "2026-12-30T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Removes private network details from four old storage notes so the music diagnosis can be reviewed"
     }
   ],
   "focus": [
