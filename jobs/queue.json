@@ -315280,9 +315280,14 @@
           "at": "2026-12-30T15:20Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: updated PR #2432 (branch macbook/J7458, head cdb828e3709b) addressing Chief FIX in jobs/reviews/J7458/CHIEF_REVIEW.md and all five J7435 items. Reconciled macbook/J7458 with main (PR diff touches only scripts/git_identity.py, scripts/git_identity_pre_push.sh, scripts/test_push_content_guard.py). Replaced diff-header filename parsing with unambiguous NUL-delimited git log --diff-filter=ACR --name-status -z destination-path scanning in both Python and shell, unquoted C-quoted +++ headers with trailing-tab stripping, kept origin/destination bypass fix, fail-closed tr/awk/sort checks with @@OK sentinel, and strict 0-255 IPv4 octet bounds. Added regressions for empty nested b/ paths, quoted/tab/newline paths, pure renames (in and away), deletes, evil merges, default-env installed hook refusals, and failed tr/awk/sort pipeline steps with stdout+stderr redaction checks. All four requested suites passed (202/202 in 71.7s), plus test_no_private_network (5/5), test_email_ratchet (8/8), and sh -n. Ready for renewed Chief review, merge, and post-merge reinstall on both Macs."
+        },
+        {
+          "at": "2026-12-30T15:36Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T20:00:00Z"
         }
       ],
-      "remaining_action": "Patch git_identity.py and git_identity_pre_push.sh for fixes 1-5",
+      "remaining_action": "Verify installation receipts from the Mini and MacBook before closing the repair",
       "due": "2027-01-01T20:00:00Z",
       "kind": "assembly",
       "plain": "Close two gaps in the check that stops private details reaching GitHub",
@@ -315297,6 +315302,11 @@
           "Run test suites",
           "Open PR and park for Chief"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J7463 Mini and J7464 MacBook rollout receipts both available and accepted by elected Chief; verify installed guard hashes and default-environment local-remote refusal probes before closing J7458. Code KEEP and PR 2432 merge 4f17a4c1f488 recorded; PR 2435 holds review evidence.",
+        "check_at": "2026-12-30T20:00:00Z"
       }
     },
     {
