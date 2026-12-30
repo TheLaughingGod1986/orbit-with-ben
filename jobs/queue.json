@@ -313662,9 +313662,14 @@
           "at": "2026-12-30T12:29Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-30T12:29Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified NAS master v05 SHA cb0543d9 (iCloud HOS UAT copy is dataless stub e3b0c442), lead thumb B 66edaefe + arm C e2232ddf, v05 chapter starts 0:00/1:12/2:41/4:17/5:52 (521.37s). Found 2 hard Chief conflicts: J7376 bans locking/uploading near-copy title (AwvVjx1h8sA, J5435 pending) and J7443 date 2027-01-07T18:00Z clashes with HOS 128 slot and HOS 011 air date 2027-02-11."
         }
       ],
-      "remaining_action": "Verify HOS 011 master v05, approved covers, title/schedule rulings and package state",
+      "remaining_action": "Chief ruling needed on J7376/J5435 title replacement and 2027-01-07 vs 2027-02-11 schedule before building/merging package PR and uploading",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -313687,7 +313692,7 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-30T12:29Z",
         "by": "gemini",
@@ -313696,7 +313701,8 @@
           "Build and merge listing package PR",
           "Upload Private and schedule on YouTube",
           "Read back and record upload"
-        ]
+        ],
+        "note": "Verified NAS master v05 SHA cb0543d9 (iCloud HOS UAT copy is dataless stub e3b0c442), lead thumb B 66edaefe + arm C e223"
       },
       "taskKeys": [
         "HOS:011"
