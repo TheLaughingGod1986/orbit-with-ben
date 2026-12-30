@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7471 | mini | blocked | gemini | – | 137 edit · qa · HOS 137: independent joined music acceptance before lay-in |  |
 | J7472 | mini | claimed | codex | 2026-12-30T20:04Z | 128 edit · assembly · HOS 128: build the approved archive safety replacement and repair adjacent diagrams |  |
 | J7474 | mini | blocked | gemini | – | review · Verify condition for J6884 |  |
+| J7475 | mini | open | – | – | 128 edit · review · HOS 128: resolve physical backdrop reuse before another cut |  |
 
 Recently finished:
 
