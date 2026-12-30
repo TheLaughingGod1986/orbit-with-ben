@@ -317663,9 +317663,14 @@
           "at": "2026-12-30T20:35Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-30T20:37Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: Verified v04 SHA256 05065e66a5bb97f349b71b15c5ecc848545d0bd7e3cc24a97b8fd70faf7d3e5b; identified approximate transcript windows and credit-duration issue. Preparation only, no rendered change. Checkpoint b60ca3c1 at /private/tmp/j7477-v05 branch codex/j7477-v05."
         }
       ],
-      "remaining_action": "Verify cut_v04 media and builder inputs for the revised timeline",
+      "remaining_action": "Finish source-row and waveform verification, then build cut_v05 and run join checks and gates",
       "due": "2027-01-04T20:00:00Z",
       "kind": "assembly",
       "plain": "Makes the fixes the Trinity film score asked for before it is re-marked",
@@ -317677,14 +317682,15 @@
       "progress": {
         "step": 0,
         "of": 4,
-        "at": "2026-12-30T20:35Z",
+        "at": "2026-12-30T20:37Z",
         "by": "codex",
         "plan": [
           "Verify source and edit inputs",
           "Build revised timeline and credits",
           "Render and check joins and gates",
           "Record and hand off for independent review"
-        ]
+        ],
+        "note": "Verified v04 SHA256 05065e66a5bb97f349b71b15c5ecc848545d0bd7e3cc24a97b8fd70faf7d3e5b; identified approximate transcript "
       }
     },
     {
