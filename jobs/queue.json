@@ -303458,10 +303458,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-30T08:49Z",
+      "eta": "2026-12-30T10:49Z",
       "created_by": "gemini",
       "created_at": "2026-12-28T17:31Z",
       "result": "",
@@ -303490,11 +303490,24 @@
           "at": "2026-12-30T08:32Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-30T08:30:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-30T08:49Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Waiting until 2026-12-30T08:30Z for post-T068 clean Pacific days and 48h API settle",
       "kind": "studio",
-      "plain": "Read two clean post-T068 Pacific days for Liberty Ships and import the 48h window once API settles"
+      "plain": "Read two clean post-T068 Pacific days for Liberty Ships and import the 48h window once API settles",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-30T08:49Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7317",
