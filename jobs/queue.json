@@ -265475,9 +265475,14 @@
           "at": "2026-12-30T18:01Z",
           "by": "relay",
           "what": "condition verification queued: J7474"
+        },
+        {
+          "at": "2026-12-30T18:05Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-30T19:00:00Z"
         }
       ],
-      "remaining_action": "Mix accepted score into v03c with an audio-capable worker and run final gates",
+      "remaining_action": "Chief: reopen J6884 and reroute to gemini, then lay bed v02 into cut_v03c, ear-check Part 4, and run final gates",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Assembles the 610.765 s first cut of the Trinity Test film",
@@ -265497,13 +265502,12 @@
         "note": "Confirmed latest brief and v03c records. Media probe explicitly reports audio input unsupported; listening-dependent bal"
       },
       "hold": {
-        "type": "capability",
-        "condition": "Video Understanding mock-media probe returned: audio content omitted because you do not support audio input. Required listening check of Part 4 voice/music balance cannot be performed by this session. Route to a worker with demonstrated audio perception; no film PASS or listening claimed.",
-        "check_at": "2026-12-30T19:01:35+00:00",
-        "requires": [
-          "audio_input"
-        ],
-        "recheck_task": "J7474"
+        "type": "input",
+        "condition": "MET 30 Dec 18:06Z (J7474): audio_input worker proven live (gemini: relay probe 17:48:40Z PASS 1.00 + live read_file AudioOptions 4/4 blind non-speech MP3 probe sha 24acbdd8 + Part 4 bed listen) and all inputs verified (bed v02 sha 0cc5c448, cut_v03c sha f4e4ba30, HOS PRs #1365/#1366/#1393/#1394 merged, 22,588 MB free on /). Routing warning: J6884 is kind=assembly (primary codex), but codex worker sessions lack audio_input despite app-server probe; Chief should reopen J6884 and reroute --to gemini.",
+        "check_at": "2026-12-30T19:00:00Z",
+        "last_recheck": "J7474",
+        "checked_at": "2026-12-30T18:05:58+00:00",
+        "checked_by": "gemini"
       },
       "required_capabilities": [
         "audio_input"
