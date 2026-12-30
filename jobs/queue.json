@@ -275051,6 +275051,11 @@
           "at": "2026-12-30T16:53Z",
           "by": "relay",
           "what": "condition verification queued: J7468"
+        },
+        {
+          "at": "2026-12-30T17:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-30T19:00:00Z"
         }
       ],
       "remaining_action": "Render cut_v02 with J6994 bed (assemble_v01_j6995.py --tag v02 --music <bed> --reuse-segs), music_gate + gates, close for independent review",
@@ -275077,12 +275082,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Recheck J7446 (30 Dec 12:50Z): NOT MET. Music bed job J6994 is still blocked (not done); its own wait recheck is at 16:00Z (generation order met, Chief to reopen or wait for J6883 done). Only a Part 1 take record exists in HOS 137 05_Music; no full bed for cut_v03 (6d6997a8, 596.18 s). When J6994 is done, lay its bed on cut_v03 per Chief 27 Dec 19:44Z, picture unchanged, then music_gate.",
-        "check_at": "2026-12-30T17:53:57+00:00",
-        "last_recheck": "J7446",
-        "checked_at": "2026-12-30T12:49:47+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J7468"
+        "condition": "Recheck J7468 (30 Dec 17:05Z): MET, Chief to reopen. J6994 is done (gemini). The joined bed hos137_joined_score_bed_v02.wav is on studio-live HOS 137 05_Music: 596.180 s (same as cut_v03), sha256 a83ebe31...011a, read again by claudecode and it matches; music_gate PASS on cut_v03. Still open: HOS PR #1397 (CI green) and the OWB ledger PR #2443 are not merged, and the maker asks for a listening check by a non-maker before the lay-in. Chief decides whether that check comes first. When it reopens: lay this bed on cut_v03 (6d6997a8) per Chief 27 Dec 19:44Z, picture unchanged, then music_gate.",
+        "check_at": "2026-12-30T19:00:00Z",
+        "last_recheck": "J7468",
+        "checked_at": "2026-12-30T17:01:35+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
