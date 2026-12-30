@@ -264943,13 +264943,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-30T05:12Z",
-      "eta": "2026-12-30T07:12Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-23T13:47Z",
-      "result": "",
+      "result": "parked for Chief: one music_v2 take (cut v03c 571.015 s, J7400 one piece) returned 205.8 s of 571 s asked; music_gate FAIL length only (own/brief/reused/gap pass); balance 122,800 before/after, overage 0; ledgers 7,852 est (2,830 on returned). No retry per J7400. Options + credit maths in HOS 05_Music/J6883_REPORT.md (HOS PR #1385, ledgers OWB PR #2410). Bed on NAS 136 05_Music.",
       "history": [
         {
           "at": "2026-12-23T13:47Z",
@@ -264985,6 +264985,11 @@
           "at": "2026-12-30T05:16Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: One take: asked 571 s, returned 205.8 s; music_gate FAIL length only; records HOS PR #1385, ledgers OWB PR #2410"
+        },
+        {
+          "at": "2026-12-30T05:16Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: one music_v2 take (cut v03c 571.015 s, J7400 one piece) returned 205.8 s of 571 s asked; music_gate FAIL length only (own/brief/reused/gap pass); balance 122,800 before/after, overage 0; ledgers 7,852 est (2,830 on returned). No retry per J7400. Options + credit maths in HOS 05_Music/J6883_REPORT.md (HOS PR #1385, ledgers OWB PR #2410). Bed on NAS 136 05_Music."
         }
       ],
       "remaining_action": "Chief decides how to cover the remaining 365 s",
