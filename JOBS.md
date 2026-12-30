@@ -96,6 +96,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7486 | mini | open (after J7485) | – | – | 025 edit · qa · WW2 025 Typhoon: check v08 and put it on the watch page |  |
 | J7488 | mini | claimed | codex | 2026-12-30T23:25Z | 128 edit · for codex · assembly · HOS 128 Edison and Tesla: build cut v07 (opening trim and two new backgrounds) |  |
 | J7489 | mini | open (after J7488) | – | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch |  |
+| J7490 | mini | open | – | – | review · Verify condition for J7485 |  |
 
 Recently finished:
 
