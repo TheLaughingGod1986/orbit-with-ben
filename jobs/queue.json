@@ -307616,19 +307616,27 @@
           "at": "2026-12-30T01:59Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T02:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Read the complete diff for privacy, push branch and open a Chief-review PR",
+      "remaining_action": "Read the J7105 ledger diff for privacy",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the captured Zero voice billing and used voice test for review",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-30T01:31Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "at": "2026-12-30T02:00Z",
+        "by": "claudecode",
+        "plan": [
+          "Privacy read of diff",
+          "Push branch and open PR",
+          "Park for Chief and report"
+        ]
       },
       "rerouted_from": {
         "needs": "mini",
@@ -307638,7 +307646,10 @@
         "by": "macbook-2"
       },
       "model": "mini-claude-opus-5-5",
-      "mini_only": true
+      "mini_only": true,
+      "taskKeys": [
+        "WW2:026"
+      ]
     },
     {
       "id": "J7386",
