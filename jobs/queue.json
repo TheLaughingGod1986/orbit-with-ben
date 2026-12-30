@@ -287102,10 +287102,10 @@
       "stage": "edit",
       "after": "J7107",
       "eta_min": 240,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-30T06:16Z",
-      "eta": "2026-12-30T10:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-26T17:07Z",
       "result": "",
@@ -287189,6 +287189,11 @@
           "at": "2026-12-30T06:23Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Gates on cut v02 run (ww2 310af215, handoff v03): ww2 60 s/12 s rules met; Chief Hobart check (a) order NOT met: 15 same-order pairs incl. a 5-picture run at 2:49 and 4:07; 23 photos for 74 shots; polish diagram hits looked at = layout, not seams"
+        },
+        {
+          "at": "2026-12-30T06:23Z",
+          "by": "claudecode",
+          "what": "released: Gates done on cut v02 (ww2 PR #755 branch, 310af215, 07_Edit/J7140_HANDOFF_v03.md). Ww2 60 s repeat + 12 s hold met; Chief 29 Dec Hobart check (a) same-order NOT met: 15 repeated pairs, run of five (CH 9249>18274>18119>9289>9250) at 2:49 and again 4:07; 23 archive photos over 74 shots (CH 11393 x8). Next: re-allocate using unused KEEP CH 11576/12255, CL 570/652/743, C 4641 + 15 SPARE, re-render detached, re-lay v02 sound/captions, re-run J7140cc3/gates_v01.py + order_check_v01.py. Chapters drafted (CHAPTERS_v01.md). Nothing running. No PASS. GBP 0."
         }
       ],
       "remaining_action": "Re-allocate archive shots (same-order repeats), re-render, re-gate",
