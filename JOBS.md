@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7388 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7105 via Claude Code after privacy review (fe1036c396) |  |
 | J7390 | mini | blocked | gemini | – | 013 thumbs · review · WW2 013 Rubber Tanks: which spare thumbnail goes first |  |
 | J7392 | mini | open | – | – | 024 thumbs · for claudecode · review · WW2 024: independent look at revised wordless spare |  |
-| J7393 | mini | open | – | – | review · Verify condition for J7105 |  |
+| J7393 | mini | claimed | claudecode | 2026-12-30T04:13Z | review · Verify condition for J7105 |  |
 
 Recently finished:
 
