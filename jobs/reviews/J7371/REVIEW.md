@@ -1,0 +1,15 @@
+# J7371 Chief review: ACCEPT
+
+Codex, elected acting Chief, 29 December 2026. Owner-authored same-repository PR #2398 targets main at exact head `1cd08b6c8ee3eb39207b820ab1acc0d40083cb1b`. Authority rechecked before ruling; no later thread ruling was present.
+
+Read J7371 and J7368 body, result and history, the prior Chief ruling, all four changed files and the worker comment. The correction rejects encoded or ambiguous authorities before dispatch, checks the actual Request host, and applies these checks to redirect destinations and every HTTP(S) request. This closes the six demonstrated percent-encoded host cases. Fifteen supplied offline tests pass. Nine independent fake-transport cases (all three encoded hosts directly, after one redirect and after two redirects) also refuse before excluded transport; network access was disabled in that probe. Permitted-source and ordinary-host tests pass. ResourceWarnings concern synthetic redirect response cleanup; tests exit zero.
+
+Report and evidence are byte-identical to the accepted J7368 corrections: 37 external entries (34 HTTP 200, three known DOI HTTP 403), 13 erroneous watch requests separately labelled, and seven automatic cross-title candidates explicitly resolved. No playback or counted views are inferred. The local extractor imports the reusable guard from its worker checkout, which still has the previous revision. Follow-up must point that import at the integrated checkout after publication; do not run that extractor for another audit before then. No new external audit was run. Read the complete diff for private data: no credentials, account addresses, private-network details or raw Studio exports were added. Diff whitespace check passes. Rules check run 52624692252 succeeded; Studio core check was skipped.
+
+Ruling: ACCEPT this correction and the corrected J7366 audit. Merge only this checked head, locally under the studio role identity, and record integration before completing J7371 and J7366. Until integration, J7366 remains held and J7369 stays dependent. Once integrated, J7369 may proceed under its existing narrow description-only brief and fresh Studio/API checks; this review executes no live changes. All unrelated dates, credits and Ben holds remain unchanged.
+
+No spend, media work, Studio save, listing, privacy, scheduling or Buffer change. No audio or motion perception claimed. Scratch-offload preflight deferred to the NAS window because SSD staging was unavailable; this small review used the scratch SSD.
+
+## Publication handoff
+
+Automatic approval review rejected the direct push to main. The accepted PR and ruling are committed on local branch `codex/J7371-chief-review`. Follow the standing Claude Code publication route: privacy-review the complete diff, publish the named branch, and return for elected-Chief verification of integration. Do not interpret publication as protected approval beyond the exact acceptance above. J7366 remains held until main contains the checked head and this ruling; J7369 remains dependent. Refresh the local extractor import to the integrated helper before any future audit.
