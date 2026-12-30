@@ -305352,19 +305352,28 @@
           "at": "2026-12-30T08:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-30T08:09Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read language data for ten rival films",
+      "remaining_action": "Inspect YouTube Data API credentials and existing ww2 analytics reports",
       "due": "2026-12-31T12:00:00Z",
       "kind": "facts",
       "plain": "Check whether the channels beating us use dubbed sound or translated titles",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-30T08:08Z",
+        "of": 4,
+        "at": "2026-12-30T08:09Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Query YouTube Data API for 10 rival videos",
+          "Analyse localizations, captions, and comment languages",
+          "Write report and open PR on ww2",
+          "Post studio thread report and finish job"
+        ]
       }
     },
     {
