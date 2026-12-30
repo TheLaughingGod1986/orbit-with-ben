@@ -316248,17 +316248,22 @@
           "at": "2026-12-30T16:39Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-30T16:43Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Step 1: safetya source sha 8f7fdcf5 = CLIPS_MANIFEST silent_sha256; P1:03a re-render PSNR 48 dB vs v04 (same clip+label). Lead check: 19 cuts planned in VO silence land on speech in v04 (lead up to 0.31 s); v05 re-times every row to its cut-list frame."
         }
       ],
-      "remaining_action": "Finding v04 scratch inputs and the kept flow_n2_safetya clip",
+      "remaining_action": "v05 picture encode + checks running detached (tmux J7467-v05)",
       "due": "2026-12-31T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Adds the approved missing opening shot and verifies the corrected cut",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-30T16:39Z",
+        "at": "2026-12-30T16:43Z",
         "by": "claudecode",
         "plan": [
           "Find v04 inputs and verify safetya source",
@@ -316266,7 +316271,8 @@
           "Mux and rerun all checks",
           "Check late-film picture lead",
           "Save SHA-verified copies and open HOS PR"
-        ]
+        ],
+        "note": "Step 1: safetya source sha 8f7fdcf5 = CLIPS_MANIFEST silent_sha256; P1:03a re-render PSNR 48 dB vs v04 (same clip+label)"
       },
       "taskKeys": [
         "HOS:128"
