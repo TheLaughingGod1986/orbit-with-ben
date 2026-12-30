@@ -318655,13 +318655,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T21:25Z",
-      "eta": "2026-12-30T23:25Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T20:34Z",
-      "result": "",
+      "result": "FIX: v07 picture_qa and polish_gate flag N2:SAFETYa archive_wires_house_v07 horizontal gutter at 0.867. Candidate and records PR 1405 complete; independent exact-frame detector review or graphic repair required before parent completion or J7489 watch staging. No waiver or approval granted.",
       "history": [
         {
           "at": "2026-12-30T20:34Z",
@@ -318732,6 +318732,11 @@
           "at": "2026-12-30T21:33Z",
           "by": "codex",
           "what": "step 3 of 3 done: Recovered and preserved v07; all checks completed, captions and chapter records committed and pushed. Picture/polish return FIX on archive gutter; no approval."
+        },
+        {
+          "at": "2026-12-30T21:33Z",
+          "by": "codex",
+          "what": "blocked: FIX: v07 picture_qa and polish_gate flag N2:SAFETYa archive_wires_house_v07 horizontal gutter at 0.867. Candidate and records PR 1405 complete; independent exact-frame detector review or graphic repair required before parent completion or J7489 watch staging. No waiver or approval granted."
         }
       ],
       "remaining_action": "Resolve the Broadway composite gutter failure through independent review or repair",
@@ -318755,7 +318760,12 @@
       },
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "FIX: v07 picture_qa and polish_gate flag N2:SAFETYa archive_wires_house_v07 horizontal gutter at 0.867. Candidate and records PR 1405 complete; independent exact-frame detector review or graphic repair required before parent completion or J7489 watch staging. No waiver or approval granted.",
+        "check_at": "2026-12-31T03:33:46+00:00"
+      }
     },
     {
       "id": "J7489",
