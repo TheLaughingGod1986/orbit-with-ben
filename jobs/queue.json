@@ -314881,9 +314881,14 @@
           "at": "2026-12-30T14:55Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J7457; inspecting merge-base bcbcfa40..4a28ede3 (21 files)"
+        },
+        {
+          "at": "2026-12-30T14:56Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Audited all 21 files in bcbcfa40..4a28ede3 (no emails, tokens, network addresses, raw exports, or media; <=40 files). Found /Users/<home>/ paths in 3 files (COMPARISON_FILES_J6861_v02.json, J6861_CONTINUATION_v02.md, run_parts_J6861_v02.py) to rewrite as ~/."
         }
       ],
-      "remaining_action": "Audit the full J6861 diff in codex/J6861-parts (4a28ede3) against privacy and public-repo rules",
+      "remaining_action": "Create fresh branch from main, replace home folder paths with ~/, and run check_all.sh + privacy verification",
       "due": "2027-01-02T20:00:00Z",
       "kind": "listing",
       "plain": "Put the records of the Edison and Tesla music on GitHub",
@@ -314897,9 +314902,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-30T14:55Z",
+        "at": "2026-12-30T14:56Z",
         "by": "gemini",
         "plan": [
           "Audit J6861 diff for privacy",
@@ -314907,7 +314912,7 @@
           "Commit on fresh branch and open PR",
           "Post report and finish job"
         ],
-        "note": "Claimed J7457; inspecting merge-base bcbcfa40..4a28ede3 (21 files)"
+        "note": "Audited all 21 files in bcbcfa40..4a28ede3 (no emails, tokens, network addresses, raw exports, or media; <=40 files). Fo"
       },
       "taskKeys": [
         "HOS:128"
