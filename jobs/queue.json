@@ -303500,22 +303500,28 @@
           "at": "2026-12-30T08:49Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-30T08:50Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: detail.json settled through 2026-12-28 (K3N5lNolnPs 48h window 2026-12-26..27 present); J7328 already imported 48h window into studio_read.json on 29 Dec"
         }
       ],
-      "remaining_action": "Checking detail.json settlement, J6850 context, and import script",
+      "remaining_action": "Inspecting CDP 9222 Studio data for K3N5lNolnPs 28-29 Dec PT and T068 status",
       "kind": "studio",
       "plain": "Read two clean post-T068 Pacific days for Liberty Ships and import the 48h window once API settles",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-30T08:49Z",
+        "at": "2026-12-30T08:50Z",
         "by": "gemini",
         "plan": [
           "Check analytics settlement and prior J6850 report",
           "Import 48h Pacific window into studio_read.json",
           "Read clean post-T068 Studio metrics and T068 status",
           "Commit findings and update board"
-        ]
+        ],
+        "note": "detail.json settled through 2026-12-28 (K3N5lNolnPs 48h window 2026-12-26..27 present); J7328 already imported 48h windo"
       },
       "taskKeys": [
         "WW2:012"
