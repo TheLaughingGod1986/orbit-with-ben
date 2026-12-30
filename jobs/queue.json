@@ -314542,13 +314542,13 @@
       "stage": "edit",
       "after": "J7448",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-30T13:56Z",
-      "eta": "2026-12-30T15:56Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-30T13:32Z",
-      "result": "",
+      "result": "Waiting for: Mini disk must have at least 20 GB free before work resumes. At 2026-12-30 13:58 UTC df reported 5.0 GiB free. Existing nas_offload PID 83217 was present in UN state after over 13 hours; inspect /Users/benjaminoats/_desk/logs/mini-cleanup-archive.out and process before any restart. J7451-disk-recovery.done=1 is a separate failed attempt: permission denied on .nas_offload.lock, not evidence the active offload completed. Do not duplicate the active offload. Review and PR delivery have not advanced; J6883 and J6884 unchanged.",
       "history": [
         {
           "at": "2026-12-30T13:32Z",
@@ -314599,9 +314599,19 @@
           "at": "2026-12-30T13:57Z",
           "by": "codex",
           "what": "step 0 of 3 done: All three checkouts pulled successfully. Disk remains 5.0 GiB free. Existing offload PID 83217 is present in UN state after 13h37m; log is /Users/benjaminoats/_desk/logs/mini-cleanup-archive.out. Separate J7451-disk-recovery.done is exit 1: permission denied opening /Users/benjaminoats/.nas_offload.lock. No duplicate offload, ruling or merge."
+        },
+        {
+          "at": "2026-12-30T13:57Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Mini disk must have at least 20 GB free before work resumes. At 2026-12-30 13:58 UTC df reported 5.0 GiB free. Existing nas_offload PID 83217 was present in UN state after over 13 hours; inspect /Users/benjaminoats/_desk/logs/mini-cleanup-archive.out and process before any restart. J7451-disk-recovery.done=1 is a separate failed attempt: permission denied on .nas_offload.lock, not evidence the active offload completed. Do not duplicate the active offload. Review and PR delivery have not advanced; J6883 and J6884 unchanged."
+        },
+        {
+          "at": "2026-12-30T13:57Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-30T15:00:00Z"
         }
       ],
-      "remaining_action": "Restore disk headroom, then review Trinity music and PR delivery",
+      "remaining_action": "Restore disk space, then review Trinity music evidence and PRs",
       "kind": "chief",
       "plain": "Reviews the finished Trinity music checks before adding it to the film",
       "progress": {
@@ -314618,7 +314628,12 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Mini disk must have at least 20 GB free before work resumes. At 2026-12-30 13:58 UTC df reported 5.0 GiB free. Existing nas_offload PID 83217 was present in UN state after over 13 hours; inspect /Users/benjaminoats/_desk/logs/mini-cleanup-archive.out and process before any restart. J7451-disk-recovery.done=1 is a separate failed attempt: permission denied on .nas_offload.lock, not evidence the active offload completed. Do not duplicate the active offload. Review and PR delivery have not advanced; J6883 and J6884 unchanged.",
+        "check_at": "2026-12-30T15:00:00Z"
+      }
     },
     {
       "id": "J7452",
