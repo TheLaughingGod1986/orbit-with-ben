@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7585 | mini | blocked | macbook | – | 136 upload · facts · HOS 136: 12 January 48-hour pre-air lane check | J7581 |
 | J7587 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T074 post-public start confirmation (PZO2oYYhAcE) | J7586 |
 | J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T074 14-day thumbnail test result readback (PZO2oYYhAcE) | J7586 |
-| J7592 | mini | claimed | claudecode | 2026-12-31T20:53Z | 032 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 032 Fw 190 at Wright Field: first score and script mark, before recording |  |
+| J7592 | mini | blocked | claudecode | – | 032 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 032 Fw 190 at Wright Field: first score and script mark, before recording |  |
 | J7595 | mini | blocked | macbook-2 | – | 031 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 031 Willow Run: first score and script mark, before recording |  |
 | J7596 | mini | blocked | gemini | – | 128 upload · studio · HOS 128 Edison and Tesla: upload the louder cut v09 as a new Private video and move the date to it |  |
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
