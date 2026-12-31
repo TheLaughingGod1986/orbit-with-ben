@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7579 | mini | open (after J7578) | – | – | 128 upload · studio · HOS 128 Edison vs Tesla: post and pin the comment on 7RvT6IZTVcA after Public (7 Jan 18:10Z) |  |
 | J7581 | mini | claimed | gemini | 2026-12-31T18:29Z | 136 upload · studio · HOS 136: register armed Trinity thumbnail test and dated readbacks |  |
 | J7582 | mini | open | – | – | 136 upload · studio · HOS 136: T072 post-public start confirmation | J7581 |
+| J7583 | mini | open | – | – | 136 upload · studio · HOS 136: T072 14-day thumbnail test result readback | J7581 |
 
 Recently finished:
 

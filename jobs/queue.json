@@ -1,5 +1,5 @@
 {
-  "next_id": 7583,
+  "next_id": 7584,
   "jobs": [
     {
       "id": "J0886",
@@ -328349,6 +328349,36 @@
       "due": "2027-01-14T22:00:00Z",
       "kind": "studio",
       "plain": "Confirm HOS 136 Trinity thumbnail test T072 started after Public launch"
+    },
+    {
+      "id": "J7583",
+      "title": "HOS 136: T072 14-day thumbnail test result readback",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Read back HOS 136 (oTzsw6RhEC8) 2-arm thumbnail-only Test & Compare T072 (experimentId=1: Arm 1 A AIR ON / FIRE? sha256 391bdeb16cec32c4df3ec121e206dbad2f8e9fb9ea69a2749b014e982ccca347 vs Arm 2 B MEASURED BY / PAPER sha256 e3cef24088a8bff6f915da9915cd9228b50a5c16c1cd73c283dd4606a36d2663) in HOS Studio CDP 9460 once 14 days have elapsed from its actual observed STARTED timestamp (confirmed by J7582) or Studio declares a finished result. If still running, preserve it untouched and re-hold. Record actual watch-time shares, impressions, CTR, screenshots, finished timestamp, and winner/draw in OWB 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result T072 and run thumb_ledger.py verdict. Anchor results to actual start; never infer completion from schedule date or invent numbers. Do not reset or alter the Studio test. No upload, title/privacy/schedule change, or spend.",
+      "ref": "J7581",
+      "film": "136",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-31T16:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T16:33Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 136: T072 14-day thumbnail test result readback",
+      "due": "2027-01-29T18:00:00Z",
+      "kind": "studio",
+      "plain": "Read back HOS 136 Trinity thumbnail test T072 after 14 Public days"
     }
   ],
   "focus": [
