@@ -320344,24 +320344,29 @@
           "at": "2026-12-31T01:44Z",
           "by": "codex",
           "what": "step 1 of 3 done: Detached J7501-render is active; source reuse and 60-second spacing checks pass. Verification follows automatically; no duplicate render started."
+        },
+        {
+          "at": "2026-12-31T01:46Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: v03 assembled and full decode completed with exit 0; v02 untouched. House checks, frame parity and caption parity running in detached J7501-verify."
         }
       ],
-      "remaining_action": "Finish the revised render, then verify the preserved middle and captions",
+      "remaining_action": "Verify v03, copy the master safely, and open its records pull request",
       "due": "2027-01-04T20:00:00Z",
       "kind": "assembly",
       "plain": "Swaps repeated pictures near the start of the captured Zero film and lets its ending breathe",
       "urgent": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-31T01:44Z",
+        "at": "2026-12-31T01:46Z",
         "by": "codex",
         "plan": [
           "Check cut and approved pictures",
           "Build revised opening and ending",
           "Verify and publish records"
         ],
-        "note": "Detached J7501-render is active; source reuse and 60-second spacing checks pass. Verification follows automatically; no "
+        "note": "v03 assembled and full decode completed with exit 0; v02 untouched. House checks, frame parity and caption parity runnin"
       },
       "taskKeys": [
         "WW2:026"
