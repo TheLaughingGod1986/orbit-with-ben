@@ -1,5 +1,5 @@
 {
-  "next_id": 7550,
+  "next_id": 7551,
   "jobs": [
     {
       "id": "J0886",
@@ -325366,6 +325366,35 @@
       "remaining_action": "Replace the unsourced L073 sentence and recount",
       "kind": "script",
       "plain": "Fix one unsourced sentence in the floating dry dock script"
+    },
+    {
+      "id": "J7550",
+      "title": "WW2 007: final wording and early pacing corrections",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "[Chief: codex, 31 Dec 2026; J7548 ruling] Bounded final corrections to WW2 007, not a new rewrite. Use PR #786 head 0a508ed1dbe7608067f57f531bd51cb0656ba927 (NARRATION_v03 SHA256 d70f30394f9f5ff968c39e672fc5df2b5c539d551ec37ce2dba5c4b0eeecad96), facts PR #787 and independent review PR #788 e7e57936bb880b43a744797221da989f3fb4e738. Work in a clean WW2 worktree; leave existing PRs intact.\nRequired: (1) L073/P37 replace only the flagged sentence with the facts-checker's wording: Ulithi's low islets gave little shelter from typhoons, and that autumn it had no dock big enough for a cruiser. No causal Because or whole-war never. (2) L093/P47 replace Three weeks after Canberra's lift with Less than a month after Canberra's lift. (3) Trim approximately 40-60 words from L025-L027 to reach the giant dock sooner: cut the ill-officer convoy handoff and sixteen staff officers detail, retain Majuro and the exact overworked, underfed, and underslept quote. No new facts or reordered full engineering answer. Retain the late Iowa water-trim/box-girder payoff. Do not add Canberra's disputed undocking date or imply the second towing convoy retained both docks.\nProduce v04 SCRIPT and NARRATION, identical spoken paragraphs, changed-lines disposition, exact hashes, words/chars and 125-wpm timings (first name <=10s, story <=40s, final mechanism >=75%). If the trim moves the answer below its threshold, reduce the trim; never pad. Keep title Floating Dry Dock: How Did It Lift a Battleship? (48 chars), DOCK IN PIECES? provisional concept only. Preserve sources, no new unsourced claim. Open a PR based on main carrying required predecessor files if unmerged; explicitly list predecessor provenance and do not merge into a worker branch. Return for independent delta/score review via the dependent review job. No lock, narration, thumbnail approval, production/date approval, merge or spend. GBP 0.\n",
+      "ref": "",
+      "film": "007",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T12:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T12:23Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Apply the three bounded corrections and return exact v04 text for independent checking",
+      "kind": "script",
+      "plain": "Corrects two lines and shortens the early setup before the final script check"
     }
   ],
   "focus": [
