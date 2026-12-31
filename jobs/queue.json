@@ -326151,9 +326151,14 @@
           "at": "2026-12-31T14:37Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Detached tmux J7556-upload finished with exit 0: HOS 128 v08 (bfafd6c4...) uploaded Private as 7RvT6IZTVcA scheduled 2027-01-07T18:00:00.000Z with Thumbnail A and playlist PLEbpfUzWzcXU. DO NOT UPLOAD AGAIN."
+        },
+        {
+          "at": "2026-12-31T14:39Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: API readback API_READBACK_J7556.json verified 7RvT6IZTVcA (private, 2027-01-07T18:00:00Z, uploadStatus processed, processing succeeded, PT10M23S, madeForKids false, en-GB, description v03 exact match, 8 tags, maxres thumbnail A, 0 clashes); channel:audit PASS (91 videos, 0 errors), lint:package --film 128 PASS, status_board --check OK, check_all.sh 128 ALL CHECKS PASS; registered in UPLOADS.json, PACKAGE_MANIFEST.json, status.json, production-status.md."
         }
       ],
-      "remaining_action": "Run API readback and channel:audit for 7RvT6IZTVcA, rebase worktree onto origin/main, update PACKAGE_MANIFEST/UPLOADS/status/production-status",
+      "remaining_action": "Commit records, push branch, open HOS PR, post on HOS desk and studio thread, and park for Chief merge",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326176,9 +326181,9 @@
         "handled": true
       },
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-31T14:37Z",
+        "at": "2026-12-31T14:39Z",
         "by": "gemini",
         "plan": [
           "Verify HOS 128 package and cut v08",
@@ -326187,7 +326192,7 @@
           "Verify API readback and record UPLOADS",
           "Commit records, open PR and report"
         ],
-        "note": "Detached tmux J7556-upload finished with exit 0: HOS 128 v08 (bfafd6c4...) uploaded Private as 7RvT6IZTVcA scheduled 202"
+        "note": "API readback API_READBACK_J7556.json verified 7RvT6IZTVcA (private, 2027-01-07T18:00:00Z, uploadStatus processed, proces"
       },
       "taskKeys": [
         "HOS:128"
