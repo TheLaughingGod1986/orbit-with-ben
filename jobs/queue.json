@@ -254883,6 +254883,11 @@
           "at": "2026-12-31T18:18Z",
           "by": "relay",
           "what": "condition verification queued: J7604"
+        },
+        {
+          "at": "2026-12-31T18:21Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-01T00:20:00Z"
         }
       ],
       "remaining_action": "Pin the Darwin discussion question after publication",
@@ -254890,9 +254895,11 @@
       "plain": "Pin the Darwin discussion question after publication",
       "hold": {
         "type": "public",
-        "condition": "Observe bJkyjRru668 Public before posting the exact question as the channel and pinning it: Would you have published early, or waited until you had more evidence? Reuse an existing identical channel comment; no duplicate. No early API workaround.",
-        "check_at": "2026-12-31T19:18:38+00:00",
-        "recheck_task": "J7604"
+        "condition": "MET 2026-12-31 18:20Z (J7604): bJkyjRru668 is Public. Signed-out watch page: isUnlisted=false, isPrivate=false, playabilityStatus OK, publishDate 2026-12-31T18:00:17Z; oEmbed title 'Evolution: The Letter That Forced Darwin to Publish' by History of Science. Chief to reopen: python3 scripts/jobs.py reopen J6776 --reason 'J7604: bJkyjRru668 Public 18:00Z' --git ; then post + pin the exact question (reuse an identical channel comment if one exists).",
+        "check_at": "2027-01-01T00:20:00Z",
+        "last_recheck": "J7604",
+        "checked_at": "2026-12-31T18:21:00+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
