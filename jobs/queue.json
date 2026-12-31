@@ -326319,9 +326319,14 @@
           "at": "2026-12-31T13:35Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Built description v02, pinned comment v01, SRT copy (8fdc366a...), and PACKAGE_MANIFEST.json in clean worktree gemini/J7558-hos136-package-upload; lint:package --film 136 PASS (0 errors, 0 warnings); dry-run verified SHA-256 545492f6..., thumb A, 8 tags, playlist PLEbpfUzWzcXU, Private + 2027-01-14T18:00:00.000Z."
+        },
+        {
+          "at": "2026-12-31T13:36Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: UPLOADED HOS 136 cut_v07 (545492f6...) Private as oTzsw6RhEC8 scheduled 2027-01-14T18:00:00.000Z with Thumbnail A (391bdeb1...) and playlist PLEbpfUzWzcXU via youtube:package (dryRun false, exit 0). DO NOT UPLOAD AGAIN."
         }
       ],
-      "remaining_action": "Upload HOS 136 v07 Private scheduled 2027-01-14T18:00Z via youtube:package",
+      "remaining_action": "Verify API readback for oTzsw6RhEC8, run channel:audit and check_all.sh, and register in UPLOADS.json + status.json",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326344,9 +326349,9 @@
         "handled": true
       },
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-31T13:35Z",
+        "at": "2026-12-31T13:36Z",
         "by": "gemini",
         "plan": [
           "Verify 136 v07 cut, thumbs, archive credits, chapters and live schedule",
@@ -326355,7 +326360,7 @@
           "Verify API readback, channel:audit, check_all.sh and update UPLOADS.json",
           "Open HOS PR, report on desk and thread, park for Chief merge"
         ],
-        "note": "Built description v02, pinned comment v01, SRT copy (8fdc366a...), and PACKAGE_MANIFEST.json in clean worktree gemini/J7"
+        "note": "UPLOADED HOS 136 cut_v07 (545492f6...) Private as oTzsw6RhEC8 scheduled 2027-01-14T18:00:00.000Z with Thumbnail A (391bd"
       },
       "taskKeys": [
         "HOS:136"
