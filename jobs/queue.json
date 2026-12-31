@@ -319401,9 +319401,14 @@
           "at": "2026-12-31T05:52Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T05:53Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Starting v08 independent re-check after J7515 delivery (HOS PR #1414)"
         }
       ],
-      "remaining_action": "Parked for Chief: authorise GBP 0 v08 re-composite using unused KEEP clips P1_02b & P1_02a and move AC VS DC off wall socket",
+      "remaining_action": "Verify v08 files, checksums, PR #1414 records, and gate results",
       "due": "2027-01-03T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
@@ -319418,11 +319423,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T05:52Z",
+        "of": 5,
+        "at": "2026-12-31T05:53Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify v08 files & gates",
+          "Watch & listen 0:00-0:06 and 1:28-2:20",
+          "Verify untouched frames & playback compatibility",
+          "Update review & film_scores.json",
+          "Stage Ben watch or park for Chief"
+        ],
+        "note": "Starting v08 independent re-check after J7515 delivery (HOS PR #1414)"
       }
     },
     {
