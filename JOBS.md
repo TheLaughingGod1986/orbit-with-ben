@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7574 | mini | blocked | codex | – | 137 upload · facts · HOS 137 48-hour launch lane check |  |
 | J7576 | mini | blocked | gemini | – | 136 upload · studio · HOS 136 Trinity: Studio finish on oTzsw6RhEC8 (AI label, captions, end screen, 2 cards, thumb T&C) - no re-upload |  |
 | J7577 | mini | blocked | gemini | – | 136 upload · studio · HOS 136 public launch: post and pin approved viewer question on oTzsw6RhEC8 |  |
-| J7578 | mini | claimed | gemini | 2026-12-31T18:03Z | 128 upload · studio · HOS 128 Edison vs Tesla: Studio finish on 7RvT6IZTVcA (AI label, captions, end screen, 2 cards, thumb T&C) - no re-upload |  |
+| J7578 | mini | blocked | gemini | – | 128 upload · studio · HOS 128 Edison vs Tesla: Studio finish on 7RvT6IZTVcA (AI label, captions, end screen, 2 cards, thumb T&C) - no re-upload |  |
 | J7579 | mini | open (after J7578) | – | – | 128 upload · studio · HOS 128 Edison vs Tesla: post and pin the comment on 7RvT6IZTVcA after Public (7 Jan 18:10Z) |  |
 | J7580 | mini | blocked | claudecode | – | 137 upload · for claudecode · assembly · HOS 137: Publish J7570 companion OWB ledger via Claude Code after privacy review (cba0115ebe) | J7575 |
 
