@@ -329050,9 +329050,14 @@
           "at": "2026-12-31T18:06Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-31T18:07Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Exact draft e19e920c located; ruling excludes Gemini writer. Primary report read directly."
         }
       ],
-      "remaining_action": "Check the script against linked sources through Gemini",
+      "remaining_action": "Verify remaining sources and document corrections",
       "due": "2027-01-03T14:00:00Z",
       "kind": "facts",
       "plain": "Checks every fact in the Fw 190 at Wright Field script against its source",
@@ -329066,15 +329071,16 @@
       "for": "codex",
       "model": "gpt-6-astra",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-31T18:06Z",
+        "at": "2026-12-31T18:07Z",
         "by": "codex",
         "plan": [
-          "Read script and sources",
-          "Independent Gemini verification",
-          "Review findings and publish"
-        ]
+          "Read exact draft and ruling",
+          "Codex source verification",
+          "Publish findings"
+        ],
+        "note": "Exact draft e19e920c located; ruling excludes Gemini writer. Primary report read directly."
       },
       "taskKeys": [
         "WW2:032"
