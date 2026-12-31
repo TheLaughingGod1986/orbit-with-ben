@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7599 | mini | claimed | macbook-2 | 2026-12-31T19:28Z | 013 upload · review · WW2 013 Ghost Army: Rule-12 learnings review after 48h read |  |
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
+| J7602 | any | open | – | – | review · Verify condition for J7591 |  |
 
 Recently finished:
 
