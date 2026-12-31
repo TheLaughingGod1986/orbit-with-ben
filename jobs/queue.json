@@ -327897,13 +327897,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T15:11Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-31T15:07Z",
-      "result": "parked for Chief: HOS PR #1425 (145fca74) ready for review, merge, and releasePass decision on oTzsw6RhEC8; all 5 Studio finish items hard-reload verified (Altered=Yes, en-GB SRT serving caption=true, 20s end screen GHZDsiH7L7A+frP_YrNShsU+Subscribe, 2 narration cards 2:01/3:11, 2-arm thumbnail-only T&C A vs B); HOS desk comment 8258236646 posted; post-Public pinned comment queued as J7577",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T15:07Z",
@@ -327964,34 +327964,19 @@
           "at": "2026-12-31T16:39Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-31T17:04Z",
+          "by": "codex",
+          "what": "reopened: J7589 Chief acceptance merged HOS PR1429; reopen solely to close accepted Studio finish."
         }
       ],
       "remaining_action": "Complete J7581 ledger and dated checks, then Chief release review",
       "kind": "studio",
       "plain": "Finish the Studio settings on the already-uploaded HOS 136 Trinity film, without uploading it again",
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-12-31T15:32Z",
-        "by": "gemini",
-        "plan": [
-          "Read HOS 136 package and live Studio state",
-          "Set altered content and upload en-GB captions",
-          "Set end screen and two info cards",
-          "Arm thumbnail-only Test and Compare",
-          "Hard-reload readback of all five settings",
-          "Open HOS PR, queue pinned comment, post desk and park"
-        ],
-        "note": "Opened HOS PR #1425 (145fca74, check_all.sh 136 ALL CHECKS PASS, lint:package PASS, channel:audit 91 videos 0 errors), p"
-      },
       "taskKeys": [
         "HOS:136"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling: PR 1425 already merged and Studio receipts accepted as records; releasePass remains false until J7581 registers experiment 1 in THUMB_LEDGER and dated launch/result checks, with merged evidence. Then Chief completes release review. J7577 unchanged.",
-        "check_at": "2027-01-01T09:00:00Z"
-      },
       "escalated_at": "2026-12-31T16:39Z"
     },
     {
