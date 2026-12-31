@@ -265822,9 +265822,14 @@
           "at": "2026-12-31T10:04Z",
           "by": "gemini",
           "what": "waits on Ben: Watch HOS 136 Trinity cut v06 (9:19, 9/10 ready, First Look PASS, Score 1 10/10: both changed joins at 2:16 and 8:35 verified clean by ear, duplicate P4:62b card removed, J. Robert caption fixed, chapters 0:00/1:19/2:29/4:47/7:07 and all gates PASS). OK means the Chief locks cut v06 for Thursday 14 January 18:00 London. (by 2027-01-11 12:00 London)"
+        },
+        {
+          "at": "2026-12-31T10:05Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Updated film_scores.json to v06 (9/10 ready, First Look PASS, 17/17 tests OK); armed jobs.py awaits J6885 (card HOS:136, due 2027-01-11 12:00, airs 2027-01-14 18:00); encoding/uploading R2 720p phone copy hos-j6885-v06-3699f273640e805ae133."
         }
       ],
-      "remaining_action": "Updating film_scores.json and J6885 REVIEW.md for cut_v06",
+      "remaining_action": "Waiting for R2 720p watch copy upload to finish, then verifying live stream playback and opening PR",
       "due": "2027-01-07T20:00:00Z",
       "kind": "qa",
       "plain": "Reviews and scores the finished Trinity Test cut before Ben watches it",
@@ -265843,9 +265848,9 @@
         "audio_input"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-31T10:04Z",
+        "at": "2026-12-31T10:05Z",
         "by": "gemini",
         "plan": [
           "Verify v06 hash, gates, chapters and captions",
@@ -265854,7 +265859,7 @@
           "Stage v06 on Ben's watch page and verify playback",
           "Open review PR and notify Chief"
         ],
-        "note": "Directly watched and listened to join2_208_234.mp4 (2:08-2:34, Join 2 at 2:16.26 + Part 3 card at 2:29), join5_824_852.m"
+        "note": "Updated film_scores.json to v06 (9/10 ready, First Look PASS, 17/17 tests OK); armed jobs.py awaits J6885 (card HOS:136,"
       },
       "for": "gemini",
       "awaits_ben": {
