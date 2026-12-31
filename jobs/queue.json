@@ -331837,13 +331837,13 @@
       "stage": "script",
       "after": "J7622",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-31T20:59Z",
-      "eta": "2026-12-31T22:59Z",
+      "eta": "",
       "created_by": "chief",
       "created_at": "2026-12-31T20:50Z",
-      "result": "",
+      "result": "Facts-clear bounded v05 delta; F1-F4 resolved. Audit complete, not script approval.",
       "history": [
         {
           "at": "2026-12-31T20:50Z",
@@ -331874,6 +331874,11 @@
           "at": "2026-12-31T21:03Z",
           "by": "codex",
           "what": "step 3 of 3 done: Delivered ww2 PR 814 at a70b31e4. F1-F4 resolved on exact v05 cd3b0522; two-file audit and 26-file stack privacy checks clean. Narration untouched; no lock or VO."
+        },
+        {
+          "at": "2026-12-31T21:03Z",
+          "by": "codex",
+          "what": "done: Facts-clear bounded v05 delta; F1-F4 resolved. Audit complete, not script approval."
         }
       ],
       "remaining_action": "Completed audit delivered; independent comparison and Chief decision remain",
@@ -331897,7 +331902,8 @@
       },
       "taskKeys": [
         "WW2:032"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/814"
     },
     {
       "id": "J7624",
