@@ -330923,13 +330923,13 @@
       "stage": "script",
       "after": "J7609",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-31T19:26Z",
-      "eta": "2026-12-31T20:11Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T19:24Z",
-      "result": "",
+      "result": "WW2 032 Fw 190 bounded v03 facts corrections applied on ww2-channel PR #807 (branch macbook/J7613, commit f199af7eec23cf4b5b3ed1d7d36cb0c48baedb86, stacked on codex/J7609-facts PR #806 a5183a2f/6dfa51e8, GBP 0). Wrote NARRATION_v03.txt (2,853 words, 16,488 stripped chars, 98 paragraphs; sha256 5d4f14fd8cadd4fc7c52f3280955ae4343ca4afc31a214de887650b14cd63361) applying all exact J7609 F1-F8 replacements across the 11 flagged paragraphs [32,37,41,50,56,62,68,71,72,85,96] with all 87 unflagged paragraphs and all 24 verbatim quotes unchanged. Preserved NARRATION_v01.txt, NARRATION_v02.txt, LEDGER_RESOLUTION_J7608.md, and FACT_CHECK_J7609* untouched. Synchronized SCRIPT.md (incl. CODE_04 handling problems above 400 mph IAS & Beats 4.4/5.1), SOURCES.md, status.json, and added LEDGER_RESOLUTION_J7613.md with exact SHA-256 hashes and F1-F8 responses. pr_checks.py clean. Writer-only: no self-check, no self-score, no lock, no VO/media/spend, no stage promotion, no merge. Ready for independent Codex facts recheck; Claude Code scoring stays reserved for J7592.",
       "history": [
         {
           "at": "2026-12-31T19:24Z",
@@ -330965,6 +330965,11 @@
           "at": "2026-12-31T19:33Z",
           "by": "macbook-2",
           "what": "step 5 of 5 done"
+        },
+        {
+          "at": "2026-12-31T19:34Z",
+          "by": "macbook-2",
+          "what": "done: WW2 032 Fw 190 bounded v03 facts corrections applied on ww2-channel PR #807 (branch macbook/J7613, commit f199af7eec23cf4b5b3ed1d7d36cb0c48baedb86, stacked on codex/J7609-facts PR #806 a5183a2f/6dfa51e8, GBP 0). Wrote NARRATION_v03.txt (2,853 words, 16,488 stripped chars, 98 paragraphs; sha256 5d4f14fd8cadd4fc7c52f3280955ae4343ca4afc31a214de887650b14cd63361) applying all exact J7609 F1-F8 replacements across the 11 flagged paragraphs [32,37,41,50,56,62,68,71,72,85,96] with all 87 unflagged paragraphs and all 24 verbatim quotes unchanged. Preserved NARRATION_v01.txt, NARRATION_v02.txt, LEDGER_RESOLUTION_J7608.md, and FACT_CHECK_J7609* untouched. Synchronized SCRIPT.md (incl. CODE_04 handling problems above 400 mph IAS & Beats 4.4/5.1), SOURCES.md, status.json, and added LEDGER_RESOLUTION_J7613.md with exact SHA-256 hashes and F1-F8 responses. pr_checks.py clean. Writer-only: no self-check, no self-score, no lock, no VO/media/spend, no stage promotion, no merge. Ready for independent Codex facts recheck; Claude Code scoring stays reserved for J7592."
         }
       ],
       "remaining_action": "Push macbook/J7613, open WW2 PR to main, return checkout to main, mark done, and post report",
