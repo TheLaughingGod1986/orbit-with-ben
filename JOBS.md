@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
 | J7515 | mini | open | – | – | 128 edit · for codex · assembly · HOS 128 Edison and Tesla: cut v08, two backgrounds and one label |  |
 | J7517 | mini | open | – | – | 137 edit · for claudecode · assembly · HOS 137: clear two teaching cards from faces |  |
-| J7518 | mini | open | – | – | review · Verify condition for J6996 |  |
+| J7518 | mini | claimed | macbook | 2026-12-31T07:46Z | review · Verify condition for J6996 |  |
 
 Recently finished:
 
