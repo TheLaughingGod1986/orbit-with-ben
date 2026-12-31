@@ -1,5 +1,5 @@
 {
-  "next_id": 7546,
+  "next_id": 7547,
   "jobs": [
     {
       "id": "J0886",
@@ -324057,6 +324057,11 @@
           "at": "2026-12-31T11:41Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-01T12:00:00Z"
+        },
+        {
+          "at": "2026-12-31T11:42Z",
+          "by": "relay",
+          "what": "condition verification queued: J7546"
         }
       ],
       "remaining_action": "Await J7545 corrected script and independent checks, then decide lock",
@@ -324091,7 +324096,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J7545 completed with corrected v03, full flag dispositions, independent facts and script/package recheck; Chief must inspect exact version before lock and VO.",
-        "check_at": "2027-01-01T12:00:00Z"
+        "check_at": "2026-12-31T12:42:12+00:00",
+        "recheck_task": "J7546"
       }
     },
     {
@@ -324910,6 +324916,37 @@
       "remaining_action": "Revise script, resolve every fact flag and obtain independent recheck",
       "kind": "script",
       "plain": "Corrects the dock script and returns it for an independent check before recording"
+    },
+    {
+      "id": "J7546",
+      "title": "Verify condition for J7536",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7536: J7545 completed with corrected v03, full flag dispositions, independent facts and script/package recheck; Chief must inspect exact version before lock and VO.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7536 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T11:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T11:42Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J7545 corrected script and independent checks, then decide lock",
+      "kind": "review",
+      "recheck_of": "J7536",
+      "due": "2026-12-31T12:42:12+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
