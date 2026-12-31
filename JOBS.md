@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7605 | mini | blocked | claudecode | – | for claudecode · assembly · `mini-claude-opus-5-5` · Publish J7595 ruling via Claude Code after privacy review (93524d3f1a) |  |
 | J7607 | mini | claimed | gemini | 2026-12-31T20:36Z | 128 upload · studio · HOS 128: repair record checks for louder Edison release | J7596 |
 | J7608 | mini | open (after J7591) | – | – | 032 script · for gemini · script · `gemini-argon` · WW2 032 Fw 190: revise script after independent facts FIX |  |
+| J7609 | mini | open (after J7608) | – | – | 032 script · for codex · facts · `gpt-6-astra` · WW2 032 Fw 190: independently recheck corrected v02 facts |  |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 7609,
+  "next_id": 7610,
   "jobs": [
     {
       "id": "J0886",
@@ -330432,6 +330432,39 @@
       "kind": "script",
       "model": "gemini-argon",
       "plain": "Corrects unsupported events and the central question in the Fw 190 script"
+    },
+    {
+      "id": "J7609",
+      "title": "WW2 032 Fw 190: independently recheck corrected v02 facts",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "After J7608 delivers v02, independently verify every response to J7591's 93-paragraph ledger and every new or changed claim against opened source pages. Exact initial evidence: ww2 PR #804 at 93c4e303; original draft PR #799 e19e920c. Record new narration/SCRIPT/SOURCES hashes. Gemini wrote the original and owns the rewrite; Gemini must not check it. Codex is the designated facts checker. Keep Claude Code reserved for J7592 as a third model family. No rewriting spoken lines, no self-score, script lock or VO. Return OK/FLAG/CUT and exact correction wording. A further FIX queues corrections and keeps J7592 held; only a completed facts-clear version may advance to its independent score. ww2 PR. GBP 0.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "script",
+      "after": "J7608",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T18:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T18:45Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Verify the rewritten script against the source records",
+      "due": "2027-01-03T14:00:00Z",
+      "for": "codex",
+      "kind": "facts",
+      "model": "gpt-6-astra",
+      "plain": "Checks the corrected Fw 190 script before its independent score",
+      "mini_only": true
     }
   ],
   "focus": [
