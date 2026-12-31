@@ -331587,9 +331587,14 @@
           "at": "2026-12-31T20:31Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T20:31Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "WW2 032 Fw 190: independent facts check of script v04",
+      "remaining_action": "Check the rewritten Fw 190 script against its sources",
       "for": "codex",
       "kind": "facts",
       "model": "gpt-6-astra",
@@ -331601,9 +331606,15 @@
         "of": 3,
         "at": "2026-12-31T20:31Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Identify exact script and earlier findings",
+          "Check changed claims against sources",
+          "Commit findings and open review PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7620",
