@@ -328861,10 +328861,10 @@
       "stage": "script",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-31T17:06Z",
+      "eta": "2026-12-31T18:06Z",
       "created_by": "claude",
       "created_at": "2026-12-31T17:05Z",
       "result": "",
@@ -328883,6 +328883,11 @@
           "at": "2026-12-31T17:06Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-31T19:06:16Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-31T17:06Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Write script v01 to the current formula",
