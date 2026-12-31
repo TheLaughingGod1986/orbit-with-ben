@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7492 | mini | blocked | macbook | – | 136 edit · assembly · HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary) |  |
 | J7494 | mini | blocked | codex | – | for codex · assembly · Publish J7490 via Claude Code after privacy review (00717ab431) |  |
 | J7499 | mini | open | – | – | review · Verify condition for J4776 |  |
-| J7500 | any | open | – | – | review · Verify condition for J5869 |  |
+| J7500 | mini | open | – | – | review · Verify condition for J5869 |  |
 
 Recently finished:
 
