@@ -332213,13 +332213,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-31T22:03Z",
-      "eta": "2027-01-01T00:03Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T21:37Z",
-      "result": "parked for Chief: J7626 explicitly requires an independent non-producing reviewer (not Gemini, which recorded fw190_vo_v01 in J7625, ww2 PR #815 / OWB PR #2501). Relay auto-dispatched J7626 to gemini because qa chain prefers gemini ahead of codex while claude is down and claudecode/cursor failed audio_input. Fresh relay probe (2026-12-31T21:43:16Z) shows codex PASS audio_input (localAudio, match 0.99, expires 22:43:16Z). No listening performed, no verdict claimed, no files/PRs touched, GBP 0. Please route/pin J7626 to an eligible non-Gemini audio_input reviewer (e.g. codex if non-producing after its 0-spend HTTP 400 attempt, or await Claude) so the relay does not re-dispatch to gemini.",
+      "result": "Waiting for: Video Understanding synthetic media probe returned audio content omitted because you do not support audio input. Independent full-narration listening requires a session with demonstrated audio perception; no verdict issued.",
       "history": [
         {
           "at": "2026-12-31T21:37Z",
@@ -332265,9 +332265,19 @@
           "at": "2026-12-31T22:03Z",
           "by": "codex",
           "what": "step 0 of 3 done: Synthetic media probe explicitly omitted audio because this session does not support audio input; no listening verdict possible."
+        },
+        {
+          "at": "2026-12-31T22:04Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Video Understanding synthetic media probe returned audio content omitted because you do not support audio input. Independent full-narration listening requires a session with demonstrated audio perception; no verdict issued."
+        },
+        {
+          "at": "2026-12-31T22:04Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T00:15:00Z"
         }
       ],
-      "remaining_action": "Obtain demonstrated audio input before independent listening review",
+      "remaining_action": "Route independent listening review to a non-producer with demonstrated audio input",
       "due": "2027-01-01T09:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -332297,7 +332307,15 @@
       "taskKeys": [
         "WW2:032"
       ],
-      "for": "codex"
+      "for": "codex",
+      "hold": {
+        "type": "capability",
+        "condition": "Video Understanding synthetic media probe returned audio content omitted because you do not support audio input. Independent full-narration listening requires a session with demonstrated audio perception; no verdict issued.",
+        "check_at": "2027-01-01T00:15:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      }
     },
     {
       "id": "J7627",
