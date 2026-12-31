@@ -329216,7 +329216,7 @@
       "title": "WW2 032 Fw 190 at Wright Field: first score and script mark, before recording",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 31 Dec, 14:41 sweep) Not the writer and not the facts checker. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Do the README's search-intent check again on the ten videos YouTube shows for the name; do not take the ledger's word for it. Then a second opinion from a model that did neither job and does not know our views. Name each fix with its line. If both pass, park for the Chief with the final title, the thumbnail and the character count; the Chief locks the script and orders the narration. GBP 0.",
+      "body": "(claude, 31 Dec, 14:41 sweep) Not the writer and not the facts checker. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Do the README's search-intent check again on the ten videos YouTube shows for the name; do not take the ledger's word for it. Then a second opinion from a model that did neither job and does not know our views. Name each fix with its line. If both pass, park for the Chief with the final title, the thumbnail and the character count; the Chief locks the script and orders the narration. GBP 0.\n\nChief review sweep, 31 Dec 2026: routing objection accepted. Score v03 only as claudecode / mini-claude-opus-5-5. open_claim removed; pin_hard and mini_only set. Gemini wrote the script and Codex checked the facts; neither may score it. J7614 reports facts-clear on ww2 PR #807 f199af7e and PR #808 ca636943. Keep the scorecard gates and a blind second opinion from an uninvolved model. No script lock, no VO, GBP 0. See jobs/reviews/J7592/REVIEW.md.",
       "ref": "",
       "film": "032",
       "stage": "script",
@@ -329287,7 +329287,6 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
       "for": "claudecode",
       "model": "mini-claude-opus-5-5",
       "progress": {
@@ -329297,7 +329296,9 @@
         "by": "macbook-2",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "pin_hard": true,
+      "mini_only": true
     },
     {
       "id": "J7593",
