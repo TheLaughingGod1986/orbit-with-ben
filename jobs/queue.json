@@ -323456,9 +323456,14 @@
           "at": "2026-12-31T10:02Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: v06 built: audio stream identical to v05, 17,885 frames. Only P1:04.1 (last 6 frames: card fade) and P1:04.2 (frames 1-9: card removed) changed. Gate chain running under nohup (~/_desk/logs/J7530-gates.log/.done)."
+        },
+        {
+          "at": "2026-12-31T10:10Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Correction to last note: v06 now built (SHA256 77fb0bd4..., 17,885 frames, audio identical to v05). Every master frame 1386-1407 viewed: card fades out on the apparatus shot by frame 1392; first inventor frame 1393 and all later frames to 46.9 s carry no card."
         }
       ],
-      "remaining_action": "Run gates, frame dump 46.2-46.9 s, hashes and archive copy",
+      "remaining_action": "Gates, hashes and archive copy running; then records PR and hand back",
       "due": "2027-01-15T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -323467,7 +323472,7 @@
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-31T10:02Z",
+        "at": "2026-12-31T10:10Z",
         "by": "claudecode",
         "plan": [
           "Find the card and its timing",
@@ -323476,7 +323481,7 @@
           "Run gates, hashes, archive",
           "Records PR and hand back to J6996"
         ],
-        "note": "v06 built: audio stream identical to v05, 17,885 frames. Only P1:04.1 (last 6 frames: card fade) and P1:04.2 (frames 1-9"
+        "note": "Correction to last note: v06 now built (SHA256 77fb0bd4..., 17,885 frames, audio identical to v05). Every master frame 1"
       },
       "taskKeys": [
         "HOS:137"
