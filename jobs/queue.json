@@ -325358,7 +325358,7 @@
     {
       "id": "J7549",
       "title": "WW2 007 floating dry docks: fix L073 wording on script v03 before lock",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "(Chief review sweep, 31 Dec 2026) WW2 007 script v03: one-line wording fix before lock. J7548 ruling.\n\nStart from ww2 PR #786 at head 0a508ed1dbe7608067f57f531bd51cb0656ba927. NARRATION_v03.txt SHA-256 d70f30394f9f5ff968c39e672fc5df2b5c539d551ec37ce2dba5c4b0eeecad96. Read jobs/reviews/J7548/CHIEF_RULING.md in orbit-with-ben, J7548 REVIEW.md on ww2 PR #788, and CLAIMS_CHECK_v03.md on ww2 PR #787.\n\nChange only this sentence on L073, in both NARRATION_v03.txt and SCRIPT_v03.md:\n\nFrom: \"Because low islets gave no typhoon shelter, Ulithi held small docks only—never a giant battleship dock.\"\nTo: \"Ulithi's low islets gave little shelter from typhoons, and that autumn it had no dock big enough for a cruiser.\"\n\nKeep the rest of L073, including \"Yet Ulithi's biggest flaw hit Carter that same autumn.\" and the question about the two wrecked cruisers. Do not trim L025-L027. Do not change L093. Do not add a Canberra undocking date. Do not change the title or thumbnail proposal.\n\nKeep narration and script identical. Recount words and characters. Record the new SHA-256 hashes. Update SOURCES.md only if the L073 row quotes the old sentence. Open or update a ww2 PR. Do not merge. Do not lock. Do not narrate. GBP 0. Park for Chief.\n",
       "ref": "",
@@ -325378,11 +325378,24 @@
           "at": "2026-12-31T12:23Z",
           "by": "grok",
           "what": "added"
+        },
+        {
+          "at": "2026-12-31T12:25Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-31T14:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Replace the unsourced L073 sentence and recount",
       "kind": "script",
-      "plain": "Fix one unsourced sentence in the floating dry dock script"
+      "plain": "Fix one unsourced sentence in the floating dry dock script",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J7550",
