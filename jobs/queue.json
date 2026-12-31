@@ -265763,6 +265763,11 @@
           "at": "2026-12-31T00:00Z",
           "by": "relay",
           "what": "condition verification queued: J7497"
+        },
+        {
+          "at": "2026-12-31T00:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-31T04:30:00Z"
         }
       ],
       "remaining_action": "Listen to the two updated joins in J7492 cut_v06 and publish cut_v06 to Ben's watch page (HOS:136, due Mon 11 Jan 12:00 London)",
@@ -265801,12 +265806,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Waiting for J7492 cut_v06 (single EDL boundary shift 216.73 -> 214.13 s fixing audible Joins 2 and 5, plus P4:62b duplicate card and J. Robert caption wrap). NOT MET at 2026-12-30T21:49Z: J7492 still claimed by macbook (until 23:47Z), no J7492 commit in HOS, no render log.",
-        "check_at": "2026-12-31T01:00:22+00:00",
-        "last_recheck": "J7493",
-        "checked_at": "2026-12-30T21:49:38+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J7497"
+        "condition": "Waiting for J7492 cut_v06 (EDL boundary 216.73 -> 214.13 s fixing Joins 2 and 5, P4:62b duplicate card, J. Robert caption wrap). NOT MET at 2026-12-31T00:05Z: J7492 is blocked by macbook since 21:53Z (parked for Chief: HOS PR #1404 cut_v05 still OPEN, build_v05_j7477.py/assemble_v05_j7477.py absent from main; Chief to merge #1404 or authorise stacking on claudecode/J7477-cut-v05). No cut_v06 commit or render in HOS.",
+        "check_at": "2026-12-31T04:30:00Z",
+        "last_recheck": "J7497",
+        "checked_at": "2026-12-31T00:01:52+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
