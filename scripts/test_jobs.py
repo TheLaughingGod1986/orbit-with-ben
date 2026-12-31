@@ -704,6 +704,54 @@ class MacBookTakesTextJobs(unittest.TestCase):
         self.assertEqual(parent["hold"]["condition"], "still no audio reviewer")
         self.assertEqual(parent["hold"]["last_recheck"], "J0002")
 
+    def test_elected_chief_holds_an_open_job_without_weakening_capabilities(self):
+        # J7628: J7625 was reopened only to transfer ownership, leaving an open, untyped audio_input gate. `wait`
+        # refused open jobs, so the elected Chief could not restore its typed hold.
+        later = (T0 + dt.timedelta(hours=6)).isoformat()
+        hold = {"type": "capability", "condition": "independent audio_input listening review", "check_at": later,
+                "requires": ["audio_input"]}
+        def job():
+            return {"id": "J0001", "status": "open", "by": "", "history": [], "required_capabilities": ["audio_input", "x"]}
+        with mock.patch.object(jobs.chief_relay, "elected_for", return_value=False):
+            with self.assertRaisesRegex(ValueError, "claimed or blocked"):
+                jobs.set_wait(job(), "gemini", T0, hold)
+        with mock.patch.object(jobs.chief_relay, "elected_for", return_value=True):
+            with self.assertRaisesRegex(ValueError, "claimed or blocked"):
+                jobs.set_wait(job(), "relay", T0, hold)
+            j = job()
+            jobs.set_wait(j, "codex", T0, hold)
+        self.assertEqual((j["status"], j["by"]), ("blocked", "codex"))
+        self.assertEqual(j["hold"]["type"], "capability")
+        self.assertEqual(j["hold"]["requires"], ["audio_input"])
+        self.assertEqual(j["required_capabilities"], ["audio_input", "x"])
+        self.assertIn("held by elected Chief", j["history"][0]["what"])
+        self.assertTrue(jobs.workflow.external_hold(j, T0))
+
+    def test_chief_metadata_holds_open_jobs_and_excludes_the_producer(self):
+        d = queue(("mini", "narration take", {}), ("mini", "independent listening check", {}))
+        later = (T0 + dt.timedelta(hours=6)).isoformat()
+        entries = [{"id": "J0001", "hold": {"type": "capability", "condition": "independent audio_input review",
+                                            "check_at": later, "requires": ["audio_input"]}},
+                   {"id": "J0002", "excluded_agents": ["gemini", " "]}]
+        with mock.patch.object(jobs.chief_relay, "is_elected_chief", return_value=True), \
+                mock.patch.object(jobs.chief_relay, "elected_for", return_value=True):
+            jobs.apply_metadata(d, entries, "codex", T0)
+        parent, review = d["jobs"]
+        self.assertEqual(parent["status"], "blocked")
+        self.assertEqual(parent["hold"]["requires"], ["audio_input"])
+        self.assertEqual(review["excluded_agents"], ["gemini"])
+        self.assertFalse(jobs.workflow.claimable(review, d["jobs"], T0, "gemini", "", {"mini"}))
+        self.assertTrue(jobs.workflow.claimable(review, d["jobs"], T0, "cursor", "", {"mini"}))
+        self.assertIsNone(jobs.do_next(d, "gemini", {"mini"}, T0, job_id="J0002"))
+
+    def test_relay_metadata_still_skips_open_holds(self):
+        d = queue(("mini", "narration", {}))
+        entries = [{"id": "J0001", "hold": {"type": "capability", "condition": "audio", "check_at": T0.isoformat(),
+                                            "requires": ["audio_input"]}}]
+        jobs.apply_metadata(d, entries, "relay", T0)
+        self.assertEqual(d["jobs"][0]["status"], "open")
+        self.assertNotIn("hold", d["jobs"][0])
+
     def test_mini_only_tools_keep_a_condition_check_on_the_mini(self):
         for body in ("Mint the next Veo take if the condition holds.",
                      "Call ElevenLabs under the desk-lock if the stem is missing.",

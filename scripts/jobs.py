@@ -635,8 +635,12 @@ def set_wait(job, agent, at, hold, action="", recheck="", verifier=False):
         raise ValueError("A capability hold needs --requires with the actual missing tool capability")
     if job.get("status") == "claimed":
         _mine(job,agent)
-    if job.get("status") not in ("claimed", "blocked"):
-        raise ValueError("A hold can only be recorded on a claimed or blocked job")
+    # J7628: an open job the elected Chief must hold (J7625 was reopened only to transfer ownership, leaving its
+    # audio_input gate untyped) takes a Chief administrative hold: open -> blocked with the typed condition. Only the
+    # elected Chief; the relay and workers still need a claim first. Capabilities are only ever added, never removed.
+    chief_hold = job.get("status") == "open" and agent != "relay" and chief_relay.elected_for(agent, at, job)
+    if job.get("status") not in ("claimed", "blocked") and not chief_hold:
+        raise ValueError("A hold can only be recorded on a claimed or blocked job (or an open job by the elected Chief)")
     # `verifier`: the agent holding this job's own verification task (recheck_of) records that the condition is still
     # unmet. That keeps the hold and only moves its next check; releasing a hold stays the Chief's. 27 Nov 2026: every
     # UNMET verification (89 in three days) was parked for the Chief because only the Chief could record it.
@@ -664,6 +668,11 @@ def set_wait(job, agent, at, hold, action="", recheck="", verifier=False):
         value.update(last_recheck=recheck,checked_at=at.isoformat(),checked_by=agent)
     if job.get("status") == "claimed":
         do_block(job,agent,"Waiting for: " + condition,at)
+    elif chief_hold:
+        refuse_personal_email(condition)
+        job.update(status="blocked", by=agent, since=studio.iso(at), eta="",
+                   result="Waiting for: " + condition)
+        log(job, at, agent, "held by elected Chief: " + condition)
     if hold.get("type") == "capability":
         job["required_capabilities"] = sorted(set(job.get("required_capabilities") or []) | set(requirements))
     job["hold"] = value
@@ -699,7 +708,15 @@ def apply_metadata(data, entries, agent, at):
                 j["cloud_only"] = True
             else:
                 j.pop("cloud_only", None)
-        if entry.get("hold") and j["status"] == "blocked" and not j.get("hold"):
+        if "excluded_agents" in entry:
+            # J7628: agents that must never claim this job (the producer of the work it independently reviews).
+            names = sorted({str(a).strip() for a in (entry["excluded_agents"] or []) if str(a).strip()})
+            if names:
+                j["excluded_agents"] = names
+                log(j,at,agent,"excluded agents: " + ", ".join(names))
+            else:
+                j.pop("excluded_agents", None)
+        if entry.get("hold") and not j.get("hold") and (j["status"] == "blocked" or (j["status"] == "open" and agent != "relay")):
             set_wait(j,agent,at,entry["hold"])
     data.clear(); data.update(planned)
 
