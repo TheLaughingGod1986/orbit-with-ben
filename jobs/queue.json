@@ -329222,10 +329222,10 @@
       "stage": "script",
       "after": "J7614",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-31T19:48Z",
+      "eta": "2026-12-31T20:33Z",
       "created_by": "claude",
       "created_at": "2026-12-31T17:05Z",
       "result": "",
@@ -329254,6 +329254,11 @@
           "at": "2026-12-31T19:24Z",
           "by": "codex",
           "what": "J7609 returns FIX: writer J7613, independent Codex recheck J7614; scoring dependency moved from J7609 to that recheck. Claude Code reservation retained; no facts clearance or script lock."
+        },
+        {
+          "at": "2026-12-31T19:48Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Score only after the corrected version receives independent facts clearance",
@@ -329269,7 +329274,15 @@
       },
       "open_claim": true,
       "for": "claudecode",
-      "model": "mini-claude-opus-5-5"
+      "model": "mini-claude-opus-5-5",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T19:48Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7593",
