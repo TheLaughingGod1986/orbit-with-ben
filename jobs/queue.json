@@ -278826,18 +278826,22 @@
           "at": "2026-12-24T20:03Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-31T08:53Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-07T08:05:00Z"
         }
       ],
-      "remaining_action": "Read the last 7 days of rival uploads",
+      "remaining_action": "Wait for a verified new P-38 release before its launch-morning rival check",
       "due": "2027-01-02T12:00:00Z",
       "kind": "studio",
       "plain": "Check whether big channels have just posted on the same subject as P-38",
       "mini_only": true,
       "hold": {
-        "type": "date",
-        "condition": "The day's search allowance, after 08:00Z",
-        "check_at": "2027-01-02T08:05:00Z",
-        "release": "auto"
+        "type": "dependency",
+        "condition": "J7521 Chief review: 2 Jan release cancelled. QiNeRPm4tsI remains Private unscheduled. Await fresh complete post-6 Jan 14:20Z rival check, packaging clearance and separately verified Chief-approved release; then retime this launch-morning check to that actual release. No automatic release or green on expiry.",
+        "check_at": "2027-01-07T08:05:00Z"
       }
     },
     {
