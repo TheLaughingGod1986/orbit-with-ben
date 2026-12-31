@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7540 | mini | blocked | gemini | – | review · FOH February round: 90-day popular-video counts for five subjects |  |
 | J7541 | mini | blocked | codex | – | 128 edit · assembly · HOS 128 Edison and Tesla: bring the finished mix up to about -14 LUFS |  |
 | J7549 | mini | blocked | claudecode | – | 007 script · script · WW2 007 floating dry docks: fix L073 wording on script v03 before lock |  |
-| J7551 | mini | open (after J7550) | – | – | 007 script · for cursor · review · WW2 007: verify corrected script and current topic eligibility |  |
+| J7551 | mini | claimed | macbook-2 | 2026-12-31T14:48Z | 007 script · for cursor · review · WW2 007: verify corrected script and current topic eligibility |  |
 | J7552 | mini | blocked | gemini | – | 033 picture · thumb · WW2 033 P-40: 168 px packaging composition check |  |
 | J7555 | mini | claimed | claudecode | 2026-12-31T14:47Z | 033 script · script · WW2 033 P-40: write the Davis and 99th script |  |
 
