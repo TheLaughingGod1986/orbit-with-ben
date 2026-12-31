@@ -326146,9 +326146,14 @@
           "at": "2026-12-31T14:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T14:37Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Detached tmux J7556-upload finished with exit 0: HOS 128 v08 (bfafd6c4...) uploaded Private as 7RvT6IZTVcA scheduled 2027-01-07T18:00:00.000Z with Thumbnail A and playlist PLEbpfUzWzcXU. DO NOT UPLOAD AGAIN."
         }
       ],
-      "remaining_action": "Waiting for detached tmux J7556-upload to finish live Private upload of HOS 128 v08 (8.75 GB), then API readback, UPLOADS register, and PR",
+      "remaining_action": "Run API readback and channel:audit for 7RvT6IZTVcA, rebase worktree onto origin/main, update PACKAGE_MANIFEST/UPLOADS/status/production-status",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326171,9 +326176,9 @@
         "handled": true
       },
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-31T13:17Z",
+        "at": "2026-12-31T14:37Z",
         "by": "gemini",
         "plan": [
           "Verify HOS 128 package and cut v08",
@@ -326182,7 +326187,7 @@
           "Verify API readback and record UPLOADS",
           "Commit records, open PR and report"
         ],
-        "note": "Clean 20-min handoff: detached tmux J7556-upload actively streaming exact NAS v08 (bfafd6c4...) at ~14.8 MB/s (ETA ~13:2"
+        "note": "Detached tmux J7556-upload finished with exit 0: HOS 128 v08 (bfafd6c4...) uploaded Private as 7RvT6IZTVcA scheduled 202"
       },
       "taskKeys": [
         "HOS:128"
