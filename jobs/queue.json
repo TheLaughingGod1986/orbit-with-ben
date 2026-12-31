@@ -321930,9 +321930,14 @@
           "at": "2026-12-31T05:46Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T05:47Z",
+          "by": "macbook",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Recheck J7517 card-placement repair, then final mark and Ben watch handoff",
+      "remaining_action": "Verify J7517 status, PRs, and studio-live outputs for HOS 137",
       "kind": "review",
       "recheck_of": "J6996",
       "due": "2026-12-31T06:46:04+00:00",
@@ -321946,12 +321951,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-31T05:46Z",
+        "at": "2026-12-31T05:47Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J6996/J7517 & evidence",
+          "Verify condition & files",
+          "Update hold & report"
+        ]
       }
     }
   ],
