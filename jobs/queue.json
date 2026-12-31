@@ -327372,19 +327372,31 @@
           "at": "2026-12-31T14:12Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T14:12Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Finish existing upload OvihnNCacmg and return verified Studio evidence",
+      "remaining_action": "Inspect live Studio upload and approved package",
       "kind": "studio",
       "plain": "Finish captions, disclosure, end screen and thumbnail test for the approved film.",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-31T14:12Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect live upload and approved package",
+          "Finish Studio settings and captions",
+          "Verify tests and release checks",
+          "Commit evidence and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     }
   ],
   "focus": [
