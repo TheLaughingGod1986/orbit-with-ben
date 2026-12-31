@@ -331498,9 +331498,14 @@
           "at": "2026-12-31T20:21Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-31T20:21Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read NARRATION_v03.txt (ca636943), SOURCES.md, SCRIPT.md, SCORE_v03.md (PR #2498), Grok second opinion, and Chief review note"
         }
       ],
-      "remaining_action": "Reading v03 script, J7592 review notes, and WW2 032 sources",
+      "remaining_action": "Drafting NARRATION_v04.txt with all seven J7592 fixes and synced SCRIPT.md/SOURCES.md",
       "for": "gemini",
       "kind": "script",
       "model": "gemini-argon",
@@ -331508,7 +331513,7 @@
       "mini_only": true,
       "pin_hard": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-31T20:21Z",
         "by": "gemini",
@@ -331517,7 +331522,8 @@
           "Draft NARRATION_v04 with all seven fixes",
           "Check word/char budget, facts, and fixes",
           "Commit to ww2 worktree PR and report"
-        ]
+        ],
+        "note": "Read NARRATION_v03.txt (ca636943), SOURCES.md, SCRIPT.md, SCORE_v03.md (PR #2498), Grok second opinion, and Chief review"
       },
       "taskKeys": [
         "WW2:032"
