@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7549 | mini | blocked | claudecode | – | 007 script · script · WW2 007 floating dry docks: fix L073 wording on script v03 before lock |  |
 | J7551 | cloud | open (after J7550) | – | – | 007 script · for claude · review · WW2 007: verify corrected script and current topic eligibility |  |
 | J7555 | mini | blocked | claudecode | – | 033 script · script · WW2 033 P-40: write the Davis and 99th script |  |
-| J7556 | mini | blocked | gemini | – | studio · Package and upload HOS 128 long v08 (Why Do We Use AC Instead of DC? (Edison vs Tesla)) Private, 2027-01-07T18:00Z |  |
+| J7556 | mini | open | – | – | studio · Package and upload HOS 128 long v08 (Why Do We Use AC Instead of DC? (Edison vs Tesla)) Private, 2027-01-07T18:00Z |  |
 | J7560 | mini | blocked | gemini | – | studio · Package and upload HOS 137 long v07 (Accidental Inventions: 5 Mistakes That Worked) Private, 2027-01-21T18:00Z |  |
 | J7562 | mini | open (after J7566) | – | – | 033 script · facts · WW2 033 P-40: independent facts check of script v01 |  |
 | J7563 | mini | open (after J7562) | – | – | 033 script · for codex · review · WW2 033 P-40: independent script mark of script v01 |  |

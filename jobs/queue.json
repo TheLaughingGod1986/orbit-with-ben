@@ -326090,13 +326090,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T14:36Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T12:56Z",
-      "result": "parked for Chief: review and merge HOS PR #1423 (head ea8c4785, HOS 128 listing package v03 + Private upload 7RvT6IZTVcA scheduled 2027-01-07T18:00Z, processed PT10M23S, API readback + channel:audit + check_all.sh PASS); do not upload again; Studio finish pending (Altered=Yes confirm, en-GB captions, end screen, 2 info cards, 2-way T&C A/C, post-Public pin)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T12:56Z",
@@ -326177,6 +326177,11 @@
           "at": "2026-12-31T15:50Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-31T15:50Z",
+          "by": "claudecode",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Parked for Chief review and merge of HOS PR #1423",
@@ -326200,20 +326205,6 @@
         "at": "2026-12-31T12:54:43.174Z",
         "version": "v08",
         "handled": true
-      },
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-31T14:41Z",
-        "by": "gemini",
-        "plan": [
-          "Verify HOS 128 package and cut v08",
-          "Finalize listing package and pass checks",
-          "Upload v08 Private via youtube:package",
-          "Verify API readback and record UPLOADS",
-          "Commit records, open PR and report"
-        ],
-        "note": "Opened HOS PR #1423 (head ea8c4785, 7RvT6IZTVcA Private scheduled 2027-01-07T18:00Z, processed PT10M23S, API readback + "
       },
       "taskKeys": [
         "HOS:128"
