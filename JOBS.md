@@ -96,13 +96,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7573 | mini | blocked | codex | – | 137 upload · facts · HOS 137 seven-day launch lane check |  |
 | J7574 | mini | blocked | codex | – | 137 upload · facts · HOS 137 48-hour launch lane check |  |
 | J7577 | mini | blocked | gemini | – | 136 upload · studio · HOS 136 public launch: post and pin approved viewer question on oTzsw6RhEC8 |  |
-| J7579 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison vs Tesla: post and pin the comment on 7RvT6IZTVcA after Public (7 Jan 18:10Z) |  |
+| J7579 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison vs Tesla: post and pin the comment on PZO2oYYhAcE after Public (7 Jan 18:10Z) |  |
 | J7582 | mini | blocked | gemini | – | 136 upload · studio · HOS 136: T072 post-public start confirmation | J7581 |
 | J7583 | mini | blocked | gemini | – | 136 upload · studio · HOS 136: T072 14-day thumbnail test result readback | J7581 |
 | J7584 | mini | blocked | macbook-2 | – | 136 upload · facts · HOS 136: 7 January 7-day pre-air lane check | J7581 |
 | J7585 | mini | blocked | macbook | – | 136 upload · facts · HOS 136: 12 January 48-hour pre-air lane check | J7581 |
-| J7587 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T072 post-public start confirmation (7RvT6IZTVcA) | J7586 |
-| J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T072 14-day thumbnail test result readback (7RvT6IZTVcA) | J7586 |
+| J7587 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T074 post-public start confirmation (PZO2oYYhAcE) | J7586 |
+| J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T074 14-day thumbnail test result readback (PZO2oYYhAcE) | J7586 |
 | J7591 | mini | open (after J7590) | – | – | 032 script · for codex · facts · `gpt-6-astra` · WW2 032 Fw 190 at Wright Field: independent facts check of the script |  |
 | J7592 | mini | open (after J7591) | – | – | 032 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 032 Fw 190 at Wright Field: first score and script mark, before recording |  |
 | J7595 | mini | blocked | macbook-2 | – | 031 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 031 Willow Run: first score and script mark, before recording |  |
@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7605 | mini | open | – | – | for claudecode · assembly · `mini-claude-opus-5-5` · Publish J7595 ruling via Claude Code after privacy review (93524d3f1a) |  |
 | J7606 | mini | claimed | claudecode | 2026-12-31T20:30Z | review · Verify condition for J7595 |  |
+| J7607 | mini | open | – | – | 128 upload · studio · HOS 128: repair record checks for louder Edison release | J7596 |
 
 Recently finished:
 
