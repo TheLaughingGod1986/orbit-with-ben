@@ -325488,9 +325488,14 @@
           "at": "2026-12-31T12:43Z",
           "by": "codex",
           "what": "remaining action: L073 accepted (PR 2478); held for J7551 v04 eligibility and predecessor reconciliation. No v03 lock or VO."
+        },
+        {
+          "at": "2026-12-31T12:58Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T12:00:00Z"
         }
       ],
-      "remaining_action": "L073 accepted (PR 2478); held for J7551 v04 eligibility and predecessor reconciliation. No v03 lock or VO.",
+      "remaining_action": "L073 accepted; await J7551 independent v04/topic checks, then J7536 Chief reconciliation and lock decision. No v03 lock or VO.",
       "kind": "script",
       "plain": "Fix one unsourced sentence in the floating dry dock script",
       "rerouted_from": {
@@ -325515,7 +325520,12 @@
       },
       "taskKeys": [
         "WW2:007"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "L073 accepted under existing Chief ruling and reverified at PR 786 head 85777e71. J7551 must return independent v04 and topic eligibility evidence to J7536; elected Chief must reconcile predecessor PRs before any lock. Claude cloud assigned, evidence or NO-GO due 2027-01-01T12:00Z. No v03 lock or VO.",
+        "check_at": "2027-01-01T12:00:00Z"
+      }
     },
     {
       "id": "J7550",
