@@ -1,5 +1,5 @@
 {
-  "next_id": 7603,
+  "next_id": 7605,
   "jobs": [
     {
       "id": "J0886",
@@ -254784,6 +254784,11 @@
           "at": "2026-12-22T22:40Z",
           "by": "codex",
           "what": "created as a future-condition follow-up for J6769; not claimed"
+        },
+        {
+          "at": "2026-12-31T18:18Z",
+          "by": "relay",
+          "what": "condition verification queued: J7603"
         }
       ],
       "remaining_action": "Confirm the Darwin thumbnail test has actually started",
@@ -254792,7 +254797,8 @@
       "hold": {
         "type": "public",
         "condition": "Observe bJkyjRru668 Public AND experiment 1 STARTED in fresh Studio readback. Only then set T066 started from observed evidence, preserving exact arms. Update 14-day read to actual start; do not restart the test.",
-        "check_at": "2026-12-31T18:10:00Z"
+        "check_at": "2026-12-31T19:18:38+00:00",
+        "recheck_task": "J7603"
       }
     },
     {
@@ -254872,6 +254878,11 @@
           "at": "2026-12-22T22:40Z",
           "by": "codex",
           "what": "created as a future-condition follow-up for J6769; not claimed"
+        },
+        {
+          "at": "2026-12-31T18:18Z",
+          "by": "relay",
+          "what": "condition verification queued: J7604"
         }
       ],
       "remaining_action": "Pin the Darwin discussion question after publication",
@@ -254880,7 +254891,8 @@
       "hold": {
         "type": "public",
         "condition": "Observe bJkyjRru668 Public before posting the exact question as the channel and pinning it: Would you have published early, or waited until you had more evidence? Reuse an existing identical channel comment; no duplicate. No early API workaround.",
-        "check_at": "2026-12-31T18:10:00Z"
+        "check_at": "2026-12-31T19:18:38+00:00",
+        "recheck_task": "J7604"
       }
     },
     {
@@ -329935,6 +329947,68 @@
       "taskKeys": [
         "WW2:032"
       ]
+    },
+    {
+      "id": "J7603",
+      "title": "Verify condition for J6774",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6774: Observe bJkyjRru668 Public AND experiment 1 STARTED in fresh Studio readback. Only then set T066 started from observed evidence, preserving exact arms. Update 14-day read to actual start; do not restart the test.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6774 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T18:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T18:18Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Confirm the Darwin thumbnail test has actually started",
+      "kind": "review",
+      "recheck_of": "J6774",
+      "due": "2026-12-31T19:18:38+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J7604",
+      "title": "Verify condition for J6776",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6776: Observe bJkyjRru668 Public before posting the exact question as the channel and pinning it: Would you have published early, or waited until you had more evidence? Reuse an existing identical channel comment; no duplicate. No early API workaround.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6776 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T18:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T18:18Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Pin the Darwin discussion question after publication",
+      "kind": "review",
+      "recheck_of": "J6776",
+      "due": "2026-12-31T19:18:38+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
