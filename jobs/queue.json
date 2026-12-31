@@ -1,5 +1,5 @@
 {
-  "next_id": 7518,
+  "next_id": 7519,
   "jobs": [
     {
       "id": "J0886",
@@ -275508,6 +275508,11 @@
           "at": "2026-12-31T05:45Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-31T09:00:00Z"
+        },
+        {
+          "at": "2026-12-31T05:46Z",
+          "by": "relay",
+          "what": "condition verification queued: J7518"
         }
       ],
       "remaining_action": "Recheck J7517 card-placement repair, then final mark and Ben watch handoff",
@@ -275543,7 +275548,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J7517 must deliver a new mixed HOS 137 cut with P1:OV10 and P5:OV11 clear of people throughout both states, unchanged soundtrack/runtime, corrected cut-list text, current gates and hashes. Codex then independently rechecks changes and stages only a passing cut. Completed v04 review: codex/J6996-review de5466bf6f. Film rubric 9/10 does not override STYLE failure. Shorts remain held.",
-        "check_at": "2026-12-31T09:00:00Z"
+        "check_at": "2026-12-31T06:46:04+00:00",
+        "recheck_task": "J7518"
       }
     },
     {
@@ -321890,6 +321896,37 @@
           "PR and handoff"
         ]
       }
+    },
+    {
+      "id": "J7518",
+      "title": "Verify condition for J6996",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6996: J7517 must deliver a new mixed HOS 137 cut with P1:OV10 and P5:OV11 clear of people throughout both states, unchanged soundtrack/runtime, corrected cut-list text, current gates and hashes. Codex then independently rechecks changes and stages only a passing cut. Completed v04 review: codex/J6996-review de5466bf6f. Film rubric 9/10 does not override STYLE failure. Shorts remain held.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6996 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T05:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T05:46Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Recheck J7517 card-placement repair, then final mark and Ben watch handoff",
+      "kind": "review",
+      "recheck_of": "J6996",
+      "due": "2026-12-31T06:46:04+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
