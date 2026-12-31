@@ -324067,9 +324067,14 @@
           "at": "2026-12-31T11:43Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-31T17:45:00Z"
+        },
+        {
+          "at": "2026-12-31T12:24Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T17:45:00Z"
         }
       ],
-      "remaining_action": "Await J7545 corrected script and independent checks, then decide lock",
+      "remaining_action": "Await J7550 corrections and J7551 independent script/topic verdict before deciding the script lock",
       "due": "2027-01-04T12:00:00Z",
       "kind": "review",
       "plain": "Marks the floating dry dock script and its title before it is recorded",
@@ -324099,12 +324104,9 @@
         "WW2:007"
       ],
       "hold": {
-        "type": "input",
-        "condition": "J7545 (WW2 007 v03 fact corrections + dock story tightening) still open, rerouted to claudecode 31 Dec; no v03 PR, disposition table, facts recheck or package recheck exists yet. Recheck once J7545 is done with exact v03 hashes; Chief then inspects v03 before lock and VO.",
-        "check_at": "2026-12-31T17:45:00Z",
-        "last_recheck": "J7546",
-        "checked_at": "2026-12-31T11:43:35+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "Chief ruling on J7548, 31 Dec: accept v03 script mark 7/8 and blind 7/10; first score 10/10 is provisional until explicit audience, demand and search-intent evidence passes. J7550 applies mandatory F1/N1 wording and bounded early admin trim; J7551 after J7550 independently checks the delta and current topic eligibility. J7536 remains held until both are done with exact v04 hashes and a positive eligibility verdict; then elected Chief decides lock. No VO, date, thumbnail approval or spend. Prior v02/v03 missing-input condition is superseded.",
+        "check_at": "2026-12-31T17:45:00Z"
       }
     },
     {
