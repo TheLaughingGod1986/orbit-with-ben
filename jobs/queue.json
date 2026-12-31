@@ -331592,9 +331592,14 @@
           "at": "2026-12-31T20:31Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-31T20:32Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Verified PR 811 head 427c7801 and exact v04 hash; all 76 paragraphs compared with v03, six identical and 70 rewritten or combined."
         }
       ],
-      "remaining_action": "Check the rewritten Fw 190 script against its sources",
+      "remaining_action": "Finish source checks and record factual corrections",
       "for": "codex",
       "kind": "facts",
       "model": "gpt-6-astra",
@@ -331602,15 +331607,16 @@
       "mini_only": true,
       "pin_hard": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-31T20:31Z",
+        "at": "2026-12-31T20:32Z",
         "by": "codex",
         "plan": [
           "Identify exact script and earlier findings",
           "Check changed claims against sources",
           "Commit findings and open review PR"
-        ]
+        ],
+        "note": "Verified PR 811 head 427c7801 and exact v04 hash; all 76 paragraphs compared with v03, six identical and 70 rewritten or"
       },
       "taskKeys": [
         "WW2:032"
