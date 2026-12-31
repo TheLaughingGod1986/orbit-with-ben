@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7590 | mini | claimed | macbook-2 | 2026-12-31T18:06Z | 032 script · script · WW2 032 Fw 190 at Wright Field: script v01 from the facts and the locked question |  |
 | J7591 | any | open (after J7590) | – | – | 032 script · facts · WW2 032 Fw 190 at Wright Field: independent facts check of the script |  |
 | J7592 | any | open (after J7591) | – | – | 032 script · review · WW2 032 Fw 190 at Wright Field: first score and script mark, before recording |  |
-| J7593 | mini | open | – | – | 031 script · script · WW2 031 Willow Run: script v01 from the facts and the locked question |  |
+| J7593 | mini | claimed | macbook | 2026-12-31T18:06Z | 031 script · script · WW2 031 Willow Run: script v01 from the facts and the locked question |  |
 | J7594 | any | open (after J7593) | – | – | 031 script · facts · WW2 031 Willow Run: independent facts check of the script |  |
 | J7595 | any | open (after J7594) | – | – | 031 script · review · WW2 031 Willow Run: first score and script mark, before recording |  |
 
