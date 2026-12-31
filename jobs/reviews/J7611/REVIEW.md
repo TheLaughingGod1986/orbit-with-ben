@@ -17,3 +17,9 @@ The three-way merge of `jobs/queue.json` itself keeps main's later records: J760
 Merge current main into the PR branch without force. Resolve `JOBS.md` by regenerating it from the merged queue, so J7608 stays done and J7611 stays blocked, while J7612 and J7613 are listed. Do not rewind J7608, J7609, or J7611. Keep J7612/J7613 unless main has allocated those ids; if it has, renumber again and update every reference. Keep J7595 blocked. Push the new head and return it for elected Chief review. No merge by the worker, no recording, no spend. GBP 0.
 
 J7611 and J7605 stay parked. J7595 stays blocked.
+
+## Correction, same sweep
+
+The refresh job queued for this FIX was allocated **J7612**. That id is the one PR #2494 currently uses for the Gemini Willow Run v02/source repair. Do not keep J7612 or J7613 from the pull request if either is now used on main.
+
+J7612 on main is "Refresh PR 2494 JOBS.md after main moved". `next_id` is 7613. The repair must allocate fresh ids from the allocator at the time of the rebuild, update every Willow Run reference, and must not overwrite this refresh job or any other existing job.
