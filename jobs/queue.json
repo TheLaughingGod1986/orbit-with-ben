@@ -1,5 +1,5 @@
 {
-  "next_id": 7497,
+  "next_id": 7498,
   "jobs": [
     {
       "id": "J0886",
@@ -265758,6 +265758,11 @@
           "at": "2026-12-30T21:49Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-31T00:00:00Z"
+        },
+        {
+          "at": "2026-12-31T00:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J7497"
         }
       ],
       "remaining_action": "Listen to the two updated joins in J7492 cut_v06 and publish cut_v06 to Ben's watch page (HOS:136, due Mon 11 Jan 12:00 London)",
@@ -265797,10 +265802,11 @@
       "hold": {
         "type": "input",
         "condition": "Waiting for J7492 cut_v06 (single EDL boundary shift 216.73 -> 214.13 s fixing audible Joins 2 and 5, plus P4:62b duplicate card and J. Robert caption wrap). NOT MET at 2026-12-30T21:49Z: J7492 still claimed by macbook (until 23:47Z), no J7492 commit in HOS, no render log.",
-        "check_at": "2026-12-31T00:00:00Z",
+        "check_at": "2026-12-31T01:00:22+00:00",
         "last_recheck": "J7493",
         "checked_at": "2026-12-30T21:49:38+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J7497"
       }
     },
     {
@@ -319673,6 +319679,37 @@
         ],
         "note": "Checked: this Mini claudecode session has no vidIQ tool (tool search for vidiq: none), so the 30 Dec 23:24Z reset cannot"
       }
+    },
+    {
+      "id": "J7497",
+      "title": "Verify condition for J6885",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6885: Waiting for J7492 cut_v06 (single EDL boundary shift 216.73 -> 214.13 s fixing audible Joins 2 and 5, plus P4:62b duplicate card and J. Robert caption wrap). NOT MET at 2026-12-30T21:49Z: J7492 still claimed by macbook (until 23:47Z), no J7492 commit in HOS, no render log.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6885 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T00:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T00:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Listen to the two updated joins in J7492 cut_v06 and publish cut_v06 to Ben's watch page (HOS:136, due Mon 11 Jan 12:00 London)",
+      "kind": "review",
+      "recheck_of": "J6885",
+      "due": "2026-12-31T01:00:22+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
