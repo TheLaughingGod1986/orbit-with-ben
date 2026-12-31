@@ -759,7 +759,16 @@
     "draftedAt": "2026-12-24",
     "reviewedBy": "claude",
     "reviewedAt": "2026-12-24"
-   }
+   },
+   "rankChecks": [
+    {
+     "at": "2026-12-31",
+     "phrase": "rubber tanks ww2",
+     "position": null,
+     "of": 50,
+     "basis": "2 days public; vidIQ YouTube search, US, relevance, limit 50. Not in the 50. Seven of the first ten are from channels under 1,000 subscribers telling the same story."
+    }
+   ]
   },
   {
    "id": "WW2:014",
@@ -918,9 +927,23 @@
    "channel": "ww2",
    "film": "007",
    "title": "WW2 Floating Dry Docks: Lifting Whole Battleships",
-   "phrase": "floating dry dock",
+   "phrase": "floating dry dock ww2",
    "air": "",
    "score": {
+    "at": "2026-12-31",
+    "searchMonthly": null,
+    "competition": 40,
+    "topMarkets": "none",
+    "belowFloor": true,
+    "basis": "31 Dec 17:05Z (Chief claude, J7551): corrected. This morning's 15,090 a month is for 'floating dry dock', and seven or more of the ten videos YouTube shows for it are modern docks (a submarine time-lapse, a ship-lift explainer, a maker's advert). README search-intent check: those searches are not demand for our film, so the narrower name counts, and 'floating dry dock ww2' is under 750. The morning score of 6 broke our own rule.",
+    "gap": {
+     "phrase": "floating dry dock",
+     "weak": 7,
+     "at": "2026-12-31"
+    }
+   },
+   "note": "31 Dec evening: not for 23 January. Script v04 is written, fact-checked and marked 7 of 8 (ww2 PR #789), and waits as a reserve; no voice is spent. It comes back if its Second World War name passes 750 searches, or if Ben wants a Liberty Ships neighbour as a test.",
+   "score_previous": {
     "at": "2026-12-31",
     "searchMonthly": 15090,
     "competition": 40,
@@ -931,16 +954,6 @@
      "weak": 7,
      "at": "2026-12-31"
     }
-   },
-   "note": "31 Dec: back in work for Saturday 23 January, no date set until the script is locked (J7534 to J7536). Liberty Ships' nearest neighbour. Before: held on 3 December when its name was under 750 searches a month.",
-   "score_previous": {
-    "at": "2026-12-07",
-    "searchMonthly": null,
-    "competition": 28,
-    "busyPerDay": 0.2,
-    "bigChannel": false,
-    "topMarkets": "none",
-    "basis": "Monday re-score, 7 Dec (vidIQ 'ulithi'; busy from the latest lane check)."
    },
    "topicResearch": {
     "phrases": [
@@ -1840,7 +1853,7 @@
     }
    },
    "air": "2027-01-09",
-   "note": "21 Dec: re-score 4/6 (competition 57, was 42). Keeps its place because it was already recorded and dated when the 5 of 6 rule came in (24 Dec review). Moved from 29 Dec to Sat 2 Jan. Rival checks 26 Dec and 31 Dec. 31 Dec: off 2 January, because a 610,000-subscriber channel posted an 80-minute P-38 film on 30 December. Planned for Saturday 9 January if a fresh check on 7 January is clear.",
+   "note": "21 Dec: re-score 4/6 (competition 57, was 42). Keeps its place because it was already recorded and dated when the 5 of 6 rule came in (24 Dec review). Moved from 29 Dec to Sat 2 Jan. Rival checks 26 Dec and 31 Dec. 31 Dec: off 2 January, because a 610,000-subscriber channel posted an 80-minute P-38 film on 30 December. Planned for Saturday 9 January if a fresh check on 7 January is clear. 31 Dec: its finished sound peaks at -0.8 dBTP, 0.2 dB over our limit (J7544). Waived by the Chief: too small to hear and no reason for a new upload.",
    "score_previous": {
     "at": "2026-12-07",
     "searchMonthly": 44656,
@@ -3324,6 +3337,14 @@
      "bigChannel": false,
      "lane": "unknown",
      "basis": "YouTube Data API (topic_wave.py exploratory read, J6894, 25 Dec 08:12Z; no --write), newest first, medium + long, last 7 days, struck by hand. 'thomas edison vs nikola tesla': 0 English longs 4 min+ from 1k+ channels on Edison vs Tesla / AC vs DC. Struck: kdWgcnSxe_s (Tyler Too Early 8.9k, time-travel comedy), -OAKOuCQwi0 (1.7k, Edison childhood biography), JQ7x6S09LAM (4.8k, Hindi, Tesla AC motor). No 100k+ channel. Unknown, not green: the long list is complete (6.7 days) but the medium list filled one page of 50 within 1.7 days, so later pages were not read."
+    },
+    {
+     "at": "2026-12-31",
+     "daysBefore": 7,
+     "busyRealPerDay": 0.17,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "7-day check (Chief claude, 31 Dec 17:02Z): vidIQ 'edison vs tesla ac dc war of the currents', US, newest first. Medium: 50 results from 25 Dec 19:00Z to 31 Dec 16:00Z, so about 6 of the 7 days; long: all 4 results of 7 days. English longs from 1k+ channels: 1 (Beyond The Invention, 65.2k, 'Tesla Biography: AC Current & Legacy', 27 Dec, 14 views). Struck: Malayalam, Indonesian and Burmese films. No 100k+ channel."
     }
    ]
   },
