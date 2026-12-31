@@ -326060,9 +326060,14 @@
           "at": "2026-12-31T12:59Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-31T13:01Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified HOS 128 package: title matches Ben OK, description v03 chapters match CHAPTERS_v07.json unchanged in v08, playlist PLEbpfUzWzcXU and Watch next YqCWYlv_LCY verified live, 0 slot/title collisions; removed stillNeeded in clean worktree"
         }
       ],
-      "remaining_action": "Verifying existing HOS 128 listing package, cut v08 hash, and upload rules",
+      "remaining_action": "Finalizing listing package, running dry-run, and preparing Private upload of v08",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326085,9 +326090,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-31T12:59Z",
+        "at": "2026-12-31T13:01Z",
         "by": "gemini",
         "plan": [
           "Verify HOS 128 package and cut v08",
@@ -326095,7 +326100,8 @@
           "Upload v08 Private via youtube:package",
           "Verify API readback and record UPLOADS",
           "Commit records, open PR and report"
-        ]
+        ],
+        "note": "Verified HOS 128 package: title matches Ben OK, description v03 chapters match CHAPTERS_v07.json unchanged in v08, playl"
       },
       "taskKeys": [
         "HOS:128"
