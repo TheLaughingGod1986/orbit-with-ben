@@ -323145,17 +323145,22 @@
           "at": "2026-12-31T09:08Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Read PR 2466 diff vs main: branch changes J7032, J7116, J7143, J7404-J7407 untouched on main since branch cut; J7521 newer on main (publication hold kept). Fresh IDs from allocator counter: J7529 (listing), J7530 (lane); next_id 7531"
+        },
+        {
+          "at": "2026-12-31T09:09Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Renumbered docs; queue tests OK (queue_store 9, jobs 82, workflow 63); privacy scan of full diff clean; pushed 36b835ed0f (no force)"
         }
       ],
-      "remaining_action": "Renumber the ruling docs, run queue checks and privacy review",
+      "remaining_action": "Wait for green CI on the pushed PR head, then hand back to the Chief",
       "due": "2026-12-31T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Repair conflicting queue records before the P-38 review can be merged",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-31T09:08Z",
+        "at": "2026-12-31T09:09Z",
         "by": "claudecode",
         "plan": [
           "Read PR diff and main",
@@ -323163,7 +323168,7 @@
           "Run queue checks and privacy review",
           "Push and hand back to Chief"
         ],
-        "note": "Read PR 2466 diff vs main: branch changes J7032, J7116, J7143, J7404-J7407 untouched on main since branch cut; J7521 new"
+        "note": "Renumbered docs; queue tests OK (queue_store 9, jobs 82, workflow 63); privacy scan of full diff clean; pushed 36b835ed0"
       },
       "taskKeys": [
         "WW2:019"
