@@ -324408,9 +324408,14 @@
           "at": "2026-12-31T10:54Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Ball turret (WW2:028) PASS (-14.3 LUFS / -1.7 dBTP) and Betelgeuse (OWB:029) PASS (-14.1 LUFS / -1.2 dBTP); measuring remaining 7 films"
+        },
+        {
+          "at": "2026-12-31T10:58Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: All 9 exact files hashed and measured via sfx_kit.py mix: 8 PASS (-14.1 to -15.4 LUFS, -1.1 to -1.8 dBTP); 1 FAIL on true peak only (WW2:019 P-38 QiNeRPm4tsI: -15.4 LUFS, -0.8 dBTP)"
         }
       ],
-      "remaining_action": "Finish measuring remaining 7 films with sfx_kit.py mix and sha256",
+      "remaining_action": "Write jobs/reviews/J7544/REPORT.md and add measured.loudness to the 9 rows in film_scores.json",
       "due": "2027-01-01T16:00:00Z",
       "kind": "review",
       "plain": "Measures how loud every film waiting to go out is",
@@ -324424,9 +324429,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-31T10:54Z",
+        "at": "2026-12-31T10:58Z",
         "by": "gemini",
         "plan": [
           "Locate exact uploaded/watch-page files and air dates",
@@ -324434,7 +324439,7 @@
           "Write REPORT.md and update film_scores.json",
           "Verify tests, open OWB PR, and report"
         ],
-        "note": "Ball turret (WW2:028) PASS (-14.3 LUFS / -1.7 dBTP) and Betelgeuse (OWB:029) PASS (-14.1 LUFS / -1.2 dBTP); measuring re"
+        "note": "All 9 exact files hashed and measured via sfx_kit.py mix: 8 PASS (-14.1 to -15.4 LUFS, -1.1 to -1.8 dBTP); 1 FAIL on tru"
       },
       "taskKeys": [
         "WW2:028",
