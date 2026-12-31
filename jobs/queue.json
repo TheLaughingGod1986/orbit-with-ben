@@ -332202,13 +332202,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-31T21:41Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T21:40Z",
-      "result": "parked for Chief: J7625 review branch privacy-reviewed (no paths/credentials/addresses/raw exports; role identity) and pushed without force; PR #2502 to main (head 43a0061dbd, includes named 1b0a52cf21). Merge/ruling is Chief's. No VO PASS; J7626 still owns audio flags.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T21:40Z",
@@ -332229,10 +332229,15 @@
           "at": "2026-12-31T21:42Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J7625 review branch privacy-reviewed (no paths/credentials/addresses/raw exports; role identity) and pushed without force; PR #2502 to main (head 43a0061dbd, includes named 1b0a52cf21). Merge/ruling is Chief's. No VO PASS; J7626 still owns audio flags."
+        },
+        {
+          "at": "2026-12-31T21:46Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief reviewed and merged PR 2502; taking review closure"
         }
       ],
       "remaining_action": "Privacy-review final branch head 43a0061dbd (supersedes 1b0a52cf21), publish, then return ruling PR to Chief",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "review",
       "plain": "Check and publish the completed Fw 190 narration review",
       "progress": {
@@ -332242,6 +332247,13 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     }
   ],
