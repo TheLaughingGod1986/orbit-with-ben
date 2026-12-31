@@ -328819,9 +328819,14 @@
           "at": "2026-12-31T16:57Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T16:57Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "HOS 136: finish release records after accepted T072 registration",
+      "remaining_action": "Verify Ben approval and release requirements",
       "kind": "chief",
       "plain": "Complete the Trinity release record and close its Studio finish task",
       "progress": {
@@ -328829,9 +328834,15 @@
         "of": 3,
         "at": "2026-12-31T16:57Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify release evidence",
+          "Record release decision",
+          "Validate and publish records"
+        ]
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     }
   ],
   "focus": [
