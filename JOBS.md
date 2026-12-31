@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7596 | mini | blocked | gemini | – | 128 upload · studio · HOS 128 Edison and Tesla: upload the louder cut v09 as a new Private video and move the date to it |  |
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
-| J7605 | mini | blocked | claudecode | – | for claudecode · assembly · `mini-claude-opus-5-5` · Publish J7595 ruling via Claude Code after privacy review (93524d3f1a) |  |
+| J7605 | mini | open | – | – | for gemini · assembly · `mini-claude-opus-5-5` · Publish J7595 ruling via Claude Code after privacy review (93524d3f1a) |  |
 | J7611 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Repair PR 2494 queue ID collision for J7605 ruling |  |
 | J7612 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Refresh PR 2494 JOBS.md after main moved |  |
 | J7615 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Renumber PR 2494 Willow Run follow-ups off J7613 and J7614 |  |
