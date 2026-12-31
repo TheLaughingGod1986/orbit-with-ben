@@ -326515,9 +326515,14 @@
           "at": "2026-12-31T13:49Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J7560; checking HOS 137 v07 cut, approved thumbs, chapters, archive credits, and J7558 reference."
+        },
+        {
+          "at": "2026-12-31T13:51Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified cut_v07 SHA-256 0ba42901 (596.18s / 9:56), SRT 3f9565b4, 3 Chief-PASSed thumbs (B v01 launch 2bc9326b, A v02 0c0158e4, C v03 cec6a9b5) clear of 9:56 badge, exact chapters (0:00, 1:53, 4:05, 5:47, 7:54), zero archive images in cut_v07, and open 2027-01-21T18:00Z slot via channel:audit."
         }
       ],
-      "remaining_action": "Inspecting HOS 137 v07 cut, thumbnails, chapters, and archive credits",
+      "remaining_action": "Building HOS 137 listing package in clean worktree and running lint:package + dry-run",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326540,9 +326545,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-31T13:49Z",
+        "at": "2026-12-31T13:51Z",
         "by": "gemini",
         "plan": [
           "Inspect cut v07, thumbs, chapters, and archive credits",
@@ -326551,7 +326556,7 @@
           "Read back Private + scheduled via API and run channel:audit",
           "Update UPLOADS, status, production-status and open PR"
         ],
-        "note": "Claimed J7560; checking HOS 137 v07 cut, approved thumbs, chapters, archive credits, and J7558 reference."
+        "note": "Verified cut_v07 SHA-256 0ba42901 (596.18s / 9:56), SRT 3f9565b4, 3 Chief-PASSed thumbs (B v01 launch 2bc9326b, A v02 0c"
       },
       "taskKeys": [
         "HOS:137"
