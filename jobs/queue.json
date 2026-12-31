@@ -324216,9 +324216,14 @@
           "at": "2026-12-31T10:48Z",
           "by": "codex",
           "what": "step 1 of 4 done: Located v06 master and stems; no lossless finished mix is present, so use the cuts own audio. Synthetic media probe confirms this session cannot hear audio."
+        },
+        {
+          "at": "2026-12-31T10:51Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Source gate confirms -19.3 LUFS / -2.9 dBTP. Fixed +5 dB and 4x limiter build is running detached as PID 29616; corrected wrapper and timeout syntax. Existing NAS offload already holds the lock."
         }
       ],
-      "remaining_action": "Measure source and build fixed-gain limited v07 with picture copied",
+      "remaining_action": "Finish volume-only encode and compare picture hashes",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Makes the Trinity film as loud as other videos; nothing else in it changes",
@@ -324226,7 +324231,7 @@
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-31T10:48Z",
+        "at": "2026-12-31T10:51Z",
         "by": "codex",
         "plan": [
           "Inspect source mix",
@@ -324234,7 +324239,7 @@
           "Verify sound and picture",
           "Record and hand off"
         ],
-        "note": "Located v06 master and stems; no lossless finished mix is present, so use the cuts own audio. Synthetic media probe conf"
+        "note": "Source gate confirms -19.3 LUFS / -2.9 dBTP. Fixed +5 dB and 4x limiter build is running detached as PID 29616; correcte"
       },
       "taskKeys": [
         "HOS:136"
