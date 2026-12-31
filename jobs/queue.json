@@ -319339,10 +319339,10 @@
       "stage": "edit",
       "after": "J7515",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-31T05:52Z",
+      "eta": "2026-12-31T06:52Z",
       "created_by": "claude",
       "created_at": "2026-12-30T20:34Z",
       "result": "",
@@ -319396,6 +319396,11 @@
           "at": "2026-12-31T01:58Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-31T05:52Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Parked for Chief: authorise GBP 0 v08 re-composite using unused KEEP clips P1_02b & P1_02a and move AC VS DC off wall socket",
@@ -319410,7 +319415,15 @@
       "urgent": true,
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T05:52Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7490",
