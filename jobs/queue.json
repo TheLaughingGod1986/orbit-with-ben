@@ -331933,9 +331933,14 @@
           "at": "2026-12-31T21:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T21:05Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: v05 cd3b0522 vs v04 9a9e696e: only the J7620 fixes changed (11 paragraphs); Codex J7623 PR #814 facts-clear on the same hash"
         }
       ],
-      "remaining_action": "WW2 032 Fw 190: compare v05 with v04 before Chief lock",
+      "remaining_action": "Write the compare note and open its PR",
       "for": "claudecode",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
@@ -331943,13 +331948,20 @@
       "mini_only": true,
       "pin_hard": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-31T21:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Diff v04 vs v05 and read facts recheck",
+          "Write compare note PR",
+          "Park for Chief and report"
+        ],
+        "note": "v05 cd3b0522 vs v04 9a9e696e: only the J7620 fixes changed (11 paragraphs); Codex J7623 PR #814 facts-clear on the same "
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     }
   ],
   "focus": [
