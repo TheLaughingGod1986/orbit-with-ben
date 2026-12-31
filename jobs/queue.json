@@ -323392,18 +323392,23 @@
           "at": "2026-12-31T09:57Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed on Mini; reusing J7517 v05 kit"
+        },
+        {
+          "at": "2026-12-31T10:00Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Card is P1:OV09 '1.8 ms pulse' 43.60-46.70; cut P1:04.1->P1:04.2 at 46.42 (frame 1393). v06 ends it at 46.42 with its 0.25 s fade on the apparatus shot. Build running (nohup, log ~/_desk/logs/J7530-build.log)."
         }
       ],
-      "remaining_action": "Find the outgoing pulse card and its timing",
+      "remaining_action": "Rebuild P1:04.1 and P1:04.2 with the pulse card ended at the cut",
       "due": "2027-01-15T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Stop a teaching card covering the inventor as the shot changes",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-31T09:57Z",
+        "at": "2026-12-31T10:00Z",
         "by": "claudecode",
         "plan": [
           "Find the card and its timing",
@@ -323412,7 +323417,7 @@
           "Run gates, hashes, archive",
           "Records PR and hand back to J6996"
         ],
-        "note": "Claimed on Mini; reusing J7517 v05 kit"
+        "note": "Card is P1:OV09 '1.8 ms pulse' 43.60-46.70; cut P1:04.1->P1:04.2 at 46.42 (frame 1393). v06 ends it at 46.42 with its 0."
       },
       "taskKeys": [
         "HOS:137"
