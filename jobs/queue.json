@@ -324933,9 +324933,14 @@
           "at": "2026-12-31T11:44Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T11:45Z",
+          "by": "macbook",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "Revise script, resolve every fact flag and obtain independent recheck",
+      "remaining_action": "Reading full CLAIMS_CHECK_v02.md, SCRIPT_v02.md, SOURCES.md, and queue state",
       "kind": "script",
       "plain": "Corrects the dock script and returns it for an independent check before recording",
       "rerouted_from": {
@@ -324947,12 +324952,18 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-31T11:44Z",
+        "step": 1,
+        "of": 6,
+        "at": "2026-12-31T11:45Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Audit v02 claims & review",
+          "Draft v03 script, narration & sources",
+          "Build full disposition table",
+          "Verify parity, counts, timings & score evidence",
+          "Open WW2 PR & return to main",
+          "Finish job & post thread report"
+        ]
       }
     },
     {
