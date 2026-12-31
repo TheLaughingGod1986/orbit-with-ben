@@ -324052,9 +324052,14 @@
           "at": "2026-12-31T11:36Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: both marks PASS on v02 (ww2 PR #785, REVIEW.md). First score 10/10 (topic 6, title 2, thumb idea 2); script 7/8 (opening 2, question 2 at 82%, follow 1, payoff 2); second opinion Codex 8/10. Title 'Floating Dry Dock: How Did It Lift a Battleship?' (48 chars), thumb 'IN PIECES AT SEA?', 18,183 chars. Lock after J7535 CUT L109 + FLAGs L65, L99-103, L63; recommended pacing cut L73/L71-79. GBP 0."
+        },
+        {
+          "at": "2026-12-31T11:41Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T12:00:00Z"
         }
       ],
-      "remaining_action": "Chief locks the script after the fact fixes and orders the narration",
+      "remaining_action": "Await J7545 corrected script and independent checks, then decide lock",
       "due": "2027-01-04T12:00:00Z",
       "kind": "review",
       "plain": "Marks the floating dry dock script and its title before it is recorded",
@@ -324082,7 +324087,12 @@
       },
       "taskKeys": [
         "WW2:007"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J7545 completed with corrected v03, full flag dispositions, independent facts and script/package recheck; Chief must inspect exact version before lock and VO.",
+        "check_at": "2027-01-01T12:00:00Z"
+      }
     },
     {
       "id": "J7537",
