@@ -332324,13 +332324,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-31T21:51Z",
-      "eta": "2026-12-31T23:51Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T21:47Z",
-      "result": "",
+      "result": "parked for Chief: PR #2503 (head 9eabcabd33) adds an elected-Chief typed hold on open jobs (open->blocked, capabilities only added) and metadata excluded_agents, which claimable refuses. Tests pass (jobs 85, workflow_state 35, dispatcher_handoffs 20, workflow_handoffs 28, chief_relay 133). The merge, the J7625 audio_input hold (retry 2027-01-01T00:15Z; J7625 is claimed by codex right now, so the holder can already run wait) and J7626 excluded_agents [gemini] plus non-producer routing are Chief-only queue calls. No listening, recording, spend or VO approval.",
       "history": [
         {
           "at": "2026-12-31T21:47Z",
@@ -332361,6 +332361,11 @@
           "at": "2026-12-31T21:55Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: PR #2503 head 9eabcabd33: elected-Chief open->blocked typed hold + excluded_agents claim gate; 3 new tests; 301 tests pass across 5 suites"
+        },
+        {
+          "at": "2026-12-31T21:55Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: PR #2503 (head 9eabcabd33) adds an elected-Chief typed hold on open jobs (open->blocked, capabilities only added) and metadata excluded_agents, which claimable refuses. Tests pass (jobs 85, workflow_state 35, dispatcher_handoffs 20, workflow_handoffs 28, chief_relay 133). The merge, the J7625 audio_input hold (retry 2027-01-01T00:15Z; J7625 is claimed by codex right now, so the holder can already run wait) and J7626 excluded_agents [gemini] plus non-producer routing are Chief-only queue calls. No listening, recording, spend or VO approval."
         }
       ],
       "remaining_action": "Chief: review and merge PR 2503, then apply the J7625 hold and J7626 producer exclusion",
