@@ -332238,9 +332238,14 @@
           "at": "2026-12-31T22:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T22:14Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J7625; inspecting vo_take.py and reference WW2 VO conventions"
         }
       ],
-      "remaining_action": "Check live narration credits against the locked v05 script and reserve",
+      "remaining_action": "Check live ElevenLabs balance and fetch locked v05 script from ww2 PR #813",
       "kind": "vo",
       "plain": "Record the locked Fw 190 narration in Ben's voice",
       "taskKeys": [
@@ -332251,14 +332256,18 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T22:10Z",
-        "by": "codex",
+        "of": 6,
+        "at": "2026-12-31T22:14Z",
+        "by": "gemini",
         "plan": [
-          "Verify locked text and credit reserve",
-          "Record and transcribe one take",
-          "Verify NAS copy and submit review"
-        ]
+          "Check ElevenLabs balance & fetch locked v05 script",
+          "Run vo_take.py dry-run & verify voice settings",
+          "Record v05 narration via ElevenLabs API & Scribe",
+          "Copy master to NAS & verify SHA-256 hash",
+          "Open ww2 PR with take/ledger/status records",
+          "Park J7625 for independent review & Chief VO decision"
+        ],
+        "note": "Claimed J7625; inspecting vo_take.py and reference WW2 VO conventions"
       }
     },
     {
