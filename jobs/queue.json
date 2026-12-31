@@ -323106,25 +323106,34 @@
           "at": "2026-12-31T09:06Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-31T09:08Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Read PR 2466 diff vs main: branch changes J7032, J7116, J7143, J7404-J7407 untouched on main since branch cut; J7521 newer on main (publication hold kept). Fresh IDs from allocator counter: J7529 (listing), J7530 (lane); next_id 7531"
         }
       ],
-      "remaining_action": "Reading PR 2466 diff against current main",
+      "remaining_action": "Renumber the ruling docs, run queue checks and privacy review",
       "due": "2026-12-31T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Repair conflicting queue records before the P-38 review can be merged",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-31T09:06Z",
+        "at": "2026-12-31T09:08Z",
         "by": "claudecode",
         "plan": [
           "Read PR diff and main",
           "Merge main and renumber IDs",
           "Run queue checks and privacy review",
           "Push and hand back to Chief"
-        ]
-      }
+        ],
+        "note": "Read PR 2466 diff vs main: branch changes J7032, J7116, J7143, J7404-J7407 untouched on main since branch cut; J7521 new"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     }
   ],
   "focus": [
