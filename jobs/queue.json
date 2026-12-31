@@ -327897,13 +327897,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T15:11Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-31T17:05Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-31T15:07Z",
-      "result": "parked for Chief: HOS PR #1425 (145fca74) ready for review, merge, and releasePass decision on oTzsw6RhEC8; all 5 Studio finish items hard-reload verified (Altered=Yes, en-GB SRT serving caption=true, 20s end screen GHZDsiH7L7A+frP_YrNShsU+Subscribe, 2 narration cards 2:01/3:11, 2-arm thumbnail-only T&C A vs B); HOS desk comment 8258236646 posted; post-Public pinned comment queued as J7577",
+      "result": "J7589 Chief release acceptance merged HOS PR1429 at 5814c0cb with green checks; releasePass true and scheduled done. J7577 and J7582-J7585 unchanged. No YouTube action.",
       "history": [
         {
           "at": "2026-12-31T15:07Z",
@@ -327964,35 +327964,38 @@
           "at": "2026-12-31T16:39Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-31T17:04Z",
+          "by": "codex",
+          "what": "reopened: J7589 Chief acceptance merged HOS PR1429; reopen solely to close accepted Studio finish."
+        },
+        {
+          "at": "2026-12-31T17:05Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T17:05Z",
+          "by": "codex",
+          "what": "done: J7589 Chief release acceptance merged HOS PR1429 at 5814c0cb with green checks; releasePass true and scheduled done. J7577 and J7582-J7585 unchanged. No YouTube action."
         }
       ],
       "remaining_action": "Complete J7581 ledger and dated checks, then Chief release review",
       "kind": "studio",
       "plain": "Finish the Studio settings on the already-uploaded HOS 136 Trinity film, without uploading it again",
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-12-31T15:32Z",
-        "by": "gemini",
-        "plan": [
-          "Read HOS 136 package and live Studio state",
-          "Set altered content and upload en-GB captions",
-          "Set end screen and two info cards",
-          "Arm thumbnail-only Test and Compare",
-          "Hard-reload readback of all five settings",
-          "Open HOS PR, queue pinned comment, post desk and park"
-        ],
-        "note": "Opened HOS PR #1425 (145fca74, check_all.sh 136 ALL CHECKS PASS, lint:package PASS, channel:audit 91 videos 0 errors), p"
-      },
       "taskKeys": [
         "HOS:136"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling: PR 1425 already merged and Studio receipts accepted as records; releasePass remains false until J7581 registers experiment 1 in THUMB_LEDGER and dated launch/result checks, with merged evidence. Then Chief completes release review. J7577 unchanged.",
-        "check_at": "2027-01-01T09:00:00Z"
-      },
-      "escalated_at": "2026-12-31T16:39Z"
+      "escalated_at": "2026-12-31T16:39Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T17:05Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7577",
@@ -328802,13 +328805,13 @@
       "stage": "upload",
       "after": "J7581",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-31T16:57Z",
-      "eta": "2026-12-31T18:57Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T16:54Z",
-      "result": "",
+      "result": "HOS PR1429 merged 5814c0cb with green checks; releasePass accepted and scheduled stage done on existing Ben-approved cut_v07. J7576 closed. All dated holds unchanged; no live edits or spend.",
       "history": [
         {
           "at": "2026-12-31T16:54Z",
@@ -328829,22 +328832,32 @@
           "at": "2026-12-31T17:00Z",
           "by": "codex",
           "what": "step 2 of 3 done: Verified existing Ben approval, accepted finish receipts and ledger ruling; records committed as 054c7a7d; local check_all 136 passed."
+        },
+        {
+          "at": "2026-12-31T17:04Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: HOS PR1429 merged 5814c0cb after all checks passed; J7576 closed; dated follow-ups unchanged."
+        },
+        {
+          "at": "2026-12-31T17:04Z",
+          "by": "codex",
+          "what": "done: HOS PR1429 merged 5814c0cb with green checks; releasePass accepted and scheduled stage done on existing Ben-approved cut_v07. J7576 closed. All dated holds unchanged; no live edits or spend."
         }
       ],
-      "remaining_action": "Check and merge the release-record PR, then close J7576",
+      "remaining_action": "Complete",
       "kind": "chief",
       "plain": "Complete the Trinity release record and close its Studio finish task",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-31T17:00Z",
+        "at": "2026-12-31T17:04Z",
         "by": "codex",
         "plan": [
           "Verify release evidence",
           "Record release decision",
           "Validate and publish records"
         ],
-        "note": "Verified existing Ben approval, accepted finish receipts and ledger ruling; records committed as 054c7a7d; local check_a"
+        "note": "HOS PR1429 merged 5814c0cb after all checks passed; J7576 closed; dated follow-ups unchanged."
       },
       "taskKeys": [
         "HOS:136"
