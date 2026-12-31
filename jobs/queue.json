@@ -325677,13 +325677,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-31T12:51Z",
-      "eta": "2026-12-31T14:51Z",
+      "eta": "",
       "created_by": "grok",
       "created_at": "2026-12-31T12:33Z",
-      "result": "",
+      "result": "Chief codex confirms KEEP/PASS composition: viewed five 168 px candidates on light/dark sheets with badges; 18/18 NAS SHA-256 checks passed. A1 Hall P-40L with condensed Impact reads clearly; A3 reserve; A2/B/C weaker; no context-only or Rule 13 imagery. Preserve existing packaging-for-script lock in jobs/reviews/J7552/CHIEF_RULING.md (13c9a2ca7f); no production GO. Follow-up already claimed: J7555 writes Davis/99th script, then independent facts and script review before VO. No external wait or duplicate job. OWB PR2477 at a54e350cbf remains unmerged worker evidence. Thread report 8254464109; completion now recorded after required reopen and claim.",
       "history": [
         {
           "at": "2026-12-31T12:33Z",
@@ -325739,6 +325739,11 @@
           "at": "2026-12-31T12:51Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T12:51Z",
+          "by": "codex",
+          "what": "done: Chief codex confirms KEEP/PASS composition: viewed five 168 px candidates on light/dark sheets with badges; 18/18 NAS SHA-256 checks passed. A1 Hall P-40L with condensed Impact reads clearly; A3 reserve; A2/B/C weaker; no context-only or Rule 13 imagery. Preserve existing packaging-for-script lock in jobs/reviews/J7552/CHIEF_RULING.md (13c9a2ca7f); no production GO. Follow-up already claimed: J7555 writes Davis/99th script, then independent facts and script review before VO. No external wait or duplicate job. OWB PR2477 at a54e350cbf remains unmerged worker evidence. Thread report 8254464109; completion now recorded after required reopen and claim."
         }
       ],
       "remaining_action": "Parked for Chief packaging lock decision",
@@ -325754,7 +325759,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "13c9a2ca7f"
     },
     {
       "id": "J7553",
