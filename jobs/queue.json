@@ -330582,13 +330582,13 @@
       "stage": "script",
       "after": "J7608",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-31T19:18Z",
-      "eta": "2026-12-31T21:18Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T18:45Z",
-      "result": "",
+      "result": "Independent facts recheck complete: FIX. WW2 PR 806 head a5183a2f covers all 93 original responses, all 98 v02 paragraphs and 24 quotations. Eight bounded correction groups with exact wording; five input hashes unchanged; three-file privacy and record checks clean. J7613 writer correction and J7614 independent Codex recheck queued; J7592 now waits after J7614 and remains reserved for Claude Code. No facts clearance, script lock, VO or stage promotion. GBP 0.",
       "history": [
         {
           "at": "2026-12-31T18:45Z",
@@ -330659,6 +330659,11 @@
           "at": "2026-12-31T19:25Z",
           "by": "codex",
           "what": "step 3 of 3 done: Published WW2 PR 806 at a5183a2f; privacy/record checks clean, input hashes unchanged, complete coverage inventories verified. J7613 writer and J7614 recheck queued; J7592 depends on J7614."
+        },
+        {
+          "at": "2026-12-31T19:25Z",
+          "by": "codex",
+          "what": "done: Independent facts recheck complete: FIX. WW2 PR 806 head a5183a2f covers all 93 original responses, all 98 v02 paragraphs and 24 quotations. Eight bounded correction groups with exact wording; five input hashes unchanged; three-file privacy and record checks clean. J7613 writer correction and J7614 independent Codex recheck queued; J7592 now waits after J7614 and remains reserved for Claude Code. No facts clearance, script lock, VO or stage promotion. GBP 0."
         }
       ],
       "remaining_action": "Facts review delivered; bounded corrections and independent recheck are queued",
@@ -330682,7 +330687,8 @@
       },
       "taskKeys": [
         "WW2:032"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/806"
     },
     {
       "id": "J7610",
