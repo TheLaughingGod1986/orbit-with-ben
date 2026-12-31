@@ -326424,9 +326424,14 @@
           "at": "2026-12-31T13:44Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Verified v08 master (164,897,433 B, 748.708 s, SHA c59a57b5), Chief-picked thumb 025_J7075_A_v02.png (504,972 B, SHA e992ba09, J7103 4/4, J7166 PASS), 190-cue SRT 100% parity with NARRATION_v06 (1,700 words), Ben OK (#8254530503), and live FOH Data API (20 uploads, 0 prior 025, 2027-01-19T17:00:00Z empty)"
+        },
+        {
+          "at": "2026-12-31T13:46Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Built 5-file listing package (head e66b5164), passed youtube:package --dry-run (ok:true, UCu94mInMFosxu3W0H6jlI6Q, 2027-01-19T17:00:00Z), test_pr_checks 2/2, channel_check, pr_checks, and opened WW2 PR #795 (GitHub CI PR checks/check PASSED); temp worktree removed; parked for Chief merge."
         }
       ],
-      "remaining_action": "Building WW2 025 listing package (title, description, pinned comment, captions, manifest) in clean worktree",
+      "remaining_action": "Awaiting elected Chief review and merge of WW2 PR #795 before Step 2 lane check and live Private upload for 2027-01-19T17:00:00Z",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326449,9 +326454,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-31T13:44Z",
+        "at": "2026-12-31T13:46Z",
         "by": "gemini",
         "plan": [
           "Inspect WW2 025 assets and rules",
@@ -326461,7 +326466,7 @@
           "Upload Private v08 to YouTube",
           "Verify readback and update register"
         ],
-        "note": "Verified v08 master (164,897,433 B, 748.708 s, SHA c59a57b5), Chief-picked thumb 025_J7075_A_v02.png (504,972 B, SHA e99"
+        "note": "Built 5-file listing package (head e66b5164), passed youtube:package --dry-run (ok:true, UCu94mInMFosxu3W0H6jlI6Q, 2027-"
       },
       "taskKeys": [
         "WW2:025"
