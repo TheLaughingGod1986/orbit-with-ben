@@ -324229,17 +324229,22 @@
           "at": "2026-12-31T10:51Z",
           "by": "codex",
           "what": "step 1 of 4 done: Source gate confirms -19.3 LUFS / -2.9 dBTP. Fixed +5 dB and 4x limiter build is running detached as PID 29616; corrected wrapper and timeout syntax. Existing NAS offload already holds the lock."
+        },
+        {
+          "at": "2026-12-31T10:52Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: New encode complete; unchanged mix gate PASS at -14.9 LUFS and -1.8 dBTP. Picture hash, decode and sync checks still running; Gemini listening comparison in progress."
         }
       ],
-      "remaining_action": "Finish volume-only encode and compare picture hashes",
+      "remaining_action": "Verify picture identity, sync and four listening excerpts",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Makes the Trinity film as loud as other videos; nothing else in it changes",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-31T10:51Z",
+        "at": "2026-12-31T10:52Z",
         "by": "codex",
         "plan": [
           "Inspect source mix",
@@ -324247,7 +324252,7 @@
           "Verify sound and picture",
           "Record and hand off"
         ],
-        "note": "Source gate confirms -19.3 LUFS / -2.9 dBTP. Fixed +5 dB and 4x limiter build is running detached as PID 29616; correcte"
+        "note": "New encode complete; unchanged mix gate PASS at -14.9 LUFS and -1.8 dBTP. Picture hash, decode and sync checks still run"
       },
       "taskKeys": [
         "HOS:136"
