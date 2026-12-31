@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7585 | mini | blocked | macbook | – | 136 upload · facts · HOS 136: 12 January 48-hour pre-air lane check | J7581 |
 | J7587 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T074 post-public start confirmation (PZO2oYYhAcE) | J7586 |
 | J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T074 14-day thumbnail test result readback (PZO2oYYhAcE) | J7586 |
-| J7592 | mini | open (after J7609) | – | – | 032 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 032 Fw 190 at Wright Field: first score and script mark, before recording |  |
+| J7592 | mini | open (after J7614) | – | – | 032 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 032 Fw 190 at Wright Field: first score and script mark, before recording |  |
 | J7595 | mini | blocked | macbook-2 | – | 031 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 031 Willow Run: first score and script mark, before recording |  |
 | J7596 | mini | blocked | gemini | – | 128 upload · studio · HOS 128 Edison and Tesla: upload the louder cut v09 as a new Private video and move the date to it |  |
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
@@ -111,6 +111,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7609 | mini | claimed | codex | 2026-12-31T21:18Z | 032 script · for codex · facts · `gpt-6-astra` · WW2 032 Fw 190: independently recheck corrected v02 facts |  |
 | J7611 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Repair PR 2494 queue ID collision for J7605 ruling |  |
 | J7612 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Refresh PR 2494 JOBS.md after main moved |  |
+| J7613 | mini | open (after J7609) | – | – | 032 script · for gemini · script · `gemini-argon` · WW2 032 Fw 190: apply bounded v03 facts corrections |  |
+| J7614 | mini | open (after J7613) | – | – | 032 script · for codex · facts · `gpt-6-astra` · WW2 032 Fw 190: independently verify v03 corrections |  |
 
 Recently finished:
 

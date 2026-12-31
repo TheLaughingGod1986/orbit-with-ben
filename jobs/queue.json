@@ -1,5 +1,5 @@
 {
-  "next_id": 7613,
+  "next_id": 7615,
   "jobs": [
     {
       "id": "J0886",
@@ -329220,7 +329220,7 @@
       "ref": "",
       "film": "032",
       "stage": "script",
-      "after": "J7609",
+      "after": "J7614",
       "eta_min": 45,
       "status": "open",
       "by": "",
@@ -329249,9 +329249,14 @@
           "at": "2026-12-31T18:46Z",
           "by": "codex",
           "what": "J7591 facts FIX (WW2 PR 804): dependency moved from J7591 to J7609, after writer revision J7608. Preserve Claude Code third-model reviewer and exact-version facts-clear gate; no script lock."
+        },
+        {
+          "at": "2026-12-31T19:24Z",
+          "by": "codex",
+          "what": "J7609 returns FIX: writer J7613, independent Codex recheck J7614; scoring dependency moved from J7609 to that recheck. Claude Code reservation retained; no facts clearance or script lock."
         }
       ],
-      "remaining_action": "Score the corrected script only after J7608 rewrite and J7609 independent facts clearance",
+      "remaining_action": "Score only after the corrected version receives independent facts clearance",
       "due": "2027-01-04T12:00:00Z",
       "kind": "review",
       "plain": "Marks the Fw 190 at Wright Field script and its title before it is recorded",
@@ -330877,6 +330882,71 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J7613",
+      "title": "WW2 032 Fw 190: apply bounded v03 facts corrections",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Apply J7609 F1-F8 from 01_Script/FACT_CHECK_J7609.md at ww2 branch codex/J7609-facts commit 6dfa51e8f777b29191f6cd1ddbe16ff3d4020ced (stacked on PR 805 head 93f5b81c). Codex independently checked all 93 responses, all 98 v02 paragraphs and 24 quotes. FIX is bounded: friction adjustment vs lock; restricted vs absent forward view; remaining chronological transitions; 400 mph IAS handling threshold vs dive limit; no unsupported inferiority starting at 22000 ft; maintenance difficulty vs impossibility; Winter 1996-97 issue date; about two G applied. Follow exact replacements or supply authoritative evidence for a different factual wording. Write NARRATION_v03.txt, preserve earlier versions, synchronize SCRIPT/SOURCES/ledger and CODE_04 labels. Record hashes and response to each F1-F8. Gemini remains writer; no self-check, self-score, lock, VO, media or spend. Independent Codex recheck follows; Claude Code scoring stays reserved for J7592. WW2 PR, GBP 0.",
+      "ref": "",
+      "film": "032",
+      "stage": "script",
+      "after": "J7609",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T19:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T19:24Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Correct the remaining overstatements in the Fw 190 script",
+      "due": "2027-01-02T18:00:00Z",
+      "for": "gemini",
+      "kind": "script",
+      "model": "gemini-argon",
+      "plain": "Corrects the remaining factual overstatements in the Fw 190 script"
+    },
+    {
+      "id": "J7614",
+      "title": "WW2 032 Fw 190: independently verify v03 corrections",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent Codex recheck after the J7609 F1-F8 writer correction. Read FACT_CHECK_J7609.md and its 93-response/98-paragraph ledger at 6dfa51e8, then exact new version and hashes. Verify each F1-F8 fix and every other changed or new claim against opened source text/scans. Gemini wrote both earlier drafts and must not check this version. Preserve Claude Code for J7592 as distinct scorer. No rewriting spoken lines, no self-score, lock or VO. Return facts-clear only if all fixes are verified and no new unsupported claim remains; otherwise queue corrections and move J7592 dependency to the next independent recheck before closing this task. Record fresh/cached source access accurately. WW2 PR. GBP 0.",
+      "ref": "",
+      "film": "032",
+      "stage": "script",
+      "after": "J7613",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T19:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T19:24Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Check the corrected Fw 190 wording before the independent score",
+      "due": "2027-01-03T14:00:00Z",
+      "for": "codex",
+      "kind": "facts",
+      "model": "gpt-6-astra",
+      "plain": "Checks the corrected Fw 190 facts before the script is scored",
+      "mini_only": true
     }
   ],
   "focus": [
