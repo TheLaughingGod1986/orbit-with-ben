@@ -324778,9 +324778,14 @@
           "at": "2026-12-31T14:05Z",
           "by": "relay",
           "what": "condition verification queued: J7569"
+        },
+        {
+          "at": "2026-12-31T15:15Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T16:00:00Z"
         }
       ],
-      "remaining_action": "Obtain completed four-excerpt listening evidence from an audio-capable reviewer",
+      "remaining_action": "Elected Chief reconcile v09 with uploaded v08 and authorise remaining delivery",
       "due": "2027-01-01T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the Edison and Tesla film as loud as other videos; nothing else in it changes",
@@ -324802,16 +324807,12 @@
         "HOS:128"
       ],
       "hold": {
-        "type": "capability",
-        "condition": "J7561: Video Understanding mock probe explicitly omitted audio because this session does not support audio input. Prior Gemini listen exited 0 but LISTEN_GEMINI.md is absent; log ends waiting for extraction, not a completed four-excerpt listening verdict. Required listening evidence remains unavailable.",
-        "check_at": "2026-12-31T15:05:48+00:00",
-        "requires": [
-          "audio_input"
-        ],
-        "last_recheck": "J7561",
-        "checked_at": "2026-12-31T13:05:12+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J7569"
+        "type": "input",
+        "condition": "J7569 ruling: independent Gemini LISTEN_GEMINI.md now satisfies listening evidence for v09 fc14bf3024b1aa8fd420c90f0fd202a39ca04974c70f3a371a9f238a4e41aa0c; machine checks PASS. Remaining condition is elected-Chief reconciliation with already-uploaded v08 7RvT6IZTVcA (J7556, HOS PR 1423), approval carry-forward and release authority. Codex delegation explicitly prohibits releasing other jobs holds. No new upload or file swap authorised.",
+        "check_at": "2026-12-31T16:00:00Z",
+        "last_recheck": "J7569",
+        "checked_at": "2026-12-31T15:15:50+00:00",
+        "checked_by": "codex"
       },
       "required_capabilities": [
         "audio_input"
