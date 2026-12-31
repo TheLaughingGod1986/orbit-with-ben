@@ -331003,10 +331003,10 @@
       "stage": "script",
       "after": "J7613",
       "eta_min": 45,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-31T19:37Z",
-      "eta": "2026-12-31T20:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T19:24Z",
       "result": "",
@@ -331030,6 +331030,11 @@
           "at": "2026-12-31T19:39Z",
           "by": "codex",
           "what": "step 1 of 3 done: Verified all nine ledger hashes at f199af7e; 98 paragraphs in each version, exactly the 11 declared paragraphs changed. Source verification remains outstanding."
+        },
+        {
+          "at": "2026-12-31T19:39Z",
+          "by": "codex",
+          "what": "released: Clean input checkpoint under the over-20-minute rule: this 45-minute independent review requires a subsequent run. At WW2 PR 807 commit f199af7eec23cf4b5b3ed1d7d36cb0c48baedb86 all nine ledger SHA-256 hashes match; both narration versions have 98 paragraphs and only declared indices 32,37,41,50,56,62,68,71,72,85,96 changed. No original sources opened this run; substantive F1-F8 and SCRIPT/SOURCES delta verification remains outstanding. Resume step 2; no facts clearance, score, lock, VO or stage promotion. J7592 remains dependent on J7614."
         }
       ],
       "remaining_action": "Open original sources and verify F1-F8 plus changed SCRIPT and SOURCES claims",
