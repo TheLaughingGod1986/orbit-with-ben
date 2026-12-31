@@ -329031,13 +329031,13 @@
       "stage": "script",
       "after": "J7590",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-31T18:37Z",
-      "eta": "2026-12-31T19:22Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T17:05Z",
-      "result": "",
+      "result": "Independent facts review complete: FIX, not script PASS. WW2 PR 804 on codex/J7591-facts covers all 93 v01 paragraphs with evidence and exact corrections; primary report and scan quotations checked; original narration/SCRIPT/SOURCES hashes unchanged. Five-file privacy/record checks clean. Main fifteen-hour-stop premise, invented fuel/parts causes and chronology require rewrite. J7608 (Gemini writer) then J7609 (Codex recheck) queued; J7592 Claude Code scoring dependency changed to J7609. No VO or production approval; GBP 0.",
       "history": [
         {
           "at": "2026-12-31T17:05Z",
@@ -329123,6 +329123,11 @@
           "at": "2026-12-31T18:47Z",
           "by": "codex",
           "what": "step 3 of 3 done: WW2 PR 804 published. Complete 93-paragraph FIX ledger, source and scan checks, exact proposed corrections; original narration unchanged. J7608 rewrite then J7609 recheck; J7592 now waits after J7609."
+        },
+        {
+          "at": "2026-12-31T18:47Z",
+          "by": "codex",
+          "what": "done: Independent facts review complete: FIX, not script PASS. WW2 PR 804 on codex/J7591-facts covers all 93 v01 paragraphs with evidence and exact corrections; primary report and scan quotations checked; original narration/SCRIPT/SOURCES hashes unchanged. Five-file privacy/record checks clean. Main fifteen-hour-stop premise, invented fuel/parts causes and chronology require rewrite. J7608 (Gemini writer) then J7609 (Codex recheck) queued; J7592 Claude Code scoring dependency changed to J7609. No VO or production approval; GBP 0."
         }
       ],
       "remaining_action": "Facts review delivered; writer revision and independent recheck queued",
@@ -329152,7 +329157,8 @@
       },
       "taskKeys": [
         "WW2:032"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/804"
     },
     {
       "id": "J7592",
