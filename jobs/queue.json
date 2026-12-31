@@ -1,5 +1,5 @@
 {
-  "next_id": 7568,
+  "next_id": 7569,
   "jobs": [
     {
       "id": "J0886",
@@ -326021,9 +326021,14 @@
           "at": "2026-12-31T13:23Z",
           "by": "codex",
           "what": "Replaced cancelled duplicate J7564 with canonical J7562 after J7566; picture hold and 1 Jan 13:30 retry retained"
+        },
+        {
+          "at": "2026-12-31T13:56Z",
+          "by": "codex",
+          "what": "Recorded existing J7565 plan-only approval; J7568 corrects concrete implementation defects before lock; original retry preserved"
         }
       ],
-      "remaining_action": "Await corrected J7562 facts after J7566 and J7565 picture plan, then J7563 independent mark and Chief lock decision",
+      "remaining_action": "Await J7562 corrected facts, J7563 independent mark and J7568 picture corrections, then Chief lock decision",
       "kind": "script",
       "plain": "Write the P-40 script about Davis and the 99th",
       "rerouted_from": {
@@ -326052,7 +326057,7 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief ruling: draft accepted for checking only; no script lock or PR791 merge. At b3be6f81, independent claim verification and Washington picture coverage remain incomplete. Complete J7562 corrected facts after J7566 and J7565 picture plan, then Chief marks script >=6/8 no zero and checks first300/1200 words. No VO/spend/upload.",
+        "condition": "Chief ruling: draft accepted for checking only; no script lock or PR791 merge. At b3be6f81, independent claim verification and Washington picture coverage remain incomplete. Complete J7562 corrected facts after J7566 and J7565 picture plan, then Chief marks script >=6/8 no zero and checks first300/1200 words. No VO/spend/upload. Follow-up J7565: existing plan-only PASS recorded; J7568 must correct implementation timing/geography/version defects before lock.",
         "check_at": "2027-01-01T13:30:00Z"
       }
     },
@@ -326867,13 +326872,13 @@
       "stage": "shots",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-31T13:12Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-31T13:56Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T13:10Z",
-      "result": "parked for Chief: Washington picture-gap addendum on ww2 PR #793 (03_Picture/PICTURE_PLAN_ADDENDUM_J7565.md; branch stacked on PR #791, so merge #791 first). Three new rule-5 NARA sources, all Unrestricted: W1 Arnold portrait 22 Oct 1943 (255-GRC-1943-C-02654), W2 Cannon/Spaatz/Clark/Arnold in Italy 11 Dec 1943 (342-FH 80225AC), W3 road to the Pentagon Feb 1943 (30-N-43-149). No rule-5 McCloy photo found, so no face stands in for him: he is named on code drawing D4 only. L30-L48 laid out shot by shot (no hold over 12 s, no repeat within 60 s); first 1,200 words: 11 holds over 12 s and P1/P9/MAP-A repeats in v01 each fixed. Narration unchanged, no harvest, GBP 0. J7564 was cancelled; the facts check is J7562 (gemini), then the J7563 mark.",
+      "result": "Recorded existing Chief plan-only PASS from f3aee96d12, CHIEF_RULING.md preserved unchanged. J7568 corrects 13.2s hold, unnamed asset, map origin, v02 alignment and diagram specification before implementation. J7555 retains hold and retry including J7568. No script lock, media PASS, production GO or film PR merge. See REVIEW_FOLLOWUP.md.",
       "history": [
         {
           "at": "2026-12-31T13:10Z",
@@ -326904,9 +326909,29 @@
           "at": "2026-12-31T13:17Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Washington picture-gap addendum on ww2 PR #793 (03_Picture/PICTURE_PLAN_ADDENDUM_J7565.md; branch stacked on PR #791, so merge #791 first). Three new rule-5 NARA sources, all Unrestricted: W1 Arnold portrait 22 Oct 1943 (255-GRC-1943-C-02654), W2 Cannon/Spaatz/Clark/Arnold in Italy 11 Dec 1943 (342-FH 80225AC), W3 road to the Pentagon Feb 1943 (30-N-43-149). No rule-5 McCloy photo found, so no face stands in for him: he is named on code drawing D4 only. L30-L48 laid out shot by shot (no hold over 12 s, no repeat within 60 s); first 1,200 words: 11 holds over 12 s and P1/P9/MAP-A repeats in v01 each fixed. Narration unchanged, no harvest, GBP 0. J7564 was cancelled; the facts check is J7562 (gemini), then the J7563 mark."
+        },
+        {
+          "at": "2026-12-31T13:55Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T12:00:00Z"
+        },
+        {
+          "at": "2026-12-31T13:56Z",
+          "by": "codex",
+          "what": "reopened: Record existing Chief plan-only PASS f3aee96d12; no work resumed or production gate released. Follow-up corrections are J7568."
+        },
+        {
+          "at": "2026-12-31T13:56Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T13:57Z",
+          "by": "codex",
+          "what": "done: Recorded existing Chief plan-only PASS from f3aee96d12, CHIEF_RULING.md preserved unchanged. J7568 corrects 13.2s hold, unnamed asset, map origin, v02 alignment and diagram specification before implementation. J7555 retains hold and retry including J7568. No script lock, media PASS, production GO or film PR merge. See REVIEW_FOLLOWUP.md."
         }
       ],
-      "remaining_action": "Park the addendum for the Chief",
+      "remaining_action": "Await corrected picture plan from J7568, then independent Chief review",
       "kind": "review",
       "plain": "Plan sourced pictures for the Washington scenes",
       "rerouted_from": {
@@ -326917,6 +326942,9 @@
         "by": ""
       },
       "open_claim": true,
+      "taskKeys": [
+        "WW2:033"
+      ],
       "progress": {
         "step": 3,
         "of": 4,
@@ -326929,10 +326957,7 @@
           "PR and park for Chief"
         ],
         "note": "Addendum on ww2 PR #793: W1-W3 NARA sources, D4/MAP-D/MAP-E/MAP-A2, L30-L48 shot list, first-1200 fixes"
-      },
-      "taskKeys": [
-        "WW2:033"
-      ]
+      }
     },
     {
       "id": "J7566",
@@ -327120,6 +327145,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7568",
+      "title": "WW2 033: correct picture allocation and source evidence",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J7565 follow-up to the existing plan-only PASS: repair only the WW2 033 picture-plan addendum. Read jobs/reviews/J7565/CHIEF_RULING.md and REVIEW_FOLLOWUP.md in orbit-with-ben. Preserve the earlier plan approval; correct implementation defects before script lock. Update WW2 PR793 (3df5058) in a clean worktree with ordinary commits; reconcile its old PR791 base to current PR791 bbb861b4/v02 without reverting script changes. Do not rewrite spoken text.\n\nFix P5 318.0-331.2 (13.2 seconds), replace the unspecified L22 desert photo with an exact eligible provenance row, and supply a complete ordered machine-readable shot allocation from opening through L48 (including first 1200 words) anchored to v02 line counts and hashes. Check contiguous same-ID holds including crops/overlays, max 12s; same-ID end-to-next-start gaps at least 60s; opening and archive-share requirements. MAP-A2 must be genuinely distinct, not a renamed crop to evade repeats.\n\nRemove MAP-D unsupported North Africa letter origin; design the documented endorsement chain without an asserted writing location. Specify D4 as a meaningful pictorial diagram rather than long text-only boxes. No substitute McCloy face. Preserve the prior Chief acceptance of W1/W2/W3 and carry the reviewed metadata/crop/context details into the revised plan, including W2 Presenzano 11 Dec (not Madna 9 Dec). No repeat source search required. Preview retrieval is authorized solely for this plan review, no full-master harvest, generation, spend or media in git.\n\nReturn exact revised head, hashes and allocation validation results to Chief. No script lock, merge, production GO, narration, upload or wider changes. This repair can begin now; no need to wait for unrelated jobs. Due 1 Jan 2027 11:30 UTC. J7555 remains held pending these corrections and the existing independent checks; J7565 records the original plan-only decision.\n",
+      "ref": "",
+      "film": "033",
+      "stage": "shots",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T13:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T13:55Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct picture timing, map geography and source evidence",
+      "due": "2027-01-01T11:30:00Z",
+      "kind": "review",
+      "plain": "Fix the Washington picture plan and check every shot"
     }
   ],
   "focus": [
