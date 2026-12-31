@@ -326045,9 +326045,14 @@
           "at": "2026-12-31T12:57Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T12:59Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Verifying existing HOS 128 listing package, cut v08 hash, and upload rules",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326071,12 +326076,20 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T12:57Z",
+        "of": 5,
+        "at": "2026-12-31T12:59Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify HOS 128 package and cut v08",
+          "Finalize listing package and pass checks",
+          "Upload v08 Private via youtube:package",
+          "Verify API readback and record UPLOADS",
+          "Commit records, open PR and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J7557",
