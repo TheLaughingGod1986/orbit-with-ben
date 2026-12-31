@@ -1,5 +1,5 @@
 {
-  "next_id": 7600,
+  "next_id": 7601,
   "jobs": [
     {
       "id": "J0886",
@@ -329309,6 +329309,35 @@
       "remaining_action": "WW2 013 Ghost Army: Rule-12 learnings review after 48h read",
       "kind": "review",
       "plain": "Check WW2 013 Ghost Army 48h read against channel rules and update learnings"
+    },
+    {
+      "id": "J7600",
+      "title": "WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Once channels/ww2/05_Analytics/detail.json reaches through >= 2026-12-30 (expected 1 Jan 2027 06:40Z job), re-read SgOLz79Yc6E 29-30 Dec 2026 PT in Studio 9222 (UCu94mInMFosxu3W0H6jlI6Q; read-only) and import its 48h window + latest Earn eligibleWatchHours (232 as of 26 Dec in J7039) via 07_Content-Ops/scripts/field-order-studio-import.ts. Open PR for Chief merge. GBP 0.",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-31T17:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T17:24Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json",
+      "kind": "studio",
+      "plain": "Import WW2 013 48-hour Studio numbers into the channel tracker once API detail reaches 30 Dec"
     }
   ],
   "focus": [
