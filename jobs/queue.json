@@ -325470,9 +325470,14 @@
           "at": "2026-12-31T12:27Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T12:28Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Apply the three bounded corrections and return exact v04 text for independent checking",
+      "remaining_action": "Inspecting predecessor PRs #786, #787, #788 and studio context",
       "kind": "script",
       "plain": "Corrects two lines and shortens the early setup before the final script check",
       "rerouted_from": {
@@ -325485,12 +325490,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T12:27Z",
+        "of": 4,
+        "at": "2026-12-31T12:28Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PRs #786-#788 & set up clean worktree",
+          "Apply bounded v04 SCRIPT & NARRATION edits",
+          "Verify parity, 125-wpm timings, hashes & disposition",
+          "Open PR on main & post completion report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:007"
+      ]
     },
     {
       "id": "J7551",
