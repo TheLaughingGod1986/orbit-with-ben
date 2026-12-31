@@ -331493,9 +331493,14 @@
           "at": "2026-12-31T20:20Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T20:21Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "WW2 032 Fw 190: rewrite script v04 from the J7592 FIX",
+      "remaining_action": "Reading v03 script, J7592 review notes, and WW2 032 sources",
       "for": "gemini",
       "kind": "script",
       "model": "gemini-argon",
@@ -331504,12 +331509,19 @@
       "pin_hard": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T20:20Z",
+        "of": 4,
+        "at": "2026-12-31T20:21Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v03, J7592 review, and sources",
+          "Draft NARRATION_v04 with all seven fixes",
+          "Check word/char budget, facts, and fixes",
+          "Commit to ww2 worktree PR and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7619",
