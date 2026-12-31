@@ -314619,9 +314619,14 @@
           "at": "2026-12-31T01:05Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Built surgery_long_description_v05.txt and PACKAGE_MANIFEST.json; lint:package --film 011 PASS (0 errors); dry-run verified video SHA-256 cb0543d998bd..., thumb B, 8 tags, Private + 2027-02-11T18:00Z."
+        },
+        {
+          "at": "2026-12-31T01:07Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Uploaded HOS 011 master_v05 (cb0543d998bd...) Private as 8IbWOGqRPDA scheduled 2027-02-11T18:00:00.000Z with Thumbnail B (66edaefe...) set via youtube:package."
         }
       ],
-      "remaining_action": "Run live Private upload of HOS 011 v05 via youtube:package for 2027-02-11T18:00Z",
+      "remaining_action": "Run YouTube API readback, update UPLOADS.json/status.json/manifest, verify check_all.sh and open PR",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -314649,9 +314654,9 @@
       "for": "",
       "due": "2027-01-05T20:00:00Z",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-31T01:05Z",
+        "at": "2026-12-31T01:07Z",
         "by": "gemini",
         "plan": [
           "Inspect v05 cut, package, chapters & rules",
@@ -314660,7 +314665,7 @@
           "Upload v05 Private for 2027-02-11T18:00Z via youtube:package",
           "Read back Private+scheduled, register UPLOADS & report"
         ],
-        "note": "Built surgery_long_description_v05.txt and PACKAGE_MANIFEST.json; lint:package --film 011 PASS (0 errors); dry-run verif"
+        "note": "Uploaded HOS 011 master_v05 (cb0543d998bd...) Private as 8IbWOGqRPDA scheduled 2027-02-11T18:00:00.000Z with Thumbnail B"
       }
     },
     {
