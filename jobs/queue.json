@@ -326083,9 +326083,14 @@
           "at": "2026-12-31T13:02Z",
           "by": "gemini",
           "what": "step 2 of 5 done: lint:package PASS (0 errors, 0 warnings); dry-run PASS (SHA-256 bfafd6c4... verified on v08, title/schedule/category/audience/AI-disclosure/thumbnail/playlist confirmed)"
+        },
+        {
+          "at": "2026-12-31T13:07Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Live youtube:package upload started in detached tmux J7556-upload (PUBLISHING_DRY_RUN=false, --skip-comment, exact NAS master bfafd6c4...)"
         }
       ],
-      "remaining_action": "Running live Private youtube:package upload of HOS 128 v08 (8.75 GB)",
+      "remaining_action": "Uploading HOS 128 v08 (8.75 GB) Private to YouTube via youtube:package in tmux J7556-upload",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326110,7 +326115,7 @@
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-31T13:02Z",
+        "at": "2026-12-31T13:07Z",
         "by": "gemini",
         "plan": [
           "Verify HOS 128 package and cut v08",
@@ -326119,7 +326124,7 @@
           "Verify API readback and record UPLOADS",
           "Commit records, open PR and report"
         ],
-        "note": "lint:package PASS (0 errors, 0 warnings); dry-run PASS (SHA-256 bfafd6c4... verified on v08, title/schedule/category/aud"
+        "note": "Live youtube:package upload started in detached tmux J7556-upload (PUBLISHING_DRY_RUN=false, --skip-comment, exact NAS m"
       },
       "taskKeys": [
         "HOS:128"
