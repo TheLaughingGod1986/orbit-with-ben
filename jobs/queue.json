@@ -326056,10 +326056,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-31T12:57Z",
-      "eta": "2026-12-31T14:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T12:56Z",
       "result": "",
@@ -326108,6 +326108,11 @@
           "at": "2026-12-31T13:17Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Clean 20-min handoff: detached tmux J7556-upload actively streaming exact NAS v08 (bfafd6c4...) at ~14.8 MB/s (ETA ~13:20Z). Log: /Users/benjaminoats/_desk/logs/J7556-upload.log; done: /Users/benjaminoats/_desk/logs/J7556-upload.done; worktree: /Volumes/MiniWork/scratch/J7556-hos (branch gemini/J7556-hos128-package-upload). Never start a duplicate upload."
+        },
+        {
+          "at": "2026-12-31T13:17Z",
+          "by": "gemini",
+          "what": "released: Detached live Private youtube:package upload of HOS 128 v08 (8.75 GB, bfafd6c4...) is actively running in tmux session J7556-upload (started 13:07:56Z, ~14.8 MB/s, ETA ~13:20Z). Log: /Users/benjaminoats/_desk/logs/J7556-upload.log; done marker: /Users/benjaminoats/_desk/logs/J7556-upload.done; worktree: /Volumes/MiniWork/scratch/J7556-hos (branch gemini/J7556-hos128-package-upload, lint:package PASS, _j7556_readback.ts ready). NEVER start a second copy of the upload while J7556-upload is running. Next run: check .done file; when 0, run readback (_j7556_readback.ts <videoId> + channel:audit), record videoId in PACKAGE_MANIFEST.json, UPLOADS.json, status.json, production-status.md, run check_all.sh, push & open PR for Chief merge."
         }
       ],
       "remaining_action": "Waiting for detached tmux J7556-upload to finish live Private upload of HOS 128 v08 (8.75 GB), then API readback, UPLOADS register, and PR",
