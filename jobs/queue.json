@@ -211550,20 +211550,33 @@
           "at": "2026-12-31T22:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T22:03Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read back finished Studio reports for T060 (-jmMROGoZCM) and T061 (ojk-dfOpAmw), update THUMB_LEDGER.json, and report to studio thread",
+      "remaining_action": "Inspecting existing ledger rows, readback scripts, and recent readback conventions",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
       "plain": "Read back 14-day Studio thumbnail tests T060 and T061 on Jupiter and Andromeda",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-31T22:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check ledger & scripts",
+          "Read Studio T060 & T061",
+          "Archive NAS evidence & open PR",
+          "Post report & finish"
+        ]
+      },
+      "taskKeys": [
+        "OWB:020",
+        "OWB:019"
+      ]
     },
     {
       "id": "J6303",
