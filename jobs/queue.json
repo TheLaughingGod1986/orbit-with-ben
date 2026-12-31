@@ -322702,13 +322702,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-31T08:58Z",
-      "eta": "2026-12-31T09:28Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T08:58Z",
-      "result": "",
+      "result": "parked for Chief: merge PR #2466 (head bce0660ddd, privacy review clean). ID COLLISION: branch adds J7523/J7524 + next_id 7525 but main already used J7523 for this publish job (main next_id 7524); renumber follow-ups and refs in CHIEF_RULING/JOBS.md/conditions before merge; deadline 2 Jan 08:05Z. No ruling, no generation, no spend, no live video change.",
       "history": [
         {
           "at": "2026-12-31T08:58Z",
@@ -322719,6 +322719,11 @@
           "at": "2026-12-31T08:58Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T08:59Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge PR #2466 (head bce0660ddd, privacy review clean). ID COLLISION: branch adds J7523/J7524 + next_id 7525 but main already used J7523 for this publish job (main next_id 7524); renumber follow-ups and refs in CHIEF_RULING/JOBS.md/conditions before merge; deadline 2 Jan 08:05Z. No ruling, no generation, no spend, no live video change."
         }
       ],
       "remaining_action": "Privacy-review and publish J7521's commit, then park the PR for merge",
