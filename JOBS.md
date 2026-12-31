@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7572 | mini | blocked | codex | – | 137 upload · studio · HOS 137 thumbnail-only test 14-day readback |  |
 | J7573 | mini | blocked | codex | – | 137 upload · facts · HOS 137 seven-day launch lane check |  |
 | J7574 | mini | blocked | codex | – | 137 upload · facts · HOS 137 48-hour launch lane check |  |
-| J7575 | mini | claimed | claudecode | 2026-12-31T15:15Z | for claudecode · assembly · Publish J7570 via Claude Code after privacy review (5a6d778831) |  |
+| J7575 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7570 via Claude Code after privacy review (5a6d778831) |  |
 
 Recently finished:
 
