@@ -324566,26 +324566,29 @@
           "at": "2026-12-31T11:45Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T11:45Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Machine checks and Gemini listen still running in tmux J7541-build / J7541-listen; then archive, watch page, PRs",
+      "remaining_action": "Locate the finished mix and measure its loudness",
       "due": "2027-01-01T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the Edison and Tesla film as loud as other videos; nothing else in it changes",
       "mini_only": true,
       "progress": {
-        "step": 1,
-        "of": 5,
-        "at": "2026-12-31T11:40Z",
-        "by": "claudecode",
+        "step": 0,
+        "of": 4,
+        "at": "2026-12-31T11:45Z",
+        "by": "codex",
         "plan": [
-          "Build louder v09 (picture copied)",
-          "Machine checks (hashes, sync, decode, mix gate)",
-          "Gemini listen check",
-          "NAS archive + watch page",
-          "PRs for Chief"
-        ],
-        "note": "v09 encoded 11:31Z (/Volumes/MiniWork/scratch/J7541/hos128_cut_v09_with_music.mp4, source -19.5 LUFS / -3.2 dBTP); build"
+          "Locate and measure mix",
+          "Render fixed gain version",
+          "Verify and listen",
+          "Update watch and records"
+        ]
       },
       "taskKeys": [
         "HOS:128"
