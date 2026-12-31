@@ -83,7 +83,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7413 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 2 of 4 (11:35 pm London) |  |
 | J7414 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 3 of 4 (1:20 am London) |  |
 | J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
-| J7433 | mini | claimed | gemini | 2026-12-31T11:08Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7440 | any | open (after J6542) | – | – | 031 topic · facts · WW2 031 Willow Run: check the true story, sources and photographs |  |
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
 | J7492 | mini | blocked | macbook | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: music check on the bed laid in cut v06 |  |
