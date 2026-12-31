@@ -1,5 +1,5 @@
 {
-  "next_id": 7607,
+  "next_id": 7608,
   "jobs": [
     {
       "id": "J0886",
@@ -328222,10 +328222,10 @@
     },
     {
       "id": "J7579",
-      "title": "HOS 128 Edison vs Tesla: post and pin the comment on 7RvT6IZTVcA after Public (7 Jan 18:10Z)",
+      "title": "HOS 128 Edison vs Tesla: post and pin the comment on PZO2oYYhAcE after Public (7 Jan 18:10Z)",
       "needs": "mini",
       "repo": "hos",
-      "body": "HOS 128 \"Why Do We Use AC Instead of DC? (Edison vs Tesla)\" goes Public at 2027-01-07T18:00Z as 7RvT6IZTVcA (J7556). Once it is Public, post the pinned comment from the merged HOS package 11_Upload-Package/Comments/edison_tesla_pinned_comment_v01.txt exactly, pin it in Studio (CDP 9460), and verify it signed-out (youtubei next). Record the comment id in the HOS repo through a clean PR and park for Chief merge. Do not change the video, title, thumbnail or privacy. GBP 0. If the video is not Public yet, wait with a date hold, do not post.\n\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never 7RvT6IZTVcA if that one is marked supersededBy. Everything else in this job is unchanged.",
+      "body": "HOS 128 \"Why Do We Use AC Instead of DC? (Edison vs Tesla)\" goes Public at 2027-01-07T18:00Z as PZO2oYYhAcE (J7556). Once it is Public, post the pinned comment from the merged HOS package 11_Upload-Package/Comments/edison_tesla_pinned_comment_v01.txt exactly, pin it in Studio (CDP 9460), and verify it signed-out (youtubei next). Record the comment id in the HOS repo through a clean PR and park for Chief merge. Do not change the video, title, thumbnail or privacy. GBP 0. If the video is not Public yet, wait with a date hold, do not post.\n\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never PZO2oYYhAcE if that one is marked supersededBy. Everything else in this job is unchanged.",
       "ref": "",
       "film": "128",
       "stage": "upload",
@@ -328243,9 +328243,14 @@
           "at": "2026-12-31T15:50Z",
           "by": "claudecode",
           "what": "added"
+        },
+        {
+          "at": "2026-12-31T18:32Z",
+          "by": "codex",
+          "what": "Retargeted executable instructions to PZO2oYYhAcE/T074; original public/test hold and check_at retained. Historical history unchanged."
         }
       ],
-      "remaining_action": "HOS 128 Edison vs Tesla: post and pin the comment on 7RvT6IZTVcA after Public (7 Jan 18:10Z)",
+      "remaining_action": "HOS 128 Edison vs Tesla: post and pin the comment on PZO2oYYhAcE after Public (7 Jan 18:10Z)",
       "kind": "studio",
       "plain": "Post and pin the HOS 128 comment once the video is public on 7 January",
       "due": "2027-01-07T22:00:00Z",
@@ -328733,14 +328738,14 @@
     },
     {
       "id": "J7587",
-      "title": "HOS 128: T072 post-public start confirmation (7RvT6IZTVcA)",
+      "title": "HOS 128: T074 post-public start confirmation (PZO2oYYhAcE)",
       "needs": "mini",
       "repo": "hos",
-      "body": "After 7RvT6IZTVcA (HOS 128 'Why Do We Use AC Instead of DC? (Edison vs Tesla)') goes Public (scheduled 2027-01-07T18:00:00Z), run a fresh read-only HOS Studio CDP 9460 reload check on 7RvT6IZTVcA to confirm videoCreatorExperiment experimentId=1 transitioned from INITIALIZED/NOT_PUBLIC to STARTED (2 thumbnail arms: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864; hasThumbnails=true, hasTitles=false). Record observed started_at_utc in OWB 05_Analytics/tests/THUMB_LEDGER.json for 7RvT6IZTVcA (provisional ID T072, or its merged ledger ID if renumbered past PR #2487) via thumb_ledger.py start from observed evidence only (never invent a start date), and anchor the paired 14-day result readback job's check_at to 14 days after observed start. Never reset, restart, or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never 7RvT6IZTVcA if that one is marked supersededBy. Everything else in this job is unchanged.",
+      "body": "After PZO2oYYhAcE (HOS 128 'Why Do We Use AC Instead of DC? (Edison vs Tesla)') goes Public (scheduled 2027-01-07T18:00:00Z), run a fresh read-only HOS Studio CDP 9460 reload check on PZO2oYYhAcE to confirm videoCreatorExperiment experimentId=1 transitioned from INITIALIZED/NOT_PUBLIC to STARTED (2 thumbnail arms: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864; hasThumbnails=true, hasTitles=false). Record observed started_at_utc in OWB 05_Analytics/tests/THUMB_LEDGER.json for PZO2oYYhAcE (provisional ID T074, or its merged ledger ID if renumbered past PR #2487) via thumb_ledger.py start from observed evidence only (never invent a start date), and anchor the paired 14-day result readback job's check_at to 14 days after observed start. Never reset, restart, or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never PZO2oYYhAcE if that one is marked supersededBy. Everything else in this job is unchanged.",
       "ref": "J7586",
       "film": "128",
       "stage": "upload",
-      "after": "",
+      "after": "J7596",
       "eta_min": 120,
       "status": "blocked",
       "by": "gemini",
@@ -328748,7 +328753,7 @@
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-31T16:46Z",
-      "result": "Waiting for: Observe 7RvT6IZTVcA Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set THUMB_LEDGER T073 started via thumb_ledger.py start T073 from observed evidence only and anchor J7588 check_at to 14 days after actual observed start; do not restart or alter the test.",
+      "result": "Waiting for: Observe PZO2oYYhAcE Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set THUMB_LEDGER T074 started via thumb_ledger.py start T074 from observed evidence only and anchor J7588 check_at to 14 days after actual observed start; do not restart or alter the test.",
       "history": [
         {
           "at": "2026-12-31T16:46Z",
@@ -328769,9 +328774,14 @@
           "at": "2026-12-31T16:50Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2027-01-07T18:10:00Z"
+        },
+        {
+          "at": "2026-12-31T18:32Z",
+          "by": "codex",
+          "what": "Retargeted executable instructions to PZO2oYYhAcE/T074; original public/test hold and check_at retained. Historical history unchanged."
         }
       ],
-      "remaining_action": "Confirm 7RvT6IZTVcA is Public and T073 experiment 1 transitioned to STARTED",
+      "remaining_action": "Confirm PZO2oYYhAcE is Public and T074 experiment 1 transitioned to STARTED",
       "due": "2027-01-07T22:00:00Z",
       "kind": "studio",
       "plain": "Confirm the HOS 128 thumbnail test starts cleanly after the video goes public on 7 January",
@@ -328785,20 +328795,20 @@
       },
       "hold": {
         "type": "public",
-        "condition": "Observe 7RvT6IZTVcA Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set THUMB_LEDGER T073 started via thumb_ledger.py start T073 from observed evidence only and anchor J7588 check_at to 14 days after actual observed start; do not restart or alter the test.",
+        "condition": "Observe PZO2oYYhAcE Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set THUMB_LEDGER T074 started via thumb_ledger.py start T074 from observed evidence only and anchor J7588 check_at to 14 days after actual observed start; do not restart or alter the test.",
         "check_at": "2027-01-07T18:10:00Z"
       }
     },
     {
       "id": "J7588",
-      "title": "HOS 128: T072 14-day thumbnail test result readback (7RvT6IZTVcA)",
+      "title": "HOS 128: T074 14-day thumbnail test result readback (PZO2oYYhAcE)",
       "needs": "mini",
       "repo": "hos",
-      "body": "Read back HOS 128 (7RvT6IZTVcA) 2-arm thumbnail-only Test & Compare (provisional ledger ID T072, or its merged ledger ID for 7RvT6IZTVcA if renumbered past PR #2487; experimentId=1: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864) in HOS Studio CDP 9460 once 14 days have elapsed from its actual observed STARTED timestamp (confirmed by J7587) or Studio declares a finished result. If still running, preserve it untouched and re-hold. Record actual watch-time shares, impressions, CTR, screenshots, finished timestamp, and winner/draw in OWB 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result <ledger_id> and run thumb_ledger.py verdict. Anchor results to actual observed start (adjust check_at from J7587); never infer completion from schedule date or invent numbers. Do not reset or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never 7RvT6IZTVcA if that one is marked supersededBy. Everything else in this job is unchanged.",
+      "body": "Read back HOS 128 (PZO2oYYhAcE) 2-arm thumbnail-only Test & Compare (provisional ledger ID T074, or its merged ledger ID for PZO2oYYhAcE if renumbered past PR #2487; experimentId=1: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864) in HOS Studio CDP 9460 once 14 days have elapsed from its actual observed STARTED timestamp (confirmed by J7587) or Studio declares a finished result. If still running, preserve it untouched and re-hold. Record actual watch-time shares, impressions, CTR, screenshots, finished timestamp, and winner/draw in OWB 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result <ledger_id> and run thumb_ledger.py verdict. Anchor results to actual observed start (adjust check_at from J7587); never infer completion from schedule date or invent numbers. Do not reset or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never PZO2oYYhAcE if that one is marked supersededBy. Everything else in this job is unchanged.",
       "ref": "J7586",
       "film": "128",
       "stage": "upload",
-      "after": "",
+      "after": "J7587",
       "eta_min": 120,
       "status": "blocked",
       "by": "gemini",
@@ -328806,7 +328816,7 @@
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-31T16:47Z",
-      "result": "Waiting for: Observe actual T073 (7RvT6IZTVcA) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
+      "result": "Waiting for: Observe actual T074 (PZO2oYYhAcE) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
       "history": [
         {
           "at": "2026-12-31T16:47Z",
@@ -328827,9 +328837,14 @@
           "at": "2026-12-31T16:51Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2027-01-21T18:10:00Z"
+        },
+        {
+          "at": "2026-12-31T18:32Z",
+          "by": "codex",
+          "what": "Retargeted executable instructions to PZO2oYYhAcE/T074; original public/test hold and check_at retained. Historical history unchanged."
         }
       ],
-      "remaining_action": "Read back 14-day watch-time share result for T073 (7RvT6IZTVcA) experiment 1",
+      "remaining_action": "Read back 14-day watch-time share result for T074 (PZO2oYYhAcE) experiment 1",
       "due": "2027-01-22T18:00:00Z",
       "kind": "studio",
       "plain": "Read back the 14-day thumbnail test watch-time share result for HOS 128",
@@ -328844,7 +328859,7 @@
       },
       "hold": {
         "type": "test",
-        "condition": "Observe actual T073 (7RvT6IZTVcA) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
+        "condition": "Observe actual T074 (PZO2oYYhAcE) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
         "check_at": "2027-01-21T18:10:00Z"
       }
     },
@@ -329461,7 +329476,7 @@
       "ref": "",
       "film": "128",
       "stage": "upload",
-      "after": "",
+      "after": "J7607",
       "eta_min": 90,
       "status": "blocked",
       "by": "gemini",
@@ -329545,9 +329560,19 @@
           "at": "2026-12-31T18:27Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review/merge HOS PR #1430 (0283eeef, PZO2oYYhAcE Private scheduled 2027-01-07T18:00Z, 7RvT6IZTVcA Private unscheduled, full Studio finish reload-verified, lint:package PASS, channel:audit 93 videos 0 errors) and OWB PR #2492 (d4791b1a9a, T073 never-aired -> T074 PZO2oYYhAcE, film_scores v09 -14.9 LUFS); retarget J7579/J7587/J7588 to PZO2oYYhAcE/T074 and decide releasePass. DO NOT UPLOAD AGAIN."
+        },
+        {
+          "at": "2026-12-31T18:32Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T12:15:00Z"
+        },
+        {
+          "at": "2026-12-31T18:32Z",
+          "by": "codex",
+          "what": "Chief ruling: evidence accepted; final release held on J7607 records repair and green CI; see jobs/reviews/J7596/CHIEF_RULING_2026-12-31.md"
         }
       ],
-      "remaining_action": "Parked for Chief review/merge of HOS PR #1430 and OWB PR #2492",
+      "remaining_action": "Await corrected records and green checks from J7607, then record final release approval",
       "due": "2027-01-02T18:00:00Z",
       "kind": "studio",
       "plain": "Uploads the louder copy of the Edison and Tesla film as a new private video and moves the 7 January date to it",
@@ -329569,7 +329594,12 @@
       },
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J7607 supplies corrected Darwin records and green HOS #1430 checks; elected Chief reviews exact HOS #1430 and OWB #2492 heads, merges both, and records final releasePass. No further upload.",
+        "check_at": "2027-01-01T12:15:00Z"
+      }
     },
     {
       "id": "J7597",
@@ -330268,6 +330298,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7607",
+      "title": "HOS 128: repair record checks for louder Edison release",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief codex ruling on J7596, 31 Dec 2026. Complete the bounded records repair needed to finish the already-uploaded louder Edison film. Parent J7596 stays held; no new upload or YouTube writes.\n\n1. Read jobs/reviews/J7596/CHIEF_RULING_2026-12-31.md and prior REVIEW.md. HOS PR #1430 at 0283eeef8234b3661b562298196da34d09bfdd9e has one failed contract check: HOS 013 Darwin PACKAGE_MANIFEST.json schedule.past after its 31 Dec 18:00 slot. Film 128 package lint passes. Read the current Darwin privacy/publication state via Studio reload/Data API (no public playback); preserve Ben edits. Correct only stale local Darwin publication records to observed reality in a clean HOS branch. Do not alter the gate or any live title, test, privacy or schedule. If not Public, record the observed state and return the concrete discrepancy to the Chief; never fabricate Public to pass lint.\n2. Restore green contract CI on the Edison records PR by incorporating the reviewed records correction into its branch (or a clearly linked replacement PR). Preserve all J7596 evidence and do not lose concurrent changes. Read the whole diff for privacy. Run package lint and required repo checks. Add the exact existing J7596 PASS outputs to HOS128 production-status.md, which the original seven-file PR omitted, and distinguish historical old-video T073 from current T074. Keep releasePass false and scheduled stage unapproved.\n3. Verify OWB #2492 still changes only HOS:128 cut/loudness plus T073 never-aired and new T074 (Unicode serialization elsewhere is content-equivalent). Confirm current J7579/J7587/J7588 target PZO2oYYhAcE/T074; retain their public/test holds and check dates. Retain J7037/J6895 lane-check requirements.\n4. Deliver exact PR heads, CI results, fresh read-only state of both Edison ids, and a concise diff summary to parent J7596 for the elected Chief. Only the elected Chief may merge and grant final releasePass after green checks, retargeted follow-ups and all existing gates. Parent completion requires both record PRs merged and the release decision recorded. Do not close J7596 yourself as a worker.\n\nGBP 0. Never upload again, delete, reset tests, change dates or play public videos. Ready now; due 1 Jan 2027 12:00Z. If a real external wait occurs, use a typed condition and a concrete retry date. All work uses own clean worktrees and named-file commits/PRs.\n",
+      "ref": "J7596",
+      "film": "128",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T18:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T18:32Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify Darwin publication records and restore green checks on the Edison records",
+      "due": "2027-01-01T12:00:00Z",
+      "kind": "studio",
+      "plain": "Fixes the records check so the louder Edison film can receive final release approval"
     }
   ],
   "focus": [
