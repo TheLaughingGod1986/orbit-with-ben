@@ -329309,21 +329309,36 @@
           "at": "2026-12-31T17:43Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T17:44Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J7596; reading J7541 CHIEF_RULING_2 and STUDIO_FINISH_J7578"
         }
       ],
-      "remaining_action": "Upload v09 Private, finish it in Studio, then move the date",
+      "remaining_action": "Verify HOS Studio 7RvT6IZTVcA live listing and check v09 hash and sfx_kit mix PASS",
       "due": "2027-01-02T18:00:00Z",
       "kind": "studio",
       "plain": "Uploads the louder copy of the Edison and Tesla film as a new private video and moves the 7 January date to it",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T17:43Z",
+        "of": 6,
+        "at": "2026-12-31T17:44Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify HOS Studio 7RvT6IZTVcA and v09 file/mix",
+          "Upload v09 Private and wait for HD",
+          "Apply Studio finish settings, end screen, cards, and A/C T&C",
+          "Hard-reload readback of new video",
+          "Swap 7 Jan 2027 18:00 London slot from 7RvT6IZTVcA to new id",
+          "Update records, thread/desk, open PRs, park for Chief"
+        ],
+        "note": "Claimed J7596; reading J7541 CHIEF_RULING_2 and STUDIO_FINISH_J7578"
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J7597",
