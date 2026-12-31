@@ -329678,6 +329678,11 @@
           "at": "2026-12-31T18:47Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2027-01-01T00:50:00Z"
+        },
+        {
+          "at": "2026-12-31T19:34Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await corrected records and green checks from J7607, then record final release approval",
@@ -329710,7 +329715,8 @@
         "last_recheck": "J7610",
         "checked_at": "2026-12-31T18:47:42+00:00",
         "checked_by": "claudecode"
-      }
+      },
+      "escalated_at": "2026-12-31T19:34Z"
     },
     {
       "id": "J7597",
@@ -330337,6 +330343,11 @@
           "at": "2026-12-31T18:34Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2494 (head 0cfc08e96d, privacy review clean). Codex 93524d3f1a rebuilt on current main: its local J7605/J7606 were already used upstream, so follow-ups are renumbered J7607 (Gemini v02/source repair) and J7608 (Codex facts verification); J7595 after J7608, open_claim removed, hard pin kept, upstream hold and history kept. No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-31T19:34Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Privacy-review and publish the completed Chief ruling, then return it for Chief merge",
@@ -330351,7 +330362,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "escalated_at": "2026-12-31T19:34Z"
     },
     {
       "id": "J7606",
