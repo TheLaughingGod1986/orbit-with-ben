@@ -326198,9 +326198,14 @@
           "at": "2026-12-31T13:22Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified 026 v03 mp4 (3,630,580,092 B, 813.25s, SHA d08b08e6), launch thumb 026_J7041_A_v02.png (892,427 B, SHA 07cc1512, J7171 2/2 PASS), Ben OK (#IC_kwDOTvwbLs8AAAAB7AJKDA), and live FOH Data API (20 uploads, 0 prior 026, 2027-01-12T17:00:00Z empty)"
+        },
+        {
+          "at": "2026-12-31T13:24Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Built TITLE_v01.txt, DESCRIPTION_v01.txt, PINNED_COMMENT_v01.txt, ww2_026_en-GB_v03.srt, and PACKAGE_MANIFEST.json in clean worktree gemini/J7557-026-listing-package"
         }
       ],
-      "remaining_action": "Verifying embedded captions, locator map, archive agencies, and building WW2 026 listing package files",
+      "remaining_action": "Running youtube:package --dry-run and local PR checks on WW2 026 listing package",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326223,9 +326228,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-31T13:22Z",
+        "at": "2026-12-31T13:24Z",
         "by": "gemini",
         "plan": [
           "Inspect 026 v03 cut, sources, thumbs and live FOH YouTube schedule",
@@ -326234,7 +326239,7 @@
           "Open listing package PR and park for Chief review and merge",
           "Upload Private + schedule + readback (after Chief merge)"
         ],
-        "note": "Verified 026 v03 mp4 (3,630,580,092 B, 813.25s, SHA d08b08e6), launch thumb 026_J7041_A_v02.png (892,427 B, SHA 07cc1512"
+        "note": "Built TITLE_v01.txt, DESCRIPTION_v01.txt, PINNED_COMMENT_v01.txt, ww2_026_en-GB_v03.srt, and PACKAGE_MANIFEST.json in cl"
       },
       "taskKeys": [
         "WW2:026"
