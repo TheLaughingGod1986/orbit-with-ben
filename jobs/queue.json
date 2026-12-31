@@ -1,5 +1,5 @@
 {
-  "next_id": 7569,
+  "next_id": 7570,
   "jobs": [
     {
       "id": "J0886",
@@ -324773,6 +324773,11 @@
           "at": "2026-12-31T13:05Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-31T14:02:19Z"
+        },
+        {
+          "at": "2026-12-31T14:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J7569"
         }
       ],
       "remaining_action": "Obtain completed four-excerpt listening evidence from an audio-capable reviewer",
@@ -324799,13 +324804,14 @@
       "hold": {
         "type": "capability",
         "condition": "J7561: Video Understanding mock probe explicitly omitted audio because this session does not support audio input. Prior Gemini listen exited 0 but LISTEN_GEMINI.md is absent; log ends waiting for extraction, not a completed four-excerpt listening verdict. Required listening evidence remains unavailable.",
-        "check_at": "2026-12-31T14:02:19Z",
+        "check_at": "2026-12-31T15:05:48+00:00",
         "requires": [
           "audio_input"
         ],
         "last_recheck": "J7561",
         "checked_at": "2026-12-31T13:05:12+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J7569"
       },
       "required_capabilities": [
         "audio_input"
@@ -327222,6 +327228,41 @@
       "taskKeys": [
         "WW2:033"
       ]
+    },
+    {
+      "id": "J7569",
+      "title": "Verify condition for J7541",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7541: J7561: Video Understanding mock probe explicitly omitted audio because this session does not support audio input. Prior Gemini listen exited 0 but LISTEN_GEMINI.md is absent; log ends waiting for extraction, not a completed four-excerpt listening verdict. Required listening evidence remains unavailable.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7541 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T14:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T14:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Obtain completed four-excerpt listening evidence from an audio-capable reviewer",
+      "kind": "review",
+      "recheck_of": "J7541",
+      "mini_only": true,
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "due": "2026-12-31T15:05:48+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
