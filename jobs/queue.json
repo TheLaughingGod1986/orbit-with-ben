@@ -321634,9 +321634,14 @@
           "at": "2026-12-31T05:18Z",
           "by": "codex",
           "what": "step 1 of 3 done: Restored the prior three-step plan. Render complete; full frame/audio identity and required gate checks are running."
+        },
+        {
+          "at": "2026-12-31T05:23Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: First candidate proved 18,252 untouched frames and AAC packet identity. Picture QA found crushed background at 0.859; reduced street darkening from -0.16 to -0.08 without a waiver and started final rerender/check pipeline in tmux J7515-final."
         }
       ],
-      "remaining_action": "Finish frame identity proof and required v08 gates",
+      "remaining_action": "Finish corrected v08 render, repeat identity proof and pass required gates",
       "due": "2027-01-02T12:00:00Z",
       "for": "codex",
       "kind": "assembly",
@@ -321645,14 +321650,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-31T05:18Z",
+        "at": "2026-12-31T05:23Z",
         "by": "codex",
         "plan": [
           "Inspect approved repair",
           "Build and verify v08",
           "Copy master and publish records"
         ],
-        "note": "Restored the prior three-step plan. Render complete; full frame/audio identity and required gate checks are running."
+        "note": "First candidate proved 18,252 untouched frames and AAC packet identity. Picture QA found crushed background at 0.859; re"
       },
       "taskKeys": [
         "HOS:128"
