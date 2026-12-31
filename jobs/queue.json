@@ -326309,9 +326309,14 @@
           "at": "2026-12-31T13:32Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J7558; inspecting HOS 136 v07 cut, archive plates, thumbs, and live schedule."
+        },
+        {
+          "at": "2026-12-31T13:34Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified exact NAS v07 master (545492f6..., 558.755s, 1080p30), SRT (8fdc366a...), Chief-picked launch thumb A (391bdeb1...) & arm B (e3cef240...), v06/v07 chapters (0:00/1:19/2:29/4:47/7:07), all 8 archive rows incl. Scherff CC BY-SA 3.0, and live channel:audit (89 videos, 0 errors, 2027-01-14 slot open, no prior Trinity upload)."
         }
       ],
-      "remaining_action": "Verify 136 v07 master, thumbnails, archive credits, chapters and live schedule",
+      "remaining_action": "Build HOS 136 listing package (description v02, manifest, captions, pinned comment) and pass lint:package + dry-run",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326334,9 +326339,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-31T13:32Z",
+        "at": "2026-12-31T13:34Z",
         "by": "gemini",
         "plan": [
           "Verify 136 v07 cut, thumbs, archive credits, chapters and live schedule",
@@ -326345,7 +326350,7 @@
           "Verify API readback, channel:audit, check_all.sh and update UPLOADS.json",
           "Open HOS PR, report on desk and thread, park for Chief merge"
         ],
-        "note": "Claimed J7558; inspecting HOS 136 v07 cut, archive plates, thumbs, and live schedule."
+        "note": "Verified exact NAS v07 master (545492f6..., 558.755s, 1080p30), SRT (8fdc366a...), Chief-picked launch thumb A (391bdeb1"
       },
       "taskKeys": [
         "HOS:136"
