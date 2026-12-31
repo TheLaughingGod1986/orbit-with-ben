@@ -324441,13 +324441,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-31T10:46Z",
+      "since": "2026-12-31T11:18Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T10:40Z",
-      "result": "parked for Chief: completed volume-only HOS 136 v07 and watch replacement; review and merge OWB PR #2472 and HOS PR #1419 as required by the brief. All four steps complete; objective checks and independent Gemini by-ear check PASS.",
+      "result": "Chief KEEP: volume-only v07 accepted at -14.9 LUFS/-1.8 dBTP, picture/captions/timing unchanged, independent Gemini listening PASS; OWB PR 2472 merged d2765d72c1 and HOS PR 1419 merged 5bb426ccf0. Ruling: jobs/reviews/J7542/CHIEF_RULING.md. Follow-up: existing J6885 HOS:136 v07 Ben watch due 2027-01-11 12:00 London for intended 2027-01-14 18:00 release; approval gate retained, no tick or live state changed.",
       "history": [
         {
           "at": "2026-12-31T10:40Z",
@@ -324498,6 +324498,21 @@
           "at": "2026-12-31T11:01Z",
           "by": "codex",
           "what": "blocked: parked for Chief: completed volume-only HOS 136 v07 and watch replacement; review and merge OWB PR #2472 and HOS PR #1419 as required by the brief. All four steps complete; objective checks and independent Gemini by-ear check PASS."
+        },
+        {
+          "at": "2026-12-31T11:18Z",
+          "by": "codex",
+          "what": "reopened: Chief KEEP recorded in jobs/reviews/J7542/CHIEF_RULING.md at 3c759fa988; delivery PRs OWB 2472 and HOS 1419 verified MERGED. Reopen only to close the completed reviewed work."
+        },
+        {
+          "at": "2026-12-31T11:18Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T11:18Z",
+          "by": "codex",
+          "what": "done: Chief KEEP: volume-only v07 accepted at -14.9 LUFS/-1.8 dBTP, picture/captions/timing unchanged, independent Gemini listening PASS; OWB PR 2472 merged d2765d72c1 and HOS PR 1419 merged 5bb426ccf0. Ruling: jobs/reviews/J7542/CHIEF_RULING.md. Follow-up: existing J6885 HOS:136 v07 Ben watch due 2027-01-11 12:00 London for intended 2027-01-14 18:00 release; approval gate retained, no tick or live state changed."
         }
       ],
       "remaining_action": "Chief reviews and merges the two completed Trinity records PRs",
@@ -324505,22 +324520,18 @@
       "kind": "assembly",
       "plain": "Makes the Trinity film as loud as other videos; nothing else in it changes",
       "mini_only": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-31T11:00Z",
-        "by": "codex",
-        "plan": [
-          "Inspect source mix",
-          "Build louder copy",
-          "Verify sound and picture",
-          "Record and hand off"
-        ],
-        "note": "v07 verified and staged on the existing watch card; board shows v07 and Play; private 720p stream 558.755 s matches mast"
-      },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T11:18Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "done_ref": "3c759fa988"
     },
     {
       "id": "J7543",
