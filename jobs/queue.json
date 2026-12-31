@@ -328618,22 +328618,28 @@
           "at": "2026-12-31T16:44Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-31T16:45Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified HOS PR #1427 (1fe9a66a) receipts and confirmed maker provenance: both Arm 1 A (WASTED AS HEAT, c0bdc655...) and Arm 2 C (HIGH VOLTAGE, f51c21ea...) were minted and composed end-to-end by gemini in J6864 (HOS PR #1262 50e9d8f7; NAS hashes verified); Chief pick claude (J6874) after claudecode phone check (J6873)."
         }
       ],
-      "remaining_action": "Reading HOS PR #1427 receipts and verifying thumbnail maker provenance",
+      "remaining_action": "Queueing dated 7 Jan start-verification and 21 Jan readback jobs and recording T072 via thumb_ledger",
       "kind": "studio",
       "plain": "Record the existing thumbnail test and arrange its launch and result checks",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-31T16:44Z",
+        "at": "2026-12-31T16:45Z",
         "by": "gemini",
         "plan": [
           "Verify PR 1427 receipts & maker provenance",
           "Record T072 in thumb_ledger PR",
           "Queue dated 7 Jan & 21 Jan readback jobs",
           "Sync HOS records & report back for J7578"
-        ]
+        ],
+        "note": "Verified HOS PR #1427 (1fe9a66a) receipts and confirmed maker provenance: both Arm 1 A (WASTED AS HEAT, c0bdc655...) and"
       },
       "taskKeys": [
         "HOS:128"
