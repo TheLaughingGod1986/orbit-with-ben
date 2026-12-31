@@ -1,5 +1,5 @@
 {
-  "next_id": 7606,
+  "next_id": 7607,
   "jobs": [
     {
       "id": "J0886",
@@ -329412,6 +329412,11 @@
           "at": "2026-12-31T18:28Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-31T20:00:00Z"
+        },
+        {
+          "at": "2026-12-31T18:28Z",
+          "by": "relay",
+          "what": "condition verification queued: J7606"
         }
       ],
       "remaining_action": "Await J7605 privacy publication and Chief merge of the revision-and-recheck ruling; no recording",
@@ -329439,7 +329444,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief codex ruling: FIX, no script lock or VO. publish via Claude Code: /Volumes/MiniWork/scratch/J7595-chief-ruling codex/J7595-chief-ruling . Publication job J7605 must privacy-review commit 93524d3f1a and return it for Chief merge; local follow-up IDs must be renumbered against current queue. Ruling requires Gemini v02/source repairs, then Codex factual recheck, then distinct Claude Code marking with open_claim removed and hard pin. J7595 stays blocked until explicit satisfactory facts verdict and independent marking; done status alone is not approval.",
-        "check_at": "2026-12-31T20:00:00Z"
+        "check_at": "2026-12-31T19:28:48+00:00",
+        "recheck_task": "J7606"
       }
     },
     {
@@ -330183,6 +330189,37 @@
       "kind": "assembly",
       "model": "mini-claude-opus-5-5",
       "plain": "Publishes the Willow Run review decision after checking it for private information"
+    },
+    {
+      "id": "J7606",
+      "title": "Verify condition for J7595",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7595: Chief codex ruling: FIX, no script lock or VO. publish via Claude Code: /Volumes/MiniWork/scratch/J7595-chief-ruling codex/J7595-chief-ruling . Publication job J7605 must privacy-review commit 93524d3f1a and return it for Chief merge; local follow-up IDs must be renumbered against current queue. Ruling requires Gemini v02/source repairs, then Codex factual recheck, then distinct Claude Code marking with open_claim removed and hard pin. J7595 stays blocked until explicit satisfactory facts verdict and independent marking; done status alone is not approval.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7595 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T18:28Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T18:28Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J7605 privacy publication and Chief merge of the revision-and-recheck ruling; no recording",
+      "kind": "review",
+      "recheck_of": "J7595",
+      "due": "2026-12-31T19:28:48+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
