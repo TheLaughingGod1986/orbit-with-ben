@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7513 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 post-public start confirmation |  |
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
 | J7529 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7530 | mini | open | – | – | 137 edit · for claudecode · assembly · HOS 137: end pulse card before the inventor cut |  |
+| J7530 | mini | claimed | claudecode | 2026-12-31T11:57Z | 137 edit · for claudecode · assembly · HOS 137: end pulse card before the inventor cut |  |
 | J7531 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: fresh rival check, then set it for Saturday 9 January |  |
 
 Recently finished:
