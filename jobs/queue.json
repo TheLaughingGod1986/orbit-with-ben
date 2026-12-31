@@ -328286,10 +328286,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-31T16:55Z",
+      "eta": "2026-12-31T18:55Z",
       "created_by": "codex",
       "created_at": "2026-12-31T16:27Z",
       "result": "",
@@ -328333,6 +328333,11 @@
           "at": "2026-12-31T16:54Z",
           "by": "codex",
           "what": "reopened"
+        },
+        {
+          "at": "2026-12-31T16:55Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Waiting for Chief review/merge of OWB PR #2487, releasePass decision, and closure of J7576 and J7581",
@@ -328340,7 +328345,15 @@
       "plain": "Record the Trinity thumbnail test and arrange its launch and result checks",
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T16:55Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7582",
