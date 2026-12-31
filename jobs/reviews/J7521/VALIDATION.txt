@@ -2,4 +2,9 @@ PASS: all 162 raw API rows preserved across reconciliation.
 PASS: manual counts recomputed: 15 rivals, one big-channel trigger, six hook matches.
 PASS: nine release-dependent jobs blocked with dependency holds; no automatic release.
 PASS: only ten intended queue entries changed in review branch; J7033 already recorded separately.
-PASS: J7523 open; J7524 starts its read-only check on 7 January 08:05Z.
+PASS: J7529 open; J7530 starts its read-only check on 7 January 08:05Z.
+J7528 republication checks (Claude Code, rebuilt on current main):
+PASS: job IDs unique; J7529 and J7530 were free on main; next_id 7531 is above every ID in the queue.
+PASS: only J7032, J7116, J7143, J7404-J7407, J7529 and J7530 differ from main. None of the seven replayed jobs changed on main after the branch was cut. J7521 is left exactly as main has it (publication hold).
+PASS: J6217, J6218, J7033, J7116, J7143 and J7404-J7407 are blocked on dependency holds with no auto release. Only J7530 has a timed auto release (7 January 08:05Z, read-only check).
+PASS: no follow-up reference to J7523/J7524 is left in the queue, the review files or JOBS.md.

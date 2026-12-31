@@ -1,5 +1,5 @@
 {
-  "next_id": 7525,
+  "next_id": 7531,
   "jobs": [
     {
       "id": "J0886",
@@ -13992,6 +13992,16 @@
           "at": "2026-12-22T07:25Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-22T13:30:00Z"
+        },
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J7524"
+        },
+        {
+          "at": "2026-12-31T09:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-31T15:00:00Z"
         }
       ],
       "remaining_action": "Recheck floating dry docks vidIQ demand on a vidIQ-capable worker (when vidIQ credit allows) before script lock or VO",
@@ -14000,9 +14010,12 @@
       "plain": "Run Claude's viewer test on WW2 film 007 opening, confirm vidIQ keyword demand, lock topic and script, and queue voice-over for after 30 Nov reset.",
       "cloud_only": true,
       "hold": {
-        "type": "credits",
-        "condition": "One last search read once vidIQ credits renew (30 December 23:24Z). Still under 750 searches a month: record the no-go, move WW2:007 to ideas and close",
-        "check_at": "2026-12-31T09:00:00Z"
+        "type": "input",
+        "condition": "UNVERIFIED 31 Dec 09:10Z (J7524, claudecode on Mini): the post-reset vidIQ search read for floating dry dock / floating dry dock ww2 has not been done. Chief commit 25da446ee7 (31 Dec 00:49Z) says vidIQ credits renewed, but no newer read exists: ww2 05_Analytics/search_research latest is 2026-12-20.md (pre-reset), no OWB or ww2 commit since 30 Dec 23:00Z reads 007 demand. The Mini has no vidIQ tool (claude mcp list: no MCP servers; none in ~/.codex/config.toml or ~/.gemini/settings.json), so this run could not read it. Needs a Claude cloud lane (J3481 is cloud_only; J6542 FOH February search is open in the same lane and could include it). Last proven reading stays J5412 (10 Dec, PR #1868): each phrase <750/mo. If the cloud read is still <750/mo: record the no-go, move WW2:007 to ideas and close. Keep WW2 007 undated and production held.",
+        "check_at": "2026-12-31T15:00:00Z",
+        "last_recheck": "J7524",
+        "checked_at": "2026-12-31T09:03:47+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
@@ -248373,6 +248386,11 @@
           "at": "2026-12-22T19:46Z",
           "by": "claude",
           "what": "holds for vidIQ credits; PR #2206 closed (queue files only)"
+        },
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J7525"
         }
       ],
       "remaining_action": "Verify renewed vidIQ credits after 30 December, then complete the twenty-script comparison",
@@ -248390,7 +248408,8 @@
       "hold": {
         "type": "credits",
         "condition": "vidIQ has renewed to 2,000 credits (30 Dec 2026 23:24Z) and J5436 is done",
-        "check_at": "2026-12-31T09:00:00Z"
+        "check_at": "2026-12-31T10:01:25+00:00",
+        "recheck_task": "J7525"
       },
       "escalated_at": "2026-12-22T16:24Z",
       "cloud_only": true
@@ -275536,6 +275555,11 @@
           "at": "2026-12-31T05:48Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-31T09:00:00Z"
+        },
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J7526"
         }
       ],
       "remaining_action": "Recheck J7517 card-placement repair, then final mark and Ben watch handoff",
@@ -275571,10 +275595,11 @@
       "hold": {
         "type": "input",
         "condition": "J7517 (currently claimed by claudecode until 2026-12-31T07:47Z) must deliver a new mixed HOS 137 cut (v05 beside preserved v04) with P1:OV10 and P5:OV11 clear of people throughout both states, unchanged soundtrack/runtime (596.18s), corrected cut-list text for P1:02.1/P1:02.2, current gates (incl. explicit HOS earlier-bed comparison files), matching hashes/records, and verified archive copy; Codex then independently rechecks and stages only a passing cut. Completed v04 review: codex/J6996-review de5466bf6f (OWB PR #2460). Shorts remain held.",
-        "check_at": "2026-12-31T09:00:00Z",
+        "check_at": "2026-12-31T10:01:25+00:00",
         "last_recheck": "J7518",
         "checked_at": "2026-12-31T05:48:31+00:00",
-        "checked_by": "macbook"
+        "checked_by": "macbook",
+        "recheck_task": "J7526"
       }
     },
     {
@@ -278781,7 +278806,7 @@
           "what": "condition recorded; next verification 2027-01-04T12:00:00Z"
         }
       ],
-      "remaining_action": "Await J7523 packaging evidence and J7521 final title ruling; P-38 remains Private",
+      "remaining_action": "Await J7529 packaging evidence and J7521 final title ruling; P-38 remains Private",
       "due": "2026-12-31T14:00:00Z",
       "kind": "studio",
       "plain": "Check whether big channels have just posted on the same subject as P-38",
@@ -278804,7 +278829,7 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "RED upheld; J7521 schedule-removal receipt accepted and evidence PR 2464/ww2 775 already merged. Original release remains held; J7523 completes packaging evidence and J7524 performs fresh rival check 7 Jan. Close this historical review after J7521 packaging decision; no automatic green or release.",
+        "condition": "RED upheld; J7521 schedule-removal receipt accepted and evidence PR 2464/ww2 775 already merged. Original release remains held; J7529 completes packaging evidence and J7530 performs fresh rival check 7 Jan. Close this historical review after J7521 packaging decision; no automatic green or release.",
         "check_at": "2027-01-04T12:00:00Z"
       }
     },
@@ -314344,13 +314369,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-30T09:06Z",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-31T09:08Z",
+      "eta": "2026-12-31T11:08Z",
       "created_by": "codex",
       "created_at": "2026-12-30T09:05Z",
-      "result": "Waiting for: Daily comment check due 31 December at 09:00 London",
+      "result": "",
       "history": [
         {
           "at": "2026-12-30T09:05Z",
@@ -314371,6 +314396,26 @@
           "at": "2026-12-30T09:06Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-31T09:00:00Z"
+        },
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J7527"
+        },
+        {
+          "at": "2026-12-31T09:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-31T09:07:18Z"
+        },
+        {
+          "at": "2026-12-31T09:07Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-31T09:07:18Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-31T09:08Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
@@ -314379,15 +314424,10 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-30T09:06Z",
-        "by": "codex",
+        "at": "2026-12-31T09:08Z",
+        "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily comment check due 31 December at 09:00 London",
-        "check_at": "2026-12-31T09:00:00Z"
       }
     },
     {
@@ -322537,12 +322577,12 @@
       "after": "",
       "eta_min": 120,
       "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T08:32Z",
+      "by": "codex",
+      "since": "2026-12-31T08:56Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T08:24Z",
-      "result": "parked for Chief: QiNeRPm4tsI unscheduled to Private (no publishAt, verified Data API + Studio 9222, 0 Buffer posts, thread #8249151172); reconciled PR #2464 (0e53c0fea7) and ww2 PR #775 (66461072) ready for Chief recheck/merge; J6217/J6218 retargeted; Chief must convert 7 Chief-guarded auto-date holds (J7033, J7116, J7143, J7404-J7407) before 2 Jan 08:05Z and rule on conditional Tue 12 Jan 2027 slot & 3 fresh hook options before closing J7521/J7032",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j7521-chief-review codex/j7521-chief-review",
       "history": [
         {
           "at": "2026-12-31T08:24Z",
@@ -322585,37 +322625,45 @@
           "what": "blocked: parked for Chief: QiNeRPm4tsI unscheduled to Private (no publishAt, verified Data API + Studio 9222, 0 Buffer posts, thread #8249151172); reconciled PR #2464 (0e53c0fea7) and ww2 PR #775 (66461072) ready for Chief recheck/merge; J6217/J6218 retargeted; Chief must convert 7 Chief-guarded auto-date holds (J7033, J7116, J7143, J7404-J7407) before 2 Jan 08:05Z and rule on conditional Tue 12 Jan 2027 slot & 3 fresh hook options before closing J7521/J7032"
         },
         {
-          "at": "2026-12-31T08:55Z",
+          "at": "2026-12-31T08:56Z",
           "by": "codex",
-          "what": "condition recorded; next verification 2027-01-04T12:00:00Z"
+          "what": "reopened: Chief ruling recorded locally at ca1ed0adf5; transferring only to record required publication hold after automatic push rejection. No release or title approval."
+        },
+        {
+          "at": "2026-12-31T08:56Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T08:57Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j7521-chief-review codex/j7521-chief-review"
+        },
+        {
+          "at": "2026-12-31T08:57Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T12:00:00Z"
         }
       ],
-      "remaining_action": "Finish actual title scores and semantic hook review in J7523, then record final packaging decision",
+      "remaining_action": "Privacy-review and publish the finished Chief ruling and remaining P-38 dependency holds",
       "due": "2026-12-31T14:00:00Z",
       "kind": "studio",
       "plain": "Keep the P-38 film private until its rival check clears and prepare its next release",
-      "progress": {
-        "step": 5,
-        "of": 6,
-        "at": "2026-12-31T08:43Z",
-        "by": "gemini",
-        "plan": [
-          "Read live Studio state and FOH slots",
-          "Unschedule QiNeRPm4tsI to Private if unchanged",
-          "Reconcile PR 2464 rival evidence flags",
-          "Update 019 records and Buffer/social state",
-          "Retarget dependent jobs and propose next slot",
-          "Score 2-3 hook options and report to Chief"
-        ],
-        "note": "Studio thread report posted (#8249151172); ww2 PR #775 opened (66461072, pr_checks clean); orbit-with-ben PR #2464 recon"
-      },
       "taskKeys": [
         "WW2:019"
       ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T08:56Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
       "hold": {
         "type": "dependency",
-        "condition": "Chief review recorded: unscheduling and evidence reconciliation accepted; seven obsolete auto-date holds removed. FIX packaging evidence: J7523 must supply actual vidIQ scores and semantic hook review, then Chief records exact title decision. Film release separately awaits J7524 fresh complete lane check and explicit scheduling authorization. See jobs/reviews/J7521/CHIEF_RULING.md.",
-        "check_at": "2027-01-04T12:00:00Z"
+        "condition": "Chief review recorded locally on codex/j7521-chief-review at bce0660ddd. Automatic review rejected branch push; independent Claude Code privacy-review publication required. Accept unscheduling/reconciled RED evidence; title unchanged. Six remaining cancelled-launch holds and scored-hook/fresh-lane follow-ups are prepared but not active until merged. Publish and reconcile queue before 2 Jan 08:05Z; no release approval.",
+        "check_at": "2026-12-31T12:00:00Z"
       }
     },
     {
@@ -322714,6 +322762,428 @@
     },
     {
       "id": "J7523",
+      "title": "Publish J7521 via Claude Code after privacy review (bce0660ddd)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Codex finished J7521 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Volumes/MiniWork/scratch/j7521-chief-review\nbranch: codex/j7521-chief-review\ncommit: bce0660ddde1a4b00ff2144e98adeef27212e889\nrepo: owb (treat it as PUBLIC)\n1. Read J7521. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-31T08:58Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T08:58Z",
+      "result": "parked for Chief: merge PR #2466 (head bce0660ddd, privacy review clean). ID COLLISION: branch adds J7523/J7524 + next_id 7525 but main already used J7523 for this publish job (main next_id 7524); renumber follow-ups and refs in CHIEF_RULING/JOBS.md/conditions before merge; deadline 2 Jan 08:05Z. No ruling, no generation, no spend, no live video change.",
+      "history": [
+        {
+          "at": "2026-12-31T08:58Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-31T08:58Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T08:59Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge PR #2466 (head bce0660ddd, privacy review clean). ID COLLISION: branch adds J7523/J7524 + next_id 7525 but main already used J7523 for this publish job (main next_id 7524); renumber follow-ups and refs in CHIEF_RULING/JOBS.md/conditions before merge; deadline 2 Jan 08:05Z. No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-31T09:04Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T12:00:00Z"
+        }
+      ],
+      "remaining_action": "Await J7528 corrected PR, then Chief reviews exact head for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "owb@bce0660ddd",
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T08:58Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "FIX ruling: PR 2466 at bce0660ddd conflicts with current main; both proposed follow-up IDs collide. J7528 assigned to Claude Code to reconcile records and references, validate unique IDs and holds, and return exact corrected head for Chief merge review. No merge approval. J7521 remains held.",
+        "check_at": "2026-12-31T12:00:00Z"
+      }
+    },
+    {
+      "id": "J7524",
+      "title": "Verify condition for J3481",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3481: One last search read once vidIQ credits renew (30 December 23:24Z). Still under 750 searches a month: record the no-go, move WW2:007 to ideas and close. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3481 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-31T09:03Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T09:01Z",
+      "result": "J3481 condition UNMET/UNVERIFIED: vidIQ renewed per Chief 25da446ee7 but no post-reset floating dry dock read exists (ww2 search_research latest 2026-12-20); Mini has no vidIQ tool. J3481 kept blocked, wait recorded (last_recheck J7524, check 2026-12-31T15:00Z); needs a Claude cloud lane read. Last proven: J5412 <750/mo.",
+      "history": [
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-31T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-31T09:03Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
+        },
+        {
+          "at": "2026-12-31T09:04Z",
+          "by": "claudecode",
+          "what": "done: J3481 condition UNMET/UNVERIFIED: vidIQ renewed per Chief 25da446ee7 but no post-reset floating dry dock read exists (ww2 search_research latest 2026-12-20); Mini has no vidIQ tool. J3481 kept blocked, wait recorded (last_recheck J7524, check 2026-12-31T15:00Z); needs a Claude cloud lane read. Last proven: J5412 <750/mo."
+        }
+      ],
+      "remaining_action": "Look for a vidIQ read of floating dry dock demand after the 30 Dec reset",
+      "kind": "review",
+      "recheck_of": "J3481",
+      "due": "2026-12-31T10:01:25+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 2,
+        "at": "2026-12-31T09:03Z",
+        "by": "claudecode",
+        "plan": [
+          "Look for a post-reset vidIQ read",
+          "Record the hold result"
+        ]
+      },
+      "taskKeys": [
+        "WW2:007"
+      ]
+    },
+    {
+      "id": "J7525",
+      "title": "Verify condition for J6703",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6703: vidIQ has renewed to 2,000 credits (30 Dec 2026 23:24Z) and J5436 is done. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6703 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "macbook",
+      "since": "2026-12-31T09:05Z",
+      "eta": "2026-12-31T11:05Z",
+      "created_by": "relay",
+      "created_at": "2026-12-31T09:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-31T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "macbook-2",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "macbook-2",
+          "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-31T11:01:56Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-31T09:05Z",
+          "by": "macbook",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:05Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
+        },
+        {
+          "at": "2026-12-31T09:06Z",
+          "by": "macbook",
+          "what": "step 2 of 4 done"
+        },
+        {
+          "at": "2026-12-31T09:08Z",
+          "by": "macbook",
+          "what": "step 3 of 4 done"
+        }
+      ],
+      "remaining_action": "Recording verified MET evidence on J6703 hold for Chief reopen",
+      "kind": "review",
+      "recheck_of": "J6703",
+      "due": "2026-12-31T10:01:25+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 3,
+        "of": 4,
+        "at": "2026-12-31T09:08Z",
+        "by": "macbook",
+        "plan": [
+          "Inspect J6703 and J5436",
+          "Verify vidIQ credits and evidence",
+          "Reopen or extend J6703 hold",
+          "Report on thread and finish"
+        ]
+      }
+    },
+    {
+      "id": "J7526",
+      "title": "Verify condition for J6996",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6996: J7517 (currently claimed by claudecode until 2026-12-31T07:47Z) must deliver a new mixed HOS 137 cut (v05 beside preserved v04) with P1:OV10 and P5:OV11 clear of people throughout both states, unchanged soundtrack/runtime (596.18s), corrected cut-list text for P1:02.1/P1:02.2, current gates (incl. explicit HOS earlier-bed comparison files), matching hashes/records, and verified archive copy; Codex then independently rechecks and stages only a passing cut. Completed v04 review: codex/J6996-review de5466bf6f (OWB PR #2460). Shorts remain held.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6996 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "macbook-2",
+      "since": "2026-12-31T09:02Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T09:01Z",
+      "result": "parked for Chief: J6996 waiting condition VERIFIED MET at 2026-12-31T09:07Z (reopen of a verified hold is elected-Chief-only per jobs.py do_reopen; macbook-2 cannot reopen directly). Verified J7517 done by claudecode (HOS PR #1415 OPEN, 5/5 CI green, parked for Chief merge): (1) cut_v04 preserved unchanged on studio-live (SHA256 d850d413813c25093a98257d2648f5e6636dbd55be1d768ff6077c94f6847fc8); (2) cut_v05/hos137_cut_v05_with_music.mp4 delivered beside v04 (SHA256 71bb4f258ccb643f83dd55bfa37489b14902df833705ea0ba86c51ba46ca5d51, 675111261 B, 1920x1080 30fps, 17885 frames, 596.180 s); (3) audio streamhash independently verified identical to v04 (0,a,SHA256=8d7ba0bbf3936af04428b62fad14d2c80fa55bef1fe18c306472464728d1d9a4); (4) directly inspected all 13 stills in cut_v05/card_frames_v05 plus fresh direct ffmpeg extractions at 48.80 s and 549.00 s: P1:OV10 (x0.78 at 40,24) clears face/glasses/hands/oscilloscope across both pulse and blink states, and P5:OV11 (x0.85 at 300,20) clears all heads/hands/yellow notes across both 90% and 9-of-10 states; (5) CUT_LIST_long_v05.json P1:02.1 and P1:02.2 updated from final en-GB SRT (cuts/SRT/pool byte-identical to v04; only P1:04.2 and P5:03c re-rendered so J7205 fixes remain intact); (6) all mixed-cut gates PASS (sfx PASS VO -20.2 / SFX -50.5 LUFS; music_gate --video PASS 66.7 BPM against 77 explicit HOS files in COMPARISON_FILES_J6994_v02.json SHA256 b65858d5; loudness -20.2 LUFS / TP -3.6 dBFS; picture_qa PASS 0/129; polish_gate PASS 0/129); (7) SHA256SUMS independently verified 26/26 OK on studio-live cut_v05 AND 26/26 OK on mac-mini-archive cut_v05, and 9/9 record files on HOS PR #1415 match NAS byte-for-byte. Shorts remain untouched and held (Chief 31 Dec 04:44). Ready for elected Chief to reopen J6996 for Codex non-maker recheck of v05 and close J7526. Zero spend, no upload/merge/film PASS.",
+      "history": [
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-31T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-31T09:02Z",
+          "by": "macbook-2",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:02Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
+        },
+        {
+          "at": "2026-12-31T09:03Z",
+          "by": "macbook-2",
+          "what": "step 2 of 4 done"
+        },
+        {
+          "at": "2026-12-31T09:06Z",
+          "by": "macbook-2",
+          "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-31T09:07Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: J6996 waiting condition VERIFIED MET at 2026-12-31T09:07Z (reopen of a verified hold is elected-Chief-only per jobs.py do_reopen; macbook-2 cannot reopen directly). Verified J7517 done by claudecode (HOS PR #1415 OPEN, 5/5 CI green, parked for Chief merge): (1) cut_v04 preserved unchanged on studio-live (SHA256 d850d413813c25093a98257d2648f5e6636dbd55be1d768ff6077c94f6847fc8); (2) cut_v05/hos137_cut_v05_with_music.mp4 delivered beside v04 (SHA256 71bb4f258ccb643f83dd55bfa37489b14902df833705ea0ba86c51ba46ca5d51, 675111261 B, 1920x1080 30fps, 17885 frames, 596.180 s); (3) audio streamhash independently verified identical to v04 (0,a,SHA256=8d7ba0bbf3936af04428b62fad14d2c80fa55bef1fe18c306472464728d1d9a4); (4) directly inspected all 13 stills in cut_v05/card_frames_v05 plus fresh direct ffmpeg extractions at 48.80 s and 549.00 s: P1:OV10 (x0.78 at 40,24) clears face/glasses/hands/oscilloscope across both pulse and blink states, and P5:OV11 (x0.85 at 300,20) clears all heads/hands/yellow notes across both 90% and 9-of-10 states; (5) CUT_LIST_long_v05.json P1:02.1 and P1:02.2 updated from final en-GB SRT (cuts/SRT/pool byte-identical to v04; only P1:04.2 and P5:03c re-rendered so J7205 fixes remain intact); (6) all mixed-cut gates PASS (sfx PASS VO -20.2 / SFX -50.5 LUFS; music_gate --video PASS 66.7 BPM against 77 explicit HOS files in COMPARISON_FILES_J6994_v02.json SHA256 b65858d5; loudness -20.2 LUFS / TP -3.6 dBFS; picture_qa PASS 0/129; polish_gate PASS 0/129); (7) SHA256SUMS independently verified 26/26 OK on studio-live cut_v05 AND 26/26 OK on mac-mini-archive cut_v05, and 9/9 record files on HOS PR #1415 match NAS byte-for-byte. Shorts remain untouched and held (Chief 31 Dec 04:44). Ready for elected Chief to reopen J6996 for Codex non-maker recheck of v05 and close J7526. Zero spend, no upload/merge/film PASS."
+        }
+      ],
+      "remaining_action": "Parking J7526 for elected Chief to reopen J6996 (all v05 delivery conditions verified MET)",
+      "kind": "review",
+      "recheck_of": "J6996",
+      "due": "2026-12-31T10:01:25+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 3,
+        "of": 4,
+        "at": "2026-12-31T09:06Z",
+        "by": "macbook-2",
+        "plan": [
+          "Check J7517 output and PRs",
+          "Inspect v05 cut, frames, and gates",
+          "Verify hashes, archive, and J6996 state",
+          "Reopen or re-wait J6996 and post report"
+        ]
+      }
+    },
+    {
+      "id": "J7527",
+      "title": "Verify condition for J7433",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7433: Daily comment check due 31 December at 09:00 London. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7433 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-31T09:04Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T09:01Z",
+      "result": "MET: J7433 pure date hold (31 Dec 09:00 London = 09:00Z) passed at 09:05Z; wait --type date --release-at-time --recheck J7527 accepted (release auto, check_at 09:07Z), so J7433 reopens itself; no Chief step needed",
+      "history": [
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T09:01Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-31T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-31T09:04Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:05Z",
+          "by": "claudecode",
+          "what": "done: MET: J7433 pure date hold (31 Dec 09:00 London = 09:00Z) passed at 09:05Z; wait --type date --release-at-time --recheck J7527 accepted (release auto, check_at 09:07Z), so J7433 reopens itself; no Chief step needed"
+        }
+      ],
+      "remaining_action": "Verify readiness: Reply to new viewer comments on Orbit With Ben (daily)",
+      "kind": "review",
+      "recheck_of": "J7433",
+      "due": "2026-12-31T10:01:25+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T09:04Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
+    },
+    {
+      "id": "J7528",
+      "title": "Repair PR 2466 queue ID collision for J7523 review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J7523 elected Chief review: FIX, no merge approval for PR 2466 at bce0660ddd. Read full diff and current main. In clean worktree update existing PR branch by merging latest main; preserve all concurrent queue history and real publication J7523. Allocate fresh unique IDs for proposed listing and lane follow-ups via queue allocator; update all refs in queue, CHIEF_RULING, VALIDATION and regenerate JOBS. Do not overwrite J7521 publication hold with stale branch state. Preserve existing ruling, six pending dependency holds, seven-day RED and no title/release authorization. Verify unique IDs, next_id, references, all nine launch follow-ups blocked without auto release; only fresh read-only lane check may have timed release. Run relevant queue checks. Privacy-review whole final diff, push without force, return exact head and green CI to elected Chief for merge and parent reconciliation. No live action or automatic merge. Due 31 Dec 12:00Z, before 2 Jan 08:05Z hard deadline. Original J7521 remains held until corrected deliverable reviewed. This task supersedes the publication repair portion only; do not redo prior media or rival reviews.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-31T09:06Z",
+      "eta": "2026-12-31T11:06Z",
+      "created_by": "codex",
+      "created_at": "2026-12-31T09:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T09:04Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-31T09:06Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-31T09:08Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Read PR 2466 diff vs main: branch changes J7032, J7116, J7143, J7404-J7407 untouched on main since branch cut; J7521 newer on main (publication hold kept). Fresh IDs from allocator counter: J7529 (listing), J7530 (lane); next_id 7531"
+        }
+      ],
+      "remaining_action": "Renumber the ruling docs, run queue checks and privacy review",
+      "due": "2026-12-31T12:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Repair conflicting queue records before the P-38 review can be merged",
+      "progress": {
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-31T09:08Z",
+        "by": "claudecode",
+        "plan": [
+          "Read PR diff and main",
+          "Merge main and renumber IDs",
+          "Run queue checks and privacy review",
+          "Push and hand back to Chief"
+        ],
+        "note": "Read PR 2466 diff vs main: branch changes J7032, J7116, J7143, J7404-J7407 untouched on main since branch cut; J7521 new"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
+    },
+    {
+      "id": "J7529",
       "title": "WW2 019: finish scored hook evidence after J7521 review",
       "needs": "any",
       "repo": "ww2",
@@ -322735,6 +323205,11 @@
           "at": "2026-12-31T08:54Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-31T09:08Z",
+          "by": "claudecode",
+          "what": "ID allocated as J7529 at publication (PR 2466 drafted it as J7523, which main had already used); J7528"
         }
       ],
       "remaining_action": "Obtain actual title scores and check semantic hook overlap for Chief decision",
@@ -322743,7 +323218,7 @@
       "plain": "Compare fresh P-38 titles with the opening and recent competing films"
     },
     {
-      "id": "J7524",
+      "id": "J7530",
       "title": "WW2 019: fresh rival check after RED rival ages out",
       "needs": "mini",
       "repo": "ww2",
@@ -322780,6 +323255,11 @@
           "at": "2026-12-31T08:55Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-07T08:05:00Z"
+        },
+        {
+          "at": "2026-12-31T09:08Z",
+          "by": "claudecode",
+          "what": "ID allocated as J7530 at publication (PR 2466 drafted it as J7524, which main had already used); J7528"
         }
       ],
       "remaining_action": "Run fresh rival and slot checks on 7 January; no release approval",
