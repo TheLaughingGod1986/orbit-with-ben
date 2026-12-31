@@ -3515,6 +3515,31 @@
       "studio_read_utc": "2026-12-31T01:36:40Z",
       "evidence": "jobs/reviews/J7508/THUMB_TEST_READBACK.json",
       "note": "Armed by J7508 (gemini) on Private scheduled HOS 011 long 8IbWOGqRPDA (publishAt 2027-02-11T18:00:00Z): thumbnail-only 2-arm A/B test in HOS Studio CDP 9460. Arm 1 = live lead B ETHER / 1846 (gemini, J7375, 66edaefe…); Arm 2 = C v02 PAIN / GONE? (codex, J7395 lettering on J7375 art, e2232ddf…); Arm 3 empty. Hard-reload verified 2026-12-31T01:36:40Z: experimentId=1 CREATOR_EXPERIMENT_STATE_INITIALIZED, NOT_PUBLIC, armCount=2, hasThumbnails=true, hasTitles=false. No title test. Post-public start confirmation queued as J7513 (2027-02-11T18:10:00Z); 14-day result read queued as J7514 (provisional 2027-02-25T18:10:00Z)."
+    },
+    {
+      "id": "T071",
+      "status": "running",
+      "started": "2026-12-31",
+      "channel": "hos",
+      "video": "OvihnNCacmg",
+      "title": "Accidental Inventions: 5 Mistakes That Worked",
+      "job": "J7570",
+      "a": {
+        "maker": "gemini",
+        "file": "hos_137_thumb_B_wrong_resistor_v01.jpg"
+      },
+      "b": {
+        "maker": "gemini",
+        "file": "hos_137_thumb_A_cracked_glass_v02.jpg"
+      },
+      "result": null,
+      "c": {
+        "maker": "claudecode",
+        "file": "hos_137_thumb_C_saved_by_mould_v03.jpg"
+      },
+      "armedAt": "2026-12-31T14:21:00Z",
+      "experimentId": 1,
+      "note": "J7570: started is the ledger arming date, not a Public delivery date. Studio experiment 1 INITIALIZED with NOT_PUBLIC ineligibility. Thumbnail-only B v01 / A v02 / C v03; schedule 2027-01-21T18:00Z. Actual start must be checked after Public; 14-day read 2027-02-04T18:15Z. No shares/winner yet."
     }
   ]
 }
