@@ -265827,9 +265827,14 @@
           "at": "2026-12-31T10:05Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Updated film_scores.json to v06 (9/10 ready, First Look PASS, 17/17 tests OK); armed jobs.py awaits J6885 (card HOS:136, due 2027-01-11 12:00, airs 2027-01-14 18:00); encoding/uploading R2 720p phone copy hos-j6885-v06-3699f273640e805ae133."
+        },
+        {
+          "at": "2026-12-31T10:07Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Live watch-page playback verified for hos-j6885-v06-3699f273640e805ae133 (HTTP 302->206, 65,786,452 B, 1280x720 h264 + 48 kHz AAC, 558.755 s); opening OWB review PR for film_scores.json + REVIEW.md."
         }
       ],
-      "remaining_action": "Waiting for R2 720p watch copy upload to finish, then verifying live stream playback and opening PR",
+      "remaining_action": "Notifying Chief on HOS desk and OWB thread, then closing J6885",
       "due": "2027-01-07T20:00:00Z",
       "kind": "qa",
       "plain": "Reviews and scores the finished Trinity Test cut before Ben watches it",
@@ -265848,9 +265853,9 @@
         "audio_input"
       ],
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-31T10:05Z",
+        "at": "2026-12-31T10:07Z",
         "by": "gemini",
         "plan": [
           "Verify v06 hash, gates, chapters and captions",
@@ -265859,7 +265864,7 @@
           "Stage v06 on Ben's watch page and verify playback",
           "Open review PR and notify Chief"
         ],
-        "note": "Updated film_scores.json to v06 (9/10 ready, First Look PASS, 17/17 tests OK); armed jobs.py awaits J6885 (card HOS:136,"
+        "note": "Live watch-page playback verified for hos-j6885-v06-3699f273640e805ae133 (HTTP 302->206, 65,786,452 B, 1280x720 h264 + 4"
       },
       "for": "gemini",
       "awaits_ben": {
