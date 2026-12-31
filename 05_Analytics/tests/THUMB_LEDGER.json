@@ -3477,6 +3477,44 @@
       "readBack": "2027-01-20",
       "studio_read_utc": "2026-12-28T16:19:40Z",
       "note": "Armed by J7310 (gemini) on new v04b upload abbYNWegm8M (supersedes vP1BbqZ_dnM / T010; Private scheduled 2027-01-06T18:00:00Z): thumbnail-only 2-arm Test & Compare in Orbit Studio (CDP 9223). Arm 1 = live A BRIGHT AS MOON (betelgeuse_thumb_A.jpg, house); Arm 2 = J6731 Chief-accepted B TIME RUNNING OUT (029_betelgeuse_j6731_v01_TIME-RUNNING-OUT_vP1BbqZ_dnM.jpg, gemini). Hard-reload Studio verification 16:19:40Z confirms experimentId=1 CREATOR_EXPERIMENT_STATE_INITIALIZED, armCount=2, hasThumbnails=true, hasTitles=false; both arm images visually verified. Starts when abbYNWegm8M goes public 2027-01-06T18:00:00Z; 14-day readback due ~2027-01-20."
+    },
+    {
+      "id": "T070",
+      "status": "armed",
+      "started": null,
+      "planned_start_date": "2027-02-11",
+      "channel": "hos",
+      "film": "HOS:011",
+      "video": "8IbWOGqRPDA",
+      "title": "The Dentist Who Proved Anesthesia After Students Called It a Fake",
+      "job": "J7508",
+      "a": {
+        "maker": "gemini",
+        "file": "02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/Selected/hos_011_thumb_B_ether_1846_v01.jpg",
+        "sha256": "66edaefe7d7bc90de839bb95486388bc47d992aefa43e2d283867b719a4fb287",
+        "text": "ETHER / 1846",
+        "arm": 1,
+        "indexMaker": "gemini (J7375)"
+      },
+      "b": {
+        "maker": "codex",
+        "file": "02_Video-Projects/011_Surgery-Before-Anaesthesia/08_Thumbnail/J7395_v02/hos_011_thumb_C_pain_gone_v02.jpg",
+        "sha256": "e2232ddf48d94fd3d7cdc1af64e8007abf6f3c1f38a97f1a302b59d89ae876a0",
+        "text": "PAIN / GONE?",
+        "arm": 2,
+        "indexMaker": "codex (J7395, lettering only on J7375 art)"
+      },
+      "result": null,
+      "type": "thumbnail_only",
+      "test_type": "thumbnail_only",
+      "experiment_id": 1,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
+      "arm_count": 2,
+      "armedAt": "2026-12-31T01:36:00Z",
+      "readBack": "2027-02-25",
+      "studio_read_utc": "2026-12-31T01:36:40Z",
+      "evidence": "jobs/reviews/J7508/THUMB_TEST_READBACK.json",
+      "note": "Armed by J7508 (gemini) on Private scheduled HOS 011 long 8IbWOGqRPDA (publishAt 2027-02-11T18:00:00Z): thumbnail-only 2-arm A/B test in HOS Studio CDP 9460. Arm 1 = live lead B ETHER / 1846 (gemini, J7375, 66edaefe…); Arm 2 = C v02 PAIN / GONE? (codex, J7395 lettering on J7375 art, e2232ddf…); Arm 3 empty. Hard-reload verified 2026-12-31T01:36:40Z: experimentId=1 CREATOR_EXPERIMENT_STATE_INITIALIZED, NOT_PUBLIC, armCount=2, hasThumbnails=true, hasTitles=false. No title test. Post-public start confirmation queued as J7513 (2027-02-11T18:10:00Z); 14-day result read queued as J7514 (provisional 2027-02-25T18:10:00Z)."
     }
   ]
 }

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "J7510",
+    "title": "HOS 011: 4 February 7-day pre-air lane check",
+    "hold": {
+      "type": "date",
+      "condition": "Time reached for 7-day pre-air lane check (4 Feb 2027, 7 days before 11 Feb 2027 18:00Z air of 8IbWOGqRPDA).",
+      "check_at": "2027-02-04T09:00:00Z",
+      "release": "auto"
+    }
+  },
+  {
+    "id": "J7511",
+    "title": "HOS 011: 9 February 48-hour pre-air lane check",
+    "hold": {
+      "type": "date",
+      "condition": "Time reached for 48-hour pre-air lane check (9 Feb 2027, 48 hours before 11 Feb 2027 18:00Z air of 8IbWOGqRPDA).",
+      "check_at": "2027-02-09T09:00:00Z",
+      "release": "auto"
+    }
+  },
+  {
+    "id": "J7512",
+    "title": "HOS 011: post and pin viewer question after Public",
+    "hold": {
+      "type": "public",
+      "condition": "Observe 8IbWOGqRPDA Public in fresh Data API + Studio CDP 9460 readback before posting and pinning the exact description viewer question as @HistoryOfScienceYT. Never post or pin while Private.",
+      "check_at": "2027-02-11T18:10:00Z"
+    }
+  },
+  {
+    "id": "J7513",
+    "title": "HOS 011: T070 post-public start confirmation",
+    "hold": {
+      "type": "public",
+      "condition": "Observe 8IbWOGqRPDA Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set T070 started from observed evidence only; do not restart or alter the test.",
+      "check_at": "2027-02-11T18:10:00Z"
+    }
+  },
+  {
+    "id": "J7514",
+    "title": "HOS 011: T070 14-day thumbnail test result read",
+    "hold": {
+      "type": "test",
+      "condition": "Observe actual T070 STARTED timestamp via J7513, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-02-25T18:10:00Z assumes on-time 11 Feb 18:00Z publish.",
+      "check_at": "2027-02-25T18:10:00Z"
+    }
+  }
+]
