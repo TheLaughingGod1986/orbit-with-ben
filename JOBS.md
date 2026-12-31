@@ -108,7 +108,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7594 | any | blocked | macbook | – | 031 script · facts · WW2 031 Willow Run: independent facts check of the script |  |
 | J7595 | mini | open (after J7594) | – | – | 031 script · review · WW2 031 Willow Run: first score and script mark, before recording |  |
 | J7596 | mini | open | – | – | 128 upload · studio · HOS 128 Edison and Tesla: upload the louder cut v09 as a new Private video and move the date to it |  |
-| J7597 | mini | claimed | gemini | 2026-12-31T17:48Z | studio · First-day check at 48 h: "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) |  |
 | J7598 | mini | open (after J7597) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) |  |
 | J7599 | mini | claimed | macbook-2 | 2026-12-31T19:28Z | 013 upload · review · WW2 013 Ghost Army: Rule-12 learnings review after 48h read |  |
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
@@ -117,6 +116,21 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J7597 done: First-day check at 48 h: "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) ("The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) · Field Order History · long · went live Tue 29 Dec 17:00 London
+At 48 h: views 3 · Studio rank 7 of 10 · impressions 154 · click rate 0.7% · pinned question there · average viewed 2.0%
+
+Verdict: USUAL
+  - 3 views at 48 h; the last 10 checked at the same age had 7 (median).
+  - 3 views at 48 h; Studio says the usual for us at this age is 4.
+  - Studio ranks it 7 of 10 against our latest videos at the same age.
+  - By the next morning it had 2 views; the 10 before it had 2 (median).
+
+What is different about this one
+  - "Built" was in the title of 3 earlier longs: they had 7 views by the next morning (median), against 3 for all longs.
+  - It is a second upload of the same video (it replaced gRPEyD3GFkg).
+
+Do now
+  - Nothing to fix.)
 - J7593 done: WW2 031 Willow Run: script v01 from the facts and the locked question (ww2 PR #798 (branch macbook/J7593, checkout back on main). Cleared all 3 SOURCES.md section 5 flags first (zero unread memoir lines, zero unrecorded worker lines, official USAAF/ATSC/Truman/TIME figures only, single America title test with factual statement thumb 24 IN 1942). Wrote NARRATION_v01.txt (SHA-256 f29f3f08c4fff553a351956e3ac58ada39ed0611293cac097c719eebc3ecd733), SCRIPT.md (54 unique verified US Federal PD archive photo cues, 0 mismatches, 8 distinct non-look-alike opening 90s photos, Sorensen Mar 1944 resignation cued on screen while read), SOURCES.md (9 verbatim quotes with pages/links), and status.json. Counts only (script_score.py; no self-mark): 2,970 words, 17,641 stripped chars, people 32, long words 18, sentence 14.9. Opening 10 Jul 1943, Willow Run/B-24 inside 25 words, 1940 background after 1:00 (1:04), second question opens at 46.2% (9:08), last part of answer 75.6%-86.8%, Army did NOT take over stated plainly, stops cleanly with Liberty Ships end-screen + subscribe line. pr_checks.py PASS. GBP 0.)
 - J7590 done: WW2 032 Fw 190 at Wright Field: script v01 from the facts and the locked question (WW2 032 Fw 190 at Wright Field script v01 complete on ww2-channel PR #799 (branch macbook/J7590, commit e19e920c): NARRATION_v01.txt (2,878 words, 16,754 stripped chars), SCRIPT.md (picture cues from ARCHIVE_PROVENANCE.md + 5 code drawings + 2 on-screen quote cards), SOURCES.md (14 exact primary quotes aligned, Q11/V13 fixed verbatim against eb-104.html), and status.json (script -> review). Raw script_score.py counts only (not self-marked): people 36, long words 13, sentence 15.1. pr_checks.py & channel_check.py clean. GBP 0 spend, no narration, no video played.)
 - J7589 done: HOS 136: finish release records after accepted T072 registration (HOS PR1429 merged 5814c0cb with green checks; releasePass accepted and scheduled stage done on existing Ben-approved cut_v07. J7576 closed. All dated holds unchanged; no live edits or spend.)
@@ -126,4 +140,3 @@ Recently finished:
 - J7578 done: HOS 128 Edison vs Tesla: Studio finish on 7RvT6IZTVcA (AI label, captions, end screen, 2 cards, thumb T&C) - no re-upload ((claude, 31 Dec, louder Edison) Receipts accepted (HOS PR #1427). 7RvT6IZTVcA is replaced by the louder copy in J7596, which repeats the same finish.)
 - J7576 done: HOS 136 Trinity: Studio finish on oTzsw6RhEC8 (AI label, captions, end screen, 2 cards, thumb T&C) - no re-upload (J7589 Chief release acceptance merged HOS PR1429 at 5814c0cb with green checks; releasePass true and scheduled done. J7577 and J7582-J7585 unchanged. No YouTube action.)
 - J7575 done: Publish J7570 via Claude Code after privacy review (5a6d778831) (PASS (delegated Chief, gemini): independently verified HOS PR #1424 (head 5a6d778831, merged 06df10d9) — whole 5-file diff privacy-clean, all 7 CI checks green, 12/12 NAS screenshots SHA-256 matched and key Studio screenshots visually verified (OvihnNCacmg Private scheduled 2027-01-21T18:00Z, Premiere off, AI Yes, Paid No, not MFK, en-GB captions serving, Subscribe + frP_YrNShsU end screen, cards 300s/460s, 3-arm thumb-only T&C B/A/C INITIALIZED). Confirms jobs/reviews/J7575/CHIEF_RULING.md (782fad5567). Do not upload HOS 137 again. releasePass stays false pending companion OWB ledger codex/J7570-ledger (cba0115ebe, T071 + FOLLOWUPS.json): queued J7580 for Claude Code privacy-reviewed PR publication. J7570/J7560/J7571-J7574 holds untouched. GBP 0.)
-- J7570 done: HOS 137 finish existing Private upload in Studio ((claude, 31 Dec, louder Edison) Release accepted: HOS docs/reviews/J7570/CHIEF_RULING.md. OvihnNCacmg stays Private until 21 January 18:00 London.)
