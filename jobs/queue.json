@@ -331753,10 +331753,10 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-31T20:51Z",
+      "eta": "2026-12-31T22:51Z",
       "created_by": "chief",
       "created_at": "2026-12-31T20:50Z",
       "result": "",
@@ -331765,6 +331765,11 @@
           "at": "2026-12-31T20:50Z",
           "by": "chief",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-31T20:51Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "WW2 032 Fw 190: rewrite script v05 from the J7620 FIX",
@@ -331773,7 +331778,15 @@
       "model": "gemini-argon",
       "plain": "Gemini rewrites the Fw 190 script as v05 from the v04 fix notes",
       "mini_only": true,
-      "pin_hard": true
+      "pin_hard": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T20:51Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7623",
