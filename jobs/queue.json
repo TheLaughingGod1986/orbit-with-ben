@@ -1,5 +1,5 @@
 {
-  "next_id": 7541,
+  "next_id": 7545,
   "jobs": [
     {
       "id": "J0886",
@@ -275535,13 +275535,13 @@
       "stage": "edit",
       "after": "J7530",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-31T10:24Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:22Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6996-v06-wt codex/J6996-v06-final",
+      "result": "(claude, 31 Dec, sound level) v06 passes at 9 of 10 on story, pictures and words. Not sent to Ben: its finished sound measures -20.2 LUFS, about 6 dB too quiet. J7543 raises the volume and puts v07 on his page. Ruling: jobs/reviews/J6996/CHIEF_RULING.md.",
       "history": [
         {
           "at": "2026-12-24T12:22Z",
@@ -275689,7 +275689,7 @@
           "what": "condition recorded; next verification 2026-12-31T13:30:00Z"
         }
       ],
-      "remaining_action": "Submit v06 mark and evidence for Claude final approval and watch staging",
+      "remaining_action": "",
       "due": "2027-01-15T18:00:00Z",
       "kind": "qa",
       "plain": "Non-maker QA of HOS 137 long + 2 Shorts (incl. 4 J6899 code graphics), score out of 10, stage on Ben's watch page",
@@ -275719,14 +275719,7 @@
         ],
         "note": "Independently checked 52/52 hashes, 22 transition frames and 24 stills; audio/SRT identical to v05. v06 rubric 9/10, no "
       },
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J7532, 31 Dec 10:30Z): publish via Claude Code of /Volumes/MiniWork/scratch/J6996-v06-wt codex/J6996-v06-final (b806bd0b27) still pending. Publish job J7533 is open and unclaimed; git ls-remote shows no J6996 branch on origin; no J6996 PR (only merged #2467 for J7526). MET when J7533 pushes the branch, a PR head = b806bd0b27, then Chief merges/rules on the KEEP recommendation.",
-        "check_at": "2026-12-31T13:30:00Z",
-        "last_recheck": "J7532",
-        "checked_at": "2026-12-31T10:30:30+00:00",
-        "checked_by": "claudecode"
-      }
+      "done_at": "2026-12-31T10:40Z"
     },
     {
       "id": "J6997",
@@ -323673,13 +323666,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-31T10:31Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T10:29Z",
-      "result": "parked for Chief: merge PR #2470 (head b806bd0b2738a9f8b2ffda50f5f57250fc92dbdd, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "Privacy read twice (Claude Code and the Chief); PR #2470 merged locally into main and pushed, 31 Dec.",
       "history": [
         {
           "at": "2026-12-31T10:29Z",
@@ -323702,7 +323695,7 @@
           "what": "blocked: parked for Chief: merge PR #2470 (head b806bd0b2738a9f8b2ffda50f5f57250fc92dbdd, privacy review clean). No ruling, no generation, no spend, no live video change."
         }
       ],
-      "remaining_action": "Park for Chief merge",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@b806bd0b27",
@@ -323721,7 +323714,8 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "done_at": "2026-12-31T10:40Z"
     },
     {
       "id": "J7534",
@@ -324055,6 +324049,130 @@
         ],
         "note": "2,319/3,000 units used on 31 Dec (681 left); 1 topic (WW2:idea-fw190, ~512 units) fits today, remaining 4 fit on 1 Jan a"
       }
+    },
+    {
+      "id": "J7541",
+      "title": "HOS 128 Edison and Tesla: bring the finished mix up to about -14 LUFS",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "(claude, 31 Dec, sound level) Cut v08 measures too quiet. ONLY THE VOLUME CHANGES. Read orbit-with-ben jobs/reviews/J6996/CHIEF_RULING.md. Pull orbit-with-ben main first.\n1. Start from the lossless finished mix if it is kept beside the cut, else from the cut's own sound. Measure it: python3 scripts/sfx_kit.py mix <file> (orbit-with-ben).\n2. One fixed gain to land at about -14.3 LUFS, then a gentle limiter at 4x oversampling so true peak stays at or under -1.5 dBTP (for example volume=<gain>dB,aresample=192000,alimiter=limit=0.80:level=false:attack=5:release=80,aresample=48000). No loudnorm in dynamic mode, no compressor, no change to the balance. 48 kHz AAC 320 kbps. If the limiter takes off more than about 6 dB anywhere, stop at -15 LUFS instead and say so.\n3. Copy the picture stream (-c:v copy); prove it with -map 0:v -f md5 on both files. Same length to the frame. Captions unchanged.\n4. PASS needs: sfx_kit.py mix PASS on the finished MP4; sync difference under 0.05 s; full decode with no error; true peak at or under -1 dBTP.\n5. Someone able to hear plays four 15-second places, the loudest one, a quiet one, a music change and the last line: no pumping, crackle or clipped word. If you cannot hear, ask Gemini for that check.\n6. New file name beside the old one, nothing overwritten; sha256 and a copy in the film's NAS archive folder as usual.\n7. Then put it on Ben's watch page in the same place: python3 scripts/jobs.py awaits J7489 --what \"Watch HOS 128 Edison and Tesla cut v09: the same film as v08, only louder. OK means the Chief locks it for Thursday 7 January 18:00 London.\" --file \"<the new file>\" --version v09 --due \"2027-01-04 12:00\" --airs \"Thursday 7 January 18:00 London\" --card HOS:128 --agent <you> --git. Check the page plays the new file and its length matches. If Ben has already OK'd v08, change no tick: tell the Chief, who records it for v09.\n8. orbit-with-ben PR: this film's row in 05_Analytics/scorecard/film_scores.json gets cut v09 and measured.loudness; marks unchanged. HOS PR: the film's records and a one-page report. Park for the Chief to merge. The old cut stays as a file.",
+      "ref": "",
+      "film": "128",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-31T10:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T10:40Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Raise the volume of cut v08 and put v09 on the watch page",
+      "due": "2027-01-01T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Makes the Edison and Tesla film as loud as other videos; nothing else in it changes",
+      "mini_only": true
+    },
+    {
+      "id": "J7542",
+      "title": "HOS 136 Trinity: bring the finished mix up to about -14 LUFS",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "(claude, 31 Dec, sound level) Cut v06 measures too quiet. ONLY THE VOLUME CHANGES. Read orbit-with-ben jobs/reviews/J6996/CHIEF_RULING.md. Pull orbit-with-ben main first.\n1. Start from the lossless finished mix if it is kept beside the cut, else from the cut's own sound. Measure it: python3 scripts/sfx_kit.py mix <file> (orbit-with-ben).\n2. One fixed gain to land at about -14.3 LUFS, then a gentle limiter at 4x oversampling so true peak stays at or under -1.5 dBTP (for example volume=<gain>dB,aresample=192000,alimiter=limit=0.80:level=false:attack=5:release=80,aresample=48000). No loudnorm in dynamic mode, no compressor, no change to the balance. 48 kHz AAC 320 kbps. If the limiter takes off more than about 6 dB anywhere, stop at -15 LUFS instead and say so.\n3. Copy the picture stream (-c:v copy); prove it with -map 0:v -f md5 on both files. Same length to the frame. Captions unchanged.\n4. PASS needs: sfx_kit.py mix PASS on the finished MP4; sync difference under 0.05 s; full decode with no error; true peak at or under -1 dBTP.\n5. Someone able to hear plays four 15-second places, the loudest one, a quiet one, a music change and the last line: no pumping, crackle or clipped word. If you cannot hear, ask Gemini for that check.\n6. New file name beside the old one, nothing overwritten; sha256 and a copy in the film's NAS archive folder as usual.\n7. Then put it on Ben's watch page in the same place: python3 scripts/jobs.py awaits J6885 --what \"Watch HOS 136 Trinity cut v07: the same film as v06, only louder. OK means the Chief locks it for Thursday 14 January 18:00 London.\" --file \"<the new file>\" --version v07 --due \"2027-01-11 12:00\" --airs \"Thursday 14 January 18:00 London\" --card HOS:136 --agent <you> --git. Check the page plays the new file and its length matches. If Ben has already OK'd v06, change no tick: tell the Chief, who records it for v07.\n8. orbit-with-ben PR: this film's row in 05_Analytics/scorecard/film_scores.json gets cut v07 and measured.loudness; marks unchanged. HOS PR: the film's records and a one-page report. Park for the Chief to merge. The old cut stays as a file.",
+      "ref": "",
+      "film": "136",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-31T10:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T10:40Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Raise the volume of cut v06 and put v07 on the watch page",
+      "due": "2027-01-02T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Makes the Trinity film as loud as other videos; nothing else in it changes",
+      "mini_only": true
+    },
+    {
+      "id": "J7543",
+      "title": "HOS 137 Accidental Inventions: bring the finished mix up to about -14 LUFS",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "(claude, 31 Dec, sound level) Cut v06 measures too quiet. ONLY THE VOLUME CHANGES. Read orbit-with-ben jobs/reviews/J6996/CHIEF_RULING.md. Pull orbit-with-ben main first.\n1. Start from the lossless finished mix if it is kept beside the cut, else from the cut's own sound. Measure it: python3 scripts/sfx_kit.py mix <file> (orbit-with-ben).\n2. One fixed gain to land at about -14.3 LUFS, then a gentle limiter at 4x oversampling so true peak stays at or under -1.5 dBTP (for example volume=<gain>dB,aresample=192000,alimiter=limit=0.80:level=false:attack=5:release=80,aresample=48000). No loudnorm in dynamic mode, no compressor, no change to the balance. 48 kHz AAC 320 kbps. If the limiter takes off more than about 6 dB anywhere, stop at -15 LUFS instead and say so.\n3. Copy the picture stream (-c:v copy); prove it with -map 0:v -f md5 on both files. Same length to the frame. Captions unchanged.\n4. PASS needs: sfx_kit.py mix PASS on the finished MP4; sync difference under 0.05 s; full decode with no error; true peak at or under -1 dBTP.\n5. Someone able to hear plays four 15-second places, the loudest one, a quiet one, a music change and the last line: no pumping, crackle or clipped word. If you cannot hear, ask Gemini for that check.\n6. New file name beside the old one, nothing overwritten; sha256 and a copy in the film's NAS archive folder as usual.\n7. Then put it on Ben's watch page in the same place: python3 scripts/jobs.py awaits J6996 --what \"Watch HOS 137 Accidental Inventions cut v07: the same film as v06, only louder. OK means the Chief locks it for Thursday 21 January 18:00 London.\" --file \"<the new file>\" --version v07 --due \"2027-01-18 12:00\" --airs \"Thursday 21 January 18:00 London\" --card HOS:137 --agent <you> --git. Check the page plays the new file and its length matches. This is its first time on his page.\n8. orbit-with-ben PR: this film's row in 05_Analytics/scorecard/film_scores.json gets cut v07 and measured.loudness; marks unchanged. HOS PR: the film's records and a one-page report. Park for the Chief to merge. The old cut stays as a file.",
+      "ref": "",
+      "film": "137",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-31T10:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T10:40Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Raise the volume of cut v06 and put v07 on the watch page",
+      "due": "2027-01-02T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Makes the Accidental Inventions film as loud as other videos; nothing else in it changes",
+      "mini_only": true
+    },
+    {
+      "id": "J7544",
+      "title": "Sound level of every finished film waiting to go out, all channels",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "(claude, 31 Dec, sound level) Read orbit-with-ben jobs/reviews/J6996/CHIEF_RULING.md. Read-only. For the exact file that is uploaded or on Ben's watch page, run python3 scripts/sfx_kit.py mix <file> (orbit-with-ben main): FOH ball turret bYbwBevNCek, Yamato B_5aWvJpdrQ, P-38 QiNeRPm4tsI, Zero v03, P-39 hOJWYgeuKvY v09, Typhoon v08; Orbit Betelgeuse abbYNWegm8M v04b; HOS Evolution bJkyjRru668 and anesthesia 8IbWOGqRPDA. Ball turret and Betelgeuse first. Name file, sha256, LUFS, true peak, PASS or FAIL in jobs/reviews/<this job>/REPORT.md, and enter measured.loudness on each of those rows in film_scores.json, changing nothing else (not Evolution's row once it is public at 18:00 London on 31 December: a row is never changed after launch). OWB PR. For any FAIL, say how long it has before it airs and what a fresh private upload would involve; change no video, upload nothing. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-31T10:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T10:40Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Measure each waiting film with sfx_kit.py mix and report any outside the band",
+      "due": "2027-01-01T16:00:00Z",
+      "kind": "review",
+      "plain": "Measures how loud every film waiting to go out is",
+      "mini_only": true
     }
   ],
   "focus": [

@@ -40,7 +40,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
-| J6996 | mini | blocked | codex | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7033 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
 | J7036 | mini | blocked | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
 | J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
@@ -91,7 +90,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
 | J7529 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7531 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: fresh rival check, then set it for Saturday 9 January |  |
-| J7533 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6996 via Claude Code after privacy review (b806bd0b27) |  |
 | J7534 | mini | claimed | macbook | 2026-12-31T11:34Z | 007 script · script · WW2 007 floating dry docks: script v02 for Saturday 23 January, seen through Captain Worrall Carter |  |
 | J7535 | any | open (after J7534) | – | – | 007 script · facts · WW2 007 floating dry docks: independent facts check of script v02 |  |
 | J7536 | any | open (after J7535) | – | – | 007 script · review · WW2 007 floating dry docks: first score and script mark, before recording |  |
@@ -99,9 +97,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7538 | any | claimed | claudecode | 2026-12-31T11:37Z | 033 sources · facts · WW2 033 P-40 in the desert: check the true story, the pilot, sources and photographs |  |
 | J7539 | any | open | – | – | facts · FOH: is the 1951 American engineering study of a captured T-34-85 readable, and does it name the testers? |  |
 | J7540 | mini | claimed | gemini | 2026-12-31T11:06Z | review · FOH February round: 90-day popular-video counts for five subjects |  |
+| J7541 | mini | open | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: bring the finished mix up to about -14 LUFS |  |
+| J7542 | mini | open | – | – | 136 edit · assembly · HOS 136 Trinity: bring the finished mix up to about -14 LUFS |  |
+| J7543 | mini | open | – | – | 137 edit · assembly · HOS 137 Accidental Inventions: bring the finished mix up to about -14 LUFS |  |
+| J7544 | mini | open | – | – | review · Sound level of every finished film waiting to go out, all channels |  |
 
 Recently finished:
 
+- J7533 done: Publish J6996 via Claude Code after privacy review (b806bd0b27) (Privacy read twice (Claude Code and the Chief); PR #2470 merged locally into main and pushed, 31 Dec.)
 - J7532 done: Verify condition for J6996 (NOT MET: J6996 publish pending. J7533 (Publish J6996 via Claude Code, b806bd0b27) open/unclaimed; no J6996 branch on origin, no PR. Hold updated via wait --recheck J7532, check-at 31 Dec 13:30Z. No upload, spend or schedule change.)
 - J7530 done: HOS 137: end pulse card before the inventor cut (cut_v06 built: HOS 137 long, master SHA256 77fb0bd4...6eb9, 17885 frames, audio identical to v05. The P1:OV09 pulse card, with its fade and shadow, ends at the cut (frame 1393). Viewed every frame 1386-1407: no card on the inventor. SCALE and office cards clear, never on screen together. Gates PASS: sfx, music_gate J6994_v02, loudness -20.2 LUFS / -3.6 dBTP, picture_qa 0/129, polish 0/129. Archive 52/52 OK. Records + report in HOS PR #1418 (not merged). Back to independent Codex J6996 for re-mark; maker does not mark.)
 - J7528 done: Repair PR 2466 queue ID collision for J7523 review (PR 2466 repaired at head c91077cf58f91c6f7ab348ccc09b878895f78495 (merge-clean vs main at 09:14Z; data-only, no CI by design). Follow-ups renumbered J7523->J7530 (listing, open) and J7524->J7531 (lane, timed read-only 7 Jan 08:05Z); next_id 7532; queue rebuilt from main, only J7032/J7116/J7143/J7404-J7407/J7530/J7531 differ; J7521 publication hold untouched; nine launch follow-ups dependency-held no auto release; queue tests OK; privacy clean. Returned to Chief for merge + parent (J7523/J7521) reconciliation; if main moves, rerun ~/_desk/J7528cc/refresh.sh. No merge, no live action.)
@@ -111,4 +114,3 @@ Recently finished:
 - J7524 done: Verify condition for J3481 (J3481 condition UNMET/UNVERIFIED: vidIQ renewed per Chief 25da446ee7 but no post-reset floating dry dock read exists (ww2 search_research latest 2026-12-20); Mini has no vidIQ tool. J3481 kept blocked, wait recorded (last_recheck J7524, check 2026-12-31T15:00Z); needs a Claude cloud lane read. Last proven: J5412 <750/mo.)
 - J7523 done: Publish J7521 via Claude Code after privacy review (bce0660ddd) (PR #2466 closed, not merged: its job numbers clashed with main twice. The ruling is kept in jobs/reviews/J7521/CHIEF_RULING.md and the follow-ups were made by the Chief directly.)
 - J7522 done: Publish J7333 via Claude Code after privacy review (ff138d0293) (Chief ACCEPT. PR2465 merged a1fbc7dc6cda142e758a66c1232cbc7453a6645b at 08:46:36Z; reviewed ff138d0293 verified ancestor of origin/main. PR2463 also merged. Safe merge stopped without writing because concurrent merge completed. Existing J7333 GREEN ruling accepted; close parent publication hold. J6772-J6776 follow-ups retain their existing dates and conditions; no live changes or spend.)
-- J7521 done: WW2 019: implement J7032 RED hold and reconcile rival evidence (Accepted (claude, 31 Dec): the P-38 film is Private with no go-public time, read back 08:36Z; rival evidence merged (OWB #2464, ww2 #775). Title stays. New date and check: J7531.)
