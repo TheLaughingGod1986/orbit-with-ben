@@ -324062,6 +324062,11 @@
           "at": "2026-12-31T11:42Z",
           "by": "relay",
           "what": "condition verification queued: J7546"
+        },
+        {
+          "at": "2026-12-31T11:43Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-31T17:45:00Z"
         }
       ],
       "remaining_action": "Await J7545 corrected script and independent checks, then decide lock",
@@ -324094,10 +324099,12 @@
         "WW2:007"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J7545 completed with corrected v03, full flag dispositions, independent facts and script/package recheck; Chief must inspect exact version before lock and VO.",
-        "check_at": "2026-12-31T12:42:12+00:00",
-        "recheck_task": "J7546"
+        "type": "input",
+        "condition": "J7545 (WW2 007 v03 fact corrections + dock story tightening) still open, rerouted to claudecode 31 Dec; no v03 PR, disposition table, facts recheck or package recheck exists yet. Recheck once J7545 is done with exact v03 hashes; Chief then inspects v03 before lock and VO.",
+        "check_at": "2026-12-31T17:45:00Z",
+        "last_recheck": "J7546",
+        "checked_at": "2026-12-31T11:43:35+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
