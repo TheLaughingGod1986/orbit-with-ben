@@ -330776,13 +330776,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-31T19:09Z",
-      "eta": "2026-12-31T21:09Z",
+      "eta": "",
       "created_by": "chief",
       "created_at": "2026-12-31T19:08Z",
-      "result": "",
+      "result": "parked for Chief: PR #2494 merge. Exact head 4959a2bc292d8c2803e2737f5ea97eb0f64117ee (merged origin/main 27317b4ad4 without force; merge-tree vs main clean). Main had allocated J7612 to this refresh job, so the Willow Run follow-ups were renumbered from next_id 7613: J7613 = Gemini v02/source repair (after J7594), J7614 = Codex facts verification (after J7613); next_id 7615. J7595 blocked, after J7614, open_claim removed, pin_hard kept. JOBS.md regenerated from merged queue: J7608 done, J7611 blocked, J7612 claimed, J7613/J7614 listed. jobs/reviews/J7595/REVIEW.md ruling and briefs updated + refresh note. Privacy review of full diff clean. No merge, no recording, GBP 0.",
       "history": [
         {
           "at": "2026-12-31T19:08Z",
@@ -330803,6 +330803,11 @@
           "at": "2026-12-31T19:12Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Merged main 27317b4ad4 (no force); main had J7612, so Willow Run follow-ups now J7613 repair / J7614 verify, next_id 7615; JOBS.md regenerated; privacy clean; head 4959a2bc29"
+        },
+        {
+          "at": "2026-12-31T19:12Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: PR #2494 merge. Exact head 4959a2bc292d8c2803e2737f5ea97eb0f64117ee (merged origin/main 27317b4ad4 without force; merge-tree vs main clean). Main had allocated J7612 to this refresh job, so the Willow Run follow-ups were renumbered from next_id 7613: J7613 = Gemini v02/source repair (after J7594), J7614 = Codex facts verification (after J7613); next_id 7615. J7595 blocked, after J7614, open_claim removed, pin_hard kept. JOBS.md regenerated from merged queue: J7608 done, J7611 blocked, J7612 claimed, J7613/J7614 listed. jobs/reviews/J7595/REVIEW.md ruling and briefs updated + refresh note. Privacy review of full diff clean. No merge, no recording, GBP 0."
         }
       ],
       "remaining_action": "Chief review and merge of PR 2494",
