@@ -332145,9 +332145,14 @@
           "at": "2026-12-31T21:59Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-31T22:00Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Exact locked SHA verified; live credits cover hard-stop budget plus reserve. One take running in tmux J7625-vo; log /Users/benjaminoats/_desk/logs/J7625-vo.log; completion /Users/benjaminoats/_desk/logs/J7625-vo.done. Do not start another take."
         }
       ],
-      "remaining_action": "Check live voice credits against the locked script and reserve",
+      "remaining_action": "Let the single take and Scribe finish, then preserve the master and request review",
       "kind": "vo",
       "plain": "Record the locked Fw 190 narration in Ben's voice",
       "taskKeys": [
@@ -332157,15 +332162,16 @@
         "audio_input"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-31T21:59Z",
+        "at": "2026-12-31T22:00Z",
         "by": "codex",
         "plan": [
           "Verify script and credits",
           "Record and transcribe",
           "Preserve master and request review"
-        ]
+        ],
+        "note": "Exact locked SHA verified; live credits cover hard-stop budget plus reserve. One take running in tmux J7625-vo; log /Use"
       }
     },
     {
