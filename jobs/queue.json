@@ -74223,17 +74223,24 @@
           "at": "2026-12-31T00:30Z",
           "by": "relay",
           "what": "condition verification queued: J7499"
+        },
+        {
+          "at": "2026-12-31T00:34Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-31T06:35:00Z"
         }
       ],
-      "remaining_action": "Run weekly vidIQ search research for Orbit and Field Order History",
+      "remaining_action": "Run weekly vidIQ search research for Field Order History only (Orbit rests until 2 Feb 2027, Ben 30 Dec)",
       "kind": "review",
       "cloud_only": true,
       "backlog": "search-research",
       "hold": {
-        "type": "credits",
-        "condition": "vidIQ credits renew on 30 December 23:24Z (3 left, a call costs 5)",
-        "check_at": "2026-12-31T01:30:21+00:00",
-        "recheck_task": "J7499"
+        "type": "input",
+        "condition": "vidIQ credit reset (due 30 Dec 23:24Z; previously 3 left, call costs 5) not yet verified: checked at 2026-12-31T00:34Z from Mac mini gemini session, which has no vidIQ tool or browser session (vidIQ works only on Cloud Claude; plan_pace has no vidIQ reader; no Cloud Claude run since 20:35Z, next window after 00:41Z). Date alone is not proof; a Cloud Claude run must read the live vidIQ balance before reopening J4776.",
+        "check_at": "2026-12-31T06:35:00Z",
+        "last_recheck": "J7499",
+        "checked_at": "2026-12-31T00:34:07+00:00",
+        "checked_by": "gemini"
       }
     },
     {
