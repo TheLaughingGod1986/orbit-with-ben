@@ -320490,9 +320490,14 @@
           "at": "2026-12-31T02:31Z",
           "by": "codex",
           "what": "step 1 of 3 done: Lossless repair proved all 16,783 protected middle frames identical, captions byte-identical, and all 37,736 audio packets before 805s identical. Loudness -14.2 LUFS, peak -1.2 dB. Full polish progressing; fresh NAS copy in flight."
+        },
+        {
+          "at": "2026-12-31T02:36Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Repair and all gate evidence committed at 4d45d879 in isolated worktree; privacy/usable-record checks clean (24 files). Polish PASS 0/130. Raw picture QA has only 22 two-use findings; explicit four-use house check PASS. Slow NAS transfer and detached checksum continuation remain active; records PR not yet opened."
         }
       ],
-      "remaining_action": "Finish house gates and NAS SHA-256 verification, then publish the records PR",
+      "remaining_action": "Let the existing NAS transfer finish, verify J7501-finish-nas receipt, then commit final records and open ww2 main PR",
       "due": "2027-01-04T20:00:00Z",
       "kind": "assembly",
       "plain": "Swaps repeated pictures near the start of the captured Zero film and lets its ending breathe",
@@ -320500,14 +320505,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-31T02:31Z",
+        "at": "2026-12-31T02:36Z",
         "by": "codex",
         "plan": [
           "Inspect and repair existing v03",
           "Verify gates and NAS copy",
           "Commit records and report"
         ],
-        "note": "Lossless repair proved all 16,783 protected middle frames identical, captions byte-identical, and all 37,736 audio packe"
+        "note": "Repair and all gate evidence committed at 4d45d879 in isolated worktree; privacy/usable-record checks clean (24 files). "
       },
       "taskKeys": [
         "WW2:026"
