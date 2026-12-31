@@ -327278,9 +327278,14 @@
           "at": "2026-12-31T14:07Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-31T14:08Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Confirmed J7541 v09 build passed all machine checks (fc14bf30, -14.9 LUFS, -1.9 dBTP, bit-identical video, 0.0 s sync) and v08/v09 WAV tracks exist; prior Gemini listen exited before writing LISTEN_GEMINI.md. Also noted Ben OK'd v08 (J7489 -> J7556)."
         }
       ],
-      "remaining_action": "Inspecting J7541 history, HOS 128 v09 media, and prior listening logs",
+      "remaining_action": "Running blind audio-input probe and measuring/extracting J7541 v09 vs v08 listening windows",
       "kind": "review",
       "recheck_of": "J7541",
       "mini_only": true,
@@ -327298,16 +327303,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-31T14:07Z",
+        "at": "2026-12-31T14:08Z",
         "by": "gemini",
         "plan": [
           "Inspect J7541 history and artifacts",
           "Verify audio input and listening evidence",
           "Reopen or wait J7541 with evidence",
           "Finish J7569 and post report"
-        ]
+        ],
+        "note": "Confirmed J7541 v09 build passed all machine checks (fc14bf30, -14.9 LUFS, -1.9 dBTP, bit-identical video, 0.0 s sync) a"
       },
       "taskKeys": [
         "HOS:128"
