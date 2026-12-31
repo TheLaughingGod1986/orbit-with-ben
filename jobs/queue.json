@@ -1,5 +1,5 @@
 {
-  "next_id": 7566,
+  "next_id": 7567,
   "jobs": [
     {
       "id": "J0886",
@@ -326010,9 +326010,14 @@
           "at": "2026-12-31T13:11Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-01T13:30:00Z"
+        },
+        {
+          "at": "2026-12-31T13:23Z",
+          "by": "codex",
+          "what": "Replaced cancelled duplicate J7564 with canonical J7562 after J7566; picture hold and 1 Jan 13:30 retry retained"
         }
       ],
-      "remaining_action": "Await J7564 facts and J7565 picture plan, then independent Chief script mark and lock decision",
+      "remaining_action": "Await corrected J7562 facts after J7566 and J7565 picture plan, then J7563 independent mark and Chief lock decision",
       "kind": "script",
       "plain": "Write the P-40 script about Davis and the 99th",
       "rerouted_from": {
@@ -326041,7 +326046,7 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief ruling: draft accepted for checking only; no script lock or PR791 merge. At b3be6f81, independent claim verification and Washington picture coverage remain incomplete. Complete J7564 facts and J7565 picture plan, then Chief marks script >=6/8 no zero and checks first300/1200 words. No VO/spend/upload.",
+        "condition": "Chief ruling: draft accepted for checking only; no script lock or PR791 merge. At b3be6f81, independent claim verification and Washington picture coverage remain incomplete. Complete J7562 corrected facts after J7566 and J7565 picture plan, then Chief marks script >=6/8 no zero and checks first300/1200 words. No VO/spend/upload.",
         "check_at": "2027-01-01T13:30:00Z"
       }
     },
@@ -326491,11 +326496,11 @@
       "title": "WW2 033 P-40: independent facts check of script v01",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(Chief review sweep, 31 Dec 2026) Independent facts check of WW2 033 script v01. Not claudecode, who wrote it in J7555.\n\nRead ww2 PR #791 at head b3be6f81cfd5363ddaab1a827e07ca3910f32261, branch claudecode/J7555-033-script. Files: 02_Video-Projects/033_P-40-Desert-Fighter/01_Script/NARRATION_v01.txt (SHA-256 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec, 2,401 words, 13,554 characters) and SCRIPT.md (SHA-256 e07caeddddb0193103d5dd5cb0bdb509bdcb09082f56c293eff1cf1e9c681997). Also read 01_Script/SOURCES.md, TOPIC.md, and orbit-with-ben jobs/reviews/J7555/CHIEF_RULING.md plus the J7538 rulings.\n\nCheck every spoken line, including the new Lee lines listed in SCRIPT.md (pp. 454-461, 466-467, 516-518). Quotes must match word for word. Keep Davis quotations separate from Lee's prose. Confirm Caldwell and Duffey stay out, the September 1943 threat stays a recommendation, the Anzio tally stays unsettled and credited rather than confirmed German losses, and aircraft limits stay variant-specific. Do not treat the Washington picture gap as a script defect.\n\nWrite CLAIMS_CHECK_v01.md in a ww2 PR. Change no spoken line. Do not merge. Do not lock. GBP 0. Park for Chief if a material problem remains; otherwise finish so the independent script mark can run.",
+      "body": "(Chief review sweep, 31 Dec 2026) Independent facts check of WW2 033 script v01. Not claudecode, who wrote it in J7555.\n\nRead ww2 PR #791 at head b3be6f81cfd5363ddaab1a827e07ca3910f32261, branch claudecode/J7555-033-script. Files: 02_Video-Projects/033_P-40-Desert-Fighter/01_Script/NARRATION_v01.txt (SHA-256 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec, 2,401 words, 13,554 characters) and SCRIPT.md (SHA-256 e07caeddddb0193103d5dd5cb0bdb509bdcb09082f56c293eff1cf1e9c681997). Also read 01_Script/SOURCES.md, TOPIC.md, and orbit-with-ben jobs/reviews/J7555/CHIEF_RULING.md plus the J7538 rulings.\n\nCheck every spoken line, including the new Lee lines listed in SCRIPT.md (pp. 454-461, 466-467, 516-518). Quotes must match word for word. Keep Davis quotations separate from Lee's prose. Confirm Caldwell and Duffey stay out, the September 1943 threat stays a recommendation, the Anzio tally stays unsettled and credited rather than confirmed German losses, and aircraft limits stay variant-specific. Do not treat the Washington picture gap as a script defect.\n\nWrite CLAIMS_CHECK_v01.md in a ww2 PR. Change no spoken line. Do not merge. Do not lock. GBP 0. Park for Chief if a material problem remains; otherwise finish so the independent script mark can run.\n\nChief ruling 31 Dec 2026: v01 audit accepted as FIX, not PASS. After J7566 provides v02, independently verify the three changed paragraphs, corrected source notes, unchanged quotation spans and exact narration/SCRIPT parity; preserve v01 report and add CLAIMS_CHECK_v02.md to PR792. Exclude every writer of either revision from this independent facts check. Return unresolved defects to Chief; finish only on a clean facts check. No script lock or merge.",
       "ref": "",
       "film": "033",
       "stage": "script",
-      "after": "",
+      "after": "J7566",
       "eta_min": 120,
       "status": "blocked",
       "by": "macbook-2",
@@ -326503,7 +326508,7 @@
       "eta": "",
       "created_by": "grok",
       "created_at": "2026-12-31T13:02Z",
-      "result": "parked for Chief: 1 material factual defect in L21 (puts House's 16 Sep 1943 letter 'in North Africa', whereas Craven & Cate Vol. II Ch. 15 shows House ashore at Salerno, Italy from 12 Sep and Lee pp. 453-455 never places it in North Africa) plus 2 source-precision tightenings (L61 fn 49 attribution; L73 'most of its remaining' vs 'last' P-40s). All 10 verbatim quotes and all J7538/J7555 ruling constraints PASS. See ww2 PR #792.",
+      "result": "Chief FIX before lock: remove unsupported L21 location, correct L61 footnote attribution, restore L73 most-remaining qualifier. J7566 supplies v02, then J7562 independently rechecks, then J7563 marks. Original audit preserved in PR792. See jobs/reviews/J7562/CHIEF_RULING.md.",
       "history": [
         {
           "at": "2026-12-31T13:02Z",
@@ -326549,9 +326554,19 @@
           "at": "2026-12-31T13:14Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: 1 material factual defect in L21 (puts House's 16 Sep 1943 letter 'in North Africa', whereas Craven & Cate Vol. II Ch. 15 shows House ashore at Salerno, Italy from 12 Sep and Lee pp. 453-455 never places it in North Africa) plus 2 source-precision tightenings (L61 fn 49 attribution; L73 'most of its remaining' vs 'last' P-40s). All 10 verbatim quotes and all J7538/J7555 ruling constraints PASS. See ww2 PR #792."
+        },
+        {
+          "at": "2026-12-31T13:23Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T10:30:00Z"
+        },
+        {
+          "at": "2026-12-31T13:23Z",
+          "by": "codex",
+          "what": "Chief FIX recorded; exact revised text dependency J7566; independent mark J7563 stays behind J7562"
         }
       ],
-      "remaining_action": "Parking J7562 for Chief and posting studio thread report",
+      "remaining_action": "Await three-line revision, then independently verify corrected text and sources",
       "kind": "facts",
       "plain": "Check every line of the P-40 script against the sources",
       "rerouted_from": {
@@ -326574,6 +326589,11 @@
           "Write CLAIMS_CHECK_v01.md and open PR",
           "Finish job and report"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J7566 must deliver the bounded v02 patch and exact hashes on WW2 PR791. Reopen J7562 only after inspecting that deliverable, for Gemini independent changed-lines and parity verification in PR792. No automatic script PASS; J7563 remains after J7562.",
+        "check_at": "2027-01-01T10:30:00Z"
       }
     },
     {
@@ -326581,7 +326601,7 @@
       "title": "WW2 033 P-40: independent script mark of script v01",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(Chief review sweep, 31 Dec 2026) Independent script mark of WW2 033 script v01, after the facts check J7562. Not claudecode, who wrote it in J7555, and not the worker who did J7562.\n\nRead ww2 PR #791 at head b3be6f81cfd5363ddaab1a827e07ca3910f32261: NARRATION_v01.txt SHA-256 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec, 2,401 words, 13,554 characters. Also read the v01 claims check from J7562 and jobs/reviews/J7555/CHIEF_RULING.md and jobs/reviews/J7552/CHIEF_RULING.md.\n\nTwo marks, by orbit-with-ben 05_Analytics/scorecard/README.md:\n1. First score out of 10: topic points plus title and thumbnail idea. Needs 8 with at least 5 topic points.\n2. Script mark: opening, question held, someone to follow, planted and paid off. Needs 6 of 8 and no 0. Re-time the main answer at 150 wpm and note the stated 89%.\nThen a second opinion from a model that did neither job and does not know our views.\n\nPackaging already locked for this script, not a production GO: title \"P-40 Warhawk: How One Squadron Kept Its Fighters\"; thumbnail option A / A1, band KEPT THEIR FIGHTERS.\n\nName each fix with its line. Do not lock, merge, narrate or spend. The Washington picture gap is for the later picture plan, not a script fail by itself. Park for Chief with the marks and the facts-check verdict. GBP 0.",
+      "body": "(Chief review sweep, 31 Dec 2026) Independent script mark of WW2 033 script v01, after the facts check J7562. Not claudecode, who wrote it in J7555, and not the worker who did J7562.\n\nRead ww2 PR #791 at head b3be6f81cfd5363ddaab1a827e07ca3910f32261: NARRATION_v01.txt SHA-256 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec, 2,401 words, 13,554 characters. Also read the v01 claims check from J7562 and jobs/reviews/J7555/CHIEF_RULING.md and jobs/reviews/J7552/CHIEF_RULING.md.\n\nTwo marks, by orbit-with-ben 05_Analytics/scorecard/README.md:\n1. First score out of 10: topic points plus title and thumbnail idea. Needs 8 with at least 5 topic points.\n2. Script mark: opening, question held, someone to follow, planted and paid off. Needs 6 of 8 and no 0. Re-time the main answer at 150 wpm and note the stated 89%.\nThen a second opinion from a model that did neither job and does not know our views.\n\nPackaging already locked for this script, not a production GO: title \"P-40 Warhawk: How One Squadron Kept Its Fighters\"; thumbnail option A / A1, band KEPT THEIR FIGHTERS.\n\nName each fix with its line. Do not lock, merge, narrate or spend. The Washington picture gap is for the later picture plan, not a script fail by itself. Park for Chief with the marks and the facts-check verdict. GBP 0.\n\nChief clarification J7562, 31 Dec 2026: do not mark old v01. Read the exact v02 head and hashes delivered by J7566 and independently cleared by J7562. Keep all existing scoring and second-opinion requirements; reviewer must be neither any script writer nor facts checker. No marks before the corrected facts check finishes.",
       "ref": "",
       "film": "033",
       "stage": "script",
@@ -326604,6 +326624,11 @@
           "at": "2026-12-31T13:03Z",
           "by": "grok",
           "what": "rerouted to codex"
+        },
+        {
+          "at": "2026-12-31T13:23Z",
+          "by": "codex",
+          "what": "Updated target to J7566 revised text independently cleared by J7562; dependency unchanged"
         }
       ],
       "remaining_action": "WW2 033 P-40: independent script mark of script v01",
@@ -326729,6 +326754,36 @@
       "taskKeys": [
         "WW2:033"
       ]
+    },
+    {
+      "id": "J7566",
+      "title": "WW2 033: correct three sourced lines before script lock",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Chief ruling J7562 (Codex, 31 Dec 2026): bounded script revision, not a script lock.\n\nUse WW2 PR #791 at b3be6f81cfd5363ddaab1a827e07ca3910f32261 and independent check PR #792 at e8eb09ddd13696930f306b0547db980d8f638342. Read orbit-with-ben jobs/reviews/J7562/CHIEF_RULING.md. Update PR #791 by ordinary commits, preserving v01 as the audited version and supplying NARRATION_v02.txt with identical spoken text in SCRIPT.md.\n\nRequired changes only:\n1. L21: use \"Six days later, the letter was written.\" Remove unsupported North Africa location; do not replace it with an asserted Salerno writing location. House ashore on 12 September does not prove where the letter was drafted four days later.\n2. L61: replace its war-diary sentence with \"A footnote giving the squadron's full record counts a different number for the whole fortnight.\" Preserve the unsettled credits/claims and no confirmed German-loss tally.\n3. L73: use \"At the end of June it handed over most of its remaining P-40s.\" Keep the best-aircraft and first-Mustang details unchanged.\n4. Correct SOURCES.md: Lee fn 49 is the full-period record, not an expressly identified war diary; fn 48 cites the June diary. Restore Haulman's \"most of its remaining\" qualifier. Add the newly used Lee page references and the official campaign cross-check URLs.\n\nKeep all ten quotation spans unchanged, Caldwell/Duffey excluded, variant-specific limits and recommendation-not-order. Preserve Washington picture work in J7565; no new picture task. No wider script rewrite. No spend, narration, lock, merge or upload.\n\nReport exact revision head, file hashes, word/character count, line parity and diff proving only the three spoken paragraphs changed. Finish this bounded revision job when the patch is available, so J7562 can independently recheck it via Gemini; finishing is not approval of the script. J7563 marks only the revised, facts-cleared exact text and must be independent of writer and checker. GBP 0.\n",
+      "ref": "",
+      "film": "033",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T13:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T13:22Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Revise the three flagged lines and source notes, then return exact text for independent checking",
+      "due": "2027-01-01T10:00:00Z",
+      "kind": "script",
+      "plain": "Correct three factual details in the P-40 script"
     }
   ],
   "focus": [
