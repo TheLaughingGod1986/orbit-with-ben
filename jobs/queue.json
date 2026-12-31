@@ -325167,19 +325167,31 @@
           "at": "2026-12-31T12:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T12:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Recheck every changed v03 claim against the linked sources",
+      "remaining_action": "Reading v03 script and v02 claims check",
       "kind": "facts",
       "plain": "Independently recheck the corrected floating dry dock script",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-31T12:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v03 + v02 check",
+          "Check changed claims vs sources",
+          "Write CLAIMS_CHECK_v03 PR",
+          "Finish or park"
+        ]
+      },
+      "taskKeys": [
+        "WW2:007"
+      ]
     },
     {
       "id": "J7548",
