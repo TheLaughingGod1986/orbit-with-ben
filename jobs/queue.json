@@ -328095,15 +328095,20 @@
           "at": "2026-12-31T16:06Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Verified v07 and v08 identical timing/audio (622.714s, 18681 video frames, 29191 audio frames, identical v07/v08 audio hashes), SRT SHA-256 d5d516ee..., Thumb A c0bdc655... and Thumb C f51c21ea..., public HOS videos via channel:audit (91 videos, 0 errors)."
+        },
+        {
+          "at": "2026-12-31T16:08Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Step 2: Verified Altered=Yes, Paid=No, Not-MFK, Premiere=off, scheduled 2027-01-07T18:00Z; set Auto places=off, Caption cert=Never aired on US TV, Education=Concept overview/England/Key stage 4, Comments moderation=Basic (saved one-by-one with Audience/Visibility check). Step 3: Uploaded en-GB SRT (d5d516ee..., track AUieDaaaizHo0WU9I5epm_cfFQHRDNaJj7zEEolE2Be1Yn3y, serving, contentDetails.caption=true)."
         }
       ],
-      "remaining_action": "Reloading HOS Studio CDP 9460 for 7RvT6IZTVcA to read live state and set Altered=Yes, Paid=No, Premiere=off, Education fields",
+      "remaining_action": "Setting 20s End Screen (Subscribe + YqCWYlv_LCY) and 2 Info Cards (frP_YrNShsU at 2:08, YqCWYlv_LCY at 5:35) on 7RvT6IZTVcA",
       "kind": "studio",
       "plain": "Finish the HOS 128 Studio settings on the already-uploaded private video",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-31T16:06Z",
+        "at": "2026-12-31T16:08Z",
         "by": "gemini",
         "plan": [
           "Check files, v07/v08 timing, live listing and CDP 9460",
@@ -328113,7 +328118,7 @@
           "Arm 2-way thumbnail Test & Compare (A vs C)",
           "Hard-reload readback, PR receipts, HOS desk post and park for Chief"
         ],
-        "note": "Verified v07 and v08 identical timing/audio (622.714s, 18681 video frames, 29191 audio frames, identical v07/v08 audio h"
+        "note": "Step 2: Verified Altered=Yes, Paid=No, Not-MFK, Premiere=off, scheduled 2027-01-07T18:00Z; set Auto places=off, Caption "
       },
       "taskKeys": [
         "HOS:128"
