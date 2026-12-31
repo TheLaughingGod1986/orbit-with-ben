@@ -254863,7 +254863,7 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -254895,19 +254895,16 @@
           "at": "2026-12-31T18:21Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2027-01-01T00:20:00Z"
+        },
+        {
+          "at": "2026-12-31T18:28Z",
+          "by": "codex",
+          "what": "reopened: J7604 verified bJkyjRru668 Public since 2026-12-31T18:00:17Z. Fresh signed-out read this sweep: playabilityStatus OK, isPrivate false, isUnlisted false, publishDate 2026-12-31T10:00:17-08:00, oEmbed title Evolution: The Letter That Forced Darwin to Publish by History of Science. Reopen to post and pin the exact question; reuse an identical channel comment if one exists. No early API workaround."
         }
       ],
       "remaining_action": "Pin the Darwin discussion question after publication",
       "kind": "studio",
-      "plain": "Pin the Darwin discussion question after publication",
-      "hold": {
-        "type": "public",
-        "condition": "MET 2026-12-31 18:20Z (J7604): bJkyjRru668 is Public. Signed-out watch page: isUnlisted=false, isPrivate=false, playabilityStatus OK, publishDate 2026-12-31T18:00:17Z; oEmbed title 'Evolution: The Letter That Forced Darwin to Publish' by History of Science. Chief to reopen: python3 scripts/jobs.py reopen J6776 --reason 'J7604: bJkyjRru668 Public 18:00Z' --git ; then post + pin the exact question (reuse an identical channel comment if one exists).",
-        "check_at": "2027-01-01T00:20:00Z",
-        "last_recheck": "J7604",
-        "checked_at": "2026-12-31T18:21:00+00:00",
-        "checked_by": "claudecode"
-      }
+      "plain": "Pin the Darwin discussion question after publication"
     },
     {
       "id": "J6777",
