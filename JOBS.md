@@ -111,6 +111,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7594 | any | open (after J7593) | – | – | 031 script · facts · WW2 031 Willow Run: independent facts check of the script |  |
 | J7595 | any | open (after J7594) | – | – | 031 script · review · WW2 031 Willow Run: first score and script mark, before recording |  |
 | J7596 | mini | open | – | – | 128 upload · studio · HOS 128 Edison and Tesla: upload the louder cut v09 as a new Private video and move the date to it |  |
+| J7597 | mini | open | – | – | studio · First-day check at 48 h: "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) |  |
+| J7598 | mini | open (after J7597) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) |  |
 
 Recently finished:
 
