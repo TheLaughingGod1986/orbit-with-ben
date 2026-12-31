@@ -13,3 +13,5 @@ Concrete next work: J7607, studio specialist lane (Gemini first), ready immediat
 Retargeted J7579 (pin), J7587 (observed test start) and J7588 (test results) to PZO2oYYhAcE/T074, preserving their public/test holds and original check dates. J7579/J7587 depend on J7596; J7588 depends on J7587 and must use the actual observed test start. Existing lane checks remain in force. No unrelated date, credit or Ben-approval holds reopened.
 
 The final Chief follow-up must review current exact diffs and green checks, merge both record PRs, record releasePass and scheduled-stage decision, then close J7596. Until then it is not finished. Existing YouTube schedule is unchanged by this hold.
+
+Chief merge exception, scoped only to OWB PR #2493: GitHub reports no checks for this queue-and-ruling-only change. Authorize safe_pr_merge.py to merge it after the recorded local JSON scope/hold/history checks and diff whitespace check; those checks passed and concurrent unrelated queue changes were preserved. This exception covers absent CI on #2493 only, not the failed HOS contract or release approval. Use the repository role-identity merge helper.
