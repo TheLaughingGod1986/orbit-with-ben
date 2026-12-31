@@ -320485,9 +320485,14 @@
           "at": "2026-12-31T02:26Z",
           "by": "codex",
           "what": "step 1 of 3 done: Confirmed actual corruption in the mixed-profile H264 Shot 13 join; SPS/header probes did not fix it. Detached single-encoder lossless join uses revised first 100 seconds plus original v02 protected middle and ending."
+        },
+        {
+          "at": "2026-12-31T02:31Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Lossless repair proved all 16,783 protected middle frames identical, captions byte-identical, and all 37,736 audio packets before 805s identical. Loudness -14.2 LUFS, peak -1.2 dB. Full polish progressing; fresh NAS copy in flight."
         }
       ],
-      "remaining_action": "Complete lossless join, rerun frame parity and house gates, then verify fresh NAS copy",
+      "remaining_action": "Finish house gates and NAS SHA-256 verification, then publish the records PR",
       "due": "2027-01-04T20:00:00Z",
       "kind": "assembly",
       "plain": "Swaps repeated pictures near the start of the captured Zero film and lets its ending breathe",
@@ -320495,14 +320500,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-31T02:26Z",
+        "at": "2026-12-31T02:31Z",
         "by": "codex",
         "plan": [
           "Inspect and repair existing v03",
           "Verify gates and NAS copy",
           "Commit records and report"
         ],
-        "note": "Confirmed actual corruption in the mixed-profile H264 Shot 13 join; SPS/header probes did not fix it. Detached single-en"
+        "note": "Lossless repair proved all 16,783 protected middle frames identical, captions byte-identical, and all 37,736 audio packe"
       },
       "taskKeys": [
         "WW2:026"
