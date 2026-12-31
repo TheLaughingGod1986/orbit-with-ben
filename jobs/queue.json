@@ -328043,9 +328043,14 @@
           "at": "2026-12-31T15:55Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T15:55Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "HOS 128 Edison vs Tesla: Studio finish on 7RvT6IZTVcA (AI label, captions, end screen, 2 cards, thumb T&C) - no re-upload",
+      "remaining_action": "Check HOS Studio access and caption timing",
       "kind": "studio",
       "plain": "Finish the HOS 128 Studio settings on the already-uploaded private video",
       "progress": {
@@ -328053,9 +328058,15 @@
         "of": 3,
         "at": "2026-12-31T15:55Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Studio and package",
+          "Apply authorised settings",
+          "Read back and record"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J7579",
