@@ -327954,9 +327954,14 @@
           "at": "2026-12-31T15:32Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: HOS PR #1425 (145fca74) ready for review, merge, and releasePass decision on oTzsw6RhEC8; all 5 Studio finish items hard-reload verified (Altered=Yes, en-GB SRT serving caption=true, 20s end screen GHZDsiH7L7A+frP_YrNShsU+Subscribe, 2 narration cards 2:01/3:11, 2-arm thumbnail-only T&C A vs B); HOS desk comment 8258236646 posted; post-Public pinned comment queued as J7577"
+        },
+        {
+          "at": "2026-12-31T16:28Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T09:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief review and merge of HOS PR #1425 and releasePass on oTzsw6RhEC8",
+      "remaining_action": "Complete J7581 ledger and dated checks, then Chief release review",
       "kind": "studio",
       "plain": "Finish the Studio settings on the already-uploaded HOS 136 Trinity film, without uploading it again",
       "progress": {
@@ -327976,7 +327981,12 @@
       },
       "taskKeys": [
         "HOS:136"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: PR 1425 already merged and Studio receipts accepted as records; releasePass remains false until J7581 registers experiment 1 in THUMB_LEDGER and dated launch/result checks, with merged evidence. Then Chief completes release review. J7577 unchanged.",
+        "check_at": "2027-01-01T09:00:00Z"
+      }
     },
     {
       "id": "J7577",
