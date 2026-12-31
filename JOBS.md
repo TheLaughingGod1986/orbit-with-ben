@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7535 | any | open (after J7534) | – | – | 007 script · facts · WW2 007 floating dry docks: independent facts check of script v02 |  |
 | J7536 | mini | open (after J7535) | – | – | 007 script · review · WW2 007 floating dry docks: first score and script mark, before recording |  |
 | J7537 | any | claimed | macbook-2 | 2026-12-31T11:34Z | 032 sources · facts · WW2 032 Fw 190 tested at Wright Field: check the true story, sources and photographs |  |
-| J7538 | any | claimed | claudecode | 2026-12-31T11:37Z | 033 sources · facts · WW2 033 P-40 in the desert: check the true story, the pilot, sources and photographs |  |
+| J7538 | any | blocked | claudecode | – | 033 sources · facts · WW2 033 P-40 in the desert: check the true story, the pilot, sources and photographs |  |
 | J7539 | any | open | – | – | facts · FOH: is the 1951 American engineering study of a captured T-34-85 readable, and does it name the testers? |  |
 | J7540 | mini | blocked | gemini | – | review · FOH February round: 90-day popular-video counts for five subjects |  |
 | J7541 | mini | open | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: bring the finished mix up to about -14 LUFS |  |
