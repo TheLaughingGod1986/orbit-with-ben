@@ -323320,20 +323320,28 @@
           "at": "2026-12-31T09:25Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:27Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "End the outgoing pulse card before the face appears, then verify the new cut",
+      "remaining_action": "Preflight rebuild dependencies and permissions",
       "due": "2027-01-15T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Stop a teaching card covering the inventor as the shot changes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-31T09:25Z",
+        "at": "2026-12-31T09:27Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check inputs",
+          "Rebuild segment",
+          "Verify and hand off"
+        ]
       }
     }
   ],
