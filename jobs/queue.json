@@ -328287,19 +328287,32 @@
           "at": "2026-12-31T16:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T16:29Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 136: register armed Trinity thumbnail test and dated readbacks",
+      "remaining_action": "Inspecting HOS 136 receipts, thumbnail makers, THUMB_LEDGER schema, and existing queue jobs",
       "kind": "studio",
       "plain": "Record the Trinity thumbnail test and arrange its launch and result checks",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-31T16:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect HOS 136 receipts and existing jobs",
+          "Register oTzsw6RhEC8 in THUMB_LEDGER",
+          "Queue test-start, readback, and lane-check holds",
+          "Open clean PR for ledger records",
+          "Report to Chief and park J7581"
+        ]
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     }
   ],
   "focus": [
