@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7587 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T074 post-public start confirmation (PZO2oYYhAcE) | J7586 |
 | J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T074 14-day thumbnail test result readback (PZO2oYYhAcE) | J7586 |
 | J7591 | mini | claimed | codex | 2026-12-31T19:22Z | 032 script · for codex · facts · `gpt-6-astra` · WW2 032 Fw 190 at Wright Field: independent facts check of the script |  |
-| J7592 | mini | open (after J7591) | – | – | 032 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 032 Fw 190 at Wright Field: first score and script mark, before recording |  |
+| J7592 | mini | open (after J7609) | – | – | 032 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 032 Fw 190 at Wright Field: first score and script mark, before recording |  |
 | J7595 | mini | blocked | macbook-2 | – | 031 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 031 Willow Run: first score and script mark, before recording |  |
 | J7596 | mini | blocked | gemini | – | 128 upload · studio · HOS 128 Edison and Tesla: upload the louder cut v09 as a new Private video and move the date to it |  |
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
