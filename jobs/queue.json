@@ -324768,9 +324768,14 @@
           "at": "2026-12-31T13:02Z",
           "by": "relay",
           "what": "condition verification queued: J7561"
+        },
+        {
+          "at": "2026-12-31T13:05Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T14:02:19Z"
         }
       ],
-      "remaining_action": "Provide audio-capable review for the required four-excerpt listening check",
+      "remaining_action": "Obtain completed four-excerpt listening evidence from an audio-capable reviewer",
       "due": "2027-01-01T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the Edison and Tesla film as loud as other videos; nothing else in it changes",
@@ -324793,12 +324798,14 @@
       ],
       "hold": {
         "type": "capability",
-        "condition": "Required four-excerpt listening check cannot be performed: session tool inspection exposes text and still-image perception, with no demonstrated audio input. No claim of listening and no media changed.",
-        "check_at": "2026-12-31T14:02:19+00:00",
+        "condition": "J7561: Video Understanding mock probe explicitly omitted audio because this session does not support audio input. Prior Gemini listen exited 0 but LISTEN_GEMINI.md is absent; log ends waiting for extraction, not a completed four-excerpt listening verdict. Required listening evidence remains unavailable.",
+        "check_at": "2026-12-31T14:02:19Z",
         "requires": [
           "audio_input"
         ],
-        "recheck_task": "J7561"
+        "last_recheck": "J7561",
+        "checked_at": "2026-12-31T13:05:12+00:00",
+        "checked_by": "codex"
       },
       "required_capabilities": [
         "audio_input"
