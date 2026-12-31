@@ -332346,19 +332346,29 @@
           "at": "2026-12-31T21:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T21:52Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Started in an isolated worktree; disk 13 GB free (nas_offload started by codex earlier)"
         }
       ],
-      "remaining_action": "Restore structured hold without weakening audio requirements",
+      "remaining_action": "Read jobs.py wait and routing code",
       "due": "2027-01-01T00:15:00Z",
       "kind": "assembly",
       "plain": "Restore the narration review hold and independent reviewer assignment",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T21:48Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 4,
+        "at": "2026-12-31T21:52Z",
+        "by": "claudecode",
+        "plan": [
+          "Read wait and routing code",
+          "Add Chief hold transition and producer exclusion with tests",
+          "Open PR for Chief",
+          "Park for Chief to apply holds"
+        ],
+        "note": "Started in an isolated worktree; disk 13 GB free (nas_offload started by codex earlier)"
       }
     }
   ],
