@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7560 | mini | blocked | gemini | – | studio · Package and upload HOS 137 long v07 (Accidental Inventions: 5 Mistakes That Worked) Private, 2027-01-21T18:00Z |  |
 | J7562 | mini | open (after J7566) | – | – | 033 script · facts · WW2 033 P-40: independent facts check of script v01 |  |
 | J7563 | mini | open (after J7562) | – | – | 033 script · for codex · review · WW2 033 P-40: independent script mark of script v01 |  |
-| J7569 | mini | open | – | – | review · Verify condition for J7541 |  |
+| J7569 | mini | claimed | codex | 2026-12-31T17:15Z | review · Verify condition for J7541 |  |
 | J7570 | mini | blocked | codex | – | 137 upload · studio · HOS 137 finish existing Private upload in Studio |  |
 | J7571 | mini | blocked | codex | – | 137 upload · studio · HOS 137 public launch: post and pin approved question |  |
 | J7572 | mini | blocked | codex | – | 137 upload · studio · HOS 137 thumbnail-only test 14-day readback |  |
