@@ -326314,9 +326314,14 @@
           "at": "2026-12-31T13:34Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified exact NAS v07 master (545492f6..., 558.755s, 1080p30), SRT (8fdc366a...), Chief-picked launch thumb A (391bdeb1...) & arm B (e3cef240...), v06/v07 chapters (0:00/1:19/2:29/4:47/7:07), all 8 archive rows incl. Scherff CC BY-SA 3.0, and live channel:audit (89 videos, 0 errors, 2027-01-14 slot open, no prior Trinity upload)."
+        },
+        {
+          "at": "2026-12-31T13:35Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Built description v02, pinned comment v01, SRT copy (8fdc366a...), and PACKAGE_MANIFEST.json in clean worktree gemini/J7558-hos136-package-upload; lint:package --film 136 PASS (0 errors, 0 warnings); dry-run verified SHA-256 545492f6..., thumb A, 8 tags, playlist PLEbpfUzWzcXU, Private + 2027-01-14T18:00:00.000Z."
         }
       ],
-      "remaining_action": "Build HOS 136 listing package (description v02, manifest, captions, pinned comment) and pass lint:package + dry-run",
+      "remaining_action": "Upload HOS 136 v07 Private scheduled 2027-01-14T18:00Z via youtube:package",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326339,9 +326344,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-31T13:34Z",
+        "at": "2026-12-31T13:35Z",
         "by": "gemini",
         "plan": [
           "Verify 136 v07 cut, thumbs, archive credits, chapters and live schedule",
@@ -326350,7 +326355,7 @@
           "Verify API readback, channel:audit, check_all.sh and update UPLOADS.json",
           "Open HOS PR, report on desk and thread, park for Chief merge"
         ],
-        "note": "Verified exact NAS v07 master (545492f6..., 558.755s, 1080p30), SRT (8fdc366a...), Chief-picked launch thumb A (391bdeb1"
+        "note": "Built description v02, pinned comment v01, SRT copy (8fdc366a...), and PACKAGE_MANIFEST.json in clean worktree gemini/J7"
       },
       "taskKeys": [
         "HOS:136"
