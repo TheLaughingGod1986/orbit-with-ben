@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7591 | any | blocked | macbook-2 | – | 032 script · facts · WW2 032 Fw 190 at Wright Field: independent facts check of the script |  |
 | J7592 | mini | open (after J7591) | – | – | 032 script · review · WW2 032 Fw 190 at Wright Field: first score and script mark, before recording |  |
 | J7594 | any | blocked | macbook | – | 031 script · facts · WW2 031 Willow Run: independent facts check of the script |  |
-| J7595 | mini | open (after J7594) | – | – | 031 script · review · WW2 031 Willow Run: first score and script mark, before recording |  |
+| J7595 | mini | open (after J7594) | – | – | 031 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 031 Willow Run: first score and script mark, before recording |  |
 | J7596 | mini | open | – | – | 128 upload · studio · HOS 128 Edison and Tesla: upload the louder cut v09 as a new Private video and move the date to it |  |
 | J7598 | mini | claimed | gemini | 2026-12-31T18:00Z | review · `gemini-argon` · Retention autopsy (48h): "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) |  |
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
