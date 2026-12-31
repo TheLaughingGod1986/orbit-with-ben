@@ -321554,20 +321554,29 @@
           "at": "2026-12-31T04:46Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T04:46Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Verify cloud recovery, then choose four or five similar channels within the original search cap",
+      "remaining_action": "Inspecting J7344 history, thread, and Claude cloud recovery status",
       "kind": "review",
       "recheck_of": "J7344",
       "due": "2026-12-31T05:45:20+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2026-12-31T04:46Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J7344 history & thread",
+          "Verify Claude cloud recovery & vidIQ",
+          "Update J7344 hold/reopen",
+          "Report on thread & finish"
+        ]
       }
     }
   ],
