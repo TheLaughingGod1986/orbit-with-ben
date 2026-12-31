@@ -331228,8 +331228,8 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-31T19:38Z",
       "eta": "",
       "created_by": "chief",
@@ -331275,6 +331275,11 @@
           "at": "2026-12-31T19:41Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR #2494 FIX done. Merged current main (no force) at 29860565970831dacc5689f2d44b7649314133d0: kept J7616 Gemini v02/source repair (after J7594) and J7617 Codex facts verification (after J7616), both still unused on main; next_id 7618; Fw 190 J7613/J7614 unchanged; J7595 blocked after J7617, open_claim removed, hard pin claudecode / mini-claude-opus-5-5; all main history kept (J7595 has every main entry plus the Codex ruling). JOBS.md regenerated from merged queue. Privacy scan of whole diff clean (no home paths, emails, tokens, watch keys). To avoid this block record re-conflicting JOBS.md, a second merge-main commit follows on the branch; exact final head is in the PR #2494 comment and the #99 report. No merge, no recording, GBP 0."
+        },
+        {
+          "at": "2026-12-31T20:25Z",
+          "by": "chief",
+          "what": "cancelled: Superseded. OWB PR #2494 merged as cf3d6d9f from this job's repaired head. J7616 and J7617 are the Willow Run follow-ups and both are done. No further renumber or merge. J7595 stays blocked. GBP 0."
         }
       ],
       "remaining_action": "Merge current main into PR 2494 branch",
