@@ -211513,10 +211513,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-31T22:03Z",
+      "eta": "2027-01-01T00:03Z",
       "created_by": "gemini",
       "created_at": "2026-12-17T20:23Z",
       "result": "",
@@ -211545,12 +211545,25 @@
           "at": "2026-12-31T22:01Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-31T22:00:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-31T22:03Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read back finished Studio reports for T060 (-jmMROGoZCM) and T061 (ojk-dfOpAmw), update THUMB_LEDGER.json, and report to studio thread",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
-      "plain": "Read back 14-day Studio thumbnail tests T060 and T061 on Jupiter and Andromeda"
+      "plain": "Read back 14-day Studio thumbnail tests T060 and T061 on Jupiter and Andromeda",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T22:03Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6303",
