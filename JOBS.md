@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7596 | mini | claimed | gemini | 2026-12-31T19:36Z | 128 upload · studio · HOS 128 Edison and Tesla: upload the louder cut v09 as a new Private video and move the date to it |  |
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
-| J7603 | mini | open | – | – | review · Verify condition for J6774 |  |
+| J7603 | mini | claimed | macbook | 2026-12-31T20:19Z | review · Verify condition for J6774 |  |
 | J7604 | mini | open | – | – | review · Verify condition for J6776 |  |
 
 Recently finished:
