@@ -327841,15 +327841,20 @@
           "at": "2026-12-31T15:25Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Armed 2-arm thumbnail-only A/B test on oTzsw6RhEC8 (A AIR ON FIRE? 391bdeb1... vs B MEASURED BY PAPER e3cef240..., thumbnail only, no title arms) and saved in Studio"
+        },
+        {
+          "at": "2026-12-31T15:27Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Hard-reload readback PASS for all 5 Studio items on oTzsw6RhEC8: Altered=Yes, en-GB standard captions serving (caption=true), 20s End Screen (GHZDsiH7L7A + frP_YrNShsU + Subscribe, startMs 538600), 2 Info Cards (8388279766290872965 frP_YrNShsU @ 121010ms, 8388279766290871656 GHZDsiH7L7A @ 191029ms), 2-arm thumbnail-only T&C (exp 1, INITIALIZED/NOT_PUBLIC, hasThumbnails=true, hasTitles=false). lint:package PASS; channel:audit 91 videos 0 errors."
         }
       ],
-      "remaining_action": "Running hard-reload readback of all five Studio items, Data API readback, lint:package, and channel:audit",
+      "remaining_action": "Queuing post-public follow-ups, committing HOS receipts PR, posting to HOS desk, and parking J7576 for Chief merge",
       "kind": "studio",
       "plain": "Finish the Studio settings on the already-uploaded HOS 136 Trinity film, without uploading it again",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-31T15:25Z",
+        "at": "2026-12-31T15:27Z",
         "by": "gemini",
         "plan": [
           "Read HOS 136 package and live Studio state",
@@ -327859,7 +327864,7 @@
           "Hard-reload readback of all five settings",
           "Open HOS PR, queue pinned comment, post desk and park"
         ],
-        "note": "Armed 2-arm thumbnail-only A/B test on oTzsw6RhEC8 (A AIR ON FIRE? 391bdeb1... vs B MEASURED BY PAPER e3cef240..., thumb"
+        "note": "Hard-reload readback PASS for all 5 Studio items on oTzsw6RhEC8: Altered=Yes, en-GB standard captions serving (caption=t"
       },
       "taskKeys": [
         "HOS:136"
