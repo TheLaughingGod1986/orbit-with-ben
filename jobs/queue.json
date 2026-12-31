@@ -323632,13 +323632,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-31T10:30Z",
-      "eta": "2026-12-31T12:30Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T10:29Z",
-      "result": "",
+      "result": "NOT MET: J6996 publish pending. J7533 (Publish J6996 via Claude Code, b806bd0b27) open/unclaimed; no J6996 branch on origin, no PR. Hold updated via wait --recheck J7532, check-at 31 Dec 13:30Z. No upload, spend or schedule change.",
       "history": [
         {
           "at": "2026-12-31T10:29Z",
@@ -323649,6 +323649,11 @@
           "at": "2026-12-31T10:30Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T10:30Z",
+          "by": "claudecode",
+          "what": "done: NOT MET: J6996 publish pending. J7533 (Publish J6996 via Claude Code, b806bd0b27) open/unclaimed; no J6996 branch on origin, no PR. Hold updated via wait --recheck J7532, check-at 31 Dec 13:30Z. No upload, spend or schedule change."
         }
       ],
       "remaining_action": "Verify readiness: Submit v06 mark and evidence for Claude final approval and watch staging",
