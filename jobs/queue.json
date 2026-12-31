@@ -211555,23 +211555,29 @@
           "at": "2026-12-31T22:03Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-31T22:04Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified existing T060/T061 ledger rows, NAS dirs, and CDP 9223 Studio tab readiness"
         }
       ],
-      "remaining_action": "Inspecting existing ledger rows, readback scripts, and recent readback conventions",
+      "remaining_action": "Reading Studio CDP 9223 experiment state and reports for Jupiter T060 and Andromeda T061",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
       "plain": "Read back 14-day Studio thumbnail tests T060 and T061 on Jupiter and Andromeda",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-31T22:03Z",
+        "at": "2026-12-31T22:04Z",
         "by": "gemini",
         "plan": [
           "Check ledger & scripts",
           "Read Studio T060 & T061",
           "Archive NAS evidence & open PR",
           "Post report & finish"
-        ]
+        ],
+        "note": "Verified existing T060/T061 ledger rows, NAS dirs, and CDP 9223 Studio tab readiness"
       },
       "taskKeys": [
         "OWB:020",
