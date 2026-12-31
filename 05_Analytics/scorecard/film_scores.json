@@ -84,7 +84,7 @@
     },
     {
       "id": "HOS:128",
-      "cut": "v07",
+      "cut": "v08",
       "seconds": 623,
       "markedAt": "2026-12-31",
       "markedBy": "gemini (mini)",
@@ -110,14 +110,10 @@
         "question": "Title question 'Why does every wall socket use alternating current instead of Edison's direct current?' (0:00-0:06.1) is fully settled (transformers + Tesla polyphase motor + Chicago 1893 & Niagara 22-mile transmission to Buffalo) at 8:35 (515 s, 82.7% of 622.7 s), closing with the modern AC/DC synthesis at 10:03 (96.8%)",
         "people": "The AC vs DC electrical-grid battle and Edison vs Westinghouse/Tesla stakes run continuously from the 0:00 wall socket across all six parts to 10:03 ('found room for both')",
         "payoff": "Four concrete planted-and-paid-off threads: wall socket AC vs DC, DC inside your phone charger, Pearl Street <1-mile reach vs Niagara 22 miles, and high-voltage safety risks",
-        "pictures": "Longest single cut is P5:02c at 7.54 s (<=12 s), so the rubric point is 2/2; however, v07 is HELD from Ben's watch because picture_qa and polish_gate FAIL on N2:SAFETYa (1:52 horizontal gutter at 0.867 caused by floating 2D stick-poles ending at y=930, not the etching frame), 1:39.83-1:55.15 runs 15.32 s of three flat-brown 2D drawings back-to-back (including P2:02c -> P2:02d breaching the HOS back-to-back full-frame teach-graphic rule), and AC VS DC at 0:00-0:03.8 sits directly over the bright white wall socket",
-        "firstLook": "J7489 (gemini mini, independent non-builder), hos128_cut_v07_with_music.mp4 d4064ae4: native 1920x1080 and 168x94 frames at 0.0-3.0 s show modern wall socket + pulsing blue-gold electric current arc to overhead pole transformer from 0:00.0 (subjectSeen 0.0 s); 'AC VS DC' appears on screen at 0:00.0 (move off the bright wall socket to lower-right walnut panelling in v08) and 'alternating current' / 'Edison's direct current' are spoken at 0:02.5-0:06.08 (subjectNamed 0.0 s written / 2.5 s spoken)"
+        "pictures": "Longest single cut is P5:02c at 7.54 s (<=12 s), all 149 cuts PASS picture_qa and polish_gate with zero fails and zero new waivers (no reviewed-ok added in J7515 / HOS PR #1414). Direct watch & listen of 1:28-2:20 confirms P2:02d (HEAT LOST over moving 3D P1_02a rooftop) and N2:SAFETYa (uncropped Broadway etching + exact credit over moving 3D P1_02b dusk street) move smoothly with zero freeze, eliminating the v07 0.867 horizontal gutter and 15.32 s back-to-back drawing wall",
+        "firstLook": "J7489 (gemini mini, independent non-builder), hos128_cut_v08_with_music.mp4 bfafd6c4: native 1920x1080 and 168x94 frames at 0.0-3.0 s show modern wall socket + pulsing blue-gold electric current arc to overhead pole transformer from 0:00.0 (subjectSeen 0.0 s); 'AC VS DC' sits cleanly at (1460, 910) on dark lower-right walnut panelling, clear of both socket and blue arc and sharp at 168x94 phone size, while 'alternating current' / 'Edison's direct current' are spoken at 0:02.5-0:06.08 (subjectNamed 0.0 s written / 2.5 s spoken)"
       },
-      "fixes": [
-        "N2:SAFETYa (1:49.57-1:55.15, picture_qa/polish_gate FAIL horizontal gutter at 0.867 + 15.32 s 3-drawing wall): replace the 2D stick-pole drawing behind the unchanged uncropped Broadway etching and exact credit with already-approved, unused 3D Flow clip 04_Generated-Clips/clips_v01/P1_02b_lite8s_t01_silent.mp4 (CLIP_DECISIONS_v02 KEEP, sha256 8fa030ce, darkened behind the etching; GBP 0, 0 Flow credits).",
-        "P2:02d (1:44.64-1:49.57, back-to-back full-frame teach graphic after P2:02c): replace the 2D flat-brown copper-coil drawing behind the HEAT LOST box with already-approved, unused 3D Flow clip 04_Generated-Clips/clips_v01/P1_02a_lite8s_t01_silent.mp4 (CLIP_DECISIONS_v02 KEEP, sha256 c2463e58, copper coils/overhead wire visible on left and HEAT LOST on right; GBP 0, 0 Flow credits).",
-        "P1:01a (0:00-0:03.8): move AC VS DC label from (320, 885) (directly over the bright white wall socket, washing out VS DC at 168x94) to (1460, 910) on the clean dark walnut panelling lower-right, clear of both socket and blue arc."
-      ],
+      "fixes": [],
       "packaging": {
         "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
         "titlePlain": true,
@@ -135,6 +131,7 @@
         "by": "gemini cold script subagent (c7ba2bd3, script v03 only)",
         "at": "2026-12-30"
       },
+      "note": "Independent audiovisual re-check and film score by gemini (J7489, jobs/reviews/J7489/REVIEW.md) on exact studio-live cut_v08 hos128_cut_v08_with_music.mp4 (sha256 bfafd6c4, 8,748,967,941 bytes, 622.714 s, HOS PR #1414). Direct watch & listen of 0:00-0:08 and 1:28-2:21 confirms all three J7515 repairs PASS: AC VS DC moved cleanly to lower-right walnut panelling (sharp at 1920x1080 & 168x94), 0:06.33 splice seamless, P2:02d HEAT LOST over moving P1_02a rooftop and N2:SAFETYa Broadway etching over moving P1_02b dusk street both move smoothly with zero freeze, zero 0.867 gutter, and no back-to-back full-frame teach graphics. Independent full 18,681-frame video MD5 comparison against v07 proves 18,252 untouched frames bit-identical (0 diffs outside 0:00-0:03.767 and 1:44.633-1:55.167) and audio stream SHA-256 b83a8029 byte-identical. All 6 machine gates (picture_qa/polish_gate/music_gate/sfx_kit/cut_verify/decode) and check_all.sh 128 PASS with zero new waivers. Film score 10/10 ready (no 0s, First Look PASS 0.0 s / 0.0 s; exact v06 and v07 entries preserved unmodified under previous). Staged on Ben's watch page via jobs.py awaits (card HOS:128, version v08, due Mon 4 Jan 2027 12:00 London, airs Thu 7 Jan 2027 18:00 London; R2 720p watch copy verified playable).",
       "previous": [
         {
           "id": "HOS:128",
@@ -190,9 +187,63 @@
             "at": "2026-12-30"
           },
           "note": "Independent audiovisual cut review and film score by gemini (J6863, jobs/reviews/J6863/REVIEW.md) on exact studio-live cut_v06 hos128_cut_v06_with_music.mp4 (sha256 cd913397, 632.714 s). Demonstrated direct audio_input and moving_video_input across full 10:32.7 runtime: 8:24-8:44 Niagara swell is completely clear by ear (no dip needed); all 22 reuse pairs checked at 100% 1920x1080 and in motion — both new backgrounds (P2:02d and N2:SAFETYa) are clearly noticeable repeats, while the 20 inherited archive backdrops remain accepted per Chief's 30 Dec ruling. Film score 8/10 FIX FIRST (opening=0 due to answerGivenAway at 0:06.5-0:14.2 + TRANSFORMERS LIFT AC; First Look PASS 0.0 s / 0.0 s; packaging 4/4; blind second opinion 6/10). Held off Ben's watch pending bounded v07 fix (opening trim + 2 Flow Veo Lite takes) and spot re-check."
+        },
+        {
+          "id": "HOS:128",
+          "cut": "v07",
+          "seconds": 623,
+          "markedAt": "2026-12-31",
+          "markedBy": "gemini (mini)",
+          "knewResult": false,
+          "measured": {
+            "storyStarts": 0.0,
+            "answerGivenAway": false,
+            "questionAsked": true,
+            "answeredAt": 515,
+            "followed": "all through",
+            "payoffs": [
+              "Wall socket AC vs DC, 0:00 and 8:42-9:15",
+              "Surprise twist putting direct current inside your phone today, 0:12 and 9:15-9:32",
+              "Pearl Street under-1-mile DC reach vs Niagara 22-mile line to Buffalo, 0:50 and 8:25-8:35",
+              "Deadly high-voltage overhead wire risks, 0:09 and 1:50 / 5:35-6:12"
+            ],
+            "longestPicture": 7.54,
+            "subjectSeen": 0.0,
+            "subjectNamed": 0.0
+          },
+          "why": {
+            "opening": "Wall socket, glowing AC arc, and title question open at 0:00; 0:06.33 splice cleanly removed the opening answer sentence and TRANSFORMERS LIFT AC, and full audiovisual check of 0:00-1:05 confirms nothing says or shows why AC won before 1:00 (opening 0 -> 2)",
+            "question": "Title question 'Why does every wall socket use alternating current instead of Edison's direct current?' (0:00-0:06.1) is fully settled (transformers + Tesla polyphase motor + Chicago 1893 & Niagara 22-mile transmission to Buffalo) at 8:35 (515 s, 82.7% of 622.7 s), closing with the modern AC/DC synthesis at 10:03 (96.8%)",
+            "people": "The AC vs DC electrical-grid battle and Edison vs Westinghouse/Tesla stakes run continuously from the 0:00 wall socket across all six parts to 10:03 ('found room for both')",
+            "payoff": "Four concrete planted-and-paid-off threads: wall socket AC vs DC, DC inside your phone charger, Pearl Street <1-mile reach vs Niagara 22 miles, and high-voltage safety risks",
+            "pictures": "Longest single cut is P5:02c at 7.54 s (<=12 s), so the rubric point is 2/2; however, v07 is HELD from Ben's watch because picture_qa and polish_gate FAIL on N2:SAFETYa (1:52 horizontal gutter at 0.867 caused by floating 2D stick-poles ending at y=930, not the etching frame), 1:39.83-1:55.15 runs 15.32 s of three flat-brown 2D drawings back-to-back (including P2:02c -> P2:02d breaching the HOS back-to-back full-frame teach-graphic rule), and AC VS DC at 0:00-0:03.8 sits directly over the bright white wall socket",
+            "firstLook": "J7489 (gemini mini, independent non-builder), hos128_cut_v07_with_music.mp4 d4064ae4: native 1920x1080 and 168x94 frames at 0.0-3.0 s show modern wall socket + pulsing blue-gold electric current arc to overhead pole transformer from 0:00.0 (subjectSeen 0.0 s); 'AC VS DC' appears on screen at 0:00.0 (move off the bright wall socket to lower-right walnut panelling in v08) and 'alternating current' / 'Edison's direct current' are spoken at 0:02.5-0:06.08 (subjectNamed 0.0 s written / 2.5 s spoken)"
+          },
+          "fixes": [
+            "N2:SAFETYa (1:49.57-1:55.15, picture_qa/polish_gate FAIL horizontal gutter at 0.867 + 15.32 s 3-drawing wall): replace the 2D stick-pole drawing behind the unchanged uncropped Broadway etching and exact credit with already-approved, unused 3D Flow clip 04_Generated-Clips/clips_v01/P1_02b_lite8s_t01_silent.mp4 (CLIP_DECISIONS_v02 KEEP, sha256 8fa030ce, darkened behind the etching; GBP 0, 0 Flow credits).",
+            "P2:02d (1:44.64-1:49.57, back-to-back full-frame teach graphic after P2:02c): replace the 2D flat-brown copper-coil drawing behind the HEAT LOST box with already-approved, unused 3D Flow clip 04_Generated-Clips/clips_v01/P1_02a_lite8s_t01_silent.mp4 (CLIP_DECISIONS_v02 KEEP, sha256 c2463e58, copper coils/overhead wire visible on left and HEAT LOST on right; GBP 0, 0 Flow credits).",
+            "P1:01a (0:00-0:03.8): move AC VS DC label from (320, 885) (directly over the bright white wall socket, washing out VS DC at 168x94) to (1460, 910) on the clean dark walnut panelling lower-right, clear of both socket and blue arc."
+          ],
+          "packaging": {
+            "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+            "titlePlain": true,
+            "titleHook": true,
+            "thumbReads": true,
+            "thumbSameStory": true,
+            "why": {
+              "title": "States the subject plainly (Why Do We Use AC Instead of DC?) with a clear rivalry hook (Edison vs Tesla)",
+              "thumbnail": "Chief-picked launch A (hos_128_thumb_A_wasted_as_heat_v01.jpg, 08_Thumbnail/CHIEF_PICK_v01.md) verified at 168x94: crisp cream/gold serif 'WASTED AS HEAT', Explorer lower-left, glowing overheated copper conductors + brass transformer clear at phone size and matched to the title"
+            }
+          },
+          "packFixes": [],
+          "second": {
+            "mark": 6,
+            "by": "gemini cold script subagent (c7ba2bd3, script v03 only)",
+            "at": "2026-12-30"
+          },
+          "note": "Independent audiovisual spot re-check and film score by gemini (J7489, jobs/reviews/J7489/REVIEW.md) on exact studio-live cut_v07 hos128_cut_v07_with_music.mp4 (sha256 d4064ae4, 622.714 s). Opening splice at 0:06.33 PASS by ear and eye, no AC answer before 1:00 PASS, captions (156 cues) and 5 chapter times (1:28, 3:36, 5:17, 6:56, 8:40) PASS, music_gate/sfx_kit/cut_verify/decode PASS. Film score 10/10 (no 0s, First Look PASS 0.0 s / 0.0 s; exact v06 entry preserved unmodified under previous). HELD off Ben's watch page and parked for Chief: (1) N2:SAFETYa 1:52 horizontal gutter at 0.867 is the empty band below floating 2D stick-poles ending at y=930 (not the etching/frame border), so NOT added to reviewed-ok and picture_qa/polish_gate remain FAIL; (2) 1:28-2:20 viewer watch fails with a 15.32 s unbroken wall of 3 flat-brown 2D drawings (1:39.83-1:55.15, P2:02c -> P2:02d -> N2:SAFETYa, breaching the back-to-back full-frame teach-graphic rule); (3) AC VS DC at 0:00-0:03.8 sits directly over the bright wall socket. Bounded GBP 0 v08 repair named using already-KEEP unused clips P1_02b (N2:SAFETYa) and P1_02a (P2:02d) freed by the opening trim."
         }
-      ],
-      "note": "Independent audiovisual spot re-check and film score by gemini (J7489, jobs/reviews/J7489/REVIEW.md) on exact studio-live cut_v07 hos128_cut_v07_with_music.mp4 (sha256 d4064ae4, 622.714 s). Opening splice at 0:06.33 PASS by ear and eye, no AC answer before 1:00 PASS, captions (156 cues) and 5 chapter times (1:28, 3:36, 5:17, 6:56, 8:40) PASS, music_gate/sfx_kit/cut_verify/decode PASS. Film score 10/10 (no 0s, First Look PASS 0.0 s / 0.0 s; exact v06 entry preserved unmodified under previous). HELD off Ben's watch page and parked for Chief: (1) N2:SAFETYa 1:52 horizontal gutter at 0.867 is the empty band below floating 2D stick-poles ending at y=930 (not the etching/frame border), so NOT added to reviewed-ok and picture_qa/polish_gate remain FAIL; (2) 1:28-2:20 viewer watch fails with a 15.32 s unbroken wall of 3 flat-brown 2D drawings (1:39.83-1:55.15, P2:02c -> P2:02d -> N2:SAFETYa, breaching the back-to-back full-frame teach-graphic rule); (3) AC VS DC at 0:00-0:03.8 sits directly over the bright wall socket. Bounded GBP 0 v08 repair named using already-KEEP unused clips P1_02b (N2:SAFETYa) and P1_02a (P2:02d) freed by the opening trim."
+      ]
     },
     {
       "id": "WW2:025",

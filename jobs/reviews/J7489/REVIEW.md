@@ -1,4 +1,50 @@
-# J7489: HOS 128 Edison and Tesla — Independent Spot Re-Check & Film Score (cut v07)
+# J7489: HOS 128 Edison and Tesla — Independent Re-Check, Parity Proof, Film Score & Watch-Page Staging (`cut v08`)
+
+- **Reviewer:** `gemini` (independent non-builder QA worker on Mac mini; cut `v08` built by `codex` in `J7515` / HOS PR `#1414`)
+- **Date:** 2026-12-31 · **Spend:** GBP 0
+- **Candidate reviewed:** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/cut_v08/hos128_cut_v08_with_music.mp4`
+- **Independently verified NAS SHA-256:** `bfafd6c49ee71f7b7995ae17ec095757fcf771bb7ada58b5f300353afcd978bd` (`8,748,967,941` bytes; exact match to `IDENTITY_v08.json` and local SSD copy)
+- **Format:** `1920×1080`, `30 fps` CFR H.264 `High 4:4:4 Predictive` (`yuv420p` lossless for pixel identity across untouched frames; `watch_phone_copy.py` produces a `1280×720` H.264 `High` `yuv420p` `+faststart` phone copy for Ben's browser player), AAC LC 48 kHz stereo (`622.714 s`, `10:22.7`, `18,681` frames, `149` cuts)
+- **Demonstrated direct inputs (`chief_relay.py capabilities`):** `audio_input,moving_video_input` via `read_file` (`VideoOptions ContentLayers=[frames,audio]`) on independently extracted `v08` clips covering `0:00–0:08` (`seg_000_008.mp4`, `2 fps` high res + audio), `1:28–2:21` (`seg_088_141.mp4`, `1 fps` in two halves `0–27 s` & `27–53 s` + audio), and `1:44–1:56` (`seg_104_116.mp4`, `2 fps` high res + audio), plus independent native `1920×1080` and `168×94` stills (`frame_001_5.png`, `frame_001_5_phone.png`, `opening.png`, `opening_phone.png`, `heat.png`, `wires.png`).
+
+## Verdict (`v08`): **PASS — `10 / 10 ready` (no `0`s, First Look PASS) — STAGED ON BEN'S WATCH PAGE & PLAYBACK VERIFIED**
+
+Per Chief Claude's 31 Dec `04:44Z` instruction (*"8 or more with no 0 goes on Ben's watch page as already written (card HOS:128, due Monday 4 January 12:00 London, airs Thursday 7 January 18:00 London), and check it plays"*):
+
+1. **Direct watch & listen of `0:00–0:06` (`seg_000_008.mp4` + `frame_001_5.png` / `frame_001_5_phone.png`) — PASS.**
+   - `P1:01a` (`0:00–0:03.8`): `AC VS DC` now sits cleanly at `(1460, 910)` on the dark walnut panelling lower-right, completely off both the illuminated white wall socket and the pulsing blue electric arc, fading in and out cleanly and remaining crisp at `168×94` phone size.
+   - `0:06.33` splice: completely seamless by ear and eye (`"...instead of Edison's direct current? [natural breath] At stake were vast..."`), zero clicks, pops, or clipped syllables. First Look PASS (`subjectSeen: 0.0 s`, `subjectNamed: 0.0 s`).
+2. **Direct watch & listen of `1:28–2:20` (`seg_088_141.mp4` + `seg_104_116.mp4`) — PASS.**
+   - `P2:02d` (`1:44.64–1:49.57`, `148` frames): `HEAT LOST` translucent box (`1× voltage` vs `10× voltage`, `Same power`) sits cleanly on the right over moving 3D Victorian dusk rooftop `P1_02a_lite8s_t01_silent.mp4` (`c2463e58`), with gleaming copper coils and glowing overhead wires clear on the left. Camera glides smoothly across the full shot with zero freeze while the `10× voltage` bar shrinks in exact sync with *"one hundredth the wasted heat"*.
+   - `N2:SAFETYa` (`1:49.57–1:55.15`, `168` frames): uncropped Broadway wires etching in its gold/walnut frame + crisp Didot bottom-left credit (*Book of Old New York (1913), via Wikimedia Commons*) floats over moving 3D dusk Victorian cobblestone street `P1_02b_lite8s_t01_silent.mp4` (`8fa030ce`). Continuous smooth street camera glide with zero freeze, zero floating stick-poles, and zero `0.867` horizontal gutter.
+   - Completely eliminates `v07`'s `15.32 s` 3-drawing wall (`P2:02c` → `P2:02d` → `N2:SAFETYa`) and restores natural 3D-world rhythm into `N2:SAFETYb` (`STEP UP, STEP DOWN`), `N2:INDUCTIONa–d`, and `P2:03a` (`Budapest, 1885`).
+3. **Independent untouched-frame & audio parity proof (`v08` vs `v07`) — PASS.**
+   - Computed full `18,681`-frame video MD5s independently via `ffmpeg -map 0:v:0 -f framemd5` on NAS `v07` (`d4064ae4`) vs SHA-256-verified `v08` (`bfafd6c4`):
+     - **`18,252 / 18,252` untouched frames BIT-IDENTICAL (`0` mismatches).**
+     - **`429` differing frames strictly inside the two edited windows:** frames `0..112` (`0.000–3.767 s`, `P1:01a` label move) and frames `3139..3454` (`104.633–115.167 s`, `P2:02d` & `N2:SAFETYa` moving backdrops).
+     - **`0` frame differences anywhere outside `0:00–0:06` and `1:28–2:20`.**
+   - Audio stream packet hash (`ffmpeg -map 0:a:0 -c copy -f hash -hash sha256`): **`b83a8029e816d05af30f6fb3119df9f498424cc84329cea732eb5a4ef71a88c6`** — byte-identical to `v07`.
+4. **Machine gates & zero-waiver confirmation — PASS.**
+   - Verified `cut_v08/evidence/GATE_EXIT_CODES.json`, logs, and `git diff origin/main..origin/codex/J7515-v08` (HOS PR `#1414`):
+     - `picture_qa`: **PASS** (`0` of `149` cuts fail, `10` inherited low-detail warns)
+     - `polish_gate`: **PASS** (`0` of `149` rows fail, `10` inherited warns; `P2:02d heat_overlay_moving_v08` = `ok`, `N2:SAFETYa archive_moving_v08` = `ok`)
+     - `music_gate`: **PASS** (`632.7 s` bed / `622.7 s` cut, ~75.0 BPM, brief `Pace: 62-78 BPM`)
+     - `sfx_kit level`: **PASS** (`VO -19.5 LUFS`, `SFX -48.3 LUFS`, `12` hits)
+     - `cut_verify`: **PASS** (`18,681` frames, `148` boundaries, `147` clear, `0` drifted onto speech)
+     - `ffmpeg` full decode: **PASS** (exit `0`) · `check_all.sh 128`: **ALL CHECKS PASS**
+     - **Zero new waivers / zero changes to `reviewed-ok`** (HOS PR `#1414` touches no waiver files; `PICTURE_QA.md` lists only the `9` previously-approved rulings from Dec 24 / Dec 30).
+5. **Film score (`05_Analytics/scorecard/film_scores.json`) — `10 / 10 ready`.**
+   - Updated the one `HOS:128` row to `cut: "v08"` (`fixes: []`, `opening=2 question=2 people=2 payoff=2 pictures=2`, First Look PASS `0.0 s / 0.0 s`, packaging `4/4`, blind second opinion `6/10`; both `v06` and `v07` preserved unmodified under `previous`).
+   - Verified with `python3 scripts/film_score.py` and `python3 -m unittest scripts/test_film_score.py` (`17/17 OK`).
+6. **Ben's watch page & live playback check — VERIFIED.**
+   - Armed `jobs.py awaits J7489` (card `HOS:128`, type `long`, version `v08`, due **Monday 4 January 2027 12:00 London**, airs **Thursday 7 January 2027 18:00 London**, fallback: HOS 011 Anesthesia `v05` approved standby).
+   - Built and uploaded the `720p` R2 watch copy via `scripts/watch_phone_copy.py` (watch id `hos-j7489-v08-0edd65571e0baa523957`, registered in `~/.config/studio-kanban/watch_uploads.json` under the exact NAS path).
+   - Live playback check on the signed `/api/watch?v=hos-j7489-v08-0edd65571e0baa523957` stream returned **`HTTP/2 302` → `HTTP/1.1 206 Partial Content`**, `Content-Type: video/mp4`, `98,223,423` bytes (`Accept-Ranges: bytes`), and live `ffprobe` confirmed playable `1280×720` H.264 `High` `yuv420p` + `AAC LC 48000 Hz stereo`, exact duration **`622.714 s`**.
+- **Next for Chief:** Merge HOS PR `#1414` (`v08` records) and this OWB PR (`REVIEW.md` + `film_scores.json` `v08`). No worker approval, merge, upload, or spend performed.
+
+---
+
+# Prior Record — J7489: HOS 128 Edison and Tesla — Independent Spot Re-Check & Film Score (`cut v07`)
 
 - **Reviewer:** `gemini` (independent non-builder QA worker on Mac mini; cut `v07` built by `codex` in J7488)
 - **Date:** 2026-12-31
