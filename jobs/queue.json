@@ -13997,6 +13997,11 @@
           "at": "2026-12-31T09:01Z",
           "by": "relay",
           "what": "condition verification queued: J7524"
+        },
+        {
+          "at": "2026-12-31T09:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-31T15:00:00Z"
         }
       ],
       "remaining_action": "Recheck floating dry docks vidIQ demand on a vidIQ-capable worker (when vidIQ credit allows) before script lock or VO",
@@ -14005,10 +14010,12 @@
       "plain": "Run Claude's viewer test on WW2 film 007 opening, confirm vidIQ keyword demand, lock topic and script, and queue voice-over for after 30 Nov reset.",
       "cloud_only": true,
       "hold": {
-        "type": "credits",
-        "condition": "One last search read once vidIQ credits renew (30 December 23:24Z). Still under 750 searches a month: record the no-go, move WW2:007 to ideas and close",
-        "check_at": "2026-12-31T10:01:25+00:00",
-        "recheck_task": "J7524"
+        "type": "input",
+        "condition": "UNVERIFIED 31 Dec 09:10Z (J7524, claudecode on Mini): the post-reset vidIQ search read for floating dry dock / floating dry dock ww2 has not been done. Chief commit 25da446ee7 (31 Dec 00:49Z) says vidIQ credits renewed, but no newer read exists: ww2 05_Analytics/search_research latest is 2026-12-20.md (pre-reset), no OWB or ww2 commit since 30 Dec 23:00Z reads 007 demand. The Mini has no vidIQ tool (claude mcp list: no MCP servers; none in ~/.codex/config.toml or ~/.gemini/settings.json), so this run could not read it. Needs a Claude cloud lane (J3481 is cloud_only; J6542 FOH February search is open in the same lane and could include it). Last proven reading stays J5412 (10 Dec, PR #1868): each phrase <750/mo. If the cloud read is still <750/mo: record the no-go, move WW2:007 to ideas and close. Keep WW2 007 undated and production held.",
+        "check_at": "2026-12-31T15:00:00Z",
+        "last_recheck": "J7524",
+        "checked_at": "2026-12-31T09:03:47+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
