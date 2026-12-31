@@ -331254,9 +331254,14 @@
           "at": "2026-12-31T19:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T19:51Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7616; fetched WW2 PR #798 (142e2e1499) and PR #803 (b00fc1271c)."
         }
       ],
-      "remaining_action": "Revise Willow Run narration and source ledger against every facts-audit correction",
+      "remaining_action": "Reading PR #798 v01 script, PR #803 facts audit, and 031 project brief",
       "due": "2027-01-05T18:00:00Z",
       "for": "gemini",
       "kind": "script",
@@ -331269,11 +331274,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-31T19:51Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect v01 and facts audit",
+          "Verify primary sources and Sorensen quotes",
+          "Draft NARRATION_v02 and SCRIPT.md",
+          "Update SOURCES.md and correction ledger",
+          "Verify constraints and open WW2 PR"
+        ],
+        "note": "Claimed J7616; fetched WW2 PR #798 (142e2e1499) and PR #803 (b00fc1271c)."
       }
     },
     {
