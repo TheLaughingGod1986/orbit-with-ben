@@ -307252,7 +307252,7 @@
     {
       "id": "J7344",
       "title": "FOH: four or five more similar channels for the weekly comparison (vidIQ)",
-      "needs": "mini",
+      "needs": "cloud",
       "repo": "ww2",
       "body": "SIMILAR CHANNELS (29 December). Ben, 29 Dec: a weekly report against our top competitors, \"similar to our source channel, as in amount of subscribers, age of channel and growth\". scripts/peers_week.py does it; the list is peer_groups in 05_Analytics/market/watchlist.json. The five there are all bigger than us (591 to 4,520 subscribers on 25 November).\nAfter vidIQ renews on 30 December: at most 6 searches (30 credits) for channels opened since 1 October 2026, English, full-length Second World War films, under 500 subscribers, at least four films out and one in the last ten days. Write the candidates down by opening date and subscribers BEFORE looking at any view count, and take the four or five nearest to us (opened about 22 November 2026, 7 subscribers). Do not drop one for doing badly or add one for doing well. Leave out Shorts-only channels and channels reading generated news.\nAdd id, title and created to peer_groups (they are then counted every morning; keep the locked ten-channel panel as it is), note the date they joined, run test_peers_week and test_market_track, push. They show \"no count\" in the comparison until two mornings are saved.",
       "ref": "",
@@ -307261,12 +307261,12 @@
       "after": "",
       "eta_min": 20,
       "status": "blocked",
-      "by": "macbook",
-      "since": "2026-12-31T02:59Z",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-29T14:59Z",
-      "result": "parked for Chief: J7344 requires vidIQ (<=6 searches / 30 credits after 30 Dec renewal), which is only available via Claude cloud MCP. Verified on MacBook: no vidIQ tool in session, no vidIQ MCP in .claude.json/.claude/settings.json/.codex/config.toml/antigravity-cli, no vidiq CLI, CDP 9222/9223/9224 closed, no 07_Content-Ops/.env (Mini also confirmed no vidIQ tool in J7496/J7499/J7500). Job lacked cloud_only=true and was rerouted to mini/open_claim during Claude cloud pause until 2026-12-31T04:41Z. Please set cloud_only=true, hand back to Claude cloud (needs=cloud, for=claude), and reopen for Claude cloud's next run.",
+      "result": "Chief routing FIX recorded: waiting for the connector-enabled Claude cloud session to recover. No candidates approved; original research remains unfinished.",
       "history": [
         {
           "at": "2026-12-29T14:59Z",
@@ -307302,20 +307302,34 @@
           "at": "2026-12-31T03:02Z",
           "by": "macbook",
           "what": "blocked: parked for Chief: J7344 requires vidIQ (<=6 searches / 30 credits after 30 Dec renewal), which is only available via Claude cloud MCP. Verified on MacBook: no vidIQ tool in session, no vidIQ MCP in .claude.json/.claude/settings.json/.codex/config.toml/antigravity-cli, no vidiq CLI, CDP 9222/9223/9224 closed, no 07_Content-Ops/.env (Mini also confirmed no vidIQ tool in J7496/J7499/J7500). Job lacked cloud_only=true and was rerouted to mini/open_claim during Claude cloud pause until 2026-12-31T04:41Z. Please set cloud_only=true, hand back to Claude cloud (needs=cloud, for=claude), and reopen for Claude cloud's next run."
+        },
+        {
+          "at": "2026-12-31T03:13Z",
+          "by": "codex",
+          "what": "Chief ruling: FIX routing; no candidate approval. Restore Claude cloud with cloud_only=true, preserve the original six-search/30-credit cap and selection rules. Check cloud recovery and vidIQ access at 2026-12-31T04:45:00Z; resume immediately if verified. See jobs/reviews/J7344/REVIEW.md."
+        },
+        {
+          "at": "2026-12-31T03:13Z",
+          "by": "codex",
+          "what": "reopened: FIX routing recorded in jobs/reviews/J7344/REVIEW.md. Restore cloud-only Claude; retain six searches / 30 credits. Verify cloud recovery and connector access at 2026-12-31T04:45:00Z; no candidate approval."
+        },
+        {
+          "at": "2026-12-31T03:13Z",
+          "by": "codex",
+          "what": "handed back: Chief routing review: connector-dependent research returns to cloud; no CLI fallback."
+        },
+        {
+          "at": "2026-12-31T03:13Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T04:45:00Z"
         }
       ],
-      "remaining_action": "Choose more similar channels by age and size",
+      "remaining_action": "Verify cloud recovery, then choose four or five similar channels within the original search cap",
       "due": "2027-01-01T12:00:00Z",
       "kind": "review",
       "plain": "Pick four or five very small new channels like ours for the weekly comparison",
-      "rerouted_from": {
-        "needs": "cloud",
-        "for": "claude",
-        "model": "",
-        "status": "open",
-        "by": ""
-      },
-      "open_claim": true,
+      "cloud_only": true,
+      "for": "claude",
       "progress": {
         "step": 0,
         "of": 3,
@@ -307323,6 +307337,11 @@
         "by": "macbook",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Claude cloud has recovered from its recorded 04:41 UTC usage reset and its vidIQ connector answers. Verify recovery and live balance, then reopen J7344 in cloud only; retain six searches / 30 credits. Routing ruling: jobs/reviews/J7344/REVIEW.md.",
+        "check_at": "2026-12-31T04:45:00Z"
       }
     },
     {
