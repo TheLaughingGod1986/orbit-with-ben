@@ -83,7 +83,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7413 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 2 of 4 (11:35 pm London) |  |
 | J7414 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 3 of 4 (1:20 am London) |  |
 | J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
-| J7433 | mini | claimed | gemini | 2026-12-31T11:08Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7440 | any | open (after J6542) | – | – | 031 topic · facts · WW2 031 Willow Run: check the true story, sources and photographs |  |
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
 | J7492 | mini | blocked | macbook | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: music check on the bed laid in cut v06 |  |
@@ -98,15 +97,16 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
 | J7521 | mini | blocked | codex | – | 019 upload · studio · WW2 019: implement J7032 RED hold and reconcile rival evidence |  |
 | J7523 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7521 via Claude Code after privacy review (bce0660ddd) |  |
-| J7525 | mini | claimed | macbook | 2026-12-31T11:05Z | review · Verify condition for J6703 |  |
 | J7526 | mini | blocked | macbook-2 | – | review · Verify condition for J6996 |  |
 | J7528 | mini | claimed | claudecode | 2026-12-31T11:06Z | for claudecode · assembly · Repair PR 2466 queue ID collision for J7523 review |  |
-| J7529 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7521 via Claude Code after privacy review (bce0660ddd) |  |
+| J7529 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7530 | any | open | – | – | 019 upload · listing · WW2 019: finish scored hook evidence after J7521 review |  |
+| J7531 | mini | blocked | codex | – | 019 upload · studio · WW2 019: fresh rival check after RED rival ages out |  |
 
 Recently finished:
 
-- J7530 done: Verify condition for J3481 (J3481 condition UNMET/UNVERIFIED: vidIQ renewed per Chief 25da446ee7 but no post-reset floating dry dock read exists (ww2 search_research latest 2026-12-20); Mini has no vidIQ tool. J3481 kept blocked, wait recorded (last_recheck J7530, check 2026-12-31T15:00Z); needs a Claude cloud lane read. Last proven: J5412 <750/mo.)
 - J7527 done: Verify condition for J7433 (MET: J7433 pure date hold (31 Dec 09:00 London = 09:00Z) passed at 09:05Z; wait --type date --release-at-time --recheck J7527 accepted (release auto, check_at 09:07Z), so J7433 reopens itself; no Chief step needed)
+- J7525 done: Verify condition for J6703 (BOTH CONDITIONS MET for J6703 (only elected-Chief reopen remains): (1) vidIQ renewed past 2,000 credits — Cloud Claude read 2,058 at 31 Dec 00:49Z (65 spent; #8239782983, commit 25da446ee7) and Codex connector read 1,688 total (1,630 renewable + 58 add-on, resets 30 Jan 2027) at ~03:09Z (jobs/reviews/J7344/REVIEW.md, upheld by Claude #8244487965 at 04:41Z), with no vidIQ spend logged since (well above 100-credit budget; macbook has no local vidIQ tool for a 09:09Z ping). (2) J5436 is done since 24 Dec 19:27Z (4c7bcfc09b, records PR #2282 merged afdb758f). All original J6703 gates/addenda and cloud_only=true remain valid (due 31 Dec 12:00Z); WW2 input files verified present. Reopen is elected-Chief-only (do_reopen), so J6703 stays blocked with MET evidence recorded via wait --type input --recheck J7525 (check_at 2026-12-31T10:00:00Z) for Codex/Cloud Claude to reopen. GBP 0, 0 credits spent, no PR needed, all checkouts clean on main.)
 - J7524 done: Verify condition for J3481 (J3481 condition UNMET/UNVERIFIED: vidIQ renewed per Chief 25da446ee7 but no post-reset floating dry dock read exists (ww2 search_research latest 2026-12-20); Mini has no vidIQ tool. J3481 kept blocked, wait recorded (last_recheck J7524, check 2026-12-31T15:00Z); needs a Claude cloud lane read. Last proven: J5412 <750/mo.)
 - J7522 done: Publish J7333 via Claude Code after privacy review (ff138d0293) (Chief ACCEPT. PR2465 merged a1fbc7dc6cda142e758a66c1232cbc7453a6645b at 08:46:36Z; reviewed ff138d0293 verified ancestor of origin/main. PR2463 also merged. Safe merge stopped without writing because concurrent merge completed. Existing J7333 GREEN ruling accepted; close parent publication hold. J6772-J6776 follow-ups retain their existing dates and conditions; no live changes or spend.)
 - J7520 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (26 OWB + 10 HOS longs (112 OWB + 46 HOS Shorts; 1 HOS 0-view Short OhdDVA9kWBk omitted); CTR hits vs 4%: OWB 5/26 (7WOH8YGkPgU 7.7%, h8HGfyShEHI 5.0%, 6bbbvfCx6zY 5.0%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 14.3%, wiyfRnsTfTY 9.5%, VbPubYd6Fbs 8.0%, YqCWYlv_LCY 6.9%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.1%, uAomPaOBrM8 4.8%); studio_reach morning skipped (31 Dec); rebuilt report & published board (commit fced7fb910))
