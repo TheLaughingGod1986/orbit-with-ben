@@ -331030,7 +331030,7 @@
       "title": "Renumber PR 2494 Willow Run follow-ups off J7613 and J7614",
       "needs": "mini",
       "repo": "owb",
-      "body": "Chief review sweep, 31 Dec 2026: FIX. Do not merge OWB PR #2494 at bd9a15196819c6049c32349150836ba925d3a680.\n\nRead jobs/reviews/J7612/REVIEW_2026-12-31-1925.md. That head was previously clean, but main has since allocated J7613 and J7614 to WW2 032 Fw 190 corrections. The PR still adds Willow Run follow-ups under those same ids and points J7595 at J7614. merge-tree against current main conflicts in JOBS.md and jobs/queue.json.\n\nMerge current main into the existing PR branch. Do not force-push. Do not overwrite or renumber the Fw 190 jobs J7613 and J7614. Allocate fresh unused ids from the queue allocator for the Willow Run Gemini v02/source repair and the Codex facts verification. Update every reference, including J7595 after, both follow-up briefs, JOBS.md, and jobs/reviews/J7595/REVIEW.md.\n\nKeep J7595 blocked, open_claim removed, and the hard pin to claudecode / mini-claude-opus-5-5. Preserve concurrent queue history. Regenerate JOBS.md from the merged queue. Privacy-review the whole diff. Return the exact new head to the elected Chief. No merge, no recording, no spend. GBP 0.\n",
+      "body": "Chief review sweep, 31 Dec 2026: FIX. Do not merge OWB PR #2494 at bd9a15196819c6049c32349150836ba925d3a680.\n\nRead jobs/reviews/J7612/REVIEW_2026-12-31-1925.md. That head was previously clean, but main has since allocated J7613 and J7614 to WW2 032 Fw 190 corrections. The PR still adds Willow Run follow-ups under those same ids and points J7595 at J7614. merge-tree against current main conflicts in JOBS.md and jobs/queue.json.\n\nMerge current main into the existing PR branch. Do not force-push. Do not overwrite or renumber the Fw 190 jobs J7613 and J7614. Allocate fresh unused ids from the queue allocator for the Willow Run Gemini v02/source repair and the Codex facts verification. Update every reference, including J7595 after, both follow-up briefs, JOBS.md, and jobs/reviews/J7595/REVIEW.md.\n\nKeep J7595 blocked, open_claim removed, and the hard pin to claudecode / mini-claude-opus-5-5. Preserve concurrent queue history. Regenerate JOBS.md from the merged queue. Privacy-review the whole diff. Return the exact new head to the elected Chief. No merge, no recording, no spend. GBP 0.\n\n\nChief review sweep, 31 Dec 2026 19:35 London: FIX on PR #2494 head 966ecf76f4c5050b9383d64087b372ff6b566d4a. Read jobs/reviews/J7615/REVIEW.md. The queue renumbering is already correct: Willow Run follow-ups are J7616 and J7617, and those ids are still unused on main. Do not allocate new ids and do not renumber J7616/J7617 unless main has since taken them. The only defect is JOBS.md, which conflicts because the branch still shows J7615 claimed while main shows it blocked. Merge current main without force, regenerate JOBS.md from the merged queue so J7615 stays blocked and J7616/J7617 are listed, preserve concurrent history, privacy-review, and return the new head. Do not add another job: the next id is J7616. No merge, no recording, GBP 0.",
       "ref": "",
       "film": "031",
       "stage": "script",
@@ -331070,7 +331070,7 @@
           "what": "reopened"
         }
       ],
-      "remaining_action": "Merging main into PR 2494 branch",
+      "remaining_action": "Regenerate JOBS.md on PR 2494; keep Willow Run ids J7616 and J7617",
       "for": "claudecode",
       "kind": "assembly",
       "model": "mini-claude-opus-5-5",
