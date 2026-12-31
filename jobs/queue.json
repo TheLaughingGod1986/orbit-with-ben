@@ -326925,13 +326925,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-31T13:32Z",
-      "eta": "2026-12-31T15:32Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T13:31Z",
-      "result": "",
+      "result": "parked for Chief: J7562 waiting condition MET on WW2 PR #791 head bbb861b4bceda0ddbf6cd1f5ffb0a60d143e30c5 (ordinary commit over b3be6f81; PR checks PASSED; unmerged, no lock/spend). Verified hashes: NARRATION_v01.txt byte-identical 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec; NARRATION_v02.txt 0437c6698ce56e1e638d587d7da0065432e89516e1c6aca80642c55018d30cfa (76 paras, 2399 words, 13554 chars); SCRIPT.md 951ec09ecf1981c74dfb9c7ef89e7c0e627ed846cc6f7d301124e92e153c3da3 (76/76 line parity, 0 mismatches); SOURCES.md 8c993aaf9c4bf2fec54124d772ee7ace255b357526b7ef6cb9e6b797fd171cc5 (fn 49 vs 48 fixed, Haulman qualifier restored, Lee pages + Craven & Cate URLs added); status.json 01fe2e7fd9db27231b7bafce17fdbc18ed4c571db9ccec22745a5c086263b514. Only L21/L61/L73 changed matching J7562 CHIEF_RULING verbatim; all quotation spans unchanged; Caldwell/Duffey absent; PR #792 untouched; J7563 remains open after J7562; J7565 untouched. Two Chief calls required: (1) jobs.py reopen J7562 is elected-Chief-only (Chief: Codex; macbook-2 cannot release holds); (2) independence/routing conflict — claudecode wrote v01 (J7555) and macbook-2/Gemini executed the J7566 v02 patch (and this check), while J7562 excludes every writer of either revision yet remains pinned for:gemini. Chief to reopen J7562 and confirm independent checker routing for J7562/J7563. GBP 0, all checkouts clean on main.",
       "history": [
         {
           "at": "2026-12-31T13:31Z",
@@ -326962,6 +326962,11 @@
           "at": "2026-12-31T13:36Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-31T13:36Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: J7562 waiting condition MET on WW2 PR #791 head bbb861b4bceda0ddbf6cd1f5ffb0a60d143e30c5 (ordinary commit over b3be6f81; PR checks PASSED; unmerged, no lock/spend). Verified hashes: NARRATION_v01.txt byte-identical 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec; NARRATION_v02.txt 0437c6698ce56e1e638d587d7da0065432e89516e1c6aca80642c55018d30cfa (76 paras, 2399 words, 13554 chars); SCRIPT.md 951ec09ecf1981c74dfb9c7ef89e7c0e627ed846cc6f7d301124e92e153c3da3 (76/76 line parity, 0 mismatches); SOURCES.md 8c993aaf9c4bf2fec54124d772ee7ace255b357526b7ef6cb9e6b797fd171cc5 (fn 49 vs 48 fixed, Haulman qualifier restored, Lee pages + Craven & Cate URLs added); status.json 01fe2e7fd9db27231b7bafce17fdbc18ed4c571db9ccec22745a5c086263b514. Only L21/L61/L73 changed matching J7562 CHIEF_RULING verbatim; all quotation spans unchanged; Caldwell/Duffey absent; PR #792 untouched; J7563 remains open after J7562; J7565 untouched. Two Chief calls required: (1) jobs.py reopen J7562 is elected-Chief-only (Chief: Codex; macbook-2 cannot release holds); (2) independence/routing conflict — claudecode wrote v01 (J7555) and macbook-2/Gemini executed the J7566 v02 patch (and this check), while J7562 excludes every writer of either revision yet remains pinned for:gemini. Chief to reopen J7562 and confirm independent checker routing for J7562/J7563. GBP 0, all checkouts clean on main."
         }
       ],
       "remaining_action": "Parking J7567 for elected Chief (Codex) to reopen J7562 and rule on Gemini writer-exclusion routing",
