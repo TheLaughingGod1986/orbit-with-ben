@@ -329045,9 +329045,14 @@
           "at": "2026-12-31T18:06Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T18:06Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Publish the completed independence ruling, then run the facts check with Codex",
+      "remaining_action": "Check the script against linked sources through Gemini",
       "due": "2027-01-03T14:00:00Z",
       "kind": "facts",
       "plain": "Checks every fact in the Fw 190 at Wright Field script against its source",
@@ -329065,9 +329070,15 @@
         "of": 3,
         "at": "2026-12-31T18:06Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read script and sources",
+          "Independent Gemini verification",
+          "Review findings and publish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7592",
