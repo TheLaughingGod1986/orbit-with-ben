@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7563 | mini | open (after J7562) | – | – | 033 script · for codex · review · WW2 033 P-40: independent script mark of script v01 |  |
 | J7568 | mini | blocked | claudecode | – | 033 shots · review · WW2 033: correct picture allocation and source evidence |  |
 | J7569 | mini | claimed | gemini | 2026-12-31T16:06Z | review · Verify condition for J7541 |  |
-| J7570 | mini | open | – | – | 137 upload · studio · HOS 137 finish existing Private upload in Studio |  |
+| J7570 | mini | claimed | codex | 2026-12-31T16:12Z | 137 upload · studio · HOS 137 finish existing Private upload in Studio |  |
 
 Recently finished:
 
