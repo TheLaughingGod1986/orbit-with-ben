@@ -1,5 +1,5 @@
 {
-  "next_id": 7556,
+  "next_id": 7561,
   "jobs": [
     {
       "id": "J0886",
@@ -265841,6 +265841,11 @@
           "at": "2026-12-31T10:56Z",
           "by": "codex",
           "what": "waits on Ben: Watch HOS 136 Trinity cut v07: the same film as v06, only louder. OK means the Chief locks it for Thursday 14 January 18:00 London. (by 2027-01-11 12:00 London)"
+        },
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J7558"
         }
       ],
       "remaining_action": "Closing J6885",
@@ -265876,7 +265881,7 @@
         "note": "Posted review PR #2469, HOS desk report, and OWB thread report; Ben watch copy hos-j6885-v06-3699f273640e805ae133 verifi"
       },
       "for": "gemini",
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch HOS 136 Trinity cut v07: the same film as v06, only louder. OK means the Chief locks it for Thursday 14 January 18:00 London.",
         "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/cut_v07/hos136_cut_v07_with_music.mp4",
         "version": "v07",
@@ -275695,6 +275700,11 @@
           "at": "2026-12-31T11:09Z",
           "by": "claudecode",
           "what": "waits on Ben: Watch HOS 137 Accidental Inventions cut v07: the same film as v06, only louder. OK means the Chief locks it for Thursday 21 January 18:00 London. (by 2027-01-18 12:00 London)"
+        },
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J7560"
         }
       ],
       "remaining_action": "",
@@ -275728,7 +275738,7 @@
         "note": "Independently checked 52/52 hashes, 22 transition frames and 24 stills; audio/SRT identical to v05. v06 rubric 9/10, no "
       },
       "done_at": "2026-12-31T10:40Z",
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch HOS 137 Accidental Inventions cut v07: the same film as v06, only louder. OK means the Chief locks it for Thursday 21 January 18:00 London.",
         "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/cut_v07/hos137_cut_v07_with_music.mp4",
         "version": "v07",
@@ -319586,6 +319596,11 @@
           "at": "2026-12-31T01:36Z",
           "by": "macbook-2",
           "what": "done: v08 PASS (clearly better than v07), 9/10 ready (no 0s, First Look PASS), PR #2456 open (film_scores.json + jobs/reviews/J7486/REVIEW.md). Watched & heard 0:00-1:40 directly + listened to 100% of Thin Places bed (0:00-12:28.7, clean 3 s cold open, all 5 joins, smooth 2 s end decay); proved 15,925/15,925 frames from 1:25.17 onward bit-identical to v07, captions byte-identical (380/380 pkts), and voice identical (cold-open r=1.000000, 74/74 10-s windows min r=0.97774 at 0 lag). Placed on Ben's watch page via jobs.py awaits (card WW2:025, due Fri 15 Jan 18:00 London, airs Tue 19 Jan 17:00 London) and verified live stream playback (ww2-j7486-v08-b0c46af5e022334b9171, HTTP 302 -> 206, ffprobe 1280x720 h264 + 48 kHz AAC 748.71 s). GBP 0."
+        },
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J7559"
         }
       ],
       "remaining_action": "Update WW2:025 in film_scores.json, stage watch page, verify playback",
@@ -319611,7 +319626,7 @@
           "Open PR & report"
         ]
       },
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch the Hawker Typhoon cut v08 (12:29, 9/10 ready, unique Thin Places bed and tightened moving 90 s opening; note: Le Mesnil-Tove at 10:41 is pronounced Le Mesnil-Tovay). OK means the Chief locks the cut for the Tuesday 19 January 17:00 slot.",
         "file": "WW2 UAT/025_Hawker-Typhoon-Tail-Failures/hawker_typhoon_cut_v08.mp4",
         "version": "v08",
@@ -319951,6 +319966,11 @@
           "at": "2026-12-31T06:10Z",
           "by": "gemini",
           "what": "done: Independent v08 review PASS (bfafd6c4): 0:00-0:08 and 1:28-2:21 watched & listened directly (AC VS DC clean lower-right; P2:02d HEAT LOST over moving P1_02a & N2:SAFETYa Broadway etching over moving P1_02b smooth with zero freeze, zero 0.867 gutter, no back-to-back drawings); 18,252/18,252 untouched frames & audio stream b83a8029 verified bit-identical to v07; all 6 gates + check_all PASS with zero new waivers. Film score updated to v08 10/10 ready (OWB PR #2461). Staged on Ben's watch page (card HOS:128, v08, due Mon 4 Jan 12:00 London, airs Thu 7 Jan 18:00 London) and verified live R2 720p stream playback (HTTP 206, 98.2 MB, 622.714 s). Next for Chief: merge HOS PR #1414 and OWB PR #2461."
+        },
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J7556"
         }
       ],
       "remaining_action": "Close J7489 and post reports",
@@ -319980,7 +320000,8 @@
         ],
         "note": "Opened OWB PR #2461 (REVIEW.md + film_scores.json v08 10/10 ready), armed jobs.py awaits (card HOS:128, v08, due Mon 4 J"
       },
-      "awaits_ben": {
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2461",
+      "awaits_was": {
         "what": "Watch HOS 128 Edison & Tesla cut v08 (10:23, 10/10 ready: opening spoiler trimmed cleanly at 0:06, AC VS DC clear of the wall socket, HEAT LOST and Broadway etching now over moving 3D plates, all 6 gates PASS with no new waivers). OK means the Chief locks cut v08 for Thursday 7 January 18:00 London.",
         "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/cut_v08/hos128_cut_v08_with_music.mp4",
         "version": "v08",
@@ -319989,8 +320010,7 @@
         "ifNot": "HOS 011 Anesthesia v05 is approved and stands in on Thursday 7 January 18:00 London.",
         "card": "HOS:128",
         "type": "long"
-      },
-      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2461"
+      }
     },
     {
       "id": "J7490",
@@ -321521,6 +321541,11 @@
           "at": "2026-12-31T03:51Z",
           "by": "macbook-2",
           "what": "released: Clean checkpoint at step 4/5 before 25-min cap: v03 QA & v02 parity PASS (16,783/16,783 middle frames bit-identical, 451/451 caption pkts & 37,736/37,736 audio pkts <805s byte-identical, 0:00-1:45 & last 25s watched+heard, clearly stronger than v02), OWB PR #2459 open (film_scores.json 10/10 ready First Look PASS + jobs/reviews/J7502/REVIEW.md), and jobs.py awaits J7502 armed (WW2:026 live in ready/Ben on board-data 03:49:07Z). Only remaining step: verify live signed watch.url playback (HTTP 302->206 + ffprobe) once Mini finishes 720p phone copy, then close J7502."
+        },
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J7557"
         }
       ],
       "remaining_action": "",
@@ -321541,7 +321566,8 @@
           "Open PR, close job & report on thread"
         ]
       },
-      "awaits_ben": {
+      "done_at": "2026-12-31T04:44Z",
+      "awaits_was": {
         "what": "Watch the Akutan Zero captured fighter cut v03 (13:33, 10/10 ready, tighter first 90 s without the duplicate flying boat and a clean 2.5 s ending fade; note: \"Akutan\" is said \"Ak-yoo-tan\" throughout). OK means the Chief locks the cut for the Tuesday 12 January 17:00 slot.",
         "file": "/Volumes/data/studio-live/ww2/02_Video-Projects/026_Akutan-Zero-Captured-Fighter/07_Edit/cut_v03_lossless/026_akutan_zero_cut_v03.mp4",
         "version": "v03",
@@ -321550,8 +321576,7 @@
         "ifNot": "Held off the Tuesday 12 January 17:00 slot until Ben approves.",
         "card": "WW2:026",
         "type": "long"
-      },
-      "done_at": "2026-12-31T04:44Z"
+      }
     },
     {
       "id": "J7503",
@@ -325986,6 +326011,271 @@
       "taskKeys": [
         "WW2:033"
       ]
+    },
+    {
+      "id": "J7556",
+      "title": "Package and upload HOS 128 long v08 (Why Do We Use AC Instead of DC? (Edison vs Tesla)) Private, 2027-01-07T18:00Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Why Do We Use AC Instead of DC? (Edison vs Tesla)\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: HOS:128; cut: v08.\nApproval/watch job: J7489.\nWatch file: /Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/cut_v08/hos128_cut_v08_with_music.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T12:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v08 (asked in J7489)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/07_Edit-Project/cut_v08/hos128_cut_v08_with_music.mp4",
+        "version": "v08",
+        "airs": "2027-01-07T18:00Z",
+        "card": "HOS:128",
+        "type": "long",
+        "channel": "HOS",
+        "title": "Package and upload HOS 128 long v08 (Why Do We Use AC Instead of DC? (Edison vs Tesla)) Private, 2027-01-07T18:00Z",
+        "number": "128",
+        "destination": "youtube",
+        "job": "J7489",
+        "okAt": "2026-12-31T12:54:43.174Z"
+      },
+      "board_ok": {
+        "id": "HOS-128",
+        "at": "2026-12-31T12:54:43.174Z",
+        "version": "v08",
+        "handled": true
+      }
+    },
+    {
+      "id": "J7557",
+      "title": "Package and upload WW2 026 long v03 (The Zero Built Without Armor, Found Upside Down) Private, 2027-01-12T17:00Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"The Zero Built Without Armor, Found Upside Down\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:026; cut: v03.\nApproval/watch job: J7502.\nWatch file: /Volumes/data/studio-live/ww2/02_Video-Projects/026_Akutan-Zero-Captured-Fighter/07_Edit/cut_v03_lossless/026_akutan_zero_cut_v03.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T12:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J7502)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "/Volumes/data/studio-live/ww2/02_Video-Projects/026_Akutan-Zero-Captured-Fighter/07_Edit/cut_v03_lossless/026_akutan_zero_cut_v03.mp4",
+        "version": "v03",
+        "airs": "2027-01-12T17:00Z",
+        "card": "WW2:026",
+        "type": "long",
+        "channel": "WW2",
+        "title": "Package and upload WW2 026 long v03 (The Zero Built Without Armor, Found Upside Down) Private, 2027-01-12T17:00Z",
+        "number": "026",
+        "destination": "youtube",
+        "job": "J7502",
+        "okAt": "2026-12-31T12:54:26.763Z"
+      },
+      "board_ok": {
+        "id": "WW2-026",
+        "at": "2026-12-31T12:54:26.763Z",
+        "version": "v03",
+        "handled": true
+      }
+    },
+    {
+      "id": "J7558",
+      "title": "Package and upload HOS 136 long v07 (Trinity Test Explained: Could It Ignite the Sky?) Private, 2027-01-14T18:00Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Trinity Test Explained: Could It Ignite the Sky?\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: HOS:136; cut: v07.\nApproval/watch job: J6885.\nWatch file: /Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/cut_v07/hos136_cut_v07_with_music.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T12:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v07 (asked in J6885)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/cut_v07/hos136_cut_v07_with_music.mp4",
+        "version": "v07",
+        "airs": "2027-01-14T18:00Z",
+        "card": "HOS:136",
+        "channel": "HOS",
+        "type": "long",
+        "title": "Package and upload HOS 136 long v07 (Trinity Test Explained: Could It Ignite the Sky?) Private, 2027-01-14T18:00Z",
+        "number": "136",
+        "destination": "youtube",
+        "job": "J6885",
+        "okAt": "2026-12-31T12:54:38.507Z"
+      },
+      "board_ok": {
+        "id": "HOS-136",
+        "at": "2026-12-31T12:54:38.507Z",
+        "version": "v07",
+        "handled": true
+      }
+    },
+    {
+      "id": "J7559",
+      "title": "Package and upload WW2 025 long v08 (His Hawker Typhoon Lost Its Tail at 27,000 Feet) Private, 2027-01-19T17:00Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"His Hawker Typhoon Lost Its Tail at 27,000 Feet\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:025; cut: v08.\nApproval/watch job: J7486.\nWatch file: WW2 UAT/025_Hawker-Typhoon-Tail-Failures/hawker_typhoon_cut_v08.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T12:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v08 (asked in J7486)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "WW2 UAT/025_Hawker-Typhoon-Tail-Failures/hawker_typhoon_cut_v08.mp4",
+        "version": "v08",
+        "airs": "2027-01-19T17:00Z",
+        "card": "WW2:025",
+        "type": "long",
+        "channel": "WW2",
+        "title": "Package and upload WW2 025 long v08 (His Hawker Typhoon Lost Its Tail at 27,000 Feet) Private, 2027-01-19T17:00Z",
+        "number": "025",
+        "destination": "youtube",
+        "job": "J7486",
+        "okAt": "2026-12-31T12:53:59.464Z"
+      },
+      "board_ok": {
+        "id": "WW2-025",
+        "at": "2026-12-31T12:53:59.464Z",
+        "version": "v08",
+        "handled": true
+      }
+    },
+    {
+      "id": "J7560",
+      "title": "Package and upload HOS 137 long v07 (Accidental Inventions: 5 Mistakes That Worked) Private, 2027-01-21T18:00Z",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Accidental Inventions: 5 Mistakes That Worked\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: HOS:137; cut: v07.\nApproval/watch job: J6996.\nWatch file: /Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/cut_v07/hos137_cut_v07_with_music.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T12:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T12:56Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v07 (asked in J6996)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/07_Edit-Project/cut_v07/hos137_cut_v07_with_music.mp4",
+        "version": "v07",
+        "airs": "2027-01-21T18:00Z",
+        "card": "HOS:137",
+        "channel": "HOS",
+        "type": "long",
+        "title": "Package and upload HOS 137 long v07 (Accidental Inventions: 5 Mistakes That Worked) Private, 2027-01-21T18:00Z",
+        "number": "137",
+        "destination": "youtube",
+        "job": "J6996",
+        "okAt": "2026-12-31T12:54:33.347Z"
+      },
+      "board_ok": {
+        "id": "HOS-137",
+        "at": "2026-12-31T12:54:33.347Z",
+        "version": "v07",
+        "handled": true
+      }
     }
   ],
   "focus": [
