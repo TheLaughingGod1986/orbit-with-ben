@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7486 | macbook | open (after J7485) | – | – | 025 edit · for macbook-2 · qa · WW2 025 Typhoon: check v08 and put it on the watch page |  |
 | J7489 | mini | blocked | gemini | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch |  |
 | J7492 | mini | open | – | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary) |  |
-| J7501 | mini | claimed | codex | 2026-12-31T03:11Z | 026 edit · assembly · WW2 026 captured Zero: cut v03, a stronger first 90 seconds and a proper ending |  |
+| J7501 | mini | open | – | – | 026 edit · assembly · WW2 026 captured Zero: cut v03, a stronger first 90 seconds and a proper ending |  |
 | J7502 | macbook | open (after J7501) | – | – | 026 edit · for macbook-2 · qa · WW2 026 captured Zero: check v03, then Ben's watch |  |
 | J7503 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: rival check |  |
 | J7504 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch-morning rival check |  |
