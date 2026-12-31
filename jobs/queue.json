@@ -278751,9 +278751,14 @@
           "at": "2026-12-31T08:19Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: RED lane on 48h rival check for WW2 019 P-38 (QiNeRPm4tsI, scheduled 2 Jan 17:00Z) — DroneScapes (610k subs) posted 80m English P-38 long NPglYNd6weU on 2026-12-30T14:20Z (counts until 2027-01-06); 15 English 1k+ longs in 7d = 2.1/day; p-38 medium page 3 empty=True; 6 tiny-channel (1-21 subs) dive/controls videos in 14d; PR #2464 open at 9cdf1cecf65d864531695c5b640511812593abdf; zero YouTube/Studio changes"
+        },
+        {
+          "at": "2026-12-31T08:25Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T14:00:00Z"
         }
       ],
-      "remaining_action": "Parked for elected Chief ruling on RED lane (DroneScapes 610k NPglYNd6weU until 2027-01-06) and PR #2464 merge",
+      "remaining_action": "RED upheld; verify J7521 removes 2 Jan release and reconciles evidence before closing rival review",
       "due": "2026-12-31T14:00:00Z",
       "kind": "studio",
       "plain": "Check whether big channels have just posted on the same subject as P-38",
@@ -278773,7 +278778,12 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling RED upheld from PR 2464: DroneScapes NPglYNd6weU blocks 2 Jan release through 6 Jan 14:20Z. Await J7521 schedule-removal receipt, reconciled evidence classifications and hook options; then Chief checks PR and follow-ups. No release approval.",
+        "check_at": "2026-12-31T14:00:00Z"
+      }
     },
     {
       "id": "J7033",
