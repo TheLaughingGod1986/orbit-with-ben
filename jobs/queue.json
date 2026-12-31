@@ -324953,13 +324953,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-31T11:43Z",
-      "eta": "2026-12-31T13:43Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T11:42Z",
-      "result": "",
+      "result": "Condition NOT met: J7545 still open (rerouted to claudecode 31 Dec 11:3xZ), no WW2 v03 PR, disposition table or facts/package recheck. Recorded wait J7536 --recheck J7546, next check 2026-12-31T17:45Z.",
       "history": [
         {
           "at": "2026-12-31T11:42Z",
@@ -324975,6 +324975,11 @@
           "at": "2026-12-31T11:43Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T11:43Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met: J7545 still open (rerouted to claudecode 31 Dec 11:3xZ), no WW2 v03 PR, disposition table or facts/package recheck. Recorded wait J7536 --recheck J7546, next check 2026-12-31T17:45Z."
         }
       ],
       "remaining_action": "Verify readiness: Await J7545 corrected script and independent checks, then decide lock",
