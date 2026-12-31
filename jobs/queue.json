@@ -323836,13 +323836,13 @@
       "stage": "script",
       "after": "J7534",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-31T10:54Z",
-      "eta": "2026-12-31T11:39Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T10:34Z",
-      "result": "",
+      "result": "Independent facts check of WW2:007 NARRATION_v02.txt (PR #779) opened in ww2-channel PR #780 (CLAIMS_CHECK_v02.md). Verdict: PASS WITH FIXES REQUIRED BEFORE SCRIPT LOCK. All 4 old v01 flags (C03, C17, C20, C22) + C16/C04 resolved in substance; 12/12 BBBO quotes verbatim accurate and properly attributed. New v02 material fixes needed: 1 CUT (P55 'Four years earlier, no one on earth...' refuted by 1924 60,000-ton Southampton floating dock/Majestic) and 3 Material FLAGs (P33 reversed Eniwetok->Ulithi convoy order, P50-P52 inverted Houston Jan 1945 vs Iowa 28 Dec 1944 ABSD-2 chronology + Iowa arrival date, P32 Ulithi occupied 21-25 Sep 1944 not chosen in Oct), plus minor attribution/precision notes. Zero spoken lines changed. GBP 0.",
       "history": [
         {
           "at": "2026-12-31T10:34Z",
@@ -323878,6 +323878,11 @@
           "at": "2026-12-31T11:03Z",
           "by": "macbook-2",
           "what": "step 5 of 5 done"
+        },
+        {
+          "at": "2026-12-31T11:04Z",
+          "by": "macbook-2",
+          "what": "done: Independent facts check of WW2:007 NARRATION_v02.txt (PR #779) opened in ww2-channel PR #780 (CLAIMS_CHECK_v02.md). Verdict: PASS WITH FIXES REQUIRED BEFORE SCRIPT LOCK. All 4 old v01 flags (C03, C17, C20, C22) + C16/C04 resolved in substance; 12/12 BBBO quotes verbatim accurate and properly attributed. New v02 material fixes needed: 1 CUT (P55 'Four years earlier, no one on earth...' refuted by 1924 60,000-ton Southampton floating dock/Majestic) and 3 Material FLAGs (P33 reversed Eniwetok->Ulithi convoy order, P50-P52 inverted Houston Jan 1945 vs Iowa 28 Dec 1944 ABSD-2 chronology + Iowa arrival date, P32 Ulithi occupied 21-25 Sep 1944 not chosen in Oct), plus minor attribution/precision notes. Zero spoken lines changed. GBP 0."
         }
       ],
       "remaining_action": "Commit CLAIMS_CHECK_v02.md, open ww2 PR, switch back to main, mark J7535 done, and post report",
