@@ -324397,10 +324397,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-31T11:18Z",
-      "eta": "2026-12-31T11:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T10:40Z",
       "result": "",
@@ -324429,6 +324429,11 @@
           "at": "2026-12-31T11:19Z",
           "by": "claudecode",
           "what": "step 0 of 6 done: Detached tmux J7541-build, log ~/_desk/logs/J7541-build.log, done file ~/_desk/logs/J7541-build.done, scratch /Volumes/MiniWork/scratch/J7541 (J7542 kit)"
+        },
+        {
+          "at": "2026-12-31T11:20Z",
+          "by": "claudecode",
+          "what": "released: Build running detached (tmux J7541-build; log ~/_desk/logs/J7541-build.log; exit file ~/_desk/logs/J7541-build.done), Gemini listen chained after it (tmux J7541-listen; ~/_desk/logs/J7541-listen.done). 8.75 GB v08 master over NAS outlasts this run. No lossless mix kept: input is v08's own sound. Handoff + remaining steps: ~/_desk/J7541/HANDOFF.md, kit /Volumes/MiniWork/scratch/J7541. Do not start a second build."
         }
       ],
       "remaining_action": "Building v09: fixed gain + gentle limiter on v08's own AAC sound (no lossless mix kept), picture copied",
