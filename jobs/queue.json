@@ -324282,17 +324282,22 @@
           "at": "2026-12-31T10:54Z",
           "by": "codex",
           "what": "step 2 of 4 done: Gemini completed direct by-ear v06/v07 comparison: all required windows PASS, plus worst limiter-reduction window (~4.06 dB). HOS check_all.sh 136 ALL CHECKS PASS. Decoded picture hash and archive read-backs still finishing."
+        },
+        {
+          "at": "2026-12-31T10:56Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: All file checks PASS: packet and decoded-picture MD5 match, 16758 frames both, full decode clean, waveform sync shift 0 at all five windows. Live and archive masters/captions SHA256 verified. Gemini by-ear PASS."
         }
       ],
-      "remaining_action": "Finish identity proof and NAS verification, then replace watch copy",
+      "remaining_action": "Update Trinity watch card and publish the measured records for review",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Makes the Trinity film as loud as other videos; nothing else in it changes",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-31T10:54Z",
+        "at": "2026-12-31T10:56Z",
         "by": "codex",
         "plan": [
           "Inspect source mix",
@@ -324300,7 +324305,7 @@
           "Verify sound and picture",
           "Record and hand off"
         ],
-        "note": "Gemini completed direct by-ear v06/v07 comparison: all required windows PASS, plus worst limiter-reduction window (~4.06"
+        "note": "All file checks PASS: packet and decoded-picture MD5 match, 16758 frames both, full decode clean, waveform sync shift 0 "
       },
       "taskKeys": [
         "HOS:136"
