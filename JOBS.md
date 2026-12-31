@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7587 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T072 post-public start confirmation (7RvT6IZTVcA) | J7586 |
 | J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T072 14-day thumbnail test result readback (7RvT6IZTVcA) | J7586 |
 | J7591 | mini | open (after J7590) | – | – | 032 script · for codex · facts · `gpt-6-astra` · WW2 032 Fw 190 at Wright Field: independent facts check of the script |  |
-| J7592 | mini | open (after J7591) | – | – | 032 script · review · WW2 032 Fw 190 at Wright Field: first score and script mark, before recording |  |
+| J7592 | mini | open (after J7591) | – | – | 032 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 032 Fw 190 at Wright Field: first score and script mark, before recording |  |
 | J7594 | mini | open (after J7593) | – | – | 031 script · for codex · facts · `gpt-6-astra` · WW2 031 Willow Run: independent facts check of the script |  |
 | J7595 | mini | open (after J7594) | – | – | 031 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 031 Willow Run: first score and script mark, before recording |  |
 | J7596 | mini | claimed | gemini | 2026-12-31T19:13Z | 128 upload · studio · HOS 128 Edison and Tesla: upload the louder cut v09 as a new Private video and move the date to it |  |
