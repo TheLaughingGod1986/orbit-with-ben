@@ -329296,21 +329296,34 @@
           "at": "2026-12-31T17:28Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T17:29Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7597 for WW2:013 (SgOLz79Yc6E); verified CDP 9224 reachable"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "remaining_action": "Check upload package and inspect SgOLz79Yc6E in Studio CDP 9224",
       "due": "2026-12-31T19:08:00Z",
       "kind": "studio",
       "launch": "SgOLz79Yc6E@48",
       "plain": "Check how \"The Rubber Tanks Built to Fool Germany\" is doing 48 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T17:28Z",
+        "of": 4,
+        "at": "2026-12-31T17:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify listing & faults in Studio",
+          "Read 48h Studio Analytics numbers",
+          "Record numbers & run judge",
+          "Finalise job & post report"
+        ],
+        "note": "Claimed J7597 for WW2:013 (SgOLz79Yc6E); verified CDP 9224 reachable"
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J7598",
