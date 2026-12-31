@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7560 | mini | open | – | – | studio · Package and upload HOS 137 long v07 (Accidental Inventions: 5 Mistakes That Worked) Private, 2027-01-21T18:00Z |  |
 | J7562 | mini | claimed | macbook-2 | 2026-12-31T15:04Z | 033 script · for gemini · facts · WW2 033 P-40: independent facts check of script v01 |  |
 | J7563 | mini | open (after J7562) | – | – | 033 script · for codex · review · WW2 033 P-40: independent script mark of script v01 |  |
+| J7564 | gemini | open | – | – | 033 sources · facts · WW2 033: independently check P-40 script claims |  |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 7564,
+  "next_id": 7565,
   "jobs": [
     {
       "id": "J0886",
@@ -326540,6 +326540,35 @@
         "by": ""
       },
       "for": "codex"
+    },
+    {
+      "id": "J7564",
+      "title": "WW2 033: independently check P-40 script claims",
+      "needs": "gemini",
+      "repo": "ww2",
+      "body": "Chief ruling J7555: draft accepted for checking only, not locked. Independently check every spoken line on WW2 PR 791 head b3be6f81cfd5363ddaab1a827e07ca3910f32261 using Gemini agy. Read SCRIPT.md, NARRATION_v01.txt, SOURCES and prior J7538/J7552 rulings. Record exact source URLs and quotes, PASS/FLAG per L01-L76; verify new Lee pp454-461,466-467,516-518, Davis quotations vs Lee prose, aircraft variant limits, recommendation vs order, Anzio conflicting credits, L48/L69/L70/L74 causal synthesis and L36 absence-of-recording claim. Check spoken-text identity. Do not rewrite spoken lines or mark the script. Author claudecode must not supply this independent check. Commit report in a clean WW2 worktree, PR and return to Chief. No VO/spend/upload.\n",
+      "ref": "",
+      "film": "033",
+      "stage": "sources",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T13:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T13:10Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check script claims against original sources",
+      "kind": "facts",
+      "plain": "Check every claim in the Davis and 99th script"
     }
   ],
   "focus": [
