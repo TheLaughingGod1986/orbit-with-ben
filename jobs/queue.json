@@ -314609,9 +314609,14 @@
           "at": "2026-12-31T01:00Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J7443; inspecting HOS 011 package, approved v05 cut cb0543d998bd, and HOS package contract."
+        },
+        {
+          "at": "2026-12-31T01:03Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified approved master_v05 (cb0543d998bd..., 521.37s, 1080p30) and thumb B (66edaefe...), confirmed exact v05 chapter boundaries (0:00, 1:13, 2:42, 4:18, 5:52), audited all 14 archive plates (incl. Moulton NYPL stereoview, no unused portraits), and confirmed no existing 011 upload on YouTube."
         }
       ],
-      "remaining_action": "Inspect approved v05 cut, description v04_j5678, chapter timings, credits and HOS package rules",
+      "remaining_action": "Build HOS 011 description v05, manifest, and run lint:package + youtube:package --dry-run",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -314639,9 +314644,9 @@
       "for": "",
       "due": "2027-01-05T20:00:00Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-31T01:00Z",
+        "at": "2026-12-31T01:03Z",
         "by": "gemini",
         "plan": [
           "Inspect v05 cut, package, chapters & rules",
@@ -314650,7 +314655,7 @@
           "Upload v05 Private for 2027-02-11T18:00Z via youtube:package",
           "Read back Private+scheduled, register UPLOADS & report"
         ],
-        "note": "Claimed J7443; inspecting HOS 011 package, approved v05 cut cb0543d998bd, and HOS package contract."
+        "note": "Verified approved master_v05 (cb0543d998bd..., 521.37s, 1080p30) and thumb B (66edaefe...), confirmed exact v05 chapter "
       }
     },
     {
