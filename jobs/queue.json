@@ -1,5 +1,5 @@
 {
-  "next_id": 7534,
+  "next_id": 7541,
   "jobs": [
     {
       "id": "J0886",
@@ -13865,13 +13865,13 @@
       "stage": "script",
       "after": "J3480",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-11-24T09:27Z",
-      "result": "",
+      "result": "Read by the Chief in the cloud, 31 Dec: 'floating dry dock' 15,090 a month at competition 40 (up 37%); 'floating dry dock ww2' and 'ulithi' stay under 750. The film comes back for 23 January with a new script: J7534, then J7535 and J7536. The old opening check on v01 is dropped with v01.",
       "history": [
         {
           "at": "2026-11-24T09:27Z",
@@ -14004,19 +14004,12 @@
           "what": "condition recorded; next verification 2026-12-31T15:00:00Z"
         }
       ],
-      "remaining_action": "Recheck floating dry docks vidIQ demand on a vidIQ-capable worker (when vidIQ credit allows) before script lock or VO",
+      "remaining_action": "",
       "due": "",
       "kind": "review",
       "plain": "Run Claude's viewer test on WW2 film 007 opening, confirm vidIQ keyword demand, lock topic and script, and queue voice-over for after 30 Nov reset.",
       "cloud_only": true,
-      "hold": {
-        "type": "input",
-        "condition": "UNVERIFIED 31 Dec 09:10Z (J7524, claudecode on Mini): the post-reset vidIQ search read for floating dry dock / floating dry dock ww2 has not been done. Chief commit 25da446ee7 (31 Dec 00:49Z) says vidIQ credits renewed, but no newer read exists: ww2 05_Analytics/search_research latest is 2026-12-20.md (pre-reset), no OWB or ww2 commit since 30 Dec 23:00Z reads 007 demand. The Mini has no vidIQ tool (claude mcp list: no MCP servers; none in ~/.codex/config.toml or ~/.gemini/settings.json), so this run could not read it. Needs a Claude cloud lane (J3481 is cloud_only; J6542 FOH February search is open in the same lane and could include it). Last proven reading stays J5412 (10 Dec, PR #1868): each phrase <750/mo. If the cloud read is still <750/mo: record the no-go, move WW2:007 to ideas and close. Keep WW2 007 undated and production held.",
-        "check_at": "2026-12-31T15:00:00Z",
-        "last_recheck": "J7524",
-        "checked_at": "2026-12-31T09:03:47+00:00",
-        "checked_by": "claudecode"
-      }
+      "done_at": "2026-12-31T10:34Z"
     },
     {
       "id": "J3489",
@@ -233057,13 +233050,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
-      "result": "",
+      "result": "Round finished in the cloud, 31 Dec (ww2 05_Analytics/search_research/2026-12-31.md, scores.json). At 6 of 6: Fw 190 (J7537), Willow Run (J7440), P-40 (J7538), MiG-15 (J7442, after 2 February) and floating dry docks (film 007, J7534, for 23 January). T-34 passes on searches but has no record in the testers' own words (J7539) and a big rival until 6 January. Me 262 waits, Bodenplatte is left. Out: PT boat (no English market listed), landing ship LST and KV-2 (under 750 or no English market), proximity fuze (competition 57), Ki-84, Operation Starvation, Philippine Sea, Tiger. Hour film (030): neither 'ww2 documentary full length' nor 'ww2 engineering documentary' reaches 750 searches; 'ww2 documentary' has 682,364 at competition 58, led by Vietnam, Pakistan and India. So it has no searched name and is a test of length only.",
       "history": [
         {
           "at": "2026-12-20T23:39Z",
@@ -233111,11 +233104,12 @@
           "what": "condition recorded; next verification 2026-12-31T05:40:00Z"
         }
       ],
-      "remaining_action": "Wait for 30 Dec vidIQ credit reset and J5436 readout, then run 25+ FOH topic scores on a vidIQ-capable worker and start up to 6 qualifying films by 2 Jan",
+      "remaining_action": "",
       "due": "2026-12-31T14:00:00Z",
       "kind": "review",
       "plain": "Finds and starts the Field Order History films for February once the research tool's credits renew",
-      "cloud_only": true
+      "cloud_only": true,
+      "done_at": "2026-12-31T10:34Z"
     },
     {
       "id": "J6543",
@@ -315061,11 +315055,10 @@
       "title": "WW2 031 Willow Run: check the true story, sources and photographs",
       "needs": "any",
       "repo": "ww2",
-      "body": "Only if J6542 scored Willow Run 5 or 6 out of 6. If it did not, close this with that reason.\nWork as J6748 did for escort carriers (ww2 `02_Video-Projects/029_*/01_Script/SOURCES.md` is the pattern). Make `02_Video-Projects/031_Willow-Run-B-24-Bomber-Factory/`.\n1. Check against primary or official sources, with an exact quote and link: how many aircraft it built in 1942; the \"Will It Run\" nickname; the best rate it reached and when; the total built; how many people worked there; why the building turned a corner.\n2. Name one person the film follows and the dated moment it opens on. Say where in the story the title's question is answered: 75 to 87% of the way through.\n3. Count usable photographs: at least 40 that are US federal (Office of War Information, Library of Congress, National Archives). Ford's own pictures are private and do not count.\n4. Three titles that say America only where it is true, each with a thumbnail that tells the same story. Avoid \"every 63 minutes\": about ten small channels used it in Christmas week.\n5. End with GO, CHANGE (to what) or DROP. Open a ww2 PR and park it for the Chief.\nNo script, narration, picture download, video playing or spend. GBP 0. Films with a date go first. (claude, 30 Dec, Willow Run)",
+      "body": "Only if J6542 scored Willow Run 5 or 6 out of 6. If it did not, close this with that reason.\nWork as J6748 did for escort carriers (ww2 `02_Video-Projects/029_*/01_Script/SOURCES.md` is the pattern). Make `02_Video-Projects/031_Willow-Run-B-24-Bomber-Factory/`.\n1. Check against primary or official sources, with an exact quote and link: how many aircraft it built in 1942; the \"Will It Run\" nickname; the best rate it reached and when; the total built; how many people worked there; why the building turned a corner.\n2. Name one person the film follows and the dated moment it opens on. Say where in the story the title's question is answered: 75 to 87% of the way through.\n3. Count usable photographs: at least 40 that are US federal (Office of War Information, Library of Congress, National Archives). Ford's own pictures are private and do not count.\n4. Three titles that say America only where it is true, each with a thumbnail that tells the same story. Avoid \"every 63 minutes\": about ten small channels used it in Christmas week.\n5. End with GO, CHANGE (to what) or DROP. Open a ww2 PR and park it for the Chief.\nNo script, narration, picture download, video playing or spend. GBP 0. Films with a date go first. (claude, 30 Dec, Willow Run)\n\nChief (claude, 31 Dec 10:34Z): (claude, 31 Dec, February round) Willow Run scored 6 out of 6: go. Read ww2 05_Analytics/search_research/2026-12-31.md first. Page one for 'willow run b-24' is all English and ten of ten are old, tiny or both. Nobody's title says 'nearly failed'; at least a dozen this week say 'every hour' or 'every 63 minutes'. One neighbour to read, not copy: 'How Ford's Willow Run Solved the Hardest Problem in Mass-Producing B-24 Bombers' (483 subscribers, 59,843 views since 18 November). THE PERSON decides it: a film with nobody to follow is a DROP. Leads, not checked: Charles Sorensen (My Forty Years with Ford; short quotes only), and the Truman Committee's 1943 report on the plant (public). Better still is a worker with an official or Library of Congress interview. Wanted for early February.",
       "ref": "",
       "film": "031",
       "stage": "topic",
-      "after": "J6542",
       "eta_min": 60,
       "status": "open",
       "by": "",
@@ -315082,7 +315075,7 @@
         }
       ],
       "remaining_action": "Check the story, the sources and the photographs, if the topic passed its score",
-      "due": "2027-01-04T20:00:00Z",
+      "due": "2027-01-03T20:00:00Z",
       "kind": "facts",
       "plain": "Check the true story, sources and photographs for a film on Ford's wartime bomber factory"
     },
@@ -315176,11 +315169,10 @@
       "title": "FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs",
       "needs": "any",
       "repo": "ww2",
-      "body": "Ben said yes on 30 December to one Korean War film as a test after 2 February. (claude, 30 Dec, Korean War yes) Start only if J6542 gave it 8 or more (with at least 5 of the 6 topic points); if it did not, close this with that reason and the Chief picks the next aircraft from the same war.\n1. The landing: 21 September 1953, Kimpo, pilot No Kum-sok. His memoir (A MiG-15 to Freedom, 1996) and Air Force Magazine (Lowery, July 2012) are cited by Wikipedia; read the originals, not Wikipedia.\n2. The American tests at Okinawa (Collins and Yeager are named): dates, what they found about speed, handling and the cockpit, from the test report or their own accounts. The National Museum of the US Air Force has two fact sheets; they refused an automated read on 30 December, so open them by hand or find another official copy. Do not work round the refusal.\n3. At least 40 usable US federal photographs, and any Air Force film of the tests, each with its own rights check.\n4. Three titles and a thumbnail idea for each, told through the test pilots. Where the title's question is answered: 75 to 87% of the way through.\nEnd with GO, CHANGE or DROP. ww2 PR, parked for the Chief. No script, narration, download of footage, video playing or spend. GBP 0. Films with a date go first.",
+      "body": "Ben said yes on 30 December to one Korean War film as a test after 2 February. (claude, 30 Dec, Korean War yes) Start only if J6542 gave it 8 or more (with at least 5 of the 6 topic points); if it did not, close this with that reason and the Chief picks the next aircraft from the same war.\n1. The landing: 21 September 1953, Kimpo, pilot No Kum-sok. His memoir (A MiG-15 to Freedom, 1996) and Air Force Magazine (Lowery, July 2012) are cited by Wikipedia; read the originals, not Wikipedia.\n2. The American tests at Okinawa (Collins and Yeager are named): dates, what they found about speed, handling and the cockpit, from the test report or their own accounts. The National Museum of the US Air Force has two fact sheets; they refused an automated read on 30 December, so open them by hand or find another official copy. Do not work round the refusal.\n3. At least 40 usable US federal photographs, and any Air Force film of the tests, each with its own rights check.\n4. Three titles and a thumbnail idea for each, told through the test pilots. Where the title's question is answered: 75 to 87% of the way through.\nEnd with GO, CHANGE or DROP. ww2 PR, parked for the Chief. No script, narration, download of footage, video playing or spend. GBP 0. Films with a date go first.\n\nChief (claude, 31 Dec 10:34Z): (claude, 31 Dec, February round) The MiG-15 scored 6 out of 6: go. Read ww2 05_Analytics/search_research/2026-12-31.md first. Two cautions. About half of page one is games and Shorts, so read 26,165 as a ceiling. And 'The True Story of NO KUM-SOK' (28 December, a 7,400-subscriber channel) tells the pilot's escape, with 68 views so far, while a Short on the same landing had 1.07 million in eight days. So our film is the other half: what the Americans found when they flew it. After 2 February only.",
       "ref": "",
       "film": "",
       "stage": "",
-      "after": "J6542",
       "eta_min": 60,
       "status": "open",
       "by": "",
@@ -315197,7 +315189,7 @@
         }
       ],
       "remaining_action": "Check the story and the American test record; end with GO, CHANGE or DROP",
-      "due": "2027-01-11T20:00:00Z",
+      "due": "2027-01-08T20:00:00Z",
       "kind": "facts",
       "plain": "Checking the true story, records and photographs for the Korean War jet film"
     },
@@ -323730,15 +323722,230 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J7534",
+      "title": "WW2 007 floating dry docks: script v02 for Saturday 23 January, seen through Captain Worrall Carter",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 31 Dec, February round) Read ww2 05_Analytics/search_research/2026-12-31.md first. This film comes back for the first empty slot, Saturday 23 January 17:00 London. Its name is searched again ('floating dry dock' 15,090 a month at 40) and it is Liberty Ships' nearest neighbour: an American building feat that sounds impossible. v01 (01_Script/NARRATION_v01.txt, 19,482 characters) was written before studio/FORMULA.md. Write v02; keep v01.\n1. FACTS FIRST: fix the four FLAG items in 01_Script/CLAIMS_CHECK_v01.md (C03, C17, C20, C22) and SOURCES.md C16. Nothing unproved stays because it sounds good.\n2. ONE PERSON: Captain, later Rear Admiral, Worrall Reed Carter, who ran Service Squadron Ten. His own account is an official Navy publication, Beans, Bullets, and Black Oil (ibiblio.org/hyperwar/USN/BBBO). Check when he arrived and what he saw himself. Use at least four short exact quotes from it, each with chapter and link in SOURCES.md, one of them on screen while it is read. If he was not there for a scene, say so and use the ship's own record. Do not invent a thought or a line for him.\n3. OPENING: the dock and a ship standing dry in it are the first picture; the words 'floating dry dock' are spoken inside the first 25 words. Then Canberra's story, dated. No background before 1:00. No two look-alike pictures in the first 90 seconds.\n4. HOLD THE ANSWER: the main question is how a dock that had to cross an ocean in pieces could lift a battleship. The last part of the answer lands between 75% and 87%. Open the second question before the first is answered. Then end; no tour of later docks.\n5. Plant two details early and bring them back late. From minute 8 to 12 no list of ships, figures or crews without a person in it or a question still open.\n6. 2,700 to 3,100 words, 17,000 to 19,500 characters, no more. One subscribe line at the end only. Everyday words; one figure at a time.\n7. TITLE: starts with the searched name. Offer three of 50 characters or less that ask something (this film's title and thumbnail may ask the same question: FORMULA 'Question thumbnails'), one of them near 'Floating Dry Dock: How It Lifted a Battleship at Sea'. For each, the thumbnail's question in four words or fewer. No America test on this film; Willow Run carries that.\nRun ww2 scripts/script_score.py for the counts only. No narration, no spend, GBP 0, no video played. ww2 PR with NARRATION_v02.txt, SCRIPT_v02.md, SOURCES.md and one page saying what changed. Do not mark your own script.",
+      "ref": "",
+      "film": "007",
+      "stage": "script",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-31T10:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T10:34Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write script v02 to the current formula and fix the four flagged facts",
+      "due": "2027-01-02T18:00:00Z",
+      "kind": "script",
+      "plain": "Rewrites our floating dry dock script around the officer who ran them, for Saturday 23 January"
+    },
+    {
+      "id": "J7535",
+      "title": "WW2 007 floating dry docks: independent facts check of script v02",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "(claude, 31 Dec, February round) Someone other than the writer of J7534. Check every spoken number, date, name and quote in NARRATION_v02.txt against the linked page, word for word for quotes. OK, FLAG or CUT for each, with the exact words and link. Check that Carter's quotes are his, and that nobody is given a line or feeling the record does not hold. Look again at the four old flags (C03, C17, C20, C22). CLAIMS_CHECK_v02.md in a ww2 PR. Change no spoken line yourself. GBP 0.",
+      "ref": "",
+      "film": "007",
+      "stage": "script",
+      "after": "J7534",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-31T10:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T10:34Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 007 floating dry docks: independent facts check of script v02",
+      "due": "2027-01-03T14:00:00Z",
+      "kind": "facts",
+      "plain": "Checks every fact in the new floating dry dock script against its source"
+    },
+    {
+      "id": "J7536",
+      "title": "WW2 007 floating dry docks: first score and script mark, before recording",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "(claude, 31 Dec, February round) Not the writer and not the facts checker. Two marks, by orbit-with-ben 05_Analytics/scorecard/README.md:\n1. First score out of 10: topic points from scores.json (WW2:007) plus title and thumbnail idea. Needs 8 with at least 5 topic points.\n2. Script mark: opening, question held, someone to follow, planted and paid off. Needs 6 of 8 and no 0. Time the main answer and the first naming of the dock at the narrator's pace. Then a second opinion from a model that did neither job and does not know our views.\nName each fix with its line. If both pass, park for the Chief with the final title, the thumbnail question and the character count; the Chief locks the script and orders the narration. GBP 0.",
+      "ref": "",
+      "film": "007",
+      "stage": "script",
+      "after": "J7535",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-31T10:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T10:34Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 007 floating dry docks: first score and script mark, before recording",
+      "due": "2027-01-04T12:00:00Z",
+      "kind": "review",
+      "plain": "Marks the floating dry dock script and its title before it is recorded"
+    },
+    {
+      "id": "J7537",
+      "title": "WW2 032 Fw 190 tested at Wright Field: check the true story, sources and photographs",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "(claude, 31 Dec, February round) Read ww2 05_Analytics/search_research/2026-12-31.md first. First pick of the February round, 6 out of 6: 'fw 190', 40,608 searches a month, a third of them in the United States. Wanted for Tuesday 26 January. Pattern: ww2 02_Video-Projects/026_*/01_Script/SOURCES.md. Make 02_Video-Projects/032_Fw-190-Captured-At-Wright-Field/.\n1. THE RECORD: Memorandum Report ENG-47-1743-A, 26 May 1944, on Fw 190 EB-104 (wwiiaircraftperformance.org/fw190/eb-104.html). Read all of it. Copy at least ten exact lines worth hearing: what was good, what frightened or annoyed the pilots, what they could not fix. Page and link for each.\n2. THE PERSON: Major G. E. Lundquist, project test pilot. Full name, what he had flown before, what happened to him later, any words of his own beyond the report. Name one more person if the record gives one: the mechanic, or the German pilot who lost the aircraft.\n3. THE AIRCRAFT: where and how EB-104 was captured, how it reached Ohio, what the Americans had to rebuild, how it ended. Is 'repair' true? If not, the title below changes.\n4. THE QUESTION: what did they find that surprised them, and did it change anything for the pilots over Germany? Say plainly if nothing did. Where in a 20-minute film the last answer lands: 75% to 87%.\n5. PICTURES: at least 40 usable, US federal or expired Crown copyright, of this aircraft in American markings, Wright Field and American test pilots. No Nazi insignia as a main picture (rule 13). ARCHIVE_PROVENANCE.md with links and rights. Any US Army film of it, each checked on its own.\n6. TITLES: three of 60 characters or less starting with 'Fw 190', each with a thumbnail telling the same story, and the thumbnail's question if the title asks. Starting points: 'Fw 190: Why Did America Repair a Captured German Fighter?' (true only if point 3 says so) and 'Fw 190: What America Found in a Captured One'. About ten tiny channels have used 'American pilots tested a captured Fw 190', so find the odd true detail they miss. The Zero film (12 January) is also a captured fighter: say how this one differs in story, not only in aircraft.\nEnd with GO, CHANGE (to what) or DROP. ww2 PR, parked for the Chief. No script, narration, picture download, video played or spend. GBP 0. Films with a date go first.",
+      "ref": "",
+      "film": "032",
+      "stage": "sources",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-31T10:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T10:34Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the report, the people and the photographs for the captured Fw 190 film",
+      "due": "2027-01-02T12:00:00Z",
+      "kind": "facts",
+      "plain": "Checks the story of the captured Fw 190 the Americans flew, and finds photos for it"
+    },
+    {
+      "id": "J7538",
+      "title": "WW2 033 P-40 in the desert: check the true story, the pilot, sources and photographs",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "(claude, 31 Dec, February round) Read ww2 05_Analytics/search_research/2026-12-31.md first. 6 out of 6: 'p-40 warhawk', 15,202 searches a month at competition 33, and one real rival film in seven days (207,265 views on an Australian P-40 squadron). It pairs with our dive bomber film: a P-40 and Stuka video already sent that film 102 viewers. Wanted for Saturday 30 January or early February. Make 02_Video-Projects/033_P-40-Desert-Fighter/.\n1. THE PERSON, or no film. Lead, from memory and NOT checked: Clive Caldwell, Royal Australian Air Force, said to have shot down five Stukas in one fight on 5 December 1941 flying a Tomahawk. Find his combat report or a recorded interview (Australian War Memorial, National Archives of Australia, UK National Archives) and copy exact lines with links. If the words are not there, try an American pilot of the 57th or 99th Fighter Group with a combat report or official interview. Leave out anything glorifying killing men in parachutes; if that is part of the person's story, say so plainly so the Chief can decide.\n2. THE QUESTION: was the P-40 really kept out of the fight over northern Europe because it was weak high up, and sent to the desert instead? Official test or Air Ministry papers only. Give the nearest true version if it is not that simple.\n3. WHY IT WORKED LOW DOWN: the engine, the dive, the guns, in one plain page, from tests not forums. Our P-38 and P-39 films cover the same engine: say what is new here.\n4. PICTURES: at least 40 usable, US federal, expired Crown copyright or out-of-copyright Australian official (check each licence).\n5. Three titles of 50 characters or less starting 'P-40 Warhawk', each with a thumbnail telling the same story. Starting point: 'P-40 Warhawk: Why Britain Sent It to the Desert'.\nEnd with GO, CHANGE (to what) or DROP. ww2 PR, parked for the Chief. No script, narration, picture download, video played or spend. GBP 0. Films with a date go first.",
+      "ref": "",
+      "film": "033",
+      "stage": "sources",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-31T10:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T10:34Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Find a P-40 desert pilot with a real record of their own words, and the photographs",
+      "due": "2027-01-03T14:00:00Z",
+      "kind": "facts",
+      "plain": "Checks the P-40 desert story and the pilot at its centre, and finds photos for it"
+    },
+    {
+      "id": "J7539",
+      "title": "FOH: is the 1951 American engineering study of a captured T-34-85 readable, and does it name the testers?",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "(claude, 31 Dec, February round) Read ww2 05_Analytics/search_research/2026-12-31.md first. The T-34 passes on searches but not on its record: the 1943 American report is not online, only a Soviet summary of it. Two leads, one hour at most: (1) Engineering Analysis of the Russian T34/85 Tank, Chrysler for the US Army, 1951, in the CIA's public reading room; (2) the Aberdeen report's own number (Ordnance Program 5887) in the Defense Technical Information Center or the US National Archives catalogue. For each: is the original readable, five exact lines with page and link, are any testers named, are its pictures US federal. The film stays in the Second World War: a tank captured in Korea is only the source of the study. If a site refuses an automated read, stop there and say so. YES (with the person), or NO. ww2 05_Analytics/T34_RECORD_2027-01.md in a PR, parked for the Chief. GBP 0. Lowest priority of this round.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-31T10:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T10:34Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Find and read the American studies of the T-34 in the original",
+      "due": "2027-01-06T20:00:00Z",
+      "kind": "facts",
+      "plain": "Looks for the testers' own words on the T-34, so we know whether that film can be made"
+    },
+    {
+      "id": "J7540",
+      "title": "FOH February round: 90-day popular-video counts for five subjects",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 31 Dec, February round) Run orbit-with-ben scripts/topic_wave.py for the five phrases, 90 days, 30,000+ views, and fill `wave` on WW2:idea-fw190, WW2:idea-p40, WW2:idea-willowrun, WW2:idea-mig15 and WW2:007 in 05_Analytics/scorecard/scores.json. Only videos really about the subject. After 08:00Z, when the day's search allowance renews, and after the ball turret film's launch-morning check (J7253) on 2 January: that comes first. Keep the 3,000-unit guard; split it over two days if needed. It is shown and adds no points. OWB PR. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-31T10:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T10:34Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Run topic_wave.py for the five February subjects",
+      "due": "2027-01-02T20:00:00Z",
+      "kind": "review",
+      "plain": "Counts how many recent popular videos cover our February subjects",
+      "mini_only": true
     }
   ],
   "focus": [
-    "WW2:012",
-    "WW2:013",
-    "WW2:019",
-    "WW2:022",
     "WW2:028",
-    "WW2:026"
+    "WW2:022",
+    "WW2:019",
+    "WW2:026",
+    "WW2:024",
+    "WW2:025",
+    "WW2:007",
+    "WW2:032",
+    "WW2:033",
+    "WW2:031"
   ],
   "backlog_last": {
     "owb-short-from-locked": "2026-12-20T16:08Z",
