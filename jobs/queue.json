@@ -174611,6 +174611,11 @@
           "at": "2026-12-31T00:30Z",
           "by": "relay",
           "what": "condition verification queued: J7500"
+        },
+        {
+          "at": "2026-12-31T00:35Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-31T06:45:00Z"
         }
       ],
       "remaining_action": "Rank History of Science search topics and pick next month's Short tests",
@@ -174618,10 +174623,12 @@
       "cloud_only": true,
       "backlog": "hos-search-research",
       "hold": {
-        "type": "credits",
-        "condition": "vidIQ credits renew on 30 December 23:24Z (3 left, a call costs 5)",
-        "check_at": "2026-12-31T01:30:21+00:00",
-        "recheck_task": "J7500"
+        "type": "input",
+        "condition": "vidIQ credit reset (due 30 Dec 23:24Z; previously 3 left, a call costs 5) not yet verified: checked at 2026-12-31T00:45Z from the Mac mini claudecode session, which has no vidIQ tool, MCP or browser session (ToolSearch finds no vidIQ tool; the ~/.claude.json hit is only a past claude.ai connector flag). Date alone is not proof. A Cloud Claude run (this job is cloud_only) must read the live vidIQ balance before reopening J5869; budget for this run is 40 credits max.",
+        "check_at": "2026-12-31T06:45:00Z",
+        "last_recheck": "J7500",
+        "checked_at": "2026-12-31T00:35:51+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
