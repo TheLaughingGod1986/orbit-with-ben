@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7512 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: post and pin viewer question after Public |  |
 | J7513 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 post-public start confirmation |  |
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
-| J7517 | mini | open | – | – | 137 edit · for claudecode · assembly · HOS 137: clear two teaching cards from faces |  |
+| J7517 | mini | claimed | claudecode | 2026-12-31T07:54Z | 137 edit · for claudecode · assembly · HOS 137: clear two teaching cards from faces |  |
 
 Recently finished:
 
