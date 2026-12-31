@@ -325628,19 +325628,33 @@
           "at": "2026-12-31T12:35Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T12:36Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7552; starting 168 px packaging composition check for WW2 033 P-40."
         }
       ],
-      "remaining_action": "Check the 168 px packaging composition, without locking it",
+      "remaining_action": "Reading J7538 rulings, ww2 PR #781 files, and WW2 thumbnail tools",
       "kind": "thumb",
       "plain": "Check the P-40 thumbnail composition at phone size",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T12:35Z",
+        "of": 5,
+        "at": "2026-12-31T12:36Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rulings, PR #781, and thumbnail rules",
+          "Audit preview pool candidates for P-40/99th and Rule 13",
+          "Build thumbnail compositions and 168 px previews",
+          "Visually inspect 168 px legibility and subject accuracy",
+          "Write review, open PR, park for Chief, and report"
+        ],
+        "note": "Claimed J7552; starting 168 px packaging composition check for WW2 033 P-40."
+      },
+      "taskKeys": [
+        "WW2:033"
+      ]
     }
   ],
   "focus": [
