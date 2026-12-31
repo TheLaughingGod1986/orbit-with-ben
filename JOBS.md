@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7512 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: post and pin viewer question after Public |  |
 | J7513 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 post-public start confirmation |  |
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
-| J7520 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J7520 | mini | claimed | gemini | 2026-12-31T07:46Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
