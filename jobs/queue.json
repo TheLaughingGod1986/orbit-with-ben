@@ -326758,7 +326758,7 @@
     {
       "id": "J7566",
       "title": "WW2 033: correct three sourced lines before script lock",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Chief ruling J7562 (Codex, 31 Dec 2026): bounded script revision, not a script lock.\n\nUse WW2 PR #791 at b3be6f81cfd5363ddaab1a827e07ca3910f32261 and independent check PR #792 at e8eb09ddd13696930f306b0547db980d8f638342. Read orbit-with-ben jobs/reviews/J7562/CHIEF_RULING.md. Update PR #791 by ordinary commits, preserving v01 as the audited version and supplying NARRATION_v02.txt with identical spoken text in SCRIPT.md.\n\nRequired changes only:\n1. L21: use \"Six days later, the letter was written.\" Remove unsupported North Africa location; do not replace it with an asserted Salerno writing location. House ashore on 12 September does not prove where the letter was drafted four days later.\n2. L61: replace its war-diary sentence with \"A footnote giving the squadron's full record counts a different number for the whole fortnight.\" Preserve the unsettled credits/claims and no confirmed German-loss tally.\n3. L73: use \"At the end of June it handed over most of its remaining P-40s.\" Keep the best-aircraft and first-Mustang details unchanged.\n4. Correct SOURCES.md: Lee fn 49 is the full-period record, not an expressly identified war diary; fn 48 cites the June diary. Restore Haulman's \"most of its remaining\" qualifier. Add the newly used Lee page references and the official campaign cross-check URLs.\n\nKeep all ten quotation spans unchanged, Caldwell/Duffey excluded, variant-specific limits and recommendation-not-order. Preserve Washington picture work in J7565; no new picture task. No wider script rewrite. No spend, narration, lock, merge or upload.\n\nReport exact revision head, file hashes, word/character count, line parity and diff proving only the three spoken paragraphs changed. Finish this bounded revision job when the patch is available, so J7562 can independently recheck it via Gemini; finishing is not approval of the script. J7563 marks only the revised, facts-cleared exact text and must be independent of writer and checker. GBP 0.\n",
       "ref": "",
@@ -326778,12 +326778,25 @@
           "at": "2026-12-31T13:22Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-31T13:26Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-31T14:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Revise the three flagged lines and source notes, then return exact text for independent checking",
       "due": "2027-01-01T10:00:00Z",
       "kind": "script",
-      "plain": "Correct three factual details in the P-40 script"
+      "plain": "Correct three factual details in the P-40 script",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
