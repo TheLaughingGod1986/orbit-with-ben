@@ -320238,10 +320238,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-31T02:22Z",
+      "eta": "2026-12-31T04:22Z",
       "created_by": "claude",
       "created_at": "2026-12-31T00:45Z",
       "result": "",
@@ -320465,6 +320465,11 @@
           "at": "2026-12-31T02:18Z",
           "by": "codex",
           "what": "released: Detached diagnostic running: tmux J7501-header-probe; /Users/benjaminoats/_desk/logs/J7501-header-probe.log and .done. Script /private/tmp/J7501_header_probe.py. Confirmed v02 frames 100s onward match trimmed shot_013 exactly (83/83), but final fixed MP4 differs on all 83: discrepancy introduced at concat mux, not trim. Probe remuxes parts via MPEG-TS to preserve in-band H264 headers then compares full protected middle. Output /Volumes/MiniWork/scratch/J7501-ts-probe/joined.mp4 is diagnostic video only, no audio or subtitles. Missing done means still running; do not duplicate. Existing worktree and candidates untouched. Finish parity repair, house checks, NAS receipt and records PR."
+        },
+        {
+          "at": "2026-12-31T02:22Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Resolve H.264 join discrepancy, verify and deliver records",
