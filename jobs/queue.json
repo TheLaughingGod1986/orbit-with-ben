@@ -254789,16 +254789,23 @@
           "at": "2026-12-31T18:18Z",
           "by": "relay",
           "what": "condition verification queued: J7603"
+        },
+        {
+          "at": "2026-12-31T18:22Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2027-01-01T00:25:00Z"
         }
       ],
-      "remaining_action": "Confirm the Darwin thumbnail test has actually started",
+      "remaining_action": "Confirm T066 experiment 1 STARTED in fresh HOS Studio readback on Mini (bJkyjRru668 is Public), then update THUMB_LEDGER and J6775",
       "kind": "studio",
       "plain": "Confirm the Darwin thumbnail test has actually started",
       "hold": {
-        "type": "public",
-        "condition": "Observe bJkyjRru668 Public AND experiment 1 STARTED in fresh Studio readback. Only then set T066 started from observed evidence, preserving exact arms. Update 14-day read to actual start; do not restart the test.",
-        "check_at": "2026-12-31T19:18:38+00:00",
-        "recheck_task": "J7603"
+        "type": "input",
+        "condition": "PARTIALLY VERIFIED 2026-12-31T18:20Z (J7603 by macbook): (1) MET - bJkyjRru668 is Public since 2026-12-31T18:00:17Z (signed-out watch page playabilityStatus=OK, isPrivate=false, isUnlisted=false, channelId=UCXp7HkBIl1LgaznXuZHJyRg; oEmbed HTTP 200 History of Science; channel RSS top entry 2026-12-31T18:00:17+00:00). All original gates/approvals valid (J6319 Ben approval v02 22 Dec, J6719/J6769 Chief accepted, J7333/J7522 launch-morning GREEN; T066 armed/2 thumbnail arms intact). (2) UNVERIFIED ON MACBOOK - experiment 1 STARTED in fresh HOS Studio readback cannot be observed here (no CDP Studio browser listening on 9222/9223/9224/9460, no 07_Content-Ops/.env; do not infer STARTED from Public or date), and macbook is not elected Chief to reopen a hold. Elected Chief (codex) or Mini Studio worker to verify experiment 1 STARTED in HOS Studio (or reopen Mini Studio job J6774 to read Studio directly and record actual start/adjust J6775 without restarting T066).",
+        "check_at": "2027-01-01T00:25:00Z",
+        "last_recheck": "J7603",
+        "checked_at": "2026-12-31T18:22:35+00:00",
+        "checked_by": "macbook"
       }
     },
     {
