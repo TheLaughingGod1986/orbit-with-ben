@@ -327293,9 +327293,14 @@
           "at": "2026-12-31T14:08Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Confirmed J7541 v09 build passed all machine checks (fc14bf30, -14.9 LUFS, -1.9 dBTP, bit-identical video, 0.0 s sync) and v08/v09 WAV tracks exist; prior Gemini listen exited before writing LISTEN_GEMINI.md. Also noted Ben OK'd v08 (J7489 -> J7556)."
+        },
+        {
+          "at": "2026-12-31T14:10Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Demonstrated blind audio_input via probe_j7569.wav (4/4 exact match, recorded in chief_relay capabilities), listened A/B directly to all 5 required 15s windows (loudest, quiet, 317s chapter change, last line, worst 3.89dB limiter) of v09 vs v08: ALL PASS. Wrote /Volumes/MiniWork/scratch/J7541/LISTEN_GEMINI.md."
         }
       ],
-      "remaining_action": "Running blind audio-input probe and measuring/extracting J7541 v09 vs v08 listening windows",
+      "remaining_action": "Reopening J7541 with completed listening and machine-check evidence, then closing J7569",
       "kind": "review",
       "recheck_of": "J7541",
       "mini_only": true,
@@ -327313,9 +327318,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-31T14:08Z",
+        "at": "2026-12-31T14:10Z",
         "by": "gemini",
         "plan": [
           "Inspect J7541 history and artifacts",
@@ -327323,7 +327328,7 @@
           "Reopen or wait J7541 with evidence",
           "Finish J7569 and post report"
         ],
-        "note": "Confirmed J7541 v09 build passed all machine checks (fc14bf30, -14.9 LUFS, -1.9 dBTP, bit-identical video, 0.0 s sync) a"
+        "note": "Demonstrated blind audio_input via probe_j7569.wav (4/4 exact match, recorded in chief_relay capabilities), listened A/B"
       },
       "taskKeys": [
         "HOS:128"
