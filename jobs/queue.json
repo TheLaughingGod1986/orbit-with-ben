@@ -211560,16 +211560,21 @@
           "at": "2026-12-31T22:04Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified existing T060/T061 ledger rows, NAS dirs, and CDP 9223 Studio tab readiness"
+        },
+        {
+          "at": "2026-12-31T22:05Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Studio CDP 9223 read-only readback complete: both T060 (exp 5) and T061 (exp 3) are FINISHED / NOT_ENOUGH_DATA, Arm 1 retained, live thumbnails and metadata unchanged"
         }
       ],
-      "remaining_action": "Reading Studio CDP 9223 experiment state and reports for Jupiter T060 and Andromeda T061",
+      "remaining_action": "Visually verifying report screenshots, archiving evidence on NAS, and updating THUMB_LEDGER.json and film status records in a clean worktree PR",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
       "plain": "Read back 14-day Studio thumbnail tests T060 and T061 on Jupiter and Andromeda",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-31T22:04Z",
+        "at": "2026-12-31T22:05Z",
         "by": "gemini",
         "plan": [
           "Check ledger & scripts",
@@ -211577,7 +211582,7 @@
           "Archive NAS evidence & open PR",
           "Post report & finish"
         ],
-        "note": "Verified existing T060/T061 ledger rows, NAS dirs, and CDP 9223 Studio tab readiness"
+        "note": "Studio CDP 9223 read-only readback complete: both T060 (exp 5) and T061 (exp 3) are FINISHED / NOT_ENOUGH_DATA, Arm 1 re"
       },
       "taskKeys": [
         "OWB:020",
