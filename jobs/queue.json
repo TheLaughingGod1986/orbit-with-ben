@@ -324025,9 +324025,14 @@
           "at": "2026-12-31T10:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T10:38Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: 2,319/3,000 units used on 31 Dec (681 left); 1 topic (WW2:idea-fw190, ~512 units) fits today, remaining 4 fit on 1 Jan after 08:00Z. Also flagged WW2:idea-willowrun topicResearch.phrases missing row phrase 'willow run b-24'."
         }
       ],
-      "remaining_action": "Run topic_wave.py for the five February subjects",
+      "remaining_action": "Run topic_wave.py for WW2:idea-fw190 on 31 Dec remaining quota (681 units left)",
       "due": "2027-01-02T20:00:00Z",
       "kind": "review",
       "plain": "Counts how many recent popular videos cover our February subjects",
@@ -324035,10 +324040,14 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-31T10:36Z",
+        "at": "2026-12-31T10:38Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Run Fw 190 wave on 31 Dec quota",
+          "Run remaining 4 subjects after 1 Jan 08:00Z renewal",
+          "Review hits, update scores.json and open PR"
+        ],
+        "note": "2,319/3,000 units used on 31 Dec (681 left); 1 topic (WW2:idea-fw190, ~512 units) fits today, remaining 4 fit on 1 Jan a"
       }
     }
   ],
