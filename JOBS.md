@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
 | J7529 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7531 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: fresh rival check, then set it for Saturday 9 January |  |
-| J7536 | mini | claimed | macbook-2 | 2026-12-31T11:50Z | 007 script · review · WW2 007 floating dry docks: first score and script mark, before recording |  |
+| J7536 | mini | open (after J7535) | – | – | 007 script · review · WW2 007 floating dry docks: first score and script mark, before recording |  |
 | J7538 | any | claimed | macbook | 2026-12-31T11:54Z | 033 sources · facts · WW2 033 P-40 in the desert: check the true story, the pilot, sources and photographs |  |
 | J7539 | any | open | – | – | facts · FOH: is the 1951 American engineering study of a captured T-34-85 readable, and does it name the testers? |  |
 | J7540 | mini | blocked | gemini | – | review · FOH February round: 90-day popular-video counts for five subjects |  |
