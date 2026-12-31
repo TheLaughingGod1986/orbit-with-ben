@@ -326386,13 +326386,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T13:30Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T12:56Z",
-      "result": "parked for Chief: review and merge HOS PR #1421 (head 1de723e1; HOS 136 cut_v07 uploaded Private as oTzsw6RhEC8 scheduled 2027-01-14T18:00Z, API readback + channel:audit + check_all.sh PASS, UPLOADS.json registered; worker cannot merge)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T12:56Z",
@@ -326448,6 +326448,11 @@
           "at": "2026-12-31T14:49Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-31T15:06Z",
+          "by": "claudecode",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Parked for Chief review and merge of HOS PR #1421",
@@ -326471,20 +326476,6 @@
         "at": "2026-12-31T12:54:38.507Z",
         "version": "v07",
         "handled": true
-      },
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-31T13:39Z",
-        "by": "gemini",
-        "plan": [
-          "Verify 136 v07 cut, thumbs, archive credits, chapters and live schedule",
-          "Build 136 listing package and pass lint:package + dry-run",
-          "Upload 136 v07 Private scheduled 2027-01-14T18:00Z via youtube:package",
-          "Verify API readback, channel:audit, check_all.sh and update UPLOADS.json",
-          "Open HOS PR, report on desk and thread, park for Chief merge"
-        ],
-        "note": "Opened HOS PR #1421 (head 1de723e1, oTzsw6RhEC8 Private scheduled 2027-01-14T18:00Z, API readback + channel:audit + chec"
       },
       "taskKeys": [
         "HOS:136"
