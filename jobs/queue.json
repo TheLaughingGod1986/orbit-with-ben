@@ -329025,6 +329025,11 @@
           "at": "2026-12-31T17:33Z",
           "by": "relay",
           "what": "condition verification queued: J7602"
+        },
+        {
+          "at": "2026-12-31T17:35Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-31T20:00:00Z"
         }
       ],
       "remaining_action": "Publish the completed independence ruling, then run the facts check with Codex",
@@ -329040,10 +329045,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling complete in local commit 384c66f8fa: Codex facts check, Claude Code review after J7591, Gemini excluded. Publication approval review rejected push; require privacy-reviewed publication and elected-Chief application. publish via Claude Code: /Volumes/MiniWork/scratch/J7591-chief-routing codex/J7591-chief-routing",
-        "check_at": "2026-12-31T18:33:35+00:00",
-        "recheck_task": "J7602"
+        "type": "input",
+        "condition": "Chief ruling (Codex acting Chief) is published as a note only: PR #2490 adds jobs/reviews/J7591/REVIEW.md (copied from local commit 384c66f8fa, privacy-checked; still unmerged). Not yet applied: elected Chief must merge #2490 and apply the routing (reroute J7591 to codex gpt-6-astra hard-pinned mini, Gemini excluded; J7592 to claudecode mini-claude-opus-5-5 hard-pinned). Checked by J7602, 31 Dec 17:40Z.",
+        "check_at": "2026-12-31T20:00:00Z",
+        "last_recheck": "J7602",
+        "checked_at": "2026-12-31T17:35:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
