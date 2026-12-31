@@ -121,6 +121,32 @@ class FirstLook(unittest.TestCase):
         self.assertEqual(self.mark(subjectSeen=0, subjectNamed=0)["outOf"], 10)
 
 
+class LoudEnough(unittest.TestCase):
+    """The finished mix is about -14 LUFS (31 Dec 2026: three films passed everything else 5 dB too quiet)."""
+
+    def mark(self, at="2027-01-01", **measured):
+        return film_score.grade({**film(subjectSeen=0, subjectNamed=1, **measured), "markedAt": at})
+
+    def test_a_film_at_the_right_volume_is_ready(self):
+        for lufs in (-16, -14.4, -13):
+            g = self.mark(loudness=lufs)
+            self.assertEqual((g["loud"]["ok"], g["ready"], g["fixes"], g["total"]), (True, True, [], 10))
+
+    def test_a_quiet_or_loud_film_goes_back_whatever_its_marks_or_date(self):
+        g = self.mark(at="2026-12-31", loudness=-19.3)
+        self.assertEqual((g["total"], g["ready"]), (10, False))
+        self.assertIn("too quiet (-19.3 LUFS", g["fixes"][0])
+        self.assertIn("too loud", self.mark(loudness=-11)["fixes"][0])
+
+    def test_not_read_is_unknown_from_new_year_and_leaves_older_marks_alone(self):
+        self.assertIsNone(self.mark()["ready"])
+        old = self.mark(at="2026-12-31")
+        self.assertEqual((old["ready"], old["loud"]["ok"]), (True, None))
+
+    def test_a_miss_counts_even_while_the_opening_is_unread(self):
+        self.assertIs(film_score.grade({**film(loudness=-20), "markedAt": "2027-01-01"})["ready"], False)
+
+
 class Viewers(unittest.TestCase):
     """What viewers did sits beside the marks and never changes them."""
 

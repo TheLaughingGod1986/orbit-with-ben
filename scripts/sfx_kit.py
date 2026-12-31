@@ -2,6 +2,7 @@
 """House sound-effects kit and SFX level check (Polish pass, Astrum ref, Chief 11 Oct 2026). Standard library only.
 
   python3 scripts/sfx_kit.py make --out-dir <film>/06_Sound-Effects/kit_v01 [--house owb|hos] [--seed 11]
+  python3 scripts/sfx_kit.py mix <finished cut or mix>
   python3 scripts/sfx_kit.py level --vo <vo stem> --sfx <sfx stem> [--bed <music stem>] [--minutes <cut length>] [--out <json>]
 
 make   Writes our own synthesised SFX as 48 kHz stereo WAVs, peak -12 dBFS, plus sfx_kit_manifest.json (sha256, seed,
@@ -12,6 +13,8 @@ make   Writes our own synthesised SFX as 48 kHz stereo WAVs, peak -12 dBFS, plus
               fast moves), tick_ui (50 ms, a label, line, bar or timeline marker appearing)
          ink (hos): rumble_low (the same), whoosh_soft (warmer, lower), tick_ink (a pen tap: a card or chart line
               inking in)
+mix    The finished film's own volume: FAIL outside -16 to -13 LUFS, or a true peak over -1 dBTP. `level` compares the
+       stems with each other, so a film that is quiet all through passes it (three did, 31 Dec 2026).
 level  Reads EBU R128 momentary loudness (ffmpeg ebur128, 100 ms steps) of the separate stems and checks the SFX rule:
          under   FAIL the SFX stem's integrated loudness is less than 12 LU under the VO's
          speech  FAIL while the VO speaks (VO momentary within 10 LU of its integrated), the SFX is less than 10 LU under
@@ -36,6 +39,8 @@ SFX_UNDER_I = 12.0        # SFX integrated at least 12 LU under VO integrated
 SPEECH_UNDER = 10.0       # while VO speaks, SFX (and bed) at least 10 LU under VO momentary
 GAP_UNDER_I = 6.0         # in a VO pause, SFX at least 6 LU under VO integrated
 SPEAKING_WITHIN = 10.0    # VO momentary within 10 LU of its integrated = speaking
+MIX_RANGE = (-16.0, -13.0)  # the finished mix, integrated LUFS; the target is about -14
+MIX_PEAK = -1.0           # dBTP
 RUN_S = 0.3               # a breach must last this long to count
 HIT_FLOOR = -50.0         # SFX momentary above this = a hit is sounding
 SILENT = -70.0
@@ -162,6 +167,7 @@ def make(out_dir: Path, house=None, seed=11):
 
 # ---------- level ----------
 LINE = re.compile(r"t:\s*([\d.]+).*?M:\s*(-?[\d.]+|-inf).*?I:\s*(-?[\d.]+|-inf) LUFS")
+SUMMARY_PEAK = re.compile(r"True peak:\s*Peak:\s*(-?[\d.]+|-inf) dBFS", re.S)
 SUMMARY_I = re.compile(r"Integrated loudness:\s*I:\s*(-?[\d.]+|-inf) LUFS", re.S)
 
 
@@ -178,12 +184,27 @@ def parse_ebur128(stderr: str):
     return m_series, integ
 
 
-def ebur128(path: Path):
-    r = sp.run(["ffmpeg", "-nostats", "-hide_banner", "-i", str(path), "-filter_complex", "ebur128=peak=none",
+def _ebur128_log(path: Path, peak: str) -> str:
+    r = sp.run(["ffmpeg", "-nostats", "-hide_banner", "-i", str(path), "-filter_complex", f"[0:a:0]ebur128=peak={peak}",
                 "-f", "null", "-"], capture_output=True, text=True)
     if r.returncode:
         sys.exit(f"sfx_kit: ffmpeg could not read {path}: {r.stderr[-300:]}")
-    return parse_ebur128(r.stderr)
+    return r.stderr
+
+
+def ebur128(path: Path):
+    return parse_ebur128(_ebur128_log(path, "none"))
+
+
+def judge_mix(integrated: float, peak: float | None) -> list[str]:
+    """What is wrong with the finished film's volume; empty when nothing is."""
+    lo, hi = MIX_RANGE
+    fails = []
+    if not lo <= integrated <= hi:
+        fails.append(f"volume: {integrated:.1f} LUFS is too {'quiet' if integrated < lo else 'loud'}; wanted {lo:.0f} to {hi:.0f}, about -14")
+    if peak is None or peak > MIX_PEAK:
+        fails.append("peak: not read" if peak is None else f"peak: {peak:.1f} dBTP is over {MIX_PEAK:.0f}")
+    return fails
 
 
 def _runs(flags):
@@ -233,6 +254,7 @@ def main(argv=None):
     sub = ap.add_subparsers(dest="cmd", required=True)
     mk = sub.add_parser("make"); mk.add_argument("--out-dir", type=Path, required=True)
     mk.add_argument("--house", choices=houses(), default=first_house()); mk.add_argument("--seed", type=int, default=11)
+    mx = sub.add_parser("mix"); mx.add_argument("file", type=Path)
     lv = sub.add_parser("level")
     lv.add_argument("--vo", type=Path, required=True); lv.add_argument("--sfx", type=Path, required=True)
     lv.add_argument("--bed", type=Path); lv.add_argument("--minutes", type=float); lv.add_argument("--out", type=Path)
@@ -242,6 +264,15 @@ def main(argv=None):
         for f in m["files"]:
             print(f"{f['file']}  {f['seconds']} s  sha256 {f['sha256'][:12]}")
         return 0
+    if a.cmd == "mix":
+        log = _ebur128_log(a.file, "true")
+        hit = SUMMARY_PEAK.search(log)
+        lufs, peak = parse_ebur128(log)[1], float(hit.group(1)) if hit else None
+        fails = judge_mix(lufs, peak)
+        print(f"Mix level {'FAIL' if fails else 'PASS'}: {lufs:.1f} LUFS, true peak {'unread' if peak is None else f'{peak:.1f} dBTP'}")
+        for line in fails:
+            print("FAIL", line)
+        return 1 if fails else 0
     vo_m, vo_i = ebur128(a.vo)
     sfx_m, sfx_i = ebur128(a.sfx)
     bed_m = ebur128(a.bed)[0] if a.bed else None

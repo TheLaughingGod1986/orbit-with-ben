@@ -148,6 +148,24 @@ class RoundTrip(unittest.TestCase):
                         f"adelay=1000|1000,volume={gain},apad=whole_dur=12", "-ac", "2", str(sfx)], check=True)
                 self.assertEqual(sk.main(["level", "--vo", str(vo), "--sfx", str(sfx)]), want)
 
+    def test_mix_reads_a_finished_file(self):
+        with tempfile.TemporaryDirectory() as d:
+            for target, want in ((-14, 0), (-20, 1)):
+                out = Path(d) / f"mix{target}.wav"
+                sp.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "sine=frequency=1000:duration=6:sample_rate=48000",
+                        "-af", f"loudnorm=I={target}:TP=-1.5:LRA=7", "-ar", "48000", "-ac", "2", str(out)], check=True)
+                self.assertEqual(sk.main(["mix", str(out)]), want)
+
+
+class Mix(unittest.TestCase):
+    def test_the_band_and_the_peak(self):
+        self.assertEqual(sk.judge_mix(-14.4, -1.5), [])
+        self.assertEqual(sk.judge_mix(-16.0, -1.0), [])
+        self.assertIn("too quiet", sk.judge_mix(-19.1, -2.8)[0])
+        self.assertIn("too loud", sk.judge_mix(-12.0, -1.5)[0])
+        self.assertIn("over -1", sk.judge_mix(-14.0, -0.4)[0])
+        self.assertIn("not read", sk.judge_mix(-14.0, None)[0])
+
 
 if __name__ == "__main__":
     unittest.main()

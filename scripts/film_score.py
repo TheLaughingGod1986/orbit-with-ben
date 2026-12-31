@@ -28,6 +28,12 @@ And one must-pass that carries no points (Ben, 27 Dec 2026: "should not all film
               film back whatever its total. A film marked before 28 Dec 2026 and never
               checked says so.
 
+A second must-pass, also without points (31 Dec 2026):
+
+  loud enough  the finished mix measures -16 to -13 LUFS (`sfx_kit.py mix <cut>`; the target is about -14). YouTube
+              turns loud videos down but never turns quiet ones up. Three History of Science films had passed every
+              other check at -19 to -20, about 5 dB under everything around them.
+
 Both scores need 8 out of 10 (Ben, 23 Dec 2026: "Ok go with 8 out of 10 for both"). The first also needs at least 5 of
 the topic's 6 points, so a strong title and thumbnail cannot carry a weak topic. The second needs no 0. Below that the
 film goes back for the fixes listed on its row, for at most two rounds; then the Chief decides.
@@ -43,7 +49,8 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LEDGER = "05_Analytics/scorecard/film_scores.json"
 RULES = {"passMark": 8, "firstMark": 8, "topicMark": 5, "openFull": 40, "openHalf": 70, "heldFull": 0.75, "heldHalf": 0.5,
-         "pictureFull": 12, "pictureHalf": 19, "seenBy": 3, "namedBy": 10, "firstLookFrom": "2026-12-28"}
+         "pictureFull": 12, "pictureHalf": 19, "seenBy": 3, "namedBy": 10, "firstLookFrom": "2026-12-28",
+         "quietest": -16.0, "loudest": -13.0, "loudFrom": "2027-01-01"}
 CHECKS = (("opening", "Opening"), ("question", "Question held"), ("people", "Someone to follow"),
           ("payoff", "Planted and paid off"), ("pictures", "Pictures"))
 
@@ -93,6 +100,15 @@ def first_look(film: dict, rules: dict = RULES) -> dict:
     ok = False if late else None if None in (seen, named) else True
     return {"ok": ok, "seen": seen, "named": named, "fixes": late,
             "needed": str(film.get("markedAt") or "") >= rules["firstLookFrom"]}
+
+
+def loud_enough(film: dict, rules: dict = RULES) -> dict:
+    """Is the finished mix as loud as the videos around it? `ok` is None when `measured.loudness` was not read."""
+    lufs = _num((film.get("measured") or {}).get("loudness"))
+    ok = None if lufs is None else rules["quietest"] <= lufs <= rules["loudest"]
+    fixes = [] if ok is not False else [f"Its sound is too {'quiet' if lufs < rules['quietest'] else 'loud'} "
+                                        f"({lufs:.1f} LUFS, wanted about -14). Change the volume only; keep the picture and words."]
+    return {"ok": ok, "lufs": lufs, "fixes": fixes, "needed": str(film.get("markedAt") or "") >= rules["loudFrom"]}
 
 
 def viewers(film: dict) -> dict | None:
@@ -147,12 +163,16 @@ def grade(film: dict, rules: dict = RULES) -> dict:
     total = sum(known) if len(known) == len(CHECKS) else None
     look = first_look(film, rules)
     ready = None if total is None else total >= rules["passMark"] and 0 not in known
-    if ready and look["ok"] is not True:
-        ready = False if look["ok"] is False else None if look["needed"] else ready
+    loud = loud_enough(film, rules)
+    if ready and any(must["ok"] is not True for must in (look, loud)):
+        missed = any(must["ok"] is False for must in (look, loud))
+        unread = any(must["ok"] is None and must["needed"] for must in (look, loud))
+        ready = False if missed else None if unread else ready
     return {"cut": film.get("cut", ""), "points": pts, "total": total, "outOf": 2 * len(CHECKS), "ready": ready,
             "passMark": rules["passMark"], "checks": [{"key": k, "label": label, "points": pts[k],
                                                       "why": (film.get("why") or {}).get(k, "")} for k, label in CHECKS],
-            "fixes": look["fixes"] + [f for f in film.get("fixes") or [] if isinstance(f, str)], "firstLook": look,
+            "fixes": look["fixes"] + loud["fixes"] + [f for f in film.get("fixes") or [] if isinstance(f, str)],
+            "firstLook": look, "loud": loud,
             "viewers": viewers(film),
             "packaging": packaging(film), "calm": film.get("format") == "calm",
             "markedAt": film.get("markedAt", ""), "markedBy": film.get("markedBy", ""),
@@ -178,7 +198,8 @@ def main() -> int:
         state = "not fully marked" if g["ready"] is None else "ready" if g["ready"] else "fix first"
         marks = " ".join(f"{c['key']}={'?' if c['points'] is None else c['points']}" for c in g["checks"])
         look = {True: "first look yes", False: "first look NO", None: "first look not checked"}[g["firstLook"]["ok"]]
-        print(f"{fid:9} {'?' if g['total'] is None else g['total']}/{g['outOf']} {state:16} {marks}  {look}  cut {g['cut']}")
+        loud = {True: "loud enough", False: "TOO QUIET OR LOUD", None: "sound level not checked"}[g["loud"]["ok"]]
+        print(f"{fid:9} {'?' if g['total'] is None else g['total']}/{g['outOf']} {state:16} {marks}  {look}  {loud}  cut {g['cut']}")
     return 0
 
 
