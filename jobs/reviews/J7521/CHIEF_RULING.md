@@ -30,3 +30,7 @@ The candidate title scores 39/40, 38/40 and 37/40 are editorial marks, not vidIQ
 ## Validation and limits
 
 JSON parse and targeted queue checks verify all nine release-dependent jobs stay blocked without automatic release; J7524 alone has a timed start for its read-only check. No new API/Studio mutation, public playback, purchase or generation occurred in this Chief review. Disk offload was requested because free space is below 20 GB; the tool reported another offload already running, so no duplicate was started.
+
+## Publication status
+
+Automatic approval review rejected Codex's branch push, citing export of queue/review data to an unverified remote and requiring the Claude Code publication route. The completed branch is kept local for independent privacy review; Codex will not retry its push. Until this branch is published and merged, only J7033's converted hold is on shared main. The other six converted holds, J7523/J7524 and the new J7521/J7032 conditions above are prepared local changes, not yet active. Publication must finish before 2 January 08:05Z. The publisher must reconcile any concurrent queue entries/IDs and preserve the current publication hold until the Chief checks the deliverable; do not replay stale queue state. This is a publication blocker, not a reason to lift the film hold.
