@@ -325257,9 +325257,14 @@
           "at": "2026-12-31T12:13Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T12:13Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Re-time and re-mark v03, and concept-check DOCK IN PIECES?",
+      "remaining_action": "Reading PR #786 v03 script, PR #787 facts check, and PR #785 prior review",
       "kind": "review",
       "plain": "Independently re-mark the corrected floating dry dock script",
       "rerouted_from": {
@@ -325271,12 +325276,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2026-12-31T12:13Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read v03 script and facts check",
+          "Verify hashes, counts and 125 wpm timings",
+          "Mark first score, script checks and thumbnail concept",
+          "Run independent blind second opinion",
+          "Write review PR, park for Chief and report"
+        ]
       }
     }
   ],
