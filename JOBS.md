@@ -94,6 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7549 | mini | blocked | claudecode | – | 007 script · script · WW2 007 floating dry docks: fix L073 wording on script v03 before lock |  |
 | J7551 | mini | open (after J7550) | – | – | 007 script · for cursor · review · WW2 007: verify corrected script and current topic eligibility |  |
 | J7552 | mini | blocked | gemini | – | 033 picture · thumb · WW2 033 P-40: 168 px packaging composition check |  |
+| J7555 | any | open | – | – | 033 script · script · WW2 033 P-40: write the Davis and 99th script |  |
 
 Recently finished:
 
