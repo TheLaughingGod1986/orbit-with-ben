@@ -323030,9 +323030,14 @@
           "at": "2026-12-31T09:15Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:16Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Chief review completed: delivery verified and J6996 reopened for independent final QA; Shorts and film approval remain held. OWB PR #2467."
         }
       ],
-      "remaining_action": "Parking J7526 for elected Chief to reopen J6996 (all v05 delivery conditions verified MET)",
+      "remaining_action": "Close verified condition review and report",
       "kind": "review",
       "recheck_of": "J6996",
       "due": "2026-12-31T10:01:25+00:00",
@@ -323046,13 +323051,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-31T09:15Z",
+        "at": "2026-12-31T09:16Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check scope and authority",
+          "Review delivery evidence",
+          "Record ruling and follow-up"
+        ],
+        "note": "Chief review completed: delivery verified and J6996 reopened for independent final QA; Shorts and film approval remain h"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J7527",
