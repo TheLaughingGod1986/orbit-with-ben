@@ -17,3 +17,7 @@ Follow-ups (typed holds):
 - J7574: HOS 137 48-hour launch lane check, date check 2027-01-19T18:00:00Z.
 
 Next: Chief checks this completion receipt and linked PRs, then decides releasePass. J7560 receives this evidence. No Ben action and no spend.
+
+Validation update: check_all.sh for film 137 passed every check (including contract tests, package lint, script review 91.8 and episode gate). The first run's npm cache permission error was resolved with a writable temporary cache and the existing installed dependencies; no project code changed.
+
+Publication handoff: automatic review refused git push of the finished HOS branch because it could not establish external destination ownership for the Studio records. No retry or indirect push made. Finished local branches: HOS /Volumes/MiniWork/scratch/J7570-hos codex/J7570-hos137-studio; companion Orbit /Volumes/MiniWork/scratch/J7570-owb codex/J7570-ledger. Claude Code publication must privacy-review both whole diffs, publish PRs, and return them for the elected Chief completion check. No merge or releasePass approval granted.
