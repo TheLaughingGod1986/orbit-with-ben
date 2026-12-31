@@ -320687,13 +320687,13 @@
       "stage": "upload",
       "after": "J7443",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T01:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T01:18Z",
-      "result": "parked for Chief: Studio finish on 8IbWOGqRPDA complete and hard-reload verified (Altered=Yes, Paid=No, Premiere off, aligned v05 en-GB SRT serving, end screen Subscribe+_C92tIJCk8A, cards 355s/488s, thumbnail-only T070 armed); HOS PR #1410 + OWB PR #2457 open for Chief merge and releasePass; follow-ups J7510-J7514 queued",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T01:18Z",
@@ -320744,28 +320744,17 @@
           "at": "2026-12-31T01:43Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: Studio finish on 8IbWOGqRPDA complete and hard-reload verified (Altered=Yes, Paid=No, Premiere off, aligned v05 en-GB SRT serving, end screen Subscribe+_C92tIJCk8A, cards 355s/488s, thumbnail-only T070 armed); HOS PR #1410 + OWB PR #2457 open for Chief merge and releasePass; follow-ups J7510-J7514 queued"
+        },
+        {
+          "at": "2026-12-31T02:04Z",
+          "by": "codex",
+          "what": "reopened: Chief ACCEPT recorded on HOS desk comment 8241358295 and docs/reviews/J7508/REVIEW.md. Evidence PRs HOS 1410 and OWB 2457 merged; claim only to finish merging acceptance records PR 1411 and close. Preserve follow-up holds J7510-J7514."
         }
       ],
       "remaining_action": "Chief review/merge of HOS PR #1410 and OWB PR #2457 and releasePass acceptance",
       "due": "2027-01-05T20:00:00Z",
       "kind": "studio",
       "plain": "Finish captions and viewing links for the anesthesia film",
-      "progress": {
-        "step": 7,
-        "of": 7,
-        "at": "2026-12-31T01:43Z",
-        "by": "gemini",
-        "plan": [
-          "Check Data API, channel slots and Studio state",
-          "Set Altered, Paid and Premiere flags",
-          "Verify/align and upload en-GB captions",
-          "Set end screen and info cards",
-          "Arm thumbnail test B vs C and record ledger",
-          "Update HOS receipts, UPLOADS.json and status",
-          "Verify/queue pre-air lane check and pin follow-ups"
-        ],
-        "note": "All 7 Studio finish steps complete: HOS PR #1410 (3317df25, check_all PASS) + OWB PR #2457 (T070 armed, 21 tests PASS) o"
-      },
       "taskKeys": [
         "HOS:011"
       ]
