@@ -1,5 +1,5 @@
 {
-  "next_id": 7586,
+  "next_id": 7587,
   "jobs": [
     {
       "id": "J0886",
@@ -328574,6 +328574,35 @@
         "check_at": "2027-01-12T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J7586",
+      "title": "HOS 128: register existing thumbnail test and dated readbacks",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling, codex, 31 Dec 2026: HOS PR #1427 is already merged at 1fe9a66a. Read its Studio/API receipts. Complete the missing mandatory thumbnail ledger record for 7RvT6IZTVcA: experiment 1, A WASTED AS HEAT c0bdc655 vs C HIGH VOLTAGE f51c21ea, two thumbnails, no titles, INITIALIZED/NOT_PUBLIC. Verify maker provenance rather than guessing. Record with thumb_ledger tooling and queue dated Public-start verification on 7 Jan 2027 18:10Z and result readback provisionally 21 Jan 2027 18:10Z (adjust from actual test start). Do not reset or alter the live test or upload. Use clean PRs. Return ledger ID, merged records, and follow-up IDs to J7578 for final Chief release decision. Keep releasePass false. Existing pinned-comment job J7579 is unchanged. GBP 0. No film/audio QA claimed by this review.\n",
+      "ref": "",
+      "film": "128",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T16:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T16:42Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 128: register existing thumbnail test and dated readbacks",
+      "kind": "studio",
+      "plain": "Record the existing thumbnail test and arrange its launch and result checks"
     }
   ],
   "focus": [
