@@ -330463,21 +330463,31 @@
           "at": "2026-12-31T18:48Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T18:49Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Rewrite the Fw 190 script using the verified report findings",
+      "remaining_action": "Reading FACT_CHECK_J7591.md, ledger, v01 draft, and FORMULA.md",
       "due": "2027-01-02T18:00:00Z",
       "for": "gemini",
       "kind": "script",
       "model": "gemini-argon",
       "plain": "Corrects unsupported events and the central question in the Fw 190 script",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-31T18:48Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-31T18:49Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read facts check and sources",
+          "Draft v02 script and resolve ledger",
+          "Rebuild cues and source locators",
+          "Verify counts and checksums",
+          "Open PR and report"
+        ]
       }
     },
     {
