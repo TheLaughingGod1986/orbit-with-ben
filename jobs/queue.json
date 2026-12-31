@@ -324509,10 +324509,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 25,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-31T11:45Z",
+      "eta": "2026-12-31T12:10Z",
       "created_by": "claude",
       "created_at": "2026-12-31T10:40Z",
       "result": "",
@@ -324561,6 +324561,11 @@
           "at": "2026-12-31T11:40Z",
           "by": "claudecode",
           "what": "released: Still running detached: tmux J7541-build (log ~/_desk/logs/J7541-build.log, exit ~/_desk/logs/J7541-build.done; 0 = machine checks PASS, VERIFICATION.json) and tmux J7541-listen (Gemini listen after build, LISTEN_GEMINI.md, ~/_desk/logs/J7541-listen.done). Do not restart them. Next run: read the .done files, then follow ~/_desk/J7541/HANDOFF.md (archive, check v08 OK, awaits J7489 v09, PRs, park for Chief)."
+        },
+        {
+          "at": "2026-12-31T11:45Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Machine checks and Gemini listen still running in tmux J7541-build / J7541-listen; then archive, watch page, PRs",
