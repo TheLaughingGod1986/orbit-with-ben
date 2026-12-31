@@ -328286,13 +328286,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T16:29Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T16:27Z",
-      "result": "parked for Chief: OWB PR #2487 (c7dd4927e5, privacy clean, 70/70 tests PASS) registers oTzsw6RhEC8 exp 1 as T072 (A 391bdeb1 vs B e3cef240, J6886 makers claudecode+gemini; Studio test untouched). Deduplicated follow-ups J7582 (public start 2027-01-14T18:10Z), J7583 (test readback 2027-01-28T18:10Z anchored to observed start), J7584 (7-day lane check 2027-01-07T09:00Z), J7585 (48-hour lane check 2027-01-12T09:00Z) queued with typed holds; J7577 unchanged. Ready for Chief merge, releasePass on oTzsw6RhEC8, and closure of J7576 and J7581.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T16:27Z",
@@ -328328,25 +328328,16 @@
           "at": "2026-12-31T16:36Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: OWB PR #2487 (c7dd4927e5, privacy clean, 70/70 tests PASS) registers oTzsw6RhEC8 exp 1 as T072 (A 391bdeb1 vs B e3cef240, J6886 makers claudecode+gemini; Studio test untouched). Deduplicated follow-ups J7582 (public start 2027-01-14T18:10Z), J7583 (test readback 2027-01-28T18:10Z anchored to observed start), J7584 (7-day lane check 2027-01-07T09:00Z), J7585 (48-hour lane check 2027-01-12T09:00Z) queued with typed holds; J7577 unchanged. Ready for Chief merge, releasePass on oTzsw6RhEC8, and closure of J7576 and J7581."
+        },
+        {
+          "at": "2026-12-31T16:54Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Waiting for Chief review/merge of OWB PR #2487, releasePass decision, and closure of J7576 and J7581",
       "kind": "studio",
       "plain": "Record the Trinity thumbnail test and arrange its launch and result checks",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-31T16:36Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect HOS 136 receipts and existing jobs",
-          "Register oTzsw6RhEC8 in THUMB_LEDGER",
-          "Queue test-start, readback, and lane-check holds",
-          "Open clean PR for ledger records",
-          "Report to Chief and park J7581"
-        ],
-        "note": "Posted HOS desk and studio thread reports; parking J7581 for Chief and recording typed holds on J7582-J7585."
-      },
       "taskKeys": [
         "HOS:136"
       ]
