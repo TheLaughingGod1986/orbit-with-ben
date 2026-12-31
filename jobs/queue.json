@@ -319546,13 +319546,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-31T04:46Z",
-      "eta": "2026-12-31T05:11Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-30T21:45Z",
-      "result": "",
+      "result": "Actual laid-bed unchanged music_gate FAIL: outside 05_Music and missing bed_v06_laid_plan.json. Evidence on HOS macbook/J7492; Chief decision required.",
       "history": [
         {
           "at": "2026-12-30T21:45Z",
@@ -319733,6 +319733,11 @@
           "at": "2026-12-31T04:48Z",
           "by": "macbook",
           "what": "step 1 of 2 done"
+        },
+        {
+          "at": "2026-12-31T04:50Z",
+          "by": "macbook",
+          "what": "blocked: Actual laid-bed unchanged music_gate FAIL: outside 05_Music and missing bed_v06_laid_plan.json. Evidence on HOS macbook/J7492; Chief decision required."
         }
       ],
       "remaining_action": "Run unchanged music gate on laid bed",
@@ -319753,6 +319758,11 @@
           "Check laid bed",
           "Publish evidence"
         ]
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Actual laid-bed unchanged music_gate FAIL: outside 05_Music and missing bed_v06_laid_plan.json. Evidence on HOS macbook/J7492; Chief decision required.",
+        "check_at": "2026-12-31T10:50:22+00:00"
       }
     },
     {
