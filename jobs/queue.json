@@ -331009,13 +331009,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-31T19:28Z",
-      "eta": "2026-12-31T21:28Z",
+      "eta": "",
       "created_by": "chief",
       "created_at": "2026-12-31T19:24Z",
-      "result": "",
+      "result": "parked for Chief: PR #2494 new head 966ecf76f4c5050b9383d64087b372ff6b566d4a (merge of current main, no force-push). Fw 190 J7613/J7614 untouched. Willow Run follow-ups renumbered from next_id 7616: J7616 Gemini v02/source repair (after J7594), J7617 Codex facts verification (after J7616); J7595 blocked, after J7617, open_claim removed, pin_hard to claudecode / mini-claude-opus-5-5 kept; concurrent J7595 history (19:26Z refill escalation) preserved; next_id 7618. JOBS.md regenerated; J7595 REVIEW.md ruling/briefs renumbered + second refresh note. merge-tree vs main clean at 19:40Z. Privacy grep of whole diff: no home paths, emails, secrets or watch keys. If main allocates J7616+ before merge, ids collide again. No merge, no recording, GBP 0.",
       "history": [
         {
           "at": "2026-12-31T19:24Z",
@@ -331031,6 +331031,11 @@
           "at": "2026-12-31T19:28Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-31T19:30Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: PR #2494 new head 966ecf76f4c5050b9383d64087b372ff6b566d4a (merge of current main, no force-push). Fw 190 J7613/J7614 untouched. Willow Run follow-ups renumbered from next_id 7616: J7616 Gemini v02/source repair (after J7594), J7617 Codex facts verification (after J7616); J7595 blocked, after J7617, open_claim removed, pin_hard to claudecode / mini-claude-opus-5-5 kept; concurrent J7595 history (19:26Z refill escalation) preserved; next_id 7618. JOBS.md regenerated; J7595 REVIEW.md ruling/briefs renumbered + second refresh note. merge-tree vs main clean at 19:40Z. Privacy grep of whole diff: no home paths, emails, secrets or watch keys. If main allocates J7616+ before merge, ids collide again. No merge, no recording, GBP 0."
         }
       ],
       "remaining_action": "Merging main into PR 2494 branch",

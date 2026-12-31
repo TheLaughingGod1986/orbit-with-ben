@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7612 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Refresh PR 2494 JOBS.md after main moved |  |
 | J7613 | mini | claimed | macbook-2 | 2026-12-31T20:11Z | 032 script · for gemini · script · `gemini-argon` · WW2 032 Fw 190: apply bounded v03 facts corrections |  |
 | J7614 | mini | open (after J7613) | – | – | 032 script · for codex · facts · `gpt-6-astra` · WW2 032 Fw 190: independently verify v03 corrections |  |
-| J7615 | mini | claimed | claudecode | 2026-12-31T21:28Z | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Renumber PR 2494 Willow Run follow-ups off J7613 and J7614 |  |
+| J7615 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Renumber PR 2494 Willow Run follow-ups off J7613 and J7614 |  |
 
 Recently finished:
 
