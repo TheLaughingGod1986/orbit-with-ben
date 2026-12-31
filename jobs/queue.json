@@ -330776,10 +330776,10 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-31T19:09Z",
+      "eta": "2026-12-31T21:09Z",
       "created_by": "chief",
       "created_at": "2026-12-31T19:08Z",
       "result": "",
@@ -330788,6 +330788,11 @@
           "at": "2026-12-31T19:08Z",
           "by": "chief",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-31T19:09Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Merge current main into PR 2494 and regenerate JOBS.md without rewinding later jobs",
@@ -330795,7 +330800,15 @@
       "kind": "assembly",
       "model": "mini-claude-opus-5-5",
       "plain": "Updates the Willow Run ruling pull request so it can merge without undoing later job records",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T19:09Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
