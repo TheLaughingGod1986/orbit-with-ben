@@ -326800,13 +326800,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-31T13:26Z",
-      "eta": "2026-12-31T15:26Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T13:22Z",
-      "result": "",
+      "result": "Bounded script v02 revision pushed ordinarily to WW2 PR #791 (branch claudecode/J7555-033-script, head bbb861b4bceda0ddbf6cd1f5ffb0a60d143e30c5, parent b3be6f81cfd5363ddaab1a827e07ca3910f32261; no force-push, no merge, no lock, GBP 0). NARRATION_v01.txt preserved byte-identical (SHA-256 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec). NARRATION_v02.txt added (SHA-256 0437c6698ce56e1e638d587d7da0065432e89516e1c6aca80642c55018d30cfa; 76 paragraphs, 151 lines, 2,399 words, 13,554 chars / 13,553 stripped, 13,556 bytes, under 21,000 voice budget). SCRIPT.md (SHA-256 951ec09ecf1981c74dfb9c7ef89e7c0e627ed846cc6f7d301124e92e153c3da3) passes 76/76 mechanical line parity with NARRATION_v02.txt (0 mismatches). Unified diff proves only 3 spoken paragraphs changed (73/76 paragraphs and all 10 verbatim quotation spans byte-identical): L21 -> \"Six days later, the letter was written.\"; L61 war-diary sentence -> \"A footnote giving the squadron's full record counts a different number for the whole fortnight.\"; L73 -> \"At the end of June it handed over most of its remaining P-40s.\". SOURCES.md (SHA-256 8c993aaf9c4bf2fec54124d772ee7ace255b357526b7ef6cb9e6b797fd171cc5) fixes Lee fn 49 vs fn 48, restores Haulman most-of-its-remaining qualifier, adds verified Lee pages (p. 64 fn 53, p. 157, pp. 453-461, pp. 466-467, pp. 516-518) and Craven & Cate Vol. II Chs. 13/15/16 URLs. status.json SHA-256 01fe2e7fd9db27231b7bafce17fdbc18ed4c571db9ccec22745a5c086263b514. pr_checks.py clean (5 files, privacy scan clean), channel_check.py clean. Caldwell/Duffey excluded, variant limits and recommendation-not-order kept, J7565 Washington picture work untouched. Not script approval/lock; ready for independent J7562 facts recheck (note: macbook-2 / Gemini executed this J7566 patch using Chief ruling J7562 verbatim wording) before independent J7563 script mark.",
       "history": [
         {
           "at": "2026-12-31T13:22Z",
@@ -326852,6 +326852,11 @@
           "at": "2026-12-31T13:30Z",
           "by": "macbook-2",
           "what": "step 4 of 4 done"
+        },
+        {
+          "at": "2026-12-31T13:31Z",
+          "by": "macbook-2",
+          "what": "done: Bounded script v02 revision pushed ordinarily to WW2 PR #791 (branch claudecode/J7555-033-script, head bbb861b4bceda0ddbf6cd1f5ffb0a60d143e30c5, parent b3be6f81cfd5363ddaab1a827e07ca3910f32261; no force-push, no merge, no lock, GBP 0). NARRATION_v01.txt preserved byte-identical (SHA-256 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec). NARRATION_v02.txt added (SHA-256 0437c6698ce56e1e638d587d7da0065432e89516e1c6aca80642c55018d30cfa; 76 paragraphs, 151 lines, 2,399 words, 13,554 chars / 13,553 stripped, 13,556 bytes, under 21,000 voice budget). SCRIPT.md (SHA-256 951ec09ecf1981c74dfb9c7ef89e7c0e627ed846cc6f7d301124e92e153c3da3) passes 76/76 mechanical line parity with NARRATION_v02.txt (0 mismatches). Unified diff proves only 3 spoken paragraphs changed (73/76 paragraphs and all 10 verbatim quotation spans byte-identical): L21 -> \"Six days later, the letter was written.\"; L61 war-diary sentence -> \"A footnote giving the squadron's full record counts a different number for the whole fortnight.\"; L73 -> \"At the end of June it handed over most of its remaining P-40s.\". SOURCES.md (SHA-256 8c993aaf9c4bf2fec54124d772ee7ace255b357526b7ef6cb9e6b797fd171cc5) fixes Lee fn 49 vs fn 48, restores Haulman most-of-its-remaining qualifier, adds verified Lee pages (p. 64 fn 53, p. 157, pp. 453-461, pp. 466-467, pp. 516-518) and Craven & Cate Vol. II Chs. 13/15/16 URLs. status.json SHA-256 01fe2e7fd9db27231b7bafce17fdbc18ed4c571db9ccec22745a5c086263b514. pr_checks.py clean (5 files, privacy scan clean), channel_check.py clean. Caldwell/Duffey excluded, variant limits and recommendation-not-order kept, J7565 Washington picture work untouched. Not script approval/lock; ready for independent J7562 facts recheck (note: macbook-2 / Gemini executed this J7566 patch using Chief ruling J7562 verbatim wording) before independent J7563 script mark."
         }
       ],
       "remaining_action": "Committing v02 patch to PR #791, running PR checks, pushing and returning to main",
