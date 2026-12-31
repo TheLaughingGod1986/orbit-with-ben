@@ -320354,9 +320354,14 @@
           "at": "2026-12-31T01:49Z",
           "by": "codex",
           "what": "step 2 of 3 done: Polish gate passed. V03 NAS master and mix hashes verified; max shot 11.88 seconds, first-70-second max 6.9, archive reuse at most four with no sub-60-second return. J7502 remains independent review."
+        },
+        {
+          "at": "2026-12-31T01:56Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Full comparison caught 83 frame differences at the 100-second timestamp trim. Exact frame-index fix now matches all 83 frames. Corrected build and full checks are detached in J7501-render-fixed. Checkpoint 8234852c saved on codex/J7501-zero-v03; privacy and records checks clean."
         }
       ],
-      "remaining_action": "Finish picture QA and parity checks, then publish the records pull request",
+      "remaining_action": "Finish corrected verification, copy the corrected master, and open its records pull request",
       "due": "2027-01-04T20:00:00Z",
       "kind": "assembly",
       "plain": "Swaps repeated pictures near the start of the captured Zero film and lets its ending breathe",
@@ -320364,14 +320369,14 @@
       "progress": {
         "step": 2,
         "of": 3,
-        "at": "2026-12-31T01:49Z",
+        "at": "2026-12-31T01:56Z",
         "by": "codex",
         "plan": [
           "Check cut and approved pictures",
           "Build revised opening and ending",
           "Verify and publish records"
         ],
-        "note": "Polish gate passed. V03 NAS master and mix hashes verified; max shot 11.88 seconds, first-70-second max 6.9, archive reu"
+        "note": "Full comparison caught 83 frame differences at the 100-second timestamp trim. Exact frame-index fix now matches all 83 f"
       },
       "taskKeys": [
         "WW2:026"
