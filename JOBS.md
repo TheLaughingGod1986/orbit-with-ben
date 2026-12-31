@@ -93,6 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7540 | mini | blocked | gemini | – | review · FOH February round: 90-day popular-video counts for five subjects |  |
 | J7541 | mini | blocked | codex | – | 128 edit · assembly · HOS 128 Edison and Tesla: bring the finished mix up to about -14 LUFS |  |
 | J7548 | mini | blocked | macbook-2 | – | 007 script · review · WW2 007 floating dry docks: independent re-mark of script v03 |  |
+| J7549 | any | open | – | – | 007 script · script · WW2 007 floating dry docks: fix L073 wording on script v03 before lock |  |
 
 Recently finished:
 
