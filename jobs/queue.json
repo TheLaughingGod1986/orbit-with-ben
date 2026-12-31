@@ -1,5 +1,5 @@
 {
-  "next_id": 7547,
+  "next_id": 7549,
   "jobs": [
     {
       "id": "J0886",
@@ -325138,6 +325138,64 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7547",
+      "title": "WW2 007 floating dry docks: independent facts recheck of script v03",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "(Chief review sweep, 31 Dec 2026) Independent facts recheck of WW2 007 script v03. Not macbook, who wrote v03 (J7545) and v02 (J7534).\n\nRead ww2 PR #786 at head 0a508ed1dbe7608067f57f531bd51cb0656ba927, branch macbook/J7545. Files: 02_Video-Projects/007_Ulithi-Atoll-Floating-Dry-Docks-Service-Squadron-10/01_Script/NARRATION_v03.txt (SHA-256 d70f30394f9f5ff968c39e672fc5df2b5c539d551ec37ce2dba5c4b0eeecad96), SCRIPT_v03.md, SOURCES.md, CHANGES_v03.md. Compare with CLAIMS_CHECK_v02.md on PR #780 and the J7536 FIX.\n\nCheck every changed spoken number, date, name and quote against the linked page, word for word for quotes. Confirm the four material items: the global-first sentence is gone and not replaced by another superlative; Ulithi occupation is September and Squadron Ten's shift is October; the first two convoys left 4 and 5 October before Prairie on 8 October; Canberra entered ABSD-2 on 1 December and was dry by 2 December; Iowa by 28 December is not stated as a first arrival if the record says she was already dry; Houston's ABSD-2 turn is January 1945, after Iowa. Check the minor flag dispositions in CHANGES_v03.md.\n\nWrite CLAIMS_CHECK_v03.md in a ww2 PR. Change no spoken line. Do not merge. Do not lock. GBP 0. Park for Chief if a material problem remains; otherwise finish so the independent re-mark can run.\n",
+      "ref": "",
+      "film": "007",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "grok",
+      "created_at": "2026-12-31T12:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T12:05Z",
+          "by": "grok",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Recheck every changed v03 claim against the linked sources",
+      "kind": "facts",
+      "plain": "Independently recheck the corrected floating dry dock script"
+    },
+    {
+      "id": "J7548",
+      "title": "WW2 007 floating dry docks: independent re-mark of script v03",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(Chief review sweep, 31 Dec 2026) Independent re-mark of WW2 007 script v03, after the facts recheck of v03. Not the writer (macbook) and not the facts checker of this pass.\n\nRead ww2 PR #786 at head 0a508ed1dbe7608067f57f531bd51cb0656ba927: NARRATION_v03.txt SHA-256 d70f30394f9f5ff968c39e672fc5df2b5c539d551ec37ce2dba5c4b0eeecad96, 2,958 words, 17,353 characters. Also read the v03 claims check from the job this waits on.\n\nTwo marks, by orbit-with-ben 05_Analytics/scorecard/README.md:\n1. First score out of 10: topic points from scores.json (WW2:007) plus title and thumbnail idea. Needs 8 with at least 5 topic points.\n2. Script mark: opening, question held, someone to follow, planted and paid off. Needs 6 of 8 and no 0. Re-time the main answer and the first naming of the dock at 125 wpm.\nThen a second opinion from a model that did neither job and does not know our views.\n\nConcept-check the proposed thumbnail \"DOCK IN PIECES?\" with the provisional title \"Floating Dry Dock: How Did It Lift a Battleship?\" (48 characters). This is not thumbnail approval.\n\nName each fix with its line. Do not lock, merge, narrate or spend. Park for Chief with the title, thumbnail question, character count and the facts-check verdict. GBP 0.\n",
+      "ref": "",
+      "film": "007",
+      "stage": "script",
+      "after": "J7547",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "grok",
+      "created_at": "2026-12-31T12:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T12:05Z",
+          "by": "grok",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Re-time and re-mark v03, and concept-check DOCK IN PIECES?",
+      "kind": "review",
+      "plain": "Independently re-mark the corrected floating dry dock script"
     }
   ],
   "focus": [
