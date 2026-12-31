@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-29",
+ "updatedAt": "2026-12-31",
  "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
  "rules": {
   "searchPass": 10000,
@@ -1860,6 +1860,27 @@
      "bigChannel": false,
      "lane": "green",
      "basis": "YouTube Data API (J7031, 26 Dec 08:32Z): 'p-38 lightning' and 'p-38', newest first, last 7 days, medium and long, every result page read (no page left), 118 videos, 606 units. After striking off-topic titles by hand (Range Rover P38, the P-38 can opener, RC and kit models, games, non-English), 7 English longs from 1k+ channels counted to be safe = 1.0 a day: four Yamamoto/McGuire combat films, Zero pilots vs the P-38, Glacier Girl, and The Bent Wing's 'Inside the P-38 Lightning' (1.8k subs, the nearest angle). Largest on-topic channel 6.7k (War Monger); no 100k+ channel. Two sub-100-sub channels posted the dive/locked-controls angle (_ilnETNee54, eKcI5Bdgdzw). Worker reading, not a Chief ruling."
+    },
+    {
+     "at": "2026-12-31",
+     "daysBefore": 2,
+     "busyRealPerDay": 2.1,
+     "bigChannel": true,
+     "bigChannelUntil": "2027-01-06",
+     "lane": "red",
+     "basis": "YouTube Data API (J7032, 31 Dec 08:15Z, 48-hour check; reconciled under J7521): 'p-38 lightning' and 'p-38', newest first, last 7 days, medium and long, 144 rival rows + 21 14-day hook rows (162 unique, 907 units; 'p-38' medium reached 2026-12-24T10:30Z on page 2 then returned an empty page 3, which cannot certify green). Raw API data preserved with rawHeuristic separated from manual classifications in PR #2464 (19 heuristic-vs-manual disagreements reconciled, incl. Range Rover fpmQXZWWzNI and hook rows). After striking 9 off-topic 1k+ English titles and 11 non-English 1k+ titles by hand, 15 English longs from 1k+ channels counted = 2.1/day (12 naming P-38 = 1.7/day). Chief Codex upheld RED on 100k+ big channel: DroneScapes (610k subs) posted NPglYNd6weU on 2026-12-30T14:20Z (79m57s, 32k views), blocking release through 2027-01-06T14:20Z. Under J7521, QiNeRPm4tsI was unscheduled from 2 Jan 17:00Z to Private (no publishAt, verified Data API + Studio 9222); no automatic green on expiry."
+    }
+   ],
+   "hookChecks": [
+    {
+     "at": "2026-12-31",
+     "hook": "compressibility dive / locked controls",
+     "count14d": 6,
+     "alsoChecked": {
+      "longs (4 min+)": "3 of 6 (eKcI5Bdgdzw, _ilnETNee54, 7sKQ2ALH_a4)",
+      "1k+ channels": "0 (largest 21 subs)"
+     },
+     "basis": "YouTube Data API (J7032, 31 Dec 08:15Z; reconciled under J7521): '\"p-38\" controls' and '\"p-38\" dive' since 2026-12-17 (11 results each, no hasMore): 6 dive/controls videos across all channels/formats (3 Shorts + 3 longs, 1-21 subs, 0 from 1k+; plus borderline companion Short 1eBBzXa195s; raw heuristic false positives Jiqw3snxg0c/AdIscRbp4GA excluded and _ilnETNee54/7sKQ2ALH_a4/Rwm_Uhfca-c manually counted). Rule 2 has no subscriber exemption for hook overlap: 3 fresh J6211-consistent hook options drafted in J7521 for required approval; live title untouched."
     }
    ],
    "wave": {
@@ -2572,6 +2593,15 @@
      "daysBefore": 7,
      "source": "YouTube Data API (topic_wave.py read-only, hand-filtered)",
      "basis": "YouTube Data API (J6975, topic_wave.py read-only, 09:39Z): 'darwin and wallace' + 'darwin and wallace evolution', last 7 days: 0 English longs 4 min+ from 1k+ channels (21 seen; non-English or under 1k; ElShowDelNerd 156k posted in Spanish: not counted). Incomplete: the 'darwin and wallace' long search was empty twice, so unknown, not green (Chief rule 23 Dec); green if the Chief accepts the repeated empty reply. Evidence jobs/reviews/J6975/. Chief (claude, 24 Dec) accepted the repeated empty reply as none: the wider phrase's long search and both medium searches were complete and nothing in them counts. Green. Next check 29 December (J6771)."
+    },
+    {
+     "at": "2026-12-31",
+     "busyRealPerDay": 0.1,
+     "bigChannel": false,
+     "lane": "green",
+     "daysBefore": 0,
+     "source": "YouTube Data API (topic_wave.py read-only, hand-filtered)",
+     "basis": "Launch-morning check (J7333, topic_wave.py read-only, 2026-12-31T08:03:36Z, no --write): 'darwin and wallace' + 'darwin and wallace evolution', newest first, medium + long, last 7 days, all 4 queries complete (hasMore=false, empty=false; 25 rows hand-checked). 1 English long 4 min+ from a 1k+ channel: F9ecpHFnJZA (ZornScience, 1,180 subs, 28 Dec, 11 min) = 0.1/day. No 100k+ channel posted in the window in any language. Listing verified read-only in Studio (UCXp7HkBIl1LgaznXuZHJyRg, port 9224, hard reload) + Data API: Private 2026-12-31T18:00:00Z, exact title/desc/tags, en-GB+en captions, end screen, 2 cards, playlist, AI=Yes, Not-MFK, 0 copyright claims, T066 exp 1 INITIALIZED, 0 hand edits. Evidence jobs/reviews/J7333/."
     }
    ],
    "note": "7 Dec score decision (Chief, gemini, 8 Dec 2026; restores belowFloor omitted in 272c9db6a1): 4/6 (search <750 = 0, competition 38 = 2, busy 0.0/day green from 3 Dec lane check = 2, top markets none -> audience unknown; unchanged from 3 Dec). Meets the 2 Dec 4/6 bar kept in 7 Dec AUDIT_LOG.md for an already-in-production film; keeps 2026-12-31 date.",
