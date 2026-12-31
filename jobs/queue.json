@@ -324267,9 +324267,14 @@
           "at": "2026-12-31T10:52Z",
           "by": "codex",
           "what": "step 2 of 4 done: New encode complete; unchanged mix gate PASS at -14.9 LUFS and -1.8 dBTP. Picture hash, decode and sync checks still running; Gemini listening comparison in progress."
+        },
+        {
+          "at": "2026-12-31T10:54Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Gemini completed direct by-ear v06/v07 comparison: all required windows PASS, plus worst limiter-reduction window (~4.06 dB). HOS check_all.sh 136 ALL CHECKS PASS. Decoded picture hash and archive read-backs still finishing."
         }
       ],
-      "remaining_action": "Verify picture identity, sync and four listening excerpts",
+      "remaining_action": "Finish identity proof and NAS verification, then replace watch copy",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Makes the Trinity film as loud as other videos; nothing else in it changes",
@@ -324277,7 +324282,7 @@
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-31T10:52Z",
+        "at": "2026-12-31T10:54Z",
         "by": "codex",
         "plan": [
           "Inspect source mix",
@@ -324285,7 +324290,7 @@
           "Verify sound and picture",
           "Record and hand off"
         ],
-        "note": "New encode complete; unchanged mix gate PASS at -14.9 LUFS and -1.8 dBTP. Picture hash, decode and sync checks still run"
+        "note": "Gemini completed direct by-ear v06/v07 comparison: all required windows PASS, plus worst limiter-reduction window (~4.06"
       },
       "taskKeys": [
         "HOS:136"
