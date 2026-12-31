@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7538 | any | claimed | macbook-2 | 2026-12-31T12:34Z | 033 sources · facts · WW2 033 P-40 in the desert: check the true story, the pilot, sources and photographs |  |
 | J7540 | mini | blocked | gemini | – | review · FOH February round: 90-day popular-video counts for five subjects |  |
 | J7541 | mini | open | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: bring the finished mix up to about -14 LUFS |  |
-| J7545 | any | open | – | – | 007 script · script · WW2 007: correct facts and tighten dock story before lock |  |
+| J7545 | mini | open | – | – | 007 script · script · WW2 007: correct facts and tighten dock story before lock |  |
 | J7546 | mini | open | – | – | review · Verify condition for J7536 |  |
 
 Recently finished:
