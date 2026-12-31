@@ -319922,13 +319922,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-31T00:32Z",
-      "eta": "2026-12-31T02:32Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T00:30Z",
-      "result": "",
+      "result": "UNVERIFIED: the Mac mini claudecode session has no vidIQ tool/MCP/browser session, so the 30 Dec 23:24Z vidIQ credit reset cannot be read; a date alone is not proof. J5869 re-held (wait --type input --recheck J7500, accepted, checked_at 2026-12-31T00:35:51Z; condition text says 00:45Z in error) with check_at 2026-12-31T06:45Z. J5869 is cloud_only: a Cloud Claude run must read the live balance before reopening. Same finding as gemini on sister J7499/J4776.",
       "history": [
         {
           "at": "2026-12-31T00:30Z",
@@ -319944,6 +319944,11 @@
           "at": "2026-12-31T00:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T00:36Z",
+          "by": "claudecode",
+          "what": "done: UNVERIFIED: the Mac mini claudecode session has no vidIQ tool/MCP/browser session, so the 30 Dec 23:24Z vidIQ credit reset cannot be read; a date alone is not proof. J5869 re-held (wait --type input --recheck J7500, accepted, checked_at 2026-12-31T00:35:51Z; condition text says 00:45Z in error) with check_at 2026-12-31T06:45Z. J5869 is cloud_only: a Cloud Claude run must read the live balance before reopening. Same finding as gemini on sister J7499/J4776."
         }
       ],
       "remaining_action": "Verify readiness: Rank History of Science search topics and pick next month's Short tests",
