@@ -320684,23 +320684,30 @@
           "at": "2026-12-31T03:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T03:11Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Codex's earlier run built lossless v03 (sha d08b08e6) and ran polish and picture checks; NAS master copy verified, record finaliser now running in tmux J7501-finish-copy."
         }
       ],
-      "remaining_action": "Locate approved edit inputs and render recipe",
+      "remaining_action": "Finish the NAS copy check, then open the records PR",
       "due": "2027-01-04T20:00:00Z",
       "kind": "assembly",
       "plain": "Swaps repeated pictures near the start of the captured Zero film and lets its ending breathe",
       "urgent": true,
       "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-31T02:57Z",
-        "by": "macbook",
+        "step": 2,
+        "of": 4,
+        "at": "2026-12-31T03:11Z",
+        "by": "claudecode",
         "plan": [
-          "Inspect inputs",
-          "Revise and render",
-          "Check and deliver"
-        ]
+          "Build v03 opening and ending",
+          "Run house checks",
+          "Copy to studio-live with sha256",
+          "Records PR to ww2 main"
+        ],
+        "note": "Codex's earlier run built lossless v03 (sha d08b08e6) and ran polish and picture checks; NAS master copy verified, recor"
       },
       "taskKeys": [
         "WW2:026"
