@@ -275541,13 +275541,13 @@
       "stage": "edit",
       "after": "J7530",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-31T10:24Z",
-      "eta": "2026-12-31T12:24Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:22Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6996-v06-wt codex/J6996-v06-final",
       "history": [
         {
           "at": "2026-12-24T12:22Z",
@@ -275678,6 +275678,11 @@
           "at": "2026-12-31T10:27Z",
           "by": "codex",
           "what": "step 4 of 5 done: Independently checked 52/52 hashes, 22 transition frames and 24 stills; audio/SRT identical to v05. v06 rubric 9/10, no zero, first look 0.0/1.5 s. Worker recommends KEEP; no final PASS."
+        },
+        {
+          "at": "2026-12-31T10:28Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6996-v06-wt codex/J6996-v06-final"
         }
       ],
       "remaining_action": "Submit v06 mark and evidence for Claude final approval and watch staging",
@@ -275709,6 +275714,11 @@
           "Chief handoff and watch staging"
         ],
         "note": "Independently checked 52/52 hashes, 22 transition frames and 24 stills; audio/SRT identical to v05. v06 rubric 9/10, no "
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6996-v06-wt codex/J6996-v06-final",
+        "check_at": "2026-12-31T16:28:49+00:00"
       }
     },
     {
