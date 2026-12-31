@@ -330999,10 +330999,10 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-31T19:28Z",
+      "eta": "2026-12-31T21:28Z",
       "created_by": "chief",
       "created_at": "2026-12-31T19:24Z",
       "result": "",
@@ -331011,6 +331011,11 @@
           "at": "2026-12-31T19:24Z",
           "by": "chief",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-31T19:28Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Rebuild PR 2494 on current main with unused Willow Run follow-up ids",
@@ -331018,7 +331023,15 @@
       "kind": "assembly",
       "model": "mini-claude-opus-5-5",
       "plain": "Gives the Willow Run ruling new job numbers so it does not overwrite the Fw 190 corrections",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T19:28Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
