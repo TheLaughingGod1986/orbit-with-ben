@@ -323139,13 +323139,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-31T09:06Z",
-      "eta": "2026-12-31T11:06Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T09:04Z",
-      "result": "",
+      "result": "PR 2466 repaired at head c91077cf58f91c6f7ab348ccc09b878895f78495 (merge-clean vs main at 09:14Z; data-only, no CI by design). Follow-ups renumbered J7523->J7530 (listing, open) and J7524->J7531 (lane, timed read-only 7 Jan 08:05Z); next_id 7532; queue rebuilt from main, only J7032/J7116/J7143/J7404-J7407/J7530/J7531 differ; J7521 publication hold untouched; nine launch follow-ups dependency-held no auto release; queue tests OK; privacy clean. Returned to Chief for merge + parent (J7523/J7521) reconciliation; if main moves, rerun ~/_desk/J7528cc/refresh.sh. No merge, no live action.",
       "history": [
         {
           "at": "2026-12-31T09:04Z",
@@ -323171,6 +323171,11 @@
           "at": "2026-12-31T09:09Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Renumbered docs; queue tests OK (queue_store 9, jobs 82, workflow 63); privacy scan of full diff clean; pushed 36b835ed0f (no force)"
+        },
+        {
+          "at": "2026-12-31T09:13Z",
+          "by": "claudecode",
+          "what": "done: PR 2466 repaired at head c91077cf58f91c6f7ab348ccc09b878895f78495 (merge-clean vs main at 09:14Z; data-only, no CI by design). Follow-ups renumbered J7523->J7530 (listing, open) and J7524->J7531 (lane, timed read-only 7 Jan 08:05Z); next_id 7532; queue rebuilt from main, only J7032/J7116/J7143/J7404-J7407/J7530/J7531 differ; J7521 publication hold untouched; nine launch follow-ups dependency-held no auto release; queue tests OK; privacy clean. Returned to Chief for merge + parent (J7523/J7521) reconciliation; if main moves, rerun ~/_desk/J7528cc/refresh.sh. No merge, no live action."
         }
       ],
       "remaining_action": "Wait for green CI on the pushed PR head, then hand back to the Chief",
