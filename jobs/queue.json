@@ -307205,7 +307205,7 @@
     {
       "id": "J7344",
       "title": "FOH: four or five more similar channels for the weekly comparison (vidIQ)",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "ww2",
       "body": "SIMILAR CHANNELS (29 December). Ben, 29 Dec: a weekly report against our top competitors, \"similar to our source channel, as in amount of subscribers, age of channel and growth\". scripts/peers_week.py does it; the list is peer_groups in 05_Analytics/market/watchlist.json. The five there are all bigger than us (591 to 4,520 subscribers on 25 November).\nAfter vidIQ renews on 30 December: at most 6 searches (30 credits) for channels opened since 1 October 2026, English, full-length Second World War films, under 500 subscribers, at least four films out and one in the last ten days. Write the candidates down by opening date and subscribers BEFORE looking at any view count, and take the four or five nearest to us (opened about 22 November 2026, 7 subscribers). Do not drop one for doing badly or add one for doing well. Leave out Shorts-only channels and channels reading generated news.\nAdd id, title and created to peer_groups (they are then counted every morning; keep the locked ten-channel panel as it is), note the date they joined, run test_peers_week and test_market_track, push. They show \"no count\" in the comparison until two mornings are saved.",
       "ref": "",
@@ -307230,13 +307230,25 @@
           "at": "2026-12-30T23:37Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-30T23:30:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-31T02:58Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): pin to claude reopened: Claude said it's out of usage until 2026-12-31T04:41:00Z: four runs a day to save usage (Ben, 11 Nov); out since 2026-12-31T00:57:36Z; next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Choose more similar channels by age and size",
       "due": "2027-01-01T12:00:00Z",
-      "for": "claude",
       "kind": "review",
-      "plain": "Pick four or five very small new channels like ours for the weekly comparison"
+      "plain": "Pick four or five very small new channels like ours for the weekly comparison",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "claude",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J7345",
