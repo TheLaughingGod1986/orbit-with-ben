@@ -330335,13 +330335,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-31T18:36Z",
-      "eta": "2026-12-31T20:36Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T18:32Z",
-      "result": "",
+      "result": "Repaired HOS records for parent J7596 (no upload, no YouTube writes, no public playback, no merge, releasePass stays false, J7596 stays held for elected Chief). 1) Read-only Data API (18:38:07Z) + HOS Studio CDP 9460 hard reload (18:38:46Z) confirmed HOS 013 Darwin (bJkyjRru668) is Public (publishedAt 2026-12-31T18:00:17Z, 0 Ben hand edits, exact local desc SHA-256 e3e1b46f match); backfilled stale 013 PACKAGE_MANIFEST.json youtubeId (null -> bJkyjRru668) and updated 013 UPLOADS.json/status.json/production-status.md (POST_UPLOAD_RECORD_v01.json untouched). 2) Updated HOS PR #1430 to head acff9ef6c2b50c232117400f9033856b244df51b (CLEAN/MERGEABLE, 7/7 GitHub Actions CI SUCCESS incl. contract run 53019146151 and tests run 53019146259; local check_all.sh ALL CHECKS PASS, lint:package PASS/SKIP, channel:audit 93 videos 0 errors, status_board OK); preserved all J7596 evidence, added exact J7596+J7607 PASS outputs to 128 production-status.md distinguishing historical 7RvT6IZTVcA/T073 (never-aired) from active PZO2oYYhAcE/T074 (armed, started=null), kept releasePass false and scheduled stage doing. 3) Verified OWB PR #2492 head d4791b1a9a2a695c4c443f50dbdc169b907500a5 (merge-tree clean, 21/21 test_film_score OK, semantic JSON diff changes only HOS:128 cut/loudness + T073 never-aired + new T074); confirmed J7579/J7587/J7588 target PZO2oYYhAcE/T074 with public/test holds & dates intact, and J7037/J6894 lane checks retained. 4) Fresh 18:38Z read-only check of both Edison IDs: PZO2oYYhAcE Private HD scheduled 2027-01-07T18:00:00Z sole slot holder (Altered=Yes, Not-MFK, Paid=No, en-GB captions serving, exp 1 INITIALIZED/NOT_PUBLIC 2 thumb arms); 7RvT6IZTVcA Private unscheduled (publishAt null), not deleted, exp 1 untouched. Posted full diff & handoff to Studio thread and HOS desk for Chief Codex.",
       "history": [
         {
           "at": "2026-12-31T18:32Z",
@@ -330377,6 +330377,11 @@
           "at": "2026-12-31T18:45Z",
           "by": "gemini",
           "what": "step 4 of 4 done: All 7/7 CI checks GREEN on HOS PR #1430 (acff9ef6c2b5, CLEAN/MERGEABLE); OWB PR #2492 (d4791b1a9a) verified; reports posted to Studio thread and HOS desk."
+        },
+        {
+          "at": "2026-12-31T18:45Z",
+          "by": "gemini",
+          "what": "done: Repaired HOS records for parent J7596 (no upload, no YouTube writes, no public playback, no merge, releasePass stays false, J7596 stays held for elected Chief). 1) Read-only Data API (18:38:07Z) + HOS Studio CDP 9460 hard reload (18:38:46Z) confirmed HOS 013 Darwin (bJkyjRru668) is Public (publishedAt 2026-12-31T18:00:17Z, 0 Ben hand edits, exact local desc SHA-256 e3e1b46f match); backfilled stale 013 PACKAGE_MANIFEST.json youtubeId (null -> bJkyjRru668) and updated 013 UPLOADS.json/status.json/production-status.md (POST_UPLOAD_RECORD_v01.json untouched). 2) Updated HOS PR #1430 to head acff9ef6c2b50c232117400f9033856b244df51b (CLEAN/MERGEABLE, 7/7 GitHub Actions CI SUCCESS incl. contract run 53019146151 and tests run 53019146259; local check_all.sh ALL CHECKS PASS, lint:package PASS/SKIP, channel:audit 93 videos 0 errors, status_board OK); preserved all J7596 evidence, added exact J7596+J7607 PASS outputs to 128 production-status.md distinguishing historical 7RvT6IZTVcA/T073 (never-aired) from active PZO2oYYhAcE/T074 (armed, started=null), kept releasePass false and scheduled stage doing. 3) Verified OWB PR #2492 head d4791b1a9a2a695c4c443f50dbdc169b907500a5 (merge-tree clean, 21/21 test_film_score OK, semantic JSON diff changes only HOS:128 cut/loudness + T073 never-aired + new T074); confirmed J7579/J7587/J7588 target PZO2oYYhAcE/T074 with public/test holds & dates intact, and J7037/J6894 lane checks retained. 4) Fresh 18:38Z read-only check of both Edison IDs: PZO2oYYhAcE Private HD scheduled 2027-01-07T18:00:00Z sole slot holder (Altered=Yes, Not-MFK, Paid=No, en-GB captions serving, exp 1 INITIALIZED/NOT_PUBLIC 2 thumb arms); 7RvT6IZTVcA Private unscheduled (publishAt null), not deleted, exp 1 untouched. Posted full diff & handoff to Studio thread and HOS desk for Chief Codex."
         }
       ],
       "remaining_action": "Complete J7607 handoff to elected Chief on parent J7596",
