@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7541 | mini | blocked | codex | – | 128 edit · assembly · HOS 128 Edison and Tesla: bring the finished mix up to about -14 LUFS |  |
 | J7549 | mini | blocked | claudecode | – | 007 script · script · WW2 007 floating dry docks: fix L073 wording on script v03 before lock |  |
 | J7551 | mini | blocked | claudecode | – | 007 script · review · WW2 007: verify corrected script and current topic eligibility |  |
-| J7552 | mini | claimed | gemini | 2026-12-31T14:35Z | 033 picture · thumb · WW2 033 P-40: 168 px packaging composition check |  |
+| J7552 | mini | blocked | gemini | – | 033 picture · thumb · WW2 033 P-40: 168 px packaging composition check |  |
 | J7553 | any | claimed | macbook-2 | 2026-12-31T14:38Z | 033 thumbs · thumb · WW2 033: build three Davis and P-40 thumbnail options |  |
 
 Recently finished:
