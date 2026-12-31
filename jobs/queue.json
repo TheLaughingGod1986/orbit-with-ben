@@ -323406,18 +323406,23 @@
           "at": "2026-12-31T10:00Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Card is P1:OV09 '1.8 ms pulse' 43.60-46.70; cut P1:04.1->P1:04.2 at 46.42 (frame 1393). v06 ends it at 46.42 with its 0.25 s fade on the apparatus shot. Build running (nohup, log ~/_desk/logs/J7530-build.log)."
+        },
+        {
+          "at": "2026-12-31T10:02Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: v06 built: audio stream identical to v05, 17,885 frames. Only P1:04.1 (last 6 frames: card fade) and P1:04.2 (frames 1-9: card removed) changed. Gate chain running under nohup (~/_desk/logs/J7530-gates.log/.done)."
         }
       ],
-      "remaining_action": "Rebuild P1:04.1 and P1:04.2 with the pulse card ended at the cut",
+      "remaining_action": "Run gates, frame dump 46.2-46.9 s, hashes and archive copy",
       "due": "2027-01-15T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Stop a teaching card covering the inventor as the shot changes",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-31T10:00Z",
+        "at": "2026-12-31T10:02Z",
         "by": "claudecode",
         "plan": [
           "Find the card and its timing",
@@ -323426,7 +323431,7 @@
           "Run gates, hashes, archive",
           "Records PR and hand back to J6996"
         ],
-        "note": "Card is P1:OV09 '1.8 ms pulse' 43.60-46.70; cut P1:04.1->P1:04.2 at 46.42 (frame 1393). v06 ends it at 46.42 with its 0."
+        "note": "v06 built: audio stream identical to v05, 17,885 frames. Only P1:04.1 (last 6 frames: card fade) and P1:04.2 (frames 1-9"
       },
       "taskKeys": [
         "HOS:137"
