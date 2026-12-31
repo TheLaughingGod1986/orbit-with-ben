@@ -325804,13 +325804,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-31T12:44Z",
-      "eta": "2026-12-31T14:44Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T12:43Z",
-      "result": "",
+      "result": "Condition NOT met at 12:45Z: J7550 done (PR #789 036d1e72) but J7551 blocked, parked for Chief reroute (claudecode wrote J7549, cannot independently check). No v04 hashes/eligibility verdict. J7536 kept held, recheck recorded (last_recheck J7554), next check 2026-12-31T17:45Z per J7548 ruling. GBP 0.",
       "history": [
         {
           "at": "2026-12-31T12:43Z",
@@ -325831,6 +325831,11 @@
           "at": "2026-12-31T12:45Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-31T12:45Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met at 12:45Z: J7550 done (PR #789 036d1e72) but J7551 blocked, parked for Chief reroute (claudecode wrote J7549, cannot independently check). No v04 hashes/eligibility verdict. J7536 kept held, recheck recorded (last_recheck J7554), next check 2026-12-31T17:45Z per J7548 ruling. GBP 0."
         }
       ],
       "remaining_action": "Checking whether J7550 and J7551 are done",
