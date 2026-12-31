@@ -319016,9 +319016,14 @@
           "at": "2026-12-31T00:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T00:47Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Check the opening join and the two new backgrounds in v07, score it, then set Ben's watch",
+      "remaining_action": "Locating v07 cut, verifying sha256, and reading J7488 evidence and scorecard rules",
       "due": "2027-01-03T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
@@ -319030,12 +319035,21 @@
       "urgent": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-31T00:47Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Locate v07 cut and evidence",
+          "Watch and listen 0:00-1:00",
+          "Watch 1:28-2:20 and 1:52 flag",
+          "Verify gates, captions, chapters",
+          "Score v07 in film_scores.json",
+          "Finalize PR, watch page and reports"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J7490",
