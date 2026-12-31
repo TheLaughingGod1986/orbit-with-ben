@@ -99,10 +99,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7504 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch-morning rival check |  |
 | J7505 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch readback, pinned comment and Facebook link |  |
 | J7506 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: 48-hour Studio read |  |
-| J7507 | mini | claimed | claudecode | 2026-12-31T03:09Z | review · Verify condition for J6995 |  |
 
 Recently finished:
 
+- J7507 done: Verify condition for J6995 (NOT MET 31 Dec 01:10Z. HOS #1397 and OWB #2443 are merged, and J7471 (macbook-2) recommends KEEP for joined bed a83ebe31 after a full listen. Chief acceptance is not recorded and HOS PR #1406 (J7471 review) is open. J6995 kept waiting (input, recheck J7507), next check 31 Dec 07:15Z. Chief: review and merge HOS #1406, accept the KEEP, then reopen J6995 for the lay-in on cut_v03 6d6997a8. No PASS or live action.)
 - J7500 done: Verify condition for J5869 (UNVERIFIED: the Mac mini claudecode session has no vidIQ tool/MCP/browser session, so the 30 Dec 23:24Z vidIQ credit reset cannot be read; a date alone is not proof. J5869 re-held (wait --type input --recheck J7500, accepted, checked_at 2026-12-31T00:35:51Z; condition text says 00:45Z in error) with check_at 2026-12-31T06:45Z. J5869 is cloud_only: a Cloud Claude run must read the live balance before reopening. Same finding as gemini on sister J7499/J4776.)
 - J7499 done: Verify condition for J4776 (Not verified: checked at 2026-12-31T00:34Z from Mac mini gemini session, which has no vidIQ tool (nor vidIQ CDP tab, plan_pace reader, or post-23:24Z Cloud Claude reading; date alone is not proof). J4776 stays blocked; recorded wait --type input --recheck J7499 with check_at 2026-12-31T06:35:00Z and updated remaining_action to FOH-only (Orbit rests to 2 Feb 2027, Ben 30 Dec). Cloud Claude must read the live vidIQ credit balance before reopening J4776. Spend: GBP 0.)
 - J7498 cancelled: WW2 024 P-39: rival check ()
@@ -112,4 +112,3 @@ Recently finished:
 - J7494 done: Publish J7490 via Claude Code after privacy review (00717ab431) (OWB PR #2454 merged locally under the studio identity.)
 - J7493 done: Verify condition for J6885 (NOT MET 21:49Z: J7492 cut_v06 still claimed by macbook (until 23:47Z), no commits/log yet. J6885 hold recorded (input, --recheck J7493), next check 2026-12-31T00:00Z.)
 - J7491 done: Board video store: clear finished films' copies before it is full (Watch store 6.424 GB/288 objects -> 5.479 GB/274: 14 superseded copies of Public films deleted (945 MB, 0 errors). watch_retire.py unchanged with iCloud-only sources (NAS walk never finished; stricter). board_check ok 7/7 site 200. Kit ~/_desk/J7491cc.)
-- J7490 done: Verify condition for J7485 (Ruling accepted and published: OWB PR #2454 merged. J7485 has since been built.)
