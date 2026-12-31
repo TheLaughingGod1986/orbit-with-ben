@@ -324514,13 +324514,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-31T11:49Z",
-      "eta": "2026-12-31T12:14Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T10:40Z",
-      "result": "",
+      "result": "Waiting for: Required four-excerpt listening check cannot be performed: session tool inspection exposes text and still-image perception, with no demonstrated audio input. No claim of listening and no media changed.",
       "history": [
         {
           "at": "2026-12-31T10:40Z",
@@ -324591,6 +324591,16 @@
           "at": "2026-12-31T11:50Z",
           "by": "codex",
           "what": "step 0 of 4 done: Read J6996 ruling; no demonstrated audio input in this session. No media altered."
+        },
+        {
+          "at": "2026-12-31T11:50Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Required four-excerpt listening check cannot be performed: session tool inspection exposes text and still-image perception, with no demonstrated audio input. No claim of listening and no media changed."
+        },
+        {
+          "at": "2026-12-31T11:50Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T13:00:00Z"
         }
       ],
       "remaining_action": "Provide audio-capable review for the required four-excerpt listening check",
@@ -324613,6 +324623,17 @@
       },
       "taskKeys": [
         "HOS:128"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "Required four-excerpt listening check cannot be performed: session tool inspection exposes text and still-image perception, with no demonstrated audio input. No claim of listening and no media changed.",
+        "check_at": "2026-12-31T13:00:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      },
+      "required_capabilities": [
+        "audio_input"
       ]
     },
     {
