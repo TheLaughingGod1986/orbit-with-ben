@@ -371,6 +371,9 @@ def claimable(j, rows, at, agent, chief, can=MINI, execution=None, capabilities=
         if row.get("status") == "claimed" and value.get("phase") == "claimed":
             return True  # remote capacity requires explicit canonical reconciliation
         return bool(start and end and start <= at < end)
+    # J7628: an independent review never goes to the agent that produced the work (J7626: Gemini recorded the take).
+    if agent in (j.get("excluded_agents") or ()):
+        return False
     if reserved(j) and not ((j.get("dispatch_reservation") or {}).get("phase") == "serial"
             and j["dispatch_reservation"].get("claimant") == agent):
         return False
