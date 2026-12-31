@@ -322797,9 +322797,14 @@
           "at": "2026-12-31T09:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Recheck floating dry docks vidIQ demand on a vidIQ-capable worker (when vidIQ credit allows) before script lock or VO",
+      "remaining_action": "Look for a vidIQ read of floating dry dock demand after the 30 Dec reset",
       "kind": "review",
       "recheck_of": "J3481",
       "due": "2026-12-31T10:01:25+00:00",
@@ -322814,12 +322819,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-31T09:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Look for a post-reset vidIQ read",
+          "Record the hold result"
+        ]
+      },
+      "taskKeys": [
+        "WW2:007"
+      ]
     },
     {
       "id": "J7525",
