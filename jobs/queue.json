@@ -275500,13 +275500,13 @@
       "stage": "edit",
       "after": "J6995",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-31T09:18Z",
-      "eta": "2026-12-31T11:18Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:22Z",
-      "result": "",
+      "result": "Waiting for: J7530 must deliver a new numbered HOS137 mixed cut with P1:OV09 pulse-card fade fully ended before the inventor shot, every transition frame checked at 46.2-46.9 s, unchanged audio/captions/runtime, current gates and checksum-verified archive. v05 fails STYLE at 46.50 s. J6996 then independently rechecks and stages only a passing long. No Ben card; Shorts held. Review evidence OWB PR 2460 at 92197e53d6.",
       "history": [
         {
           "at": "2026-12-24T12:22Z",
@@ -275587,9 +275587,19 @@
           "at": "2026-12-31T09:26Z",
           "by": "codex",
           "what": "step 3 of 5 done: v05 recheck completed: all 26 hashes match, audio and captions unchanged, both relocated cards clear. New outgoing pulse-card face overlap confirmed at 46.50s; J7530 commissioned. STYLE FAIL; no Ben card. HOS #1415 merged as build record only."
+        },
+        {
+          "at": "2026-12-31T09:27Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J7530 must deliver a new numbered HOS137 mixed cut with P1:OV09 pulse-card fade fully ended before the inventor shot, every transition frame checked at 46.2-46.9 s, unchanged audio/captions/runtime, current gates and checksum-verified archive. v05 fails STYLE at 46.50 s. J6996 then independently rechecks and stages only a passing long. No Ben card; Shorts held. Review evidence OWB PR 2460 at 92197e53d6."
+        },
+        {
+          "at": "2026-12-31T09:27Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T12:00:00Z"
         }
       ],
-      "remaining_action": "Recheck the J7530 transition fix before final mark and Ben watch",
+      "remaining_action": "Recheck J7530 transition repair before final mark and Ben watch",
       "due": "2027-01-15T18:00:00Z",
       "kind": "qa",
       "plain": "Non-maker QA of HOS 137 long + 2 Shorts (incl. 4 J6899 code graphics), score out of 10, stage on Ben's watch page",
@@ -275618,6 +275628,11 @@
           "Stage watch and report"
         ],
         "note": "v05 recheck completed: all 26 hashes match, audio and captions unchanged, both relocated cards clear. New outgoing pulse"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J7530 must deliver a new numbered HOS137 mixed cut with P1:OV09 pulse-card fade fully ended before the inventor shot, every transition frame checked at 46.2-46.9 s, unchanged audio/captions/runtime, current gates and checksum-verified archive. v05 fails STYLE at 46.50 s. J6996 then independently rechecks and stages only a passing long. No Ben card; Shorts held. Review evidence OWB PR 2460 at 92197e53d6.",
+        "check_at": "2026-12-31T12:00:00Z"
       }
     },
     {
