@@ -211513,13 +211513,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-17T20:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T20:23Z",
-      "result": "Waiting for: 14-day thumbnail-only tests T060 (-jmMROGoZCM, exp 5, started 2026-12-17T20:21:45Z) and T061 (ojk-dfOpAmw, exp 3, started 2026-12-17T20:22:46Z) complete around 2026-12-31T20:23Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-17T20:23Z",
@@ -211540,26 +211540,17 @@
           "at": "2026-12-17T20:27Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-31T22:00:00Z"
+        },
+        {
+          "at": "2026-12-31T22:01Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-31T22:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read back finished Studio reports for T060 (-jmMROGoZCM) and T061 (ojk-dfOpAmw), update THUMB_LEDGER.json, and report to studio thread",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
-      "plain": "Read back 14-day Studio thumbnail tests T060 and T061 on Jupiter and Andromeda",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-17T20:27Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "14-day thumbnail-only tests T060 (-jmMROGoZCM, exp 5, started 2026-12-17T20:21:45Z) and T061 (ojk-dfOpAmw, exp 3, started 2026-12-17T20:22:46Z) complete around 2026-12-31T20:23Z",
-        "check_at": "2026-12-31T22:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read back 14-day Studio thumbnail tests T060 and T061 on Jupiter and Andromeda"
     },
     {
       "id": "J6303",
