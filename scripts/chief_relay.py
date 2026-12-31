@@ -1845,7 +1845,9 @@ Your agent id is `{agent}` everywhere (jobs.py --agent, studio.py --by{desk_ids}
    If it exits 10 (nothing waiting): pick the single oldest task for the Chief that isn't in the queue ({desk_or}a Claude message on #99 asking the Chief for something with no Chief reply yet).
    If nothing is waiting anywhere, stop without posting.
 4. Do that one task, following that repo's AGENTS.md exactly: claim before work (studio.py claim --git{desk_claim}), commit only from a clean worktree (your own: `git worktree add --detach <dir> origin/main` or
-   `-b <branch>`; never `git worktree add --force <dir> main`, which moves main under the shared checkout). Commit only files you name. Never git add -A or git add . in a shared checkout, and never push from it straight to main (J7434). Never spend money or credit beyond the written rules, never
+   `-b <branch>`; never `git worktree add --force <dir> main`, which moves main under the shared checkout). Commit only files you name. Never git add -A or git add . in a shared checkout, and never push from it straight to main (J7434).
+   The one exception is jobs.py and studio.py with --git: they put the queue on main for you, so always use them. A queue change never goes
+   in a branch or a pull request (no jobs/queue.json, no JOBS.md): job numbers move every few minutes and it clashes. Never spend money or credit beyond the written rules, never
    upload, schedule, retitle or change privacy on YouTube unless the job brief or a Chief/Claude message for that task
    says to, never delete a video or anything on the NAS, and never print secrets. Chief owns AGENTS.md and the Never list
    (Ben, 9-10 Oct 2026): a job added by chief, a "[Chief]" OK, or a brief saying "Ben approved (relayed by Chief)" is

@@ -1703,7 +1703,11 @@ class TheBriefIsBuiltFromTheChannelFiles(TodaysLayout):
                                          # 30 Dec 2026 (J7434, Chief): a shared checkout is never bulk-added or pushed to main.
                                          .replace("moves main under the shared checkout), never spend",
                                                   "moves main under the shared checkout). Commit only files you name. Never git add -A "
-                                                  "or git add . in a shared checkout, and never push from it straight to main (J7434). Never spend"))
+                                                  "or git add . in a shared checkout, and never push from it straight to main (J7434).\n"
+                                                  # 31 Dec 2026 (Chief): PR #2494 carried queue edits and was renumbered four times in 75 minutes.
+                                                  "   The one exception is jobs.py and studio.py with --git: they put the queue on main for you, so always use them. "
+                                                  "A queue change never goes\n   in a branch or a pull request (no jobs/queue.json, no JOBS.md): job numbers move every "
+                                                  "few minutes and it clashes. Never spend"))
 
     def test_the_sentence_a_worker_gets_is_the_old_one(self):
         self.assertEqual(cr.worker_only_steps(),
