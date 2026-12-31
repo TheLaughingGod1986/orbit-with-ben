@@ -326540,9 +326540,14 @@
           "at": "2026-12-31T13:59Z",
           "by": "gemini",
           "what": "step 4 of 5 done: API readback API_READBACK_J7560.json verified OvihnNCacmg: private, publishAt 2027-01-21T18:00:00Z, uploadStatus processed, processing succeeded, PT9M57S, madeForKids false, en-GB, description v03 exact match, 8 tags, maxres thumbnail set, 0 clashes; channel:audit PASS (91 videos, 0 errors)."
+        },
+        {
+          "at": "2026-12-31T14:00Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Opened HOS PR #1422 (head c36af4c4, OvihnNCacmg Private scheduled 2027-01-21T18:00Z, processed PT9M57S, API readback + channel:audit + check_all.sh PASS), posted on HOS desk PR #180 and studio thread; parking J7560 for Chief merge."
         }
       ],
-      "remaining_action": "Updating UPLOADS.json, status.json, production-status.md, running check_all.sh, and opening HOS PR",
+      "remaining_action": "Parked for Chief review and merge of HOS PR #1422 (OvihnNCacmg Private scheduled 2027-01-21T18:00Z)",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326565,9 +326570,9 @@
         "handled": true
       },
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-31T13:59Z",
+        "at": "2026-12-31T14:00Z",
         "by": "gemini",
         "plan": [
           "Inspect cut v07, thumbs, chapters, and archive credits",
@@ -326576,7 +326581,7 @@
           "Read back Private + scheduled via API and run channel:audit",
           "Update UPLOADS, status, production-status and open PR"
         ],
-        "note": "API readback API_READBACK_J7560.json verified OvihnNCacmg: private, publishAt 2027-01-21T18:00:00Z, uploadStatus process"
+        "note": "Opened HOS PR #1422 (head c36af4c4, OvihnNCacmg Private scheduled 2027-01-21T18:00Z, processed PT9M57S, API readback + c"
       },
       "taskKeys": [
         "HOS:137"
