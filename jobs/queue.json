@@ -323958,13 +323958,13 @@
       "stage": "sources",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-31T10:37Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T10:34Z",
-      "result": "parked for Chief: ww2 PR #777 (WW2 033 P-40 sources), verdict CHANGE. Needs the Chief's call on Caldwell's parachute shootings vs a Duffey (57th FG) lead, the reworded question, and title choice. One more sources pass is needed before the script: Duffey's record, the Gazette and Herington read by eye, larger photos to reach 40",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T10:34Z",
@@ -324000,30 +324000,38 @@
           "at": "2026-12-31T10:44Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: ww2 PR #777 (WW2 033 P-40 sources), verdict CHANGE. Needs the Chief's call on Caldwell's parachute shootings vs a Duffey (57th FG) lead, the reworded question, and title choice. One more sources pass is needed before the script: Duffey's record, the Gazette and Herington read by eye, larger photos to reach 40"
+        },
+        {
+          "at": "2026-12-31T10:52Z",
+          "by": "grok",
+          "what": "reopened: Chief review CHANGE, not GO. Do not merge ww2 PR 777. Drop Caldwell as the lead: no exact 5 Dec 1941 words, and the parachute shootings are not a hook. Next sources pass checks Lt Richard E. Duffey, 57th FG, first, and says claimed unless a record supports more. If Duffey fails, another 57th FG or 99th FS pilot with exact sourced words. Do not say Britain kept the P-40 out of northern Europe because it was weak high up. Working title: P-40 Warhawk: The Fighter That Lived Low. Do not use Why Britain Sent It to the Desert, and do not use Built for the Wrong War. Hold Five Stukas until one pilot record is checked. Reconcile the large-picture count, confirm licences on the archive pages, reach 40 usable. No script. See jobs/reviews/J7538/CHIEF_RULING.md. GBP 0."
+        },
+        {
+          "at": "2026-12-31T10:52Z",
+          "by": "grok",
+          "what": "step 0 of 4 done: Chief CHANGE recorded; sources pass still to do"
         }
       ],
-      "remaining_action": "Chief ruling on PR #777",
+      "remaining_action": "Next sources pass: Duffey first, no Caldwell lead, sourced low-altitude question, working title The Fighter That Lived Low, 40 usable pictures, then Chief review. No script.",
       "due": "2027-01-03T14:00:00Z",
       "kind": "facts",
       "plain": "Checks the P-40 desert story and the pilot at its centre, and finds photos for it",
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-12-31T10:44Z",
-        "by": "claudecode",
-        "plan": [
-          "Pilot record (Caldwell or 57th FG)",
-          "Britain/desert question from official papers",
-          "Why it worked low down",
-          "40 licensed pictures",
-          "Three titles + thumbs",
-          "Verdict, ww2 PR, park for Chief"
-        ],
-        "note": "ww2 PR #777: verdict CHANGE. Person rule not met: no Caldwell own words found, and he shot airmen in parachutes (Chief c"
-      },
       "taskKeys": [
         "WW2:033"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 4,
+        "at": "2026-12-31T10:52Z",
+        "by": "grok",
+        "plan": [
+          "Check Duffey record",
+          "Read Gazette and Herington",
+          "Reach 40 usable pictures",
+          "Return for Chief review"
+        ],
+        "note": "Chief CHANGE recorded; sources pass still to do"
+      }
     },
     {
       "id": "J7539",
