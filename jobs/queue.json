@@ -324620,13 +324620,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "done",
       "by": "grok",
       "since": "2026-12-31T11:33Z",
-      "eta": "2026-12-31T11:58Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T10:40Z",
-      "result": "",
+      "result": "Chief PASS: volume-only v07 accepted at -14.9 LUFS/-1.9 dBTP, picture/captions/timing unchanged, independent Gemini listening PASS; OWB PR 2473 merged 060c6c49e2 and HOS PR 1420 merged 57c7a39660. Ruling: jobs/reviews/J7543/CHIEF_RULING.md. Follow-up: existing J6996 HOS:137 v07 Ben watch due 2027-01-18 12:00 London for intended 2027-01-21 18:00 release; approval gate retained, no tick or live state changed.",
       "history": [
         {
           "at": "2026-12-31T10:40Z",
@@ -324677,6 +324677,11 @@
           "at": "2026-12-31T11:33Z",
           "by": "grok",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T11:33Z",
+          "by": "grok",
+          "what": "done: Chief PASS: volume-only v07 accepted at -14.9 LUFS/-1.9 dBTP, picture/captions/timing unchanged, independent Gemini listening PASS; OWB PR 2473 merged 060c6c49e2 and HOS PR 1420 merged 57c7a39660. Ruling: jobs/reviews/J7543/CHIEF_RULING.md. Follow-up: existing J6996 HOS:137 v07 Ben watch due 2027-01-18 12:00 London for intended 2027-01-21 18:00 release; approval gate retained, no tick or live state changed."
         }
       ],
       "remaining_action": "Chief reviews and merges OWB PR #2473 and HOS PR #1420",
@@ -324694,7 +324699,8 @@
         "by": "grok",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "14a84e3328"
     },
     {
       "id": "J7544",
