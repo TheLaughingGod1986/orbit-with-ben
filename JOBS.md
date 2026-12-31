@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
 | J7529 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7531 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: fresh rival check, then set it for Saturday 9 January |  |
-| J7533 | mini | open | – | – | for claudecode · assembly · Publish J6996 via Claude Code after privacy review (b806bd0b27) |  |
+| J7533 | mini | claimed | claudecode | 2026-12-31T11:01Z | for claudecode · assembly · Publish J6996 via Claude Code after privacy review (b806bd0b27) |  |
 
 Recently finished:
 
