@@ -322941,13 +322941,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-31T09:02Z",
-      "eta": "2026-12-31T11:02Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T09:01Z",
-      "result": "",
+      "result": "parked for Chief: J6996 waiting condition VERIFIED MET at 2026-12-31T09:07Z (reopen of a verified hold is elected-Chief-only per jobs.py do_reopen; macbook-2 cannot reopen directly). Verified J7517 done by claudecode (HOS PR #1415 OPEN, 5/5 CI green, parked for Chief merge): (1) cut_v04 preserved unchanged on studio-live (SHA256 d850d413813c25093a98257d2648f5e6636dbd55be1d768ff6077c94f6847fc8); (2) cut_v05/hos137_cut_v05_with_music.mp4 delivered beside v04 (SHA256 71bb4f258ccb643f83dd55bfa37489b14902df833705ea0ba86c51ba46ca5d51, 675111261 B, 1920x1080 30fps, 17885 frames, 596.180 s); (3) audio streamhash independently verified identical to v04 (0,a,SHA256=8d7ba0bbf3936af04428b62fad14d2c80fa55bef1fe18c306472464728d1d9a4); (4) directly inspected all 13 stills in cut_v05/card_frames_v05 plus fresh direct ffmpeg extractions at 48.80 s and 549.00 s: P1:OV10 (x0.78 at 40,24) clears face/glasses/hands/oscilloscope across both pulse and blink states, and P5:OV11 (x0.85 at 300,20) clears all heads/hands/yellow notes across both 90% and 9-of-10 states; (5) CUT_LIST_long_v05.json P1:02.1 and P1:02.2 updated from final en-GB SRT (cuts/SRT/pool byte-identical to v04; only P1:04.2 and P5:03c re-rendered so J7205 fixes remain intact); (6) all mixed-cut gates PASS (sfx PASS VO -20.2 / SFX -50.5 LUFS; music_gate --video PASS 66.7 BPM against 77 explicit HOS files in COMPARISON_FILES_J6994_v02.json SHA256 b65858d5; loudness -20.2 LUFS / TP -3.6 dBFS; picture_qa PASS 0/129; polish_gate PASS 0/129); (7) SHA256SUMS independently verified 26/26 OK on studio-live cut_v05 AND 26/26 OK on mac-mini-archive cut_v05, and 9/9 record files on HOS PR #1415 match NAS byte-for-byte. Shorts remain untouched and held (Chief 31 Dec 04:44). Ready for elected Chief to reopen J6996 for Codex non-maker recheck of v05 and close J7526. Zero spend, no upload/merge/film PASS.",
       "history": [
         {
           "at": "2026-12-31T09:01Z",
@@ -322978,6 +322978,11 @@
           "at": "2026-12-31T09:06Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-31T09:07Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: J6996 waiting condition VERIFIED MET at 2026-12-31T09:07Z (reopen of a verified hold is elected-Chief-only per jobs.py do_reopen; macbook-2 cannot reopen directly). Verified J7517 done by claudecode (HOS PR #1415 OPEN, 5/5 CI green, parked for Chief merge): (1) cut_v04 preserved unchanged on studio-live (SHA256 d850d413813c25093a98257d2648f5e6636dbd55be1d768ff6077c94f6847fc8); (2) cut_v05/hos137_cut_v05_with_music.mp4 delivered beside v04 (SHA256 71bb4f258ccb643f83dd55bfa37489b14902df833705ea0ba86c51ba46ca5d51, 675111261 B, 1920x1080 30fps, 17885 frames, 596.180 s); (3) audio streamhash independently verified identical to v04 (0,a,SHA256=8d7ba0bbf3936af04428b62fad14d2c80fa55bef1fe18c306472464728d1d9a4); (4) directly inspected all 13 stills in cut_v05/card_frames_v05 plus fresh direct ffmpeg extractions at 48.80 s and 549.00 s: P1:OV10 (x0.78 at 40,24) clears face/glasses/hands/oscilloscope across both pulse and blink states, and P5:OV11 (x0.85 at 300,20) clears all heads/hands/yellow notes across both 90% and 9-of-10 states; (5) CUT_LIST_long_v05.json P1:02.1 and P1:02.2 updated from final en-GB SRT (cuts/SRT/pool byte-identical to v04; only P1:04.2 and P5:03c re-rendered so J7205 fixes remain intact); (6) all mixed-cut gates PASS (sfx PASS VO -20.2 / SFX -50.5 LUFS; music_gate --video PASS 66.7 BPM against 77 explicit HOS files in COMPARISON_FILES_J6994_v02.json SHA256 b65858d5; loudness -20.2 LUFS / TP -3.6 dBFS; picture_qa PASS 0/129; polish_gate PASS 0/129); (7) SHA256SUMS independently verified 26/26 OK on studio-live cut_v05 AND 26/26 OK on mac-mini-archive cut_v05, and 9/9 record files on HOS PR #1415 match NAS byte-for-byte. Shorts remain untouched and held (Chief 31 Dec 04:44). Ready for elected Chief to reopen J6996 for Codex non-maker recheck of v05 and close J7526. Zero spend, no upload/merge/film PASS."
         }
       ],
       "remaining_action": "Parking J7526 for elected Chief to reopen J6996 (all v05 delivery conditions verified MET)",
