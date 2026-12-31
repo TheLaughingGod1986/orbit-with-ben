@@ -279391,7 +279391,7 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -279408,19 +279408,18 @@
           "at": "2026-12-30T02:17Z",
           "by": "codex",
           "what": "remaining action: At 31 Dec 17:05Z read CTR/test state; apply J7390 ruling: DID IT WORK? first, GHOST ARMY second; >=100 stranger impressions, <2% CTR; preserve running tests."
+        },
+        {
+          "at": "2026-12-31T17:05Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-31T17:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "At 31 Dec 17:05Z read CTR/test state; apply J7390 ruling: DID IT WORK? first, GHOST ARMY second; >=100 stranger impressions, <2% CTR; preserve running tests.",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
       "plain": "Read the Ghost Army film's first two days of numbers",
-      "mini_only": true,
-      "hold": {
-        "type": "date",
-        "condition": "48 hours after Ghost Army goes public",
-        "check_at": "2026-12-31T17:05:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J7040",
