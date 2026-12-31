@@ -327820,13 +327820,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-31T14:45Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T14:32Z",
-      "result": "parked for Chief: merge HOS PR #1424 (head 5a6d778831, privacy review clean). No ruling, no generation, no spend, no live video change. Note: J7570 also names companion OWB branch codex/J7570-ledger (/Volumes/MiniWork/scratch/J7570-owb), outside this job's scope.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T14:32Z",
@@ -327847,10 +327847,15 @@
           "at": "2026-12-31T15:50Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-31T15:55Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Delegated Chief (J4146) taking J7575 to record ruling and close after independent verification of merged HOS PR #1424"
         }
       ],
       "remaining_action": "Privacy-review and publish J7570's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "assembly",
       "publish_key": "hos@5a6d778831",
       "mini_only": true,
@@ -327862,7 +327867,14 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "escalated_at": "2026-12-31T15:50Z"
+      "escalated_at": "2026-12-31T15:50Z",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J7576",
