@@ -320687,10 +320687,10 @@
       "stage": "upload",
       "after": "J7443",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-31T02:04Z",
+      "eta": "2026-12-31T04:04Z",
       "created_by": "codex",
       "created_at": "2026-12-31T01:18Z",
       "result": "",
@@ -320749,6 +320749,11 @@
           "at": "2026-12-31T02:04Z",
           "by": "codex",
           "what": "reopened: Chief ACCEPT recorded on HOS desk comment 8241358295 and docs/reviews/J7508/REVIEW.md. Evidence PRs HOS 1410 and OWB 2457 merged; claim only to finish merging acceptance records PR 1411 and close. Preserve follow-up holds J7510-J7514."
+        },
+        {
+          "at": "2026-12-31T02:04Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief review/merge of HOS PR #1410 and OWB PR #2457 and releasePass acceptance",
@@ -320757,7 +320762,15 @@
       "plain": "Finish captions and viewing links for the anesthesia film",
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T02:04Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7509",
