@@ -329212,19 +329212,27 @@
           "at": "2026-12-31T17:44Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T17:45Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "WW2 031 Willow Run: independent facts check of the script",
+      "remaining_action": "Inspect Willow Run script and run independent Gemini source check",
       "due": "2027-01-06T14:00:00Z",
       "kind": "facts",
       "plain": "Checks every fact in the Willow Run script against its source",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-31T17:18Z",
-        "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "at": "2026-12-31T17:45Z",
+        "by": "codex",
+        "plan": [
+          "Inspect script and sources",
+          "Gemini independent claims check",
+          "Review completeness and publish findings"
+        ]
       },
       "rerouted_from": {
         "needs": "any",
@@ -329234,7 +329242,10 @@
         "by": "macbook"
       },
       "for": "codex",
-      "model": "gpt-6-astra"
+      "model": "gpt-6-astra",
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7595",
