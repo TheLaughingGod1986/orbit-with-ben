@@ -329991,13 +329991,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-31T18:19Z",
-      "eta": "2026-12-31T20:19Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T18:18Z",
-      "result": "",
+      "result": "PARTIALLY VERIFIED / UNVERIFIED STUDIO ON MACBOOK (2026-12-31T18:20Z): (1) MET - bJkyjRru668 is Public since 2026-12-31T18:00:17Z (signed-out watch page playabilityStatus=OK, isPrivate=false, isUnlisted=false, channelId=UCXp7HkBIl1LgaznXuZHJyRg; oEmbed HTTP 200 History of Science; channel RSS top entry 2026-12-31T18:00:17+00:00). All original HOS 013 gates and Ben approvals remain valid (J6319 Ben approval v02 22 Dec, J6719/J6769 Chief accepted, J6975/J6771/J7333/J7522 GREEN/accepted; T066 armed/2 thumbnail arms intact). (2) UNVERIFIED ON MACBOOK - experiment 1 STARTED in fresh HOS Studio readback cannot be verified on MacBook (no CDP Studio browser listening on 9222/9223/9224/9460, no 07_Content-Ops/.env; not inferred from Public/date), and macbook is not elected Chief to reopen a hold. Kept J6774 blocked and ran wait --type input --recheck J7603 with check_at 2027-01-01T00:25:00Z for elected Chief (codex) / Mini Studio worker to verify experiment 1 STARTED or reopen J6774 on Mini. GBP 0, 0 credits spent, no PR needed, all checkouts clean on main.",
       "history": [
         {
           "at": "2026-12-31T18:18Z",
@@ -330028,6 +330028,11 @@
           "at": "2026-12-31T18:22Z",
           "by": "macbook",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-31T18:22Z",
+          "by": "macbook",
+          "what": "done: PARTIALLY VERIFIED / UNVERIFIED STUDIO ON MACBOOK (2026-12-31T18:20Z): (1) MET - bJkyjRru668 is Public since 2026-12-31T18:00:17Z (signed-out watch page playabilityStatus=OK, isPrivate=false, isUnlisted=false, channelId=UCXp7HkBIl1LgaznXuZHJyRg; oEmbed HTTP 200 History of Science; channel RSS top entry 2026-12-31T18:00:17+00:00). All original HOS 013 gates and Ben approvals remain valid (J6319 Ben approval v02 22 Dec, J6719/J6769 Chief accepted, J6975/J6771/J7333/J7522 GREEN/accepted; T066 armed/2 thumbnail arms intact). (2) UNVERIFIED ON MACBOOK - experiment 1 STARTED in fresh HOS Studio readback cannot be verified on MacBook (no CDP Studio browser listening on 9222/9223/9224/9460, no 07_Content-Ops/.env; not inferred from Public/date), and macbook is not elected Chief to reopen a hold. Kept J6774 blocked and ran wait --type input --recheck J7603 with check_at 2027-01-01T00:25:00Z for elected Chief (codex) / Mini Studio worker to verify experiment 1 STARTED or reopen J6774 on Mini. GBP 0, 0 credits spent, no PR needed, all checkouts clean on main."
         }
       ],
       "remaining_action": "Recording J6774 verification hold update via jobs.py wait",
