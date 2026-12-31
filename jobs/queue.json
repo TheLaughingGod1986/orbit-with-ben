@@ -328090,15 +328090,20 @@
           "at": "2026-12-31T16:04Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-31T16:06Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified v07 and v08 identical timing/audio (622.714s, 18681 video frames, 29191 audio frames, identical v07/v08 audio hashes), SRT SHA-256 d5d516ee..., Thumb A c0bdc655... and Thumb C f51c21ea..., public HOS videos via channel:audit (91 videos, 0 errors)."
         }
       ],
-      "remaining_action": "Inspecting HOS 128 package, v07/v08 timing, live YouTube listing, and CDP 9460 Studio session",
+      "remaining_action": "Reloading HOS Studio CDP 9460 for 7RvT6IZTVcA to read live state and set Altered=Yes, Paid=No, Premiere=off, Education fields",
       "kind": "studio",
       "plain": "Finish the HOS 128 Studio settings on the already-uploaded private video",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-31T16:04Z",
+        "at": "2026-12-31T16:06Z",
         "by": "gemini",
         "plan": [
           "Check files, v07/v08 timing, live listing and CDP 9460",
@@ -328107,7 +328112,8 @@
           "Set End Screen and 2 Info Cards to public HOS films",
           "Arm 2-way thumbnail Test & Compare (A vs C)",
           "Hard-reload readback, PR receipts, HOS desk post and park for Chief"
-        ]
+        ],
+        "note": "Verified v07 and v08 identical timing/audio (622.714s, 18681 video frames, 29191 audio frames, identical v07/v08 audio h"
       },
       "taskKeys": [
         "HOS:128"
