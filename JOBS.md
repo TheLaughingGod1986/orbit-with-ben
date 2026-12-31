@@ -95,6 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7548 | mini | blocked | macbook-2 | – | 007 script · review · WW2 007 floating dry docks: independent re-mark of script v03 |  |
 | J7549 | any | open | – | – | 007 script · script · WW2 007 floating dry docks: fix L073 wording on script v03 before lock |  |
 | J7550 | any | open | – | – | 007 script · script · WW2 007: final wording and early pacing corrections |  |
+| J7551 | any | open (after J7550) | – | – | 007 script · review · WW2 007: verify corrected script and current topic eligibility |  |
 
 Recently finished:
 
