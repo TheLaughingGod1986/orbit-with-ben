@@ -320513,20 +320513,36 @@
           "at": "2026-12-31T01:22Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T01:22Z",
+          "by": "gemini",
+          "what": "step 0 of 7 done: Claimed J7508; starting HOS 011 (8IbWOGqRPDA) Studio completion"
         }
       ],
-      "remaining_action": "Complete Studio settings, aligned captions, end screen, cards and approved thumbnail test; record fresh evidence",
+      "remaining_action": "Inspect HOS 011 package, Studio CDP browser, and fresh Data API state",
       "due": "2027-01-05T20:00:00Z",
       "kind": "studio",
       "plain": "Finish captions and viewing links for the anesthesia film",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 7,
         "at": "2026-12-31T01:22Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Data API, channel slots and Studio state",
+          "Set Altered, Paid and Premiere flags",
+          "Verify/align and upload en-GB captions",
+          "Set end screen and info cards",
+          "Arm thumbnail test B vs C and record ledger",
+          "Update HOS receipts, UPLOADS.json and status",
+          "Verify/queue pre-air lane check and pin follow-ups"
+        ],
+        "note": "Claimed J7508; starting HOS 011 (8IbWOGqRPDA) Studio completion"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
