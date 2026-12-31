@@ -3050,7 +3050,7 @@
     },
     {
       "id": "T060",
-      "status": "running",
+      "status": "done",
       "started": "2026-12-17",
       "channel": "owb",
       "video": "-jmMROGoZCM",
@@ -3071,11 +3071,29 @@
         "text": "GALILEO'S LAST MINUTES",
         "sha256": "ec5c7a256b6aa0614207e5fde757534be11947a58bc6eb6a66653c83c376ecde"
       },
-      "result": null,
-      "note": "J6300 armed 2026-12-17T20:21:45Z (experimentId=5, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A NO FLOOR? sha256 b2240551...c4f5b816 vs J6109-PASSed v02 B GALILEO'S LAST MINUTES sha256 ec5c7a25...c376ecde; hard-reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T030 exp 4 preserved in PR #2071; 14-day readback queued as J6302 for 2026-12-31).",
+      "result": {
+        "read": "2026-12-31",
+        "winner": "draw",
+        "wt_a": null,
+        "wt_b": null,
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "finished_reason": "CREATOR_EXPERIMENT_FINISHED_REASON_COMPLETED",
+        "winner_arm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "experiment_id": 5,
+        "started_at_utc": "2026-12-17T20:21:45Z",
+        "finished_at_utc": "2026-12-31T21:07:39Z",
+        "studio_read_utc": "2026-12-31T22:04:57Z",
+        "modal_read_utc": "2026-12-31T22:05:03Z",
+        "post_reload_verified_utc": "2026-12-31T22:05:08Z",
+        "views_during_test_period": null,
+        "read_by": "J6302 gemini, Studio A/B test report modal + videoCreatorExperiment (read-only, CDP 9223)",
+        "evidence": "jobs/reviews/J6302/REPORT.md"
+      },
+      "note": "J6300 armed 2026-12-17T20:21:45Z (experimentId=5, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A NO FLOOR? sha256 b2240551...c4f5b816 vs J6109-PASSed v02 B GALILEO'S LAST MINUTES sha256 ec5c7a25...c376ecde; hard-reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T030 exp 4 preserved in PR #2071; 14-day readback queued as J6302 for 2026-12-31). | J6302 readback (2026-12-31T22:05:03Z, CDP 9223, read-only): experimentId=5 FINISHED (COMPLETED, 2026-12-17T20:21:45Z to 2026-12-31T21:07:39Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null on both arms), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / A NO FLOOR? retained, 'Now visible to all viewers'; live maxresdefault.jpg 123,299 B sha256 b2240551...c4f5b816 = arm A). Title/desc/Public/Not-MFK unchanged; no new test armed. Evidence: jobs/reviews/J6302/REPORT.md.",
       "started_at_utc": "2026-12-17T20:21:45Z",
       "experiment_id": 5,
-      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_FINISHED",
       "arm_count": 2,
       "test_type": "thumbnail_only",
       "readBack": "2026-12-31",
@@ -3096,11 +3114,13 @@
         "evidence": "jobs/reviews/J6300/REPORT.md (PR #2071 merged a994b3976b; J6300 reopen f230b40347)",
         "conditions": "AGENTS.md standing finished-test exception met; reloaded Studio page confirmed prior T030 exp 4 FINISHED and zero hand edits; exact J6109-PASSed v02 hash verified; thumbnail-only, 2 arms, live A and title unchanged."
       },
-      "evidence": "jobs/reviews/J6300/ARM_REPORT.md"
+      "evidence": "jobs/reviews/J6300/ARM_REPORT.md",
+      "ended": "2026-12-31",
+      "finished_report_nas": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6302_readback_evidence/"
     },
     {
       "id": "T061",
-      "status": "running",
+      "status": "done",
       "started": "2026-12-17",
       "channel": "owb",
       "video": "ojk-dfOpAmw",
@@ -3121,11 +3141,29 @@
         "text": "NIGHT SKY REWRITES",
         "sha256": "fee26c5fd4f6fce69cc899a13c0ce6ac05616a2ab6076a1580bad1e06af52aad"
       },
-      "result": null,
-      "note": "J6300 armed 2026-12-17T20:22:46Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A THIS IS ANDROMEDA sha256 0235611a...00fd60b90 vs J6109-PASSed v02 B NIGHT SKY REWRITES sha256 fee26c5f...06af52aad; hard-reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T031 exp 2 preserved in PR #2071; 14-day readback queued as J6302 for 2026-12-31).",
+      "result": {
+        "read": "2026-12-31",
+        "winner": "draw",
+        "wt_a": null,
+        "wt_b": null,
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "finished_reason": "CREATOR_EXPERIMENT_FINISHED_REASON_COMPLETED",
+        "winner_arm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "experiment_id": 3,
+        "started_at_utc": "2026-12-17T20:22:46Z",
+        "finished_at_utc": "2026-12-31T21:20:23Z",
+        "studio_read_utc": "2026-12-31T22:05:14Z",
+        "modal_read_utc": "2026-12-31T22:05:21Z",
+        "post_reload_verified_utc": "2026-12-31T22:05:26Z",
+        "views_during_test_period": null,
+        "read_by": "J6302 gemini, Studio A/B test report modal + videoCreatorExperiment (read-only, CDP 9223)",
+        "evidence": "jobs/reviews/J6302/REPORT.md"
+      },
+      "note": "J6300 armed 2026-12-17T20:22:46Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A THIS IS ANDROMEDA sha256 0235611a...00fd60b90 vs J6109-PASSed v02 B NIGHT SKY REWRITES sha256 fee26c5f...06af52aad; hard-reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T031 exp 2 preserved in PR #2071; 14-day readback queued as J6302 for 2026-12-31). | J6302 readback (2026-12-31T22:05:21Z, CDP 9223, read-only): experimentId=3 FINISHED (COMPLETED, 2026-12-17T20:22:46Z to 2026-12-31T21:20:23Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null on both arms), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / A THIS IS ANDROMEDA retained, 'Now visible to all viewers'; live maxresdefault.jpg 251,249 B sha256 0235611a...00fd60b90 = arm A). Title/desc/Public/Not-MFK unchanged; no new test armed. Evidence: jobs/reviews/J6302/REPORT.md.",
       "started_at_utc": "2026-12-17T20:22:46Z",
       "experiment_id": 3,
-      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_FINISHED",
       "arm_count": 2,
       "test_type": "thumbnail_only",
       "readBack": "2026-12-31",
@@ -3146,7 +3184,9 @@
         "evidence": "jobs/reviews/J6300/REPORT.md (PR #2071 merged a994b3976b; J6300 reopen f230b40347)",
         "conditions": "AGENTS.md standing finished-test exception met; reloaded Studio page confirmed prior T031 exp 2 FINISHED and zero hand edits; exact J6109-PASSed v02 hash verified; thumbnail-only, 2 arms, live A and title unchanged."
       },
-      "evidence": "jobs/reviews/J6300/ARM_REPORT.md"
+      "evidence": "jobs/reviews/J6300/ARM_REPORT.md",
+      "ended": "2026-12-31",
+      "finished_report_nas": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6302_readback_evidence/"
     },
     {
       "id": "T062",
