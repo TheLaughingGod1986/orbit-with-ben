@@ -329341,17 +329341,22 @@
           "at": "2026-12-31T17:44Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J7596; reading J7541 CHIEF_RULING_2 and STUDIO_FINISH_J7578"
+        },
+        {
+          "at": "2026-12-31T17:46Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Step 1 done: confirmed HOS channel UCXp7HkBIl1LgaznXuZHJyRg on Studio 9460 & Data API, reloaded 7RvT6IZTVcA (no Ben hand edits; desc/title/tags/settings match J7578), verified v09 sha256 fc14bf3024b1aa8fd420c90f0fd202a39ca04974c70f3a371a9f238a4e41aa0c and sfx_kit.py mix PASS (-14.9 LUFS, -1.9 dBTP)"
         }
       ],
-      "remaining_action": "Verify HOS Studio 7RvT6IZTVcA live listing and check v09 hash and sfx_kit mix PASS",
+      "remaining_action": "Dry-run and upload v09 Private (no publishAt) with metadata, playlist, thumb A and captions; wait for HD",
       "due": "2027-01-02T18:00:00Z",
       "kind": "studio",
       "plain": "Uploads the louder copy of the Edison and Tesla film as a new private video and moves the 7 January date to it",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-31T17:44Z",
+        "at": "2026-12-31T17:46Z",
         "by": "gemini",
         "plan": [
           "Verify HOS Studio 7RvT6IZTVcA and v09 file/mix",
@@ -329361,7 +329366,7 @@
           "Swap 7 Jan 2027 18:00 London slot from 7RvT6IZTVcA to new id",
           "Update records, thread/desk, open PRs, park for Chief"
         ],
-        "note": "Claimed J7596; reading J7541 CHIEF_RULING_2 and STUDIO_FINISH_J7578"
+        "note": "Step 1 done: confirmed HOS channel UCXp7HkBIl1LgaznXuZHJyRg on Studio 9460 & Data API, reloaded 7RvT6IZTVcA (no Ben hand"
       },
       "taskKeys": [
         "HOS:128"
