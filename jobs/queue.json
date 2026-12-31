@@ -326103,9 +326103,14 @@
           "at": "2026-12-31T13:12Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Heartbeat: tmux J7556-upload active (PID 42434), SHA-256 verified and streaming PUT to YouTube (2001:4860:4847:400::443 ESTABLISHED)"
+        },
+        {
+          "at": "2026-12-31T13:17Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Clean 20-min handoff: detached tmux J7556-upload actively streaming exact NAS v08 (bfafd6c4...) at ~14.8 MB/s (ETA ~13:20Z). Log: /Users/benjaminoats/_desk/logs/J7556-upload.log; done: /Users/benjaminoats/_desk/logs/J7556-upload.done; worktree: /Volumes/MiniWork/scratch/J7556-hos (branch gemini/J7556-hos128-package-upload). Never start a duplicate upload."
         }
       ],
-      "remaining_action": "Uploading HOS 128 v08 (8.75 GB) Private to YouTube via youtube:package in tmux J7556-upload",
+      "remaining_action": "Waiting for detached tmux J7556-upload to finish live Private upload of HOS 128 v08 (8.75 GB), then API readback, UPLOADS register, and PR",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326130,7 +326135,7 @@
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-31T13:12Z",
+        "at": "2026-12-31T13:17Z",
         "by": "gemini",
         "plan": [
           "Verify HOS 128 package and cut v08",
@@ -326139,7 +326144,7 @@
           "Verify API readback and record UPLOADS",
           "Commit records, open PR and report"
         ],
-        "note": "Heartbeat: tmux J7556-upload active (PID 42434), SHA-256 verified and streaming PUT to YouTube (2001:4860:4847:400::443 "
+        "note": "Clean 20-min handoff: detached tmux J7556-upload actively streaming exact NAS v08 (bfafd6c4...) at ~14.8 MB/s (ETA ~13:2"
       },
       "taskKeys": [
         "HOS:128"
