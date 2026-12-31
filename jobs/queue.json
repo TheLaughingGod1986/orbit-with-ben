@@ -326414,9 +326414,14 @@
           "at": "2026-12-31T13:40Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T13:41Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Inspecting WW2 025 assets, prior packages, and rules",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326440,12 +326445,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T13:40Z",
+        "of": 6,
+        "at": "2026-12-31T13:41Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect WW2 025 assets and rules",
+          "Build listing package and thumbnail",
+          "Validate package and open PR",
+          "Check live YouTube slots and lane",
+          "Upload Private v08 to YouTube",
+          "Verify readback and update register"
+        ]
+      },
+      "taskKeys": [
+        "WW2:025"
+      ]
     },
     {
       "id": "J7560",
