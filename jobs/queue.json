@@ -322277,16 +322277,21 @@
           "at": "2026-12-31T07:01Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J7520; checking Studio CDP ports and scripts"
+        },
+        {
+          "at": "2026-12-31T07:04Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read 26 OWB + 10 HOS longs and 112 OWB + 46 HOS Shorts via Studio yta_web/join"
         }
       ],
-      "remaining_action": "Inspecting CDP Studio sessions and reading OWB/HOS lifetime metrics",
+      "remaining_action": "Running studio_reach.py morning and rebuilding analytics report",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-31T07:01Z",
+        "at": "2026-12-31T07:04Z",
         "by": "gemini",
         "plan": [
           "Read OWB and HOS Studio lifetime metrics",
@@ -322294,7 +322299,7 @@
           "Rebuild analytics report and publish board",
           "Commit, push, and report"
         ],
-        "note": "Claimed J7520; checking Studio CDP ports and scripts"
+        "note": "Read 26 OWB + 10 HOS longs and 112 OWB + 46 HOS Shorts via Studio yta_web/join"
       }
     }
   ],
