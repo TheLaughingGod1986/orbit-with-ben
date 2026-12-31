@@ -275688,6 +275688,11 @@
           "at": "2026-12-31T10:29Z",
           "by": "relay",
           "what": "condition verification queued: J7532"
+        },
+        {
+          "at": "2026-12-31T10:30Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-31T13:30:00Z"
         }
       ],
       "remaining_action": "Submit v06 mark and evidence for Claude final approval and watch staging",
@@ -275721,10 +275726,12 @@
         "note": "Independently checked 52/52 hashes, 22 transition frames and 24 stills; audio/SRT identical to v05. v06 rubric 9/10, no "
       },
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6996-v06-wt codex/J6996-v06-final",
-        "check_at": "2026-12-31T11:29:10+00:00",
-        "recheck_task": "J7532"
+        "type": "input",
+        "condition": "NOT MET (J7532, 31 Dec 10:30Z): publish via Claude Code of /Volumes/MiniWork/scratch/J6996-v06-wt codex/J6996-v06-final (b806bd0b27) still pending. Publish job J7533 is open and unclaimed; git ls-remote shows no J6996 branch on origin; no J6996 PR (only merged #2467 for J7526). MET when J7533 pushes the branch, a PR head = b806bd0b27, then Chief merges/rules on the KEEP recommendation.",
+        "check_at": "2026-12-31T13:30:00Z",
+        "last_recheck": "J7532",
+        "checked_at": "2026-12-31T10:30:30+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
