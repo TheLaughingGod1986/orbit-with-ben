@@ -314630,9 +314630,14 @@
           "at": "2026-12-31T01:07Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Uploaded HOS 011 master_v05 (cb0543d998bd...) Private as 8IbWOGqRPDA scheduled 2027-02-11T18:00:00.000Z with Thumbnail B (66edaefe...) set via youtube:package."
+        },
+        {
+          "at": "2026-12-31T01:08Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Verified API readback for 8IbWOGqRPDA (Private, 2027-02-11T18:00:00Z, PT8M42S, exact v05 description, 8 tags, Thumbnail B maxres set, 0 clashes) and channel:audit PASS (88 videos, 0 errors); check_all.sh ALL CHECKS PASS."
         }
       ],
-      "remaining_action": "Run YouTube API readback, update UPLOADS.json/status.json/manifest, verify check_all.sh and open PR",
+      "remaining_action": "Open HOS PR for Chief merge, post HOS desk report, and park J7443 for Chief PR merge",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -314660,9 +314665,9 @@
       "for": "",
       "due": "2027-01-05T20:00:00Z",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-31T01:07Z",
+        "at": "2026-12-31T01:08Z",
         "by": "gemini",
         "plan": [
           "Inspect v05 cut, package, chapters & rules",
@@ -314671,7 +314676,7 @@
           "Upload v05 Private for 2027-02-11T18:00Z via youtube:package",
           "Read back Private+scheduled, register UPLOADS & report"
         ],
-        "note": "Uploaded HOS 011 master_v05 (cb0543d998bd...) Private as 8IbWOGqRPDA scheduled 2027-02-11T18:00:00.000Z with Thumbnail B"
+        "note": "Verified API readback for 8IbWOGqRPDA (Private, 2027-02-11T18:00:00Z, PT8M42S, exact v05 description, 8 tags, Thumbnail "
       }
     },
     {
