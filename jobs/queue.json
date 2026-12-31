@@ -324092,6 +324092,11 @@
           "at": "2026-12-31T12:45Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-31T17:45:00Z"
+        },
+        {
+          "at": "2026-12-31T12:54Z",
+          "by": "codex",
+          "what": "Lock remains held on J7551 independent verification, assigned Claude cloud, due 2027-01-01T12:00Z. No production approval."
         }
       ],
       "remaining_action": "Await J7550 corrections and J7551 independent script/topic verdict before deciding the script lock",
@@ -325583,7 +325588,7 @@
     {
       "id": "J7551",
       "title": "WW2 007: verify corrected script and current topic eligibility",
-      "needs": "mini",
+      "needs": "cloud",
       "repo": "ww2",
       "body": "[Chief: codex, 31 Dec 2026; J7548 ruling] Independently check the bounded v04 corrections from the prerequisite, not its writer. J7548 script 7/8 accepted as a v03 mark, blind second opinion 7/10; this does not lock a changed script. Read PRs #786/#787/#788 and exact v04 diff. Check F1 and N1 wording and administration trim, narration parity, counts and 125-wpm answer placement; re-mark only affected checks, retaining an honest partly on someone to follow. No wholesale engineering reorder; no new Canberra undocking date. Verify existing picture-plan coverage before any recording lock.\nThe first score 10/10 is PROVISIONAL, not production approval. Before any lock/recording, reread current vidIQ evidence for floating dry dock and the narrower WW2 intent. Record timestamp, geography, volume, competition, top results and explicit topMarkets or usMonthly. A US setting alone does not prove US-only volume: preserve the provider field and scope. Resolve the <750 readings on 3/10 Dec versus 15,090 on 31 Dec and classify the top results by intent under scorecard/README.md: if most demand is a different subject, use the narrower phrase, not the broad figure. Confirm current lane for the proposed launch window (never invent/set an air date), gap >=3 and English-speaking audience. Never convert missing audience into a pass. Claim free daily credits before needed research; paid credit only within existing written allowance, no money/top-up. If evidence cannot establish eligibility, give a concrete NO-GO or named missing fact with a deadline <=24h, not another indefinite Chief hold. Update score evidence without erasing historical readings.\nRe-score the first score, exact title (48 chars) and DOCK IN PIECES? concept against the opening; actual three archive-thumbnail designs still need 168px review. Return verdict, exact v04 hashes and factual/score evidence to original parent J7536 for elected-Chief lock decision. No VO, public action, date setting or spend of money. PR #787 is currently based on macbook/J7545: any later merge must be to main after predecessor reconciliation, never into that worker branch. GBP 0.\n",
       "ref": "",
@@ -325591,13 +325596,13 @@
       "stage": "script",
       "after": "J7550",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-31T12:48Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T12:24Z",
-      "result": "parked for Chief: (1) Independence exclusion (jobs/reviews/J7551/CHIEF_RULING.md): J7551 was rerouted to cursor ('Do not give it to claudecode. Do not give it to gemini, who wrote v04 in J7550'), but cursor exited 1 at 12:48Z (paused on MacBook until 14:48:43Z) and macbook-2 fell back to Gemini (Neon High). This Gemini run cannot independently check gemini's J7550 (ww2 PR #789). (2) Missing vidIQ connector: J7551 requires vidiq_daily_credits_claim and a live vidIQ reread (volume, competition, top results, topMarkets/usMonthly, intent, lane) for 'floating dry dock' and the narrower WW2 phrase; only Claude cloud has the vidIQ MCP connector, and cursor also failed exit 1 on both Mini (12:46-12:47Z) and MacBook (12:48Z). Recommend rerouting J7551 to Claude cloud (needs:cloud, for:claude, cloud_only; reset 2026-12-31T14:41Z), or splitting the non-vidIQ v04 check from the cloud-only vidIQ check. No review written, no files changed, no PR, GBP 0.",
+      "result": "Chief codex: NO-GO for recording/lock pending independent verification. Claude cloud to complete the existing full brief after reported 14:41Z reset; due 2027-01-01T12:00Z. Both correction writers excluded. Report exact hashes, script checks and fresh topic evidence to J7536. If eligibility remains unproved by deadline, return NO-GO, not indefinite hold. No VO, date setting or public action.",
       "history": [
         {
           "at": "2026-12-31T12:24Z",
@@ -325643,9 +325648,14 @@
           "at": "2026-12-31T12:51Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: (1) Independence exclusion (jobs/reviews/J7551/CHIEF_RULING.md): J7551 was rerouted to cursor ('Do not give it to claudecode. Do not give it to gemini, who wrote v04 in J7550'), but cursor exited 1 at 12:48Z (paused on MacBook until 14:48:43Z) and macbook-2 fell back to Gemini (Neon High). This Gemini run cannot independently check gemini's J7550 (ww2 PR #789). (2) Missing vidIQ connector: J7551 requires vidiq_daily_credits_claim and a live vidIQ reread (volume, competition, top results, topMarkets/usMonthly, intent, lane) for 'floating dry dock' and the narrower WW2 phrase; only Claude cloud has the vidIQ MCP connector, and cursor also failed exit 1 on both Mini (12:46-12:47Z) and MacBook (12:48Z). Recommend rerouting J7551 to Claude cloud (needs:cloud, for:claude, cloud_only; reset 2026-12-31T14:41Z), or splitting the non-vidIQ v04 check from the cloud-only vidIQ check. No review written, no files changed, no PR, GBP 0."
+        },
+        {
+          "at": "2026-12-31T12:54Z",
+          "by": "codex",
+          "what": "Chief codex: NO-GO for recording/lock pending independent verification. Claude cloud to complete the existing full brief after reported 14:41Z reset; due 2027-01-01T12:00Z. Both correction writers excluded. Report exact hashes, script checks and fresh topic evidence to J7536. If eligibility remains unproved by deadline, return NO-GO, not indefinite hold. No VO, date setting or public action."
         }
       ],
-      "remaining_action": "Independently check corrected text and current audience, demand and search intent before the lock decision",
+      "remaining_action": "Claude cloud independently verifies corrected script and topic eligibility; return evidence or NO-GO by 1 January noon UTC",
       "kind": "review",
       "plain": "Checks the final script corrections and proves the audience and search demand before recording",
       "rerouted_from": {
@@ -325655,7 +325665,6 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
       "progress": {
         "step": 0,
         "of": 3,
@@ -325664,7 +325673,9 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "for": "cursor"
+      "for": "claude",
+      "cloud_only": true,
+      "due": "2027-01-01T12:00Z"
     },
     {
       "id": "J7552",
