@@ -279391,10 +279391,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-31T17:07Z",
+      "eta": "2026-12-31T17:47Z",
       "created_by": "claude",
       "created_at": "2026-12-24T20:03Z",
       "result": "",
@@ -279413,13 +279413,26 @@
           "at": "2026-12-31T17:05Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-31T17:05:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-31T17:07Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "At 31 Dec 17:05Z read CTR/test state; apply J7390 ruling: DID IT WORK? first, GHOST ARMY second; >=100 stranger impressions, <2% CTR; preserve running tests.",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
       "plain": "Read the Ghost Army film's first two days of numbers",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T17:07Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7040",
