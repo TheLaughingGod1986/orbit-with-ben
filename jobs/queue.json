@@ -324082,6 +324082,11 @@
           "at": "2026-12-31T12:43Z",
           "by": "relay",
           "what": "condition verification queued: J7554"
+        },
+        {
+          "at": "2026-12-31T12:45Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-31T17:45:00Z"
         }
       ],
       "remaining_action": "Await J7550 corrections and J7551 independent script/topic verdict before deciding the script lock",
@@ -324115,9 +324120,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief ruling on J7548, 31 Dec: accept v03 script mark 7/8 and blind 7/10; first score 10/10 is provisional until explicit audience, demand and search-intent evidence passes. J7550 applies mandatory F1/N1 wording and bounded early admin trim; J7551 after J7550 independently checks the delta and current topic eligibility. J7536 remains held until both are done with exact v04 hashes and a positive eligibility verdict; then elected Chief decides lock. No VO, date, thumbnail approval or spend. Prior v02/v03 missing-input condition is superseded.",
-        "check_at": "2026-12-31T13:43:58+00:00",
-        "recheck_task": "J7554"
+        "condition": "Unmet at 2026-12-31T13:47Z: J7550 done (gemini, ww2 PR #789 036d1e72), but J7551 is blocked, not done (parked for Chief reroute: claudecode wrote the J7549 correction, so it cannot be the independent checker). No v04 hashes or positive eligibility verdict returned to J7536. Once J7551 is done with exact v04 hashes and a positive eligibility verdict, the elected Chief decides the lock. No VO, date, thumbnail approval or spend.",
+        "check_at": "2026-12-31T17:45:00Z",
+        "last_recheck": "J7554",
+        "checked_at": "2026-12-31T12:45:22+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-31T12:40Z"
     },
