@@ -1,5 +1,5 @@
 {
-  "next_id": 7578,
+  "next_id": 7579,
   "jobs": [
     {
       "id": "J0886",
@@ -327993,6 +327993,35 @@
         "condition": "Observe oTzsw6RhEC8 Public in fresh Data API + HOS Studio CDP 9460 readback before posting and pinning the approved viewer question as @HistoryOfScienceYT. Never post or pin while Private.",
         "check_at": "2027-01-14T18:10:00Z"
       }
+    },
+    {
+      "id": "J7578",
+      "title": "HOS 128 Edison vs Tesla: Studio finish on 7RvT6IZTVcA (AI label, captions, end screen, 2 cards, thumb T&C) - no re-upload",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Studio finish for HOS 128 \"Why Do We Use AC Instead of DC? (Edison vs Tesla)\", already uploaded Private as 7RvT6IZTVcA, publishAt 2027-01-07T18:00Z (J7556, Chief PASS in OWB jobs/reviews/J7556/CHIEF_RULING.md; HOS PR #1423 merged e18e2a33).\n\nDO NOT UPLOAD AGAIN. Do not swap a file (not the louder v09 either), change the title, privacy or publishAt. GBP 0.\n\nOn the HOS Studio (CDP 9460) and/or Data API, on 7RvT6IZTVcA only:\n1. Altered or synthetic content: set Yes (containsSyntheticMedia was null at readback). Paid promotion No, Premiere off, education fields as the HOS rules say.\n2. Upload en-GB captions from the merged package 11_Upload-Package/Captions/hos128_cut_v07.en-GB.srt (SHA-256 d5d516eea7df13ef2a2d4e4ff575c38fb95a211ba7c80336928fa4685a1f7d4e). It is the v07 caption file on the v08 upload: first check v08 has the same length and timing as v07 (J7515 changed two backgrounds and one label only); if the timing differs, block with the numbers instead of uploading. Read back caption=true.\n3. End screen over the last ~20 s: Subscribe + YqCWYlv_LCY (Benjamin Franklin's Kite Experiment Explained), plus a second public HOS video if the HOS studio/RULES.md asks for two. Each must be public when you set it.\n4. Two info cards to public HOS films at the moments the narration best hands off (record times and card ids).\n5. Arm the two-way thumbnail-only Test & Compare: A hos_128_thumb_A_wasted_as_heat_v01.jpg (c0bdc655...) vs C hos_128_thumb_C_high_voltage_v01.jpg (f51c21ea...). Thumbnail only, no title arms.\n6. Hard-reload readback of all of the above, receipts committed to the HOS repo through a clean PR (update UPLOADS.json/status.json notes, keep releasePass false as the HOS rules say), post on the HOS desk, then park for Chief merge.\nNot in scope: the pinned comment (separate dated job, after 7 Jan 18:10Z).\n",
+      "ref": "",
+      "film": "128",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-31T15:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T15:49Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 128 Edison vs Tesla: Studio finish on 7RvT6IZTVcA (AI label, captions, end screen, 2 cards, thumb T&C) - no re-upload",
+      "kind": "studio",
+      "plain": "Finish the HOS 128 Studio settings on the already-uploaded private video"
     }
   ],
   "focus": [
