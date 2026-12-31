@@ -330663,13 +330663,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-31T19:00Z",
-      "eta": "2026-12-31T21:00Z",
+      "eta": "",
       "created_by": "chief",
       "created_at": "2026-12-31T18:54Z",
-      "result": "",
+      "result": "parked for Chief: PR #2494 merge. Exact head b2f555a439634569debee50fc49ca8880a29ee6e (MERGEABLE, no force-push; merged origin/main). Follow-ups renumbered J7607/J7608 -> J7612 (Gemini v02/source repair, after J7594) and J7613 (Codex facts, after J7612); next_id 7614 (main was 7612, not rewound). J7595: blocked, after J7613, open_claim removed, pin_hard + mini_only, for claudecode / mini-claude-opus-5-5; Chief ruling text unchanged except ids; Codex history entry appended, upstream J7595 history kept. Existing J7607/J7608/J7609 records untouched. Verified: no duplicate ids, max id 7613; REVIEW.md + JOBS.md refs updated; privacy grep of full diff clean (no home paths, emails, tokens). Race: if main allocates J7612/J7613 before merge, renumber again. GBP 0.",
       "history": [
         {
           "at": "2026-12-31T18:54Z",
@@ -330690,6 +330690,11 @@
           "at": "2026-12-31T19:01Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Merged main (no force), follow-ups renumbered J7612/J7613, next_id 7614, J7595 blocked/after J7613/no open_claim/pin_hard; ids unique; privacy grep clean; pushed b2f555a439"
+        },
+        {
+          "at": "2026-12-31T19:02Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: PR #2494 merge. Exact head b2f555a439634569debee50fc49ca8880a29ee6e (MERGEABLE, no force-push; merged origin/main). Follow-ups renumbered J7607/J7608 -> J7612 (Gemini v02/source repair, after J7594) and J7613 (Codex facts, after J7612); next_id 7614 (main was 7612, not rewound). J7595: blocked, after J7613, open_claim removed, pin_hard + mini_only, for claudecode / mini-claude-opus-5-5; Chief ruling text unchanged except ids; Codex history entry appended, upstream J7595 history kept. Existing J7607/J7608/J7609 records untouched. Verified: no duplicate ids, max id 7613; REVIEW.md + JOBS.md refs updated; privacy grep of full diff clean (no home paths, emails, tokens). Race: if main allocates J7612/J7613 before merge, renumber again. GBP 0."
         }
       ],
       "remaining_action": "Elected Chief reviews and merges PR 2494 head b2f555a439",
