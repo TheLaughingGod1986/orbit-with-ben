@@ -319339,13 +319339,13 @@
       "stage": "edit",
       "after": "J7515",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-31T05:52Z",
-      "eta": "2026-12-31T06:52Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T20:34Z",
-      "result": "",
+      "result": "Independent v08 review PASS (bfafd6c4): 0:00-0:08 and 1:28-2:21 watched & listened directly (AC VS DC clean lower-right; P2:02d HEAT LOST over moving P1_02a & N2:SAFETYa Broadway etching over moving P1_02b smooth with zero freeze, zero 0.867 gutter, no back-to-back drawings); 18,252/18,252 untouched frames & audio stream b83a8029 verified bit-identical to v07; all 6 gates + check_all PASS with zero new waivers. Film score updated to v08 10/10 ready (OWB PR #2461). Staged on Ben's watch page (card HOS:128, v08, due Mon 4 Jan 12:00 London, airs Thu 7 Jan 18:00 London) and verified live R2 720p stream playback (HTTP 206, 98.2 MB, 622.714 s). Next for Chief: merge HOS PR #1414 and OWB PR #2461.",
       "history": [
         {
           "at": "2026-12-30T20:34Z",
@@ -319436,6 +319436,11 @@
           "at": "2026-12-31T06:10Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Opened OWB PR #2461 (REVIEW.md + film_scores.json v08 10/10 ready), armed jobs.py awaits (card HOS:128, v08, due Mon 4 Jan 12:00 London, airs Thu 7 Jan 18:00 London), uploaded 720p R2 phone proxy and verified HTTP 206 playback (98.2 MB, 622.714 s)"
+        },
+        {
+          "at": "2026-12-31T06:10Z",
+          "by": "gemini",
+          "what": "done: Independent v08 review PASS (bfafd6c4): 0:00-0:08 and 1:28-2:21 watched & listened directly (AC VS DC clean lower-right; P2:02d HEAT LOST over moving P1_02a & N2:SAFETYa Broadway etching over moving P1_02b smooth with zero freeze, zero 0.867 gutter, no back-to-back drawings); 18,252/18,252 untouched frames & audio stream b83a8029 verified bit-identical to v07; all 6 gates + check_all PASS with zero new waivers. Film score updated to v08 10/10 ready (OWB PR #2461). Staged on Ben's watch page (card HOS:128, v08, due Mon 4 Jan 12:00 London, airs Thu 7 Jan 18:00 London) and verified live R2 720p stream playback (HTTP 206, 98.2 MB, 622.714 s). Next for Chief: merge HOS PR #1414 and OWB PR #2461."
         }
       ],
       "remaining_action": "Close J7489 and post reports",
@@ -319474,7 +319479,8 @@
         "ifNot": "HOS 011 Anesthesia v05 is approved and stands in on Thursday 7 January 18:00 London.",
         "card": "HOS:128",
         "type": "long"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2461"
     },
     {
       "id": "J7490",

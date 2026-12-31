@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7489, J7492, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7492, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -87,7 +87,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7433 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7440 | any | open (after J6542) | – | – | 031 topic · facts · WW2 031 Willow Run: check the true story, sources and photographs |  |
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
-| J7489 | mini | claimed | gemini | 2026-12-31T06:52Z | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch |  |
 | J7492 | mini | blocked | macbook | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: music check on the bed laid in cut v06 |  |
 | J7503 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: rival check |  |
 | J7504 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch-morning rival check |  |
