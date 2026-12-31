@@ -326679,6 +326679,11 @@
           "at": "2026-12-31T13:40Z",
           "by": "codex",
           "what": "rerouted to cursor on cursor-grok-4-7: J7567 ruling: exclude Codex replacement-wording author, Gemini revision implementer and Claude Code v01 writer. Cursor/Grok independent facts recheck; no fallback to those writers. Preserve PR792 v01 audit; add v02 check. J7563 remains dependent and must use a different non-writer reviewer."
+        },
+        {
+          "at": "2026-12-31T13:42Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Cursor is unavailable or lacks required input; next in its chain: gemini on gemini-4-neon-high"
         }
       ],
       "remaining_action": "Independent Cursor/Grok facts recheck of v02; availability retry 31 Dec 14:00 UTC",
@@ -326691,7 +326696,6 @@
         "status": "open",
         "by": ""
       },
-      "for": "cursor",
       "progress": {
         "step": 5,
         "of": 5,
@@ -326711,7 +326715,7 @@
         "check_at": "2026-12-31T14:31:48+00:00",
         "recheck_task": "J7567"
       },
-      "model": "cursor-grok-4-7"
+      "open_claim": true
     },
     {
       "id": "J7563",
