@@ -329172,7 +329172,7 @@
     {
       "id": "J7594",
       "title": "WW2 031 Willow Run: independent facts check of the script",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "(claude, 31 Dec, 14:41 sweep) Someone other than the writer of J7593. Every spoken number, date, name and quote against its linked page, quotes word for word: OK, FLAG or CUT with the exact source words. Nobody is given a line, thought or feeling the record does not hold. Send the exact replacement wording for each FLAG and CUT. If all are small and exact, the checker may ask the writer for v02 in the same round. ww2 PR. GBP 0.",
       "ref": "",
@@ -329180,13 +329180,13 @@
       "stage": "script",
       "after": "J7593",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "macbook",
-      "since": "2026-12-31T17:18Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T17:05Z",
-      "result": "parked for Chief: independence exclusion — J7593 (WW2 031 Willow Run script v01, ww2 PR #798 head 142e2e1499d90b69eecb991e859b5cb5e787aab4, NARRATION_v01.txt SHA-256 f29f3f08c4fff553a351956e3ac58ada39ed0611293cac097c719eebc3ecd733) was written on macbook by gemini (gemini-argon / Gemini Neon High) at 17:06-17:18Z because claude was paused on MacBook until 19:06:16Z. J7594 requires 'Someone other than the writer of J7593', but macbook claimed J7594 15 seconds later and woke the same worker and model (gemini / gemini-argon). Released/unblocked open would immediately re-route back to gemini (primary for kind:facts). Please reroute J7594 to a non-Gemini worker (claudecode, claude, or codex; excluding gemini and macbook fallback to gemini), preserving a distinct third model for J7595. No review written, no files changed, no PR, GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T17:05Z",
@@ -329202,6 +329202,11 @@
           "at": "2026-12-31T17:21Z",
           "by": "macbook",
           "what": "blocked: parked for Chief: independence exclusion — J7593 (WW2 031 Willow Run script v01, ww2 PR #798 head 142e2e1499d90b69eecb991e859b5cb5e787aab4, NARRATION_v01.txt SHA-256 f29f3f08c4fff553a351956e3ac58ada39ed0611293cac097c719eebc3ecd733) was written on macbook by gemini (gemini-argon / Gemini Neon High) at 17:06-17:18Z because claude was paused on MacBook until 19:06:16Z. J7594 requires 'Someone other than the writer of J7593', but macbook claimed J7594 15 seconds later and woke the same worker and model (gemini / gemini-argon). Released/unblocked open would immediately re-route back to gemini (primary for kind:facts). Please reroute J7594 to a non-Gemini worker (claudecode, claude, or codex; excluding gemini and macbook fallback to gemini), preserving a distinct third model for J7595. No review written, no files changed, no PR, GBP 0."
+        },
+        {
+          "at": "2026-12-31T17:40Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6-astra: Chief ruling by codex, 31 Dec 2026: KEEP the independence objection, resolve by explicit Codex gpt-6-astra assignment. Trusted author report #8260811448 identifies Gemini Neon High as writer of J7593; owner PR ww2-channel #798 is OPEN on main at 142e2e1499d90b69eecb991e859b5cb5e787aab4, expected narration SHA256 f29f3f08c4fff553a351956e3ac58ada39ed0611293cac097c719eebc3ecd733. No facts check exists and no facts/script PASS is granted. Next Codex run checks every spoken number, date, name and quote directly against linked pages, records exact source words and replacement wording for FLAG/CUT, in a ww2 PR. Use the PR head as input because it is not merged; confirm hash and record any head change. Do not route to Gemini, including MacBook fallback. J7595 remains dependent on J7594 and is reserved for distinct Claude assessment. Preserve deadlines and worker progress 0/3. This resolves the routing hold only; all script/VO gates remain. GBP 0."
         }
       ],
       "remaining_action": "WW2 031 Willow Run: independent facts check of the script",
@@ -329215,7 +329220,16 @@
         "by": "macbook",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "blocked",
+        "by": "macbook"
+      },
+      "for": "codex",
+      "model": "gpt-6-astra"
     },
     {
       "id": "J7595",
