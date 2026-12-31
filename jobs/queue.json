@@ -320753,10 +320753,10 @@
       "stage": "edit",
       "after": "J7501",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "macbook-2",
-      "since": "2026-12-31T03:27Z",
-      "eta": "2026-12-31T04:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T00:45Z",
       "result": "",
@@ -320785,6 +320785,11 @@
           "at": "2026-12-31T03:51Z",
           "by": "macbook-2",
           "what": "step 4 of 5 done"
+        },
+        {
+          "at": "2026-12-31T03:51Z",
+          "by": "macbook-2",
+          "what": "released: Clean checkpoint at step 4/5 before 25-min cap: v03 QA & v02 parity PASS (16,783/16,783 middle frames bit-identical, 451/451 caption pkts & 37,736/37,736 audio pkts <805s byte-identical, 0:00-1:45 & last 25s watched+heard, clearly stronger than v02), OWB PR #2459 open (film_scores.json 10/10 ready First Look PASS + jobs/reviews/J7502/REVIEW.md), and jobs.py awaits J7502 armed (WW2:026 live in ready/Ben on board-data 03:49:07Z). Only remaining step: verify live signed watch.url playback (HTTP 302->206 + ffprobe) once Mini finishes 720p phone copy, then close J7502."
         }
       ],
       "remaining_action": "Verify live board.oppti.dev watch stream playback once Mini finishes 720p phone copy, then close job and post thread report",
