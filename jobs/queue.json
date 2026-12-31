@@ -327810,15 +327810,20 @@
           "at": "2026-12-31T15:12Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-31T15:14Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Read HOS 136 package, live Data API and CDP 9460 Studio state: oTzsw6RhEC8 private for 2027-01-14T18:00Z, processed HD, no claims, no test armed, en ASR only, Altered=Yes already set in Studio, Paid/places/US-TV/education need Studio finish"
         }
       ],
-      "remaining_action": "Inspecting HOS 136 upload package, live YouTube/Studio state on CDP 9460, and existing Studio scripts",
+      "remaining_action": "Setting Studio details (Altered=Yes verify, Paid=No, places off, US TV cert, Education) and uploading en-GB captions",
       "kind": "studio",
       "plain": "Finish the Studio settings on the already-uploaded HOS 136 Trinity film, without uploading it again",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-31T15:12Z",
+        "at": "2026-12-31T15:14Z",
         "by": "gemini",
         "plan": [
           "Read HOS 136 package and live Studio state",
@@ -327827,7 +327832,8 @@
           "Arm thumbnail-only Test and Compare",
           "Hard-reload readback of all five settings",
           "Open HOS PR, queue pinned comment, post desk and park"
-        ]
+        ],
+        "note": "Read HOS 136 package, live Data API and CDP 9460 Studio state: oTzsw6RhEC8 private for 2027-01-14T18:00Z, processed HD, "
       },
       "taskKeys": [
         "HOS:136"
