@@ -325591,13 +325591,13 @@
       "stage": "script",
       "after": "J7550",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-31T12:48Z",
-      "eta": "2026-12-31T14:48Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T12:24Z",
-      "result": "parked for Chief: claudecode is the writer of the correction under check. J7549 (the L073 v04 wording fix on ww2 PR #786, head 85777e71, NARRATION sha 6372bca5) was done by claudecode at 12:28Z; the brief says 'Independently check ... not its writer'. Please reroute J7551 to Claude cloud (back 14:41Z, its primary) or gemini/cursor; codex is Chief. No review done, no files changed, GBP 0.",
+      "result": "parked for Chief: (1) Independence exclusion (jobs/reviews/J7551/CHIEF_RULING.md): J7551 was rerouted to cursor ('Do not give it to claudecode. Do not give it to gemini, who wrote v04 in J7550'), but cursor exited 1 at 12:48Z (paused on MacBook until 14:48:43Z) and macbook-2 fell back to Gemini (Neon High). This Gemini run cannot independently check gemini's J7550 (ww2 PR #789). (2) Missing vidIQ connector: J7551 requires vidiq_daily_credits_claim and a live vidIQ reread (volume, competition, top results, topMarkets/usMonthly, intent, lane) for 'floating dry dock' and the narrower WW2 phrase; only Claude cloud has the vidIQ MCP connector, and cursor also failed exit 1 on both Mini (12:46-12:47Z) and MacBook (12:48Z). Recommend rerouting J7551 to Claude cloud (needs:cloud, for:claude, cloud_only; reset 2026-12-31T14:41Z), or splitting the non-vidIQ v04 check from the cloud-only vidIQ check. No review written, no files changed, no PR, GBP 0.",
       "history": [
         {
           "at": "2026-12-31T12:24Z",
@@ -325638,6 +325638,11 @@
           "at": "2026-12-31T12:48Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T12:51Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: (1) Independence exclusion (jobs/reviews/J7551/CHIEF_RULING.md): J7551 was rerouted to cursor ('Do not give it to claudecode. Do not give it to gemini, who wrote v04 in J7550'), but cursor exited 1 at 12:48Z (paused on MacBook until 14:48:43Z) and macbook-2 fell back to Gemini (Neon High). This Gemini run cannot independently check gemini's J7550 (ww2 PR #789). (2) Missing vidIQ connector: J7551 requires vidiq_daily_credits_claim and a live vidIQ reread (volume, competition, top results, topMarkets/usMonthly, intent, lane) for 'floating dry dock' and the narrower WW2 phrase; only Claude cloud has the vidIQ MCP connector, and cursor also failed exit 1 on both Mini (12:46-12:47Z) and MacBook (12:48Z). Recommend rerouting J7551 to Claude cloud (needs:cloud, for:claude, cloud_only; reset 2026-12-31T14:41Z), or splitting the non-vidIQ v04 check from the cloud-only vidIQ check. No review written, no files changed, no PR, GBP 0."
         }
       ],
       "remaining_action": "Independently check corrected text and current audience, demand and search intent before the lock decision",
