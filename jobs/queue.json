@@ -320770,20 +320770,30 @@
           "at": "2026-12-31T03:27Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T03:28Z",
+          "by": "macbook-2",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check 0:00 to 1:45 and the ending of v03, update the score, set Ben's watch",
+      "remaining_action": "Verify NAS v03 files and parity against v02",
       "due": "2027-01-05T20:00:00Z",
       "for": "macbook-2",
       "kind": "qa",
       "plain": "Checks the new start and ending of the captured Zero film, then it goes to you to watch",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T03:27Z",
+        "of": 5,
+        "at": "2026-12-31T03:28Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify NAS files & v02 parity",
+          "Watch & listen to 0:00-1:45 and ending",
+          "Update film_scores.json & write review",
+          "Stage on Ben's watch & verify playback",
+          "Open PR, close job & report on thread"
+        ]
       }
     },
     {
