@@ -323098,20 +323098,29 @@
           "at": "2026-12-31T09:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Reconcile latest main, allocate unique follow-up IDs, validate and return corrected PR to Chief",
+      "remaining_action": "Reading PR 2466 diff against current main",
       "due": "2026-12-31T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Repair conflicting queue records before the P-38 review can be merged",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-31T09:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read PR diff and main",
+          "Merge main and renumber IDs",
+          "Run queue checks and privacy review",
+          "Push and hand back to Chief"
+        ]
       }
     }
   ],
