@@ -328993,10 +328993,10 @@
       "stage": "script",
       "after": "J7590",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-31T18:06Z",
+      "eta": "2026-12-31T18:51Z",
       "created_by": "claude",
       "created_at": "2026-12-31T17:05Z",
       "result": "",
@@ -329040,6 +329040,11 @@
           "at": "2026-12-31T17:48Z",
           "by": "codex",
           "what": "rerouted to codex on gpt-6-astra: Chief review sweep 31 Dec 2026: KEEP independence objection. J7590 writer reported as Gemini Neon High; assign remaining facts check to Codex gpt-6-astra on the Mini. Gemini excluded, including MacBook fallback. Preserve dependency on J7590 and deadline. Use ww2 PR #799 head e19e920c123652d2b1934f6230afd744d5fb31b5 unless bytes changed; if changed, check the new version. Not a facts PASS or script lock. Ruling jobs/reviews/J7591/REVIEW.md at 7dce01d755. GBP 0."
+        },
+        {
+          "at": "2026-12-31T18:06Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Publish the completed independence ruling, then run the facts check with Codex",
@@ -329054,7 +329059,15 @@
         "by": ""
       },
       "for": "codex",
-      "model": "gpt-6-astra"
+      "model": "gpt-6-astra",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T18:06Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7592",
