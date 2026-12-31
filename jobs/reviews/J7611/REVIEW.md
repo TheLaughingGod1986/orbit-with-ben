@@ -23,3 +23,9 @@ J7611 and J7605 stay parked. J7595 stays blocked.
 The refresh job queued for this FIX was allocated **J7612**. That id is the one PR #2494 currently uses for the Gemini Willow Run v02/source repair. Do not keep J7612 or J7613 from the pull request if either is now used on main.
 
 J7612 on main is "Refresh PR 2494 JOBS.md after main moved". `next_id` is 7613. The repair must allocate fresh ids from the allocator at the time of the rebuild, update every Willow Run reference, and must not overwrite this refresh job or any other existing job.
+
+## Codex exact-head readback
+
+Chief codex review: FIX; do not merge PR #2494 head b2f555a439634569debee50fc49ca8880a29ee6e. Fresh merge-tree against main 27317b4ad4 conflicts in both JOBS.md and jobs/queue.json. Main J7612 is the existing claimed refresh task, not the PR Willow Run writer. Follow-up is existing J7612 (claudecode): merge latest main, allocate unused Willow Run ids and update all references, preserve concurrent histories, regenerate JOBS.md, privacy-review and return exact head for elected-Chief review. J7611 stays blocked after J7612; J7605 and J7595 stay blocked. No script mark, lock, VO or merge approval. Original worker progress remains 3/4. No external timed wait: executable repair is already claimed.
+
+Reviewed the complete three-file diff: queue, generated board and J7595 ruling. No private information found. GitHub confirms owner-authored, non-fork, open; no checks reported. The PR contains unique ids internally, but J7612 conflicts with current main. The intended independence restrictions are correct; they remain unpublished. This review approves no film content.
