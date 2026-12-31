@@ -320166,9 +320166,14 @@
           "at": "2026-12-31T09:52Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:53Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Lay chain traced: joined v02 0cc5c448 -> J6884 bed_v04_laid (compress, -12.5 dB, Part 4 -1.5 dB) -> J7492 EDL 1 s crossfades -> bed_v06_laid 9ce68df9, mixed at unity"
         }
       ],
-      "remaining_action": "Put the laid music and its plan in 05_Music and run the unchanged music check",
+      "remaining_action": "Copying bed_v06_laid.wav into 05_Music",
       "due": "2027-01-03T20:00:00Z",
       "kind": "assembly",
       "plain": "Files the Trinity film's music properly and runs the last music check",
@@ -320180,11 +320185,16 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T09:52Z",
+        "of": 4,
+        "at": "2026-12-31T09:53Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Copy bed into 05_Music + sha",
+          "Write bed plan",
+          "Run music_gate on copy",
+          "Records PR + close"
+        ],
+        "note": "Lay chain traced: joined v02 0cc5c448 -> J6884 bed_v04_laid (compress, -12.5 dB, Part 4 -1.5 dB) -> J7492 EDL 1 s crossf"
       }
     },
     {
