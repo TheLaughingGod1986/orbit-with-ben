@@ -322782,13 +322782,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-31T09:03Z",
-      "eta": "2026-12-31T11:03Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T09:01Z",
-      "result": "",
+      "result": "J3481 condition UNMET/UNVERIFIED: vidIQ renewed per Chief 25da446ee7 but no post-reset floating dry dock read exists (ww2 search_research latest 2026-12-20); Mini has no vidIQ tool. J3481 kept blocked, wait recorded (last_recheck J7524, check 2026-12-31T15:00Z); needs a Claude cloud lane read. Last proven: J5412 <750/mo.",
       "history": [
         {
           "at": "2026-12-31T09:01Z",
@@ -322809,6 +322809,11 @@
           "at": "2026-12-31T09:03Z",
           "by": "claudecode",
           "what": "step 0 of 2 done"
+        },
+        {
+          "at": "2026-12-31T09:04Z",
+          "by": "claudecode",
+          "what": "done: J3481 condition UNMET/UNVERIFIED: vidIQ renewed per Chief 25da446ee7 but no post-reset floating dry dock read exists (ww2 search_research latest 2026-12-20); Mini has no vidIQ tool. J3481 kept blocked, wait recorded (last_recheck J7524, check 2026-12-31T15:00Z); needs a Claude cloud lane read. Last proven: J5412 <750/mo."
         }
       ],
       "remaining_action": "Look for a vidIQ read of floating dry dock demand after the 30 Dec reset",
