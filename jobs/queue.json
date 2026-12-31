@@ -331770,9 +331770,14 @@
           "at": "2026-12-31T20:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T20:52Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7622; starting review of all referenced PRs and files"
         }
       ],
-      "remaining_action": "WW2 032 Fw 190: rewrite script v05 from the J7620 FIX",
+      "remaining_action": "Reading J7620 review, SCORE_v04, Codex F1-F4, and v04 script",
       "for": "gemini",
       "kind": "script",
       "model": "gemini-argon",
@@ -331781,12 +331786,20 @@
       "pin_hard": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T20:51Z",
+        "of": 4,
+        "at": "2026-12-31T20:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read review, score, Codex F1-F4, and v04",
+          "Write NARRATION_v05.txt and sync SCRIPT.md",
+          "Verify edits, line diffs, and checks",
+          "Open ww2 PR and post report"
+        ],
+        "note": "Claimed J7622; starting review of all referenced PRs and files"
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7623",
