@@ -327959,6 +327959,11 @@
           "at": "2026-12-31T16:28Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-01T09:00:00Z"
+        },
+        {
+          "at": "2026-12-31T16:39Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Complete J7581 ledger and dated checks, then Chief release review",
@@ -327986,7 +327991,8 @@
         "type": "dependency",
         "condition": "Chief ruling: PR 1425 already merged and Studio receipts accepted as records; releasePass remains false until J7581 registers experiment 1 in THUMB_LEDGER and dated launch/result checks, with merged evidence. Then Chief completes release review. J7577 unchanged.",
         "check_at": "2027-01-01T09:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-31T16:39Z"
     },
     {
       "id": "J7577",
