@@ -330928,21 +330928,31 @@
           "at": "2026-12-31T19:26Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T19:27Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Correct the remaining overstatements in the Fw 190 script",
+      "remaining_action": "Inspect J7609 findings and branch history",
       "due": "2027-01-02T18:00:00Z",
       "for": "gemini",
       "kind": "script",
       "model": "gemini-argon",
       "plain": "Corrects the remaining factual overstatements in the Fw 190 script",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-31T19:26Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-31T19:27Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J7609 findings",
+          "Apply F1-F8 corrections to v03",
+          "Synchronize SOURCES, ledger & CODE_04",
+          "Verify hashes and checks",
+          "Push PR and post report"
+        ]
       }
     },
     {
