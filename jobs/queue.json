@@ -254920,15 +254920,20 @@
           "at": "2026-12-31T18:56Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Posted exact question as @HistoryOfScienceYT (commentId UgyacSTSqzRidzZgJ2Z4AaABAg, 2026-12-31T18:54:32Z) and pinned in HOS Studio (CDP 9224): perform_comment_action HTTP 200 STATUS_SUCCEEDED / FEEDBACK_PIN / RENDERING_PRIORITY_PINNED_COMMENT; UI showed Pinned by @HistoryOfScienceYT."
+        },
+        {
+          "at": "2026-12-31T18:57Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Reloaded Studio Comments & Details (CDP 9224), confirmed single channel comment UgyacSTSqzRidzZgJ2Z4AaABAg via Data API (commentCount 1, exact text, no duplicate), Visibility Public, Not MFK, Save disabled, thumbnail test untouched, and ran channel:audit."
         }
       ],
-      "remaining_action": "Reloading Studio Comments and Details, verifying via Data API, and running channel:audit",
+      "remaining_action": "Opening HOS records PR (status.json, production-status.md, POST_UPLOAD_RECORD_v01.json) and posting desk report",
       "kind": "studio",
       "plain": "Pin the Darwin discussion question after publication",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-31T18:56Z",
+        "at": "2026-12-31T18:57Z",
         "by": "gemini",
         "plan": [
           "Verify bJkyjRru668 Public and check comments",
@@ -254936,7 +254941,7 @@
           "Reload Studio and verify pinned state",
           "Update HOS records PR and post report"
         ],
-        "note": "Posted exact question as @HistoryOfScienceYT (commentId UgyacSTSqzRidzZgJ2Z4AaABAg, 2026-12-31T18:54:32Z) and pinned in "
+        "note": "Reloaded Studio Comments & Details (CDP 9224), confirmed single channel comment UgyacSTSqzRidzZgJ2Z4AaABAg via Data API "
       },
       "taskKeys": [
         "HOS:013"
