@@ -331097,9 +331097,14 @@
           "at": "2026-12-31T19:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T19:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Regenerate JOBS.md on PR 2494; keep Willow Run ids J7616 and J7617",
+      "remaining_action": "Merge current main into PR 2494 branch",
       "for": "claudecode",
       "kind": "assembly",
       "model": "mini-claude-opus-5-5",
@@ -331113,8 +331118,11 @@
         "of": 3,
         "at": "2026-12-31T19:38Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Merge main into PR branch",
+          "Regenerate JOBS.md and check",
+          "Push and park for Chief"
+        ]
       }
     }
   ],
