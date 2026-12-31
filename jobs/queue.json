@@ -319421,9 +319421,14 @@
           "at": "2026-12-31T06:04Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Independently verified NAS v08 SHA-256 bfafd6c49ee71f7b7995ae17ec095757fcf771bb7ada58b5f300353afcd978bd (exact match); waiting on direct NAS untouched-frame/audio parity script"
+        },
+        {
+          "at": "2026-12-31T06:08Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Independent full 18,681-frame video MD5 & audio hash proof PASS: 18,252 untouched frames bit-identical (0 diffs outside 0:00-0:03.767 and 1:44.633-1:55.167), audio packet SHA-256 b83a8029 identical to v07, NAS SHA-256 bfafd6c4 exact match"
         }
       ],
-      "remaining_action": "Finish independent untouched-frame verification, update score & review, stage Ben watch & verify playback",
+      "remaining_action": "Update REVIEW.md & film_scores.json to v08, open OWB PR, stage Ben watch & verify R2 playback",
       "due": "2027-01-03T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
@@ -319437,9 +319442,9 @@
         "HOS:128"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-31T06:04Z",
+        "at": "2026-12-31T06:08Z",
         "by": "gemini",
         "plan": [
           "Verify v08 files & gates",
@@ -319448,7 +319453,7 @@
           "Update review & film_scores.json",
           "Stage Ben watch or park for Chief"
         ],
-        "note": "Independently verified NAS v08 SHA-256 bfafd6c49ee71f7b7995ae17ec095757fcf771bb7ada58b5f300353afcd978bd (exact match); w"
+        "note": "Independent full 18,681-frame video MD5 & audio hash proof PASS: 18,252 untouched frames bit-identical (0 diffs outside "
       }
     },
     {
