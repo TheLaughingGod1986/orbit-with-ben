@@ -325672,13 +325672,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T12:35Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "grok",
       "created_at": "2026-12-31T12:33Z",
-      "result": "parked for Chief: 168 px packaging composition check complete on OWB PR #2477 (a54e350cbf) and NAS J7552_preview_check (18/18 SHA-256 OK). A1 (Row #2 NMUSAF 141208-F-DW547-012 + Impact 145px KEPT THEIR FIGHTERS) reads cleanly at 168 px (15.62 px cap height; Arial Black 93px is too small), is a verified P-40/99th subject, and uses 0 context-only or Rule 13 frames. Zero high-res harvest, nothing locked, no script, GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T12:33Z",
@@ -325724,25 +325724,16 @@
           "at": "2026-12-31T12:42Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: 168 px packaging composition check complete on OWB PR #2477 (a54e350cbf) and NAS J7552_preview_check (18/18 SHA-256 OK). A1 (Row #2 NMUSAF 141208-F-DW547-012 + Impact 145px KEPT THEIR FIGHTERS) reads cleanly at 168 px (15.62 px cap height; Arial Black 93px is too small), is a verified P-40/99th subject, and uses 0 context-only or Rule 13 frames. Zero high-res harvest, nothing locked, no script, GBP 0."
+        },
+        {
+          "at": "2026-12-31T12:51Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded in jobs/reviews/J7552/CHIEF_RULING.md at 13c9a2ca7f and independently confirmed: A1 composition KEEP, 18/18 hashes. Reopen only to claim and close the stale review hold; J7555 already owns the script follow-up. No production GO."
         }
       ],
       "remaining_action": "Parked for Chief packaging lock decision",
       "kind": "thumb",
       "plain": "Check the P-40 thumbnail composition at phone size",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-31T12:41Z",
-        "by": "gemini",
-        "plan": [
-          "Read rulings, PR #781, and thumbnail rules",
-          "Audit preview pool candidates for P-40/99th and Rule 13",
-          "Build thumbnail compositions and 168 px previews",
-          "Visually inspect 168 px legibility and subject accuracy",
-          "Write review, open PR, park for Chief, and report"
-        ],
-        "note": "Opened OWB PR #2477 (a54e350cbf) with REPORT.md and manifests; verified 18/18 NAS SHA-256 sums; posting studio thread re"
-      },
       "taskKeys": [
         "WW2:033"
       ]
