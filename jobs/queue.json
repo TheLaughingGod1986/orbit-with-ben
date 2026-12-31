@@ -325506,6 +325506,11 @@
           "at": "2026-12-31T12:58Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-01T12:00:00Z"
+        },
+        {
+          "at": "2026-12-31T13:30Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "L073 accepted; await J7551 independent v04/topic checks, then J7536 Chief reconciliation and lock decision. No v03 lock or VO.",
@@ -325538,7 +325543,8 @@
         "type": "dependency",
         "condition": "L073 accepted under existing Chief ruling and reverified at PR 786 head 85777e71. J7551 must return independent v04 and topic eligibility evidence to J7536; elected Chief must reconcile predecessor PRs before any lock. Claude cloud assigned, evidence or NO-GO due 2027-01-01T12:00Z. No v03 lock or VO.",
         "check_at": "2027-01-01T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-31T13:30Z"
     },
     {
       "id": "J7550",
