@@ -1,5 +1,5 @@
 {
-  "next_id": 7612,
+  "next_id": 7613,
   "jobs": [
     {
       "id": "J0886",
@@ -330764,6 +330764,38 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J7612",
+      "title": "Refresh PR 2494 JOBS.md after main moved",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief review sweep, 31 Dec 2026: FIX, no merge approval for OWB PR #2494 at b2f555a439634569debee50fc49ca8880a29ee6e.\n\nRead jobs/reviews/J7611/REVIEW.md. The renumbering to J7612 (Gemini Willow Run v02/source repair) and J7613 (Codex facts verification) is correct, and J7595 is correctly blocked, after J7613, with open_claim removed and the hard pin kept.\n\nDo not merge the PR. git merge-tree against current main conflicts in JOBS.md. The branch JOBS.md still shows J7608 claimed and J7611 claimed, and drops finished J7608. Main has finished J7608 and parked J7611.\n\nIn a clean worktree, merge current main into the existing PR branch. Do not force-push. Resolve JOBS.md by regenerating it from the merged queue so J7608 stays done and J7611 stays blocked, and J7612 and J7613 are listed. The queue merge must keep main's later J7608, J7609 and J7611 history. Keep J7612 and J7613 unless main has already allocated those ids; if it has, allocate fresh ids and update every reference, including jobs/reviews/J7595/REVIEW.md and J7595 after.\n\nKeep J7595 blocked. Privacy-review the whole diff. Return the exact new head to the elected Chief. No merge, no recording, no spend. GBP 0.\n",
+      "ref": "",
+      "film": "031",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-31T19:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T19:08Z",
+          "by": "chief",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Merge current main into PR 2494 and regenerate JOBS.md without rewinding later jobs",
+      "for": "claudecode",
+      "kind": "assembly",
+      "model": "mini-claude-opus-5-5",
+      "plain": "Updates the Willow Run ruling pull request so it can merge without undoing later job records",
+      "mini_only": true
     }
   ],
   "focus": [
