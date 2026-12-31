@@ -43,7 +43,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6885 | mini | open (after J7492) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
-| J6996 | mini | claimed | codex | 2026-12-31T07:34Z | 137 edit · for codex · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
+| J6996 | mini | blocked | codex | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7032 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
 | J7033 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
 | J7036 | mini | blocked | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
