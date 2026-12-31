@@ -331025,9 +331025,14 @@
           "at": "2026-12-31T19:38Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-31T19:39Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Verified all nine ledger hashes at f199af7e; 98 paragraphs in each version, exactly the 11 declared paragraphs changed. Source verification remains outstanding."
         }
       ],
-      "remaining_action": "Verify corrected inputs and independently check every changed claim",
+      "remaining_action": "Open original sources and verify F1-F8 plus changed SCRIPT and SOURCES claims",
       "due": "2027-01-03T14:00:00Z",
       "for": "codex",
       "kind": "facts",
@@ -331035,15 +331040,16 @@
       "plain": "Checks the corrected Fw 190 facts before the script is scored",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-31T19:38Z",
+        "at": "2026-12-31T19:39Z",
         "by": "codex",
         "plan": [
           "Verify corrected inputs",
           "Check changed claims against sources",
           "Record verdict and hand off"
-        ]
+        ],
+        "note": "Verified all nine ledger hashes at f199af7e; 98 paragraphs in each version, exactly the 11 declared paragraphs changed. "
       },
       "taskKeys": [
         "WW2:032"
