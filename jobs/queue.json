@@ -320659,16 +320659,21 @@
           "at": "2026-12-31T01:37Z",
           "by": "gemini",
           "what": "step 5 of 7 done: Step 5 Studio done: armed thumbnail-only 2-arm A/B test (experimentId=1 INITIALIZED/NOT_PUBLIC, hasThumbnails=true, hasTitles=false; Arm 1 B ETHER / 1846 vs Arm 2 C v02 PAIN / GONE?); hard-reload verified + channel:audit 88 videos 0 errors + lint:package PASS"
+        },
+        {
+          "at": "2026-12-31T01:43Z",
+          "by": "gemini",
+          "what": "step 7 of 7 done: All 7 Studio finish steps complete: HOS PR #1410 (3317df25, check_all PASS) + OWB PR #2457 (T070 armed, 21 tests PASS) opened; follow-ups J7510-J7514 queued"
         }
       ],
-      "remaining_action": "Save receipts, update HOS UPLOADS.json/status/notes and THUMB_LEDGER, then queue/verify follow-up jobs",
+      "remaining_action": "Chief review/merge of HOS PR #1410 and OWB PR #2457 and releasePass acceptance",
       "due": "2027-01-05T20:00:00Z",
       "kind": "studio",
       "plain": "Finish captions and viewing links for the anesthesia film",
       "progress": {
-        "step": 5,
+        "step": 7,
         "of": 7,
-        "at": "2026-12-31T01:37Z",
+        "at": "2026-12-31T01:43Z",
         "by": "gemini",
         "plan": [
           "Check Data API, channel slots and Studio state",
@@ -320679,7 +320684,7 @@
           "Update HOS receipts, UPLOADS.json and status",
           "Verify/queue pre-air lane check and pin follow-ups"
         ],
-        "note": "Step 5 Studio done: armed thumbnail-only 2-arm A/B test (experimentId=1 INITIALIZED/NOT_PUBLIC, hasThumbnails=true, hasT"
+        "note": "All 7 Studio finish steps complete: HOS PR #1410 (3317df25, check_all PASS) + OWB PR #2457 (T070 armed, 21 tests PASS) o"
       },
       "taskKeys": [
         "HOS:011"
