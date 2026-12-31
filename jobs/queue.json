@@ -330332,20 +330332,34 @@
           "at": "2026-12-31T18:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T18:37Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7607; read CHIEF_RULING_2026-12-31.md, REVIEW.md, PR #1430 and PR #2492."
         }
       ],
-      "remaining_action": "Verify Darwin publication records and restore green checks on the Edison records",
+      "remaining_action": "Check Darwin 013 live publication state read-only via Data API/Studio and inspect HOS PR #1430",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
       "plain": "Fixes the records check so the louder Edison film can receive final release approval",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T18:36Z",
+        "of": 4,
+        "at": "2026-12-31T18:37Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify Darwin 013 live state read-only",
+          "Repair Darwin records and Edison production-status on HOS PR #1430",
+          "Verify OWB PR #2492 and follow-up jobs",
+          "Fresh readback of Edison IDs and handoff to Chief"
+        ],
+        "note": "Claimed J7607; read CHIEF_RULING_2026-12-31.md, REVIEW.md, PR #1430 and PR #2492."
+      },
+      "taskKeys": [
+        "HOS:128",
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
