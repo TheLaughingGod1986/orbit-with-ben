@@ -325808,9 +325808,14 @@
           "at": "2026-12-31T12:44Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T12:45Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await J7550 corrections and J7551 independent script/topic verdict before deciding the script lock",
+      "remaining_action": "Checking whether J7550 and J7551 are done",
       "kind": "review",
       "recheck_of": "J7536",
       "due": "2026-12-31T13:43:58+00:00",
@@ -325826,10 +325831,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-31T12:44Z",
+        "at": "2026-12-31T12:45Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J7536 and J7550/J7551 state",
+          "Verify condition",
+          "Record recheck and finish"
+        ]
       }
     }
   ],
