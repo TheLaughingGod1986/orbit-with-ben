@@ -307337,9 +307337,14 @@
           "at": "2026-12-31T04:45Z",
           "by": "relay",
           "what": "condition verification queued: J7516"
+        },
+        {
+          "at": "2026-12-31T04:50Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-31T10:50:00Z"
         }
       ],
-      "remaining_action": "Verify cloud recovery, then choose four or five similar channels within the original search cap",
+      "remaining_action": "Chief/Claude cloud: verify live vidIQ connector and balance, reopen J7344 (cloud_only), then pick 4-5 similar WW2 channels within 6 searches / 30 credits",
       "due": "2027-01-01T12:00:00Z",
       "kind": "review",
       "plain": "Pick four or five very small new channels like ours for the weekly comparison",
@@ -307355,9 +307360,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Claude cloud has recovered from its recorded 04:41 UTC usage reset and its vidIQ connector answers. Verify recovery and live balance, then reopen J7344 in cloud only; retain six searches / 30 credits. Routing ruling: jobs/reviews/J7344/REVIEW.md.",
-        "check_at": "2026-12-31T05:45:20+00:00",
-        "recheck_task": "J7516"
+        "condition": "Claude cloud recovered at 04:41Z (#8244424962, #8244487965), but its vidIQ connector and live balance were not verified post-04:41Z and macbook-2 has no vidIQ tool or Chief reopen authority. Acting Chief (Claude cloud, or a connector-enabled Chief session) must verify live vidIQ connector/balance and reopen J7344 in cloud only (retain 6 searches / 30 credits; jobs/reviews/J7344/REVIEW.md).",
+        "check_at": "2026-12-31T10:50:00Z",
+        "last_recheck": "J7516",
+        "checked_at": "2026-12-31T04:50:08+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
