@@ -1,5 +1,5 @@
 {
-  "next_id": 7609,
+  "next_id": 7614,
   "jobs": [
     {
       "id": "J0886",
@@ -254863,13 +254863,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-31T18:49Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T22:40Z",
-      "result": "",
+      "result": "done",
       "history": [
         {
           "at": "2026-12-22T22:40Z",
@@ -254900,11 +254900,62 @@
           "at": "2026-12-31T18:28Z",
           "by": "codex",
           "what": "reopened: J7604 verified bJkyjRru668 Public since 2026-12-31T18:00:17Z. Fresh signed-out read this sweep: playabilityStatus OK, isPrivate false, isUnlisted false, publishDate 2026-12-31T10:00:17-08:00, oEmbed title Evolution: The Letter That Forced Darwin to Publish by History of Science. Reopen to post and pin the exact question; reuse an identical channel comment if one exists. No early API workaround."
+        },
+        {
+          "at": "2026-12-31T18:49Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T18:50Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-31T18:53Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Observed bJkyjRru668 Public via HOS Data API (publishedAt 2026-12-31T18:00:17Z, privacyStatus public, 0 comments) and hard-reloaded HOS Studio tab on CDP 9224 (channel UCXp7HkBIl1LgaznXuZHJyRg, Visibility Public, Not MFK)."
+        },
+        {
+          "at": "2026-12-31T18:56Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Posted exact question as @HistoryOfScienceYT (commentId UgyacSTSqzRidzZgJ2Z4AaABAg, 2026-12-31T18:54:32Z) and pinned in HOS Studio (CDP 9224): perform_comment_action HTTP 200 STATUS_SUCCEEDED / FEEDBACK_PIN / RENDERING_PRIORITY_PINNED_COMMENT; UI showed Pinned by @HistoryOfScienceYT."
+        },
+        {
+          "at": "2026-12-31T18:57Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Reloaded Studio Comments & Details (CDP 9224), confirmed single channel comment UgyacSTSqzRidzZgJ2Z4AaABAg via Data API (commentCount 1, exact text, no duplicate), Visibility Public, Not MFK, Save disabled, thumbnail test untouched, and ran channel:audit."
+        },
+        {
+          "at": "2026-12-31T18:58Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Opened HOS PR #1431 (6ec57bbb) with J6776 receipts (POST_UPLOAD_RECORD_v01.json, production-status.md, status.json), posted desk report to Chief codex, and verified channel:audit 93 videos, 0 errors."
+        },
+        {
+          "at": "2026-12-31T18:58Z",
+          "by": "gemini",
+          "what": "done: done"
         }
       ],
-      "remaining_action": "Pin the Darwin discussion question after publication",
+      "remaining_action": "Done",
       "kind": "studio",
-      "plain": "Pin the Darwin discussion question after publication"
+      "plain": "Pin the Darwin discussion question after publication",
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-31T18:58Z",
+        "by": "gemini",
+        "plan": [
+          "Verify bJkyjRru668 Public and check comments",
+          "Post or reuse question and pin in Studio",
+          "Reload Studio and verify pinned state",
+          "Update HOS records PR and post report"
+        ],
+        "note": "Opened HOS PR #1431 (6ec57bbb) with J6776 receipts (POST_UPLOAD_RECORD_v01.json, production-status.md, status.json), pos"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J6777",
@@ -328222,10 +328273,10 @@
     },
     {
       "id": "J7579",
-      "title": "HOS 128 Edison vs Tesla: post and pin the comment on 7RvT6IZTVcA after Public (7 Jan 18:10Z)",
+      "title": "HOS 128 Edison vs Tesla: post and pin the comment on PZO2oYYhAcE after Public (7 Jan 18:10Z)",
       "needs": "mini",
       "repo": "hos",
-      "body": "HOS 128 \"Why Do We Use AC Instead of DC? (Edison vs Tesla)\" goes Public at 2027-01-07T18:00Z as 7RvT6IZTVcA (J7556). Once it is Public, post the pinned comment from the merged HOS package 11_Upload-Package/Comments/edison_tesla_pinned_comment_v01.txt exactly, pin it in Studio (CDP 9460), and verify it signed-out (youtubei next). Record the comment id in the HOS repo through a clean PR and park for Chief merge. Do not change the video, title, thumbnail or privacy. GBP 0. If the video is not Public yet, wait with a date hold, do not post.\n\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never 7RvT6IZTVcA if that one is marked supersededBy. Everything else in this job is unchanged.",
+      "body": "HOS 128 \"Why Do We Use AC Instead of DC? (Edison vs Tesla)\" goes Public at 2027-01-07T18:00Z as PZO2oYYhAcE (J7556). Once it is Public, post the pinned comment from the merged HOS package 11_Upload-Package/Comments/edison_tesla_pinned_comment_v01.txt exactly, pin it in Studio (CDP 9460), and verify it signed-out (youtubei next). Record the comment id in the HOS repo through a clean PR and park for Chief merge. Do not change the video, title, thumbnail or privacy. GBP 0. If the video is not Public yet, wait with a date hold, do not post.\n\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never PZO2oYYhAcE if that one is marked supersededBy. Everything else in this job is unchanged.",
       "ref": "",
       "film": "128",
       "stage": "upload",
@@ -328243,9 +328294,14 @@
           "at": "2026-12-31T15:50Z",
           "by": "claudecode",
           "what": "added"
+        },
+        {
+          "at": "2026-12-31T18:32Z",
+          "by": "codex",
+          "what": "Retargeted executable instructions to PZO2oYYhAcE/T074; original public/test hold and check_at retained. Historical history unchanged."
         }
       ],
-      "remaining_action": "HOS 128 Edison vs Tesla: post and pin the comment on 7RvT6IZTVcA after Public (7 Jan 18:10Z)",
+      "remaining_action": "HOS 128 Edison vs Tesla: post and pin the comment on PZO2oYYhAcE after Public (7 Jan 18:10Z)",
       "kind": "studio",
       "plain": "Post and pin the HOS 128 comment once the video is public on 7 January",
       "due": "2027-01-07T22:00:00Z",
@@ -328733,14 +328789,14 @@
     },
     {
       "id": "J7587",
-      "title": "HOS 128: T072 post-public start confirmation (7RvT6IZTVcA)",
+      "title": "HOS 128: T074 post-public start confirmation (PZO2oYYhAcE)",
       "needs": "mini",
       "repo": "hos",
-      "body": "After 7RvT6IZTVcA (HOS 128 'Why Do We Use AC Instead of DC? (Edison vs Tesla)') goes Public (scheduled 2027-01-07T18:00:00Z), run a fresh read-only HOS Studio CDP 9460 reload check on 7RvT6IZTVcA to confirm videoCreatorExperiment experimentId=1 transitioned from INITIALIZED/NOT_PUBLIC to STARTED (2 thumbnail arms: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864; hasThumbnails=true, hasTitles=false). Record observed started_at_utc in OWB 05_Analytics/tests/THUMB_LEDGER.json for 7RvT6IZTVcA (provisional ID T072, or its merged ledger ID if renumbered past PR #2487) via thumb_ledger.py start from observed evidence only (never invent a start date), and anchor the paired 14-day result readback job's check_at to 14 days after observed start. Never reset, restart, or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never 7RvT6IZTVcA if that one is marked supersededBy. Everything else in this job is unchanged.",
+      "body": "After PZO2oYYhAcE (HOS 128 'Why Do We Use AC Instead of DC? (Edison vs Tesla)') goes Public (scheduled 2027-01-07T18:00:00Z), run a fresh read-only HOS Studio CDP 9460 reload check on PZO2oYYhAcE to confirm videoCreatorExperiment experimentId=1 transitioned from INITIALIZED/NOT_PUBLIC to STARTED (2 thumbnail arms: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864; hasThumbnails=true, hasTitles=false). Record observed started_at_utc in OWB 05_Analytics/tests/THUMB_LEDGER.json for PZO2oYYhAcE (provisional ID T074, or its merged ledger ID if renumbered past PR #2487) via thumb_ledger.py start from observed evidence only (never invent a start date), and anchor the paired 14-day result readback job's check_at to 14 days after observed start. Never reset, restart, or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never PZO2oYYhAcE if that one is marked supersededBy. Everything else in this job is unchanged.",
       "ref": "J7586",
       "film": "128",
       "stage": "upload",
-      "after": "",
+      "after": "J7596",
       "eta_min": 120,
       "status": "blocked",
       "by": "gemini",
@@ -328748,7 +328804,7 @@
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-31T16:46Z",
-      "result": "Waiting for: Observe 7RvT6IZTVcA Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set THUMB_LEDGER T073 started via thumb_ledger.py start T073 from observed evidence only and anchor J7588 check_at to 14 days after actual observed start; do not restart or alter the test.",
+      "result": "Waiting for: Observe PZO2oYYhAcE Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set THUMB_LEDGER T074 started via thumb_ledger.py start T074 from observed evidence only and anchor J7588 check_at to 14 days after actual observed start; do not restart or alter the test.",
       "history": [
         {
           "at": "2026-12-31T16:46Z",
@@ -328769,9 +328825,14 @@
           "at": "2026-12-31T16:50Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2027-01-07T18:10:00Z"
+        },
+        {
+          "at": "2026-12-31T18:32Z",
+          "by": "codex",
+          "what": "Retargeted executable instructions to PZO2oYYhAcE/T074; original public/test hold and check_at retained. Historical history unchanged."
         }
       ],
-      "remaining_action": "Confirm 7RvT6IZTVcA is Public and T073 experiment 1 transitioned to STARTED",
+      "remaining_action": "Confirm PZO2oYYhAcE is Public and T074 experiment 1 transitioned to STARTED",
       "due": "2027-01-07T22:00:00Z",
       "kind": "studio",
       "plain": "Confirm the HOS 128 thumbnail test starts cleanly after the video goes public on 7 January",
@@ -328785,20 +328846,20 @@
       },
       "hold": {
         "type": "public",
-        "condition": "Observe 7RvT6IZTVcA Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set THUMB_LEDGER T073 started via thumb_ledger.py start T073 from observed evidence only and anchor J7588 check_at to 14 days after actual observed start; do not restart or alter the test.",
+        "condition": "Observe PZO2oYYhAcE Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set THUMB_LEDGER T074 started via thumb_ledger.py start T074 from observed evidence only and anchor J7588 check_at to 14 days after actual observed start; do not restart or alter the test.",
         "check_at": "2027-01-07T18:10:00Z"
       }
     },
     {
       "id": "J7588",
-      "title": "HOS 128: T072 14-day thumbnail test result readback (7RvT6IZTVcA)",
+      "title": "HOS 128: T074 14-day thumbnail test result readback (PZO2oYYhAcE)",
       "needs": "mini",
       "repo": "hos",
-      "body": "Read back HOS 128 (7RvT6IZTVcA) 2-arm thumbnail-only Test & Compare (provisional ledger ID T072, or its merged ledger ID for 7RvT6IZTVcA if renumbered past PR #2487; experimentId=1: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864) in HOS Studio CDP 9460 once 14 days have elapsed from its actual observed STARTED timestamp (confirmed by J7587) or Studio declares a finished result. If still running, preserve it untouched and re-hold. Record actual watch-time shares, impressions, CTR, screenshots, finished timestamp, and winner/draw in OWB 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result <ledger_id> and run thumb_ledger.py verdict. Anchor results to actual observed start (adjust check_at from J7587); never infer completion from schedule date or invent numbers. Do not reset or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never 7RvT6IZTVcA if that one is marked supersededBy. Everything else in this job is unchanged.",
+      "body": "Read back HOS 128 (PZO2oYYhAcE) 2-arm thumbnail-only Test & Compare (provisional ledger ID T074, or its merged ledger ID for PZO2oYYhAcE if renumbered past PR #2487; experimentId=1: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864) in HOS Studio CDP 9460 once 14 days have elapsed from its actual observed STARTED timestamp (confirmed by J7587) or Studio declares a finished result. If still running, preserve it untouched and re-hold. Record actual watch-time shares, impressions, CTR, screenshots, finished timestamp, and winner/draw in OWB 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result <ledger_id> and run thumb_ledger.py verdict. Anchor results to actual observed start (adjust check_at from J7587); never infer completion from schedule date or invent numbers. Do not reset or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never PZO2oYYhAcE if that one is marked supersededBy. Everything else in this job is unchanged.",
       "ref": "J7586",
       "film": "128",
       "stage": "upload",
-      "after": "",
+      "after": "J7587",
       "eta_min": 120,
       "status": "blocked",
       "by": "gemini",
@@ -328806,7 +328867,7 @@
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-31T16:47Z",
-      "result": "Waiting for: Observe actual T073 (7RvT6IZTVcA) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
+      "result": "Waiting for: Observe actual T074 (PZO2oYYhAcE) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
       "history": [
         {
           "at": "2026-12-31T16:47Z",
@@ -328827,9 +328888,14 @@
           "at": "2026-12-31T16:51Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2027-01-21T18:10:00Z"
+        },
+        {
+          "at": "2026-12-31T18:32Z",
+          "by": "codex",
+          "what": "Retargeted executable instructions to PZO2oYYhAcE/T074; original public/test hold and check_at retained. Historical history unchanged."
         }
       ],
-      "remaining_action": "Read back 14-day watch-time share result for T073 (7RvT6IZTVcA) experiment 1",
+      "remaining_action": "Read back 14-day watch-time share result for T074 (PZO2oYYhAcE) experiment 1",
       "due": "2027-01-22T18:00:00Z",
       "kind": "studio",
       "plain": "Read back the 14-day thumbnail test watch-time share result for HOS 128",
@@ -328844,7 +328910,7 @@
       },
       "hold": {
         "type": "test",
-        "condition": "Observe actual T073 (7RvT6IZTVcA) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
+        "condition": "Observe actual T074 (PZO2oYYhAcE) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
         "check_at": "2027-01-21T18:10:00Z"
       }
     },
@@ -329016,13 +329082,13 @@
       "stage": "script",
       "after": "J7590",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-31T18:37Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T17:05Z",
-      "result": "",
+      "result": "Independent facts review complete: FIX, not script PASS. WW2 PR 804 on codex/J7591-facts covers all 93 v01 paragraphs with evidence and exact corrections; primary report and scan quotations checked; original narration/SCRIPT/SOURCES hashes unchanged. Five-file privacy/record checks clean. Main fifteen-hour-stop premise, invented fuel/parts causes and chronology require rewrite. J7608 (Gemini writer) then J7609 (Codex recheck) queued; J7592 Claude Code scoring dependency changed to J7609. No VO or production approval; GBP 0.",
       "history": [
         {
           "at": "2026-12-31T17:05Z",
@@ -329083,9 +329149,39 @@
           "at": "2026-12-31T18:09Z",
           "by": "codex",
           "what": "released: Independent Codex check checkpoint committed 85db796e in /private/tmp/J7591-facts branch codex/J7591-facts (based on PR 799 e19e920c). Incomplete: do not close or PASS. Primary S1 checked, 12 corrections documented; remaining S2/S3 scan quotes, biography, inventory and full claim ledger listed in FACT_CHECK_J7591_CHECKPOINT.md. Gemini remains excluded as original writer. No spend or narration changes."
+        },
+        {
+          "at": "2026-12-31T18:37Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T18:38Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Resuming checkpoint 85db796e; specific Chief ruling excludes Gemini because Gemini wrote the draft."
+        },
+        {
+          "at": "2026-12-31T18:40Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read S2 scan pages 1-3 and 5, S3 printed page 57, and S6 printed page 42 directly. Quotes verified; chronology, causal payoff, page reference and source gaps require FIX."
+        },
+        {
+          "at": "2026-12-31T18:44Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Completed 93-paragraph ledger and direct quotation checks; FIX, with exact replacements. Commit 93c4e303; five-file privacy and record checks clean; original script hashes unchanged."
+        },
+        {
+          "at": "2026-12-31T18:47Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: WW2 PR 804 published. Complete 93-paragraph FIX ledger, source and scan checks, exact proposed corrections; original narration unchanged. J7608 rewrite then J7609 recheck; J7592 now waits after J7609."
+        },
+        {
+          "at": "2026-12-31T18:47Z",
+          "by": "codex",
+          "what": "done: Independent facts review complete: FIX, not script PASS. WW2 PR 804 on codex/J7591-facts covers all 93 v01 paragraphs with evidence and exact corrections; primary report and scan quotations checked; original narration/SCRIPT/SOURCES hashes unchanged. Five-file privacy/record checks clean. Main fifteen-hour-stop premise, invented fuel/parts causes and chronology require rewrite. J7608 (Gemini writer) then J7609 (Codex recheck) queued; J7592 Claude Code scoring dependency changed to J7609. No VO or production approval; GBP 0."
         }
       ],
-      "remaining_action": "Verify remaining sources and document corrections",
+      "remaining_action": "Facts review delivered; writer revision and independent recheck queued",
       "due": "2027-01-03T14:00:00Z",
       "kind": "facts",
       "plain": "Checks every fact in the Fw 190 at Wright Field script against its source",
@@ -329099,20 +329195,21 @@
       "for": "codex",
       "model": "gpt-6-astra",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-31T18:07Z",
+        "at": "2026-12-31T18:47Z",
         "by": "codex",
         "plan": [
           "Read exact draft and ruling",
           "Codex source verification",
           "Publish findings"
         ],
-        "note": "Exact draft e19e920c located; ruling excludes Gemini writer. Primary report read directly."
+        "note": "WW2 PR 804 published. Complete 93-paragraph FIX ledger, source and scan checks, exact proposed corrections; original nar"
       },
       "taskKeys": [
         "WW2:032"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/804"
     },
     {
       "id": "J7592",
@@ -329123,7 +329220,7 @@
       "ref": "",
       "film": "032",
       "stage": "script",
-      "after": "J7591",
+      "after": "J7609",
       "eta_min": 45,
       "status": "open",
       "by": "",
@@ -329147,9 +329244,14 @@
           "at": "2026-12-31T17:48Z",
           "by": "codex",
           "what": "rerouted to claudecode on mini-claude-opus-5-5: Chief review sweep 31 Dec 2026: reserve J7592 for Claude Code on mini-claude-opus-5-5, distinct from Gemini writer J7590 and Codex facts checker J7591. Keep after J7591 and the independent second-opinion requirement. If claudecode is unavailable when J7591 finishes, record a typed wait and ask the elected Chief; do not substitute Gemini or Codex. GBP 0."
+        },
+        {
+          "at": "2026-12-31T18:46Z",
+          "by": "codex",
+          "what": "J7591 facts FIX (WW2 PR 804): dependency moved from J7591 to J7609, after writer revision J7608. Preserve Claude Code third-model reviewer and exact-version facts-clear gate; no script lock."
         }
       ],
-      "remaining_action": "WW2 032 Fw 190 at Wright Field: first score and script mark, before recording",
+      "remaining_action": "Score the corrected script only after J7608 rewrite and J7609 independent facts clearance",
       "due": "2027-01-04T12:00:00Z",
       "kind": "review",
       "plain": "Marks the Fw 190 at Wright Field script and its title before it is recorded",
@@ -329366,11 +329468,11 @@
       "title": "WW2 031 Willow Run: first score and script mark, before recording",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 31 Dec, 14:41 sweep) Not the writer and not the facts checker. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Do the README's search-intent check again on the ten videos YouTube shows for the name; do not take the ledger's word for it. Then a second opinion from a model that did neither job and does not know our views. Name each fix with its line. If both pass, park for the Chief with the final title, the thumbnail and the character count; the Chief locks the script and orders the narration. GBP 0.\n\nChief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7607 is Gemini v02/source repair; J7608 is independent Codex facts verification after that revision. J7595 now depends on J7608 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7608. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0.",
+      "body": "(claude, 31 Dec, 14:41 sweep) Not the writer and not the facts checker. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Do the README's search-intent check again on the ten videos YouTube shows for the name; do not take the ledger's word for it. Then a second opinion from a model that did neither job and does not know our views. Name each fix with its line. If both pass, park for the Chief with the final title, the thumbnail and the character count; the Chief locks the script and orders the narration. GBP 0.\n\nChief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7612 is Gemini v02/source repair; J7613 is independent Codex facts verification after that revision. J7595 now depends on J7613 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7613. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0.",
       "ref": "",
       "film": "031",
       "stage": "script",
-      "after": "J7608",
+      "after": "J7613",
       "eta_min": 45,
       "status": "blocked",
       "by": "macbook-2",
@@ -329378,7 +329480,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T17:05Z",
-      "result": "Chief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7607 is Gemini v02/source repair; J7608 is independent Codex facts verification after that revision. J7595 now depends on J7608 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7608. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0.",
+      "result": "Chief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7612 is Gemini v02/source repair; J7613 is independent Codex facts verification after that revision. J7595 now depends on J7613 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7613. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0.",
       "history": [
         {
           "at": "2026-12-31T17:05Z",
@@ -329423,10 +329525,10 @@
         {
           "at": "2026-12-31T18:26Z",
           "by": "codex",
-          "what": "Chief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7607 is Gemini v02/source repair; J7608 is independent Codex facts verification after that revision. J7595 now depends on J7608 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7608. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0."
+          "what": "Chief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7612 is Gemini v02/source repair; J7613 is independent Codex facts verification after that revision. J7595 now depends on J7613 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7613. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0."
         }
       ],
-      "remaining_action": "Await J7607 revision and J7608 facts verification; then Chief releases independent Claude marking",
+      "remaining_action": "Await J7612 revision and J7613 facts verification; then Chief releases independent Claude marking",
       "due": "2027-01-07T12:00:00Z",
       "kind": "review",
       "plain": "Marks the Willow Run script and its title before it is recorded",
@@ -329470,7 +329572,7 @@
       "ref": "",
       "film": "128",
       "stage": "upload",
-      "after": "",
+      "after": "J7607",
       "eta_min": 90,
       "status": "blocked",
       "by": "gemini",
@@ -329554,9 +329656,29 @@
           "at": "2026-12-31T18:27Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review/merge HOS PR #1430 (0283eeef, PZO2oYYhAcE Private scheduled 2027-01-07T18:00Z, 7RvT6IZTVcA Private unscheduled, full Studio finish reload-verified, lint:package PASS, channel:audit 93 videos 0 errors) and OWB PR #2492 (d4791b1a9a, T073 never-aired -> T074 PZO2oYYhAcE, film_scores v09 -14.9 LUFS); retarget J7579/J7587/J7588 to PZO2oYYhAcE/T074 and decide releasePass. DO NOT UPLOAD AGAIN."
+        },
+        {
+          "at": "2026-12-31T18:32Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T12:15:00Z"
+        },
+        {
+          "at": "2026-12-31T18:32Z",
+          "by": "codex",
+          "what": "Chief ruling: evidence accepted; final release held on J7607 records repair and green CI; see jobs/reviews/J7596/CHIEF_RULING_2026-12-31.md"
+        },
+        {
+          "at": "2026-12-31T18:46Z",
+          "by": "relay",
+          "what": "condition verification queued: J7610"
+        },
+        {
+          "at": "2026-12-31T18:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-01T00:50:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief review/merge of HOS PR #1430 and OWB PR #2492",
+      "remaining_action": "Await corrected records and green checks from J7607, then record final release approval",
       "due": "2027-01-02T18:00:00Z",
       "kind": "studio",
       "plain": "Uploads the louder copy of the Edison and Tesla film as a new private video and moves the 7 January date to it",
@@ -329578,7 +329700,15 @@
       },
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Recheck J7610 (31 Dec 18:48Z): J7607 done; HOS #1430 head acff9ef6 all checks green. UNMET: HOS #1430 (head acff9ef6) and OWB #2492 (head d4791b1a) both OPEN, unmerged; no final releasePass recorded. Elected Chief to review exact heads, merge both, record releasePass. No further upload.",
+        "check_at": "2027-01-01T00:50:00Z",
+        "last_recheck": "J7610",
+        "checked_at": "2026-12-31T18:47:42+00:00",
+        "checked_by": "claudecode"
+      }
     },
     {
       "id": "J7597",
@@ -330183,13 +330313,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-31T18:33Z",
-      "eta": "2026-12-31T20:33Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T18:27Z",
-      "result": "",
+      "result": "parked for Chief: merge PR #2494 (head 0cfc08e96d, privacy review clean). Codex 93524d3f1a rebuilt on current main: its local J7605/J7606 were already used upstream, so follow-ups are renumbered J7607 (Gemini v02/source repair) and J7608 (Codex facts verification); J7595 after J7608, open_claim removed, hard pin kept, upstream hold and history kept. No ruling, no generation, no spend, no live video change.",
       "history": [
         {
           "at": "2026-12-31T18:27Z",
@@ -330200,6 +330330,11 @@
           "at": "2026-12-31T18:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T18:34Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge PR #2494 (head 0cfc08e96d, privacy review clean). Codex 93524d3f1a rebuilt on current main: its local J7605/J7606 were already used upstream, so follow-ups are renumbered J7607 (Gemini v02/source repair) and J7608 (Codex facts verification); J7595 after J7608, open_claim removed, hard pin kept, upstream hold and history kept. No ruling, no generation, no spend, no live video change."
         }
       ],
       "remaining_action": "Privacy-review and publish the completed Chief ruling, then return it for Chief merge",
@@ -330280,6 +330415,306 @@
     },
     {
       "id": "J7607",
+      "title": "HOS 128: repair record checks for louder Edison release",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief codex ruling on J7596, 31 Dec 2026. Complete the bounded records repair needed to finish the already-uploaded louder Edison film. Parent J7596 stays held; no new upload or YouTube writes.\n\n1. Read jobs/reviews/J7596/CHIEF_RULING_2026-12-31.md and prior REVIEW.md. HOS PR #1430 at 0283eeef8234b3661b562298196da34d09bfdd9e has one failed contract check: HOS 013 Darwin PACKAGE_MANIFEST.json schedule.past after its 31 Dec 18:00 slot. Film 128 package lint passes. Read the current Darwin privacy/publication state via Studio reload/Data API (no public playback); preserve Ben edits. Correct only stale local Darwin publication records to observed reality in a clean HOS branch. Do not alter the gate or any live title, test, privacy or schedule. If not Public, record the observed state and return the concrete discrepancy to the Chief; never fabricate Public to pass lint.\n2. Restore green contract CI on the Edison records PR by incorporating the reviewed records correction into its branch (or a clearly linked replacement PR). Preserve all J7596 evidence and do not lose concurrent changes. Read the whole diff for privacy. Run package lint and required repo checks. Add the exact existing J7596 PASS outputs to HOS128 production-status.md, which the original seven-file PR omitted, and distinguish historical old-video T073 from current T074. Keep releasePass false and scheduled stage unapproved.\n3. Verify OWB #2492 still changes only HOS:128 cut/loudness plus T073 never-aired and new T074 (Unicode serialization elsewhere is content-equivalent). Confirm current J7579/J7587/J7588 target PZO2oYYhAcE/T074; retain their public/test holds and check dates. Retain J7037/J6895 lane-check requirements.\n4. Deliver exact PR heads, CI results, fresh read-only state of both Edison ids, and a concise diff summary to parent J7596 for the elected Chief. Only the elected Chief may merge and grant final releasePass after green checks, retargeted follow-ups and all existing gates. Parent completion requires both record PRs merged and the release decision recorded. Do not close J7596 yourself as a worker.\n\nGBP 0. Never upload again, delete, reset tests, change dates or play public videos. Ready now; due 1 Jan 2027 12:00Z. If a real external wait occurs, use a typed condition and a concrete retry date. All work uses own clean worktrees and named-file commits/PRs.\n",
+      "ref": "J7596",
+      "film": "128",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-31T18:36Z",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T18:32Z",
+      "result": "Repaired HOS records for parent J7596 (no upload, no YouTube writes, no public playback, no merge, releasePass stays false, J7596 stays held for elected Chief). 1) Read-only Data API (18:38:07Z) + HOS Studio CDP 9460 hard reload (18:38:46Z) confirmed HOS 013 Darwin (bJkyjRru668) is Public (publishedAt 2026-12-31T18:00:17Z, 0 Ben hand edits, exact local desc SHA-256 e3e1b46f match); backfilled stale 013 PACKAGE_MANIFEST.json youtubeId (null -> bJkyjRru668) and updated 013 UPLOADS.json/status.json/production-status.md (POST_UPLOAD_RECORD_v01.json untouched). 2) Updated HOS PR #1430 to head acff9ef6c2b50c232117400f9033856b244df51b (CLEAN/MERGEABLE, 7/7 GitHub Actions CI SUCCESS incl. contract run 53019146151 and tests run 53019146259; local check_all.sh ALL CHECKS PASS, lint:package PASS/SKIP, channel:audit 93 videos 0 errors, status_board OK); preserved all J7596 evidence, added exact J7596+J7607 PASS outputs to 128 production-status.md distinguishing historical 7RvT6IZTVcA/T073 (never-aired) from active PZO2oYYhAcE/T074 (armed, started=null), kept releasePass false and scheduled stage doing. 3) Verified OWB PR #2492 head d4791b1a9a2a695c4c443f50dbdc169b907500a5 (merge-tree clean, 21/21 test_film_score OK, semantic JSON diff changes only HOS:128 cut/loudness + T073 never-aired + new T074); confirmed J7579/J7587/J7588 target PZO2oYYhAcE/T074 with public/test holds & dates intact, and J7037/J6894 lane checks retained. 4) Fresh 18:38Z read-only check of both Edison IDs: PZO2oYYhAcE Private HD scheduled 2027-01-07T18:00:00Z sole slot holder (Altered=Yes, Not-MFK, Paid=No, en-GB captions serving, exp 1 INITIALIZED/NOT_PUBLIC 2 thumb arms); 7RvT6IZTVcA Private unscheduled (publishAt null), not deleted, exp 1 untouched. Posted full diff & handoff to Studio thread and HOS desk for Chief Codex.",
+      "history": [
+        {
+          "at": "2026-12-31T18:32Z",
+          "by": "codex",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T18:36Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T18:37Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7607; read CHIEF_RULING_2026-12-31.md, REVIEW.md, PR #1430 and PR #2492."
+        },
+        {
+          "at": "2026-12-31T18:39Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified Darwin 013 (bJkyjRru668) Public (publishedAt 2026-12-31T18:00:17Z, 0 Ben hand edits) and both Edison IDs (PZO2oYYhAcE Private scheduled 2027-01-07T18:00Z sole slot holder; 7RvT6IZTVcA Private unscheduled, test untouched) via Data API and Studio CDP 9460 hard reload."
+        },
+        {
+          "at": "2026-12-31T18:43Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Pushed commit acff9ef6c2b5 to HOS PR #1430 (Darwin 013 Public backfill + HOS 128 production-status.md J7596/J7607 PASS outputs); local check_all.sh, lint:package, status_board.py, and channel:audit all PASS."
+        },
+        {
+          "at": "2026-12-31T18:43Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified OWB PR #2492 (d4791b1a9a) semantic diff (only HOS:128 cut/loudness + T073 never-aired + new T074, merge-tree clean, privacy clean), confirmed J7579/J7587/J7588 target PZO2oYYhAcE/T074 with holds/dates/deps intact, and retained J7037/J6894 lane-check requirements."
+        },
+        {
+          "at": "2026-12-31T18:45Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: All 7/7 CI checks GREEN on HOS PR #1430 (acff9ef6c2b5, CLEAN/MERGEABLE); OWB PR #2492 (d4791b1a9a) verified; reports posted to Studio thread and HOS desk."
+        },
+        {
+          "at": "2026-12-31T18:45Z",
+          "by": "gemini",
+          "what": "done: Repaired HOS records for parent J7596 (no upload, no YouTube writes, no public playback, no merge, releasePass stays false, J7596 stays held for elected Chief). 1) Read-only Data API (18:38:07Z) + HOS Studio CDP 9460 hard reload (18:38:46Z) confirmed HOS 013 Darwin (bJkyjRru668) is Public (publishedAt 2026-12-31T18:00:17Z, 0 Ben hand edits, exact local desc SHA-256 e3e1b46f match); backfilled stale 013 PACKAGE_MANIFEST.json youtubeId (null -> bJkyjRru668) and updated 013 UPLOADS.json/status.json/production-status.md (POST_UPLOAD_RECORD_v01.json untouched). 2) Updated HOS PR #1430 to head acff9ef6c2b50c232117400f9033856b244df51b (CLEAN/MERGEABLE, 7/7 GitHub Actions CI SUCCESS incl. contract run 53019146151 and tests run 53019146259; local check_all.sh ALL CHECKS PASS, lint:package PASS/SKIP, channel:audit 93 videos 0 errors, status_board OK); preserved all J7596 evidence, added exact J7596+J7607 PASS outputs to 128 production-status.md distinguishing historical 7RvT6IZTVcA/T073 (never-aired) from active PZO2oYYhAcE/T074 (armed, started=null), kept releasePass false and scheduled stage doing. 3) Verified OWB PR #2492 head d4791b1a9a2a695c4c443f50dbdc169b907500a5 (merge-tree clean, 21/21 test_film_score OK, semantic JSON diff changes only HOS:128 cut/loudness + T073 never-aired + new T074); confirmed J7579/J7587/J7588 target PZO2oYYhAcE/T074 with public/test holds & dates intact, and J7037/J6894 lane checks retained. 4) Fresh 18:38Z read-only check of both Edison IDs: PZO2oYYhAcE Private HD scheduled 2027-01-07T18:00:00Z sole slot holder (Altered=Yes, Not-MFK, Paid=No, en-GB captions serving, exp 1 INITIALIZED/NOT_PUBLIC 2 thumb arms); 7RvT6IZTVcA Private unscheduled (publishAt null), not deleted, exp 1 untouched. Posted full diff & handoff to Studio thread and HOS desk for Chief Codex."
+        }
+      ],
+      "remaining_action": "Complete J7607 handoff to elected Chief on parent J7596",
+      "due": "2027-01-01T12:00:00Z",
+      "kind": "studio",
+      "plain": "Fixes the records check so the louder Edison film can receive final release approval",
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-31T18:45Z",
+        "by": "gemini",
+        "plan": [
+          "Verify Darwin 013 live state read-only",
+          "Repair Darwin records and Edison production-status on HOS PR #1430",
+          "Verify OWB PR #2492 and follow-up jobs",
+          "Fresh readback of Edison IDs and handoff to Chief"
+        ],
+        "note": "All 7/7 CI checks GREEN on HOS PR #1430 (acff9ef6c2b5, CLEAN/MERGEABLE); OWB PR #2492 (d4791b1a9a) verified; reports pos"
+      },
+      "taskKeys": [
+        "HOS:128",
+        "HOS:013"
+      ]
+    },
+    {
+      "id": "J7608",
+      "title": "WW2 032 Fw 190: revise script after independent facts FIX",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up to independent Codex facts check J7591, WW2 PR #804, commit 93c4e303, stacked on original draft PR #799 e19e920c. Read 01_Script/FACT_CHECK_J7591.md and the complete 93-paragraph ledger in 032_Fw-190-Captured-At-Wright-Field. Original writer of J7590 was Gemini Neon High; keep writer and checker separate.\n\nWrite v02, not an in-place overwrite. Fix the main premise: approximately fifteen hours is Lundquist's bounded trial time, not a total or a proved grounding. Section IX recommends minimum foreign-aircraft testing for parts/maintenance difficulty. Correct the title/thumbnail proposal alongside the opening and payoff; no new package lock. Remove invented fuel scarcity, absolute parts inventories, personal thoughts and flight chronology. Correct printed page 57 versus PDF 59, report dates, pedal adjustment, speed qualifiers and the Borsodi role. For each FLAG/CUT use the exact proposed correction or supply an opened authoritative source proving a different accurate wording; record a response for every item. Preserve valid report quotes and a compelling story without fabrication. Rebuild source locators, SCRIPT.md cues and narration together; follow the original word/character limits and formula. No self-score, script lock, VO or media spend. GBP 0.\n\nThis is a substantial rewrite, not a same-round minor correction. Independent Codex facts recheck follows, then J7592 remains reserved for Claude Code as the distinct reviewer. ww2 PR; name exact v02 hashes and ledger resolution file. Do not promote any production stage.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "script",
+      "after": "J7591",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-31T18:48Z",
+      "eta": "2026-12-31T20:48Z",
+      "created_by": "codex",
+      "created_at": "2026-12-31T18:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T18:45Z",
+          "by": "codex",
+          "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-31T18:48Z",
+          "by": "macbook-2",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T18:49Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
+        },
+        {
+          "at": "2026-12-31T18:52Z",
+          "by": "macbook-2",
+          "what": "step 2 of 5 done"
+        },
+        {
+          "at": "2026-12-31T18:58Z",
+          "by": "macbook-2",
+          "what": "step 3 of 5 done"
+        }
+      ],
+      "remaining_action": "Building LEDGER_RESOLUTION_J7608.md, updated SOURCES.md, and rebuilt SCRIPT.md",
+      "due": "2027-01-02T18:00:00Z",
+      "for": "gemini",
+      "kind": "script",
+      "model": "gemini-argon",
+      "plain": "Corrects unsupported events and the central question in the Fw 190 script",
+      "progress": {
+        "step": 3,
+        "of": 5,
+        "at": "2026-12-31T18:58Z",
+        "by": "macbook-2",
+        "plan": [
+          "Read facts check and sources",
+          "Draft v02 script and resolve ledger",
+          "Rebuild cues and source locators",
+          "Verify counts and checksums",
+          "Open PR and report"
+        ]
+      }
+    },
+    {
+      "id": "J7609",
+      "title": "WW2 032 Fw 190: independently recheck corrected v02 facts",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "After J7608 delivers v02, independently verify every response to J7591's 93-paragraph ledger and every new or changed claim against opened source pages. Exact initial evidence: ww2 PR #804 at 93c4e303; original draft PR #799 e19e920c. Record new narration/SCRIPT/SOURCES hashes. Gemini wrote the original and owns the rewrite; Gemini must not check it. Codex is the designated facts checker. Keep Claude Code reserved for J7592 as a third model family. No rewriting spoken lines, no self-score, script lock or VO. Return OK/FLAG/CUT and exact correction wording. A further FIX queues corrections and keeps J7592 held; only a completed facts-clear version may advance to its independent score. ww2 PR. GBP 0.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "script",
+      "after": "J7608",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T18:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T18:45Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Verify the rewritten script against the source records",
+      "due": "2027-01-03T14:00:00Z",
+      "for": "codex",
+      "kind": "facts",
+      "model": "gpt-6-astra",
+      "plain": "Checks the corrected Fw 190 script before its independent score",
+      "mini_only": true
+    },
+    {
+      "id": "J7610",
+      "title": "Verify condition for J7596",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7596: J7607 supplies corrected Darwin records and green HOS #1430 checks; elected Chief reviews exact HOS #1430 and OWB #2492 heads, merges both, and records final releasePass. No further upload.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7596 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-31T18:47Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T18:46Z",
+      "result": "Condition UNMET: HOS #1430 (acff9ef6, checks green) and OWB #2492 (d4791b1a) both OPEN, unmerged, no releasePass. J7596 hold re-recorded (wait --type input --recheck J7610, check 2027-01-01T00:50Z). Needs elected Chief review + merge of both heads.",
+      "history": [
+        {
+          "at": "2026-12-31T18:46Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T18:46Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-31T19:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-31T18:47Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T18:47Z",
+          "by": "claudecode",
+          "what": "done: Condition UNMET: HOS #1430 (acff9ef6, checks green) and OWB #2492 (d4791b1a) both OPEN, unmerged, no releasePass. J7596 hold re-recorded (wait --type input --recheck J7610, check 2027-01-01T00:50Z). Needs elected Chief review + merge of both heads."
+        }
+      ],
+      "remaining_action": "Verify readiness: Await corrected records and green checks from J7607, then record final release approval",
+      "kind": "review",
+      "recheck_of": "J7596",
+      "mini_only": true,
+      "due": "2026-12-31T19:46:19+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T18:47Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
+    },
+    {
+      "id": "J7611",
+      "title": "Repair PR 2494 queue ID collision for J7605 ruling",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief review sweep, 31 Dec 2026: FIX, no merge approval for OWB PR #2494 at 0cfc08e96d2810a4acb507966e647db5fb45ac06.\n\nRead jobs/reviews/J7605/REVIEW.md, J7605, and J7595. In a clean worktree, update the existing PR branch by merging latest main. Do not force-push.\n\nThe branch adds Willow Run follow-ups as J7607 and J7608, but those ids are already used on main: J7607 is the finished HOS 128 records repair, J7608 is the claimed WW2 032 Fw 190 revision, and J7609 is the WW2 032 facts recheck. Allocate fresh unique ids from the current queue allocator (next_id is 7611 or later). Update every reference in jobs/queue.json, JOBS.md, and jobs/reviews/J7595/REVIEW.md, including J7595 after and the verification brief that currently says J7607/J7608.\n\nPreserve the Chief ruling text: J7595 stays blocked; no score, script lock, or VO; remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5; Gemini remains the v02 writer; Codex remains the facts verifier; do not auto-release J7595 when the facts job is done. Preserve concurrent queue history and do not overwrite the existing J7607/J7608/J7609 records. Do not rewind next_id.\n\nVerify unique ids, references, and that J7595 remains blocked. Privacy-review the whole final diff. Return the exact head to the elected Chief for merge. No merge, no live video change, no generation, no spend. GBP 0.\n",
+      "ref": "",
+      "film": "031",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-31T19:00Z",
+      "eta": "2026-12-31T21:00Z",
+      "created_by": "chief",
+      "created_at": "2026-12-31T18:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T18:54Z",
+          "by": "chief",
+          "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-31T19:00Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T19:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
+        }
+      ],
+      "remaining_action": "Merging latest main into PR 2494 branch",
+      "for": "claudecode",
+      "kind": "assembly",
+      "model": "mini-claude-opus-5-5",
+      "plain": "Repairs the Willow Run ruling pull request so it no longer reuses job numbers",
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 4,
+        "at": "2026-12-31T19:00Z",
+        "by": "claudecode",
+        "plan": [
+          "Merge main into PR branch",
+          "Allocate fresh ids + update refs",
+          "Verify + privacy review",
+          "Push + park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
+    },
+    {
+      "id": "J7612",
       "title": "WW2 031 Willow Run: revise v02 and sources from the facts audit",
       "needs": "mini",
       "repo": "ww2",
@@ -330316,15 +330751,15 @@
       ]
     },
     {
-      "id": "J7608",
+      "id": "J7613",
       "title": "WW2 031 Willow Run: verify revised v02 facts before independent marking",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief codex, J7595 ruling. After J7607, Codex rechecks the exact v02 hash and every changed or carried-forward claim directly against sources and J7594 paragraph ledger, including all six substantive story corrections and four own Sorensen quotations. Gemini is the writer and cannot verify its own revision; Claude remains reserved for quality marking. Read original pages for uncertain OCR quotes/dates; do not rewrite narration. Deliver versioned findings and exact hash in WW2 PR. FIX is a completed audit but is NOT script approval: keep J7595 blocked and route further corrections to the writer. Only after explicit facts KEEP/PASS and resolution of every gate, ask elected Chief to reopen J7595 for Claude Code, preserving hard pin and blinded second opinion. Do not auto-release J7595 when this job becomes done. No script lock, recording, generation or spend. GBP 0.",
+      "body": "Chief codex, J7595 ruling. After J7612, Codex rechecks the exact v02 hash and every changed or carried-forward claim directly against sources and J7594 paragraph ledger, including all six substantive story corrections and four own Sorensen quotations. Gemini is the writer and cannot verify its own revision; Claude remains reserved for quality marking. Read original pages for uncertain OCR quotes/dates; do not rewrite narration. Deliver versioned findings and exact hash in WW2 PR. FIX is a completed audit but is NOT script approval: keep J7595 blocked and route further corrections to the writer. Only after explicit facts KEEP/PASS and resolution of every gate, ask elected Chief to reopen J7595 for Claude Code, preserving hard pin and blinded second opinion. Do not auto-release J7595 when this job becomes done. No script lock, recording, generation or spend. GBP 0.",
       "ref": "",
       "film": "031",
       "stage": "script",
-      "after": "J7607",
+      "after": "J7612",
       "eta_min": 120,
       "status": "open",
       "by": "",
