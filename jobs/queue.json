@@ -326435,9 +326435,14 @@
           "at": "2026-12-31T13:04Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T13:04Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "WW2 033 P-40: independent facts check of script v01",
+      "remaining_action": "Reading rulings, script v01, sources, and locating primary source texts",
       "kind": "facts",
       "plain": "Check every line of the P-40 script against the sources",
       "rerouted_from": {
@@ -326449,12 +326454,17 @@
       },
       "for": "gemini",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2026-12-31T13:04Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules, script, and sources",
+          "Check spoken lines and quotes",
+          "Verify ruling constraints",
+          "Write CLAIMS_CHECK_v01.md and open PR",
+          "Finish job and report"
+        ]
       }
     },
     {
