@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7489, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7489, J7492, J7515, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6885 | mini | open (after J7492) | – | – | 136 edit · for gemini · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
-| J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
+| J6995 | mini | open (after J7205) | – | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
 | J6996 | mini | open (after J6995) | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7032 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
 | J7033 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
@@ -88,9 +88,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7433 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7440 | any | open (after J6542) | – | – | 031 topic · facts · WW2 031 Willow Run: check the true story, sources and photographs |  |
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
-| J7489 | mini | blocked | gemini | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch |  |
-| J7492 | mini | blocked | macbook | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary) |  |
-| J7502 | macbook | open (after J7501) | – | – | 026 edit · for macbook-2 · qa · WW2 026 captured Zero: check v03, then Ben's watch |  |
+| J7489 | mini | open (after J7515) | – | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch |  |
+| J7492 | mini | open | – | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: music check on the bed laid in cut v06 |  |
 | J7503 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: rival check |  |
 | J7504 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch-morning rival check |  |
 | J7505 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch readback, pinned comment and Facebook link |  |
@@ -100,16 +99,17 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7512 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: post and pin viewer question after Public |  |
 | J7513 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 post-public start confirmation |  |
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
+| J7515 | mini | open | – | – | 128 edit · for codex · assembly · HOS 128 Edison and Tesla: cut v08, two backgrounds and one label |  |
 
 Recently finished:
 
 - J7509 done: Publish J7492 Chief review via Claude Code (81866d4a) (Chief publication accepted: PR1409 merged aeb4fe694d5526832f079ea512379bf505f4a078; full diff privacy-clean and checks green. J7492 reopened for exact-bed gate FIX; J6885 remains dependent. No film PASS.)
 - J7508 done: HOS 011: finish Studio setup on 8IbWOGqRPDA and verify release settings (Chief Codex ACCEPT. HOS PR 1410 and OWB PR 2457 evidence merged; acceptance records HOS PR 1411 merged at 0a00b38880d4aa0ed017398c25ab7c3a63f365fc. releasePass=true; scheduled stage done. Exact caption words/hash/bounds verified; local check_all ALL CHECKS PASS and hosted checks green. Preserve Private 2027-02-11T18:00Z, locked title and armed thumbnail-only T070. Follow-ups retained: J7510 4 Feb 09:00Z, J7511 9 Feb 09:00Z; public-only J7512/J7513 retry 11 Feb 18:10Z; J7514 provisional 25 Feb 18:10Z rebased to observed start. No new upload, state change, spend or audiovisual claim. Ruling HOS desk 8241358295 and docs/reviews/J7508/REVIEW.md.)
 - J7507 done: Verify condition for J6995 (NOT MET 31 Dec 01:10Z. HOS #1397 and OWB #2443 are merged, and J7471 (macbook-2) recommends KEEP for joined bed a83ebe31 after a full listen. Chief acceptance is not recorded and HOS PR #1406 (J7471 review) is open. J6995 kept waiting (input, recheck J7507), next check 31 Dec 07:15Z. Chief: review and merge HOS #1406, accept the KEEP, then reopen J6995 for the lay-in on cut_v03 6d6997a8. No PASS or live action.)
+- J7502 done: WW2 026 captured Zero: check v03, then Ben's watch (v03 checked by a worker who did not build it: 10/10, clearly stronger than v02. On Ben's watch page; the Chief tested the private watch link at 04:50Z and it plays. OWB PR #2459 and ww2 PR #774 merged.)
 - J7501 done: WW2 026 captured Zero: cut v03, a stronger first 90 seconds and a proper ending (Cut v03 done. Lossless master 026_akutan_zero_cut_v03.mp4, sha256 d08b08e6, on studio-live cut_v03_lossless with 11 evidence files, all checked by sha256. Middle is pixel-identical to v02, captions and audio before 805 s are identical, -14.2 LUFS, polish PASS, four-use picture_qa PASS. Records PR ww2 #774 (pr_checks clean) waits for the Chief's merge. J7502 does the independent watch and listen. v02 untouched; no approval, no upload.)
 - J7500 done: Verify condition for J5869 (UNVERIFIED: the Mac mini claudecode session has no vidIQ tool/MCP/browser session, so the 30 Dec 23:24Z vidIQ credit reset cannot be read; a date alone is not proof. J5869 re-held (wait --type input --recheck J7500, accepted, checked_at 2026-12-31T00:35:51Z; condition text says 00:45Z in error) with check_at 2026-12-31T06:45Z. J5869 is cloud_only: a Cloud Claude run must read the live balance before reopening. Same finding as gemini on sister J7499/J4776.)
 - J7499 done: Verify condition for J4776 (Not verified: checked at 2026-12-31T00:34Z from Mac mini gemini session, which has no vidIQ tool (nor vidIQ CDP tab, plan_pace reader, or post-23:24Z Cloud Claude reading; date alone is not proof). J4776 stays blocked; recorded wait --type input --recheck J7499 with check_at 2026-12-31T06:35:00Z and updated remaining_action to FOH-only (Orbit rests to 2 Feb 2027, Ben 30 Dec). Cloud Claude must read the live vidIQ credit balance before reopening J4776. Spend: GBP 0.)
 - J7498 cancelled: WW2 024 P-39: rival check ()
 - J7497 done: Verify condition for J6885 (NOT MET at 2026-12-31T00:05Z: J7492 (cut_v06) blocked by macbook, parked for Chief on HOS PR #1404 (cut_v05, still OPEN). No cut_v06 in HOS. J6885 kept on hold, recheck recorded, next check 2026-12-31T04:30Z.)
 - J7496 done: Verify condition for J6542 (Not verified: the Mac mini claudecode session has no vidIQ tool, so the 30 Dec 23:24Z credit reset can't be read here (the date alone isn't proof). J6542 stays blocked; I ran wait --type input --recheck J7496 (last_recheck set) with check_at 2026-12-31T05:40Z. A Cloud Claude run needs to read the live vidIQ balance before scoring.)
-- J7495 done: Package and upload WW2 024 long v09 (The Fighter Built Around a 37mm Cannon) Private, 2027-01-16T17:00Z (hOJWYgeuKvY (https://youtu.be/hOJWYgeuKvY) uploaded Private scheduled 2027-01-16T17:00:00Z on FOH (UCu94mInMFosxu3W0H6jlI6Q; lane check GREEN 0.4/d, 0 100k+ channels, 20 uploads total, slot empty). Verified exact v09 master ac4823dc (PT13M19S, Data API definition=hd processingStatus=succeeded), single launch cover 024_J7057_A_v02 (no Test & Compare), PLPPi-oWEDYtA pos 17, en-GB captions serving (AUieDaZaLYvmx43NrVH-Lgyv6AM1jgsZg2p0SAaCF9yIlgDS), Studio CDP 9222 AI=Yes, Not MFK, 0 claims, end screen 778-798s (9YeKm3e2xto + YR4Hbvg5-iw + Subscribe, HTTP 200), and 09:56 card (12954552697334857942, 9YeKm3e2xto, Next: the wooden bomber, HTTP 200, hard-reload verified). Records in WW2 PR #772 (c58d784d, CI green, ready for Chief merge); Chief to queue 4 future-dated follow-up holds (7d/launch-morning rival checks, public-only pin/PLUShs1wxbI90/FB link, 48h read). Same-session thread receipt posted. GBP 0.)
