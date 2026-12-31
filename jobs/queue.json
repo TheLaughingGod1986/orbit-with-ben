@@ -324413,9 +324413,14 @@
           "at": "2026-12-31T10:58Z",
           "by": "gemini",
           "what": "step 2 of 4 done: All 9 exact files hashed and measured via sfx_kit.py mix: 8 PASS (-14.1 to -15.4 LUFS, -1.1 to -1.8 dBTP); 1 FAIL on true peak only (WW2:019 P-38 QiNeRPm4tsI: -15.4 LUFS, -0.8 dBTP)"
+        },
+        {
+          "at": "2026-12-31T10:59Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Wrote jobs/reviews/J7544/REPORT.md and added measured.loudness on all 9 rows in film_scores.json (nothing else changed)"
         }
       ],
-      "remaining_action": "Write jobs/reviews/J7544/REPORT.md and add measured.loudness to the 9 rows in film_scores.json",
+      "remaining_action": "Verify tests, commit and open OWB PR, post studio thread report, and finish J7544",
       "due": "2027-01-01T16:00:00Z",
       "kind": "review",
       "plain": "Measures how loud every film waiting to go out is",
@@ -324429,9 +324434,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-31T10:58Z",
+        "at": "2026-12-31T10:59Z",
         "by": "gemini",
         "plan": [
           "Locate exact uploaded/watch-page files and air dates",
@@ -324439,7 +324444,7 @@
           "Write REPORT.md and update film_scores.json",
           "Verify tests, open OWB PR, and report"
         ],
-        "note": "All 9 exact files hashed and measured via sfx_kit.py mix: 8 PASS (-14.1 to -15.4 LUFS, -1.1 to -1.8 dBTP); 1 FAIL on tru"
+        "note": "Wrote jobs/reviews/J7544/REPORT.md and added measured.loudness on all 9 rows in film_scores.json (nothing else changed)"
       },
       "taskKeys": [
         "WW2:028",
