@@ -323625,10 +323625,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-31T10:30Z",
+      "eta": "2026-12-31T12:30Z",
       "created_by": "relay",
       "created_at": "2026-12-31T10:29Z",
       "result": "",
@@ -323637,13 +323637,26 @@
           "at": "2026-12-31T10:29Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-31T10:30Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Submit v06 mark and evidence for Claude final approval and watch staging",
       "kind": "review",
       "recheck_of": "J6996",
       "due": "2026-12-31T11:29:10+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T10:30Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7533",
