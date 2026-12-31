@@ -211513,13 +211513,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T22:03Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T20:23Z",
-      "result": "parked for Chief: merge records-only PR #2504 (T060 Jupiter -jmMROGoZCM & T061 Andromeda ojk-dfOpAmw finished NOT_ENOUGH_DATA readback) and update 019/020 status.json",
+      "result": "",
       "history": [
         {
           "at": "2026-12-17T20:23Z",
@@ -211580,25 +211580,17 @@
           "at": "2026-12-31T22:08Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: merge records-only PR #2504 (T060 Jupiter -jmMROGoZCM & T061 Andromeda ojk-dfOpAmw finished NOT_ENOUGH_DATA readback) and update 019/020 status.json"
+        },
+        {
+          "at": "2026-12-31T22:16Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Parked for Chief merge of records-only PR #2504",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
       "plain": "Read back 14-day Studio thumbnail tests T060 and T061 on Jupiter and Andromeda",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-31T22:08Z",
-        "by": "gemini",
-        "plan": [
-          "Check ledger & scripts",
-          "Read Studio T060 & T061",
-          "Archive NAS evidence & open PR",
-          "Post report & finish"
-        ],
-        "note": "Posted J6302 readback summary to studio thread and verified PR #2504 ready for Chief merge"
-      },
       "taskKeys": [
         "OWB:020",
         "OWB:019"
