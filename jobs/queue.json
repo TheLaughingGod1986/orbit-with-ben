@@ -320697,13 +320697,13 @@
       "stage": "upload",
       "after": "J7443",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-31T02:04Z",
-      "eta": "2026-12-31T04:04Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T01:18Z",
-      "result": "",
+      "result": "Chief Codex ACCEPT. HOS PR 1410 and OWB PR 2457 evidence merged; acceptance records HOS PR 1411 merged at 0a00b38880d4aa0ed017398c25ab7c3a63f365fc. releasePass=true; scheduled stage done. Exact caption words/hash/bounds verified; local check_all ALL CHECKS PASS and hosted checks green. Preserve Private 2027-02-11T18:00Z, locked title and armed thumbnail-only T070. Follow-ups retained: J7510 4 Feb 09:00Z, J7511 9 Feb 09:00Z; public-only J7512/J7513 retry 11 Feb 18:10Z; J7514 provisional 25 Feb 18:10Z rebased to observed start. No new upload, state change, spend or audiovisual claim. Ruling HOS desk 8241358295 and docs/reviews/J7508/REVIEW.md.",
       "history": [
         {
           "at": "2026-12-31T01:18Z",
@@ -320764,6 +320764,11 @@
           "at": "2026-12-31T02:04Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T02:07Z",
+          "by": "codex",
+          "what": "done: Chief Codex ACCEPT. HOS PR 1410 and OWB PR 2457 evidence merged; acceptance records HOS PR 1411 merged at 0a00b38880d4aa0ed017398c25ab7c3a63f365fc. releasePass=true; scheduled stage done. Exact caption words/hash/bounds verified; local check_all ALL CHECKS PASS and hosted checks green. Preserve Private 2027-02-11T18:00Z, locked title and armed thumbnail-only T070. Follow-ups retained: J7510 4 Feb 09:00Z, J7511 9 Feb 09:00Z; public-only J7512/J7513 retry 11 Feb 18:10Z; J7514 provisional 25 Feb 18:10Z rebased to observed start. No new upload, state change, spend or audiovisual claim. Ruling HOS desk 8241358295 and docs/reviews/J7508/REVIEW.md."
         }
       ],
       "remaining_action": "Chief review/merge of HOS PR #1410 and OWB PR #2457 and releasePass acceptance",
@@ -320780,7 +320785,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1411"
     },
     {
       "id": "J7509",
