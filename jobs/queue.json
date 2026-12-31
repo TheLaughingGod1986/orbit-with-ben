@@ -326525,9 +326525,14 @@
           "at": "2026-12-31T13:52Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Built description v03, pinned comment v01, SRT copy (3f9565b4), and PACKAGE_MANIFEST.json in clean worktree gemini/J7560-hos137-package-upload; lint:package --film 137 PASS (0 errors, 0 warnings); dry-run verified SHA-256 0ba42901, launch thumb B v01, 8 tags, playlist PLEbpfUzWzcXU, Private + 2027-01-21T18:00:00.000Z."
+        },
+        {
+          "at": "2026-12-31T13:53Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Uploaded cut_v07 (SHA-256 0ba42901) via youtube:package as Private video OvihnNCacmg scheduled 2027-01-21T18:00:00.000Z; thumbnail B v01 set; added to playlist PLEbpfUzWzcXU; comment skipped pending Public."
         }
       ],
-      "remaining_action": "Uploading HOS 137 cut_v07 Private scheduled 2027-01-21T18:00Z via youtube:package",
+      "remaining_action": "Reading back Private + scheduled OvihnNCacmg via YouTube API and running channel:audit",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326550,9 +326555,9 @@
         "handled": true
       },
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-31T13:52Z",
+        "at": "2026-12-31T13:53Z",
         "by": "gemini",
         "plan": [
           "Inspect cut v07, thumbs, chapters, and archive credits",
@@ -326561,7 +326566,7 @@
           "Read back Private + scheduled via API and run channel:audit",
           "Update UPLOADS, status, production-status and open PR"
         ],
-        "note": "Built description v03, pinned comment v01, SRT copy (3f9565b4), and PACKAGE_MANIFEST.json in clean worktree gemini/J7560"
+        "note": "Uploaded cut_v07 (SHA-256 0ba42901) via youtube:package as Private video OvihnNCacmg scheduled 2027-01-21T18:00:00.000Z;"
       },
       "taskKeys": [
         "HOS:137"
