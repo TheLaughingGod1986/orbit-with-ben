@@ -97,6 +97,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7513 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 post-public start confirmation |  |
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
 | J7521 | mini | blocked | gemini | – | 019 upload · studio · WW2 019: implement J7032 RED hold and reconcile rival evidence |  |
+| J7523 | any | open | – | – | 019 upload · listing · WW2 019: finish scored hook evidence after J7521 review |  |
+| J7524 | mini | blocked | codex | – | 019 upload · studio · WW2 019: fresh rival check after RED rival ages out |  |
 
 Recently finished:
 
