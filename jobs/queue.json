@@ -328292,15 +328292,20 @@
           "at": "2026-12-31T16:29Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-31T16:31Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified HOS PR #1425 merged (b87e731e) receipts for oTzsw6RhEC8 exp 1 (INITIALIZED/NOT_PUBLIC, A 391bdeb1 vs B e3cef240, J6886 makers claudecode+gemini), confirmed no oTzsw6RhEC8 row in THUMB_LEDGER (next T072) and 0 existing start/readback/lane-check jobs for HOS 136 (J7577 pinned-comment hold kept intact)."
         }
       ],
-      "remaining_action": "Inspecting HOS 136 receipts, thumbnail makers, THUMB_LEDGER schema, and existing queue jobs",
+      "remaining_action": "Queueing deduplicated T072 test-start, 14-day readback, and 7-day/48-hour pre-air lane checks with typed holds",
       "kind": "studio",
       "plain": "Record the Trinity thumbnail test and arrange its launch and result checks",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-31T16:29Z",
+        "at": "2026-12-31T16:31Z",
         "by": "gemini",
         "plan": [
           "Inspect HOS 136 receipts and existing jobs",
@@ -328308,7 +328313,8 @@
           "Queue test-start, readback, and lane-check holds",
           "Open clean PR for ledger records",
           "Report to Chief and park J7581"
-        ]
+        ],
+        "note": "Verified HOS PR #1425 merged (b87e731e) receipts for oTzsw6RhEC8 exp 1 (INITIALIZED/NOT_PUBLIC, A 391bdeb1 vs B e3cef240"
       },
       "taskKeys": [
         "HOS:136"
