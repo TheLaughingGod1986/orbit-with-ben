@@ -321912,10 +321912,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-31T05:54Z",
-      "eta": "2026-12-31T07:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T05:40Z",
       "result": "",
@@ -322019,6 +322019,11 @@
           "at": "2026-12-31T06:10Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: v05 master built (SHA 71bb4f25, audio identical to v04, 17,885 frames). Gates running under nohup."
+        },
+        {
+          "at": "2026-12-31T06:10Z",
+          "by": "claudecode",
+          "what": "released: Run 2 at clean point. v05 built: cut_v05/hos137_cut_v05_with_music.mp4 SHA256 71bb4f258ccb643f83dd55bfa37489b14902df833705ea0ba86c51ba46ca5d51; audio streamhash identical to v04; 17,885 frames; only P1:04.2 + P5:03c re-rendered. Cards: P1:OV10 x0.78 at (40,24), P5:OV11 x0.85 at (300,20), all clear in sampled frames. Cut-list P1:02.1/02.2 spoken fixed from SRT. Gates (sfx, music_gate with COMPARISON_FILES_J6994_v02, loudness, picture_qa, polish, card stills, SHA256SUMS, archive shasum -c) running under nohup (tmux cannot write the NAS): log ~/_desk/logs/J7517-gates.log, done file ~/_desk/logs/J7517-gates.done (exit code). Tools on HOS branch claudecode/J7517-card-move (pushed, no PR yet). Next: read log, copy records to cut_v05_records/, report + PR, then hand back to Codex J6996. Full notes ~/_desk/J7517/HANDOFF.md."
         }
       ],
       "remaining_action": "Read gate log; records PR; hand back to Codex J6996",
