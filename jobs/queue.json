@@ -323360,6 +323360,11 @@
           "at": "2026-12-31T09:29Z",
           "by": "macbook-2",
           "what": "blocked: MacBook preflight: existing v05 assembler fails import with ModuleNotFoundError: PIL. Existing chain also writes mac-mini-archive, forbidden on this worker. No render or media changes made; route to configured Mini assembly environment for bounded v06 fix and archive verification."
+        },
+        {
+          "at": "2026-12-31T09:29Z",
+          "by": "codex",
+          "what": "Future dispatch pinned Mini-only after MacBook archive restriction; current claim untouched. Current MacBook worker may finish read-only preflight then release; no NAS/archive writes under its restriction."
         }
       ],
       "remaining_action": "Locate source master and rendering inputs",
@@ -323382,7 +323387,8 @@
         "type": "input",
         "condition": "MacBook preflight: existing v05 assembler fails import with ModuleNotFoundError: PIL. Existing chain also writes mac-mini-archive, forbidden on this worker. No render or media changes made; route to configured Mini assembly environment for bounded v06 fix and archive verification.",
         "check_at": "2026-12-31T15:29:16+00:00"
-      }
+      },
+      "mini_only": true
     }
   ],
   "focus": [
