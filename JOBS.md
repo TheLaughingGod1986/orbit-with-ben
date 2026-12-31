@@ -63,7 +63,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7128 | cloud | blocked | – | – | 030 upload · review · WW2 030 hour film: 14-day read, monthly or not |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
-| J7252 | mini | open | – | – | 028 upload · for gemini · studio · WW2 028 ball turret: rival check, then move it to Saturday 2 January 17:00 |  |
+| J7252 | mini | claimed | gemini | 2026-12-31T10:31Z | 028 upload · for gemini · studio · WW2 028 ball turret: rival check, then move it to Saturday 2 January 17:00 |  |
 | J7253 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch-morning rival check |  |
 | J7254 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch readback, pinned comment and Facebook link |  |
 | J7255 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: 48-hour Studio read |  |

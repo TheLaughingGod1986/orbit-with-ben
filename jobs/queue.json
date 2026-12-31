@@ -299193,10 +299193,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 40,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-31T09:51Z",
+      "eta": "2026-12-31T10:31Z",
       "created_by": "claude",
       "created_at": "2026-12-27T19:45Z",
       "result": "",
@@ -299205,6 +299205,11 @@
           "at": "2026-12-27T19:45Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-31T09:51Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Rival check, then set the ball turret film to 2 January 17:00Z and read it back",
@@ -299213,7 +299218,15 @@
       "plain": "Moves the ball turret film to this Saturday, after checking no big channel has just covered it",
       "mini_only": true,
       "for": "gemini",
-      "urgent": true
+      "urgent": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T09:51Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7253",
