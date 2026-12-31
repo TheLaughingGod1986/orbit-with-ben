@@ -275513,6 +275513,11 @@
           "at": "2026-12-31T05:46Z",
           "by": "relay",
           "what": "condition verification queued: J7518"
+        },
+        {
+          "at": "2026-12-31T05:48Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-31T09:00:00Z"
         }
       ],
       "remaining_action": "Recheck J7517 card-placement repair, then final mark and Ben watch handoff",
@@ -275546,10 +275551,12 @@
         "HOS:137"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J7517 must deliver a new mixed HOS 137 cut with P1:OV10 and P5:OV11 clear of people throughout both states, unchanged soundtrack/runtime, corrected cut-list text, current gates and hashes. Codex then independently rechecks changes and stages only a passing cut. Completed v04 review: codex/J6996-review de5466bf6f. Film rubric 9/10 does not override STYLE failure. Shorts remain held.",
-        "check_at": "2026-12-31T06:46:04+00:00",
-        "recheck_task": "J7518"
+        "type": "input",
+        "condition": "J7517 (currently claimed by claudecode until 2026-12-31T07:47Z) must deliver a new mixed HOS 137 cut (v05 beside preserved v04) with P1:OV10 and P5:OV11 clear of people throughout both states, unchanged soundtrack/runtime (596.18s), corrected cut-list text for P1:02.1/P1:02.2, current gates (incl. explicit HOS earlier-bed comparison files), matching hashes/records, and verified archive copy; Codex then independently rechecks and stages only a passing cut. Completed v04 review: codex/J6996-review de5466bf6f (OWB PR #2460). Shorts remain held.",
+        "check_at": "2026-12-31T09:00:00Z",
+        "last_recheck": "J7518",
+        "checked_at": "2026-12-31T05:48:31+00:00",
+        "checked_by": "macbook"
       }
     },
     {
