@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "provisional": false,
   "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it, except for `viewers`, what viewers did once it was out; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views. `blind` rows were marked without knowing the views (J6714), and replace the earlier marks made after the results were known.",
   "channels": [
@@ -33,9 +33,9 @@
   "films": [
     {
       "id": "WW2:026",
-      "cut": "v02",
-      "seconds": 811,
-      "markedAt": "2026-12-30",
+      "cut": "v03",
+      "seconds": 813,
+      "markedAt": "2026-12-31",
       "markedBy": "gemini (macbook-2)",
       "knewResult": false,
       "measured": {
@@ -50,23 +50,19 @@
           "10 July 1942 sighting and 4 June 1942 crash vs Hellcat design timeline, 0:10 / 3:28 and 12:04-12:26",
           "Zero's low-speed turning advantage vs Wildcat weight trade, 7:22-7:53 and 11:00-11:44 squadron rules"
         ],
-        "longestPicture": 11.84,
+        "longestPicture": 11.88,
         "subjectSeen": 0,
         "subjectNamed": 0
       },
       "why": {
-        "opening": "Opens directly on the inverted Japanese Zero in the Akutan bog at 0:00.2, followed by the 10 July 1942 patrol sighting (0:10-0:37), Navy caption (0:38-0:46), 'no armor on any part of the plane' (0:46-0:52), and the central question at 0:53-0:58 without giving away the flight-test findings or combat tactics",
-        "question": "'So what could one wrecked Zero, with no armour at all, teach the men who had to fight it?' (0:53-0:58) is answered in full by 11:44 (704 s, 86.8% of 810.76 s: December 1942 squadron combat doctrine 'Do not fight it its way. Stay fast. If it gets behind you, push over into a dive and roll at high speed.'; both high-speed flaws already land at 10:31 / 77.8%, and the armour callback closes at 12:03 / 89.2%)",
+        "opening": "Opens directly on the inverted Japanese Zero in the Akutan bog at 0:00.2 (split at 4.96 s into a closer crop), followed by the 10 July 1942 patrol sighting (0:10-0:37), Navy caption (0:38-0:46), 'no armor on any part of the plane' (0:46-0:52), and the central question at 0:53-0:58 without giving away the flight-test findings or combat tactics; every hold in the first 70 s is <=6.90 s",
+        "question": "'So what could one wrecked Zero, with no armour at all, teach the men who had to fight it?' (0:53-0:58) is answered in full by 11:44 (704 s, 86.6% of 813.25 s: December 1942 squadron combat doctrine 'Do not fight it its way. Stay fast. If it gets behind you, push over into a dive and roll at high speed.'; both high-speed flaws already land at 10:31 / 77.6%, and the armour callback closes at 12:03 / 88.9%)",
         "people": "Both the captured Akutan Zero and Lieutenant William 'Bill' Thies carry the film from start to finish: sighting and Foley argument (0:00-2:54), Dutch Harbor foxhole (3:09-3:19), hiking in to Akutan (4:11-4:39), Aleutian windstorm during San Diego tests (6:54-7:19), Hellcat timeline (12:17-12:23), word-of-mouth results (12:36-12:54), and 2010 NPS closing reflection (12:56-13:11)",
         "payoff": "Four concrete planted-and-paid-off threads: no armour in the Zero vs Wildcat armour, Thies not knowing how much his find mattered, the June/July 1942 dates against the Hellcat timeline, and the turning-circle advantage turned into squadron rules",
-        "pictures": "Longest single shot is s031 CODE_02_BOG_FLIP at 11.84 s (<=12 s; longest archive still s010 at 11.62 s; 81.17% archive, polish_gate PASS 0/123, 0 4-edge scan borders or watermarks across all 109 shots); however, direct motion review of 0:10-1:35 confirmed Chief's concern: while Shot 2 (tight B/W hull) and Shot 3 (wide colour over snow) read distinctly, Shots 3 (0:20, 80-G-K-15434), 9 (1:00, 80-G-K-15433), and 11 (1:18, 80-G-K-14896) share the same wide left-facing colour Catalina profile (Shots 3 & 9 are consecutive shots from the same snowy-mountain shoot, Shots 9-11 run three nose-left Catalinas in a row, and Shot 13 at 1:36 adds a sixth)",
-        "firstLook": "J7137 (gemini macbook-2, independent of builder gemini on mini), 026_akutan_zero_cut_v02.mp4 c55a2275: frame 0 read at 1920x1080, 360 px and 168x94 phone size shows full-bleed inverted Japanese Zero (NH 82481) in the Akutan marsh moving smoothly with crisp gold-on-navy 'Japanese Zero' on screen from 0:00.0 and spoken at 0:00.2-0:02.0"
+        "pictures": "Clearly stronger than v02: longest single shot is s012 CODE_07_AKUTAN_LOCATOR at 11.88 s (<=12 s; max hold in first 70 s is 6.90 s on s006 NH 82482; 81.17% archive, polish_gate PASS, 4-use picture_qa PASS with 0 fails). Direct watch & listen of 0:00-1:45 confirmed Shot 9's duplicate colour Catalina (80-G-K-15433) is replaced by the alternate inverted Zero marsh photo (03_NNAM_Akutan_Wreckage.jpg), Shots 1-5 & 10 split cleanly via tighter punch-in crops, Shot 13 trims from 7.72 s to 3.44 s after the Akutan map, and the ending carries picture and Bach strings 2.54 s past 'failed.' (810.71 s -> 813.25 s) with a smooth 2.5 s fade to black/silence",
+        "firstLook": "J7502 (gemini macbook-2, independent of J7501 builder codex/claudecode on mini), 026_akutan_zero_cut_v03.mp4 d08b08e6: frame 0 read at 1920x1080 and 168x94 phone size shows full-bleed inverted Japanese Zero (NH 82481) in the Akutan marsh moving smoothly with crisp gold-on-navy 'Japanese Zero' on screen from 0:00.0 and spoken at 0:00.2-0:02.0"
       },
-      "fixes": [
-        "Chief call on 0:10-1:35 flying boats (answering 30 Dec 14:48Z question): Shot 2->3 reads distinct, but Shots 3, 9, 11 (plus Shot 13 at 1:36) read largely as the same left-facing Catalina (Shots 3 & 9 are consecutive frames over the same snowy peaks; Shots 9-11 run three nose-left Catalinas in a row over 28 s). Optional zero-narration v03 fix: replace Shot 9 (1:00-1:06) with a non-aerial/VP-41 context or Dutch Harbor base/crew photo and tighten Shots 1-5 & 10 holds closer to ~7 s.",
-        "Chief call on 0.05 s ending tail: final spoken word 'failed.' ends at 810.71 s and the MP4 cuts off at 810.75-810.76 s (~1 frame tail) with the music fade running under the last sentence instead of a 2-3 s hold/decay past the last word.",
-        "Chief call on audio listening independence (30 Dec 14:48Z): macbook-2 (Gemini on MacBook, independent of builder Mini gemini) listened directly to 100% of cut v02 (00:00-13:30.76) plus cold open, all 3 Bach loop joins and both VO joins (all clean); queue a fast Codex Mini ear-check only if Chief requires a separate model family on the new Bach mix."
-      ],
+      "fixes": [],
       "packaging": {
         "title": "The Zero Built Without Armor, Found Upside Down",
         "titlePlain": true,
@@ -84,7 +80,7 @@
         "by": "gemini (macbook-2, J7100 cold read on NARRATION_v05)",
         "at": "2026-12-26"
       },
-      "note": "Independent picture, 4-edge, motion, full-runtime audio listen (00:00-13:30.76; cold open, all 3 Bach Air on the G String loop joins and 379.56 s / 722.94 s VO joins clean; Akutan y-glide carried for Ben's watch), caption QA (229 cues, 0 diffs vs NAS SRT, 1984/1985 vs NARRATION_v08 with Chief J7387-mandated 'the salvage party') and film score on cut v02 (026_akutan_zero_cut_v02.mp4, sha256 c55a2275, J7136 / ww2 PR #768) in jobs/reviews/J7137/REVIEW.md. Film score 10/10 ready (no 0s; First Look PASS 0 s / 0 s; First score 10/10 = topic 6/6 + packaging 4/4; second opinion 8/10). Parked for Chief ahead of Ben's watch by Fri 8 Jan (slot Tue 12 Jan 17:00 London) to rule on 0:10-1:35 flying-boat similarity (Shots 3/9/11/13), 0.05 s ending tail, and whether macbook-2's independent 100% listen suffices or a separate Codex Mini audio check is wanted."
+      "note": "Independent changed-sections QA & film score on cut v03 (026_akutan_zero_cut_v03.mp4, sha256 d08b08e6, J7501 / ww2 PR #774) in jobs/reviews/J7502/REVIEW.md. Direct watch & listen of 0:00-1:45 and last 25 s (13:08-13:33.25) confirmed v03 clearly improves on v02 (no Shot 9 duplicate Catalina, <=6.90 s holds in first 70 s, seamless 806.0 s audio crossfade, clean 2.54 s ending hold + 2.5 s fade past 'failed.'), while proving middle frames pixel-identical to v02, captions byte-identical (451/451 pkts), and audio packets before 805.97 s byte-identical (37,736/37,736 before 805 s; -14.25 LUFS / -1.18 dBTP). Film score 10/10 ready (no 0s; First Look PASS 0 s / 0 s; First score 10/10; second opinion 8/10). Placed on Ben's watch page via jobs.py awaits (card WW2:026, due Fri 8 Jan 18:00 London, airs Tue 12 Jan 17:00 London, note: 'Akutan' said 'Ak-yoo-tan')."
     },
     {
       "id": "HOS:128",
