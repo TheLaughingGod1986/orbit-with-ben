@@ -1,5 +1,5 @@
 {
-  "next_id": 7607,
+  "next_id": 7609,
   "jobs": [
     {
       "id": "J0886",
@@ -329366,11 +329366,11 @@
       "title": "WW2 031 Willow Run: first score and script mark, before recording",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 31 Dec, 14:41 sweep) Not the writer and not the facts checker. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Do the README's search-intent check again on the ten videos YouTube shows for the name; do not take the ledger's word for it. Then a second opinion from a model that did neither job and does not know our views. Name each fix with its line. If both pass, park for the Chief with the final title, the thumbnail and the character count; the Chief locks the script and orders the narration. GBP 0.",
+      "body": "(claude, 31 Dec, 14:41 sweep) Not the writer and not the facts checker. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Do the README's search-intent check again on the ten videos YouTube shows for the name; do not take the ledger's word for it. Then a second opinion from a model that did neither job and does not know our views. Name each fix with its line. If both pass, park for the Chief with the final title, the thumbnail and the character count; the Chief locks the script and orders the narration. GBP 0.\n\nChief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7607 is Gemini v02/source repair; J7608 is independent Codex facts verification after that revision. J7595 now depends on J7608 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7608. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0.",
       "ref": "",
       "film": "031",
       "stage": "script",
-      "after": "J7594",
+      "after": "J7608",
       "eta_min": 45,
       "status": "blocked",
       "by": "macbook-2",
@@ -329378,7 +329378,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T17:05Z",
-      "result": "parked for Chief: two hard blockers before J7595 can run. (1) Independence & Chief routing exclusion (#8261227542, commit 63915f09c7): Gemini (Gemini Neon High) wrote J7593 (ww2 PR #798 head 142e2e1499d90b69eecb991e859b5cb5e787aab4, NARRATION_v01.txt SHA-256 f29f3f08c4fff553a351956e3ac58ada39ed0611293cac097c719eebc3ecd733) and Codex (gpt-6-astra) checked J7594 (ww2 PR #803 head b00fc1271ccb4536da3d024b54cb5476778659bf). The Chief ruling reserved J7595 for claudecode (mini-claude-opus-5-5) and explicitly barred Gemini and Codex from substituting, but open_claim: true remained on J7595 so macbook-2 claimed it at 18:19Z and woke Gemini (Gemini Neon High). Releasing it open would allow immediate re-claim by MacBook/Gemini. (2) Upstream J7594 returned verdict FIX, not PASS (#8262041326, PR #803 FACT_CHECK_J7594.md): writer must produce v02 and repair SOURCES.md (1940 P-40 fighter vs bomber promise, pre-Sept 1943 recovery/subcontracting, March 421 vs August 428 peak conflict, unsupported scenes/motives, centre-wing sections, closing units/Liberty Ship completion, and quote ledger) before J7595 marks the script; no v02 exists yet. Please: (a) queue v02 revision/re-check from PR #803 and gate J7595 after it; (b) clear open_claim: true on J7595 so only claudecode/claude (not Gemini or Codex) can claim it. No review written, no files changed, no PR, GBP 0.",
+      "result": "Chief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7607 is Gemini v02/source repair; J7608 is independent Codex facts verification after that revision. J7595 now depends on J7608 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7608. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0.",
       "history": [
         {
           "at": "2026-12-31T17:05Z",
@@ -329419,9 +329419,14 @@
           "at": "2026-12-31T18:31Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2027-01-01T00:30:00Z"
+        },
+        {
+          "at": "2026-12-31T18:26Z",
+          "by": "codex",
+          "what": "Chief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7607 is Gemini v02/source repair; J7608 is independent Codex facts verification after that revision. J7595 now depends on J7608 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7608. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0."
         }
       ],
-      "remaining_action": "Await J7605 privacy publication and Chief merge of the revision-and-recheck ruling; no recording",
+      "remaining_action": "Await J7607 revision and J7608 facts verification; then Chief releases independent Claude marking",
       "due": "2027-01-07T12:00:00Z",
       "kind": "review",
       "plain": "Marks the Willow Run script and its title before it is recorded",
@@ -329432,7 +329437,6 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
       "for": "claudecode",
       "model": "mini-claude-opus-5-5",
       "progress": {
@@ -329450,7 +329454,12 @@
         "last_recheck": "J7606",
         "checked_at": "2026-12-31T18:31:30+00:00",
         "checked_by": "claudecode"
-      }
+      },
+      "pin_hard": true,
+      "mini_only": true,
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7596",
@@ -330268,6 +330277,80 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7607",
+      "title": "WW2 031 Willow Run: revise v02 and sources from the facts audit",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief codex, J7595 ruling, 31 Dec 2026. Return to original writer Gemini; do not assign Claude or Codex to write, preserving independent assessment. Input owner ww2 PR #798 head 142e2e1499d90b69eecb991e859b5cb5e787aab4 (narration SHA256 f29f3f08c4fff553a351956e3ac58ada39ed0611293cac097c719eebc3ecd733) and facts PR #803 head b00fc1271ccb4536da3d024b54cb5476778659bf, 01_Script/FACT_CHECK_J7594.md. Both OPEN: retrieve exact heads, not absent main files. Preserve v01 and write NARRATION_v02.txt, update SCRIPT.md and SOURCES.md, plus a paragraph-ID correction ledger resolving every FLAG/CUT. Fix fighter versus bomber promise; July recovery before September pressure; March 421 complete/kit equivalents versus August 428 conflicting peak; unsupported scenes, locations and motives; centre-wing sections versus complete wings; labour-hours and German airframe-weight units; Liberty Ship launch versus completion. Verify original printed pages for OCR-sensitive quotes/dates. Establish four genuinely recorded Sorensen quotations with page/link/attribution; do not count collective Ford fragments or other speakers as his own speech. If this cannot be sourced, record the exact gap and propose a truthful rewrite for Chief; never manufacture dialogue or silently waive the brief. Preserve locked question, America-only title test and statement thumbnail, 2500-3000 words and <=19500 characters, sourced picture cues, opening machine, question timing and two planted/payoff details. Counts only, no self-score. Open WW2 PR with exact script hash and change ledger. No VO, no spend, no media generation. GBP 0.",
+      "ref": "",
+      "film": "031",
+      "stage": "script",
+      "after": "J7594",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T18:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T18:26Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Revise Willow Run narration and source ledger against every facts-audit correction",
+      "due": "2027-01-05T18:00:00Z",
+      "for": "gemini",
+      "kind": "script",
+      "model": "gemini-argon",
+      "pin_hard": true,
+      "mini_only": true,
+      "plain": "Repairs the Willow Run script and sources before it is marked",
+      "taskKeys": [
+        "WW2:031"
+      ]
+    },
+    {
+      "id": "J7608",
+      "title": "WW2 031 Willow Run: verify revised v02 facts before independent marking",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief codex, J7595 ruling. After J7607, Codex rechecks the exact v02 hash and every changed or carried-forward claim directly against sources and J7594 paragraph ledger, including all six substantive story corrections and four own Sorensen quotations. Gemini is the writer and cannot verify its own revision; Claude remains reserved for quality marking. Read original pages for uncertain OCR quotes/dates; do not rewrite narration. Deliver versioned findings and exact hash in WW2 PR. FIX is a completed audit but is NOT script approval: keep J7595 blocked and route further corrections to the writer. Only after explicit facts KEEP/PASS and resolution of every gate, ask elected Chief to reopen J7595 for Claude Code, preserving hard pin and blinded second opinion. Do not auto-release J7595 when this job becomes done. No script lock, recording, generation or spend. GBP 0.",
+      "ref": "",
+      "film": "031",
+      "stage": "script",
+      "after": "J7607",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T18:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T18:26Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Verify the revised script and all source corrections before the independent mark",
+      "due": "2027-01-06T14:00:00Z",
+      "for": "codex",
+      "kind": "facts",
+      "model": "gpt-6-astra",
+      "pin_hard": true,
+      "mini_only": true,
+      "plain": "Checks that every Willow Run factual correction is resolved",
+      "taskKeys": [
+        "WW2:031"
+      ]
     }
   ],
   "focus": [
