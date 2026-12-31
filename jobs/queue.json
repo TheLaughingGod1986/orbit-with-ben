@@ -322492,20 +322492,34 @@
           "at": "2026-12-31T08:32Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T08:32Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "WW2 019: implement J7032 RED hold and reconcile rival evidence",
+      "remaining_action": "Inspecting live Studio state for QiNeRPm4tsI, all FOH publishAt slots, PR 2464, and dependent jobs",
       "due": "2026-12-31T14:00:00Z",
       "kind": "studio",
       "plain": "Keep the P-38 film private until its rival check clears and prepare its next release",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-31T08:32Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live Studio state and FOH slots",
+          "Unschedule QiNeRPm4tsI to Private if unchanged",
+          "Reconcile PR 2464 rival evidence flags",
+          "Update 019 records and Buffer/social state",
+          "Retarget dependent jobs and propose next slot",
+          "Score 2-3 hook options and report to Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J7522",
