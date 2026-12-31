@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7574 | mini | blocked | codex | – | 137 upload · facts · HOS 137 48-hour launch lane check |  |
 | J7575 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7570 via Claude Code after privacy review (5a6d778831) |  |
 | J7576 | mini | blocked | gemini | – | 136 upload · studio · HOS 136 Trinity: Studio finish on oTzsw6RhEC8 (AI label, captions, end screen, 2 cards, thumb T&C) - no re-upload |  |
-| J7577 | mini | claimed | gemini | 2026-12-31T17:32Z | 136 upload · studio · HOS 136 public launch: post and pin approved viewer question on oTzsw6RhEC8 |  |
+| J7577 | mini | blocked | gemini | – | 136 upload · studio · HOS 136 public launch: post and pin approved viewer question on oTzsw6RhEC8 |  |
 
 Recently finished:
 
