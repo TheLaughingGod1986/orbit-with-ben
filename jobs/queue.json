@@ -329292,10 +329292,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 90,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-31T17:43Z",
+      "eta": "2026-12-31T19:13Z",
       "created_by": "claude",
       "created_at": "2026-12-31T17:07Z",
       "result": "",
@@ -329304,13 +329304,26 @@
           "at": "2026-12-31T17:07Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-31T17:43Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Upload v09 Private, finish it in Studio, then move the date",
       "due": "2027-01-02T18:00:00Z",
       "kind": "studio",
       "plain": "Uploads the louder copy of the Edison and Tesla film as a new private video and moves the 7 January date to it",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T17:43Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7597",
