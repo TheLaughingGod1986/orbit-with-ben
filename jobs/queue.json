@@ -1,5 +1,5 @@
 {
-  "next_id": 7627,
+  "next_id": 7628,
   "jobs": [
     {
       "id": "J0886",
@@ -332164,6 +332164,36 @@
         "audio_input"
       ],
       "plain": "Listen to the Fw 190 narration and resolve two unclear words"
+    },
+    {
+      "id": "J7627",
+      "title": "Publish J7625 completed review after privacy check",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Publish completed J7625 Chief review after whole-diff privacy review under the standing Claude Code route. Codex push was rejected by automatic approval review because the public branch contains internal evidence and operational paths.\nRepository: orbit-with-ben (not the ww2 source repository).\nWorktree: /Volumes/MiniWork/scratch/J7625-chief-review\nBranch: codex/J7625-chief-review\nCommit: 1b0a52cf21\nRead the complete diff against origin/main; reject private details, credentials, addresses, raw private exports and any unsafe paths. Only after that review, publish the named branch without force and open a PR to main. No merge authority is granted: this is a ruling, so return it to elected Chief.\nJ7625 remains unapproved; J7626 must independently resolve its audio flags. Publishing this record grants no VO PASS or permission to record. Do not change required_capabilities or media. No spend. Do not repeat a push already completed by another publication worker.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T21:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T21:40Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish the completed review branch",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Check and publish the completed Fw 190 narration review"
     }
   ],
   "focus": [
