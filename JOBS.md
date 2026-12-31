@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7510 | mini | open | – | – | 011 upload · studio · HOS 011: 4 February 7-day pre-air lane check |  |
 | J7511 | mini | open | – | – | 011 upload · studio · HOS 011: 9 February 48-hour pre-air lane check |  |
 | J7512 | mini | open | – | – | 011 upload · studio · HOS 011: post and pin viewer question after Public |  |
+| J7513 | mini | open | – | – | 011 upload · studio · HOS 011: T070 post-public start confirmation |  |
 
 Recently finished:
 
