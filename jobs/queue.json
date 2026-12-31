@@ -326601,15 +326601,15 @@
       "title": "WW2 033 P-40: independent facts check of script v01",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(Chief review sweep, 31 Dec 2026) Independent facts check of WW2 033 script v01. Not claudecode, who wrote it in J7555.\n\nRead ww2 PR #791 at head b3be6f81cfd5363ddaab1a827e07ca3910f32261, branch claudecode/J7555-033-script. Files: 02_Video-Projects/033_P-40-Desert-Fighter/01_Script/NARRATION_v01.txt (SHA-256 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec, 2,401 words, 13,554 characters) and SCRIPT.md (SHA-256 e07caeddddb0193103d5dd5cb0bdb509bdcb09082f56c293eff1cf1e9c681997). Also read 01_Script/SOURCES.md, TOPIC.md, and orbit-with-ben jobs/reviews/J7555/CHIEF_RULING.md plus the J7538 rulings.\n\nCheck every spoken line, including the new Lee lines listed in SCRIPT.md (pp. 454-461, 466-467, 516-518). Quotes must match word for word. Keep Davis quotations separate from Lee's prose. Confirm Caldwell and Duffey stay out, the September 1943 threat stays a recommendation, the Anzio tally stays unsettled and credited rather than confirmed German losses, and aircraft limits stay variant-specific. Do not treat the Washington picture gap as a script defect.\n\nWrite CLAIMS_CHECK_v01.md in a ww2 PR. Change no spoken line. Do not merge. Do not lock. GBP 0. Park for Chief if a material problem remains; otherwise finish so the independent script mark can run.\n\nChief ruling 31 Dec 2026: v01 audit accepted as FIX, not PASS. After J7566 provides v02, independently verify the three changed paragraphs, corrected source notes, unchanged quotation spans and exact narration/SCRIPT parity; preserve v01 report and add CLAIMS_CHECK_v02.md to PR792. Exclude every writer of either revision from this independent facts check. Return unresolved defects to Chief; finish only on a clean facts check. No script lock or merge.",
+      "body": "(Chief review sweep, 31 Dec 2026) Independent facts check of WW2 033 script v01. Not claudecode, who wrote it in J7555.\n\nRead ww2 PR #791 at head b3be6f81cfd5363ddaab1a827e07ca3910f32261, branch claudecode/J7555-033-script. Files: 02_Video-Projects/033_P-40-Desert-Fighter/01_Script/NARRATION_v01.txt (SHA-256 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec, 2,401 words, 13,554 characters) and SCRIPT.md (SHA-256 e07caeddddb0193103d5dd5cb0bdb509bdcb09082f56c293eff1cf1e9c681997). Also read 01_Script/SOURCES.md, TOPIC.md, and orbit-with-ben jobs/reviews/J7555/CHIEF_RULING.md plus the J7538 rulings.\n\nCheck every spoken line, including the new Lee lines listed in SCRIPT.md (pp. 454-461, 466-467, 516-518). Quotes must match word for word. Keep Davis quotations separate from Lee's prose. Confirm Caldwell and Duffey stay out, the September 1943 threat stays a recommendation, the Anzio tally stays unsettled and credited rather than confirmed German losses, and aircraft limits stay variant-specific. Do not treat the Washington picture gap as a script defect.\n\nWrite CLAIMS_CHECK_v01.md in a ww2 PR. Change no spoken line. Do not merge. Do not lock. GBP 0. Park for Chief if a material problem remains; otherwise finish so the independent script mark can run.\n\nChief ruling 31 Dec 2026: v01 audit accepted as FIX, not PASS. After J7566 provides v02, independently verify the three changed paragraphs, corrected source notes, unchanged quotation spans and exact narration/SCRIPT parity; preserve v01 report and add CLAIMS_CHECK_v02.md to PR792. Exclude every writer of either revision from this independent facts check. Return unresolved defects to Chief; finish only on a clean facts check. No script lock or merge.\n\nJ7567 Chief routing ruling: Cursor on Grok 4.7 performs the v02 independent check. Codex authored replacement wording, Gemini applied v02, and Claude Code wrote v01: all are excluded, including fallback to them. If Cursor remains unavailable at 2026-12-31T14:00:00Z, return to Chief for another independent assignment. Target PR791 bbb861b4bceda0ddbf6cd1f5ffb0a60d143e30c5. See jobs/reviews/J7567/CHIEF_RULING.md. J7563 reviewer must differ from facts checker and writers.",
       "ref": "",
       "film": "033",
       "stage": "script",
       "after": "J7566",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-31T13:04Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "grok",
       "created_at": "2026-12-31T13:02Z",
@@ -326674,9 +326674,14 @@
           "at": "2026-12-31T13:31Z",
           "by": "relay",
           "what": "condition verification queued: J7567"
+        },
+        {
+          "at": "2026-12-31T13:40Z",
+          "by": "codex",
+          "what": "rerouted to cursor on cursor-grok-4-7: J7567 ruling: exclude Codex replacement-wording author, Gemini revision implementer and Claude Code v01 writer. Cursor/Grok independent facts recheck; no fallback to those writers. Preserve PR792 v01 audit; add v02 check. J7563 remains dependent and must use a different non-writer reviewer."
         }
       ],
-      "remaining_action": "Await three-line revision, then independently verify corrected text and sources",
+      "remaining_action": "Independent Cursor/Grok facts recheck of v02; availability retry 31 Dec 14:00 UTC",
       "kind": "facts",
       "plain": "Check every line of the P-40 script against the sources",
       "rerouted_from": {
@@ -326686,7 +326691,7 @@
         "status": "open",
         "by": ""
       },
-      "for": "gemini",
+      "for": "cursor",
       "progress": {
         "step": 5,
         "of": 5,
@@ -326705,7 +326710,8 @@
         "condition": "J7566 must deliver the bounded v02 patch and exact hashes on WW2 PR791. Reopen J7562 only after inspecting that deliverable, for Gemini independent changed-lines and parity verification in PR792. No automatic script PASS; J7563 remains after J7562.",
         "check_at": "2026-12-31T14:31:48+00:00",
         "recheck_task": "J7567"
-      }
+      },
+      "model": "cursor-grok-4-7"
     },
     {
       "id": "J7563",
@@ -326972,13 +326978,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-31T13:32Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-31T13:40Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T13:31Z",
-      "result": "parked for Chief: J7562 waiting condition MET on WW2 PR #791 head bbb861b4bceda0ddbf6cd1f5ffb0a60d143e30c5 (ordinary commit over b3be6f81; PR checks PASSED; unmerged, no lock/spend). Verified hashes: NARRATION_v01.txt byte-identical 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec; NARRATION_v02.txt 0437c6698ce56e1e638d587d7da0065432e89516e1c6aca80642c55018d30cfa (76 paras, 2399 words, 13554 chars); SCRIPT.md 951ec09ecf1981c74dfb9c7ef89e7c0e627ed846cc6f7d301124e92e153c3da3 (76/76 line parity, 0 mismatches); SOURCES.md 8c993aaf9c4bf2fec54124d772ee7ace255b357526b7ef6cb9e6b797fd171cc5 (fn 49 vs 48 fixed, Haulman qualifier restored, Lee pages + Craven & Cate URLs added); status.json 01fe2e7fd9db27231b7bafce17fdbc18ed4c571db9ccec22745a5c086263b514. Only L21/L61/L73 changed matching J7562 CHIEF_RULING verbatim; all quotation spans unchanged; Caldwell/Duffey absent; PR #792 untouched; J7563 remains open after J7562; J7565 untouched. Two Chief calls required: (1) jobs.py reopen J7562 is elected-Chief-only (Chief: Codex; macbook-2 cannot release holds); (2) independence/routing conflict — claudecode wrote v01 (J7555) and macbook-2/Gemini executed the J7566 v02 patch (and this check), while J7562 excludes every writer of either revision yet remains pinned for:gemini. Chief to reopen J7562 and confirm independent checker routing for J7562/J7563. GBP 0, all checkouts clean on main.",
+      "result": "Dependency MET at PR791 bbb861b4; hashes and 76-line parity verified. J7562 rerouted open to independent Cursor/Grok; excludes Codex, Gemini and Claude Code writers. J7563 remains dependent. No script lock or production GO. See jobs/reviews/J7567/CHIEF_RULING.md.",
       "history": [
         {
           "at": "2026-12-31T13:31Z",
@@ -327014,6 +327020,21 @@
           "at": "2026-12-31T13:36Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: J7562 waiting condition MET on WW2 PR #791 head bbb861b4bceda0ddbf6cd1f5ffb0a60d143e30c5 (ordinary commit over b3be6f81; PR checks PASSED; unmerged, no lock/spend). Verified hashes: NARRATION_v01.txt byte-identical 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec; NARRATION_v02.txt 0437c6698ce56e1e638d587d7da0065432e89516e1c6aca80642c55018d30cfa (76 paras, 2399 words, 13554 chars); SCRIPT.md 951ec09ecf1981c74dfb9c7ef89e7c0e627ed846cc6f7d301124e92e153c3da3 (76/76 line parity, 0 mismatches); SOURCES.md 8c993aaf9c4bf2fec54124d772ee7ace255b357526b7ef6cb9e6b797fd171cc5 (fn 49 vs 48 fixed, Haulman qualifier restored, Lee pages + Craven & Cate URLs added); status.json 01fe2e7fd9db27231b7bafce17fdbc18ed4c571db9ccec22745a5c086263b514. Only L21/L61/L73 changed matching J7562 CHIEF_RULING verbatim; all quotation spans unchanged; Caldwell/Duffey absent; PR #792 untouched; J7563 remains open after J7562; J7565 untouched. Two Chief calls required: (1) jobs.py reopen J7562 is elected-Chief-only (Chief: Codex; macbook-2 cannot release holds); (2) independence/routing conflict — claudecode wrote v01 (J7555) and macbook-2/Gemini executed the J7566 v02 patch (and this check), while J7562 excludes every writer of either revision yet remains pinned for:gemini. Chief to reopen J7562 and confirm independent checker routing for J7562/J7563. GBP 0, all checkouts clean on main."
+        },
+        {
+          "at": "2026-12-31T13:40Z",
+          "by": "codex",
+          "what": "reopened: Chief review decision recorded; claim to close verification."
+        },
+        {
+          "at": "2026-12-31T13:40Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T13:40Z",
+          "by": "codex",
+          "what": "done: Dependency MET at PR791 bbb861b4; hashes and 76-line parity verified. J7562 rerouted open to independent Cursor/Grok; excludes Codex, Gemini and Claude Code writers. J7563 remains dependent. No script lock or production GO. See jobs/reviews/J7567/CHIEF_RULING.md."
         }
       ],
       "remaining_action": "Parking J7567 for elected Chief (Codex) to reopen J7562 and rule on Gemini writer-exclusion routing",
@@ -327030,16 +327051,12 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-31T13:36Z",
-        "by": "macbook-2",
-        "plan": [
-          "Inspect J7566 deliverable and hashes",
-          "Verify bounded diff and parity",
-          "Check independence and gates",
-          "Reopen or hold J7562 and report"
-        ]
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T13:40Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
       }
     }
   ],
