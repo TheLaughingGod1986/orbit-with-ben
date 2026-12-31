@@ -329414,6 +329414,11 @@
           "at": "2026-12-31T18:28Z",
           "by": "relay",
           "what": "condition verification queued: J7606"
+        },
+        {
+          "at": "2026-12-31T18:31Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-01T00:30:00Z"
         }
       ],
       "remaining_action": "Await J7605 privacy publication and Chief merge of the revision-and-recheck ruling; no recording",
@@ -329439,10 +329444,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief codex ruling: FIX, no script lock or VO. publish via Claude Code: /Volumes/MiniWork/scratch/J7595-chief-ruling codex/J7595-chief-ruling . Publication job J7605 must privacy-review commit 93524d3f1a and return it for Chief merge; local follow-up IDs must be renumbered against current queue. Ruling requires Gemini v02/source repairs, then Codex factual recheck, then distinct Claude Code marking with open_claim removed and hard pin. J7595 stays blocked until explicit satisfactory facts verdict and independent marking; done status alone is not approval.",
-        "check_at": "2026-12-31T19:28:48+00:00",
-        "recheck_task": "J7606"
+        "type": "input",
+        "condition": "Unmet at 18:31Z 31 Dec (checked by J7606): publication job J7605 is still open/unclaimed; ruling branch codex/J7595-chief-ruling is not on origin; no NARRATION v02 or SOURCES repair exists (only ww2 PR #798 v01 open); no Codex factual recheck PASS; open_claim still true on J7595. Needs: J7605 published + Chief merge, Gemini v02/source repairs, Codex recheck with satisfactory facts verdict, then open_claim removed and hard pin to claudecode.",
+        "check_at": "2027-01-01T00:30:00Z",
+        "last_recheck": "J7606",
+        "checked_at": "2026-12-31T18:31:30+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
