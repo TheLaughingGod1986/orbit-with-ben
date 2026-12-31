@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7596 | mini | blocked | gemini | – | 128 upload · studio · HOS 128 Edison and Tesla: upload the louder cut v09 as a new Private video and move the date to it |  |
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
-| J7625 | mini | open | – | – | 032 vo · vo · WW2 032 Fw 190: narration in Ben's voice from the locked v05 script |  |
+| J7625 | mini | claimed | codex | 2027-01-01T00:05Z | 032 vo · vo · WW2 032 Fw 190: narration in Ben's voice from the locked v05 script |  |
 | J7626 | mini | blocked | codex | – | 032 vo · for codex · qa · WW2 032: independent listening check of recorded narration |  |
 | J7628 | mini | blocked | claudecode | – | assembly · Restore Fw 190 listening hold and non-producer routing |  |
 
