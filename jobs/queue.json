@@ -1,5 +1,5 @@
 {
-  "next_id": 7530,
+  "next_id": 7531,
   "jobs": [
     {
       "id": "J0886",
@@ -323286,6 +323286,37 @@
         "check_at": "2027-01-01T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J7530",
+      "title": "HOS 137: end pulse card before the inventor cut",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief FIX ruling by codex on J6996, 31 Dec 2026. HOS137 LONG only. Both Shorts remain held. Zero spend, no new narration, generated assets or public action.\nInput v05 master on studio-live: 07_Edit-Project/cut_v05/hos137_cut_v05_with_music.mp4 SHA256 71bb4f258ccb643f83dd55bfa37489b14902df833705ea0ba86c51ba46ca5d51. J7517 records are merged in HOS #1415, a84d4278. Preserve v05.\nConcrete fault: at 46.50 s (independently viewed by Codex) the outgoing upper-right DATA / 1.8 ms pulse card covers the inventor face/glasses/forehead after picture cuts from P1:04.1 to P1:04.2. Gemini sampled-video check sees opaque overlap about 46.40-46.53 and fade through 46.67, gone 46.73. Nominal cut-list boundary 46.42; use actual encoded frames rather than rounding the cut-list time.\nBounded fix: end that outgoing card, including its fade and shadow, before the first inventor frame. Keep its exact numeric meaning and useful readable exposure on the preceding apparatus shot. Do not move it across the inventor, do not change voice/cut timing, and do not remove the following SCALE comparison. Preserve J7517 top-left P1:OV10 and P5:OV11 repairs, all J7205 fixes, all other pictures, captions and exact copied audio; runtime 596.18 s and 17885 frames unchanged. Build next numbered mixed cut beside v05; re-render only affected segment(s).\nVerify EVERY output frame across 46.2-46.9 s, plus start/middle/end of both SCALE and office card states; no head/face/hands/scope occlusion and no simultaneous cards. Re-run picture_qa, polish, sfx level, music_gate --video with COMPARISON_FILES_J6994_v02, and loudness. Save exact hashes and copy/check archive. Return to independent Codex J6996, maker does not mark own cut. No extra narrative trim or phone-text redesign commissioned; minor faint kicker notes advisory only.\nEvidence: OWB jobs/reviews/J6996/V05_RECHECK.md and GEMINI_V05_WINDOWS.md; fault still STUDIO_SCRATCH/J6996-review/v05_46.50.jpg reproducible from hash above. Next worker performs assembly; J6996 retains final mark/watch handoff.\n",
+      "ref": "",
+      "film": "137",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T09:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T09:25Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "End the outgoing pulse card before the face appears, then verify the new cut",
+      "due": "2027-01-15T18:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Stop a teaching card covering the inventor as the shot changes"
     }
   ],
   "focus": [
