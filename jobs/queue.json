@@ -1,5 +1,5 @@
 {
-  "next_id": 7622,
+  "next_id": 7623,
   "jobs": [
     {
       "id": "J0886",
@@ -331741,6 +331741,38 @@
       "remaining_action": "Chief: resolve cancelled:J7612",
       "kind": "chief",
       "dependency_resolution": "cancelled:J7612"
+    },
+    {
+      "id": "J7622",
+      "title": "WW2 032 Fw 190: rewrite script v05 from the J7620 FIX",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief review sweep, 31 Dec 2026: J7620 FIX. Do not lock v04 and do not record. Rewrite WW2 032 as NARRATION_v05.txt from v04 at ww2 PR #811 head 427c78017ad505b1e9079ee6f0f3e92248f3c1d6, SHA-256 9a9e696eb48474885957b92d4fb4db50ebcab0dbf41482eed5227c6b26154ba1. Keep v04.\n\nApply only the fixes in jobs/reviews/J7620/REVIEW.md on main, and the score note OWB PR #2499 jobs/reviews/J7620/SCORE_v04.md, plus Codex F1-F4 in ww2 PR #812 head 4e6b505c12b3077d920f66b1b554ab2ad3644d9f.\n\n1. Replace lines 15, 17 and 19 with exactly: \"On test, EB-104's gun ports were covered, its radio stayed in, its service paint was unpolished, and three hundred and twenty-five pounds of ballast stood in for live shells. Up front sat a fourteen-cylinder BMW 801-D radial, and Dayton crews ran every test on 140-grade fuel.\"\n2. Replace line 21 with exactly: \"Keep that fuel and upkeep detail in mind. It returns in the report's closing recommendation.\"\n3. Replace line 127 with exactly: \"That was a general recommendation on future foreign trials, not proof that EB-104 itself stopped flying after fifteen hours.\"\n4. Lines 25, 37 and 39: drop \"found first\" and \"later\". Keep the trim switch as a pointer forward in the film, not a diary order. Codex checks the words you choose.\n5. Line 33 drops \"most of all\". Line 111 keeps the heavy elevator and the buffeting or vibration as two separate things. Lines 9, 119 and 125 drop \"final page\", \"closing page\" and \"exact closing words\"; use the section or \"closing recommendation\".\n\nWorking title: Fw 190: What America Found in a Captured One. Thumbnail band: 400 MPH SHAKE. Do not say the elevator shakes.\nGemini wrote v04 and may write v05. Gemini must not check its facts or mark it. Deliver v05 in a ww2 PR. Sync SCRIPT.md only where the spoken text changed. No script lock, no VO, GBP 0.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-31T20:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T20:50Z",
+          "by": "chief",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "WW2 032 Fw 190: rewrite script v05 from the J7620 FIX",
+      "for": "gemini",
+      "kind": "script",
+      "model": "gemini-argon",
+      "plain": "Gemini rewrites the Fw 190 script as v05 from the v04 fix notes",
+      "mini_only": true
     }
   ],
   "focus": [

@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7620 | mini | blocked | claudecode | – | 032 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 032 Fw 190: independent score and script mark of v04 |  |
 | J7621 | any | open | – | – | chief · Chief: resolve cancelled:J7612 |  |
+| J7622 | mini | open | – | – | 032 script · for gemini · script · `gemini-argon` · WW2 032 Fw 190: rewrite script v05 from the J7620 FIX |  |
 
 Recently finished:
 
