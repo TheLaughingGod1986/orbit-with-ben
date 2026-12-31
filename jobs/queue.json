@@ -1,5 +1,5 @@
 {
-  "next_id": 7611,
+  "next_id": 7612,
   "jobs": [
     {
       "id": "J0886",
@@ -330621,6 +330621,38 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7611",
+      "title": "Repair PR 2494 queue ID collision for J7605 ruling",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief review sweep, 31 Dec 2026: FIX, no merge approval for OWB PR #2494 at 0cfc08e96d2810a4acb507966e647db5fb45ac06.\n\nRead jobs/reviews/J7605/REVIEW.md, J7605, and J7595. In a clean worktree, update the existing PR branch by merging latest main. Do not force-push.\n\nThe branch adds Willow Run follow-ups as J7607 and J7608, but those ids are already used on main: J7607 is the finished HOS 128 records repair, J7608 is the claimed WW2 032 Fw 190 revision, and J7609 is the WW2 032 facts recheck. Allocate fresh unique ids from the current queue allocator (next_id is 7611 or later). Update every reference in jobs/queue.json, JOBS.md, and jobs/reviews/J7595/REVIEW.md, including J7595 after and the verification brief that currently says J7607/J7608.\n\nPreserve the Chief ruling text: J7595 stays blocked; no score, script lock, or VO; remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5; Gemini remains the v02 writer; Codex remains the facts verifier; do not auto-release J7595 when the facts job is done. Preserve concurrent queue history and do not overwrite the existing J7607/J7608/J7609 records. Do not rewind next_id.\n\nVerify unique ids, references, and that J7595 remains blocked. Privacy-review the whole final diff. Return the exact head to the elected Chief for merge. No merge, no live video change, no generation, no spend. GBP 0.\n",
+      "ref": "",
+      "film": "031",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-31T18:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T18:54Z",
+          "by": "chief",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Rebuild PR 2494 on current main with fresh Willow Run follow-up ids",
+      "for": "claudecode",
+      "kind": "assembly",
+      "model": "mini-claude-opus-5-5",
+      "plain": "Repairs the Willow Run ruling pull request so it no longer reuses job numbers",
+      "mini_only": true
     }
   ],
   "focus": [
