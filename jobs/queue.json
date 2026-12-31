@@ -306295,13 +306295,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T08:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-29T09:45Z",
-      "result": "parked for Chief: HOS 013 launch-morning check GREEN at 2026-12-31T08:03Z (topic_wave.py read-only, no --write, all 4 rivals queries complete, 25 rows hand-checked: 1 English 1k+ long F9ecpHFnJZA ZornScience 1,180 subs = 0.1/day, no 100k+ channel in window). Studio (UCXp7HkBIl1LgaznXuZHJyRg found on port 9224, hard reload) + Data API confirm bJkyjRru668 Private 2026-12-31T18:00:00Z, exact title/desc/tags, en-GB+en captions serving, end screen (Subscribe+VbPubYd6Fbs 8:15-8:35), 2 cards (VbPubYd6Fbs 5:10, ETynHpIYLeY 7:00), playlist PLEbpfUzWzcXU, AI=Yes, Not-MFK, 0 copyright claims, T066 exp 1 INITIALIZED (2 thumb arms), 0 Ben hand edits, 0 Studio writes. Review and merge OWB PR #2463 (@3f9468d3e0) adding 2026-12-31 laneChecks in scores.json + jobs/reviews/J7333/. GBP 0, quota 906/3000.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-29T09:45Z",
@@ -306352,6 +306352,11 @@
           "at": "2026-12-31T08:09Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: HOS 013 launch-morning check GREEN at 2026-12-31T08:03Z (topic_wave.py read-only, no --write, all 4 rivals queries complete, 25 rows hand-checked: 1 English 1k+ long F9ecpHFnJZA ZornScience 1,180 subs = 0.1/day, no 100k+ channel in window). Studio (UCXp7HkBIl1LgaznXuZHJyRg found on port 9224, hard reload) + Data API confirm bJkyjRru668 Private 2026-12-31T18:00:00Z, exact title/desc/tags, en-GB+en captions serving, end screen (Subscribe+VbPubYd6Fbs 8:15-8:35), 2 cards (VbPubYd6Fbs 5:10, ETynHpIYLeY 7:00), playlist PLEbpfUzWzcXU, AI=Yes, Not-MFK, 0 copyright claims, T066 exp 1 INITIALIZED (2 thumb arms), 0 Ben hand edits, 0 Studio writes. Review and merge OWB PR #2463 (@3f9468d3e0) adding 2026-12-31 laneChecks in scores.json + jobs/reviews/J7333/. GBP 0, quota 906/3000."
+        },
+        {
+          "at": "2026-12-31T08:29Z",
+          "by": "codex",
+          "what": "reopened: Chief review ACCEPT recorded on codex/J7333-chief-review. GREEN lane and listing accepted; dated J6772-J6776 holds preserved. Reopen only to record required Claude Code publication handoff after automatic review rejected push."
         }
       ],
       "remaining_action": "Waiting on Chief review and merge of OWB PR #2463",
@@ -306359,20 +306364,6 @@
       "for": "gemini",
       "kind": "studio",
       "plain": "Launch-morning check for the Evolution film: rivals, listing and schedule, read only",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-31T08:08Z",
-        "by": "gemini",
-        "plan": [
-          "Check J6771 method and baseline",
-          "Run 7-day rivals check",
-          "Verify Studio listing for bJkyjRru668",
-          "Record laneChecks or park if red",
-          "Post report and finish"
-        ],
-        "note": "Posted J7333 report to HOS desk #180 and studio thread; parking for Chief review and merge of OWB PR #2463 (3f9468d3e0)."
-      },
       "taskKeys": [
         "HOS:013"
       ]
