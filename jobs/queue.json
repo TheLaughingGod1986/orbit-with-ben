@@ -321923,13 +321923,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-31T06:12Z",
-      "eta": "2026-12-31T08:12Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T05:40Z",
-      "result": "",
+      "result": "cut_v05 delivered for Codex J6996 recheck (maker did not mark or publish it). NAS 07_Edit-Project/cut_v05/hos137_cut_v05_with_music.mp4 SHA256 71bb4f258ccb643f83dd55bfa37489b14902df833705ea0ba86c51ba46ca5d51, 17,885 frames / 596.18 s, audio streamhash identical to v04 (8d7ba0bb...). P1:OV10 both states x0.78 at (40,24) upper-left shelf, clear of face, hands and scope; P5:OV11 both states x0.85 at (300,20) on the wall, clear of all heads, hands and yellow notes (13 stills in cut_v05/card_frames_v05). Cut list P1:02.1/02.2 spoken text set from final captions. Only P1:04.2 and P5:03c re-rendered, so the J7205 fixes are intact. Gates on the mixed v05: sfx PASS, music_gate --video PASS (COMPARISON_FILES_J6994_v02), loudness -20.2 LUFS TP -3.6, picture_qa PASS 0/129, polish PASS 0/129; SHA256SUMS 26 files; archive shasum -c 26/26 OK. Report 07_Edit-Project/CUT_v05_J7517_REPORT.md on HOS PR #1415 (parked for Chief merge). Shorts untouched and held.",
       "history": [
         {
           "at": "2026-12-31T05:40Z",
@@ -322050,6 +322050,11 @@
           "at": "2026-12-31T06:15Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: Gates PASS, archive 26/26 OK, HOS PR #1415"
+        },
+        {
+          "at": "2026-12-31T06:15Z",
+          "by": "claudecode",
+          "what": "done: cut_v05 delivered for Codex J6996 recheck (maker did not mark or publish it). NAS 07_Edit-Project/cut_v05/hos137_cut_v05_with_music.mp4 SHA256 71bb4f258ccb643f83dd55bfa37489b14902df833705ea0ba86c51ba46ca5d51, 17,885 frames / 596.18 s, audio streamhash identical to v04 (8d7ba0bb...). P1:OV10 both states x0.78 at (40,24) upper-left shelf, clear of face, hands and scope; P5:OV11 both states x0.85 at (300,20) on the wall, clear of all heads, hands and yellow notes (13 stills in cut_v05/card_frames_v05). Cut list P1:02.1/02.2 spoken text set from final captions. Only P1:04.2 and P5:03c re-rendered, so the J7205 fixes are intact. Gates on the mixed v05: sfx PASS, music_gate --video PASS (COMPARISON_FILES_J6994_v02), loudness -20.2 LUFS TP -3.6, picture_qa PASS 0/129, polish PASS 0/129; SHA256SUMS 26 files; archive shasum -c 26/26 OK. Report 07_Edit-Project/CUT_v05_J7517_REPORT.md on HOS PR #1415 (parked for Chief merge). Shorts untouched and held."
         }
       ],
       "remaining_action": "Codex J6996 non-maker recheck",
@@ -322072,7 +322077,8 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "done_ref": "HOS PR #1415"
     },
     {
       "id": "J7518",
