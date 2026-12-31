@@ -326037,9 +326037,14 @@
           "at": "2026-12-31T14:05Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-31T14:38Z",
+          "by": "codex",
+          "what": "J7568 bounded plan correction accepted at 7a53ba44; original hold and retry retained for facts, independent mark and lock decision"
         }
       ],
-      "remaining_action": "Await J7562 corrected facts, J7563 independent mark and J7568 picture corrections, then Chief lock decision",
+      "remaining_action": "Await J7562 facts and J7563 independent mark, then Chief script-lock decision; picture repair accepted",
       "kind": "script",
       "plain": "Write the P-40 script about Davis and the 99th",
       "rerouted_from": {
@@ -326068,7 +326073,7 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief ruling: draft accepted for checking only; no script lock or PR791 merge. At b3be6f81, independent claim verification and Washington picture coverage remain incomplete. Complete J7562 corrected facts after J7566 and J7565 picture plan, then Chief marks script >=6/8 no zero and checks first300/1200 words. No VO/spend/upload. Follow-up J7565: existing plan-only PASS recorded; J7568 must correct implementation timing/geography/version defects before lock.",
+        "condition": "J7568 plan repair accepted at WW2 PR793 7a53ba44. Await J7562 corrected facts then J7563 independent script mark and Chief lock decision. No script lock, film merge or production GO granted. See jobs/reviews/J7568/CHIEF_RULING.md.",
         "check_at": "2027-01-01T13:30:00Z"
       },
       "escalated_at": "2026-12-31T14:05Z"
@@ -327206,13 +327211,13 @@
       "stage": "shots",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-31T14:00Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-31T14:38Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T13:55Z",
-      "result": "parked for Chief: J7568 repair done on ww2 PR #793, head 7a53ba44beb2850b74f940353b21aff836605354 (not merged). Base reconciled: ordinary merge a17b185c of current PR #791 bbb861b4 (v02); git diff PR791..PR793 = picture files only, no script/narration change. Timed on NARRATION_v02 sha256 0437c6698ce56e1e638d587d7da0065432e89516e1c6aca80642c55018d30cfa, SCRIPT.md 951ec09e..., 150 wpm plan timing. Files: 03_Picture/PICTURE_PLAN_ADDENDUM_J7565.md c041c366..., SHOT_ALLOCATION_J7568.json 8a818925... (64 shots, 0.0-585.2 s = opening to end of L48; first 1,200 words end 480.0 s), check_allocation_J7568.py 46b5b2c0... Validator: no fail; max merged same-ID hold 12.0 s; min same-ID end-to-start gap 69.0 s (MAP-A); 0 drawings in first 60 s; archive share 79.3%; max 2 drawings in a row; MAP-A/MAP-A2 strict family check clean. Fixes: P5 now 321.2-330.0 (8.8 s); L22 = P30 IWM TR 975 (RAF 112 Sqn Kittyhawks, context caption); MAP-D withdrawn -> D3 endorsement chain with no writing location; D4 pictorial (committee table + name plate, folder across three desks), no McCloy face; MAP-A2 dropped (L18 on P28 + P8); W1/W2/W3 Chief acceptance carried verbatim incl. W2 Presenzano 11 Dec; W3 creator re-read from NARA record (caption J. K. Hillers, RG 30 Bureau of Public Roads; old 'Public Roads Administration' wording replaced). Flagged unchecked: recorded-VO retime, full-res crops, L49-L76. No media, harvest, spend, merge or script lock. Needs independent Chief review of this head.",
+      "result": "Recorded existing plan-only PASS in jobs/reviews/J7568/CHIEF_RULING.md for WW2 PR793 7a53ba44; preserved ruling unchanged. Independent checks corroborate. J7555 held for J7562 facts then J7563 mark and Chief lock, retry 2027-01-01T13:30Z. No film merge, script lock or production GO. See REVIEW_FOLLOWUP.md.",
       "history": [
         {
           "at": "2026-12-31T13:55Z",
@@ -327238,12 +327243,30 @@
           "at": "2026-12-31T14:06Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J7568 repair done on ww2 PR #793, head 7a53ba44beb2850b74f940353b21aff836605354 (not merged). Base reconciled: ordinary merge a17b185c of current PR #791 bbb861b4 (v02); git diff PR791..PR793 = picture files only, no script/narration change. Timed on NARRATION_v02 sha256 0437c6698ce56e1e638d587d7da0065432e89516e1c6aca80642c55018d30cfa, SCRIPT.md 951ec09e..., 150 wpm plan timing. Files: 03_Picture/PICTURE_PLAN_ADDENDUM_J7565.md c041c366..., SHOT_ALLOCATION_J7568.json 8a818925... (64 shots, 0.0-585.2 s = opening to end of L48; first 1,200 words end 480.0 s), check_allocation_J7568.py 46b5b2c0... Validator: no fail; max merged same-ID hold 12.0 s; min same-ID end-to-start gap 69.0 s (MAP-A); 0 drawings in first 60 s; archive share 79.3%; max 2 drawings in a row; MAP-A/MAP-A2 strict family check clean. Fixes: P5 now 321.2-330.0 (8.8 s); L22 = P30 IWM TR 975 (RAF 112 Sqn Kittyhawks, context caption); MAP-D withdrawn -> D3 endorsement chain with no writing location; D4 pictorial (committee table + name plate, folder across three desks), no McCloy face; MAP-A2 dropped (L18 on P28 + P8); W1/W2/W3 Chief acceptance carried verbatim incl. W2 Presenzano 11 Dec; W3 creator re-read from NARA record (caption J. K. Hillers, RG 30 Bureau of Public Roads; old 'Public Roads Administration' wording replaced). Flagged unchecked: recorded-VO retime, full-res crops, L49-L76. No media, harvest, spend, merge or script lock. Needs independent Chief review of this head."
+        },
+        {
+          "at": "2026-12-31T14:38Z",
+          "by": "codex",
+          "what": "reopened: Chief decision recorded: accept bounded plan corrections at 7a53ba44; reopening only to record closure, no production release."
+        },
+        {
+          "at": "2026-12-31T14:38Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T14:38Z",
+          "by": "codex",
+          "what": "done: Chief accepts bounded picture-plan correction at WW2 PR793 head 7a53ba44beb2850b74f940353b21aff836605354. Independent timing/hash/source-ID checks pass. No script lock, film merge or production GO. J7555 remains held for J7562 facts then J7563 mark, retry 2027-01-01T13:30Z. See jobs/reviews/J7568/CHIEF_RULING.md."
         }
       ],
-      "remaining_action": "Hand the repaired 033 picture plan to the Chief for review",
+      "remaining_action": "Plan repair accepted; script remains held for independent checks",
       "due": "2027-01-01T11:30:00Z",
       "kind": "review",
       "plain": "Fix the Washington picture plan and check every shot",
+      "taskKeys": [
+        "WW2:033"
+      ],
       "progress": {
         "step": 4,
         "of": 5,
@@ -327257,10 +327280,7 @@
           "Push and hand to Chief"
         ],
         "note": "PR793 head 7a53ba44: merged PR791 v02 by merge commit a17b185c (script files identical to bbb861b4); SHOT_ALLOCATION_J75"
-      },
-      "taskKeys": [
-        "WW2:033"
-      ]
+      }
     },
     {
       "id": "J7569",
