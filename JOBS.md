@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7505 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch readback, pinned comment and Facebook link |  |
 | J7506 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: 48-hour Studio read |  |
 | J7508 | mini | claimed | gemini | 2026-12-31T03:22Z | 011 upload · studio · HOS 011: finish Studio setup on 8IbWOGqRPDA and verify release settings |  |
-| J7509 | mini | open | – | – | for codex · assembly · Publish J7492 Chief review via Claude Code (81866d4a) |  |
+| J7509 | mini | claimed | codex | 2026-12-31T03:37Z | for codex · assembly · Publish J7492 Chief review via Claude Code (81866d4a) |  |
 
 Recently finished:
 
