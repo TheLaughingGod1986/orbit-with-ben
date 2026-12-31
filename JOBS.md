@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7492, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7252, J7492, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -27,12 +27,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the formula films and report to Ben |  |
-| J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: post and pin the comment once Public (Sat 2 January 17:00Z) |  |
-| J6218 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: 48-hour Studio read |  |
+| J6217 | mini | blocked | – | – | 019 upload · studio · FOH 019 P-38: post and pin the comment once Public (Sat 9 January 17:00Z) |  |
+| J6218 | mini | blocked | – | – | 019 upload · studio · FOH 019 P-38: 48-hour Studio read |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
 | J6542 | cloud | open | – | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6702 | mini | blocked | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
-| J6703 | cloud | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
+| J6703 | cloud | open | – | – | for claude · review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6772 | mini | blocked | – | – | 013 upload · review · HOS 013: 6-hour launch read |  |
 | J6773 | mini | blocked | – | – | 013 upload · review · HOS 013: 48-hour launch read |  |
@@ -40,11 +40,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6775 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 14-day result |  |
 | J6776 | mini | blocked | – | – | 013 upload · studio · HOS 013: public pinned question |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
-| J6885 | mini | open (after J7492) | – | – | 136 edit · qa · HOS 136 Trinity: independent cut review and film score |  |
+| J6885 | mini | open (after J7492) | – | – | 136 edit · for gemini · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
-| J6996 | mini | blocked | codex | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
-| J7032 | mini | blocked | gemini | – | 019 upload · studio · WW2 019 P-38: rival check |  |
+| J6996 | mini | open (after J7530) | – | – | 137 edit · for codex · qa · HOS 137 Accidental Inventions: independent cut review and film score | HOS PR #1323 (1be1e7e7) |
 | J7033 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
 | J7036 | mini | blocked | – | – | 029 upload · studio · OWB 029 Betelgeuse: rival check |  |
 | J7037 | mini | blocked | – | – | 128 upload · studio · HOS 128 Edison and Tesla: rival check |  |
@@ -52,7 +51,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7113 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch-morning rival check |  |
 | J7114 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: launch readback, pinned comment and Facebook link |  |
 | J7115 | mini | blocked | – | – | 022 upload · studio · WW2 022 Yamato: 48-hour Studio read |  |
-| J7116 | mini | blocked | – | – | 019 upload · listing · WW2 019 P-38: Facebook link post, Sat 2 January 18:00Z |  |
+| J7116 | mini | blocked | – | – | 019 upload · listing · WW2 019 P-38: Facebook link post, Sat 9 January 18:00Z |  |
 | J7120 | mini | open (after J6985) | – | – | studio · Field Order History: subscribe line in three pins and descriptions, channel trailer and About text |  |
 | J7121 | mini | open (after J6985) | – | – | 030 script · script · WW2 030 hour film: titles, one question, and the new narration |  |
 | J7122 | mini | open (after J7121) | – | – | 030 thumbs · thumb · WW2 030 hour film: three thumbnails for the chosen titles |  |
@@ -64,13 +63,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7128 | cloud | blocked | – | – | 030 upload · review · WW2 030 hour film: 14-day read, monthly or not |  |
 | J7143 | mini | blocked | – | – | studio · Field Order History: add the P-38 film to the aircraft series |  |
 | J7144 | mini | blocked | – | – | studio · Field Order History: did the aircraft series pass viewers on? 28-day read |  |
-| J7252 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: rival check |  |
+| J7252 | mini | open | – | – | 028 upload · for gemini · studio · WW2 028 ball turret: rival check, then move it to Saturday 2 January 17:00 |  |
 | J7253 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch-morning rival check |  |
 | J7254 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: launch readback, pinned comment and Facebook link |  |
 | J7255 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: 48-hour Studio read |  |
 | J7317 | mini | blocked | gemini | – | 012 upload · studio · WW2 012 Liberty Ships: 7-day performance read and T068 day-7 call |  |
 | J7343 | mini | blocked | claudecode | – | review · FOH B-29: check dub translations and write translated titles |  |
-| J7344 | cloud | blocked | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
+| J7344 | cloud | open | – | – | for claude · review · FOH: four or five more similar channels for the weekly comparison (vidIQ) |  |
 | J7404 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: first-night check 1 of 4 (9 pm London) |  |
 | J7405 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: first-night check 2 of 4 (11:35 pm London) |  |
 | J7406 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: first-night check 3 of 4 (1:20 am London) |  |
@@ -85,7 +84,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7415 | mini | blocked | – | – | 028 upload · studio · WW2 028 ball turret: first-night check 4 of 4 (3:20 am London) |  |
 | J7440 | any | open (after J6542) | – | – | 031 topic · facts · WW2 031 Willow Run: check the true story, sources and photographs |  |
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
-| J7492 | mini | blocked | macbook | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: music check on the bed laid in cut v06 |  |
+| J7492 | mini | open | – | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: music check on the bed laid in cut v06 |  |
 | J7503 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: rival check |  |
 | J7504 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch-morning rival check |  |
 | J7505 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch readback, pinned comment and Facebook link |  |
@@ -95,10 +94,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7512 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: post and pin viewer question after Public |  |
 | J7513 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 post-public start confirmation |  |
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
-| J7521 | mini | blocked | codex | – | 019 upload · studio · WW2 019: implement J7032 RED hold and reconcile rival evidence |  |
-| J7523 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7521 via Claude Code after privacy review (bce0660ddd) |  |
 | J7529 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7530 | mini | blocked | macbook-2 | – | 137 edit · for claudecode · assembly · HOS 137: end pulse card before the inventor cut |  |
+| J7530 | mini | open | – | – | 137 edit · for claudecode · assembly · HOS 137: end pulse card before the inventor cut |  |
+| J7531 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: fresh rival check, then set it for Saturday 9 January |  |
 
 Recently finished:
 
@@ -107,8 +105,8 @@ Recently finished:
 - J7526 done: Verify condition for J6996 (Chief ruling: delivery condition MET; J6996 reopened for Codex independent v05 recheck, final mark and watch-page handoff. Fresh studio-live hashes 26/26 match; gate reports PASS; fault stills clear faces. Accepted worker unchanged-audio/runtime and archive 26/26 verification. Ruling committed cb92b53cf8, OWB PR #2467. Follow-up J6996 must retain prior five-step review evidence and review/land HOS PR #1415 plus OWB ruling PR #2467 before handoff. Shorts stay held; no film PASS or publication approved. No external wait remains.)
 - J7525 done: Verify condition for J6703 (BOTH CONDITIONS MET for J6703 (only elected-Chief reopen remains): (1) vidIQ renewed past 2,000 credits — Cloud Claude read 2,058 at 31 Dec 00:49Z (65 spent; #8239782983, commit 25da446ee7) and Codex connector read 1,688 total (1,630 renewable + 58 add-on, resets 30 Jan 2027) at ~03:09Z (jobs/reviews/J7344/REVIEW.md, upheld by Claude #8244487965 at 04:41Z), with no vidIQ spend logged since (well above 100-credit budget; macbook has no local vidIQ tool for a 09:09Z ping). (2) J5436 is done since 24 Dec 19:27Z (4c7bcfc09b, records PR #2282 merged afdb758f). All original J6703 gates/addenda and cloud_only=true remain valid (due 31 Dec 12:00Z); WW2 input files verified present. Reopen is elected-Chief-only (do_reopen), so J6703 stays blocked with MET evidence recorded via wait --type input --recheck J7525 (check_at 2026-12-31T10:00:00Z) for Codex/Cloud Claude to reopen. GBP 0, 0 credits spent, no PR needed, all checkouts clean on main.)
 - J7524 done: Verify condition for J3481 (J3481 condition UNMET/UNVERIFIED: vidIQ renewed per Chief 25da446ee7 but no post-reset floating dry dock read exists (ww2 search_research latest 2026-12-20); Mini has no vidIQ tool. J3481 kept blocked, wait recorded (last_recheck J7524, check 2026-12-31T15:00Z); needs a Claude cloud lane read. Last proven: J5412 <750/mo.)
+- J7523 done: Publish J7521 via Claude Code after privacy review (bce0660ddd) (PR #2466 closed, not merged: its job numbers clashed with main twice. The ruling is kept in jobs/reviews/J7521/CHIEF_RULING.md and the follow-ups were made by the Chief directly.)
 - J7522 done: Publish J7333 via Claude Code after privacy review (ff138d0293) (Chief ACCEPT. PR2465 merged a1fbc7dc6cda142e758a66c1232cbc7453a6645b at 08:46:36Z; reviewed ff138d0293 verified ancestor of origin/main. PR2463 also merged. Safe merge stopped without writing because concurrent merge completed. Existing J7333 GREEN ruling accepted; close parent publication hold. J6772-J6776 follow-ups retain their existing dates and conditions; no live changes or spend.)
+- J7521 done: WW2 019: implement J7032 RED hold and reconcile rival evidence (Accepted (claude, 31 Dec): the P-38 film is Private with no go-public time, read back 08:36Z; rival evidence merged (OWB #2464, ww2 #775). Title stays. New date and check: J7531.)
 - J7520 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (26 OWB + 10 HOS longs (112 OWB + 46 HOS Shorts; 1 HOS 0-view Short OhdDVA9kWBk omitted); CTR hits vs 4%: OWB 5/26 (7WOH8YGkPgU 7.7%, h8HGfyShEHI 5.0%, 6bbbvfCx6zY 5.0%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 14.3%, wiyfRnsTfTY 9.5%, VbPubYd6Fbs 8.0%, YqCWYlv_LCY 6.9%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.1%, uAomPaOBrM8 4.8%); studio_reach morning skipped (31 Dec); rebuilt report & published board (commit fced7fb910))
 - J7519 done: Field Order History channel totals read 2026-12-31 (Chief ACCEPTED: saved Lifetime screenshot and DOM confirm 7 subscribers and 266.0 watch hours; all 14 film imports and 144400 ms retry verified; 24 tests pass. PR #2462 head e1081ed2e3 merged as 3a3706c8d4 with role identity; GitHub confirms MERGED. Eligible 209 hours remain separately dated. Liberty Ships decrease is observed; audit-adjustment cause unproven. Follow-up: normal next daily read on 2027-01-01; no corrective job or external wait needed.)
-- J7518 done: Verify condition for J6996 (NOT MET 2026-12-31T05:48Z: J7517 is still in progress (claimed by claudecode until 2026-12-31T07:47Z; no cut_v05 on studio-live 137/07_Edit-Project and no J7517 HOS PR/branch; latest HOS PR is #1413 for cut_v04, OWB PR #2460 holds v04). J6996 kept blocked and hold updated via wait --type input --recheck J7518 with next check 2026-12-31T09:00:00Z (Codex's original retry time). No repo edits, no spend, no YouTube/Shorts actions.)
-- J7517 done: HOS 137: clear two teaching cards from faces (cut_v05 delivered for Codex J6996 recheck (maker did not mark or publish it). NAS 07_Edit-Project/cut_v05/hos137_cut_v05_with_music.mp4 SHA256 71bb4f258ccb643f83dd55bfa37489b14902df833705ea0ba86c51ba46ca5d51, 17,885 frames / 596.18 s, audio streamhash identical to v04 (8d7ba0bb...). P1:OV10 both states x0.78 at (40,24) upper-left shelf, clear of face, hands and scope; P5:OV11 both states x0.85 at (300,20) on the wall, clear of all heads, hands and yellow notes (13 stills in cut_v05/card_frames_v05). Cut list P1:02.1/02.2 spoken text set from final captions. Only P1:04.2 and P5:03c re-rendered, so the J7205 fixes are intact. Gates on the mixed v05: sfx PASS, music_gate --video PASS (COMPARISON_FILES_J6994_v02), loudness -20.2 LUFS TP -3.6, picture_qa PASS 0/129, polish PASS 0/129; SHA256SUMS 26 files; archive shasum -c 26/26 OK. Report 07_Edit-Project/CUT_v05_J7517_REPORT.md on HOS PR #1415 (parked for Chief merge). Shorts untouched and held.)
