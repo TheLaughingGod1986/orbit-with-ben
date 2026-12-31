@@ -328596,13 +328596,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-31T16:43Z",
-      "eta": "2026-12-31T18:43Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T16:42Z",
-      "result": "",
+      "result": "parked for Chief: OWB PR #2488 (THUMB_LEDGER T073, 1255cf71a3) and HOS PR #1428 (54ca8574) ready for merge; verified maker=gemini (J6864, 50e9d8f7) on both arms A (c0bdc655) and C (f51c21ea); queued J7587 (7 Jan 18:10Z public-start check) and J7588 (provisional 21 Jan 18:10Z 14-day readback); J7579 unchanged; releasePass remains false; returned to J7578 for final Chief release decision",
       "history": [
         {
           "at": "2026-12-31T16:42Z",
@@ -328638,6 +328638,11 @@
           "at": "2026-12-31T16:50Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Posted HOS desk and OWB thread reports. OWB PR #2488 (1255cf71a3, T073) and HOS PR #1428 (54ca8574) open; J7587 and J7588 queued; releasePass kept false; live test untouched."
+        },
+        {
+          "at": "2026-12-31T16:50Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: OWB PR #2488 (THUMB_LEDGER T073, 1255cf71a3) and HOS PR #1428 (54ca8574) ready for merge; verified maker=gemini (J6864, 50e9d8f7) on both arms A (c0bdc655) and C (f51c21ea); queued J7587 (7 Jan 18:10Z public-start check) and J7588 (provisional 21 Jan 18:10Z 14-day readback); J7579 unchanged; releasePass remains false; returned to J7578 for final Chief release decision"
         }
       ],
       "remaining_action": "Parked for elected Chief merge of OWB PR #2488 (T073) and HOS PR #1428, and final releasePass decision on J7578",
