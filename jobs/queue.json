@@ -306313,13 +306313,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-31T08:30Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-29T09:45Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7333-chief-review codex/J7333-chief-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-29T09:45Z",
@@ -306390,6 +306390,11 @@
           "at": "2026-12-31T08:31Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7333-chief-review codex/J7333-chief-review"
+        },
+        {
+          "at": "2026-12-31T08:48Z",
+          "by": "codex",
+          "what": "reopened: Current GitHub read: PR2465 MERGED at 2026-12-31T08:46:36Z merge a1fbc7dc6c; git fetch and merge-base verified ff138d0293 ancestor of origin/main. J7522 done ACCEPT."
         }
       ],
       "remaining_action": "Waiting on Chief review and merge of OWB PR #2463",
@@ -306406,19 +306411,6 @@
         "model": "",
         "status": "open",
         "by": ""
-      },
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-31T08:30Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7333-chief-review codex/J7333-chief-review",
-        "check_at": "2026-12-31T14:31:16+00:00"
       }
     },
     {
