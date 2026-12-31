@@ -1,5 +1,5 @@
 {
-  "next_id": 7625,
+  "next_id": 7626,
   "jobs": [
     {
       "id": "J0886",
@@ -331972,6 +331972,35 @@
       "taskKeys": [
         "WW2:032"
       ]
+    },
+    {
+      "id": "J7625",
+      "title": "WW2 032 Fw 190: narration in Ben's voice from the locked v05 script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief review sweep, 31 Dec 2026: J7624 PASS. WW2 032 script v05 is locked.\n\nRecord narration in Ben's voice from the locked script NARRATION_v05.txt on ww2 PR #813 head a91c9f4dc51e01a3aca36b5ba49834234902207e (same bytes on ww2 PR #814 head a70b31e4ef235c4e9f84a7ff81ac88b2452a89d4). SHA-256 cd3b0522b55233f481b152974d92470be5f219b1ac22040987c724ea3873f725. 2,458 words, 14,971 characters raw, 14,824 stripped. Do not use v04 or any earlier narration.\n\nRead the live ElevenLabs balance first (vo_take.py). Start only if the live balance covers this script plus the 10,000-character reserve, with no overage. If the credit check fails, use a typed credits wait. Never top up or change the plan. API only (vo_take.py --script), eleven_v3, Ben's voice and the same natural settings as the other Field Order History films, one take. Stay within 21,000 characters.\n\nRun Scribe, record the take and ledger row, copy the master to the NAS with a hash check, open a ww2 PR and park for an independent listening review and the Chief's VO decision.\n\nFinal title: Fw 190: What America Found in a Captured One. Thumbnail band: 400 MPH SHAKE. Do not say the elevator shakes. Do not expand line 17 into a claim that Section IX names 140-grade fuel or that fuel ran out.\n\nThe locked text is on the open PR, not on ww2 main. Fetch that commit. Do not merge ww2 PRs #811-#814 or OWB PRs #2499 and #2500 as part of recording. See jobs/reviews/J7624/REVIEW.md on orbit-with-ben main.\n\nGBP 0 beyond the month's credits.",
+      "ref": "",
+      "film": "032",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-31T21:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T21:09Z",
+          "by": "chief",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 032 Fw 190: narration in Ben's voice from the locked v05 script",
+      "kind": "vo",
+      "plain": "Record the locked Fw 190 narration in Ben's voice"
     }
   ],
   "focus": [
