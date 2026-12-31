@@ -319711,9 +319711,14 @@
           "at": "2026-12-31T04:46Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T04:48Z",
+          "by": "macbook",
+          "what": "step 1 of 2 done"
         }
       ],
-      "remaining_action": "Run the music check on the 558.755 s laid bed and add it to HOS PR #1408",
+      "remaining_action": "Run unchanged music gate on laid bed",
       "due": "2027-01-03T20:00:00Z",
       "kind": "assembly",
       "plain": "Runs the last music check on the Trinity film",
@@ -319723,12 +319728,14 @@
       ],
       "urgent": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-31T04:46Z",
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-31T04:48Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check laid bed",
+          "Publish evidence"
+        ]
       }
     },
     {
