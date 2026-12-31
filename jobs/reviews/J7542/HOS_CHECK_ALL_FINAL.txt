@@ -1,0 +1,240 @@
+
+== durable desk handoffs
+..............................
+----------------------------------------------------------------------
+Ran 30 tests in 0.064s
+
+OK
+No new messages for Codex.
+
+=== /Volumes/MiniWork/scratch/tmpt7r5u2s4/inbox/6_031_edit.md
+<!-- hos-desk v1 from=claude to=codex film=031 stage=edit status=task -->
+Decide the handoff
+decision=refresh code=j2324-safe-role-routing pid=100 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
+{"old_pid": 100, "pid": 101, "code": "j2324-safe-role-routing", "sha256": "78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2", "confirmed_at": "2026-12-31T10:57:54.841502+00:00"}
+decision=refresh code=j2324-safe-role-routing pid=100 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
+decision=refresh code=j2324-safe-role-routing pid=100 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
+
+=== /Volumes/MiniWork/scratch/tmp4gfzh079/inbox/4_031_edit.md
+<!-- hos-desk v1 from=claude to=chief,codex film=031 stage=edit status=task -->
+Decide the handoff
+
+=== /Volumes/MiniWork/scratch/tmp4gfzh079/inbox/4_031_edit.md
+<!-- hos-desk v1 from=claude to=chief,codex film=031 stage=edit status=task -->
+Decide the handoff
+No new chief-role messages for grok.
+Handed 4 from codex back to grok
+No new messages for Grok.
+
+=== /Volumes/MiniWork/scratch/tmp4gfzh079/inbox/4_031_edit.md
+<!-- hos-desk v1 from=claude to=chief,codex film=031 stage=edit status=task -->
+Decide the handoff
+Acknowledged 4 with outcome 9
+No new chief-role messages for grok.
+No new messages for Grok.
+No new messages for Gemini.
+
+=== /Volumes/MiniWork/scratch/tmp3j5lv8zx/inbox/5_031_edit.md
+<!-- hos-desk v1 from=claude to=gemini film=031 stage=edit status=task -->
+Decide the handoff
+agent exited <MagicMock name='run_agent()' id='4462598464'>; message left in /Volumes/MiniWork/scratch/tmp3j5lv8zx/inbox/5_031_edit.md
+HOS desk watcher j2324-safe-role-routing pid=45703 sha256=78355ee783e8441fb40e7167e56b1fd2def952c7aae8cd4cf818e04d39e2acf2
+
+=== /Volumes/MiniWork/scratch/tmp4_0cptfw/inbox/10_031_vo.md
+<!-- hos-desk v1 from=claude to=codex film=031 stage=vo status=task -->
+Check recording
+agent exited 2; message left in /Volumes/MiniWork/scratch/tmp4_0cptfw/inbox/10_031_vo.md
+
+=== /Volumes/MiniWork/scratch/tmp4_0cptfw/inbox/10_031_vo.md
+<!-- hos-desk v1 from=claude to=codex film=031 stage=vo status=task -->
+Check recording
+agent exited 2; message left in /Volumes/MiniWork/scratch/tmp4_0cptfw/inbox/10_031_vo.md
+No new messages for Codex.
+https://github.com/owner/repo/issues/694#issuecomment-1
+
+=== /Volumes/MiniWork/scratch/tmp35_8la1i/inbox/6_031_edit.md
+<!-- hos-desk v1 from=claude to=chief film=031 stage=edit status=task -->
+Decide the handoff
+
+=== /Volumes/MiniWork/scratch/tmp35_8la1i/inbox/6_031_edit.md
+<!-- hos-desk v1 from=claude to=chief film=031 stage=edit status=task -->
+Decide the handoff
+No new messages for Grok.
+No new messages for Grok.
+-- durable desk handoffs: PASS
+
+== email ratchet
+........
+----------------------------------------------------------------------
+Ran 8 tests in 2.004s
+
+OK
+-- email ratchet: PASS
+
+== no media
+-- no media: PASS
+
+== status board in sync
+13 status files and BOARD.json are in order
+-- status board in sync: PASS
+
+== ElevenLabs guard tests
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.049s
+
+OK
+-- ElevenLabs guard tests: PASS
+
+== vo_check word tests
+.........................
+----------------------------------------------------------------------
+Ran 25 tests in 0.038s
+
+OK
+-- vo_check word tests: PASS
+
+== vo_endpoint tests
+...............
+----------------------------------------------------------------------
+Ran 15 tests in 0.406s
+
+OK
+-- vo_endpoint tests: PASS
+
+== atempo check tests
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK
+-- atempo check tests: PASS
+
+== voice speed (atempo <= 1.06)
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/SHORT_s07_semmelweis_hands_v01.json: atempo (1.07)  [built, never uploaded: rebuild at <=1.06 before any upload]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/SHORT_s09_lister_antiseptic_v01.json: atempo (1.1)  [built, never uploaded: rebuild at <=1.06 before any upload]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/SHORT_s11_curved_flask_v01.json: atempo (1.12)  [superseded by v07 (-3L6HzJ_d_4, public 27 Oct)]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/SHORT_s11_curved_flask_v02.json: atempo (1.12)  [was 1-BZaFIMwYU, now private and unscheduled; v07 aired instead]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/_build_short_s07_semmelweis_hands_v01.py: line 146 ATEMPO = 1.07 (1.07)  [built, never uploaded: rebuild at <=1.06 before any upload]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/_build_short_s09_lister_antiseptic_v01.py: line 142 ATEMPO = 1.10 (1.1)  [built, never uploaded: rebuild at <=1.06 before any upload]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/_build_short_s11_curved_flask_v01.py: line 109 ATEMPO = 1.12 (1.12)  [superseded by v07 (-3L6HzJ_d_4, public 27 Oct)]
+KNOWN  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/_build_short_s11_curved_flask_v02.py: line 109 ATEMPO = 1.12 (1.12)  [was 1-BZaFIMwYU, now private and unscheduled; v07 aired instead]
+KNOWN  02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/10_Shorts/_build_backcat_four_elements_v02.py: line 47 OPEN_RATE = 1.40 (1.4)  [SCHEDULED: v03 inherits this 1.40x open and is qW2OsD4mujc, airs Tue 3 Nov 11:30 London]
+KNOWN  02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/10_Shorts/_build_backcat_four_elements_v03.py: line 163 "open_atempo" = 1.4 (1.4)  [SCHEDULED: qW2OsD4mujc, airs Tue 3 Nov 11:30 London]
+KNOWN  02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/10_Shorts/hos_002_backcat_four_elements_v02_meta.json: open_atempo (1.4)  [SCHEDULED: v03 inherits this 1.40x open and is qW2OsD4mujc, airs Tue 3 Nov 11:30 London]
+KNOWN  02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/10_Shorts/hos_002_backcat_four_elements_v03_meta.json: open_atempo (1.4)  [SCHEDULED: qW2OsD4mujc, airs Tue 3 Nov 11:30 London]
+KNOWN  02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/10_Shorts/SHORT_s08_capillaries_v01.json: atempo (1.11)  [built, never uploaded: rebuild at <=1.06 before any upload]
+KNOWN  02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/10_Shorts/_build_short_s08_capillaries_v01.py: line 60 ATEMPO = 1.11 (1.11)  [built, never uploaded: rebuild at <=1.06 before any upload]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/SHORT_s04_smallpox_test_v01.json: atempo (1.08)  [was -I_GHK-GcFs, now private and unscheduled; J1219 swapped the 13 Nov slot to v04 (1.05) as cLKDiYP55J8 on 29 Oct]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/SHORT_s04_smallpox_test_v02.json: atempo (1.08)  [superseded local cut, never uploaded]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/SHORT_s05_vacca_jesty_v01.json: atempo (1.07)  [superseded by v02 before upload]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/SHORT_s05_vacca_jesty_v02.json: atempo (1.07)  [was 4WUs0beKn0A, now private and unscheduled; J1222 swapped the 17 Nov slot to v05 (1.03) as xgx2lYHhYZM on 30 Oct]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/SHORT_s05_vacca_jesty_v03.json: atempo (1.07)  [superseded local cut, never uploaded]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/_build_short_s04_smallpox_test_v01.py: line 76 ATEMPO = 1.08 (1.08)  [was -I_GHK-GcFs, now private and unscheduled; J1219 swapped the 13 Nov slot to v04 (1.05) as cLKDiYP55J8 on 29 Oct]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/_build_short_s04_smallpox_test_v02.py: line 73 ATEMPO = 1.08 (1.08)  [superseded local cut, never uploaded]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/_build_short_s05_vacca_jesty_v01.py: line 79 ATEMPO = 1.07 (1.07)  [built v02 (was 4WUs0beKn0A); J1222 swapped the 17 Nov slot to v05 (1.03) as xgx2lYHhYZM on 30 Oct]
+KNOWN  02_Video-Projects/007_The-First-Vaccine/10_Shorts/_build_short_s05_vacca_jesty_v03.py: line 79 ATEMPO = 1.07 (1.07)  [superseded local cut, never uploaded]
+atempo check PASS: no new build above 1.06 (23 known file(s) listed above).
+-- voice speed (atempo <= 1.06): PASS
+
+== contract tests
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v4.1.12 /Volumes/MiniWork/scratch/J7542-hos/07_Content-Ops
+
+
+ Test Files  1 passed (1)
+      Tests  34 passed (34)
+   Start at  10:57:59
+   Duration  539ms (transform 37ms, setup 0ms, import 466ms, tests 13ms, environment 0ms)
+
+-- contract tests: PASS
+
+== package-lint
+SKIP  02_Video-Projects/001_How-Did-We-Discover-Germs/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+SKIP  02_Video-Projects/001_How-Did-We-Discover-Germs/10_Shorts/SHORTS_RELEASE.json  (all Shorts already aired)
+SKIP  02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+SKIP  02_Video-Projects/004_Whats-Really-Inside-An-Atom/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+SKIP  02_Video-Projects/004_Whats-Really-Inside-An-Atom/10_Shorts/SHORTS_RELEASE.json  (all Shorts already aired)
+SKIP  02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+SKIP  02_Video-Projects/005_How-Harvey-Proved-Blood-Circulates/10_Shorts/SHORTS_RELEASE.json  (all Shorts already aired)
+SKIP  02_Video-Projects/006_Trees-Are-Made-Of-Air/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+SKIP  02_Video-Projects/007_The-First-Vaccine/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+SKIP  02_Video-Projects/007_The-First-Vaccine/10_Shorts/SHORTS_RELEASE.json  (all Shorts already aired)
+SKIP  02_Video-Projects/008_Lightning-Franklin/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+SKIP  02_Video-Projects/008_Lightning-Franklin/10_Shorts/SHORTS_RELEASE.json  (all Shorts already aired)
+SKIP  02_Video-Projects/009_The-Falling-Moon-Gravity/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+SKIP  02_Video-Projects/009_The-Falling-Moon-Gravity/10_Shorts/SHORTS_RELEASE.json  (all Shorts already aired)
+PASS  02_Video-Projects/010_Alvarez-Clay-Line-Dinosaurs/11_Upload-Package/PACKAGE_MANIFEST.json
+   warn  [title.length] T&C title: "How a 1-Centimetre Line of Clay Solved What Killed the Dinosaurs" is 64 chars (aim ≤ 60)
+   warn  [captions] no captionsFile (captions from the script)
+PASS  02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json
+   warn  [title.length] title: "The Dentist Who Proved Anesthesia After Students Called It a Fake" is 65 chars (aim ≤ 60)
+PASS  02_Video-Projects/013_Darwin-Wallace-Evolution/11_Upload-Package/PACKAGE_MANIFEST.json
+   warn  [captions] no captionsFile (captions from the script)
+SKIP  02_Video-Projects/099_Six-Experiments-Compilation/11_Upload-Package/PACKAGE_MANIFEST.json  (long already public; use channel:audit)
+PASS  02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/PACKAGE_MANIFEST.json
+PASS  02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/11_Upload-Package/PACKAGE_MANIFEST.json
+   warn  [captions] no captionsFile (captions from the script)
+PASS  02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/11_Upload-Package/PACKAGE_MANIFEST.json
+   warn  [captions] no captionsFile (captions from the script)
+-- package-lint: PASS
+
+== review:script trinity_test_explained_script_master_v03.md
+# trinity_test_explained_script_master_v03.md
+
+**Decision:** PASS · **Score:** 93.4 / 100
+
+| Dimension | Score |
+|---|---:|
+| hook | 9.5 |
+| curiosity | 9.5 |
+| storytelling | 9.5 |
+| scientificAccuracy | 10 |
+| emotion | 9.6 |
+| escalation | 8.1 |
+| retentionPotential | 9 |
+| searchPotential | 9.1 |
+| visualOpportunities | 9.5 |
+| narrationFlow | 9.6 |
+
+Words: 1260 · Est. min: 8.4 · Chapters: 4
+
+## Cold open excerpt
+
+> Could the first atomic test in nineteen forty-five have ignited Earth's entire sky? No — and not by luck. Three years earlier, physicists proved Earth's air cools far too fast to catch nuclear fire. Yet before dawn, a secret plutonium flaw put the test at risk — forcing a microse
+
+## Findings
+
+- **[info] overall:** Structure gates 8/8 — applied +1.05 completeness boost to supporting dimensions.
+- **[info] overall:** PASS 93.4/100 — proceed to VO after production checklist.
+
+Pass threshold: 90
+-- review:script trinity_test_explained_script_master_v03.md: PASS
+
+== gate:episode
+# Episode gate — 136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained
+
+**Decision:** PASS — VO / Gemini Veo allowed
+
+| Check | Status | Detail |
+|---|---|---|
+| project_dir | OK | Project: /Volumes/MiniWork/scratch/J7542-hos/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained |
+| prebuild_vidiq | OK | Pre-build vidIQ audit present and looks signed off. |
+| script_file | OK | Script: 01_Script/trinity_test_explained_script_master_v03.md |
+| script_review | OK | Script reviewer PASS 93.4/90 (need ≥90). |
+| explorer_acts | OK | [EXPLORER ACTS] beats 2 (need ≥1). |
+| visual_must | OK | [VISUAL MUST] count 36 (need ≥4). |
+| teach | OK | [TEACH] count 5 (need ≥4). |
+| chapters | OK | [CHAPTER CARD] count 4 (aim 4–6 film acts). |
+| production_checklist | OK | Checklist present: 11_Upload-Package/PRODUCTION_CHECKLIST_V2.md |
+
+Script score: **93.4/100** · PASS
+
+Cold open: Could the first atomic test in nineteen forty-five have ignited Earth's entire sky? No — and not by luck. Three years earlier, physicists proved Earth's air cools far too fast to catch nuclear fire. Y…
+
+-- gate:episode: PASS
+
+ALL CHECKS PASS
