@@ -332170,9 +332170,14 @@
           "at": "2026-12-31T21:47Z",
           "by": "gemini",
           "what": "step 0 of 2 done: Claimed J7626; verifying independence rule and capability probe state before any listening."
+        },
+        {
+          "at": "2026-12-31T21:47Z",
+          "by": "gemini",
+          "what": "step 1 of 2 done: Confirmed Gemini is excluded as J7625 producer (fw190_vo_v01); fresh 21:43:16Z probe shows codex PASS audio_input (0.99 match). Parking for Chief routing."
         }
       ],
-      "remaining_action": "Check independence requirement and park J7626 for Chief routing",
+      "remaining_action": "Chief to route J7626 to a non-Gemini reviewer with audio_input",
       "due": "2027-01-01T09:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -332188,7 +332193,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 2,
         "at": "2026-12-31T21:47Z",
         "by": "gemini",
@@ -332196,7 +332201,7 @@
           "Verify independence and audio_input routing",
           "Park for Chief routing to non-Gemini audio_input reviewer"
         ],
-        "note": "Claimed J7626; verifying independence rule and capability probe state before any listening."
+        "note": "Confirmed Gemini is excluded as J7625 producer (fw190_vo_v01); fresh 21:43:16Z probe shows codex PASS audio_input (0.99 "
       },
       "taskKeys": [
         "WW2:032"
