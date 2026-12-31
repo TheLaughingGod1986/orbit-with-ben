@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7440 | any | open (after J6542) | – | – | 031 topic · facts · WW2 031 Willow Run: check the true story, sources and photographs |  |
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
 | J7443 | mini | blocked | gemini | – | studio · Package and upload HOS 011 long v05 (Anesthesia: The Day Surgery Stopped Hurting) Private, 2027-01-07T18:00Z |  |
-| J7471 | macbook | open | – | – | 137 edit · for macbook-2 · qa · HOS 137: independent joined music acceptance before lay-in |  |
+| J7471 | macbook | claimed | macbook-2 | 2026-12-31T02:46Z | 137 edit · for macbook-2 · qa · HOS 137: independent joined music acceptance before lay-in |  |
 | J7486 | macbook | open (after J7485) | – | – | 025 edit · for macbook-2 · qa · WW2 025 Typhoon: check v08 and put it on the watch page |  |
 | J7489 | mini | open (after J7488) | – | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch |  |
 | J7492 | mini | open | – | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary) |  |
