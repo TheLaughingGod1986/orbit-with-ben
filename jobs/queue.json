@@ -330347,16 +330347,21 @@
           "at": "2026-12-31T18:37Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J7607; read CHIEF_RULING_2026-12-31.md, REVIEW.md, PR #1430 and PR #2492."
+        },
+        {
+          "at": "2026-12-31T18:39Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified Darwin 013 (bJkyjRru668) Public (publishedAt 2026-12-31T18:00:17Z, 0 Ben hand edits) and both Edison IDs (PZO2oYYhAcE Private scheduled 2027-01-07T18:00Z sole slot holder; 7RvT6IZTVcA Private unscheduled, test untouched) via Data API and Studio CDP 9460 hard reload."
         }
       ],
-      "remaining_action": "Check Darwin 013 live publication state read-only via Data API/Studio and inspect HOS PR #1430",
+      "remaining_action": "Update stale Darwin 013 publication records and HOS 128 production-status.md on clean worktree and push to HOS PR #1430",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
       "plain": "Fixes the records check so the louder Edison film can receive final release approval",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-31T18:37Z",
+        "at": "2026-12-31T18:39Z",
         "by": "gemini",
         "plan": [
           "Verify Darwin 013 live state read-only",
@@ -330364,7 +330369,7 @@
           "Verify OWB PR #2492 and follow-up jobs",
           "Fresh readback of Edison IDs and handoff to Chief"
         ],
-        "note": "Claimed J7607; read CHIEF_RULING_2026-12-31.md, REVIEW.md, PR #1430 and PR #2492."
+        "note": "Verified Darwin 013 (bJkyjRru668) Public (publishedAt 2026-12-31T18:00:17Z, 0 Ben hand edits) and both Edison IDs (PZO2o"
       },
       "taskKeys": [
         "HOS:128",
