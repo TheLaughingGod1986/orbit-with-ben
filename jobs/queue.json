@@ -331702,18 +331702,30 @@
           "at": "2026-12-31T21:21Z",
           "by": "codex",
           "what": "reopened"
+        },
+        {
+          "at": "2026-12-31T21:21Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6-astra: Elected Chief closing assigned stale review; no independent re-mark."
         }
       ],
       "remaining_action": "Chief locks after v05",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "review",
-      "model": "mini-claude-opus-5-5",
+      "model": "gpt-6-astra",
       "plain": "Claude Code scores and marks the Fw 190 v04 script",
       "mini_only": true,
       "pin_hard": true,
       "taskKeys": [
         "WW2:032"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "mini-claude-opus-5-5",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J7621",
