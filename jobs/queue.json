@@ -319448,25 +319448,31 @@
           "at": "2026-12-31T01:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T01:13Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Render done (.done=0); reviewed picture_qa 0, polish_gate PASS 0/145"
         }
       ],
-      "remaining_action": "Render cut_v06 finishing (nohup run_render_v06.sh; log ~/_desk/logs/J7492-render.log; .done ~/_desk/logs/J7492-render.done), then join proof + music gate + records PR",
+      "remaining_action": "Join proof (waveform, transcript, levels) + music gate, then records PR",
       "due": "2027-01-03T20:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the two audible join mismatches in Trinity cut_v05 by keeping 'Case closed? Not yet.' before 'Because in April 1944'",
       "for": "claudecode",
       "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-12-31T01:05Z",
+        "step": 3,
+        "of": 5,
+        "at": "2026-12-31T01:13Z",
         "by": "claudecode",
         "plan": [
-          "Build v06 edit inputs",
-          "Render cut_v06",
-          "Prove joins and run gates",
-          "Chapters, records, PR for Chief"
+          "Build v06 inputs",
+          "Re-time chapters",
+          "Render + picture/polish gates",
+          "Join proof + music gate",
+          "Records PR + park for Chief"
         ],
-        "note": "Render in gate phase at 01:05Z; builder + description pushed to HOS branch claudecode/J7492-cut-v06 (e531f4e3); handoff "
+        "note": "Render done (.done=0); reviewed picture_qa 0, polish_gate PASS 0/145"
       },
       "taskKeys": [
         "HOS:136"
