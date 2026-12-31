@@ -331837,10 +331837,10 @@
       "stage": "script",
       "after": "J7622",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-31T20:59Z",
+      "eta": "2026-12-31T22:59Z",
       "created_by": "chief",
       "created_at": "2026-12-31T20:50Z",
       "result": "",
@@ -331849,6 +331849,11 @@
           "at": "2026-12-31T20:50Z",
           "by": "chief",
           "what": "added for codex"
+        },
+        {
+          "at": "2026-12-31T20:59Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "WW2 032 Fw 190: independent facts check of script v05",
@@ -331857,7 +331862,15 @@
       "model": "gpt-6-astra",
       "plain": "Codex checks the facts of the Fw 190 v05 rewrite",
       "mini_only": true,
-      "pin_hard": true
+      "pin_hard": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T20:59Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7624",
