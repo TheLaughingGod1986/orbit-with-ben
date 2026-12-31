@@ -320369,9 +320369,14 @@
           "at": "2026-12-31T01:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T01:09Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await J7471 independent music acceptance and record merges, then add bed to unchanged cut_v03",
+      "remaining_action": "Checking J7471 acceptance and HOS1397/OWB2443 merges",
       "kind": "review",
       "recheck_of": "J6995",
       "due": "2026-12-31T02:08:40+00:00",
@@ -320389,8 +320394,11 @@
         "of": 3,
         "at": "2026-12-31T01:09Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J6995 + J7471 state",
+          "Check acceptance + merges",
+          "Record recheck"
+        ]
       }
     }
   ],
