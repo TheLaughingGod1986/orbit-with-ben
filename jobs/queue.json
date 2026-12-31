@@ -299210,9 +299210,14 @@
           "at": "2026-12-31T09:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:52Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7252; quota 1813/3000 (1187 left today)"
         }
       ],
-      "remaining_action": "Rival check, then set the ball turret film to 2 January 17:00Z and read it back",
+      "remaining_action": "Run rival and 14-day hook check on b-17 ball turret",
       "due": "2026-12-31T14:00:00Z",
       "kind": "studio",
       "plain": "Moves the ball turret film to this Saturday, after checking no big channel has just covered it",
@@ -299221,12 +299226,20 @@
       "urgent": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T09:51Z",
+        "of": 4,
+        "at": "2026-12-31T09:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Run rival and hook check",
+          "Move bYbwBevNCek to 2 Jan 17:00Z",
+          "Read back Studio and Data API",
+          "Open PRs and post thread report"
+        ],
+        "note": "Claimed J7252; quota 1813/3000 (1187 left today)"
+      },
+      "taskKeys": [
+        "WW2:028"
+      ]
     },
     {
       "id": "J7253",
