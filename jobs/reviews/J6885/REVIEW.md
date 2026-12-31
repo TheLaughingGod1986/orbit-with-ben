@@ -1,3 +1,48 @@
+# J6885 — HOS 136 Trinity: independent audiovisual cut review, film score & Ben watch staging (round 3, `cut_v06`)
+
+- **Reviewer:** `gemini` (independent non-builder QA worker on the Mac mini; built none of `cut_v04`, `cut_v05`, or `cut_v06`; `cut_v06` built by `claudecode` in `J7492` / HOS PRs `#1412` merged & `#1417` open for `05_Music/bed_v06_laid_plan.json` + `music_gate` PASS). 31 Dec 2026. **GBP 0.**
+- **Cut reviewed:** `/Volumes/data/studio-live/History Of Science/02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained/07_Edit-Project/cut_v06/hos136_cut_v06_with_music.mp4`
+- **Independently verified NAS SHA-256:** `2c64c60f7556718c7c7f7ff02d5c4803bdf3b811bba1d365e6e6b09b04a2d04e` (`416,713,273` bytes, `558.755 s` / `9:18.75`, `1920×1080` `30 fps` CFR H.264 `High` `yuv420p` + `AAC LC 48000 Hz stereo`, 149 segments; exact match to `SHA256SUMS.txt` and Chief's `2c64c60f`).
+- **Demonstrated direct inputs (`chief_relay.py capabilities --agent gemini`):** `audio_input,moving_video_input` via `read_file` (`VideoOptions ContentLayers=[frames,audio]`, `1 fps`) on independently extracted `v06` clips covering **Join 2 (`join2_208_234.mp4`, `2:08–2:34`, full 26 s)**, **Join 5 (`join5_824_852.mp4`, `8:24–8:52`, full 28 s)**, and **`P4:62b` (`p4_62_605_627.mp4`, `6:05–6:27`, full 22 s)**, plus direct full-resolution PNG checks of all four chapter cards (`1:19`, `2:29`, `4:47`, `7:07`), `P1:01a` (`0:01.5`), and `P5:67b` Scherff solo credit (`7:15`).
+
+## Verdict (`cut_v06`): **PASS — `9 / 10 ready` (no `0`s, First Look PASS, Score 1 `10 / 10`) — STAGED ON BEN'S WATCH PAGE & PLAYBACK VERIFIED**
+
+Per Chief Claude's 31 Dec `00:45Z` & `09:50Z` instructions (*"Listen to the two changed joins and check the chapter times, then put v06 on Ben's watch page (card HOS:136, due Monday 11 January 12:00 London, airs Thursday 14 January 18:00 London)"*):
+
+1. **Direct audiovisual check of Join 2 (`2:08–2:34`, `join2_208_234.mp4`, `frames + audio`) — PASS.**
+   - `P2:22b` (`"...bleeds heat straight out of the fireball into the cold sky around it."`) transitions cleanly at **`2:16.26`** (natural silence breath, zero clicks, pops, or music bump) directly into **`P2:32a`** (`"Case closed?"` over green banker's-lamp desk) → **`P2:33a`** (`"Not yet."` over dusk cliff wooden shack) → **`P2:34a–b2`** (`"Because in April 1944, an unexpected mystery inside a quiet wooden shack at Los Alamos suddenly threatened to wreck the entire project."`, original unbroken VO phrasing).
+   - Flows smoothly into **`PART THREE — The Plutonium Trap`** chapter card at **`2:29`** (`149.38 s`) and archival Los Alamos 1943 street photo + progressive timeline (`1942-43` / `1943`).
+   - Completely fixes the Round-2 dangling `"Because"` and restores the exact narrative pivot that blind Codex second opinion had flagged as `weakest_moment`.
+2. **Direct audiovisual check of Join 5 (`8:24–8:52`, `join5_824_852.mp4`, `frames + audio`) — PASS.**
+   - `LA-602` report → `LOSSES OVERCOMPENSATE` animated bar chart → **`P2:31a`** (`"The sky was safe."` over sunny desert instrument tent) transitions cleanly at **`8:35.53`** (quiet ~0.6 s musical beat, zero clicks, pops, clipped syllables, or bed jump) directly into **`P5:69a`** (`"The equations of Bethe, Konopinski, and Teller had held."` over warm study chalkboard) → `COOLING ALWAYS WINS` / `HEAT ESCAPES` animated curve graph.
+   - Both the false cliffhanger (`"Case closed? Not yet."`) and misplaced wooden shack shot are gone; the closing argument reads seamlessly.
+3. **Cleanup & regression checks — ALL PASS.**
+   - **`P4:62b` duplicate card drop (`p4_62_605_627.mp4`, `6:05–6:27`):** `P4:62a2` keeps `~6 ft drop` cleanly; `P4:62b` (`6:17–6:20.5`, desert sandbag bunker) carries **zero** duplicate `"dropped from ~6 ft"` card.
+   - **Captions (`hos136_cut_v06.en.srt`, 231 cues):** Cue 12 (`00:00:23,430 --> 00:00:25,110`) `"In July nineteen forty-two,"` → Cue 13 (`00:00:25,110 --> 00:00:27,730`) **`"J. Robert Oppenheimer gathered leading"`** — `"J. Robert"` now stays unbroken on one cue.
+   - **Chapter times (`CHAPTERS_v06.json` / `CHAPTERS_v06.txt` / `11_Upload-Package/Descriptions/trinity_test_long_description_v01.txt`):** All 5 timestamps match the exact rendered chapter cards verified as PNG frames:
+     - `0:00 The Chalkboard Scare` (`P1:01a` `0:01.5` verified: Trinity shot tower + `TRINITY TEST, 16 JULY 1945`, First Look `0.0 s / 0.0 s`)
+     - `1:19 Checking the Sky` (`79.81 s`, verified `ch2_1m20.png`)
+     - `2:29 The Plutonium Trap` (`149.38 s`, verified `ch3_2m30.png`)
+     - `4:47 Dawn in the Desert` (`287.61 s`, verified `ch4_4m48.png`)
+     - `7:07 What the Equations Proved` (`427.175 s`, verified `ch5_7m08.png`)
+   - **Scherff CC BY-SA 3.0 credit:** Verified intact in `v06` (`scherff_7m15.png` at `7:15.0` shows clean solo `Wikimedia / Scherff, CC BY-SA 3.0` bottom-left with no overlapping `TRINITITE` label; exact Wikimedia attribution line present in `trinity_test_long_description_v01.txt`).
+   - **Gates & laid bed:**
+     - `GATES_v06.json` + HOS PR `#1417`: `picture_qa` PASS (0 reviewed), `polish_gate` PASS (0 of 145 rows reviewed), `sfx_kit level` PASS (`VO -19.7`, `SFX -48.4`, 11 hits), `ebur128` PASS (`-19.3 LUFS I`, `-2.9 dBFS TP`, `LRA 4.8`), `RENDER_WARNINGS_v06.json` empty.
+     - `05_Music/bed_v06_laid.wav` independently hashed (`9ce68df91f933ef6b4b00235b2cf622041461fcf122aa1423c25f9d66326541f`, exact match to `cut_v06/bed_v06_laid.wav`); HOS PR `#1417` `music_gate_v06.txt` prints **`music gate PASS: bed_v06_laid.wav, 558.8 s, about 63.2 BPM, brief Pace: 66-96 BPM`**.
+     - `00_Brand/Channel-Setup/tools/check_all.sh 02_Video-Projects/136_Oppenheimer-Teller-Bethe-Trinity-Test-Explained`: **`ALL CHECKS PASS`**.
+4. **Film score (`05_Analytics/scorecard/film_scores.json`) — `9 / 10 ready` (no `0`s) + First Look PASS.**
+   - Updated the `HOS:136` row to `cut: "v06"` (`opening=2`, `question=2` [`441.4 s / 558.755 s = 79.0%` ≥ 75%], `people=1`, `payoff=2`, `pictures=2` [longest `P4:64b` `5.97 s`], `subjectSeen=0.0 s`, `subjectNamed=0.0 s`, `fixes: []`; packaging `4/4` → Score 1 `10/10`; exact `v05` row preserved under `previous`).
+   - Verified via `python3 scripts/film_score.py` (`HOS:136   9/10 ready ... first look yes  cut v06`) and `python3 -m unittest scripts/test_film_score.py` (`17/17 OK`).
+5. **Ben's watch page & live playback check — VERIFIED.**
+   - Armed `jobs.py awaits J6885` (card `HOS:136`, type `long`, version `v06`, due **Monday 11 January 2027 12:00 London**, airs **Thursday 14 January 2027 18:00 London**).
+   - Built and uploaded the `720p` R2 watch copy via `scripts/watch_phone_copy.py` (watch id **`hos-j6885-v06-3699f273640e805ae133`**, registered in `~/.config/studio-kanban/watch_uploads.json` under the exact NAS path).
+   - Live playback check on signed `/api/watch?v=hos-j6885-v06-3699f273640e805ae133` returned **`HTTP/2 302` → `HTTP/1.1 206 Partial Content`**, `Content-Type: video/mp4`, **`65,786,452` bytes**, `Accept-Ranges: bytes`; live `ffprobe` (rc 0) confirmed playable **`1280×720` H.264 `High` `yuv420p` + `AAC LC 48000 Hz stereo`**, exact duration **`558.755 s`**.
+- **Next for Chief:** Merge HOS PR `#1417` (`05_Music/bed_v06_laid_plan.json` + `music_gate` PASS) and this OWB PR (`REVIEW.md` + `film_scores.json` `v06`). No worker approval, merge, YouTube upload, or spend performed.
+
+---
+
+<!-- Round 2 archived below -->
+
 # J6885 — HOS 136 Trinity: independent audiovisual cut review and film score (round 2, cut_v05)
 
 - **Reviewer:** `gemini` (Gemini specialist worker on the Mac mini; built neither `cut_v04` nor `cut_v05`). 30 Dec 2026. GBP 0.
