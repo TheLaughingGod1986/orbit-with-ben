@@ -330357,16 +330357,21 @@
           "at": "2026-12-31T18:39Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified Darwin 013 (bJkyjRru668) Public (publishedAt 2026-12-31T18:00:17Z, 0 Ben hand edits) and both Edison IDs (PZO2oYYhAcE Private scheduled 2027-01-07T18:00Z sole slot holder; 7RvT6IZTVcA Private unscheduled, test untouched) via Data API and Studio CDP 9460 hard reload."
+        },
+        {
+          "at": "2026-12-31T18:43Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Pushed commit acff9ef6c2b5 to HOS PR #1430 (Darwin 013 Public backfill + HOS 128 production-status.md J7596/J7607 PASS outputs); local check_all.sh, lint:package, status_board.py, and channel:audit all PASS."
         }
       ],
-      "remaining_action": "Update stale Darwin 013 publication records and HOS 128 production-status.md on clean worktree and push to HOS PR #1430",
+      "remaining_action": "Wait for HOS PR #1430 CI checks on acff9ef6c2b5 and verify OWB PR #2492 + follow-up jobs",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
       "plain": "Fixes the records check so the louder Edison film can receive final release approval",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-31T18:39Z",
+        "at": "2026-12-31T18:43Z",
         "by": "gemini",
         "plan": [
           "Verify Darwin 013 live state read-only",
@@ -330374,7 +330379,7 @@
           "Verify OWB PR #2492 and follow-up jobs",
           "Fresh readback of Edison IDs and handoff to Chief"
         ],
-        "note": "Verified Darwin 013 (bJkyjRru668) Public (publishedAt 2026-12-31T18:00:17Z, 0 Ben hand edits) and both Edison IDs (PZO2o"
+        "note": "Pushed commit acff9ef6c2b5 to HOS PR #1430 (Darwin 013 Public backfill + HOS 128 production-status.md J7596/J7607 PASS o"
       },
       "taskKeys": [
         "HOS:128",
