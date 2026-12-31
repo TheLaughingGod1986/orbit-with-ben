@@ -314562,13 +314562,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T00:59Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-30T12:14Z",
-      "result": "parked for Chief: review and merge HOS PR #1407 (HOS 011 master_v05 uploaded Private as 8IbWOGqRPDA for 2027-02-11T18:00Z, API readback + channel:audit PASS, UPLOADS.json registered; worker cannot merge)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-30T12:14Z",
@@ -314649,6 +314649,11 @@
           "at": "2026-12-31T01:09Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge HOS PR #1407 (HOS 011 master_v05 uploaded Private as 8IbWOGqRPDA for 2027-02-11T18:00Z, API readback + channel:audit PASS, UPLOADS.json registered; worker cannot merge)"
+        },
+        {
+          "at": "2026-12-31T01:18Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded: accept package/upload records and merge HOS PR 1407 at 91e70bc6cf136de3a19c4b5106b68fe3686b72ff. Whole diff reviewed; owner/main head b476ce5f, required checks green, role identity/privacy verified. Follow-up J7508 created after J7443 for Studio completion by 5 Jan 20:00Z; releasePass stays false. Reopen solely to claim and close this reviewed delivery, not to rerun upload or alter date."
         }
       ],
       "remaining_action": "None remaining for worker; parked for Chief to merge HOS PR #1407",
@@ -314677,21 +314682,7 @@
         "HOS:011"
       ],
       "for": "",
-      "due": "2027-01-05T20:00:00Z",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-31T01:09Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect v05 cut, package, chapters & rules",
-          "Build description, tags & manifest and run lint:package",
-          "Open PR for HOS 011 upload package",
-          "Upload v05 Private for 2027-02-11T18:00Z via youtube:package",
-          "Read back Private+scheduled, register UPLOADS & report"
-        ],
-        "note": "Opened HOS PR #1407, posted on HOS desk PR #180 and studio thread; parking J7443 for Chief merge."
-      }
+      "due": "2027-01-05T20:00:00Z"
     },
     {
       "id": "J7444",
