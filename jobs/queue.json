@@ -1,5 +1,5 @@
 {
-  "next_id": 7562,
+  "next_id": 7564,
   "jobs": [
     {
       "id": "J0886",
@@ -326377,6 +326377,90 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J7562",
+      "title": "WW2 033 P-40: independent facts check of script v01",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(Chief review sweep, 31 Dec 2026) Independent facts check of WW2 033 script v01. Not claudecode, who wrote it in J7555.\n\nRead ww2 PR #791 at head b3be6f81cfd5363ddaab1a827e07ca3910f32261, branch claudecode/J7555-033-script. Files: 02_Video-Projects/033_P-40-Desert-Fighter/01_Script/NARRATION_v01.txt (SHA-256 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec, 2,401 words, 13,554 characters) and SCRIPT.md (SHA-256 e07caeddddb0193103d5dd5cb0bdb509bdcb09082f56c293eff1cf1e9c681997). Also read 01_Script/SOURCES.md, TOPIC.md, and orbit-with-ben jobs/reviews/J7555/CHIEF_RULING.md plus the J7538 rulings.\n\nCheck every spoken line, including the new Lee lines listed in SCRIPT.md (pp. 454-461, 466-467, 516-518). Quotes must match word for word. Keep Davis quotations separate from Lee's prose. Confirm Caldwell and Duffey stay out, the September 1943 threat stays a recommendation, the Anzio tally stays unsettled and credited rather than confirmed German losses, and aircraft limits stay variant-specific. Do not treat the Washington picture gap as a script defect.\n\nWrite CLAIMS_CHECK_v01.md in a ww2 PR. Change no spoken line. Do not merge. Do not lock. GBP 0. Park for Chief if a material problem remains; otherwise finish so the independent script mark can run.",
+      "ref": "",
+      "film": "033",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "grok",
+      "created_at": "2026-12-31T13:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T13:02Z",
+          "by": "grok",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T13:03Z",
+          "by": "grok",
+          "what": "rerouted to gemini"
+        }
+      ],
+      "remaining_action": "WW2 033 P-40: independent facts check of script v01",
+      "kind": "facts",
+      "plain": "Check every line of the P-40 script against the sources",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "for": "gemini"
+    },
+    {
+      "id": "J7563",
+      "title": "WW2 033 P-40: independent script mark of script v01",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(Chief review sweep, 31 Dec 2026) Independent script mark of WW2 033 script v01, after the facts check J7562. Not claudecode, who wrote it in J7555, and not the worker who did J7562.\n\nRead ww2 PR #791 at head b3be6f81cfd5363ddaab1a827e07ca3910f32261: NARRATION_v01.txt SHA-256 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec, 2,401 words, 13,554 characters. Also read the v01 claims check from J7562 and jobs/reviews/J7555/CHIEF_RULING.md and jobs/reviews/J7552/CHIEF_RULING.md.\n\nTwo marks, by orbit-with-ben 05_Analytics/scorecard/README.md:\n1. First score out of 10: topic points plus title and thumbnail idea. Needs 8 with at least 5 topic points.\n2. Script mark: opening, question held, someone to follow, planted and paid off. Needs 6 of 8 and no 0. Re-time the main answer at 150 wpm and note the stated 89%.\nThen a second opinion from a model that did neither job and does not know our views.\n\nPackaging already locked for this script, not a production GO: title \"P-40 Warhawk: How One Squadron Kept Its Fighters\"; thumbnail option A / A1, band KEPT THEIR FIGHTERS.\n\nName each fix with its line. Do not lock, merge, narrate or spend. The Washington picture gap is for the later picture plan, not a script fail by itself. Park for Chief with the marks and the facts-check verdict. GBP 0.",
+      "ref": "",
+      "film": "033",
+      "stage": "script",
+      "after": "J7562",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "grok",
+      "created_at": "2026-12-31T13:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T13:03Z",
+          "by": "grok",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-31T13:03Z",
+          "by": "grok",
+          "what": "rerouted to codex"
+        }
+      ],
+      "remaining_action": "WW2 033 P-40: independent script mark of script v01",
+      "kind": "review",
+      "plain": "Mark the P-40 script after the facts check",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "for": "codex"
     }
   ],
   "focus": [
