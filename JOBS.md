@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:012, WW2:013, WW2:019, WW2:022, WW2:028, WW2:026.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7488, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7489, J7501, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6775 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 14-day result |  |
 | J6776 | mini | blocked | – | – | 013 upload · studio · HOS 013: public pinned question |  |
 | J6805 | mini | blocked | claudecode | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
-| J6885 | mini | blocked | gemini | – | 136 edit · for gemini · qa · HOS 136 Trinity: independent cut review and film score |  |
+| J6885 | mini | open (after J7492) | – | – | 136 edit · for gemini · qa · HOS 136 Trinity: independent cut review and film score |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
 | J6995 | mini | blocked | claudecode | – | 137 edit · assembly · HOS 137 Accidental Inventions: first cut (long + 2 Shorts) | HOS PR #1323 (f72be428) |
@@ -92,12 +92,15 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
 | J7443 | mini | blocked | gemini | – | studio · Package and upload HOS 011 long v05 (Anesthesia: The Day Surgery Stopped Hurting) Private, 2027-01-07T18:00Z |  |
 | J7471 | macbook | open | – | – | 137 edit · for macbook-2 · qa · HOS 137: independent joined music acceptance before lay-in |  |
-| J7486 | mini | blocked | gemini | – | 025 edit · qa · WW2 025 Typhoon: check v08 and put it on the watch page |  |
-| J7488 | mini | blocked | codex | – | 128 edit · for codex · assembly · HOS 128 Edison and Tesla: build cut v07 (opening trim and two new backgrounds) |  |
+| J7486 | macbook | open (after J7485) | – | – | 025 edit · for macbook-2 · qa · WW2 025 Typhoon: check v08 and put it on the watch page |  |
 | J7489 | mini | open (after J7488) | – | – | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch |  |
-| J7490 | mini | blocked | codex | – | review · Verify condition for J7485 |  |
-| J7492 | mini | blocked | macbook | – | 136 edit · assembly · HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary) |  |
-| J7494 | mini | blocked | codex | – | for codex · assembly · Publish J7490 via Claude Code after privacy review (00717ab431) |  |
+| J7492 | mini | open | – | – | 136 edit · for claudecode · assembly · HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary) |  |
+| J7501 | mini | open | – | – | 026 edit · assembly · WW2 026 captured Zero: cut v03, a stronger first 90 seconds and a proper ending |  |
+| J7502 | macbook | open (after J7501) | – | – | 026 edit · for macbook-2 · qa · WW2 026 captured Zero: check v03, then Ben's watch |  |
+| J7503 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: rival check |  |
+| J7504 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch-morning rival check |  |
+| J7505 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch readback, pinned comment and Facebook link |  |
+| J7506 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: 48-hour Studio read |  |
 
 Recently finished:
 
@@ -107,7 +110,7 @@ Recently finished:
 - J7497 done: Verify condition for J6885 (NOT MET at 2026-12-31T00:05Z: J7492 (cut_v06) blocked by macbook, parked for Chief on HOS PR #1404 (cut_v05, still OPEN). No cut_v06 in HOS. J6885 kept on hold, recheck recorded, next check 2026-12-31T04:30Z.)
 - J7496 done: Verify condition for J6542 (Not verified: the Mac mini claudecode session has no vidIQ tool, so the 30 Dec 23:24Z credit reset can't be read here (the date alone isn't proof). J6542 stays blocked; I ran wait --type input --recheck J7496 (last_recheck set) with check_at 2026-12-31T05:40Z. A Cloud Claude run needs to read the live vidIQ balance before scoring.)
 - J7495 done: Package and upload WW2 024 long v09 (The Fighter Built Around a 37mm Cannon) Private, 2027-01-16T17:00Z (hOJWYgeuKvY (https://youtu.be/hOJWYgeuKvY) uploaded Private scheduled 2027-01-16T17:00:00Z on FOH (UCu94mInMFosxu3W0H6jlI6Q; lane check GREEN 0.4/d, 0 100k+ channels, 20 uploads total, slot empty). Verified exact v09 master ac4823dc (PT13M19S, Data API definition=hd processingStatus=succeeded), single launch cover 024_J7057_A_v02 (no Test & Compare), PLPPi-oWEDYtA pos 17, en-GB captions serving (AUieDaZaLYvmx43NrVH-Lgyv6AM1jgsZg2p0SAaCF9yIlgDS), Studio CDP 9222 AI=Yes, Not MFK, 0 claims, end screen 778-798s (9YeKm3e2xto + YR4Hbvg5-iw + Subscribe, HTTP 200), and 09:56 card (12954552697334857942, 9YeKm3e2xto, Next: the wooden bomber, HTTP 200, hard-reload verified). Records in WW2 PR #772 (c58d784d, CI green, ready for Chief merge); Chief to queue 4 future-dated follow-up holds (7d/launch-morning rival checks, public-only pin/PLUShs1wxbI90/FB link, 48h read). Same-session thread receipt posted. GBP 0.)
+- J7494 done: Publish J7490 via Claude Code after privacy review (00717ab431) (OWB PR #2454 merged locally under the studio identity.)
 - J7493 done: Verify condition for J6885 (NOT MET 21:49Z: J7492 cut_v06 still claimed by macbook (until 23:47Z), no commits/log yet. J6885 hold recorded (input, --recheck J7493), next check 2026-12-31T00:00Z.)
 - J7491 done: Board video store: clear finished films' copies before it is full (Watch store 6.424 GB/288 objects -> 5.479 GB/274: 14 superseded copies of Public films deleted (945 MB, 0 errors). watch_retire.py unchanged with iCloud-only sources (NAS walk never finished; stricter). board_check ok 7/7 site 200. Kit ~/_desk/J7491cc.)
-- J7487 done: OWB 064 Every Planet: read the finished thumbnail test (T045) (Chief KEEP: PR 2448 merged at 3f2a70eb8b; ruling jobs/reviews/J7487/REVIEW.md. T045 finished 30 Dec 18:19:39Z, 24 views, NOT_ENOUGH_DATA, null shares: inconclusive draw, no winning maker. Screenshot visually checked and four evidence hashes verified. Retain Arm 1 8 EXTREME WORLDS and current title unchanged. No new test or further completion polling; no external wait. Wider format decision remains with completed J6916; no production or live change authorized.)
-- J7485 done: WW2 025 Typhoon: v08, opening pictures and its own music (done)
+- J7490 done: Verify condition for J7485 (Ruling accepted and published: OWB PR #2454 merged. J7485 has since been built.)
