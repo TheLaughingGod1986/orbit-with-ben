@@ -332143,13 +332143,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-31T21:45Z",
-      "eta": "2026-12-31T23:45Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T21:37Z",
-      "result": "",
+      "result": "parked for Chief: J7626 explicitly requires an independent non-producing reviewer (not Gemini, which recorded fw190_vo_v01 in J7625, ww2 PR #815 / OWB PR #2501). Relay auto-dispatched J7626 to gemini because qa chain prefers gemini ahead of codex while claude is down and claudecode/cursor failed audio_input. Fresh relay probe (2026-12-31T21:43:16Z) shows codex PASS audio_input (localAudio, match 0.99, expires 22:43:16Z). No listening performed, no verdict claimed, no files/PRs touched, GBP 0. Please route/pin J7626 to an eligible non-Gemini audio_input reviewer (e.g. codex if non-producing after its 0-spend HTTP 400 attempt, or await Claude) so the relay does not re-dispatch to gemini.",
       "history": [
         {
           "at": "2026-12-31T21:37Z",
@@ -332175,6 +332175,11 @@
           "at": "2026-12-31T21:47Z",
           "by": "gemini",
           "what": "step 1 of 2 done: Confirmed Gemini is excluded as J7625 producer (fw190_vo_v01); fresh 21:43:16Z probe shows codex PASS audio_input (0.99 match). Parking for Chief routing."
+        },
+        {
+          "at": "2026-12-31T21:48Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: J7626 explicitly requires an independent non-producing reviewer (not Gemini, which recorded fw190_vo_v01 in J7625, ww2 PR #815 / OWB PR #2501). Relay auto-dispatched J7626 to gemini because qa chain prefers gemini ahead of codex while claude is down and claudecode/cursor failed audio_input. Fresh relay probe (2026-12-31T21:43:16Z) shows codex PASS audio_input (localAudio, match 0.99, expires 22:43:16Z). No listening performed, no verdict claimed, no files/PRs touched, GBP 0. Please route/pin J7626 to an eligible non-Gemini audio_input reviewer (e.g. codex if non-producing after its 0-spend HTTP 400 attempt, or await Claude) so the relay does not re-dispatch to gemini."
         }
       ],
       "remaining_action": "Chief to route J7626 to a non-Gemini reviewer with audio_input",
