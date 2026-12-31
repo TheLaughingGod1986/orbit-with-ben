@@ -322193,16 +322193,21 @@
           "at": "2026-12-31T06:43Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected film_hours_read.py, field-order-studio-import.ts, J7428 pattern, and 2026-12-31 snapshot (14 public videos)"
+        },
+        {
+          "at": "2026-12-31T06:46Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified FOH UCu94mInMFosxu3W0H6jlI6Q on port 9222: Overview Lifetime 7 subscribers, 266.0 watch hours; 14 of 14 public videos read (54sAav3iMQw retried cleanly)"
         }
       ],
-      "remaining_action": "Reading Studio Analytics Overview Lifetime and per-film Since published watch hours",
+      "remaining_action": "Importing dated Studio read in a clean worktree and running analytics tests",
       "due": "2026-12-31T06:41:19Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-31T06:43Z",
+        "at": "2026-12-31T06:46Z",
         "by": "gemini",
         "plan": [
           "Inspect reader and importer",
@@ -322210,7 +322215,7 @@
           "Import snapshot and verify analytics",
           "Commit from clean worktree and report"
         ],
-        "note": "Inspected film_hours_read.py, field-order-studio-import.ts, J7428 pattern, and 2026-12-31 snapshot (14 public videos)"
+        "note": "Verified FOH UCu94mInMFosxu3W0H6jlI6Q on port 9222: Overview Lifetime 7 subscribers, 266.0 watch hours; 14 of 14 public "
       }
     }
   ],
