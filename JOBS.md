@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7523 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7521 via Claude Code after privacy review (bce0660ddd) |  |
 | J7525 | mini | open | – | – | review · Verify condition for J6703 |  |
 | J7526 | mini | claimed | macbook-2 | 2026-12-31T11:02Z | review · Verify condition for J6996 |  |
-| J7527 | mini | open | – | – | review · Verify condition for J7433 |  |
+| J7527 | mini | claimed | claudecode | 2026-12-31T11:04Z | review · Verify condition for J7433 |  |
 | J7528 | mini | open | – | – | for claudecode · assembly · Repair PR 2466 queue ID collision for J7523 review |  |
 
 Recently finished:
