@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7625 | mini | open | – | – | 032 vo · vo · WW2 032 Fw 190: narration in Ben's voice from the locked v05 script |  |
 | J7626 | mini | claimed | gemini | 2026-12-31T23:45Z | 032 vo · qa · WW2 032: independent listening check of recorded narration |  |
-| J7627 | mini | open | – | – | for codex · review · Publish J7625 completed review after privacy check |  |
+| J7627 | mini | claimed | codex | 2026-12-31T23:46Z | for codex · review · Publish J7625 completed review after privacy check |  |
 
 Recently finished:
 
