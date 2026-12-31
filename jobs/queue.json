@@ -324385,21 +324385,35 @@
           "at": "2026-12-31T11:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T11:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Started: reusing the J7542 Trinity method; fixed gain then 4x limiter, picture copied"
         }
       ],
-      "remaining_action": "Raise the volume of cut v06 and put v07 on the watch page",
+      "remaining_action": "Building v07 from v06's own sound (no lossless mix kept)",
       "due": "2027-01-02T18:00:00Z",
       "kind": "assembly",
       "plain": "Makes the Accidental Inventions film as loud as other videos; nothing else in it changes",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T11:01Z",
+        "of": 5,
+        "at": "2026-12-31T11:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Measure v06 and build louder v07",
+          "Check picture, sync, decode, level",
+          "Gemini listening check",
+          "Save to NAS + archive, put on Ben's watch page",
+          "Records PRs and park for Chief"
+        ],
+        "note": "Started: reusing the J7542 Trinity method; fixed gain then 4x limiter, picture copied"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J7544",
