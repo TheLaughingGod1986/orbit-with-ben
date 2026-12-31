@@ -275224,10 +275224,10 @@
       "stage": "edit",
       "after": "J7205",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-31T04:48Z",
-      "eta": "2026-12-31T06:48Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:20Z",
       "result": "",
@@ -275396,6 +275396,11 @@
           "at": "2026-12-31T05:03Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Bed laid on cut_v03 at -14 dB (bed -41.7 LUFS vs VO -20.2, sfx_kit bed PASS on trial); chain re-lay+gates running, log ~/_desk/logs/J6995-chain.log"
+        },
+        {
+          "at": "2026-12-31T05:08Z",
+          "by": "claudecode",
+          "what": "released: Music laid on cut_v03 -> cut_v04 (studio-live 137 07_Edit-Project/cut_v04, picture -c:v copy). -19.5 dB first lay too quiet (bed -47.2 LUFS); -14.0 dB = -41.7 LUFS, sfx_kit bed PASS on trial. Detached nohup chain ~/_desk/J6995/chain_v04.sh re-lays at -14 and runs sfx_kit/music_gate(laid bed)/ebur128/picture_qa/polish_gate + SHA256SUMS: log ~/_desk/logs/J6995-chain.log, exit ~/_desk/logs/J6995-chain.done (missing = still running, do not restart). Branch claudecode/J6995-music-layin 574fa03f. Next: read gates, write CUT_v04_J6995_REPORT.md, archive copy, PR, park for Chief + independent watch. Handoff ~/_desk/J6995/HANDOFF.md v03. No Shorts (Chief)."
         }
       ],
       "remaining_action": "Gates running on the mixed cut_v04 (detached); then records PR",
