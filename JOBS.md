@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7621 | any | open | – | – | chief · Chief: resolve cancelled:J7612 |  |
 | J7622 | mini | open | – | – | 032 script · for gemini · script · `gemini-argon` · WW2 032 Fw 190: rewrite script v05 from the J7620 FIX |  |
 | J7623 | mini | open (after J7622) | – | – | 032 script · for codex · facts · `gpt-6-astra` · WW2 032 Fw 190: independent facts check of script v05 |  |
+| J7624 | mini | open (after J7623) | – | – | 032 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 032 Fw 190: compare v05 with v04 before Chief lock |  |
 
 Recently finished:
 
