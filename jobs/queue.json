@@ -321644,25 +321644,30 @@
           "at": "2026-12-31T05:23Z",
           "by": "codex",
           "what": "step 1 of 3 done: First candidate proved 18,252 untouched frames and AAC packet identity. Picture QA found crushed background at 0.859; reduced street darkening from -0.16 to -0.08 without a waiver and started final rerender/check pipeline in tmux J7515-final."
+        },
+        {
+          "at": "2026-12-31T05:31Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Final v08 built. Picture/polish/music/SFX/cut_verify/decode all PASS without a new waiver; repository checks PASS; 18,252 untouched frames and AAC packets identical; no numerical freezes. Detached NAS copy/checksum runs in tmux socket/session J7515-delivery; records PR remains."
         }
       ],
-      "remaining_action": "Finish corrected v08 render, repeat identity proof and pass required gates",
+      "remaining_action": "Finish checksum-verified NAS delivery, commit generated records and open HOS records PR",
       "due": "2027-01-02T12:00:00Z",
       "for": "codex",
       "kind": "assembly",
       "plain": "Puts moving pictures behind two plain drawings in the Edison and Tesla film",
       "urgent": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-31T05:23Z",
+        "at": "2026-12-31T05:31Z",
         "by": "codex",
         "plan": [
           "Inspect approved repair",
           "Build and verify v08",
           "Copy master and publish records"
         ],
-        "note": "First candidate proved 18,252 untouched frames and AAC packet identity. Picture QA found crushed background at 0.859; re"
+        "note": "Final v08 built. Picture/polish/music/SFX/cut_verify/decode all PASS without a new waiver; repository checks PASS; 18,25"
       },
       "taskKeys": [
         "HOS:128"
