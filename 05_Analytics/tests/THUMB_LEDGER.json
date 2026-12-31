@@ -3590,7 +3590,7 @@
     },
     {
       "id": "T073",
-      "status": "armed",
+      "status": "never-aired",
       "started": null,
       "channel": "hos",
       "video": "7RvT6IZTVcA",
@@ -3628,8 +3628,8 @@
       "has_thumbnails": true,
       "has_titles": false,
       "armedAt": "2026-12-31T16:18:44Z",
-      "studio_read_utc": "2026-12-31T16:18:44Z",
-      "readBack": "2027-01-21",
+      "studio_read_utc": "2026-12-31T18:24:34Z",
+      "readBack": null,
       "approval": {
         "by": "claude",
         "role": "Chief",
@@ -3638,7 +3638,7 @@
         "evidence": "History Of Science 08_Thumbnail/CHIEF_PICK_v01.md (commit ee1934ba; non-maker phone check J6873 by claudecode)"
       },
       "evidence": "History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/STUDIO_READBACK_J7578.json",
-      "note": "Armed in J7578 (HOS PR #1427 merged 1fe9a66a) and registered in J7586 on Private scheduled HOS 128 long 7RvT6IZTVcA (publishAt 2027-01-07T18:00:00Z): 2-arm thumbnail-only Test & Compare in HOS Studio. Arm 1 = A WASTED AS / HEAT (c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a); Arm 2 = C HIGH / VOLTAGE (f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e); Arm 3 empty. Verified same-maker concept test (both arms minted & composed by gemini in J6864, HOS PR #1262 50e9d8f7; Chief pick claude J6874 after claudecode J6873 phone check). Hard-reload verified 2026-12-31T16:18:44Z: experimentId=1 CREATOR_EXPERIMENT_STATE_INITIALIZED, NOT_PUBLIC, armCount=2, hasThumbnails=true, hasTitles=false; Studio test not reset or altered in J7586. Actual start remains null until observed STARTED after Public. Follow-ups queued: J7587 post-public start confirmation (2027-01-07T18:10:00Z, public hold) and J7588 provisional 14-day result readback (2027-01-21T18:10:00Z, test hold anchored to actual observed start); existing J7579 pinned-comment job unchanged."
+      "note": "Armed in J7578 (HOS PR #1427 merged 1fe9a66a) and registered in J7586 on Private scheduled HOS 128 long 7RvT6IZTVcA (publishAt 2027-01-07T18:00:00Z): 2-arm thumbnail-only Test & Compare in HOS Studio. Arm 1 = A WASTED AS / HEAT (c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a); Arm 2 = C HIGH / VOLTAGE (f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e); Arm 3 empty. Verified same-maker concept test (both arms minted & composed by gemini in J6864, HOS PR #1262 50e9d8f7; Chief pick claude J6874 after claudecode J6873 phone check). Hard-reload verified 2026-12-31T16:18:44Z: experimentId=1 CREATOR_EXPERIMENT_STATE_INITIALIZED, NOT_PUBLIC, armCount=2, hasThumbnails=true, hasTitles=false; Studio test not reset or altered in J7586. Actual start remains null until observed STARTED after Public. Follow-ups queued: J7587 post-public start confirmation (2027-01-07T18:10:00Z, public hold) and J7588 provisional 14-day result readback (2027-01-21T18:10:00Z, test hold anchored to actual observed start); existing J7579 pinned-comment job unchanged. | J7596 (2026-12-31, gemini, per Chief ruling J7541/CHIEF_RULING_2.md): NEVER AIRED. Quiet v08 upload 7RvT6IZTVcA (-19.1 LUFS) is superseded by louder v09 upload PZO2oYYhAcE (-14.9 LUFS); its go-public time 2027-01-07T18:00:00Z was removed at 18:24:03Z, so this test never starts. Test left untouched in Studio as briefed. No result; out of maker counts. Successor row T075."
     },
     {
       "id": "T074",
@@ -3688,6 +3688,59 @@
       "screenshot": "/Volumes/data/studio-live/ww2/02_Video-Projects/013_WW2-Ghost-Army-Inflatable-Tanks/evidence/J7039/J7039-after-switch.png",
       "screenshot_sha256": "f8a9e3e129602663a7001f0999c4172bb2de0c7800d1d47f1028b4c81a0ba1ed",
       "note": "Straight thumbnail switch under I002 (not a Test & Compare: no arm, no winner, no watch-time shares; kept out of maker win counts as status is 'single-swap' and result is null). Pre-switch Studio 9222 reload confirmed 0 Ben hand edits, 0 running tests, and 154 stranger showings (13 Home, 115 Suggested, 26 Search) at 0.7% (0.65%) CTR (1 impression click, 3 raw views / 1 engaged). Replaced RUBBER TANK (thumb_A_v04.png, 79fa0466) with DID IT WORK? (thumb_B_did_it_work_J7277.png, 8c7ee742) at 2026-12-31T17:19:41Z; verified live in Studio 9222 hard reload (v=6b368eae, maxres diff 1.913/255 vs B, videoCreatorExperiment={}) with title, description, tags, end screen and card untouched. Chief compares clicks on 2027-01-07."
+    },
+    {
+      "id": "T075",
+      "status": "armed",
+      "started": null,
+      "channel": "hos",
+      "video": "PZO2oYYhAcE",
+      "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+      "job": "J7596",
+      "supersedes": "T073",
+      "a": {
+        "maker": "gemini",
+        "file": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_A_wasted_as_heat_v01.jpg",
+        "sha256": "c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a",
+        "text": "WASTED AS / HEAT",
+        "arm": 1,
+        "indexMaker": "gemini (J6864, HOS PR #1262 50e9d8f7; Flow Nano Banana 2.1 mint + Pillow compose; THUMBS_INDEX_v01.json maker=gemini)"
+      },
+      "b": {
+        "maker": "gemini",
+        "file": "02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/08_Thumbnail/Selected/hos_128_thumb_C_high_voltage_v01.jpg",
+        "sha256": "f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e",
+        "text": "HIGH / VOLTAGE",
+        "arm": 2,
+        "indexMaker": "gemini (J6864, HOS PR #1262 50e9d8f7; Flow Nano Banana 2.1 mint + Pillow compose; THUMBS_INDEX_v01.json maker=gemini)"
+      },
+      "result": null,
+      "planned_start_date": "2027-01-07",
+      "planned_publish_at_utc": "2027-01-07T18:00:00Z",
+      "film": "HOS:128",
+      "registeredByJob": "J7596",
+      "type": "thumbnail_only",
+      "test_type": "thumbnail_only",
+      "experiment_id": 1,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
+      "ineligibility_reasons": [
+        "CREATOR_EXPERIMENT_INELIGIBILITY_REASON_TYPE_NOT_PUBLIC"
+      ],
+      "arm_count": 2,
+      "has_thumbnails": true,
+      "has_titles": false,
+      "armedAt": "2026-12-31T18:16:30Z",
+      "studio_read_utc": "2026-12-31T18:24:34Z",
+      "readBack": "2027-01-21",
+      "approval": {
+        "by": "claude",
+        "role": "Chief",
+        "job": "J6874",
+        "date": "2026-12-23",
+        "evidence": "History Of Science 08_Thumbnail/CHIEF_PICK_v01.md (commit ee1934ba; non-maker phone check J6873 by claudecode)"
+      },
+      "evidence": "History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/STUDIO_READBACK_J7596.json",
+      "note": "Armed and registered in J7596 (per Chief ruling J7541/CHIEF_RULING_2.md) on new louder v09 Private scheduled HOS 128 long PZO2oYYhAcE (publishAt 2027-01-07T18:00:00Z; supersedes T073 on quiet v08 7RvT6IZTVcA closed never-aired): 2-arm thumbnail-only Test & Compare in HOS Studio. Arm 1 = A WASTED AS / HEAT (c0bdc655…); Arm 2 = C HIGH / VOLTAGE (f51c21ea…); Arm 3 empty. Verified same-maker concept test (both arms minted & composed by gemini in J6864, HOS PR #1262 50e9d8f7; Chief pick claude J6874 after claudecode J6873 phone check). Hard-reload verified 2026-12-31T18:24:34Z: experimentId=1 CREATOR_EXPERIMENT_STATE_INITIALIZED, NOT_PUBLIC, armCount=2, hasThumbnails=true, hasTitles=false. Actual start remains null until observed STARTED after Public. Existing follow-ups J7587 (7 Jan 18:10Z start check) and J7588 (provisional 21 Jan 18:10Z 14-day readback) need Chief retargeting from 7RvT6IZTVcA/T073 to PZO2oYYhAcE/T075."
     }
   ]
 }
