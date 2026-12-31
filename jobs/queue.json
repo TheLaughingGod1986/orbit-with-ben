@@ -318763,13 +318763,13 @@
       "stage": "edit",
       "after": "J7485",
       "eta_min": 50,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-31T01:15Z",
-      "eta": "2026-12-31T02:05Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-30T20:02Z",
-      "result": "",
+      "result": "v08 PASS (clearly better than v07), 9/10 ready (no 0s, First Look PASS), PR #2456 open (film_scores.json + jobs/reviews/J7486/REVIEW.md). Watched & heard 0:00-1:40 directly + listened to 100% of Thin Places bed (0:00-12:28.7, clean 3 s cold open, all 5 joins, smooth 2 s end decay); proved 15,925/15,925 frames from 1:25.17 onward bit-identical to v07, captions byte-identical (380/380 pkts), and voice identical (cold-open r=1.000000, 74/74 10-s windows min r=0.97774 at 0 lag). Placed on Ben's watch page via jobs.py awaits (card WW2:025, due Fri 15 Jan 18:00 London, airs Tue 19 Jan 17:00 London) and verified live stream playback (ww2-j7486-v08-b0c46af5e022334b9171, HTTP 302 -> 206, ffprobe 1280x720 h264 + 48 kHz AAC 748.71 s). GBP 0.",
       "history": [
         {
           "at": "2026-12-30T20:02Z",
@@ -318825,6 +318825,11 @@
           "at": "2026-12-31T01:29Z",
           "by": "macbook-2",
           "what": "waits on Ben: Watch the Hawker Typhoon cut v08 (12:29, 9/10 ready, unique Thin Places bed and tightened moving 90 s opening; note: Le Mesnil-Tove at 10:41 is pronounced Le Mesnil-Tovay). OK means the Chief locks the cut for the Tuesday 19 January 17:00 slot. (by 2027-01-15 18:00 London)"
+        },
+        {
+          "at": "2026-12-31T01:36Z",
+          "by": "macbook-2",
+          "what": "done: v08 PASS (clearly better than v07), 9/10 ready (no 0s, First Look PASS), PR #2456 open (film_scores.json + jobs/reviews/J7486/REVIEW.md). Watched & heard 0:00-1:40 directly + listened to 100% of Thin Places bed (0:00-12:28.7, clean 3 s cold open, all 5 joins, smooth 2 s end decay); proved 15,925/15,925 frames from 1:25.17 onward bit-identical to v07, captions byte-identical (380/380 pkts), and voice identical (cold-open r=1.000000, 74/74 10-s windows min r=0.97774 at 0 lag). Placed on Ben's watch page via jobs.py awaits (card WW2:025, due Fri 15 Jan 18:00 London, airs Tue 19 Jan 17:00 London) and verified live stream playback (ww2-j7486-v08-b0c46af5e022334b9171, HTTP 302 -> 206, ffprobe 1280x720 h264 + 48 kHz AAC 748.71 s). GBP 0."
         }
       ],
       "remaining_action": "Update WW2:025 in film_scores.json, stage watch page, verify playback",
