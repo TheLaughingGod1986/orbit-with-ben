@@ -324248,9 +324248,14 @@
           "at": "2026-12-31T10:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T10:45Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Measure each waiting film with sfx_kit.py mix and report any outside the band",
+      "remaining_action": "Locate exact uploaded or watch-page files and air times for all 9 films",
       "due": "2027-01-01T16:00:00Z",
       "kind": "review",
       "plain": "Measures how loud every film waiting to go out is",
@@ -324265,12 +324270,27 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T10:44Z",
+        "of": 4,
+        "at": "2026-12-31T10:45Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Locate exact uploaded/watch-page files and air dates",
+          "Measure Ball turret, Betelgeuse, then remaining 7 films",
+          "Write REPORT.md and update film_scores.json",
+          "Verify tests, open OWB PR, and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:028",
+        "OWB:029",
+        "WW2:022",
+        "WW2:019",
+        "WW2:026",
+        "WW2:024",
+        "WW2:025",
+        "HOS:013",
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
