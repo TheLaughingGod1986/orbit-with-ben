@@ -329015,9 +329015,14 @@
           "at": "2026-12-31T17:28Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: independence exclusion — J7590 (WW2 032 Fw 190 at Wright Field script v01, ww2 PR #799 head e19e920c123652d2b1934f6230afd744d5fb31b5, NARRATION_v01.txt SHA-256 e1bbcbd512f6cc9bab2188349fca5fa8260cb39426bd032e848386399bafebb2) was written on macbook-2 by gemini (gemini-argon / Gemini Neon High) at 17:06-17:19Z after claude auth failed on the MacBook (paused until 19:06:16Z). J7591 requires \"Someone other than the writer of J7590\", but macbook-2 claimed J7591 at 17:25Z and woke the same worker slot and model (gemini / gemini-argon). Releasing open would immediately re-route back to gemini (primary for kind:facts). Please reroute J7591 to a non-Gemini worker (claudecode, claude, or codex; excluding gemini and MacBook fallback to gemini), preserving a distinct third model for J7592. No facts check written, no files changed, no PR, GBP 0."
+        },
+        {
+          "at": "2026-12-31T17:33Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T20:00:00Z"
         }
       ],
-      "remaining_action": "WW2 032 Fw 190 at Wright Field: independent facts check of the script",
+      "remaining_action": "Publish the completed independence ruling, then run the facts check with Codex",
       "due": "2027-01-03T14:00:00Z",
       "kind": "facts",
       "plain": "Checks every fact in the Fw 190 at Wright Field script against its source",
@@ -329028,6 +329033,11 @@
         "by": "macbook-2",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling complete in local commit 384c66f8fa: Codex facts check, Claude Code review after J7591, Gemini excluded. Publication approval review rejected push; require privacy-reviewed publication and elected-Chief application. publish via Claude Code: /Volumes/MiniWork/scratch/J7591-chief-routing codex/J7591-chief-routing",
+        "check_at": "2026-12-31T20:00:00Z"
       }
     },
     {
