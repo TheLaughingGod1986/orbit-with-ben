@@ -330959,8 +330959,8 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-31T19:09Z",
       "eta": "",
       "created_by": "chief",
@@ -330996,6 +330996,11 @@
           "at": "2026-12-31T20:14Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-31T20:18Z",
+          "by": "gemini",
+          "what": "cancelled: Delegated Chief gemini (J4146, scoped to J7612 only): closed as superseded. OWB PR #2494 is already merged on main (cf3d6d9f1bc23418b9039d8c789682455a1538e5 from J7615 head 0eabeb2ad6a0204fac6b5a927c1b82a6ed344d8f), containing J7612 commits 4959a2bc29 and bd9a151968 in its ancestry after J7612's 19:25Z FIX withdrawal and J7615's renumbering to J7616/J7617. Verified on origin/main: J7605, J7616 (WW2 PR #809) and J7617 (WW2 PR #810) are done; Fw 190 J7613/J7614 are intact; J7595 remains blocked after J7617 with open_claim removed and pin_hard/mini_only to claudecode/mini-claude-opus-5-5; jobs/reviews/J7615/REVIEW_CLOSE.md (3fd60a6359) confirms J7612 is superseded. No merge, no further renumber, no script lock/VO/spend. Follow-up: none for J7612; J7611 (still blocked after J7612), J7615 and stale PR #2495 are outside this J7612-only delegation and left untouched for elected Chief. GBP 0."
         }
       ],
       "remaining_action": "Chief review and merge of PR 2494",
