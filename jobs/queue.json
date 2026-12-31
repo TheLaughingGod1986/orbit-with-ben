@@ -306262,17 +306262,22 @@
           "at": "2026-12-31T08:02Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J7333; starting launch-morning rival and listing check for HOS 013 (bJkyjRru668)."
+        },
+        {
+          "at": "2026-12-31T08:03Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Reviewed J6771 method, scores.json HOS:013 baseline, T066 ledger entry, and J6769 readback. Quota 0/3000."
         }
       ],
-      "remaining_action": "Inspecting J6771 rivals method, scores.json, and HOS 013 records",
+      "remaining_action": "Running 7-day rivals check via topic_wave.py (no --write)",
       "due": "2026-12-31T12:00:00Z",
       "for": "gemini",
       "kind": "studio",
       "plain": "Launch-morning check for the Evolution film: rivals, listing and schedule, read only",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-31T08:02Z",
+        "at": "2026-12-31T08:03Z",
         "by": "gemini",
         "plan": [
           "Check J6771 method and baseline",
@@ -306281,7 +306286,7 @@
           "Record laneChecks or park if red",
           "Post report and finish"
         ],
-        "note": "Claimed J7333; starting launch-morning rival and listing check for HOS 013 (bJkyjRru668)."
+        "note": "Reviewed J6771 method, scores.json HOS:013 baseline, T066 ledger entry, and J6769 readback. Quota 0/3000."
       },
       "taskKeys": [
         "HOS:013"
