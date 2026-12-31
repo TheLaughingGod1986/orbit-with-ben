@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7582 | mini | open | – | – | 136 upload · studio · HOS 136: T072 post-public start confirmation | J7581 |
 | J7583 | mini | open | – | – | 136 upload · studio · HOS 136: T072 14-day thumbnail test result readback | J7581 |
 | J7584 | mini | claimed | macbook-2 | 2026-12-31T18:34Z | 136 upload · facts · HOS 136: 7 January 7-day pre-air lane check | J7581 |
-| J7585 | mini | open | – | – | 136 upload · facts · HOS 136: 12 January 48-hour pre-air lane check | J7581 |
+| J7585 | mini | claimed | macbook | 2026-12-31T18:34Z | 136 upload · facts · HOS 136: 12 January 48-hour pre-air lane check | J7581 |
 
 Recently finished:
 
