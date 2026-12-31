@@ -332096,10 +332096,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-31T22:09Z",
-      "eta": "2027-01-01T00:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "chief",
       "created_at": "2026-12-31T21:09Z",
       "result": "",
@@ -332228,6 +332228,11 @@
           "at": "2026-12-31T22:10Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-31T22:10Z",
+          "by": "codex",
+          "what": "released: Preflight only: live vo_take subscription GET returned 85658 remaining credits, enough for 14971 raw characters plus 10000 reserve. No TTS or Scribe calls, no audio generated, no credits spent. OWB git pull fetched but could not reconcile divergent branches; no merge/rebase attempted. Resume locked-commit verification and isolated-worktree preparation before the one authorized take. Capabilities recorded: no demonstrated audio or moving-video perception."
         }
       ],
       "remaining_action": "Check live narration credits against the locked v05 script and reserve",
