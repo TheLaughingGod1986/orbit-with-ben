@@ -1,5 +1,5 @@
 {
-  "next_id": 7528,
+  "next_id": 7529,
   "jobs": [
     {
       "id": "J0886",
@@ -323019,6 +323019,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J7528",
+      "title": "Repair PR 2466 queue ID collision for J7523 review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J7523 elected Chief review: FIX, no merge approval for PR 2466 at bce0660ddd. Read full diff and current main. In clean worktree update existing PR branch by merging latest main; preserve all concurrent queue history and real publication J7523. Allocate fresh unique IDs for proposed listing and lane follow-ups via queue allocator; update all refs in queue, CHIEF_RULING, VALIDATION and regenerate JOBS. Do not overwrite J7521 publication hold with stale branch state. Preserve existing ruling, six pending dependency holds, seven-day RED and no title/release authorization. Verify unique IDs, next_id, references, all nine launch follow-ups blocked without auto release; only fresh read-only lane check may have timed release. Run relevant queue checks. Privacy-review whole final diff, push without force, return exact head and green CI to elected Chief for merge and parent reconciliation. No live action or automatic merge. Due 31 Dec 12:00Z, before 2 Jan 08:05Z hard deadline. Original J7521 remains held until corrected deliverable reviewed. This task supersedes the publication repair portion only; do not redo prior media or rival reviews.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T09:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T09:04Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Reconcile latest main, allocate unique follow-up IDs, validate and return corrected PR to Chief",
+      "due": "2026-12-31T12:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Repair conflicting queue records before the P-38 review can be merged"
     }
   ],
   "focus": [
