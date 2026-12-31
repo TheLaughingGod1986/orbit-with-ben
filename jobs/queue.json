@@ -1,5 +1,5 @@
 {
-  "next_id": 7507,
+  "next_id": 7508,
   "jobs": [
     {
       "id": "J0886",
@@ -275357,6 +275357,11 @@
           "at": "2026-12-30T17:07Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-30T19:00:00Z"
+        },
+        {
+          "at": "2026-12-31T01:08Z",
+          "by": "relay",
+          "what": "condition verification queued: J7507"
         }
       ],
       "remaining_action": "Await J7471 independent music acceptance and record merges, then add bed to unchanged cut_v03",
@@ -275384,10 +275389,11 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling J7468: bed availability MET, but independent acceptance NOT MET. J7471 now owns full non-maker listening and Chief acceptance, followed by safe HOS1397 and OWB2443 merges. Keep J6995 held until those are recorded. Then lay accepted bed on cut_v03 (6d6997a8), picture unchanged, and run mixed-cut gates. No music or film PASS granted.",
-        "check_at": "2026-12-30T19:00:00Z",
+        "check_at": "2026-12-31T02:08:40+00:00",
         "last_recheck": "J7468",
         "checked_at": "2026-12-30T17:07:12+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J7507"
       }
     },
     {
@@ -320314,6 +320320,37 @@
         "release": "auto"
       },
       "mini_only": true
+    },
+    {
+      "id": "J7507",
+      "title": "Verify condition for J6995",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6995: Chief ruling J7468: bed availability MET, but independent acceptance NOT MET. J7471 now owns full non-maker listening and Chief acceptance, followed by safe HOS1397 and OWB2443 merges. Keep J6995 held until those are recorded. Then lay accepted bed on cut_v03 (6d6997a8), picture unchanged, and run mixed-cut gates. No music or film PASS granted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6995 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T01:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T01:08Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J7471 independent music acceptance and record merges, then add bed to unchanged cut_v03",
+      "kind": "review",
+      "recheck_of": "J6995",
+      "due": "2026-12-31T02:08:40+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
