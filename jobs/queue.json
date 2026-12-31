@@ -323818,19 +323818,29 @@
           "at": "2026-12-31T10:54Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T10:54Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "WW2 007 floating dry docks: independent facts check of script v02",
+      "remaining_action": "Fetch PR #779 and read NARRATION_v02.txt, SOURCES.md, and CLAIMS_CHECK_v01.md",
       "due": "2027-01-03T14:00:00Z",
       "kind": "facts",
       "plain": "Checks every fact in the new floating dry dock script against its source",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2026-12-31T10:54Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read v02 script and sources",
+          "Verify facts and old flags",
+          "Check quotes and attributions",
+          "Write CLAIMS_CHECK_v02.md",
+          "Open PR and report"
+        ]
       }
     },
     {
