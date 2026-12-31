@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "provisional": false,
   "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it, except for `viewers`, what viewers did once it was out; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views. `blind` rows were marked without knowing the views (J6714), and replace the earlier marks made after the results were known.",
   "channels": [
@@ -88,39 +88,39 @@
     },
     {
       "id": "HOS:128",
-      "cut": "v06",
-      "seconds": 633,
-      "markedAt": "2026-12-30",
+      "cut": "v07",
+      "seconds": 623,
+      "markedAt": "2026-12-31",
       "markedBy": "gemini (mini)",
       "knewResult": false,
       "measured": {
         "storyStarts": 0.0,
-        "answerGivenAway": true,
+        "answerGivenAway": false,
         "questionAsked": true,
-        "answeredAt": 525,
+        "answeredAt": 515,
         "followed": "all through",
         "payoffs": [
-          "Wall socket AC vs DC, 0:00 and 8:52-9:25",
-          "Surprise twist putting direct current inside your phone today, 0:22 and 9:25-9:42",
-          "Pearl Street's under-1-mile DC reach vs Niagara's 22-mile line to Buffalo, 1:00 and 8:35-8:45",
-          "Deadly high-voltage overhead wire risks, 0:19 and 1:59 / 5:45-6:22"
+          "Wall socket AC vs DC, 0:00 and 8:42-9:15",
+          "Surprise twist putting direct current inside your phone today, 0:12 and 9:15-9:32",
+          "Pearl Street under-1-mile DC reach vs Niagara 22-mile line to Buffalo, 0:50 and 8:25-8:35",
+          "Deadly high-voltage overhead wire risks, 0:09 and 1:50 / 5:35-6:12"
         ],
         "longestPicture": 7.54,
         "subjectSeen": 0.0,
         "subjectNamed": 0.0
       },
       "why": {
-        "opening": "Wall socket, glowing AC arc, and title question open at 0:00, but sentence 2 (0:06.5-0:14.2: 'Because transformers lift alternating current to cross whole cities...') and P1:02a on-screen label 'TRANSFORMERS LIFT AC' (0:07.1-0:11.9) directly give away the title's answer before 1:00 (27 Dec rule -> opening=0)",
-        "question": "Title question 'Why does every wall socket use alternating current instead of Edison's direct current?' (0:00-0:05.3) is fully settled (transformers + Tesla polyphase motor + Chicago 1893 & Niagara's 22-mile transmission to Buffalo) at 8:45 (525 s, 83.0% of 632.7 s), closing with the modern AC/DC synthesis at 10:13 (96.9%)",
-        "people": "The AC vs DC electrical-grid battle and Edison vs Westinghouse/Tesla stakes run continuously from the 0:00 wall socket across all six parts to 10:13 ('found room for both')",
-        "payoff": "Four concrete planted-and-paid-off threads: wall socket AC vs DC, DC inside your phone charger, Pearl Street's <1-mile reach vs Niagara's 22 miles, and high-voltage safety risks",
-        "pictures": "Longest single cut is P5:02c at 7.54 s (<=12 s; 149/151 cuts <=5.98 s); however, direct full-size and moving-video audit confirmed both new J7472 backgrounds (P2:02d at 1:54 vs P2:04a at 2:37, and N2:SAFETYa at 1:59 vs P2:09a at 3:34) are clearly noticeable repeats",
-        "firstLook": "J6863 (gemini mini, independent non-builder), hos128_cut_v06_with_music.mp4 cd913397: native 1920x1080 and 168x94 frames at 0.0-3.0 s show modern wall socket + pulsing blue-gold electric current arc to overhead pole transformer from 0:00.0 (subjectSeen 0.0 s); 'AC' is written on screen at 0:00.0 ('WHY AC WON', to become 'AC VS DC') and 'alternating current' / 'Edison's direct current' spoken at 0:02.5-0:05.3 (subjectNamed 0.0 s written / 2.5 s spoken)"
+        "opening": "Wall socket, glowing AC arc, and title question open at 0:00; 0:06.33 splice cleanly removed the opening answer sentence and TRANSFORMERS LIFT AC, and full audiovisual check of 0:00-1:05 confirms nothing says or shows why AC won before 1:00 (opening 0 -> 2)",
+        "question": "Title question 'Why does every wall socket use alternating current instead of Edison's direct current?' (0:00-0:06.1) is fully settled (transformers + Tesla polyphase motor + Chicago 1893 & Niagara 22-mile transmission to Buffalo) at 8:35 (515 s, 82.7% of 622.7 s), closing with the modern AC/DC synthesis at 10:03 (96.8%)",
+        "people": "The AC vs DC electrical-grid battle and Edison vs Westinghouse/Tesla stakes run continuously from the 0:00 wall socket across all six parts to 10:03 ('found room for both')",
+        "payoff": "Four concrete planted-and-paid-off threads: wall socket AC vs DC, DC inside your phone charger, Pearl Street <1-mile reach vs Niagara 22 miles, and high-voltage safety risks",
+        "pictures": "Longest single cut is P5:02c at 7.54 s (<=12 s), so the rubric point is 2/2; however, v07 is HELD from Ben's watch because picture_qa and polish_gate FAIL on N2:SAFETYa (1:52 horizontal gutter at 0.867 caused by floating 2D stick-poles ending at y=930, not the etching frame), 1:39.83-1:55.15 runs 15.32 s of three flat-brown 2D drawings back-to-back (including P2:02c -> P2:02d breaching the HOS back-to-back full-frame teach-graphic rule), and AC VS DC at 0:00-0:03.8 sits directly over the bright white wall socket",
+        "firstLook": "J7489 (gemini mini, independent non-builder), hos128_cut_v07_with_music.mp4 d4064ae4: native 1920x1080 and 168x94 frames at 0.0-3.0 s show modern wall socket + pulsing blue-gold electric current arc to overhead pole transformer from 0:00.0 (subjectSeen 0.0 s); 'AC VS DC' appears on screen at 0:00.0 (move off the bright wall socket to lower-right walnut panelling in v08) and 'alternating current' / 'Edison's direct current' are spoken at 0:02.5-0:06.08 (subjectNamed 0.0 s written / 2.5 s spoken)"
       },
       "fixes": [
-        "Opening spoiler (opening 0 -> 2, zero narration): cut the whole answer sentence at 0:06.5-0:15.5 ('Because transformers lift alternating current to cross whole cities — and that physics sparked the battle that wired your home.') and P1:02a/P1:02b ('TRANSFORMERS LIFT AC'), splicing cleanly in silence from 0:06.0 to 0:16.2; replace 'WHY AC WON' on P1:01a (0:00-0:03.8) with 'AC VS DC' clear of the blue arc.",
-        "Replace noticeable new background P2:02d (1:54.6-1:59.6, repeats P2:04a bulb wall at 2:37.2): mint 1 unique 8 s Flow Veo Lite warm 3D workshop wire/heat plate under Chief's 30 Dec allowance (keep HEAT LOST comparison overlay).",
-        "Replace noticeable new background N2:SAFETYa (1:59.6-2:05.2, repeats P2:09a snowy street + father/child at 3:34.6): mint 1 unique 8 s Flow Veo Lite 1880s Manhattan street/lamp dusk backdrop under Chief's 30 Dec allowance (keep approved uncropped Broadway wires etching 3f0ffbca and credit)."
+        "N2:SAFETYa (1:49.57-1:55.15, picture_qa/polish_gate FAIL horizontal gutter at 0.867 + 15.32 s 3-drawing wall): replace the 2D stick-pole drawing behind the unchanged uncropped Broadway etching and exact credit with already-approved, unused 3D Flow clip 04_Generated-Clips/clips_v01/P1_02b_lite8s_t01_silent.mp4 (CLIP_DECISIONS_v02 KEEP, sha256 8fa030ce, darkened behind the etching; GBP 0, 0 Flow credits).",
+        "P2:02d (1:44.64-1:49.57, back-to-back full-frame teach graphic after P2:02c): replace the 2D flat-brown copper-coil drawing behind the HEAT LOST box with already-approved, unused 3D Flow clip 04_Generated-Clips/clips_v01/P1_02a_lite8s_t01_silent.mp4 (CLIP_DECISIONS_v02 KEEP, sha256 c2463e58, copper coils/overhead wire visible on left and HEAT LOST on right; GBP 0, 0 Flow credits).",
+        "P1:01a (0:00-0:03.8): move AC VS DC label from (320, 885) (directly over the bright white wall socket, washing out VS DC at 168x94) to (1460, 910) on the clean dark walnut panelling lower-right, clear of both socket and blue arc."
       ],
       "packaging": {
         "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
@@ -139,7 +139,64 @@
         "by": "gemini cold script subagent (c7ba2bd3, script v03 only)",
         "at": "2026-12-30"
       },
-      "note": "Independent audiovisual cut review and film score by gemini (J6863, jobs/reviews/J6863/REVIEW.md) on exact studio-live cut_v06 hos128_cut_v06_with_music.mp4 (sha256 cd913397, 632.714 s). Demonstrated direct audio_input and moving_video_input across full 10:32.7 runtime: 8:24-8:44 Niagara swell is completely clear by ear (no dip needed); all 22 reuse pairs checked at 100% 1920x1080 and in motion — both new backgrounds (P2:02d and N2:SAFETYa) are clearly noticeable repeats, while the 20 inherited archive backdrops remain accepted per Chief's 30 Dec ruling. Film score 8/10 FIX FIRST (opening=0 due to answerGivenAway at 0:06.5-0:14.2 + TRANSFORMERS LIFT AC; First Look PASS 0.0 s / 0.0 s; packaging 4/4; blind second opinion 6/10). Held off Ben's watch pending bounded v07 fix (opening trim + 2 Flow Veo Lite takes) and spot re-check."
+      "previous": [
+        {
+          "id": "HOS:128",
+          "cut": "v06",
+          "seconds": 633,
+          "markedAt": "2026-12-30",
+          "markedBy": "gemini (mini)",
+          "knewResult": false,
+          "measured": {
+            "storyStarts": 0.0,
+            "answerGivenAway": true,
+            "questionAsked": true,
+            "answeredAt": 525,
+            "followed": "all through",
+            "payoffs": [
+              "Wall socket AC vs DC, 0:00 and 8:52-9:25",
+              "Surprise twist putting direct current inside your phone today, 0:22 and 9:25-9:42",
+              "Pearl Street's under-1-mile DC reach vs Niagara's 22-mile line to Buffalo, 1:00 and 8:35-8:45",
+              "Deadly high-voltage overhead wire risks, 0:19 and 1:59 / 5:45-6:22"
+            ],
+            "longestPicture": 7.54,
+            "subjectSeen": 0.0,
+            "subjectNamed": 0.0
+          },
+          "why": {
+            "opening": "Wall socket, glowing AC arc, and title question open at 0:00, but sentence 2 (0:06.5-0:14.2: 'Because transformers lift alternating current to cross whole cities...') and P1:02a on-screen label 'TRANSFORMERS LIFT AC' (0:07.1-0:11.9) directly give away the title's answer before 1:00 (27 Dec rule -> opening=0)",
+            "question": "Title question 'Why does every wall socket use alternating current instead of Edison's direct current?' (0:00-0:05.3) is fully settled (transformers + Tesla polyphase motor + Chicago 1893 & Niagara's 22-mile transmission to Buffalo) at 8:45 (525 s, 83.0% of 632.7 s), closing with the modern AC/DC synthesis at 10:13 (96.9%)",
+            "people": "The AC vs DC electrical-grid battle and Edison vs Westinghouse/Tesla stakes run continuously from the 0:00 wall socket across all six parts to 10:13 ('found room for both')",
+            "payoff": "Four concrete planted-and-paid-off threads: wall socket AC vs DC, DC inside your phone charger, Pearl Street's <1-mile reach vs Niagara's 22 miles, and high-voltage safety risks",
+            "pictures": "Longest single cut is P5:02c at 7.54 s (<=12 s; 149/151 cuts <=5.98 s); however, direct full-size and moving-video audit confirmed both new J7472 backgrounds (P2:02d at 1:54 vs P2:04a at 2:37, and N2:SAFETYa at 1:59 vs P2:09a at 3:34) are clearly noticeable repeats",
+            "firstLook": "J6863 (gemini mini, independent non-builder), hos128_cut_v06_with_music.mp4 cd913397: native 1920x1080 and 168x94 frames at 0.0-3.0 s show modern wall socket + pulsing blue-gold electric current arc to overhead pole transformer from 0:00.0 (subjectSeen 0.0 s); 'AC' is written on screen at 0:00.0 ('WHY AC WON', to become 'AC VS DC') and 'alternating current' / 'Edison's direct current' spoken at 0:02.5-0:05.3 (subjectNamed 0.0 s written / 2.5 s spoken)"
+          },
+          "fixes": [
+            "Opening spoiler (opening 0 -> 2, zero narration): cut the whole answer sentence at 0:06.5-0:15.5 ('Because transformers lift alternating current to cross whole cities — and that physics sparked the battle that wired your home.') and P1:02a/P1:02b ('TRANSFORMERS LIFT AC'), splicing cleanly in silence from 0:06.0 to 0:16.2; replace 'WHY AC WON' on P1:01a (0:00-0:03.8) with 'AC VS DC' clear of the blue arc.",
+            "Replace noticeable new background P2:02d (1:54.6-1:59.6, repeats P2:04a bulb wall at 2:37.2): mint 1 unique 8 s Flow Veo Lite warm 3D workshop wire/heat plate under Chief's 30 Dec allowance (keep HEAT LOST comparison overlay).",
+            "Replace noticeable new background N2:SAFETYa (1:59.6-2:05.2, repeats P2:09a snowy street + father/child at 3:34.6): mint 1 unique 8 s Flow Veo Lite 1880s Manhattan street/lamp dusk backdrop under Chief's 30 Dec allowance (keep approved uncropped Broadway wires etching 3f0ffbca and credit)."
+          ],
+          "packaging": {
+            "title": "Why Do We Use AC Instead of DC? (Edison vs Tesla)",
+            "titlePlain": true,
+            "titleHook": true,
+            "thumbReads": true,
+            "thumbSameStory": true,
+            "why": {
+              "title": "States the subject plainly (Why Do We Use AC Instead of DC?) with a clear rivalry hook (Edison vs Tesla)",
+              "thumbnail": "Chief-picked launch A (hos_128_thumb_A_wasted_as_heat_v01.jpg, 08_Thumbnail/CHIEF_PICK_v01.md) verified at 168x94: crisp cream/gold serif 'WASTED AS HEAT', Explorer lower-left, glowing overheated copper conductors + brass transformer clear at phone size and matched to the title"
+            }
+          },
+          "packFixes": [],
+          "second": {
+            "mark": 6,
+            "by": "gemini cold script subagent (c7ba2bd3, script v03 only)",
+            "at": "2026-12-30"
+          },
+          "note": "Independent audiovisual cut review and film score by gemini (J6863, jobs/reviews/J6863/REVIEW.md) on exact studio-live cut_v06 hos128_cut_v06_with_music.mp4 (sha256 cd913397, 632.714 s). Demonstrated direct audio_input and moving_video_input across full 10:32.7 runtime: 8:24-8:44 Niagara swell is completely clear by ear (no dip needed); all 22 reuse pairs checked at 100% 1920x1080 and in motion — both new backgrounds (P2:02d and N2:SAFETYa) are clearly noticeable repeats, while the 20 inherited archive backdrops remain accepted per Chief's 30 Dec ruling. Film score 8/10 FIX FIRST (opening=0 due to answerGivenAway at 0:06.5-0:14.2 + TRANSFORMERS LIFT AC; First Look PASS 0.0 s / 0.0 s; packaging 4/4; blind second opinion 6/10). Held off Ben's watch pending bounded v07 fix (opening trim + 2 Flow Veo Lite takes) and spot re-check."
+        }
+      ],
+      "note": "Independent audiovisual spot re-check and film score by gemini (J7489, jobs/reviews/J7489/REVIEW.md) on exact studio-live cut_v07 hos128_cut_v07_with_music.mp4 (sha256 d4064ae4, 622.714 s). Opening splice at 0:06.33 PASS by ear and eye, no AC answer before 1:00 PASS, captions (156 cues) and 5 chapter times (1:28, 3:36, 5:17, 6:56, 8:40) PASS, music_gate/sfx_kit/cut_verify/decode PASS. Film score 10/10 (no 0s, First Look PASS 0.0 s / 0.0 s; exact v06 entry preserved unmodified under previous). HELD off Ben's watch page and parked for Chief: (1) N2:SAFETYa 1:52 horizontal gutter at 0.867 is the empty band below floating 2D stick-poles ending at y=930 (not the etching/frame border), so NOT added to reviewed-ok and picture_qa/polish_gate remain FAIL; (2) 1:28-2:20 viewer watch fails with a 15.32 s unbroken wall of 3 flat-brown 2D drawings (1:39.83-1:55.15, P2:02c -> P2:02d -> N2:SAFETYa, breaching the back-to-back full-frame teach-graphic rule); (3) AC VS DC at 0:00-0:03.8 sits directly over the bright wall socket. Bounded GBP 0 v08 repair named using already-KEEP unused clips P1_02b (N2:SAFETYa) and P1_02a (P2:02d) freed by the opening trim."
     },
     {
       "id": "WW2:025",
