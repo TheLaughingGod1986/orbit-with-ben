@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7598 | mini | open (after J7597) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Rubber Tanks Built to Fool Germany" (SgOLz79Yc6E) |  |
 | J7599 | any | open | – | – | 013 upload · review · WW2 013 Ghost Army: Rule-12 learnings review after 48h read |  |
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
-| J7601 | mini | open | – | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
+| J7601 | mini | claimed | gemini | 2026-12-31T19:25Z | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 
 Recently finished:
 
