@@ -325490,9 +325490,14 @@
           "at": "2026-12-31T12:29Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected PRs #786 (0a508ed1, NARRATION_v03 SHA256 d70f3039...ad96), #787 (2d9a6aad), #788 (e7e57936); created clean worktree gemini/J7550-007-script-v04 from origin/main"
+        },
+        {
+          "at": "2026-12-31T12:31Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Built SCRIPT_v04.md, NARRATION_v04.txt, and CHANGES_v04.md (-44w on L025-L027, exact F1 L073 and N1 L093 fixes; 2,920w / 17,116 chars; 59/59 parity; first name 0.5-1.9s, story 8.6s, final mechanism 75.3%-81.6%)"
         }
       ],
-      "remaining_action": "Applying bounded v04 wording and L025-L027 pacing edits to SCRIPT and NARRATION",
+      "remaining_action": "Verifying hashes, parity, git status, and running pr_checks.py before opening PR",
       "kind": "script",
       "plain": "Corrects two lines and shortens the early setup before the final script check",
       "rerouted_from": {
@@ -325504,9 +325509,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-31T12:29Z",
+        "at": "2026-12-31T12:31Z",
         "by": "gemini",
         "plan": [
           "Inspect PRs #786-#788 & set up clean worktree",
@@ -325514,7 +325519,7 @@
           "Verify parity, 125-wpm timings, hashes & disposition",
           "Open PR on main & post completion report"
         ],
-        "note": "Inspected PRs #786 (0a508ed1, NARRATION_v03 SHA256 d70f3039...ad96), #787 (2d9a6aad), #788 (e7e57936); created clean wor"
+        "note": "Built SCRIPT_v04.md, NARRATION_v04.txt, and CHANGES_v04.md (-44w on L025-L027, exact F1 L073 and N1 L093 fixes; 2,920w /"
       },
       "taskKeys": [
         "WW2:007"
