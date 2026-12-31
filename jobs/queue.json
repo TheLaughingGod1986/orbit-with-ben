@@ -329406,9 +329406,14 @@
           "at": "2026-12-31T17:35Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Started J7598 48h retention autopsy for SgOLz79Yc6E; ran retention_autopsy.py inspect"
+        },
+        {
+          "at": "2026-12-31T17:37Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Verified 48h Studio read (J7039) & RSI inspect; extracted 3 official 40 s proxy clips from ghost_army_v05.mp4"
         }
       ],
-      "remaining_action": "Inspecting RSI, 48h read data, and locating master MP4",
+      "remaining_action": "Watching all three 40 s watch clips with video and audio",
       "due": "2027-01-01T05:08:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -329419,9 +329424,9 @@
       "autopsy": "SgOLz79Yc6E@48h",
       "plain": "Analyse why viewers stayed or left on \"The Rubber Tanks Built to Fool Germany\" (48h) and write up to 3 fixes",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-31T17:35Z",
+        "at": "2026-12-31T17:37Z",
         "by": "gemini",
         "plan": [
           "Inspect RSI and 48h metrics",
@@ -329430,7 +329435,7 @@
           "Write autopsy report and learnings",
           "Open PR and post report"
         ],
-        "note": "Started J7598 48h retention autopsy for SgOLz79Yc6E; ran retention_autopsy.py inspect"
+        "note": "Verified 48h Studio read (J7039) & RSI inspect; extracted 3 official 40 s proxy clips from ghost_army_v05.mp4"
       },
       "taskKeys": [
         "WW2:013"
