@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7611 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Repair PR 2494 queue ID collision for J7605 ruling |  |
 | J7612 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Refresh PR 2494 JOBS.md after main moved |  |
 | J7615 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Renumber PR 2494 Willow Run follow-ups off J7613 and J7614 |  |
-| J7616 | mini | open (after J7594) | – | – | 031 script · for gemini · script · `gemini-argon` · WW2 031 Willow Run: revise v02 and sources from the facts audit |  |
+| J7616 | mini | claimed | gemini | 2026-12-31T21:51Z | 031 script · for gemini · script · `gemini-argon` · WW2 031 Willow Run: revise v02 and sources from the facts audit |  |
 | J7617 | mini | open (after J7616) | – | – | 031 script · for codex · facts · `gpt-6-astra` · WW2 031 Willow Run: verify revised v02 facts before independent marking |  |
 
 Recently finished:
