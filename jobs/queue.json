@@ -331570,13 +331570,13 @@
       "stage": "script",
       "after": "J7618",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-31T20:31Z",
-      "eta": "2026-12-31T22:31Z",
+      "eta": "",
       "created_by": "chief",
       "created_at": "2026-12-31T20:16Z",
-      "result": "",
+      "result": "Completed independent v04 facts audit: FIX, four correction groups (unsupported chronology, personal ranking, elevator-force/vibration conflation, final-page/closing-words claim). Reviewed PR 811 head 427c7801; exact narration SHA 9a9e696eb48474885957b92d4fb4db50ebcab0dbf41482eed5227c6b26154ba1. All 76 paragraphs and 16 spoken quotes checked. WW2 PR 812 head 4e6b505c contains report, coverage ledger and input hashes. Privacy/record checks clean. Chief to commission bounded corrections and independent recheck before script marking. No narration edits, script mark, lock, VO, stage promotion or merge. GBP 0.",
       "history": [
         {
           "at": "2026-12-31T20:16Z",
@@ -331607,6 +331607,11 @@
           "at": "2026-12-31T20:35Z",
           "by": "codex",
           "what": "step 3 of 3 done: WW2 PR 812 head 4e6b505c: four bounded FIX groups, 76 paragraphs, 16 quotes; three new review files and complete stack pass privacy/record checks. Narration unchanged."
+        },
+        {
+          "at": "2026-12-31T20:35Z",
+          "by": "codex",
+          "what": "done: Completed independent v04 facts audit: FIX, four correction groups (unsupported chronology, personal ranking, elevator-force/vibration conflation, final-page/closing-words claim). Reviewed PR 811 head 427c7801; exact narration SHA 9a9e696eb48474885957b92d4fb4db50ebcab0dbf41482eed5227c6b26154ba1. All 76 paragraphs and 16 spoken quotes checked. WW2 PR 812 head 4e6b505c contains report, coverage ledger and input hashes. Privacy/record checks clean. Chief to commission bounded corrections and independent recheck before script marking. No narration edits, script mark, lock, VO, stage promotion or merge. GBP 0."
         }
       ],
       "remaining_action": "Completed audit delivered; Chief to commission corrections and independent recheck",
@@ -331630,7 +331635,8 @@
       },
       "taskKeys": [
         "WW2:032"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/812"
     },
     {
       "id": "J7620",
