@@ -326937,9 +326937,14 @@
           "at": "2026-12-31T13:32Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T13:33Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await three-line revision, then independently verify corrected text and sources",
+      "remaining_action": "Inspecting J7566 deliverable on WW2 PR 791 and queue history",
       "kind": "review",
       "recheck_of": "J7562",
       "due": "2026-12-31T14:31:48+00:00",
@@ -326953,12 +326958,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-31T13:32Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-31T13:33Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J7566 deliverable and hashes",
+          "Verify bounded diff and parity",
+          "Check independence and gates",
+          "Reopen or hold J7562 and report"
+        ]
       }
     }
   ],
