@@ -94,6 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7529 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7531 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: fresh rival check, then set it for Saturday 9 January |  |
 | J7532 | mini | open | – | – | review · Verify condition for J6996 |  |
+| J7533 | mini | open | – | – | for claudecode · assembly · Publish J6996 via Claude Code after privacy review (b806bd0b27) |  |
 
 Recently finished:
 
