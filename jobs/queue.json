@@ -307244,13 +307244,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-31T02:59Z",
-      "eta": "2026-12-31T03:19Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-29T14:59Z",
-      "result": "",
+      "result": "parked for Chief: J7344 requires vidIQ (<=6 searches / 30 credits after 30 Dec renewal), which is only available via Claude cloud MCP. Verified on MacBook: no vidIQ tool in session, no vidIQ MCP in .claude.json/.claude/settings.json/.codex/config.toml/antigravity-cli, no vidiq CLI, CDP 9222/9223/9224 closed, no 07_Content-Ops/.env (Mini also confirmed no vidIQ tool in J7496/J7499/J7500). Job lacked cloud_only=true and was rerouted to mini/open_claim during Claude cloud pause until 2026-12-31T04:41Z. Please set cloud_only=true, hand back to Claude cloud (needs=cloud, for=claude), and reopen for Claude cloud's next run.",
       "history": [
         {
           "at": "2026-12-29T14:59Z",
@@ -307281,6 +307281,11 @@
           "at": "2026-12-31T02:59Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T03:02Z",
+          "by": "macbook",
+          "what": "blocked: parked for Chief: J7344 requires vidIQ (<=6 searches / 30 credits after 30 Dec renewal), which is only available via Claude cloud MCP. Verified on MacBook: no vidIQ tool in session, no vidIQ MCP in .claude.json/.claude/settings.json/.codex/config.toml/antigravity-cli, no vidiq CLI, CDP 9222/9223/9224 closed, no 07_Content-Ops/.env (Mini also confirmed no vidIQ tool in J7496/J7499/J7500). Job lacked cloud_only=true and was rerouted to mini/open_claim during Claude cloud pause until 2026-12-31T04:41Z. Please set cloud_only=true, hand back to Claude cloud (needs=cloud, for=claude), and reopen for Claude cloud's next run."
         }
       ],
       "remaining_action": "Choose more similar channels by age and size",
