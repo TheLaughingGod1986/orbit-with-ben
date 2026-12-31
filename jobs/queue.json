@@ -248391,9 +248391,14 @@
           "at": "2026-12-31T09:01Z",
           "by": "relay",
           "what": "condition verification queued: J7525"
+        },
+        {
+          "at": "2026-12-31T09:08Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-31T10:00:00Z"
         }
       ],
-      "remaining_action": "Verify renewed vidIQ credits after 30 December, then complete the twenty-script comparison",
+      "remaining_action": "Elected Chief: reopen J6703 (cloud_only) with verified vidIQ renewal + J5436 done evidence so Cloud Claude runs the 20-script comparison (100 credits)",
       "due": "2026-12-31T12:00:00Z",
       "kind": "review",
       "plain": "Reads 20 scripts from channels that took off to find what separates their hits from their flops",
@@ -248406,10 +248411,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "credits",
-        "condition": "vidIQ has renewed to 2,000 credits (30 Dec 2026 23:24Z) and J5436 is done",
-        "check_at": "2026-12-31T10:01:25+00:00",
-        "recheck_task": "J7525"
+        "type": "input",
+        "condition": "BOTH CONDITIONS MET (verified 2026-12-31T09:08Z by macbook via J7525; only elected-Chief reopen remains): (1) vidIQ renewed past 2,000 credits — Cloud Claude read 2,058 after daily claim at 00:49Z (65 spent; #8239782983, commit 25da446ee7) and Codex connector read 1,688 total (1,630 renewable + 58 add-on, resets 30 Jan 2027) at ~03:09Z (jobs/reviews/J7344/REVIEW.md, upheld by Claude #8244487965 at 04:41Z), with no vidIQ spend logged since (well above 100-credit budget); note macbook has no local vidIQ tool for a fresh 09:08Z ping. (2) J5436 is done since 2026-12-24T19:27Z (Chief ruling 4c7bcfc09b, records PR #2282 merged afdb758f). All original gates/addenda and cloud_only=true remain valid (due 2026-12-31T12:00Z). Elected Chief to reopen J6703 for Cloud Claude.",
+        "check_at": "2026-12-31T10:00:00Z",
+        "last_recheck": "J7525",
+        "checked_at": "2026-12-31T09:08:46+00:00",
+        "checked_by": "macbook"
       },
       "escalated_at": "2026-12-22T16:24Z",
       "cloud_only": true
