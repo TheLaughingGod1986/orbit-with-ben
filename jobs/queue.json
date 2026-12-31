@@ -1,5 +1,5 @@
 {
-  "next_id": 7587,
+  "next_id": 7588,
   "jobs": [
     {
       "id": "J0886",
@@ -328644,6 +328644,36 @@
       "taskKeys": [
         "HOS:128"
       ]
+    },
+    {
+      "id": "J7587",
+      "title": "HOS 128: T072 post-public start confirmation (7RvT6IZTVcA)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "After 7RvT6IZTVcA (HOS 128 'Why Do We Use AC Instead of DC? (Edison vs Tesla)') goes Public (scheduled 2027-01-07T18:00:00Z), run a fresh read-only HOS Studio CDP 9460 reload check on 7RvT6IZTVcA to confirm videoCreatorExperiment experimentId=1 transitioned from INITIALIZED/NOT_PUBLIC to STARTED (2 thumbnail arms: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864; hasThumbnails=true, hasTitles=false). Record observed started_at_utc in OWB 05_Analytics/tests/THUMB_LEDGER.json for 7RvT6IZTVcA (provisional ID T072, or its merged ledger ID if renumbered past PR #2487) via thumb_ledger.py start from observed evidence only (never invent a start date), and anchor the paired 14-day result readback job's check_at to 14 days after observed start. Never reset, restart, or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.",
+      "ref": "J7586",
+      "film": "128",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-31T16:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T16:46Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 128: T072 post-public start confirmation (7RvT6IZTVcA)",
+      "due": "2027-01-07T22:00:00Z",
+      "kind": "studio",
+      "plain": "Confirm the HOS 128 thumbnail test starts cleanly after the video goes public on 7 January"
     }
   ],
   "focus": [
