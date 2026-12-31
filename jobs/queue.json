@@ -1,5 +1,5 @@
 {
-  "next_id": 7620,
+  "next_id": 7621,
   "jobs": [
     {
       "id": "J0886",
@@ -331511,6 +331511,38 @@
       "kind": "facts",
       "model": "gpt-6-astra",
       "plain": "Codex checks the facts of the Fw 190 v04 rewrite",
+      "mini_only": true
+    },
+    {
+      "id": "J7620",
+      "title": "WW2 032 Fw 190: independent score and script mark of v04",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief review sweep, 31 Dec 2026. After the Codex facts check of v04, Claude Code on mini-claude-opus-5-5 does the first score and full script mark of WW2 032 v04. Claude Code did not write it and did not check its facts. Gemini wrote it; Codex checked facts; neither may mark it. Use 05_Analytics/scorecard/README.md. First score needs 8 with at least 5 topic points. Script mark needs 6 of 8 and no 0. Get a blind second opinion from a model that did neither job. Name each fix with its line. Working title should be the answered one, Fw 190: What America Found in a Captured One, unless the rewrite gives a better question the film answers. If both pass, park for the Chief with the final title, thumbnail and character count. The Chief locks. No script lock, no VO, GBP 0. See jobs/reviews/J7592/REVIEW_2026-12-31-2015.md.",
+      "ref": "",
+      "film": "032",
+      "stage": "script",
+      "after": "J7619",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-31T20:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T20:16Z",
+          "by": "chief",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "WW2 032 Fw 190: independent score and script mark of v04",
+      "for": "claudecode",
+      "kind": "review",
+      "model": "mini-claude-opus-5-5",
+      "plain": "Claude Code scores and marks the Fw 190 v04 script",
       "mini_only": true
     }
   ],

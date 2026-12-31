@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7615 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Renumber PR 2494 Willow Run follow-ups off J7613 and J7614 |  |
 | J7618 | mini | open | – | – | 032 script · for gemini · script · `gemini-argon` · WW2 032 Fw 190: rewrite script v04 from the J7592 FIX |  |
 | J7619 | mini | open (after J7618) | – | – | 032 script · for codex · facts · `gpt-6-astra` · WW2 032 Fw 190: independent facts check of script v04 |  |
+| J7620 | mini | open (after J7619) | – | – | 032 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 032 Fw 190: independent score and script mark of v04 |  |
 
 Recently finished:
 
