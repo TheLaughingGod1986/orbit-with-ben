@@ -326535,9 +326535,14 @@
           "at": "2026-12-31T13:53Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Uploaded cut_v07 (SHA-256 0ba42901) via youtube:package as Private video OvihnNCacmg scheduled 2027-01-21T18:00:00.000Z; thumbnail B v01 set; added to playlist PLEbpfUzWzcXU; comment skipped pending Public."
+        },
+        {
+          "at": "2026-12-31T13:59Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: API readback API_READBACK_J7560.json verified OvihnNCacmg: private, publishAt 2027-01-21T18:00:00Z, uploadStatus processed, processing succeeded, PT9M57S, madeForKids false, en-GB, description v03 exact match, 8 tags, maxres thumbnail set, 0 clashes; channel:audit PASS (91 videos, 0 errors)."
         }
       ],
-      "remaining_action": "Reading back Private + scheduled OvihnNCacmg via YouTube API and running channel:audit",
+      "remaining_action": "Updating UPLOADS.json, status.json, production-status.md, running check_all.sh, and opening HOS PR",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326560,9 +326565,9 @@
         "handled": true
       },
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-31T13:53Z",
+        "at": "2026-12-31T13:59Z",
         "by": "gemini",
         "plan": [
           "Inspect cut v07, thumbs, chapters, and archive credits",
@@ -326571,7 +326576,7 @@
           "Read back Private + scheduled via API and run channel:audit",
           "Update UPLOADS, status, production-status and open PR"
         ],
-        "note": "Uploaded cut_v07 (SHA-256 0ba42901) via youtube:package as Private video OvihnNCacmg scheduled 2027-01-21T18:00:00.000Z;"
+        "note": "API readback API_READBACK_J7560.json verified OvihnNCacmg: private, publishAt 2027-01-21T18:00:00Z, uploadStatus process"
       },
       "taskKeys": [
         "HOS:137"
