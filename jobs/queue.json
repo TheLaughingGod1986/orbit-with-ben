@@ -326569,9 +326569,14 @@
           "at": "2026-12-31T15:35Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T15:37Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Starting Step 2/3 after PR #795 merge (abd38aa7) and delegated Chief PASS (jobs/reviews/J7559/CHIEF_RULING.md)"
         }
       ],
-      "remaining_action": "Awaiting elected Chief review and merge of WW2 PR #795 before Step 2 lane check and live Private upload for 2027-01-19T17:00:00Z",
+      "remaining_action": "Verify FOH Data API slot, assets, topic_wave lane check, and dry-run youtube:package",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326599,11 +326604,17 @@
       "escalated_at": "2026-12-31T14:49Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T15:35Z",
+        "of": 5,
+        "at": "2026-12-31T15:37Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Pre-upload checks, manifest & schedule",
+          "Upload private video via youtube:package",
+          "Verify HD, captions & thumbnail readback",
+          "Configure Studio settings, end screen & card",
+          "Open records PR & post thread report"
+        ],
+        "note": "Starting Step 2/3 after PR #795 merge (abd38aa7) and delegated Chief PASS (jobs/reviews/J7559/CHIEF_RULING.md)"
       }
     },
     {
