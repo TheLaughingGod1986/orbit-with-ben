@@ -326005,9 +326005,14 @@
           "at": "2026-12-31T12:56Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: 033 script v01 written on ww2 PR #791 (01_Script/SCRIPT.md + NARRATION_v01.txt, identical spoken text, 2,401 words / 13,554 chars, ~16 min, answer at 89%). Needs an independent facts check (not claudecode) of every line, incl. the new Lee lines listed in SCRIPT.md (pp. 454-461, 466-467, 516-518), then the Chief's script mark. Picture gap flagged: Washington beat L34-L47 has no War Dept/McCloy/Arnold photo in the 43-row pool. No VO, no spend, GBP 0. PR unmerged."
+        },
+        {
+          "at": "2026-12-31T13:11Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T13:30:00Z"
         }
       ],
-      "remaining_action": "Park for independent facts check and Chief mark",
+      "remaining_action": "Await J7564 facts and J7565 picture plan, then independent Chief script mark and lock decision",
       "kind": "script",
       "plain": "Write the P-40 script about Davis and the 99th",
       "rerouted_from": {
@@ -326033,7 +326038,12 @@
       },
       "taskKeys": [
         "WW2:033"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: draft accepted for checking only; no script lock or PR791 merge. At b3be6f81, independent claim verification and Washington picture coverage remain incomplete. Complete J7564 facts and J7565 picture plan, then Chief marks script >=6/8 no zero and checks first300/1200 words. No VO/spend/upload.",
+        "check_at": "2027-01-01T13:30:00Z"
+      }
     },
     {
       "id": "J7556",
