@@ -319321,10 +319321,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-31T00:47Z",
-      "eta": "2026-12-31T02:47Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-30T21:45Z",
       "result": "",
@@ -319408,6 +319408,11 @@
           "at": "2026-12-31T01:05Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Render in gate phase at 01:05Z; builder + description pushed to HOS branch claudecode/J7492-cut-v06 (e531f4e3); handoff ~/_desk/J7492cc/HANDOFF.md"
+        },
+        {
+          "at": "2026-12-31T01:05Z",
+          "by": "claudecode",
+          "what": "released: Run cap. cut_v06 render running detached under nohup (not tmux: NAS EPERM): ~/_desk/J7492cc/run_render_v06.sh, log ~/_desk/logs/J7492-render.log, exit code to ~/_desk/logs/J7492-render.done. Do not start a second copy. Inputs built (studio-live cut_v06), builder + description chapters 2:29/4:47/7:07 on HOS branch claudecode/J7492-cut-v06 (e531f4e3). Left: joincheck, music_gate, records into 07_Edit-Project/J7492, PR park for Chief. Steps in ~/_desk/J7492cc/HANDOFF.md"
         }
       ],
       "remaining_action": "Render cut_v06 finishing (nohup run_render_v06.sh; log ~/_desk/logs/J7492-render.log; .done ~/_desk/logs/J7492-render.done), then join proof + music gate + records PR",
