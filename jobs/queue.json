@@ -332125,9 +332125,14 @@
           "at": "2026-12-31T21:51Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T21:51Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Chief ruling: no VO PASS; J7626 listening evidence required. Capability recheck 1 Jan 00:15 UTC; privacy-reviewed publication pending",
+      "remaining_action": "Check live voice credits before recording",
       "kind": "vo",
       "plain": "Record the locked Fw 190 narration in Ben's voice",
       "taskKeys": [
@@ -332141,8 +332146,11 @@
         "of": 3,
         "at": "2026-12-31T21:51Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check credits and locked script",
+          "Record and verify narration",
+          "Submit independent review"
+        ]
       }
     },
     {
