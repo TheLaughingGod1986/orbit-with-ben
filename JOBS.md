@@ -99,10 +99,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7492 | mini | blocked | macbook | – | 136 edit · assembly · HOS 136 Trinity: cut_v06 surgical join fix (P2:32a-33a boundary) |  |
 | J7494 | mini | blocked | codex | – | for codex · assembly · Publish J7490 via Claude Code after privacy review (00717ab431) |  |
 | J7495 | mini | claimed | gemini | 2026-12-31T01:46Z | studio · Package and upload WW2 024 long v09 (The Fighter Built Around a 37mm Cannon) Private, 2027-01-16T17:00Z |  |
-| J7497 | mini | claimed | claudecode | 2026-12-31T02:01Z | review · Verify condition for J6885 |  |
 
 Recently finished:
 
+- J7497 done: Verify condition for J6885 (NOT MET at 2026-12-31T00:05Z: J7492 (cut_v06) blocked by macbook, parked for Chief on HOS PR #1404 (cut_v05, still OPEN). No cut_v06 in HOS. J6885 kept on hold, recheck recorded, next check 2026-12-31T04:30Z.)
 - J7496 done: Verify condition for J6542 (Not verified: the Mac mini claudecode session has no vidIQ tool, so the 30 Dec 23:24Z credit reset can't be read here (the date alone isn't proof). J6542 stays blocked; I ran wait --type input --recheck J7496 (last_recheck set) with check_at 2026-12-31T05:40Z. A Cloud Claude run needs to read the live vidIQ balance before scoring.)
 - J7493 done: Verify condition for J6885 (NOT MET 21:49Z: J7492 cut_v06 still claimed by macbook (until 23:47Z), no commits/log yet. J6885 hold recorded (input, --recheck J7493), next check 2026-12-31T00:00Z.)
 - J7491 done: Board video store: clear finished films' copies before it is full (Watch store 6.424 GB/288 objects -> 5.479 GB/274: 14 superseded copies of Public films deleted (945 MB, 0 errors). watch_retire.py unchanged with iCloud-only sources (NAS walk never finished; stricter). board_check ok 7/7 site 200. Kit ~/_desk/J7491cc.)
@@ -112,4 +112,3 @@ Recently finished:
 - J7483 done: WW2 024 P-39: v09, the seven picture changes (done)
 - J7482 cancelled: Verify condition for J7458 ()
 - J7481 done: Verify condition for J6863 (Condition MET and already acted on. J7467/J7470 done; Chief (claude) ruling: cut v06 sha256 cd913397 goes to final check (picture 0/151, polish 0/151; 22 physical-reuse findings accepted, final checker still looks at all 22). HOS main has 07_Edit-Project/CUT_v06_J7472_REPORT.md and J7472_v06_evidence/COPIES_VERIFIED.json + SHA256SUMS; HOS PRs #1395-#1402 merged. Chief evening sweep 71e37c25d4 (20:02Z) cleared the J6863 hold and opened it for gemini (audio_input required). No reopen/wait needed from me; no KEEP, upload or spend. J6863 due 1 Jan 18:00Z.)
-- J7480 done: Field Order History: point the endings of the next three films at our strongest films (done)
