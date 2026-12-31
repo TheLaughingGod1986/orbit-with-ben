@@ -21,17 +21,16 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3962 | mini | blocked | – | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
 | J4155 | mini | blocked | – | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
-| J4776 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
+| J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, no date |  |
 | J5220 | mini | blocked | – | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
-| J5435 | cloud | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
-| J5869 | cloud | blocked | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
+| J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the formula films and report to Ben |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: post and pin the comment once Public (Sat 2 January 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38: 48-hour Studio read |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
-| J6542 | cloud | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
+| J6542 | cloud | open | – | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6702 | mini | blocked | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
 | J6703 | cloud | blocked | macbook-2 | – | review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
@@ -90,7 +89,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7433 | mini | blocked | codex | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7440 | any | open (after J6542) | – | – | 031 topic · facts · WW2 031 Willow Run: check the true story, sources and photographs |  |
 | J7442 | any | open (after J6542) | – | – | facts · FOH: MiG-15 flown to Kimpo, September 1953: story, records and photographs |  |
-| J7443 | mini | blocked | gemini | – | studio · Package and upload HOS 011 long v05 (Anesthesia: The Day Surgery Stopped Hurting) Private, 2027-01-07T18:00Z |  |
+| J7443 | mini | open | – | – | studio · Package and upload HOS 011 long v05 (The Dentist Who Proved Anesthesia) Private, 2027-02-11T18:00Z |  |
 | J7471 | macbook | claimed | macbook-2 | 2026-12-31T02:46Z | 137 edit · for macbook-2 · qa · HOS 137: independent joined music acceptance before lay-in |  |
 | J7486 | macbook | open (after J7485) | – | – | 025 edit · for macbook-2 · qa · WW2 025 Typhoon: check v08 and put it on the watch page |  |
 | J7489 | mini | claimed | gemini | 2026-12-31T01:47Z | 128 edit · for gemini · qa · HOS 128 Edison and Tesla: short re-check of v07, then Ben's watch |  |
