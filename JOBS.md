@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7585 | mini | blocked | macbook | – | 136 upload · facts · HOS 136: 12 January 48-hour pre-air lane check | J7581 |
 | J7586 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: register existing thumbnail test and dated readbacks |  |
 | J7587 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T072 post-public start confirmation (7RvT6IZTVcA) | J7586 |
-| J7588 | mini | open | – | – | 128 upload · studio · HOS 128: T072 14-day thumbnail test result readback (7RvT6IZTVcA) | J7586 |
+| J7588 | mini | claimed | gemini | 2026-12-31T18:50Z | 128 upload · studio · HOS 128: T072 14-day thumbnail test result readback (7RvT6IZTVcA) | J7586 |
 
 Recently finished:
 

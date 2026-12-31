@@ -328734,10 +328734,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-31T16:50Z",
+      "eta": "2026-12-31T18:50Z",
       "created_by": "gemini",
       "created_at": "2026-12-31T16:47Z",
       "result": "",
@@ -328746,13 +328746,26 @@
           "at": "2026-12-31T16:47Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-31T16:50Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "HOS 128: T072 14-day thumbnail test result readback (7RvT6IZTVcA)",
       "due": "2027-01-22T18:00:00Z",
       "kind": "studio",
       "plain": "Read back the 14-day thumbnail test watch-time share result for HOS 128",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T16:50Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
