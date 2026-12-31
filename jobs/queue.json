@@ -329222,13 +329222,13 @@
       "stage": "script",
       "after": "J7614",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-31T19:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T17:05Z",
-      "result": "parked for Chief: independence and routing conflict (same pattern as J7595). Gemini (Gemini Neon High) wrote WW2 032 Fw 190 v01 (J7590, ww2 PR #799), v02 (J7608, PR #805) and v03 (J7613, PR #807 head f199af7e); Codex (gpt-6-astra) performed all three facts checks (J7591 PR #804, J7609 PR #806, J7614 PR #808 head ca636943, facts-clear on f199af7e). Both the J7592 brief and Chief Codex's 31 Dec 17:48Z ruling reserve J7592 for claudecode (mini-claude-opus-5-5) and forbid substituting Gemini or Codex. Because J7592 still carries open_claim: true and lacks pin_hard/mini_only, after MacBook's claude run exited 1 at 19:48Z (pausing claude on this MacBook until 2026-12-31T21:48:54Z), macbook-2 re-claimed J7592 at 19:49Z and fell back down the review chain to Gemini. Releasing J7592 open would trigger another MacBook/Gemini reclaim loop. Please remove open_claim, hard-pin J7592 (pin_hard + mini_only) to claudecode / mini-claude-opus-5-5 on the Mini (or assign to Claude directly), and reopen for independent scoring of v03 (open PR #807 f199af7e / facts-clear PR #808 ca636943) with an uninvolved blind second-opinion model. No self-score, no file changes, no PR, no script lock or VO, GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T17:05Z",
@@ -329274,6 +329274,11 @@
           "at": "2026-12-31T19:51Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: independence and routing conflict (same pattern as J7595). Gemini (Gemini Neon High) wrote WW2 032 Fw 190 v01 (J7590, ww2 PR #799), v02 (J7608, PR #805) and v03 (J7613, PR #807 head f199af7e); Codex (gpt-6-astra) performed all three facts checks (J7591 PR #804, J7609 PR #806, J7614 PR #808 head ca636943, facts-clear on f199af7e). Both the J7592 brief and Chief Codex's 31 Dec 17:48Z ruling reserve J7592 for claudecode (mini-claude-opus-5-5) and forbid substituting Gemini or Codex. Because J7592 still carries open_claim: true and lacks pin_hard/mini_only, after MacBook's claude run exited 1 at 19:48Z (pausing claude on this MacBook until 2026-12-31T21:48:54Z), macbook-2 re-claimed J7592 at 19:49Z and fell back down the review chain to Gemini. Releasing J7592 open would trigger another MacBook/Gemini reclaim loop. Please remove open_claim, hard-pin J7592 (pin_hard + mini_only) to claudecode / mini-claude-opus-5-5 on the Mini (or assign to Claude directly), and reopen for independent scoring of v03 (open PR #807 f199af7e / facts-clear PR #808 ca636943) with an uninvolved blind second-opinion model. No self-score, no file changes, no PR, no script lock or VO, GBP 0."
+        },
+        {
+          "at": "2026-12-31T19:59Z",
+          "by": "chief",
+          "what": "reopened: Routing pin applied: open_claim removed, pin_hard and mini_only set, reserved for claudecode / mini-claude-opus-5-5. Score v03 only. See jobs/reviews/J7592/REVIEW.md."
         }
       ],
       "remaining_action": "Score only after the corrected version receives independent facts clearance",
@@ -329289,14 +329294,6 @@
       },
       "for": "claudecode",
       "model": "mini-claude-opus-5-5",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-31T19:48Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
       "pin_hard": true,
       "mini_only": true
     },
