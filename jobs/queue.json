@@ -1,5 +1,5 @@
 {
-  "next_id": 7615,
+  "next_id": 7616,
   "jobs": [
     {
       "id": "J0886",
@@ -330946,6 +330946,38 @@
       "kind": "facts",
       "model": "gpt-6-astra",
       "plain": "Checks the corrected Fw 190 facts before the script is scored",
+      "mini_only": true
+    },
+    {
+      "id": "J7615",
+      "title": "Renumber PR 2494 Willow Run follow-ups off J7613 and J7614",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief review sweep, 31 Dec 2026: FIX. Do not merge OWB PR #2494 at bd9a15196819c6049c32349150836ba925d3a680.\n\nRead jobs/reviews/J7612/REVIEW_2026-12-31-1925.md. That head was previously clean, but main has since allocated J7613 and J7614 to WW2 032 Fw 190 corrections. The PR still adds Willow Run follow-ups under those same ids and points J7595 at J7614. merge-tree against current main conflicts in JOBS.md and jobs/queue.json.\n\nMerge current main into the existing PR branch. Do not force-push. Do not overwrite or renumber the Fw 190 jobs J7613 and J7614. Allocate fresh unused ids from the queue allocator for the Willow Run Gemini v02/source repair and the Codex facts verification. Update every reference, including J7595 after, both follow-up briefs, JOBS.md, and jobs/reviews/J7595/REVIEW.md.\n\nKeep J7595 blocked, open_claim removed, and the hard pin to claudecode / mini-claude-opus-5-5. Preserve concurrent queue history. Regenerate JOBS.md from the merged queue. Privacy-review the whole diff. Return the exact new head to the elected Chief. No merge, no recording, no spend. GBP 0.\n",
+      "ref": "",
+      "film": "031",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2026-12-31T19:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T19:24Z",
+          "by": "chief",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Rebuild PR 2494 on current main with unused Willow Run follow-up ids",
+      "for": "claudecode",
+      "kind": "assembly",
+      "model": "mini-claude-opus-5-5",
+      "plain": "Gives the Willow Run ruling new job numbers so it does not overwrite the Fw 190 corrections",
       "mini_only": true
     }
   ],
