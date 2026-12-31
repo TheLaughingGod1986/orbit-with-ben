@@ -326098,6 +326098,11 @@
           "at": "2026-12-31T13:07Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Live youtube:package upload started in detached tmux J7556-upload (PUBLISHING_DRY_RUN=false, --skip-comment, exact NAS master bfafd6c4...)"
+        },
+        {
+          "at": "2026-12-31T13:12Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Heartbeat: tmux J7556-upload active (PID 42434), SHA-256 verified and streaming PUT to YouTube (2001:4860:4847:400::443 ESTABLISHED)"
         }
       ],
       "remaining_action": "Uploading HOS 128 v08 (8.75 GB) Private to YouTube via youtube:package in tmux J7556-upload",
@@ -326125,7 +326130,7 @@
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-31T13:07Z",
+        "at": "2026-12-31T13:12Z",
         "by": "gemini",
         "plan": [
           "Verify HOS 128 package and cut v08",
@@ -326134,7 +326139,7 @@
           "Verify API readback and record UPLOADS",
           "Commit records, open PR and report"
         ],
-        "note": "Live youtube:package upload started in detached tmux J7556-upload (PUBLISHING_DRY_RUN=false, --skip-comment, exact NAS m"
+        "note": "Heartbeat: tmux J7556-upload active (PID 42434), SHA-256 verified and streaming PUT to YouTube (2001:4860:4847:400::443 "
       },
       "taskKeys": [
         "HOS:128"
