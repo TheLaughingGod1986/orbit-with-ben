@@ -20,3 +20,5 @@ Existing J6885 / HOS:136 watch entry changed in place to v07, due Mon 11 January
 Next: Chief reviews and merges the two records PRs; Ben watches the same film at the corrected volume. Watch delivery verification follows below.
 
 Private watch read-back: HTTP 206, 65,812,788 bytes, H.264 1280x720 + AAC, 558.755 s (exact master duration, 0.000 s difference), watch id hos-j6885-v07-38763e944ad82b27b82a.
+
+Published board read-back: HOS:136 remains in Ready for Ben, ask v07 and watch v07, Play present (BOARD_VERIFIED.json). OWB PR #2472 and HOS PR #1419 are open for the Chief merge review requested in J7542. No build or input blocker remains. Thread read to #8251873943.
