@@ -114,6 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7586 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: register existing thumbnail test and dated readbacks |  |
 | J7587 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T072 post-public start confirmation (7RvT6IZTVcA) | J7586 |
 | J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T072 14-day thumbnail test result readback (7RvT6IZTVcA) | J7586 |
+| J7589 | any | open (after J7581) | – | – | 136 upload · chief · HOS 136: finish release records after accepted T072 registration |  |
 
 Recently finished:
 

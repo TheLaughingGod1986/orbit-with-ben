@@ -1,5 +1,5 @@
 {
-  "next_id": 7589,
+  "next_id": 7590,
   "jobs": [
     {
       "id": "J0886",
@@ -328781,6 +328781,35 @@
         "condition": "Observe actual T073 (7RvT6IZTVcA) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
         "check_at": "2027-01-21T18:10:00Z"
       }
+    },
+    {
+      "id": "J7589",
+      "title": "HOS 136: finish release records after accepted T072 registration",
+      "needs": "any",
+      "repo": "hos",
+      "body": "J7581 Chief ruling: ledger registration ACCEPTED. OWB PR 2487 already merged at reviewed head c7dd4927e5; T072 matches HOS J7576 receipts and J6909 exact A/B approval. All typed follow-ups J7582-J7585 verified; J7577 unchanged. Complete the remaining HOS 136 release-record decision for oTzsw6RhEC8: verify prior Ben approval and release requirements, record releasePass and scheduled stage in a clean HOS PR if satisfied, merge with required checks, and close J7576. Do not repeat Studio finish or change YouTube. No spend. Elected Chief only. Preserve all dated holds. This is the concrete remaining record action, not a request to repeat the thumbnail ledger review.",
+      "ref": "",
+      "film": "136",
+      "stage": "upload",
+      "after": "J7581",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T16:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T16:54Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 136: finish release records after accepted T072 registration",
+      "kind": "chief",
+      "plain": "Complete the Trinity release record and close its Studio finish task"
     }
   ],
   "focus": [
