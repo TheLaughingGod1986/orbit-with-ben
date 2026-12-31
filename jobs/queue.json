@@ -1,5 +1,5 @@
 {
-  "next_id": 7576,
+  "next_id": 7577,
   "jobs": [
     {
       "id": "J0886",
@@ -327781,6 +327781,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7576",
+      "title": "HOS 136 Trinity: Studio finish on oTzsw6RhEC8 (AI label, captions, end screen, 2 cards, thumb T&C) - no re-upload",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Studio finish for HOS 136 \"Trinity Test Explained: Could It Ignite the Sky?\", already uploaded Private as oTzsw6RhEC8, publishAt 2027-01-14T18:00Z (J7558, Chief PASS in OWB jobs/reviews/J7558/CHIEF_RULING.md; HOS PR #1421 merged 45d59d97).\n\nDO NOT UPLOAD AGAIN. Do not swap a file, change the title, privacy or publishAt. GBP 0.\n\nOn the HOS Studio (CDP 9460) and/or Data API, on oTzsw6RhEC8 only:\n1. Altered or synthetic content: set Yes (containsSyntheticMedia was null at readback).\n2. Upload en-GB captions from the merged package 11_Upload-Package/Captions (SHA-256 8fdc366a58c0c2fe857cde09d45d0a13e05326b9bae48bcab1281b01c27857fd; identical to cut_v07/hos136_cut_v07.en.srt). Read back caption=true.\n3. End screen over the last ~20 s: two public HOS videos plus Subscribe. Use the description's Watch next pair GHZDsiH7L7A (What's Inside an Atom?) and frP_YrNShsU (How Did We Discover X-rays?) unless HOS studio/RULES.md names a better public pair; both must be public at the time you set them.\n4. Two info cards to the same two public films at the moments the narration best hands off (record times and card ids).\n5. Arm the thumbnail-only Test & Compare: A hos_136_thumb_A_air_on_fire_v01.jpg (391bdeb1...) vs B hos_136_thumb_B_measured_by_paper_v01.jpg (e3cef240...). Thumbnail only, no title arms.\n6. Hard-reload readback of all five, receipts committed to the HOS repo through a clean PR (update UPLOADS.json/status.json notes, keep releasePass as the HOS rules say), post on the HOS desk, then park for Chief merge.\nNot in scope: the pinned comment. It can only be posted once the video is Public (14 Jan 18:00Z); queue it as a separate dated follow-up with --not-before 2027-01-14T18:10Z if none exists.\n",
+      "ref": "",
+      "film": "136",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-31T15:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T15:07Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Set AI label, captions, end screen, two cards and thumbnail test on oTzsw6RhEC8",
+      "kind": "studio",
+      "plain": "Finish the Studio settings on the already-uploaded HOS 136 Trinity film, without uploading it again"
     }
   ],
   "focus": [
