@@ -323372,9 +323372,14 @@
           "at": "2026-12-31T09:57Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T09:57Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed on Mini; reusing J7517 v05 kit"
         }
       ],
-      "remaining_action": "Locate source master and rendering inputs",
+      "remaining_action": "Find the outgoing pulse card and its timing",
       "due": "2027-01-15T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -323382,12 +323387,21 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-31T09:57Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Find the card and its timing",
+          "Rebuild the one segment with the card ended early",
+          "Check every frame 46.2-46.9 s and card states",
+          "Run gates, hashes, archive",
+          "Records PR and hand back to J6996"
+        ],
+        "note": "Claimed on Mini; reusing J7517 v05 kit"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J7531",
