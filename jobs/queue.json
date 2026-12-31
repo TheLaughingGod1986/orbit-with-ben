@@ -323318,13 +323318,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-31T09:27Z",
-      "eta": "2026-12-31T11:27Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T09:25Z",
-      "result": "",
+      "result": "MacBook preflight: existing v05 assembler fails import with ModuleNotFoundError: PIL. Existing chain also writes mac-mini-archive, forbidden on this worker. No render or media changes made; route to configured Mini assembly environment for bounded v06 fix and archive verification.",
       "history": [
         {
           "at": "2026-12-31T09:25Z",
@@ -323355,6 +323355,11 @@
           "at": "2026-12-31T09:28Z",
           "by": "macbook-2",
           "what": "step 1 of 3 done"
+        },
+        {
+          "at": "2026-12-31T09:29Z",
+          "by": "macbook-2",
+          "what": "blocked: MacBook preflight: existing v05 assembler fails import with ModuleNotFoundError: PIL. Existing chain also writes mac-mini-archive, forbidden on this worker. No render or media changes made; route to configured Mini assembly environment for bounded v06 fix and archive verification."
         }
       ],
       "remaining_action": "Locate source master and rendering inputs",
@@ -323372,6 +323377,11 @@
           "Repair pulse timing",
           "Verify and submit"
         ]
+      },
+      "hold": {
+        "type": "input",
+        "condition": "MacBook preflight: existing v05 assembler fails import with ModuleNotFoundError: PIL. Existing chain also writes mac-mini-archive, forbidden on this worker. No render or media changes made; route to configured Mini assembly environment for bounded v06 fix and archive verification.",
+        "check_at": "2026-12-31T15:29:16+00:00"
       }
     }
   ],

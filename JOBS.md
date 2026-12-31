@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7521 | mini | blocked | codex | – | 019 upload · studio · WW2 019: implement J7032 RED hold and reconcile rival evidence |  |
 | J7523 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7521 via Claude Code after privacy review (bce0660ddd) |  |
 | J7529 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J7530 | mini | claimed | macbook-2 | 2026-12-31T11:27Z | 137 edit · for claudecode · assembly · HOS 137: end pulse card before the inventor cut |  |
+| J7530 | mini | blocked | macbook-2 | – | 137 edit · for claudecode · assembly · HOS 137: end pulse card before the inventor cut |  |
 
 Recently finished:
 
