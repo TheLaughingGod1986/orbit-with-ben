@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7529 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7531 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: fresh rival check, then set it for Saturday 9 January |  |
 | J7533 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6996 via Claude Code after privacy review (b806bd0b27) |  |
-| J7534 | mini | open | – | – | 007 script · script · WW2 007 floating dry docks: script v02 for Saturday 23 January, seen through Captain Worrall Carter |  |
+| J7534 | mini | claimed | macbook | 2026-12-31T11:34Z | 007 script · script · WW2 007 floating dry docks: script v02 for Saturday 23 January, seen through Captain Worrall Carter |  |
 | J7535 | any | open (after J7534) | – | – | 007 script · facts · WW2 007 floating dry docks: independent facts check of script v02 |  |
 | J7536 | any | open (after J7535) | – | – | 007 script · review · WW2 007 floating dry docks: first score and script mark, before recording |  |
 | J7537 | any | claimed | macbook-2 | 2026-12-31T11:34Z | 032 sources · facts · WW2 032 Fw 190 tested at Wright Field: check the true story, sources and photographs |  |
