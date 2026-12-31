@@ -1,5 +1,5 @@
 {
-  "next_id": 7588,
+  "next_id": 7589,
   "jobs": [
     {
       "id": "J0886",
@@ -328674,6 +328674,37 @@
       "due": "2027-01-07T22:00:00Z",
       "kind": "studio",
       "plain": "Confirm the HOS 128 thumbnail test starts cleanly after the video goes public on 7 January"
+    },
+    {
+      "id": "J7588",
+      "title": "HOS 128: T072 14-day thumbnail test result readback (7RvT6IZTVcA)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Read back HOS 128 (7RvT6IZTVcA) 2-arm thumbnail-only Test & Compare (provisional ledger ID T072, or its merged ledger ID for 7RvT6IZTVcA if renumbered past PR #2487; experimentId=1: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864) in HOS Studio CDP 9460 once 14 days have elapsed from its actual observed STARTED timestamp (confirmed by J7587) or Studio declares a finished result. If still running, preserve it untouched and re-hold. Record actual watch-time shares, impressions, CTR, screenshots, finished timestamp, and winner/draw in OWB 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result <ledger_id> and run thumb_ledger.py verdict. Anchor results to actual observed start (adjust check_at from J7587); never infer completion from schedule date or invent numbers. Do not reset or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.",
+      "ref": "J7586",
+      "film": "128",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-31T16:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T16:47Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 128: T072 14-day thumbnail test result readback (7RvT6IZTVcA)",
+      "due": "2027-01-22T18:00:00Z",
+      "kind": "studio",
+      "plain": "Read back the 14-day thumbnail test watch-time share result for HOS 128",
+      "mini_only": true
     }
   ],
   "focus": [
