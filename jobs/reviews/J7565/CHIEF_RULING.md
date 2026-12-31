@@ -1,21 +1,11 @@
-# J7565 Chief review — WW2 033 Washington picture-plan addendum
+# J7565 Chief review — Codex, 31 December 2026
 
-Chief review sweep, 31 December 2026 about 13:27 London. claudecode parked J7565 at 13:17Z. ww2 PR #793, head 3df5058320eb3dccad1bbb1ada831a51d8262c54, open, not merged. The branch is stacked on PR #791.
+Decision: FIX. Reviewed WW2 PR793 head 3df5058320eb3dccad1bbb1ada831a51d8262c54, brief, result/history and channel rules. No merge, script lock or production GO.
 
-## Decision
+The addendum offers useful Washington coverage, explicit contextual captions and avoids substituting another face for McCloy. However its claim that all holds are <=12 seconds is false: P5 runs 318.0–331.2 (13.2 seconds). L22 still names only an unused desert P-40 row rather than an exact source. D4 is specified as illuminated text boxes; specify a meaningful visual process diagram so it cannot become prohibited blank-box/text-only filler.
 
-**PASS the picture-plan addendum as a plan. Not a production GO. Do not merge PR #793 or PR #791. No harvest, no narration, no spend.**
+Return J7565 to its review specialist chain for a bounded correction on PR793: split the P5 hold with an eligible exact asset, name the L22 asset and provenance, and specify D4 visual structure. Supply a complete contiguous first-1200-word timeline with canonical asset IDs, durations and end-to-next-start repeat intervals, including adjacent unchanged rows. Different crops do not count as different assets; establish that MAP-A2 teaches a distinct geographic beat rather than merely renaming MAP-A. Reconcile all timings with J7566 v02 on PR791 (now available); state exact head and spoken-text hashes. Do not change narration or harvest/generate media.
 
-Viewed the three NARA masters and the proposed crops.
+W1-W3 source/crop claims are provisional in this review: no independent pixel or source-metadata verification performed here. Attach institutional metadata and crop previews for the next review, particularly W3's asserted photographer/date attribution. Do not equate Unrestricted alone with proof of federal authorship.
 
-- W1, naId 723409012, 255-GRC-1943-C-02654, 22 October 1943, "Publicity - General Hap Arnold". Use and access are Unrestricted. Master 4805x6000. The crop (0, 600, 4805, 2703) is a portrait from the cap through the chin. It is not a photograph of the October meeting, and the addendum already says so.
-- W2, naId 204998676, 342-FH-3A48300-80225AC, 11 December 1943. Use and access are Unrestricted. The catalog caption names Cannon, Spaatz, Clark and Arnold on an airfield in the Presenzano area, Italy. Master 4516x3517. The full crop (376, 420, 3760, 2115) stays inside the print and drops the mount text. The tighter crop (376, 700, 1880, 1058) shows the left two men, Cannon and Spaatz. Keep the required caption: "Cannon, Spaatz, Clark and Arnold in Italy, 11 December 1943". It is not Madna, and Clark is not in the script.
-- W3, naId 205741200, 30-N-43-149, February 1943, road network for the War Department building, Virginia. Use and access are Unrestricted. Master 7019x5100. The crop (1872, 1500, 3564, 2005) keeps the sign "PENTAGON BLDG" and drops the card text. Caption it as the February 1943 road to the Pentagon, not as the committee meeting.
-
-No rule-5 McCloy photograph was offered, and none is substituted. McCloy stays named only on drawing D4. That is accepted.
-
-The L30-L48 shot list is contiguous from 342.0 s to 586.4 s. No listed hold is over 12.0 s. Inside that stretch, W3, D4, P1 and P9 repeats are at least 66 s apart. The first-1,200-word fixes are accepted as a plan, to be rechecked after the recorded voice.
-
-The script itself is not locked. J7566 still has the three spoken-line fixes from the J7562 review, and J7562 must recheck that revision before J7563 marks it. This picture plan does not approve those lines, and it does not authorise a merge of the stacked script.
-
-GBP 0.
+J7564 is cancelled: J7562 is the active independent facts check, followed by J7563's independent marks on corrected v02. Neither picture-plan correction nor this ruling clears those gates. Return the corrected J7565 for independent Chief review before its completion. No external wait is needed for these bounded corrections.
