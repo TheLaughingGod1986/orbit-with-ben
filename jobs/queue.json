@@ -275500,13 +275500,13 @@
       "stage": "edit",
       "after": "J6995",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-31T05:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-24T12:22Z",
-      "result": "Waiting for: J7517 must deliver a new mixed HOS 137 cut with P1:OV10 and P5:OV11 clear of people throughout both states, unchanged soundtrack/runtime, corrected cut-list text, current gates and hashes. Codex then independently rechecks changes and stages only a passing cut. Completed v04 review: codex/J6996-review de5466bf6f. Film rubric 9/10 does not override STYLE failure. Shorts remain held.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-24T12:22Z",
@@ -275567,6 +275567,11 @@
           "at": "2026-12-31T09:01Z",
           "by": "relay",
           "what": "condition verification queued: J7526"
+        },
+        {
+          "at": "2026-12-31T09:15Z",
+          "by": "codex",
+          "what": "reopened: J7526 Chief ruling: delivery condition MET. Fresh studio-live SHA256SUMS 26/26 matched; v05 master 71bb4f258ccb643f83dd55bfa37489b14902df833705ea0ba86c51ba46ca5d51. Gate reports PASS; repaired 48.80/549.00 stills clear faces; worker verified all 13 stills, unchanged audio/runtime and archive 26/26. Review record OWB PR #2467 cb92b53cf8. Resume Codex independent v05 repair recheck, final mark and watch handoff; retain original five-step plan and prior 3/5 evidence from history. Review/land HOS PR #1415 during handoff. Both Shorts stay held. No film PASS, upload or schedule approval. No external wait remains."
         }
       ],
       "remaining_action": "Recheck J7517 card-placement repair, then final mark and Ben watch handoff",
@@ -275582,32 +275587,9 @@
       },
       "open_claim": true,
       "for": "codex",
-      "progress": {
-        "step": 3,
-        "of": 5,
-        "at": "2026-12-31T05:44Z",
-        "by": "codex",
-        "plan": [
-          "Verify final files and prior review",
-          "Inspect picture and graphics",
-          "Obtain music and changed-section playback check",
-          "Score and resolve fixes",
-          "Record decision and watch-page handoff"
-        ],
-        "note": "Gemini bounded playback received: exact v04 hash, whole audio and three changed windows heard/viewed. Explicit 77-file H"
-      },
       "taskKeys": [
         "HOS:137"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "J7517 (currently claimed by claudecode until 2026-12-31T07:47Z) must deliver a new mixed HOS 137 cut (v05 beside preserved v04) with P1:OV10 and P5:OV11 clear of people throughout both states, unchanged soundtrack/runtime (596.18s), corrected cut-list text for P1:02.1/P1:02.2, current gates (incl. explicit HOS earlier-bed comparison files), matching hashes/records, and verified archive copy; Codex then independently rechecks and stages only a passing cut. Completed v04 review: codex/J6996-review de5466bf6f (OWB PR #2460). Shorts remain held.",
-        "check_at": "2026-12-31T10:01:25+00:00",
-        "last_recheck": "J7518",
-        "checked_at": "2026-12-31T05:48:31+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J7526"
-      }
+      ]
     },
     {
       "id": "J6997",
