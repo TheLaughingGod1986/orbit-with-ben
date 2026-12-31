@@ -326348,13 +326348,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-31T13:03Z",
-      "eta": "2026-12-31T15:03Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T13:02Z",
-      "result": "",
+      "result": "Condition remains unmet. Actual audio probe reports unsupported audio input. Prior Gemini exit 0 is not listening completion: report absent and log ends awaiting extraction. J7541 capability hold updated with recheck J7561, retaining 14:02:19Z retry. No media or watch-page changes.",
       "history": [
         {
           "at": "2026-12-31T13:02Z",
@@ -326380,6 +326380,11 @@
           "at": "2026-12-31T13:05Z",
           "by": "codex",
           "what": "step 2 of 2 done: Checked actual audio probe and prior Gemini log; no completed listening report. Parent capability hold retained with original retry time."
+        },
+        {
+          "at": "2026-12-31T13:05Z",
+          "by": "codex",
+          "what": "done: Condition remains unmet. Actual audio probe reports unsupported audio input. Prior Gemini exit 0 is not listening completion: report absent and log ends awaiting extraction. J7541 capability hold updated with recheck J7561, retaining 14:02:19Z retry. No media or watch-page changes."
         }
       ],
       "remaining_action": "Finish verification report",
