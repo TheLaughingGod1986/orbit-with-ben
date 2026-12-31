@@ -327380,13 +327380,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T14:06Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T14:05Z",
-      "result": "parked for Chief: J7541 listening condition SATISFIED (blind audio_input proven via probe_j7569.wav; all 5 15s A/B windows of v09 fc14bf30 vs v08 bfafd6c4 PASS in /Volumes/MiniWork/scratch/J7541/LISTEN_GEMINI.md; VERIFICATION.json & MIX_GATE.txt PASS at -14.9 LUFS / -1.9 dBTP, bit-identical video, 0.0 s sync). Only elected Chief may reopen a verified hold (jobs.py reopen J7541). Also note Ben already OK'd v08 (J7489 -> J7556 open at 12:56Z): per J6996 ruling and J7541 step 7, do not alter Ben's tick — Chief records v08 OK for v09 with both hashes and should hold/update J7556 so v08 is not uploaded ahead of v09.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T14:05Z",
@@ -327427,6 +327427,11 @@
           "at": "2026-12-31T14:12Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J7541 listening condition SATISFIED (blind audio_input proven via probe_j7569.wav; all 5 15s A/B windows of v09 fc14bf30 vs v08 bfafd6c4 PASS in /Volumes/MiniWork/scratch/J7541/LISTEN_GEMINI.md; VERIFICATION.json & MIX_GATE.txt PASS at -14.9 LUFS / -1.9 dBTP, bit-identical video, 0.0 s sync). Only elected Chief may reopen a verified hold (jobs.py reopen J7541). Also note Ben already OK'd v08 (J7489 -> J7556 open at 12:56Z): per J6996 ruling and J7541 step 7, do not alter Ben's tick — Chief records v08 OK for v09 with both hashes and should hold/update J7556 so v08 is not uploaded ahead of v09."
+        },
+        {
+          "at": "2026-12-31T15:15Z",
+          "by": "codex",
+          "what": "reopened: Delegated Chief review J7569 only: evidence reviewed; reopen this review to record ruling, not its parent hold."
         }
       ],
       "remaining_action": "Parked for elected Chief to reopen J7541 and close J7569",
@@ -327446,19 +327451,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-31T14:12Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect J7541 history and artifacts",
-          "Verify audio input and listening evidence",
-          "Reopen or wait J7541 with evidence",
-          "Finish J7569 and post report"
-        ],
-        "note": "Wrote /Volumes/MiniWork/scratch/J7541/LISTEN_GEMINI.md (all 5 windows PASS vs v08) and J7569_REPORT.md; parking for Chie"
-      },
       "taskKeys": [
         "HOS:128"
       ]
