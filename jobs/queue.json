@@ -279418,21 +279418,35 @@
           "at": "2026-12-31T17:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T17:07Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7039; verified SgOLz79Yc6E and I002 brief"
         }
       ],
-      "remaining_action": "At 31 Dec 17:05Z read CTR/test state; apply J7390 ruling: DID IT WORK? first, GHOST ARMY second; >=100 stranger impressions, <2% CTR; preserve running tests.",
+      "remaining_action": "Inspect Studio 9222 state and pull 48-hour analytics for SgOLz79Yc6E",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
       "plain": "Read the Ghost Army film's first two days of numbers",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-31T17:07Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Studio state and 48h analytics",
+          "Compare against forecast and check vidIQ rank",
+          "Evaluate I002 thumbnail switch and apply if triggered",
+          "Save read receipts, update records and PR",
+          "Post report on studio thread and finish"
+        ],
+        "note": "Claimed J7039; verified SgOLz79Yc6E and I002 brief"
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J7040",
