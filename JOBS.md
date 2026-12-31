@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7538 | any | claimed | macbook | 2026-12-31T13:16Z | 033 sources · facts · WW2 033 P-40 in the desert: check the true story, the pilot, sources and photographs |  |
 | J7540 | mini | blocked | gemini | – | review · FOH February round: 90-day popular-video counts for five subjects |  |
 | J7541 | mini | blocked | codex | – | 128 edit · assembly · HOS 128 Edison and Tesla: bring the finished mix up to about -14 LUFS |  |
-| J7548 | mini | open (after J7547) | – | – | 007 script · review · WW2 007 floating dry docks: independent re-mark of script v03 |  |
+| J7548 | mini | claimed | codex | 2026-12-31T14:24Z | 007 script · review · WW2 007 floating dry docks: independent re-mark of script v03 |  |
 | J7549 | any | open | – | – | 007 script · script · WW2 007 floating dry docks: fix L073 wording on script v03 before lock |  |
 | J7550 | any | open | – | – | 007 script · script · WW2 007: final wording and early pacing corrections |  |
 | J7551 | any | open (after J7550) | – | – | 007 script · review · WW2 007: verify corrected script and current topic eligibility |  |
