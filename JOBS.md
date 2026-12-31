@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7556 | mini | open | – | – | studio · Package and upload HOS 128 long v08 (Why Do We Use AC Instead of DC? (Edison vs Tesla)) Private, 2027-01-07T18:00Z |  |
 | J7557 | mini | blocked | gemini | – | studio · Package and upload WW2 026 long v03 (The Zero Built Without Armor, Found Upside Down) Private, 2027-01-12T17:00Z |  |
 | J7558 | mini | blocked | gemini | – | studio · Package and upload HOS 136 long v07 (Trinity Test Explained: Could It Ignite the Sky?) Private, 2027-01-14T18:00Z |  |
-| J7559 | mini | open | – | – | studio · Package and upload WW2 025 long v08 (His Hawker Typhoon Lost Its Tail at 27,000 Feet) Private, 2027-01-19T17:00Z |  |
+| J7559 | mini | claimed | gemini | 2026-12-31T15:40Z | studio · Package and upload WW2 025 long v08 (His Hawker Typhoon Lost Its Tail at 27,000 Feet) Private, 2027-01-19T17:00Z |  |
 | J7560 | mini | open | – | – | studio · Package and upload HOS 137 long v07 (Accidental Inventions: 5 Mistakes That Worked) Private, 2027-01-21T18:00Z |  |
 | J7562 | mini | blocked | macbook-2 | – | 033 script · for gemini · facts · WW2 033 P-40: independent facts check of script v01 |  |
 | J7563 | mini | open (after J7562) | – | – | 033 script · for codex · review · WW2 033 P-40: independent script mark of script v01 |  |
