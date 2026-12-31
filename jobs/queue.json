@@ -329611,6 +329611,11 @@
           "at": "2026-12-31T18:46Z",
           "by": "relay",
           "what": "condition verification queued: J7610"
+        },
+        {
+          "at": "2026-12-31T18:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-01T00:50:00Z"
         }
       ],
       "remaining_action": "Await corrected records and green checks from J7607, then record final release approval",
@@ -329637,10 +329642,12 @@
         "HOS:128"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J7607 supplies corrected Darwin records and green HOS #1430 checks; elected Chief reviews exact HOS #1430 and OWB #2492 heads, merges both, and records final releasePass. No further upload.",
-        "check_at": "2026-12-31T19:46:19+00:00",
-        "recheck_task": "J7610"
+        "type": "input",
+        "condition": "Recheck J7610 (31 Dec 18:48Z): J7607 done; HOS #1430 head acff9ef6 all checks green. UNMET: HOS #1430 (head acff9ef6) and OWB #2492 (head d4791b1a) both OPEN, unmerged; no final releasePass recorded. Elected Chief to review exact heads, merge both, record releasePass. No further upload.",
+        "check_at": "2027-01-01T00:50:00Z",
+        "last_recheck": "J7610",
+        "checked_at": "2026-12-31T18:47:42+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
