@@ -306357,16 +306357,28 @@
           "at": "2026-12-31T08:29Z",
           "by": "codex",
           "what": "reopened: Chief review ACCEPT recorded on codex/J7333-chief-review. GREEN lane and listing accepted; dated J6772-J6776 holds preserved. Reopen only to record required Claude Code publication handoff after automatic review rejected push."
+        },
+        {
+          "at": "2026-12-31T08:30Z",
+          "by": "codex",
+          "what": "rerouted to codex: Chief review finished; pin only to record publication handoff, not repeat specialist work."
         }
       ],
       "remaining_action": "Waiting on Chief review and merge of OWB PR #2463",
       "due": "2026-12-31T12:00:00Z",
-      "for": "gemini",
+      "for": "codex",
       "kind": "studio",
       "plain": "Launch-morning check for the Evolution film: rivals, listing and schedule, read only",
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "gemini",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J7334",
