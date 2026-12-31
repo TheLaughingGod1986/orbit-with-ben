@@ -330362,14 +330362,19 @@
           "at": "2026-12-31T18:43Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Pushed commit acff9ef6c2b5 to HOS PR #1430 (Darwin 013 Public backfill + HOS 128 production-status.md J7596/J7607 PASS outputs); local check_all.sh, lint:package, status_board.py, and channel:audit all PASS."
+        },
+        {
+          "at": "2026-12-31T18:43Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified OWB PR #2492 (d4791b1a9a) semantic diff (only HOS:128 cut/loudness + T073 never-aired + new T074, merge-tree clean, privacy clean), confirmed J7579/J7587/J7588 target PZO2oYYhAcE/T074 with holds/dates/deps intact, and retained J7037/J6894 lane-check requirements."
         }
       ],
-      "remaining_action": "Wait for HOS PR #1430 CI checks on acff9ef6c2b5 and verify OWB PR #2492 + follow-up jobs",
+      "remaining_action": "Await green GitHub CI on HOS PR #1430 acff9ef6c2b5, then post final Chief handoff and close J7607",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
       "plain": "Fixes the records check so the louder Edison film can receive final release approval",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
         "at": "2026-12-31T18:43Z",
         "by": "gemini",
@@ -330379,7 +330384,7 @@
           "Verify OWB PR #2492 and follow-up jobs",
           "Fresh readback of Edison IDs and handoff to Chief"
         ],
-        "note": "Pushed commit acff9ef6c2b5 to HOS PR #1430 (Darwin 013 Public backfill + HOS 128 production-status.md J7596/J7607 PASS o"
+        "note": "Verified OWB PR #2492 (d4791b1a9a) semantic diff (only HOS:128 cut/loudness + T073 never-aired + new T074, merge-tree cl"
       },
       "taskKeys": [
         "HOS:128",
