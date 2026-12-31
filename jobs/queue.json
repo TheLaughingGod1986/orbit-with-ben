@@ -331756,13 +331756,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-31T21:27Z",
-      "eta": "2026-12-31T23:27Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T20:19Z",
-      "result": "",
+      "result": "Delegated Chief claudecode (J4146, J7621 only): CANCELLATION decision confirmed, no replacement dependency. The only job depending on cancelled J7612 is J7611 (PR 2494 queue ID collision repair). Chief already cancelled it at 20:25Z as superseded. Checked: OWB PR #2494 is MERGED as cf3d6d9f1bc23418b9039d8c789682455a1538e5; the Willow Run follow-ups J7616 and J7617 are both done; no other queue job references J7611 or J7612. J7595 stays blocked after J7617 with its quotation/facts hold, pin_hard and mini_only intact. No hold released. Stale OWB PR #2495 (J7605 ruling) is still open, outside this delegation; left for elected Chief to close as superseded. No merge, no media, GBP 0.",
       "history": [
         {
           "at": "2026-12-31T20:19Z",
@@ -331783,6 +331783,11 @@
           "at": "2026-12-31T21:27Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: Only J7611 had after J7612; Chief already cancelled it 20:25Z as superseded (PR #2494 merged cf3d6d9f; J7616/J7617 done)."
+        },
+        {
+          "at": "2026-12-31T21:27Z",
+          "by": "claudecode",
+          "what": "done: Delegated Chief claudecode (J4146, J7621 only): CANCELLATION decision confirmed, no replacement dependency. The only job depending on cancelled J7612 is J7611 (PR 2494 queue ID collision repair). Chief already cancelled it at 20:25Z as superseded. Checked: OWB PR #2494 is MERGED as cf3d6d9f1bc23418b9039d8c789682455a1538e5; the Willow Run follow-ups J7616 and J7617 are both done; no other queue job references J7611 or J7612. J7595 stays blocked after J7617 with its quotation/facts hold, pin_hard and mini_only intact. No hold released. Stale OWB PR #2495 (J7605 ruling) is still open, outside this delegation; left for elected Chief to close as superseded. No merge, no media, GBP 0."
         }
       ],
       "remaining_action": "Record cancellation decision for J7611",
