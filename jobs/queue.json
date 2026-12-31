@@ -211565,16 +211565,21 @@
           "at": "2026-12-31T22:05Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Studio CDP 9223 read-only readback complete: both T060 (exp 5) and T061 (exp 3) are FINISHED / NOT_ENOUGH_DATA, Arm 1 retained, live thumbnails and metadata unchanged"
+        },
+        {
+          "at": "2026-12-31T22:08Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Archived screenshots/JSON/text on NAS, updated THUMB_LEDGER.json T060/T061, ran verdict, and opened records-only PR #2504 (b856d9ca36)"
         }
       ],
-      "remaining_action": "Visually verifying report screenshots, archiving evidence on NAS, and updating THUMB_LEDGER.json and film status records in a clean worktree PR",
+      "remaining_action": "Posting readback summary to studio thread and parking J6302 for Chief merge of PR #2504",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
       "plain": "Read back 14-day Studio thumbnail tests T060 and T061 on Jupiter and Andromeda",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-31T22:05Z",
+        "at": "2026-12-31T22:08Z",
         "by": "gemini",
         "plan": [
           "Check ledger & scripts",
@@ -211582,7 +211587,7 @@
           "Archive NAS evidence & open PR",
           "Post report & finish"
         ],
-        "note": "Studio CDP 9223 read-only readback complete: both T060 (exp 5) and T061 (exp 3) are FINISHED / NOT_ENOUGH_DATA, Arm 1 re"
+        "note": "Archived screenshots/JSON/text on NAS, updated THUMB_LEDGER.json T060/T061, ran verdict, and opened records-only PR #250"
       },
       "taskKeys": [
         "OWB:020",
