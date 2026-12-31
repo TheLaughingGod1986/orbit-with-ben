@@ -1,5 +1,5 @@
 {
-  "next_id": 7582,
+  "next_id": 7583,
   "jobs": [
     {
       "id": "J0886",
@@ -328319,6 +328319,36 @@
       "taskKeys": [
         "HOS:136"
       ]
+    },
+    {
+      "id": "J7582",
+      "title": "HOS 136: T072 post-public start confirmation",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "After oTzsw6RhEC8 (HOS 136 'Trinity Test Explained: Could It Ignite the Sky?') goes Public (scheduled 2027-01-14T18:00:00Z), run a fresh read-only HOS Studio CDP 9460 reload check on oTzsw6RhEC8 to confirm videoCreatorExperiment experimentId=1 transitioned from INITIALIZED/NOT_PUBLIC to STARTED (2 thumbnail arms: Arm 1 A AIR ON / FIRE? sha256 391bdeb16cec32c4df3ec121e206dbad2f8e9fb9ea69a2749b014e982ccca347 vs Arm 2 B MEASURED BY / PAPER sha256 e3cef24088a8bff6f915da9915cd9228b50a5c16c1cd73c283dd4606a36d2663; hasThumbnails=true, hasTitles=false). Record observed started_at_utc in OWB 05_Analytics/tests/THUMB_LEDGER.json T072 from observed evidence only (never invent a start date) and anchor the paired 14-day result readback hold check_at to 14 days after observed start. Never reset, restart, or alter the Studio test. No upload, title/privacy/schedule change, or spend.",
+      "ref": "J7581",
+      "film": "136",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-31T16:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T16:32Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 136: T072 post-public start confirmation",
+      "due": "2027-01-14T22:00:00Z",
+      "kind": "studio",
+      "plain": "Confirm HOS 136 Trinity thumbnail test T072 started after Public launch"
     }
   ],
   "focus": [
