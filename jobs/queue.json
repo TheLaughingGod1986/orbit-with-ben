@@ -327273,9 +327273,14 @@
           "at": "2026-12-31T14:06Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T14:07Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Obtain completed four-excerpt listening evidence from an audio-capable reviewer",
+      "remaining_action": "Inspecting J7541 history, HOS 128 v09 media, and prior listening logs",
       "kind": "review",
       "recheck_of": "J7541",
       "mini_only": true,
@@ -327294,12 +327299,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T14:06Z",
+        "of": 4,
+        "at": "2026-12-31T14:07Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J7541 history and artifacts",
+          "Verify audio input and listening evidence",
+          "Reopen or wait J7541 with evidence",
+          "Finish J7569 and post report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     }
   ],
   "focus": [
