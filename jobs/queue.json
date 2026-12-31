@@ -324419,21 +324419,36 @@
           "at": "2026-12-31T11:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T11:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Detached tmux J7541-build, log ~/_desk/logs/J7541-build.log, done file ~/_desk/logs/J7541-build.done, scratch /Volumes/MiniWork/scratch/J7541 (J7542 kit)"
         }
       ],
-      "remaining_action": "Raise the volume of cut v08 and put v09 on the watch page",
+      "remaining_action": "Building v09: fixed gain + gentle limiter on v08's own AAC sound (no lossless mix kept), picture copied",
       "due": "2027-01-01T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the Edison and Tesla film as loud as other videos; nothing else in it changes",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T10:42Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "of": 6,
+        "at": "2026-12-31T11:19Z",
+        "by": "claudecode",
+        "plan": [
+          "Build louder v09 from v08 sound",
+          "Machine checks (picture md5, sync, decode, mix gate)",
+          "Gemini listen check",
+          "Save live + NAS archive copies",
+          "Replace watch page entry",
+          "Records PRs for Chief"
+        ],
+        "note": "Detached tmux J7541-build, log ~/_desk/logs/J7541-build.log, done file ~/_desk/logs/J7541-build.done, scratch /Volumes/M"
+      },
+      "taskKeys": [
+        "HOS:128"
+      ]
     },
     {
       "id": "J7542",
