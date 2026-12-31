@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7512 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: post and pin viewer question after Public |  |
 | J7513 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 post-public start confirmation |  |
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
-| J7515 | mini | claimed | codex | 2026-12-31T06:41Z | 128 edit · for codex · assembly · HOS 128 Edison and Tesla: cut v08, two backgrounds and one label |  |
+| J7515 | mini | open | – | – | 128 edit · for codex · assembly · HOS 128 Edison and Tesla: cut v08, two backgrounds and one label |  |
 
 Recently finished:
 
