@@ -322549,9 +322549,14 @@
           "at": "2026-12-31T08:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T08:33Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J7333's commit, then park the PR for merge",
+      "remaining_action": "Privacy review of ff138d0293 diff",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@ff138d0293",
@@ -322561,9 +322566,15 @@
         "of": 3,
         "at": "2026-12-31T08:33Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J7333 state",
+          "Privacy review diff",
+          "Push branch + open PR"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
