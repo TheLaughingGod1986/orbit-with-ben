@@ -326798,9 +326798,14 @@
           "at": "2026-12-31T13:26Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T13:27Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Revise the three flagged lines and source notes, then return exact text for independent checking",
+      "remaining_action": "Inspecting PR #791 and #792 files and exact claims audit",
       "due": "2027-01-01T10:00:00Z",
       "kind": "script",
       "plain": "Correct three factual details in the P-40 script",
@@ -326813,12 +326818,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-31T13:26Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-31T13:27Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR 791 and 792",
+          "Apply bounded script and source edits",
+          "Verify parity, hashes and diff",
+          "Push PR 791 update and report"
+        ]
       }
     }
   ],
