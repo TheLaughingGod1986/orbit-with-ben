@@ -1,5 +1,5 @@
 {
-  "next_id": 7508,
+  "next_id": 7509,
   "jobs": [
     {
       "id": "J0886",
@@ -320474,6 +320474,36 @@
           "Record recheck"
         ]
       }
+    },
+    {
+      "id": "J7508",
+      "title": "HOS 011: finish Studio setup on 8IbWOGqRPDA and verify release settings",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling, Codex, 31 Dec 2026, J7443: accept HOS PR #1407 package/upload records for approved master_v05 cb0543d998bd9d0d6983ef4c247a835252b596bd1f5015bfe94e44979fead334. Complete the existing uploaded video 8IbWOGqRPDA on HOS; do not upload again. This job authorizes the following Studio finish only, using the studio lane (Gemini primary).\n\nReload its Studio page before changing anything and preserve Ben hand edits. Keep exact locked title The Dentist Who Proved Anesthesia After Students Called It a Fake, Private schedule 2027-02-11T18:00:00Z and lead thumbnail B ETHER / 1846 (66edaefe...). No title test, date move, replacement upload or spend.\n\n1. Read fresh Data API and Studio: processing succeeded/HD available, no copyright blocks, correct HOS channel, title, description v05 and actual tag values, Not made for kids. Check every page of the channel uploads for a same-slot collision (J7443 helper only read the latest 50, so its empty clash list alone is not complete proof). Record any mismatch.\n2. Set and read back Altered/synthetic Yes, Paid promotion No, Premiere off.\n3. Check captions_v02_j5678.srt against approved v05 chapter transitions and duration before uploading en-GB captions. The filename predates v05: do not assume alignment; if needed produce a new aligned SRT using the approved material, preserving the old file. Confirm serving after upload.\n4. Set end screen Subscribe plus _C92tIJCk8A in the final permitted interval, and info cards at 355 seconds (_C92tIJCk8A) and 488 seconds (ETynHpIYLeY). Read back after reload.\n5. Only if no test is set, arm approved thumbnail-only test B ETHER / 1846 (66edaefe...) vs C v02 PAIN / GONE? (e2232ddf...). Preserve any existing test; never press Continue on a running test. Record in THUMB_LEDGER with makers from the cover index and queue its result read when the real test dates are known. No title test.\n6. Save fresh receipts and update HOS UPLOADS.json, status and package completion notes; preserve the original uploaded manifest/result and readback. releasePass stays false until every required finish check has evidence and Chief accepts it. Correct stale Chief-merge-pending text now PR #1407 is merged. No public watch-page playback.\n7. Ensure concrete follow-up jobs exist for pre-air lane checks 7 days and 48 hours before 11 February and for posting/pinning the description viewer question only after the video is verified Public. Use typed public/date holds with actual retry timestamps; never publish a pin while Private. Long films are not cross-posted to Buffer.\n\nDo now after J7443, target completion 5 Jan 2027 20:00Z. Return a precise receipt for Chief acceptance. If processing alone is still pending, use a typed input wait with a one-hour retry; otherwise do the ready work. This is Studio completion, not a repeat audiovisual review or Ben-watch request.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "upload",
+      "after": "J7443",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-31T01:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T01:18Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Complete Studio settings, aligned captions, end screen, cards and approved thumbnail test; record fresh evidence",
+      "due": "2027-01-05T20:00:00Z",
+      "kind": "studio",
+      "plain": "Finish captions and viewing links for the anesthesia film"
     }
   ],
   "focus": [
