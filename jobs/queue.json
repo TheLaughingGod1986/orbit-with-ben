@@ -326213,9 +326213,14 @@
           "at": "2026-12-31T13:27Z",
           "by": "gemini",
           "what": "step 3 of 5 done: youtube:package --dry-run PASS (ok:true, UCu94mInMFosxu3W0H6jlI6Q, 2027-01-12T17:00:00.000Z, videoSha256 d08b08e6), test_pr_checks 2/2 OK, channel_check clean"
+        },
+        {
+          "at": "2026-12-31T13:29Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Opened WW2 PR #794 (head 70f592c3, GitHub PR checks/check PASSED); parked for Chief review, thumbnail lock confirmation, and merge"
         }
       ],
-      "remaining_action": "Committing listing package files, verifying pr_checks.py, pushing branch, and opening PR on ww2-channel",
+      "remaining_action": "Awaiting elected Chief review and merge of WW2 PR #794 before Step 2 live Private upload for 2027-01-12T17:00:00Z",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326238,9 +326243,9 @@
         "handled": true
       },
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-31T13:27Z",
+        "at": "2026-12-31T13:29Z",
         "by": "gemini",
         "plan": [
           "Inspect 026 v03 cut, sources, thumbs and live FOH YouTube schedule",
@@ -326249,7 +326254,7 @@
           "Open listing package PR and park for Chief review and merge",
           "Upload Private + schedule + readback (after Chief merge)"
         ],
-        "note": "youtube:package --dry-run PASS (ok:true, UCu94mInMFosxu3W0H6jlI6Q, 2027-01-12T17:00:00.000Z, videoSha256 d08b08e6), test"
+        "note": "Opened WW2 PR #794 (head 70f592c3, GitHub PR checks/check PASSED); parked for Chief review, thumbnail lock confirmation,"
       },
       "taskKeys": [
         "WW2:026"
