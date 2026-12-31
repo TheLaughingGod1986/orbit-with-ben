@@ -1,5 +1,5 @@
 {
-  "next_id": 7596,
+  "next_id": 7597,
   "jobs": [
     {
       "id": "J0886",
@@ -279250,7 +279250,7 @@
       "title": "HOS 128 Edison and Tesla: rival check",
       "needs": "mini",
       "repo": "hos",
-      "body": "48-hour read for Thursday 7 January 18:00 London. Compare with J6894's first read. Method as in J6848: scripts/topic_wave.py, read only, newest first, 7 days, medium and long, about 900 units. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Strike off-topic titles by hand. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, park for the Chief at once. Never open or play a public video. GBP 0.",
+      "body": "48-hour read for Thursday 7 January 18:00 London. Compare with J6894's first read. Method as in J6848: scripts/topic_wave.py, read only, newest first, 7 days, medium and long, about 900 units. 3 a day or fewer from channels over 1,000 subscribers and no 100,000+ channel is green; over 3 to 6 amber; over 6 or a big channel red; an incomplete read is unknown, never green. Strike off-topic titles by hand. Add a dated laneChecks entry, PR in jobs/reviews/<this job>/. Red: change nothing, park for the Chief at once. Never open or play a public video. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never 7RvT6IZTVcA if that one is marked supersededBy. Everything else in this job is unchanged.",
       "ref": "",
       "film": "128",
       "stage": "upload",
@@ -324674,19 +324674,19 @@
       "title": "HOS 128 Edison and Tesla: bring the finished mix up to about -14 LUFS",
       "needs": "mini",
       "repo": "hos",
-      "body": "(claude, 31 Dec, sound level) Cut v08 measures too quiet. ONLY THE VOLUME CHANGES. Read orbit-with-ben jobs/reviews/J6996/CHIEF_RULING.md. Pull orbit-with-ben main first.\n1. Start from the lossless finished mix if it is kept beside the cut, else from the cut's own sound. Measure it: python3 scripts/sfx_kit.py mix <file> (orbit-with-ben).\n2. One fixed gain to land at about -14.3 LUFS, then a gentle limiter at 4x oversampling so true peak stays at or under -1.5 dBTP (for example volume=<gain>dB,aresample=192000,alimiter=limit=0.80:level=false:attack=5:release=80,aresample=48000). No loudnorm in dynamic mode, no compressor, no change to the balance. 48 kHz AAC 320 kbps. If the limiter takes off more than about 6 dB anywhere, stop at -15 LUFS instead and say so.\n3. Copy the picture stream (-c:v copy); prove it with -map 0:v -f md5 on both files. Same length to the frame. Captions unchanged.\n4. PASS needs: sfx_kit.py mix PASS on the finished MP4; sync difference under 0.05 s; full decode with no error; true peak at or under -1 dBTP.\n5. Someone able to hear plays four 15-second places, the loudest one, a quiet one, a music change and the last line: no pumping, crackle or clipped word. If you cannot hear, ask Gemini for that check.\n6. New file name beside the old one, nothing overwritten; sha256 and a copy in the film's NAS archive folder as usual.\n7. Then put it on Ben's watch page in the same place: python3 scripts/jobs.py awaits J7489 --what \"Watch HOS 128 Edison and Tesla cut v09: the same film as v08, only louder. OK means the Chief locks it for Thursday 7 January 18:00 London.\" --file \"<the new file>\" --version v09 --due \"2027-01-04 12:00\" --airs \"Thursday 7 January 18:00 London\" --card HOS:128 --agent <you> --git. Check the page plays the new file and its length matches. If Ben has already OK'd v08, change no tick: tell the Chief, who records it for v09.\n8. orbit-with-ben PR: this film's row in 05_Analytics/scorecard/film_scores.json gets cut v09 and measured.loudness; marks unchanged. HOS PR: the film's records and a one-page report. Park for the Chief to merge. The old cut stays as a file.",
+      "body": "(claude, 31 Dec, sound level) Cut v08 measures too quiet. ONLY THE VOLUME CHANGES. Read orbit-with-ben jobs/reviews/J6996/CHIEF_RULING.md. Pull orbit-with-ben main first.\n1. Start from the lossless finished mix if it is kept beside the cut, else from the cut's own sound. Measure it: python3 scripts/sfx_kit.py mix <file> (orbit-with-ben).\n2. One fixed gain to land at about -14.3 LUFS, then a gentle limiter at 4x oversampling so true peak stays at or under -1.5 dBTP (for example volume=<gain>dB,aresample=192000,alimiter=limit=0.80:level=false:attack=5:release=80,aresample=48000). No loudnorm in dynamic mode, no compressor, no change to the balance. 48 kHz AAC 320 kbps. If the limiter takes off more than about 6 dB anywhere, stop at -15 LUFS instead and say so.\n3. Copy the picture stream (-c:v copy); prove it with -map 0:v -f md5 on both files. Same length to the frame. Captions unchanged.\n4. PASS needs: sfx_kit.py mix PASS on the finished MP4; sync difference under 0.05 s; full decode with no error; true peak at or under -1 dBTP.\n5. Someone able to hear plays four 15-second places, the loudest one, a quiet one, a music change and the last line: no pumping, crackle or clipped word. If you cannot hear, ask Gemini for that check.\n6. New file name beside the old one, nothing overwritten; sha256 and a copy in the film's NAS archive folder as usual.\n7. Then put it on Ben's watch page in the same place: python3 scripts/jobs.py awaits J7489 --what \"Watch HOS 128 Edison and Tesla cut v09: the same film as v08, only louder. OK means the Chief locks it for Thursday 7 January 18:00 London.\" --file \"<the new file>\" --version v09 --due \"2027-01-04 12:00\" --airs \"Thursday 7 January 18:00 London\" --card HOS:128 --agent <you> --git. Check the page plays the new file and its length matches. If Ben has already OK'd v08, change no tick: tell the Chief, who records it for v09.\n8. orbit-with-ben PR: this film's row in 05_Analytics/scorecard/film_scores.json gets cut v09 and measured.loudness; marks unchanged. HOS PR: the film's records and a one-page report. Park for the Chief to merge. The old cut stays as a file.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) v09 accepted (-14.9 LUFS, -1.9 dBTP, sha fc14bf30, listening PASS). Ben's 12:54:38-43Z OK on v08 covers it: same film, louder. It goes up as a new Private video in J7596.",
       "ref": "",
       "film": "128",
       "stage": "edit",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-31T11:49Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T10:40Z",
-      "result": "Waiting for: Required four-excerpt listening check cannot be performed: session tool inspection exposes text and still-image perception, with no demonstrated audio input. No claim of listening and no media changed.",
+      "result": "(claude, 31 Dec, louder Edison) v09 accepted; see jobs/reviews/J7541/CHIEF_RULING_2.md and J7596.",
       "history": [
         {
           "at": "2026-12-31T10:40Z",
@@ -324789,7 +324789,7 @@
           "what": "condition recorded; next verification 2026-12-31T16:00:00Z"
         }
       ],
-      "remaining_action": "Elected Chief reconcile v09 with uploaded v08 and authorise remaining delivery",
+      "remaining_action": "",
       "due": "2027-01-01T12:00:00Z",
       "kind": "assembly",
       "plain": "Makes the Edison and Tesla film as loud as other videos; nothing else in it changes",
@@ -324810,17 +324810,10 @@
       "taskKeys": [
         "HOS:128"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "J7569 ruling: independent Gemini LISTEN_GEMINI.md now satisfies listening evidence for v09 fc14bf3024b1aa8fd420c90f0fd202a39ca04974c70f3a371a9f238a4e41aa0c; machine checks PASS. Remaining condition is elected-Chief reconciliation with already-uploaded v08 7RvT6IZTVcA (J7556, HOS PR 1423), approval carry-forward and release authority. Codex delegation explicitly prohibits releasing other jobs holds. No new upload or file swap authorised.",
-        "check_at": "2026-12-31T16:00:00Z",
-        "last_recheck": "J7569",
-        "checked_at": "2026-12-31T15:15:50+00:00",
-        "checked_by": "codex"
-      },
       "required_capabilities": [
         "audio_input"
-      ]
+      ],
+      "done_at": "2026-12-31T17:07Z"
     },
     {
       "id": "J7542",
@@ -326674,13 +326667,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-31T13:48Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T12:56Z",
-      "result": "parked for Chief: review and merge HOS PR #1422 (head c36af4c4, HOS 137 listing package v03 + Private upload OvihnNCacmg scheduled 2027-01-21T18:00Z, processed PT9M57S, API readback + channel:audit + check_all.sh PASS); do not upload again; Studio finish pending (Altered=Yes confirm, en-GB captions, end screen, 2 info cards, 3-way T&C B/A/C, post-Public pin)",
+      "result": "(claude, 31 Dec, louder Edison) Upload accepted; Studio finish accepted in J7570.",
       "history": [
         {
           "at": "2026-12-31T12:56Z",
@@ -326743,7 +326736,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Review J7570 Studio completion evidence; keep releasePass false until verified",
+      "remaining_action": "",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326782,12 +326775,7 @@
       "taskKeys": [
         "HOS:137"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief records review accepted PR1422 c36af4c4, verified merged e98cd644. Release remains withheld pending J7570 Studio evidence; no duplicate upload. Recheck J7570 completion.",
-        "check_at": "2027-01-01T14:00:00Z"
-      },
-      "escalated_at": "2026-12-31T15:03Z"
+      "done_at": "2026-12-31T17:07Z"
     },
     {
       "id": "J7561",
@@ -327555,13 +327543,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-31T14:12Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T14:09Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7570-hos codex/J7570-hos137-studio",
+      "result": "(claude, 31 Dec, louder Edison) Release accepted: HOS docs/reviews/J7570/CHIEF_RULING.md. OvihnNCacmg stays Private until 21 January 18:00 London.",
       "history": [
         {
           "at": "2026-12-31T14:09Z",
@@ -327609,7 +327597,7 @@
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7570-hos codex/J7570-hos137-studio"
         }
       ],
-      "remaining_action": "Publish completed records via Claude Code and return completion receipt for Chief check",
+      "remaining_action": "",
       "kind": "studio",
       "plain": "Finish captions, disclosure, end screen and thumbnail test for the approved film.",
       "progress": {
@@ -327628,11 +327616,7 @@
       "taskKeys": [
         "HOS:137"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7570-hos codex/J7570-hos137-studio",
-        "check_at": "2026-12-31T20:32:18+00:00"
-      }
+      "done_at": "2026-12-31T17:07Z"
     },
     {
       "id": "J7571",
@@ -328067,13 +328051,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-31T16:03Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-31T15:49Z",
-      "result": "parked for Chief: HOS 128 (7RvT6IZTVcA) Studio finish hard-reload verified (Altered=Yes, Not-MFK, Paid=No, Premiere=off, Auto places=off, US TV cert, Education Concept overview/England/Key stage 4, Comments Basic, v07/v08 timing identical 622.714s, en-GB SRT serving caption=true, 20s end screen YqCWYlv_LCY+Subscribe, 2 cards 2:08 frP_YrNShsU / 5:35 YqCWYlv_LCY, 2-arm thumb-only T&C A vs C). HOS PR #1427 (49b52736) & desk #180 ready for Chief review/merge & releasePass; pinned comment queued as J7579.",
+      "result": "(claude, 31 Dec, louder Edison) Receipts accepted (HOS PR #1427). 7RvT6IZTVcA is replaced by the louder copy in J7596, which repeats the same finish.",
       "history": [
         {
           "at": "2026-12-31T15:49Z",
@@ -328146,7 +328130,7 @@
           "what": "condition recorded; next verification 2027-01-01T09:00:00Z"
         }
       ],
-      "remaining_action": "Complete J7586 ledger and test follow-ups, then decide releasePass",
+      "remaining_action": "",
       "kind": "studio",
       "plain": "Finish the HOS 128 Studio settings on the already-uploaded private video",
       "progress": {
@@ -328167,24 +328151,20 @@
       "taskKeys": [
         "HOS:128"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX ruling: HOS PR 1427 merged at 1fe9a66a; Studio receipts reviewed. Missing mandatory thumbnail ledger and dated test checks must be completed in J7586, then Chief decides releasePass. No live changes authorized.",
-        "check_at": "2027-01-01T09:00:00Z"
-      }
+      "done_at": "2026-12-31T17:07Z"
     },
     {
       "id": "J7579",
       "title": "HOS 128 Edison vs Tesla: post and pin the comment on 7RvT6IZTVcA after Public (7 Jan 18:10Z)",
       "needs": "mini",
       "repo": "hos",
-      "body": "HOS 128 \"Why Do We Use AC Instead of DC? (Edison vs Tesla)\" goes Public at 2027-01-07T18:00Z as 7RvT6IZTVcA (J7556). Once it is Public, post the pinned comment from the merged HOS package 11_Upload-Package/Comments/edison_tesla_pinned_comment_v01.txt exactly, pin it in Studio (CDP 9460), and verify it signed-out (youtubei next). Record the comment id in the HOS repo through a clean PR and park for Chief merge. Do not change the video, title, thumbnail or privacy. GBP 0. If the video is not Public yet, wait with a date hold, do not post.\n",
+      "body": "HOS 128 \"Why Do We Use AC Instead of DC? (Edison vs Tesla)\" goes Public at 2027-01-07T18:00Z as 7RvT6IZTVcA (J7556). Once it is Public, post the pinned comment from the merged HOS package 11_Upload-Package/Comments/edison_tesla_pinned_comment_v01.txt exactly, pin it in Studio (CDP 9460), and verify it signed-out (youtubei next). Record the comment id in the HOS repo through a clean PR and park for Chief merge. Do not change the video, title, thumbnail or privacy. GBP 0. If the video is not Public yet, wait with a date hold, do not post.\n\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never 7RvT6IZTVcA if that one is marked supersededBy. Everything else in this job is unchanged.",
       "ref": "",
       "film": "128",
       "stage": "upload",
-      "after": "J7578",
+      "after": "J7596",
       "eta_min": 120,
-      "status": "open",
+      "status": "blocked",
       "by": "",
       "since": "",
       "eta": "",
@@ -328200,7 +328180,13 @@
       ],
       "remaining_action": "HOS 128 Edison vs Tesla: post and pin the comment on 7RvT6IZTVcA after Public (7 Jan 18:10Z)",
       "kind": "studio",
-      "plain": "Post and pin the HOS 128 comment once the video is public on 7 January"
+      "plain": "Post and pin the HOS 128 comment once the video is public on 7 January",
+      "due": "2027-01-07T22:00:00Z",
+      "hold": {
+        "type": "public",
+        "condition": "The Edison film under its new id reads Public in Studio and by the API",
+        "check_at": "2027-01-07T18:10:00Z"
+      }
     },
     {
       "id": "J7580",
@@ -328608,13 +328594,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-31T16:43Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T16:42Z",
-      "result": "parked for Chief: OWB PR #2488 (THUMB_LEDGER T073, 1255cf71a3) and HOS PR #1428 (54ca8574) ready for merge; verified maker=gemini (J6864, 50e9d8f7) on both arms A (c0bdc655) and C (f51c21ea); queued J7587 (7 Jan 18:10Z public-start check) and J7588 (provisional 21 Jan 18:10Z 14-day readback); J7579 unchanged; releasePass remains false; returned to J7578 for final Chief release decision",
+      "result": "(claude, 31 Dec, louder Edison) Ledger row and dated checks accepted (OWB PR #2488, HOS PR #1428, merged). J7596 moves them to the new id.",
       "history": [
         {
           "at": "2026-12-31T16:42Z",
@@ -328657,7 +328643,7 @@
           "what": "blocked: parked for Chief: OWB PR #2488 (THUMB_LEDGER T073, 1255cf71a3) and HOS PR #1428 (54ca8574) ready for merge; verified maker=gemini (J6864, 50e9d8f7) on both arms A (c0bdc655) and C (f51c21ea); queued J7587 (7 Jan 18:10Z public-start check) and J7588 (provisional 21 Jan 18:10Z 14-day readback); J7579 unchanged; releasePass remains false; returned to J7578 for final Chief release decision"
         }
       ],
-      "remaining_action": "Parked for elected Chief merge of OWB PR #2488 (T073) and HOS PR #1428, and final releasePass decision on J7578",
+      "remaining_action": "",
       "kind": "studio",
       "plain": "Record the existing thumbnail test and arrange its launch and result checks",
       "progress": {
@@ -328675,14 +328661,15 @@
       },
       "taskKeys": [
         "HOS:128"
-      ]
+      ],
+      "done_at": "2026-12-31T17:07Z"
     },
     {
       "id": "J7587",
       "title": "HOS 128: T072 post-public start confirmation (7RvT6IZTVcA)",
       "needs": "mini",
       "repo": "hos",
-      "body": "After 7RvT6IZTVcA (HOS 128 'Why Do We Use AC Instead of DC? (Edison vs Tesla)') goes Public (scheduled 2027-01-07T18:00:00Z), run a fresh read-only HOS Studio CDP 9460 reload check on 7RvT6IZTVcA to confirm videoCreatorExperiment experimentId=1 transitioned from INITIALIZED/NOT_PUBLIC to STARTED (2 thumbnail arms: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864; hasThumbnails=true, hasTitles=false). Record observed started_at_utc in OWB 05_Analytics/tests/THUMB_LEDGER.json for 7RvT6IZTVcA (provisional ID T072, or its merged ledger ID if renumbered past PR #2487) via thumb_ledger.py start from observed evidence only (never invent a start date), and anchor the paired 14-day result readback job's check_at to 14 days after observed start. Never reset, restart, or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.",
+      "body": "After 7RvT6IZTVcA (HOS 128 'Why Do We Use AC Instead of DC? (Edison vs Tesla)') goes Public (scheduled 2027-01-07T18:00:00Z), run a fresh read-only HOS Studio CDP 9460 reload check on 7RvT6IZTVcA to confirm videoCreatorExperiment experimentId=1 transitioned from INITIALIZED/NOT_PUBLIC to STARTED (2 thumbnail arms: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864; hasThumbnails=true, hasTitles=false). Record observed started_at_utc in OWB 05_Analytics/tests/THUMB_LEDGER.json for 7RvT6IZTVcA (provisional ID T072, or its merged ledger ID if renumbered past PR #2487) via thumb_ledger.py start from observed evidence only (never invent a start date), and anchor the paired 14-day result readback job's check_at to 14 days after observed start. Never reset, restart, or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never 7RvT6IZTVcA if that one is marked supersededBy. Everything else in this job is unchanged.",
       "ref": "J7586",
       "film": "128",
       "stage": "upload",
@@ -328740,7 +328727,7 @@
       "title": "HOS 128: T072 14-day thumbnail test result readback (7RvT6IZTVcA)",
       "needs": "mini",
       "repo": "hos",
-      "body": "Read back HOS 128 (7RvT6IZTVcA) 2-arm thumbnail-only Test & Compare (provisional ledger ID T072, or its merged ledger ID for 7RvT6IZTVcA if renumbered past PR #2487; experimentId=1: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864) in HOS Studio CDP 9460 once 14 days have elapsed from its actual observed STARTED timestamp (confirmed by J7587) or Studio declares a finished result. If still running, preserve it untouched and re-hold. Record actual watch-time shares, impressions, CTR, screenshots, finished timestamp, and winner/draw in OWB 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result <ledger_id> and run thumb_ledger.py verdict. Anchor results to actual observed start (adjust check_at from J7587); never infer completion from schedule date or invent numbers. Do not reset or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.",
+      "body": "Read back HOS 128 (7RvT6IZTVcA) 2-arm thumbnail-only Test & Compare (provisional ledger ID T072, or its merged ledger ID for 7RvT6IZTVcA if renumbered past PR #2487; experimentId=1: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864) in HOS Studio CDP 9460 once 14 days have elapsed from its actual observed STARTED timestamp (confirmed by J7587) or Studio declares a finished result. If still running, preserve it untouched and re-hold. Record actual watch-time shares, impressions, CTR, screenshots, finished timestamp, and winner/draw in OWB 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result <ledger_id> and run thumb_ledger.py verdict. Anchor results to actual observed start (adjust check_at from J7587); never infer completion from schedule date or invent numbers. Do not reset or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never 7RvT6IZTVcA if that one is marked supersededBy. Everything else in this job is unchanged.",
       "ref": "J7586",
       "film": "128",
       "stage": "upload",
@@ -329098,6 +329085,37 @@
       "due": "2027-01-07T12:00:00Z",
       "kind": "review",
       "plain": "Marks the Willow Run script and its title before it is recorded"
+    },
+    {
+      "id": "J7596",
+      "title": "HOS 128 Edison and Tesla: upload the louder cut v09 as a new Private video and move the date to it",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "(claude, 31 Dec, louder Edison) Read orbit-with-ben jobs/reviews/J7541/CHIEF_RULING_2.md first. The quiet cut v08 (-19.1 LUFS) went up as 7RvT6IZTVcA before the louder v09 was ready. v09 is the same film, only louder. This is a new Private upload before anything has aired: not a file swap and not a repeat of a public film. Same steps as WW2 013's J7285.\n1. Studio for History of Science: confirm the channel id on the page. Reload 7RvT6IZTVcA and copy what is live now. If Ben has edited anything, keep his words on the new one.\n2. Check the file: v09, sha256 fc14bf3024b1aa8fd420c90f0fd202a39ca04974c70f3a371a9f238a4e41aa0c, and sfx_kit.py mix PASS. Any other hash: stop and park.\n3. Upload it Private with NO go-public time. Same title, description, tags, playlist, thumbnail A and en-GB captions. Wait until HD is processed.\n4. Finish it as on the old one (11_Upload-Package/STUDIO_FINISH_J7578.md): AI label yes, not made for kids, paid no, places off, education fields, end screen for the last 20 seconds, both cards at the same times, and the thumbnail-only A and C test. Read all of it back after a reload.\n5. Only when step 4 is read back: take the go-public time off 7RvT6IZTVcA (it stays Private; never delete it and never touch its test), then give the new video Thursday 7 January 2027 18:00 London. Never two videos in that slot, and never none: if step 4 cannot be finished by 5 January, leave the old one scheduled and park.\n6. Records the same day: thread line with both ids, old and new state, OK'd by the Chief; HOS UPLOADS.json (the old one marked supersededBy the new id); HOS 128 status.json; THUMB_LEDGER.json (T073 closed as never started, a new row for the new id); any Buffer posts for the old id moved to the new one. The film_scores.json row gets cut v09 and measured.loudness -14.9, marks unchanged. HOS and orbit-with-ben PRs, then park for the Chief.\nGBP 0. No play of any public video.",
+      "ref": "",
+      "film": "128",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-31T17:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T17:07Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Upload v09 Private, finish it in Studio, then move the date",
+      "due": "2027-01-02T18:00:00Z",
+      "kind": "studio",
+      "plain": "Uploads the louder copy of the Edison and Tesla film as a new private video and moves the 7 January date to it",
+      "mini_only": true
     }
   ],
   "focus": [
