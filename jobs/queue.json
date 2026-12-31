@@ -322576,13 +322576,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-31T08:33Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T08:31Z",
-      "result": "parked for Chief: merge PR #2465 (head ff138d0293, privacy review clean). Supersedes PR #2463 (its commit 3f9468d3e0 is included). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T08:31Z",
@@ -322613,6 +322613,11 @@
           "at": "2026-12-31T08:34Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2465 (head ff138d0293, privacy review clean). Supersedes PR #2463 (its commit 3f9468d3e0 is included). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-31T08:47Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Park for Chief merge",
@@ -322620,18 +322625,6 @@
       "kind": "assembly",
       "publish_key": "owb@ff138d0293",
       "mini_only": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-31T08:34Z",
-        "by": "claudecode",
-        "plan": [
-          "Check J7333 state",
-          "Privacy review diff",
-          "Push branch + open PR"
-        ],
-        "note": "Pushed codex/J7333-chief-review (no force), opened PR #2465 head ff138d0293"
-      },
       "taskKeys": [
         "HOS:013"
       ]
