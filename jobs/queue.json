@@ -320238,10 +320238,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-31T02:22Z",
-      "eta": "2026-12-31T04:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T00:45Z",
       "result": "",
@@ -320495,6 +320495,11 @@
           "at": "2026-12-31T02:36Z",
           "by": "codex",
           "what": "step 1 of 3 done: Repair and all gate evidence committed at 4d45d879 in isolated worktree; privacy/usable-record checks clean (24 files). Polish PASS 0/130. Raw picture QA has only 22 two-use findings; explicit four-use house check PASS. Slow NAS transfer and detached checksum continuation remain active; records PR not yet opened."
+        },
+        {
+          "at": "2026-12-31T02:37Z",
+          "by": "codex",
+          "what": "released: Long-transfer handoff: /Volumes/MiniWork/scratch/J7501-worktree branch codex/J7501-zero-v03 at 4d45d879. All 16783 protected frames, captions and 37736 audio packets match; polish and four-use checks PASS; privacy/records checks clean. Existing NAS rsync is exec session 80809, writing hidden temporary file in cut_v03_lossless; do not duplicate. Detached tmux J7501-finish-nas waits for final MP4 name, verifies hashes, copies remaining mix/records, and writes /Users/benjaminoats/_desk/logs/J7501-finish-nas.log and J7501-finish-nas.done. Missing done means still pending; 0 means inspect receipt and resulting files. Then commit named final records, rerun privacy/records checks, and open records PR to ww2 main. No PR, approval, upload, UAT or spend. Read 07_Edit/J7501_HANDOFF.md."
         }
       ],
       "remaining_action": "Let the existing NAS transfer finish, verify J7501-finish-nas receipt, then commit final records and open ww2 main PR",
