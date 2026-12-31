@@ -3639,6 +3639,55 @@
       },
       "evidence": "History Of Science/02_Video-Projects/128_Edison-Tesla-Westinghouse-Why-Do-We-Use-AC-Instead-Of-DC/11_Upload-Package/STUDIO_READBACK_J7578.json",
       "note": "Armed in J7578 (HOS PR #1427 merged 1fe9a66a) and registered in J7586 on Private scheduled HOS 128 long 7RvT6IZTVcA (publishAt 2027-01-07T18:00:00Z): 2-arm thumbnail-only Test & Compare in HOS Studio. Arm 1 = A WASTED AS / HEAT (c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a); Arm 2 = C HIGH / VOLTAGE (f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e); Arm 3 empty. Verified same-maker concept test (both arms minted & composed by gemini in J6864, HOS PR #1262 50e9d8f7; Chief pick claude J6874 after claudecode J6873 phone check). Hard-reload verified 2026-12-31T16:18:44Z: experimentId=1 CREATOR_EXPERIMENT_STATE_INITIALIZED, NOT_PUBLIC, armCount=2, hasThumbnails=true, hasTitles=false; Studio test not reset or altered in J7586. Actual start remains null until observed STARTED after Public. Follow-ups queued: J7587 post-public start confirmation (2027-01-07T18:10:00Z, public hold) and J7588 provisional 14-day result readback (2027-01-21T18:10:00Z, test hold anchored to actual observed start); existing J7579 pinned-comment job unchanged."
+    },
+    {
+      "id": "T074",
+      "status": "single-swap",
+      "started": "2026-12-31",
+      "channel": "ww2",
+      "film": "013",
+      "video": "SgOLz79Yc6E",
+      "title": "The Rubber Tanks Built to Fool Germany",
+      "job": "J7039",
+      "improvement_id": "I002",
+      "mode": "single_swap",
+      "a": {
+        "maker": "claudecode",
+        "file": "03_Picture/thumbs/thumb_A_v04.png",
+        "text": "RUBBER TANK",
+        "sha256": "79fa0466ff7878931bc37ae44a6004d68f895e7d7d59783910a212ffa7e157ad",
+        "role": "previous live (retained on NAS for rollback)"
+      },
+      "b": {
+        "maker": "gemini",
+        "file": "03_Picture/thumbs/thumb_B_did_it_work_J7277.png",
+        "text": "DID IT WORK?",
+        "sha256": "8c7ee7425c1234da374700c20e3be87eec81f9822fbf2a1d031fbca05ad05a7a",
+        "role": "current live",
+        "approval": "J7277 Chief-accepted (ww2 PR #705); I002 agreed with Ben (Chief claude 31 Dec 08:13Z)"
+      },
+      "result": null,
+      "switched_at_utc": "2026-12-31T17:19:41Z",
+      "verified_at_utc": "2026-12-31T17:19:58Z",
+      "readBack": "2027-01-07",
+      "before_switch": {
+        "window_utc": "2026-12-29T17:00:17Z to 2026-12-31T17:13:56Z",
+        "stranger_impressions": 154,
+        "home_impressions": 13,
+        "subscriptions_impressions": 0,
+        "suggested_impressions": 115,
+        "search_impressions": 26,
+        "impression_clicks": 1,
+        "ctr_pct_displayed": 0.7,
+        "ctr_pct_exact": 0.65,
+        "views": 3,
+        "engaged_views": 1,
+        "watch_time_ms": 40800
+      },
+      "evidence": "ww2-channel/02_Video-Projects/013_WW2-Ghost-Army-Inflatable-Tanks/12_Analytics/READ_48H_2026-12-31.json",
+      "screenshot": "/Volumes/data/studio-live/ww2/02_Video-Projects/013_WW2-Ghost-Army-Inflatable-Tanks/evidence/J7039/J7039-after-switch.png",
+      "screenshot_sha256": "f8a9e3e129602663a7001f0999c4172bb2de0c7800d1d47f1028b4c81a0ba1ed",
+      "note": "Straight thumbnail switch under I002 (not a Test & Compare: no arm, no winner, no watch-time shares; kept out of maker win counts as status is 'single-swap' and result is null). Pre-switch Studio 9222 reload confirmed 0 Ben hand edits, 0 running tests, and 154 stranger showings (13 Home, 115 Suggested, 26 Search) at 0.7% (0.65%) CTR (1 impression click, 3 raw views / 1 engaged). Replaced RUBBER TANK (thumb_A_v04.png, 79fa0466) with DID IT WORK? (thumb_B_did_it_work_J7277.png, 8c7ee742) at 2026-12-31T17:19:41Z; verified live in Studio 9222 hard reload (v=6b368eae, maxres diff 1.913/255 vs B, videoCreatorExperiment={}) with title, description, tags, end screen and card untouched. Chief compares clicks on 2027-01-07."
     }
   ]
 }
