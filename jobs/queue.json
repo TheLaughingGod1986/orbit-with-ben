@@ -320602,16 +320602,21 @@
           "at": "2026-12-31T01:35Z",
           "by": "gemini",
           "what": "step 4 of 7 done: Step 4 done: End screen (Subscribe + _C92tIJCk8A at 8:21:11-8:41:11) and 2 Info Cards (355s _C92tIJCk8A, 488s ETynHpIYLeY) saved and hard-reload verified in Studio 9460"
+        },
+        {
+          "at": "2026-12-31T01:37Z",
+          "by": "gemini",
+          "what": "step 5 of 7 done: Step 5 Studio done: armed thumbnail-only 2-arm A/B test (experimentId=1 INITIALIZED/NOT_PUBLIC, hasThumbnails=true, hasTitles=false; Arm 1 B ETHER / 1846 vs Arm 2 C v02 PAIN / GONE?); hard-reload verified + channel:audit 88 videos 0 errors + lint:package PASS"
         }
       ],
-      "remaining_action": "Arm thumbnail-only A/B test (B ETHER / 1846 vs C v02 PAIN / GONE?) and record in THUMB_LEDGER",
+      "remaining_action": "Save receipts, update HOS UPLOADS.json/status/notes and THUMB_LEDGER, then queue/verify follow-up jobs",
       "due": "2027-01-05T20:00:00Z",
       "kind": "studio",
       "plain": "Finish captions and viewing links for the anesthesia film",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 7,
-        "at": "2026-12-31T01:35Z",
+        "at": "2026-12-31T01:37Z",
         "by": "gemini",
         "plan": [
           "Check Data API, channel slots and Studio state",
@@ -320622,7 +320627,7 @@
           "Update HOS receipts, UPLOADS.json and status",
           "Verify/queue pre-air lane check and pin follow-ups"
         ],
-        "note": "Step 4 done: End screen (Subscribe + _C92tIJCk8A at 8:21:11-8:41:11) and 2 Info Cards (355s _C92tIJCk8A, 488s ETynHpIYLe"
+        "note": "Step 5 Studio done: armed thumbnail-only 2-arm A/B test (experimentId=1 INITIALIZED/NOT_PUBLIC, hasThumbnails=true, hasT"
       },
       "taskKeys": [
         "HOS:011"
