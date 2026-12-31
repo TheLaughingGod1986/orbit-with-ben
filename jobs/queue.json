@@ -332105,9 +332105,14 @@
           "at": "2026-12-31T21:32Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: WW2 032 Fw 190 single natural narration take fw190_vo_v01 recorded from locked NARRATION_v05.txt (SHA cd3b0522; 1,130.98 s, -19.9 LUFS, true peak -3.7 dBFS, Scribe 96.02%, 0 dropped/extra phrases, vo_take tool PASS, 6,580 settled credits vo:165019b2f6a84c4da75dcf50296663c7, live balance 92,584->86,004, 10,000 reserve kept, GBP 0 beyond monthly credits). 34/34 NAS files SHA-256 verified at /Volumes/data/studio-live/ww2/02_Video-Projects/032_Fw-190-Captured-At-Wright-Field/02_Voiceover. Opened ww2 PR #815 (head e016f155) and OWB ledger PR #2501 (head 2aec4e35fd); open PRs ww2 #811-#814 and OWB #2499-#2500 untouched. Parked for independent listening review (non-gemini) and elected Chief VO decision."
+        },
+        {
+          "at": "2026-12-31T21:38Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T00:15:00Z"
         }
       ],
-      "remaining_action": "Await independent listening review and elected Chief VO decision",
+      "remaining_action": "Await independent listening verdict J7626 and publication of the Chief review",
       "kind": "vo",
       "plain": "Record the locked Fw 190 narration in Ben's voice",
       "progress": {
@@ -332124,7 +332129,18 @@
       },
       "taskKeys": [
         "WW2:032"
-      ]
+      ],
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "Chief ruling: mechanical provenance accepted; no VO PASS or retake. Independent non-producing listening evidence from J7626 must resolve Dayton at 17.2s, claimed at 915.576s and chapter joins on WAV SHA 55e848fb. Video Understanding probe explicitly omitted audio because this session does not support audio input. Review commit 1b0a52cf21 on codex/J7625-chief-review; publication separately required.",
+        "check_at": "2027-01-01T00:15:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      }
     },
     {
       "id": "J7626",
