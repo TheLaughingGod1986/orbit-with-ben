@@ -104,7 +104,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7568 | mini | blocked | claudecode | – | 033 shots · review · WW2 033: correct picture allocation and source evidence |  |
 | J7569 | mini | blocked | gemini | – | review · Verify condition for J7541 |  |
 | J7570 | mini | claimed | codex | 2026-12-31T16:12Z | 137 upload · studio · HOS 137 finish existing Private upload in Studio |  |
-| J7571 | mini | open | – | – | 137 upload · studio · HOS 137 public launch: post and pin approved question |  |
+| J7571 | mini | blocked | codex | – | 137 upload · studio · HOS 137 public launch: post and pin approved question |  |
+| J7572 | mini | blocked | codex | – | 137 upload · studio · HOS 137 thumbnail-only test 14-day readback |  |
+| J7573 | mini | blocked | codex | – | 137 upload · facts · HOS 137 seven-day launch lane check |  |
+| J7574 | mini | blocked | codex | – | 137 upload · facts · HOS 137 48-hour launch lane check |  |
 
 Recently finished:
 
