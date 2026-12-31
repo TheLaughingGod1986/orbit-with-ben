@@ -100,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7508 | mini | claimed | gemini | 2026-12-31T03:22Z | 011 upload · studio · HOS 011: finish Studio setup on 8IbWOGqRPDA and verify release settings |  |
 | J7510 | mini | open | – | – | 011 upload · studio · HOS 011: 4 February 7-day pre-air lane check |  |
 | J7511 | mini | open | – | – | 011 upload · studio · HOS 011: 9 February 48-hour pre-air lane check |  |
+| J7512 | mini | open | – | – | 011 upload · studio · HOS 011: post and pin viewer question after Public |  |
 
 Recently finished:
 
