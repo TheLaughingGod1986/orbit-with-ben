@@ -325495,9 +325495,14 @@
           "at": "2026-12-31T12:31Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Built SCRIPT_v04.md, NARRATION_v04.txt, and CHANGES_v04.md (-44w on L025-L027, exact F1 L073 and N1 L093 fixes; 2,920w / 17,116 chars; 59/59 parity; first name 0.5-1.9s, story 8.6s, final mechanism 75.3%-81.6%)"
+        },
+        {
+          "at": "2026-12-31T12:32Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Committed 8 files on gemini/J7550-007-script-v04 (036d1e72); pr_checks.py clean; 59/59 parity, all 14 quotes, and all 125-wpm thresholds verified"
         }
       ],
-      "remaining_action": "Verifying hashes, parity, git status, and running pr_checks.py before opening PR",
+      "remaining_action": "Pushing branch, opening PR on main, posting report, and finishing J7550",
       "kind": "script",
       "plain": "Corrects two lines and shortens the early setup before the final script check",
       "rerouted_from": {
@@ -325509,9 +325514,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-31T12:31Z",
+        "at": "2026-12-31T12:32Z",
         "by": "gemini",
         "plan": [
           "Inspect PRs #786-#788 & set up clean worktree",
@@ -325519,7 +325524,7 @@
           "Verify parity, 125-wpm timings, hashes & disposition",
           "Open PR on main & post completion report"
         ],
-        "note": "Built SCRIPT_v04.md, NARRATION_v04.txt, and CHANGES_v04.md (-44w on L025-L027, exact F1 L073 and N1 L093 fixes; 2,920w /"
+        "note": "Committed 8 files on gemini/J7550-007-script-v04 (036d1e72); pr_checks.py clean; 59/59 parity, all 14 quotes, and all 12"
       },
       "taskKeys": [
         "WW2:007"
