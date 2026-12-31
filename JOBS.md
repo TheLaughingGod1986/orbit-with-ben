@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7611 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Repair PR 2494 queue ID collision for J7605 ruling |  |
 | J7615 | mini | blocked | claudecode | – | 031 script · for claudecode · assembly · `mini-claude-opus-5-5` · Renumber PR 2494 Willow Run follow-ups off J7613 and J7614 |  |
-| J7618 | mini | open | – | – | 032 script · for gemini · script · `gemini-argon` · WW2 032 Fw 190: rewrite script v04 from the J7592 FIX |  |
+| J7618 | mini | claimed | gemini | 2026-12-31T22:20Z | 032 script · for gemini · script · `gemini-argon` · WW2 032 Fw 190: rewrite script v04 from the J7592 FIX |  |
 | J7619 | mini | open (after J7618) | – | – | 032 script · for codex · facts · `gpt-6-astra` · WW2 032 Fw 190: independent facts check of script v04 |  |
 | J7620 | mini | open (after J7619) | – | – | 032 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 032 Fw 190: independent score and script mark of v04 |  |
 | J7621 | any | open | – | – | chief · Chief: resolve cancelled:J7612 |  |
