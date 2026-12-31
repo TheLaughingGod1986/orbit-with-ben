@@ -330577,10 +330577,10 @@
       "stage": "script",
       "after": "J7608",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-31T19:06Z",
-      "eta": "2026-12-31T21:06Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T18:45Z",
       "result": "",
@@ -330604,6 +330604,11 @@
           "at": "2026-12-31T19:06Z",
           "by": "codex",
           "what": "step 1 of 3 done: Located WW2 PR 805 at 93f5b81c; verified all four delivered SHA-256 hashes and presence of 93 distinct original paragraph responses. This is input verification only, not a facts clearance."
+        },
+        {
+          "at": "2026-12-31T19:06Z",
+          "by": "codex",
+          "what": "released: Clean checkpoint under unattended-run time limit: input verification complete at step 1/3. WW2 PR 805 commit 93f5b81c12ccf18de4c6d987fac9c63b841c9976; all four delivered hashes match J7608 and all P001-P093 responses present. Substantive independent source verification remains entirely outstanding: 93 responses plus new claims across historical report scans and biography sources requires a longer or segmented review. No OK/FLAG/CUT verdict, script lock, stage promotion or VO authorization. Resume at source verification; keep J7592 dependent on completed facts clearance."
         }
       ],
       "remaining_action": "Independently open sources and verify all 93 responses plus new v02 claims",
