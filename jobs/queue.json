@@ -325485,9 +325485,14 @@
           "at": "2026-12-31T12:28Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-31T12:29Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Inspected PRs #786 (0a508ed1, NARRATION_v03 SHA256 d70f3039...ad96), #787 (2d9a6aad), #788 (e7e57936); created clean worktree gemini/J7550-007-script-v04 from origin/main"
         }
       ],
-      "remaining_action": "Inspecting predecessor PRs #786, #787, #788 and studio context",
+      "remaining_action": "Applying bounded v04 wording and L025-L027 pacing edits to SCRIPT and NARRATION",
       "kind": "script",
       "plain": "Corrects two lines and shortens the early setup before the final script check",
       "rerouted_from": {
@@ -325499,16 +325504,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-31T12:28Z",
+        "at": "2026-12-31T12:29Z",
         "by": "gemini",
         "plan": [
           "Inspect PRs #786-#788 & set up clean worktree",
           "Apply bounded v04 SCRIPT & NARRATION edits",
           "Verify parity, 125-wpm timings, hashes & disposition",
           "Open PR on main & post completion report"
-        ]
+        ],
+        "note": "Inspected PRs #786 (0a508ed1, NARRATION_v03 SHA256 d70f3039...ad96), #787 (2d9a6aad), #788 (e7e57936); created clean wor"
       },
       "taskKeys": [
         "WW2:007"
