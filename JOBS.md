@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7523 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7521 via Claude Code after privacy review (bce0660ddd) |  |
 | J7526 | mini | blocked | macbook-2 | – | review · Verify condition for J6996 |  |
 | J7528 | mini | claimed | claudecode | 2026-12-31T11:06Z | for claudecode · assembly · Repair PR 2466 queue ID collision for J7523 review |  |
-| J7529 | mini | claimed | gemini | 2026-12-31T11:11Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7529 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
