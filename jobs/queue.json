@@ -314372,6 +314372,11 @@
           "at": "2026-12-31T09:01Z",
           "by": "relay",
           "what": "condition verification queued: J7527"
+        },
+        {
+          "at": "2026-12-31T09:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-31T09:07:18Z"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
@@ -314387,9 +314392,12 @@
       },
       "hold": {
         "type": "date",
-        "condition": "Daily comment check due 31 December at 09:00 London",
-        "check_at": "2026-12-31T10:01:25+00:00",
-        "recheck_task": "J7527"
+        "condition": "MET: daily comment check due 31 Dec 09:00 London (=09:00Z GMT); verified by J7527 at 09:05Z; pure date hold, auto-release",
+        "check_at": "2026-12-31T09:07:18Z",
+        "release": "auto",
+        "last_recheck": "J7527",
+        "checked_at": "2026-12-31T09:05:18+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
