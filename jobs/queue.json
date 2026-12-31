@@ -1,5 +1,5 @@
 {
-  "next_id": 7567,
+  "next_id": 7568,
   "jobs": [
     {
       "id": "J0886",
@@ -326598,6 +326598,11 @@
           "at": "2026-12-31T13:23Z",
           "by": "codex",
           "what": "Chief FIX recorded; exact revised text dependency J7566; independent mark J7563 stays behind J7562"
+        },
+        {
+          "at": "2026-12-31T13:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J7567"
         }
       ],
       "remaining_action": "Await three-line revision, then independently verify corrected text and sources",
@@ -326627,7 +326632,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J7566 must deliver the bounded v02 patch and exact hashes on WW2 PR791. Reopen J7562 only after inspecting that deliverable, for Gemini independent changed-lines and parity verification in PR792. No automatic script PASS; J7563 remains after J7562.",
-        "check_at": "2027-01-01T10:30:00Z"
+        "check_at": "2026-12-31T14:31:48+00:00",
+        "recheck_task": "J7567"
       }
     },
     {
@@ -326883,6 +326889,37 @@
           "Push PR 791 update and report"
         ]
       }
+    },
+    {
+      "id": "J7567",
+      "title": "Verify condition for J7562",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7562: J7566 must deliver the bounded v02 patch and exact hashes on WW2 PR791. Reopen J7562 only after inspecting that deliverable, for Gemini independent changed-lines and parity verification in PR792. No automatic script PASS; J7563 remains after J7562.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7562 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-31T13:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-31T13:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await three-line revision, then independently verify corrected text and sources",
+      "kind": "review",
+      "recheck_of": "J7562",
+      "due": "2026-12-31T14:31:48+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
