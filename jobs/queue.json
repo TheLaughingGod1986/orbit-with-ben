@@ -321657,10 +321657,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-31T05:48Z",
+      "eta": "2026-12-31T07:18Z",
       "created_by": "claude",
       "created_at": "2026-12-31T04:44Z",
       "result": "",
@@ -321724,6 +321724,11 @@
           "at": "2026-12-31T05:32Z",
           "by": "codex",
           "what": "released: 2/3: final v08 render and all six gates PASS; repository checks PASS; 18,252 untouched frames and AAC packets identical, no numerical freezes, no new waiver. Detached NAS delivery is running: tmux -L J7515-delivery, session J7515-delivery; log /Users/benjaminoats/_desk/logs/J7515-delivery.log; exit file /Users/benjaminoats/_desk/logs/J7515-delivery.done. Do not rerender or duplicate copy. Local worktree /Volumes/MiniWork/scratch/J7515-hos branch codex/J7515-v08 checkpoint cbc257dc. Read film 128 07_Edit-Project/J7515_CONTINUATION.md, finish guarded records after delivery exit 0, then HOS records PR. HOS desk report #8245376963. No approval, upload or watch staging."
+        },
+        {
+          "at": "2026-12-31T05:48Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Finish checksum-verified NAS delivery, commit generated records and open HOS records PR",
