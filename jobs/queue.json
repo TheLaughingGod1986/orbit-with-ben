@@ -322755,9 +322755,14 @@
           "at": "2026-12-31T08:59Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2466 (head bce0660ddd, privacy review clean). ID COLLISION: branch adds J7523/J7524 + next_id 7525 but main already used J7523 for this publish job (main next_id 7524); renumber follow-ups and refs in CHIEF_RULING/JOBS.md/conditions before merge; deadline 2 Jan 08:05Z. No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-31T09:04Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-31T12:00:00Z"
         }
       ],
-      "remaining_action": "Privacy-review and publish J7521's commit, then park the PR for merge",
+      "remaining_action": "Await J7528 corrected PR, then Chief reviews exact head for merge",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@bce0660ddd",
@@ -322769,6 +322774,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "FIX ruling: PR 2466 at bce0660ddd conflicts with current main; both proposed follow-up IDs collide. J7528 assigned to Claude Code to reconcile records and references, validate unique IDs and holds, and return exact corrected head for Chief merge review. No merge approval. J7521 remains held.",
+        "check_at": "2026-12-31T12:00:00Z"
       }
     },
     {
