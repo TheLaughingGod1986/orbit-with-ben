@@ -330886,8 +330886,8 @@
       "stage": "script",
       "after": "J7612",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-31T19:00Z",
       "eta": "",
       "created_by": "chief",
@@ -330928,6 +330928,11 @@
           "at": "2026-12-31T20:19Z",
           "by": "relay",
           "what": "blocked: Dependency cancelled: J7612; awaiting Chief resolution"
+        },
+        {
+          "at": "2026-12-31T20:25Z",
+          "by": "chief",
+          "what": "cancelled: Superseded. J7612 was cancelled as superseded because OWB PR #2494 is merged as cf3d6d9f from the J7615 head. Willow Run follow-ups are J7616 and J7617, both done. J7611's repair is not needed. J7595 stays blocked on the quotation gate. No merge, no spend."
         }
       ],
       "remaining_action": "Await the existing refresh job, then review its corrected PR head before merge",
