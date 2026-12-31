@@ -314604,9 +314604,14 @@
           "at": "2026-12-31T00:59Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T01:00Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7443; inspecting HOS 011 package, approved v05 cut cb0543d998bd, and HOS package contract."
         }
       ],
-      "remaining_action": "After J5435 title clearance, merge complete package and upload approved v05 Private for 11 February; verify NAS hash and live schedule.",
+      "remaining_action": "Inspect approved v05 cut, description v04_j5678, chapter timings, credits and HOS package rules",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -314635,11 +314640,17 @@
       "due": "2027-01-05T20:00:00Z",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T00:59Z",
+        "of": 5,
+        "at": "2026-12-31T01:00Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect v05 cut, package, chapters & rules",
+          "Build description, tags & manifest and run lint:package",
+          "Open PR for HOS 011 upload package",
+          "Upload v05 Private for 2027-02-11T18:00Z via youtube:package",
+          "Read back Private+scheduled, register UPLOADS & report"
+        ],
+        "note": "Claimed J7443; inspecting HOS 011 package, approved v05 cut cb0543d998bd, and HOS package contract."
       }
     },
     {
