@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7504 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch-morning rival check |  |
 | J7505 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: launch readback, pinned comment and Facebook link |  |
 | J7506 | mini | blocked | – | – | 024 upload · studio · WW2 024 P-39: 48-hour Studio read |  |
-| J7507 | mini | open | – | – | review · Verify condition for J6995 |  |
+| J7507 | mini | claimed | claudecode | 2026-12-31T03:09Z | review · Verify condition for J6995 |  |
 
 Recently finished:
 
