@@ -332181,10 +332181,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-31T22:03Z",
+      "eta": "2027-01-01T00:03Z",
       "created_by": "codex",
       "created_at": "2026-12-31T21:37Z",
       "result": "parked for Chief: J7626 explicitly requires an independent non-producing reviewer (not Gemini, which recorded fw190_vo_v01 in J7625, ww2 PR #815 / OWB PR #2501). Relay auto-dispatched J7626 to gemini because qa chain prefers gemini ahead of codex while claude is down and claudecode/cursor failed audio_input. Fresh relay probe (2026-12-31T21:43:16Z) shows codex PASS audio_input (localAudio, match 0.99, expires 22:43:16Z). No listening performed, no verdict claimed, no files/PRs touched, GBP 0. Please route/pin J7626 to an eligible non-Gemini audio_input reviewer (e.g. codex if non-producing after its 0-spend HTTP 400 attempt, or await Claude) so the relay does not re-dispatch to gemini.",
@@ -332223,6 +332223,11 @@
           "at": "2026-12-31T21:59Z",
           "by": "chief",
           "what": "rerouted to codex: Chief review sweep: independent listening stays off Gemini, which recorded fw190_vo_v01. Pin to Codex, which has a fresh audio_input pass and did not produce the take. No listening verdict, no recording, no VO PASS."
+        },
+        {
+          "at": "2026-12-31T22:03Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief to route J7626 to a non-Gemini reviewer with audio_input",
