@@ -326324,9 +326324,14 @@
           "at": "2026-12-31T13:36Z",
           "by": "gemini",
           "what": "step 3 of 5 done: UPLOADED HOS 136 cut_v07 (545492f6...) Private as oTzsw6RhEC8 scheduled 2027-01-14T18:00:00.000Z with Thumbnail A (391bdeb1...) and playlist PLEbpfUzWzcXU via youtube:package (dryRun false, exit 0). DO NOT UPLOAD AGAIN."
+        },
+        {
+          "at": "2026-12-31T13:38Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Verified API readback for oTzsw6RhEC8 (private, 2027-01-14T18:00:00Z, PT9M19S, description v02 exact match, 8 tags, maxres thumbnail A, 0 clashes), channel:audit PASS (90 videos, 0 errors), lint:package PASS, status_board --check OK, check_all.sh 136 ALL CHECKS PASS; registered in UPLOADS.json (releasePass: false), status.json, production-status.md."
         }
       ],
-      "remaining_action": "Verify API readback for oTzsw6RhEC8, run channel:audit and check_all.sh, and register in UPLOADS.json + status.json",
+      "remaining_action": "Open HOS PR, post reports on HOS desk and studio thread, and park for Chief merge",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -326349,9 +326354,9 @@
         "handled": true
       },
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-31T13:36Z",
+        "at": "2026-12-31T13:38Z",
         "by": "gemini",
         "plan": [
           "Verify 136 v07 cut, thumbs, archive credits, chapters and live schedule",
@@ -326360,7 +326365,7 @@
           "Verify API readback, channel:audit, check_all.sh and update UPLOADS.json",
           "Open HOS PR, report on desk and thread, park for Chief merge"
         ],
-        "note": "UPLOADED HOS 136 cut_v07 (545492f6...) Private as oTzsw6RhEC8 scheduled 2027-01-14T18:00:00.000Z with Thumbnail A (391bd"
+        "note": "Verified API readback for oTzsw6RhEC8 (private, 2027-01-14T18:00:00Z, PT9M19S, description v02 exact match, 8 tags, maxr"
       },
       "taskKeys": [
         "HOS:136"
