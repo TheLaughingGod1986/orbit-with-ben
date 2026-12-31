@@ -1055,21 +1055,21 @@
     },
     {
       "id": "HOS:136",
-      "cut": "v05",
+      "cut": "v06",
       "seconds": 559,
-      "markedAt": "2026-12-30",
-      "markedBy": "gemini",
+      "markedAt": "2026-12-31",
+      "markedBy": "gemini (mini)",
       "knewResult": false,
       "measured": {
         "storyStarts": 0.0,
         "answerGivenAway": false,
         "questionAsked": true,
-        "answeredAt": 438.8,
+        "answeredAt": 441.4,
         "followed": "partly",
         "payoffs": [
-          "Plutonium flaw, planted 0:05 and paid off 2:26-4:45",
-          "Torn paper, planted 0:12 and paid off 5:58-7:04 (Fermi's yield estimate)",
-          "78% nitrogen, planted 0:15 and paid off 7:19-8:55 (radiative cooling beats nitrogen fusion)"
+          "Plutonium flaw, planted 0:05 and paid off 2:29-4:47",
+          "Torn paper, planted 0:12 and paid off 6:01-7:07 (Fermi's yield estimate)",
+          "78% nitrogen, planted 0:15 and paid off 7:21-8:56 (radiative cooling beats nitrogen fusion)"
         ],
         "longestPicture": 5.97,
         "subjectSeen": 0.0,
@@ -1077,21 +1077,19 @@
       },
       "why": {
         "opening": "Title question asked over the Trinity shot tower at 0:00 with 'TRINITY TEST, 16 JULY 1945' on P1:01a (0:00-2.95) and 'COULD IT IGNITE?' on P1:01a2 (2.95-5.29); no answer said or shown before 1:00; cuts <= 3.93 s to 0:30.",
-        "question": "Title question held through Parts 1-4; first plain answer lands in Part 5 at 7:15-7:22 (438.8 s / 558.755 s = 78.5%, 'The sky was safe.' at 8:31, 91.5%).",
+        "question": "Title question held through Parts 1-4; first plain answer lands in Part 5 at 7:18-7:24 (441.4 s / 558.755 s = 79.0%, 'The sky was safe.' at 8:34-8:35.3, 92.2%).",
         "people": "A relay of scientists (Teller, Oppenheimer, Compton, Bethe, Konopinski, Segre, Bainbridge, Fermi); Part 3 pivots to plutonium-240 implosion engineering.",
-        "payoff": "Three opening plants each paid off: plutonium flaw, torn paper, and 78% nitrogen.",
-        "pictures": "Longest picture 5.97 s (P4:64b at 6:32); no row over 6 s; all 149 cut stills, 24 picture_qa warns, 6 REVIEWED_OK hits, and Scherff 2.0 s solo credit verified."
+        "payoff": "Three opening plants each paid off: plutonium flaw (0:05 -> 2:29-4:47), torn paper (0:12 -> 6:01-7:07), and 78% nitrogen (0:15 -> 7:21-8:56).",
+        "pictures": "Longest picture 5.97 s (P4:64b); no row over 6 s; all 149 cut stills, 24 picture_qa warns, 6 REVIEWED_OK hits, and Scherff 2.0 s solo credit verified, and duplicate 'dropped from ~6 ft' card on P4:62b cleanly removed in v06.",
+        "firstLook": "J6885 round 3 (gemini mini, independent non-builder), hos136_cut_v06_with_music.mp4 2c64c60f: P1:01a (0:00-2.95 s) shows full-bleed Trinity shot tower at dawn (subjectSeen 0.0 s) with crisp 'TRINITY TEST, 16 JULY 1945' at top (subjectNamed 0.0 s), followed by 'COULD IT IGNITE?' on P1:01a2 (one label at a time)."
       },
-      "fixes": [
-        "Audio/editorial join fix (J7492, cut_v06, GBP 0): shift single EDL split boundary in build_v05_j7477.py from 216.73 s to 214.13 s so P2:32a ('Case closed?') and P2:33a ('Not yet.', dusk wooden shack) stay in Part 2 immediately before P2:34a ('Because in April 1944...'), eliminating both the dangling 'Because' at Join 2 (2:16.26) and the contradictory 'Case closed? Not yet.' + misplaced wooden shack at Join 5 (8:32.9-8:35.5) right before 'The equations of Bethe, Konopinski, and Teller had held.' Re-time Part 3 chapter (2:26 -> 2:29).",
-        "Cleanup while rebuilding cut_v06: drop leftover duplicate 'dropped from ~6 ft' card on P4:62b (List B item 6) and keep 'J. Robert' together on one caption cue at 0:23-0:26."
-      ],
+      "fixes": [],
       "second": {
         "mark": 7,
-        "by": "codex (gpt-6.3-astra, script only)",
+        "by": "codex (gpt-6.3-astra, script only on v05; Join 2 issue it flagged is resolved in v06)",
         "at": "2026-12-30"
       },
-      "note": "Independent audiovisual review by gemini (J6885 round 2, jobs/reviews/J6885/REVIEW_v05.md) of cut_v05 hos136_cut_v05_with_music.mp4 (sha256 21ea82e5, HOS PR #1404). Packaging 4/4 (Score 1 = 10/10), Film 9/10 no 0, First Look PASS (0.0 s / 0.0 s), all 8 rms_scan words and Joins 1/3/4 PASS by direct ear listen, Scherff 2.0 s solo credit PASS. Held from Ben's watch page for 1 surgical GBP 0 EDL boundary fix (J7492, cut_v06: 216.73 -> 214.13 s) because Joins 2 and 5 sound wrong by ear ('Because' orphan at 2:16 and 'Case closed? Not yet.' contradiction at 8:33) and blind Codex second opinion scored 7/10 citing Join 2.",
+      "note": "Independent audiovisual round-3 review by gemini (J6885, jobs/reviews/J6885/REVIEW.md) on exact studio-live cut_v06 hos136_cut_v06_with_music.mp4 (sha256 2c64c60f, 416,713,273 bytes, 558.755 s, J7492 / HOS PRs #1412 + #1417). Direct watch & listen confirmed both changed joins seamless by ear and eye: Join 2 at 2:16.26 ('...into the cold sky around it. [breath] Case closed? Not yet. Because in April 1944...') and Join 5 at 8:35.53 ('The sky was safe. [quiet beat] The equations of Bethe, Konopinski, and Teller had held.'), duplicate 'dropped from ~6 ft' card removed cleanly on P4:62b, 'J. Robert' unbroken on caption cue 13 (0:25.11-0:27.73), all 5 chapters (0:00/1:19/2:29/4:47/7:07) matched to cards and description, P1:01a TRINITY TEST label and Scherff 2.0 s solo credit intact, and all gates (picture_qa, polish_gate, music_gate on 05_Music/bed_v06_laid.wav 9ce68df9, sfx_kit level, ebur128 -19.3 LUFS, check_all.sh 136) PASS. Film score 9/10 ready (no 0s, First Look PASS 0.0 s / 0.0 s, Score 1 10/10; v05 preserved under previous). Staged on Ben's watch page via jobs.py awaits (card HOS:136, version v06, due Mon 11 Jan 2027 12:00 London, airs Thu 14 Jan 2027 18:00 London; R2 720p watch copy hos-j6885-v06-3699f273640e805ae133 verified playable: HTTP 302->206, 65,786,452 bytes, 1280x720 h264 + 48 kHz AAC 558.755 s).",
       "packaging": {
         "title": "Trinity Test Explained: Could It Ignite the Sky?",
         "titlePlain": true,
@@ -1103,7 +1101,61 @@
           "thumbnail": "Launch arm A 'AIR ON FIRE?' (hos_136_thumb_A_air_on_fire_v01.jpg, sha 391bdeb1, Chief-picked 25 Dec; arm B 'MEASURED BY PAPER' for 2-way Test & Compare): verified full-size and at 168x94 — crisp cream/gold serif top-left, Trinity shot tower with fireball and swirling sky on right, Explorer with slide rule lower-left, chalkboard foreground; tells the same story as the title and matches frame 0."
         }
       },
-      "packFixes": []
+      "packFixes": [],
+      "previous": [
+        {
+          "id": "HOS:136",
+          "cut": "v05",
+          "seconds": 559,
+          "markedAt": "2026-12-30",
+          "markedBy": "gemini",
+          "knewResult": false,
+          "measured": {
+            "storyStarts": 0.0,
+            "answerGivenAway": false,
+            "questionAsked": true,
+            "answeredAt": 438.8,
+            "followed": "partly",
+            "payoffs": [
+              "Plutonium flaw, planted 0:05 and paid off 2:26-4:45",
+              "Torn paper, planted 0:12 and paid off 5:58-7:04 (Fermi's yield estimate)",
+              "78% nitrogen, planted 0:15 and paid off 7:19-8:55 (radiative cooling beats nitrogen fusion)"
+            ],
+            "longestPicture": 5.97,
+            "subjectSeen": 0.0,
+            "subjectNamed": 0.0
+          },
+          "why": {
+            "opening": "Title question asked over the Trinity shot tower at 0:00 with 'TRINITY TEST, 16 JULY 1945' on P1:01a (0:00-2.95) and 'COULD IT IGNITE?' on P1:01a2 (2.95-5.29); no answer said or shown before 1:00; cuts <= 3.93 s to 0:30.",
+            "question": "Title question held through Parts 1-4; first plain answer lands in Part 5 at 7:15-7:22 (438.8 s / 558.755 s = 78.5%, 'The sky was safe.' at 8:31, 91.5%).",
+            "people": "A relay of scientists (Teller, Oppenheimer, Compton, Bethe, Konopinski, Segre, Bainbridge, Fermi); Part 3 pivots to plutonium-240 implosion engineering.",
+            "payoff": "Three opening plants each paid off: plutonium flaw, torn paper, and 78% nitrogen.",
+            "pictures": "Longest picture 5.97 s (P4:64b at 6:32); no row over 6 s; all 149 cut stills, 24 picture_qa warns, 6 REVIEWED_OK hits, and Scherff 2.0 s solo credit verified."
+          },
+          "fixes": [
+            "Audio/editorial join fix (J7492, cut_v06, GBP 0): shift single EDL split boundary in build_v05_j7477.py from 216.73 s to 214.13 s so P2:32a ('Case closed?') and P2:33a ('Not yet.', dusk wooden shack) stay in Part 2 immediately before P2:34a ('Because in April 1944...'), eliminating both the dangling 'Because' at Join 2 (2:16.26) and the contradictory 'Case closed? Not yet.' + misplaced wooden shack at Join 5 (8:32.9-8:35.5) right before 'The equations of Bethe, Konopinski, and Teller had held.' Re-time Part 3 chapter (2:26 -> 2:29).",
+            "Cleanup while rebuilding cut_v06: drop leftover duplicate 'dropped from ~6 ft' card on P4:62b (List B item 6) and keep 'J. Robert' together on one caption cue at 0:23-0:26."
+          ],
+          "second": {
+            "mark": 7,
+            "by": "codex (gpt-6.3-astra, script only)",
+            "at": "2026-12-30"
+          },
+          "note": "Independent audiovisual review by gemini (J6885 round 2, jobs/reviews/J6885/REVIEW_v05.md) of cut_v05 hos136_cut_v05_with_music.mp4 (sha256 21ea82e5, HOS PR #1404). Packaging 4/4 (Score 1 = 10/10), Film 9/10 no 0, First Look PASS (0.0 s / 0.0 s), all 8 rms_scan words and Joins 1/3/4 PASS by direct ear listen, Scherff 2.0 s solo credit PASS. Held from Ben's watch page for 1 surgical GBP 0 EDL boundary fix (J7492, cut_v06: 216.73 -> 214.13 s) because Joins 2 and 5 sound wrong by ear ('Because' orphan at 2:16 and 'Case closed? Not yet.' contradiction at 8:33) and blind Codex second opinion scored 7/10 citing Join 2.",
+          "packaging": {
+            "title": "Trinity Test Explained: Could It Ignite the Sky?",
+            "titlePlain": true,
+            "titleHook": true,
+            "thumbReads": true,
+            "thumbSameStory": true,
+            "why": {
+              "title": "States the subject plainly (Trinity Test Explained) with a clear high-stakes question hook (Could It Ignite the Sky?).",
+              "thumbnail": "Launch arm A 'AIR ON FIRE?' (hos_136_thumb_A_air_on_fire_v01.jpg, sha 391bdeb1, Chief-picked 25 Dec; arm B 'MEASURED BY PAPER' for 2-way Test & Compare): verified full-size and at 168x94 — crisp cream/gold serif top-left, Trinity shot tower with fireball and swirling sky on right, Explorer with slide rule lower-left, chalkboard foreground; tells the same story as the title and matches frame 0."
+            }
+          },
+          "packFixes": []
+        }
+      ]
     }
   ]
 }
