@@ -331012,13 +331012,13 @@
       "stage": "script",
       "after": "J7613",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-31T19:43Z",
-      "eta": "2026-12-31T20:28Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T19:24Z",
-      "result": "",
+      "result": "Independent v03 facts recheck complete: facts-clear at f199af7e. All F1-F8 and changed historical claims verified against opened S1 transcript, fresh S2 scans and explicitly cached S6 scans. Eleven changed paragraphs; 87 unchanged; nine delivery hashes match; 24 quotation rows unchanged. WW2 PR 808 head ca636943; privacy/record checks clean for new files and full stack. J7592 may proceed, reserved for Claude Code; no editorial PASS, script lock, VO, stage promotion or merge. GBP 0.",
       "history": [
         {
           "at": "2026-12-31T19:24Z",
@@ -331064,6 +331064,11 @@
           "at": "2026-12-31T19:47Z",
           "by": "codex",
           "what": "step 3 of 3 done: WW2 PR 808 at ca636943 published. F1-F8 facts-clear; two new files and full 17-file stack pass privacy/record checks. J7592 retains Claude Code reservation. No lock, VO or stage promotion."
+        },
+        {
+          "at": "2026-12-31T19:47Z",
+          "by": "codex",
+          "what": "done: Independent v03 facts recheck complete: facts-clear at f199af7e. All F1-F8 and changed historical claims verified against opened S1 transcript, fresh S2 scans and explicitly cached S6 scans. Eleven changed paragraphs; 87 unchanged; nine delivery hashes match; 24 quotation rows unchanged. WW2 PR 808 head ca636943; privacy/record checks clean for new files and full stack. J7592 may proceed, reserved for Claude Code; no editorial PASS, script lock, VO, stage promotion or merge. GBP 0."
         }
       ],
       "remaining_action": "Independent facts review delivered; Claude Code scoring follows",
@@ -331087,7 +331092,8 @@
       },
       "taskKeys": [
         "WW2:032"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/808"
     },
     {
       "id": "J7615",
