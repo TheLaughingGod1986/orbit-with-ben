@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7558 | mini | open | – | – | studio · Package and upload HOS 136 long v07 (Trinity Test Explained: Could It Ignite the Sky?) Private, 2027-01-14T18:00Z |  |
 | J7559 | mini | open | – | – | studio · Package and upload WW2 025 long v08 (His Hawker Typhoon Lost Its Tail at 27,000 Feet) Private, 2027-01-19T17:00Z |  |
 | J7560 | mini | open | – | – | studio · Package and upload HOS 137 long v07 (Accidental Inventions: 5 Mistakes That Worked) Private, 2027-01-21T18:00Z |  |
+| J7561 | mini | open | – | – | review · Verify condition for J7541 |  |
 
 Recently finished:
 
