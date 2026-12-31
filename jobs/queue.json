@@ -314552,10 +314552,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-31T00:59Z",
+      "eta": "2026-12-31T02:59Z",
       "created_by": "relay",
       "created_at": "2026-12-30T12:14Z",
       "result": "",
@@ -314599,6 +314599,11 @@
           "at": "2026-12-30T13:30Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-31T00:59Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "After J5435 title clearance, merge complete package and upload approved v05 Private for 11 February; verify NAS hash and live schedule.",
@@ -314627,7 +314632,15 @@
         "HOS:011"
       ],
       "for": "",
-      "due": "2027-01-05T20:00:00Z"
+      "due": "2027-01-05T20:00:00Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-31T00:59Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7444",
