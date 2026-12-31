@@ -322497,16 +322497,21 @@
           "at": "2026-12-31T08:32Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-31T08:35Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Live Data API + Studio 9222 hard reload confirmed QiNeRPm4tsI still Private scheduled 2027-01-02T17:00:00Z with 0 hand edits; 4 FOH publishAt slots listed (2 Jan QiNeRPm4tsI, 5 Jan B_5aWvJpdrQ, 9 Jan bYbwBevNCek, 16 Jan hOJWYgeuKvY)"
         }
       ],
-      "remaining_action": "Inspecting live Studio state for QiNeRPm4tsI, all FOH publishAt slots, PR 2464, and dependent jobs",
+      "remaining_action": "Unscheduling QiNeRPm4tsI to Private (removing 2 Jan 17:00Z publishAt) and verifying via Data API + Studio 9222 reload",
       "due": "2026-12-31T14:00:00Z",
       "kind": "studio",
       "plain": "Keep the P-38 film private until its rival check clears and prepare its next release",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-31T08:32Z",
+        "at": "2026-12-31T08:35Z",
         "by": "gemini",
         "plan": [
           "Read live Studio state and FOH slots",
@@ -322515,7 +322520,8 @@
           "Update 019 records and Buffer/social state",
           "Retarget dependent jobs and propose next slot",
           "Score 2-3 hook options and report to Chief"
-        ]
+        ],
+        "note": "Live Data API + Studio 9222 hard reload confirmed QiNeRPm4tsI still Private scheduled 2027-01-02T17:00:00Z with 0 hand e"
       },
       "taskKeys": [
         "WW2:019"
