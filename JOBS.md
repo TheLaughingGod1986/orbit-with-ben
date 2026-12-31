@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7541 | mini | open | – | – | 128 edit · assembly · HOS 128 Edison and Tesla: bring the finished mix up to about -14 LUFS |  |
 | J7542 | mini | open | – | – | 136 edit · assembly · HOS 136 Trinity: bring the finished mix up to about -14 LUFS |  |
 | J7543 | mini | open | – | – | 137 edit · assembly · HOS 137 Accidental Inventions: bring the finished mix up to about -14 LUFS |  |
-| J7544 | mini | open | – | – | review · Sound level of every finished film waiting to go out, all channels |  |
+| J7544 | mini | claimed | gemini | 2026-12-31T11:14Z | review · Sound level of every finished film waiting to go out, all channels |  |
 
 Recently finished:
 
