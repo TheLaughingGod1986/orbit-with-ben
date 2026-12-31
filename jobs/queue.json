@@ -326194,13 +326194,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T13:19Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-31T12:56Z",
-      "result": "parked for Chief: review and merge WW2 026 listing package PR #794 (head 70f592c3, CI green) and confirm launch thumbnail 026_J7041_A_v02.png before J7557 Step 2 live Private upload for Tue 12 Jan 2027 17:00Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T12:56Z",
@@ -326251,6 +326251,11 @@
           "at": "2026-12-31T14:31Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-31T14:34Z",
+          "by": "claudecode",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Awaiting elected Chief review and merge of WW2 PR #794 before Step 2 live Private upload for 2027-01-12T17:00:00Z",
@@ -326274,20 +326279,6 @@
         "at": "2026-12-31T12:54:26.763Z",
         "version": "v03",
         "handled": true
-      },
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-31T13:29Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect 026 v03 cut, sources, thumbs and live FOH YouTube schedule",
-          "Build 026 listing package files and PACKAGE_MANIFEST.json",
-          "Run dry-run youtube:package and local PR checks",
-          "Open listing package PR and park for Chief review and merge",
-          "Upload Private + schedule + readback (after Chief merge)"
-        ],
-        "note": "Opened WW2 PR #794 (head 70f592c3, GitHub PR checks/check PASSED); parked for Chief review, thumbnail lock confirmation,"
       },
       "taskKeys": [
         "WW2:026"
