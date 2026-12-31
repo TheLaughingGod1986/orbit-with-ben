@@ -327805,19 +327805,33 @@
           "at": "2026-12-31T15:11Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-31T15:12Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Set AI label, captions, end screen, two cards and thumbnail test on oTzsw6RhEC8",
+      "remaining_action": "Inspecting HOS 136 upload package, live YouTube/Studio state on CDP 9460, and existing Studio scripts",
       "kind": "studio",
       "plain": "Finish the Studio settings on the already-uploaded HOS 136 Trinity film, without uploading it again",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-31T15:11Z",
+        "of": 6,
+        "at": "2026-12-31T15:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read HOS 136 package and live Studio state",
+          "Set altered content and upload en-GB captions",
+          "Set end screen and two info cards",
+          "Arm thumbnail-only Test and Compare",
+          "Hard-reload readback of all five settings",
+          "Open HOS PR, queue pinned comment, post desk and park"
+        ]
+      },
+      "taskKeys": [
+        "HOS:136"
+      ]
     }
   ],
   "focus": [
