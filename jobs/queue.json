@@ -338561,27 +338561,32 @@
           "at": "2027-01-01T09:46Z",
           "by": "gemini",
           "what": "step 0 of 7 done"
+        },
+        {
+          "at": "2027-01-01T09:47Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Resumed after previous run timed out at step 5/6; restoring 6-step plan and verifying all deliverables before thread post and done"
         }
       ],
-      "remaining_action": "Inspecting v10 hash, J7681 ruling, upload package, and live hOJWYgeuKvY state",
+      "remaining_action": "Independently verifying live API state, WW2 PR #851, OWB PR #2519, then posting studio_thread transition record and finishing J7687",
       "due": "2027-01-04T18:00:00Z",
       "kind": "studio",
       "plain": "Uploads the corrected fighter film privately and carries its scheduled release across safely",
       "mini_only": true,
       "progress": {
-        "step": 0,
-        "of": 7,
-        "at": "2027-01-01T09:46Z",
+        "step": 5,
+        "of": 6,
+        "at": "2027-01-01T09:47Z",
         "by": "gemini",
         "plan": [
-          "Inspect v10, ruling and live hOJWYgeuKvY",
-          "Upload v10 privately via YouTube API",
-          "Process v10 and copy metadata, captions, thumb, end screen, playlist",
-          "Check FOH slots and move schedule to new ID",
-          "Reload-verify both IDs in Studio and Data API",
-          "Sync WW2/OWB records, scores and downstream jobs",
-          "Post thread record, PRs and finish J7687"
-        ]
+          "Inspect Studio & verify gates",
+          "Upload v10 private & verify HD/hash",
+          "Configure Studio metadata, captions, end screen, card, playlist",
+          "Clear old schedule & schedule new v10 slot",
+          "Sync OWB/WW2 records & downstream queue jobs",
+          "Post thread record & final verification"
+        ],
+        "note": "Resumed after previous run timed out at step 5/6; restoring 6-step plan and verifying all deliverables before thread pos"
       },
       "taskKeys": [
         "WW2:024"
