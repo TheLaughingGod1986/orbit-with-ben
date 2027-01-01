@@ -346437,9 +346437,14 @@
           "at": "2027-01-01T23:03Z",
           "by": "codex",
           "what": "excluded agents: codex, gemini, macbook, macbook-2"
+        },
+        {
+          "at": "2027-01-01T23:04Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T02:00:00Z"
         }
       ],
-      "remaining_action": "Await independent Mini Claude Code marks, then Chief decides script lock; no recording authorised.",
+      "remaining_action": "Await J7788 independent marks, then Chief decides script lock",
       "kind": "review",
       "plain": "A fresh reader marks the fixed B-17 tail gunner script before it is locked",
       "rerouted_from": {
@@ -346464,7 +346469,12 @@
         "gemini",
         "macbook",
         "macbook-2"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: independence handback upheld; no mark or lock accepted. Await J7788 independent Mini Claude Code marks, then Chief decides lock. Recording restriction remains unchanged.",
+        "check_at": "2027-01-02T02:00:00Z"
+      }
     },
     {
       "id": "J7783",
