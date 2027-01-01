@@ -334165,20 +334165,33 @@
           "at": "2027-01-01T01:56Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T01:56Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 032: independent recheck of repaired pictures and allocated film",
+      "remaining_action": "Reading PR 820 findings and the J7645 repair",
       "for": "claudecode",
       "kind": "review",
       "plain": "Checks the corrected pictures and film intervals before the first cut resumes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-01T01:56Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR 820 findings + repair",
+          "Check F1-F9 repaired assets",
+          "F10 film intervals + timings",
+          "PR 821 narration hash/timings",
+          "Write review + park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7647",
