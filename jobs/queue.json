@@ -334486,16 +334486,21 @@
           "at": "2027-01-01T02:09Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Receipts: credits.before/after removed from both pickup TAKE receipts (job delta + billing kept); originals kept locally outside git. Whole-diff scan: no other account-wide counters or private fields in the PR."
+        },
+        {
+          "at": "2027-01-01T02:13Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: PR 825 amended (head 555fa140, check green). Independent tool review KEEP with limits. Ledger settlement verified; privacy-safe copy local only."
         }
       ],
-      "remaining_action": "Independently checking the v02 splice, hashes, transcripts and levels",
+      "remaining_action": "Parking merge, narration ruling and ledger publication for the elected Chief",
       "for": "claudecode",
       "kind": "review",
       "plain": "Removes private account details and checks the corrected narration evidence",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2027-01-01T02:09Z",
+        "at": "2027-01-01T02:13Z",
         "by": "claudecode",
         "plan": [
           "Strip account counters from receipts",
@@ -334504,7 +334509,7 @@
           "Check ledger branch privately",
           "Push, report, park for Chief"
         ],
-        "note": "Receipts: credits.before/after removed from both pickup TAKE receipts (job delta + billing kept); originals kept locally"
+        "note": "PR 825 amended (head 555fa140, check green). Independent tool review KEEP with limits. Ledger settlement verified; priva"
       },
       "taskKeys": [
         "WW2:032"
