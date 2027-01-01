@@ -333841,6 +333841,11 @@
           "at": "2027-01-01T10:29Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Scored WW2:032 v03 at 10/10 ready (no 0s, First Look PASS, Loud Enough PASS, Packaging 4/4); staged v03 to iCloud WW2 UAT (SHA-256 73e2e12a verified)"
+        },
+        {
+          "at": "2027-01-01T10:31Z",
+          "by": "gemini",
+          "what": "waits on Ben: Watch Fw 190 cut v03 (17:42, 10/10 ready — first look and loudness both pass; includes listening check for narration, Dayton pronunciation, and solo-piano music bed). OK means the Chief prepares the upload for Sat 23 Jan 17:00 London if its market check is green. (by 2027-01-18 18:00 London)"
         }
       ],
       "remaining_action": "Writing WW2:032 film_scores.json row and REVIEW.md in clean worktree, opening PR, arming Ben's watch, and parking for Chief",
@@ -333877,7 +333882,17 @@
       },
       "taskKeys": [
         "WW2:032"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch Fw 190 cut v03 (17:42, 10/10 ready — first look and loudness both pass; includes listening check for narration, Dayton pronunciation, and solo-piano music bed). OK means the Chief prepares the upload for Sat 23 Jan 17:00 London if its market check is green.",
+        "file": "WW2 UAT/032_Fw-190-Captured-At-Wright-Field/fw190_first_cut_v03_captioned.mp4",
+        "version": "v03",
+        "due": "2027-01-18T18:00Z",
+        "airs": "2027-01-23T17:00Z",
+        "ifNot": "Film stays held; Sat 23 Jan slot stays open or goes to the next ready film.",
+        "card": "WW2:032",
+        "type": "long"
+      }
     },
     {
       "id": "J7639",
