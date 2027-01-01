@@ -336888,13 +336888,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T06:42Z",
-      "eta": "2027-01-01T07:12Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T06:33Z",
-      "result": "",
+      "result": "Chief accepted exact head 5939a5cc80; PR 2511 merged as c1ad0349c779ffa8bfc23ce8a8607d7827ee1a3a and GitHub confirmed. Whole diff privacy clean, 13 local privacy tests pass; hosted checks excluded for jobs-only note by workflow paths. Verified replacement WAV hash, all seven quiet intervals, 46.80s Scribe onset and 791852-byte MP3. J7671 held until ruling merged, then reopened for exact seven-cut correction and independent VO review, with remaining action updated. No new TTS, VO PASS, upload or date. Publication review complete; next specialist run handles J7671.",
       "history": [
         {
           "at": "2027-01-01T06:33Z",
@@ -336930,6 +336930,11 @@
           "at": "2027-01-01T06:42Z",
           "by": "codex",
           "what": "step 3 of 3 done: Chief review completed separately from worker publication: PR 2511 merged, J7671 reopened for bounded correction, no VO PASS."
+        },
+        {
+          "at": "2027-01-01T06:42Z",
+          "by": "codex",
+          "what": "done: Chief accepted exact head 5939a5cc80; PR 2511 merged as c1ad0349c779ffa8bfc23ce8a8607d7827ee1a3a and GitHub confirmed. Whole diff privacy clean, 13 local privacy tests pass; hosted checks excluded for jobs-only note by workflow paths. Verified replacement WAV hash, all seven quiet intervals, 46.80s Scribe onset and 791852-byte MP3. J7671 held until ruling merged, then reopened for exact seven-cut correction and independent VO review, with remaining action updated. No new TTS, VO PASS, upload or date. Publication review complete; next specialist run handles J7671."
         }
       ],
       "remaining_action": "Close the completed publication review",
@@ -336958,7 +336963,8 @@
       },
       "taskKeys": [
         "WW2:033"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2511"
     },
     {
       "id": "J7675",
