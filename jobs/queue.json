@@ -334049,15 +334049,20 @@
           "at": "2027-01-01T01:51Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Rebuilt ARCHIVE_HARVEST_v01.json, DIAGRAM_MANIFEST_v01.json, HARVEST_v01_EYECHECK.md, NEEDS/GAPS, status.json, and NAS harvest_v02 manifests + 3 cropped contact sheets; KEEP=31 SPARE=12 DROP=9, 59/70 (84.3%) coverage, N21+N23=2 uses 517.8s apart, all KEEP repeats >=60s."
+        },
+        {
+          "at": "2027-01-01T01:52Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Verified 52/52 raw hashes untouched, 43/43 cropped hashes & 7/7 diagram hashes match manifests, built repairs_sheet_j7645.jpg, and wrote HARVEST_REPAIR_J7645.md."
         }
       ],
-      "remaining_action": "Completing full hash verification, visual QA of repairs sheet, and writing HARVEST_REPAIR_J7645.md",
+      "remaining_action": "Running pr_checks.py, syncing repair report to NAS, committing to clean branch, and opening WW2 PR",
       "kind": "chart",
       "plain": "Corrects the maps, aircraft diagrams, crops and labels before editing",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2027-01-01T01:51Z",
+        "at": "2027-01-01T01:52Z",
         "by": "gemini",
         "plan": [
           "Inspect review findings and inputs",
@@ -334067,7 +334072,7 @@
           "Visual QA of all changed images",
           "Sync NAS and open WW2 PR"
         ],
-        "note": "Rebuilt ARCHIVE_HARVEST_v01.json, DIAGRAM_MANIFEST_v01.json, HARVEST_v01_EYECHECK.md, NEEDS/GAPS, status.json, and NAS h"
+        "note": "Verified 52/52 raw hashes untouched, 43/43 cropped hashes & 7/7 diagram hashes match manifests, built repairs_sheet_j764"
       },
       "taskKeys": [
         "WW2:032"
