@@ -345397,21 +345397,34 @@
           "at": "2027-01-01T21:58Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T21:58Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Rewrite the story and repair its source register before checking it again",
+      "remaining_action": "Reading the facts check, rulings and J7759 diagnostic",
       "due": "2027-01-06T12:00:00Z",
       "for": "claudecode",
       "kind": "script",
       "plain": "Corrects the Hellcat story and brings the crew into the opening sooner",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-01T21:58Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read facts check, rulings, diagnostic",
+          "Write NARRATION_v02",
+          "Update SCRIPT.md and SOURCES.md",
+          "Measure counts and timing",
+          "Push to PR 874 and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:037"
+      ]
     },
     {
       "id": "J7774",
