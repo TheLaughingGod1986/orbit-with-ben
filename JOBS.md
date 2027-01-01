@@ -125,6 +125,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7787 | mini | blocked | claudecode | – | 034 script · review · WW2 034: recheck vidIQ audience markets for 'tbf avenger' |  |
 | J7788 | mini | open (after J7781) | – | – | 038 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 038: independent Mini Claude Code mark for held J7782 |  |
 | J7790 | mini | open | – | – | 039 script · script · WW2 039: apply Chief script fixes and verify audience |  |
+| J7791 | mini | open (after J7790) | – | – | 039 script · for claudecode · review · WW2 039: fresh blind read of the revised narration |  |
 
 Recently finished:
 
