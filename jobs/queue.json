@@ -1,5 +1,5 @@
 {
-  "next_id": 7652,
+  "next_id": 7653,
   "jobs": [
     {
       "id": "J0886",
@@ -334542,6 +334542,36 @@
       "remaining_action": "Repair the profile, allocate cleared footage and verify shot timing",
       "kind": "assembly",
       "plain": "Fixes the remaining aircraft pictures and shot timings before the first cut"
+    },
+    {
+      "id": "J7652",
+      "title": "WW2 032: independently verify final repair and shot allocation",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent recheck of the J7646 Chief-ordered follow-up repair, after its dependency. Reviewer must not be repair producer or original gatherer Gemini; pin claudecode, or elected Chief reroutes to another eligible non-producer. Read J7646 ruling and PR827. Check exact changed assets against source reference, chosen F2/F3 source intervals and boundaries, F1 exclusion, truthful aircraft labels, final selected narration hash/timeline and cumulative crossfade mapping. Verify machine-readable output timing, C33 repair, canonical-ID repeat gaps >=60s, static holds <=12s, actual archive-photo screen time >=50%, opening rules and honest provisional/final distinction. Do not treat frame sheets or text as motion/listening evidence. Narration tool-only checks are sufficient here; no listening claim or capability stall. Coordinate existing J7649 narration decision. Return evidence and exact PR heads to elected Chief; J7637 remains held until that decision. No spend, generation, upload, dates or automatic PASS. If any remaining external dependency, record it with a concrete recheck time.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "picture",
+      "after": "J7651",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T02:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T02:10Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Independently verify the completed repair and return it for a Chief decision",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Checks the repaired pictures and exact shot timings before editing resumes"
     }
   ],
   "focus": [
