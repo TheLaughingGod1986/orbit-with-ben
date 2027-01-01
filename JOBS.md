@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7638 | mini | blocked | gemini | – | 032 edit · for gemini · qa · `cursor-claude-opus-5-5` · WW2 032 Fw 190: independent check and film score of the first cut |  |
 | J7685 | mini | open (after J7253) | – | – | facts · J7540: complete February subject wave coverage after launch check |  |
-| J7692 | mini | claimed | gemini | 2027-01-01T12:34Z | chief · Chief: review OWB 2026-12 monthly improvement report (J7690) and decide January actions |  |
+| J7692 | mini | open | – | – | chief · Chief: review OWB 2026-12 monthly improvement report (J7690) and decide January actions |  |
 | J7693 | mini | open | – | – | for codex · studio · `gpt-6.1-sol` · HOS private review follow-up: status verification | J7691 |
 | J7697 | mini | open | – | – | 031 edit · for claudecode · assembly · WW2 031 Willow Run: cut v02, six picture and ending fixes |  |
 | J7698 | mini | open (after J7697) | – | – | 031 edit · for gemini · qa · WW2 031 Willow Run: check cut v02, then Ben's watch |  |
