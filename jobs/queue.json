@@ -343789,6 +343789,11 @@
           "at": "2027-01-01T22:04Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-02T10:00:00Z"
+        },
+        {
+          "at": "2027-01-01T22:18Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await J7776 and J7777 deliverables; Chief locks exact version before recording. FIX ruling 8292005926.",
@@ -343816,7 +343821,8 @@
         "type": "input",
         "condition": "Await actual new deliverables from J7776 v04 and J7777 independent facts/scores/blind read, then elected Chief exact-version lock. FIX ruling thread 8292005926; v03 is not locked. Historical predecessor J7752 is done but does not satisfy these new inputs. Prior Gemini mark is advisory due to writer conflict.",
         "check_at": "2027-01-02T10:00:00Z"
-      }
+      },
+      "escalated_at": "2027-01-01T22:18Z"
     },
     {
       "id": "J7754",
@@ -344863,6 +344869,11 @@
           "at": "2027-01-01T21:08Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: OWB PR #2528 (6a91a8f77e, jobs/reviews/J7765/REVIEW.md) delivers non-writer first score 10/10 (topic 6/6, title 2/2, thumb idea 2/2) and script mark 6/8 no 0 (opening 1, question 2, people 1, payoff 2) on WW2 038 NARRATION_v02.txt (PR #877 d9e18c21, SHA 3b3f9eed, 2,981 words, 16,837 stripped chars). Leave line L097 (L009 early drag, L169 late drag); 6 exact zero-new-facts fixes F1-F6 lift projected v03 to 7/8 (~2,719 words). Chief arranges fresh second-opinion reader, decides F1-F6/v03 + SCRIPT.md/CODE_03 alignment, and locks; recording waits on 028 16 Jan read. GBP 0."
+        },
+        {
+          "at": "2027-01-01T22:18Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Parked for Chief review, fresh second-opinion reader, and script lock",
@@ -344885,7 +344896,8 @@
       },
       "taskKeys": [
         "WW2:038"
-      ]
+      ],
+      "escalated_at": "2027-01-01T22:18Z"
     },
     {
       "id": "J7766",
