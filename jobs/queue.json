@@ -307964,6 +307964,11 @@
           "at": "2027-01-01T09:05Z",
           "by": "relay",
           "what": "condition verification queued: J7688"
+        },
+        {
+          "at": "2027-01-01T10:13Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-03T09:00:00Z"
         }
       ],
       "remaining_action": "Recheck the B-29 dub state in Studio",
@@ -307996,9 +308001,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "No dub yet. Studio read 2026-12-30T08:44Z (FOH CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q confirmed): Languages page for RqYjADxvJy8 shows an empty Translations table and says 'Automatic translation will begin after subtitles have been generated' even though video language is en-GB with en-GB subtitles as the stated source. Recheck every 2 days (kit: ~/_desk/J7343/read.py 'translations|video/RqYjADxvJy8/translations'). When JA and DE dubs appear, continue the brief (transcript checks by two models, translated title/description). If still none on 11 Jan 2027, tell the Chief the test moves to the Zero film (026). Chief may want to confirm 'Publish manually' is set in Studio before dubs arrive (DUBBING_TEST_2026-12-29.md); I did not check or change any setting.",
-        "check_at": "2027-01-01T10:05:39+00:00",
-        "recheck_task": "J7688"
+        "condition": "No dub yet. Studio read 2027-01-01T10:12Z (FOH CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q confirmed): Languages page for RqYjADxvJy8 still shows an empty Translations table and 'Automatic translation will begin after subtitles have been generated' (video language en-GB, en-GB subtitles the stated source). Previous read 2026-12-30 same. Recheck every 2 days (kit: ~/_desk/J7343/read.py 'translations|video/RqYjADxvJy8/translations'; screenshot ~/_desk/J7688/translations.png). When JA and DE dubs appear, continue the brief (transcript checks by two models, translated title/description). If still none on 11 Jan 2027, tell the Chief the test moves to the Zero film (026). 'Publish manually' setting still unchecked and unchanged by me (Chief to confirm per DUBBING_TEST_2026-12-29.md).",
+        "check_at": "2027-01-03T09:00:00Z",
+        "last_recheck": "J7688",
+        "checked_at": "2027-01-01T10:13:11+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
