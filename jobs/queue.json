@@ -343774,9 +343774,14 @@
           "at": "2027-01-01T21:20Z",
           "by": "codex",
           "what": "remaining action: Chief accepted 10/10 and 7/8; F1-F6 approved. Wait for J7772 revision and blind read, then exact-version script lock before VO. Ruling: thread 8291193771."
+        },
+        {
+          "at": "2027-01-01T22:02Z",
+          "by": "codex",
+          "what": "remaining action: FIX: v03 not locked. J7776 revises; J7777 independently verifies facts/scores before exact-version Chief lock. Prior Gemini mark advisory: writer conflict (8291245531)."
         }
       ],
-      "remaining_action": "Chief accepted 10/10 and 7/8; F1-F6 approved. Wait for J7772 revision and blind read, then exact-version script lock before VO. Ruling: thread 8291193771.",
+      "remaining_action": "FIX: v03 not locked. J7776 revises; J7777 independently verifies facts/scores before exact-version Chief lock. Prior Gemini mark advisory: writer conflict (8291245531).",
       "due": "2027-01-06T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -345653,13 +345658,28 @@
           "at": "2027-01-01T22:02Z",
           "by": "codex",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2027-01-01T22:02Z",
+          "by": "codex",
+          "what": "remaining action: After J7776, Mini Claude Code independently verifies facts and scores; obtain blind v04 read and return exact hash for Chief lock."
+        },
+        {
+          "at": "2027-01-01T22:02Z",
+          "by": "codex",
+          "what": "excluded agents: gemini, macbook, macbook-2"
         }
       ],
-      "remaining_action": "Verify actual non-writer provenance, facts, formal scores and blind read on v04 for Chief lock",
+      "remaining_action": "After J7776, Mini Claude Code independently verifies facts and scores; obtain blind v04 read and return exact hash for Chief lock.",
       "for": "claudecode",
       "kind": "review",
       "plain": "Independently checks the revised USS Texas facts and story before recording",
-      "mini_only": true
+      "mini_only": true,
+      "excluded_agents": [
+        "gemini",
+        "macbook",
+        "macbook-2"
+      ]
     }
   ],
   "focus": [
