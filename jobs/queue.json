@@ -344319,13 +344319,13 @@
       "stage": "script",
       "after": "J7763",
       "eta_min": 50,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T20:43Z",
-      "eta": "2027-01-01T21:33Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "",
+      "result": "Independent Gemini facts check complete in ww2 PR 877 at d9e18c21: 96 paragraphs, 42 numeric rows, 18 quote entries, 39 additional inferences; 44 exact wording fixes applied and rechecked by Gemini in NARRATION_v02.txt (2981 words). Complete old/new log and Codex handover included; v01 unchanged. CI and local privacy/record/coverage checks passed. J7765 marks v02 next; original build cues must align before production. No script lock or recording approval; 16 January gate retained. GBP 0.",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -344361,6 +344361,11 @@
           "at": "2027-01-01T21:00Z",
           "by": "codex",
           "what": "step 3 of 3 done: Completed Gemini audit and targeted corrections; v02 is 2981 words. PR 877 updated at d9e18c21, CI green; privacy, coverage and exact-change-log checks passed."
+        },
+        {
+          "at": "2027-01-01T21:00Z",
+          "by": "codex",
+          "what": "done: Independent Gemini facts check complete in ww2 PR 877 at d9e18c21: 96 paragraphs, 42 numeric rows, 18 quote entries, 39 additional inferences; 44 exact wording fixes applied and rechecked by Gemini in NARRATION_v02.txt (2981 words). Complete old/new log and Codex handover included; v01 unchanged. CI and local privacy/record/coverage checks passed. J7765 marks v02 next; original build cues must align before production. No script lock or recording approval; 16 January gate retained. GBP 0."
         }
       ],
       "remaining_action": "J7765 independently marks v02 before recording; J7764 facts check is complete",
@@ -344382,7 +344387,8 @@
       },
       "taskKeys": [
         "WW2:038"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/877"
     },
     {
       "id": "J7765",
