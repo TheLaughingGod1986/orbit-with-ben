@@ -344234,21 +344234,34 @@
           "at": "2027-01-01T21:27Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T21:29Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7759; J7758 returned STOP on v01 with no v02 written — reading full narration and claims check before marking"
         }
       ],
-      "remaining_action": "Mark the script and its title, and name each fix by line",
+      "remaining_action": "Inspecting J7758 STOP verdict and reading full NARRATION_v01.txt",
       "due": "2027-01-08T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Marks the script about the M18 Hellcat crew before it is recorded",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T21:27Z",
+        "of": 4,
+        "at": "2027-01-01T21:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J7758 verdict and NARRATION_v01",
+          "Score topic, title and thumbnail idea",
+          "Mark script v01 as tired stranger and list exact fixes",
+          "Write review artifact, post report and park for Chief"
+        ],
+        "note": "Claimed J7759; J7758 returned STOP on v01 with no v02 written — reading full narration and claims check before marking"
+      },
+      "taskKeys": [
+        "WW2:037"
+      ]
     },
     {
       "id": "J7760",
