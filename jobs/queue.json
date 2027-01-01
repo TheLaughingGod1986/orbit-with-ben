@@ -333816,9 +333816,29 @@
           "at": "2027-01-01T10:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T10:23Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-01T10:24Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read J7637 receipts, RENDER_PLAN_picture_v04.json (155 shots, 1061.86 s), captions_cut02.srt (333 cues, 2417 words), status.json, and J7636 thumbs"
+        },
+        {
+          "at": "2027-01-01T10:27Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Tool checks done: SHA-256 exact match, ffmpeg decode 0 errors, sfx_kit mix PASS (-15.4 LUFS, -1.5 dBTP), 2417/2417 words exact match, 86.98% photos, max hold 9.30s, min repeat gap 60.16s, polish_gate running"
+        },
+        {
+          "at": "2027-01-01T10:28Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Inspected 100% of unique non-M01-M15 photos, all 11 diagrams/quotes, opening 60s, repaired shots, full-res labels, closing 20s, and J7636 thumbs: 0 real polish_gate fails, First Look PASS (0.0s seen/named), Loud Enough PASS (-15.4 LUFS)"
         }
       ],
-      "remaining_action": "Check the cut, score it and hand it over",
+      "remaining_action": "Finalizing film score, checking UAT staging conventions for jobs.py awaits, and verifying music licence record",
       "due": "2027-01-08T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first cut of the Fw 190 film",
@@ -333837,13 +333857,22 @@
         "codex"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-01T10:23Z",
+        "step": 3,
+        "of": 5,
+        "at": "2027-01-01T10:28Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read cut files and status",
+          "Run picture, caption, and sound tools",
+          "Inspect actual frames",
+          "Score five checks and must-passes",
+          "Record score and park for Chief"
+        ],
+        "note": "Inspected 100% of unique non-M01-M15 photos, all 11 diagrams/quotes, opening 60s, repaired shots, full-res labels, closi"
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7639",
@@ -339706,18 +339735,28 @@
           "at": "2027-01-01T10:21Z",
           "by": "claudecode",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-01T10:24Z",
+          "by": "claudecode",
+          "what": "step 1 of 6 done: Step 1 done: looked at all 15 J7699 crops and stills from the 4 R1 film windows. Turned down G11 at P58 (RAF Spitfires on a P-40 line) and G06 at P36/P46; R1_F01 retimed to 233.10-239.59 (opens on six P-40s); F02 ends by 340.72; D3 holds P23. PICTURE_REVIEW_J7701.md"
+        },
+        {
+          "at": "2027-01-01T10:26Z",
+          "by": "claudecode",
+          "what": "step 1 of 6 done: Plan v04 built (116 shots, max hold 11.94 s, archive 84%), 98 labels PASS label_check, captions_v01.srt 218 cues with 4 Scribe name mishears fixed to script (N'ja, McCullin, Madna x2). Branch claudecode/J7701-p40-first-cut c24e9be6"
         }
       ],
-      "remaining_action": "Looking at the 18 photos and 5 reels from the J7699 gap search",
+      "remaining_action": "Plan v04 labelled and captions built; next the pilot quote cards, diagram builds and render kit",
       "due": "2027-01-09T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Puts the P-40 film together for the first time",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2027-01-01T10:21Z",
+        "at": "2027-01-01T10:26Z",
         "by": "claudecode",
         "plan": [
           "Look at each new gap picture",
@@ -339726,7 +339765,8 @@
           "Music bed and mix",
           "Checks and NAS copy",
           "ww2 PR and handoff"
-        ]
+        ],
+        "note": "Plan v04 built (116 shots, max hold 11.94 s, archive 84%), 98 labels PASS label_check, captions_v01.srt 218 cues with 4 "
       },
       "taskKeys": [
         "WW2:033"
