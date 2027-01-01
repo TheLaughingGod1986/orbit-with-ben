@@ -329793,9 +329793,14 @@
           "at": "2027-01-01T00:55Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J7595 marks delivered, OWB PR #2506 (jobs/reviews/J7595/REVIEW.md), NARRATION_v02 a2c41c0a. First score 10/10 (topic 6/6: 13,605 at 43, busy 0; today's signed-out top 10 for 'willow run b-24' is 10/10 on the plant, can-rank 6/10 old/small; title 2; thumbnail idea 2). Script mark 6/8, no 0 (opening 1, question held 2, someone to follow 1, planted and paid off 2): passes at the minimum. Blind second opinion Grok 4.7 (Cursor agent --mode ask, script only) 6/10, would stop at line 67; 1.5 below ours, so our mark stands. Seven cuts and word changes (F1-F7, no new facts; compare only). Sorensen is absent from about 3:40 to 16:30; a fix would need a sourced beat (new fact). Final title: Willow Run: Why America's B-24 Plant Nearly Failed (50 chars). Thumbnail idea: bright crop of NARA 196389 line with band '24 IN 1942' (suggest 'ONLY 24 IN 1942'). Narration 17,431 characters, 2,897 words, about 19.3 min. Chief's calls: script lock, v03 with F1-F7, narration order, PR #2506 merge. GBP 0."
+        },
+        {
+          "at": "2027-01-01T00:58Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T08:00:00Z"
         }
       ],
-      "remaining_action": "Park for Chief with marks, title, thumbnail idea, character count",
+      "remaining_action": "Await J7640 seven-edit comparison, then Chief script lock decision",
       "due": "2027-01-02T18:00:00Z",
       "kind": "review",
       "plain": "Marks the Willow Run script and its title before it is recorded",
@@ -329825,6 +329830,11 @@
           "Park for Chief"
         ],
         "note": "Both marks pass: first score 10/10 (topic 6/6, title 2, thumbnail idea 2); script 6/8 no 0 (opening 1, question held 2, "
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J7640 delivers exact F1-F7 v03 comparison and repaired PR 2506 evidence; Chief verifies before script lock or narration.",
+        "check_at": "2027-01-01T08:00:00Z"
       }
     },
     {
