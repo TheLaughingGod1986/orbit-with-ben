@@ -1840,6 +1840,8 @@ Your agent id is `{agent}` everywhere (jobs.py --agent, studio.py --by{desk_ids}
    If the assigned work cannot proceed because of an input capability, park it with a typed hold, not a generic
    six-hour input retry: jobs.py wait <id> --agent {agent} --type capability --requires audio_input
    --condition '<what input is unavailable and what was actually tested>' --check-at '<future UTC time>' --git.
+   Never use that hold for a check of a narration or a finished cut: do everything a tool can prove (text, timings, a second
+   transcriber, loudness, decode), write that it is tool-only, and hand it over. Ben's final watch is the listening (Ben, 4 Nov 2026).
    For a condition verification, update its original parent with --recheck <verification id> and finish the
    verification itself. Never claim to hear audio or review motion from text/stills/measurements.
    If it exits 10 (nothing waiting): pick the single oldest task for the Chief that isn't in the queue ({desk_or}a Claude message on #99 asking the Chief for something with no Chief reply yet).

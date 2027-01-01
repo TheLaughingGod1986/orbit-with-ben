@@ -43,7 +43,7 @@
      PASS  long  bJkyjRru668  public  Evolution: The Letter That Forced Darwin to Publish
      93 videos, 0 errors.
      ```
-   - Local Mini screenshots and full XHR captures saved under `/Users/benjaminoats/_desk/J7630/`.
+   - Local Mini screenshots and full XHR captures saved under `~/_desk/J7630/`.
 
 4. **Records & boundaries:**
    - Recorded resolution note in `05_Analytics/hos/launch/bJkyjRru668.json` via `launch_check.py note` while preserving the historical 6-hour reading (`"pinned": false`) untouched.

@@ -1707,7 +1707,13 @@ class TheBriefIsBuiltFromTheChannelFiles(TodaysLayout):
                                                   # 31 Dec 2026 (Chief): PR #2494 carried queue edits and was renumbered four times in 75 minutes.
                                                   "   The one exception is jobs.py and studio.py with --git: they put the queue on main for you, so always use them. "
                                                   "A queue change never goes\n   in a branch or a pull request (no jobs/queue.json, no JOBS.md): job numbers move every "
-                                                  "few minutes and it clashes. Never spend"))
+                                                  "few minutes and it clashes. Never spend")
+                                         # 1 Jan 2027 (Chief): J7625 was held all evening for a listener Ben said on 4 Nov 2026 is not needed.
+                                         .replace("   For a condition verification, update its original parent",
+                                                  "   Never use that hold for a check of a narration or a finished cut: do everything a tool can prove "
+                                                  "(text, timings, a second\n   transcriber, loudness, decode), write that it is tool-only, and hand it over. "
+                                                  "Ben's final watch is the listening (Ben, 4 Nov 2026).\n"
+                                                  "   For a condition verification, update its original parent"))
 
     def test_the_sentence_a_worker_gets_is_the_old_one(self):
         self.assertEqual(cr.worker_only_steps(),
