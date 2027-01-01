@@ -1,5 +1,5 @@
 {
-  "next_id": 7795,
+  "next_id": 7796,
   "jobs": [
     {
       "id": "J0886",
@@ -347325,6 +347325,35 @@
         "condition": "vidIQ keyword research for 'u-505' shows top markets (US/UK/CA/AU/IE/NZ in top three) or a country-scoped US monthly volume of 3,000+; on 1 Jan 2027 ~23:18 UTC (J7790, gemini) and 23:22 UTC (J7793, claudecode) Chrome 9223 vidIQ web (free plan, 252/270 credits) showed 11,808 unscoped with no top markets and no country selector, and 1 Jan J4776 recorded topMarkets 'none'",
         "check_at": "2027-01-04T09:00:00Z"
       }
+    },
+    {
+      "id": "J7795",
+      "title": "WW2 038: apply J7788 six exact script fixes before lock",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Acting-Chief codex ruling on J7788: accept Mini Claude Code independent v03 review (OWB PR 2539, jobs/reviews/J7788/REVIEW.md). Require its six exact fixes before the held J7782 lock decision. This is correction work, not a fresh mark or recording approval.\n\nInput: ww2 PR 877 head c2e4c5184c3dd6af46fededf69ee97c40a840ad0, 02_Video-Projects/038_B-17-Tail-Gunner/01_Script/NARRATION_v03.txt, SHA256 41d322cccb8e5891d170d807657bf60bbe8a2503495652bb5731ba77461c7d73. Preserve v01-v03 and all original review marks.\n\nWrite NARRATION_v04.txt applying fixes 1-6 from J7788 REVIEW.md exactly. For fix 4 choose the supplied line-79 alternative: \"One week before that long flight came a raid that emptied Herron's hut.\" Leave Herron's retained longest-flight sentence unchanged. Fix 3 removes the spoken source-method sentence; preserve that qualification in production/source notes for the eventual description. Fixes 5-6 add only the two exact supplied callbacks, with their already-checked v03 line 21 and line 41 sources named. Add no new fact or rewritten passage.\n\nAlign SCRIPT.md timings, beat/source mappings and picture cues with the new version. Preserve the J7764/J7765 population and period boundaries: returning airmen across all Eighth Air Force seats, not a tail-gunner-specific risk ranking or all combat deaths; the existing CODE_03 population caveat stays. Do not alter the historical counts or quotations.\n\nProvide a machine-checked full v03-to-v04 diff proving only the six approved edits plus the specified line-79 bridge; hashes, counts (under 21,000 voice characters), estimated question/answer timings, and a list of production-note changes. Verify each old string occurs exactly once. Update/open the ww2 PR from a clean worktree with named files only. Queue stays on main via jobs.py --git.\n\nReturn the exact candidate and evidence to held J7782 for the elected Chief or the original checker to compare under the small-fixes rule. No full fresh blind read is required if this exact scope holds. Do not predict or overwrite the v03 6/8 and second-opinion 6/10 marks; no script lock or film-stage PASS in this task. If any new claim or substantive rewrite is needed, identify that specific passage for targeted review.\n\nRecording remains forbidden until the WW2:028 ball-turret 14-day reading on 16 January 2027 and its ruling. No VO, spend, media generation or live operation. GBP 0.\n",
+      "ref": "",
+      "film": "038",
+      "stage": "script",
+      "after": "J7788",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T23:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T23:27Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Apply the six approved edits and return the exact comparison for script lock",
+      "kind": "script",
+      "plain": "Tighten the B-17 tail gunner opening and keep Herron in the story"
     }
   ],
   "focus": [

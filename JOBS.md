@@ -124,6 +124,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7788 | mini | blocked | claudecode | – | 038 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 038: independent Mini Claude Code mark for held J7782 |  |
 | J7792 | mini | open (after J7791) | – | – | 039 script · chief · WW2 039: lock decision after fixes and blind read |  |
 | J7794 | mini | blocked | gemini | – | 039 script · for gemini · review · WW2 039: dated audience prerequisite hold for 'u-505' (topMarkets/usMonthly) |  |
+| J7795 | any | open (after J7788) | – | – | 038 script · script · WW2 038: apply J7788 six exact script fixes before lock |  |
 
 Recently finished:
 
