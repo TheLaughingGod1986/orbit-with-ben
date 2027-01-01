@@ -32,6 +32,57 @@
   ],
   "films": [
     {
+      "id": "WW2:032",
+      "cut": "v03",
+      "seconds": 1062,
+      "markedAt": "2027-01-01",
+      "markedBy": "gemini (mini)",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 0.0,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 977,
+        "followed": "all through",
+        "payoffs": [
+          "140-grade fuel and BMW 801-D upkeep ('Keep that fuel and upkeep detail in mind'), 1:56-2:13 -> 14:49-15:39 (Section IX closing recommendation on parts and maintenance difficulty)",
+          "Electric horizontal tailplane toggle switch ('caught Lundquist's eye, and it comes back in this story' / 'a sharp catch'), 4:09-4:45 -> 9:19-10:18 (too slow in tight turns under heavy elevator loads, verbatim Section IV.F quote + Farnborough confirmation)",
+          "Lundquist leaving Ohio for combat missions over Europe ('What happened to him once he went to war?'), 0:46-0:59 & 7:16-7:29 -> 15:58-16:33 (shot down July 1944, POW until war's end, then post-war test career)"
+        ],
+        "longestPicture": 9.3,
+        "subjectSeen": 0.0,
+        "subjectNamed": 0.0,
+        "loudness": -15.4
+      },
+      "why": {
+        "opening": "Opens immediately at 0:00.10 on Major Gustav Lundquist flying captured German Fw 190 EB-104 at Wright Field (25 Mar-15 Apr 1944), poses the title question at 0:23-0:32, the Section IX minimum-testing question at 0:31-0:41, and the personal combat question at 0:42-0:59 without giving away the answers; the v04 pre-flight inventory named in J7620 is reduced to two sentences (1:44-2:07)",
+        "question": "All three first-minute questions are restated at the 7:29-7:43 midpoint hinge and settled past 75% (13:16 / 796 s): the title's question ('what America actually found') lands in full at 14:06 (846 s, 79.7%), the Section IX recommendation at 15:39 (939 s, 88.4%), and the last first-minute question (Lundquist's wartime fate) at 16:17 (977 s, 92.0%)",
+        "people": "Major Gustav Lundquist anchors the entire film from the Wright Field ramp (0:02), through cockpit, climb, roll, rough-engine, tight-turn, trim-switch, 400-mph dive, and mock-dogfight findings (2:34-13:24), his 26 May 1944 report (14:07-15:48), July 1944 shoot-down and POW captivity (15:58-16:33), and post-war Thompson Trophy / X-1 test career (16:33-17:23)",
+        "payoff": "Three concrete planted-and-paid-off threads: 140-grade fuel & BMW 801-D upkeep -> Section IX parts/maintenance recommendation; electric tailplane toggle switch -> slow tight-turn trim catch (Section IV.F); Lundquist leaving for combat over Europe -> July 1944 shoot-down and POW captivity",
+        "pictures": "Longest static hold is s155 N20 at 9.30 s (<=12 s); 86.98% archive photos (92.44% total archive with 58.04 s moving archive), min canonical-ID and source_sha256 repeat gap 60.16 s (>=60 s), 0 pillarboxes, 0 real polish_gate photo fails (all 11 fails are diagram/quote borders verified clean), all J7652 swaps/folds/truthful labels verified on rendered frames, final 20.00 s clean/unlabelled; Gemini's own M01-M15 clips (s43/s107/s118/s148/s150) verified tool-only (decode exit 0, exact reel hashes, 0 green corruption)",
+        "firstLook": "J7638 (gemini mini, independent of J7651 claudecode and J7637 codex), fw190_first_cut_v03_captioned.mp4 73e2e12a: native 1920x1080 and 168x94 frames at 0:00.04 show full-bleed US-marked captured Fw 190 (N00_NHHC_80-G-225140.jpg, subjectSeen 0.0 s) with lower-left label 'Captured Fw 190 W.Nr. 6005 | 1944 (not EB-104)' from 0:00.0 (subjectNamed 0.0 s written) and 'captured German FW 190' spoken at 7.52-8.80 s (captions_cut02.srt)"
+      },
+      "fixes": [],
+      "packaging": {
+        "title": "Fw 190: What America Found in a Captured One",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": true,
+        "why": {
+          "title": "Locked 44-char title (J7620/J7624): names the Fw 190 plainly and poses the concrete discovery question asked at 0:23 and answered by name at 13:24-14:06",
+          "thumbnail": "J7636 candidate A (032_J7636_A_v01.jpg, SHA-256 c5f35cf7, '400 MPH SHAKE'), visually checked at 1280x720 and 168x94 (comparison_168.png): US-marked captured Fw 190 fills the frame cleanly at phone size, crisp dark top band clear of duration badge, zero Nazi insignia, matches the title's test-flight discovery story without claiming elevator shake"
+        }
+      },
+      "packFixes": [],
+      "second": {
+        "mark": 5,
+        "by": "grok-4.7 (blind on NARRATION_v04, J7620; pre-flight inventory fixed in locked v05)",
+        "at": "2026-12-31"
+      },
+      "note": "Independent non-builder QA of cut v03 (fw190_first_cut_v03_captioned.mp4, SHA-256 73e2e12a, J7637 / ww2 PR #840) in jobs/reviews/J7638/REVIEW.md: tool checks PASS (decode exit 0, sfx_kit mix -15.4 LUFS / -1.5 dBTP, 2417/2417 verbatim Scribe caption words, 86.98% photos, max hold 9.30 s, min repeat gap 60.16 s, 0 real polish_gate photo fails); Gemini's own J7663 moving clips M03/M10/M11/M13/M14 (s43/s107/s118/s148/s150) reported tool-only per Chief ruling; First Look PASS (0.0 s seen/named) and Loud Enough PASS (-15.4 LUFS); film score 10/10 ready (no 0s). Staged to iCloud WW2 UAT (73e2e12a) and placed on Ben's watch via jobs.py awaits (watch by Mon 18 Jan 18:00 London, target Sat 23 Jan 17:00 London if market check is green). Tool-only audio/motion; no listening/motion review claimed; parked for Chief merge and pre-upload music licence popup verification."
+    },
+    {
       "id": "WW2:031",
       "cut": "v01",
       "seconds": 1278,
