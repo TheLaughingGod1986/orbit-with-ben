@@ -254726,7 +254726,7 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -254748,17 +254748,16 @@
           "at": "2026-12-22T22:40Z",
           "by": "codex",
           "what": "created as a future-condition follow-up for J6769; not claimed"
+        },
+        {
+          "at": "2027-01-01T00:11Z",
+          "by": "relay",
+          "what": "reopened: its start time 2027-01-01T00:10:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read the first six hours of the Darwin film",
       "kind": "review",
-      "plain": "Read the first six hours of the Darwin film",
-      "hold": {
-        "type": "date",
-        "condition": "Time reached for 6-hour launch read",
-        "check_at": "2027-01-01T00:10:00Z",
-        "release": "auto"
-      }
+      "plain": "Read the first six hours of the Darwin film"
     },
     {
       "id": "J6773",
