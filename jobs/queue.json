@@ -340657,9 +340657,14 @@
           "at": "2027-01-01T12:28Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified v03 NAS master SHA 73e2e12a (109,144,684 B, 1061.86 s, 1920x1080 50fps), J7636 thumbs visually inspected, FOH Data API 21 uploads & Sat 23 Jan 17:00Z empty, and Studio Audio Library licence for The Quiet Aftermath (no attribution required)."
+        },
+        {
+          "at": "2027-01-01T12:31Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Built 11_Upload-Package (TITLE_v01, DESCRIPTION_v01 4583 chars, PINNED_COMMENT_v01, cleaned ww2_032_en-GB_v03.srt, PACKAGE_MANIFEST.json) and MUSIC_LIBRARY.md row; youtube:package --dry-run PASS; Chief claude #8280956686 authorized Private upload for 23 Jan 17:00Z with Thumbnail A."
         }
       ],
-      "remaining_action": "Build 11_Upload-Package files, sidecar captions, and MUSIC_LIBRARY.md row",
+      "remaining_action": "Upload Private scheduled v03 via youtube:package and insert en-GB captions",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -340682,18 +340687,18 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2027-01-01T12:28Z",
+        "at": "2027-01-01T12:31Z",
         "by": "gemini",
         "plan": [
           "Verify v03 cut, captions, thumbs, music licence and live slot",
-          "Build 11_Upload-Package manifest, description, tags and captions",
-          "Open ww2 PR and park for Chief review and merge",
-          "Upload Private scheduled v03 via youtube:package",
-          "Verify Studio setup and record in UPLOADS.json"
+          "Build 11_Upload-Package files and MUSIC_LIBRARY row",
+          "Upload Private scheduled v03 and insert en-GB captions",
+          "Verify Studio processing, disclosure, end screen and card",
+          "Record UPLOADS and status, run PR checks and open ww2 PR"
         ],
-        "note": "Verified v03 NAS master SHA 73e2e12a (109,144,684 B, 1061.86 s, 1920x1080 50fps), J7636 thumbs visually inspected, FOH D"
+        "note": "Built 11_Upload-Package (TITLE_v01, DESCRIPTION_v01 4583 chars, PINNED_COMMENT_v01, cleaned ww2_032_en-GB_v03.srt, PACKA"
       },
       "taskKeys": [
         "WW2:032"
