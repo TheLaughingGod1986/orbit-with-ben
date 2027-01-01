@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7641 | mini | open | – | – | for claudecode · assembly · Publish J7639 via Claude Code after privacy review (333516e826) |  |
 | J7642 | mini | blocked | macbook-2 | – | 033 topic · facts · WW2 033 P-40: establish audience qualification |  |
 | J7644 | mini | open | – | – | for claudecode · assembly · Publish J7563 via Claude Code after privacy review (ea924a27b2) |  |
+| J7645 | mini | open | – | – | 032 picture · chart · WW2 032: repair the ten-item picture review findings |  |
 
 Recently finished:
 
