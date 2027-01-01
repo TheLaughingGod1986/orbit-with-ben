@@ -338493,10 +338493,10 @@
       "stage": "upload",
       "after": "J7681",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T09:19Z",
+      "eta": "2027-01-01T11:19Z",
       "created_by": "codex",
       "created_at": "2027-01-01T09:03Z",
       "result": "",
@@ -338505,13 +338505,26 @@
           "at": "2027-01-01T09:03Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2027-01-01T09:19Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Upload and verify the approved label repair, then transfer the existing private release slot",
       "due": "2027-01-04T18:00:00Z",
       "kind": "studio",
       "plain": "Uploads the corrected fighter film privately and carries its scheduled release across safely",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T09:19Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7688",
