@@ -117,7 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7737 | gemini | blocked | gemini | – | 036 sources · facts · WW2 036: correct C-47 evidence and thumbnail pairing after Chief review |  |
 | J7738 | mini | blocked | gemini | – | 036 thumbs · thumb · WW2 036: prove honest C-47 thumbnail crop and correct package wording |  |
 | J7739 | mini | blocked | claudecode | – | 036 thumbs · listing · WW2 036: align C-47 thumbnail and title promise |  |
-| J7740 | mini | blocked | claudecode | – | 036 thumbs · listing · WW2 036: reconcile C-47 package and opening outline |  |
+| J7740 | mini | open | – | – | 036 thumbs · listing · WW2 036: reconcile C-47 package and opening outline |  |
 
 Recently finished:
 
