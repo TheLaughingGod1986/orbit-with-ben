@@ -334759,15 +334759,20 @@
           "at": "2027-01-01T03:03Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Allocation on cut02 done: 157 shots, photos 90.2%, max hold 8.91 s, min repeat 60.16 s, F1 unused, opening checks pass; NAS copies hash-verified"
+        },
+        {
+          "at": "2027-01-01T03:05Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: cut02, allocation and chapters committed: ww2 PR #830 head 955682b3; NAS copies hash-verified"
         }
       ],
-      "remaining_action": "Chapter times on cut02, commit, then render the cut",
+      "remaining_action": "Set a 16:9 framing for each of the ~40 photos used, then render the cut over cut02",
       "kind": "assembly",
       "plain": "Fixes the remaining aircraft pictures and shot timings before the first cut",
       "progress": {
         "step": 3,
         "of": 5,
-        "at": "2027-01-01T03:03Z",
+        "at": "2027-01-01T03:05Z",
         "by": "claudecode",
         "plan": [
           "Inspect inputs",
@@ -334776,7 +334781,7 @@
           "Render provisional cut",
           "Verify and hand over"
         ],
-        "note": "Allocation on cut02 done: 157 shots, photos 90.2%, max hold 8.91 s, min repeat 60.16 s, F1 unused, opening checks pass; "
+        "note": "cut02, allocation and chapters committed: ww2 PR #830 head 955682b3; NAS copies hash-verified"
       },
       "taskKeys": [
         "WW2:032"
