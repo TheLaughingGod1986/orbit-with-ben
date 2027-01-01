@@ -345571,10 +345571,10 @@
       "stage": "script",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "macbook-2",
-      "since": "2027-01-01T22:02Z",
-      "eta": "2027-01-01T23:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T22:01Z",
       "result": "",
@@ -345598,6 +345598,11 @@
           "at": "2027-01-01T22:02Z",
           "by": "codex",
           "what": "excluded agents: claude, claudecode"
+        },
+        {
+          "at": "2027-01-01T22:02Z",
+          "by": "codex",
+          "what": "rerouted to gemini on gemini-argon: Preserve writer/reviewer separation: Gemini performs revision; Mini Claude Code reserved for J7777 independent gates. No MacBook model substitution."
         }
       ],
       "remaining_action": "Write v04; reserve Mini Claude Code as independent reviewer. No lock or recording.",
@@ -345614,7 +345619,16 @@
       "excluded_agents": [
         "claude",
         "claudecode"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "claimed",
+        "by": "macbook-2"
+      },
+      "for": "gemini",
+      "model": "gemini-argon"
     },
     {
       "id": "J7777",
