@@ -344351,24 +344351,29 @@
           "at": "2027-01-01T20:49Z",
           "by": "codex",
           "what": "step 1 of 3 done: Gemini has fetched all seven source groups and is auditing narration against them. Supervisor spot-check found enemy claims presented as confirmed losses; awaiting full findings."
+        },
+        {
+          "at": "2027-01-01T20:56Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Gemini completed 96-paragraph audit, all 42 numerical rows and 18 quote entries; 43 paragraphs flagged and v02 supplied. Validation caught remaining Warsaw count and scope wording; Gemini is correcting those exact lines."
         }
       ],
-      "remaining_action": "Finish Gemini source audit and validate the complete claim coverage before publication",
+      "remaining_action": "Validate final corrected narration, commit the review and update script PR 877",
       "due": "2027-01-10T12:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks every fact in the script about the B-17 tail gunners",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2027-01-01T20:49Z",
+        "at": "2027-01-01T20:56Z",
         "by": "codex",
         "plan": [
           "Read script and ruling",
           "Gemini independent source check",
           "Validate findings and publish review"
         ],
-        "note": "Gemini has fetched all seven source groups and is auditing narration against them. Supervisor spot-check found enemy cla"
+        "note": "Gemini completed 96-paragraph audit, all 42 numerical rows and 18 quote entries; 43 paragraphs flagged and v02 supplied."
       },
       "taskKeys": [
         "WW2:038"
