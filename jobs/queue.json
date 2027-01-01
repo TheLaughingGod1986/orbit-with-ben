@@ -344096,13 +344096,13 @@
       "stage": "script",
       "after": "J7757",
       "eta_min": 50,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T21:23Z",
-      "eta": "2027-01-01T22:13Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "",
+      "result": "Gemini facts check delivered to WW2 PR 874 at d119cbf90ee3f09b621f96cc0483b5725a07cc1b; CI green. STOP: structural story defects, 75 paragraphs and 24 quotes covered (43 OK, 30 FLAG, 2 CUT). Script/sources blocked for rewrite and fresh independent check; no v02 or VO lock. J7759 must wait for facts fixes.",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -344148,6 +344148,11 @@
           "at": "2027-01-01T21:25Z",
           "by": "codex",
           "what": "step 3 of 3 done: Published unchanged Gemini STOP report and blocked script/source status to WW2 PR 874, commit d119cbf90ee3f09b621f96cc0483b5725a07cc1b. Exact-head privacy and record checks passed. No narration v02 or VO lock; structural rewrite and fresh facts check required."
+        },
+        {
+          "at": "2027-01-01T21:25Z",
+          "by": "codex",
+          "what": "done: Gemini facts check delivered to WW2 PR 874 at d119cbf90ee3f09b621f96cc0483b5725a07cc1b; CI green. STOP: structural story defects, 75 paragraphs and 24 quotes covered (43 OK, 30 FLAG, 2 CUT). Script/sources blocked for rewrite and fresh independent check; no v02 or VO lock. J7759 must wait for facts fixes."
         }
       ],
       "remaining_action": "Facts check delivered; writer must repair the story before scoring or recording",
@@ -344169,7 +344174,8 @@
       },
       "taskKeys": [
         "WW2:037"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/874"
     },
     {
       "id": "J7759",
