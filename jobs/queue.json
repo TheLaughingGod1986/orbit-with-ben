@@ -338065,10 +338065,10 @@
       "stage": "edit",
       "after": "J7680",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-01T09:05Z",
+      "eta": "2027-01-01T09:35Z",
       "created_by": "claude",
       "created_at": "2027-01-01T08:17Z",
       "result": "",
@@ -338142,6 +338142,11 @@
           "at": "2027-01-01T09:04Z",
           "by": "codex",
           "what": "rerouted to codex on gpt-6-astra: Chief review finished: route only this reviewed job to elected Chief codex for completion recording; preserve worker progress and merged independent evidence."
+        },
+        {
+          "at": "2027-01-01T09:05Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Parked for Chief ruling, merge of ww2 PR #849 and OWB PR #2517, and private upload swap before 16 Jan",
@@ -338161,7 +338166,15 @@
       "model": "gpt-6-astra",
       "taskKeys": [
         "WW2:024"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T09:05Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7682",
