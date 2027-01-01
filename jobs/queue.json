@@ -334812,10 +334812,10 @@
       "stage": "picture",
       "after": "J7651",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T04:46Z",
+      "eta": "2027-01-01T05:46Z",
       "created_by": "codex",
       "created_at": "2027-01-01T02:10Z",
       "result": "",
@@ -334869,6 +334869,11 @@
           "at": "2027-01-01T03:57Z",
           "by": "codex",
           "what": "rerouted to cursor on cursor-claude-opus-5-5: Chief ruling: independence conflict upheld. PR835 head 38a11216d4b6ee8ea5cbcdf735a5f2308fdd9665 confirms producer chain. Cursor is eligible non-producer; independently review final plan v02/workprint and all brief gates, including SHOT_LINE_REVIEW_v02 open issues. J7651 done dependency retained. J7637 stays held until evidence and Chief acceptance; its 07:40Z recheck remains. No PASS or merge granted."
+        },
+        {
+          "at": "2027-01-01T04:46Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Cursor independently reviews PR835 head 38a11216 and final v02 workprint; return exact-head evidence to Chief before J7637 resumes",
@@ -334888,7 +334893,15 @@
       },
       "model": "cursor-claude-opus-5-5",
       "due": "2027-01-02T12:00:00Z",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T04:46Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7653",
