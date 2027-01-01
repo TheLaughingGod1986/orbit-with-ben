@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7681 | mini | blocked | claudecode | – | 024 edit · review · WW2 024 P-39: compare cut v10 with v09 |  |
 | J7682 | mini | open | – | – | 025 edit · assembly · WW2 025 Typhoon: cut v09, plain labels and one card moved |  |
 | J7683 | mini | open (after J7682) | – | – | 025 edit · review · WW2 025 Typhoon: check cut v09 against v08, then Ben's watch |  |
-| J7684 | mini | claimed | gemini | 2027-01-01T10:31Z | review · J7540 FIX: remove incomplete wave totals from scorecard |  |
+| J7684 | mini | blocked | gemini | – | review · J7540 FIX: remove incomplete wave totals from scorecard |  |
 | J7685 | mini | open (after J7253) | – | – | facts · J7540: complete February subject wave coverage after launch check |  |
 
 Recently finished:
