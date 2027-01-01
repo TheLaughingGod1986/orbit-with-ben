@@ -333658,9 +333658,14 @@
           "at": "2027-01-01T01:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T01:33Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Willow Run: apply seven exact cuts and compare before script lock",
+      "remaining_action": "Applying F1-F7 to NARRATION_v02 to make v03",
       "for": "claudecode",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
@@ -333668,12 +333673,19 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T01:32Z",
+        "of": 4,
+        "at": "2027-01-01T01:33Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Write v03 with F1-F7 (WW2 PR)",
+          "Compare v02/v03 + opening + picture plan",
+          "Fix assessment files in PR 2506",
+          "Hand heads to Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7641",
