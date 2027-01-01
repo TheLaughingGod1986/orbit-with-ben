@@ -337824,13 +337824,13 @@
       "stage": "picture",
       "after": "J7672",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2027-01-01T08:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T08:01Z",
-      "result": "parked for Chief: all 10 Chief FIX repairs from CHIEF_RULING_2027-01-01.md applied and pushed to WW2 PR #842 (5d65e8b1); pr_checks.py clean, all NAS hashes and visual inspections verified (MAP-A/MAP-E maps_v02 50m, final_spares_v02 with A3 replacing P20, 65.46% archive, 0 consecutive diagrams, 0 first-60s gaps, ASR 7/53/70 resolved, status.json updated). Neither PR #842 nor PR #848 merged; no cut rendered; GBP 0. Ready for Chief review.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T08:01Z",
@@ -337946,6 +337946,11 @@
           "at": "2027-01-01T09:06Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: all 10 Chief FIX repairs from CHIEF_RULING_2027-01-01.md applied and pushed to WW2 PR #842 (5d65e8b1); pr_checks.py clean, all NAS hashes and visual inspections verified (MAP-A/MAP-E maps_v02 50m, final_spares_v02 with A3 replacing P20, 65.46% archive, 0 consecutive diagrams, 0 first-60s gaps, ASR 7/53/70 resolved, status.json updated). Neither PR #842 nor PR #848 merged; no cut rendered; GBP 0. Ready for Chief review."
+        },
+        {
+          "at": "2027-01-01T09:20Z",
+          "by": "chief",
+          "what": "reopened: Chief review sweep PASS recorded in jobs/reviews/J7679/CHIEF_RULING_2027-01-01_REREVIEW.md (d9cb4d1da1). Reopen only to claim and record the PASS. PR 842 and PR 848 stay unmerged."
         }
       ],
       "remaining_action": "Parked for Chief review of updated WW2 PR #842 (5d65e8b1)",
@@ -337963,21 +337968,7 @@
         "status": "open",
         "by": ""
       },
-      "model": "gemini-argon",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2027-01-01T09:06Z",
-        "by": "gemini",
-        "plan": [
-          "Set up PR 842 worktree & inspect tools",
-          "Rebuild & inspect MAP-A and MAP-E",
-          "Resolve ASR 7/53/70 & fix coverage plan",
-          "Replace spare P20 & rebuild spare sheet",
-          "Verify all checks, push PR 842 & hand to Chief"
-        ],
-        "note": "All 10 Chief FIX repairs applied and verified on PR #842 (5d65e8b1): 65.46% archive, 0 consecutive diagrams, 0 first-60s"
-      }
+      "model": "gemini-argon"
     },
     {
       "id": "J7680",
