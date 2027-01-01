@@ -334764,20 +334764,35 @@
           "at": "2027-01-01T02:30Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T02:31Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J7653 for WW2:031 Willow Run locked v03 natural narration"
         }
       ],
-      "remaining_action": "Record exact locked v03 and return tool evidence for independent review",
+      "remaining_action": "Verify locked v03 script hash, writer locks, and live ElevenLabs subscription balance",
       "kind": "vo",
       "plain": "Records the approved Willow Run script and checks its words and timing",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T02:30Z",
+        "of": 6,
+        "at": "2027-01-01T02:31Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify locked script and live credits",
+          "Prepare chaptered input and dry-run",
+          "Record narration with vo_take natural",
+          "Verify timing transcripts loudness decode",
+          "Commit sanitized records in clean worktree",
+          "Open PR and post handoff report"
+        ],
+        "note": "Claimed J7653 for WW2:031 Willow Run locked v03 natural narration"
+      },
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7654",
