@@ -346744,6 +346744,11 @@
           "at": "2027-01-01T23:03Z",
           "by": "codex",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2027-01-01T23:04Z",
+          "by": "codex",
+          "what": "excluded agents: codex, gemini, macbook, macbook-2"
         }
       ],
       "remaining_action": "Read v03 independently and return marks to J7782",
@@ -346751,7 +346756,13 @@
       "kind": "review",
       "model": "mini-claude-opus-5-5",
       "plain": "An independent reader marks the script before the Chief can lock it",
-      "mini_only": true
+      "mini_only": true,
+      "excluded_agents": [
+        "codex",
+        "gemini",
+        "macbook",
+        "macbook-2"
+      ]
     }
   ],
   "focus": [
