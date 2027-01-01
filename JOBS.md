@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7671 | mini | blocked | codex | – | 033 vo · for codex · vo · WW2 033 P-40: narration in Ben's voice from the locked v03 script |  |
 | J7672 | mini | open (after J7670) | – | – | 033 picture · assembly · WW2 033 P-40: gather the archive photographs, film and diagrams for the locked script |  |
 | J7674 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7671 via Claude Code after privacy review (5939a5cc80) |  |
+| J7675 | mini | open | – | – | studio · Field Order History analytics read SgOLz79Yc6E 48h |  |
 
 Recently finished:
 
