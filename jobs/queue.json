@@ -1,5 +1,5 @@
 {
-  "next_id": 7639,
+  "next_id": 7640,
   "jobs": [
     {
       "id": "J0886",
@@ -333300,6 +333300,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J7639",
+      "title": "WW2 032: bounded pickups for Dayton and claimed",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Acting Chief codex ruling on J7626, 1 Jan 2027. Evidence: ww2 PR 816 head 92888ff63439c247da6aca79ea0b92c17f65cc4a. Tool-only evidence: base.en and small.en both transcribe datum at 17.1 s and claims at 915.3 s. This is a clarity risk, not a claimed listening verdict. Eight chapter endings match.\n\nMake one bounded pickup of each of the TWO exact original sentences quoted in J7626_SECOND_TRANSCRIBER.md (locked NARRATION_v05 lines 3 and 113). Verify against locked SHA cd3b0522b55233f481b152974d92470be5f219b1ac22040987c724ea3873f725 before recording. No rewriting, phonetic substitutions or new narration. Ben voice, eleven_v3, vo_take.py API and existing guarded client only. Maximum 1000 billable characters total including Scribe billing margin, one take per sentence, current plan only, live balance must retain original 10000-character reserve. No top-up, overage or plan change. If unavailable, typed credit wait to actual reset.\n\nPreserve v01 SHA 55e848fbcf026a7be94532b489ef0e0c4cc94956cf442a624d2eb602754e28a8. Splice only the two sentence intervals into a new version; preserve originals and log exact splice boundaries and timing delta. Run Scribe plus local Whisper base.en/small.en on pickups and joins, decode/loudness/clipping checks, refresh word timing and manifest, checksum NAS copy and reconcile ledger. Report tool-only; do not claim listening. Return PR evidence to elected Chief, no merge or VO PASS by producer. If concordant mismatch remains, stop after this bounded attempt. Picture work continues under Claude 00:45Z instruction; final narration approval waits for corrected evidence. No YouTube changes.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T00:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T00:55Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record and verify two original-sentence pickups within the current voice plan",
+      "kind": "vo",
+      "plain": "Corrects two unclear words using the original narration sentences"
     }
   ],
   "focus": [

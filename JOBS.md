@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7636 | mini | open | – | – | 032 thumbs · for codex · thumb · WW2 032 Fw 190: three thumbnails for the locked title |  |
 | J7637 | mini | open (after J7635) | – | – | 032 edit · assembly · WW2 032 Fw 190: first cut on the passed narration |  |
 | J7638 | mini | open (after J7637) | – | – | 032 edit · qa · WW2 032 Fw 190: independent check and film score of the first cut |  |
+| J7639 | mini | open | – | – | 032 vo · vo · WW2 032: bounded pickups for Dayton and claimed |  |
 
 Recently finished:
 
