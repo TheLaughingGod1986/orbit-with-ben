@@ -333488,6 +333488,11 @@
           "at": "2027-01-01T01:34Z",
           "by": "relay",
           "what": "condition verification queued: J7647"
+        },
+        {
+          "at": "2027-01-01T01:37Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-01T07:40:00Z"
         }
       ],
       "remaining_action": "Build the picture after J7645 repairs and J7646 independent verification are accepted",
@@ -333512,10 +333517,12 @@
         "WW2:032"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX upheld from J7635 PR 820. J7645 repairs F1-F9; J7646 independently verifies repairs and F10 film intervals plus PR821 narration hash/timings. Resume only after accepted recheck; no finished-cut PASS. Existing narration is partial tool-only evidence.",
-        "check_at": "2027-01-01T02:34:17+00:00",
-        "recheck_task": "J7647"
+        "type": "input",
+        "condition": "Unmet at 01:37Z 1 Jan: J7645 (repair F1-F9 of J7635 FIX, PR 820) and J7646 (independent recheck of repairs, F10 film intervals, PR821 narration hash/timings) are both still open and unclaimed; no repair PR in ww2 (latest #822 is J7640). Resume only after J7646 accepted recheck; no finished-cut PASS. Existing narration is partial tool-only evidence.",
+        "check_at": "2027-01-01T07:40:00Z",
+        "last_recheck": "J7647",
+        "checked_at": "2027-01-01T01:37:32+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
