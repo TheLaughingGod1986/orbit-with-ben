@@ -347422,9 +347422,14 @@
           "at": "2027-01-01T23:30Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-01T23:33Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: v04 written (5309e6ef, 2661 words, 14857 chars); SCRIPT.md timings/cues aligned; verifier passes"
         }
       ],
-      "remaining_action": "Writing NARRATION_v04 with the six J7788 fixes",
+      "remaining_action": "Writing diff evidence, then ww2 PR and return to J7782",
       "kind": "script",
       "plain": "Tighten the B-17 tail gunner opening and keep Herron in the story",
       "rerouted_from": {
@@ -347436,16 +347441,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2027-01-01T23:30Z",
+        "at": "2027-01-01T23:33Z",
         "by": "claudecode",
         "plan": [
           "Worktree + read v03",
           "Write v04 + SCRIPT.md",
           "Machine-checked diff + evidence",
           "PR + return to J7782"
-        ]
+        ],
+        "note": "v04 written (5309e6ef, 2661 words, 14857 chars); SCRIPT.md timings/cues aligned; verifier passes"
       },
       "taskKeys": [
         "WW2:038"
