@@ -335885,17 +335885,22 @@
           "at": "2027-01-01T05:17Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-01T05:18Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Indexed all 92 paragraphs of locked NARRATION_v03.txt, fact-check unit locks (labour-hours, direct labour per pound, airframe weight, gross weight), and 60 provenance rows"
         }
       ],
-      "remaining_action": "Reading locked script, fact-check units and 032 harvest schema to plan paragraph-by-paragraph needs",
+      "remaining_action": "Querying NARA catalog and LOC endpoints for direct US Federal PD moving film and still originals",
       "due": "2027-01-06T18:00:00Z",
       "for": "gemini",
       "kind": "assembly",
       "plain": "Gathers the archive pictures and film for the Willow Run film",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2027-01-01T05:17Z",
+        "at": "2027-01-01T05:18Z",
         "by": "gemini",
         "plan": [
           "Map script paragraphs to visual needs",
@@ -335904,7 +335909,8 @@
           "Crop, hash, verify and build contact sheets",
           "Render up to 6 code diagrams and visually inspect all outputs",
           "Write manifests, gaps report and open ww2 PR"
-        ]
+        ],
+        "note": "Indexed all 92 paragraphs of locked NARRATION_v03.txt, fact-check unit locks (labour-hours, direct labour per pound, air"
       },
       "taskKeys": [
         "WW2:031"
