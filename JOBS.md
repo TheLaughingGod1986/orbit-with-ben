@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7726 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: 48-hour Studio read |  |
 | J7735 | cloud | open | – | – | review · Field Order History: second February subject search (seven films, 13 to 27 February) |  |
 | J7736 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J7750 | mini | open (after J7749) | – | – | 034 script · for gemini · review · WW2 034 TBF Avenger: first score and script mark, before recording |  |
+| J7750 | mini | open (after J7749) | – | – | 034 script · for codex · review · WW2 034 TBF Avenger: first score and script mark, before recording |  |
 | J7753 | mini | blocked | gemini | – | 035 script · for gemini · review · WW2 035 USS Texas: first score and script mark, before recording |  |
 | J7756 | mini | blocked | claudecode | – | 036 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 036 C-47: first score and script mark, before recording |  |
 | J7759 | mini | blocked | gemini | – | 037 script · for gemini · review · WW2 037 M18 Hellcat: first score and script mark, before recording |  |
