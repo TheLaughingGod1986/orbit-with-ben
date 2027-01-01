@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7688 | mini | open | – | – | review · Verify condition for J7343 |  |
 | J7691 | mini | claimed | codex | 2027-01-01T11:14Z | chief · Chief: review HOS 2026-12 monthly improvement report (J7689) and decide January experiments |  |
 | J7692 | mini | open | – | – | chief · Chief: review OWB 2026-12 monthly improvement report (J7690) and decide January actions |  |
+| J7693 | mini | open | – | – | studio · HOS private review follow-up: status verification | J7691 |
 
 Recently finished:
 
