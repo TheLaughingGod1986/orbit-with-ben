@@ -340633,9 +340633,14 @@
           "at": "2027-01-01T12:22Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T12:24Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7709; reading WW2 rules, 032 sources/edit receipts, thumbnails, and prior package PRs."
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Verify approved v03 cut, captions, thumbnails, music licence, and live YouTube slot",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -340659,12 +340664,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T12:22Z",
+        "of": 5,
+        "at": "2027-01-01T12:24Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify v03 cut, captions, thumbs, music licence and live slot",
+          "Build 11_Upload-Package manifest, description, tags and captions",
+          "Open ww2 PR and park for Chief review and merge",
+          "Upload Private scheduled v03 via youtube:package",
+          "Verify Studio setup and record in UPLOADS.json"
+        ],
+        "note": "Claimed J7709; reading WW2 rules, 032 sources/edit receipts, thumbnails, and prior package PRs."
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7710",
