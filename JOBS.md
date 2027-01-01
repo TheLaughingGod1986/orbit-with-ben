@@ -29,7 +29,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6217 | mini | blocked | – | – | 019 upload · studio · FOH 019 P-38: post and pin the comment once Public (Sat 9 January 17:00Z) |  |
 | J6218 | mini | blocked | – | – | 019 upload · studio · FOH 019 P-38: 48-hour Studio read |  |
 | J6702 | mini | blocked | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): one title change so title, thumbnail and opening match |  |
-| J6703 | cloud | open | – | – | for claude · review · FOH: compare 20 scripts, hits against flops on the same breakout channels |  |
 | J6728 | cloud | blocked | – | – | review · Shorts pause: before-and-after numbers for Orbit and History of Science, for Ben |  |
 | J6773 | mini | blocked | – | – | 013 upload · review · HOS 013: 48-hour launch read |  |
 | J6774 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 post-public start confirmation |  |
