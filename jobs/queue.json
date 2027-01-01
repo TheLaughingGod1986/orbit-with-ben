@@ -1,5 +1,5 @@
 {
-  "next_id": 7660,
+  "next_id": 7661,
   "jobs": [
     {
       "id": "J0886",
@@ -335341,6 +335341,37 @@
       "for": "claudecode",
       "kind": "studio",
       "plain": "Record the Chief KEEP on the repaired Willow Run narration and close the held jobs, with no new recording."
+    },
+    {
+      "id": "J7660",
+      "title": "Willow Run: non-producer Chief final narration ruling and records",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "J7658 procedural Chief ruling, 1 Jan 2027 (codex): an independent review exists, but Codex produced J7656 and Gemini produced J7653. Neither may grant final acceptance or merge their own narration delivery. Claude Code independently recommended KEEP in WW2 PR834; it did not grant VO PASS. This successor owns the final non-producer Chief decision, not another recording or redundant review cycle.\n\nRead J7658 body/result/history, parent J7653, repair J7656 and thread from comment 8272140024. Read independent WW2 PR834 exact head 02ea6aade46a082537460b145c8df62b0fc8859d including blind third-system transcript and PCM comparison. Assess its KEEP recommendation against exact evidence. P07 locked words 'Detroit parts shops' remain unresolved: Scribe parts, Whisper part, Gemini part. The review's phonetic-blurring explanation is an inference, not a listening result. Explicitly rule whether that uncertainty is acceptable under the existing locked-script rules. Do not silently normalize it or treat unchanged meaning as proof of exact words. Other per-flag findings are in PR834. Tool-only; Ben listens at finished-cut UAT. No new take is authorized; seven-take order exhausted.\n\nIf accepted, record exact v02 hashes and scope of VO approval; resolve J7653 without generating again, close J7658, and update existing downstream J7654 appropriately rather than duplicating it. If FIX, name the precise defect and bounded follow-up; no implicit second take. Keep parent J7653 held until the ruling is recorded.\n\nMerges only after independent full-diff privacy review, owner/main-base and exact-head/green-check validation: WW2 PR832 170146030f9d3249c888bdc7e4b4001ac3e8da7b; PR833 07626b5bbc82a5d2c5d00124f643cf258c95fd56; PR834 02ea6aade46a082537460b145c8df62b0fc8859d; OWB billing PR2509 672f6ac51c31e323506cf032d40d016b812963f4. Resolve 832/833 status.json conflict preserving current state and v02 decision, revalidate changed heads. Use clean worktree and studio role identity; never GitHub merge API. Do not mistake ASR outputs or a records merge for listening/film approval.\n\nClaude's reported usage reset is 2027-01-01T04:41:00Z; verify actual Chief availability at/after that time, target 05:00Z. If still unavailable, record real retry evidence and use an eligible non-producer delegated Chief under existing relay rules. Do not reroute to producer Codex or Gemini. No money, generation, upload, schedule or other live operation in this task.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J7656",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T03:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T03:40Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Non-producer Chief decides final acceptance and records merges; both narration producers excluded",
+      "due": "2027-01-01T05:00:00Z",
+      "kind": "chief",
+      "plain": "Decide whether the repaired narration is accepted and resolve its held records.",
+      "cloud_only": true
     }
   ],
   "focus": [
