@@ -347634,13 +347634,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T23:38Z",
-      "eta": "2027-01-02T01:38Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T23:37Z",
-      "result": "",
+      "result": "Condition NOT met: 3a088122e9 not on origin, no PR for codex/j7792-ruling (checked 23:39Z). J7792 kept blocked, hold updated (--recheck J7799, check 2027-01-02T03:00Z). Publish is J7800 (open, for claudecode).",
       "history": [
         {
           "at": "2027-01-01T23:37Z",
@@ -347656,6 +347656,11 @@
           "at": "2027-01-01T23:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T23:39Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met: 3a088122e9 not on origin, no PR for codex/j7792-ruling (checked 23:39Z). J7792 kept blocked, hold updated (--recheck J7799, check 2027-01-02T03:00Z). Publish is J7800 (open, for claudecode)."
         }
       ],
       "remaining_action": "Verify readiness: Publish committed ruling through Claude Code, then Chief checks deliverable",
