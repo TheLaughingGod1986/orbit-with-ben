@@ -344143,13 +344143,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-01T20:04Z",
-      "eta": "2027-01-01T22:04Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T20:03Z",
-      "result": "",
+      "result": "Condition UNMET for J7702 (publish via Claude Code: /Volumes/MiniWork/scratch/J7702-wt codex/J7702-v03): local branch codex/J7702-v03 is clean at d8984e7174 (NAS v03 eafac44f present), but codex/J7702-v03 is not on origin, d8984e7174 is on no remote branch or PR (WW2 PR #856 still at 5ccb33c7), and claudecode publish job J7769 is still open. Kept J7702 blocked with wait --type dependency --recheck J7768 --check-at 2027-01-01T21:10:00Z. GBP 0.",
       "history": [
         {
           "at": "2027-01-01T20:03Z",
@@ -344185,6 +344185,11 @@
           "at": "2027-01-01T20:06Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded unmet condition on J7702 (wait --type dependency --recheck J7768 --check-at 2027-01-01T21:10:00Z); closing J7768"
+        },
+        {
+          "at": "2027-01-01T20:07Z",
+          "by": "gemini",
+          "what": "done: Condition UNMET for J7702 (publish via Claude Code: /Volumes/MiniWork/scratch/J7702-wt codex/J7702-v03): local branch codex/J7702-v03 is clean at d8984e7174 (NAS v03 eafac44f present), but codex/J7702-v03 is not on origin, d8984e7174 is on no remote branch or PR (WW2 PR #856 still at 5ccb33c7), and claudecode publish job J7769 is still open. Kept J7702 blocked with wait --type dependency --recheck J7768 --check-at 2027-01-01T21:10:00Z. GBP 0."
         }
       ],
       "remaining_action": "Close J7768 and post report to studio thread",
