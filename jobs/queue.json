@@ -344005,21 +344005,30 @@
           "at": "2027-01-01T21:34Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T21:34Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Starting: v02 narration is in ww2 PR 879 (stacked on 873)"
         }
       ],
-      "remaining_action": "Mini claudecode independently marks v02 at 858dbb4d (PR 879), then returns marks and exact fixes to Chief before script lock.",
+      "remaining_action": "Read the v02 narration from PR 879 and mark it",
       "due": "2027-01-07T12:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Marks the script about the D-Day transport pilots before it is recorded",
       "progress": {
-        "step": 1,
-        "of": 1,
-        "at": "2027-01-01T21:22Z",
-        "by": "macbook-2",
+        "step": 0,
+        "of": 4,
+        "at": "2027-01-01T21:34Z",
+        "by": "claudecode",
         "plan": [
-          "Check script authorship and hand back for claudecode"
-        ]
+          "Read v02 narration and topic row",
+          "Mark first score",
+          "Mark script and fixes",
+          "Write review PR and park for Chief"
+        ],
+        "note": "Starting: v02 narration is in ww2 PR 879 (stacked on 873)"
       },
       "excluded_agents": [
         "codex",
@@ -344034,7 +344043,10 @@
         "status": "blocked",
         "by": "macbook-2"
       },
-      "model": "mini-claude-opus-5-5"
+      "model": "mini-claude-opus-5-5",
+      "taskKeys": [
+        "WW2:036"
+      ]
     },
     {
       "id": "J7757",
