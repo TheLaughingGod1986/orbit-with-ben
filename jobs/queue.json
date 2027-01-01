@@ -343334,9 +343334,14 @@
           "at": "2027-01-01T20:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T20:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Write the full script from the checked facts",
+      "remaining_action": "Reading the facts, photo list and Typhoon pattern",
       "due": "2027-01-03T12:00:00Z",
       "kind": "script",
       "plain": "Writes the script for the film about the Midway torpedo plane",
@@ -343346,11 +343351,15 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T19:55Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 4,
+        "at": "2027-01-01T20:03Z",
+        "by": "claudecode",
+        "plan": [
+          "Read sources and pattern",
+          "Write narration v01",
+          "Write SCRIPT.md and SOURCES rows",
+          "Score counts and open PR"
+        ]
       },
       "rerouted_from": {
         "needs": "mini",
@@ -343359,7 +343368,10 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "taskKeys": [
+        "WW2:034"
+      ]
     },
     {
       "id": "J7749",
