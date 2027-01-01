@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7726 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: 48-hour Studio read |  |
 | J7735 | cloud | open | – | – | review · Field Order History: second February subject search (seven films, 13 to 27 February) |  |
 | J7736 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J7749 | mini | open (after J7748) | – | – | 034 script · for codex · facts · WW2 034 TBF Avenger: independent facts check of the script |  |
+| J7749 | mini | claimed | codex | 2027-01-01T21:02Z | 034 script · for codex · facts · WW2 034 TBF Avenger: independent facts check of the script |  |
 | J7750 | mini | open (after J7749) | – | – | 034 script · for gemini · review · WW2 034 TBF Avenger: first score and script mark, before recording |  |
 | J7752 | mini | open (after J7751) | – | – | 035 script · for codex · facts · WW2 035 USS Texas: independent facts check of the script |  |
 | J7753 | mini | open (after J7752) | – | – | 035 script · for gemini · review · WW2 035 USS Texas: first score and script mark, before recording |  |
