@@ -341787,9 +341787,14 @@
           "at": "2027-01-01T15:03Z",
           "by": "codex",
           "what": "remaining action: Chief CHANGE: PR 863 unmerged; await J7737 Gemini corrections to photo rights/distinctness, source pins and title/photo fit; then Chief re-review. Ruling: thread 8283824328."
+        },
+        {
+          "at": "2027-01-01T15:17Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T17:15:00Z"
         }
       ],
-      "remaining_action": "Chief CHANGE: PR 863 unmerged; await J7737 Gemini corrections to photo rights/distinctness, source pins and title/photo fit; then Chief re-review. Ruling: thread 8283824328.",
+      "remaining_action": "Await J7737 corrected evidence, then Chief re-review; uphold CHANGE on PR 863 head f758f314.",
       "due": "2027-01-03T18:00:00Z",
       "kind": "facts",
       "plain": "Checks the story of the D-Day transport pilots, and finds the real photo for the thumbnail test",
@@ -341810,7 +341815,12 @@
       },
       "taskKeys": [
         "WW2:036"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J7737 completes independent Gemini corrections and supplies revised PR evidence; then Chief re-reviews sources, distinct eligible photographs and title/photo pairing. CHANGE remains; PR 863 unmerged and no production approval.",
+        "check_at": "2027-01-01T17:15:00Z"
+      }
     },
     {
       "id": "J7730",
