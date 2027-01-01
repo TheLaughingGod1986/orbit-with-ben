@@ -333555,9 +333555,14 @@
           "at": "2027-01-01T05:26Z",
           "by": "codex",
           "what": "step 2 of 4 done: Picture v03 rendered: full decode PASS, 53093 frames. NAS mkdir was sandbox denied; no media lost. Direct detached J7637-finish-nas resumes only copy, clean-ending patch and mix. Original logs preserved; no duplicate render."
+        },
+        {
+          "at": "2027-01-01T05:28Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Correction: picture assembly and NAS copy completed, but sound is still part of step 2, so 1/4 remains honest until mix finishes. Final picture recalculation: 86.98% photos, 58.04s moving, max hold 9.30s, repeat gap 60.16s, clean final 20s."
         }
       ],
-      "remaining_action": "Complete the detached mix and NAS safety copy, then inspect changed frames",
+      "remaining_action": "Finish the detached sound mix, then verify and publish the first-cut handoff",
       "due": "2027-01-06T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first cut of the Fw 190 film",
@@ -333567,9 +333572,9 @@
       ],
       "for": "",
       "progress": {
-        "step": 2,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-01T05:26Z",
+        "at": "2027-01-01T05:28Z",
         "by": "codex",
         "plan": [
           "Verify approved inputs",
@@ -333577,7 +333582,7 @@
           "Render and check",
           "Publish handoff"
         ],
-        "note": "Picture v03 rendered: full decode PASS, 53093 frames. NAS mkdir was sandbox denied; no media lost. Direct detached J7637"
+        "note": "Correction: picture assembly and NAS copy completed, but sound is still part of step 2, so 1/4 remains honest until mix "
       }
     },
     {
