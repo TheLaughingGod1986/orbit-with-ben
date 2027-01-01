@@ -332672,9 +332672,14 @@
           "at": "2027-01-01T00:09Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: first-day check, Verdict: FAULT, not shown\n\n\"Evolution: The Letter That Forced Darwin to Publish\" (bJkyjRru668) · History of Science · long · went live Thu 31 Dec 18:00 London\nAt 6 h: views 0 · Studio rank 3 of 10 · impressions 0 · click rate no figure yet · pinned question MISSING · average viewed not measured (no views)\n\nVerdict: FAULT, not shown\n  - Fault: No pinned question: the channel's pinned comment is missing\n  - 0 views at 6 h; the last 4 checked at the same age had 0 (median).\n  - Studio ranks it 3 of 10 against our latest videos at the same age.\n\nDo now\n  - Put the fault right today. The Chief queues the Studio fix; visibility and schedule changes are Ben's.\n  - Few impressions. While a channel is small a long is shown by search and by our own Shorts (LEARNINGS rule 26). Check today: its Shorts have it as their Related video; the title starts with the phrase people type; the first two lines of the description say it again.\n  - These are listing fixes and can be made on the live video. The Chief queues them.\n\nCarry forward\n  - If the phrase has no search suggestions, say so at the next topic go/no-go."
+        },
+        {
+          "at": "2027-01-01T00:14Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T06:00:00Z"
         }
       ],
-      "remaining_action": "Parking J7629 for Chief with FAULT verdict",
+      "remaining_action": "Review J7630 pin-state evidence and close the launch fault when resolved",
       "due": "2027-01-01T02:01:00Z",
       "kind": "studio",
       "launch": "bJkyjRru668@6",
@@ -332694,7 +332699,12 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: six-hour metrics accepted; pin fault provisional against J6776 successful pin receipt and known reload quirk. J7630 must verify actual state and conditionally pin existing comment, record resolution evidence and launch note. No packaging change at zero impressions. J6773 retains 48h read 2027-01-02T18:10Z.",
+        "check_at": "2027-01-01T06:00:00Z"
+      }
     },
     {
       "id": "J7630",
