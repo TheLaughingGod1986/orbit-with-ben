@@ -346447,9 +346447,14 @@
           "at": "2027-01-01T23:04Z",
           "by": "relay",
           "what": "condition verification queued: J7789"
+        },
+        {
+          "at": "2027-01-01T23:08Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2027-01-02T02:00:00Z"
         }
       ],
-      "remaining_action": "Await J7788 independent marks, then Chief decides script lock",
+      "remaining_action": "Await J7788 independent Mini Claude Code marks, then Chief decides script lock",
       "kind": "review",
       "plain": "A fresh reader marks the fixed B-17 tail gunner script before it is locked",
       "rerouted_from": {
@@ -346476,10 +346481,12 @@
         "macbook-2"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling: independence handback upheld; no mark or lock accepted. Await J7788 independent Mini Claude Code marks, then Chief decides lock. Recording restriction remains unchanged.",
-        "check_at": "2027-01-02T00:04:51+00:00",
-        "recheck_task": "J7789"
+        "type": "input",
+        "condition": "Chief ruling (#8293140362): independence handback upheld; no mark or lock accepted. Await J7788 independent Mini Claude Code marks (J7788 still open/unclaimed; ww2 PR #877 unchanged at c2e4c518), then Chief decides lock. Recording restriction remains unchanged.",
+        "check_at": "2027-01-02T02:00:00Z",
+        "last_recheck": "J7789",
+        "checked_at": "2027-01-01T23:08:30+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
