@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7649 | mini | blocked | claudecode | – | 032 vo · for claudecode · review · WW2 032: sanitize pickup receipts and independently assess v02 evidence |  |
 | J7651 | mini | claimed | claudecode | 2027-01-01T04:16Z | 032 picture · assembly · WW2 032: repair remaining picture allocation and timing defects |  |
 | J7652 | mini | open (after J7651) | – | – | 032 picture · for claudecode · review · WW2 032: independently verify final repair and shot allocation |  |
+| J7653 | mini | open (after J7595) | – | – | 031 vo · vo · Willow Run: record locked v03 narration in the established natural voice |  |
 
 Recently finished:
 

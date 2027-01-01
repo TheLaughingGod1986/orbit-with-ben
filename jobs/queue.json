@@ -1,5 +1,5 @@
 {
-  "next_id": 7653,
+  "next_id": 7654,
   "jobs": [
     {
       "id": "J0886",
@@ -334637,6 +334637,36 @@
       "for": "claudecode",
       "kind": "review",
       "plain": "Checks the repaired pictures and exact shot timings before editing resumes"
+    },
+    {
+      "id": "J7653",
+      "title": "Willow Run: record locked v03 narration in the established natural voice",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief codex J7648, 1 Jan 2027. Record WW2 031 Willow Run exact NARRATION_v03.txt after J7595. Script lock is on main in WW2 PR829 (merge 6aea9b05b74764e21ddfb2fdddf9d193a9f7a4a0), 01_Script/LOCK_v03_J7648.md. SHA256 4382f24408b28b28b3747d344ab5325b7e80c2d6ef38a076b00e5752845e235f; 16827 raw characters, 2799 words. Independent first mark 10/10 and script 6/8 no zero accepted; facts J7617, three Sorensen quotations and exact seven-edit comparison accepted. No spoken changes or added facts. Title Willow Run: Why America's B-24 Plant Nearly Failed; thumb concept 24 IN 1942.\n\nUse 04_Audio/tools/vo_take.py from studio, Ben Orbit Narrator, eleven_v3 API only, explicit --voice-preset natural (existing FOH D configuration; no additional voice test). Dry-run first. Read live balance, record required local credit evidence and ledger, no overage/top-up. If enough current subscription credits, proceed; if not, typed credit hold with actual balance evidence and reset/retry date, without disturbing unrelated holds. Respect existing writer locks. Keep account-wide/private account response fields out of public commits.\n\nUse the existing studio-live WW2 film folder for media, clean worktree for named text files. Preserve the locked narration hash. Chunk on sentences/chapters without changing any word. Produce take receipt, exact prepared-text comparison, Scribe and independent local transcription where available, word timing, decode and loudness evidence; mark all checks tool-only. Do not claim listening. Keep chapter-2 background line at word 148 at or after 1:00 through natural delivery or a short breath after the complete opening question, never atempo or spoken rewriting. Verify measured timing; report any failure. No picture generation, music, upload or scheduling.\n\nIf more than 20 minutes, start detached with named log/done files and release; never duplicate a running take. Return exact media hashes and records PR head for independent review; producer grants no VO PASS. Ben listens at final cut UAT.\n",
+      "ref": "",
+      "film": "031",
+      "stage": "vo",
+      "after": "J7595",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T02:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T02:19Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record exact locked v03 and return tool evidence for independent review",
+      "kind": "vo",
+      "plain": "Records the approved Willow Run script and checks its words and timing",
+      "mini_only": true
     }
   ],
   "focus": [
