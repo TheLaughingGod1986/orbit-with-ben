@@ -1,5 +1,5 @@
 {
-  "next_id": 7658,
+  "next_id": 7659,
   "jobs": [
     {
       "id": "J0886",
@@ -335194,6 +335194,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7658",
+      "title": "Willow Run: independently review seven sentence repairs and held narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer review of J7656's Willow Run sentence-repair candidate, then reconsider held parent J7653 under the existing VO rules. Actual repair producer was codex; codex must not review, grant VO PASS or merge its own delivery. No new generation, second take, rewrite, upload, schedule or other live action is authorized by this review.\n\nReview exact WW2 PR833 head 07626b5bbc82a5d2c5d00124f643cf258c95fd56 and OWB billing PR2509 head 672f6ac51c31e323506cf032d40d016b812963f4. Read the full diffs for privacy and validate exact heads, owner/base and checks before any permitted merge. J7653 remains held until an independent ruling. PR832 head 170146030f9d3249c888bdc7e4b4001ac3e8da7b remains unapproved; incorporate existing media records only after its own full privacy/exact-head review.\n\nSeven one-take pickups (782 characters; 344 subscription credits) replace only seven complete sentences, using locked NARRATION_v03 SHA256 4382f24408b28b28b3747d344ab5325b7e80c2d6ef38a076b00e5752845e235f. Natural preset, Ben Orbit Narrator, eleven_v3. No atempo or spoken changes. Original masters and chapters preserved; all retained PCM and opening/word148 timing byte-identical. Candidate duration 1277.883 seconds (-4.177 seconds).\n\nEvidence: WW2 031 02_Voiceover/J7656/REPORT.md, EDIT_LIST.json, PICKUP_CROSSCHECK.json, full and per-pickup/join Scribe and Whisper transcripts/timings, full locked-script diffs, MASTER_CHECKS.json, ORIGINAL_HASHES.json. All media live on the existing studio-live WW2 031 02_Voiceover folder; review tool-only. No claim of listening; Ben listens at finished-cut UAT. Scribe and Whisper are two systems; Whisper base/small are not independent engines.\n\nMaterial evidence: P02 You, P05 senators and P06 tenth July 1943 agree in both pickup systems. Four isolated-pickup disagreements: P01 Consolidated's vs consolidate its; P03 draftsman vs draftsmen; P04 and aluminium vs in aluminium; P07 parts shops vs part shops. Both join systems read P04 and aluminium. P06 Whisper join reads stage sharp while Scribe and both isolated pickup systems retain stayed sharp. All exact transcripts are supplied, not silently normalized. Join evidence windows contain two seconds of neighboring context and may cut neighboring words at the window edges; these are not master edits. All five-ms fades lie outside Scribe word intervals. Decide KEEP/FIX from the evidence, explicitly name any unresolved word or join, and do not authorize another take implicitly. Any further pickup needs a new bounded scope; current seven-take order is exhausted.\n\nWAV SHA256 d3f5772ceca1357c6cfad8f86c1a04b3acaa61c53f626bb6804d944174237e38; MP3 SHA256 330d28f5b65b87c92f4188141c51d1eda3b8d9c7542beb4a38a0fc419c9d74af. Both decode clean. WAV -19.5 LUFS / -3.5 dBFS true peak; MP3 -20.0 LUFS / -3.8 dBFS true peak. Producer marks repair delivery complete, not VO PASS. Apply ordinary review/Chief authority requirements to any approval or merge and re-read chief_relay status before a protected call.\n",
+      "ref": "",
+      "film": "031",
+      "stage": "vo",
+      "after": "J7656",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T03:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T03:22Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Independently review the seven sentence replacements, records and remaining word flags",
+      "for": "claudecode",
+      "kind": "review",
+      "model": "mini-claude-opus-5-5",
+      "plain": "Check the repaired narration and decide which word flags still need a fix."
     }
   ],
   "focus": [
