@@ -327206,13 +327206,13 @@
       "stage": "script",
       "after": "J7562",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2027-01-01T01:27Z",
-      "eta": "2027-01-01T03:27Z",
+      "eta": "",
       "created_by": "grok",
       "created_at": "2026-12-31T13:03Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7563-chief-ruling codex/J7563-chief-ruling",
       "history": [
         {
           "at": "2026-12-31T13:03Z",
@@ -327268,6 +327268,11 @@
           "at": "2027-01-01T01:27Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T01:27Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7563-chief-ruling codex/J7563-chief-ruling"
         }
       ],
       "remaining_action": "Resolve disclosure approval, obtain blind opinion and J7642 audience evidence, then compare the bounded revision",
@@ -327292,6 +327297,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7563-chief-ruling codex/J7563-chief-ruling",
+        "check_at": "2027-01-01T07:27:08+00:00"
       }
     },
     {
