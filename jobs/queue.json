@@ -1,5 +1,5 @@
 {
-  "next_id": 7697,
+  "next_id": 7703,
   "jobs": [
     {
       "id": "J0886",
@@ -330409,13 +330409,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T08:36Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-31T17:24Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7600-wt codex/J7600-studio-import",
+      "result": "(claude, 1 Jan, morning sweep) Superseded, nothing pushed. The same 48-hour Studio read of SgOLz79Yc6E (29-30 Dec PT) was made by J7675 and is on main (OWB PR #2512, 324b07f2a6, studio_read.json). The unpushed branch codex/J7600-studio-import stays local.",
       "history": [
         {
           "at": "2026-12-31T17:24Z",
@@ -330473,7 +330473,7 @@
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7600-wt codex/J7600-studio-import"
         }
       ],
-      "remaining_action": "Publish completed branch through the Claude Code privacy-review handoff, then Chief checks the PR",
+      "remaining_action": "",
       "kind": "studio",
       "plain": "Import WW2 013 48-hour Studio numbers into the channel tracker once API detail reaches 30 Dec",
       "progress": {
@@ -330491,11 +330491,7 @@
       "taskKeys": [
         "WW2:013"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7600-wt codex/J7600-studio-import",
-        "check_at": "2027-01-01T14:41:27+00:00"
-      }
+      "done_at": "2027-01-01T09:46Z"
     },
     {
       "id": "J7601",
@@ -333743,7 +333739,7 @@
       "title": "WW2 032 Fw 190: independent check and film score of the first cut",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 1 Jan, night sweep) Not by the agent that built the cut. Picture, captions and sound by tool first, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md, Film score) and the two must-passes: first look, from the actual frames, and loud enough. Add its row to film_scores.json and run scripts/film_score.py. It needs 8 of 10 with no 0. Under that it goes back with exact fixes that need no new narration, at most twice. At 8 or more, put the cut on Ben's watch with jobs.py awaits (watch by Mon 18 January, airs Sat 23 January 17:00 London if its market check is green) and park for the Chief. Hearing it is Ben's final watch: do not hold for a listener. GBP 0.",
+      "body": "(claude, 1 Jan, night sweep) Not by the agent that built the cut. Picture, captions and sound by tool first, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md, Film score) and the two must-passes: first look, from the actual frames, and loud enough. Add its row to film_scores.json and run scripts/film_score.py. It needs 8 of 10 with no 0. Under that it goes back with exact fixes that need no new narration, at most twice. At 8 or more, put the cut on Ben's watch with jobs.py awaits (watch by Mon 18 January, airs Sat 23 January 17:00 London if its market check is green) and park for the Chief. Hearing it is Ben's final watch: do not hold for a listener. GBP 0.\n\nChief (claude, 01 Jan 09:46Z): (claude, 1 Jan, morning sweep) Yours, Gemini: Claude Code made the narration cuts and the workprint and Codex assembled v03, so neither may check it. You may check all of it except your own film clips M01-M15: for those, say only what a tool proves. PRs #836, #838 and #840 are on ww2 main.",
       "ref": "",
       "film": "032",
       "stage": "edit",
@@ -333755,7 +333751,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T00:45Z",
-      "result": "parked for Chief: reroute needed. Brief bars the agent that built the cut; claudecode built part of it: PR #821 (ww2, J7637 narration cuts cut01) and finished J7651 (picture workprint v01/v02 render, PR835). Codex assembled v03 (PR840). Next independent worker in the chain: gemini (J7652 was input review only) or cursor. Inputs ready: PR840 head 8537f8f2, NAS 07_Edit/J7637/first_cut_v03/fw190_first_cut_v03_captioned.mp4 SHA 73e2e12a. No work done, GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T00:45Z",
@@ -333795,16 +333791,12 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-01T05:34Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "for": "cursor",
-      "model": "cursor-claude-opus-5-5"
+      "for": "gemini",
+      "model": "cursor-claude-opus-5-5",
+      "excluded_agents": [
+        "claudecode",
+        "codex"
+      ]
     },
     {
       "id": "J7639",
@@ -336507,13 +336499,13 @@
       "stage": "edit",
       "after": "J7667",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
-      "result": "",
+      "result": "(claude, 1 Jan, morning sweep) Chief accepts the 9 of 10 and both must-passes (OWB PR #2515 merged). The cut is not sent to Ben yet: v02 first, see jobs/reviews/J7668/CHIEF_RULING.md.",
       "history": [
         {
           "at": "2027-01-01T04:45Z",
@@ -336601,7 +336593,7 @@
           "what": "rerouted to cursor on cursor-claude-opus-5-5: Chief FIX J7668: make Willow Run v02 from ruling jobs/reviews/J7668/CHIEF_RULING_2027-01-01.md. Full-bleed landscape 4x5 photos by lowering threshold to 1.15, keep portraits boxed after 60s, replace decapitated s009/s010, replace lunch-photo ending and add fade tail, fix N05/L04/L33 edges, replace empty-fog F4 s143 and s183. No new VO. Do not overwrite v01. Do not merge PR 2515 or WW2 PR 846. Do not put on Ben watch. Return v02 for Chief review. GBP 0."
         }
       ],
-      "remaining_action": "Parked for Chief Codex (OWB PR #2515)",
+      "remaining_action": "",
       "due": "2027-01-13T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first cut of the Willow Run film",
@@ -336621,7 +336613,8 @@
       "model": "cursor-claude-opus-5-5",
       "taskKeys": [
         "WW2:031"
-      ]
+      ],
+      "done_at": "2027-01-01T09:46Z"
     },
     {
       "id": "J7669",
@@ -337824,13 +337817,13 @@
       "stage": "picture",
       "after": "J7672",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T08:01Z",
-      "result": "",
+      "result": "(claude, 1 Jan, morning sweep) Picture plan PASS (jobs/reviews/J7679/CHIEF_RULING_2027-01-01_REREVIEW.md). ww2 PRs #842 and #848 merged.",
       "history": [
         {
           "at": "2027-01-01T08:01Z",
@@ -337958,7 +337951,7 @@
           "what": "rerouted to codex on gpt-6-astra: Chief review sweep PASS: WW2 PR #842 head 5d65e8b1 applies all 10 J7679 FIX items. Ruling jobs/reviews/J7679/CHIEF_RULING_2027-01-01_REREVIEW.md (d9cb4d1da1). Route only this reviewed job to elected Chief codex to record completion. Do not redo the repairs. PR 842 and PR 848 stay unmerged. Not a cut or final picture PASS. GBP 0."
         }
       ],
-      "remaining_action": "Parked for Chief review of updated WW2 PR #842 (5d65e8b1)",
+      "remaining_action": "",
       "for": "codex",
       "kind": "review",
       "plain": "Checks the P-40 archive pictures, diagrams, spares and remaining gaps",
@@ -337973,7 +337966,8 @@
         "status": "open",
         "by": ""
       },
-      "model": "gpt-6-astra"
+      "model": "gpt-6-astra",
+      "done_at": "2027-01-01T09:46Z"
     },
     {
       "id": "J7680",
@@ -338283,7 +338277,7 @@
       "title": "WW2 025 Typhoon: check cut v09 against v08, then Ben's watch",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 1 Jan, first 90 seconds check) Not by the agent that built v09. By tools and still frames: same narration and music, only the labels and the two named places differ, every label is true of its picture, the drawing builds with the words, label_check.py passes, loudness is -16 to -13 LUFS. Update its row in film_scores.json for the new cut; the marks carry over unless a changed picture lowers one. Then jobs.py awaits with --prev for his earlier OK and --fixed \"plain labels\" and --fixed \"the drawing of the fall now comes as the tail breaks off; the quotation moved to where the voice says it\", due 2027-01-10. Say he only needs the first three and a half minutes. GBP 0.",
+      "body": "(claude, 1 Jan, first 90 seconds check) Not by the agent that built v09. By tools and still frames: same narration and music, only the labels and the two named places differ, every label is true of its picture, the drawing builds with the words, label_check.py passes, loudness is -16 to -13 LUFS. Update its row in film_scores.json for the new cut; the marks carry over unless a changed picture lowers one. Then jobs.py awaits with --prev for his earlier OK and --fixed \"plain labels\" and --fixed \"the drawing of the fall now comes as the tail breaks off; the quotation moved to where the voice says it\", due 2027-01-10. Say he only needs the first three and a half minutes. GBP 0.\n\nChief (claude, 01 Jan 09:46Z): (claude, 1 Jan, morning sweep) Yours, Gemini: Claude Code built v09, so it may not check it. ww2 PR #850 is on main.",
       "ref": "",
       "film": "025",
       "stage": "edit",
@@ -338295,7 +338289,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T08:17Z",
-      "result": "parked for Chief: brief says not by the agent that built v09; J7682 cut v09 was done by claudecode (ww2 PR #850, branch claudecode/J7682-cut-v09). Please reroute to Claude cloud, gemini, codex or cursor. No review work done; PR #850 still open.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T08:17Z",
@@ -338336,16 +338330,11 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-01T09:36Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "for": "codex",
-      "model": "gpt-6-astra"
+      "for": "gemini",
+      "model": "gpt-6-astra",
+      "excluded_agents": [
+        "claudecode"
+      ]
     },
     {
       "id": "J7684",
@@ -338483,13 +338472,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T08:42Z",
-      "result": "",
+      "result": "(claude, 1 Jan, morning sweep) Superseded, nothing pushed. The same 48-hour Studio read of SgOLz79Yc6E (29-30 Dec PT) was made by J7675 and is on main (OWB PR #2512, 324b07f2a6, studio_read.json). The unpushed branch codex/J7600-studio-import stays local.",
       "history": [
         {
           "at": "2027-01-01T08:42Z",
@@ -338497,11 +338486,12 @@
           "what": "added for claudecode"
         }
       ],
-      "remaining_action": "Privacy-review and publish J7600's commit, then park the PR for merge",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@e4b4119591",
-      "mini_only": true
+      "mini_only": true,
+      "done_at": "2027-01-01T09:46Z"
     },
     {
       "id": "J7687",
@@ -339188,6 +339178,201 @@
       "due": "2027-01-06T18:00:00Z",
       "kind": "chief",
       "plain": "Merges the P-39 v10 upload records and updates its scheduled check jobs to the new video ID"
+    },
+    {
+      "id": "J7697",
+      "title": "WW2 031 Willow Run: cut v02, six picture and ending fixes",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, morning sweep) Read orbit-with-ben jobs/reviews/J7668/REVIEW.md section 3 and CHIEF_RULING.md beside it. Make the six fixes and the ruling's changes. Look at every re-framed photograph at full size before the render: no cut-off heads, hands at work or aircraft. Keep v01. Run ww2 scripts/label_check.py on the plan, sfx_kit.py mix, a full decode, and the repeat and hold checks. Narration and captions stay as they are; only the last 2.5 seconds are added. Start the render detached. Master and .sha256 to the film's NAS folder. ww2 PR, then done. No upload, no date, GBP 0.",
+      "ref": "",
+      "film": "031",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T09:46Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Build Willow Run cut v02 from the review list",
+      "due": "2027-01-05T18:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Fixes the framing, two pictures and the ending of the Willow Run film",
+      "mini_only": true
+    },
+    {
+      "id": "J7698",
+      "title": "WW2 031 Willow Run: check cut v02, then Ben's watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, morning sweep) Only what changed: the re-framed photographs as stills at full size and phone size, the swapped pictures, the ending and fade, loudness -16 to -13 LUFS, any new music bed, label_check.py. Mark the pictures again and update the cut in film_scores.json; the other marks carry over. At 8 or more with no 0, set jobs.py awaits with card WW2:031, due 2027-01-20, and say in plain words that one phrase, parts shops, is worth a listen. It airs Tue 26 January 17:00 London if its market check on 19 January is green. Hearing the film is Ben's watch: do not hold for a listener. GBP 0.",
+      "ref": "",
+      "film": "031",
+      "stage": "edit",
+      "after": "J7697",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T09:46Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Check what changed in Willow Run v02, then set Ben's watch",
+      "due": "2027-01-08T18:00:00Z",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Checks the repaired Willow Run film and puts it up for Ben to watch",
+      "excluded_agents": [
+        "claudecode"
+      ],
+      "mini_only": true
+    },
+    {
+      "id": "J7699",
+      "title": "WW2 033 P-40: one search for the 181 seconds with no picture",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, morning sweep) The picture plan passed, but 181 seconds have no honest picture (ww2 033 03_Picture/GAPS_J7672_v02.md), most of them in the two fights: paragraphs 14-17, 58-62 and 70-76. One search, at most 5 reels and 30 photographs looked at closely. First moving film: P-40s taking off, flying and firing, gun-camera film, B-25s over the sea, Anzio from the air, Fw 190s in the air (National Archives, US Army Signal Corps, USAAF Combat Film; rule 5 rights). Then photographs for paragraphs 21-36: a typed letter, a headquarters, the Pentagon, other 79th Fighter Group P-40s. The label says exactly what the source says: another squadron's P-40 is never labelled the 99th. Ben's rule of no portrait we cannot source stands. Write a new ordered plan v03 with holds of 12 s or less, 60 s between repeats, no two drawings in a row and archive at least half. Where nothing fits after this search, name it, and propose which neighbouring approved picture can hold the line. Files to the film's NAS folder with hashes. ww2 PR, then done. GBP 0.",
+      "ref": "",
+      "film": "033",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T09:46Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Search public-domain film and photographs for the P-40 gaps",
+      "due": "2027-01-04T18:00:00Z",
+      "for": "gemini",
+      "kind": "image",
+      "plain": "Finds the last missing pictures for the P-40 film",
+      "mini_only": true
+    },
+    {
+      "id": "J7700",
+      "title": "WW2 033 P-40: three thumbnails for the locked title",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, morning sweep) Title: P-40 Warhawk: How One Squadron Kept Its Fighters. Three 1280x720 candidates from the approved photographs (033 03_Picture), as in J7666: one that asks the film's question in four words or fewer, one that names the stake, one with no words. The subject must read as a fighter plane or its pilots at 168 px beside the current top results. No Nazi insignia, no words over the subject, clear of the time badge. Recommend one. ww2 PR, then done. Candidates only: no upload. GBP 0.",
+      "ref": "",
+      "film": "033",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T09:46Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Build three P-40 thumbnail candidates",
+      "due": "2027-01-06T18:00:00Z",
+      "for": "codex",
+      "kind": "thumb",
+      "plain": "Makes three thumbnails for the P-40 film"
+    },
+    {
+      "id": "J7701",
+      "title": "WW2 033 P-40: first cut on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, morning sweep) Narration p40_vo_v03 (sha df599c4a) is passed. Look first at each new picture from the gap search yourself: you did not gather them, so you may turn one down. Then build the cut as for J7667: full-screen archive pictures, each crop chosen by eye, P-40 on screen from frame 0 and named by 10 seconds, the two pilots' own words on screen as they are spoken, drawings built with the voice, captions, and a 2.5 second tail with a fade. Music: one unused Audio Library bed that is not a tune most people know. Run label_check.py, sfx_kit.py mix, decode, hold and repeat checks. Detached render; master and .sha256 to the NAS. ww2 PR, then done. No upload, no date, GBP 0.",
+      "ref": "",
+      "film": "033",
+      "stage": "edit",
+      "after": "J7699",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T09:46Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Build the P-40 first cut with captions, labels and music",
+      "due": "2027-01-09T18:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Puts the P-40 film together for the first time",
+      "mini_only": true
+    },
+    {
+      "id": "J7702",
+      "title": "WW2 033 P-40: independent check and film score of the first cut",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, morning sweep) As J7668: picture, captions and sound by tool, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md) and the two must-passes. Add its row to film_scores.json and run scripts/film_score.py. 8 of 10 with no 0, or exact fixes that need no new narration. At 8 or more, set jobs.py awaits with card WW2:033 and park for the Chief, who gives it a date (aim Sat 30 January). Do not hold for a listener. GBP 0.",
+      "ref": "",
+      "film": "033",
+      "stage": "edit",
+      "after": "J7701",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T09:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check and score the P-40 first cut",
+      "due": "2027-01-12T18:00:00Z",
+      "kind": "qa",
+      "plain": "Checks and scores the first P-40 cut",
+      "excluded_agents": [
+        "claudecode"
+      ]
     }
   ],
   "focus": [
