@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7688 | mini | open | – | – | review · Verify condition for J7343 |  |
 | J7689 | mini | claimed | claudecode | 2027-01-01T10:36Z | review · Monthly channel improvement review: History of Science — 2026-12 |  |
 | J7690 | mini | claimed | gemini | 2027-01-01T10:38Z | review · Monthly channel improvement review: Orbit With Ben — 2026-12 |  |
+| J7691 | mini | open | – | – | chief · Chief: review HOS 2026-12 monthly improvement report (J7689) and decide January experiments |  |
 
 Recently finished:
 
