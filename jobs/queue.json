@@ -1,5 +1,5 @@
 {
-  "next_id": 7783,
+  "next_id": 7784,
   "jobs": [
     {
       "id": "J0886",
@@ -346383,6 +346383,36 @@
           "Verify reader independence and hand back"
         ]
       }
+    },
+    {
+      "id": "J7783",
+      "title": "WW2 034: implement Chief script fixes and close recording prerequisites",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling by codex, 1 January 2027, J7750. FIX before recording; GBP 0. Work in WW2 on existing PR #871, head d5e5a0b5bcf99df1c246b566629ce8d922b3b5fb (verify current head). Review evidence: OWB PR #2535, jobs/reviews/J7750/REVIEW.md and CHIEF_RULING.md. This is implementation, not another first-score panel.\n\n1. Apply F2-F6 exactly from REVIEW.md to NARRATION_v02.txt into a new v03, leaving previous drafts intact. Apply F1 then tighten its opening further without new facts: the full locked question must finish by 0:45 and actual cockpit description must begin by 1:00 at a conservative 140 wpm (105 and 140 cumulative words). F1 alone misses both at that pace. Move source attribution after the seat entry if useful, retaining it once. Do not treat the words Start in the front as proof that the seat description has begun. Log all old/new paragraphs, counts, hash and cumulative timings. No padding to reach a word target; the shorter complete story is approved in principle.\n2. Append one final 10-15s paired-film and subscribe-reason line, selecting a relevant already-public FOH aircraft film from existing records/API (never play YouTube). Check its title/identity. Keep the two-dollar bill as the story payoff immediately before this handoff. Verify final answer position after the closing line is added. Keep 21,000-character cap and original brief 19,500 target.\n3. Align SCRIPT.md and SOURCES.md paragraph indices with final v03. Remove the discarded departure-smoke plant, obsolete S3 citation, unsupported 200-mile claim and stale v01 references. D1 follows S5 hydraulic panel; D2 shows functional elevator/trim only, never unverified separate cable/linkage. Use verified generic captions if exact NARA date/aircraft-number cannot be confirmed; no unsupported BuNo/date labels. Any new fact gets a targeted independent facts check; exact F2-F6 needs diff verification only.\n4. Resolve audience evidence before claiming first-score readiness: scores.json WW2:034 has topMarkets none and no usMonthly. Recover raw country-scoped evidence for the claimed US 17,710, or obtain the required Anglosphere top-market / US>=3,000 evidence using available included tools only. Update the ledger with provenance if proven; unknown is not a pass. Preserve the existing Chief topic GO and locked title; this is an unresolved recording prerequisite, not a topic reversal. A real external tool/credit wait gets its own typed hold with observable condition and retry; do not hold script fixes for it.\n5. Deliver v03, exact change log, aligned build notes, counts/timings and audience evidence. Do not self-mark, lock, record or spend. Next dependent fresh-reader job reads ONLY title and final narration before seeing reviews. After its blind verdict the elected Chief decides lock. No need to ask Ben.\n",
+      "ref": "",
+      "film": "034",
+      "stage": "script",
+      "after": "J7750",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T22:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T22:50Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Apply approved fixes, align picture notes and verify audience evidence",
+      "due": "2027-01-05T12:00:00Z",
+      "kind": "script",
+      "plain": "Tightens the Avenger story and checks it is ready for a fresh reader"
     }
   ],
   "focus": [
