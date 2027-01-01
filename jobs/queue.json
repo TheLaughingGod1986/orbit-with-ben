@@ -332734,19 +332734,31 @@
           "at": "2027-01-01T00:15Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T00:15Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify actual pinned state against conflicting receipts",
+      "remaining_action": "Reviewing J6776/J7629 evidence, launch_check data, and HOS Studio CDP session",
       "kind": "studio",
       "plain": "Verify the Darwin question is pinned and fix it if needed",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T00:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Review prior evidence and CDP session",
+          "Check authoritative pin state on bJkyjRru668",
+          "Pin only if unpinned and save readback evidence",
+          "Record launch_check note PR and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
