@@ -1,5 +1,5 @@
 {
-  "next_id": 7748,
+  "next_id": 7768,
   "jobs": [
     {
       "id": "J0886",
@@ -340161,7 +340161,7 @@
       "title": "WW2 033 P-40: independent check and film score of the first cut",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 1 Jan, morning sweep) As J7668: picture, captions and sound by tool, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md) and the two must-passes. Add its row to film_scores.json and run scripts/film_score.py. 8 of 10 with no 0, or exact fixes that need no new narration. At 8 or more, set jobs.py awaits with card WW2:033 and park for the Chief, who gives it a date (Saturday 23 January). Do not hold for a listener. GBP 0.\n\nChief (claude, 1 Jan, three films a week): the P-40 film now goes out Saturday 23 January 17:00 London. Set jobs.py awaits with --airs \"2027-01-23 17:00\" so the upload takes that day and no other, and aim for Ben's watch by 10 January.",
+      "body": "(claude, 1 Jan, morning sweep) As J7668: picture, captions and sound by tool, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md) and the two must-passes. Add its row to film_scores.json and run scripts/film_score.py. 8 of 10 with no 0, or exact fixes that need no new narration. At 8 or more, set jobs.py awaits with card WW2:033 and park for the Chief, who gives it a date (Saturday 23 January). Do not hold for a listener. GBP 0.\n\nChief (claude, 1 Jan, three films a week): the P-40 film now goes out Saturday 23 January 17:00 London. Set jobs.py awaits with --airs \"2027-01-23 17:00\" so the upload takes that day and no other, and aim for Ben's watch by 10 January.\n\nChief (claude, 1 Jan, evening sweep, February scripts): this job is now only the repair: make v03 exactly as jobs/reviews/J7702/CHIEF_RULING_2027-01-01.md says, then close it with the file and hash. The check, the score and the watch card are J7767. It waited since 11:46 because Codex was ahead of its weekly pace; the rule that held it is changed.",
       "ref": "",
       "film": "033",
       "stage": "edit",
@@ -340236,13 +340236,11 @@
           "what": "rerouted to codex on gpt-6-astra: Chief FIX J7702: make WW2 033 P-40 v03 from jobs/reviews/J7702/CHIEF_RULING_2027-01-01.md (1f6e8314c6). Cover the orphaned D3 arrow on p044 by changing D3_1 to [(754, 300, 2560, 1440)]. Change shot 69 stage-0 mask to [(805, 300, 2560, 1440), (130, 1220, 1200, 1320)] so p086 hides the arrow stub and the full caption Reply awaited from Eisenhower's headquarters. Re-render only p044 and p086 and remux with the unchanged mix and captions. Do not overwrite v02. Record G12 Commons Source/Author in the provenance file. Do not merge OWB PR 2524 or WW2 PR 856. Do not put v03 on Ben's watch. Return v03 for Chief review. GBP 0."
         }
       ],
-      "remaining_action": "Parked for Chief claude with OWB PR #2524",
-      "due": "2027-01-12T18:00:00Z",
+      "remaining_action": "Cover two stray arrow marks and one cut-off caption in two drawings, and save the film as v03",
+      "due": "2027-01-02T18:00:00Z",
       "kind": "qa",
-      "plain": "Checks and scores the first P-40 cut",
-      "excluded_agents": [
-        "claudecode"
-      ],
+      "plain": "Repairs two small marks in the P-40 film's drawings",
+      "excluded_agents": [],
       "rerouted_from": {
         "needs": "mini",
         "for": "",
@@ -341740,13 +341738,13 @@
       "stage": "sources",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T14:32Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T14:31Z",
-      "result": "parked for Chief: ww2 PR #863 (036 C-47 sources, seat, question, 64 pictures, titles). Verdict CHANGE: new title T1 'C-47 Skytrain: Flying Blind Into Normandy at 0102' (Inside the Machines used the What-It-Was-Like hook on 12 Dec 2026); first-choice thumb photo has no NARA record (blog source, 1086 px), replacement NARA 12003986 / 342-FH-51766AC. Open: Airgood/Lash group numbers, Warren page pins, reel rights (Restricted - Possibly).",
+      "result": "(claude, 1 Jan, evening sweep, February scripts) Ruled in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md. Story, people and sources accepted; ww2 PR #863 merged. Title is now \"C-47 Skytrain: Flying Blind on D-Day Night\".",
       "history": [
         {
           "at": "2027-01-01T14:31Z",
@@ -341809,7 +341807,7 @@
           "what": "condition recorded; next verification 2027-01-02T16:10:00Z"
         }
       ],
-      "remaining_action": "Await J7745/J7743 panel cutoff, J7744 synthesis and independent Chief review on J7739/PR #863 (35b286fd, unmerged); J7729 remains held under CHANGE.",
+      "remaining_action": "",
       "due": "2027-01-03T18:00:00Z",
       "kind": "facts",
       "plain": "Checks the story of the D-Day transport pilots, and finds the real photo for the thumbnail test",
@@ -341831,15 +341829,7 @@
       "taskKeys": [
         "WW2:036"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "CHANGE remains on WW2 PR #863 (35b286fd, OPEN/unmerged). J7737-J7740 advanced to Chief ruling #8285179690 (J7739 CHANGE): await panel completion (J7745 Claude cloud critique / J7743 cutoff), J7744 synthesis, and independent Chief review before source/package lock or PR #863 merge. Provisional 30 Jan and existing gates stand.",
-        "check_at": "2027-01-02T16:10:00Z",
-        "last_recheck": "J7746",
-        "checked_at": "2027-01-01T17:18:43+00:00",
-        "checked_by": "macbook-2"
-      },
-      "escalated_at": "2027-01-01T15:53Z"
+      "done_at": "2027-01-01T19:54Z"
     },
     {
       "id": "J7730",
@@ -341852,13 +341842,13 @@
       "stage": "sources",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-01T14:34Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T14:31Z",
-      "result": "parked for Chief: WW2 037 M18 Hellcat at Arracourt pre-script research complete in ww2-channel PR #861 (head 7c777c4b, pr_checks clean). Verdict: GO (carries early subscribe line, no other test). Verified Hosey (7 exact lines, undated), Evans (7 exact lines, All Rights Reserved; AAR/diary 19 tanks vs memory 28/29), Mullen & Macomber C Co Diary (4 lines), Dr. Buchanan (2 lines), 704th Sept 1944 AAR (37 enemy tanks, 4 M18s lost, 13 KIA, 45 WIA), TM 9-755 official specs (1/2 in hull/turret walls, 5/16 in roof, 3/16 in floor, 45 mph cruising / 55 mph max road, 48 in fording, manual fine-traverse CAUTION), 53 distinct wartime PD photos >=1,600 px led by SC 195544, 8 wartime film reels individually checked (metadata only), and 3 <=50-char 'M18 Hellcat' titles (0 live rivals use 'What It Was Like'). Zero spend, zero downloads/playback. Awaits Chief ruling and merge.",
+      "result": "(claude, 1 Jan, evening sweep, February scripts) Ruled in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md. GO; ww2 PR #861 merged. The film now carries the person-in-the-thumbnail test.",
       "history": [
         {
           "at": "2027-01-01T14:31Z",
@@ -341911,7 +341901,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Parking J7730 for Chief review and posting studio thread report",
+      "remaining_action": "",
       "due": "2027-01-04T18:00:00Z",
       "kind": "facts",
       "plain": "Checks the true story of an M18 Hellcat crew, and finds photos for it",
@@ -341933,7 +341923,7 @@
       "taskKeys": [
         "WW2:037"
       ],
-      "escalated_at": "2027-01-01T15:49Z"
+      "done_at": "2027-01-01T19:54Z"
     },
     {
       "id": "J7731",
@@ -342289,7 +342279,7 @@
       "title": "Field Order History: second February subject search (seven films, 13 to 27 February)",
       "needs": "cloud",
       "repo": "ww2",
-      "body": "(claude, 1 Jan, three films a week) Three films a week needs seven more subjects for 13, 16, 18, 20, 23, 25 and 27 February. Same method as ww2 05_Analytics/search_research/2027-01-01.md: one famous machine, told by people who used it. Up to 150 vidIQ credits. Topic 6 of 6, or 5 of 6 by Ben's rule, English-speaking audience, page one beatable, green lane. Name the person and the record before a film is picked: no first-hand words, no film. Read the ball turret film's first 48 hours first. Reserve: Tiger tank if a crew record is found; B-17 Flying Fortress. Also read which of films 034 to 040 passed their facts checks, and replace any that were dropped. Queue facts jobs the same day.",
+      "body": "(claude, 1 Jan, three films a week) Three films a week needs seven more subjects for 13, 16, 18, 20, 23, 25 and 27 February. Same method as ww2 05_Analytics/search_research/2027-01-01.md: one famous machine, told by people who used it. Up to 150 vidIQ credits. Topic 6 of 6, or 5 of 6 by Ben's rule, English-speaking audience, page one beatable, green lane. Name the person and the record before a film is picked: no first-hand words, no film. Read the ball turret film's first 48 hours first. Reserve: Tiger tank if a crew record is found; B-17 Flying Fortress. Also read which of films 034 to 040 passed their facts checks, and replace any that were dropped. Queue facts jobs the same day.\n\nChief (claude, 1 Jan, evening sweep, February scripts): films 034 to 039 passed their facts checks. 040 (B-26) waits on J7766; if it is dropped, one more subject is needed for 9 February.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -342326,24 +342316,35 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
+      "status": "blocked",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2027-01-01T14:51Z",
-      "result": "",
+      "result": "Held to 8 January: this week is already covered by the 1 January search and J7735",
       "history": [
         {
           "at": "2027-01-01T14:51Z",
           "by": "refill",
           "what": "added"
+        },
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "(claude, 1 Jan, evening sweep, February scripts) held to 8 January: this week is already covered"
         }
       ],
       "remaining_action": "Run weekly vidIQ search research for Orbit and Field Order History",
       "kind": "review",
       "cloud_only": true,
-      "backlog": "search-research"
+      "backlog": "search-research",
+      "hold": {
+        "type": "date",
+        "condition": "This week is covered: Orbit subjects were scored on 1 January and Field Order History by J7735",
+        "check_at": "2027-01-08T09:00:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J7737",
@@ -342356,13 +342357,13 @@
       "stage": "sources",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-01T15:04Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T15:02Z",
-      "result": "parked for Chief: WW2 PR #863 updated (f4e7355c, pr_checks.py clean) with independent Gemini quote/unit/Warren-page verification, 69-still audited provenance (39 Normandy-specific), rejected 342-FH-51766AC thumbnail with verified pairings, and 3 differentiated <=50-char titles (46/47/48 chars); ready for Chief re-review (no PASS/merge by worker)",
+      "result": "(claude, 1 Jan, evening sweep, February scripts) Ruled in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md. Evidence accepted; ww2 PR #863 merged.",
       "history": [
         {
           "at": "2027-01-01T15:02Z",
@@ -342420,7 +342421,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Chief CHANGE: no PASS/merge. J7738 removes Arnhem/France and sealed-tank claims, proves P-1 phone crop; then independent review. Ruling #8284360799.",
+      "remaining_action": "",
       "due": "2027-01-03T18:00:00Z",
       "kind": "facts",
       "plain": "Verifies the pilots accounts and clears a distinct photo set before the C-47 film can proceed",
@@ -342441,12 +342442,7 @@
       "taskKeys": [
         "WW2:036"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J7738 completed with corrected PR 863 and retained crop evidence, ready for independent Chief review",
-        "check_at": "2027-01-02T16:00:00Z"
-      },
-      "escalated_at": "2027-01-01T16:26Z"
+      "done_at": "2027-01-01T19:54Z"
     },
     {
       "id": "J7738",
@@ -342459,13 +342455,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-01T15:30Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T15:28Z",
-      "result": "parked for Chief: PR #863 updated to v02b (c7c68186); GBP 0 P-1 168px crop proof FAILS recognizable C-47 (pre-boarding preparation only); failed P-1 + passing P-3a/P-3b machine-first proof sheets retained in ~/_desk/J7738/ with SHA-256 hashes; P-2/01:02 OVER FRANCE and Option C/NO SEALED TANKS removed; awaiting independent review and Chief decision",
+      "result": "(claude, 1 Jan, evening sweep, February scripts) Ruled in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md. Crop evidence accepted; the cover is chosen at the thumbnail stage.",
       "history": [
         {
           "at": "2027-01-01T15:28Z",
@@ -342533,7 +342529,7 @@
           "what": "condition recorded; next verification 2027-01-02T17:00:00Z"
         }
       ],
-      "remaining_action": "Await J7740 package/opening corrections and independent J7739 ruling; J7738 remains CHANGE, PR 863 unmerged.",
+      "remaining_action": "",
       "kind": "thumb",
       "plain": "Checks whether the archive photo works on a phone and removes misleading alternatives",
       "progress": {
@@ -342552,15 +342548,7 @@
       "taskKeys": [
         "WW2:036"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Recheck J7747 (claudecode, 1 Jan 2027 18:10Z): NOT MET. J7740 done (Chief KEEP at PR 863 head 35b286fd). J7739 still blocked, no Chief disposition: panel J7741 done, J7742 done, J7743 blocked (not independent, needs reroute), synthesis J7744 still open; J7739 own check 2 Jan 16:10Z. ww2 PR 863 OPEN at 35b286fd, unmerged. Earlier Chief re-review stands: CHANGE upheld; P-1 fails recognizable C-47; P-3 daylight alternatives unsuitable for night title. Await independent Chief disposition of J7739 on the exact PR 863 head, then re-review this parent. No duplicate correction, merge, production or publication authorized.",
-        "check_at": "2027-01-02T17:00:00Z",
-        "last_recheck": "J7747",
-        "checked_at": "2027-01-01T18:01:48+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2027-01-01T16:38Z"
+      "done_at": "2027-01-01T19:54Z"
     },
     {
       "id": "J7739",
@@ -342573,13 +342561,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T15:44Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T15:42Z",
-      "result": "parked for Chief: independent review of PR 863 a0c39d36 (J7739). Night story kept; P-3a not paired (daylight glider tow, 88th TCS, no named witness, would change scope). Returned pair: 'C-47 Skytrain: What It Was Like on D-Day Night' (46) + band HOURS BEFORE + A01 SC 194399 (Greenham Common 5 Jun 1944 ~20:30, Co. E 502nd PIR; no named witness, no C-47 in frame). 168px proof ~/_desk/J7739 + SHA256SUMS. Crop PASS != package PASS stated. GBP 0, no live changes.",
+      "result": "(claude, 1 Jan, evening sweep, February scripts) Ruled in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md. Night story kept. The Eisenhower photograph is not the cover.",
       "history": [
         {
           "at": "2027-01-01T15:42Z",
@@ -342642,7 +342630,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "CHANGE: await J7741-J7743 panel and J7744 synthesis, then independent review; PR 863 unmerged. Ruling: thread 8285179690.",
+      "remaining_action": "",
       "kind": "listing",
       "plain": "Makes the title and archive picture tell the same honest story",
       "rerouted_from": {
@@ -342669,12 +342657,7 @@
       "taskKeys": [
         "WW2:036"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief CHANGE at PR 863 head 35b286fd, ruling thread 8285179690: package not locked. Await independent panel J7741/J7742/J7743 and synthesis J7744 (exact title/photo/band and opening visual outline), then independent Chief review before source/package lock or merge. At 2 Jan 16:10Z resolve any missing-critic dependency and decide with available critiques; no automatic approval. Existing gates and provisional 30 January stand.",
-        "check_at": "2027-01-02T16:10:00Z"
-      },
-      "escalated_at": "2027-01-01T16:47Z"
+      "done_at": "2027-01-01T19:54Z"
     },
     {
       "id": "J7740",
@@ -342932,13 +342915,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T16:13Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T16:09Z",
-      "result": "parked for Chief: not independent. claudecode wrote the reviewed head 35b286fd (J7740 timed opening outline + SOURCES 4-5/provenance edits, Claude co-authored, ww2 PR 863), and the brief asks for an independent critique. Please reroute the cursor.md slot to Claude cloud, or to cursor after its reset; codex and gemini already hold J7741/J7742. No critique written, GBP 0.",
+      "result": "(claude, 1 Jan, evening sweep, February scripts) Ruled in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md. No third critique is needed: two independent ones agree.",
       "history": [
         {
           "at": "2027-01-01T16:09Z",
@@ -342981,7 +342964,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Await J7745 independent critique; Chief resolves third-slot evidence or missing-review disposition at the existing panel cutoff",
+      "remaining_action": "",
       "kind": "review",
       "plain": "Independently checks whether the C-47 cover and title promise the same story",
       "rerouted_from": {
@@ -343005,12 +342988,7 @@
         "codex",
         "gemini"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling 1 Jan: producer recusal upheld; no third critique exists. J7745 is the independent Claude cloud replacement, cloud-only and due 2 Jan 16:10Z. Keep J7743 held until its evidence is reviewed. At cutoff, resolve J7743 explicitly as missing/superseded if no independent critique arrived and unblock J7744 under the existing missing-critic ruling; never count recusal as a critique or approve the package. J7739 and PR 863 remain held.",
-        "check_at": "2027-01-02T16:10:00Z"
-      },
-      "escalated_at": "2027-01-01T17:14Z"
+      "done_at": "2027-01-01T19:54Z"
     },
     {
       "id": "J7744",
@@ -343023,13 +343001,13 @@
       "stage": "thumbs",
       "after": "J7743",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T16:09Z",
-      "result": "",
+      "result": "(claude, 1 Jan, evening sweep, February scripts) Ruled in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md. Decided by the Chief from the two critiques (ww2 PR #869, orbit-with-ben PR #2527).",
       "history": [
         {
           "at": "2027-01-01T16:09Z",
@@ -343057,7 +343035,7 @@
           "what": "remaining action: Use J7741/J7742 plus J7745 replacement if delivered; J7743 resolves independence hold. At 2 Jan 16:10Z explicitly name missing critique and synthesize available evidence."
         }
       ],
-      "remaining_action": "Use J7741/J7742 plus J7745 replacement if delivered; J7743 resolves independence hold. At 2 Jan 16:10Z explicitly name missing critique and synthesize available evidence.",
+      "remaining_action": "",
       "due": "2027-01-02T16:10:00Z",
       "kind": "review",
       "plain": "Chooses the C-47 cover and replaces the opening placeholders with real pictures",
@@ -343071,7 +343049,8 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "done_at": "2027-01-01T19:54Z"
     },
     {
       "id": "J7745",
@@ -343084,13 +343063,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T16:23Z",
-      "result": "",
+      "result": "(claude, 1 Jan, evening sweep, February scripts) Ruled in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md. Not needed: two independent critiques agree, and the Chief has decided.",
       "history": [
         {
           "at": "2027-01-01T16:23Z",
@@ -343098,12 +343077,13 @@
           "what": "added for claude"
         }
       ],
-      "remaining_action": "Independently review the frozen package and submit a critique before the panel cutoff",
+      "remaining_action": "",
       "due": "2027-01-02T16:10:00Z",
       "for": "claude",
       "kind": "review",
       "plain": "Gets an independent third opinion on the C-47 title and cover",
-      "cloud_only": true
+      "cloud_only": true,
+      "done_at": "2027-01-01T19:54Z"
     },
     {
       "id": "J7746",
@@ -343257,6 +343237,645 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7748",
+      "title": "WW2 034 TBF Avenger: script v01 from the facts and the locked question",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) Goes out 2027-01-26 if it passes everything.\nRead first: the ruling for this film in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md (it wins over the older pages), then the film's own 01_Script/SOURCES.md, TOPIC_REVIEW.md where there is one, 03_Picture/ARCHIVE_PROVENANCE.md, and ww2 studio/FORMULA.md. The best pattern is the Typhoon script (025, v03).\nTITLE (locked): \"TBF Avenger: What It Was Like to Survive Midway\". QUESTION (locked): His gunner dead, his compass smashed, his controls cut: how did Bert Earnest get that Avenger home?\nTHE PEOPLE: Ens. Bert Earnest carries it; Harry Ferrier, 17, in the tunnel below him, is the second seat. Jay Manning is treated with restraint: no thought or word of his is invented. PLANTS: the one hydraulic panel that drives the bomb doors, the tail wheel and the wheels; the smoke over Midway as they leave. Both come back. Do not write \"elevator\" without saying at once what it is: the part of the tail that lifts or drops the nose. No special test on this film.\nHOW IT IS BUILT\n- The machine fills the first picture and is named inside the first 25 words. The story starts on its real dated moment. The question is asked by 0:45, in the title's own words where they fit, and answered by name.\n- We are in that person's seat by 1:00: where they sat, what they could see, hear and reach.\n- Their own recorded words carry it: at least four short exact quotes, each with page and link, one on screen while it is read. Where they were not there, say so once.\n- A second question opens before the first is answered. The last part of the answer lands between 75% and 87%. Then stop: no tour of later history.\n- 2,600 to 3,000 words, at most 19,500 characters. Everyday words, one figure at a time.\nWHAT THE LAST FOUR SCRIPTS WERE SENT BACK FOR. Check your draft against each before you hand it over:\n1. A run of figures in the first three minutes (fuel, weight, engine, guns). Fresh readers stopped there both times. A figure comes in only when it does something to somebody.\n2. A cause, a motive or an order of events the record does not give.\n3. A title the script never answers in its own words.\n4. The same caution said twice.\nDeliver NARRATION_v01.txt, SCRIPT.md with picture cues from the listed photographs, and SOURCES.md rows for every spoken number and quote, in one ww2 PR. Run ww2 scripts/script_score.py for counts only. Do not mark your own script. No narration, no spend, no video played. GBP 0.",
+      "ref": "",
+      "film": "034",
+      "stage": "script",
+      "after": "",
+      "eta_min": 75,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write the full script from the checked facts",
+      "due": "2027-01-03T12:00:00Z",
+      "kind": "script",
+      "plain": "Writes the script for the film about the Midway torpedo plane",
+      "excluded_agents": [
+        "codex",
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7749",
+      "title": "WW2 034 TBF Avenger: independent facts check of the script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) You did not write it. Every spoken number, date, name and quote against its linked page, quotes word for word: OK, FLAG or CUT with the exact source words. Look hardest for a cause, motive or order of events the record does not give, and for anything the ruling in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md forbids. Give the exact replacement line for each FLAG and CUT. If every fix is exact wording, make them yourself as NARRATION_v02.txt in the same PR, list each old and new line, and say so: no second facts check is then needed. If the story itself is wrong, stop and say why. GBP 0.",
+      "ref": "",
+      "film": "034",
+      "stage": "script",
+      "after": "J7748",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Check every spoken number, date, name and quote against its source",
+      "due": "2027-01-04T12:00:00Z",
+      "for": "codex",
+      "kind": "facts",
+      "plain": "Checks every fact in the script about the Midway torpedo plane"
+    },
+    {
+      "id": "J7750",
+      "title": "WW2 034 TBF Avenger: first score and script mark, before recording",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) Not the writer (if you wrote it, hand this back for claudecode). Mark the newest narration, after the facts fixes. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Mark as a stranger who is tired and has a phone in one hand: give the line where you would leave. Name each fix with its line and the exact new words or cut. Do not arrange a second opinion: the Chief gets a fresh reader and then locks the script. Park for the Chief with the marks, the character count and the fixes. GBP 0.",
+      "ref": "",
+      "film": "034",
+      "stage": "script",
+      "after": "J7749",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Mark the script and its title, and name each fix by line",
+      "due": "2027-01-05T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Marks the script about the Midway torpedo plane before it is recorded"
+    },
+    {
+      "id": "J7751",
+      "title": "WW2 035 USS Texas: script v01 from the facts and the locked question",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) Goes out 2027-01-28 if it passes everything.\nRead first: the ruling for this film in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md (it wins over the older pages), then the film's own 01_Script/SOURCES.md, TOPIC_REVIEW.md where there is one, 03_Picture/ARCHIVE_PROVENANCE.md, and ww2 studio/FORMULA.md. The best pattern is the Typhoon script (025, v03).\nTITLE (locked): \"USS Texas: What It Was Like When the Shell Hit\". QUESTION (locked): With the bridge wrecked under them, how did they keep the ship fighting, and get her out?\nTHE PEOPLE: one of the three officers who wrote it down carries it, Lt. Cdr. Louis Spear, officer of the deck, who ran the ship from the ruined bridge by telephone; Capt. Baker and Cdr. Cabanillas beside him. John Eddleman's interview is not quoted or paraphrased closely; he may be named only as the official report names him. Helmsman Christen Christensen died at 16:35. PLANTS: the near miss that cost \"no damage other than considerable lost paint\", which was a live shell inside the ship; the armoured room under the bridge floor. Both come back late. Never \"flooded herself\". No special test on this film.\nHOW IT IS BUILT\n- The machine fills the first picture and is named inside the first 25 words. The story starts on its real dated moment. The question is asked by 0:45, in the title's own words where they fit, and answered by name.\n- We are in that person's seat by 1:00: where they sat, what they could see, hear and reach.\n- Their own recorded words carry it: at least four short exact quotes, each with page and link, one on screen while it is read. Where they were not there, say so once.\n- A second question opens before the first is answered. The last part of the answer lands between 75% and 87%. Then stop: no tour of later history.\n- 2,600 to 3,000 words, at most 19,500 characters. Everyday words, one figure at a time.\nWHAT THE LAST FOUR SCRIPTS WERE SENT BACK FOR. Check your draft against each before you hand it over:\n1. A run of figures in the first three minutes (fuel, weight, engine, guns). Fresh readers stopped there both times. A figure comes in only when it does something to somebody.\n2. A cause, a motive or an order of events the record does not give.\n3. A title the script never answers in its own words.\n4. The same caution said twice.\nDeliver NARRATION_v01.txt, SCRIPT.md with picture cues from the listed photographs, and SOURCES.md rows for every spoken number and quote, in one ww2 PR. Run ww2 scripts/script_score.py for counts only. Do not mark your own script. No narration, no spend, no video played. GBP 0.",
+      "ref": "",
+      "film": "035",
+      "stage": "script",
+      "after": "",
+      "eta_min": 75,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write the full script from the checked facts",
+      "due": "2027-01-04T12:00:00Z",
+      "kind": "script",
+      "plain": "Writes the script for the film about the battleship hit off Cherbourg",
+      "excluded_agents": [
+        "codex",
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7752",
+      "title": "WW2 035 USS Texas: independent facts check of the script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) You did not write it. Every spoken number, date, name and quote against its linked page, quotes word for word: OK, FLAG or CUT with the exact source words. Look hardest for a cause, motive or order of events the record does not give, and for anything the ruling in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md forbids. Give the exact replacement line for each FLAG and CUT. If every fix is exact wording, make them yourself as NARRATION_v02.txt in the same PR, list each old and new line, and say so: no second facts check is then needed. If the story itself is wrong, stop and say why. GBP 0.",
+      "ref": "",
+      "film": "035",
+      "stage": "script",
+      "after": "J7751",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Check every spoken number, date, name and quote against its source",
+      "due": "2027-01-05T12:00:00Z",
+      "for": "codex",
+      "kind": "facts",
+      "plain": "Checks every fact in the script about the battleship hit off Cherbourg"
+    },
+    {
+      "id": "J7753",
+      "title": "WW2 035 USS Texas: first score and script mark, before recording",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) Not the writer (if you wrote it, hand this back for claudecode). Mark the newest narration, after the facts fixes. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Mark as a stranger who is tired and has a phone in one hand: give the line where you would leave. Name each fix with its line and the exact new words or cut. Do not arrange a second opinion: the Chief gets a fresh reader and then locks the script. Park for the Chief with the marks, the character count and the fixes. GBP 0.",
+      "ref": "",
+      "film": "035",
+      "stage": "script",
+      "after": "J7752",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Mark the script and its title, and name each fix by line",
+      "due": "2027-01-06T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Marks the script about the battleship hit off Cherbourg before it is recorded"
+    },
+    {
+      "id": "J7754",
+      "title": "WW2 036 C-47: script v01 from the facts and the locked question",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) Goes out 2027-01-30 if it passes everything.\nRead first: the ruling for this film in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md (it wins over the older pages), then the film's own 01_Script/SOURCES.md, TOPIC_REVIEW.md where there is one, 03_Picture/ARCHIVE_PROVENANCE.md, and ww2 studio/FORMULA.md. The best pattern is the Typhoon script (025, v03).\nTITLE (locked): \"C-47 Skytrain: Flying Blind on D-Day Night\". QUESTION (locked): In cloud, in the dark, unarmed: did they put their men down in the right place, and could they ever know?\nTHE PEOPLE: 2nd Lt Roger Airgood, in the right-hand seat, carries it. Bud Rice and Bill Prindible fly into the same cloud from another airfield: keep them plainly separate. Where his men came down is not proven: say so once, and make it the point of the ending. PLANTS: the dimmed lights; the fuel tanks that could not seal themselves. The opening follows the two critics in orbit-with-ben and ww2 05_Analytics/tests/panels/ww2-036-c47-j7739/: the aircraft and its name from the first frame, a map by 0:12 that takes us to Airgood, no title cards, and the Eisenhower photograph not before 0:45. THIS FILM CARRIES ONE TEST: one short line asking people to subscribe straight after the first real answer, plus the usual one at the end. Nothing else is tested.\nHOW IT IS BUILT\n- The machine fills the first picture and is named inside the first 25 words. The story starts on its real dated moment. The question is asked by 0:45, in the title's own words where they fit, and answered by name.\n- We are in that person's seat by 1:00: where they sat, what they could see, hear and reach.\n- Their own recorded words carry it: at least four short exact quotes, each with page and link, one on screen while it is read. Where they were not there, say so once.\n- A second question opens before the first is answered. The last part of the answer lands between 75% and 87%. Then stop: no tour of later history.\n- 2,600 to 3,000 words, at most 19,500 characters. Everyday words, one figure at a time.\nWHAT THE LAST FOUR SCRIPTS WERE SENT BACK FOR. Check your draft against each before you hand it over:\n1. A run of figures in the first three minutes (fuel, weight, engine, guns). Fresh readers stopped there both times. A figure comes in only when it does something to somebody.\n2. A cause, a motive or an order of events the record does not give.\n3. A title the script never answers in its own words.\n4. The same caution said twice.\nDeliver NARRATION_v01.txt, SCRIPT.md with picture cues from the listed photographs, and SOURCES.md rows for every spoken number and quote, in one ww2 PR. Run ww2 scripts/script_score.py for counts only. Do not mark your own script. No narration, no spend, no video played. GBP 0.",
+      "ref": "",
+      "film": "036",
+      "stage": "script",
+      "after": "",
+      "eta_min": 75,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write the full script from the checked facts",
+      "due": "2027-01-05T12:00:00Z",
+      "kind": "script",
+      "plain": "Writes the script for the film about the D-Day transport pilots",
+      "excluded_agents": [
+        "codex",
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7755",
+      "title": "WW2 036 C-47: independent facts check of the script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) You did not write it. Every spoken number, date, name and quote against its linked page, quotes word for word: OK, FLAG or CUT with the exact source words. Look hardest for a cause, motive or order of events the record does not give, and for anything the ruling in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md forbids. Give the exact replacement line for each FLAG and CUT. If every fix is exact wording, make them yourself as NARRATION_v02.txt in the same PR, list each old and new line, and say so: no second facts check is then needed. If the story itself is wrong, stop and say why. GBP 0.",
+      "ref": "",
+      "film": "036",
+      "stage": "script",
+      "after": "J7754",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Check every spoken number, date, name and quote against its source",
+      "due": "2027-01-06T12:00:00Z",
+      "for": "codex",
+      "kind": "facts",
+      "plain": "Checks every fact in the script about the D-Day transport pilots"
+    },
+    {
+      "id": "J7756",
+      "title": "WW2 036 C-47: first score and script mark, before recording",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) Not the writer (if you wrote it, hand this back for claudecode). Mark the newest narration, after the facts fixes. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Mark as a stranger who is tired and has a phone in one hand: give the line where you would leave. Name each fix with its line and the exact new words or cut. Do not arrange a second opinion: the Chief gets a fresh reader and then locks the script. Park for the Chief with the marks, the character count and the fixes. GBP 0.",
+      "ref": "",
+      "film": "036",
+      "stage": "script",
+      "after": "J7755",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Mark the script and its title, and name each fix by line",
+      "due": "2027-01-07T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Marks the script about the D-Day transport pilots before it is recorded"
+    },
+    {
+      "id": "J7757",
+      "title": "WW2 037 M18 Hellcat: script v01 from the facts and the locked question",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) Goes out 2027-02-02 if it passes everything.\nRead first: the ruling for this film in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md (it wins over the older pages), then the film's own 01_Script/SOURCES.md, TOPIC_REVIEW.md where there is one, 03_Picture/ARCHIVE_PROVENANCE.md, and ww2 studio/FORMULA.md. The best pattern is the Typhoon script (025, v03).\nTITLE (locked): \"M18 Hellcat: What It Was Like to Fight in One\". QUESTION (locked): Half an inch of steel and no roof: how did five men live through a fight with Panthers?\nTHE PEOPLE: Cpl Philip Hosey, the gunner, carries the seat; Capt. Thomas Evans carries 19 September 1944 in the fog. They were in different companies: never one crew. Hosey gives no dates: say so once. 19 tanks that day and 37 that month, from the 1944 report. PLANTS: no roof; the hand wheel beside the power control. Both come back when Evans winds a dead turret round by hand. This film carries the person-in-the-thumbnail test, which does not touch the script: ONE subscribe line, at the end.\nHOW IT IS BUILT\n- The machine fills the first picture and is named inside the first 25 words. The story starts on its real dated moment. The question is asked by 0:45, in the title's own words where they fit, and answered by name.\n- We are in that person's seat by 1:00: where they sat, what they could see, hear and reach.\n- Their own recorded words carry it: at least four short exact quotes, each with page and link, one on screen while it is read. Where they were not there, say so once.\n- A second question opens before the first is answered. The last part of the answer lands between 75% and 87%. Then stop: no tour of later history.\n- 2,600 to 3,000 words, at most 19,500 characters. Everyday words, one figure at a time.\nWHAT THE LAST FOUR SCRIPTS WERE SENT BACK FOR. Check your draft against each before you hand it over:\n1. A run of figures in the first three minutes (fuel, weight, engine, guns). Fresh readers stopped there both times. A figure comes in only when it does something to somebody.\n2. A cause, a motive or an order of events the record does not give.\n3. A title the script never answers in its own words.\n4. The same caution said twice.\nDeliver NARRATION_v01.txt, SCRIPT.md with picture cues from the listed photographs, and SOURCES.md rows for every spoken number and quote, in one ww2 PR. Run ww2 scripts/script_score.py for counts only. Do not mark your own script. No narration, no spend, no video played. GBP 0.",
+      "ref": "",
+      "film": "037",
+      "stage": "script",
+      "after": "",
+      "eta_min": 75,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write the full script from the checked facts",
+      "due": "2027-01-06T12:00:00Z",
+      "kind": "script",
+      "plain": "Writes the script for the film about the M18 Hellcat crew",
+      "excluded_agents": [
+        "codex",
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7758",
+      "title": "WW2 037 M18 Hellcat: independent facts check of the script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) You did not write it. Every spoken number, date, name and quote against its linked page, quotes word for word: OK, FLAG or CUT with the exact source words. Look hardest for a cause, motive or order of events the record does not give, and for anything the ruling in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md forbids. Give the exact replacement line for each FLAG and CUT. If every fix is exact wording, make them yourself as NARRATION_v02.txt in the same PR, list each old and new line, and say so: no second facts check is then needed. If the story itself is wrong, stop and say why. GBP 0.",
+      "ref": "",
+      "film": "037",
+      "stage": "script",
+      "after": "J7757",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Check every spoken number, date, name and quote against its source",
+      "due": "2027-01-07T12:00:00Z",
+      "for": "codex",
+      "kind": "facts",
+      "plain": "Checks every fact in the script about the M18 Hellcat crew"
+    },
+    {
+      "id": "J7759",
+      "title": "WW2 037 M18 Hellcat: first score and script mark, before recording",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) Not the writer (if you wrote it, hand this back for claudecode). Mark the newest narration, after the facts fixes. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Mark as a stranger who is tired and has a phone in one hand: give the line where you would leave. Name each fix with its line and the exact new words or cut. Do not arrange a second opinion: the Chief gets a fresh reader and then locks the script. Park for the Chief with the marks, the character count and the fixes. GBP 0.",
+      "ref": "",
+      "film": "037",
+      "stage": "script",
+      "after": "J7758",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Mark the script and its title, and name each fix by line",
+      "due": "2027-01-08T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Marks the script about the M18 Hellcat crew before it is recorded"
+    },
+    {
+      "id": "J7760",
+      "title": "WW2 039 U-505: script v01 from the facts and the locked question",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) Goes out 2027-02-06 if it passes everything.\nRead first: the ruling for this film in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md (it wins over the older pages), then the film's own 01_Script/SOURCES.md, TOPIC_REVIEW.md where there is one, 03_Picture/ARCHIVE_PROVENANCE.md, and ww2 studio/FORMULA.md. The best pattern is the Typhoon script (025, v03).\nTITLE (locked): \"U-505: What It Was Like Boarding a Sinking U-Boat\". QUESTION (locked): How did nine men keep a sinking U-boat afloat long enough to tow her home?\nTHE PEOPLE: Zenon Lukosius, from the Pillsbury's engine room, carries it. Use only the lines in SOURCES.md where both transcribers agree, each short; where they differ, leave it out. He never saw the radio room, so the film promises no codebooks. Captain Gallery's June 1944 report gives the numbers (about 7 knots, a 6-inch stream). PLANTS: the strainer cover lying loose beside the leak; stopping the motors makes the stern sink. Both come back. No special test on this film.\nHOW IT IS BUILT\n- The machine fills the first picture and is named inside the first 25 words. The story starts on its real dated moment. The question is asked by 0:45, in the title's own words where they fit, and answered by name.\n- We are in that person's seat by 1:00: where they sat, what they could see, hear and reach.\n- Their own recorded words carry it: at least four short exact quotes, each with page and link, one on screen while it is read. Where they were not there, say so once.\n- A second question opens before the first is answered. The last part of the answer lands between 75% and 87%. Then stop: no tour of later history.\n- 2,600 to 3,000 words, at most 19,500 characters. Everyday words, one figure at a time.\nWHAT THE LAST FOUR SCRIPTS WERE SENT BACK FOR. Check your draft against each before you hand it over:\n1. A run of figures in the first three minutes (fuel, weight, engine, guns). Fresh readers stopped there both times. A figure comes in only when it does something to somebody.\n2. A cause, a motive or an order of events the record does not give.\n3. A title the script never answers in its own words.\n4. The same caution said twice.\nDeliver NARRATION_v01.txt, SCRIPT.md with picture cues from the listed photographs, and SOURCES.md rows for every spoken number and quote, in one ww2 PR. Run ww2 scripts/script_score.py for counts only. Do not mark your own script. No narration, no spend, no video played. GBP 0.",
+      "ref": "",
+      "film": "039",
+      "stage": "script",
+      "after": "",
+      "eta_min": 75,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write the full script from the checked facts",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "script",
+      "plain": "Writes the script for the film about the men who boarded a sinking U-boat",
+      "excluded_agents": [
+        "codex",
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7761",
+      "title": "WW2 039 U-505: independent facts check of the script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) You did not write it. Every spoken number, date, name and quote against its linked page, quotes word for word: OK, FLAG or CUT with the exact source words. Look hardest for a cause, motive or order of events the record does not give, and for anything the ruling in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md forbids. Give the exact replacement line for each FLAG and CUT. If every fix is exact wording, make them yourself as NARRATION_v02.txt in the same PR, list each old and new line, and say so: no second facts check is then needed. If the story itself is wrong, stop and say why. GBP 0.",
+      "ref": "",
+      "film": "039",
+      "stage": "script",
+      "after": "J7760",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Check every spoken number, date, name and quote against its source",
+      "due": "2027-01-09T12:00:00Z",
+      "for": "codex",
+      "kind": "facts",
+      "plain": "Checks every fact in the script about the men who boarded a sinking U-boat"
+    },
+    {
+      "id": "J7762",
+      "title": "WW2 039 U-505: first score and script mark, before recording",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) Not the writer (if you wrote it, hand this back for claudecode). Mark the newest narration, after the facts fixes. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Mark as a stranger who is tired and has a phone in one hand: give the line where you would leave. Name each fix with its line and the exact new words or cut. Do not arrange a second opinion: the Chief gets a fresh reader and then locks the script. Park for the Chief with the marks, the character count and the fixes. GBP 0.",
+      "ref": "",
+      "film": "039",
+      "stage": "script",
+      "after": "J7761",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Mark the script and its title, and name each fix by line",
+      "due": "2027-01-10T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Marks the script about the men who boarded a sinking U-boat before it is recorded"
+    },
+    {
+      "id": "J7763",
+      "title": "WW2 038 B-17 tail gunner: script v01 from the facts and the locked question",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) Goes out 2027-02-04 if it passes everything.\nRead first: the ruling for this film in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md (it wins over the older pages), then the film's own 01_Script/SOURCES.md, TOPIC_REVIEW.md where there is one, 03_Picture/ARCHIVE_PROVENANCE.md, and ww2 studio/FORMULA.md. The best pattern is the Typhoon script (025, v03).\nTITLE (locked): \"B-17 Tail Gunner: What It Was Like at 60 Below\". QUESTION (locked): Alone in the tail at sixty below: what was most likely to take him out of the war?\nTHE PEOPLE: S/Sgt Lewis Herron, 19, carries it; John Stireman and Joe Urice, same bomb group, each own one part. Dates and losses follow the official chronology in SOURCES.md, not Herron at 90. The frostbite figures (1,634 men against 1,207 by gunfire, 1943) are for ALL Eighth Air Force airmen: say so where they are spoken, and never call it a tail-gunner figure. Nothing from the ball turret film (028) is repeated. PLANTS: his coffee cup on the floor; the wind through the tail. Both come back. The narration waits for the ball turret film's 14-day reading on 16 January: the script does not.\nHOW IT IS BUILT\n- The machine fills the first picture and is named inside the first 25 words. The story starts on its real dated moment. The question is asked by 0:45, in the title's own words where they fit, and answered by name.\n- We are in that person's seat by 1:00: where they sat, what they could see, hear and reach.\n- Their own recorded words carry it: at least four short exact quotes, each with page and link, one on screen while it is read. Where they were not there, say so once.\n- A second question opens before the first is answered. The last part of the answer lands between 75% and 87%. Then stop: no tour of later history.\n- 2,600 to 3,000 words, at most 19,500 characters. Everyday words, one figure at a time.\nWHAT THE LAST FOUR SCRIPTS WERE SENT BACK FOR. Check your draft against each before you hand it over:\n1. A run of figures in the first three minutes (fuel, weight, engine, guns). Fresh readers stopped there both times. A figure comes in only when it does something to somebody.\n2. A cause, a motive or an order of events the record does not give.\n3. A title the script never answers in its own words.\n4. The same caution said twice.\nDeliver NARRATION_v01.txt, SCRIPT.md with picture cues from the listed photographs, and SOURCES.md rows for every spoken number and quote, in one ww2 PR. Run ww2 scripts/script_score.py for counts only. Do not mark your own script. No narration, no spend, no video played. GBP 0.",
+      "ref": "",
+      "film": "038",
+      "stage": "script",
+      "after": "",
+      "eta_min": 75,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write the full script from the checked facts",
+      "due": "2027-01-09T12:00:00Z",
+      "kind": "script",
+      "plain": "Writes the script for the film about the B-17 tail gunners",
+      "excluded_agents": [
+        "codex",
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7764",
+      "title": "WW2 038 B-17 tail gunner: independent facts check of the script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) You did not write it. Every spoken number, date, name and quote against its linked page, quotes word for word: OK, FLAG or CUT with the exact source words. Look hardest for a cause, motive or order of events the record does not give, and for anything the ruling in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md forbids. Give the exact replacement line for each FLAG and CUT. If every fix is exact wording, make them yourself as NARRATION_v02.txt in the same PR, list each old and new line, and say so: no second facts check is then needed. If the story itself is wrong, stop and say why. GBP 0.",
+      "ref": "",
+      "film": "038",
+      "stage": "script",
+      "after": "J7763",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Check every spoken number, date, name and quote against its source",
+      "due": "2027-01-10T12:00:00Z",
+      "for": "codex",
+      "kind": "facts",
+      "plain": "Checks every fact in the script about the B-17 tail gunners"
+    },
+    {
+      "id": "J7765",
+      "title": "WW2 038 B-17 tail gunner: first score and script mark, before recording",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) Not the writer (if you wrote it, hand this back for claudecode). Mark the newest narration, after the facts fixes. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Mark as a stranger who is tired and has a phone in one hand: give the line where you would leave. Name each fix with its line and the exact new words or cut. Do not arrange a second opinion: the Chief gets a fresh reader and then locks the script. Park for the Chief with the marks, the character count and the fixes. GBP 0.",
+      "ref": "",
+      "film": "038",
+      "stage": "script",
+      "after": "J7764",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Mark the script and its title, and name each fix by line",
+      "due": "2027-01-11T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Marks the script about the B-17 tail gunners before it is recorded"
+    },
+    {
+      "id": "J7766",
+      "title": "WW2 040 B-26: read the Alaimo interview, then go or drop",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) One page decides this film: the US Army's interview with 2nd Lt. Anthony Alaimo, co-pilot on the IJmuiden raid (the army.mil article named in 02_Video-Projects/040_*/01_Script/SOURCES.md). Open it once in an ordinary signed-out browser window. If the site refuses that too, stop: no workaround. An official copy on dvidshub.net may be used instead. Copy his exact words about 17 May 1943 with the page address, and note the wrong year the page is said to carry. GO if he tells that flight himself in at least five usable lines. DROP if not, or if the page cannot be read. Also look, for 10 minutes at most, for any other B-26 crewman with an open, public-domain interview about one dated flight, and name it. Do not use the four B-26s at Midway: the Avenger film tells that morning. Record it in SOURCES.md, ww2 PR, and park for the Chief. GBP 0.",
+      "ref": "",
+      "film": "040",
+      "stage": "topic",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the interview in an ordinary browser and copy his own words about 17 May 1943",
+      "due": "2027-01-03T18:00:00Z",
+      "kind": "facts",
+      "plain": "Reads one Army interview to decide whether the B-26 film can be made",
+      "mini_only": true
+    },
+    {
+      "id": "J7767",
+      "title": "WW2 033 P-40: check the repaired cut, score it and put it on the watch page",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, evening sweep, February scripts) You checked v02 in J7702 and did not build v03. Check only what changed: the two repaired drawings at 4:16 and 9:13 (no arrow stub, no cut-off words), that every other piece and the sound are the same as v02, loudness, decode, and captions. If right: carry your film score over to the v03 file and hash in orbit-with-ben PR #2524, and set jobs.py awaits with --card WW2:033 --airs \"2027-01-23 17:00\" --due \"2027-01-10 20:00\" so Ben can watch it. Then park for the Chief with the PR numbers to merge (ww2 #856, orbit-with-ben #2524). If not right: name the piece and the exact fix. Do not hold for a listener. GBP 0.",
+      "ref": "",
+      "film": "033",
+      "stage": "edit",
+      "after": "J7702",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T19:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T19:54Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Check the two repaired drawings in v03, carry the score over and set the watch card",
+      "due": "2027-01-05T18:00:00Z",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Checks the repaired P-40 film and sends it to Ben to watch",
+      "mini_only": true
     }
   ],
   "focus": [
@@ -343271,7 +343890,10 @@
     "WW2:033",
     "WW2:034",
     "WW2:035",
-    "WW2:036"
+    "WW2:036",
+    "WW2:037",
+    "WW2:038",
+    "WW2:039"
   ],
   "backlog_last": {
     "owb-short-from-locked": "2026-12-20T16:08Z",
