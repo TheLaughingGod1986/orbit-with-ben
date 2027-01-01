@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7668 | mini | open (after J7667) | – | – | 031 edit · qa · WW2 031 Willow Run: independent check and film score of the first cut |  |
 | J7672 | mini | open (after J7670) | – | – | 033 picture · assembly · WW2 033 P-40: gather the archive photographs, film and diagrams for the locked script |  |
 | J7677 | mini | open | – | – | studio · Field Order History channel totals read 2027-01-01 |  |
-| J7678 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J7678 | mini | claimed | gemini | 2027-01-01T07:56Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
