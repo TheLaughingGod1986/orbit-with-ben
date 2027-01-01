@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7626 | mini | blocked | claudecode | – | 032 vo · for claudecode · review · WW2 032 Fw 190: second transcriber on two words of the narration |  |
-| J7635 | mini | open (after J7634) | – | – | 032 picture · review · WW2 032 Fw 190: independent picture review of the harvest and diagrams |  |
+| J7635 | mini | claimed | claudecode | 2027-01-01T02:17Z | 032 picture · review · WW2 032 Fw 190: independent picture review of the harvest and diagrams |  |
 | J7636 | mini | blocked | codex | – | 032 thumbs · for codex · thumb · WW2 032 Fw 190: three thumbnails for the locked title |  |
 | J7637 | mini | open (after J7635) | – | – | 032 edit · assembly · WW2 032 Fw 190: first cut on the passed narration |  |
 | J7638 | mini | open (after J7637) | – | – | 032 edit · qa · WW2 032 Fw 190: independent check and film score of the first cut |  |
