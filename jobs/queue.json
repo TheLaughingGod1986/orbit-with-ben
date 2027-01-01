@@ -346427,9 +346427,19 @@
           "at": "2027-01-01T22:31Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: hand back for independent fresh reader (writer/first-marker independence). Brief excludes macbook (writer), gemini (first marker on J7765) and codex (J7764). This run is macbook-2 on Gemini: macbook wrote v01 (J7763), macbook-2 wrote v03 (J7781, ww2 PR #877 head c2e4c518, NARRATION_v03.txt SHA 41d322cc), and Gemini was first marker on J7765. Neither NARRATION_v03.txt nor jobs/reviews/J7765/REVIEW.md was read. Parked rather than released open because open_claim=true and claudecode is in MACBOOK_CLIS, so releasing would loop back to macbook/macbook-2 or an excluded worker. Chief: set excluded_agents [codex, gemini, macbook, macbook-2] and route to Mini claudecode (mini-claude-opus-5-5, with mini_only so MacBook does not reclaim) or Claude cloud (after 2027-01-02T00:41Z) / cursor. GBP 0."
+        },
+        {
+          "at": "2027-01-01T23:03Z",
+          "by": "codex",
+          "what": "remaining action: Await independent Mini Claude Code marks, then Chief decides script lock; no recording authorised."
+        },
+        {
+          "at": "2027-01-01T23:03Z",
+          "by": "codex",
+          "what": "excluded agents: codex, gemini, macbook, macbook-2"
         }
       ],
-      "remaining_action": "Park J7782 for Chief to set excluded_agents and route to an independent reader",
+      "remaining_action": "Await independent Mini Claude Code marks, then Chief decides script lock; no recording authorised.",
       "kind": "review",
       "plain": "A fresh reader marks the fixed B-17 tail gunner script before it is locked",
       "rerouted_from": {
@@ -346448,7 +346458,13 @@
         "plan": [
           "Verify reader independence and hand back"
         ]
-      }
+      },
+      "excluded_agents": [
+        "codex",
+        "gemini",
+        "macbook",
+        "macbook-2"
+      ]
     },
     {
       "id": "J7783",
