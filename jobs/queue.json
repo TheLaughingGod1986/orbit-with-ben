@@ -336470,9 +336470,14 @@
           "at": "2027-01-01T08:12Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Located first cut v01 (sha 11caf1db, 1277.88 s, -15.5 LUFS / -1.4 dBTP PASS) and PR #846/#839/#845 records"
+        },
+        {
+          "at": "2027-01-01T08:15Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Tool checks done: decode PASS, captions 283/283 exact Scribe match, mix -15.5 LUFS/-1.4 dBTP PASS, polish_gate 52 fails / 10 warns under frame inspection"
         }
       ],
-      "remaining_action": "Running tool checks on picture, captions, sound, and decode",
+      "remaining_action": "Inspecting frames, boxed shots, film clips, and scoring five film criteria",
       "due": "2027-01-13T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first cut of the Willow Run film",
@@ -336485,9 +336490,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2027-01-01T08:12Z",
+        "at": "2027-01-01T08:15Z",
         "by": "gemini",
         "plan": [
           "Inspect 031 cut and tools",
@@ -336496,7 +336501,7 @@
           "Record film score and verify pass mark",
           "Hand off (Ben watch/Chief or fixes) and report"
         ],
-        "note": "Located first cut v01 (sha 11caf1db, 1277.88 s, -15.5 LUFS / -1.4 dBTP PASS) and PR #846/#839/#845 records"
+        "note": "Tool checks done: decode PASS, captions 283/283 exact Scribe match, mix -15.5 LUFS/-1.4 dBTP PASS, polish_gate 52 fails "
       },
       "excluded_agents": [
         "claudecode",
