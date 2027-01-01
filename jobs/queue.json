@@ -332504,9 +332504,14 @@
           "at": "2027-01-01T00:49Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: tool check done (no listening, GBP 0), ww2 PR #816 (J7626_SECOND_TRANSCRIBER.md). fw190_vo_v01.wav SHA 55e848fb matches. Local Whisper base.en and small.en BOTH hear the same wrong word twice: 17.1 s 'known at datum as EB-104' (locked Dayton, NARRATION_v05 line 3, sentence 'Over those three weeks, ... known at Dayton as EB-104 ...') and 915.3 s 'report claims no secret breakthrough' (locked claimed, line 113, sentence 'By then, reports from Britain ... Lundquist's Dayton report claimed no secret breakthrough ...'). Scribe also had datum. All 8 chapter last seconds match the locked text. Under the 00:45Z rule this is a park: Chief to decide whether to do a bounded pickup of those two sentences or accept them, then J7625 and its PRs."
+        },
+        {
+          "at": "2027-01-01T00:55Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T09:00:00Z"
         }
       ],
-      "remaining_action": "Park for Chief with the two exact lines",
+      "remaining_action": "Review J7639 corrected narration evidence before closing the two-word check",
       "due": "2027-01-01T18:00:00Z",
       "kind": "review",
       "plain": "Double-checks two words in the Fw 190 narration",
@@ -332534,6 +332539,11 @@
           "Write verdict and close"
         ],
         "note": "Whisper base.en+small.en: both hear 'datum' for Dayton (17.1 s) and 'claims' for claimed (915.3 s); 8/8 chapter ends mat"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: PR 816 tool evidence accepted; two concordant discrepancies require original-sentence pickups in J7639. Keep narration approval held until J7639 corrected master, timings, hashes and transcription checks are reviewed. No listening verdict. Picture work may continue under Claude instruction.",
+        "check_at": "2027-01-01T09:00:00Z"
       }
     },
     {
