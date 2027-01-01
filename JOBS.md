@@ -85,7 +85,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7529 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7531 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: fresh rival check, then set it for Saturday 9 January |  |
 | J7540 | mini | blocked | gemini | – | review · FOH February round: 90-day popular-video counts for five subjects |  |
-| J7563 | mini | blocked | codex | – | 033 script · for codex · review · WW2 033 P-40: independent script mark of script v02 |  |
+| J7563 | mini | open (after J7562) | – | – | 033 script · for codex · review · WW2 033 P-40: independent script mark of script v02 |  |
 | J7571 | mini | blocked | codex | – | 137 upload · studio · HOS 137 public launch: post and pin approved question |  |
 | J7572 | mini | blocked | codex | – | 137 upload · studio · HOS 137 thumbnail-only test 14-day readback |  |
 | J7573 | mini | blocked | codex | – | 137 upload · facts · HOS 137 seven-day launch lane check |  |
