@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7687 | mini | open (after J7681) | – | – | 024 upload · studio · WW2 024 P-39: deliver approved v10 private replacement |  |
 | J7688 | mini | open | – | – | review · Verify condition for J7343 |  |
 | J7689 | mini | claimed | claudecode | 2027-01-01T10:36Z | review · Monthly channel improvement review: History of Science — 2026-12 |  |
-| J7690 | mini | open | – | – | review · Monthly channel improvement review: Orbit With Ben — 2026-12 |  |
+| J7690 | mini | claimed | gemini | 2027-01-01T10:38Z | review · Monthly channel improvement review: Orbit With Ben — 2026-12 |  |
 
 Recently finished:
 
