@@ -32,6 +32,62 @@
   ],
   "films": [
     {
+      "id": "WW2:033",
+      "cut": "v02",
+      "seconds": 957,
+      "markedAt": "2027-01-01",
+      "markedBy": "gemini (mini)",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 0.0,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 875,
+        "followed": "all through",
+        "payoffs": [
+          "Every pilot lost left more flying for the ones still there ('Keep that in mind. It will matter.'), 3:43-3:49 -> Davis telling the committee the 99th flew 2 months with 0 replacements (26 pilots vs 30+, 3-6 missions/day), 8:30-8:52",
+          "Pantelleria breaking from flights of six into pairs, 2:24-2:30 -> Momyer's 'seems to disintegrate' (4:35-4:44), Davis's committee reply (7:52-8:08), and adopting the 79th Group's formations (10:42-10:52)",
+          "September 1943 recommendation to strip the 99th's P-40s and move it to the Coastal Air Force, 0:29-0:44 & 5:36-5:46 -> kept its P-40s and gave them up only when moving on to P-51 Mustangs, 14:58-15:30",
+          "Cannon and Spaatz endorsing the September report (5:47-6:07) and Hall's first Sicily victory (0:11-0:20, 2:45-3:25) -> Spaatz asking for a full Black group (11:14-11:28), Hall's two Anzio credits (12:10-13:01), and Cannon's 'It's a grand show' cable (13:13-13:26)"
+        ],
+        "longestPicture": 11.96,
+        "subjectSeen": 0.0,
+        "subjectNamed": 0.0,
+        "loudness": -15.5
+      },
+      "why": {
+        "opening": "Opens straight on 2 July 1943 over Sicily with P-40 Warhawks of the 99th Fighter Squadron (0:00), Charles Hall's Fw 190 victory (0:11-0:28), the September letter recommending taking its P-40s for P-39s on coastal patrol (0:29-0:44), and the title question at 0:44.70-0:47.24 without giving away how the squadron kept them; background starts at 1:01",
+        "question": "'So how did one squadron keep its fighters?' (0:44.7-0:47.2) is fully settled at 14:35 (875 s, 91.5% of 956.56 s; synthesis complete at 14:53 / 893 s, 93.4%) after the 30 March 1944 Statistical Control verdict (14:29-14:34): Davis answered in Washington, the Army waited, and the 99th proved itself with the 79th Group at Anzio",
+        "people": "Both the 99th Fighter Squadron (with its P-40s at stake) and Lt. Col. Benjamin O. Davis Jr. carry the entire film from Tuskegee and Pantelleria through the Washington committee defence, the 79th Group turnaround, Anzio (with Charles Hall's two firsthand accounts), Davis's return with the 332nd Fighter Group, and the Mustang handover (matches J7563)",
+        "payoff": "Four concrete planted-and-paid-off threads: pilot-loss workload ('Keep that in mind. It will matter.') -> zero replacements / 26 pilots; Pantelleria flights-of-six -> Momyer critique -> 79th formations; September P-40/P-39 threat -> kept P-40s until P-51 Mustangs; Cannon/Spaatz endorsement & Hall's Sicily victory -> Spaatz's full group, Hall's two Anzio credits, and Cannon's 'grand show' cable",
+        "pictures": "Longest single shot is s025 P28 at 11.96 s (299 frames, <=12 s; 116 shots, 100% full-bleed archive photos with 0 pillarboxed shots, 84.07% archive, 0 consecutive diagrams, min asset repeat gap 62.96 s, max scale 1.488x, 0 near-black/low-detail polish_gate fails, Hall quote cards crisp and well-timed, smooth 2.48 s ending fade), so the rubric point is 2/2; however, v02 is HELD off Ben's watch for a bounded 2-piece GBP 0 v03 diagram-mask repair because diagram_stages_v01.py leaves an orphaned diagonal arrow stub on p044 (s034 D3, 4:13-4:24, 11.40 s) and slices the bottom caption mid-word to 'Reply awaited from Eisenhower's h' plus an orphaned horizontal arrow stub on p086 (s069 D4, 9:12-9:17, 4.88 s), both breaching WW2 Rule 1",
+        "firstLook": "J7702 (gemini mini, independent of J7701 builder claudecode), p40_first_cut_v02.mp4 488a4d7f: native 1920x1080 and 168x94 frames at 0:00.04 show full-bleed Hall 99th FS Curtiss P-40L Warhawk (P2, NMUSAF 141208-F-DW547-012, subjectSeen 0.0 s) with lower-left label 'Curtiss P-40 Warhawk, 99th Fighter Squadron, 1943' from 0:00.0 (subjectNamed 0.0 s written) and 'P-40 Warhawks' spoken at 0:04.0-0:05.3 (confirmed directly by ear)"
+      },
+      "fixes": [
+        "diagram_stages_v01.py line 54 (p044, shot 34 D3, 4:13.04-4:24.44, 11.40 s): move D3_1 mask left edge from x=880 to x=754 ([(754, 300, 2560, 1440)], 4 px clear of Box 1's right border at x=750) to eliminate the orphaned diagonal arrow stub pointing into blank parchment (WW2 Rule 1).",
+        "diagram_stages_v01.py line 64 (p086, shot 69 D4 'The file waits', 9:11.84-9:16.72, 4.88 s): replace stage-0 mask [(900, 300, 2560, 1440)] with [(805, 300, 2560, 1440), (130, 1220, 1200, 1320)] (5 px clear of Folder 1's right border at x=800, cleanly hiding both the horizontal arrow stub and the full bottom caption until 'October') to fix the mid-word slice 'Reply awaited from Eisenhower's h' and orphaned arrow stub (WW2 Rule 1).",
+        "Record G12's Commons Source/Author field in 03_Picture/J7699_SEARCH_PROVENANCE_v03.md (noted still-to-do in J7701 HANDOFF.md / PICTURE_REVIEW_J7701.md before label lock; text record only, zero re-render)."
+      ],
+      "packaging": {
+        "title": "P-40 Warhawk: How One Squadron Kept Its Fighters",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": true,
+        "why": {
+          "title": "48 characters, locked (J7563 marked 2/2): states P-40 Warhawk and one squadron plainly with a survival/stakes hook ('How One Squadron Kept Its Fighters') delivered inside the opening 48 s",
+          "thumbnail": "J7700 candidate A ('KEEP THEIR FIGHTERS?', 033_A_J7700.jpg, NMUSAF 141208-F-DW547-012; candidates only, awaiting Chief lock) verified at 168x94 in phone_comparison.png: bold white text on dark top band clear of duration badge, unmistakable P-40 Warhawk matching frame 0 and title"
+        }
+      },
+      "packFixes": [],
+      "second": {
+        "mark": 5,
+        "by": "fresh blind reader (J7563 CHIEF_RULING_2 on v02, pre-v03 cockpit quotes)",
+        "at": "2027-01-01"
+      },
+      "note": "Independent audiovisual check and film score by gemini (J7702, jobs/reviews/J7702/REVIEW.md) on exact studio-live cut p40_first_cut_v02.mp4 (sha256 488a4d7f, 103,014,384 bytes, 956.560 s, WW2 PR #856). Tool checks: -xerror decode PASS, captions 218/218 external=embedded with 0 diffs (exact Scribe match except 4 intended name fixes N'ja/McCullin/Madna×2) PASS, sfx_kit mix PASS (-15.5 LUFS, -1.5 dBTP), label_check PASS (98 labels), 100% full-bleed archive photos, 0 near-black/low-detail polish_gate fails (35 split-panel hits all confirmed diagram/quote/mailroom false positives). Audio & moving video verified directly on opening (0:00-0:55), both Hall quote passages (2:45-3:30, 12:25-13:05), ch4 crossfade (6:45-7:03), D4 file waits (9:08-9:28), Taranto map (13:40-13:58), and ending fade (15:25-15:56.56): narration, Spanish Moss bed, chapter crossfade, Hall quote cards, and 2.48 s ending fade all clean. Rubric score 10/10 (no 0s, First Look PASS 0.0 s / 0.0 s written & 4.0 s spoken, Loud Enough PASS -15.5 LUFS, packaging 4/4 candidate A / First score 10/10, pre-v03 second opinion 5/10). HELD off Ben's watch and parked for Chief claude pending tiny 2-piece GBP 0 zero-VO v03 diagram-mask repair (p044 D3 orphaned arrow, p086 D4 clipped 'Eisenhower's h' + arrow stub; reuse 145/147 pieces + unchanged mix/captions) plus G12 provenance note."
+    },
+    {
       "id": "WW2:031",
       "cut": "v01",
       "seconds": 1278,
