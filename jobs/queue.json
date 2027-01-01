@@ -346675,13 +346675,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2027-01-01T23:04Z",
-      "eta": "2027-01-02T01:04Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2027-01-01T23:03Z",
-      "result": "",
+      "result": "Waiting for: vidIQ keyword page for 'tbf avenger' shows top markets (US/UK/CA/AU/IE/NZ in top three) or a US country volume of 3,000+; on 1 Jan 2027 ~23:03 UTC it showed 17,710 with no markets and no country selector (free plan)",
       "history": [
         {
           "at": "2027-01-01T23:03Z",
@@ -346692,9 +346692,19 @@
           "at": "2027-01-01T23:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T23:04Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: vidIQ keyword page for 'tbf avenger' shows top markets (US/UK/CA/AU/IE/NZ in top three) or a US country volume of 3,000+; on 1 Jan 2027 ~23:03 UTC it showed 17,710 with no markets and no country selector (free plan)"
+        },
+        {
+          "at": "2027-01-01T23:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-04T09:00:00Z"
         }
       ],
-      "remaining_action": "WW2 034: recheck vidIQ audience markets for 'tbf avenger'",
+      "remaining_action": "Re-read vidIQ markets for 'tbf avenger' on Chrome 9223",
       "due": "2027-01-05T12:00:00Z",
       "kind": "review",
       "progress": {
@@ -346704,6 +346714,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "vidIQ keyword page for 'tbf avenger' shows top markets (US/UK/CA/AU/IE/NZ in top three) or a US country volume of 3,000+; on 1 Jan 2027 ~23:03 UTC it showed 17,710 with no markets and no country selector (free plan)",
+        "check_at": "2027-01-04T09:00:00Z"
       }
     },
     {
