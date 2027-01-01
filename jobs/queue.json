@@ -337642,21 +337642,34 @@
           "at": "2027-01-01T08:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T08:03Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Inspect the submitted archive candidates and return exact KEEP or FIX findings",
+      "remaining_action": "Inspecting PR #842 at ec41edea and reading HARVEST_HANDOVER_J7672.md",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the P-40 archive pictures, diagrams, spares and remaining gaps",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-01T08:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 842 handover and docs",
+          "Audit provenance, captions and licences",
+          "Verify coverage timing, holds and separations",
+          "Visually inspect NAS stills, crops and spares",
+          "Write review PR and hand off to Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:033"
+      ]
     }
   ],
   "focus": [
