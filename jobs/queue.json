@@ -336404,13 +336404,13 @@
       "stage": "vo",
       "after": "J7670",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2027-01-01T05:50Z",
-      "eta": "2027-01-01T07:50Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
-      "result": "",
+      "result": "parked for Chief: WW2 033 P-40 v03 narration recorded from locked hash 223e72e0 (5,853 cr v01 + 55 cr P01 = 5,908 settled cr, GBP 0, 10k reserve kept, no overage); 60 NAS files verified; ww2 PR #843 + OWB ledger PR #2510 open. Tool-only QA complete (Scribe 98.03% v02 / 97.95% v01, Whisper base.en 95.36% / 95.44%, decode/loudness/tails OK). FLAGGED FOR CHIEF: opening question onset 0:53.0-0:53.5 (>0:45) and residual P01 ASR split (both untouched v01 and spliced v02 on NAS). Worker grants no VO PASS or merge.",
       "history": [
         {
           "at": "2027-01-01T04:45Z",
@@ -336456,6 +336456,11 @@
           "at": "2027-01-01T06:08Z",
           "by": "gemini",
           "what": "step 6 of 6 done: WW2 PR #843 (442f5f95) and sanitized OWB ledger PR #2510 (4484e5e682) opened; 60 NAS files SHA-256 verified"
+        },
+        {
+          "at": "2027-01-01T06:08Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: WW2 033 P-40 v03 narration recorded from locked hash 223e72e0 (5,853 cr v01 + 55 cr P01 = 5,908 settled cr, GBP 0, 10k reserve kept, no overage); 60 NAS files verified; ww2 PR #843 + OWB ledger PR #2510 open. Tool-only QA complete (Scribe 98.03% v02 / 97.95% v01, Whisper base.en 95.36% / 95.44%, decode/loudness/tails OK). FLAGGED FOR CHIEF: opening question onset 0:53.0-0:53.5 (>0:45) and residual P01 ASR split (both untouched v01 and spliced v02 on NAS). Worker grants no VO PASS or merge."
         }
       ],
       "remaining_action": "Parked for independent review and Chief VO ruling (ww2 PR #843, OWB PR #2510)",
