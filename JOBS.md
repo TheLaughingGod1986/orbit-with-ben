@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7644 | mini | open | – | – | for claudecode · assembly · Publish J7563 via Claude Code after privacy review (ea924a27b2) |  |
 | J7645 | mini | open | – | – | 032 picture · chart · WW2 032: repair the ten-item picture review findings |  |
 | J7646 | mini | open (after J7645) | – | – | 032 picture · for claudecode · review · WW2 032: independent recheck of repaired pictures and allocated film |  |
-| J7647 | mini | open | – | – | review · Verify condition for J7637 |  |
+| J7647 | mini | claimed | claudecode | 2027-01-01T03:37Z | review · Verify condition for J7637 |  |
 
 Recently finished:
 
