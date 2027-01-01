@@ -1,5 +1,5 @@
 {
-  "next_id": 7787,
+  "next_id": 7788,
   "jobs": [
     {
       "id": "J0886",
@@ -346637,6 +346637,35 @@
         "macbook",
         "macbook-2"
       ]
+    },
+    {
+      "id": "J7787",
+      "title": "WW2 034: recheck vidIQ audience markets for 'tbf avenger'",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Split from J7783 (Chief ruling J7750, step 4): the audience prerequisite for WW2 034 TBF Avenger is still unknown. J7783 read vidIQ Research > Keywords for 'tbf avenger' on 1 Jan 2027 ~23:03 UTC (free plan, included credits, GBP 0): 17,710 a month, competition 36.4, no top-markets block and no country selector. Evidence: ww2 PR #871, 034 01_Script/J7783_AUDIENCE_EVIDENCE.md (commit 1075bad1). The 17,710 is an unscoped total and is not usMonthly.\n\nObservable condition: vidIQ shows top markets for 'tbf avenger' with US/UK/CA/AU/IE/NZ in the top three, or a country-scoped volume showing the US at 3,000+ a month, using included tools only (vidIQ on Chrome CDP 9223). If proven, update 05_Analytics/scorecard/scores.json WW2:034 topMarkets/usMonthly with provenance in a PR and park the merge for Chief. If still none, record the dated read and hand back to the elected Chief (J7785 lock decision) as audience unknown; unknown is not a pass. Never buy a vidIQ plan (real money = Ben). Script work (J7784 blind read) does not wait on this.\n",
+      "ref": "",
+      "film": "034",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2027-01-01T23:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T23:03Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 034: recheck vidIQ audience markets for 'tbf avenger'",
+      "due": "2027-01-05T12:00:00Z",
+      "kind": "review"
     }
   ],
   "focus": [
