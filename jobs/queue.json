@@ -332809,10 +332809,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-01T00:20Z",
+      "eta": "2027-01-01T02:20Z",
       "created_by": "relay",
       "created_at": "2027-01-01T00:16Z",
       "result": "",
@@ -332826,6 +332826,11 @@
           "at": "2027-01-01T00:19Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (no Claude run for 275 min (heartbeat 2026-12-31T19:42:07Z)); next in its chain: gemini on gemini-4-neon-high"
+        },
+        {
+          "at": "2027-01-01T00:20Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Chief ruling: no VO PASS or second take; wait for non-Gemini audio_input listening (J7626) before Chief VO decision",
@@ -332843,7 +332848,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T00:20Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7632",
