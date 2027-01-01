@@ -335109,16 +335109,21 @@
           "at": "2027-01-01T03:20Z",
           "by": "codex",
           "what": "step 3 of 4 done: Detached verification exited 0: full Scribe and local Whisper transcripts/timings, seven dual-system join checks, clean full decode, loudness/true peaks and NAS master hashes complete. Retained PCM and opening byte-identical; no second takes. Sanitized evidence export and independent-review handoff remain."
+        },
+        {
+          "at": "2027-01-01T03:23Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Repair candidate and all sanitized evidence published: WW2 PR833 head 07626b5bbc82a5d2c5d00124f643cf258c95fd56; billing OWB PR2509 head 672f6ac51c31e323506cf032d40d016b812963f4. Independent non-producer review queued as J7658 for claudecode. Delivery complete only; unresolved ASR differences explicit, no VO PASS/merge, J7653 remains held."
         }
       ],
-      "remaining_action": "Commit and publish the evidence records, then queue an independent review of the remaining word flags",
+      "remaining_action": "Independent reviewer checks the delivered candidate and rules on the remaining word flags",
       "kind": "vo",
       "plain": "Repairs seven flagged sentences while preserving the rest of the narration",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2027-01-01T03:20Z",
+        "at": "2027-01-01T03:23Z",
         "by": "codex",
         "plan": [
           "Check locked inputs and credits",
@@ -335126,7 +335131,7 @@
           "Stitch and verify narration",
           "Commit records and hand off review"
         ],
-        "note": "Detached verification exited 0: full Scribe and local Whisper transcripts/timings, seven dual-system join checks, clean "
+        "note": "Repair candidate and all sanitized evidence published: WW2 PR833 head 07626b5bbc82a5d2c5d00124f643cf258c95fd56; billing "
       },
       "taskKeys": [
         "WW2:031"
