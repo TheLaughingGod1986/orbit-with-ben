@@ -332811,6 +332811,11 @@
           "at": "2027-01-01T00:16Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2027-01-01T00:19Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (no Claude run for 275 min (heartbeat 2026-12-31T19:42:07Z)); next in its chain: gemini on gemini-4-neon-high"
         }
       ],
       "remaining_action": "Verify readiness: Chief ruling: no VO PASS or second take; wait for non-Gemini audio_input listening (J7626) before Chief VO decision",
@@ -332820,7 +332825,15 @@
         "audio_input"
       ],
       "due": "2027-01-01T01:16:55+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J7632",
