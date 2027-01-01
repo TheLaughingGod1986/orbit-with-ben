@@ -406,3 +406,41 @@ Ben asked whether the film score can be checked quickly against clicks and watch
 - **New input noted, not testable here:** today's study of 100 small war channels (ww2 `05_Analytics/SMALL_CHANNEL_BREAKOUTS_2026-12-30.md`) found films told through somebody's eyes break out 41% of the time against 16% for the same channels' other films. None of our own aired titles is that kind, so there is nothing to benchmark. It runs as a film test, not a score point.
 - **Change:** none to `scorecard.py` or `film_score.py`. No dated film's verdict flipped. 0 vidIQ credits.
 - **Next (Fri 1 Jan):** Every Planet at 14 days, Rubber Tanks at 48 hours, and the February subjects scored tonight, with both versions shown side by side.
+
+## 1 Jan 2027, 11:32: how often small channels break out on our subject tells us nothing; no change
+
+- **New reads since 30 Dec:** Every Planet at 14 days (24 views), Rubber Tanks at 48 hours (152 impressions, 3 views), and the magnetic field (14) and Newton's Moon (5) at 28 days. Liberty Ships has 597 views at five and a half days; its 7-day read is on 3 January. That is one new launch read since the last audit, and a change needs three.
+- **Benchmark, same method as 30 Dec:**
+
+  | Topic score against | Films | Rank correlation | One film left out | 30 Dec |
+  |---|---|---|---|---|
+  | 48 h impressions | 46 | +0.45 | +0.42 to +0.52 | +0.44 |
+  | 7-day views | 31 | +0.38 | +0.33 to +0.46 | +0.38 |
+  | 14-day views | 31 | +0.42 | +0.37 to +0.50 | +0.39 |
+  | 28-day views | 26 | +0.11 | +0.02 to +0.20 | +0.21 |
+
+  By channel, 48 h: Orbit +0.57 (25), Field Order History +0.33 (12), History of Science -0.30 (9). The fall at 28 days is mostly Newton's Moon, which scored 6 and had 5 views. On History of Science the score has never pointed the right way.
+- **What the pass mark of 5 does, by 14-day views (31 films):**
+
+  | Topic score | Films | Middle film, 14-day views |
+  |---|---|---|
+  | 0 to 3 | 5 | 12 |
+  | 4 | 14 | 8.5 |
+  | 5 | 4 | 51.5 |
+  | 6 | 8 | 33.5 |
+
+  It keeps six of the best seven and lets through three of the worst sixteen. So it is good at stopping weak subjects and poor at ranking the ones it passes.
+- **Input tested, the breakout rate** (waiting since 7 December): how often films on our subject reached three times their own channel's usual views. Counted for free in the 2,497 films from 118 war channels we already hold, for the 12 Field Order History films that are out.
+
+  | Against | Films | Breakout rate | Topic score | Score with a breakout point |
+  |---|---|---|---|---|
+  | 48 h impressions | 12 | -0.12 | +0.33 | +0.18 |
+  | 7-day views | 10 | -0.07 | +0.47 | +0.51 |
+  | Views to date | 12 | +0.16 | +0.73 | +0.72 |
+
+  **Dropped for the score.** It adds nothing. It is also thin: nine of our twelve subjects appear in six or fewer of those 2,497 films. The two with the most, U-boats (55 films) and the B-29 (18), gave us 92 and 21 views. Counting how rare a subject is on those channels does no better (+0.04 with views to date). Paying vidIQ for the same number is not worth it.
+- **Search out of 3, competition out of 1** (waiting for February): still ahead on the old films, +0.08 at 7 days, +0.10 at 14 and +0.14 at 28, and 0.04 behind on 48-hour impressions. No film from 26 December has a 7-day read yet. The first of the two films it is judged on, *The Fighter Built Too Fast for Its Own Controls*, moved from 2 to 9 January, so its 7-day read is 16 January and the Typhoon's is 26 January. Both still land before 2 February, and the rule written on 30 December stands.
+- **February's subjects score the same both ways:** the Fw 190, Willow Run, the P-40 and the MiG-15 are 6 under either version, so the choice of version holds nothing up.
+- **Records mended:** ten dated films had no video number in `scores.json`, or an old one, so their launch numbers could not reach the Score tab. Rubber Tanks' 48-hour read now counts.
+- **Change:** none to `scorecard.py` or `film_score.py`. No dated film's verdict flipped. 0 vidIQ credits.
+- **Next (Mon 4 Jan):** Liberty Ships at 7 days, the ball turret's first 48 hours. **To test then:** whether History of Science needs its own reading of the score, since it runs backwards there on nine films.
