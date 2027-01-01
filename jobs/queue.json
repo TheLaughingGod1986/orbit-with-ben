@@ -340831,9 +340831,14 @@
           "at": "2027-01-01T12:45Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Uploaded v09 as new Private unscheduled Vle6m5-qpjw (164,693,971 B, HD processed, PT12M29S, 1920x1080 24fps, en-GB caption AUieDaZHQXhUqQniYyMW2ZknvXQVPEOpiFCQhD-KFDUpHhZ2 serving, PLPPi-oWEDYtA pos 20)"
+        },
+        {
+          "at": "2027-01-01T12:49Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Hard-reload verified Vle6m5-qpjw in FOH Studio CDP 9222: SD+HD DONE, AI=Yes, Not MFK, 0 claims, single thumb (4ea5907f), end screen imported from cqA0q-k5l-k (728.708-748.708 s, OK), 10:01 Stuka card (815631605411713309, teaserStartMs 601006, OK)"
         }
       ],
-      "remaining_action": "Finishing Studio checks on Vle6m5-qpjw (AI disclosure, end screen, 10:01 info card, copyright, thumb) before schedule swap",
+      "remaining_action": "Transferring 19 Jan 17:00 London schedule from cqA0q-k5l-k to Vle6m5-qpjw and verifying via Data API + Studio hard reload",
       "due": "2027-01-09T18:00:00Z",
       "kind": "studio",
       "plain": "Swaps the scheduled Hawker Typhoon film for the version Ben has just OK'd",
@@ -340852,9 +340857,9 @@
         "okRef": "board WW2-025"
       },
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2027-01-01T12:45Z",
+        "at": "2027-01-01T12:49Z",
         "by": "gemini",
         "plan": [
           "Verify NAS v09 hash & live cqA0q-k5l-k listing",
@@ -340864,7 +340869,7 @@
           "Carry Studio metadata (end screen/playlist/disclosure/captions/thumb) & verify",
           "Sync ww2 & owb records, open jobs & post thread report"
         ],
-        "note": "Uploaded v09 as new Private unscheduled Vle6m5-qpjw (164,693,971 B, HD processed, PT12M29S, 1920x1080 24fps, en-GB capti"
+        "note": "Hard-reload verified Vle6m5-qpjw in FOH Studio CDP 9222: SD+HD DONE, AI=Yes, Not MFK, 0 claims, single thumb (4ea5907f),"
       },
       "taskKeys": [
         "WW2:025"
