@@ -336299,17 +336299,22 @@
           "at": "2027-01-01T07:19Z",
           "by": "claudecode",
           "what": "step 3 of 7 done: LOC L19/L23 re-fetched OK (transient 0-byte reads; 34/34 masters valid, log ~/_desk/logs/J7667-loc2.log). chain_picture.sh restarted once in tmux J7667-render2: log ~/_desk/logs/J7667-picture.log, done ~/_desk/logs/J7667-picture.done (run-1 files kept as .run1)."
+        },
+        {
+          "at": "2027-01-01T07:24Z",
+          "by": "claudecode",
+          "what": "step 4 of 7 done: Picture v01 rendered + -xerror decode, 31947 frames 1277.883 s, sha ee8271cd; copied to NAS 07_Edit/J7667/picture_v01 with SHA256SUMS (tmux NAS EPERM, copied from session)."
         }
       ],
-      "remaining_action": "Picture v01 render running detached (tmux J7667-render2); then pick an unused Audio Library bed, mix, mux, QA, NAS master",
+      "remaining_action": "Download an unused Audio Library bed (Density & Time ambient candidates), blind audition, mix, mux captions, QA, NAS first cut",
       "due": "2027-01-11T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first cut of the Willow Run film",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 7,
-        "at": "2027-01-01T07:19Z",
+        "at": "2027-01-01T07:24Z",
         "by": "claudecode",
         "plan": [
           "Align narration",
@@ -336320,7 +336325,7 @@
           "Mix and verify",
           "Hand over cut"
         ],
-        "note": "LOC L19/L23 re-fetched OK (transient 0-byte reads; 34/34 masters valid, log ~/_desk/logs/J7667-loc2.log). chain_picture."
+        "note": "Picture v01 rendered + -xerror decode, 31947 frames 1277.883 s, sha ee8271cd; copied to NAS 07_Edit/J7667/picture_v01 wi"
       },
       "taskKeys": [
         "WW2:031"
