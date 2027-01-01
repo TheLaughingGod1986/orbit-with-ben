@@ -338354,9 +338354,14 @@
           "at": "2027-01-01T10:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T10:14Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check the changes and put the cut up for Ben",
+      "remaining_action": "Inspecting PR #850, locating v08/v09 cuts, and checking prior OK and scorecard",
       "due": "2027-01-05T18:00:00Z",
       "kind": "review",
       "plain": "Checks the tidied Hawker Typhoon film and puts it up for Ben to watch",
@@ -338376,12 +338381,20 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T10:13Z",
+        "of": 5,
+        "at": "2027-01-01T10:14Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Locate v08/v09 cuts and PR #850 context",
+          "Run audio, loudness, frame-diff and label checks",
+          "Inspect changed frames, labels and timing",
+          "Update film_scores.json for v09",
+          "Queue Ben's watch (jobs.py awaits) and post report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:025"
+      ]
     },
     {
       "id": "J7684",
