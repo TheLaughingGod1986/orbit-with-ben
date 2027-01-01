@@ -342813,9 +342813,14 @@
           "at": "2027-01-01T16:16Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T16:16Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Packaging panel (gemini): WW2 036 C-47 night-story package",
+      "remaining_action": "Inspecting J7739-review-35b286fd brief, sources, provenance, and thumbnail proofs",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checks whether the C-47 cover and title promise the same story",
@@ -342824,9 +342829,15 @@
         "of": 3,
         "at": "2027-01-01T16:16Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect brief, sources and thumbnails",
+          "Write independent critique",
+          "Open PR and mark job done"
+        ]
+      },
+      "taskKeys": [
+        "WW2:036"
+      ]
     },
     {
       "id": "J7743",
