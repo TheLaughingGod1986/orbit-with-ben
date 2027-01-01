@@ -336915,13 +336915,25 @@
           "at": "2027-01-01T06:41Z",
           "by": "codex",
           "what": "reopened: Chief accepts and has merged PR 2511 as c1ad0349c7; reopen solely for administrative claim and completion of this publication review. J7671 continuation already recorded. No further production work."
+        },
+        {
+          "at": "2027-01-01T06:42Z",
+          "by": "codex",
+          "what": "rerouted to codex: Administrative transfer to elected Chief for closure after accepted PR 2511 merge; Claude Code publication completed. No new worker task."
         }
       ],
       "remaining_action": "Privacy-review and publish J7671's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@5939a5cc80",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J7675",
