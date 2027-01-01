@@ -338561,17 +338561,22 @@
           "at": "2027-01-01T09:42Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Schedule transferred cleanly: hOJWYgeuKvY cleared to Private (publishAt=null) at 09:40:00Z, all 23 FOH uploads checked (0 clash), ROEENxIo3ZE scheduled Private 2027-01-16T17:00:00Z at 09:40:01Z; fresh Studio hard-reload verified Scheduled, AI=Yes, Not MFK, 0 claims, end screen 778-798s, 09:56 card (596007ms -> 9YeKm3e2xto)"
+        },
+        {
+          "at": "2027-01-01T09:43Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Opened WW2 PR #851 (009f6425, pr_checks PASS) and OWB PR #2519 (abcfe8b1ee, test_film_score 21/21 PASS); queued Chief follow-up to merge PRs and update J7503-J7506/J7531 ID refs without reopening holds"
         }
       ],
-      "remaining_action": "Sync WW2 package/status/UPLOADS and OWB film_scores/review PRs, queue Chief ID-ref sync for J7503-J7506/J7531, and post studio_thread receipt",
+      "remaining_action": "Post same-session privacy/publishAt transition record on studio_thread and finish J7687",
       "due": "2027-01-04T18:00:00Z",
       "kind": "studio",
       "plain": "Uploads the corrected fighter film privately and carries its scheduled release across safely",
       "mini_only": true,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2027-01-01T09:42Z",
+        "at": "2027-01-01T09:43Z",
         "by": "gemini",
         "plan": [
           "Inspect Studio & verify gates",
@@ -338581,7 +338586,7 @@
           "Sync OWB/WW2 records & downstream queue jobs",
           "Post thread record & final verification"
         ],
-        "note": "Schedule transferred cleanly: hOJWYgeuKvY cleared to Private (publishAt=null) at 09:40:00Z, all 23 FOH uploads checked ("
+        "note": "Opened WW2 PR #851 (009f6425, pr_checks PASS) and OWB PR #2519 (abcfe8b1ee, test_film_score 21/21 PASS); queued Chief fo"
       },
       "taskKeys": [
         "WW2:024"
