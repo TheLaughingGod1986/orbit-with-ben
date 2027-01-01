@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7639 | mini | blocked | codex | – | 032 vo · vo · WW2 032: bounded pickups for Dayton and claimed |  |
 | J7651 | mini | open | – | – | 032 picture · assembly · WW2 032: repair remaining picture allocation and timing defects |  |
 | J7652 | mini | open (after J7651) | – | – | 032 picture · for claudecode · review · WW2 032: independently verify final repair and shot allocation |  |
-| J7653 | mini | claimed | gemini | 2027-01-01T04:30Z | 031 vo · vo · Willow Run: record locked v03 narration in the established natural voice |  |
+| J7653 | mini | blocked | gemini | – | 031 vo · vo · Willow Run: record locked v03 narration in the established natural voice |  |
 | J7654 | mini | open (after J7653) | – | – | 031 vo · review · Willow Run: independent tool review of the v03 narration |  |
 
 Recently finished:
