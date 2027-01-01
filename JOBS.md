@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7638 | mini | open (after J7637) | – | – | 032 edit · for cursor · qa · `cursor-claude-opus-5-5` · WW2 032 Fw 190: independent check and film score of the first cut |  |
 | J7668 | mini | blocked | claudecode | – | 031 edit · qa · WW2 031 Willow Run: independent check and film score of the first cut |  |
 | J7672 | mini | claimed | codex | 2027-01-01T10:54Z | 033 picture · assembly · WW2 033 P-40: gather the archive photographs, film and diagrams for the locked script |  |
+| J7679 | mini | open (after J7672) | – | – | 033 picture · for gemini · review · WW2 033 P-40: independently review the archive harvest and named coverage gaps | https://github.com/TheLaughingGod1986/ww2-channel/pull/842 |
 
 Recently finished:
 

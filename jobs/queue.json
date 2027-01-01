@@ -1,5 +1,5 @@
 {
-  "next_id": 7679,
+  "next_id": 7680,
   "jobs": [
     {
       "id": "J0886",
@@ -337602,6 +337602,37 @@
         ],
         "note": "Posted J7678 report on studio thread and verified tracker publish"
       }
+    },
+    {
+      "id": "J7679",
+      "title": "WW2 033 P-40: independently review the archive harvest and named coverage gaps",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Review WW2 PR #842 at ec41edea, archive-harvest submission for locked 033 P-40 v03. Read 03_Picture/HARVEST_HANDOVER_J7672.md first. Codex and claudecode gathered this pack, so the reviewer must be a non-gatherer; route to Gemini. Inspect exact NAS still/diagram candidates, repaired P3/P27/W1 crops, and the final ten spares. This is stills/source review, not a listening or moving-film review.\n\nCheck source/identity/licence/caption restrictions against every planned paragraph, six diagram identities, ten distinct unused and relevant spares, <=12-second holds and >=60-second same-ID separation in COVERAGE_ORDERED_J7672_v02.json. Candidate archive share is 61.82%; 178.472 seconds remain explicit gaps in GAPS_J7672_v02.md. The gathering brief expressly asks for lines with no honest picture: assess this as a harvest submission with named gaps, never approve a complete cut or fill gaps with blank cards/proxy faces. Flag concrete source or coverage repairs for the next assembly preparation. Three ASR boundary flags remain (7,53,70).\n\nNo moving-film interval is cleared or counted. F1/F2 are quarantined candidates, item rights Undetermined with parent-series copyright warnings; A4 and P43 are uncounted and P14 excluded. No Hall/House/Momyer proxy face. W1_v03 is a deliberate close portrait retaining face/chin and cropping cap crown, for explicit review. Inspect ten final spare candidates and their unit/context restrictions; P18/P19/P20 are distinct companion-unit exposures, not the 99th. KEEP/FIX with exact items and required repairs, write findings in a WW2 PR, then hand the decision to the current elected Chief. Do not gather more pictures, change narration, build a cut, spend, or touch YouTube. GBP 0.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/842",
+      "film": "033",
+      "stage": "picture",
+      "after": "J7672",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T08:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T08:01Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Inspect the submitted archive candidates and return exact KEEP or FIX findings",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Checks the P-40 archive pictures, diagrams, spares and remaining gaps",
+      "mini_only": true
     }
   ],
   "focus": [
