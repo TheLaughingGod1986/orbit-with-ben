@@ -344075,6 +344075,11 @@
           "at": "2027-01-01T22:10Z",
           "by": "relay",
           "what": "condition verification queued: J7779"
+        },
+        {
+          "at": "2027-01-01T22:16Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-02T06:00:00Z"
         }
       ],
       "remaining_action": "Await J7778 revision and audience evidence, then independently mark and lock the exact script before recording",
@@ -344113,10 +344118,12 @@
         "WW2:036"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX recorded in OWB PR 2533 (2b647ba9c3): blind reader 6.5/10; worker 7/8 is not a lock. J7778 must deliver tightened v03, exact diff/source mapping, counts and reconciled audience evidence, then independent revised-text mark and Chief lock. T1 aircraft-readable thumbnail remains required. No recording approval.",
-        "check_at": "2027-01-01T23:10:07+00:00",
-        "recheck_task": "J7779"
+        "type": "input",
+        "condition": "Still unmet (J7779 check, 1 Jan): J7778 delivered v03 (ww2 PR 881, 5d8bebc7, a046da08, 2,256 words) but audience evidence is NOT reconciled (no country-scoped data; J7780 vidIQ country read still open, cloud-only); no independent revised-text mark of v03 exists; no Chief lock; T1 aircraft-readable thumbnail not delivered. Needs: J7780 result, fresh independent reader mark of v03, Chief lock, T1 thumb. No recording approval.",
+        "check_at": "2027-01-02T06:00:00Z",
+        "last_recheck": "J7779",
+        "checked_at": "2027-01-01T22:16:50+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
