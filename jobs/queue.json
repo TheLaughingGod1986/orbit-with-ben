@@ -334925,9 +334925,14 @@
           "at": "2027-01-01T02:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T02:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for repaired pictures and exact shot timings to pass independent review",
+      "remaining_action": "Check J7651, J7652 and J7649 status for J7637",
       "kind": "review",
       "recheck_of": "J7637",
       "mini_only": true,
@@ -334946,8 +334951,11 @@
         "of": 3,
         "at": "2027-01-01T02:38Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J7637 and its dependencies",
+          "Record recheck on J7637",
+          "Finish and report"
+        ]
       }
     }
   ],
