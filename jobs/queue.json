@@ -338055,13 +338055,13 @@
       "stage": "edit",
       "after": "J7680",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2027-01-01T08:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T08:17Z",
-      "result": "parked for Chief: independent non-builder comparison of WW2 024 P-39 cut v10 (06c84fcc, built by claudecode in J7680 / ww2 PR #849) vs v09 (ac4823dc) complete in OWB PR #2517 (cfe97ab166, jobs/reviews/J7681/REVIEW.md). Tool-only and still-frame checks all PASS: audio byte-identical (37,407 pkts/ADTS/PCM), captions byte-identical (295 pkts/SRT), duration identical (798.000 s, 19,152 frames, decode exit 0), loudness PASS (-14.5 LUFS, -1.8 dBTP), FULL_BUILD_J7680_v10.json label_check PASS (48 labels; active rows of SHOTLIST_FULL_J7680_v12.json also 0 problems), full framemd5 shows exactly 610 diff frames inside 4 closed-GOP windows covering shots 16, 17, 27, 86, 97 plus 3 GOP-tail fringe frames on shot 18 (1920-1922, MAD <=0.17/255, max <=11), 0 diffs outside windows, background pixel parity MAD <=1.06/255, and all 5 changed labels verified clean at 1600x900, 360px and 168px (start/mid/end). Per scorecard small-fix rule, no other checks restarted. Ready for Chief ruling, merge of ww2 PR #849 and OWB PR #2517, and swap of private upload hOJWYgeuKvY before 16 January 2027. GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T08:17Z",
@@ -338122,6 +338122,11 @@
           "at": "2027-01-01T08:56Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: independent non-builder comparison of WW2 024 P-39 cut v10 (06c84fcc, built by claudecode in J7680 / ww2 PR #849) vs v09 (ac4823dc) complete in OWB PR #2517 (cfe97ab166, jobs/reviews/J7681/REVIEW.md). Tool-only and still-frame checks all PASS: audio byte-identical (37,407 pkts/ADTS/PCM), captions byte-identical (295 pkts/SRT), duration identical (798.000 s, 19,152 frames, decode exit 0), loudness PASS (-14.5 LUFS, -1.8 dBTP), FULL_BUILD_J7680_v10.json label_check PASS (48 labels; active rows of SHOTLIST_FULL_J7680_v12.json also 0 problems), full framemd5 shows exactly 610 diff frames inside 4 closed-GOP windows covering shots 16, 17, 27, 86, 97 plus 3 GOP-tail fringe frames on shot 18 (1920-1922, MAD <=0.17/255, max <=11), 0 diffs outside windows, background pixel parity MAD <=1.06/255, and all 5 changed labels verified clean at 1600x900, 360px and 168px (start/mid/end). Per scorecard small-fix rule, no other checks restarted. Ready for Chief ruling, merge of ww2 PR #849 and OWB PR #2517, and swap of private upload hOJWYgeuKvY before 16 January 2027. GBP 0."
+        },
+        {
+          "at": "2027-01-01T09:04Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Parked for Chief ruling, merge of ww2 PR #849 and OWB PR #2517, and private upload swap before 16 Jan",
@@ -338137,19 +338142,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2027-01-01T08:55Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect PR 849 and masters",
-          "Compare audio, duration and unchanged frames",
-          "Run loudness and label_check",
-          "Inspect changed frames and write review"
-        ],
-        "note": "Opened OWB PR #2517 (cfe97ab166, jobs/reviews/J7681/REVIEW.md) and posted thread report; all J7681 tool and still-frame "
-      },
       "for": "gemini",
       "model": "gemini-argon",
       "taskKeys": [
