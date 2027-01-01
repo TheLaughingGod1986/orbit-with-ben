@@ -337951,17 +337951,22 @@
           "at": "2027-01-01T08:25Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-01T08:26Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Step 1 done: ww2 branch claudecode/J7682-cut-v09 (094fc3d0) has SHOT_ALLOCATION_v05.json, label_check PASS 53 labels; D1 at 18.75 s and 85.17 s (66 s apart), Q1 card at 158.54 s"
         }
       ],
-      "remaining_action": "Read the v08 builder and the archive entries for each label",
+      "remaining_action": "Build the step-by-step drawing, rebuild every labelled clip and render cut v09",
       "due": "2027-01-04T18:00:00Z",
       "kind": "assembly",
       "plain": "Tidies the labels and one card in the Hawker Typhoon film",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-01T08:25Z",
+        "at": "2027-01-01T08:26Z",
         "by": "claudecode",
         "plan": [
           "Read v08 build and labels",
@@ -337969,7 +337974,8 @@
           "Render cut v09",
           "Run label, picture, caption, loudness checks",
           "NAS copy and ww2 PR"
-        ]
+        ],
+        "note": "Step 1 done: ww2 branch claudecode/J7682-cut-v09 (094fc3d0) has SHOT_ALLOCATION_v05.json, label_check PASS 53 labels; D1"
       },
       "taskKeys": [
         "WW2:025"
