@@ -334784,15 +334784,20 @@
           "at": "2027-01-01T03:28Z",
           "by": "codex",
           "what": "step 2 of 4 done: Recovered committed repair checkpoint 955682b3: cut01 correction, selected-v02 cut02 and profile v03 already prepared. J7649 resolved KEEP. Checking actual framing before rendering; no producer PASS."
+        },
+        {
+          "at": "2027-01-01T03:35Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Committed d770a05b: source-hashed crop/render plan and paragraph context. Frame audit: 90.18% photos, 8.92s max hold, 60.16s min repeat. Fresh cut02 NAS hash matches. Detached J7651-render uses J7651-render-v02.log/.done after missing-drawtext fix; final render and semantic verification outstanding."
         }
       ],
-      "remaining_action": "Verify source framing and complete the cut02 picture render recipe",
+      "remaining_action": "Finish the detached workprint, verify its frames and source correspondence, and deliver verified NAS evidence",
       "kind": "assembly",
       "plain": "Fixes the remaining aircraft pictures and shot timings before the first cut",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2027-01-01T03:28Z",
+        "at": "2027-01-01T03:35Z",
         "by": "codex",
         "plan": [
           "Inspect prior repairs and narration state",
@@ -334800,7 +334805,7 @@
           "Repair picture allocation and source evidence",
           "Validate and publish review package"
         ],
-        "note": "Recovered committed repair checkpoint 955682b3: cut01 correction, selected-v02 cut02 and profile v03 already prepared. J"
+        "note": "Committed d770a05b: source-hashed crop/render plan and paragraph context. Frame audit: 90.18% photos, 8.92s max hold, 60"
       },
       "taskKeys": [
         "WW2:032"
