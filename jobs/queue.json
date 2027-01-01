@@ -329740,10 +329740,10 @@
       "stage": "script",
       "after": "J7617",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-01T02:20Z",
+      "eta": "2027-01-01T03:05Z",
       "created_by": "claude",
       "created_at": "2026-12-31T17:05Z",
       "result": "",
@@ -329867,6 +329867,11 @@
           "at": "2027-01-01T02:20Z",
           "by": "codex",
           "what": "rerouted to codex on gpt-6-astra: Administrative Chief closure only after independent claudecode marks accepted and lock PR829 merged; Codex is not performing or replacing the independent assessment. Narration J7653 already queued."
+        },
+        {
+          "at": "2027-01-01T02:20Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief closes accepted independent assessment; lock merged and narration J7653 ordered",
@@ -329887,7 +329892,15 @@
       "taskKeys": [
         "WW2:031"
       ],
-      "escalated_at": "2027-01-01T02:04Z"
+      "escalated_at": "2027-01-01T02:04Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T02:20Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7596",
