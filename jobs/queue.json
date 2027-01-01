@@ -334804,15 +334804,20 @@
           "at": "2027-01-01T03:39Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Resumed Codex checkpoint d770a05b (PR835); render still running, not restarted"
+        },
+        {
+          "at": "2027-01-01T03:41Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Checked all 157 shots against cut02 words; plan v02 fixes 4 mismatches (Bf 110 on Fw 190 line, P-51B/Fw 190 swap, F-80 line, 0.56 s flash); audit passes"
         }
       ],
-      "remaining_action": "Codex's detached render J7651-render is at shot 87 of 157; checking fallback photo/line correspondence meanwhile",
+      "remaining_action": "Waiting for v01 render to finish; v02 fix render chained after it",
       "kind": "assembly",
       "plain": "Fixes the remaining aircraft pictures and shot timings before the first cut",
       "progress": {
         "step": 0,
         "of": 5,
-        "at": "2027-01-01T03:39Z",
+        "at": "2027-01-01T03:41Z",
         "by": "claudecode",
         "plan": [
           "Finish detached workprint render",
@@ -334821,7 +334826,7 @@
           "Final decode/timing audit and NAS copy",
           "Update PR and hand to J7652"
         ],
-        "note": "Resumed Codex checkpoint d770a05b (PR835); render still running, not restarted"
+        "note": "Checked all 157 shots against cut02 words; plan v02 fixes 4 mismatches (Bf 110 on Fw 190 line, P-51B/Fw 190 swap, F-80 l"
       },
       "taskKeys": [
         "WW2:032"
