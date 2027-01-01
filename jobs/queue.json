@@ -337033,13 +337033,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2027-01-01T06:44Z",
-      "eta": "2027-01-01T08:44Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T06:41Z",
-      "result": "",
+      "result": "Waiting for: J7675 (Field Order History analytics read SgOLz79Yc6E 48h, claimed by gemini at step 0/4 since 2027-01-01T06:44Z) has imported the strict 2026-12-29..2026-12-30 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2027-01-01T06:46Z: READS.md 48h row pending / No matching dated Studio read; board.json impressions/ctr null; studio_read.json has no entry for SgOLz79Yc6E)",
       "history": [
         {
           "at": "2027-01-01T06:41Z",
@@ -337070,9 +337070,19 @@
           "at": "2027-01-01T06:46Z",
           "by": "macbook-2",
           "what": "step 1 of 4 done"
+        },
+        {
+          "at": "2027-01-01T06:46Z",
+          "by": "macbook-2",
+          "what": "blocked: Waiting for: J7675 (Field Order History analytics read SgOLz79Yc6E 48h, claimed by gemini at step 0/4 since 2027-01-01T06:44Z) has imported the strict 2026-12-29..2026-12-30 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2027-01-01T06:46Z: READS.md 48h row pending / No matching dated Studio read; board.json impressions/ctr null; studio_read.json has no entry for SgOLz79Yc6E)"
+        },
+        {
+          "at": "2027-01-01T06:46Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2027-01-01T07:15:00Z"
         }
       ],
-      "remaining_action": "Verify whether J7675 has imported the strict 29-30 Dec PT Studio read",
+      "remaining_action": "Run FOH 013 SgOLz79Yc6E 48h rules review after J7675 imports 29-30 Dec PT Studio read",
       "due": "2027-01-01T05:00:17Z",
       "kind": "review",
       "plain": "Update the channel's rules from what The Rubber Tanks Built to Fool Germany's first two days taught us",
@@ -337095,6 +337105,11 @@
           "Update RULES.md and LEARNINGS.md",
           "Open PR and report"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J7675 (Field Order History analytics read SgOLz79Yc6E 48h, claimed by gemini at step 0/4 since 2027-01-01T06:44Z) has imported the strict 2026-12-29..2026-12-30 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2027-01-01T06:46Z: READS.md 48h row pending / No matching dated Studio read; board.json impressions/ctr null; studio_read.json has no entry for SgOLz79Yc6E)",
+        "check_at": "2027-01-01T07:15:00Z"
       }
     },
     {
