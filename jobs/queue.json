@@ -343601,13 +343601,13 @@
       "stage": "script",
       "after": "J7751",
       "eta_min": 50,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T21:06Z",
-      "eta": "2027-01-01T21:56Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "",
+      "result": "done",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -343653,6 +343653,11 @@
           "at": "2027-01-01T21:09Z",
           "by": "codex",
           "what": "step 3 of 3 done: Gemini completed 101/101 paragraph checks and 33 exact corrections. Verified all logged replacements match v02 with no extra changes; pr_checks privacy scan clean. Published 4304ec81 to WW2 PR 872."
+        },
+        {
+          "at": "2027-01-01T21:09Z",
+          "by": "codex",
+          "what": "done: done"
         }
       ],
       "remaining_action": "Facts review delivered; script lock remains separate",
