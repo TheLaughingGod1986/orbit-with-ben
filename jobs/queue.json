@@ -333813,16 +333813,28 @@
           "at": "2027-01-01T02:04Z",
           "by": "codex",
           "what": "reopened: Chief review concluded FIX, recorded at PR 825 comment 8270725626. Reopen solely to claim and close this publication review with follow-up J7649; original J7639 stays held."
+        },
+        {
+          "at": "2027-01-01T02:05Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected-Chief review ownership only: publication already performed by Claude Code; no Codex publication retry. Close recorded FIX ruling with corrective dependency J7649."
         }
       ],
       "remaining_action": "Park the PR for the Chief",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "ww2@333516e826",
       "mini_only": true,
       "taskKeys": [
         "WW2:032"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J7642",
