@@ -333463,22 +333463,28 @@
           "at": "2027-01-01T01:10Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-01T01:12Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Locked v05 SHA verified; exact sentences total 506 characters. Live balance 85658; 10000 reserve retained. Conservative 1000 total cap leaves 494 for Scribe/billing margin. Existing NAS offload already running."
         }
       ],
-      "remaining_action": "Verify the locked narration and guarded pickup budget",
+      "remaining_action": "Record the two exact original sentences once each",
       "kind": "vo",
       "plain": "Corrects two unclear words using the original narration sentences",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-01T01:10Z",
+        "at": "2027-01-01T01:12Z",
         "by": "codex",
         "plan": [
           "Verify locked inputs and credit",
           "Record two bounded pickups",
           "Splice and run tool checks",
           "Publish evidence for Chief"
-        ]
+        ],
+        "note": "Locked v05 SHA verified; exact sentences total 506 characters. Live balance 85658; 10000 reserve retained. Conservative "
       },
       "taskKeys": [
         "WW2:032"
