@@ -334677,10 +334677,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2027-01-01T02:57Z",
-      "eta": "2027-01-01T04:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T02:10Z",
       "result": "",
@@ -334764,6 +334764,11 @@
           "at": "2027-01-01T03:05Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: cut02, allocation and chapters committed: ww2 PR #830 head 955682b3; NAS copies hash-verified"
+        },
+        {
+          "at": "2027-01-01T03:05Z",
+          "by": "claudecode",
+          "what": "released: Run 2 (claudecode) in draft ww2 PR #830, branch claudecode/J7651-repair, head 955682b3. J7649 chose v02, so the four authorised cuts are now applied to v02 (420807f1) as a NEW file: NAS 02_Voiceover/fw190_vo_v02_cut02.wav, SHA 54fb8a76e72820a33f170e1f2d55006e43ed5ed9331d1434f822c312e94d7fb6, 1061.86 s, 2417 words. v01, cut01 and v02 are untouched. Exact sample arithmetic; PCM identical to v02 outside the four 20 ms crossfades; words monotonic, in source order, none over a join (02_Voiceover/cut02/J7651_CUT02_TIMING_TEST.json). Paragraph, shot-allocation and chapter times are recomputed on cut02 (03_Picture/J7651/*cut02*): 157 shots, photos 90.2%, longest hold 8.91 s, minimum repeat 60.16 s, F1 unused, opening checks pass. The Section IX chapter now starts at \"Where the German fighter\" because cut3 removed its first paragraph. NAS copies are hash-checked in 02_Voiceover/cut02_J7651/. LEFT: the used photos are harvest_v02 crops at 0.86-1.83 aspect (mostly about 1.25), so each needs a 16:9 framing box checked against its subject before the render. No blind centre crop. Render over cut02 with the harvest_v03 CODE_02/03. Use MiniWork scratch and nohup (tmux NAS writes fail: rsync exit 23). Then J7652. Tool-only; no listening; not a PASS."
         }
       ],
       "remaining_action": "Set a 16:9 framing for each of the ~40 photos used, then render the cut over cut02",
