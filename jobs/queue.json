@@ -341802,9 +341802,14 @@
           "at": "2027-01-01T17:15Z",
           "by": "relay",
           "what": "condition verification queued: J7746"
+        },
+        {
+          "at": "2027-01-01T17:18Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2027-01-02T16:10:00Z"
         }
       ],
-      "remaining_action": "Await J7737 corrected evidence, then Chief re-review; uphold CHANGE on PR 863 head f758f314.",
+      "remaining_action": "Await J7745/J7743 panel cutoff, J7744 synthesis and independent Chief review on J7739/PR #863 (35b286fd, unmerged); J7729 remains held under CHANGE.",
       "due": "2027-01-03T18:00:00Z",
       "kind": "facts",
       "plain": "Checks the story of the D-Day transport pilots, and finds the real photo for the thumbnail test",
@@ -341828,9 +341833,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "J7737 completes independent Gemini corrections and supplies revised PR evidence; then Chief re-reviews sources, distinct eligible photographs and title/photo pairing. CHANGE remains; PR 863 unmerged and no production approval.",
-        "check_at": "2027-01-01T18:15:40+00:00",
-        "recheck_task": "J7746"
+        "condition": "CHANGE remains on WW2 PR #863 (35b286fd, OPEN/unmerged). J7737-J7740 advanced to Chief ruling #8285179690 (J7739 CHANGE): await panel completion (J7745 Claude cloud critique / J7743 cutoff), J7744 synthesis, and independent Chief review before source/package lock or PR #863 merge. Provisional 30 Jan and existing gates stand.",
+        "check_at": "2027-01-02T16:10:00Z",
+        "last_recheck": "J7746",
+        "checked_at": "2027-01-01T17:18:43+00:00",
+        "checked_by": "macbook-2"
       },
       "escalated_at": "2027-01-01T15:53Z"
     },
