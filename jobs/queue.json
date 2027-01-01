@@ -340249,9 +340249,14 @@
           "at": "2027-01-01T19:58Z",
           "by": "codex",
           "what": "step 1 of 3 done: Located exact v02 source commit and all 147 pieces; repair changes only p044 and p086. Existing mix and captions will be preserved."
+        },
+        {
+          "at": "2027-01-01T20:01Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: v03 eafac44f verified on NAS; both final-master stills checked; decode clean, 23914 frames, -15.5 LUFS/-1.5 dBTP. Audio/subtitle packets identical; all video changes confined to p044/p086."
         }
       ],
-      "remaining_action": "Render the two corrected pieces and remux v03",
+      "remaining_action": "Commit the verified v03 repair and hand it to J7767",
       "due": "2027-01-02T18:00:00Z",
       "kind": "qa",
       "plain": "Repairs two small marks in the P-40 film's drawings",
@@ -340270,16 +340275,16 @@
       "for": "codex",
       "model": "gpt-6-astra",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2027-01-01T19:58Z",
+        "at": "2027-01-01T20:01Z",
         "by": "codex",
         "plan": [
           "Inspect the existing render",
           "Repair the two diagram pieces",
           "Verify and hand over v03"
         ],
-        "note": "Located exact v02 source commit and all 147 pieces; repair changes only p044 and p086. Existing mix and captions will be"
+        "note": "v03 eafac44f verified on NAS; both final-master stills checked; decode clean, 23914 frames, -15.5 LUFS/-1.5 dBTP. Audio/"
       }
     },
     {
