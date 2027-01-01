@@ -333997,19 +333997,33 @@
           "at": "2027-01-01T01:39Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T01:39Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "WW2 032: repair the ten-item picture review findings",
+      "remaining_action": "Reading PR #820 review findings (F1-F9), PR #819 manifests/tools, and NAS harvest files",
       "kind": "chart",
       "plain": "Corrects the maps, aircraft diagrams, crops and labels before editing",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2027-01-01T01:39Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect review findings and inputs",
+          "Redraw diagrams with real geography and Fw 190 shapes",
+          "Fix flagged image crops",
+          "Update manifests and labels",
+          "Visual QA of all changed images",
+          "Sync NAS and open WW2 PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7646",
