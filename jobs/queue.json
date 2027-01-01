@@ -338075,7 +338075,7 @@
     {
       "id": "J7684",
       "title": "J7540 FIX: remove incomplete wave totals from scorecard",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Elected Chief codex ruling on J7540, 1 Jan 2027: FIX. PR 2514 is already merged at 913e0c8f8701f4461e726ecad48d1c6908276026, but every saved wave result has coverage.wave.complete=false with pending continuation. scripts/topic_wave.py write_scores explicitly says a bounded wave page never becomes a wave count. scripts/scorecard.py wave strips coverage and displays these as exact counts. The four hand sums reproduce; this is a coverage correction, not rejection of their individual observations.\n\nIn a clean OWB worktree, remove ONLY the four wave objects introduced by PR 2514 on WW2:idea-fw190, WW2:idea-p40, WW2:idea-mig15 and WW2:idea-willowrun, provided they still equal that PR's values (7/949468/7, 8/1037465/5, 5/579608/2, 3/414520/3 respectively). Before PR 2514 all four lacked wave. If a newer independently supported wave exists, preserve it and report. Keep the Willow Run phrases correction and all raw evidence. Update jobs/reviews/J7540/REVIEW.md with this superseding ruling: numbers are observed minimums from bounded searches, not final 90-day totals. Add no points or film approval. Save this ruling with the evidence. Retain the previous Willow Run subject-inclusion decision; this ruling changes coverage acceptance only.\n\nRun existing scorecard/topic_wave tests, inspect diff for unrelated row changes, and return a PR for elected Chief review and merge. Do not change wave/schema/coverage guards, unrelated score fields, or any live listing. No API requests, spending or public-video playback. Immediate corrective records work; no dependency on launch timing. J7540 stays held until this correction and the separate complete-coverage research follow-up have been reviewed.\n",
       "ref": "",
@@ -338095,11 +338095,24 @@
           "at": "2027-01-01T08:28Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2027-01-01T08:29Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2027-01-01T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Restore the four prior wave fields and submit the bounded-count correction for review",
       "kind": "review",
-      "plain": "Corrects the February topic counts while keeping the research evidence"
+      "plain": "Corrects the February topic counts while keeping the research evidence",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J7685",
