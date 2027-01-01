@@ -343944,9 +343944,14 @@
           "at": "2027-01-01T20:15Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T20:15Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Write the full script from the checked facts",
+      "remaining_action": "Reading 039 sources, archive provenance, topic review, and 025 reference",
       "due": "2027-01-08T12:00:00Z",
       "kind": "script",
       "plain": "Writes the script for the film about the men who boarded a sinking U-boat",
@@ -343963,12 +343968,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2027-01-01T20:15Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read 039 sources and pattern",
+          "Draft NARRATION_v01.txt",
+          "Write SCRIPT.md and SOURCES.md",
+          "Run counts and self-check",
+          "Open PR and report"
+        ]
       }
     },
     {
