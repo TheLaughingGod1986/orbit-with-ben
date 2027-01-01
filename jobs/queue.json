@@ -343861,13 +343861,13 @@
       "stage": "script",
       "after": "J7754",
       "eta_min": 50,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T21:14Z",
-      "eta": "2027-01-01T22:04Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "",
+      "result": "Gemini independent review and exact v02 fixes submitted in WW2 PR 879 (stacked on script PR 873), commit 858dbb4d. Seven material and 37 precision fixes; 93 paragraphs covered; 2974 words, 17040 chars, script_score 6/6. No second facts check required for exact fixes per brief. Script lock remains separate; GBP 0.",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -343913,6 +343913,11 @@
           "at": "2027-01-01T21:16Z",
           "by": "codex",
           "what": "step 3 of 3 done: Gemini findings and v02 committed 858dbb4d and published; 93 paragraphs covered, 44 corrected, script_score 6/6, 17040 characters."
+        },
+        {
+          "at": "2027-01-01T21:17Z",
+          "by": "codex",
+          "what": "done: Gemini independent review and exact v02 fixes submitted in WW2 PR 879 (stacked on script PR 873), commit 858dbb4d. Seven material and 37 precision fixes; 93 paragraphs covered; 2974 words, 17040 chars, script_score 6/6. No second facts check required for exact fixes per brief. Script lock remains separate; GBP 0."
         }
       ],
       "remaining_action": "Chief to review corrected narration for script lock",
@@ -343934,7 +343939,8 @@
       },
       "taskKeys": [
         "WW2:036"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/879"
     },
     {
       "id": "J7756",
