@@ -335789,18 +335789,23 @@
           "at": "2027-01-01T05:07Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Visually verified 1s frames on F1 (TF 1-3681, 58.5s clean RAF-marked Fw 190 air-to-air, Sept 1943 UK Crown expired + US War Dept PD), NASA X-1 (12.5-16s B-29 drop + rocket flight, copied & hashed on NAS), and F2 (Wright Field May 1944 takeoff/landing). Cancelled slow NAID 65009 download; awaiting SFP-157 (1024x576)"
+        },
+        {
+          "at": "2027-01-01T05:10Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Visually inspected all 45 IN/MID/OUT frames for 15 clips (M01-M15, 118.5s total) across 4 Rule-5-cleared reels (F1, F2, F4 NASA X-1, F5 USAAF SFP-157); copied reels and verification sheets to NAS with SHA-256 hashes"
         }
       ],
-      "remaining_action": "Waiting for USAAF SFP-157 download to finish, then inspecting P-51B/1944 combat sequences and finalizing clip ledger",
+      "remaining_action": "Writing provenance manifest, clip ledger, and opening ww2 pull request",
       "due": "2027-01-03T18:00:00Z",
       "for": "gemini",
       "kind": "assembly",
       "plain": "Looks for more real moving film for the Fw 190 film",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2027-01-01T05:07Z",
+        "at": "2027-01-01T05:10Z",
         "by": "gemini",
         "plan": [
           "Inspect 032 script & existing footage",
@@ -335809,7 +335814,7 @@
           "Verify rights, trim/log clips with hashes & lines",
           "Open ww2 PR & report"
         ],
-        "note": "Visually verified 1s frames on F1 (TF 1-3681, 58.5s clean RAF-marked Fw 190 air-to-air, Sept 1943 UK Crown expired + US "
+        "note": "Visually inspected all 45 IN/MID/OUT frames for 15 clips (M01-M15, 118.5s total) across 4 Rule-5-cleared reels (F1, F2, "
       },
       "taskKeys": [
         "WW2:032"
