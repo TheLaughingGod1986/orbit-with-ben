@@ -344356,24 +344356,29 @@
           "at": "2027-01-01T20:56Z",
           "by": "codex",
           "what": "step 2 of 3 done: Gemini completed 96-paragraph audit, all 42 numerical rows and 18 quote entries; 43 paragraphs flagged and v02 supplied. Validation caught remaining Warsaw count and scope wording; Gemini is correcting those exact lines."
+        },
+        {
+          "at": "2027-01-01T21:00Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Completed Gemini audit and targeted corrections; v02 is 2981 words. PR 877 updated at d9e18c21, CI green; privacy, coverage and exact-change-log checks passed."
         }
       ],
-      "remaining_action": "Validate final corrected narration, commit the review and update script PR 877",
+      "remaining_action": "J7765 independently marks v02 before recording; J7764 facts check is complete",
       "due": "2027-01-10T12:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks every fact in the script about the B-17 tail gunners",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2027-01-01T20:56Z",
+        "at": "2027-01-01T21:00Z",
         "by": "codex",
         "plan": [
           "Read script and ruling",
           "Gemini independent source check",
           "Validate findings and publish review"
         ],
-        "note": "Gemini completed 96-paragraph audit, all 42 numerical rows and 18 quote entries; 43 paragraphs flagged and v02 supplied."
+        "note": "Completed Gemini audit and targeted corrections; v02 is 2981 words. PR 877 updated at d9e18c21, CI green; privacy, cover"
       },
       "taskKeys": [
         "WW2:038"
