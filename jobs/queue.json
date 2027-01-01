@@ -340054,9 +340054,14 @@
           "at": "2027-01-01T11:26Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: render_picture_v02.py splits shot 114 at 936.56 s so its label stops at the last-20-s mark; label_check PASS 98; chained run ~/_desk/logs/J7701-v02.log/.done"
+        },
+        {
+          "at": "2027-01-01T11:28Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Also fixed the G12 label: Commons says P-39Q-1 42-19447, not P-39N, so it now reads 'Bell P-39 Airacobra'; label_check PASS 98. Chain restarted with the new label"
         }
       ],
-      "remaining_action": "Picture v02 rendering detached (reusing v01 pieces), then hold/repeat check and mix v02",
+      "remaining_action": "Picture v02 rendering detached, then hold/repeat check and mix v02",
       "due": "2027-01-09T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -340065,7 +340070,7 @@
       "progress": {
         "step": 0,
         "of": 4,
-        "at": "2027-01-01T11:26Z",
+        "at": "2027-01-01T11:28Z",
         "by": "claudecode",
         "plan": [
           "Drop shot 114 label in last 20 s (picture v02)",
@@ -340073,7 +340078,7 @@
           "Mix v02 + sfx_kit + decode to NAS",
           "ww2 PR and done"
         ],
-        "note": "render_picture_v02.py splits shot 114 at 936.56 s so its label stops at the last-20-s mark; label_check PASS 98; chained"
+        "note": "Also fixed the G12 label: Commons says P-39Q-1 42-19447, not P-39N, so it now reads 'Bell P-39 Airacobra'; label_check P"
       },
       "taskKeys": [
         "WW2:033"
