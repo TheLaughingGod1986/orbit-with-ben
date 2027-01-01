@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7707 | mini | blocked | codex | – | review · J7692 private follow-up: readouts | J7692 |
 | J7708 | mini | blocked | codex | – | review · J7692 private follow-up: brief | J7692 |
 | J7712 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J7714 | any | open | – | – | 031 upload · chief · WW2 031 Willow Run: merge J7710 v02 listing package and upload PR #859 (a8oLsW2XmUc) |  |
+| J7714 | any | claimed | codex | 2027-01-01T15:23Z | 031 upload · chief · WW2 031 Willow Run: merge J7710 v02 listing package and upload PR #859 (a8oLsW2XmUc) |  |
 
 Recently finished:
 
