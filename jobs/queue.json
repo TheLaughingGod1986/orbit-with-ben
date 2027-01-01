@@ -1,5 +1,5 @@
 {
-  "next_id": 7630,
+  "next_id": 7631,
   "jobs": [
     {
       "id": "J0886",
@@ -332686,6 +332686,35 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J7630",
+      "title": "HOS 013: reconcile pinned-question evidence and repair only if needed",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling by elected codex, 1 Jan 2027, J7629. HOS 013 bJkyjRru668. Verify the existing channel question UgyacSTSqzRidzZgJ2Z4AaABAg: Would you have published early, or waited until you had more evidence?\nEvidence conflicts: J6776 recorded successful pin action (HTTP 200, STATUS_SUCCEEDED, FEEDBACK_PIN, pinned badge immediately), then known missing badge after reload. J7629 six-hour read reports pinnedCommentBadge null and Pin menu. Determine actual pin state using fresh HOS Studio and authoritative response evidence; absence of reload badge alone is insufficient. Reuse tab via cdp_tabs; verify HOS account (previous worker used 9224, not the brief's 9222).\nChief authorizes pinning this existing exact comment if genuinely unpinned. No duplicate comment, no unpin toggle, no other public edits. Preserve title, description, thumbnail test, visibility and schedule. No spend or Shorts scheduling. Save response and readback evidence; explain any persistent Studio display ambiguity honestly. Record resolution with launch_check.py note in a clean worktree/PR, preserving the historical six-hour reading. Report on HOS desk and job. J7629 remains held pending this evidence. J6773 already owns 48h metrics at 2027-01-02T18:10Z; do not duplicate or change its date. No packaging decision from zero impressions.\n",
+      "ref": "",
+      "film": "013",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T00:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T00:14Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify actual pinned state against conflicting receipts",
+      "kind": "studio",
+      "plain": "Verify the Darwin question is pinned and fix it if needed"
     }
   ],
   "focus": [
