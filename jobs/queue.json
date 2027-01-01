@@ -338645,9 +338645,14 @@
           "at": "2027-01-01T09:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T09:08Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Monthly channel improvement review: Orbit With Ben — 2026-12",
+      "remaining_action": "Locating prior Nov 2026 OWB review and inventorying 2026-12 analytics sources",
       "kind": "review",
       "backlog": "monthly-improvement-owb",
       "report_month": "2026-12",
@@ -338663,11 +338668,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2027-01-01T09:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inventory evidence and fetch YTA",
+          "Compute Dec vs Nov scorecards and cohorts",
+          "Assess Dec experiments and what worked/failed",
+          "Write private report, appendix and evidence index",
+          "Queue linked Chief review job and verify outputs",
+          "Post safe handoff report and complete J7690"
+        ]
       }
     }
   ],
