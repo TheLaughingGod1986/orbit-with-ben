@@ -340836,9 +340836,14 @@
           "at": "2027-01-01T12:49Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Hard-reload verified Vle6m5-qpjw in FOH Studio CDP 9222: SD+HD DONE, AI=Yes, Not MFK, 0 claims, single thumb (4ea5907f), end screen imported from cqA0q-k5l-k (728.708-748.708 s, OK), 10:01 Stuka card (815631605411713309, teaserStartMs 601006, OK)"
+        },
+        {
+          "at": "2027-01-01T12:50Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Schedule swapped atomically: cqA0q-k5l-k private+2027-01-19T17:00:00Z -> private+null (12:49:19Z, HTTP 200); 0 clashes across 23 FOH uploads; Vle6m5-qpjw private+null -> private+2027-01-19T17:00:00Z (12:49:21Z, HTTP 200). Hard-reload verified in FOH Studio CDP 9222 (12:49:50Z): Vle6m5-qpjw Scheduled, cqA0q-k5l-k Private."
         }
       ],
-      "remaining_action": "Transferring 19 Jan 17:00 London schedule from cqA0q-k5l-k to Vle6m5-qpjw and verifying via Data API + Studio hard reload",
+      "remaining_action": "Writing ww2 & owb records, creating PRs, posting thread report, and queuing Chief merge follow-up",
       "due": "2027-01-09T18:00:00Z",
       "kind": "studio",
       "plain": "Swaps the scheduled Hawker Typhoon film for the version Ben has just OK'd",
@@ -340857,9 +340862,9 @@
         "okRef": "board WW2-025"
       },
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2027-01-01T12:49Z",
+        "at": "2027-01-01T12:50Z",
         "by": "gemini",
         "plan": [
           "Verify NAS v09 hash & live cqA0q-k5l-k listing",
@@ -340869,7 +340874,7 @@
           "Carry Studio metadata (end screen/playlist/disclosure/captions/thumb) & verify",
           "Sync ww2 & owb records, open jobs & post thread report"
         ],
-        "note": "Hard-reload verified Vle6m5-qpjw in FOH Studio CDP 9222: SD+HD DONE, AI=Yes, Not MFK, 0 claims, single thumb (4ea5907f),"
+        "note": "Schedule swapped atomically: cqA0q-k5l-k private+2027-01-19T17:00:00Z -> private+null (12:49:19Z, HTTP 200); 0 clashes a"
       },
       "taskKeys": [
         "WW2:025"
