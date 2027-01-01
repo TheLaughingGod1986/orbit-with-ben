@@ -343407,10 +343407,10 @@
       "stage": "script",
       "after": "J7748",
       "eta_min": 50,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2027-01-01T20:12Z",
-      "eta": "2027-01-01T21:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
       "result": "",
@@ -343434,6 +343434,11 @@
           "at": "2027-01-01T20:14Z",
           "by": "codex",
           "what": "step 1 of 3 done: Draft located on PR 871; isolated worktree prepared; Gemini source check started in tmux J7749-gemini."
+        },
+        {
+          "at": "2027-01-01T20:15Z",
+          "by": "codex",
+          "what": "released: Gemini attempt ended without output: headless command permission denied. Automatic approval review rejected restart permissions as too broad (python3 and curl). No reviewer remains running. Worktree /Volumes/MiniWork/scratch/j7749-facts branch codex/j7749-facts based on PR 871 retained. Next run needs narrowly configured Gemini source-reading permissions, then complete facts review and publication. No PASS."
         }
       ],
       "remaining_action": "Gemini checks linked sources; then validate findings and publish",
