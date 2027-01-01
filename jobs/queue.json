@@ -1,5 +1,5 @@
 {
-  "next_id": 7776,
+  "next_id": 7777,
   "jobs": [
     {
       "id": "J0886",
@@ -345559,6 +345559,35 @@
           "Post studio thread report"
         ]
       }
+    },
+    {
+      "id": "J7776",
+      "title": "WW2 035: tighten USS Texas after blind reader FIX",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief decision, codex, 1 Jan 2027, continuation of J7753 after completed J7772: FIX, v03 not locked. Prior ruling 8291193771 remains valid as revision authority only. Work from owner WW2 PR 880 head 6a53deedcbd7f23a104c9f9aaba4c9cf12d5309e; narration SHA 613d75621cb3f61867bc7f8d82a0c1018b408764fc83bfd411efbd51051b7365. Read OWB a7a4e174 jobs/reviews/J7772/BLIND_OUTPUT.md and REVIEW.md; blind reader 6/10. Preserve v01-v03.\nProduce NARRATION_v04.txt, aligned SCRIPT.md/SOURCES.md and an exact change log. One bounded tightening round, no new historical facts. Retain locked title and exact question in ww2 05_Analytics/search_research/2027-01-01_RULINGS.md. No Eddleman interview, no invented viewpoint, no changes to quotes. Scope:\n1. Apply blind fixes 2 and 3 verbatim: replace officer roll call with Spear and Christensen, cut duplicate control inventory.\n2. Remove only the opening sentence 'That was what it was like when the shell hit.' from L007; preserve exact locked question. This removes the false early conclusion and gives the question more timing margin. Measure onset and completion at 130/140/150 wpm; shorten redundant opening detail if completion still exceeds 45 seconds at 140, documenting exact wording. Do not change the title or locked question.\n3. Do not adopt blind fix 4 as a complete removal: move the once-only epistemic disclosure to the first transition outside Spear's observation and shorten it accurately, preserving that Baker/Cabanillas records supply those events. Do not imply Spear saw events he did not.\n4. Remove the two telegraphing sentences 'Keep that armoured room in mind. Soon, the whole ship will depend on it.' and 'Remember that lost paint. It returns at the worst hour of the day.' Keep both concrete plants and their payoffs.\n5. Apply blind fixes 6, 8, 12, 14, 15 and 16 as proposed, subject to checking each compressed claim against existing source rows. Preserve uncertainty that the dud's entry time is unknown and the near-miss connection is a belief, not established fact. Retain actual casualty timing and Sturdevant account limitations.\n6. Do not apply blind fixes 1, 10, 11, 13 or 17 wholesale: preserve locked question, at least four exact sourced quotes, second question before first answer, and answer by name. Trim the recap beginning 'Look at what the crew faced now' while preserving the second question about escape and the unexploded shell. Retain the single explicit answer sentence after the telephone passage but cut the following repeated machinery-summary paragraph beginning 'The armoured room under the floor caught the blast'. Keep the final title echo brief and human, without asserting Spear witnessed later disposal.\n7. Do not pad to the earlier 2600-word target: this Chief scope permits a shorter draft under FORMULA.md's story-before-length rule. Record word/character counts, estimated runtime, question and payoff positions; aim at the existing 75-87% last-answer window, flag conflicts rather than manipulating timings. Keep <=19500 characters. Preserve source/diagram per beat, first-300/1200-word audit and privacy checks.\nPublish a reviewable candidate in an isolated branch based on PR 880; never overwrite earlier narration or merge. No VO, generation, spending or script lock. Return exact hashes and source-linked changes. The dependent independent review handles facts and formal marks: do not mark your own writing. GBP 0.\n",
+      "ref": "",
+      "film": "035",
+      "stage": "script",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T22:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T22:01Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write v04 from the approved bounded edits, align sources and picture cues, publish exact candidate",
+      "kind": "script",
+      "plain": "Removes the slow introductions and repeated explanations from the USS Texas script"
     }
   ],
   "focus": [
