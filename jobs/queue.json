@@ -333458,19 +333458,31 @@
           "at": "2027-01-01T01:10Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T01:10Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Record and verify two original-sentence pickups within the current voice plan",
+      "remaining_action": "Verify the locked narration and guarded pickup budget",
       "kind": "vo",
       "plain": "Corrects two unclear words using the original narration sentences",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T01:10Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify locked inputs and credit",
+          "Record two bounded pickups",
+          "Splice and run tool checks",
+          "Publish evidence for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7640",
