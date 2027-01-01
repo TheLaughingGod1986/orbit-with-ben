@@ -334002,15 +334002,20 @@
           "at": "2027-01-01T01:39Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-01T01:41Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Inspected PR #820 findings F1-F9, PR #819 manifests/tools, NAS Natural Earth ne_50m_land.geojson, Fw 190 reference photos C06/N00, and flagged crops/labels."
         }
       ],
-      "remaining_action": "Reading PR #820 review findings (F1-F9), PR #819 manifests/tools, and NAS harvest files",
+      "remaining_action": "Redrawing CODE_01-CODE_05 with Natural Earth coastlines, true Fw 190 side/planform geometry, and sourced speed altitudes",
       "kind": "chart",
       "plain": "Corrects the maps, aircraft diagrams, crops and labels before editing",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2027-01-01T01:39Z",
+        "at": "2027-01-01T01:41Z",
         "by": "gemini",
         "plan": [
           "Inspect review findings and inputs",
@@ -334019,7 +334024,8 @@
           "Update manifests and labels",
           "Visual QA of all changed images",
           "Sync NAS and open WW2 PR"
-        ]
+        ],
+        "note": "Inspected PR #820 findings F1-F9, PR #819 manifests/tools, NAS Natural Earth ne_50m_land.geojson, Fw 190 reference photo"
       },
       "taskKeys": [
         "WW2:032"
