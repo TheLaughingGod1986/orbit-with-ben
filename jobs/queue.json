@@ -343407,10 +343407,10 @@
       "stage": "script",
       "after": "J7748",
       "eta_min": 50,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2027-01-01T21:03Z",
-      "eta": "2027-01-01T21:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
       "result": "",
@@ -343454,6 +343454,11 @@
           "at": "2027-01-01T21:05Z",
           "by": "codex",
           "what": "step 1 of 3 done: Existing isolated draft recovered. Gemini retry running in tmux J7749-retry with named-input read permissions; log /Users/benjaminoats/_desk/logs/J7749-retry.log and completion /Users/benjaminoats/_desk/logs/J7749-retry.done. No duplicate reviewer."
+        },
+        {
+          "at": "2027-01-01T21:05Z",
+          "by": "codex",
+          "what": "released: Detached Gemini check: tmux J7749-retry; /Users/benjaminoats/_desk/logs/J7749-retry.log; /Users/benjaminoats/_desk/logs/J7749-retry.done. Missing done means running: do not restart. Worktree /Volumes/MiniWork/scratch/j7749-facts branch codex/j7749-facts. Validate findings and corrections before publication; no PASS."
         }
       ],
       "remaining_action": "Await Gemini findings, validate coverage and publish review",
