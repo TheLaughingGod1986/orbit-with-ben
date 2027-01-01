@@ -336227,10 +336227,10 @@
       "stage": "edit",
       "after": "J7665",
       "eta_min": 240,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2027-01-01T06:25Z",
-      "eta": "2027-01-01T10:25Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
       "result": "",
@@ -336264,6 +336264,11 @@
           "at": "2027-01-01T06:35Z",
           "by": "claudecode",
           "what": "step 3 of 7 done: Steps 1-3 done: plan_v01 189 shots 92.9% archive, review fixes 1-9 applied, CODE_04 rebuilt by month, captions 283 cues verbatim (2855 words); ww2 PR #846. Picture render chained detached behind LOC master downloads."
+        },
+        {
+          "at": "2027-01-01T06:35Z",
+          "by": "claudecode",
+          "what": "released: Run 1 (claudecode): ww2 PR #846 branch claudecode/J7667-willow-run-first-cut (on harvest #844 head), HANDOFF 07_Edit/J7667/HANDOFF.md. Detached, do NOT start second copies: (1) tmux J7667-loc LOC master u.tif swap, log ~/_desk/logs/J7667-loc.log, done file ~/_desk/logs/J7667-loc.done; (2) nohup chain_picture.sh waits for (1) then renders picture v01 + VO into /Volumes/MiniWork/scratch/J7667/render_v01 and copies to NAS 07_Edit/J7667/picture_v01, log ~/_desk/logs/J7667-picture.log, done ~/_desk/logs/J7667-picture.done (missing = running). Next: all local Audio Library beds are used or rejected, so download a new calm no-drums bed from FOH Studio Audio Library (9222), blind agy audition, mix_music_bed.py (-2.6 dB limiter wrapper), mux captions_v01.srt, checks, NAS first_cut_v01, then J7668. F4 reel is 1945 not 1943 (label has no year)."
         }
       ],
       "remaining_action": "Let the detached picture render finish, then find an unused Audio Library bed and mix",
