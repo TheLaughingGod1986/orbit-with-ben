@@ -334710,24 +334710,27 @@
           "at": "2027-01-01T02:36Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T02:36Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Render the provisional picture cut (harvest_v03 diagrams), then J7649/v02 rebase or typed wait on J7649",
+      "remaining_action": "Inspect source inputs and current narration dependency",
       "kind": "assembly",
       "plain": "Fixes the remaining aircraft pictures and shot timings before the first cut",
       "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2027-01-01T02:29Z",
-        "by": "claudecode",
+        "step": 0,
+        "of": 4,
+        "at": "2027-01-01T02:36Z",
+        "by": "codex",
         "plan": [
-          "Correct cut01 word/EDL times",
-          "Remove reel F1 + reallocate beats",
-          "Redraw CODE_02/03 vs NHHC ref",
-          "Per-shot timing audit on cut01",
-          "Render, NAS copy, PR, J7649 dependency"
-        ],
-        "note": "Steps 1-4 done in draft ww2 PR #830 (head aeeb2606); NAS copies hash-verified"
+          "Inspect inputs",
+          "Repair picture allocation",
+          "Correct timing metadata",
+          "Verify and hand over"
+        ]
       },
       "taskKeys": [
         "WW2:032"
