@@ -122,7 +122,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7785 | any | open (after J7784) | – | – | 034 script · chief · WW2 034: decide final script lock after revision and blind read |  |
 | J7787 | mini | blocked | claudecode | – | 034 script · review · WW2 034: recheck vidIQ audience markets for 'tbf avenger' |  |
 | J7794 | mini | blocked | gemini | – | 039 script · for gemini · review · WW2 039: dated audience prerequisite hold for 'u-505' (topMarkets/usMonthly) |  |
-| J7796 | mini | open (after J7792) | – | – | 039 script · script · WW2 039: tighten flashback and rescue attribution after J7792 |  |
+| J7796 | mini | claimed | macbook-2 | 2027-01-02T01:47Z | 039 script · script · WW2 039: tighten flashback and rescue attribution after J7792 |  |
 | J7797 | mini | open (after J7796) | – | – | 039 script · review · WW2 039: focused facts and fresh script read after second revision |  |
 | J7798 | mini | open (after J7797) | – | – | 039 script · chief · WW2 039: final lock decision after second revision and audience evidence |  |
 
