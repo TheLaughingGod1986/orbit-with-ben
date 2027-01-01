@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7663 | mini | claimed | gemini | 2027-01-01T05:59Z | 032 picture · for gemini · assembly · WW2 032 Fw 190: find more cleared moving film |  |
 | J7664 | mini | open (after J7663) | – | – | 031 picture · for gemini · assembly · WW2 031 Willow Run: gather the archive photographs, film and diagrams for the locked script |  |
 | J7665 | mini | open (after J7664) | – | – | 031 picture · review · WW2 031 Willow Run: independent picture review of the harvest and diagrams |  |
-| J7666 | mini | open | – | – | 031 thumbs · for codex · thumb · WW2 031 Willow Run: three thumbnails for the locked title |  |
+| J7666 | mini | claimed | codex | 2027-01-01T06:36Z | 031 thumbs · for codex · thumb · WW2 031 Willow Run: three thumbnails for the locked title |  |
 | J7667 | mini | open (after J7665) | – | – | 031 edit · assembly · WW2 031 Willow Run: first cut on the passed narration |  |
 | J7668 | mini | open (after J7667) | – | – | 031 edit · qa · WW2 031 Willow Run: independent check and film score of the first cut |  |
 | J7670 | mini | open (after J7669) | – | – | 033 sources · for codex · facts · WW2 033 P-40: check the new lines in v03 and confirm the lock conditions |  |
