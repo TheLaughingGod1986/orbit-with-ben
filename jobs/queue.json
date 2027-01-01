@@ -343559,13 +343559,13 @@
       "stage": "script",
       "after": "J7749",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2027-01-01T22:37Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "parked for Chief: OWB PR #2535 (1453c5fa71, jobs/reviews/J7750/REVIEW.md) delivers non-writer first score 10/10 (topic 6/6, title 2/2, thumb idea 2/2) and script mark 7/8 no 0 (opening 1, question 2, people 2, payoff 2) on WW2 034 NARRATION_v02.txt (ww2 PR #871 commit d5e5a0b5, SHA f3cb35af, 2,489 words, 13,578 newline-stripped chars / 13,748 strip chars, 6/6 script_score). Primary leave line L103 (secondary cliffs L013, L041); 6 exact zero-new-facts fixes F1-F6 tighten projected v03 to 2,301 words / 12,545 newline-stripped chars (15:20 @150 wpm, 6/6 script_score, projected 8/8). Chief decides F1-F6/v03 + SCRIPT.md/D1/D2/end-screen alignment on PR #871, arranges fresh second-opinion reader (not claudecode/codex/gemini), and locks before recording. GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -343606,6 +343606,11 @@
           "at": "2027-01-01T22:45Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: OWB PR #2535 (1453c5fa71, jobs/reviews/J7750/REVIEW.md) delivers non-writer first score 10/10 (topic 6/6, title 2/2, thumb idea 2/2) and script mark 7/8 no 0 (opening 1, question 2, people 2, payoff 2) on WW2 034 NARRATION_v02.txt (ww2 PR #871 commit d5e5a0b5, SHA f3cb35af, 2,489 words, 13,578 newline-stripped chars / 13,748 strip chars, 6/6 script_score). Primary leave line L103 (secondary cliffs L013, L041); 6 exact zero-new-facts fixes F1-F6 tighten projected v03 to 2,301 words / 12,545 newline-stripped chars (15:20 @150 wpm, 6/6 script_score, projected 8/8). Chief decides F1-F6/v03 + SCRIPT.md/D1/D2/end-screen alignment on PR #871, arranges fresh second-opinion reader (not claudecode/codex/gemini), and locks before recording. GBP 0."
+        },
+        {
+          "at": "2027-01-01T22:53Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded and merged in PR 2535 at 33340030fd4e86a117a0f225a5f85a1f1f7d42b5; reopen solely to claim and close the completed review. Follow-ups J7783-J7785 retain all recording gates."
         }
       ],
       "remaining_action": "Parked for Chief ruling on OWB PR #2535",
@@ -343613,19 +343618,6 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Marks the script about the Midway torpedo plane before it is recorded",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2027-01-01T22:44Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect script PR, facts check and topic score",
-          "Mark first score (topic, title, thumbnail)",
-          "Stranger-read and mark narration",
-          "Post review and park J7750 for Chief"
-        ],
-        "note": "OWB PR #2535 opened and posted on studio thread; parking J7750 for Chief"
-      },
       "taskKeys": [
         "WW2:034"
       ]
