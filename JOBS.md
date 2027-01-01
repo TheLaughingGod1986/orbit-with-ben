@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7726 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: 48-hour Studio read |  |
 | J7729 | any | blocked | claudecode | – | 036 sources · facts · WW2 036 C-47 Skytrain on D-Day: check the true story, sources and photographs |  |
 | J7730 | any | blocked | gemini | – | 037 sources · facts · WW2 037 M18 Hellcat at Arracourt: check the true story, sources and photographs |  |
-| J7732 | any | open | – | – | 039 sources · facts · WW2 039 U-505 and the boarding party: check the true story, sources and photographs |  |
+| J7732 | any | claimed | macbook | 2027-01-01T16:04Z | 039 sources · facts · WW2 039 U-505 and the boarding party: check the true story, sources and photographs |  |
 | J7735 | cloud | open | – | – | review · Field Order History: second February subject search (seven films, 13 to 27 February) |  |
 | J7736 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J7737 | gemini | claimed | gemini | 2027-01-01T17:04Z | 036 sources · facts · WW2 036: correct C-47 evidence and thumbnail pairing after Chief review |  |
