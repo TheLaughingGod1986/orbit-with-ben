@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7725 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: launch readback, pinned comment and Facebook link |  |
 | J7726 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: 48-hour Studio read |  |
 | J7727 | any | claimed | macbook-2 | 2027-01-01T15:32Z | 034 sources · facts · WW2 034 TBF Avenger at Midway: check the true story, sources and photographs |  |
-| J7728 | any | open | – | – | 035 sources · facts · WW2 035 USS Texas off Cherbourg: check the true story, sources and photographs |  |
+| J7728 | any | claimed | macbook | 2027-01-01T15:32Z | 035 sources · facts · WW2 035 USS Texas off Cherbourg: check the true story, sources and photographs |  |
 | J7729 | any | open | – | – | 036 sources · facts · WW2 036 C-47 Skytrain on D-Day: check the true story, sources and photographs |  |
 | J7730 | any | open | – | – | 037 sources · facts · WW2 037 M18 Hellcat at Arracourt: check the true story, sources and photographs |  |
 | J7731 | any | open | – | – | 038 sources · facts · WW2 038 B-17 tail gunner: check the true story, sources and photographs |  |
