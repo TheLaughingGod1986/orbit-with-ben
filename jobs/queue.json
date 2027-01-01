@@ -332446,9 +332446,14 @@
           "at": "2027-01-01T00:16Z",
           "by": "relay",
           "what": "condition verification queued: J7632"
+        },
+        {
+          "at": "2027-01-01T00:26Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-01T01:16:55Z"
         }
       ],
-      "remaining_action": "Route independent listening review to a non-producer with demonstrated audio input",
+      "remaining_action": "Provide a non-Gemini audio_input listening session (e.g. codex app-server localAudio or another capable non-producer) for fw190_vo_v01.wav",
       "due": "2027-01-01T09:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -332481,12 +332486,14 @@
       "for": "codex",
       "hold": {
         "type": "capability",
-        "condition": "Video Understanding synthetic media probe returned audio content omitted because you do not support audio input. Independent full-narration listening requires a session with demonstrated audio perception; no verdict issued.",
-        "check_at": "2027-01-01T01:16:55+00:00",
+        "condition": "J7632 verification (2027-01-01T00:26Z): condition still unmet. No non-Gemini worker session has demonstrated audio_input for fw190_vo_v01.wav (NAS SHA-256 55e848fbcf026a7be94532b489ef0e0c4cc94956cf442a624d2eb602754e28a8; ww2 PR #815 / OWB PR #2501 open). Codex relay probe passed at 00:16:53Z (match 1.00) only via codex app-server localAudio, whereas chief_relay.py still launches Codex worker runs via codex exec (no localAudio; unchanged since 22:04Z block). Claude cloud is down (282 min); claudecode (23:26:56Z) and cursor (00:16:47Z) failed audio_input (0.00). Gemini is excluded as J7625 producer. No listening verdict, recording, spend or VO PASS.",
+        "check_at": "2027-01-01T01:16:55Z",
         "requires": [
           "audio_input"
         ],
-        "recheck_task": "J7632"
+        "last_recheck": "J7632",
+        "checked_at": "2027-01-01T00:26:53+00:00",
+        "checked_by": "gemini"
       }
     },
     {
