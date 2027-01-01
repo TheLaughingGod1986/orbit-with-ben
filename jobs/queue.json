@@ -1,5 +1,5 @@
 {
-  "next_id": 7673,
+  "next_id": 7674,
   "jobs": [
     {
       "id": "J0886",
@@ -336625,6 +336625,11 @@
           "at": "2027-01-01T06:32Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7671-chief-review codex/J7671-chief-review"
+        },
+        {
+          "at": "2027-01-01T06:33Z",
+          "by": "relay",
+          "what": "condition verification queued: J7673"
         }
       ],
       "remaining_action": "Parked for Chief VO ruling (WW2 PR #843, OWB PR #2510)",
@@ -336654,7 +336659,8 @@
       "hold": {
         "type": "dependency",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7671-chief-review codex/J7671-chief-review",
-        "check_at": "2027-01-01T12:32:40+00:00"
+        "check_at": "2027-01-01T07:33:17+00:00",
+        "recheck_task": "J7673"
       }
     },
     {
@@ -336768,6 +336774,38 @@
       "taskKeys": [
         "WW2:033"
       ]
+    },
+    {
+      "id": "J7673",
+      "title": "Verify condition for J7671",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7671: publish via Claude Code: /Volumes/MiniWork/scratch/J7671-chief-review codex/J7671-chief-review. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7671 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-01T06:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T06:33Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Parked for Chief VO ruling (WW2 PR #843, OWB PR #2510)",
+      "kind": "review",
+      "recheck_of": "J7671",
+      "mini_only": true,
+      "due": "2027-01-01T07:33:17+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

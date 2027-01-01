@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7668 | mini | open (after J7667) | – | – | 031 edit · qa · WW2 031 Willow Run: independent check and film score of the first cut |  |
 | J7671 | mini | blocked | codex | – | 033 vo · for codex · vo · WW2 033 P-40: narration in Ben's voice from the locked v03 script |  |
 | J7672 | mini | open (after J7670) | – | – | 033 picture · assembly · WW2 033 P-40: gather the archive photographs, film and diagrams for the locked script |  |
+| J7673 | mini | open | – | – | review · Verify condition for J7671 |  |
 
 Recently finished:
 
