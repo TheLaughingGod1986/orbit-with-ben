@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7638 | mini | open (after J7637) | – | – | 032 edit · for cursor · qa · `cursor-claude-opus-5-5` · WW2 032 Fw 190: independent check and film score of the first cut |  |
-| J7668 | mini | open (after J7667) | – | – | 031 edit · for gemini · qa · `gemini-argon` · WW2 031 Willow Run: independent check and film score of the first cut |  |
+| J7668 | mini | claimed | gemini | 2027-01-01T10:10Z | 031 edit · for gemini · qa · `gemini-argon` · WW2 031 Willow Run: independent check and film score of the first cut |  |
 | J7679 | mini | blocked | gemini | – | 033 picture · for gemini · review · WW2 033 P-40: independently review the archive harvest and named coverage gaps | https://github.com/TheLaughingGod1986/ww2-channel/pull/842 |
 
 Recently finished:
