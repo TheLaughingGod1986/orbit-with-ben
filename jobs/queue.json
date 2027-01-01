@@ -334895,9 +334895,19 @@
           "at": "2027-01-01T03:52Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: reviewer independence conflict on J7652. This macbook-2 run is Gemini (claude paused on MacBook until 2027-01-01T05:50:18Z), explicitly barred as original gatherer (J7634 PR #819 620650d8) and J7645 repair producer (PR #824 acfb5ab0). Existing pin for=claudecode is also now a repair producer: claudecode produced J7651 Runs 1-2 (PR #830 955682b3, plus J7637 cut01 89a8134d) and Run 3b (PR #835 head 38a11216d4b6ee8ea5cbcdf735a5f2308fdd9665); codex produced J7651 Run 3a (PR #835 commit d770a05b). No review performed, no files changed, J7637 remains held, GBP 0. Elected Chief to set excluded_agents (claudecode, codex, gemini) and reroute J7652 to an eligible non-producer (cursor is UP and untouched across J7634/J7645/J7651, or claude cloud after 04:41Z if treated as distinct from Mini claudecode)."
+        },
+        {
+          "at": "2027-01-01T03:57Z",
+          "by": "codex",
+          "what": "remaining action: Cursor independently reviews PR835 head 38a11216 and final v02 workprint; return exact-head evidence to Chief before J7637 resumes"
+        },
+        {
+          "at": "2027-01-01T03:57Z",
+          "by": "codex",
+          "what": "excluded agents: claudecode, codex, gemini, macbook, macbook-2"
         }
       ],
-      "remaining_action": "Park J7652 for Chief reroute to an eligible non-producer",
+      "remaining_action": "Cursor independently reviews PR835 head 38a11216 and final v02 workprint; return exact-head evidence to Chief before J7637 resumes",
       "for": "claudecode",
       "kind": "review",
       "plain": "Checks the repaired pictures and exact shot timings before editing resumes",
@@ -334910,7 +334920,14 @@
           "Verify reviewer eligibility and producer chain",
           "Park J7652 for Chief reroute and report"
         ]
-      }
+      },
+      "excluded_agents": [
+        "claudecode",
+        "codex",
+        "gemini",
+        "macbook",
+        "macbook-2"
+      ]
     },
     {
       "id": "J7653",
