@@ -339092,9 +339092,14 @@
           "at": "2027-01-01T10:15Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T10:15Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Read the private brief and collect the authorised read-only evidence",
+      "remaining_action": "Complete the authorised private verification",
       "due": "2027-01-05T09:00:00Z",
       "kind": "studio",
       "plain": "Complete the private review status checks and record the handoff",
@@ -339103,8 +339108,11 @@
         "of": 3,
         "at": "2027-01-01T10:15Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules and prepare private evidence",
+          "Verify current API and Studio state",
+          "Run audit and hand off privately"
+        ]
       }
     },
     {
