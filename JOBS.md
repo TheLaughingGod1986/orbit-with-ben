@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7731 | any | claimed | macbook-2 | 2027-01-01T15:44Z | 038 sources · facts · WW2 038 B-17 tail gunner: check the true story, sources and photographs |  |
 | J7732 | any | open | – | – | 039 sources · facts · WW2 039 U-505 and the boarding party: check the true story, sources and photographs |  |
 | J7733 | any | open | – | – | 040 sources · facts · WW2 040 B-26 Marauder at IJmuiden: check the true story, sources and photographs |  |
-| J7734 | mini | open | – | – | 032 upload · studio · WW2 032 and 031: move the Private dates to Thursday 14 and Thursday 21 January |  |
+| J7734 | mini | claimed | gemini | 2027-01-01T15:21Z | 032 upload · studio · WW2 032 and 031: move the Private dates to Thursday 14 and Thursday 21 January |  |
 | J7735 | cloud | open | – | – | review · Field Order History: second February subject search (seven films, 13 to 27 February) |  |
 
 Recently finished:

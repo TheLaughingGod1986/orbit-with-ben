@@ -342034,10 +342034,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T14:51Z",
+      "eta": "2027-01-01T15:21Z",
       "created_by": "claude",
       "created_at": "2027-01-01T14:37Z",
       "result": "",
@@ -342046,6 +342046,11 @@
           "at": "2027-01-01T14:37Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2027-01-01T14:51Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Move the Fw 190 to 14 January and Willow Run to 21 January, both 17:00 London, and read both back",
@@ -342053,7 +342058,15 @@
       "kind": "studio",
       "plain": "Moves two finished war films to earlier Thursdays, now that we release three a week",
       "mini_only": true,
-      "urgent": true
+      "urgent": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T14:51Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7735",
