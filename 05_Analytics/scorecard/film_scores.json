@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "provisional": false,
   "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it, except for `viewers`, what viewers did once it was out; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views. `blind` rows were marked without knowing the views (J6714), and replace the earlier marks made after the results were known.",
   "channels": [
@@ -31,6 +31,64 @@
     }
   ],
   "films": [
+    {
+      "id": "WW2:031",
+      "cut": "v01",
+      "seconds": 1278,
+      "markedAt": "2027-01-01",
+      "markedBy": "gemini (mini)",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 0.0,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 1042,
+        "followed": "partly",
+        "payoffs": [
+          "June 1940 'design changes would have to be tabooed' ('Remember that rule'), 2:27-2:35 -> 9:13-10:15 (130 combat changes) and 14:35-15:52 (block system: 129 -> 51 -> 12 master changes)",
+          "Giant 60-foot centre-wing fixtures ('second detail to watch'), 7:50-7:59 / 8:58-9:09 -> 15:53-16:45 (7 banks / 35 sections at 1/6 labour + $168,000 Ingersoll mill: 3.5 vs 500 man-hours)",
+          "July 1943 Senate report ('blunt verdict', training-only early planes), 0:00-0:38 -> 12:30-12:55 (recent progress vs car-line verdict)",
+          "September 1943 takeover threat and Sorensen's fate, 10:15-10:25 -> 13:10-13:26 (no takeover; War Dept pressure) and 18:15-19:03 (Sorensen forced out in March 1944 at peak output)"
+        ],
+        "longestPicture": 11.6,
+        "subjectSeen": 0.0,
+        "subjectNamed": 0.0,
+        "loudness": -15.5
+      },
+      "why": {
+        "opening": "Opens straight on the July 1943 Senate report on Ford's Willow Run bomber plant at 0:00, 24 complete B-24s in 1942 at 0:19, 'Will It Run?' at 0:39, and the main question at 0:54-1:00 without giving away why it nearly failed or what turned it around; background starts at 1:05 (after 1:00 per LOCK_v03_J7648)",
+        "question": "'So why did this enormous American B-24 plant nearly fail, and what finally turned it around?' (0:54-1:00, sharpened at 10:15-10:25) is fully settled at 17:22 (1042 s, 81.5% of 1278 s) once all three turnaround pillars land (mod centres 13:52, block system 14:35-15:52, heavy centre-wing fixtures + Ingersoll mill + direct labour dropping from >5 to 0.30 man-hours/lb 15:53-17:22), followed by peak output (17:22-18:15) and Sorensen's exit (18:16-19:03)",
+        "people": "Charles Sorensen frames the opening (0:09-0:17, 1:05-2:04, 3:19-3:37), is checked at the midpoint (10:06-10:25), and exits at peak output (18:15-19:03), but is absent for ~14.5 of 21.3 minutes while Willow Run's production fight carries the middle (consistent with J7595)",
+        "payoff": "Four concrete planted-and-paid-off threads: June 1940 tabooed-changes rule -> block system, giant 60-ft centre-wing fixtures -> 7 banks + Ingersoll mill, July 1943 Senate report -> recent-progress verdict, and Sept 1943 takeover/Sorensen stakes -> War Dept pressure and March 1944 Miami Beach resignation",
+        "pictures": "Longest hold is s095 CODE_01 at 11.60 s (290 frames, <=12 s; 92.94% archive, 0 consecutive diagrams, min still/diagram repeat gap 62.08 s, all 6 diagrams sharp and clean), so the rubric point is 2/2; however, v01 is HELD off Ben's watch for a bounded GBP 0 v02 repair because render_picture_v01.py's 1.3<=ar<=2.0 bug pillarboxed 24 landscape 4x5 archive photos (89 shots, 48.1% of runtime), s009/s010 decapitate workers in the first 60 s, s189 cuts abruptly 56 ms after 'War.' with no music fade over a lunch-break photo, N05/L33/L04 retain small edge/near-black defects, and three F4 shots (s079, s143, s183) show murky empty grey fog",
+        "firstLook": "J7668 (gemini mini, independent of J7667 builder claudecode), willow_run_first_cut_v01.mp4 11caf1db: native 1920x1080 and 168x94 frames at 0:00.04 show full-bleed Willow Run B-24E final assembly line (C01_NARA_196389, subjectSeen 0.0 s) with lower-left label 'Willow Run: Ford's B-24 plant, 1943' from 0:00.0 (subjectNamed 0.0 s written) and 'Willow Run bomber plant' spoken at 0:07.56-0:09.02 (confirmed by ear)"
+      },
+      "fixes": [
+        "render_picture_v01.py line 65: change landscape full-bleed threshold from 1.3 <= ar <= 2.0 to 1.15 <= ar <= 2.0 so all 24 high-res 4x5 landscape archive photos (ar 1.211-1.290) fill 16:9 cleanly per WW2 Rule 1 instead of pillarboxing 48.1% of the film.",
+        "First 60 s (s009 0:50.8 L03 and s010 0:54.1 L04): swap portrait center-crops that slice workers' heads off to two unused landscape Willow Run photos (respecting >=60 s repeat gap).",
+        "Closing shot s189 (21:14.1-21:17.9) & ending fade: replace L14 lunch-break photo over 'machines of the Second World War' with a clean full-bleed B-24/Willow Run photo, and add a 2.5 s picture+music tail past 'War.' with a smooth 2.0-2.5 s fade to black and silence.",
+        "Edge/exposure cleanup: tighten N05 (s163) bottom crop y1 0.745 -> 0.725 to remove half-sliced 'K 1782'; shave L33 (s038) top 3% (film notch/232) and L04 bottom 3% (white triangles) with mild shadow lift or swap so both clear polish_gate's 28.0 near-black floor.",
+        "Replace three murky empty-fog F4 stretches (s079 9:09, s143 15:50, s183 20:30 9.0 s) with crisp B-24 archive stills or clear B-24 frames from F4, and avoid the 6.3 s s171/s173 F4 proximity."
+      ],
+      "packaging": {
+        "title": "Willow Run: Why America's B-24 Plant Nearly Failed",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": true,
+        "why": {
+          "title": "50 characters, locked in J7648 (J7595 marked 2/2): states Willow Run and America's B-24 plant plainly with a failure hook ('Nearly Failed') unused by top-10 rivals",
+          "thumbnail": "J7666 candidate A ('24 IN 1942', willow_run_A_v01.jpg, NARA 196389, PR #839; candidates only, awaiting Chief lock) verified at 168x94 in PHONE_COMPARISON_v01.png: bold white text on dark top band clear of 21:18 time badge, central B-24 and receding Willow Run assembly line legible at phone size and matched to the title"
+        }
+      },
+      "packFixes": [],
+      "second": {
+        "mark": 6,
+        "by": "grok-4.7 (J7595 blind read on NARRATION_v02)",
+        "at": "2027-01-01"
+      },
+      "note": "Independent audiovisual check and film score by gemini (J7668, jobs/reviews/J7668/REVIEW.md) on exact studio-live first cut willow_run_first_cut_v01.mp4 (sha256 11caf1db, 122,633,046 bytes, 1277.880 s, WW2 PR #846). Tool checks: -xerror decode PASS, captions 283/283 external=embedded exact 2,855-word Scribe match PASS, sfx_kit mix PASS (-15.5 LUFS, -1.4 dBTP), audio/bed verified directly by ear at 0:00-0:15, 3:10-3:25, and 20:45-21:18 ('parts shops' at ~20:53 noted for Ben's watch), polish_gate FAIL (52 fails, 10 warns). Rubric score 9/10 (no 0s, First Look PASS 0.0 s / 0.0 s written & 7.6 s spoken, Loud Enough PASS -15.5 LUFS, packaging 4/4 candidate A / First score 10/10, second opinion 6/10). HELD off Ben's watch and parked for Chief codex pending bounded GBP 0 zero-VO v02 picture/ending repair (landscape 4x5 full-bleed fix, s009/s010 headless crops, s189 lunch photo + 2.5 s ending fade, N05/L33/L04 edge/luma fixes, 3 empty-fog F4 stretches)."
+    },
     {
       "id": "WW2:026",
       "cut": "v03",
@@ -167,7 +225,7 @@
             "firstLook": "J6863 (gemini mini, independent non-builder), hos128_cut_v06_with_music.mp4 cd913397: native 1920x1080 and 168x94 frames at 0.0-3.0 s show modern wall socket + pulsing blue-gold electric current arc to overhead pole transformer from 0:00.0 (subjectSeen 0.0 s); 'AC' is written on screen at 0:00.0 ('WHY AC WON', to become 'AC VS DC') and 'alternating current' / 'Edison's direct current' spoken at 0:02.5-0:05.3 (subjectNamed 0.0 s written / 2.5 s spoken)"
           },
           "fixes": [
-            "Opening spoiler (opening 0 -> 2, zero narration): cut the whole answer sentence at 0:06.5-0:15.5 ('Because transformers lift alternating current to cross whole cities — and that physics sparked the battle that wired your home.') and P1:02a/P1:02b ('TRANSFORMERS LIFT AC'), splicing cleanly in silence from 0:06.0 to 0:16.2; replace 'WHY AC WON' on P1:01a (0:00-0:03.8) with 'AC VS DC' clear of the blue arc.",
+            "Opening spoiler (opening 0 -> 2, zero narration): cut the whole answer sentence at 0:06.5-0:15.5 ('Because transformers lift alternating current to cross whole cities \u2014 and that physics sparked the battle that wired your home.') and P1:02a/P1:02b ('TRANSFORMERS LIFT AC'), splicing cleanly in silence from 0:06.0 to 0:16.2; replace 'WHY AC WON' on P1:01a (0:00-0:03.8) with 'AC VS DC' clear of the blue arc.",
             "Replace noticeable new background P2:02d (1:54.6-1:59.6, repeats P2:04a bulb wall at 2:37.2): mint 1 unique 8 s Flow Veo Lite warm 3D workshop wire/heat plate under Chief's 30 Dec allowance (keep HEAT LOST comparison overlay).",
             "Replace noticeable new background N2:SAFETYa (1:59.6-2:05.2, repeats P2:09a snowy street + father/child at 3:34.6): mint 1 unique 8 s Flow Veo Lite 1880s Manhattan street/lamp dusk backdrop under Chief's 30 Dec allowance (keep approved uncropped Broadway wires etching 3f0ffbca and credit)."
           ],
@@ -188,7 +246,7 @@
             "by": "gemini cold script subagent (c7ba2bd3, script v03 only)",
             "at": "2026-12-30"
           },
-          "note": "Independent audiovisual cut review and film score by gemini (J6863, jobs/reviews/J6863/REVIEW.md) on exact studio-live cut_v06 hos128_cut_v06_with_music.mp4 (sha256 cd913397, 632.714 s). Demonstrated direct audio_input and moving_video_input across full 10:32.7 runtime: 8:24-8:44 Niagara swell is completely clear by ear (no dip needed); all 22 reuse pairs checked at 100% 1920x1080 and in motion — both new backgrounds (P2:02d and N2:SAFETYa) are clearly noticeable repeats, while the 20 inherited archive backdrops remain accepted per Chief's 30 Dec ruling. Film score 8/10 FIX FIRST (opening=0 due to answerGivenAway at 0:06.5-0:14.2 + TRANSFORMERS LIFT AC; First Look PASS 0.0 s / 0.0 s; packaging 4/4; blind second opinion 6/10). Held off Ben's watch pending bounded v07 fix (opening trim + 2 Flow Veo Lite takes) and spot re-check."
+          "note": "Independent audiovisual cut review and film score by gemini (J6863, jobs/reviews/J6863/REVIEW.md) on exact studio-live cut_v06 hos128_cut_v06_with_music.mp4 (sha256 cd913397, 632.714 s). Demonstrated direct audio_input and moving_video_input across full 10:32.7 runtime: 8:24-8:44 Niagara swell is completely clear by ear (no dip needed); all 22 reuse pairs checked at 100% 1920x1080 and in motion \u2014 both new backgrounds (P2:02d and N2:SAFETYa) are clearly noticeable repeats, while the 20 inherited archive backdrops remain accepted per Chief's 30 Dec ruling. Film score 8/10 FIX FIRST (opening=0 due to answerGivenAway at 0:06.5-0:14.2 + TRANSFORMERS LIFT AC; First Look PASS 0.0 s / 0.0 s; packaging 4/4; blind second opinion 6/10). Held off Ben's watch pending bounded v07 fix (opening trim + 2 Flow Veo Lite takes) and spot re-check."
         },
         {
           "id": "HOS:128",
@@ -329,7 +387,7 @@
         "people": "Robert Woods (1:07-3:10), Dick Suehr (5:10-7:48, returning 12:14-12:46) and Alexander Pokryshkin (10:08-10:36) anchor separate acts around the aircraft, while the Langley and Alaska ferry passages carry no named person",
         "payoff": "Four concrete planted-and-paid-off threads: the 1937 brief, the summer 1944 top ace, Suehr's 'down below us' fight, and losing the turbo above 12,000 feet",
         "pictures": "Longest single shot remains s028 CW at 19.0 s (animated 5-beat see-through cutaway changing every 2-5 s, strictly recorded as 19.0 s; all 122 other shots <= 11.67 s; 86.4% archive, 37/123 = 30.1% moving-clip picture changes / 23.4% moving screen time). All 7 J7465 repeat-interval repairs (s019 C12@0, s052 C04@0.42, s061 C06@4.80, s066 C11@0, s072 C13@0, s103 N12, s107 C14@6.80) verified clean in v09 (J7484) at 1600x900, 360/168 px phone size, and 2 fps moving video + audio against narration, with independent strict <=2x continuous and decoded source-frame coverage across all 14 moving clips (0 source frames >2)",
-        "firstLook": "Unchanged from v07/v08: J7484 decoded video framemd5 proves frames 0-1283 (0:00.0-0:53.5) and compressed video packet payloads 0-1283 of p39_mix_v09.mp4 (ac4823dc) are 100% byte-identical to v08 (a5dab2ef) and v07 (98e9e6e2) — moving wartime clip C01 (P-39 nose, spinning prop, 37 mm cannon through hub) with gold 'P-39 AIRACOBRA' on screen at 0:00.0 and spoken at 0:00.1-0:03.6"
+        "firstLook": "Unchanged from v07/v08: J7484 decoded video framemd5 proves frames 0-1283 (0:00.0-0:53.5) and compressed video packet payloads 0-1283 of p39_mix_v09.mp4 (ac4823dc) are 100% byte-identical to v08 (a5dab2ef) and v07 (98e9e6e2) \u2014 moving wartime clip C01 (P-39 nose, spinning prop, 37 mm cannon through hub) with gold 'P-39 AIRACOBRA' on screen at 0:00.0 and spoken at 0:00.1-0:03.6"
       },
       "fixes": [],
       "packaging": {
@@ -687,7 +745,7 @@
         }
       },
       "packFixes": [
-        "Use the finished thumbnail C, 97.77° SIDEWAYS: it tells the same story as the title."
+        "Use the finished thumbnail C, 97.77\u00b0 SIDEWAYS: it tells the same story as the title."
       ],
       "second": {
         "mark": 5,
@@ -838,7 +896,7 @@
         "thumbSameStory": true,
         "why": {
           "title": "States the subject plainly (accidental inventions) with a concrete count-and-turn hook (5 mistakes that worked)",
-          "thumbnail": "WRONG RESISTOR (launch arm B v01, hos_137_thumb_B_wrong_resistor_v01.jpg, Chief-picked in J6257): verified at 168x94 — crisp serif lettering, Explorer looking at the 1 MOhm resistor beside the pulsing green oscilloscope, matching the title and frame 0"
+          "thumbnail": "WRONG RESISTOR (launch arm B v01, hos_137_thumb_B_wrong_resistor_v01.jpg, Chief-picked in J6257): verified at 168x94 \u2014 crisp serif lettering, Explorer looking at the 1 MOhm resistor beside the pulsing green oscilloscope, matching the title and frame 0"
         }
       },
       "packFixes": [],
@@ -876,7 +934,7 @@
       "why": {
         "opening": "Title question and stakes begin at 0:00-0:04; 0:31-0:43 introduces the public Boston turning point without naming Morton/Warren, settling credit, or answering how anesthesia transformed surgery",
         "question": "How anesthesia changed surgery from a race against pain (0:00-0:04) is fully answered at 7:57-8:12 (477 s, 91.5% of 521.4 s); secondary minute-1 credit question settles at 5:35-5:46 (nameless monument)",
-        "people": "One continuous mission with urgent human stakes — ending surgical pain — carried sequentially through Davy, Long, Wells, Morton, Warren, Holmes, Jackson, Liston, Simpson, Snow, and modern anaesthetists",
+        "people": "One continuous mission with urgent human stakes \u2014 ending surgical pain \u2014 carried sequentially through Davy, Long, Wells, Morton, Warren, Holmes, Jackson, Liston, Simpson, Snow, and modern anaesthetists",
         "payoff": "Four concrete planted-and-paid-off threads: Liston speed, gas/bag/globe, 1846 Boston credit dispute, and Davy's 1800 note",
         "pictures": "Longest row 8.00 s (P3:05a and P3:05b); all 89 rows move continuously with zero blank cards and zero brown-card banding after v05 grain"
       },
@@ -1113,7 +1171,7 @@
         "thumbSameStory": true,
         "why": {
           "title": "States the subject plainly (Trinity Test Explained) with a clear high-stakes question hook (Could It Ignite the Sky?).",
-          "thumbnail": "Launch arm A 'AIR ON FIRE?' (hos_136_thumb_A_air_on_fire_v01.jpg, sha 391bdeb1, Chief-picked 25 Dec; arm B 'MEASURED BY PAPER' for 2-way Test & Compare): verified full-size and at 168x94 — crisp cream/gold serif top-left, Trinity shot tower with fireball and swirling sky on right, Explorer with slide rule lower-left, chalkboard foreground; tells the same story as the title and matches frame 0."
+          "thumbnail": "Launch arm A 'AIR ON FIRE?' (hos_136_thumb_A_air_on_fire_v01.jpg, sha 391bdeb1, Chief-picked 25 Dec; arm B 'MEASURED BY PAPER' for 2-way Test & Compare): verified full-size and at 168x94 \u2014 crisp cream/gold serif top-left, Trinity shot tower with fireball and swirling sky on right, Explorer with slide rule lower-left, chalkboard foreground; tells the same story as the title and matches frame 0."
         }
       },
       "packFixes": [],
@@ -1165,7 +1223,7 @@
             "thumbSameStory": true,
             "why": {
               "title": "States the subject plainly (Trinity Test Explained) with a clear high-stakes question hook (Could It Ignite the Sky?).",
-              "thumbnail": "Launch arm A 'AIR ON FIRE?' (hos_136_thumb_A_air_on_fire_v01.jpg, sha 391bdeb1, Chief-picked 25 Dec; arm B 'MEASURED BY PAPER' for 2-way Test & Compare): verified full-size and at 168x94 — crisp cream/gold serif top-left, Trinity shot tower with fireball and swirling sky on right, Explorer with slide rule lower-left, chalkboard foreground; tells the same story as the title and matches frame 0."
+              "thumbnail": "Launch arm A 'AIR ON FIRE?' (hos_136_thumb_A_air_on_fire_v01.jpg, sha 391bdeb1, Chief-picked 25 Dec; arm B 'MEASURED BY PAPER' for 2-way Test & Compare): verified full-size and at 168x94 \u2014 crisp cream/gold serif top-left, Trinity shot tower with fireball and swirling sky on right, Explorer with slide rule lower-left, chalkboard foreground; tells the same story as the title and matches frame 0."
             }
           },
           "packFixes": []
