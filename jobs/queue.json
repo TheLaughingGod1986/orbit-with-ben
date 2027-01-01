@@ -343509,24 +343509,29 @@
           "at": "2027-01-01T22:26Z",
           "by": "codex",
           "what": "step 1 of 3 done: Text-only Gemini review still running in tmux J7749-inline2; output log currently empty, no completion marker. All 15 supplied blog quotations match after punctuation/case normalization. No factual PASS inferred."
+        },
+        {
+          "at": "2027-01-01T22:30Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Gemini returned complete 90-paragraph review and 47 exact replacements; story holds, revisions required. All old paragraphs match draft. Validating summary counts and a few replacement claims before applying."
         }
       ],
-      "remaining_action": "Read Gemini findings and verify complete paragraph coverage",
+      "remaining_action": "Validate Gemini replacement ledger and publish the facts review with corrected draft",
       "due": "2027-01-04T12:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks every fact in the script about the Midway torpedo plane",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2027-01-01T22:26Z",
+        "at": "2027-01-01T22:30Z",
         "by": "codex",
         "plan": [
           "Inspect script and ruling",
           "Gemini source verification",
           "Review and publish findings"
         ],
-        "note": "Text-only Gemini review still running in tmux J7749-inline2; output log currently empty, no completion marker. All 15 su"
+        "note": "Gemini returned complete 90-paragraph review and 47 exact replacements; story holds, revisions required. All old paragra"
       },
       "taskKeys": [
         "WW2:034"
