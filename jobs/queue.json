@@ -339509,10 +339509,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2027-01-01T10:38Z",
+      "eta": "2027-01-01T12:08Z",
       "created_by": "claude",
       "created_at": "2027-01-01T09:46Z",
       "result": "",
@@ -339536,6 +339536,11 @@
           "at": "2027-01-01T09:49Z",
           "by": "claudecode",
           "what": "released: Run 1 (09:48-10:08Z): kit started in /Volumes/MiniWork/scratch/J7697 (no render, no commit yet). tools/framing_test_v02.py wrote the 24 landscape centred crops (framing/, ASSETS.json = same 24 as REVIEW fix 1). Viewed 6 full size: C01 L11 L01 L02 C03 OK centred; C02 centred crop cuts the top woman's forehead -> try y=0 anchor, else keep box. FRAMING_VERDICTS.md lists the 18 still to view. Next: finish viewing, write render_picture_v02.py (ar>=1.15 + per-asset crop anchor/box override from the verdicts; N05 y1 0.725; L33 top 3% + gamma; L04 bottom 3% + lift; s009/s010 -> landscape Willow Run with 60 s gap; s079/s143/s183 F4 -> crisp B-24 stills; s189 L14 -> clean B-24; +2.5 s tail fade), bed search per Chief ruling (replace Ave Maria/Barcarolle if a blind-checked bed passes), label_check, detached render, mix, checks, NAS, ww2 PR. Mini disk 7.6 GB free (MiniWork 21 GB)."
+        },
+        {
+          "at": "2027-01-01T10:38Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Build the v02 plan and renderer from the J7668 fixes",
