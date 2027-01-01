@@ -124,7 +124,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7760 | mini | claimed | macbook-2 | 2027-01-01T21:30Z | 039 script · script · WW2 039 U-505: script v01 from the facts and the locked question |  |
 | J7761 | mini | open (after J7760) | – | – | 039 script · for codex · facts · WW2 039 U-505: independent facts check of the script |  |
 | J7762 | mini | open (after J7761) | – | – | 039 script · for gemini · review · WW2 039 U-505: first score and script mark, before recording |  |
-| J7763 | mini | open | – | – | 038 script · script · WW2 038 B-17 tail gunner: script v01 from the facts and the locked question |  |
+| J7763 | mini | claimed | macbook | 2027-01-01T21:30Z | 038 script · script · WW2 038 B-17 tail gunner: script v01 from the facts and the locked question |  |
 | J7764 | mini | open (after J7763) | – | – | 038 script · for codex · facts · WW2 038 B-17 tail gunner: independent facts check of the script |  |
 | J7765 | mini | open (after J7764) | – | – | 038 script · for gemini · review · WW2 038 B-17 tail gunner: first score and script mark, before recording |  |
 | J7767 | mini | open (after J7702) | – | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
