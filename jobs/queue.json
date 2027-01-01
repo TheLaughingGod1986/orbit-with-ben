@@ -347204,13 +347204,13 @@
       "stage": "script",
       "after": "J7791",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2027-01-01T23:32Z",
-      "eta": "2027-01-02T01:32Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T23:10Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j7792-ruling codex/j7792-ruling",
       "history": [
         {
           "at": "2027-01-01T23:10Z",
@@ -347241,6 +347241,11 @@
           "at": "2027-01-01T23:36Z",
           "by": "codex",
           "what": "step 3 of 3 done: Completed FIX ruling and linked J7796/J7797/J7798; committed 3a088122e9 in isolated worktree. Push rejected by automatic approval review; using authorised Claude Code publication handoff, not retrying."
+        },
+        {
+          "at": "2027-01-01T23:37Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j7792-ruling codex/j7792-ruling"
         }
       ],
       "remaining_action": "Publish committed ruling through Claude Code, then Chief checks deliverable",
@@ -347261,7 +347266,12 @@
       },
       "taskKeys": [
         "WW2:039"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j7792-ruling codex/j7792-ruling",
+        "check_at": "2027-01-02T05:37:00+00:00"
+      }
     },
     {
       "id": "J7793",
