@@ -254773,9 +254773,14 @@
           "at": "2027-01-01T00:12Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T00:14Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Read the first six hours of the Darwin film",
+      "remaining_action": "Inspecting J7629 6h record, thread reports, and HOS rules",
       "kind": "review",
       "plain": "Read the first six hours of the Darwin film",
       "rerouted_from": {
@@ -254787,12 +254792,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-01T00:11Z",
+        "step": 1,
+        "of": 4,
+        "at": "2027-01-01T00:14Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J6772/J7629/J6776 records",
+          "Verify public state and HOS rules",
+          "Reconcile 6h read & pinned discrepancy",
+          "Close/park J6772 and post report"
+        ]
       }
     },
     {
