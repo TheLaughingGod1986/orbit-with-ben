@@ -327233,9 +327233,14 @@
           "at": "2027-01-01T00:48Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T00:48Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "WW2 033 P-40: independent script mark of script v01",
+      "remaining_action": "Verify v02 and its facts verdict, then mark the script with a blind second opinion",
       "kind": "review",
       "plain": "Mark the P-40 script after the facts check",
       "rerouted_from": {
@@ -327252,9 +327257,15 @@
         "of": 3,
         "at": "2027-01-01T00:48Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify script and facts verdict",
+          "Mark script and obtain blind second opinion",
+          "Commit review and hand to Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:033"
+      ]
     },
     {
       "id": "J7564",
