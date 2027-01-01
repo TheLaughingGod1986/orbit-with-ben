@@ -333045,9 +333045,14 @@
           "at": "2027-01-01T00:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T00:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await J7616 revision and J7617 facts verification; then Chief releases independent Claude marking",
+      "remaining_action": "Checking J7595 conditions",
       "kind": "review",
       "recheck_of": "J7595",
       "mini_only": true,
@@ -333066,8 +333071,11 @@
         "of": 3,
         "at": "2027-01-01T00:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J7595 and evidence",
+          "Check each condition",
+          "Record wait and finish"
+        ]
       }
     }
   ],
