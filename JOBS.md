@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7626 | mini | blocked | codex | – | 032 vo · for codex · qa · WW2 032: independent listening check of recorded narration |  |
 | J7628 | mini | blocked | claudecode | – | assembly · Restore Fw 190 listening hold and non-producer routing |  |
 | J7629 | mini | blocked | gemini | – | studio · First-day check at 6 h: "Evolution: The Letter That Forced Darwin to Publish" (bJkyjRru668) |  |
-| J7630 | mini | open | – | – | 013 upload · studio · HOS 013: reconcile pinned-question evidence and repair only if needed |  |
+| J7630 | mini | claimed | gemini | 2027-01-01T02:15Z | 013 upload · studio · HOS 013: reconcile pinned-question evidence and repair only if needed |  |
 
 Recently finished:
 
