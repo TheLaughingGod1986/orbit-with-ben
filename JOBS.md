@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7585 | mini | blocked | macbook | – | 136 upload · facts · HOS 136: 12 January 48-hour pre-air lane check | J7581 |
 | J7587 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T075 post-public start confirmation (PZO2oYYhAcE) | J7586 |
 | J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T075 14-day thumbnail test result readback (PZO2oYYhAcE) | J7586 |
-| J7595 | mini | blocked | claudecode | – | 031 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 031 Willow Run: first score and script mark, before recording |  |
+| J7595 | mini | open (after J7617) | – | – | 031 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 031 Willow Run: first score and script mark, before recording |  |
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7626 | mini | blocked | claudecode | – | 032 vo · for claudecode · review · WW2 032 Fw 190: second transcriber on two words of the narration |  |
