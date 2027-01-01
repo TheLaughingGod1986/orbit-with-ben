@@ -338971,9 +338971,14 @@
           "at": "2027-01-01T09:24Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-01T09:25Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Report read; one-attempt recovery of channel search/suggested detail + engagedViews: all 6 queries returned (private J7694/recovery_once.json)"
         }
       ],
-      "remaining_action": "Reading J7689 report and evidence",
+      "remaining_action": "Writing register corrections and E1 identity check",
       "due": "2027-01-03T09:00:00Z",
       "kind": "review",
       "plain": "Complete the private report corrections and prepare its next review",
@@ -338986,9 +338991,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-01T09:24Z",
+        "at": "2027-01-01T09:25Z",
         "by": "claudecode",
         "plan": [
           "Read report + evidence",
@@ -338996,7 +339001,8 @@
           "U3 sensitivity tables",
           "Bounded recovery + Feb carry-forward note",
           "Hashes, register, handoff"
-        ]
+        ],
+        "note": "Report read; one-attempt recovery of channel search/suggested detail + engagedViews: all 6 queries returned (private J76"
       },
       "taskKeys": [
         "HOS:010"
