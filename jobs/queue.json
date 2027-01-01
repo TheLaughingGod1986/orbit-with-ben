@@ -327238,9 +327238,14 @@
           "at": "2027-01-01T00:48Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-01T00:50Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Verified v02 sha 0437c669, 2399 words and 13554 characters; Chief accepted J7562 facts. Blind Grok read rejected by automatic approval review; repository confirmed private."
         }
       ],
-      "remaining_action": "Verify v02 and its facts verdict, then mark the script with a blind second opinion",
+      "remaining_action": "Finish independent text marks and commit the review; blind second opinion needs authorization",
       "kind": "review",
       "plain": "Mark the P-40 script after the facts check",
       "rerouted_from": {
@@ -327253,15 +327258,16 @@
       "for": "codex",
       "due": "2027-01-02T12:00:00Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-01T00:48Z",
+        "at": "2027-01-01T00:50Z",
         "by": "codex",
         "plan": [
           "Verify script and facts verdict",
           "Mark script and obtain blind second opinion",
           "Commit review and hand to Chief"
-        ]
+        ],
+        "note": "Verified v02 sha 0437c669, 2399 words and 13554 characters; Chief accepted J7562 facts. Blind Grok read rejected by auto"
       },
       "taskKeys": [
         "WW2:033"
