@@ -343429,23 +343429,29 @@
           "at": "2027-01-01T20:13Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-01T20:14Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Draft located on PR 871; isolated worktree prepared; Gemini source check started in tmux J7749-gemini."
         }
       ],
-      "remaining_action": "Prepare independent Gemini facts check",
+      "remaining_action": "Gemini checks linked sources; then validate findings and publish",
       "due": "2027-01-04T12:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks every fact in the script about the Midway torpedo plane",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-01T20:13Z",
+        "at": "2027-01-01T20:14Z",
         "by": "codex",
         "plan": [
           "Prepare isolated review",
           "Gemini checks linked sources",
           "Validate and publish findings"
-        ]
+        ],
+        "note": "Draft located on PR 871; isolated worktree prepared; Gemini source check started in tmux J7749-gemini."
       },
       "taskKeys": [
         "WW2:034"
