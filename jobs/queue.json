@@ -346823,13 +346823,13 @@
       "stage": "script",
       "after": "J7781",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T23:29Z",
-      "eta": "2027-01-02T01:29Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T23:03Z",
-      "result": "",
+      "result": "Chief ruling FIX BEFORE LOCK: accepted completed independent Mini Claude Code v03 marks 6/8 no zero and second opinion 6/10; no re-mark by Codex. Full review PR 2539 merged at 136f28772c after safe-merge privacy/identity checks (documented absent-CI exception). Require all six supplied fixes via J7795, after J7788; fix 4 uses the supplied long-flight bridge. J7782 remains held pending J7795 and exact-diff comparison, retry 2027-01-02T02:00:00Z. No full new blind read within approved scope. No script lock, stage PASS or VO approval; WW2:028 16 January reading/ruling still gates recording. Ruling: PR 2539 comment 8293575683. GBP 0.",
       "history": [
         {
           "at": "2027-01-01T23:03Z",
@@ -346885,6 +346885,11 @@
           "at": "2027-01-01T23:29Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T23:29Z",
+          "by": "codex",
+          "what": "done: Chief ruling FIX BEFORE LOCK: accepted completed independent Mini Claude Code v03 marks 6/8 no zero and second opinion 6/10; no re-mark by Codex. Full review PR 2539 merged at 136f28772c after safe-merge privacy/identity checks (documented absent-CI exception). Require all six supplied fixes via J7795, after J7788; fix 4 uses the supplied long-flight bridge. J7782 remains held pending J7795 and exact-diff comparison, retry 2027-01-02T02:00:00Z. No full new blind read within approved scope. No script lock, stage PASS or VO approval; WW2:028 16 January reading/ruling still gates recording. Ruling: PR 2539 comment 8293575683. GBP 0."
         }
       ],
       "remaining_action": "Chief records completed independent review ruling; no new marks or script changes",
@@ -346919,7 +346924,8 @@
         "model": "mini-claude-opus-5-5",
         "status": "blocked",
         "by": "claudecode"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2539#issuecomment-8293575683"
     },
     {
       "id": "J7789",
