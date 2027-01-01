@@ -333821,9 +333821,14 @@
           "at": "2027-01-01T10:23Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-01T10:24Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read J7637 receipts, RENDER_PLAN_picture_v04.json (155 shots, 1061.86 s), captions_cut02.srt (333 cues, 2417 words), status.json, and J7636 thumbs"
         }
       ],
-      "remaining_action": "Reading WW2 032 v03 cut files, J7637 notes, and existing film score row",
+      "remaining_action": "Running independent tool checks on picture, captions, sound, loudness, and decode for fw190_first_cut_v03_captioned.mp4",
       "due": "2027-01-08T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first cut of the Fw 190 film",
@@ -333842,9 +333847,9 @@
         "codex"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-01T10:23Z",
+        "at": "2027-01-01T10:24Z",
         "by": "gemini",
         "plan": [
           "Read cut files and status",
@@ -333852,7 +333857,8 @@
           "Inspect actual frames",
           "Score five checks and must-passes",
           "Record score and park for Chief"
-        ]
+        ],
+        "note": "Read J7637 receipts, RENDER_PLAN_picture_v04.json (155 shots, 1061.86 s), captions_cut02.srt (333 cues, 2417 words), sta"
       },
       "taskKeys": [
         "WW2:032"
