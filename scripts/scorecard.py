@@ -213,6 +213,20 @@ def rank_gap(gap, rules: dict | None = None) -> dict | None:
             "ok": _num(gap["weak"]) >= need}
 
 
+def promise(item: dict, promises: dict | None) -> dict | None:
+    """Does the film keep the channel's one promise? (Ben, 1 Jan 2027: "if you think this will have a positive effect,
+    yeah, please go for it".) Of 100 small war channels, 42 of the 61 that make the same promise every film usually pass
+    2,000 views, against 11 of the 39 that don't. `promises` is the ledger's {channel: {"text", "from"}}; `item["promise"]`
+    is {"ok": true|false, "why", "at"}. A film airing before `from` is not judged. Not marked yet counts as not passed."""
+    rule = (promises or {}).get(item.get("channel"))
+    air = str(item.get("air") or "")[:10]
+    if not isinstance(rule, dict) or item.get("retro") or (air and air < str(rule.get("from") or "")):
+        return None
+    mark = item.get("promise") if isinstance(item.get("promise"), dict) else {}
+    ok = mark.get("ok") if isinstance(mark.get("ok"), bool) else None
+    return {"text": rule.get("text", ""), "ok": ok, "why": mark.get("why", ""), "at": mark.get("at", "")}
+
+
 def wave(raw) -> dict | None:
     """Recent popular videos on the same subject (Ben, 22 Dec 2026: new films "in a scoring system"). `raw` = {"at",
     "days", "hits", "views", "small"}: videos with 30,000+ views in the last `days`, their views together, and how many
@@ -347,7 +361,8 @@ def prediction(v: str, result: str | None) -> str | None:
     return "as predicted" if rank >= want else "worse than predicted"
 
 
-def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | None = None) -> dict:
+def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | None = None,
+          promises: dict | None = None) -> dict:
     score = item.get("score") or {}
     if airs is not None and item.get("id") in airs:   # the board's own date for the film wins over the ledger's copy
         item = {**item, "air": airs[item["id"]] or ""}
@@ -367,6 +382,9 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
     gap = rank_gap(score.get("gap"), rules)
     if gap and not gap["ok"] and v in ("pass", "amber"):
         v = "fail"   # page one for the title question has too few results we could beat (ww2 rule 2, Ben 9 Dec)
+    kept = promise(item, promises)
+    if kept and v in ("pass", "amber"):   # off the channel's one promise fails; not marked yet cannot pass (Ben, 1 Jan 2027)
+        v = "fail" if kept["ok"] is False else v if kept["ok"] else "amber"
     air = item.get("air") or ""
     try:
         aired = bool(air) and dt.date.fromisoformat(air[:10]) <= today
@@ -388,6 +406,7 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
         "bigChannel": bool((last or score).get("bigChannel")),
         "busyFrom": f"lane check {last.get('at', '')}".strip() if last else f"score {score.get('at', '')}".strip(),
         "topMarkets": score.get("topMarkets", ""), "audience": aud, "markets": markets, "gap": gap,
+        "promise": kept,
         "wave": wave(item.get("wave")), "making": _num(item.get("making")),
         "basis": score.get("basis", ""), "note": item.get("note", ""),
         "points": pts, "total": total, "verdict": v, "expect": EXPECT.get(v, ""),
@@ -597,7 +616,7 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | 
     reads = {ch: _read(root / rel) or {} for ch, rel in studio_reads(root).items()}
     for slug, vids in launch_reads(root).items():
         reads.setdefault(slug, {})["launch48h"] = vids
-    items = [grade(i, rules, reads, today, airs) for i in ledger.get("items") or [] if isinstance(i, dict)]
+    items = [grade(i, rules, reads, today, airs, ledger.get("promises")) for i in ledger.get("items") or [] if isinstance(i, dict)]
     film_reads: dict = {}
     for slug, rel in FILM_READS.items():
         for f in (_read(root / rel) or {}).get("films") or []:
