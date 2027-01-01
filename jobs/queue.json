@@ -334771,14 +334771,19 @@
           "at": "2027-01-01T02:34Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Verified locked NARRATION_v03.txt SHA-256, live ElevenLabs subscription sufficiency (no overage), free elevenlabs lock, and exact byte-for-byte 10-chapter wrapper"
+        },
+        {
+          "at": "2027-01-01T02:34Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Dry-run passed: 10 chapters, 16,808 submitted chars, 2,799 words, expected 8,135 credits, hard-stop 16,808, preset natural"
         }
       ],
-      "remaining_action": "Run vo_take.py --dry-run on verified chaptered NARRATION_v03_API_CHAPTERS.md",
+      "remaining_action": "Record WW2:031 willow_run_vo_v01 via vo_take.py (eleven_v3 natural preset) under elevenlabs desk lock",
       "kind": "vo",
       "plain": "Records the approved Willow Run script and checks its words and timing",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
         "at": "2027-01-01T02:34Z",
         "by": "gemini",
@@ -334790,7 +334795,7 @@
           "Commit sanitized records in clean worktree",
           "Open PR and post handoff report"
         ],
-        "note": "Verified locked NARRATION_v03.txt SHA-256, live ElevenLabs subscription sufficiency (no overage), free elevenlabs lock, "
+        "note": "Dry-run passed: 10 chapters, 16,808 submitted chars, 2,799 words, expected 8,135 credits, hard-stop 16,808, preset natur"
       },
       "taskKeys": [
         "WW2:031"
