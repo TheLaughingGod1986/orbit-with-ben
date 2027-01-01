@@ -33,7 +33,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6773 | mini | blocked | – | – | 013 upload · review · HOS 013: 48-hour launch read |  |
 | J6774 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 post-public start confirmation |  |
 | J6775 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 14-day result |  |
-| J6805 | mini | blocked | gemini | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
+| J6805 | mini | open (after J6804) | – | – | studio · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
 | J7033 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
