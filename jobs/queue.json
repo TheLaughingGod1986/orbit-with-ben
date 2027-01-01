@@ -333035,6 +333035,11 @@
           "at": "2027-01-01T00:30Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2027-01-01T00:30Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 288 min (heartbeat 2026-12-31T19:42:07Z)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Await J7616 revision and J7617 facts verification; then Chief releases independent Claude marking",
@@ -333042,7 +333047,15 @@
       "recheck_of": "J7595",
       "mini_only": true,
       "due": "2027-01-01T01:30:20+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
