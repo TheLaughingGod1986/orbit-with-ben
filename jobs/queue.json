@@ -335427,9 +335427,14 @@
           "at": "2027-01-01T03:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T03:51Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Record existing KEEP ruling and close held narration without a new recording; no merges",
+      "remaining_action": "Verify Chief ruling, PR833 head and NAS hashes",
       "for": "claudecode",
       "kind": "studio",
       "plain": "Record the Chief KEEP on the repaired Willow Run narration and close the held jobs, with no new recording.",
@@ -335442,9 +335447,15 @@
         "of": 3,
         "at": "2027-01-01T03:51Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify ruling + hashes",
+          "Close J7658 and J7653",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7660",
