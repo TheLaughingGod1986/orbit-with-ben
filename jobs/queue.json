@@ -336426,18 +336426,23 @@
           "at": "2027-01-01T05:51Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J7671; LOCK_v03.md present on main (PR #841)"
+        },
+        {
+          "at": "2027-01-01T05:52Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: LOCK_v03 hash 223e72e0 verified; 8-chapter wrapper exact match (13,305 chars, 2,357 words); dry run OK (expected 6,439 cr, 10,000 reserve kept, no overage)"
         }
       ],
-      "remaining_action": "Verifying LOCK_v03 hash, ElevenLabs balance, and dry-run plan",
+      "remaining_action": "Recording p40_vo_v01 in detached tmux session J7671-vo-v01",
       "due": "2027-01-04T18:00:00Z",
       "for": "gemini",
       "kind": "vo",
       "plain": "Records the P-40 narration in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2027-01-01T05:51Z",
+        "at": "2027-01-01T05:52Z",
         "by": "gemini",
         "plan": [
           "Verify lock and balance",
@@ -336447,7 +336452,7 @@
           "Save media and hashes to NAS",
           "Open WW2 PR and park for Chief"
         ],
-        "note": "Claimed J7671; LOCK_v03.md present on main (PR #841)"
+        "note": "LOCK_v03 hash 223e72e0 verified; 8-chapter wrapper exact match (13,305 chars, 2,357 words); dry run OK (expected 6,439 c"
       },
       "taskKeys": [
         "WW2:033"
