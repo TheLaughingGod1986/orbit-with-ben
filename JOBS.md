@@ -124,6 +124,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7773 | mini | claimed | claudecode | 2027-01-01T23:58Z | 037 script · for claudecode · script · WW2 037: rewrite the Hellcat story after facts STOP and reader fixes |  |
 | J7774 | mini | open (after J7773) | – | – | 037 sources · for gemini · facts · WW2 037: independently verify the rewritten Hellcat script |  |
 | J7776 | mini | claimed | macbook-2 | 2027-01-01T23:02Z | 035 script · script · WW2 035: tighten USS Texas after blind reader FIX |  |
+| J7777 | mini | open (after J7776) | – | – | 035 script · for claudecode · review · WW2 035: independent facts and script gates on revised Texas |  |
 
 Recently finished:
 
