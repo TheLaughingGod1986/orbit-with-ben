@@ -257856,10 +257856,10 @@
       "stage": "",
       "after": "J6804",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T12:01Z",
+      "eta": "2027-01-01T14:01Z",
       "created_by": "codex",
       "created_at": "2026-12-23T02:49Z",
       "result": "",
@@ -257893,6 +257893,11 @@
           "at": "2027-01-01T12:00Z",
           "by": "relay",
           "what": "reopened: its start time 2027-01-01T12:00:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2027-01-01T12:01Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read 23-29 Dec PT vs 15-21 Dec PT impressions/CTR/views/traffic sources after reloading Studio state",
@@ -257901,7 +257906,15 @@
       "taskKeys": [
         "OWB:004",
         "OWB:007"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T12:01Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6806",
