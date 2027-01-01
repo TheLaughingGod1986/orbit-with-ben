@@ -329733,6 +329733,11 @@
           "at": "2027-01-01T00:30Z",
           "by": "relay",
           "what": "condition verification queued: J7633"
+        },
+        {
+          "at": "2027-01-01T00:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-01T06:30:00Z"
         }
       ],
       "remaining_action": "Await J7616 revision and J7617 facts verification; then Chief releases independent Claude marking",
@@ -329758,12 +329763,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Unmet at 18:31Z 31 Dec (checked by J7606): publication job J7605 is still open/unclaimed; ruling branch codex/J7595-chief-ruling is not on origin; no NARRATION v02 or SOURCES repair exists (only ww2 PR #798 v01 open); no Codex factual recheck PASS; open_claim still true on J7595. Needs: J7605 published + Chief merge, Gemini v02/source repairs, Codex recheck with satisfactory facts verdict, then open_claim removed and hard pin to claudecode.",
-        "check_at": "2027-01-01T01:30:20+00:00",
-        "last_recheck": "J7606",
-        "checked_at": "2026-12-31T18:31:30+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J7633"
+        "condition": "Unmet at 00:35Z 1 Jan (J7633): J7605 published and merged (OWB PR #2494); J7616 v02 delivered (ww2 PR #809, open); open_claim removed and hard pin to claudecode set. But J7617 independent facts verdict is FIX, not PASS (ww2 PR #810 head 96b98b86, open): only 3 of 4 individual Sorensen quotations established. Needs: Chief adjudication of the quotation-gap proposal (and, if a fourth quote is required, Gemini revision plus independent recheck) ending in an explicit satisfactory facts verdict verified by the elected Chief.",
+        "check_at": "2027-01-01T06:30:00Z",
+        "last_recheck": "J7633",
+        "checked_at": "2027-01-01T00:32:11+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-31T19:26Z",
       "pin_hard": true,
