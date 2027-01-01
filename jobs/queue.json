@@ -336509,9 +336509,14 @@
           "at": "2027-01-01T06:17Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T06:18Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed reopened J7671: Chief ordered single ch00 re-record to land opening question onset <=0:45"
         }
       ],
-      "remaining_action": "Parked for independent review and Chief VO ruling (ww2 PR #843, OWB PR #2510)",
+      "remaining_action": "Verify locked v03 ch00 text, existing p40_vo_v02 WAV SHA, and PR #843 / #2510 state",
       "due": "2027-01-04T18:00:00Z",
       "for": "gemini",
       "kind": "vo",
@@ -336522,11 +336527,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T06:17Z",
+        "of": 5,
+        "at": "2027-01-01T06:18Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify v02 and locked ch00",
+          "Dry-run ch00 and check reserve",
+          "Re-record ch00 once and measure onset",
+          "Join v03 if <=0:45 and run dual-ASR QA",
+          "Push NAS and PR records and park for Chief"
+        ],
+        "note": "Claimed reopened J7671: Chief ordered single ch00 re-record to land opening question onset <=0:45"
       }
     },
     {
