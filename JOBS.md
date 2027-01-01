@@ -125,6 +125,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7790 | mini | claimed | gemini | 2027-01-02T01:13Z | 039 script · script · WW2 039: apply Chief script fixes and verify audience |  |
 | J7791 | mini | open (after J7790) | – | – | 039 script · for claudecode · review · WW2 039: fresh blind read of the revised narration |  |
 | J7792 | mini | open (after J7791) | – | – | 039 script · chief · WW2 039: lock decision after fixes and blind read |  |
+| J7793 | mini | open | – | – | 039 script · review · WW2 039: recheck vidIQ audience markets for 'u-505' |  |
 
 Recently finished:
 

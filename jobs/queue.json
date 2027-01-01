@@ -1,5 +1,5 @@
 {
-  "next_id": 7793,
+  "next_id": 7794,
   "jobs": [
     {
       "id": "J0886",
@@ -347132,6 +347132,36 @@
       "due": "2027-01-05T12:00:00Z",
       "kind": "chief",
       "plain": "Checks the revised U-505 script and evidence before allowing recording"
+    },
+    {
+      "id": "J7793",
+      "title": "WW2 039: recheck vidIQ audience markets for 'u-505'",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Split from J7790 (Acting Chief codex ruling on J7762, 1 January 2027): the audience prerequisite for WW2 039 U-505 is still unknown. J7790 audited both OWB and WW2 repos/git history (no raw country-scoped export exists for 'u-505'; original 1 Jan J4776 recorded topMarkets \"none\" and no usMonthly) and read vidIQ Research > Keywords for 'u-505' on 1 Jan 2027 ~23:18 UTC via the signed-in Chrome CDP 9223 (free plan, 252 of 270 credits remaining, GBP 0): Monthly searches 11,808, Competition 43.8 (Medium), Overall 59/100, with no top-markets block and no country/region selector. The 11,808 figure is an unscoped all-country total and is NOT usMonthly. 05_Analytics/scorecard/scores.json WW2:039 remains unchanged (audience unknown). Evidence: 02_Video-Projects/039_U-505-Boarding-Party/01_Script/J7790_AUDIENCE_EVIDENCE.md.\n\nObservable condition: vidIQ keyword research (either via Claude cloud vidIQ MCP with included credits or Chrome CDP 9223 vidIQ web with included free-plan credits) shows top markets for 'u-505' with US/UK/CA/AU/IE/NZ in the top three, or a country-scoped US monthly volume of 3,000+. If proven, update 05_Analytics/scorecard/scores.json WW2:039 topMarkets/usMonthly with provenance in a PR and park the merge for Chief. If still none, record the dated read and hand back to the elected Chief (J7792 lock decision) as audience unknown; unknown is not a pass and Chief must resolve it before recording. Never buy a paid vidIQ plan (real money = Ben). Script work (J7791 fresh blind read) does not wait on this.\n",
+      "ref": "",
+      "film": "039",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2027-01-01T23:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T23:20Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Re-read vidIQ markets for 'u-505' (cloud vidIQ MCP or Chrome 9223)",
+      "due": "2027-01-05T12:00:00Z",
+      "kind": "review",
+      "plain": "Checks whether vidIQ shows an English-speaking market or US volume for U-505"
     }
   ],
   "focus": [
