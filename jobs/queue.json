@@ -342915,9 +342915,19 @@
           "at": "2027-01-01T16:14Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: not independent. claudecode wrote the reviewed head 35b286fd (J7740 timed opening outline + SOURCES 4-5/provenance edits, Claude co-authored, ww2 PR 863), and the brief asks for an independent critique. Please reroute the cursor.md slot to Claude cloud, or to cursor after its reset; codex and gemini already hold J7741/J7742. No critique written, GBP 0."
+        },
+        {
+          "at": "2027-01-01T16:23Z",
+          "by": "codex",
+          "what": "remaining action: Recusal upheld; await independent cloud critique J7745. At 2 Jan 16:10Z resolve missing review explicitly so J7744 can synthesize; no package PASS."
+        },
+        {
+          "at": "2027-01-01T16:23Z",
+          "by": "codex",
+          "what": "excluded agents: claudecode, codex, gemini"
         }
       ],
-      "remaining_action": "Packaging panel (cursor): WW2 036 C-47 night-story package",
+      "remaining_action": "Recusal upheld; await independent cloud critique J7745. At 2 Jan 16:10Z resolve missing review explicitly so J7744 can synthesize; no package PASS.",
       "kind": "review",
       "plain": "Independently checks whether the C-47 cover and title promise the same story",
       "rerouted_from": {
@@ -342935,7 +342945,12 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "excluded_agents": [
+        "claudecode",
+        "codex",
+        "gemini"
+      ]
     },
     {
       "id": "J7744",
@@ -342975,9 +342990,14 @@
           "at": "2027-01-01T16:10Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2027-01-01T19:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2027-01-01T16:23Z",
+          "by": "codex",
+          "what": "remaining action: Use J7741/J7742 plus J7745 replacement if delivered; J7743 resolves independence hold. At 2 Jan 16:10Z explicitly name missing critique and synthesize available evidence."
         }
       ],
-      "remaining_action": "Read J7741/J7742/J7743 critiques; choose one coherent package and exact opening visual outline, then return for independent Chief review.",
+      "remaining_action": "Use J7741/J7742 plus J7745 replacement if delivered; J7743 resolves independence hold. At 2 Jan 16:10Z explicitly name missing critique and synthesize available evidence.",
       "due": "2027-01-02T16:10:00Z",
       "kind": "review",
       "plain": "Chooses the C-47 cover and replaces the opening placeholders with real pictures",
