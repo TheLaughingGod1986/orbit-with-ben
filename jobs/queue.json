@@ -338208,13 +338208,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2027-01-01T08:31Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T08:28Z",
-      "result": "parked for Chief: OWB PR #2516 (860ac74e06) ready for elected Chief review and merge; removes the four incomplete PR #2514 wave objects (WW2:idea-fw190, WW2:idea-p40, WW2:idea-mig15, WW2:idea-willowrun), keeps Willow Run phrase fix and raw evidence, updates REVIEW.md and saves CHIEF_RULING_2027-01-01_SUPERSEDING.md; 139/139 scorecard+topic_wave tests pass; GBP 0",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T08:28Z",
@@ -338255,6 +338255,11 @@
           "at": "2027-01-01T08:35Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: OWB PR #2516 (860ac74e06) ready for elected Chief review and merge; removes the four incomplete PR #2514 wave objects (WW2:idea-fw190, WW2:idea-p40, WW2:idea-mig15, WW2:idea-willowrun), keeps Willow Run phrase fix and raw evidence, updates REVIEW.md and saves CHIEF_RULING_2027-01-01_SUPERSEDING.md; 139/139 scorecard+topic_wave tests pass; GBP 0"
+        },
+        {
+          "at": "2027-01-01T08:46Z",
+          "by": "codex",
+          "what": "reopened: Elected Chief KEEP review complete; PR 2516 merged as 3f8b2d0528. Reopen only to claim and record final disposition; parent J7540 remains held for J7685."
         }
       ],
       "remaining_action": "Await elected Chief review and merge of PR #2516",
@@ -338267,19 +338272,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2027-01-01T08:35Z",
-        "by": "gemini",
-        "plan": [
-          "Remove four incomplete wave objects and record superseding ruling",
-          "Run scorecard and topic_wave tests and inspect diff",
-          "Open PR and park J7684 for Chief review"
-        ],
-        "note": "Opened PR #2516 (860ac74e06) and removed temporary worktree; ready to park for Chief review and merge"
-      }
+      "open_claim": true
     },
     {
       "id": "J7685",
