@@ -334853,13 +334853,13 @@
       "stage": "picture",
       "after": "J7651",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2027-01-01T03:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T02:10Z",
-      "result": "parked for Chief: reviewer independence conflict on J7652. This macbook-2 run is Gemini (claude paused on MacBook until 2027-01-01T05:50:18Z), explicitly barred as original gatherer (J7634 PR #819 620650d8) and J7645 repair producer (PR #824 acfb5ab0). Existing pin for=claudecode is also now a repair producer: claudecode produced J7651 Runs 1-2 (PR #830 955682b3, plus J7637 cut01 89a8134d) and Run 3b (PR #835 head 38a11216d4b6ee8ea5cbcdf735a5f2308fdd9665); codex produced J7651 Run 3a (PR #835 commit d770a05b). No review performed, no files changed, J7637 remains held, GBP 0. Elected Chief to set excluded_agents (claudecode, codex, gemini) and reroute J7652 to an eligible non-producer (cursor is UP and untouched across J7634/J7645/J7651, or claude cloud after 04:41Z if treated as distinct from Mini claudecode).",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T02:10Z",
@@ -334905,10 +334905,15 @@
           "at": "2027-01-01T03:57Z",
           "by": "codex",
           "what": "excluded agents: claudecode, codex, gemini, macbook, macbook-2"
+        },
+        {
+          "at": "2027-01-01T03:57Z",
+          "by": "codex",
+          "what": "rerouted to cursor on cursor-claude-opus-5-5: Chief ruling: independence conflict upheld. PR835 head 38a11216d4b6ee8ea5cbcdf735a5f2308fdd9665 confirms producer chain. Cursor is eligible non-producer; independently review final plan v02/workprint and all brief gates, including SHOT_LINE_REVIEW_v02 open issues. J7651 done dependency retained. J7637 stays held until evidence and Chief acceptance; its 07:40Z recheck remains. No PASS or merge granted."
         }
       ],
       "remaining_action": "Cursor independently reviews PR835 head 38a11216 and final v02 workprint; return exact-head evidence to Chief before J7637 resumes",
-      "for": "claudecode",
+      "for": "cursor",
       "kind": "review",
       "plain": "Checks the repaired pictures and exact shot timings before editing resumes",
       "progress": {
@@ -334927,7 +334932,15 @@
         "gemini",
         "macbook",
         "macbook-2"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "macbook-2"
+      },
+      "model": "cursor-claude-opus-5-5"
     },
     {
       "id": "J7653",
