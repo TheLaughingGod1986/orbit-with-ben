@@ -333550,9 +333550,14 @@
           "at": "2027-01-01T05:22Z",
           "by": "codex",
           "what": "step 1 of 4 done: Detached J7637-picture is rendering; J7637-mix waits for success and copies candidate plus hashes to NAS. New music arrangement uses existing unused local Quiet Aftermath 0-130s, excluding flagged bass hits. Final checks remain."
+        },
+        {
+          "at": "2027-01-01T05:26Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Picture v03 rendered: full decode PASS, 53093 frames. NAS mkdir was sandbox denied; no media lost. Direct detached J7637-finish-nas resumes only copy, clean-ending patch and mix. Original logs preserved; no duplicate render."
         }
       ],
-      "remaining_action": "Finish detached picture render and mix, then verify the private first cut",
+      "remaining_action": "Complete the detached mix and NAS safety copy, then inspect changed frames",
       "due": "2027-01-06T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first cut of the Fw 190 film",
@@ -333562,9 +333567,9 @@
       ],
       "for": "",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2027-01-01T05:22Z",
+        "at": "2027-01-01T05:26Z",
         "by": "codex",
         "plan": [
           "Verify approved inputs",
@@ -333572,7 +333577,7 @@
           "Render and check",
           "Publish handoff"
         ],
-        "note": "Detached J7637-picture is rendering; J7637-mix waits for success and copies candidate plus hashes to NAS. New music arra"
+        "note": "Picture v03 rendered: full decode PASS, 53093 frames. NAS mkdir was sandbox denied; no media lost. Direct detached J7637"
       }
     },
     {
