@@ -344418,21 +344418,33 @@
           "at": "2027-01-01T21:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T21:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Mark the script and its title, and name each fix by line",
+      "remaining_action": "Checking 038 writer provenance and facts-fix status",
       "due": "2027-01-11T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Marks the script about the B-17 tail gunners before it is recorded",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T21:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check writer & facts status",
+          "Read script & packaging",
+          "Score topic/packaging & mark script",
+          "Write review & park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:038"
+      ]
     },
     {
       "id": "J7766",
