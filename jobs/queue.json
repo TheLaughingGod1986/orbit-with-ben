@@ -335447,13 +335447,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-01T03:43Z",
-      "eta": "2027-01-01T05:43Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T03:41Z",
-      "result": "",
+      "result": "UNMET: Chief KEEP ruling 83798e0c1a stands on main, PRs #832/#833/#834/#2509 remain open at exact heads, and NAS v02 WAV/MP3 hashes match, but J7659 (for claudecode, codex/gemini excluded) is still open and has not recorded acceptance or closed J7658/J7653. Kept J7658 blocked via jobs.py wait --type input --recheck J7661 --check-at 2027-01-01T05:00:00Z. No reopen, VO PASS, merge, or spend.",
       "history": [
         {
           "at": "2027-01-01T03:41Z",
@@ -335489,6 +335489,11 @@
           "at": "2027-01-01T03:46Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Posted studio thread report; J7658 kept blocked (type=input, last_recheck=J7661, check_at=2027-01-01T05:00:00Z)"
+        },
+        {
+          "at": "2027-01-01T03:46Z",
+          "by": "gemini",
+          "what": "done: UNMET: Chief KEEP ruling 83798e0c1a stands on main, PRs #832/#833/#834/#2509 remain open at exact heads, and NAS v02 WAV/MP3 hashes match, but J7659 (for claudecode, codex/gemini excluded) is still open and has not recorded acceptance or closed J7658/J7653. Kept J7658 blocked via jobs.py wait --type input --recheck J7661 --check-at 2027-01-01T05:00:00Z. No reopen, VO PASS, merge, or spend."
         }
       ],
       "remaining_action": "Complete — posted report and finishing J7661",
