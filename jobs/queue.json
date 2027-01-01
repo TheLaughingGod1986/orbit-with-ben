@@ -336308,24 +336308,28 @@
           "at": "2027-01-01T05:36Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T05:36Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify the two source quotations through Gemini, then record the lock decision",
+      "remaining_action": "Check the revised P-40 lines against their sources",
       "due": "2027-01-02T18:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks only the new lines in the P-40 script",
       "progress": {
-        "step": 1,
+        "step": 0,
         "of": 3,
-        "at": "2027-01-01T05:02Z",
+        "at": "2027-01-01T05:36Z",
         "by": "codex",
         "plan": [
-          "Compare script changes",
-          "Verify sources and lock conditions",
-          "Record findings and hand off"
-        ],
-        "note": "Compared v02/v03: changes correspond to ruling items 1-4; v03 13317 characters, SHA256 9520053e. Gemini verification ret"
+          "Read the ruling and script changes",
+          "Check changed lines with Gemini",
+          "Verify and record the script lock"
+        ]
       },
       "taskKeys": [
         "WW2:033"
