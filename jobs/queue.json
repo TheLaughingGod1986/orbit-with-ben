@@ -334658,10 +334658,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-01T02:36Z",
+      "eta": "2027-01-01T04:36Z",
       "created_by": "codex",
       "created_at": "2027-01-01T02:10Z",
       "result": "",
@@ -334705,6 +334705,11 @@
           "at": "2027-01-01T02:29Z",
           "by": "claudecode",
           "what": "released: Run 1 (claudecode) done in draft ww2 PR #830, branch claudecode/J7651-repair, head aeeb2606. It combines PR #824 and PR #821's cut01. Item 4: cut01 WORDS/EDL v02, with exact per-sample crossfade subtraction; tests pass and the audio hash is unchanged. Items 2-3: provisional 157-shot allocation on the corrected cut01. F1 is excluded. Four film shots, frame-inspected: F2 132-138, CF30 432-438, CF111 453-459 and 487-493. Photos 90.2%, longest hold 8.91 s, minimum repeat gap 60.16 s, opening checks pass, C33 split. Item 1: v03 CODE_02/03 fin traced from the NHHC 80-G-225140 overlay; NAS harvest_v03/diagrams, v02 kept. LEFT: render the provisional cut from 03_Picture/J7651/SHOT_ALLOCATION_v01_PROVISIONAL.json with the harvest_v03 diagrams (Mini disk ~8 GB free: render scratch on the NAS). Then, if J7649/v02 is still undecided as the master, do the typed dependency wait on J7649. Reviewer caveat: 668 s are fallback captured-Fw190/Wright Field photos. See 03_Picture/J7651/J7651_PROGRESS.md."
+        },
+        {
+          "at": "2027-01-01T02:36Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Render the provisional picture cut (harvest_v03 diagrams), then J7649/v02 rebase or typed wait on J7649",
