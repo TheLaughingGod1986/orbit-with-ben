@@ -338317,13 +338317,13 @@
       "stage": "edit",
       "after": "J7682",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-01T10:13Z",
-      "eta": "2027-01-01T10:58Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T08:17Z",
-      "result": "",
+      "result": "Independent tools-and-still-frames check of WW2 025 Typhoon cut v09 (ec1fef19, built by claudecode J7682 / ww2 PR #850) vs v08 (c59a57b5) complete: audio (a:0) and subtitles (s:0) 100% packet-identical to v08; loudness PASS (-14.4 LUFS / -1.4 dBTP); 36/36 unchanged shots (6,965 frames) decoded-framemd5-identical with 0 unexpected diffs across 17,969 frames; only 54 plain-label archive shots, Shot 4 (D1 3-step build at 18.750/22.042/23.500 s), and Shot 21 (Q1_KILPATRICK at 2:38.54-2:48.79) changed; label_check.py PASS (53 labels); all 29 unique archive labels verified visually true; First Look PASS at 1920x1080 and 168x94. Updated WW2:025 in film_scores.json to v09 (9/10 ready, no 0s, 21/21 tests pass) in OWB PR #2520 (jobs/reviews/J7683/REVIEW.md, parked for Chief merge). Staged v09 to iCloud WW2 UAT (ec1fef19, v08 untouched) and armed Ben's watch via jobs.py awaits (card WW2:025, --prev WW2-025, due 2027-01-10 18:00 London, airs 2027-01-19 17:00 London, noting he only needs the first 3.5 minutes). Tool-only and still-frames check; no listening/motion review, no upload/date change, GBP 0.",
       "history": [
         {
           "at": "2027-01-01T08:17Z",
@@ -338384,6 +338384,11 @@
           "at": "2027-01-01T10:21Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Ben's watch armed via jobs.py awaits (card WW2:025, --prev WW2-025, due 2027-01-10 18:00 London, airs 2027-01-19 17:00 London); OWB PR #2520 open"
+        },
+        {
+          "at": "2027-01-01T10:22Z",
+          "by": "gemini",
+          "what": "done: Independent tools-and-still-frames check of WW2 025 Typhoon cut v09 (ec1fef19, built by claudecode J7682 / ww2 PR #850) vs v08 (c59a57b5) complete: audio (a:0) and subtitles (s:0) 100% packet-identical to v08; loudness PASS (-14.4 LUFS / -1.4 dBTP); 36/36 unchanged shots (6,965 frames) decoded-framemd5-identical with 0 unexpected diffs across 17,969 frames; only 54 plain-label archive shots, Shot 4 (D1 3-step build at 18.750/22.042/23.500 s), and Shot 21 (Q1_KILPATRICK at 2:38.54-2:48.79) changed; label_check.py PASS (53 labels); all 29 unique archive labels verified visually true; First Look PASS at 1920x1080 and 168x94. Updated WW2:025 in film_scores.json to v09 (9/10 ready, no 0s, 21/21 tests pass) in OWB PR #2520 (jobs/reviews/J7683/REVIEW.md, parked for Chief merge). Staged v09 to iCloud WW2 UAT (ec1fef19, v08 untouched) and armed Ben's watch via jobs.py awaits (card WW2:025, --prev WW2-025, due 2027-01-10 18:00 London, airs 2027-01-19 17:00 London, noting he only needs the first 3.5 minutes). Tool-only and still-frames check; no listening/motion review, no upload/date change, GBP 0."
         }
       ],
       "remaining_action": "Done; parked for Chief merge of OWB PR #2520 and waiting on Ben's watch",

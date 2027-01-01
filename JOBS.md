@@ -98,7 +98,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T075 14-day thumbnail test result readback (PZO2oYYhAcE) | J7586 |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7638 | mini | open (after J7637) | – | – | 032 edit · for gemini · qa · `cursor-claude-opus-5-5` · WW2 032 Fw 190: independent check and film score of the first cut |  |
-| J7683 | mini | claimed | gemini | 2027-01-01T10:58Z | 025 edit · for gemini · review · `gpt-6-astra` · WW2 025 Typhoon: check cut v09 against v08, then Ben's watch |  |
 | J7685 | mini | open (after J7253) | – | – | facts · J7540: complete February subject wave coverage after launch check |  |
 | J7692 | mini | open | – | – | chief · Chief: review OWB 2026-12 monthly improvement report (J7690) and decide January actions |  |
 | J7693 | mini | blocked | codex | – | studio · HOS private review follow-up: status verification | J7691 |
