@@ -335680,13 +335680,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T04:15Z",
-      "eta": "2027-01-01T06:15Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T04:14Z",
-      "result": "",
+      "result": "Condition NOT met: J7659 has not recorded closure; it is blocked, parked for Chief since 03:54Z (verified ruling 83798e0c1a, PR833 head 07626b5b, NAS v02 hashes, but worker tools cannot close held J7653/J7658). J7653 kept blocked: wait --type input --recheck J7662 recorded (ee85455f), next check 2027-01-01T08:00Z. Chief to close J7653 as accepted on v02 without reopening for recording. No spend, no take, no merge.",
       "history": [
         {
           "at": "2027-01-01T04:14Z",
@@ -335712,6 +335712,11 @@
           "at": "2027-01-01T04:16Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: wait J7653 --recheck J7662 accepted (last_recheck set, commit ee85455f); next check 08:00Z"
+        },
+        {
+          "at": "2027-01-01T04:16Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met: J7659 has not recorded closure; it is blocked, parked for Chief since 03:54Z (verified ruling 83798e0c1a, PR833 head 07626b5b, NAS v02 hashes, but worker tools cannot close held J7653/J7658). J7653 kept blocked: wait --type input --recheck J7662 recorded (ee85455f), next check 2027-01-01T08:00Z. Chief to close J7653 as accepted on v02 without reopening for recording. No spend, no take, no merge."
         }
       ],
       "remaining_action": "Finish verification and report",
