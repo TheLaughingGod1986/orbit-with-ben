@@ -340244,9 +340244,14 @@
           "at": "2027-01-01T19:57Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-01T19:58Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Located exact v02 source commit and all 147 pieces; repair changes only p044 and p086. Existing mix and captions will be preserved."
         }
       ],
-      "remaining_action": "Locate the existing pieces and apply the two approved mask corrections",
+      "remaining_action": "Render the two corrected pieces and remux v03",
       "due": "2027-01-02T18:00:00Z",
       "kind": "qa",
       "plain": "Repairs two small marks in the P-40 film's drawings",
@@ -340265,15 +340270,16 @@
       "for": "codex",
       "model": "gpt-6-astra",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-01T19:57Z",
+        "at": "2027-01-01T19:58Z",
         "by": "codex",
         "plan": [
           "Inspect the existing render",
           "Repair the two diagram pieces",
           "Verify and hand over v03"
-        ]
+        ],
+        "note": "Located exact v02 source commit and all 147 pieces; repair changes only p044 and p086. Existing mix and captions will be"
       }
     },
     {
