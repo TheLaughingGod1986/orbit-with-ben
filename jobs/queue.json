@@ -346843,9 +346843,14 @@
           "at": "2027-01-01T23:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T23:16Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Read v03 independently and return marks to J7782",
+      "remaining_action": "Reading WW2 038 v03 narration",
       "for": "claudecode",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
@@ -346862,9 +346867,15 @@
         "of": 3,
         "at": "2027-01-01T23:16Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read script and scorecard",
+          "Write marks and fixes",
+          "Park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:038"
+      ]
     },
     {
       "id": "J7789",
