@@ -334452,20 +334452,33 @@
           "at": "2027-01-01T02:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T02:08Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Remove account-wide counters and return an independent recommendation on the two narration fixes",
+      "remaining_action": "Removing account-wide credit counters from the two pickup receipts",
       "for": "claudecode",
       "kind": "review",
       "plain": "Removes private account details and checks the corrected narration evidence",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-01T02:08Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Strip account counters from receipts",
+          "Scan whole PR diff for private fields",
+          "Assess v02 tool evidence",
+          "Check ledger branch privately",
+          "Push, report, park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     }
   ],
   "focus": [
