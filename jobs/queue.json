@@ -333826,9 +333826,14 @@
           "at": "2027-01-01T10:24Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read J7637 receipts, RENDER_PLAN_picture_v04.json (155 shots, 1061.86 s), captions_cut02.srt (333 cues, 2417 words), status.json, and J7636 thumbs"
+        },
+        {
+          "at": "2027-01-01T10:27Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Tool checks done: SHA-256 exact match, ffmpeg decode 0 errors, sfx_kit mix PASS (-15.4 LUFS, -1.5 dBTP), 2417/2417 words exact match, 86.98% photos, max hold 9.30s, min repeat gap 60.16s, polish_gate running"
         }
       ],
-      "remaining_action": "Running independent tool checks on picture, captions, sound, loudness, and decode for fw190_first_cut_v03_captioned.mp4",
+      "remaining_action": "Inspecting rendered frames for first look, opening 60s, diagrams, repaired shots, labels, and closing 20s",
       "due": "2027-01-08T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first cut of the Fw 190 film",
@@ -333847,9 +333852,9 @@
         "codex"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2027-01-01T10:24Z",
+        "at": "2027-01-01T10:27Z",
         "by": "gemini",
         "plan": [
           "Read cut files and status",
@@ -333858,7 +333863,7 @@
           "Score five checks and must-passes",
           "Record score and park for Chief"
         ],
-        "note": "Read J7637 receipts, RENDER_PLAN_picture_v04.json (155 shots, 1061.86 s), captions_cut02.srt (333 cues, 2417 words), sta"
+        "note": "Tool checks done: SHA-256 exact match, ffmpeg decode 0 errors, sfx_kit mix PASS (-15.4 LUFS, -1.5 dBTP), 2417/2417 words"
       },
       "taskKeys": [
         "WW2:032"
