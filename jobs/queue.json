@@ -343889,10 +343889,10 @@
       "stage": "topic",
       "after": "",
       "eta_min": 25,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T19:56Z",
+      "eta": "2027-01-01T20:21Z",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
       "result": "",
@@ -343901,13 +343901,26 @@
           "at": "2027-01-01T19:54Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2027-01-01T19:56Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read the interview in an ordinary browser and copy his own words about 17 May 1943",
       "due": "2027-01-03T18:00:00Z",
       "kind": "facts",
       "plain": "Reads one Army interview to decide whether the B-26 film can be made",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T19:56Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7767",
