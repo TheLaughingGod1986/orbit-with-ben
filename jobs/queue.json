@@ -336526,9 +336526,14 @@
           "at": "2027-01-01T06:18Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed reopened J7671: Chief ordered single ch00 re-record to land opening question onset <=0:45"
+        },
+        {
+          "at": "2027-01-01T06:19Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified LOCK_v03 hash 223e72e0, p40_vo_v02 WAV SHA c1daa6ec (exact ch00+gap PCM match), untouched p40_vo_v01, and open PRs #843/#2510"
         }
       ],
-      "remaining_action": "Verify locked v03 ch00 text, existing p40_vo_v02 WAV SHA, and PR #843 / #2510 state",
+      "remaining_action": "Dry-run ch00 re-record and verify live ElevenLabs balance keeps 10,000-credit reserve",
       "due": "2027-01-04T18:00:00Z",
       "for": "gemini",
       "kind": "vo",
@@ -336538,9 +336543,9 @@
         "WW2:033"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-01T06:18Z",
+        "at": "2027-01-01T06:19Z",
         "by": "gemini",
         "plan": [
           "Verify v02 and locked ch00",
@@ -336549,7 +336554,7 @@
           "Join v03 if <=0:45 and run dual-ASR QA",
           "Push NAS and PR records and park for Chief"
         ],
-        "note": "Claimed reopened J7671: Chief ordered single ch00 re-record to land opening question onset <=0:45"
+        "note": "Verified LOCK_v03 hash 223e72e0, p40_vo_v02 WAV SHA c1daa6ec (exact ch00+gap PCM match), untouched p40_vo_v01, and open "
       }
     },
     {
