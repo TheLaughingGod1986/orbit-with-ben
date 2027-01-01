@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7688 | mini | open | – | – | review · Verify condition for J7343 |  |
 | J7692 | mini | open | – | – | chief · Chief: review OWB 2026-12 monthly improvement report (J7690) and decide January actions |  |
 | J7693 | mini | open | – | – | studio · HOS private review follow-up: status verification | J7691 |
-| J7694 | mini | open | – | – | review · HOS private review follow-up: report corrections and handoff | J7691 |
+| J7694 | mini | claimed | claudecode | 2027-01-01T11:23Z | review · HOS private review follow-up: report corrections and handoff | J7691 |
 | J7695 | mini | open | – | – | review · HOS private review follow-up: opening comparison note | J7691 |
 
 Recently finished:
