@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7738 | mini | blocked | gemini | – | 036 thumbs · thumb · WW2 036: prove honest C-47 thumbnail crop and correct package wording |  |
 | J7739 | mini | blocked | claudecode | – | 036 thumbs · listing · WW2 036: align C-47 thumbnail and title promise |  |
 | J7741 | mini | claimed | codex | 2027-01-01T18:15Z | 036 thumbs · for codex · review · Packaging panel (codex): WW2 036 C-47 night-story package |  |
-| J7742 | mini | open | – | – | 036 thumbs · for gemini · review · Packaging panel (gemini): WW2 036 C-47 night-story package |  |
+| J7742 | mini | claimed | gemini | 2027-01-01T18:16Z | 036 thumbs · for gemini · review · Packaging panel (gemini): WW2 036 C-47 night-story package |  |
 | J7743 | mini | blocked | claudecode | – | 036 thumbs · review · Packaging panel (cursor): WW2 036 C-47 night-story package |  |
 | J7744 | mini | open (after J7743) | – | – | 036 thumbs · review · WW2 036: decide independent packaging panel and exact opening visuals |  |
 
