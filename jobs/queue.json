@@ -343449,23 +343449,29 @@
           "at": "2027-01-01T21:03Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-01T21:05Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Existing isolated draft recovered. Gemini retry running in tmux J7749-retry with named-input read permissions; log /Users/benjaminoats/_desk/logs/J7749-retry.log and completion /Users/benjaminoats/_desk/logs/J7749-retry.done. No duplicate reviewer."
         }
       ],
-      "remaining_action": "Check the script against original sources with Gemini",
+      "remaining_action": "Await Gemini findings, validate coverage and publish review",
       "due": "2027-01-04T12:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks every fact in the script about the Midway torpedo plane",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-01T21:03Z",
+        "at": "2027-01-01T21:05Z",
         "by": "codex",
         "plan": [
           "Read inputs",
           "Gemini source check",
           "Review and publish findings"
-        ]
+        ],
+        "note": "Existing isolated draft recovered. Gemini retry running in tmux J7749-retry with named-input read permissions; log /User"
       },
       "taskKeys": [
         "WW2:034"
