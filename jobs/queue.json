@@ -346962,9 +346962,14 @@
           "at": "2027-01-01T23:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T23:14Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "WW2 039: apply Chief script fixes and verify audience",
+      "remaining_action": "Reading J7762 review, Chief ruling, and WW2 PR 883 head",
       "due": "2027-01-05T12:00:00Z",
       "kind": "script",
       "plain": "Tightens the U-505 script and checks who searches for it before recording",
@@ -346978,12 +346983,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T23:13Z",
+        "of": 6,
+        "at": "2027-01-01T23:14Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J7762 review and PR 883 base",
+          "Apply F1-F5 to NARRATION_v03 and sync SCRIPT/sources",
+          "Record T1 concept and verify audience evidence",
+          "Build blind-read file and run checks",
+          "Open WW2 PR",
+          "Post report and finish J7790"
+        ]
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     },
     {
       "id": "J7791",
