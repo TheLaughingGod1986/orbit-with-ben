@@ -333535,9 +333535,14 @@
           "at": "2027-01-01T05:16Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T05:16Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Wait for repaired pictures and exact shot timings to pass independent review",
+      "remaining_action": "Verify the approved Fw 190 workprint and build the finished mix",
       "due": "2027-01-06T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first cut of the Fw 190 film",
@@ -333548,11 +333553,15 @@
       "for": "",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T05:16Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify approved inputs",
+          "Assemble picture and sound",
+          "Render and check",
+          "Publish handoff"
+        ]
       }
     },
     {
