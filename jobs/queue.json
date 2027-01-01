@@ -333816,9 +333816,14 @@
           "at": "2027-01-01T10:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T10:23Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check the cut, score it and hand it over",
+      "remaining_action": "Reading WW2 032 v03 cut files, J7637 notes, and existing film score row",
       "due": "2027-01-08T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first cut of the Fw 190 film",
@@ -333838,12 +333843,20 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-01T10:23Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read cut files and status",
+          "Run picture, caption, and sound tools",
+          "Inspect actual frames",
+          "Score five checks and must-passes",
+          "Record score and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7639",
