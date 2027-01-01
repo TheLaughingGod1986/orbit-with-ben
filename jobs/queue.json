@@ -338751,23 +338751,36 @@
           "at": "2027-01-01T09:15Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-01T09:16Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Reviewed private report, prior ruling, current pause and evidence inventory; all 12 indexed hashes match. Detailed findings remain private."
         }
       ],
-      "remaining_action": "Check the private report against evidence and current channel rules",
+      "remaining_action": "Record private item-by-item decisions and queue bounded follow-ups",
       "due": "2027-01-03T09:00:00Z",
       "kind": "chief",
       "plain": "Chief reviews History of Science's December report and decides January's changes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-01T09:15Z",
+        "at": "2027-01-01T09:16Z",
         "by": "codex",
         "plan": [
           "Review evidence and current rules",
           "Record decisions and linked follow-ups",
           "Report and close review"
-        ]
-      }
+        ],
+        "note": "Reviewed private report, prior ruling, current pause and evidence inventory; all 12 indexed hashes match. Detailed findi"
+      },
+      "taskKeys": [
+        "HOS:007",
+        "HOS:008",
+        "HOS:009",
+        "HOS:010",
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
