@@ -111,10 +111,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7654 | mini | open (after J7653) | – | – | 031 vo · review · Willow Run: independent tool review of the v03 narration |  |
 | J7658 | mini | blocked | claudecode | – | 031 vo · for claudecode · review · `mini-claude-opus-5-5` · Willow Run: independently review seven sentence repairs and held narration |  |
 | J7659 | mini | open | – | – | 031 vo · for claudecode · studio · Willow Run: record J7658 Chief KEEP and close held narration without a new take |  |
-| J7660 | cloud | open (after J7656) | – | – | chief · Willow Run: non-producer Chief final narration ruling and records |  |
 
 Recently finished:
 
+- J7660 cancelled: Willow Run: non-producer Chief final narration ruling and records ()
 - J7657 done: Verify condition for J7653 (Condition NOT met at 03:14Z: repair J7656 is still claimed by codex at step 0/4. Its seven pickup vo_take runs (P01-P07) finished at 03:14Z, but there is no v02 stitch, verification, PR head or non-producer review yet. J7653 stays held (type input, last_recheck J7657, check_at 05:00Z, deadline 09:00Z unchanged). No reopen, spend or upload by claudecode. A stale 0-byte 04_Audio/elevenlabs_ledger.lock left after the runs ended was moved to ~/_desk/J7657cc/ (lsof showed no holder); ledger rows left uncommitted for codex.)
 - J7656 done: Willow Run: repair seven flagged narration sentences (done)
 - J7655 done: Verify condition for J7637 (Condition NOT MET: J7651 (draft ww2 PR #830) and J7652 both open; J7649 done (KEEP v02 420807f1). wait --recheck J7655 recorded on J7637, next check 2027-01-01T07:40Z. No reopen, no spend.)
@@ -124,4 +124,3 @@ Recently finished:
 - J7647 done: Verify condition for J7637 (Condition NOT met (01:37Z): J7645 repairs and J7646 independent recheck both still open/unclaimed, no ww2 repair PR. Recorded jobs.py wait J7637 --type input --recheck J7647, next check 2027-01-01T07:40Z (commit e44b24b8). J7637 stays blocked; no reopen.)
 - J7646 done: WW2 032: independent recheck of repaired pictures and allocated film (Chief codex FIX ruling merged in WW2 PR828, merge d0b0336b. Independent defect report PR827 accepted; no picture, narration or finished-film PASS. J7651 repairs profile/allocation/C33/crossfade metadata; J7652 independent recheck follows J7651. J7637 remains dependency-held until elected-Chief acceptance, recheck 2027-01-01T07:40Z. F1 excluded. J7649 retains v02 narration assessment. Tool-only narration evidence, GBP 0.)
 - J7645 done: WW2 032: repair the ten-item picture review findings (done)
-- J7644 done: Publish J7563 via Claude Code after privacy review (ea924a27b2) (Chief KEEP: PR2508 merged as 412953f8525f094d0185b1489bd6be52e629c078; 13 privacy tests pass; absent CI exception at review step2. Publication only. J7563 remains held for authorized blind opinion and J7642, recheck 2027-01-04T12:00Z or earlier when inputs arrive. No script lock or production GO.)
