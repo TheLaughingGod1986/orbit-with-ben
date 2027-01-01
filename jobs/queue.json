@@ -1,5 +1,5 @@
 {
-  "next_id": 7780,
+  "next_id": 7781,
   "jobs": [
     {
       "id": "J0886",
@@ -345912,6 +345912,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J7780",
+      "title": "WW2 036 C-47: vidIQ country read for 'c-47 skytrain' (usMonthly/topMarkets)",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "From J7778 (ww2 PR 881, J7778_REVISION_v03.md \"Audience evidence\"). The WW2:036 row in OWB 05_Analytics/scorecard/scores.json has searchMonthly 15160 at competition 46, topMarkets \"none\" and no usMonthly, so scorecard.py gives its audience as \"unknown\". No country-scoped read of this phrase exists in either repo. Claim the free daily vidIQ credits, then run vidIQ keyword research for the phrase 'c-47 skytrain'. Record a dated read of the US monthly volume (usMonthly) and the top three markets with their shares (topMarkets), plus a fresh global volume and competition, all taken from the tool's output alone. Never infer US from searchMonthly. Update only that row's score, and open a data PR. If the US volume is under 3,000 and no English-speaking market is in the top three, the topic fails the audience rule: park that for the Chief. No money. This job does not depend on J7756.\n",
+      "ref": "",
+      "film": "036",
+      "stage": "topic",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2027-01-01T22:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T22:14Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 036 C-47: vidIQ country read for 'c-47 skytrain' (usMonthly/topMarkets)",
+      "plain": "Get the US search figure and top countries for the C-47 film from vidIQ",
+      "cloud_only": true
     }
   ],
   "focus": [
