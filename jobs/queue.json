@@ -334503,13 +334503,13 @@
       "stage": "vo",
       "after": "J7641",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T02:30Z",
-      "eta": "2027-01-01T04:30Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T02:03Z",
-      "result": "",
+      "result": "Chief review complete: KEEP source v02 SHA 420807f1 on independent tool evidence; native Dayton REVIEW and context-ASR limits retained. PR 825 merged a6fa75fc; ruling PR 831 merged 9fe2353e. Fresh NAS hashes, exact PCM and locked sentences match. Ledger settlement accepted privately; rejected public publication not retried. J7651 applies existing four cuts to v02 and repairs timing/pictures; J7652 independently verifies before Chief releases J7637. J7639 records ruling with derivative dependency and 07:40Z recheck; upstream holds intact. No listening, generation, spend or live change.",
       "history": [
         {
           "at": "2027-01-01T02:03Z",
@@ -334555,6 +334555,11 @@
           "at": "2027-01-01T02:30Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T02:31Z",
+          "by": "codex",
+          "what": "done: Chief review complete: KEEP source v02 SHA 420807f1 on independent tool evidence; native Dayton REVIEW and context-ASR limits retained. PR 825 merged a6fa75fc; ruling PR 831 merged 9fe2353e. Fresh NAS hashes, exact PCM and locked sentences match. Ledger settlement accepted privately; rejected public publication not retried. J7651 applies existing four cuts to v02 and repairs timing/pictures; J7652 independently verifies before Chief releases J7637. J7639 records ruling with derivative dependency and 07:40Z recheck; upstream holds intact. No listening, generation, spend or live change."
         }
       ],
       "remaining_action": "Parking merge, narration ruling and ledger publication for the elected Chief",
@@ -334579,7 +334584,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/831"
     },
     {
       "id": "J7650",
