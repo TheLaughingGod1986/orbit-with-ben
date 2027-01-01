@@ -359,7 +359,7 @@
     },
     {
       "id": "WW2:024",
-      "cut": "v09",
+      "cut": "v10",
       "seconds": 798,
       "markedAt": "2026-12-30",
       "markedBy": "gemini (macbook-2, v07 full check); gemini (mini, J7456 v08); gemini (macbook-2, J7465 repeat audit); gemini (mini, J7484 v09 7-shot QA)",
@@ -407,7 +407,7 @@
         "by": "gemini (macbook, J7101 cold read on NARRATION_v06)",
         "at": "2026-12-26"
       },
-      "note": "Independent non-builder QA of cut v09 (p39_mix_v09.mp4, sha256 ac4823dcd324f82e983f0ce4640f408822c5f16e5f24cdc8d3f0ebd1204ab1f7, built by codex in J7483 / ww2 PR #769) by gemini (mini) in J7484 (jobs/reviews/J7484/REVIEW.md): all 7 changed shots (s019/s052/s061/s066/s072/s103/s107) verified PASS at 1600x900, 360/168 px phone size, all 4 edges, and 2 fps moving video + audio against narration; audio (ADTS/pkt/PCM), captions (pkt/SRT), and opening frames 0-1283 (decoded framemd5 + packet payloads) proved byte-identical to v08 (a5dab2ef), with only the 7 intended GOP windows differing (1,283 frames, fringe MAD <=1.11/255); all 14 moving clips independently verified <=2x continuous and decoded source-frame coverage (0 frames >2). Film score 8/10 ready (no 0s, First Look PASS, First score 10/10, second opinion 7/10). Placed on Ben's watch page via jobs.py awaits (card WW2:024, due Tue 12 Jan 2027 18:00 London, airs Sat 16 Jan 2027 17:00 London) per Chief's word in J7484, with live watch playback verified."
+      "note": "Independent non-builder QA of cut v09 (p39_mix_v09.mp4, sha256 ac4823dcd324f82e983f0ce4640f408822c5f16e5f24cdc8d3f0ebd1204ab1f7, built by codex in J7483 / ww2 PR #769) by gemini (mini) in J7484 (jobs/reviews/J7484/REVIEW.md): all 7 changed shots (s019/s052/s061/s066/s072/s103/s107) verified PASS at 1600x900, 360/168 px phone size, all 4 edges, and 2 fps moving video + audio against narration; audio (ADTS/pkt/PCM), captions (pkt/SRT), and opening frames 0-1283 (decoded framemd5 + packet payloads) proved byte-identical to v08 (a5dab2ef), with only the 7 intended GOP windows differing (1,283 frames, fringe MAD <=1.11/255); all 14 moving clips independently verified <=2x continuous and decoded source-frame coverage (0 frames >2). Film score 8/10 ready (no 0s, First Look PASS, First score 10/10, second opinion 7/10). Placed on Ben's watch page via jobs.py awaits (card WW2:024, due Tue 12 Jan 2027 18:00 London, airs Sat 16 Jan 2027 17:00 London) per Chief's word in J7484, with live watch playback verified. Cut identity synced to v10 (p39_mix_v10.mp4, sha256 06c84fccd0978783621ca930446b2a99c6fe3884a317acc01305d4a2decf7f8a) after J7680 label-only repair on 5 shots (rows 16/17/27/86/97; audio/captions/runtime/loudness -14.5 LUFS/-1.8 dBTP identical; independent comparison PASS in J7681 / OWB PR #2517; Chief Codex PASS in jobs/reviews/J7681/CHIEF_RULING.md, small-fix rule carries prior scores unchanged) delivered privately as ROEENxIo3ZE in J7687."
     },
     {
       "id": "WW2:028",
