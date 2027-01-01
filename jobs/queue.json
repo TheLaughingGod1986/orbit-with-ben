@@ -332328,9 +332328,14 @@
           "at": "2027-01-01T00:16Z",
           "by": "relay",
           "what": "condition verification queued: J7631"
+        },
+        {
+          "at": "2027-01-01T00:22Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T01:16:55Z"
         }
       ],
-      "remaining_action": "Chief ruling: no VO PASS or second take; wait for non-Gemini audio_input listening (J7626) before Chief VO decision",
+      "remaining_action": "Await J7626 independent listening evidence before Chief VO decision; no second take",
       "kind": "vo",
       "plain": "Record the locked Fw 190 narration in Ben's voice",
       "taskKeys": [
@@ -332353,12 +332358,14 @@
       },
       "hold": {
         "type": "capability",
-        "condition": "Acting-Chief ruling (jobs/reviews/J7625/REVIEW.md, commit 1b0a52cf21): fw190_vo_v01 already recorded from locked v05 (NAS WAV SHA-256 55e848fbcf026a7be94532b489ef0e0c4cc94956cf442a624d2eb602754e28a8; ww2 PR #815, OWB PR #2501); no second take or credit spend authorised. Waiting for independent non-producing listening evidence with demonstrated audio_input (J7626, non-Gemini) before elected Chief decides J7625.",
-        "check_at": "2027-01-01T01:16:55+00:00",
+        "condition": "J7631 verification: J7626 remains blocked with no timestamped independent listening verdict. Existing fw190_vo_v01 remains the candidate under REVIEW.md; non-producing, non-Gemini reviewer must demonstrate audio_input and resolve the listening flags before Chief VO decision. No second take or spend authorised.",
+        "check_at": "2027-01-01T01:16:55Z",
         "requires": [
           "audio_input"
         ],
-        "recheck_task": "J7631"
+        "last_recheck": "J7631",
+        "checked_at": "2027-01-01T00:22:37+00:00",
+        "checked_by": "codex"
       }
     },
     {
