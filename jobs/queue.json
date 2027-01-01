@@ -345507,15 +345507,20 @@
           "at": "2027-01-01T22:07Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J7774; checking PR 874 head 9a1e738d"
+        },
+        {
+          "at": "2027-01-01T22:07Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read PR 874 v02 narration (sha256 3b1113de...cdc314, 43 paras, 1,579 words), CLAIMS_CHECK_v01.md, SCRIPT.md, and SOURCES.md"
         }
       ],
-      "remaining_action": "Reading PR 874 NARRATION_v02.txt, CLAIMS_CHECK_v01.md, SCRIPT.md and SOURCES.md",
+      "remaining_action": "Downloading and directly reading all linked primary source pages (S1-S6, S8 Cole)",
       "due": "2027-01-07T12:00:00Z",
       "for": "gemini",
       "kind": "facts",
       "plain": "Checks the corrected Hellcat story against the original records",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
         "at": "2027-01-01T22:07Z",
         "by": "gemini",
@@ -345526,7 +345531,7 @@
           "Write CLAIMS_CHECK_v02.md in clean worktree and push to PR 874",
           "Post report and update J7774 status"
         ],
-        "note": "Claimed J7774; checking PR 874 head 9a1e738d"
+        "note": "Read PR 874 v02 narration (sha256 3b1113de...cdc314, 43 paras, 1,579 words), CLAIMS_CHECK_v01.md, SCRIPT.md, and SOURCES"
       },
       "taskKeys": [
         "WW2:037"
