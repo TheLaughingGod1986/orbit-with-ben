@@ -345481,13 +345481,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2027-01-01T21:59Z",
-      "eta": "2027-01-01T23:59Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T21:57Z",
-      "result": "",
+      "result": "UNMET at 2027-01-01T22:02Z: J7773 still claimed by claudecode (step 0/5, until 23:58Z), J7774 still open (after J7773), and WW2 PR #874 still OPEN at J7758 STOP head d119cbf90ee3f09b621f96cc0483b5725a07cc1b (no NARRATION_v02.txt or CLAIMS_CHECK_v02.md; OWB PR #2532 OPEN at e6f2629dd0). Kept J7759 blocked via jobs.py wait --type input --recheck J7775 --check-at 2027-01-02T12:00:00Z (commit 7d6b46968b, retaining Chief Codex #8291886472 oversight retry). Queue-only verification (no PR). No reopen, PASS, merge, upload, spend (GBP 0) or schedule change.",
       "history": [
         {
           "at": "2027-01-01T21:57Z",
@@ -345528,6 +345528,11 @@
           "at": "2027-01-01T22:01Z",
           "by": "macbook-2",
           "what": "step 3 of 3 done"
+        },
+        {
+          "at": "2027-01-01T22:01Z",
+          "by": "macbook-2",
+          "what": "done: UNMET at 2027-01-01T22:02Z: J7773 still claimed by claudecode (step 0/5, until 23:58Z), J7774 still open (after J7773), and WW2 PR #874 still OPEN at J7758 STOP head d119cbf90ee3f09b621f96cc0483b5725a07cc1b (no NARRATION_v02.txt or CLAIMS_CHECK_v02.md; OWB PR #2532 OPEN at e6f2629dd0). Kept J7759 blocked via jobs.py wait --type input --recheck J7775 --check-at 2027-01-02T12:00:00Z (commit 7d6b46968b, retaining Chief Codex #8291886472 oversight retry). Queue-only verification (no PR). No reopen, PASS, merge, upload, spend (GBP 0) or schedule change."
         }
       ],
       "remaining_action": "Close J7775 and post studio thread report",
