@@ -327283,6 +327283,11 @@
           "at": "2027-01-01T01:27Z",
           "by": "relay",
           "what": "condition verification queued: J7643"
+        },
+        {
+          "at": "2027-01-01T01:29Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-04T12:00:00Z"
         }
       ],
       "remaining_action": "Obtain authorized blind opinion and J7642 audience evidence; then compare the bounded revision",
@@ -327309,10 +327314,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief codex ruling in local ea924a27b2 jobs/reviews/J7563/CHIEF_FOLLOWUP.md: incomplete review, provisional 8/8 script and arithmetic 10/10 first score; no lock or VO. J7642 verifies the earlier US-volume interpretation, due Jan 1 12:00Z. Explicit private-script disclosure authorization and applicable approval are required before a blind Grok 4.7 read via Cursor; only exact v02 narration, no marks/views/context. No alternate-route bypass. After blind opinion, apply the four bounded tightening edits and re-time/review. Publication privacy review alone clears none of these gates. Retry checks for real evidence only; elapsed time is not approval.",
-        "check_at": "2027-01-01T02:27:41+00:00",
-        "recheck_task": "J7643"
+        "type": "input",
+        "condition": "NOT MET (J7643, claudecode, 2027-01-01T01:3xZ): per Chief codex ruling ea924a27b2 jobs/reviews/J7563/CHIEF_FOLLOWUP.md (incomplete review; provisional 8/8 script, 10/10 arithmetic first score; no lock or VO). Still missing: (1) explicit recorded private-script disclosure authorization + applicable approval for one blind Grok 4.7 read via Cursor of exact WW2 033 NARRATION_v02 (sha 0437c669) only, no marks/views/context; no approval on #99 or in queue/git since the ruling; (2) J7642 audience evidence (claimed by macbook-2 01:27Z, not done; due Jan 1 12:00Z). After blind opinion: four bounded tightening edits, re-time/review. Publication privacy review (J7644) clears none of these. No alternate-route bypass; elapsed time is not approval. Earlier recheck if an approval response or J7642 result lands.",
+        "check_at": "2027-01-04T12:00:00Z",
+        "last_recheck": "J7643",
+        "checked_at": "2027-01-01T01:29:57+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
