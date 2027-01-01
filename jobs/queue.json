@@ -344133,24 +344133,29 @@
           "at": "2027-01-01T21:23Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T21:23Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Existing Gemini run exited 0. Report covers 75 paragraphs and 24 quotations; story-level defects found, so narration v02 was not written. Existing scratch offload is running."
         }
       ],
-      "remaining_action": "Finish Gemini source verification, validate all findings, and publish exact fixes to PR 874",
+      "remaining_action": "Validate the completed Gemini findings and publish the stop verdict to PR 874",
       "due": "2027-01-07T12:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks every fact in the script about the M18 Hellcat crew",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-01T20:38Z",
+        "at": "2027-01-01T21:23Z",
         "by": "codex",
         "plan": [
           "Check script sources with Gemini",
           "Validate findings and exact fixes",
           "Commit findings and report"
         ],
-        "note": "Source is WW2 PR 874 at c2338473c7d215cbe80347007a1777013ec67652. Isolated worktree /Volumes/MiniWork/scratch/J7758 bran"
+        "note": "Existing Gemini run exited 0. Report covers 75 paragraphs and 24 quotations; story-level defects found, so narration v02"
       },
       "taskKeys": [
         "WW2:037"
