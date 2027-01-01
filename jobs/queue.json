@@ -345079,9 +345079,14 @@
           "at": "2027-01-01T21:21Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T21:22Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Apply approved edits, align planning and obtain blind second opinion",
+      "remaining_action": "Fetch OWB PR #2529 REVIEW.md and WW2 PR #872 files",
       "kind": "review",
       "plain": "Tightens the USS Texas script and gets a fresh reader before recording",
       "rerouted_from": {
@@ -345093,12 +345098,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-01T21:21Z",
+        "step": 1,
+        "of": 5,
+        "at": "2027-01-01T21:22Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J7753 review and WW2 PR 872",
+          "Apply F1-F6 to v03 and align SCRIPT/SOURCES",
+          "Verify counts, timings, hashes and checks",
+          "Run fresh independent blind script read",
+          "Open PRs, update J7753/J7772 and report"
+        ]
       }
     }
   ],
