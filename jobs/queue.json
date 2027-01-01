@@ -338123,9 +338123,14 @@
           "at": "2027-01-01T08:31Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T08:32Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Verified PR #2514 (913e0c8f87) wave values unchanged on main for WW2:idea-fw190, WW2:idea-p40, WW2:idea-mig15, WW2:idea-willowrun; Willow Run phrase fix and raw evidence intact"
         }
       ],
-      "remaining_action": "Restore the four prior wave fields and submit the bounded-count correction for review",
+      "remaining_action": "Create clean worktree, remove the four PR #2514 wave objects, and update J7540 review records",
       "kind": "review",
       "plain": "Corrects the February topic counts while keeping the research evidence",
       "rerouted_from": {
@@ -338139,10 +338144,14 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2027-01-01T08:31Z",
+        "at": "2027-01-01T08:32Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Remove four incomplete wave objects and record superseding ruling",
+          "Run scorecard and topic_wave tests and inspect diff",
+          "Open PR and park J7684 for Chief review"
+        ],
+        "note": "Verified PR #2514 (913e0c8f87) wave values unchanged on main for WW2:idea-fw190, WW2:idea-p40, WW2:idea-mig15, WW2:idea-"
       }
     },
     {
