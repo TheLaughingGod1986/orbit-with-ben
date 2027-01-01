@@ -337189,9 +337189,14 @@
           "at": "2027-01-01T07:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T07:05Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review what the imported first-two-days figures teach us about the Ghost Army film and record the rules decision.",
+      "remaining_action": "Reading J7675 48h analytics import, board.json, detail.json, and LEARNINGS.md",
       "due": "2027-01-01T05:00:17Z",
       "kind": "review",
       "plain": "Update the channel's rules from what The Rubber Tanks Built to Fool Germany's first two days taught us",
@@ -337205,12 +337210,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T07:05Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read 48h analytics and prior J7599 review",
+          "Audit open LEARNINGS predictions",
+          "Update RULES.md and LEARNINGS.md in PR",
+          "Post thread report and finish job"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J7677",
