@@ -336404,13 +336404,13 @@
       "stage": "vo",
       "after": "J7670",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2027-01-01T05:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
-      "result": "parked for Chief: WW2 033 P-40 v03 narration recorded from locked hash 223e72e0 (5,853 cr v01 + 55 cr P01 = 5,908 settled cr, GBP 0, 10k reserve kept, no overage); 60 NAS files verified; ww2 PR #843 + OWB ledger PR #2510 open. Tool-only QA complete (Scribe 98.03% v02 / 97.95% v01, Whisper base.en 95.36% / 95.44%, decode/loudness/tails OK). FLAGGED FOR CHIEF: opening question onset 0:53.0-0:53.5 (>0:45) and residual P01 ASR split (both untouched v01 and spliced v02 on NAS). Worker grants no VO PASS or merge.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T04:45Z",
@@ -336461,6 +336461,11 @@
           "at": "2027-01-01T06:08Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: WW2 033 P-40 v03 narration recorded from locked hash 223e72e0 (5,853 cr v01 + 55 cr P01 = 5,908 settled cr, GBP 0, 10k reserve kept, no overage); 60 NAS files verified; ww2 PR #843 + OWB ledger PR #2510 open. Tool-only QA complete (Scribe 98.03% v02 / 97.95% v01, Whisper base.en 95.36% / 95.44%, decode/loudness/tails OK). FLAGGED FOR CHIEF: opening question onset 0:53.0-0:53.5 (>0:45) and residual P01 ASR split (both untouched v01 and spliced v02 on NAS). Worker grants no VO PASS or merge."
+        },
+        {
+          "at": "2027-01-01T06:10Z",
+          "by": "chief",
+          "what": "reopened: Chief review sweep 06:08 London. No VO PASS. Keep p40_vo_v02 (WAV SHA c1daa6ec91eed2c792c30abb8a9d3a9eb1d8a87813fa0382586a9b74037e4d31) as the working narration. P01: Scribe hears the plural Lieutenants; Whisper still hears Lieutenant, so the transcribers do not agree on a remaining wrong word. Surname readings differ (McMullen / McCullen) and do not agree on one wrong name. Do not record another pickup. Leave untouched p40_vo_v01 on the NAS. FIX the opening question: LOCK_v03 condition 4 required the recorded onset of 'So how did one squadron keep its fighters?' to be flagged if later than 0:45. Measured onset is 0:53.52 Scribe, 0:53.00 Whisper base.en, 0:52.94 small.en. The 0:44 script estimate was at 150 wpm; the recorded opening is slower, and pauses before the question total about 11.6 s. Shortening those pauses cannot bring Scribe's onset to 0:45 unless each gap is cut to about 0.16 s, which would crush the read. Do not do that, do not use atempo, and do not cut any locked sentence. Re-record only chapter 0, the opening through 'So how did one squadron keep its fighters?', from the same locked v03 text (hash 223e72e0), same voice Ben Orbit Narrator, eleven_v3, natural preset. Dry run first. Keep the 10,000-credit reserve. No overage, no top-up. The new chapter must put the question onset at or before 0:45, measured by Scribe and Whisper. Join it at the existing chapter gap after ch00. Keep v01 and v02. If the new opening is still later than 0:45, park with the measured onset and do not record a further take. Then park again for the Chief VO ruling. No upload, no date. GBP 0 beyond the monthly plan."
         }
       ],
       "remaining_action": "Parked for independent review and Chief VO ruling (ww2 PR #843, OWB PR #2510)",
@@ -336469,21 +336474,6 @@
       "kind": "vo",
       "plain": "Records the P-40 narration in Ben's voice",
       "mini_only": true,
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2027-01-01T06:08Z",
-        "by": "gemini",
-        "plan": [
-          "Verify lock and balance",
-          "Record v03 narration",
-          "Run dual-ASR and audio checks",
-          "Repair confirmed errors if any",
-          "Save media and hashes to NAS",
-          "Open WW2 PR and park for Chief"
-        ],
-        "note": "WW2 PR #843 (442f5f95) and sanitized OWB ledger PR #2510 (4484e5e682) opened; 60 NAS files SHA-256 verified"
-      },
       "taskKeys": [
         "WW2:033"
       ]
