@@ -338065,13 +338065,13 @@
       "stage": "edit",
       "after": "J7680",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T09:05Z",
-      "eta": "2027-01-01T09:35Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T08:17Z",
-      "result": "",
+      "result": "Chief PASS: exact v10 06c84fccd0978783621ca930446b2a99c6fe3884a317acc01305d4a2decf7f8a accepted as label-only repair. NAS hash/size verified, 48-label check rerun PASS, five changed shots inspected as stills at phone size; independent audio/caption/runtime parity and -14.5 LUFS/-1.8 dBTP evidence accepted. No listening or motion claim. WW2 PR 849 merged e835df83; OWB review PR 2517 merged e709c35e; ruling PR 2518 merged 03dd9b5182. Follow-up J7687 (studio, due 4 January, after J7681) delivers new private v10 upload and transfers the existing slot with guarded readback; retain v09 and hOJWYgeuKvY, preserve live edits and existing launch/rival holds. No YouTube state changed. GBP 0.",
       "history": [
         {
           "at": "2027-01-01T08:17Z",
@@ -338147,6 +338147,11 @@
           "at": "2027-01-01T09:05Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T09:05Z",
+          "by": "codex",
+          "what": "done: Chief PASS: exact v10 06c84fccd0978783621ca930446b2a99c6fe3884a317acc01305d4a2decf7f8a accepted as label-only repair. NAS hash/size verified, 48-label check rerun PASS, five changed shots inspected as stills at phone size; independent audio/caption/runtime parity and -14.5 LUFS/-1.8 dBTP evidence accepted. No listening or motion claim. WW2 PR 849 merged e835df83; OWB review PR 2517 merged e709c35e; ruling PR 2518 merged 03dd9b5182. Follow-up J7687 (studio, due 4 January, after J7681) delivers new private v10 upload and transfers the existing slot with guarded readback; retain v09 and hOJWYgeuKvY, preserve live edits and existing launch/rival holds. No YouTube state changed. GBP 0."
         }
       ],
       "remaining_action": "Parked for Chief ruling, merge of ww2 PR #849 and OWB PR #2517, and private upload swap before 16 Jan",
@@ -338174,7 +338179,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2518"
     },
     {
       "id": "J7682",
