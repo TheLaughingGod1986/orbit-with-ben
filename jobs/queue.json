@@ -340207,19 +340207,29 @@
           "at": "2027-01-01T11:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T11:04Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Started J7706 private follow-up; reading private decision and baseline records"
         }
       ],
-      "remaining_action": "Read the private decision and execute its bounded handoff",
+      "remaining_action": "Inspect local records, UPLOADS.json, and existing holds before fresh Studio read",
       "due": "2027-01-05T09:00:00Z",
       "kind": "studio",
       "plain": "Complete the linked private review follow-up",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T11:03Z",
+        "of": 4,
+        "at": "2027-01-01T11:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect records and queue state",
+          "Fresh Studio and API read",
+          "Apply bounded hygiene update if needed and verify",
+          "Reconcile records and write private handoff"
+        ],
+        "note": "Started J7706 private follow-up; reading private decision and baseline records"
       }
     },
     {
