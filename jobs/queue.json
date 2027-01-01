@@ -334799,23 +334799,29 @@
           "at": "2027-01-01T03:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T03:39Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Resumed Codex checkpoint d770a05b (PR835); render still running, not restarted"
         }
       ],
-      "remaining_action": "Finish the detached workprint, verify its frames and source correspondence, and deliver verified NAS evidence",
+      "remaining_action": "Codex's detached render J7651-render is at shot 87 of 157; checking fallback photo/line correspondence meanwhile",
       "kind": "assembly",
       "plain": "Fixes the remaining aircraft pictures and shot timings before the first cut",
       "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2027-01-01T03:35Z",
-        "by": "codex",
+        "step": 0,
+        "of": 5,
+        "at": "2027-01-01T03:39Z",
+        "by": "claudecode",
         "plan": [
-          "Inspect prior repairs and narration state",
-          "Correct timing metadata",
-          "Repair picture allocation and source evidence",
-          "Validate and publish review package"
+          "Finish detached workprint render",
+          "Check render boundary frames and labels",
+          "Check fallback photos against lines",
+          "Final decode/timing audit and NAS copy",
+          "Update PR and hand to J7652"
         ],
-        "note": "Committed d770a05b: source-hashed crop/render plan and paragraph context. Frame audit: 90.18% photos, 8.92s max hold, 60"
+        "note": "Resumed Codex checkpoint d770a05b (PR835); render still running, not restarted"
       },
       "taskKeys": [
         "WW2:032"
