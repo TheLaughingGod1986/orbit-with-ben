@@ -333706,17 +333706,29 @@
           "at": "2027-01-01T01:45Z",
           "by": "codex",
           "what": "reopened: Chief decision recorded: exact seven edits accepted and both evidence PRs merged. Reopen only to claim and close this reviewed job as elected Chief; follow-up J7648 and parent J7595 hold remain."
+        },
+        {
+          "at": "2027-01-01T01:45Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6-astra: Elected Chief taking only final disposition after completed review; worker edits already accepted and merged, follow-up J7648 queued."
         }
       ],
       "remaining_action": "Hand exact PR heads to Chief for review",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "review",
-      "model": "mini-claude-opus-5-5",
+      "model": "gpt-6-astra",
       "plain": "Applies the seven agreed script edits and checks the exact changes before recording",
       "mini_only": true,
       "taskKeys": [
         "WW2:031"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "mini-claude-opus-5-5",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J7641",
