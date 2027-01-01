@@ -336581,24 +336581,30 @@
           "at": "2027-01-01T06:16Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-01T06:17Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Recovered existing PR 842 and worktree /Volumes/MiniWork/scratch/J7672-wt. tmux -L J7672 session J7672-harvest exists; completion receipt absent; log shows P1-P20 downloaded. No duplicate launched. Locked v03 confirmed."
         }
       ],
-      "remaining_action": "Verify that narration v03 is locked before gathering pictures",
+      "remaining_action": "Wait for existing paced harvest, then inspect crops and complete archive coverage",
       "due": "2027-01-08T18:00:00Z",
       "kind": "assembly",
       "plain": "Gathers the archive pictures and film for the P-40 film",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-01T06:16Z",
+        "at": "2027-01-01T06:17Z",
         "by": "codex",
         "plan": [
           "Verify script lock",
           "Map picture needs",
           "Gather and verify archive",
           "Publish and request review"
-        ]
+        ],
+        "note": "Recovered existing PR 842 and worktree /Volumes/MiniWork/scratch/J7672-wt. tmux -L J7672 session J7672-harvest exists; c"
       },
       "taskKeys": [
         "WW2:033"
