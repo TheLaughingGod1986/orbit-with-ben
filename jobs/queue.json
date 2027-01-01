@@ -333704,13 +333704,13 @@
       "stage": "topic",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2027-01-01T01:27Z",
-      "eta": "2027-01-01T03:27Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T01:24Z",
-      "result": "",
+      "result": "parked for Chief: J7642 requires raw vidIQ evidence for exact phrase 'p-40 warhawk' (top three markets or actual US monthly search volume >= 3,000, inspecting returned field semantics), which is unavailable on this MacBook worker. Verified on MacBook (macbook-2, Gemini): no vidIQ MCP tool in session; no vidIQ MCP server in ~/.gemini/antigravity-cli/mcp_config.json (absent), ~/.claude/settings.json, ~/.codex/config.toml, or ~/.claude.json (only historical claudeAiMcpEverConnected list); no vidiq CLI; no 07_Content-Ops/.env; CDP ports 9222/9223/9224 closed (personal Chrome untouched). Job was queued with needs=mini, kind=facts and without cloud_only or for pin, so macbook-2 claimed it. Please reroute J7642 to a vidIQ-capable worker: Claude cloud (needs=cloud, for=claude, cloud_only=true; next run after 2027-01-01T04:41:00Z, well before 2027-01-01T12:00:00Z due) or Mini Codex (for=codex) if its vidIQ MCP (used in J7636 on 1 Jan) exposes keyword market/US-volume fields. Did not falsely close as UNKNOWN from a non-vidIQ worker, did not waive the audience gate, did not touch J7563 or its blind-reader hold, and did not send any unpublished script. No files changed, no PR, GBP 0.",
       "history": [
         {
           "at": "2027-01-01T01:24Z",
@@ -333726,6 +333726,11 @@
           "at": "2027-01-01T01:30Z",
           "by": "macbook-2",
           "what": "step 1 of 2 done"
+        },
+        {
+          "at": "2027-01-01T01:30Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: J7642 requires raw vidIQ evidence for exact phrase 'p-40 warhawk' (top three markets or actual US monthly search volume >= 3,000, inspecting returned field semantics), which is unavailable on this MacBook worker. Verified on MacBook (macbook-2, Gemini): no vidIQ MCP tool in session; no vidIQ MCP server in ~/.gemini/antigravity-cli/mcp_config.json (absent), ~/.claude/settings.json, ~/.codex/config.toml, or ~/.claude.json (only historical claudeAiMcpEverConnected list); no vidiq CLI; no 07_Content-Ops/.env; CDP ports 9222/9223/9224 closed (personal Chrome untouched). Job was queued with needs=mini, kind=facts and without cloud_only or for pin, so macbook-2 claimed it. Please reroute J7642 to a vidIQ-capable worker: Claude cloud (needs=cloud, for=claude, cloud_only=true; next run after 2027-01-01T04:41:00Z, well before 2027-01-01T12:00:00Z due) or Mini Codex (for=codex) if its vidIQ MCP (used in J7636 on 1 Jan) exposes keyword market/US-volume fields. Did not falsely close as UNKNOWN from a non-vidIQ worker, did not waive the audience gate, did not touch J7563 or its blind-reader hold, and did not send any unpublished script. No files changed, no PR, GBP 0."
         }
       ],
       "remaining_action": "Park J7642 for Chief reroute to Claude cloud (cloud_only) or Mini Codex with vidIQ MCP",
