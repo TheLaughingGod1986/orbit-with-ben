@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7708 | mini | blocked | codex | – | review · J7692 private follow-up: brief | J7692 |
 | J7710 | mini | open | – | – | studio · Package and upload WW2 031 long v02 (Willow Run: Why America's B-24 Plant Nearly Failed) Private, 2027-01-26T17:00Z |  |
 | J7711 | mini | open | – | – | 025 upload · studio · WW2 025 Typhoon: deliver approved v09 as the private replacement for 19 January |  |
+| J7712 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 
 Recently finished:
 
