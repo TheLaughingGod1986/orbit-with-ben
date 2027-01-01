@@ -334039,15 +334039,20 @@
           "at": "2027-01-01T01:46Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Redrew CODE_01-CODE_05 with Natural Earth 1:50m coastlines, NHHC-traced Fw 190A side profile, true Fw 190A top planform/front roll view, and sourced speed altitudes with anchored band bracket; applying final micro-polish to CODE_01/CODE_05."
+        },
+        {
+          "at": "2027-01-01T01:50Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Cleanly re-cropped all 7 flagged stills (N04, N11, N12, N15, N28, S04, S08) into harvest_v02/cropped/ and verified N04/N11/N12/N15/N28 visually; dropped S09; preserved all harvest_v01/raw/ hashes untouched."
         }
       ],
-      "remaining_action": "Re-cropping flagged archive stills (N04, N11, N12, N15, N28, S04, S08) and verifying polished CODE_01/CODE_05",
+      "remaining_action": "Rebuilding manifests, verifying >=60s repeat spacing, and building harvest_v02 contact sheets",
       "kind": "chart",
       "plain": "Corrects the maps, aircraft diagrams, crops and labels before editing",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2027-01-01T01:46Z",
+        "at": "2027-01-01T01:50Z",
         "by": "gemini",
         "plan": [
           "Inspect review findings and inputs",
@@ -334057,7 +334062,7 @@
           "Visual QA of all changed images",
           "Sync NAS and open WW2 PR"
         ],
-        "note": "Redrew CODE_01-CODE_05 with Natural Earth 1:50m coastlines, NHHC-traced Fw 190A side profile, true Fw 190A top planform/"
+        "note": "Cleanly re-cropped all 7 flagged stills (N04, N11, N12, N15, N28, S04, S08) into harvest_v02/cropped/ and verified N04/N"
       },
       "taskKeys": [
         "WW2:032"
