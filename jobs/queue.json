@@ -337833,10 +337833,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 90,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-01T08:23Z",
+      "eta": "2027-01-01T09:53Z",
       "created_by": "claude",
       "created_at": "2027-01-01T08:17Z",
       "result": "",
@@ -337845,13 +337845,26 @@
           "at": "2027-01-01T08:17Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2027-01-01T08:23Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Correct four labels and rebuild the cut",
       "due": "2027-01-03T18:00:00Z",
       "kind": "assembly",
       "plain": "Corrects three wrong labels in the 37mm cannon fighter film",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T08:23Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7681",
