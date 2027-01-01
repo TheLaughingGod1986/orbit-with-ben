@@ -345468,10 +345468,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2027-01-01T21:59Z",
+      "eta": "2027-01-01T23:59Z",
       "created_by": "relay",
       "created_at": "2027-01-01T21:57Z",
       "result": "",
@@ -345495,6 +345495,11 @@
           "at": "2027-01-01T21:59Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2027-01-01T23:59:06Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2027-01-01T21:59Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: After the rewrite and clean facts check, formally mark the corrected Hellcat script before recording",
