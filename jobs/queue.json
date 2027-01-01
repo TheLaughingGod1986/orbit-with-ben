@@ -346194,13 +346194,13 @@
       "stage": "script",
       "after": "J7781",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2027-01-01T22:29Z",
-      "eta": "2027-01-02T00:29Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2027-01-01T22:20Z",
-      "result": "",
+      "result": "parked for Chief: hand back for independent fresh reader (writer/first-marker independence). Brief excludes macbook (writer), gemini (first marker on J7765) and codex (J7764). This run is macbook-2 on Gemini: macbook wrote v01 (J7763), macbook-2 wrote v03 (J7781, ww2 PR #877 head c2e4c518, NARRATION_v03.txt SHA 41d322cc), and Gemini was first marker on J7765. Neither NARRATION_v03.txt nor jobs/reviews/J7765/REVIEW.md was read. Parked rather than released open because open_claim=true and claudecode is in MACBOOK_CLIS, so releasing would loop back to macbook/macbook-2 or an excluded worker. Chief: set excluded_agents [codex, gemini, macbook, macbook-2] and route to Mini claudecode (mini-claude-opus-5-5, with mini_only so MacBook does not reclaim) or Claude cloud (after 2027-01-02T00:41Z) / cursor. GBP 0.",
       "history": [
         {
           "at": "2027-01-01T22:20Z",
@@ -346221,6 +346221,11 @@
           "at": "2027-01-01T22:31Z",
           "by": "macbook-2",
           "what": "step 1 of 1 done"
+        },
+        {
+          "at": "2027-01-01T22:31Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: hand back for independent fresh reader (writer/first-marker independence). Brief excludes macbook (writer), gemini (first marker on J7765) and codex (J7764). This run is macbook-2 on Gemini: macbook wrote v01 (J7763), macbook-2 wrote v03 (J7781, ww2 PR #877 head c2e4c518, NARRATION_v03.txt SHA 41d322cc), and Gemini was first marker on J7765. Neither NARRATION_v03.txt nor jobs/reviews/J7765/REVIEW.md was read. Parked rather than released open because open_claim=true and claudecode is in MACBOOK_CLIS, so releasing would loop back to macbook/macbook-2 or an excluded worker. Chief: set excluded_agents [codex, gemini, macbook, macbook-2] and route to Mini claudecode (mini-claude-opus-5-5, with mini_only so MacBook does not reclaim) or Claude cloud (after 2027-01-02T00:41Z) / cursor. GBP 0."
         }
       ],
       "remaining_action": "Park J7782 for Chief to set excluded_agents and route to an independent reader",
