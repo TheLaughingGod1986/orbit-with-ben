@@ -335495,9 +335495,14 @@
           "at": "2027-01-01T03:54Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief (non-producer; not Codex): verification done, closing needs Chief tool rights. Verified 1 Jan: ruling jobs/reviews/J7658/CHIEF_RULING.md @83798e0c1a re-read; WW2 PR833 head 07626b5bbc82a5d2c5d00124f643cf258c95fd56 OPEN, matches; NAS willow_run_vo_v02.wav SHA-256 d3f5772ceca1357c6cfad8f86c1a04b3acaa61c53f626bb6804d944174237e38 and .mp3 330d28f5b65b87c92f4188141c51d1eda3b8d9c7542beb4a38a0fc419c9d74af re-hashed, match. LIMIT: worker cannot close another agent's held job. done J7658 fails 'blocked, not claimed by claudecode'; next --id J7658 = nothing waiting; reopen of a held job = elected Chief only; cancel = require_chief. Chief to do: close J7658 as Chief KEEP of v02 per ruling (P07 parts/part shops unresolved for Ben UAT, not a FIX, no retake); close J7653 as accepted on v02 WITHOUT reopening it for recording (recording must not become claimable); then J7654 reviews the v02 hashes (not v01), no P07 retake, may queue picture harvest. No merge of WW2 #832/#833/#834 or OWB #2509. No spend, GBP 0. Tool-only, no listening claimed."
+        },
+        {
+          "at": "2027-01-01T04:03Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T04:45:00Z"
         }
       ],
-      "remaining_action": "Park completion for a non-producer Chief",
+      "remaining_action": "Non-producer elected Chief Claude closes held jobs on existing v02 KEEP after usage reset; no recording reopen",
       "for": "claudecode",
       "kind": "studio",
       "plain": "Record the Chief KEEP on the repaired Willow Run narration and close the held jobs, with no new recording.",
@@ -335519,7 +335524,12 @@
       },
       "taskKeys": [
         "WW2:031"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Administrative review: existing KEEP 83798e0c1a and independent claudecode verification accepted as records, not a new producer VO PASS. Non-producer elected Chief Claude must close J7658 and J7653 directly on v02 without reopening recording after its stated 04:41Z usage reset. Then J7654 reviews WAV d3f5772ceca1357c6cfad8f86c1a04b3acaa61c53f626bb6804d944174237e38 and MP3 330d28f5b65b87c92f4188141c51d1eda3b8d9c7542beb4a38a0fc419c9d74af. P07 unresolved for final UAT; no retake or merges. Codex/gemini exclusions retained. Recheck Chief availability at 04:45Z; do not release recording on a timer.",
+        "check_at": "2027-01-01T04:45:00Z"
+      }
     },
     {
       "id": "J7660",
