@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7638 | mini | open (after J7637) | – | – | 032 edit · for cursor · qa · `cursor-claude-opus-5-5` · WW2 032 Fw 190: independent check and film score of the first cut |  |
 | J7668 | mini | open (after J7667) | – | – | 031 edit · for cursor · qa · `cursor-claude-opus-5-5` · WW2 031 Willow Run: independent check and film score of the first cut |  |
 | J7679 | mini | open (after J7672) | – | – | 033 picture · for gemini · review · `gemini-argon` · WW2 033 P-40: independently review the archive harvest and named coverage gaps | https://github.com/TheLaughingGod1986/ww2-channel/pull/842 |
-| J7681 | mini | open (after J7680) | – | – | 024 edit · for gemini · review · `gemini-argon` · WW2 024 P-39: compare cut v10 with v09 |  |
+| J7681 | mini | claimed | gemini | 2027-01-01T09:19Z | 024 edit · for gemini · review · `gemini-argon` · WW2 024 P-39: compare cut v10 with v09 |  |
 | J7682 | mini | claimed | claudecode | 2027-01-01T11:07Z | 025 edit · assembly · WW2 025 Typhoon: cut v09, plain labels and one card moved |  |
 | J7683 | mini | open (after J7682) | – | – | 025 edit · review · WW2 025 Typhoon: check cut v09 against v08, then Ben's watch |  |
 | J7685 | mini | open (after J7253) | – | – | facts · J7540: complete February subject wave coverage after launch check |  |
