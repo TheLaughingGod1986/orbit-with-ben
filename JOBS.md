@@ -116,6 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7733 | any | claimed | macbook | 2027-01-01T15:52Z | 040 sources · facts · WW2 040 B-26 Marauder at IJmuiden: check the true story, sources and photographs |  |
 | J7735 | cloud | open | – | – | review · Field Order History: second February subject search (seven films, 13 to 27 February) |  |
 | J7736 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
+| J7737 | gemini | open | – | – | 036 sources · facts · WW2 036: correct C-47 evidence and thumbnail pairing after Chief review |  |
 
 Recently finished:
 
