@@ -334044,15 +334044,20 @@
           "at": "2027-01-01T01:50Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Cleanly re-cropped all 7 flagged stills (N04, N11, N12, N15, N28, S04, S08) into harvest_v02/cropped/ and verified N04/N11/N12/N15/N28 visually; dropped S09; preserved all harvest_v01/raw/ hashes untouched."
+        },
+        {
+          "at": "2027-01-01T01:51Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Rebuilt ARCHIVE_HARVEST_v01.json, DIAGRAM_MANIFEST_v01.json, HARVEST_v01_EYECHECK.md, NEEDS/GAPS, status.json, and NAS harvest_v02 manifests + 3 cropped contact sheets; KEEP=31 SPARE=12 DROP=9, 59/70 (84.3%) coverage, N21+N23=2 uses 517.8s apart, all KEEP repeats >=60s."
         }
       ],
-      "remaining_action": "Rebuilding manifests, verifying >=60s repeat spacing, and building harvest_v02 contact sheets",
+      "remaining_action": "Completing full hash verification, visual QA of repairs sheet, and writing HARVEST_REPAIR_J7645.md",
       "kind": "chart",
       "plain": "Corrects the maps, aircraft diagrams, crops and labels before editing",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2027-01-01T01:50Z",
+        "at": "2027-01-01T01:51Z",
         "by": "gemini",
         "plan": [
           "Inspect review findings and inputs",
@@ -334062,7 +334067,7 @@
           "Visual QA of all changed images",
           "Sync NAS and open WW2 PR"
         ],
-        "note": "Cleanly re-cropped all 7 flagged stills (N04, N11, N12, N15, N28, S04, S08) into harvest_v02/cropped/ and verified N04/N"
+        "note": "Rebuilt ARCHIVE_HARVEST_v01.json, DIAGRAM_MANIFEST_v01.json, HARVEST_v01_EYECHECK.md, NEEDS/GAPS, status.json, and NAS h"
       },
       "taskKeys": [
         "WW2:032"
