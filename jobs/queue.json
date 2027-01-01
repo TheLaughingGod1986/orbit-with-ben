@@ -336641,9 +336641,14 @@
           "at": "2027-01-01T06:33Z",
           "by": "relay",
           "what": "condition verification queued: J7673"
+        },
+        {
+          "at": "2027-01-01T06:36Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-01T07:40:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief VO ruling (WW2 PR #843, OWB PR #2510)",
+      "remaining_action": "Wait for J7674 (Claude Code privacy review and publish of codex/J7671-chief-review 5939a5cc80), then Chief merge and implementation handoff",
       "due": "2027-01-04T18:00:00Z",
       "for": "codex",
       "kind": "vo",
@@ -336668,10 +336673,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7671-chief-review codex/J7671-chief-review",
-        "check_at": "2027-01-01T07:33:17+00:00",
-        "recheck_task": "J7673"
+        "type": "input",
+        "condition": "J7674 (Claude Code privacy review and publish of codex/J7671-chief-review at 5939a5cc80 from /Volumes/MiniWork/scratch/J7671-chief-review) still open; branch not on origin and no OWB PR",
+        "check_at": "2027-01-01T07:40:00Z",
+        "last_recheck": "J7673",
+        "checked_at": "2027-01-01T06:36:33+00:00",
+        "checked_by": "gemini"
       }
     },
     {
