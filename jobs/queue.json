@@ -334234,13 +334234,13 @@
       "stage": "picture",
       "after": "J7645",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-01T01:56Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T01:33Z",
-      "result": "parked for Chief: J7646 recheck returns FIX (WW2 PR #827, jobs/reviews/J7646/REVIEW.md). F1,F3-F9 repaired; F2 nose/fin residual; F10 film allocation has no in/out timecodes (cleared: F3 CF30 431.5-439.0 s, CF111 451.0-519.0 s; F2 0:00-4:48; F1 rights 'confirm with Chief' so excluded); hold/repeat audit uses uncut timings, C33 at P63-64 back to back; PR821 NAS hash OK but WORDS.json omits 0.02 s/join crossfade (up to 80 ms). Tool-only, no listening. Chief ruling needed before J7637 resumes.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T01:33Z",
@@ -334266,26 +334266,17 @@
           "at": "2027-01-01T02:03Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J7646 recheck returns FIX (WW2 PR #827, jobs/reviews/J7646/REVIEW.md). F1,F3-F9 repaired; F2 nose/fin residual; F10 film allocation has no in/out timecodes (cleared: F3 CF30 431.5-439.0 s, CF111 451.0-519.0 s; F2 0:00-4:48; F1 rights 'confirm with Chief' so excluded); hold/repeat audit uses uncut timings, C33 at P63-64 back to back; PR821 NAS hash OK but WORDS.json omits 0.02 s/join crossfade (up to 80 ms). Tool-only, no listening. Chief ruling needed before J7637 resumes."
+        },
+        {
+          "at": "2027-01-01T02:12Z",
+          "by": "codex",
+          "what": "reopened: Chief FIX decision recorded in PR828; reopen this review only to claim and close its decision. J7637 stays held; repairs J7651 and recheck J7652 queued."
         }
       ],
       "remaining_action": "Chief ruling on the J7646 FIX findings",
       "for": "claudecode",
       "kind": "review",
       "plain": "Checks the corrected pictures and film intervals before the first cut resumes",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2027-01-01T02:02Z",
-        "by": "claudecode",
-        "plan": [
-          "Read PR 820 findings + repair",
-          "Check F1-F9 repaired assets",
-          "F10 film intervals + timings",
-          "PR 821 narration hash/timings",
-          "Write review + park for Chief"
-        ],
-        "note": "F1-F9 checked on NAS hashes: F2 profile residual; F10 intervals measured (F3 CF30 431.5-439.0, CF111 451-519; F2 to 4:48"
-      },
       "taskKeys": [
         "WW2:032"
       ]
