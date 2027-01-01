@@ -334885,9 +334885,14 @@
           "at": "2027-01-01T02:53Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: WW2 031 Willow Run willow_run_vo_v01 recorded (ww2 PR #832 head 170146030f9d3249c888bdc7e4b4001ac3e8da7b; NAS wav ea797341595b3dd0338007b16e9967a78cecec4191a4792d0e102911b972f518; word 148 at 61.30-61.42s); independent tool review and Chief VO ruling required (concordant You->I flag at ~440.1s; no worker VO PASS)"
+        },
+        {
+          "at": "2027-01-01T03:00Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T09:00:00Z"
         }
       ],
-      "remaining_action": "Parked for independent review and Chief VO ruling",
+      "remaining_action": "Wait for J7656 sentence repairs, then independently review the new narration",
       "kind": "vo",
       "plain": "Records the approved Willow Run script and checks its words and timing",
       "mini_only": true,
@@ -334908,7 +334913,12 @@
       },
       "taskKeys": [
         "WW2:031"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX 1 Jan: v01 not approved; concordant You-to-I and and-to-in errors plus five unresolved wording/date flags. J7656 must deliver seven exact sentence pickups and repaired v02 with independent review; PR832 stays unapproved. Recheck delivery and assign non-producer review by 09:00Z.",
+        "check_at": "2027-01-01T09:00:00Z"
+      }
     },
     {
       "id": "J7654",
