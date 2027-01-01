@@ -33,8 +33,8 @@
   "films": [
     {
       "id": "WW2:031",
-      "cut": "v01",
-      "seconds": 1278,
+      "cut": "v02",
+      "seconds": 1280,
       "markedAt": "2027-01-01",
       "markedBy": "gemini (mini)",
       "knewResult": false,
@@ -57,19 +57,13 @@
       },
       "why": {
         "opening": "Opens straight on the July 1943 Senate report on Ford's Willow Run bomber plant at 0:00, 24 complete B-24s in 1942 at 0:19, 'Will It Run?' at 0:39, and the main question at 0:54-1:00 without giving away why it nearly failed or what turned it around; background starts at 1:05 (after 1:00 per LOCK_v03_J7648)",
-        "question": "'So why did this enormous American B-24 plant nearly fail, and what finally turned it around?' (0:54-1:00, sharpened at 10:15-10:25) is fully settled at 17:22 (1042 s, 81.5% of 1278 s) once all three turnaround pillars land (mod centres 13:52, block system 14:35-15:52, heavy centre-wing fixtures + Ingersoll mill + direct labour dropping from >5 to 0.30 man-hours/lb 15:53-17:22), followed by peak output (17:22-18:15) and Sorensen's exit (18:16-19:03)",
+        "question": "'So why did this enormous American B-24 plant nearly fail, and what finally turned it around?' (0:54-1:00, sharpened at 10:15-10:25) is fully settled at 17:22 (1042 s, 81.4% of 1280 s) once all three turnaround pillars land (mod centres 13:52, block system 14:35-15:52, heavy centre-wing fixtures + Ingersoll mill + direct labour dropping from >5 to 0.30 man-hours/lb 15:53-17:22), followed by peak output (17:22-18:15) and Sorensen's exit (18:16-19:03)",
         "people": "Charles Sorensen frames the opening (0:09-0:17, 1:05-2:04, 3:19-3:37), is checked at the midpoint (10:06-10:25), and exits at peak output (18:15-19:03), but is absent for ~14.5 of 21.3 minutes while Willow Run's production fight carries the middle (consistent with J7595)",
         "payoff": "Four concrete planted-and-paid-off threads: June 1940 tabooed-changes rule -> block system, giant 60-ft centre-wing fixtures -> 7 banks + Ingersoll mill, July 1943 Senate report -> recent-progress verdict, and Sept 1943 takeover/Sorensen stakes -> War Dept pressure and March 1944 Miami Beach resignation",
-        "pictures": "Longest hold is s095 CODE_01 at 11.60 s (290 frames, <=12 s; 92.94% archive, 0 consecutive diagrams, min still/diagram repeat gap 62.08 s, all 6 diagrams sharp and clean), so the rubric point is 2/2; however, v01 is HELD off Ben's watch for a bounded GBP 0 v02 repair because render_picture_v01.py's 1.3<=ar<=2.0 bug pillarboxed 24 landscape 4x5 archive photos (89 shots, 48.1% of runtime), s009/s010 decapitate workers in the first 60 s, s189 cuts abruptly 56 ms after 'War.' with no music fade over a lunch-break photo, N05/L33/L04 retain small edge/near-black defects, and three F4 shots (s079, s143, s183) show murky empty grey fog",
-        "firstLook": "J7668 (gemini mini, independent of J7667 builder claudecode), willow_run_first_cut_v01.mp4 11caf1db: native 1920x1080 and 168x94 frames at 0:00.04 show full-bleed Willow Run B-24E final assembly line (C01_NARA_196389, subjectSeen 0.0 s) with lower-left label 'Willow Run: Ford's B-24 plant, 1943' from 0:00.0 (subjectNamed 0.0 s written) and 'Willow Run bomber plant' spoken at 0:07.56-0:09.02 (confirmed by ear)"
+        "pictures": "Re-marked on cut v02 (J7698, 2/2): longest hold s095 CODE_01 11.62 s (<=12 s), 92.95% archive, 0 consecutive diagrams, min still/diagram repeat gap 62.08 s, label_check.py PASS (174 labels). All 24 landscape 4x5 photos verified at 1920x1080 and 168x94 (17 centred, 4 top-anchored C02/C05/N02/L22, 2 inset L31/L33, 1 boxed C15) with zero cut-off heads, hands or aircraft; all 6 swaps (s009 L10, s010 L26, s079 C13, s143 C08, s183 C11, s189 C09) clean; N05/L33/L04 edge and exposure fixes verified (L33 mean luma 31.14, L04 mean luma 31.98); smooth 2.5 s ending fade to black (final frame luma 3.39) and silence",
+        "firstLook": "J7698 (gemini mini, independent of J7697 builder claudecode), willow_run_cut_v02.mp4 e9644e80: native 1920x1080 and 168x94 frames at 0:00.04 show full-bleed Willow Run B-24E final assembly line (C01_NARA_196389, subjectSeen 0.0 s) with lower-left label 'Willow Run: Ford's B-24 plant, 1943' from 0:00.0 (subjectNamed 0.0 s written) and 'Willow Run bomber plant' spoken at 0:07.56-0:09.02 (confirmed by ear)"
       },
-      "fixes": [
-        "render_picture_v01.py line 65: change landscape full-bleed threshold from 1.3 <= ar <= 2.0 to 1.15 <= ar <= 2.0 so all 24 high-res 4x5 landscape archive photos (ar 1.211-1.290) fill 16:9 cleanly per WW2 Rule 1 instead of pillarboxing 48.1% of the film.",
-        "First 60 s (s009 0:50.8 L03 and s010 0:54.1 L04): swap portrait center-crops that slice workers' heads off to two unused landscape Willow Run photos (respecting >=60 s repeat gap).",
-        "Closing shot s189 (21:14.1-21:17.9) & ending fade: replace L14 lunch-break photo over 'machines of the Second World War' with a clean full-bleed B-24/Willow Run photo, and add a 2.5 s picture+music tail past 'War.' with a smooth 2.0-2.5 s fade to black and silence.",
-        "Edge/exposure cleanup: tighten N05 (s163) bottom crop y1 0.745 -> 0.725 to remove half-sliced 'K 1782'; shave L33 (s038) top 3% (film notch/232) and L04 bottom 3% (white triangles) with mild shadow lift or swap so both clear polish_gate's 28.0 near-black floor.",
-        "Replace three murky empty-fog F4 stretches (s079 9:09, s143 15:50, s183 20:30 9.0 s) with crisp B-24 archive stills or clear B-24 frames from F4, and avoid the 6.3 s s171/s173 F4 proximity."
-      ],
+      "fixes": [],
       "packaging": {
         "title": "Willow Run: Why America's B-24 Plant Nearly Failed",
         "titlePlain": true,
@@ -78,7 +72,7 @@
         "thumbSameStory": true,
         "why": {
           "title": "50 characters, locked in J7648 (J7595 marked 2/2): states Willow Run and America's B-24 plant plainly with a failure hook ('Nearly Failed') unused by top-10 rivals",
-          "thumbnail": "J7666 candidate A ('24 IN 1942', willow_run_A_v01.jpg, NARA 196389, PR #839; candidates only, awaiting Chief lock) verified at 168x94 in PHONE_COMPARISON_v01.png: bold white text on dark top band clear of 21:18 time badge, central B-24 and receding Willow Run assembly line legible at phone size and matched to the title"
+          "thumbnail": "J7666 candidate A ('24 IN 1942', willow_run_A_v01.jpg, NARA 196389, PR #839; locked by Chief Claude in J7668 CHIEF_RULING.md, spare C) verified at 168x94 in PHONE_COMPARISON_v01.png: bold white text on dark top band clear of 21:20 time badge, central B-24 and receding Willow Run assembly line legible at phone size and matched to the title"
         }
       },
       "packFixes": [],
@@ -87,7 +81,7 @@
         "by": "grok-4.7 (J7595 blind read on NARRATION_v02)",
         "at": "2027-01-01"
       },
-      "note": "Independent audiovisual check and film score by gemini (J7668, jobs/reviews/J7668/REVIEW.md) on exact studio-live first cut willow_run_first_cut_v01.mp4 (sha256 11caf1db, 122,633,046 bytes, 1277.880 s, WW2 PR #846). Tool checks: -xerror decode PASS, captions 283/283 external=embedded exact 2,855-word Scribe match PASS, sfx_kit mix PASS (-15.5 LUFS, -1.4 dBTP), audio/bed verified directly by ear at 0:00-0:15, 3:10-3:25, and 20:45-21:18 ('parts shops' at ~20:53 noted for Ben's watch), polish_gate FAIL (52 fails, 10 warns). Rubric score 9/10 (no 0s, First Look PASS 0.0 s / 0.0 s written & 7.6 s spoken, Loud Enough PASS -15.5 LUFS, packaging 4/4 candidate A / First score 10/10, second opinion 6/10). HELD off Ben's watch and parked for Chief codex pending bounded GBP 0 zero-VO v02 picture/ending repair (landscape 4x5 full-bleed fix, s009/s010 headless crops, s189 lunch photo + 2.5 s ending fade, N05/L33/L04 edge/luma fixes, 3 empty-fog F4 stretches)."
+      "note": "Independent v02 recheck by gemini (J7698, jobs/reviews/J7698/REVIEW.md) on exact studio-live cut willow_run_cut_v02.mp4 (sha256 e9644e80, 127,543,664 bytes, 1280.400 s, built by claudecode J7697 / WW2 PR #855). Opening, question, people, payoff and packaging marks carry over from J7668; pictures re-marked 2/2 on v02. Tool checks: -xerror decode PASS (32,010 frames, A/V delta 0.016 s), captions 283/283 external=embedded 0 diffs, sfx_kit mix PASS (-15.5 LUFS, -1.3 dBTP), ww2 label_check.py PASS (174 labels), repeat/hold PASS (max 11.62 s, min still gap 62.08 s, 92.95% archive). All 24 re-framed photos, 6 swapped shots (s009/s010/s079/s143/s183/s189), N05/L33/L04 edge/luma fixes and ending fade verified at 1920x1080 and 168x94; new acoustic bed (Hannah's Song + Snowy Peaks pt I) and 2.5 s ending fade verified directly by ear at 0:00-0:15, 0:58-1:18, 11:35-11:50 and 20:50-21:20.4 ('parts shops' at ~20:53 noted for Ben's watch). Rubric score 9/10 ready (no 0s, First Look PASS, Loud Enough PASS); staged to iCloud WW2 UAT (e9644e80) and armed for Ben's watch via jobs.py awaits (card WW2:031, due 2027-01-20, airs Tue 26 Jan 17:00 London subject to 19 Jan market check)."
     },
     {
       "id": "WW2:026",
