@@ -337909,9 +337909,14 @@
           "at": "2027-01-01T08:57Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T08:57Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7679; starting independent stills/source review of WW2 PR #842 at ec41edea"
         }
       ],
-      "remaining_action": "Awaiting elected Chief ruling on PR #842 and PR #848 (REVIEW_J7679.md)",
+      "remaining_action": "Reading PR #842 handover, provenance, coverage, and gaps files",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the P-40 archive pictures, diagrams, spares and remaining gaps",
@@ -337929,11 +337934,17 @@
       "model": "gemini-argon",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T08:36Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 5,
+        "at": "2027-01-01T08:57Z",
+        "by": "gemini",
+        "plan": [
+          "Read PR 842 handover & manifests",
+          "Audit coverage, holds & ASR flags",
+          "Inspect NAS stills, crops & spares",
+          "Verify licences, identities & restrictions",
+          "Publish WW2 review PR & hand to Chief"
+        ],
+        "note": "Claimed J7679; starting independent stills/source review of WW2 PR #842 at ec41edea"
       }
     },
     {
