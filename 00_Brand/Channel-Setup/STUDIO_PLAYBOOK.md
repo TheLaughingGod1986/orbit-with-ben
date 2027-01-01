@@ -615,7 +615,7 @@ Standing production process (WIP cap, job picker, cadence, machine split). Gener
 
 | Channel | Long | Short (paused on YouTube since 22 Dec 2026) |
 |---|---|---|
-| **Field Order History** | Tuesday and Saturday **17:00**, two a week (`ww2-channel` `studio/RULES.md`) | paused |
+| **Field Order History** | Tuesday, Thursday and Saturday **17:00**, three a week from 14 January 2027 (Ben, 1 Jan 2027; `ww2-channel` `studio/RULES.md`) | paused |
 | **Orbit** | Sunday or Wednesday **18:00**, normal publish, never a Premiere | Monday, Wednesday, Friday, Saturday **11:30** |
 | **History of Science** | Thursday **18:00** | Saturday, Friday, Sunday, Tuesday **11:30** |
 
@@ -678,7 +678,7 @@ This is measurement only. It changes no spend rule.
 **Field Order History comes first (Ben, 22 Dec 2026: *"the main channel we should really work on and try to get successful is the FOH channel ... lock down what worked well with them videos, and keep repeating it"*).**
 - After real deadlines, a free agent takes Field Order History work before Orbit or History of Science (`jobs.py focus` holds its next films). The other two make one new long a month each (*Locked weekly targets*) and run on whatever is left.
 - Voice and picture credits go to its next film first, then by air date.
-- What it repeats is `ww2-channel` `studio/FORMULA.md`. Its two films a week do not change.
+- What it repeats is `ww2-channel` `studio/FORMULA.md`. It makes three films a week from 14 January 2027, up from two (Ben, 1 Jan 2027: *"I think 3 a week is a great idea. If it pushes our chances of getting better and won't hurt us, then why not? Let's do it."*).
 - This outranks the channel order below.
 
 **Two scores before every film goes live (Ben, 22 Dec 2026: *"qualify the film is correct and improve the film before the film goes live"*).** On every channel, someone other than the builder marks each long: topic, title and thumbnail out of 10, then the film out of 10. The film is marked as it is built (Ben, 23 Dec): the script before recording, then the finished cut before Ben's watch. Anything weak goes back with its fixes named and is marked again. How: `05_Analytics/scorecard/README.md`. **Both need 8 out of 10 (Ben, 23 Dec 2026: *"Ok go with 8 out of 10 for both"*).** The first also needs at least 5 of the topic's 6 points, and is met before a word is recorded. The film also needs no 0 on any check, and must show the thing its title names by 0:03 and name it, in words or on screen, by 0:10 (Ben, 27 Dec 2026); under 8 it gets at most two rounds of fixes, then the Chief decides. Films already recorded or dated that day keep their dates. Each film's result goes beside its scores so the marks keep improving.
