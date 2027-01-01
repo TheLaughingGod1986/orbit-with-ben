@@ -335246,24 +335246,30 @@
           "at": "2027-01-01T03:25Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-01T03:27Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: PR833 head 07626b5 check SUCCESS; NAS v02 WAV/MP3 SHA256 match; independent PCM compare: all 8 retained intervals byte-identical to v01, 7 pickup regions sized exactly as EDIT_LIST, pickup source hashes match"
         }
       ],
-      "remaining_action": "Validate PR833/PR2509 heads and read the evidence",
+      "remaining_action": "Third-system (Gemini) transcription of the disputed words, then rule",
       "for": "claudecode",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
       "plain": "Check the repaired narration and decide which word flags still need a fix.",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2027-01-01T03:25Z",
+        "at": "2027-01-01T03:27Z",
         "by": "claudecode",
         "plan": [
           "Validate PR heads and diffs",
           "Check master hashes and timings",
           "Rule on seven pickups and flags",
           "Record review and park for Chief"
-        ]
+        ],
+        "note": "PR833 head 07626b5 check SUCCESS; NAS v02 WAV/MP3 SHA256 match; independent PCM compare: all 8 retained intervals byte-i"
       },
       "taskKeys": [
         "WW2:031"
