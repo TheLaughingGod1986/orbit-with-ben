@@ -333027,13 +333027,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T00:31Z",
-      "eta": "2027-01-01T02:31Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T00:30Z",
-      "result": "",
+      "result": "Condition NOT met (00:32Z 1 Jan): J7605 done + OWB PR #2494 merged; J7616 v02 in ww2 PR #809 (open); J7595 open_claim removed and hard-pinned to claudecode. But J7617 facts verdict is FIX (ww2 PR #810, 3 of 4 Sorensen quotes), no Chief adjudication of the quote gap. J7595 kept blocked via wait --recheck J7633, next check 2027-01-01T06:30Z. No reopen, GBP 0.",
       "history": [
         {
           "at": "2027-01-01T00:30Z",
@@ -333059,6 +333059,11 @@
           "at": "2027-01-01T00:32Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: J7605 done (PR #2494 merged); J7616 v02 done (ww2 PR #809 open); J7617 verdict FIX (ww2 PR #810 open, 3/4 Sorensen quotes); pins set, open_claim removed; no Chief ruling on quote gap"
+        },
+        {
+          "at": "2027-01-01T00:32Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met (00:32Z 1 Jan): J7605 done + OWB PR #2494 merged; J7616 v02 in ww2 PR #809 (open); J7595 open_claim removed and hard-pinned to claudecode. But J7617 facts verdict is FIX (ww2 PR #810, 3 of 4 Sorensen quotes), no Chief adjudication of the quote gap. J7595 kept blocked via wait --recheck J7633, next check 2027-01-01T06:30Z. No reopen, GBP 0."
         }
       ],
       "remaining_action": "Record J7595 wait and finish",
