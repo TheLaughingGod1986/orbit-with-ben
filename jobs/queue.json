@@ -337363,23 +337363,29 @@
           "at": "2027-01-01T07:29Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-01T07:30Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Tools inspected; Studio tab located; previous J7519 format verified"
         }
       ],
-      "remaining_action": "Inspecting Studio read scripts and configured CDP browser for Field Order History",
+      "remaining_action": "Reading FOH channel Lifetime totals and per-film Since published watch hours in Studio",
       "due": "2027-01-01T06:41:03Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-01T07:29Z",
+        "at": "2027-01-01T07:30Z",
         "by": "gemini",
         "plan": [
           "Inspect tools and verify Studio tab",
           "Read channel totals and film hours",
           "Import and commit analytics from clean worktree",
           "Report results on studio thread"
-        ]
+        ],
+        "note": "Tools inspected; Studio tab located; previous J7519 format verified"
       }
     },
     {
