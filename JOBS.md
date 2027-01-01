@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:028, WW2:022, WW2:019, WW2:026, WW2:024, WW2:025, WW2:032, WW2:031, WW2:033.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J4776, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -20,7 +20,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3962 | mini | blocked | – | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
 | J4155 | mini | blocked | – | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
-| J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, no date |  |
 | J5220 | mini | blocked | – | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
@@ -32,7 +31,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6773 | mini | blocked | – | – | 013 upload · review · HOS 013: 48-hour launch read |  |
 | J6774 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 post-public start confirmation |  |
 | J6775 | mini | blocked | – | – | 013 upload · studio · HOS 013: T066 14-day result |  |
-| J6805 | mini | open (after J6804) | – | – | for codex · studio · `gpt-6-astra` · Read seven days after the three J5229 single-thumbnail selections |  |
 | J6984 | cloud | blocked | – | – | assembly · Studio move: restart the daily rehearsal until it has passed seven days running |  |
 | J6985 | mini | blocked | – | – | studio · Field Order History: results of the four thumbnail tests T062 to T065 |  |
 | J7033 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: rival check |  |
@@ -100,7 +98,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7705 | mini | blocked | codex | – | review · J7692 private follow-up: reconcile | J7692 |
 | J7707 | mini | blocked | codex | – | review · J7692 private follow-up: readouts | J7692 |
 | J7708 | mini | blocked | codex | – | review · J7692 private follow-up: brief | J7692 |
-| J7712 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J7715 | mini | blocked | – | – | 025 upload · studio · WW2 025 Typhoon: rival check |  |
 | J7716 | mini | blocked | – | – | 025 upload · studio · WW2 025 Typhoon: launch-morning rival check |  |
 | J7717 | mini | blocked | – | – | 025 upload · studio · WW2 025 Typhoon: launch readback, pinned comment and Facebook link |  |
@@ -113,11 +110,19 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7724 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: launch-morning rival check |  |
 | J7725 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: launch readback, pinned comment and Facebook link |  |
 | J7726 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: 48-hour Studio read |  |
+| J7727 | any | open | – | – | 034 sources · facts · WW2 034 TBF Avenger at Midway: check the true story, sources and photographs |  |
+| J7728 | any | open | – | – | 035 sources · facts · WW2 035 USS Texas off Cherbourg: check the true story, sources and photographs |  |
+| J7729 | any | open | – | – | 036 sources · facts · WW2 036 C-47 Skytrain on D-Day: check the true story, sources and photographs |  |
+| J7730 | any | open | – | – | 037 sources · facts · WW2 037 M18 Hellcat at Arracourt: check the true story, sources and photographs |  |
+| J7731 | any | open | – | – | 038 sources · facts · WW2 038 B-17 tail gunner: check the true story, sources and photographs |  |
+| J7732 | any | open | – | – | 039 sources · facts · WW2 039 U-505 and the boarding party: check the true story, sources and photographs |  |
+| J7733 | any | open | – | – | 040 sources · facts · WW2 040 B-26 Marauder at IJmuiden: check the true story, sources and photographs |  |
 
 Recently finished:
 
 - J7714 done: WW2 031 Willow Run: merge J7710 v02 listing package and upload PR #859 (a8oLsW2XmUc) (Reviewed and merged WW2 PR 859 at a1da6726; green CI and clean safe-merge privacy scan. Report 8281995393. No live changes.)
 - J7713 done: WW2 025 Typhoon: merge J7711 v09 delivery PRs (Vle6m5-qpjw) (done)
+- J7712 done: Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers ((claude, 1 Jan, seven February films) Not run this week. Ben, 1 January: Field Order History stays the priority. History of Science has its next three subjects chosen (first airplane, Antikythera, Babbage) and makes one film a month.)
 - J7711 done: WW2 025 Typhoon: deliver approved v09 as the private replacement for 19 January (done)
 - J7710 done: Package and upload WW2 031 long v02 (Willow Run: Why America's B-24 Plant Nearly Failed) Private, 2027-01-26T17:00Z (done)
 - J7709 done: Package and upload WW2 032 long v03 (Fw 190: What America Found in a Captured One) Private, 2027-01-23T17:00Z (Uploaded WW2:032 v03 (73e2e12a) as new Private video L5duoqXluJo scheduled 2027-01-23T17:00:00Z (clash-free across 22 FOH uploads). Verified single Thumbnail A (400 MPH SHAKE, maxres diff [1.13,1.09,1.23]), HD PT17M42S, en-GB captions AUieDaauivAs9PYM5JABX86jBIy_9JNw5cdoFrV4o86Lo_vn serving, PLPPi-oWEDYtA pos 21/22, Altered=Yes, Not MFK, 0 claims, End Screen 1041.88-1061.88s (YR4Hbvg5-iw + 9YeKm3e2xto + Subscribe), Info Card 15:49 -> YR4Hbvg5-iw, and Quiet Aftermath Audio Library licence. Records PR: TheLaughingGod1986/ww2-channel#857 (awaiting Chief merge). GBP 0.)
@@ -125,4 +130,3 @@ Recently finished:
 - J7704 done: ww2-channel: shorten studio/RULES.md and studio/LEARNINGS.md, no rule changed (Opened ww2-channel PR #854 (macbook/J7704, head 8d3b654f on fresh main bb8c5382; awaiting Chief review before merge, GBP 0). Copied LEARNINGS.md verbatim to studio/archive/LEARNINGS_FULL_2026.md and shortened LEARNINGS.md 59,817->5,636 words (all 85/85 rows kept with original numbers/dates, max 63 content words / 70 tokens incl. pipes; open rows keep exact pass marks and read dates). Moved RULES evidence/job IDs/retired exceptions to studio/archive/RULES_EVIDENCE_2026.md and shortened RULES.md 3,219->1,395 words (<=1,400; all 13 rules, all limits, all 8 Ben quotes kept; zero meaning changes; full rule-by-rule proof table in PR #854). Verified no script reads cut lines; channel_check.py PASS, ww2 unit tests 10/10 PASS, pr_checks.py clean.)
 - J7701 done: WW2 033 P-40: first cut on the passed narration (WW2 033 first cut v02: p40_first_cut_v02.mp4 sha 488a4d7f (23,914 fr, -xerror clean, sfx_kit PASS -15.5 LUFS/-1.5 dBTP, label_check PASS 98, hold/repeat v03 PASS) on NAS 07_Edit/J7701/first_cut_v02 + .sha256. v02 fixes: shot 114 label out of last 20 s; G12 relabelled 'Bell P-39 Airacobra' (Commons P-39Q 42-19447, not P-39N). ww2 PR #856 head 5ccb33c7 (unmerged, for Chief). Tool-only (stills; no audio/motion). No upload/date, GBP 0. Next J7702.)
 - J7700 done: WW2 033 P-40: three thumbnails for the locked title (Three archive thumbnail candidates delivered in WW2 PR 852; recommend A KEEP THEIR FIGHTERS?. 168px comparison inspected and shared copies hash-verified. Candidates only; no live changes.)
-- J7699 done: WW2 033 P-40: one search for the 181 seconds with no picture (done)
