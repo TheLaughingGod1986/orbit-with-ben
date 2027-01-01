@@ -444,3 +444,22 @@ Ben asked whether the film score can be checked quickly against clicks and watch
 - **Records mended:** ten dated films had no video number in `scores.json`, or an old one, so their launch numbers could not reach the Score tab. Rubber Tanks' 48-hour read now counts.
 - **Change:** none to `scorecard.py` or `film_score.py`. No dated film's verdict flipped. 0 vidIQ credits.
 - **Next (Mon 4 Jan):** Liberty Ships at 7 days, the ball turret's first 48 hours. **To test then:** whether History of Science needs its own reading of the score, since it runs backwards there on nine films.
+
+## 1 Jan 2027, 13:30: both scores tried on other channels' hits and flops (Ben's audit)
+
+Ten hits and ten flops from five small war channels, beside Field Order History's first 12 films. Full table with the number behind every check: ww2-channel `05_Analytics/BREAKOUTS_SCORED_2027-01-01.md`.
+
+| Hit against flop, same channel, 20 pairs | Hit better | Flop better | Tie or no number |
+|---|---|---|---|
+| Topic score | 11 | 6 | 3 |
+| Big channel on the subject | 6 | 0 | 14 |
+| Lower competition | 11 | 5 | 4 |
+| More searches | 7 | 11 | 2 |
+| Film score (without pictures, of 8) | 8 | 8 | 4 |
+
+- **Topic score:** leans the right way on channels it was never built on. On our 12 films it is +0.80 against views to date.
+- **Film score:** no link with views, there (8 each) or here (0.00). It is read against how long people stay, and only that.
+- **For 2 February:** this is evidence against giving searches more weight and competition less, which the older films favour. Settle it on both sets, not one.
+- **Audience rule:** it gives the KV-2 film 0 (Germany, Pakistan, Ukraine lead the searches). That film has 75,601 views. One case; brought up on 2 February.
+- **Answer times:** a blind reader puts the Stuka's answer at 6:53 and the Mosquito's at 2:49, where our rows say 16:05 and 13:09. Rows are not changed after launch. On the next eight films our times and the reader's agree within three minutes, six of them within 90 seconds. Yamato and the P-38 are marked as following someone; the reader found no one person in either.
+- **Change:** none to either score.
