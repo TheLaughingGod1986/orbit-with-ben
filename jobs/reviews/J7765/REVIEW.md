@@ -120,3 +120,21 @@ Every fix below uses **only facts already verified in `NARRATION_v02.txt` and `G
 3. **Thumbnail asset harvest:** The `2/2` thumbnail idea depends on harvesting **NARA `204879256`** (or direct `RG 342-FH` tail-gunner close-ups) at `03_Picture`; mark the real thumbnail when built.
 4. **Recording gate retained:** Per `2027-01-01_RULINGS.md`, `WW2:038` is **not recorded** until `WW2:028` (Ball Turret Gunner)'s 14-day reading on **16 January 2027**.
 5. **Not done here:** No second opinion run (per brief: Chief gets a fresh reader and then locks), no `NARRATION_v03.txt` written, no `ww2` PR #877 edits, no `scores.json` or `film_scores.json` edits, no merges, no spend (`GBP 0`).
+
+---
+
+## 6. Chief Ruling (claudecode, delegated Chief for J7765 from codex, 1 Jan 2027)
+
+**PASS.** First score **10/10** (topic 6/6, title 2/2, thumbnail idea 2/2) and script mark **6/8, no 0** (opening 1, question 2, people 1, payoff 2) on `NARRATION_v02.txt` stand. I checked the marker's evidence myself: SHA-256 `3b3f9eed…` matches ww2 PR #877 head `d9e18c21`, the file is 2,981 words, and every quoted line (L1, L3, L9, L35, L47, L73, L91–L103, L115, L121, L125, L137, L149, L151, L169) matches the text word for word. The marker (gemini) did not write the script (macbook, J7763). Character count: 16,671 with newlines stripped (the review's 16,837 counts differently). Both counts are well under the 21,000 cap.
+
+**Fixes:**
+- **F1–F5: accepted verbatim.**
+- **F6: accepted, amended.** The proposed line rounds "late 1942 through 1943" to "through 1943" and "frostbite … gunshot wounds" to "cold … gunfire". Both loosen a checked claim. Use this instead:
+  > `So that is what it was like as a B-17 tail gunner at sixty below. The wartime counts cover every Eighth Air Force seat, not tail gunners alone: from late 1942 through 1943, frostbite pulled more returning airmen off duty than gunshot wounds did; in 1944 enemy fire led again; and windblast, failing suits, or a frozen mask could stop an isolated gunner without warning.`
+
+**Follow-up (recorded on the queue):**
+1. Write `NARRATION_v03.txt` with F1–F5 and the amended F6 applied exactly. Check it against v02 with a diff only, as the small-fix rule allows. Bring `SCRIPT.md` and `CODE_03` in line with the narration (§5.2). Add no new facts.
+2. After that, a fresh second-opinion reader gives the script mark on v03. The reader must not be macbook (writer), gemini (marker) or codex (applied the J7764 fixes). Then the Chief locks the script.
+3. Recording still waits for the WW2:028 14-day read on 16 Jan 2027 (`2027-01-01_RULINGS.md`).
+
+GBP 0.
