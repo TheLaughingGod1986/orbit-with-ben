@@ -341605,16 +341605,21 @@
           "at": "2027-01-01T14:32Z",
           "by": "macbook-2",
           "what": "step 1 of 5 done"
+        },
+        {
+          "at": "2027-01-01T14:35Z",
+          "by": "macbook-2",
+          "what": "step 2 of 5 done"
         }
       ],
-      "remaining_action": "Reading pattern files and primary sources for TBF Avenger at Midway",
+      "remaining_action": "Reading NHHC records, action reports, oral histories, and TBF-1 manual/NACA technical sources",
       "due": "2027-01-02T18:00:00Z",
       "kind": "facts",
       "plain": "Checks the true story of the one Avenger that came back from Midway, and finds photos for it",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2027-01-01T14:32Z",
+        "at": "2027-01-01T14:35Z",
         "by": "macbook-2",
         "plan": [
           "Read sources and verify quotes",
@@ -341658,16 +341663,21 @@
           "at": "2027-01-01T14:32Z",
           "by": "macbook",
           "what": "step 1 of 6 done"
+        },
+        {
+          "at": "2027-01-01T14:34Z",
+          "by": "macbook",
+          "what": "step 2 of 6 done"
         }
       ],
-      "remaining_action": "Reading 032 pattern and creating branch",
+      "remaining_action": "Reading Captain Baker's Action Report, Deck Log, and checking Eddleman rights/alternatives",
       "due": "2027-01-03T12:00:00Z",
       "kind": "facts",
       "plain": "Checks the true story of the day a shell hit the bridge of USS Texas, and finds photos for it",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2027-01-01T14:32Z",
+        "at": "2027-01-01T14:34Z",
         "by": "macbook",
         "plan": [
           "Read rules and 032 pattern",
@@ -341747,10 +341757,10 @@
       "stage": "sources",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T14:34Z",
+      "eta": "2027-01-01T15:34Z",
       "created_by": "claude",
       "created_at": "2027-01-01T14:31Z",
       "result": "",
@@ -341759,12 +341769,40 @@
           "at": "2027-01-01T14:31Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2027-01-01T14:34Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T14:34Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J7730, pulled repos, read FORMULA.md and 2027-01-01 search research"
         }
       ],
-      "remaining_action": "Read the first-hand records, list the photographs and end with GO, CHANGE or DROP",
+      "remaining_action": "Reading 032 pattern files and fetching Hosey, Evans, and 704th TD Bn Sept 1944 primary records",
       "due": "2027-01-04T18:00:00Z",
       "kind": "facts",
-      "plain": "Checks the true story of an M18 Hellcat crew, and finds photos for it"
+      "plain": "Checks the true story of an M18 Hellcat crew, and finds photos for it",
+      "progress": {
+        "step": 0,
+        "of": 6,
+        "at": "2027-01-01T14:34Z",
+        "by": "gemini",
+        "plan": [
+          "Read pattern and verify crew accounts",
+          "Verify M18 manual specs and seat hazards",
+          "Build story question, opening, and title options",
+          "Audit 40+ archive photos and film reels",
+          "Write SOURCES.md, ARCHIVE_PROVENANCE.md, status.json",
+          "Open ww2 PR parked for Chief and post report"
+        ],
+        "note": "Claimed J7730, pulled repos, read FORMULA.md and 2027-01-01 search research"
+      },
+      "taskKeys": [
+        "WW2:037"
+      ]
     },
     {
       "id": "J7731",
