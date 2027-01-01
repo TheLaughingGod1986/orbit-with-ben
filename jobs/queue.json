@@ -337905,17 +337905,22 @@
           "at": "2027-01-01T08:30Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Shots 16,17,27,86,97 re-rendered from v09 sources with the corrected words (tmux J7680-render)"
+        },
+        {
+          "at": "2027-01-01T08:32Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: v10 06c84fcc built; decode OK, 19152 frames, 798 s; audio+caption packets identical to v09; only the re-encoded windows changed; label_check PASS"
         }
       ],
-      "remaining_action": "Splicing the five new shots into the v09 master",
+      "remaining_action": "Copying v10 to the NAS and writing the records PR",
       "due": "2027-01-03T18:00:00Z",
       "kind": "assembly",
       "plain": "Corrects three wrong labels in the 37mm cannon fighter film",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2027-01-01T08:30Z",
+        "at": "2027-01-01T08:32Z",
         "by": "claudecode",
         "plan": [
           "Re-render five labelled shots",
@@ -337923,7 +337928,7 @@
           "Label check, NAS copy + hash",
           "Records PR"
         ],
-        "note": "Shots 16,17,27,86,97 re-rendered from v09 sources with the corrected words (tmux J7680-render)"
+        "note": "v10 06c84fcc built; decode OK, 19152 frames, 798 s; audio+caption packets identical to v09; only the re-encoded windows "
       },
       "taskKeys": [
         "WW2:024"
