@@ -341084,13 +341084,18 @@
           "at": "2027-01-01T13:24Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-01T13:24Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Reviewed listing, status, upload registry and existing approval references; current head is 7b1ddb68 with successful CI."
         }
       ],
-      "remaining_action": "Review Willow Run listing and upload records",
+      "remaining_action": "Verify current PR head and merge reviewed records",
       "kind": "chief",
       "plain": "Merge WW2 PR #859 recording Willow Run v02 Private upload a8oLsW2XmUc (26 Jan 17:00Z)",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2027-01-01T13:24Z",
         "by": "codex",
@@ -341098,7 +341103,8 @@
           "Review package and approvals",
           "Verify checks and merge",
           "Record decision and handover"
-        ]
+        ],
+        "note": "Reviewed listing, status, upload registry and existing approval references; current head is 7b1ddb68 with successful CI."
       },
       "taskKeys": [
         "WW2:031"
