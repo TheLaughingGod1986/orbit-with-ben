@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7750 | mini | open (after J7749) | – | – | 034 script · for gemini · review · WW2 034 TBF Avenger: first score and script mark, before recording |  |
 | J7753 | mini | blocked | gemini | – | 035 script · for gemini · review · WW2 035 USS Texas: first score and script mark, before recording |  |
 | J7756 | mini | blocked | macbook-2 | – | 036 script · for gemini · review · WW2 036 C-47: first score and script mark, before recording |  |
-| J7759 | mini | open (after J7758) | – | – | 037 script · for gemini · review · WW2 037 M18 Hellcat: first score and script mark, before recording |  |
+| J7759 | mini | claimed | gemini | 2027-01-01T22:12Z | 037 script · for gemini · review · WW2 037 M18 Hellcat: first score and script mark, before recording |  |
 | J7761 | mini | open (after J7760) | – | – | 039 script · for codex · facts · WW2 039 U-505: independent facts check of the script |  |
 | J7762 | mini | open (after J7761) | – | – | 039 script · for gemini · review · WW2 039 U-505: first score and script mark, before recording |  |
 | J7765 | mini | blocked | gemini | – | 038 script · for gemini · review · WW2 038 B-17 tail gunner: first score and script mark, before recording |  |
