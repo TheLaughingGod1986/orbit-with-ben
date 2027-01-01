@@ -334847,16 +334847,21 @@
           "at": "2027-01-01T02:49Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Verified decode (0 errors), loudness (-19.5 LUFS, -3.5 dBFS TP), 3-transcriber word-148 timing (61.30-61.42s >= 1:00), and Scribe/Whisper cross-check (flagged concordant You->I at ~440.1s and 4 minor items)"
+        },
+        {
+          "at": "2027-01-01T02:52Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Opened ww2 PR #832 (head 170146030f9d3249c888bdc7e4b4001ac3e8da7b) with sanitized records and committed local settled ledger rows on local branch gemini/J7653-ledger (360f212d27)"
         }
       ],
-      "remaining_action": "Write sanitized WW2 records, NAS manifest, status update, and local-only ledger commit",
+      "remaining_action": "Post handoff report on studio thread and park J7653 for independent review and Chief VO ruling",
       "kind": "vo",
       "plain": "Records the approved Willow Run script and checks its words and timing",
       "mini_only": true,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2027-01-01T02:49Z",
+        "at": "2027-01-01T02:52Z",
         "by": "gemini",
         "plan": [
           "Verify locked script and live credits",
@@ -334866,7 +334871,7 @@
           "Commit sanitized records in clean worktree",
           "Open PR and post handoff report"
         ],
-        "note": "Verified decode (0 errors), loudness (-19.5 LUFS, -3.5 dBFS TP), 3-transcriber word-148 timing (61.30-61.42s >= 1:00), a"
+        "note": "Opened ww2 PR #832 (head 170146030f9d3249c888bdc7e4b4001ac3e8da7b) with sanitized records and committed local settled le"
       },
       "taskKeys": [
         "WW2:031"
