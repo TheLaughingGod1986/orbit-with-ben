@@ -339374,18 +339374,23 @@
           "at": "2027-01-01T10:04Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Selected 18 high-res Rule-5 candidate photos (<=30 cap) plus confirmed 5/5 NARA reels on NAS with hashes."
+        },
+        {
+          "at": "2027-01-01T10:06Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Downloaded 5 reels and 18 candidate photos to NAS with SHA-256; visually verified 15 16:9 crops (fixing G03 bottom border; G05/G07/G08 rejected on inspection; G18 tail-free crop confirmed zero swastika)."
         }
       ],
-      "remaining_action": "Downloading 18 Rule-5 candidate photographs to NAS, visually inspecting every photo, and building 16:9 crops with SHA-256 hashes",
+      "remaining_action": "Tightening G03 crop, writing ordered plan v03, provenance/report, NAS SHA256SUMS, and opening ww2 PR",
       "due": "2027-01-04T18:00:00Z",
       "for": "gemini",
       "kind": "image",
       "plain": "Finds the last missing pictures for the P-40 film",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2027-01-01T10:04Z",
+        "at": "2027-01-01T10:06Z",
         "by": "gemini",
         "plan": [
           "Inspect v02 plan and 181s gaps",
@@ -339394,7 +339399,7 @@
           "Download media to NAS with hashes",
           "Write v03 plan, provenance, and open ww2 PR"
         ],
-        "note": "Selected 18 high-res Rule-5 candidate photos (<=30 cap) plus confirmed 5/5 NARA reels on NAS with hashes."
+        "note": "Downloaded 5 reels and 18 candidate photos to NAS with SHA-256; visually verified 15 16:9 crops (fixing G03 bottom borde"
       },
       "taskKeys": [
         "WW2:033"
