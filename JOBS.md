@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7753 | mini | blocked | gemini | – | 035 script · for gemini · review · WW2 035 USS Texas: first score and script mark, before recording |  |
 | J7756 | mini | blocked | claudecode | – | 036 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 036 C-47: first score and script mark, before recording |  |
 | J7759 | mini | blocked | gemini | – | 037 script · for gemini · review · WW2 037 M18 Hellcat: first score and script mark, before recording |  |
-| J7762 | mini | claimed | gemini | 2027-01-01T23:32Z | 039 script · for gemini · review · WW2 039 U-505: first score and script mark, before recording |  |
+| J7762 | mini | blocked | gemini | – | 039 script · for gemini · review · WW2 039 U-505: first score and script mark, before recording |  |
 | J7767 | mini | open (after J7702) | – | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
 | J7777 | mini | blocked | claudecode | – | 035 script · for claudecode · review · WW2 035: independent facts and script gates on revised Texas |  |
 | J7780 | cloud | open | – | – | 036 topic · WW2 036 C-47: vidIQ country read for 'c-47 skytrain' (usMonthly/topMarkets) |  |
