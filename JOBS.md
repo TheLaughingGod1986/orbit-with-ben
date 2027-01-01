@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7600 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7638 | mini | open (after J7637) | – | – | 032 edit · for cursor · qa · `cursor-claude-opus-5-5` · WW2 032 Fw 190: independent check and film score of the first cut |  |
-| J7667 | mini | claimed | codex | 2027-01-01T11:08Z | 031 edit · assembly · WW2 031 Willow Run: first cut on the passed narration |  |
+| J7667 | mini | open (after J7665) | – | – | 031 edit · assembly · WW2 031 Willow Run: first cut on the passed narration |  |
 | J7668 | mini | open (after J7667) | – | – | 031 edit · qa · WW2 031 Willow Run: independent check and film score of the first cut |  |
 | J7672 | mini | open (after J7670) | – | – | 033 picture · assembly · WW2 033 P-40: gather the archive photographs, film and diagrams for the locked script |  |
 | J7677 | mini | open | – | – | studio · Field Order History channel totals read 2027-01-01 |  |
