@@ -324874,13 +324874,26 @@
           "at": "2027-01-01T08:05Z",
           "by": "relay",
           "what": "reopened: its start time 2027-01-01T08:05:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2027-01-01T08:06Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2027-01-01T08:12:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Continue on branch gemini/J7540-february-waves: run topic_wave.py for WW2:idea-p40, WW2:idea-mig15, WW2:idea-willowrun and WW2:007, hand-vet all 5 waves, update scores.json and open OWB PR",
       "due": "2027-01-02T20:00:00Z",
       "kind": "review",
       "plain": "Counts how many recent popular videos cover our February subjects",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J7541",
