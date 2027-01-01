@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7693 | mini | open | – | – | for codex · studio · `gpt-6.1-sol` · HOS private review follow-up: status verification | J7691 |
 | J7697 | mini | open | – | – | 031 edit · for claudecode · assembly · WW2 031 Willow Run: cut v02, six picture and ending fixes |  |
 | J7698 | mini | open (after J7697) | – | – | 031 edit · for gemini · qa · WW2 031 Willow Run: check cut v02, then Ben's watch |  |
-| J7701 | mini | claimed | claudecode | 2027-01-01T12:21Z | 033 edit · for claudecode · assembly · WW2 033 P-40: first cut on the passed narration |  |
+| J7701 | mini | open (after J7699) | – | – | 033 edit · for claudecode · assembly · WW2 033 P-40: first cut on the passed narration |  |
 | J7702 | mini | open (after J7701) | – | – | 033 edit · qa · WW2 033 P-40: independent check and film score of the first cut |  |
 | J7703 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7704 | any | claimed | macbook-2 | 2027-01-01T12:00Z | review · ww2-channel: shorten studio/RULES.md and studio/LEARNINGS.md, no rule changed |  |
