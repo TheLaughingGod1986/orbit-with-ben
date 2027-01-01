@@ -324954,9 +324954,14 @@
           "at": "2027-01-01T08:28Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-02T20:00:00Z"
+        },
+        {
+          "at": "2027-01-01T08:45Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T20:00:00Z"
         }
       ],
-      "remaining_action": "Await the scorecard correction and complete search evidence, then review both before closing",
+      "remaining_action": "Await J7685 complete search evidence after J7253, then review before closing",
       "due": "2027-01-02T20:00:00Z",
       "kind": "review",
       "plain": "Counts how many recent popular videos cover our February subjects",
@@ -324981,7 +324986,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J7684 corrective scorecard PR and J7685 complete-coverage research both reviewed and accepted by elected Chief; J7685 must remain after launch check J7253. Existing bounded observations alone do not satisfy completion.",
+        "condition": "J7684 correction accepted and PR 2516 merged as 3f8b2d0528b0f4b89b37f349104c87a15fc4b1b3; remaining dependency is elected-Chief acceptance of J7685 complete-coverage research. J7685 remains after J7253 launch check and within 3000-unit guard. Bounded observations do not satisfy completion.",
         "check_at": "2027-01-02T20:00:00Z"
       }
     },
