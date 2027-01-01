@@ -324832,10 +324832,10 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-01T08:27Z",
+      "eta": "2027-01-01T08:57Z",
       "created_by": "claude",
       "created_at": "2026-12-31T10:34Z",
       "result": "",
@@ -324939,6 +324939,11 @@
           "at": "2027-01-01T08:26Z",
           "by": "codex",
           "what": "rerouted to codex: User-assigned elected-Chief review of already merged PR 2514; clear stale correction-worker restriction for this review only."
+        },
+        {
+          "at": "2027-01-01T08:27Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief: review and merge PR #2514",
@@ -324955,7 +324960,15 @@
       },
       "open_claim": true,
       "for": "codex",
-      "model": "mini-claude-opus-5-5"
+      "model": "mini-claude-opus-5-5",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T08:27Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7541",
