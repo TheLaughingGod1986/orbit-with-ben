@@ -336508,13 +336508,13 @@
       "stage": "vo",
       "after": "J7670",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2027-01-01T06:17Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
-      "result": "parked for Chief: Chief-ordered single ch00 re-record p40_J7671_CH00_v02 recorded from locked hash 223e72e0 (natural preset, 301 settled cr; J7671 total 6,209 cr, GBP 0, 10k reserve kept, no overage). Duration 49.44 s (-6.72 s vs v01), -20.3 LUFS, decode 0, Scribe 99.18% (1 numeral run), Whisper small.en 95.9% (0 lexical errors), WAV SHA 1aad58f6. Measured opening question onset improved to 0:46.80 Scribe / 0:46.58 base.en / 0:46.66 small.en, still +1.58-1.80 s past 0:45 (read-only pause audit: 7 major breaks 0.70-1.02 s totaling 6.02 s). Per Chief order: stopped with no further take, no pause trim/atempo, no v03 join; untouched v01 (410de19a) and working v02 (c1daa6ec) preserved on NAS (74 files verified). Updated WW2 PR #843 (a00c1faa) and OWB ledger PR #2510 (e012008e69). Worker grants no VO PASS or merge.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T04:45Z",
@@ -336605,6 +336605,11 @@
           "at": "2027-01-01T06:24Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: Chief-ordered single ch00 re-record p40_J7671_CH00_v02 recorded from locked hash 223e72e0 (natural preset, 301 settled cr; J7671 total 6,209 cr, GBP 0, 10k reserve kept, no overage). Duration 49.44 s (-6.72 s vs v01), -20.3 LUFS, decode 0, Scribe 99.18% (1 numeral run), Whisper small.en 95.9% (0 lexical errors), WAV SHA 1aad58f6. Measured opening question onset improved to 0:46.80 Scribe / 0:46.58 base.en / 0:46.66 small.en, still +1.58-1.80 s past 0:45 (read-only pause audit: 7 major breaks 0.70-1.02 s totaling 6.02 s). Per Chief order: stopped with no further take, no pause trim/atempo, no v03 join; untouched v01 (410de19a) and working v02 (c1daa6ec) preserved on NAS (74 files verified). Updated WW2 PR #843 (a00c1faa) and OWB ledger PR #2510 (e012008e69). Worker grants no VO PASS or merge."
+        },
+        {
+          "at": "2027-01-01T06:31Z",
+          "by": "codex",
+          "what": "reopened: Review committed locally at 5939a5cc80; administrative transfer to Codex solely to record the required Claude Code publication hold after automatic push rejection. No production approval."
         }
       ],
       "remaining_action": "Parked for Chief VO ruling (WW2 PR #843, OWB PR #2510)",
@@ -336615,21 +336620,7 @@
       "mini_only": true,
       "taskKeys": [
         "WW2:033"
-      ],
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2027-01-01T06:24Z",
-        "by": "gemini",
-        "plan": [
-          "Verify v02 and locked ch00",
-          "Dry-run ch00 and check reserve",
-          "Re-record ch00 once and measure onset",
-          "Join v03 if <=0:45 and run dual-ASR QA",
-          "Push NAS and PR records and park for Chief"
-        ],
-        "note": "Updated NAS manifest (74 verified files), WW2 PR #843 (a00c1faa), and OWB ledger PR #2510 (e012008e69; 6,209 total settl"
-      }
+      ]
     },
     {
       "id": "J7672",
