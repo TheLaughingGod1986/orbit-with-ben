@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7638 | mini | open (after J7637) | – | – | 032 edit · for codex · qa · `gpt-6-astra` · WW2 032 Fw 190: independent check and film score of the first cut |  |
 | J7685 | mini | open (after J7253) | – | – | facts · J7540: complete February subject wave coverage after launch check |  |
-| J7702 | mini | blocked | gemini | – | 033 edit · qa · WW2 033 P-40: independent check and film score of the first cut |  |
+| J7702 | mini | open (after J7701) | – | – | 033 edit · qa · WW2 033 P-40: independent check and film score of the first cut |  |
 | J7703 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7705 | mini | blocked | codex | – | review · J7692 private follow-up: reconcile | J7692 |
 | J7707 | mini | blocked | codex | – | review · J7692 private follow-up: readouts | J7692 |
