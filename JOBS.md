@@ -95,7 +95,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7587 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T075 post-public start confirmation (PZO2oYYhAcE) | J7586 |
 | J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T075 14-day thumbnail test result readback (PZO2oYYhAcE) | J7586 |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
-| J7638 | mini | open (after J7637) | – | – | 032 edit · for codex · qa · `gpt-6-astra` · WW2 032 Fw 190: independent check and film score of the first cut |  |
 | J7685 | mini | open (after J7253) | – | – | facts · J7540: complete February subject wave coverage after launch check |  |
 | J7702 | mini | open (after J7701) | – | – | 033 edit · for codex · qa · `gpt-6-astra` · WW2 033 P-40: independent check and film score of the first cut |  |
 | J7703 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
@@ -104,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7708 | mini | blocked | codex | – | review · J7692 private follow-up: brief | J7692 |
 | J7709 | mini | claimed | gemini | 2027-01-01T14:22Z | studio · Package and upload WW2 032 long v03 (Fw 190: What America Found in a Captured One) Private, 2027-01-23T17:00Z |  |
 | J7710 | mini | open | – | – | studio · Package and upload WW2 031 long v02 (Willow Run: Why America's B-24 Plant Nearly Failed) Private, 2027-01-26T17:00Z |  |
+| J7711 | mini | open | – | – | 025 upload · studio · WW2 025 Typhoon: deliver approved v09 as the private replacement for 19 January |  |
 
 Recently finished:
 
