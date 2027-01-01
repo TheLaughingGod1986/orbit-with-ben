@@ -337117,13 +337117,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2027-01-01T06:44Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T06:41Z",
-      "result": "Waiting for: J7675 (Field Order History analytics read SgOLz79Yc6E 48h, claimed by gemini at step 0/4 since 2027-01-01T06:44Z) has imported the strict 2026-12-29..2026-12-30 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2027-01-01T06:46Z: READS.md 48h row pending / No matching dated Studio read; board.json impressions/ctr null; studio_read.json has no entry for SgOLz79Yc6E)",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T06:41Z",
@@ -337164,6 +337164,11 @@
           "at": "2027-01-01T06:46Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2027-01-01T07:15:00Z"
+        },
+        {
+          "at": "2027-01-01T07:02Z",
+          "by": "codex",
+          "what": "reopened: Dependency verified by elected Chief: J7675 accepted and PR 2512 confirmed MERGED into main at 324b07f2a68333c7d768bde0bc5b220706d1824e; strict 29-30 Dec PT evidence now available in studio_read.json, READS.md and board.json. Resume the existing rules-review plan against these inputs. Treat 2 API views/1 engaged and absent curve as retention-inconclusive; check predictions and missing title-rank evidence without guessing. Preserve agreed I002/T074 and J7601 date hold 2027-01-07T17:30:00Z; no live packaging changes. Ruling: PR 2512 comment 8275481921."
         }
       ],
       "remaining_action": "Run FOH 013 SgOLz79Yc6E 48h rules review after J7675 imports 29-30 Dec PT Studio read",
@@ -337177,24 +337182,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2027-01-01T06:46Z",
-        "by": "macbook-2",
-        "plan": [
-          "Check 48h analytics read and files",
-          "Score open LEARNINGS predictions",
-          "Update RULES.md and LEARNINGS.md",
-          "Open PR and report"
-        ]
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "J7675 (Field Order History analytics read SgOLz79Yc6E 48h, claimed by gemini at step 0/4 since 2027-01-01T06:44Z) has imported the strict 2026-12-29..2026-12-30 Pacific Studio read into channels/ww2/05_Analytics/READS.md, board.json and studio_read.json on main (checked 2027-01-01T06:46Z: READS.md 48h row pending / No matching dated Studio read; board.json impressions/ctr null; studio_read.json has no entry for SgOLz79Yc6E)",
-        "check_at": "2027-01-01T07:15:00Z"
-      }
+      "open_claim": true
     },
     {
       "id": "J7677",
