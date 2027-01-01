@@ -334581,19 +334581,32 @@
           "at": "2027-01-01T02:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T02:17Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Repair the profile, allocate cleared footage and verify shot timing",
+      "remaining_action": "Correcting cut01 word and EDL timings for the 20 ms crossfades",
       "kind": "assembly",
       "plain": "Fixes the remaining aircraft pictures and shot timings before the first cut",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T02:16Z",
+        "of": 5,
+        "at": "2027-01-01T02:17Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Correct cut01 word/EDL times",
+          "Remove reel F1 + reallocate beats",
+          "Redraw CODE_02/03 vs NHHC ref",
+          "Per-shot timing audit on cut01",
+          "Render, NAS copy, PR, J7649 dependency"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7652",
