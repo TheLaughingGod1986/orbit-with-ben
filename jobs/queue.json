@@ -340816,9 +340816,14 @@
           "at": "2027-01-01T12:40Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-01T12:43Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified NAS v09 sha256 ec1fef19 (164,693,971 B, 748.71 s, captions 100% parity with v08 srt) and reloaded cqA0q-k5l-k via Data API + Studio CDP 9222 (FOH UCu94mInMFosxu3W0H6jlI6Q, Private, 0 views/never public, 0 Ben hand edits, AI=Yes, Not MFK, 0 claims, no T&C)"
         }
       ],
-      "remaining_action": "Verifying NAS v09 sha256 and reloading live YouTube listing for cqA0q-k5l-k",
+      "remaining_action": "Preparing v09 manifest and dry-running youtube:package (Private, unscheduled)",
       "due": "2027-01-09T18:00:00Z",
       "kind": "studio",
       "plain": "Swaps the scheduled Hawker Typhoon film for the version Ben has just OK'd",
@@ -340837,9 +340842,9 @@
         "okRef": "board WW2-025"
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2027-01-01T12:40Z",
+        "at": "2027-01-01T12:43Z",
         "by": "gemini",
         "plan": [
           "Verify NAS v09 hash & live cqA0q-k5l-k listing",
@@ -340848,7 +340853,8 @@
           "Swap schedule off cqA0q-k5l-k onto new ID (19 Jan 17:00 London)",
           "Carry Studio metadata (end screen/playlist/disclosure/captions/thumb) & verify",
           "Sync ww2 & owb records, open jobs & post thread report"
-        ]
+        ],
+        "note": "Verified NAS v09 sha256 ec1fef19 (164,693,971 B, 748.71 s, captions 100% parity with v08 srt) and reloaded cqA0q-k5l-k v"
       },
       "taskKeys": [
         "WW2:025"
