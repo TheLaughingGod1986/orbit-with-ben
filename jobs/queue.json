@@ -344143,24 +344143,29 @@
           "at": "2027-01-01T21:24Z",
           "by": "codex",
           "what": "step 2 of 3 done: Validated narration SHA-256 against reviewed PR head; all 75 paragraphs and 24 quotes covered, 43 OK / 30 FLAG / 2 CUT, every flagged/cut paragraph has OLD and NEW wording. Structural rewrite route applies, not automatic wording-only fixes."
+        },
+        {
+          "at": "2027-01-01T21:25Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Published unchanged Gemini STOP report and blocked script/source status to WW2 PR 874, commit d119cbf90ee3f09b621f96cc0483b5725a07cc1b. Exact-head privacy and record checks passed. No narration v02 or VO lock; structural rewrite and fresh facts check required."
         }
       ],
-      "remaining_action": "Commit and publish the complete Gemini stop report and blocked script state to PR 874",
+      "remaining_action": "Facts check delivered; writer must repair the story before scoring or recording",
       "due": "2027-01-07T12:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks every fact in the script about the M18 Hellcat crew",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2027-01-01T21:24Z",
+        "at": "2027-01-01T21:25Z",
         "by": "codex",
         "plan": [
           "Check script sources with Gemini",
           "Validate findings and exact fixes",
           "Commit findings and report"
         ],
-        "note": "Validated narration SHA-256 against reviewed PR head; all 75 paragraphs and 24 quotes covered, 43 OK / 30 FLAG / 2 CUT, "
+        "note": "Published unchanged Gemini STOP report and blocked script/source status to WW2 PR 874, commit d119cbf90ee3f09b621f96cc04"
       },
       "taskKeys": [
         "WW2:037"
