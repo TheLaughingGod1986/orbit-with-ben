@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7644 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7563 via Claude Code after privacy review (ea924a27b2) |  |
 | J7646 | mini | blocked | claudecode | – | 032 picture · for claudecode · review · WW2 032: independent recheck of repaired pictures and allocated film |  |
 | J7648 | mini | blocked | claudecode | – | 031 script · for claudecode · review · `mini-claude-opus-5-5` · Willow Run: align picture plan and records to accepted v03 before lock |  |
-| J7649 | mini | open (after J7641) | – | – | 032 vo · for claudecode · review · WW2 032: sanitize pickup receipts and independently assess v02 evidence |  |
+| J7649 | mini | claimed | claudecode | 2027-01-01T04:08Z | 032 vo · for claudecode · review · WW2 032: sanitize pickup receipts and independently assess v02 evidence |  |
 
 Recently finished:
 
