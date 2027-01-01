@@ -334809,15 +334809,20 @@
           "at": "2027-01-01T03:41Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Checked all 157 shots against cut02 words; plan v02 fixes 4 mismatches (Bf 110 on Fw 190 line, P-51B/Fw 190 swap, F-80 line, 0.56 s flash); audit passes"
+        },
+        {
+          "at": "2027-01-01T03:48Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: v01+v02 workprints rendered and decoded; v02 fixes 4 shot/line mismatches; NAS copies hash-checked; PR835 38a11216"
         }
       ],
-      "remaining_action": "Waiting for v01 render to finish; v02 fix render chained after it",
+      "remaining_action": "Hand to independent check J7652",
       "kind": "assembly",
       "plain": "Fixes the remaining aircraft pictures and shot timings before the first cut",
       "progress": {
-        "step": 0,
+        "step": 5,
         "of": 5,
-        "at": "2027-01-01T03:41Z",
+        "at": "2027-01-01T03:48Z",
         "by": "claudecode",
         "plan": [
           "Finish detached workprint render",
@@ -334826,7 +334831,7 @@
           "Final decode/timing audit and NAS copy",
           "Update PR and hand to J7652"
         ],
-        "note": "Checked all 157 shots against cut02 words; plan v02 fixes 4 mismatches (Bf 110 on Fw 190 line, P-51B/Fw 190 swap, F-80 l"
+        "note": "v01+v02 workprints rendered and decoded; v02 fixes 4 shot/line mismatches; NAS copies hash-checked; PR835 38a11216"
       },
       "taskKeys": [
         "WW2:032"
