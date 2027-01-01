@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7653 | mini | blocked | gemini | – | 031 vo · vo · Willow Run: record locked v03 narration in the established natural voice |  |
 | J7654 | mini | open (after J7653) | – | – | 031 vo · review · Willow Run: independent tool review of the v03 narration |  |
 | J7658 | mini | blocked | claudecode | – | 031 vo · for claudecode · review · `mini-claude-opus-5-5` · Willow Run: independently review seven sentence repairs and held narration |  |
-| J7659 | mini | claimed | claudecode | 2027-01-01T05:51Z | 031 vo · for claudecode · studio · Willow Run: record J7658 Chief KEEP and close held narration without a new take |  |
+| J7659 | mini | blocked | claudecode | – | 031 vo · for claudecode · studio · Willow Run: record J7658 Chief KEEP and close held narration without a new take |  |
 
 Recently finished:
 
