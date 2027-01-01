@@ -338152,13 +338152,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 150,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T08:37Z",
-      "eta": "2027-01-01T11:07Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T08:17Z",
-      "result": "",
+      "result": "Cut v09 built: hawker_typhoon_cut_v09.mp4 sha256 ec1fef19e9cc550b8357aa61c58142337f34060e49f87196dcc93f7ccf2adf57, 17969 frames, on NAS 07_Edit/J7682-cut-v09 with .sha256 (read back). Plain labels (label_check PASS, 53); D1 built in 3 word-cued steps at 0:18.75 (final step pixel-identical to approved D1); Kilpatrick card moved to 2:38.54; D1 uses 66.4 s apart. Audio+subtitle packets identical to v08 (loudness/captions unchanged). Raw gates match v08 apart from D1 moving. ww2 PR #850 parked for Chief merge; handoff 07_Edit/J7682_HANDOFF_v02.md. v08 untouched. Technical build only, no listening/motion review.",
       "history": [
         {
           "at": "2027-01-01T08:17Z",
@@ -338204,6 +338204,11 @@
           "at": "2027-01-01T08:49Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Build passed frame count + audio/subtitle packet identity vs v08; rerunning under nohup because tmux cannot write the NAS"
+        },
+        {
+          "at": "2027-01-01T08:58Z",
+          "by": "claudecode",
+          "what": "done: Cut v09 built: hawker_typhoon_cut_v09.mp4 sha256 ec1fef19e9cc550b8357aa61c58142337f34060e49f87196dcc93f7ccf2adf57, 17969 frames, on NAS 07_Edit/J7682-cut-v09 with .sha256 (read back). Plain labels (label_check PASS, 53); D1 built in 3 word-cued steps at 0:18.75 (final step pixel-identical to approved D1); Kilpatrick card moved to 2:38.54; D1 uses 66.4 s apart. Audio+subtitle packets identical to v08 (loudness/captions unchanged). Raw gates match v08 apart from D1 moving. ww2 PR #850 parked for Chief merge; handoff 07_Edit/J7682_HANDOFF_v02.md. v08 untouched. Technical build only, no listening/motion review."
         }
       ],
       "remaining_action": "Render cut v09 (nohup, log ~/_desk/logs/J7682-render.log), then gates, NAS copy and PR",
