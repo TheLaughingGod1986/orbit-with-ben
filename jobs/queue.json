@@ -340991,21 +340991,26 @@
           "at": "2027-01-01T12:56Z",
           "by": "codex",
           "what": "step 1 of 2 done: Reviewed both delivery diffs; WW2 CI passed, OWB has no checks. Records agree on v09 hash and schedule transfer; old upload retained."
+        },
+        {
+          "at": "2027-01-01T12:57Z",
+          "by": "codex",
+          "what": "step 2 of 2 done: Both guarded merges completed; GitHub confirms MERGED. Existing rival checks and public-day tasks remain."
         }
       ],
-      "remaining_action": "Merge the two reviewed record PRs and report",
+      "remaining_action": "Delivery records merged; report completion",
       "kind": "chief",
       "plain": "Merge the WW2 and OWB record PRs for Hawker Typhoon v09 replacement upload Vle6m5-qpjw",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 2,
-        "at": "2027-01-01T12:56Z",
+        "at": "2027-01-01T12:57Z",
         "by": "codex",
         "plan": [
           "Review delivery records",
           "Merge and report"
         ],
-        "note": "Reviewed both delivery diffs; WW2 CI passed, OWB has no checks. Records agree on v09 hash and schedule transfer; old upl"
+        "note": "Both guarded merges completed; GitHub confirms MERGED. Existing rival checks and public-day tasks remain."
       },
       "taskKeys": [
         "WW2:025"
