@@ -340783,9 +340783,14 @@
           "at": "2027-01-01T13:07Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Set en-GB captions (serving), verified HD processing succeeded, saved End Screen (Liberty Ships K3N5lNolnPs + B-29 RqYjADxvJy8 + Subscribe, 1260.4-1280.4s) and 19:03 Info Card (K3N5lNolnPs) in Studio"
+        },
+        {
+          "at": "2027-01-01T13:09Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Hard-reload Studio CDP 9222 + channel-wide Data API (24 uploads) + maxres pixel check PASS: a8oLsW2XmUc processed HD PT21M21S, Private scheduled 2027-01-26T17:00:00Z (sole holder), Thumb A RGB diff [1.02,1.0,1.04], AI=Yes, Not MFK, 0 claims, en-GB captions serving, PLPPi-oWEDYtA pos 23/24, End Screen and 19:03 card verified"
         }
       ],
-      "remaining_action": "Running hard-reload Studio CDP 9222 and channel-wide Data API readback verification for a8oLsW2XmUc",
+      "remaining_action": "Writing upload readback receipt, updating status.json and UPLOADS.json, running checks, and opening WW2 PR",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -340808,9 +340813,9 @@
         "handled": true
       },
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2027-01-01T13:07Z",
+        "at": "2027-01-01T13:09Z",
         "by": "gemini",
         "plan": [
           "Verify watch file hash and FOH schedule",
@@ -340820,7 +340825,7 @@
           "Verify live Studio and API state",
           "Open WW2 PR with package and upload records"
         ],
-        "note": "Set en-GB captions (serving), verified HD processing succeeded, saved End Screen (Liberty Ships K3N5lNolnPs + B-29 RqYjA"
+        "note": "Hard-reload Studio CDP 9222 + channel-wide Data API (24 uploads) + maxres pixel check PASS: a8oLsW2XmUc processed HD PT2"
       },
       "taskKeys": [
         "WW2:031"
