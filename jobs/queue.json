@@ -340758,9 +340758,14 @@
           "at": "2027-01-01T12:53Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T12:54Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Verifying watch file hash on NAS, live FOH YouTube schedule, and P-39 upload package conventions",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -340784,12 +340789,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T12:53Z",
+        "of": 6,
+        "at": "2027-01-01T12:54Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify watch file hash and FOH schedule",
+          "Build 031 upload package",
+          "Upload Private scheduled for 26 Jan",
+          "Set captions, playlist, end screen and disclosure",
+          "Verify live Studio and API state",
+          "Open WW2 PR with package and upload records"
+        ]
+      },
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7711",
