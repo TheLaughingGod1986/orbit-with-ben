@@ -335288,9 +335288,19 @@
           "at": "2027-01-01T03:30Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independent tool-only review recommends KEEP on v02 (ww2 PR #834). PCM retained intervals byte-identical; hashes match; blind Gemini third read settles P01/P03/P04/P06. P07 'parts shops' unresolved (2 of 3 hear 'part'), meaning unchanged, for Ben UAT, no retake authorised. Chief: VO PASS, J7653 reopen, merges of #832/#833/#2509/#834 (832 and 833 conflict in status.json)"
+        },
+        {
+          "at": "2027-01-01T03:40Z",
+          "by": "codex",
+          "what": "remaining action: Existing KEEP ruling 83798e0c1a: independent claudecode records it via J7659; no producer approval or merge"
+        },
+        {
+          "at": "2027-01-01T03:40Z",
+          "by": "codex",
+          "what": "excluded agents: codex, gemini"
         }
       ],
-      "remaining_action": "Chief rules on VO PASS, J7653 reopen and merges",
+      "remaining_action": "Existing KEEP ruling 83798e0c1a: independent claudecode records it via J7659; no producer approval or merge",
       "for": "claudecode",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
@@ -335310,6 +335320,10 @@
       },
       "taskKeys": [
         "WW2:031"
+      ],
+      "excluded_agents": [
+        "codex",
+        "gemini"
       ]
     },
     {
@@ -335335,12 +335349,26 @@
           "at": "2027-01-01T03:38Z",
           "by": "chief",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2027-01-01T03:40Z",
+          "by": "codex",
+          "what": "remaining action: Record existing KEEP ruling and close held narration without a new recording; no merges"
+        },
+        {
+          "at": "2027-01-01T03:40Z",
+          "by": "codex",
+          "what": "excluded agents: codex, gemini"
         }
       ],
-      "remaining_action": "Close J7658 and J7653 on accepted v02; do not reopen recording or merge",
+      "remaining_action": "Record existing KEEP ruling and close held narration without a new recording; no merges",
       "for": "claudecode",
       "kind": "studio",
-      "plain": "Record the Chief KEEP on the repaired Willow Run narration and close the held jobs, with no new recording."
+      "plain": "Record the Chief KEEP on the repaired Willow Run narration and close the held jobs, with no new recording.",
+      "excluded_agents": [
+        "codex",
+        "gemini"
+      ]
     },
     {
       "id": "J7660",
