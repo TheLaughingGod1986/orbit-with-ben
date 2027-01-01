@@ -346672,9 +346672,14 @@
           "at": "2027-01-01T23:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T23:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Apply approved corrections, complete evidence receipts and return exact version for lock",
+      "remaining_action": "Applying the exact fixes into NARRATION_v05",
       "for": "claudecode",
       "kind": "review",
       "plain": "Corrects the Texas script and verifies the exact version before recording",
@@ -346686,12 +346691,21 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T23:05Z",
+        "of": 6,
+        "at": "2027-01-01T23:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Apply F1-F6 R1-R5 into v05",
+          "Counts, timings, diff, hashes",
+          "Align SCRIPT.md and SOURCES.md",
+          "26-beat source checklist",
+          "Provenance, quotes, US figure",
+          "Publish PRs and return to Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:035"
+      ]
     },
     {
       "id": "J7787",
