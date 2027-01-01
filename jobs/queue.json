@@ -335467,9 +335467,14 @@
           "at": "2027-01-01T03:44Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J7661; checked ruling 83798e0c1a and live queue state (J7659 still open)"
+        },
+        {
+          "at": "2027-01-01T03:46Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Verified UNMET: Chief ruling 83798e0c1a is on main, PRs #832/#833/#834/#2509 remain open at exact heads, NAS v02 files present, J7659 (claudecode) is still open"
         }
       ],
-      "remaining_action": "Inspecting J7658, J7659, J7653, PR states and wait logic",
+      "remaining_action": "Recording unmet hold on J7658 with --type input --recheck J7661 for 2027-01-01T05:00:00Z",
       "kind": "review",
       "recheck_of": "J7658",
       "due": "2027-01-01T04:41:47+00:00",
@@ -335483,16 +335488,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-01T03:44Z",
+        "at": "2027-01-01T03:46Z",
         "by": "gemini",
         "plan": [
           "Inspect J7658/J7659/J7653 and ruling 83798e0c1a",
           "Record unmet dependency hold on J7658 with --recheck J7661",
           "Post thread report and close J7661"
         ],
-        "note": "Claimed J7661; checked ruling 83798e0c1a and live queue state (J7659 still open)"
+        "note": "Verified UNMET: Chief ruling 83798e0c1a is on main, PRs #832/#833/#834/#2509 remain open at exact heads, NAS v02 files p"
       },
       "taskKeys": [
         "WW2:031"
