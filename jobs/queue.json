@@ -342526,6 +342526,11 @@
           "at": "2027-01-01T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J7747"
+        },
+        {
+          "at": "2027-01-01T18:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-02T17:00:00Z"
         }
       ],
       "remaining_action": "Await J7740 package/opening corrections and independent J7739 ruling; J7738 remains CHANGE, PR 863 unmerged.",
@@ -342549,9 +342554,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief re-review 1 Jan 2027: CHANGE upheld. Crop-feasibility evidence accepted, not package PASS; all 22 retained hashes match. P-1 fails recognizable C-47; P-3 daylight alternatives remain unsuitable for night-title pairing. Await existing J7740 corrections and independent Chief disposition of J7739 on the exact revised PR 863 head; then re-review this parent. No duplicate correction, merge, production or publication authorized.",
-        "check_at": "2027-01-01T19:00:19+00:00",
-        "recheck_task": "J7747"
+        "condition": "Recheck J7747 (claudecode, 1 Jan 2027 18:10Z): NOT MET. J7740 done (Chief KEEP at PR 863 head 35b286fd). J7739 still blocked, no Chief disposition: panel J7741 done, J7742 done, J7743 blocked (not independent, needs reroute), synthesis J7744 still open; J7739 own check 2 Jan 16:10Z. ww2 PR 863 OPEN at 35b286fd, unmerged. Earlier Chief re-review stands: CHANGE upheld; P-1 fails recognizable C-47; P-3 daylight alternatives unsuitable for night title. Await independent Chief disposition of J7739 on the exact PR 863 head, then re-review this parent. No duplicate correction, merge, production or publication authorized.",
+        "check_at": "2027-01-02T17:00:00Z",
+        "last_recheck": "J7747",
+        "checked_at": "2027-01-01T18:01:48+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2027-01-01T16:38Z"
     },
