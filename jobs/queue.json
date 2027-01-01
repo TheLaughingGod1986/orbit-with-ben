@@ -336824,9 +336824,14 @@
           "at": "2027-01-01T06:35Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J7673; inspecting J7671 full history, J7674, and remote OWB state"
+        },
+        {
+          "at": "2027-01-01T06:35Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Read J7671 full history and local Chief ruling commit 5939a5cc80 in /Volumes/MiniWork/scratch/J7671-chief-review"
         }
       ],
-      "remaining_action": "Verify whether codex/J7671-chief-review (5939a5cc80) has been published via Claude Code",
+      "remaining_action": "Verify remote publication state, J7674 status, and WW2 033 gate files",
       "kind": "review",
       "recheck_of": "J7671",
       "mini_only": true,
@@ -336841,7 +336846,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2027-01-01T06:35Z",
         "by": "gemini",
@@ -336850,7 +336855,7 @@
           "Verify remote publication and J7674 status",
           "Update J7671 wait/reopen and close J7673"
         ],
-        "note": "Claimed J7673; inspecting J7671 full history, J7674, and remote OWB state"
+        "note": "Read J7671 full history and local Chief ruling commit 5939a5cc80 in /Volumes/MiniWork/scratch/J7671-chief-review"
       },
       "taskKeys": [
         "WW2:033"
