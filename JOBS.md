@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7699 | mini | claimed | gemini | 2027-01-01T11:20Z | 033 picture · for gemini · image · WW2 033 P-40: one search for the 181 seconds with no picture |  |
 | J7701 | mini | open (after J7699) | – | – | 033 edit · for claudecode · assembly · WW2 033 P-40: first cut on the passed narration |  |
 | J7702 | mini | open (after J7701) | – | – | 033 edit · qa · WW2 033 P-40: independent check and film score of the first cut |  |
-| J7703 | mini | claimed | claudecode | 2027-01-01T11:57Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7703 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
