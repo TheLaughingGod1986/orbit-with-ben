@@ -336244,21 +336244,36 @@
           "at": "2027-01-01T06:25Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T06:26Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Inputs: harvest PR #844 + review PR #845 (FIX swaps, applied by this job per brief); VO willow_run_vo_v02 PASS."
         }
       ],
-      "remaining_action": "Build the first cut from the passed narration and reviewed pictures",
+      "remaining_action": "Gather the harvest, the review swaps and the narration word timings",
       "due": "2027-01-11T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first cut of the Willow Run film",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T06:25Z",
+        "of": 6,
+        "at": "2027-01-01T06:26Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Gather harvest, review swaps and VO timings",
+          "Timed picture plan with review swaps",
+          "Render picture detached",
+          "Captions word for word",
+          "Mix with unused Audio Library bed",
+          "Checks, NAS copy, ww2 PR"
+        ],
+        "note": "Inputs: harvest PR #844 + review PR #845 (FIX swaps, applied by this job per brief); VO willow_run_vo_v02 PASS."
+      },
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7668",
