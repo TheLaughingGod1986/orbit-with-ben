@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7705 | mini | open | – | – | review · J7692 private follow-up: reconcile | J7692 |
 | J7706 | mini | open | – | – | studio · J7692 private follow-up: hygiene | J7692 |
 | J7707 | mini | open | – | – | review · J7692 private follow-up: readouts | J7692 |
+| J7708 | mini | open | – | – | review · J7692 private follow-up: brief | J7692 |
 
 Recently finished:
 
