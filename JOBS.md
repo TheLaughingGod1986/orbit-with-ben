@@ -120,7 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7741 | mini | open | – | – | 036 thumbs · for codex · review · Packaging panel (codex): WW2 036 C-47 night-story package |  |
 | J7742 | mini | open | – | – | 036 thumbs · for gemini · review · Packaging panel (gemini): WW2 036 C-47 night-story package |  |
 | J7743 | mini | open | – | – | 036 thumbs · for cursor · review · Packaging panel (cursor): WW2 036 C-47 night-story package |  |
-| J7744 | any | open (after J7743) | – | – | 036 thumbs · review · WW2 036: decide independent packaging panel and exact opening visuals |  |
+| J7744 | mini | open (after J7743) | – | – | 036 thumbs · review · WW2 036: decide independent packaging panel and exact opening visuals |  |
 
 Recently finished:
 
