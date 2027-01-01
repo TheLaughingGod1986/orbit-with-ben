@@ -339165,13 +339165,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2027-01-01T10:15Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T09:18Z",
-      "result": "parked for Chief: partial private deliverable and remaining verification at /Users/benjaminoats/_desk/handoff/J7693/REPORT.md",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T09:18Z",
@@ -339207,6 +339207,11 @@
           "at": "2027-01-01T10:20Z",
           "by": "codex",
           "what": "blocked: parked for Chief: partial private deliverable and remaining verification at /Users/benjaminoats/_desk/handoff/J7693/REPORT.md"
+        },
+        {
+          "at": "2027-01-01T10:29Z",
+          "by": "chief",
+          "what": "rerouted to codex on gpt-6.1-sol: Chief review sweep 10:27 London: J7693 is a partial private verification, not a PASS. The Data API read and post-Studio audit are recorded in /Users/benjaminoats/_desk/handoff/J7693/REPORT.md. The Studio attempts used CDP 9222 and 9223, which are not the History of Science Studio session. CDP 9224 is the existing HOS Studio browser and is currently on a History of Science video details page. Reopen only for the missing read-only Studio checks of the two videos named in the private brief. Use the existing tab on CDP 9224, confirm the HOS channel, and do not sign in, switch accounts, or change anything live. Keep findings private under the J1642/J0985 hold. Public notes stay status and location only. Due 5 January 2027. GBP 0."
         }
       ],
       "remaining_action": "Chief to review the private handoff and arrange remaining verification",
@@ -339229,7 +339234,16 @@
       "taskKeys": [
         "HOS:009",
         "HOS:099"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "blocked",
+        "by": "codex"
+      },
+      "for": "codex",
+      "model": "gpt-6.1-sol"
     },
     {
       "id": "J7694",
