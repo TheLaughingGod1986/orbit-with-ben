@@ -344465,9 +344465,14 @@
           "at": "2027-01-01T20:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T20:17Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Reconcile source GO and packaging gates, then draft",
+      "remaining_action": "Reading 040 sources, topic review and Chief ruling",
       "kind": "script",
       "plain": "Drafts the B-26 flight and rescue story",
       "rerouted_from": {
@@ -344480,12 +344485,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T20:17Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read sources and rulings",
+          "Check packaging and topic gates",
+          "Draft the script",
+          "Open WW2 PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:040"
+      ]
     }
   ],
   "focus": [
