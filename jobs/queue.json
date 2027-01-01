@@ -332831,9 +332831,14 @@
           "at": "2027-01-01T00:20Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T00:21Z",
+          "by": "codex",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief ruling: no VO PASS or second take; wait for non-Gemini audio_input listening (J7626) before Chief VO decision",
+      "remaining_action": "Verify whether independent listening evidence exists",
       "kind": "review",
       "recheck_of": "J7625",
       "required_capabilities": [
@@ -332851,12 +332856,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T00:20Z",
+        "of": 2,
+        "at": "2027-01-01T00:21Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check independent review evidence",
+          "Record condition and close verification"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7632",
