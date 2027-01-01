@@ -343514,24 +343514,29 @@
           "at": "2027-01-01T22:30Z",
           "by": "codex",
           "what": "step 2 of 3 done: Gemini returned complete 90-paragraph review and 47 exact replacements; story holds, revisions required. All old paragraphs match draft. Validating summary counts and a few replacement claims before applying."
+        },
+        {
+          "at": "2027-01-01T22:36Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Gemini review plus final amendment applied exactly: 46 replacements, 4 cuts, 86 paragraphs. v02 replay and quote checks pass; script_score 6/6 mechanical only. Published d5e5a0b5 to PR 871; GitHub check SUCCESS. No script lock or production PASS."
         }
       ],
-      "remaining_action": "Validate Gemini replacement ledger and publish the facts review with corrected draft",
+      "remaining_action": "Independent facts review and corrected draft ready for script scoring",
       "due": "2027-01-04T12:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks every fact in the script about the Midway torpedo plane",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2027-01-01T22:30Z",
+        "at": "2027-01-01T22:36Z",
         "by": "codex",
         "plan": [
           "Inspect script and ruling",
           "Gemini source verification",
           "Review and publish findings"
         ],
-        "note": "Gemini returned complete 90-paragraph review and 47 exact replacements; story holds, revisions required. All old paragra"
+        "note": "Gemini review plus final amendment applied exactly: 46 replacements, 4 cuts, 86 paragraphs. v02 replay and quote checks "
       },
       "taskKeys": [
         "WW2:034"
