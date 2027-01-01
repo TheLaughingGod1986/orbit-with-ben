@@ -1,5 +1,5 @@
 {
-  "next_id": 7649,
+  "next_id": 7650,
   "jobs": [
     {
       "id": "J0886",
@@ -334364,6 +334364,36 @@
       "taskKeys": [
         "WW2:031"
       ]
+    },
+    {
+      "id": "J7649",
+      "title": "WW2 032: sanitize pickup receipts and independently assess v02 evidence",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Acting Chief codex ruling on J7641, 1 January 2027: FIX before merging WW2 PR 825, reviewed head ca6cc82eec75d80416759a25d4bf072be5b28c27. PR targets main, belongs to owner, is not a fork, and check is green. No merge or VO PASS granted. J7639 stays held.\n\n1. In a clean isolated worktree, amend PR 825 to remove account-wide credits.before and credits.after objects (used, limit, remaining) from both fw190_dayton_pickup_v01_TAKE.json and fw190_claimed_pickup_v01_TAKE.json under 02_Video-Projects/032_Fw-190-Captured-At-Wright-Field/02_Voiceover. Preserve originals locally outside git. Check the whole diff for other account-wide counters or private fields. Preserve job-specific submitted-character counts, settled usage evidence and the statement that the original reserve was retained; no need to republish the account balances. REVIEW.md says account responses remain local, so make that true for the tracked receipts and correct the PR description. Do not print the account counter values in reports. Existing public precedent does not establish permission for new account disclosure. Ordinary non-force branch update only; no history rewriting or deleting the PR.\n2. Independently assess the existing tool evidence, without generating or spending: locked original sentences, two bounded splices, unchanged PCM outside them, manifest/timing offsets, NAS hashes, Scribe and local base.en/small.en pickup/join/context outputs, decode and levels. Record KEEP or FIX with explicit limits. Dayton is omitted by base.en in longer context but retained by small.en/Scribe; native matcher REVIEW must remain visible. Do not claim listening, do not request audio capability holds, and do not issue another take. Ben final watch remains the listening check.\n3. Inspect the companion local OWB ledger branch codex/j7639-ledger (worktree /Volumes/MiniWork/scratch/J7639-ledger-wt, commit effdf49885); verify settlement privately and either publish a privacy-safe job-specific record or explain any remaining restriction. Never bypass the earlier automatic approval rejection of internal spend disclosure. Do not publish account-wide balances, personal/payment data or secrets.\n4. Return the amended PR exact head and independent recommendation to elected Chief for merge and final narration ruling. Keep J7639 and its existing upstream review holds intact. Picture work continues under the existing instruction. No merge, narration PASS, new generation, spend, YouTube or Buffer changes in this follow-up.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "vo",
+      "after": "J7641",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T02:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T02:03Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Remove account-wide counters and return an independent recommendation on the two narration fixes",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Removes private account details and checks the corrected narration evidence"
     }
   ],
   "focus": [
