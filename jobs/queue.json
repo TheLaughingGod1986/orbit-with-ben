@@ -346038,13 +346038,13 @@
       "stage": "script",
       "after": "J7776",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T23:00Z",
-      "eta": "2027-01-02T00:30Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T22:02Z",
-      "result": "",
+      "result": "Chief ruling FIX recorded at 8293051670. v04 SHA 9826b666 remains unlocked. F1-F6 and R1-R5 approved for exact application; J7786 completes v05, aligned records and evidence gaps. J7753 remains blocked, action names J7786, existing fallback check 2027-01-02T10:00Z retained. Hold rewrite refused by stale-review authority guard; no hold released. Original independent review PR2534 retained. This closes the review only, no film PASS, VO, merge or spend.",
       "history": [
         {
           "at": "2027-01-01T22:02Z",
@@ -346090,6 +346090,11 @@
           "at": "2027-01-01T23:00Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T23:01Z",
+          "by": "codex",
+          "what": "done: Chief ruling FIX recorded at 8293051670. v04 SHA 9826b666 remains unlocked. F1-F6 and R1-R5 approved for exact application; J7786 completes v05, aligned records and evidence gaps. J7753 remains blocked, action names J7786, existing fallback check 2027-01-02T10:00Z retained. Hold rewrite refused by stale-review authority guard; no hold released. Original independent review PR2534 retained. This closes the review only, no film PASS, VO, merge or spend."
         }
       ],
       "remaining_action": "Parked for Chief exact-version lock",
@@ -346125,7 +346130,8 @@
         "model": "",
         "status": "blocked",
         "by": "claudecode"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2283#issuecomment-8293051670"
     },
     {
       "id": "J7778",
