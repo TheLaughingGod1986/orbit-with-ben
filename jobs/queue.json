@@ -339332,18 +339332,23 @@
           "at": "2027-01-01T09:50Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-01T09:52Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Inspected v02 plan (117 slots, 624.582s archive, 148.556s diagrams, 180.942s across 28 gap slots) and verified existing NAS pool and film rights disposition."
         }
       ],
-      "remaining_action": "Inspecting v02 picture plan, GAPS_J7672_v02.md, provenance, and NAS folder",
+      "remaining_action": "Searching moving film reels (<=5 reels) in NARA/USAAF/Signal Corps with Rule 5 rights check",
       "due": "2027-01-04T18:00:00Z",
       "for": "gemini",
       "kind": "image",
       "plain": "Finds the last missing pictures for the P-40 film",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-01T09:50Z",
+        "at": "2027-01-01T09:52Z",
         "by": "gemini",
         "plan": [
           "Inspect v02 plan and 181s gaps",
@@ -339351,7 +339356,8 @@
           "Search photographs (<=30 photos)",
           "Download media to NAS with hashes",
           "Write v03 plan, provenance, and open ww2 PR"
-        ]
+        ],
+        "note": "Inspected v02 plan (117 slots, 624.582s archive, 148.556s diagrams, 180.942s across 28 gap slots) and verified existing "
       },
       "taskKeys": [
         "WW2:033"
