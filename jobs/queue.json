@@ -333275,13 +333275,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2027-01-01T01:00Z",
-      "eta": "2027-01-01T02:30Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T00:45Z",
-      "result": "",
+      "result": "parked for review: three completed Fw 190 thumbnail candidates, exact hashes and 168px comparison in WW2 PR 818; recommend A. Independent packaging review required before launch; no live action.",
       "history": [
         {
           "at": "2027-01-01T00:45Z",
@@ -333317,6 +333317,11 @@
           "at": "2027-01-01T01:08Z",
           "by": "codex",
           "what": "step 4 of 4 done: Three thumbnail candidates and 168px search comparison complete; seven NAS image copies hash-verified; candidate-only ledger excludes wins. Commit 6193aaef pushed; WW2 review PR opened. Seven-file PR/privacy checks clean. No live changes."
+        },
+        {
+          "at": "2027-01-01T01:08Z",
+          "by": "codex",
+          "what": "blocked: parked for review: three completed Fw 190 thumbnail candidates, exact hashes and 168px comparison in WW2 PR 818; recommend A. Independent packaging review required before launch; no live action."
         }
       ],
       "remaining_action": "Independent review of the exact thumbnail candidates and launch recommendation",
@@ -333339,7 +333344,12 @@
       },
       "taskKeys": [
         "WW2:032"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "parked for review: three completed Fw 190 thumbnail candidates, exact hashes and 168px comparison in WW2 PR 818; recommend A. Independent packaging review required before launch; no live action.",
+        "check_at": "2027-01-01T07:08:38+00:00"
+      }
     },
     {
       "id": "J7637",
