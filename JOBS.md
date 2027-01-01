@@ -124,6 +124,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7786 | mini | open | – | – | 035 script · for claudecode · review · WW2 035: apply exact Texas corrections and verify final candidate |  |
 | J7787 | mini | blocked | claudecode | – | 034 script · review · WW2 034: recheck vidIQ audience markets for 'tbf avenger' |  |
 | J7788 | mini | open (after J7781) | – | – | 038 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 038: independent Mini Claude Code mark for held J7782 |  |
+| J7789 | mini | open | – | – | review · Verify condition for J7782 |  |
 
 Recently finished:
 
