@@ -340137,9 +340137,14 @@
           "at": "2027-01-01T11:35Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-01T11:38Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Tool checks done: SHA256 exact (488a4d7f), decode PASS, sfx_kit mix PASS (-15.5 LUFS, -1.5 dBTP), 218/218 captions PASS (0 ext/emb diffs, 4 name fixes only), label_check PASS (98 labels), holds <=11.96s, repeats >=62.96s, 100% full-bleed photos, 0 near-black/low-detail polish_gate fails."
         }
       ],
-      "remaining_action": "Inspecting J7701 first cut provenance and running tool checks",
+      "remaining_action": "Auditing all rendered archive frames, diagrams, quote cards, and film windows",
       "due": "2027-01-12T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first P-40 cut",
@@ -340155,9 +340160,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-01T11:35Z",
+        "at": "2027-01-01T11:38Z",
         "by": "gemini",
         "plan": [
           "Tool checks on cut",
@@ -340165,7 +340170,8 @@
           "Audio & motion spot-check",
           "Film score & ledger update",
           "Review PR & Chief handoff"
-        ]
+        ],
+        "note": "Tool checks done: SHA256 exact (488a4d7f), decode PASS, sfx_kit mix PASS (-15.5 LUFS, -1.5 dBTP), 218/218 captions PASS "
       },
       "taskKeys": [
         "WW2:033"
