@@ -1,5 +1,5 @@
 {
-  "next_id": 7655,
+  "next_id": 7656,
   "jobs": [
     {
       "id": "J0886",
@@ -333531,6 +333531,11 @@
           "at": "2027-01-01T02:11Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-01T07:40:00Z"
+        },
+        {
+          "at": "2027-01-01T02:37Z",
+          "by": "relay",
+          "what": "condition verification queued: J7655"
         }
       ],
       "remaining_action": "Wait for repaired pictures and exact shot timings to pass independent review",
@@ -333557,7 +333562,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief J7646 FIX upheld: J7651 repairs profile/source allocation/C33/crossfade metadata; J7652 independently verifies exact assets and final selected narration timing after J7651. J7649 owns v02 narration assessment. Resume only after elected-Chief acceptance of J7652 and selected narration; no automatic release or film PASS. F1 excluded from this cut.",
-        "check_at": "2027-01-01T07:40:00Z"
+        "check_at": "2027-01-01T03:37:16+00:00",
+        "recheck_task": "J7655"
       }
     },
     {
@@ -334885,6 +334891,38 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J7655",
+      "title": "Verify condition for J7637",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7637: Chief J7646 FIX upheld: J7651 repairs profile/source allocation/C33/crossfade metadata; J7652 independently verifies exact assets and final selected narration timing after J7651. J7649 owns v02 narration assessment. Resume only after elected-Chief acceptance of J7652 and selected narration; no automatic release or film PASS. F1 excluded from this cut.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7637 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-01T02:37Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T02:37Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for repaired pictures and exact shot timings to pass independent review",
+      "kind": "review",
+      "recheck_of": "J7637",
+      "mini_only": true,
+      "due": "2027-01-01T03:37:16+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
