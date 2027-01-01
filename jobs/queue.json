@@ -339217,9 +339217,14 @@
           "at": "2027-01-01T09:48Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T09:48Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Build Willow Run cut v02 from the review list",
+      "remaining_action": "Build the v02 plan and renderer from the J7668 fixes",
       "due": "2027-01-05T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -339227,12 +339232,21 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2027-01-01T09:48Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "v02 kit: plan + renderer fixes",
+          "Framing checked by eye, full size",
+          "Bed search + blind audition",
+          "Detached render + mix",
+          "Checks: label, sfx_kit, decode, repeat/hold",
+          "NAS copy, ww2 PR, done"
+        ]
+      },
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7698",
