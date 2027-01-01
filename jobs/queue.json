@@ -334955,9 +334955,14 @@
           "at": "2027-01-01T03:14Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2027-01-01T05:00:00Z"
+        },
+        {
+          "at": "2027-01-01T03:41Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T05:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J7656 sentence repairs, then independently review the new narration",
+      "remaining_action": "J7659 records existing v02 acceptance and closes narration without reopening or recording",
       "kind": "vo",
       "plain": "Records the approved Willow Run script and checks its words and timing",
       "mini_only": true,
@@ -334980,12 +334985,9 @@
         "WW2:031"
       ],
       "hold": {
-        "type": "input",
-        "condition": "Chief FIX 1 Jan: v01 not approved (You-to-I, and-to-in plus five wording/date flags). Recheck 03:14Z: repair J7656 still claimed by codex at step 0/4; seven pickup takes just recorded (P01-P07 vo_take runs ended 03:14Z) but no v02 stitch, verification, PR head or non-producer review yet. PR832 stays unapproved. Recheck delivery and assign non-producer review by 09:00Z.",
-        "check_at": "2027-01-01T05:00:00Z",
-        "last_recheck": "J7657",
-        "checked_at": "2027-01-01T03:14:06+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J7656 repairs delivered and independent PR834 reviewed. Existing Chief ruling 83798e0c1a accepts exact v02; J7659 assigned to non-producer claudecode records that acceptance and closes this job without reopening recording. Keep blocked until J7659 records closure. P07 remains unresolved per ruling; no new take or merge.",
+        "check_at": "2027-01-01T05:00:00Z"
       }
     },
     {
