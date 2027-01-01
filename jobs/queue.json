@@ -333476,13 +333476,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2027-01-01T01:10Z",
-      "eta": "2027-01-01T03:10Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T00:55Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7639-wt codex/j7639-pickups",
       "history": [
         {
           "at": "2027-01-01T00:55Z",
@@ -333518,6 +333518,11 @@
           "at": "2027-01-01T01:18Z",
           "by": "codex",
           "what": "step 3 of 4 done: Producer work finished. WW2 evidence /Volumes/MiniWork/scratch/J7639-wt codex/j7639-pickups; companion billing /Volumes/MiniWork/scratch/J7639-ledger-wt codex/j7639-ledger effdf49885. NAS v02 SHA 420807f1 verified. Push auto-review rejected sensitive spend disclosure; Claude Code publication handoff committed. No VO PASS or merge."
+        },
+        {
+          "at": "2027-01-01T01:18Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7639-wt codex/j7639-pickups"
         }
       ],
       "remaining_action": "Privacy-review and publish both finished branches, then independent Chief review",
@@ -333538,7 +333543,12 @@
       },
       "taskKeys": [
         "WW2:032"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7639-wt codex/j7639-pickups",
+        "check_at": "2027-01-01T07:18:56+00:00"
+      }
     },
     {
       "id": "J7640",
