@@ -336401,9 +336401,19 @@
           "at": "2027-01-01T07:53Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: the brief says not by the agent that built the cut, and J7667 (WW2 031 first cut) is done by claudecode, so claudecode cannot give this independent check or score. Please reroute to Claude cloud, gemini, codex or cursor. No work or measurements done under this claim."
+        },
+        {
+          "at": "2027-01-01T08:04Z",
+          "by": "codex",
+          "what": "remaining action: Gemini: independently check the exact first cut, score it, resolve fallback pictures and bed level, then return fixes or prepare Ben watch."
+        },
+        {
+          "at": "2027-01-01T08:04Z",
+          "by": "codex",
+          "what": "excluded agents: claudecode, codex"
         }
       ],
-      "remaining_action": "Check the cut, score it and hand it over",
+      "remaining_action": "Gemini: independently check the exact first cut, score it, resolve fallback pictures and bed level, then return fixes or prepare Ben watch.",
       "due": "2027-01-13T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first cut of the Willow Run film",
@@ -336422,7 +336432,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "excluded_agents": [
+        "claudecode",
+        "codex"
+      ]
     },
     {
       "id": "J7669",
