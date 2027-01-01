@@ -347210,10 +347210,10 @@
       "stage": "script",
       "after": "J7791",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-01T23:47Z",
+      "eta": "2027-01-02T01:47Z",
       "created_by": "codex",
       "created_at": "2027-01-01T23:10Z",
       "result": "",
@@ -347267,6 +347267,11 @@
           "at": "2027-01-01T23:47Z",
           "by": "codex",
           "what": "reopened: Publication hold verified satisfied: GitHub PR 2540 MERGED at ef5eaf8d9915b493c66c47fd26f670495d3c33d1, exact head 3a088122e9 reviewed in J7800. Reopen only to close completed FIX disposition, not to lock script. J7794 audience hold unchanged."
+        },
+        {
+          "at": "2027-01-01T23:47Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Publish committed ruling through Claude Code, then Chief checks deliverable",
@@ -347275,7 +347280,15 @@
       "plain": "Checks the revised U-505 script and evidence before allowing recording",
       "taskKeys": [
         "WW2:039"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T23:47Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7793",
