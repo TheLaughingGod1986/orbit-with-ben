@@ -120,7 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7743 | mini | blocked | claudecode | – | 036 thumbs · review · Packaging panel (cursor): WW2 036 C-47 night-story package |  |
 | J7744 | mini | open (after J7743) | – | – | 036 thumbs · review · WW2 036: decide independent packaging panel and exact opening visuals |  |
 | J7745 | cloud | open | – | – | 036 thumbs · for claude · review · WW2 036: independent Claude cloud replacement for Cursor packaging critique |  |
-| J7746 | mini | claimed | macbook-2 | 2027-01-01T19:16Z | review · Verify condition for J7729 |  |
+| J7746 | mini | open | – | – | review · Verify condition for J7729 |  |
 
 Recently finished:
 
