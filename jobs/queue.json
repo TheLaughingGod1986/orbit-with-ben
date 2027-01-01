@@ -343760,10 +343760,10 @@
       "stage": "script",
       "after": "J7754",
       "eta_min": 50,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2027-01-01T20:25Z",
-      "eta": "2027-01-01T21:15Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
       "result": "",
@@ -343787,6 +343787,11 @@
           "at": "2027-01-01T20:32Z",
           "by": "codex",
           "what": "step 0 of 3 done: Exact input d47b3a53 isolated in /Users/benjaminoats/_desk/J7755. Gemini auto-mode process active; no findings returned yet."
+        },
+        {
+          "at": "2027-01-01T20:34Z",
+          "by": "codex",
+          "what": "released: Gemini facts review running detached in tmux J7755-facts. Worktree /Users/benjaminoats/_desk/J7755 branch codex/J7755 based on PR 873 d47b3a53. Log /Users/benjaminoats/_desk/J7755-gemini-detached.log; completion /Users/benjaminoats/_desk/J7755-gemini.done. Missing done means still running: do not duplicate. Next run validate complete findings and exact fixes, commit and publish. No claims verified, step 0/3."
         }
       ],
       "remaining_action": "Await Gemini source verification of PR 873 script",
