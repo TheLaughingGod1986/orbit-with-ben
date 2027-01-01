@@ -334402,13 +334402,13 @@
       "stage": "script",
       "after": "J7640",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-01T01:47Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T01:43Z",
-      "result": "parked for Chief: records aligned to v03, merge + check + lock are Chief calls. ww2 PR #823 head d0ca81c2d18f70c5b5e38c264f4fa27872965d03 (SCRIPT.md pointer/hash/counts, beats 2.1/6.4 + 3.2/4.1/6.2/7.2 cut wording, v03 word landmarks as estimates, opening plan P1 by 0:03 + WILLOW RUN · FORD'S B-24 PLANT card by 0:10, compare corrections appended: 183 splitlines, 54 P-numbers excl P06/P94; P50 is also a paragraph ref so 53 photos used as cues, all rows 1-60; status.json refs). OWB PR #2507 head 36921273ecd10fba726a8a4185092cb4183002b4 (scores.json title + previousTitles, numbers unchanged, 66 tests pass; data-only needs --chief-exception). Narration v03 SHA 4382f244 unchanged. J7595 stays held. GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T01:43Z",
@@ -334439,12 +334439,17 @@
           "at": "2027-01-01T01:51Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: records aligned to v03, merge + check + lock are Chief calls. ww2 PR #823 head d0ca81c2d18f70c5b5e38c264f4fa27872965d03 (SCRIPT.md pointer/hash/counts, beats 2.1/6.4 + 3.2/4.1/6.2/7.2 cut wording, v03 word landmarks as estimates, opening plan P1 by 0:03 + WILLOW RUN · FORD'S B-24 PLANT card by 0:10, compare corrections appended: 183 splitlines, 54 P-numbers excl P06/P94; P50 is also a paragraph ref so 53 photos used as cues, all rows 1-60; status.json refs). OWB PR #2507 head 36921273ecd10fba726a8a4185092cb4183002b4 (scores.json title + previousTitles, numbers unchanged, 66 tests pass; data-only needs --chief-exception). Narration v03 SHA 4382f244 unchanged. J7595 stays held. GBP 0."
+        },
+        {
+          "at": "2027-01-01T02:21Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6-astra: Chief review complete and recorded in merged WW2 PR829; taking administrative closure only. Worker completed steps remain unchanged. PR823/2507 merged, exact v03 locked; J7653 narration then J7654 independent review queued."
         }
       ],
       "remaining_action": "Chief checks PRs and records v03 lock",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "review",
-      "model": "mini-claude-opus-5-5",
+      "model": "gpt-6-astra",
       "plain": "Updates the Willow Run picture plan and records to match the agreed script edits",
       "mini_only": true,
       "progress": {
@@ -334462,7 +334467,14 @@
       },
       "taskKeys": [
         "WW2:031"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "mini-claude-opus-5-5",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J7649",
