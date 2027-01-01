@@ -324832,13 +324832,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-31T10:36Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T10:34Z",
-      "result": "Waiting for: 31 Dec topic_wave quota is at 2,825/3,000 (175 left, under 512 needed for next subject); wait for midnight Pacific reset at 2027-01-01T08:00Z to run remaining 4 subjects (p40, mig15, willowrun, 007) before J7253 on 2 Jan",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T10:34Z",
@@ -324869,31 +324869,18 @@
           "at": "2026-12-31T10:41Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2027-01-01T08:05:00Z"
+        },
+        {
+          "at": "2027-01-01T08:05Z",
+          "by": "relay",
+          "what": "reopened: its start time 2027-01-01T08:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Continue on branch gemini/J7540-february-waves: run topic_wave.py for WW2:idea-p40, WW2:idea-mig15, WW2:idea-willowrun and WW2:007, hand-vet all 5 waves, update scores.json and open OWB PR",
       "due": "2027-01-02T20:00:00Z",
       "kind": "review",
       "plain": "Counts how many recent popular videos cover our February subjects",
-      "mini_only": true,
-      "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-31T10:41Z",
-        "by": "gemini",
-        "plan": [
-          "Run Fw 190 wave on 31 Dec quota",
-          "Run remaining 4 subjects after 1 Jan 08:00Z renewal",
-          "Review hits, update scores.json and open PR"
-        ],
-        "note": "Completed 1/5 (WW2:idea-fw190) on 31 Dec remaining quota (2,319 -> 2,825/3,000; 175 left). Hand-vetted 7 hits / 949,468 "
-      },
-      "hold": {
-        "type": "date",
-        "condition": "31 Dec topic_wave quota is at 2,825/3,000 (175 left, under 512 needed for next subject); wait for midnight Pacific reset at 2027-01-01T08:00Z to run remaining 4 subjects (p40, mig15, willowrun, 007) before J7253 on 2 Jan",
-        "check_at": "2027-01-01T08:05:00Z",
-        "release": "auto"
-      }
+      "mini_only": true
     },
     {
       "id": "J7541",
