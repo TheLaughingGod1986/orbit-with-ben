@@ -1,5 +1,5 @@
 {
-  "next_id": 7656,
+  "next_id": 7657,
   "jobs": [
     {
       "id": "J0886",
@@ -335022,6 +335022,36 @@
           "Finish and report"
         ]
       }
+    },
+    {
+      "id": "J7656",
+      "title": "Willow Run: repair seven flagged narration sentences",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief codex ruling on J7653, 1 January 2027: FIX, no VO PASS. Parent J7653 remains held. This is the concrete repair successor and must NOT depend on completion of J7653. Candidate WW2 PR832 head 170146030f9d3249c888bdc7e4b4001ac3e8da7b remains unapproved; use it for existing media records only.\n\nRecord exactly the seven complete sentences below, copied from locked NARRATION_v03.txt SHA256 4382f24408b28b28b3747d344ab5325b7e80c2d6ef38a076b00e5752845e235f. Total 782 characters. One take per sentence only (seven API takes maximum), Ben Orbit Narrator, eleven_v3 API, explicit --voice-preset natural, established FOH settings. No new voice test, full rerecord, atempo, spoken rewrite, picture/music generation, upload or scheduling. Dry-run first, respect writer lock, read live balance and hard-stop at subscription allowance; no overage or top-up. Record local credit evidence and ledger; sanitize public receipts. If credits insufficient, typed credit hold with actual evidence and reset date; do not modify unrelated holds.\n\nThe two material flags are You -> I at ~440s and and aluminium -> in aluminium at ~550s. Other five are unresolved company/possessive, plural and date flags. These pickups resolve uncertainty; the ruling does not pretend ASR is listening. Scribe plus Whisper base/small are two transcription systems, not three independent engines.\n\nP01 (~368s ch03): In March and April 1941, a Ford team that grew to two hundred staff went west to Consolidated's plant in San Diego.\n\nP02 (~440s ch03): You cannot run a mile-long moving line on dime-store habits.\n\nP03 (~445s ch03): Ford's draftsmen redrew all thirty thousand prints from scratch—and with later changes, sixty thousand in all.\n\nP04 (~550s ch04): Even worse than the drawings and aluminium was the one thing Ford's leaders had tried to ban in June 1940.\n\nP05 (~754s ch05): Yet by the time of the July Senate report, the senators said Willow Run had recently made great progress and was turning out large numbers usable at the front after normal changes.\n\nP06 (~767s ch05): Even so, the report ordered into print on the tenth of July, 1943, stayed sharp.\n\nP07 (~1256s ch09): Willow Run's recovery paired tighter line control, outside modification centres, and Detroit parts shops with Ford's heavy tooling.\n\nPreserve v01 and all original chapters unchanged. Build a new willow_run_vo_v02 from only these sentence replacements, with sample-accurate edit list and short boundary fades that do not clip a phoneme. Keep unaffected PCM segments byte-identical where possible; do not replace entire chapters. Keep opening unchanged, including chapter-2 word 148 at 61.30-61.42s. All media on existing studio-live WW2 031 folder; clean worktree for named text records only.\n\nRun Scribe and independent local transcription on each pickup and all replacement joins, verify every locked number/quote and all seven corrected sentences, then full assembled transcript/timings, decode, loudness, peaks and NAS hashes. Record stitch boundaries, replacement mapping and duration changes. A failed pickup or unclear join comes back with exact evidence; no second take or broadened rerecord under this order. Tool-only, no listening claim. Ben listens at finished-cut UAT.\n\nCommit sanitized records and provide exact PR head, master hashes and evidence. Mark this repair delivery complete only when evidence and records are available; completion is not VO PASS. Queue/hand off an independent review by someone other than the actual repair producer to reconsider parent J7653; parent stays held until that ruling. Existing PR832 may be incorporated as records only by the reviewer after full privacy/exact-head checks. No merge or PASS by producer.\n",
+      "ref": "",
+      "film": "031",
+      "stage": "vo",
+      "after": "J7595",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T03:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T03:00Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record seven exact sentence pickups and verify the repaired narration",
+      "kind": "vo",
+      "plain": "Repairs seven flagged sentences while preserving the rest of the narration",
+      "mini_only": true
     }
   ],
   "focus": [
