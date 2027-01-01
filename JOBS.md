@@ -126,7 +126,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7796 | mini | open (after J7792) | – | – | 039 script · script · WW2 039: tighten flashback and rescue attribution after J7792 |  |
 | J7797 | mini | open (after J7796) | – | – | 039 script · review · WW2 039: focused facts and fresh script read after second revision |  |
 | J7798 | mini | open (after J7797) | – | – | 039 script · chief · WW2 039: final lock decision after second revision and audience evidence |  |
-| J7800 | mini | open | – | – | for claudecode · assembly · Publish J7792 via Claude Code after privacy review (3a088122e9) |  |
+| J7800 | mini | claimed | claudecode | 2027-01-02T00:10Z | for claudecode · assembly · Publish J7792 via Claude Code after privacy review (3a088122e9) |  |
 
 Recently finished:
 
