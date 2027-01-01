@@ -334173,13 +334173,13 @@
       "stage": "picture",
       "after": "J7645",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2027-01-01T01:56Z",
-      "eta": "2027-01-01T03:56Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T01:33Z",
-      "result": "",
+      "result": "parked for Chief: J7646 recheck returns FIX (WW2 PR #827, jobs/reviews/J7646/REVIEW.md). F1,F3-F9 repaired; F2 nose/fin residual; F10 film allocation has no in/out timecodes (cleared: F3 CF30 431.5-439.0 s, CF111 451.0-519.0 s; F2 0:00-4:48; F1 rights 'confirm with Chief' so excluded); hold/repeat audit uses uncut timings, C33 at P63-64 back to back; PR821 NAS hash OK but WORDS.json omits 0.02 s/join crossfade (up to 80 ms). Tool-only, no listening. Chief ruling needed before J7637 resumes.",
       "history": [
         {
           "at": "2027-01-01T01:33Z",
@@ -334200,6 +334200,11 @@
           "at": "2027-01-01T02:02Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: F1-F9 checked on NAS hashes: F2 profile residual; F10 intervals measured (F3 CF30 431.5-439.0, CF111 451-519; F2 to 4:48; F1 rights uncleared); WORDS.json lacks 20ms/join crossfade; review in WW2 PR #827"
+        },
+        {
+          "at": "2027-01-01T02:03Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J7646 recheck returns FIX (WW2 PR #827, jobs/reviews/J7646/REVIEW.md). F1,F3-F9 repaired; F2 nose/fin residual; F10 film allocation has no in/out timecodes (cleared: F3 CF30 431.5-439.0 s, CF111 451.0-519.0 s; F2 0:00-4:48; F1 rights 'confirm with Chief' so excluded); hold/repeat audit uses uncut timings, C33 at P63-64 back to back; PR821 NAS hash OK but WORDS.json omits 0.02 s/join crossfade (up to 80 ms). Tool-only, no listening. Chief ruling needed before J7637 resumes."
         }
       ],
       "remaining_action": "Chief ruling on the J7646 FIX findings",
