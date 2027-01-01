@@ -332912,10 +332912,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T00:23Z",
+      "eta": "2027-01-01T02:23Z",
       "created_by": "relay",
       "created_at": "2027-01-01T00:16Z",
       "result": "",
@@ -332929,6 +332929,11 @@
           "at": "2027-01-01T00:19Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (no Claude run for 275 min (heartbeat 2026-12-31T19:42:07Z)); next in its chain: gemini on gemini-4-neon-high"
+        },
+        {
+          "at": "2027-01-01T00:23Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Route independent listening review to a non-producer with demonstrated audio input",
@@ -332946,7 +332951,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T00:23Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
