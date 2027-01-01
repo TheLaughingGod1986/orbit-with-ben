@@ -336446,18 +336446,23 @@
           "at": "2027-01-01T06:02Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Dual-ASR QA done (Scribe 97.95%, Whisper base.en 95.44%, 14 small.en spot checks, chapter tails/decode/loudness OK; opening Q onset 0:53.0-0:53.5 flagged >0:45). Only 1 concordant lexical/title error found: Lieutenants->Lieutenant at 217.2s"
+        },
+        {
+          "at": "2027-01-01T06:05Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Single pickup P01 recorded (55 cr) and spliced in dead silence (214.000-223.200s) into p40_vo_v02 (962.900s, -19.9 LUFS, Scribe 98.03%, Whisper base.en 95.36%); p40_vo_v01 intact"
         }
       ],
-      "remaining_action": "Running one bounded single-sentence pickup (P01: Lieutenants Sherman White and James McCullin) after dry run",
+      "remaining_action": "Syncing media and hashes to NAS and building sanitized WW2 PR records",
       "due": "2027-01-04T18:00:00Z",
       "for": "gemini",
       "kind": "vo",
       "plain": "Records the P-40 narration in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2027-01-01T06:02Z",
+        "at": "2027-01-01T06:05Z",
         "by": "gemini",
         "plan": [
           "Verify lock and balance",
@@ -336467,7 +336472,7 @@
           "Save media and hashes to NAS",
           "Open WW2 PR and park for Chief"
         ],
-        "note": "Dual-ASR QA done (Scribe 97.95%, Whisper base.en 95.44%, 14 small.en spot checks, chapter tails/decode/loudness OK; open"
+        "note": "Single pickup P01 recorded (55 cr) and spliced in dead silence (214.000-223.200s) into p40_vo_v02 (962.900s, -19.9 LUFS,"
       },
       "taskKeys": [
         "WW2:033"
