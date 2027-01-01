@@ -334853,10 +334853,10 @@
       "stage": "picture",
       "after": "J7651",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2027-01-01T03:50Z",
+      "eta": "2027-01-01T05:50Z",
       "created_by": "codex",
       "created_at": "2027-01-01T02:10Z",
       "result": "",
@@ -334880,6 +334880,11 @@
           "at": "2027-01-01T03:50Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2027-01-01T05:50:18Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2027-01-01T03:50Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "After J7651, independently verify v02-derived final cut timing, boundary words and repaired pictures; J7649 ruling selects source SHA 420807f1",
