@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:028, WW2:022, WW2:019, WW2:026, WW2:024, WW2:025, WW2:032, WW2:031, WW2:033.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J4776, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -23,7 +23,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, no date |  |
 | J5220 | mini | blocked | – | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
-| J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the formula films and report to Ben |  |
 | J6217 | mini | blocked | – | – | 019 upload · studio · FOH 019 P-38: post and pin the comment once Public (Sat 9 January 17:00Z) |  |
