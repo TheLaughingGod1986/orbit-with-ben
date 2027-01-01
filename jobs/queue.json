@@ -1,5 +1,5 @@
 {
-  "next_id": 7662,
+  "next_id": 7663,
   "jobs": [
     {
       "id": "J0886",
@@ -335040,6 +335040,11 @@
           "at": "2027-01-01T03:55Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2027-01-01T04:14Z",
+          "by": "relay",
+          "what": "condition verification queued: J7662"
         }
       ],
       "remaining_action": "J7659 records existing v02 acceptance and closes narration without reopening or recording",
@@ -335067,7 +335072,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J7656 repairs delivered and independent PR834 reviewed. Existing Chief ruling 83798e0c1a accepts exact v02; J7659 assigned to non-producer claudecode records that acceptance and closes this job without reopening recording. Keep blocked until J7659 records closure. P07 remains unresolved per ruling; no new take or merge.",
-        "check_at": "2027-01-01T05:00:00Z"
+        "check_at": "2027-01-01T05:14:35+00:00",
+        "recheck_task": "J7662"
       },
       "escalated_at": "2027-01-01T03:55Z"
     },
@@ -335655,6 +335661,38 @@
       "taskKeys": [
         "WW2:031"
       ]
+    },
+    {
+      "id": "J7662",
+      "title": "Verify condition for J7653",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7653: J7656 repairs delivered and independent PR834 reviewed. Existing Chief ruling 83798e0c1a accepts exact v02; J7659 assigned to non-producer claudecode records that acceptance and closes this job without reopening recording. Keep blocked until J7659 records closure. P07 remains unresolved per ruling; no new take or merge.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7653 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-01T04:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T04:14Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J7659 records existing v02 acceptance and closes narration without reopening or recording",
+      "kind": "review",
+      "recheck_of": "J7653",
+      "mini_only": true,
+      "due": "2027-01-01T05:14:35+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
