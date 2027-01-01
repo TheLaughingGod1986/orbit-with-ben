@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7626 | mini | blocked | codex | – | 032 vo · for codex · qa · WW2 032: independent listening check of recorded narration |  |
 | J7628 | mini | blocked | claudecode | – | assembly · Restore Fw 190 listening hold and non-producer routing |  |
 | J7629 | mini | blocked | gemini | – | studio · First-day check at 6 h: "Evolution: The Letter That Forced Darwin to Publish" (bJkyjRru668) |  |
-| J7633 | mini | open | – | – | review · Verify condition for J7595 |  |
+| J7633 | mini | claimed | claudecode | 2027-01-01T02:31Z | review · Verify condition for J7595 |  |
 
 Recently finished:
 
