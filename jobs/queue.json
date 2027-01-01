@@ -333998,13 +333998,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T01:37Z",
-      "eta": "2027-01-01T03:37Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T01:34Z",
-      "result": "",
+      "result": "Condition NOT met (01:37Z): J7645 repairs and J7646 independent recheck both still open/unclaimed, no ww2 repair PR. Recorded jobs.py wait J7637 --type input --recheck J7647, next check 2027-01-01T07:40Z (commit e44b24b8). J7637 stays blocked; no reopen.",
       "history": [
         {
           "at": "2027-01-01T01:34Z",
@@ -334020,6 +334020,11 @@
           "at": "2027-01-01T01:37Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T01:37Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met (01:37Z): J7645 repairs and J7646 independent recheck both still open/unclaimed, no ww2 repair PR. Recorded jobs.py wait J7637 --type input --recheck J7647, next check 2027-01-01T07:40Z (commit e44b24b8). J7637 stays blocked; no reopen."
         }
       ],
       "remaining_action": "Verify readiness: Build the picture after J7645 repairs and J7646 independent verification are accepted",
