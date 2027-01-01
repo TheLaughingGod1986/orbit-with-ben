@@ -336429,10 +336429,10 @@
       "stage": "vo",
       "after": "J7670",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T06:17Z",
+      "eta": "2027-01-01T08:17Z",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
       "result": "",
@@ -336491,6 +336491,11 @@
           "at": "2027-01-01T06:10Z",
           "by": "chief",
           "what": "reopened: Chief review sweep 06:08 London. No VO PASS. Keep p40_vo_v02 (WAV SHA c1daa6ec91eed2c792c30abb8a9d3a9eb1d8a87813fa0382586a9b74037e4d31) as the working narration. P01: Scribe hears the plural Lieutenants; Whisper still hears Lieutenant, so the transcribers do not agree on a remaining wrong word. Surname readings differ (McMullen / McCullen) and do not agree on one wrong name. Do not record another pickup. Leave untouched p40_vo_v01 on the NAS. FIX the opening question: LOCK_v03 condition 4 required the recorded onset of 'So how did one squadron keep its fighters?' to be flagged if later than 0:45. Measured onset is 0:53.52 Scribe, 0:53.00 Whisper base.en, 0:52.94 small.en. The 0:44 script estimate was at 150 wpm; the recorded opening is slower, and pauses before the question total about 11.6 s. Shortening those pauses cannot bring Scribe's onset to 0:45 unless each gap is cut to about 0.16 s, which would crush the read. Do not do that, do not use atempo, and do not cut any locked sentence. Re-record only chapter 0, the opening through 'So how did one squadron keep its fighters?', from the same locked v03 text (hash 223e72e0), same voice Ben Orbit Narrator, eleven_v3, natural preset. Dry run first. Keep the 10,000-credit reserve. No overage, no top-up. The new chapter must put the question onset at or before 0:45, measured by Scribe and Whisper. Join it at the existing chapter gap after ch00. Keep v01 and v02. If the new opening is still later than 0:45, park with the measured onset and do not record a further take. Then park again for the Chief VO ruling. No upload, no date. GBP 0 beyond the monthly plan."
+        },
+        {
+          "at": "2027-01-01T06:17Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Parked for independent review and Chief VO ruling (ww2 PR #843, OWB PR #2510)",
@@ -336501,7 +336506,15 @@
       "mini_only": true,
       "taskKeys": [
         "WW2:033"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T06:17Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7672",
