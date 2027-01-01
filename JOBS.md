@@ -123,6 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7783 | mini | claimed | claudecode | 2027-01-02T00:55Z | 034 script · script · WW2 034: implement Chief script fixes and close recording prerequisites |  |
 | J7784 | cloud | open (after J7783) | – | – | 034 script · for claude · review · WW2 034: blind reader of revised Avenger narration |  |
 | J7785 | any | open (after J7784) | – | – | 034 script · chief · WW2 034: decide final script lock after revision and blind read |  |
+| J7786 | mini | open | – | – | 035 script · for claudecode · review · WW2 035: apply exact Texas corrections and verify final candidate |  |
 
 Recently finished:
 

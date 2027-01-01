@@ -1,5 +1,5 @@
 {
-  "next_id": 7786,
+  "next_id": 7787,
   "jobs": [
     {
       "id": "J0886",
@@ -346563,6 +346563,37 @@
       "due": "2027-01-05T12:00:00Z",
       "kind": "chief",
       "plain": "Decides whether the revised Avenger script is ready to record"
+    },
+    {
+      "id": "J7786",
+      "title": "WW2 035: apply exact Texas corrections and verify final candidate",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Elected Chief Codex ruling on J7777, 1 Jan 2027. Original J7753 remains held. Work from WW2 PR 882 exact head 783fba725114c92a1d5aec62cf8d7405a2ee272a, NARRATION_v04 SHA256 9826b666d5c38ec934f7fe38d1ef5e548d3f020814e27b35034ff9c28dc6c6c8. Review evidence is OWB PR 2534 head 6e3b5b5059ff4a43b3316024f4e3da82cf9b1c63, jobs/reviews/J7753/J7777/REVIEW.md and BLIND_OUTPUT.md.\n\nRULING: FIX, not locked. Apply all six required exact replacements F1-F6 and all five recommended exact edits R1-R5 from that review into a NEW NARRATION_v05.txt. They correct overclaims and remove repetition without adding facts. Preserve v01-v04, locked title and exact question, four required quotes, one viewpoint disclosure, uncertainty about dud arrival, Christensen death at 1635 and the explicit answer. No optional layout/pre-hit rewrite in this bounded task. Do not remove escape question or explicit answer.\n\nAlign SCRIPT.md and SOURCES.md, especially S4 watch header and unsupported relieved-at-1600 claim. Record exact v04-to-v05 diff, full hashes, raw/stripped counts, question onset/completion at 130/140/150 wpm, answer positions and first 300/1200 words. R1 should improve the 130-wpm opening margin; prove it. Keep shorter story; no padding.\n\nClose the evidence gaps before returning: (1) supply a 26-beat source-or-diagram checklist, not only three spot checks; do not claim archive licence re-verification; (2) retain actual runner/session provenance for parent and isolated blind reader (model evidence beyond self-reported model name, exact input tied to narration hash); if no receipt can be recovered say so honestly and obtain an isolated eligible non-writer read, no Gemini or MacBook wrapper; (3) reconcile eight checked quotes versus the candidate report of nine quoted passages, identifying combined/split spans and any unchecked quote; (4) confirm the US 45,745 monthly figure from the existing original research receipt and record score.usMonthly in OWB scores.json only if supported. Current basis says US but field is absent; no invented value. Correct stale Eddleman narrative note while preserving historical provenance.\n\nThe same independent checker may compare only these supplied exact edits under scorecard Small fixes do not start the checks again; typing supplied words does not make them the writer. No new full facts cycle for unchanged lines. Return final exact-version first /10 and /8 script marks and retain genuine blind 7/10 (v03 6/10), without claiming an unmeasured increase. Clarify second-opinion comparison uses story score, not packaging /10; the review assertion about trust-the-lower must not silently waive its >=2 threshold. New fact or substantive rewrite requires independent check of changed portion.\n\nUse own clean worktree, named files only, no queue files in PR. Route Mini Claude Code because it is the independent source checker; no Gemini or MacBook wrapper for verification. Publish evidence and return to elected Chief for exact-version lock on original J7753. No VO, production-stage PASS, merge, generation, live changes or spend. GBP 0. This is ready now, not a wait for Claude cloud or Ben.\n",
+      "ref": "",
+      "film": "035",
+      "stage": "script",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T22:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T22:59Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Apply approved corrections, complete evidence receipts and return exact version for lock",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Corrects the Texas script and verifies the exact version before recording",
+      "mini_only": true
     }
   ],
   "focus": [
