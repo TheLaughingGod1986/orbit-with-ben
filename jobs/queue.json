@@ -338369,9 +338369,14 @@
           "at": "2027-01-01T10:19Z",
           "by": "gemini",
           "what": "step 3 of 5 done: All checks verified: a:0/s:0 packet-identical to v08, -14.4 LUFS/-1.4 dBTP PASS, 36/36 unchanged shots (6,965 frames) decoded-identical, only 54 label shots + S04 D1 + S21 Q1 changed, label_check PASS (53), all 29 unique archive labels verified visually true, D1 3-step build verified (18.75/22.04/23.50s)"
+        },
+        {
+          "at": "2027-01-01T10:20Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Opened OWB PR #2520 (film_scores.json updated to v09 9/10 ready + jobs/reviews/J7683/REVIEW.md, 21/21 tests pass); staged v09 to iCloud WW2 UAT (sha256 ec1fef19)"
         }
       ],
-      "remaining_action": "Updating film_scores.json and writing jobs/reviews/J7683/REVIEW.md in a clean worktree PR",
+      "remaining_action": "Arming Ben's watch via jobs.py awaits and verifying watch card, then posting report",
       "due": "2027-01-05T18:00:00Z",
       "kind": "review",
       "plain": "Checks the tidied Hawker Typhoon film and puts it up for Ben to watch",
@@ -338390,9 +338395,9 @@
         "claudecode"
       ],
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2027-01-01T10:19Z",
+        "at": "2027-01-01T10:20Z",
         "by": "gemini",
         "plan": [
           "Locate v08/v09 cuts and PR #850 context",
@@ -338401,7 +338406,7 @@
           "Update film_scores.json for v09",
           "Queue Ben's watch (jobs.py awaits) and post report"
         ],
-        "note": "All checks verified: a:0/s:0 packet-identical to v08, -14.4 LUFS/-1.4 dBTP PASS, 36/36 unchanged shots (6,965 frames) de"
+        "note": "Opened OWB PR #2520 (film_scores.json updated to v09 9/10 ready + jobs/reviews/J7683/REVIEW.md, 21/21 tests pass); stage"
       },
       "taskKeys": [
         "WW2:025"
