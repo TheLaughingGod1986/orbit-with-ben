@@ -345877,9 +345877,14 @@
           "at": "2027-01-01T22:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T22:22Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "After J7776, Mini Claude Code independently verifies facts and scores; obtain blind v04 read and return exact hash for Chief lock.",
+      "remaining_action": "Getting the v04 script and running a fresh blind read",
       "for": "claudecode",
       "kind": "review",
       "plain": "Independently checks the revised USS Texas facts and story before recording",
@@ -345891,12 +345896,20 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-01T22:22Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Blind reader on v04",
+          "Fact check every claim",
+          "Score /10 and mark /8",
+          "Counts, hash, timings",
+          "Record on J7753 and park"
+        ]
+      },
+      "taskKeys": [
+        "WW2:035"
+      ]
     },
     {
       "id": "J7778",
