@@ -346105,9 +346105,14 @@
           "at": "2027-01-01T22:23Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T22:23Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "WW2 038 B-17 tail gunner: narration v03 from the J7765 fixes, then match SCRIPT.md and CODE_03",
+      "remaining_action": "Inspecting ww2 PR #877 and script files",
       "kind": "script",
       "plain": "Applies the agreed script fixes for the B-17 tail gunner film",
       "rerouted_from": {
@@ -346119,12 +346124,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2027-01-01T22:23Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR 877 and sources",
+          "Write NARRATION_v03.txt and verify diff",
+          "Align SCRIPT.md and CODE_03 with v03",
+          "Write J7781 handover and verify",
+          "Push branch, open/update PR and report"
+        ]
       }
     },
     {
