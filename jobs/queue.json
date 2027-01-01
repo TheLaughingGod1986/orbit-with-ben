@@ -343603,24 +343603,29 @@
           "at": "2027-01-01T20:17Z",
           "by": "codex",
           "what": "step 0 of 3 done: Claimed as codex; Gemini CLI is installed and will perform the factual review."
+        },
+        {
+          "at": "2027-01-01T20:18Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Located script in owner-authored ww2 PR 872 at c7abf684; isolated review worktree created. Gemini running in tmux J7752-gemini; log and done marker under _desk/logs."
         }
       ],
-      "remaining_action": "Locate the completed script and run the independent Gemini facts check",
+      "remaining_action": "Gemini is checking the original source pages and writing exact corrections",
       "due": "2027-01-05T12:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks every fact in the script about the battleship hit off Cherbourg",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-01T20:17Z",
+        "at": "2027-01-01T20:18Z",
         "by": "codex",
         "plan": [
           "Read script and source rulings",
           "Gemini checks claims and exact corrections",
           "Verify findings and submit review"
         ],
-        "note": "Claimed as codex; Gemini CLI is installed and will perform the factual review."
+        "note": "Located script in owner-authored ww2 PR 872 at c7abf684; isolated review worktree created. Gemini running in tmux J7752-"
       },
       "taskKeys": [
         "WW2:035"
