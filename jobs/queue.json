@@ -344321,6 +344321,11 @@
           "at": "2027-01-01T21:57Z",
           "by": "relay",
           "what": "condition verification queued: J7775"
+        },
+        {
+          "at": "2027-01-01T22:01Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2027-01-02T12:00:00Z"
         }
       ],
       "remaining_action": "After the rewrite and clean facts check, formally mark the corrected Hellcat script before recording",
@@ -344345,10 +344350,12 @@
         "WW2:037"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief codex ruling 2027-01-01: REWRITE; v01 is not recordable (J7758 STOP, J7759 diagnostic 5/8, 14029 stripped chars). Packaging concept 10/10 retained provisionally only. J7773 must deliver corrected v02 and SOURCES, then J7774 must return a clean exact-hash independent facts check. Chief verifies evidence and reopens J7759 immediately for formal non-writer mark; STOP is not success. No VO until mark, blind read and lock. Retry 2027-01-02T12:00Z is oversight, not a delayed start.",
-        "check_at": "2027-01-01T22:57:16+00:00",
-        "recheck_task": "J7775"
+        "type": "input",
+        "condition": "Chief codex ruling 2027-01-01 (#8291886472): REWRITE; v01 not recordable (J7758 STOP, J7759 diagnostic 5/8, 14029 stripped chars; 10/10 packaging concept provisional). Unmet: J7773 still claimed by claudecode (WW2 PR #874 still at d119cbf9, no v02/SOURCES) and J7774 still open (after J7773, no clean CLAIMS_CHECK_v02.md). Elected Chief verifies clean check and reopens J7759 immediately for formal non-writer mark; STOP is not success; no VO until mark, blind read and lock. Oversight retry 2027-01-02T12:00Z is not a delayed start.",
+        "check_at": "2027-01-02T12:00:00Z",
+        "last_recheck": "J7775",
+        "checked_at": "2027-01-01T22:01:07+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
