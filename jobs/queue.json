@@ -332761,22 +332761,28 @@
           "at": "2027-01-01T00:15Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-01T00:17Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Reviewed J6776/J7629 records, POST_UPLOAD_RECORD_v01.json, launch_check bJkyjRru668.json, and confirmed HOS Studio is open on CDP 9224 (UCXp7HkBIl1LgaznXuZHJyRg)"
         }
       ],
-      "remaining_action": "Reviewing J6776/J7629 evidence, launch_check data, and HOS Studio CDP session",
+      "remaining_action": "Inspecting HOS Studio CDP 9224 comments XHR and control videos to determine authoritative pin state",
       "kind": "studio",
       "plain": "Verify the Darwin question is pinned and fix it if needed",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-01T00:15Z",
+        "at": "2027-01-01T00:17Z",
         "by": "gemini",
         "plan": [
           "Review prior evidence and CDP session",
           "Check authoritative pin state on bJkyjRru668",
           "Pin only if unpinned and save readback evidence",
           "Record launch_check note PR and report"
-        ]
+        ],
+        "note": "Reviewed J6776/J7629 records, POST_UPLOAD_RECORD_v01.json, launch_check bJkyjRru668.json, and confirmed HOS Studio is op"
       },
       "taskKeys": [
         "HOS:013"
