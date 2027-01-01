@@ -337823,16 +337823,29 @@
           "at": "2027-01-01T08:27Z",
           "by": "chief",
           "what": "reopened"
+        },
+        {
+          "at": "2027-01-01T08:27Z",
+          "by": "chief",
+          "what": "rerouted to claudecode on mini-claude-opus-5-5: Chief FIX J7679: apply jobs/reviews/J7679/CHIEF_RULING_2027-01-01.md on WW2 PR 842. Open on P2, fill Davis reveal, move D2 to paragraph 14, fix D4 states and paragraph 34 order, restore A6/A2 captions, replace P4 on paragraph 18, rebuild MAP-A/MAP-E pointers and coastline, replace spare P20, separate consecutive diagrams, resolve ASR flags 7/53/70, refresh status.json. Do not merge PR 842 or PR 848. Do not render a cut. Return for Chief review. GBP 0."
         }
       ],
       "remaining_action": "Awaiting elected Chief ruling on PR #842 and PR #848 (REVIEW_J7679.md)",
-      "for": "gemini",
+      "for": "claudecode",
       "kind": "review",
       "plain": "Checks the P-40 archive pictures, diagrams, spares and remaining gaps",
       "mini_only": true,
       "taskKeys": [
         "WW2:033"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "gemini",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "model": "mini-claude-opus-5-5"
     },
     {
       "id": "J7680",
