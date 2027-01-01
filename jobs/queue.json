@@ -335922,10 +335922,10 @@
       "stage": "picture",
       "after": "J7663",
       "eta_min": 180,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2027-01-01T05:16Z",
-      "eta": "2027-01-01T08:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
       "result": "",
@@ -335969,6 +335969,11 @@
           "at": "2027-01-01T05:39Z",
           "by": "gemini",
           "what": "step 4 of 6 done: 53 unique US Federal PD stills downloaded sequentially to NAS harvest_v01/raw, auto-cropped with contact sheets built, and all 6 code graphics rendered & visually verified; detached tmux session J7664-films downloading 4 cleared US Federal PD moving film reels to /tmp/J7664_films"
+        },
+        {
+          "at": "2027-01-01T05:39Z",
+          "by": "gemini",
+          "what": "released: Detached film harvest running in tmux session J7664-films (log /tmp/J7664-films.log, done marker /tmp/J7664-films.done, output /tmp/J7664_films). Completed on NAS studio-live/ww2/02_Video-Projects/031_Willow-Run-B-24-Bomber-Factory/03_Picture/harvest_v01: 53 sequential US Federal PD stills (raw + cropped + 4x4 raw/cropped contact sheets) and all 6 visually verified code graphics (5 diagrams + 1 Q8 quote card, DIAGRAM_MANIFEST_v01.json). Clean worktree staged at /tmp/ww2_J7664 (branch gemini/J7664-willow-run-harvest) with crop/sheet/manifest tools ready. Next run: check /tmp/J7664-films.done (if missing, still running; do not start second copy); once exit 0, copy /tmp/J7664_films/*.mp4, contact_sheets/film_*.jpg and film_download.jsonl to NAS harvest_v01, visually inspect all cropped + film contact sheets, refine any manual crops, write HARVEST_v01_EYECHECK.md, run build_manifests_v01.py, push branch and open ww2 PR."
         }
       ],
       "remaining_action": "Waiting for detached tmux J7664-films (/tmp/J7664-films.done), then copy films to NAS, eye-check sheets, build manifests and open ww2 PR",
