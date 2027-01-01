@@ -114,7 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7730 | any | blocked | gemini | – | 037 sources · facts · WW2 037 M18 Hellcat at Arracourt: check the true story, sources and photographs |  |
 | J7731 | any | claimed | macbook-2 | 2027-01-01T15:44Z | 038 sources · facts · WW2 038 B-17 tail gunner: check the true story, sources and photographs |  |
 | J7732 | any | claimed | claudecode | 2027-01-01T15:51Z | 039 sources · facts · WW2 039 U-505 and the boarding party: check the true story, sources and photographs |  |
-| J7733 | any | open | – | – | 040 sources · facts · WW2 040 B-26 Marauder at IJmuiden: check the true story, sources and photographs |  |
+| J7733 | any | claimed | macbook | 2027-01-01T15:52Z | 040 sources · facts · WW2 040 B-26 Marauder at IJmuiden: check the true story, sources and photographs |  |
 | J7734 | mini | claimed | gemini | 2027-01-01T15:21Z | 032 upload · studio · WW2 032 and 031: move the Private dates to Thursday 14 and Thursday 21 January |  |
 | J7735 | cloud | open | – | – | review · Field Order History: second February subject search (seven films, 13 to 27 February) |  |
 | J7736 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
