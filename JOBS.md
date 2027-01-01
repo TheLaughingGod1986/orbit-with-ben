@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7625 | mini | blocked | gemini | – | 032 vo · vo · WW2 032 Fw 190: narration in Ben's voice from the locked v05 script |  |
 | J7626 | mini | blocked | codex | – | 032 vo · for codex · qa · WW2 032: independent listening check of recorded narration |  |
 | J7628 | mini | blocked | claudecode | – | assembly · Restore Fw 190 listening hold and non-producer routing |  |
-| J7629 | mini | claimed | gemini | 2027-01-01T00:22Z | studio · First-day check at 6 h: "Evolution: The Letter That Forced Darwin to Publish" (bJkyjRru668) |  |
+| J7629 | mini | blocked | gemini | – | studio · First-day check at 6 h: "Evolution: The Letter That Forced Darwin to Publish" (bJkyjRru668) |  |
 
 Recently finished:
 
