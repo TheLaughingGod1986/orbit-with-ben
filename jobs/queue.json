@@ -342592,9 +342592,14 @@
           "at": "2027-01-01T16:09Z",
           "by": "codex",
           "what": "remaining action: CHANGE at 35b286fd: package unlocked. Await panel J7741-J7743 and synthesis J7744; independent re-review by 2 Jan 16:10Z. PR 863 unmerged."
+        },
+        {
+          "at": "2027-01-01T16:10Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T16:10:00Z"
         }
       ],
-      "remaining_action": "CHANGE at 35b286fd: package unlocked. Await panel J7741-J7743 and synthesis J7744; independent re-review by 2 Jan 16:10Z. PR 863 unmerged.",
+      "remaining_action": "CHANGE: await J7741-J7743 panel and J7744 synthesis, then independent review; PR 863 unmerged. Ruling: thread 8285179690.",
       "kind": "listing",
       "plain": "Makes the title and archive picture tell the same honest story",
       "rerouted_from": {
@@ -342620,7 +342625,12 @@
       },
       "taskKeys": [
         "WW2:036"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief CHANGE at PR 863 head 35b286fd, ruling thread 8285179690: package not locked. Await independent panel J7741/J7742/J7743 and synthesis J7744 (exact title/photo/band and opening visual outline), then independent Chief review before source/package lock or merge. At 2 Jan 16:10Z resolve any missing-critic dependency and decide with available critiques; no automatic approval. Existing gates and provisional 30 January stand.",
+        "check_at": "2027-01-02T16:10:00Z"
+      }
     },
     {
       "id": "J7740",
