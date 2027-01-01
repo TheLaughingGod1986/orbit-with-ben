@@ -345005,13 +345005,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-01T20:23Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T20:03Z",
-      "result": "parked for Chief: merge ww2 PR #876 (head dcc140f27a, privacy review clean). Contains Codex d8984e7174 (J7702 v03 repair) stacked on J7701 PR #856 commits, plus two claudecode commits: 3613b03004 (one /Users home path in repair_v03.py -> Path.home()) and dcc140f27a (merge of main, MUSIC_LIBRARY.md conflict resolved keeping main rows + Spanish Moss/Moon Vision). MERGEABLE. No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T20:03Z",
@@ -345032,10 +345032,15 @@
           "at": "2027-01-01T21:27Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2027-01-01T21:42Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Delegated Chief gemini (J4146, for J7769 only) taking J7769 to record PASS on publication/privacy review and hold merge of ww2 PR #876 until J7767 checks v03"
         }
       ],
       "remaining_action": "Privacy-review and publish J7702's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "assembly",
       "publish_key": "ww2@d8984e7174",
       "mini_only": true,
@@ -345047,7 +345052,14 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "escalated_at": "2027-01-01T21:27Z"
+      "escalated_at": "2027-01-01T21:27Z",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J7770",
