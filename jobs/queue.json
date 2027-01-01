@@ -345402,17 +345402,22 @@
           "at": "2027-01-01T21:58Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-01T21:59Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Read CLAIMS_CHECK_v01 (30 FLAG, 2 CUT) and J7759 S1-S4; worktree on PR 874 head d119cbf9"
         }
       ],
-      "remaining_action": "Reading the facts check, rulings and J7759 diagnostic",
+      "remaining_action": "Writing NARRATION_v02.txt",
       "due": "2027-01-06T12:00:00Z",
       "for": "claudecode",
       "kind": "script",
       "plain": "Corrects the Hellcat story and brings the crew into the opening sooner",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-01T21:58Z",
+        "at": "2027-01-01T21:59Z",
         "by": "claudecode",
         "plan": [
           "Read facts check, rulings, diagnostic",
@@ -345420,7 +345425,8 @@
           "Update SCRIPT.md and SOURCES.md",
           "Measure counts and timing",
           "Push to PR 874 and report"
-        ]
+        ],
+        "note": "Read CLAIMS_CHECK_v01 (30 FLAG, 2 CUT) and J7759 S1-S4; worktree on PR 874 head d119cbf9"
       },
       "taskKeys": [
         "WW2:037"
