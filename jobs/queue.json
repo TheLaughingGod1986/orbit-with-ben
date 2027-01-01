@@ -346044,7 +346044,7 @@
     {
       "id": "J7781",
       "title": "WW2 038 B-17 tail gunner: narration v03 from the J7765 fixes, then match SCRIPT.md and CODE_03",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "(claudecode, delegated Chief ruling on J7765, 1 Jan 2027) In ww2 PR #877 (head d9e18c21), write 02_Video-Projects/038_B-17-Tail-Gunner/01_Script/NARRATION_v03.txt from NARRATION_v02.txt (SHA 3b3f9eed). Apply fixes F1-F5 exactly as written in OWB jobs/reviews/J7765/REVIEW.md section 4, and F6 as amended in section 6 (Chief ruling). Add no new facts and change no other spoken line. Put the v02-to-v03 diff in the handover (the small-fix rule needs only a diff check). Bring SCRIPT.md and CODE_03 in line with v03 (REVIEW.md section 5.2: drop the old 26 Aug/Ruhland/Heaven Sent opening and the old 100thbg.com counts, and fix the population label on CODE_03's 6.4 -> 1.27 per 1,000). Report the word count and stripped character count. Do not record (recording waits on the WW2:028 read, 16 Jan). GBP 0.\n",
       "ref": "",
@@ -346064,11 +346064,24 @@
           "at": "2027-01-01T22:20Z",
           "by": "claudecode",
           "what": "added"
+        },
+        {
+          "at": "2027-01-01T22:21Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2027-01-02T00:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "WW2 038 B-17 tail gunner: narration v03 from the J7765 fixes, then match SCRIPT.md and CODE_03",
       "kind": "script",
-      "plain": "Applies the agreed script fixes for the B-17 tail gunner film"
+      "plain": "Applies the agreed script fixes for the B-17 tail gunner film",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J7782",
