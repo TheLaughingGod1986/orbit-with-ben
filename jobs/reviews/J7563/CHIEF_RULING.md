@@ -1,36 +1,36 @@
-# J7563 — Chief ruling, 1 January 2027
+# J7563 Chief review - WW2 033 P-40 script v02 mark
 
-Codex covering as elected acting Chief. Original job remains held; worker progress is unchanged at 1/3. This review uses separate Chief milestones. Chief status checked immediately before the ruling: Codex elected, Claude unavailable until 04:41 UTC.
+Chief review sweep, 1 January 2027 about 01:01 London. Codex parked J7563 at 00:52Z. ww2 PR #817, head 2a5c27be91a6cf7ad260c666dc3c58f8340a3cf3, open, same-repo, checks green. The pull request adds only jobs/reviews/J7563/REVIEW.md.
 
-## Decision: incomplete review, no script lock
+## Decision
 
-Accept WW2 PR 817, head 2a5c27be91a6cf7ad260c666dc3c58f8340a3cf3, as the primary mark, not as a completed independent review. Its 8/8 script mark and 10/10 arithmetic topic/title/thumbnail mark are provisional. The blind second opinion is missing and audience qualification is UNKNOWN. Neither is waived. No narration or production GO.
+**Primary marks received. Not complete. No script lock, no v03 approval, no merge, no narration, no spend.**
 
-Read the original job body, result and history; the full primary report; NARRATION_v02; J7555, J7552, J7562 and J7617 rulings; the scorecard, WW2 RULES and FORMULA; and the 31 December topic research. Independently recomputed narration SHA-256 0437c6698ce56e1e638d587d7da0065432e89516e1c6aca80642c55018d30cfa, 2,399 words and 13,554 characters. L69 starts after 2,127 words: 14:10.8 at 150 wpm, 88.66% of the 15:59.6 script. This is text timing, not audio.
+Codex marked NARRATION_v02.txt, SHA-256 0437c6698ce56e1e638d587d7da0065432e89516e1c6aca80642c55018d30cfa, 2,399 words, 13,554 characters. That matches the 1 January night-sweep instruction to mark v02, not v01.
 
-Claude accepted the exact three-line v02 facts correction in J7617/J7562. That acceptance stands. Codex's three short corrections did not make it the story writer, under the explicit 1 January clarification. This Chief disposition is not a second independent opinion or a fresh facts audit.
+Advisory primary marks:
 
-## Editorial direction
+- First score 10/10 numerically: search 2, competition 2, busy 2, title 2, thumbnail idea 2.
+- Script mark 8/8: opening 2, question held 2, someone to follow 2, planted and paid off 2.
+- Answer at L69 starts at 88.66% of the 150 wpm timing. The stated 89% is the start, not the end.
+- Four proposed tightenings are named: delete L10-L11, replace L36, replace L61, delete L71-L72. These stay recommendations until the blind second opinion is in.
 
-Approve the primary report's four tightening recommendations for the next bounded revision, after the blind v02 read is available:
+## Audience
 
-1. Delete spoken paragraphs L10–L11: the engine/test-altitude digression interrupts the squadron story.
-2. Replace L36 with: “The meeting’s minutes, summarised in the Army’s history, record his reply.” Preserve the reported-speech boundary and existing direct quotations.
-3. Replace L61 with: “The records disagree on the tally. These are credits and claims, not a count of German losses.” Keep uncertainty; introduce no settled tally.
-4. Delete L71–L72: later missions restart the chronology after the answer. Keep the Mustang handover and final reversal.
+**The audience gate is met. Do not hold the mark for a missing country list.**
 
-These are instructions for a bounded revision, not a revised file or its approval. Preserve v02 for the blind reader. Once that opinion arrives, the Chief combines any additional required fix with these four, queues one revision, then compares exact changes and re-times its answer. New facts or a substantive rewrite require the appropriate fresh check; do not restart the unchanged full facts audit. No padding to reach a duration target. Washington coverage remains with J7565.
+The 31 December subject round, ww2 05_Analytics/search_research/2026-12-31.md, says it was read with vidIQ keyword research (US). P-40 Warhawk is 15,202 searches a month. That is US volume, above the scorecard's 3,000 US searches a month. The same file says "none listed" means vidIQ gives no top countries, and that this is not a fail. The score ledger row WW2:idea-p40 records topMarkets none and the same US research basis.
 
-Title remains “P-40 Warhawk: How One Squadron Kept Its Fighters” (48 characters). Thumbnail direction remains A/A1, Hall P-40L NMUSAF 141208-F-DW547-012, band KEPT THEIR FIGHTERS. Prior composition acceptance stands; no fresh image examination or prediction of clicks is claimed.
+No new audience research is queued.
 
-## Concrete follow-up
+## Blind second opinion
 
-**J7642 is queued immediately:** obtain dated actual country-market or US monthly-volume evidence for the exact P-40 topic. Required: an eligible English-speaking country in the top three markets, or US monthly volume at least 3,000. A US-configured query with global volume is insufficient. If unavailable, report UNKNOWN; that is not a production pass. Research only the public topic; no unpublished script transfer. Due 1 January 2027 12:00 UTC. Its completion alone does not release J7563.
+**Still required. Do not send the private script to Grok.**
 
-**Blind opinion still requires explicit disclosure approval.** The earlier automatic approval review rejected transferring the private unpublished script to Grok because destination-specific authorization was absent. No transfer was retried or routed around that decision in this run. Ordinary Chief creative authority does not override automatic approval review.
+The brief requires a second opinion from a model that neither wrote nor checked the script and does not know our views. Codex recorded that an isolated read-only send to Grok was rejected by automatic approval review because the WW2 repository is private and the disclosure lacked destination-specific authorization. No script was sent and no second score exists.
 
-The concrete approval request is: may the studio send only WW2 033 NARRATION_v02.txt (the exact hash above) to Grok 4.7 through the configured Cursor CLI for one isolated, read-only blind keep-watching assessment? Exclude this ruling, primary marks, views, sources, project history and all other repository files. No spend beyond existing subscription. A positive answer must be recorded and the action must pass the applicable approval process before execution. No second score is invented.
+This sweep does not override that rejection, and it does not approve that disclosure. Do not invent a second score. Do not treat 8/8 as the finished independent mark. If the later blind score is 2 or more below the normalised script mark, use the lower assessment and the weakness it names.
 
-J7563 stays on a typed approval hold, with audience dependency J7642 named in the condition and a 4 January 2027 12:00 UTC check. The date only checks for an answer; it cannot authorize a transfer. An actual approval response permits earlier review. Once approval exists, use a fresh Grok session with narration alone, verify its actual identity and lack of prior involvement, obtain the blind score, and apply the scorecard's two-point discrepancy rule against the normalised primary 10/10. Then complete the bounded revision and Chief lock review. Do not assign a previously involved model to satisfy independence.
+Leave J7563 parked until a blind opinion exists from a reader that does not disclose the private script to an unapproved destination. Then the Chief considers the four cuts.
 
-No merge of PR817, script edit, stage PASS, upload, schedule change, media generation or spend. No unrelated holds changed. Three checkouts synced; HOS inbox read. Existing disk offload was already active, so no duplicate started. Text-only review; no audio or moving-video perception claimed. Thread read to #8269978856.
+ww2 PR #817 stays open. GBP 0.
