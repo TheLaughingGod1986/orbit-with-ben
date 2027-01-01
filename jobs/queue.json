@@ -340218,16 +340218,21 @@
           "at": "2027-01-01T11:04Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Started J7706 private follow-up; reading private decision and baseline records"
+        },
+        {
+          "at": "2027-01-01T11:05Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Step 1 complete: baseline local records and queue holds inspected"
         }
       ],
-      "remaining_action": "Inspect local records, UPLOADS.json, and existing holds before fresh Studio read",
+      "remaining_action": "Run fresh YouTube Data API v3 and Orbit Studio (CDP 9223) reads",
       "due": "2027-01-05T09:00:00Z",
       "kind": "studio",
       "plain": "Complete the linked private review follow-up",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-01T11:04Z",
+        "at": "2027-01-01T11:05Z",
         "by": "gemini",
         "plan": [
           "Inspect records and queue state",
@@ -340235,7 +340240,7 @@
           "Apply bounded hygiene update if needed and verify",
           "Reconcile records and write private handoff"
         ],
-        "note": "Started J7706 private follow-up; reading private decision and baseline records"
+        "note": "Step 1 complete: baseline local records and queue holds inspected"
       }
     },
     {
