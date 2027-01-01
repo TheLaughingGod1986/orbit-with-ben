@@ -1,5 +1,5 @@
 {
-  "next_id": 7742,
+  "next_id": 7743,
   "jobs": [
     {
       "id": "J0886",
@@ -342743,6 +342743,36 @@
       ],
       "remaining_action": "Packaging panel (codex): WW2 036 C-47 night-story package",
       "for": "codex",
+      "kind": "review",
+      "plain": "Independently checks whether the C-47 cover and title promise the same story"
+    },
+    {
+      "id": "J7742",
+      "title": "Packaging panel (gemini): WW2 036 C-47 night-story package",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Packaging panel: WW2 036 C-47 night-story candidate** (Ben, 14 Oct 2026: other models critique titles, thumbnails and packaging before the Chief passes them).\n\nYou are one of three independent critics. Don't read the other critics' files in `05_Analytics/tests/panels/ww2-036-c47-j7739/`.\n\nLook at:\n- `/Volumes/data/studio-live/scratch/J7739-review-35b286fd/PANEL_BRIEF.md`\n- `/Volumes/data/studio-live/scratch/J7739-review-35b286fd/SOURCES.md`\n- `/Volumes/data/studio-live/scratch/J7739-review-35b286fd/ARCHIVE_PROVENANCE.md`\n- `/Volumes/data/studio-live/scratch/J7739-review-35b286fd/a01_tight_band_168x94.png`\n- `/Volumes/data/studio-live/scratch/J7739-review-35b286fd/a01_tight_proof_sheet.png`\n\nScore each 1–10 and give **one concrete rewrite** for anything under 8:\n1. **Title:** curiosity gap, clarity, would someone type it (search), under about 60 characters, no clickbait we can't pay off.\n2. **Thumbnail at phone size** (look at it at 168×94): one subject, a clear emotion or danger, 2–3 words at most, strong contrast,\n   readable, and nothing important under the bottom-right duration badge.\n3. **Title + thumbnail together:** do they add to each other, or repeat the same words?\n4. **First 30 seconds / Short hook** (when a script or cut is given): does it answer or sharpen the promise at once?\n5. **Description first line and chapters:** do they work for search without spoiling the payoff?\nThen: **\"Which would you click, and why?\"** (one line) and **\"The single change that would most raise CTR.\"**\nBe blunt and specific; no praise padding. Don't change any files except your own critique.\n\nWrite your critique to `05_Analytics/tests/panels/ww2-036-c47-j7739/gemini.md` (start it with the date and your name), commit only that file on a named branch in a clean worktree and open a PR, and mark this job done with your one-line 'single change'. No spend, no YouTube changes.\nRead PANEL_BRIEF.md first. It overrides generic panel workflow. No stage PASS. Film WW2:036; review exact 35b286fd package.\n",
+      "ref": "",
+      "film": "036",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T16:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T16:08Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Packaging panel (gemini): WW2 036 C-47 night-story package",
+      "for": "gemini",
       "kind": "review",
       "plain": "Independently checks whether the C-47 cover and title promise the same story"
     }
