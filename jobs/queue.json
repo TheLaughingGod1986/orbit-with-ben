@@ -343759,9 +343759,14 @@
           "at": "2027-01-01T20:10Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T20:10Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Write the full script from the checked facts",
+      "remaining_action": "Reading the 037 sources and the Typhoon pattern",
       "due": "2027-01-06T12:00:00Z",
       "kind": "script",
       "plain": "Writes the script for the film about the M18 Hellcat crew",
@@ -343779,12 +343784,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T20:10Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read sources and pattern",
+          "Write narration v01",
+          "Script cues + sources rows + counts",
+          "PR and hand over"
+        ]
+      },
+      "taskKeys": [
+        "WW2:037"
+      ]
     },
     {
       "id": "J7758",
