@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7638 | mini | open (after J7637) | – | – | 032 edit · for gemini · qa · `cursor-claude-opus-5-5` · WW2 032 Fw 190: independent check and film score of the first cut |  |
 | J7683 | mini | open (after J7682) | – | – | 025 edit · for gemini · review · `gpt-6-astra` · WW2 025 Typhoon: check cut v09 against v08, then Ben's watch |  |
 | J7685 | mini | open (after J7253) | – | – | facts · J7540: complete February subject wave coverage after launch check |  |
-| J7688 | mini | open | – | – | review · Verify condition for J7343 |  |
+| J7688 | mini | claimed | claudecode | 2027-01-01T12:12Z | review · Verify condition for J7343 |  |
 | J7692 | mini | open | – | – | chief · Chief: review OWB 2026-12 monthly improvement report (J7690) and decide January actions |  |
 | J7693 | mini | open | – | – | studio · HOS private review follow-up: status verification | J7691 |
 | J7696 | any | open (after J7687) | – | – | 024 upload · chief · WW2 024 P-39: merge J7687 PRs and update J7503-J7506 IDs to ROEENxIo3ZE |  |
