@@ -333536,6 +333536,11 @@
           "at": "2027-01-01T02:37Z",
           "by": "relay",
           "what": "condition verification queued: J7655"
+        },
+        {
+          "at": "2027-01-01T02:38Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-01T07:40:00Z"
         }
       ],
       "remaining_action": "Wait for repaired pictures and exact shot timings to pass independent review",
@@ -333560,10 +333565,12 @@
         "WW2:032"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief J7646 FIX upheld: J7651 repairs profile/source allocation/C33/crossfade metadata; J7652 independently verifies exact assets and final selected narration timing after J7651. J7649 owns v02 narration assessment. Resume only after elected-Chief acceptance of J7652 and selected narration; no automatic release or film PASS. F1 excluded from this cut.",
-        "check_at": "2027-01-01T03:37:16+00:00",
-        "recheck_task": "J7655"
+        "type": "input",
+        "condition": "NOT MET at 02:40Z 1 Jan (J7655): J7651 (repair profile/source allocation/C33/crossfade metadata; draft ww2 PR #830) is open, last released by codex 02:37Z; J7652 (independent verify of final assets + selected narration timing after J7651) is open, not started. J7649 done: Chief KEEP source v02 SHA 420807f1 (PR 831 merged). Resume only after elected-Chief acceptance of J7652 and the selected narration; no automatic release or film PASS. F1 excluded from this cut.",
+        "check_at": "2027-01-01T07:40:00Z",
+        "last_recheck": "J7655",
+        "checked_at": "2027-01-01T02:38:45+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
