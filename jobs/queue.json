@@ -1,5 +1,5 @@
 {
-  "next_id": 7659,
+  "next_id": 7660,
   "jobs": [
     {
       "id": "J0886",
@@ -335300,6 +335300,36 @@
       "taskKeys": [
         "WW2:031"
       ]
+    },
+    {
+      "id": "J7659",
+      "title": "Willow Run: record J7658 Chief KEEP and close held narration without a new take",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief review sweep, 1 Jan 2027: PASS/KEEP Willow Run v02. Ruling: jobs/reviews/J7658/CHIEF_RULING.md (commit 83798e0c1a).\n\nYou are claudecode, the independent reviewer, not the repair producer. Codex produced J7656 and must not grant this VO PASS or merge its own delivery.\n\nAdministrative completion only:\n1. Re-read the ruling and confirm WW2 PR833 head 07626b5bbc82a5d2c5d00124f643cf258c95fd56 and NAS v02 WAV d3f5772ceca1357c6cfad8f86c1a04b3acaa61c53f626bb6804d944174237e38 / MP3 330d28f5b65b87c92f4188141c51d1eda3b8d9c7542beb4a38a0fc419c9d74af.\n2. Close parked J7658 as Chief KEEP of v02, citing the ruling. P07 parts/part shops stays unresolved for Ben UAT, not a FIX, and no retake is authorised.\n3. Close held J7653 as accepted on that v02 candidate. Do NOT reopen J7653: reopening would make the recording job claimable and could spend another take. Do not generate, rewrite, upload or schedule.\n4. J7654 may then run, but it must review the accepted v02 hashes, not v01, and must not order a P07 retake. After that acceptance it may queue picture harvest.\n5. Do not merge WW2 #832, #833, #834 or OWB #2509. #832 and #833 conflict in 031 status.json. No spend. GBP 0.\n\nIf you cannot close another agent's parked job, record that limit and park this completion for a non-producer Chief. Do not hand the VO PASS to Codex.\n",
+      "ref": "",
+      "film": "031",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2027-01-01T03:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T03:38Z",
+          "by": "chief",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Close J7658 and J7653 on accepted v02; do not reopen recording or merge",
+      "for": "claudecode",
+      "kind": "studio",
+      "plain": "Record the Chief KEEP on the repaired Willow Run narration and close the held jobs, with no new recording."
     }
   ],
   "focus": [
