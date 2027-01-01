@@ -340279,6 +340279,11 @@
           "at": "2027-01-01T21:10Z",
           "by": "relay",
           "what": "condition verification queued: J7771"
+        },
+        {
+          "at": "2027-01-01T21:12Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-02T03:15:00Z"
         }
       ],
       "remaining_action": "Claude Code publishes the finished repair branch via J7769; then close J7702 so J7767 checks v03",
@@ -340312,13 +340317,12 @@
         "note": "Finished v03 eafac44f on NAS, commit d8984e71 on codex/J7702-v03. Decode, frame count, loudness, packet preservation, st"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7702-wt codex/J7702-v03 (commit d8984e7174 not on origin and no PR yet; J7769 open for claudecode)",
-        "check_at": "2027-01-01T22:10:46+00:00",
-        "last_recheck": "J7768",
-        "checked_at": "2027-01-01T20:06:34+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J7771"
+        "type": "input",
+        "condition": "J7769 publish step MET (J7771, 21:12Z): d8984e7174 is on origin/codex/J7702-v03 and in ww2 PR #876 (head dcc140f27a, OPEN, MERGEABLE, check SUCCESS). Remaining for Chief: merge ww2 PR #876 via safe_pr_merge, then close J7702 with v03 eafac44f + d8984e7174 (jobs.py done J7702 --result ...) so J7767 checks v03.",
+        "check_at": "2027-01-02T03:15:00Z",
+        "last_recheck": "J7771",
+        "checked_at": "2027-01-01T21:12:21+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
