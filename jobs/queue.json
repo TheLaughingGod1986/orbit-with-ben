@@ -347543,9 +347543,14 @@
           "at": "2027-01-01T23:47Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T23:48Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "WW2 039: tighten flashback and rescue attribution after J7792",
+      "remaining_action": "Reading J7792 ruling, PR 885 v03 files, and PR 886 blind read",
       "due": "2027-01-05T12:00:00Z",
       "kind": "script",
       "plain": "Tightens the U-505 story and makes clear who saved the submarine",
@@ -347558,12 +347563,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-01T23:47Z",
+        "step": 1,
+        "of": 5,
+        "at": "2027-01-01T23:48Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read ruling and PR 885/886",
+          "Draft NARRATION_v04 and diff",
+          "Sync SCRIPT, SOURCES, build and blind input",
+          "Verify counts, quotes and checks",
+          "Push PR, restore main and report"
+        ]
       }
     },
     {
