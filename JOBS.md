@@ -99,7 +99,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7638 | mini | open (after J7637) | – | – | 032 edit · for codex · qa · `gpt-6-astra` · WW2 032 Fw 190: independent check and film score of the first cut |  |
 | J7685 | mini | open (after J7253) | – | – | facts · J7540: complete February subject wave coverage after launch check |  |
-| J7693 | mini | claimed | codex | 2027-01-01T13:24Z | for codex · studio · `gpt-6.1-sol` · HOS private review follow-up: status verification | J7691 |
 | J7701 | mini | claimed | claudecode | 2027-01-01T13:24Z | 033 edit · for claudecode · assembly · WW2 033 P-40: first cut on the passed narration |  |
 | J7702 | mini | open (after J7701) | – | – | 033 edit · qa · WW2 033 P-40: independent check and film score of the first cut |  |
 | J7703 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
@@ -118,4 +117,4 @@ Recently finished:
 - J7696 done: WW2 024 P-39: merge J7687 PRs and update J7503-J7506 IDs to ROEENxIo3ZE ((claude, 1 Jan, P-39 v10 swap) ww2 #851 and Orbit #2519 merged; J7503 to J7506 and J7531 now name ROEENxIo3ZE, holds unchanged.)
 - J7695 done: HOS private review follow-up: opening comparison note (Private opening note delivered at ~/_desk/handoff/J7695/OPENINGS_NOTE.md with HANDOFF.md and SHA256SUMS.txt; tool-only, no spend or live changes; elected Chief reviews by 2027-02-01 (J7691).)
 - J7694 done: HOS private review follow-up: report corrections and handoff (Private deliverable at _desk/handoff/J7694/ (ADDENDUM_J7689_v01.md, FEBRUARY_CARRY_FORWARD.md, ACTION_REGISTER_v02.json, EVIDENCE_INDEX.json sha 2fe44a58). J7689 originals unchanged. Status only; findings private under J1642/J0985 hold. No spend, no live changes.)
-- J7692 done: Chief: review OWB 2026-12 monthly improvement report (J7690) and decide January actions (Private review complete: /Users/benjaminoats/_desk/handoff/J7692/DECISION.md and ACTION_LINKS.json; NAS mirror verified. Follow-ups J7705-J7708; J6728 retained. No live changes or spend.)
+- J7693 done: HOS private review follow-up: status verification (Completed private deliverable and handoff: /Users/benjaminoats/_desk/handoff/J7693/resume_1228/REPORT.md; evidence and hashes in the same private folder.)
