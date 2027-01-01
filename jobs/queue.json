@@ -338379,9 +338379,14 @@
           "at": "2027-01-01T10:20Z",
           "by": "gemini",
           "what": "waits on Ben: Watch the first three and a half minutes of Hawker Typhoon cut v09 (12:29, 9/10 ready — you only need 0:00 to 3:30; narration, music and captions are unchanged from v08). OK means the Chief swaps the Tuesday 19 January 17:00 upload to v09. (by 2027-01-10 18:00 London)"
+        },
+        {
+          "at": "2027-01-01T10:21Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Ben's watch armed via jobs.py awaits (card WW2:025, --prev WW2-025, due 2027-01-10 18:00 London, airs 2027-01-19 17:00 London); OWB PR #2520 open"
         }
       ],
-      "remaining_action": "Arming Ben's watch via jobs.py awaits and verifying watch card, then posting report",
+      "remaining_action": "Done; parked for Chief merge of OWB PR #2520 and waiting on Ben's watch",
       "due": "2027-01-05T18:00:00Z",
       "kind": "review",
       "plain": "Checks the tidied Hawker Typhoon film and puts it up for Ben to watch",
@@ -338400,9 +338405,9 @@
         "claudecode"
       ],
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2027-01-01T10:20Z",
+        "at": "2027-01-01T10:21Z",
         "by": "gemini",
         "plan": [
           "Locate v08/v09 cuts and PR #850 context",
@@ -338411,7 +338416,7 @@
           "Update film_scores.json for v09",
           "Queue Ben's watch (jobs.py awaits) and post report"
         ],
-        "note": "Opened OWB PR #2520 (film_scores.json updated to v09 9/10 ready + jobs/reviews/J7683/REVIEW.md, 21/21 tests pass); stage"
+        "note": "Ben's watch armed via jobs.py awaits (card WW2:025, --prev WW2-025, due 2027-01-10 18:00 London, airs 2027-01-19 17:00 L"
       },
       "taskKeys": [
         "WW2:025"
