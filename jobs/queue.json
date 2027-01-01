@@ -339369,18 +339369,23 @@
           "at": "2027-01-01T10:00Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Examined 5/5 NARA reels (R1 342-USAF-17163 1080p Unrestricted w/ USAAF Wright Field slate; R2 111-ADC-334 1080p 99th Orsogna w/ ADC shot card; R3 111-ADC-2677 B-25 Sicily; R4 111-ADC-10491 GSAP kills w/ AAFCCU slates; R5 428-NPC-1538 rejected for burned timecode/360p/rights)."
+        },
+        {
+          "at": "2027-01-01T10:04Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Selected 18 high-res Rule-5 candidate photos (<=30 cap) plus confirmed 5/5 NARA reels on NAS with hashes."
         }
       ],
-      "remaining_action": "Selecting and inspecting <=30 Rule-5 photographs (Pentagon, HQ, typed letter, 79th FG P-40s, P-39, Pantelleria, Anzio, Fw 190, P-51, Stuka)",
+      "remaining_action": "Downloading 18 Rule-5 candidate photographs to NAS, visually inspecting every photo, and building 16:9 crops with SHA-256 hashes",
       "due": "2027-01-04T18:00:00Z",
       "for": "gemini",
       "kind": "image",
       "plain": "Finds the last missing pictures for the P-40 film",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2027-01-01T10:00Z",
+        "at": "2027-01-01T10:04Z",
         "by": "gemini",
         "plan": [
           "Inspect v02 plan and 181s gaps",
@@ -339389,7 +339394,7 @@
           "Download media to NAS with hashes",
           "Write v03 plan, provenance, and open ww2 PR"
         ],
-        "note": "Examined 5/5 NARA reels (R1 342-USAF-17163 1080p Unrestricted w/ USAAF Wright Field slate; R2 111-ADC-334 1080p 99th Ors"
+        "note": "Selected 18 high-res Rule-5 candidate photos (<=30 cap) plus confirmed 5/5 NARA reels on NAS with hashes."
       },
       "taskKeys": [
         "WW2:033"
