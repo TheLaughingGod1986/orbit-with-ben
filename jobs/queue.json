@@ -335449,9 +335449,14 @@
           "at": "2027-01-01T03:53Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Ruling 83798e0c1a re-read; PR833 head 07626b5b matches; NAS v02 WAV d3f5772c / MP3 330d28f5 SHA-256 match"
+        },
+        {
+          "at": "2027-01-01T03:54Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Cannot close: J7658/J7653 are blocked with holds; done needs a claim (next --id J7658 = nothing waiting), reopen (held) = elected Chief only, cancel = require_chief. Nothing changed on either job."
         }
       ],
-      "remaining_action": "Close J7658 and J7653 on v02",
+      "remaining_action": "Park completion for a non-producer Chief",
       "for": "claudecode",
       "kind": "studio",
       "plain": "Record the Chief KEEP on the repaired Willow Run narration and close the held jobs, with no new recording.",
@@ -335460,16 +335465,16 @@
         "gemini"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2027-01-01T03:53Z",
+        "at": "2027-01-01T03:54Z",
         "by": "claudecode",
         "plan": [
           "Verify ruling + hashes",
           "Close J7658 and J7653",
           "Report"
         ],
-        "note": "Ruling 83798e0c1a re-read; PR833 head 07626b5b matches; NAS v02 WAV d3f5772c / MP3 330d28f5 SHA-256 match"
+        "note": "Cannot close: J7658/J7653 are blocked with holds; done needs a claim (next --id J7658 = nothing waiting), reopen (held) "
       },
       "taskKeys": [
         "WW2:031"
