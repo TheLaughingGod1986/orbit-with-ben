@@ -334457,16 +334457,21 @@
           "at": "2027-01-01T02:08Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-01T02:09Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Receipts: credits.before/after removed from both pickup TAKE receipts (job delta + billing kept); originals kept locally outside git. Whole-diff scan: no other account-wide counters or private fields in the PR."
         }
       ],
-      "remaining_action": "Removing account-wide credit counters from the two pickup receipts",
+      "remaining_action": "Independently checking the v02 splice, hashes, transcripts and levels",
       "for": "claudecode",
       "kind": "review",
       "plain": "Removes private account details and checks the corrected narration evidence",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2027-01-01T02:08Z",
+        "at": "2027-01-01T02:09Z",
         "by": "claudecode",
         "plan": [
           "Strip account counters from receipts",
@@ -334474,7 +334479,8 @@
           "Assess v02 tool evidence",
           "Check ledger branch privately",
           "Push, report, park for Chief"
-        ]
+        ],
+        "note": "Receipts: credits.before/after removed from both pickup TAKE receipts (job delta + billing kept); originals kept locally"
       },
       "taskKeys": [
         "WW2:032"
