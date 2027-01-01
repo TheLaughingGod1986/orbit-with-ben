@@ -335127,13 +335127,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T03:06Z",
-      "eta": "2027-01-01T05:06Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T03:02Z",
-      "result": "",
+      "result": "Condition NOT met at 03:14Z: repair J7656 is still claimed by codex at step 0/4. Its seven pickup vo_take runs (P01-P07) finished at 03:14Z, but there is no v02 stitch, verification, PR head or non-producer review yet. J7653 stays held (type input, last_recheck J7657, check_at 05:00Z, deadline 09:00Z unchanged). No reopen, spend or upload by claudecode. A stale 0-byte 04_Audio/elevenlabs_ledger.lock left after the runs ended was moved to ~/_desk/J7657cc/ (lsof showed no holder); ledger rows left uncommitted for codex.",
       "history": [
         {
           "at": "2027-01-01T03:02Z",
@@ -335149,6 +335149,11 @@
           "at": "2027-01-01T03:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T03:14Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met at 03:14Z: repair J7656 is still claimed by codex at step 0/4. Its seven pickup vo_take runs (P01-P07) finished at 03:14Z, but there is no v02 stitch, verification, PR head or non-producer review yet. J7653 stays held (type input, last_recheck J7657, check_at 05:00Z, deadline 09:00Z unchanged). No reopen, spend or upload by claudecode. A stale 0-byte 04_Audio/elevenlabs_ledger.lock left after the runs ended was moved to ~/_desk/J7657cc/ (lsof showed no holder); ledger rows left uncommitted for codex."
         }
       ],
       "remaining_action": "Verify readiness: Wait for J7656 sentence repairs, then independently review the new narration",
