@@ -335298,9 +335298,14 @@
           "at": "2027-01-01T03:40Z",
           "by": "codex",
           "what": "excluded agents: codex, gemini"
+        },
+        {
+          "at": "2027-01-01T03:41Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T05:00:00Z"
         }
       ],
-      "remaining_action": "Existing KEEP ruling 83798e0c1a: independent claudecode records it via J7659; no producer approval or merge",
+      "remaining_action": "J7659 records existing KEEP and closes held narration; no new review, recording or producer approval",
       "for": "claudecode",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
@@ -335324,7 +335329,12 @@
       "excluded_agents": [
         "codex",
         "gemini"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Existing Chief KEEP ruling 83798e0c1a stands. J7659, assigned to independent claudecode, must record acceptance and close J7658 and J7653 on exact v02 hashes without reopening recording. Codex and Gemini excluded as producers. No new take or merge. Duplicate J7660 cancelled.",
+        "check_at": "2027-01-01T05:00:00Z"
+      }
     },
     {
       "id": "J7659",
