@@ -338129,9 +338129,14 @@
           "at": "2027-01-01T08:32Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Verified PR #2514 (913e0c8f87) wave values unchanged on main for WW2:idea-fw190, WW2:idea-p40, WW2:idea-mig15, WW2:idea-willowrun; Willow Run phrase fix and raw evidence intact"
+        },
+        {
+          "at": "2027-01-01T08:33Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Removed the four PR #2514 wave objects from 05_Analytics/scorecard/scores.json, updated jobs/reviews/J7540/REVIEW.md, and saved CHIEF_RULING_2027-01-01_SUPERSEDING.md in clean worktree"
         }
       ],
-      "remaining_action": "Create clean worktree, remove the four PR #2514 wave objects, and update J7540 review records",
+      "remaining_action": "Run scorecard/topic_wave tests and verify exact diff",
       "kind": "review",
       "plain": "Corrects the February topic counts while keeping the research evidence",
       "rerouted_from": {
@@ -338143,16 +338148,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-01T08:32Z",
+        "at": "2027-01-01T08:33Z",
         "by": "gemini",
         "plan": [
           "Remove four incomplete wave objects and record superseding ruling",
           "Run scorecard and topic_wave tests and inspect diff",
           "Open PR and park J7684 for Chief review"
         ],
-        "note": "Verified PR #2514 (913e0c8f87) wave values unchanged on main for WW2:idea-fw190, WW2:idea-p40, WW2:idea-mig15, WW2:idea-"
+        "note": "Removed the four PR #2514 wave objects from 05_Analytics/scorecard/scores.json, updated jobs/reviews/J7540/REVIEW.md, an"
       }
     },
     {
