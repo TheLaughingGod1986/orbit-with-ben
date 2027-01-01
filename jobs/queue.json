@@ -336279,23 +336279,33 @@
           "at": "2027-01-01T07:09Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-01T07:10Z",
+          "by": "codex",
+          "what": "step 3 of 7 done: Recovered existing seven-step plan from job history. Prior chain exited 3: 32/34 LOC masters validated; L19_LOC_fsa_8e11151_WillowRun and L23_LOC_fsa_8e11155_WillowRun failed. Existing PR 846 and worktree preserved; no duplicate render started."
         }
       ],
-      "remaining_action": "Locate narration, cleared pictures and assembly inputs",
+      "remaining_action": "Repair failed LOC masters L19 and L23 before restarting the stopped picture chain",
       "due": "2027-01-11T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first cut of the Willow Run film",
       "mini_only": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-01T07:09Z",
+        "step": 3,
+        "of": 7,
+        "at": "2027-01-01T07:10Z",
         "by": "codex",
         "plan": [
-          "Inspect passed assets and picture swaps",
-          "Build and verify first cut",
-          "Publish review handover"
-        ]
+          "Align narration",
+          "Plan shots",
+          "Apply picture fixes and captions",
+          "Repair LOC masters and render picture",
+          "Select unused library bed",
+          "Mix and verify",
+          "Hand over cut"
+        ],
+        "note": "Recovered existing seven-step plan from job history. Prior chain exited 3: 32/34 LOC masters validated; L19_LOC_fsa_8e11"
       },
       "taskKeys": [
         "WW2:031"
