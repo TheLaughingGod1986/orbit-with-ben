@@ -334754,15 +334754,20 @@
           "at": "2027-01-01T03:00Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Inspect done; cut02 made from v02 (SHA 54fb8a76, 1061.86 s, 2417 words, PCM identical outside 4 crossfades, tests pass); NAS copy running"
+        },
+        {
+          "at": "2027-01-01T03:03Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Allocation on cut02 done: 157 shots, photos 90.2%, max hold 8.91 s, min repeat 60.16 s, F1 unused, opening checks pass; NAS copies hash-verified"
         }
       ],
-      "remaining_action": "Recompute paragraph times and the shot allocation on cut02",
+      "remaining_action": "Chapter times on cut02, commit, then render the cut",
       "kind": "assembly",
       "plain": "Fixes the remaining aircraft pictures and shot timings before the first cut",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2027-01-01T03:00Z",
+        "at": "2027-01-01T03:03Z",
         "by": "claudecode",
         "plan": [
           "Inspect inputs",
@@ -334771,7 +334776,7 @@
           "Render provisional cut",
           "Verify and hand over"
         ],
-        "note": "Inspect done; cut02 made from v02 (SHA 54fb8a76, 1061.86 s, 2417 words, PCM identical outside 4 crossfades, tests pass);"
+        "note": "Allocation on cut02 done: 157 shots, photos 90.2%, max hold 8.91 s, min repeat 60.16 s, F1 unused, opening checks pass; "
       },
       "taskKeys": [
         "WW2:032"
