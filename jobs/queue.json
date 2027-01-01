@@ -1,5 +1,5 @@
 {
-  "next_id": 7696,
+  "next_id": 7697,
   "jobs": [
     {
       "id": "J0886",
@@ -339153,6 +339153,36 @@
         "HOS:008",
         "HOS:009"
       ]
+    },
+    {
+      "id": "J7696",
+      "title": "WW2 024 P-39: merge J7687 PRs and update J7503-J7506 IDs to ROEENxIo3ZE",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "J7687 (worker gemini, 1 Jan 2027) delivered Chief-approved WW2:024 P-39 label-only repair v10 (06c84fccd0978783621ca930446b2a99c6fe3884a317acc01305d4a2decf7f8a) as new Private upload ROEENxIo3ZE, verified HD processing/captions/end screen/09:56 card/disclosure/0 claims, cleared old v09 hOJWYgeuKvY schedule (retained Private, never deleted), and scheduled ROEENxIo3ZE Private for 2027-01-16T17:00:00Z (verified across all 23 FOH uploads + fresh Studio CDP 9222 hard reload). GBP 0.\n\nTwo Chief-only cleanups remain (worker gemini cannot merge PRs, cannot edit existing job bodies, and cannot place --type date --release-at-time holds on newly added open jobs without Chief authority; existing holds were NOT reopened early):\n1. Review and merge WW2 PR #851 (head 009f6425, pr_checks clean) and OWB PR #2519 (head abcfe8b1ee, test_film_score 21/21 PASS).\n2. Update downstream WW2:024 date-held jobs J7503 (check_at 2027-01-09T08:40:00Z, due 2027-01-09T16:00:00Z), J7504 (check_at 2027-01-16T08:05:00Z, due 2027-01-16T12:00:00Z), J7505 (check_at 2027-01-16T17:05:00Z), and J7506 (check_at 2027-01-18T17:05:00Z) — plus J7531's fallback note (check_at 2027-01-07T08:05:00Z) — from old video ID hOJWYgeuKvY to new video ID ROEENxIo3ZE while keeping all existing date holds intact.\n",
+      "ref": "",
+      "film": "024",
+      "stage": "upload",
+      "after": "J7687",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2027-01-01T09:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T09:43Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Merge WW2 PR #851 and OWB PR #2519, and update J7503-J7506 (and J7531 note) ID refs from hOJWYgeuKvY to ROEENxIo3ZE preserving holds",
+      "due": "2027-01-06T18:00:00Z",
+      "kind": "chief",
+      "plain": "Merges the P-39 v10 upload records and updates its scheduled check jobs to the new video ID"
     }
   ],
   "focus": [
