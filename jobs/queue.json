@@ -334910,6 +334910,11 @@
           "at": "2027-01-01T03:02Z",
           "by": "relay",
           "what": "condition verification queued: J7657"
+        },
+        {
+          "at": "2027-01-01T03:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-01T05:00:00Z"
         }
       ],
       "remaining_action": "Wait for J7656 sentence repairs, then independently review the new narration",
@@ -334935,10 +334940,12 @@
         "WW2:031"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX 1 Jan: v01 not approved; concordant You-to-I and and-to-in errors plus five unresolved wording/date flags. J7656 must deliver seven exact sentence pickups and repaired v02 with independent review; PR832 stays unapproved. Recheck delivery and assign non-producer review by 09:00Z.",
-        "check_at": "2027-01-01T04:02:53+00:00",
-        "recheck_task": "J7657"
+        "type": "input",
+        "condition": "Chief FIX 1 Jan: v01 not approved (You-to-I, and-to-in plus five wording/date flags). Recheck 03:14Z: repair J7656 still claimed by codex at step 0/4; seven pickup takes just recorded (P01-P07 vo_take runs ended 03:14Z) but no v02 stitch, verification, PR head or non-producer review yet. PR832 stays unapproved. Recheck delivery and assign non-producer review by 09:00Z.",
+        "check_at": "2027-01-01T05:00:00Z",
+        "last_recheck": "J7657",
+        "checked_at": "2027-01-01T03:14:06+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
