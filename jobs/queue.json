@@ -340763,9 +340763,14 @@
           "at": "2027-01-01T12:54Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-01T12:56Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified NAS master SHA e9644e80 (127,543,664 B, 1280.4s, 1080p25, embedded mov_text), Thumb A SHA 508c39c7 (1280x720), captions SHA 572edd65 (283 cues), and live FOH Data API (23 uploads, 0 prior 031, 2027-01-26T17:00:00Z empty)"
         }
       ],
-      "remaining_action": "Verifying watch file hash on NAS, live FOH YouTube schedule, and P-39 upload package conventions",
+      "remaining_action": "Building WW2 031 Willow Run upload package (TITLE, DESCRIPTION, PINNED_COMMENT, captions SRT, PACKAGE_MANIFEST.json)",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -340788,9 +340793,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2027-01-01T12:54Z",
+        "at": "2027-01-01T12:56Z",
         "by": "gemini",
         "plan": [
           "Verify watch file hash and FOH schedule",
@@ -340799,7 +340804,8 @@
           "Set captions, playlist, end screen and disclosure",
           "Verify live Studio and API state",
           "Open WW2 PR with package and upload records"
-        ]
+        ],
+        "note": "Verified NAS master SHA e9644e80 (127,543,664 B, 1280.4s, 1080p25, embedded mov_text), Thumb A SHA 508c39c7 (1280x720), "
       },
       "taskKeys": [
         "WW2:031"
