@@ -336519,13 +336519,13 @@
       "stage": "vo",
       "after": "J7670",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2027-01-01T06:46Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
-      "result": "parked for Chief: independent VO ruling on corrected p40_vo_v03 (WAV df599c4a39a50b13475fc7c2bbdc9b4fdbd95b7c218b2cbd5c5dce54e616de69). Seven authorised quiet cuts only; fresh Scribe onset 44.70s / Whisper small.en 44.60s; duration 954.080s. Decode, tails, text hashes, retained PCM and NAS verification complete (74 old files + 18 new artifacts). WW2 PR 843 head 44efe13c hosted check PASS; OWB ledger PR 2510 head aa3b465362. One 55s STT request billing pending, reserve kept, no new TTS. Handover thread 8275412896 and J7671_v03/HANDOVER.md. No VO PASS, merge, upload or date; producer returns for independent ruling.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T04:45Z",
@@ -336691,6 +336691,11 @@
           "at": "2027-01-01T06:57Z",
           "by": "codex",
           "what": "blocked: parked for Chief: independent VO ruling on corrected p40_vo_v03 (WAV df599c4a39a50b13475fc7c2bbdc9b4fdbd95b7c218b2cbd5c5dce54e616de69). Seven authorised quiet cuts only; fresh Scribe onset 44.70s / Whisper small.en 44.60s; duration 954.080s. Decode, tails, text hashes, retained PCM and NAS verification complete (74 old files + 18 new artifacts). WW2 PR 843 head 44efe13c hosted check PASS; OWB ledger PR 2510 head aa3b465362. One 55s STT request billing pending, reserve kept, no new TTS. Handover thread 8275412896 and J7671_v03/HANDOVER.md. No VO PASS, merge, upload or date; producer returns for independent ruling."
+        },
+        {
+          "at": "2027-01-01T07:07Z",
+          "by": "chief",
+          "what": "reopened: Chief review sweep 07:02 London: VO PASS on p40_vo_v03 WAV df599c4a39a50b13475fc7c2bbdc9b4fdbd95b7c218b2cbd5c5dce54e616de69. Seven authorised quiet cuts verified; question onset 44.70s Scribe and 44.60s Whisper small.en. Reopen only to claim and close the ruling. No upload or date."
         }
       ],
       "remaining_action": "Independent Chief VO ruling on exact v03 and disposition of WW2 PR 843 plus OWB ledger PR 2510.",
@@ -336708,20 +336713,6 @@
         "model": "",
         "status": "open",
         "by": ""
-      },
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2027-01-01T06:57Z",
-        "by": "codex",
-        "plan": [
-          "Verify exact correction inputs",
-          "Cut seven quiet intervals and join v03",
-          "Run fresh transcription and measurements",
-          "Save verified NAS evidence and update PR",
-          "Hand over for independent VO ruling"
-        ],
-        "note": "Posted handover #8275412896. GitHub confirms PR 843 head 44efe13c with hosted check PASS; PR 2510 head aa3b465362; both "
       }
     },
     {
