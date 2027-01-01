@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7735 | cloud | open | – | – | review · Field Order History: second February subject search (seven films, 13 to 27 February) |  |
 | J7736 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J7737 | gemini | blocked | gemini | – | 036 sources · facts · WW2 036: correct C-47 evidence and thumbnail pairing after Chief review |  |
-| J7738 | mini | open | – | – | 036 thumbs · thumb · WW2 036: prove honest C-47 thumbnail crop and correct package wording |  |
+| J7738 | mini | claimed | gemini | 2027-01-01T17:30Z | 036 thumbs · thumb · WW2 036: prove honest C-47 thumbnail crop and correct package wording |  |
 
 Recently finished:
 
