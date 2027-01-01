@@ -336841,9 +336841,14 @@
           "at": "2027-01-01T06:36Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verified UNMET: codex/J7671-chief-review (5939a5cc80) not on origin, no PR, jobs/reviews/J7671 absent on main, J7674 still open for claudecode; WW2 PR #843, OWB PR #2510, and LOCK_v03 hash 223e72e0 remain intact"
+        },
+        {
+          "at": "2027-01-01T06:36Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Recorded jobs.py wait J7671 --type input --recheck J7673 --check-at 2027-01-01T07:40:00Z; closing J7673"
         }
       ],
-      "remaining_action": "Record unmet wait on J7671 (--recheck J7673), close J7673, and post thread report",
+      "remaining_action": "Complete J7673 verification and post studio thread report",
       "kind": "review",
       "recheck_of": "J7671",
       "mini_only": true,
@@ -336858,7 +336863,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
         "at": "2027-01-01T06:36Z",
         "by": "gemini",
@@ -336867,7 +336872,7 @@
           "Verify remote publication and J7674 status",
           "Update J7671 wait/reopen and close J7673"
         ],
-        "note": "Verified UNMET: codex/J7671-chief-review (5939a5cc80) not on origin, no PR, jobs/reviews/J7671 absent on main, J7674 sti"
+        "note": "Recorded jobs.py wait J7671 --type input --recheck J7673 --check-at 2027-01-01T07:40:00Z; closing J7673"
       },
       "taskKeys": [
         "WW2:033"
