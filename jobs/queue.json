@@ -335707,9 +335707,14 @@
           "at": "2027-01-01T04:16Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: J7659 is blocked (parked for Chief at 03:54Z): it verified the ruling and v02 hashes but could not close J7653/J7658. Closure not recorded, so condition unmet."
+        },
+        {
+          "at": "2027-01-01T04:16Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: wait J7653 --recheck J7662 accepted (last_recheck set, commit ee85455f); next check 08:00Z"
         }
       ],
-      "remaining_action": "Record unmet condition on J7653 and finish",
+      "remaining_action": "Finish verification and report",
       "kind": "review",
       "recheck_of": "J7653",
       "mini_only": true,
@@ -335724,7 +335729,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2027-01-01T04:16Z",
         "by": "claudecode",
@@ -335733,7 +335738,7 @@
           "Record recheck on J7653",
           "Finish verification"
         ],
-        "note": "J7659 is blocked (parked for Chief at 03:54Z): it verified the ruling and v02 hashes but could not close J7653/J7658. Cl"
+        "note": "wait J7653 --recheck J7662 accepted (last_recheck set, commit ee85455f); next check 08:00Z"
       },
       "taskKeys": [
         "WW2:031"
