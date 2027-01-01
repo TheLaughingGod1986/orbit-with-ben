@@ -332598,21 +332598,33 @@
           "at": "2027-01-01T00:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T00:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Reading HOS 013 upload package expectations",
       "due": "2027-01-01T02:01:00Z",
       "kind": "studio",
       "launch": "bJkyjRru668@6",
       "plain": "Check how \"Evolution: The Letter That Forced Darwin to Publish\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T00:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read upload package expectations",
+          "Check Studio status, metadata and pinned comment",
+          "Read 6h Analytics figures in Studio",
+          "Record readings, run judge and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
