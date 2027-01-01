@@ -338359,9 +338359,14 @@
           "at": "2027-01-01T10:14Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-01T10:15Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Located v08/v09 masters on NAS, read PR #850 build receipts and 56-row allocation diff (54 label rows + S04 D1 + S21 Q1)"
         }
       ],
-      "remaining_action": "Inspecting PR #850, locating v08/v09 cuts, and checking prior OK and scorecard",
+      "remaining_action": "Running audio, loudness, frame-diff, subtitle, and label_check.py verification on v09 vs v08",
       "due": "2027-01-05T18:00:00Z",
       "kind": "review",
       "plain": "Checks the tidied Hawker Typhoon film and puts it up for Ben to watch",
@@ -338380,9 +338385,9 @@
         "claudecode"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-01T10:14Z",
+        "at": "2027-01-01T10:15Z",
         "by": "gemini",
         "plan": [
           "Locate v08/v09 cuts and PR #850 context",
@@ -338390,7 +338395,8 @@
           "Inspect changed frames, labels and timing",
           "Update film_scores.json for v09",
           "Queue Ben's watch (jobs.py awaits) and post report"
-        ]
+        ],
+        "note": "Located v08/v09 masters on NAS, read PR #850 build receipts and 56-row allocation diff (54 label rows + S04 D1 + S21 Q1)"
       },
       "taskKeys": [
         "WW2:025"
