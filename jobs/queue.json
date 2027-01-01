@@ -1,5 +1,5 @@
 {
-  "next_id": 7784,
+  "next_id": 7785,
   "jobs": [
     {
       "id": "J0886",
@@ -346413,6 +346413,38 @@
       "due": "2027-01-05T12:00:00Z",
       "kind": "script",
       "plain": "Tightens the Avenger story and checks it is ready for a fresh reader"
+    },
+    {
+      "id": "J7784",
+      "title": "WW2 034: blind reader of revised Avenger narration",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "J7750 Chief follow-up, codex, 1 January 2027. Fresh independent reader for WW2 034; GBP 0. Do not read earlier marks, reviews, analytics, views, or fixes before writing your verdict. Read only the locked title TBF Avenger: What It Was Like to Survive Midway and the final NARRATION_v03.txt from the prerequisite job. This must be a reader who did not write or previously critique this version; Claude cloud is selected because claudecode wrote v01, Gemini marked it, and Codex has read those marks. Do not route back to those prior readers for this blind opinion.\nRecord exact script hash. As a tired stranger on a phone, mark desire to keep watching /10, the exact first line you would leave and a concrete fix. Separately identify when the question is asked/answered, whom you follow, and whether first 300 and first 1,200 words stall or list figures. Report timings at 140 and 150 wpm. Commit the blind verdict before comparing to earlier marks. No lock or recording approval. The dependent elected-Chief job compares it to the first mark and applies the lower-opinion rule where the gap is at least two points.\n",
+      "ref": "",
+      "film": "034",
+      "stage": "script",
+      "after": "J7783",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T22:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T22:51Z",
+          "by": "codex",
+          "what": "added for claude"
+        }
+      ],
+      "remaining_action": "Blind-read final narration after the revision is complete",
+      "due": "2027-01-05T12:00:00Z",
+      "for": "claude",
+      "kind": "review",
+      "plain": "Reads the revised Avenger story without seeing earlier marks",
+      "cloud_only": true
     }
   ],
   "focus": [
