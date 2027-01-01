@@ -101,6 +101,18 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7707 | mini | blocked | codex | – | review · J7692 private follow-up: readouts | J7692 |
 | J7708 | mini | blocked | codex | – | review · J7692 private follow-up: brief | J7692 |
 | J7712 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
+| J7715 | mini | blocked | – | – | 025 upload · studio · WW2 025 Typhoon: rival check |  |
+| J7716 | mini | blocked | – | – | 025 upload · studio · WW2 025 Typhoon: launch-morning rival check |  |
+| J7717 | mini | blocked | – | – | 025 upload · studio · WW2 025 Typhoon: launch readback, pinned comment and Facebook link |  |
+| J7718 | mini | blocked | – | – | 025 upload · studio · WW2 025 Typhoon: 48-hour Studio read |  |
+| J7719 | mini | blocked | – | – | 032 upload · studio · WW2 032 Fw 190: rival check |  |
+| J7720 | mini | blocked | – | – | 032 upload · studio · WW2 032 Fw 190: launch-morning rival check |  |
+| J7721 | mini | blocked | – | – | 032 upload · studio · WW2 032 Fw 190: launch readback, pinned comment and Facebook link |  |
+| J7722 | mini | blocked | – | – | 032 upload · studio · WW2 032 Fw 190: 48-hour Studio read |  |
+| J7723 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: rival check |  |
+| J7724 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: launch-morning rival check |  |
+| J7725 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: launch readback, pinned comment and Facebook link |  |
+| J7726 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: 48-hour Studio read |  |
 
 Recently finished:
 
