@@ -336436,18 +336436,23 @@
           "at": "2027-01-01T05:55Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Detached tmux J7671-vo-v01 running smoothly: ch00-ch03 recorded and decoded, ch04 in progress"
+        },
+        {
+          "at": "2027-01-01T06:00Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: p40_vo_v01 recorded cleanly (963.06 s, -19.9 LUFS, Scribe 97.95% / 48 runs, 5,853 settled TTS credits)"
         }
       ],
-      "remaining_action": "Recording p40_vo_v01 in detached tmux session J7671-vo-v01 (ch00-ch03 done, ch04 in progress)",
+      "remaining_action": "Running tool-only QA: local Whisper second transcriber, Scribe cross-check, chapter tails, decode, loudness, and opening timing",
       "due": "2027-01-04T18:00:00Z",
       "for": "gemini",
       "kind": "vo",
       "plain": "Records the P-40 narration in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2027-01-01T05:55Z",
+        "at": "2027-01-01T06:00Z",
         "by": "gemini",
         "plan": [
           "Verify lock and balance",
@@ -336457,7 +336462,7 @@
           "Save media and hashes to NAS",
           "Open WW2 PR and park for Chief"
         ],
-        "note": "Detached tmux J7671-vo-v01 running smoothly: ch00-ch03 recorded and decoded, ch04 in progress"
+        "note": "p40_vo_v01 recorded cleanly (963.06 s, -19.9 LUFS, Scribe 97.95% / 48 runs, 5,853 settled TTS credits)"
       },
       "taskKeys": [
         "WW2:033"
