@@ -1,5 +1,5 @@
 {
-  "next_id": 7709,
+  "next_id": 7711,
   "jobs": [
     {
       "id": "J0886",
@@ -333903,6 +333903,11 @@
           "at": "2027-01-01T10:48Z",
           "by": "chief",
           "what": "rerouted to codex on gpt-6-astra: Chief review sweep PASS: WW2 032 Fw 190 v03 73e2e12a independent check accepted. Ruling jobs/reviews/J7638/CHIEF_RULING_2027-01-01.md (7da14e7498). Route only this reviewed job to elected Chief codex to record completion. Keep the existing Ben watch. Do not upload, do not set a date, do not merge PR 2521. GBP 0."
+        },
+        {
+          "at": "2027-01-01T12:21Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J7709"
         }
       ],
       "remaining_action": "Parked for Chief merge of OWB PR #2521 and Ben's watch on WW2:032 v03",
@@ -333926,7 +333931,7 @@
       "taskKeys": [
         "WW2:032"
       ],
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch Fw 190 cut v03 (17:42, 10/10 ready — first look and loudness both pass; includes listening check for narration, Dayton pronunciation, and solo-piano music bed). OK means the Chief prepares the upload for Sat 23 Jan 17:00 London if its market check is green.",
         "file": "WW2 UAT/032_Fw-190-Captured-At-Wright-Field/fw190_first_cut_v03_captioned.mp4",
         "version": "v03",
@@ -339778,6 +339783,11 @@
           "at": "2027-01-01T11:20Z",
           "by": "gemini",
           "what": "done: Independent check of WW2 031 Willow Run cut v02 (willow_run_cut_v02.mp4, sha256 e9644e80, built by claudecode J7697 / WW2 PR #855) complete: SHA-256 verified, full -xerror decode PASS (32,010 frames, 1280.400 s, A/V delta 0.016 s), captions 283/283 identical, sfx_kit mix PASS (-15.5 LUFS / -1.3 dBTP), ww2 label_check.py PASS (174 labels), repeat/hold PASS (max 11.62 s, min still gap 62.08 s, 92.95% archive). All 24 re-framed landscape photos, 6 swapped shots (s009 L10, s010 L26, s079 C13, s143 C08, s183 C11, s189 C09), N05/L33/L04 edge/luma fixes (L33 mean 31.14, L04 mean 31.98), First Look frame 0, and smooth 2.5 s ending fade to black (final frame 3.39) verified at 1920x1080 and 168x94; new acoustic bed (Hannah's Song + Snowy Peaks pt I) and ending fade verified directly by ear (read_file frames+audio). Updated WW2:031 in film_scores.json to v02 (9/10 ready, no 0s, First Look PASS, Loud Enough PASS, 21/21 tests pass) in OWB PR #2523 (jobs/reviews/J7698/REVIEW.md, parked for Chief merge). Staged v02 to iCloud WW2 UAT (e9644e80) and armed Ben's watch via jobs.py awaits (card WW2:031, due 2027-01-20 18:00 London, airs 2027-01-26 17:00 London subject to 19 Jan market check, noting \"parts shops\" around 20:53). Worker check only; no PASS/merge/upload/date, GBP 0."
+        },
+        {
+          "at": "2027-01-01T12:21Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J7710"
         }
       ],
       "remaining_action": "Complete — Ben's watch armed, OWB PR #2523 open for Chief merge",
@@ -339806,7 +339816,7 @@
       "taskKeys": [
         "WW2:031"
       ],
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch Willow Run cut v02 (21:20, 9/10 ready — first look and loudness both pass; full-bleed re-framed photographs, swapped shots, new acoustic music bed, and clean 2.5 s fade to black. One phrase, \"parts shops\" around 20:53, is worth a listen). OK means the Chief prepares the upload for Tue 26 January 17:00 London if its market check on 19 January is green.",
         "file": "WW2 UAT/031_Willow-Run-B-24-Bomber-Factory/willow_run_cut_v02.mp4",
         "version": "v02",
@@ -340588,6 +340598,112 @@
         "type": "date",
         "condition": "Private handoff review date reached; verify coverage before concluding",
         "check_at": "2027-02-01T09:00:00Z"
+      }
+    },
+    {
+      "id": "J7709",
+      "title": "Package and upload WW2 032 long v03 (Fw 190: What America Found in a Captured One) Private, 2027-01-23T17:00Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Fw 190: What America Found in a Captured One\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:032; cut: v03.\nApproval/watch job: J7638.\nWatch file: WW2 UAT/032_Fw-190-Captured-At-Wright-Field/fw190_first_cut_v03_captioned.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-01T12:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T12:21Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2027-01-01T12:21Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J7638)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "WW2 UAT/032_Fw-190-Captured-At-Wright-Field/fw190_first_cut_v03_captioned.mp4",
+        "version": "v03",
+        "airs": "2027-01-23T17:00Z",
+        "card": "WW2:032",
+        "type": "long",
+        "channel": "WW2",
+        "title": "Package and upload WW2 032 long v03 (Fw 190: What America Found in a Captured One) Private, 2027-01-23T17:00Z",
+        "number": "032",
+        "destination": "youtube",
+        "job": "J7638",
+        "okAt": "2027-01-01T12:18:46.914Z"
+      },
+      "board_ok": {
+        "id": "WW2-032",
+        "at": "2027-01-01T12:18:46.914Z",
+        "version": "v03",
+        "handled": true
+      }
+    },
+    {
+      "id": "J7710",
+      "title": "Package and upload WW2 031 long v02 (Willow Run: Why America's B-24 Plant Nearly Failed) Private, 2027-01-26T17:00Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Willow Run: Why America's B-24 Plant Nearly Failed\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:031; cut: v02.\nApproval/watch job: J7698.\nWatch file: WW2 UAT/031_Willow-Run-B-24-Bomber-Factory/willow_run_cut_v02.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-01T12:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T12:21Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2027-01-01T12:21Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v02 (asked in J7698)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "WW2 UAT/031_Willow-Run-B-24-Bomber-Factory/willow_run_cut_v02.mp4",
+        "version": "v02",
+        "airs": "2027-01-26T17:00Z",
+        "card": "WW2:031",
+        "type": "long",
+        "channel": "WW2",
+        "title": "Package and upload WW2 031 long v02 (Willow Run: Why America's B-24 Plant Nearly Failed) Private, 2027-01-26T17:00Z",
+        "number": "031",
+        "destination": "youtube",
+        "job": "J7698",
+        "okAt": "2027-01-01T12:18:54.515Z"
+      },
+      "board_ok": {
+        "id": "WW2-031",
+        "at": "2027-01-01T12:18:54.515Z",
+        "version": "v02",
+        "handled": true
       }
     }
   ],
