@@ -339676,9 +339676,14 @@
           "at": "2027-01-01T11:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T11:14Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check what changed in Willow Run v02, then set Ben's watch",
+      "remaining_action": "Inspecting J7697 v02 changes, files, and prior J7668 review",
       "due": "2027-01-08T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
@@ -339689,12 +339694,20 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T11:13Z",
+        "of": 5,
+        "at": "2027-01-01T11:14Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J7697 v02 diff",
+          "Run loudness, decode and label checks",
+          "Inspect changed stills at full and phone size",
+          "Update film_scores.json and review",
+          "Set Ben's watch and post report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7699",
