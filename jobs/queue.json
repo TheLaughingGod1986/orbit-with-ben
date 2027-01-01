@@ -345817,9 +345817,14 @@
           "at": "2027-01-01T22:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T22:11Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Read J7756 DECISION, BLIND_READER, PR 2531 review"
         }
       ],
-      "remaining_action": "Revise the C-47 script from the Chief ruling, verify audience evidence, and return for independent review",
+      "remaining_action": "Write NARRATION_v03 from v02 at 858dbb4d",
       "due": "2027-01-02T18:00:00Z",
       "for": "claudecode",
       "kind": "script",
@@ -345827,13 +345832,22 @@
       "plain": "Tightens the D-Day transport story before recording and checks its audience evidence",
       "mini_only": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2027-01-01T22:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read ruling and inputs",
+          "Write NARRATION_v03",
+          "Diff, counts, score, detour check",
+          "Reconcile audience evidence",
+          "PR and hand back"
+        ],
+        "note": "Read J7756 DECISION, BLIND_READER, PR 2531 review"
+      },
+      "taskKeys": [
+        "WW2:036"
+      ]
     },
     {
       "id": "J7779",
