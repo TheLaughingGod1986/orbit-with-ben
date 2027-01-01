@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7701 | mini | claimed | claudecode | 2027-01-01T12:21Z | 033 edit · for claudecode · assembly · WW2 033 P-40: first cut on the passed narration |  |
 | J7702 | mini | open (after J7701) | – | – | 033 edit · qa · WW2 033 P-40: independent check and film score of the first cut |  |
 | J7703 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7704 | any | open | – | – | review · ww2-channel: shorten studio/RULES.md and studio/LEARNINGS.md, no rule changed |  |
 
 Recently finished:
 

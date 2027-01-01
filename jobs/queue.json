@@ -1,5 +1,5 @@
 {
-  "next_id": 7704,
+  "next_id": 7705,
   "jobs": [
     {
       "id": "J0886",
@@ -339880,6 +339880,35 @@
         "condition": "Daily Orbit With Ben comments check due 2 January 2027 at 09:00 London",
         "check_at": "2027-01-02T09:00:00Z"
       }
+    },
+    {
+      "id": "J7704",
+      "title": "ww2-channel: shorten studio/RULES.md and studio/LEARNINGS.md, no rule changed",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, December review) Every agent reads these before a film job. RULES.md says it stays under one page and has 3,218 words; LEARNINGS.md has 59,000. Two parts, one ww2 PR, on fresh main in one sitting because other jobs add rows.\n1. LEARNINGS.md: copy the file as it is to studio/archive/LEARNINGS_FULL_2026.md. Then keep every row number and date, and cut each row to at most 70 words: what we saw (with its number), what changed, what should happen next, the result (held, failed or open, with its date). Open rows keep their exact pass mark and read date. Add one line at the top saying where the full text is.\n2. RULES.md: at most 1,400 words. Keep every rule number, every limit and every quote from Ben that is a decision. Move evidence, job ids and retired exceptions to studio/archive/RULES_EVIDENCE_2026.md.\nProof: a table in the PR with one line per rule, old wording against new, and 'same' or what differs. Nothing may differ in meaning. Run orbit-with-ben scripts/channel_check.py and every ww2 test, and check that no script reads the lines you cut. The Chief reads the PR before it merges. Film work with a date always goes first. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T10:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T10:29Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Cut the two files down and prove no rule was lost",
+      "kind": "review",
+      "plain": "Shortens Field Order History's rule files without changing a rule"
     }
   ],
   "focus": [
