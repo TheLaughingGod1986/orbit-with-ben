@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7683 | mini | open (after J7682) | – | – | 025 edit · review · WW2 025 Typhoon: check cut v09 against v08, then Ben's watch |  |
 | J7685 | mini | open (after J7253) | – | – | facts · J7540: complete February subject wave coverage after launch check |  |
 | J7686 | mini | open | – | – | for claudecode · assembly · Publish J7600 via Claude Code after privacy review (e4b4119591) |  |
+| J7687 | mini | open (after J7681) | – | – | 024 upload · studio · WW2 024 P-39: deliver approved v10 private replacement |  |
 
 Recently finished:
 
