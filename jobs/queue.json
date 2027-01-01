@@ -346845,9 +346845,14 @@
           "at": "2027-01-01T23:06Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T23:07Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await J7788 independent marks, then Chief decides script lock",
+      "remaining_action": "Inspecting J7782, J7788, PR 877 and thread ruling",
       "kind": "review",
       "recheck_of": "J7782",
       "due": "2027-01-02T00:04:51+00:00",
@@ -346861,12 +346866,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-01T23:06Z",
+        "at": "2027-01-01T23:07Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J7782, J7788, PR 877 and thread",
+          "Verify condition and update J7782 hold",
+          "Close J7789 and post thread report"
+        ]
       }
     }
   ],
