@@ -335005,6 +335005,11 @@
           "at": "2027-01-01T03:41Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-01T05:00:00Z"
+        },
+        {
+          "at": "2027-01-01T03:55Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "J7659 records existing v02 acceptance and closes narration without reopening or recording",
@@ -335033,7 +335038,8 @@
         "type": "dependency",
         "condition": "J7656 repairs delivered and independent PR834 reviewed. Existing Chief ruling 83798e0c1a accepts exact v02; J7659 assigned to non-producer claudecode records that acceptance and closes this job without reopening recording. Keep blocked until J7659 records closure. P07 remains unresolved per ruling; no new take or merge.",
         "check_at": "2027-01-01T05:00:00Z"
-      }
+      },
+      "escalated_at": "2027-01-01T03:55Z"
     },
     {
       "id": "J7654",
