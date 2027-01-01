@@ -335779,18 +335779,23 @@
           "at": "2027-01-01T05:00Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Inspected 032 script, cut02 allocation (24s moving film from F2/F3; F1 unused), and harvest_v01/v02/v03"
+        },
+        {
+          "at": "2027-01-01T05:03Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Found cleared candidates: TF 1-3681 (F1, NARA 6044534 + 1943 UK Crown expired), SFP-157 (NARA 63894 USAAF 1024x576), NASA X-1 (File:X-1.ogv / NIX-LV-1998-00134), USAF InitialFlightTests / DoD 38436; PeriscopeFilm 1946 Cleveland excluded"
         }
       ],
-      "remaining_action": "Searching NARA, archive.org, and NASA for cleared 1943-1948 moving film reels",
+      "remaining_action": "Selecting up to 5 cleared reels and downloading/inspecting them in depth",
       "due": "2027-01-03T18:00:00Z",
       "for": "gemini",
       "kind": "assembly",
       "plain": "Looks for more real moving film for the Fw 190 film",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2027-01-01T05:00Z",
+        "at": "2027-01-01T05:03Z",
         "by": "gemini",
         "plan": [
           "Inspect 032 script & existing footage",
@@ -335799,7 +335804,7 @@
           "Verify rights, trim/log clips with hashes & lines",
           "Open ww2 PR & report"
         ],
-        "note": "Inspected 032 script, cut02 allocation (24s moving film from F2/F3; F1 unused), and harvest_v01/v02/v03"
+        "note": "Found cleared candidates: TF 1-3681 (F1, NARA 6044534 + 1943 UK Crown expired), SFP-157 (NARA 63894 USAAF 1024x576), NAS"
       },
       "taskKeys": [
         "WW2:032"
