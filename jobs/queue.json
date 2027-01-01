@@ -341769,20 +341769,35 @@
           "at": "2027-01-01T14:34Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T14:34Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J7730, pulled repos, read FORMULA.md and 2027-01-01 search research"
         }
       ],
-      "remaining_action": "Read the first-hand records, list the photographs and end with GO, CHANGE or DROP",
+      "remaining_action": "Reading 032 pattern files and fetching Hosey, Evans, and 704th TD Bn Sept 1944 primary records",
       "due": "2027-01-04T18:00:00Z",
       "kind": "facts",
       "plain": "Checks the true story of an M18 Hellcat crew, and finds photos for it",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2027-01-01T14:34Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read pattern and verify crew accounts",
+          "Verify M18 manual specs and seat hazards",
+          "Build story question, opening, and title options",
+          "Audit 40+ archive photos and film reels",
+          "Write SOURCES.md, ARCHIVE_PROVENANCE.md, status.json",
+          "Open ww2 PR parked for Chief and post report"
+        ],
+        "note": "Claimed J7730, pulled repos, read FORMULA.md and 2027-01-01 search research"
+      },
+      "taskKeys": [
+        "WW2:037"
+      ]
     },
     {
       "id": "J7731",
