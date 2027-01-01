@@ -332766,15 +332766,20 @@
           "at": "2027-01-01T00:17Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Reviewed J6776/J7629 records, POST_UPLOAD_RECORD_v01.json, launch_check bJkyjRru668.json, and confirmed HOS Studio is open on CDP 9224 (UCXp7HkBIl1LgaznXuZHJyRg)"
+        },
+        {
+          "at": "2027-01-01T00:19Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Confirmed UgyacSTSqzRidzZgJ2Z4AaABAg IS genuinely pinned (signed-out youtubei/v1/next returns pinnedText='Pinned by @HistoryOfScienceYT', 0 playback); proved HOS Studio get_comments omits pinnedCommentBadge and shows 'Pin' menu identically on genuinely pinned controls ETynHpIYLeY and _C92tIJCk8A. Zero edits made."
         }
       ],
-      "remaining_action": "Inspecting HOS Studio CDP 9224 comments XHR and control videos to determine authoritative pin state",
+      "remaining_action": "Verifying edit state, thumbnail test intact, and running HOS channel:audit before recording evidence PR",
       "kind": "studio",
       "plain": "Verify the Darwin question is pinned and fix it if needed",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2027-01-01T00:17Z",
+        "at": "2027-01-01T00:19Z",
         "by": "gemini",
         "plan": [
           "Review prior evidence and CDP session",
@@ -332782,7 +332787,7 @@
           "Pin only if unpinned and save readback evidence",
           "Record launch_check note PR and report"
         ],
-        "note": "Reviewed J6776/J7629 records, POST_UPLOAD_RECORD_v01.json, launch_check bJkyjRru668.json, and confirmed HOS Studio is op"
+        "note": "Confirmed UgyacSTSqzRidzZgJ2Z4AaABAg IS genuinely pinned (signed-out youtubei/v1/next returns pinnedText='Pinned by @His"
       },
       "taskKeys": [
         "HOS:013"
