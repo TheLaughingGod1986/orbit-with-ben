@@ -123,6 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7767 | mini | open (after J7702) | – | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
 | J7777 | mini | open (after J7776) | – | – | 035 script · for claudecode · review · WW2 035: independent facts and script gates on revised Texas |  |
 | J7780 | cloud | open | – | – | 036 topic · WW2 036 C-47: vidIQ country read for 'c-47 skytrain' (usMonthly/topMarkets) |  |
+| J7781 | any | open (after J7765) | – | – | 038 script · script · WW2 038 B-17 tail gunner: narration v03 from the J7765 fixes, then match SCRIPT.md and CODE_03 |  |
 
 Recently finished:
 
