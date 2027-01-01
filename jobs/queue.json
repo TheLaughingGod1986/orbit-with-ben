@@ -335104,16 +335104,21 @@
           "at": "2027-01-01T03:19Z",
           "by": "codex",
           "what": "step 2 of 4 done: Candidate WAV/MP3 assembled; retained PCM verified byte-identical and opening unchanged. New duration 1277.883 s (-4.177 s). All seven Scribe and Whisper join transcripts complete; full Scribe complete; decode clean and WAV -19.5 LUFS / true peak -3.5 dBFS. Full local Whisper running in tmux -L J7656 session J7656-verify; log /Users/benjaminoats/_desk/J7656/whisper_full.log, completion /Users/benjaminoats/_desk/J7656/pipeline.done. Billing records PR2509 published; ASR disagreements remain disclosed."
+        },
+        {
+          "at": "2027-01-01T03:20Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Detached verification exited 0: full Scribe and local Whisper transcripts/timings, seven dual-system join checks, clean full decode, loudness/true peaks and NAS master hashes complete. Retained PCM and opening byte-identical; no second takes. Sanitized evidence export and independent-review handoff remain."
         }
       ],
-      "remaining_action": "Finish full local transcript, export final evidence and hand off independent review",
+      "remaining_action": "Commit and publish the evidence records, then queue an independent review of the remaining word flags",
       "kind": "vo",
       "plain": "Repairs seven flagged sentences while preserving the rest of the narration",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2027-01-01T03:19Z",
+        "at": "2027-01-01T03:20Z",
         "by": "codex",
         "plan": [
           "Check locked inputs and credits",
@@ -335121,7 +335126,7 @@
           "Stitch and verify narration",
           "Commit records and hand off review"
         ],
-        "note": "Candidate WAV/MP3 assembled; retained PCM verified byte-identical and opening unchanged. New duration 1277.883 s (-4.177"
+        "note": "Detached verification exited 0: full Scribe and local Whisper transcripts/timings, seven dual-system join checks, clean "
       },
       "taskKeys": [
         "WW2:031"
