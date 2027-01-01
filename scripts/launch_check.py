@@ -412,7 +412,7 @@ Video: "{name}" (`{vid}`), {channels.name(slug)}, long. Went live {_when(item['a
    `python3 scripts/retention_autopsy.py clips {vid} --video <master.mp4> --out-dir <scratch> --window {label} --channel {slug}`
    Gemini 4 Neon (moving video + audio input demonstrated) watches every clip with audio on and records what happens on screen and in the voice at each drop. If YouTube suppressed the curve at low views, say so honestly and watch the three proxy windows (0:00-0:40, typical exit, final 40 s). Never claim to watch or hear from stills or text alone.
 
-4. Write `{out_rel}` from a clean worktree: RSI one-liner + table, funnel diagnosis, watched drop-point findings, and at most three concrete fixes each marked `this video` (thumbnail Test & Compare only if none is running, description, end screen; a title goes in a test only when LEARNINGS rule 57 is met: 300+ impressions a day over the last three complete days and not rising. Say which it is, with the daily figure) or `next film` (hook, pacing, picture, length). Add any repeatable lesson with evidence to `05_Analytics/LEARNINGS.md` (or the channel's own LEARNINGS).
+4. Write `{out_rel}` from a clean worktree: RSI one-liner + table, funnel diagnosis, watched drop-point findings, and at most three concrete fixes each marked `this video` (one dated thumbnail change, description, end screen; a title or thumbnail goes in a Test & Compare only when none is set and LEARNINGS rules 57 and 59 are met: 300+ impressions a day over the last three complete days and not rising. Say which it is, with the daily figure) or `next film` (hook, pacing, picture, length). Add any repeatable lesson with evidence to `05_Analytics/LEARNINGS.md` (or the channel's own LEARNINGS).
 
 5. Retention trim (AGENTS.md, "Retention trims on live longs"; Ben, 11 Dec 2026): propose one ONLY when all three hold: (a) about 100+ views, or 300+ impressions in this window; (b) one clear drop in the graph (a cliff in the first 60 s, a dead stretch, or viewers leaving through the outro), not a slow slide; (c) the cut removes whole sentences and the narration still reads across it. Write `Trim proposal:` in the report with the graph's drop, the exact in and out times, the lines removed, and what the chapters, captions and end screen need. Then block this job with `parked for Chief: trim proposal`. Never trim yourself. If any of (a)-(c) fails, write `Trim: none (reason)`.
 
@@ -597,7 +597,8 @@ ADVICE = {
     ("long", "not clicked"): (
         ["It is being shown and not clicked: title and thumbnail.",
          "Allowed on a live long: a title in the rule 26 shape (search phrase first, stakes in a bracketed tail), "
-         "with the before, after and time recorded. A thumbnail test only where no Test & Compare is set: a set "
+         "with the before, after and time recorded. A thumbnail test only where the film averages 300 or more "
+         "showings a day (LEARNINGS rule 59) and no Test & Compare is set: a set "
          "test is never replaced or deleted without Ben."],
         ["Give the losing title and thumbnail idea to the weekly thumbnail audit."]),
     ("long", "left early"): (

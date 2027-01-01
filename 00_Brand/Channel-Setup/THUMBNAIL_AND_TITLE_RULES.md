@@ -40,7 +40,7 @@ Evidence strength: **[views]** means a pattern across 48 Shorts. **[CTR]** means
 6. **Keep text off the subject and out of the bottom-right corner,** where YouTube puts the duration. Since 11 Oct 2026 the text sits in a band across the top (or a clear edge), never over the subject (§2.B.2).
 7. **Same promise as the title and the film.** No threat framing. The Andromeda thumb COMING FOR US? fails this.
 8. **No Orbit on thumbs, for now** (house rule). The two Orbit thumbs are the two weakest longs, but they are also the two longest films, so this is not proven either way. Test it with Studio *Test & Compare* once a long passes about 1,000 impressions.
-9. **Judge CTR only after about 500 impressions.** Below that, one click changes the rate by several points. Use Test & Compare with 3 variants on every long, and leave it running until YouTube picks a winner.
+9. **Judge CTR only after about 500 impressions.** Below that, one click changes the rate by several points. Launch every long with its single strongest thumbnail, picked from three ideas at phone size. Start a Test & Compare only once the film averages 300 or more showings a day (`05_Analytics/LEARNINGS.md` row 59, 1 Jan 2027: 55 tests finished, no winner in any). Never stop or replace a test that is already set.
 
 ### 2.A Cover art rules from the 4 Oct 2026 audit
 
@@ -109,5 +109,5 @@ Search was 17% of Shorts views, and one Short got 477 thumbnail impressions, so 
 - [ ] `thumb_preview.py` sheet checked: every word is readable at the smallest tile, and nothing is clipped in the centre crop.
 - [ ] One subject, dark background, house font, yellow on the hook word.
 - [ ] Shorts: frame 0 passes `gate_shorts_open.py`, and the frame-0 caption is the promise, at the bigger size.
-- [ ] Longs: Test & Compare set up with 3 variants.
+- [ ] Longs: the single strongest of three thumbnail ideas is set. No Test & Compare at launch (§2 rule 9).
 - [ ] After 7 days: log impressions and CTR next to the thumb in the week's test log. Judge only past about 500 impressions.

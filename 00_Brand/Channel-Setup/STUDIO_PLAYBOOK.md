@@ -380,7 +380,7 @@ Tools:
 - **Builders:** `tools/build_melodysheep_long_thumbs_v01.py` (long), `tools/build_yellow_white_short_thumbs_v04.py` (Short cover, 1080×1920, centre-safe for the 16:9 crop).
 - **Check:** `python3 00_Brand/Channel-Setup/tools/thumb_preview.py long|short <thumb> --out <sheet>`.
 - **Plate:** the strongest frame from the film's own master. If none works, a Vertex still with no text in it. Text always comes from the builders, never from AI.
-- **Longs:** 3 variants in Studio Test & Compare. Don't judge CTR under about 500 impressions.
+- **Longs:** launch with the single strongest of three ideas; a Studio Test & Compare only once the film averages 300 or more showings a day (LEARNINGS row 59, 1 Jan 2027). Don't judge CTR under about 500 impressions.
 
 ## 9. Upload and Studio finish
 
@@ -405,7 +405,7 @@ Tools:
      7. **Honest how-it-was-made line** (AI-generated scenes alongside NASA/ESA imagery, numbers checked against the sources; never "no AI").
      8. **1–3 hashtags.**
      *(Shorts keep their current description rule: question line plus a link to the matching long.)*
-   - Test & Compare with 3 thumbs;
+   - one thumbnail, the strongest of three (no Test & Compare at launch);
    - end screen: the best related long + Subscribe;
    - captions: Studio auto-sync from the VO script;
    - one pinned comment: the film's open question plus a thank-you with the subscriber milestone (no number under 10). Post it with `npx tsx --env-file=.env scripts/update-pinned-comment.ts --create --video <id> --question "…?"` (records it in `PINNED_COMMENTS.json`), then pin it in Studio. The API can't pin.
