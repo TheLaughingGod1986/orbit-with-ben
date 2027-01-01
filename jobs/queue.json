@@ -344421,10 +344421,10 @@
       "stage": "script",
       "after": "J7760",
       "eta_min": 50,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2027-01-01T21:30Z",
-      "eta": "2027-01-01T22:20Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
       "result": "",
@@ -344488,6 +344488,11 @@
           "at": "2027-01-01T21:49Z",
           "by": "codex",
           "what": "step 2 of 3 done: Checkpoint f879c08f in /private/tmp/j7761-facts on codex/j7761-facts: Gemini audit and v02 preserved. Verification rejects premature script-sync claims; SCRIPT.md unchanged and C32 vacuum cause needs source uncertainty. No PASS; J7762 remains dependent."
+        },
+        {
+          "at": "2027-01-01T21:49Z",
+          "by": "codex",
+          "what": "released: Run time limit: saved clean checkpoint f879c08f at /private/tmp/j7761-facts branch codex/j7761-facts. Read CODEX_VERIFICATION_J7761.md first: Gemini report overclaims SCRIPT.md synchronization; file remains unchanged. C32 vacuum cause still needs source uncertainty. Gemini conversation 3816918e-dc01-4267-ad11-b6c0c851fb92; scoped settings /private/tmp/j7761-agy-settings.json. Finish those bounded edits and verify before publishing; no PASS and no checkpoint push attempted. Privacy checks clean. No detached batch; check timed-out Gemini turn before resuming."
         }
       ],
       "remaining_action": "Finish script-plan synchronization and source-uncertainty correction, then publish the facts review",
