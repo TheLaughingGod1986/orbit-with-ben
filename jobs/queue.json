@@ -342492,9 +342492,14 @@
           "at": "2027-01-01T15:43Z",
           "by": "codex",
           "what": "remaining action: Chief CHANGE: crop proof accepted; night-title/daylight-image mismatch. Held pending J7739 coherent pair and independent review; PR 863 unmerged."
+        },
+        {
+          "at": "2027-01-01T15:57Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T18:00:00Z"
         }
       ],
-      "remaining_action": "Chief CHANGE: crop proof accepted; night-title/daylight-image mismatch. Held pending J7739 coherent pair and independent review; PR 863 unmerged.",
+      "remaining_action": "Await J7740 package/opening corrections and independent J7739 ruling; J7738 remains CHANGE, PR 863 unmerged.",
       "kind": "thumb",
       "plain": "Checks whether the archive photo works on a phone and removes misleading alternatives",
       "progress": {
@@ -342512,7 +342517,12 @@
       },
       "taskKeys": [
         "WW2:036"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief re-review 1 Jan 2027: CHANGE upheld. Crop-feasibility evidence accepted, not package PASS; all 22 retained hashes match. P-1 fails recognizable C-47; P-3 daylight alternatives remain unsuitable for night-title pairing. Await existing J7740 corrections and independent Chief disposition of J7739 on the exact revised PR 863 head; then re-review this parent. No duplicate correction, merge, production or publication authorized.",
+        "check_at": "2027-01-01T18:00:00Z"
+      }
     },
     {
       "id": "J7739",
