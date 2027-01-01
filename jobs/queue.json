@@ -344089,13 +344089,13 @@
       "stage": "topic",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2027-01-01T19:56Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "parked for Chief: ww2 PR #870 open — army.mil/article/12026 opened cleanly (HTTP 200), 6 verbatim usable Alaimo lines on 17 May 1943 flight (recommends GO; May 14, 1942 date error & 11-lost contradiction logged); <=10-min search found no other ready-to-read open PD B-26 crewman dated-flight interview (Midway excluded, LoC VHP not PD)",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -344131,6 +344131,11 @@
           "at": "2027-01-01T20:01Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: ww2 PR #870 open — army.mil/article/12026 opened cleanly (HTTP 200), 6 verbatim usable Alaimo lines on 17 May 1943 flight (recommends GO; May 14, 1942 date error & 11-lost contradiction logged); <=10-min search found no other ready-to-read open PD B-26 crewman dated-flight interview (Midway excluded, LoC VHP not PD)"
+        },
+        {
+          "at": "2027-01-01T20:11Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Parked for Chief GO/DROP ruling on ww2 PR #870",
@@ -344138,19 +344143,6 @@
       "kind": "facts",
       "plain": "Reads one Army interview to decide whether the B-26 film can be made",
       "mini_only": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2027-01-01T20:01Z",
-        "by": "gemini",
-        "plan": [
-          "Read SOURCES.md and Alaimo interview",
-          "Extract quotes and assess GO/DROP",
-          "Check alternate B-26 PD interviews",
-          "Update SOURCES.md, open ww2 PR, park for Chief"
-        ],
-        "note": "Updated SOURCES.md and status.json, passed pr_checks.py, opened ww2 PR #870; parking for Chief GO/DROP ruling"
-      },
       "taskKeys": [
         "WW2:040"
       ]

@@ -129,7 +129,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7763 | mini | open | – | – | 038 script · script · WW2 038 B-17 tail gunner: script v01 from the facts and the locked question |  |
 | J7764 | mini | open (after J7763) | – | – | 038 script · for codex · facts · WW2 038 B-17 tail gunner: independent facts check of the script |  |
 | J7765 | mini | open (after J7764) | – | – | 038 script · for gemini · review · WW2 038 B-17 tail gunner: first score and script mark, before recording |  |
-| J7766 | mini | blocked | gemini | – | 040 topic · facts · WW2 040 B-26: read the Alaimo interview, then go or drop |  |
+| J7766 | mini | open | – | – | 040 topic · facts · WW2 040 B-26: read the Alaimo interview, then go or drop |  |
 | J7767 | mini | open (after J7702) | – | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
 | J7769 | mini | open | – | – | for claudecode · assembly · Publish J7702 via Claude Code after privacy review (d8984e7174) |  |
 | J7770 | any | open (after J7766) | – | – | 040 script · script · WW2 040: draft Alaimo B-26 story after source GO |  |
