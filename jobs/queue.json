@@ -335045,6 +335045,11 @@
           "at": "2027-01-01T04:14Z",
           "by": "relay",
           "what": "condition verification queued: J7662"
+        },
+        {
+          "at": "2027-01-01T04:16Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-01T08:00:00Z"
         }
       ],
       "remaining_action": "J7659 records existing v02 acceptance and closes narration without reopening or recording",
@@ -335070,10 +335075,12 @@
         "WW2:031"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J7656 repairs delivered and independent PR834 reviewed. Existing Chief ruling 83798e0c1a accepts exact v02; J7659 assigned to non-producer claudecode records that acceptance and closes this job without reopening recording. Keep blocked until J7659 records closure. P07 remains unresolved per ruling; no new take or merge.",
-        "check_at": "2027-01-01T05:14:35+00:00",
-        "recheck_task": "J7662"
+        "type": "input",
+        "condition": "J7659 must record closure of J7653 as accepted on v02 (ruling 83798e0c1a). Checked 1 Jan 04:16Z: J7659 is blocked, parked for Chief since 03:54Z; it verified ruling + PR833 head 07626b5b + NAS v02 hashes but worker tools cannot close another agent's held job. Chief to close J7653 as accepted on v02 without reopening it for recording; no new take, no merge.",
+        "check_at": "2027-01-01T08:00:00Z",
+        "last_recheck": "J7662",
+        "checked_at": "2027-01-01T04:16:14+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2027-01-01T03:55Z"
     },
