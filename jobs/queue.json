@@ -346433,10 +346433,10 @@
       "stage": "script",
       "after": "J7750",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "macbook",
-      "since": "2027-01-01T22:54Z",
-      "eta": "2027-01-02T00:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T22:50Z",
       "result": "",
@@ -346450,6 +346450,11 @@
           "at": "2027-01-01T22:54Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T22:54Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2027-01-02T00:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Apply approved fixes, align picture notes and verify audience evidence",
@@ -346463,7 +346468,15 @@
         "by": "macbook",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "claimed",
+        "by": "macbook"
+      },
+      "open_claim": true
     },
     {
       "id": "J7784",
