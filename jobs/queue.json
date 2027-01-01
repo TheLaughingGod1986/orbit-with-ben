@@ -338066,9 +338066,14 @@
           "at": "2027-01-01T08:50Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-01T08:51Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified PR #849 (built by claudecode in J7680, independent of gemini) and SHA-256 of NAS masters v09 ac4823dc and v10 06c84fcc"
         }
       ],
-      "remaining_action": "Inspecting ww2 PR #849, J7680 brief, and v09/v10 masters on NAS",
+      "remaining_action": "Comparing audio, captions, duration, and decoded video frames between v09 and v10",
       "due": "2027-01-04T18:00:00Z",
       "kind": "review",
       "plain": "Checks the corrected labels in the 37mm cannon fighter film",
@@ -338082,16 +338087,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-01T08:50Z",
+        "at": "2027-01-01T08:51Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 849 and masters",
           "Compare audio, duration and unchanged frames",
           "Run loudness and label_check",
           "Inspect changed frames and write review"
-        ]
+        ],
+        "note": "Verified PR #849 (built by claudecode in J7680, independent of gemini) and SHA-256 of NAS masters v09 ac4823dc and v10 0"
       },
       "for": "gemini",
       "model": "gemini-argon",
