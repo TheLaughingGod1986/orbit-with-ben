@@ -340147,9 +340147,14 @@
           "at": "2027-01-01T11:39Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Visual audit of all 44 assets, 9 opening shots, 15 quote cards, 4 film windows, and 31 diagram pieces done. Caught 2 real diagram mask defects: p044 (D3, 11.40s) leaves an orphaned arrow stub; p086 (D4, 4.88s) slices bottom text to 'Eisenhower's h'."
+        },
+        {
+          "at": "2027-01-01T11:39Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Audio & motion verified directly on opening (0:00-0:55), Hall quotes (2:45-3:30, 12:25-13:05), ch4 crossfade (6:45-7:03), D4 file waits (9:08-9:28), Taranto map (13:40-13:58), and ending fade (15:25-15:56.56). Audio/bed/quotes/fade all clean; confirmed p044 D3 orphaned arrow (11.40s) and p086 D4 orphaned stub + clipped 'Eisenhower's h' (4.88s)."
         }
       ],
-      "remaining_action": "Verifying exact coordinates of two diagram mask defects and spot-checking chapter transitions & audio",
+      "remaining_action": "Computing exact pixel fix boxes and scoring the five film checks and must-passes",
       "due": "2027-01-12T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first P-40 cut",
@@ -340165,7 +340170,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
         "at": "2027-01-01T11:39Z",
         "by": "gemini",
@@ -340176,7 +340181,7 @@
           "Film score & ledger update",
           "Review PR & Chief handoff"
         ],
-        "note": "Visual audit of all 44 assets, 9 opening shots, 15 quote cards, 4 film windows, and 31 diagram pieces done. Caught 2 rea"
+        "note": "Audio & motion verified directly on opening (0:00-0:55), Hall quotes (2:45-3:30, 12:25-13:05), ch4 crossfade (6:45-7:03)"
       },
       "taskKeys": [
         "WW2:033"
