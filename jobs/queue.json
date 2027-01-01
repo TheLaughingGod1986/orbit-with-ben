@@ -343103,13 +343103,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2027-01-01T17:16Z",
-      "eta": "2027-01-01T19:16Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T17:15Z",
-      "result": "",
+      "result": "UNMET at 2027-01-01T17:19Z: WW2 PR #863 remains OPEN/unmerged at 35b286fd45e3b7101bfe5c0de8293038961d1877 under Chief CHANGE ruling #8285179690 (J7737-J7740 advanced to J7739 panel; J7741 PR #869 and J7742 PR #2527 done/OPEN, J7743 blocked on recusal with J7745 Claude cloud replacement open, J7744 synthesis open after J7743). Kept J7729 blocked via jobs.py wait --type dependency --recheck J7746 --check-at 2027-01-02T16:10:00Z (commit ecf994583b). No reopen, PASS, merge, upload, spend or schedule change; GBP 0.",
       "history": [
         {
           "at": "2027-01-01T17:15Z",
@@ -343150,6 +343150,11 @@
           "at": "2027-01-01T17:18Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2027-01-01T17:19Z",
+          "by": "macbook-2",
+          "what": "done: UNMET at 2027-01-01T17:19Z: WW2 PR #863 remains OPEN/unmerged at 35b286fd45e3b7101bfe5c0de8293038961d1877 under Chief CHANGE ruling #8285179690 (J7737-J7740 advanced to J7739 panel; J7741 PR #869 and J7742 PR #2527 done/OPEN, J7743 blocked on recusal with J7745 Claude cloud replacement open, J7744 synthesis open after J7743). Kept J7729 blocked via jobs.py wait --type dependency --recheck J7746 --check-at 2027-01-02T16:10:00Z (commit ecf994583b). No reopen, PASS, merge, upload, spend or schedule change; GBP 0."
         }
       ],
       "remaining_action": "Recording updated dependency hold on J7729 (--recheck J7746) and finishing J7746",
