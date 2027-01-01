@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7638 | mini | open (after J7637) | – | – | 032 edit · for codex · qa · `gpt-6-astra` · WW2 032 Fw 190: independent check and film score of the first cut |  |
 | J7685 | mini | open (after J7253) | – | – | facts · J7540: complete February subject wave coverage after launch check |  |
 | J7693 | mini | claimed | codex | 2027-01-01T13:24Z | for codex · studio · `gpt-6.1-sol` · HOS private review follow-up: status verification | J7691 |
-| J7701 | mini | open (after J7699) | – | – | 033 edit · for claudecode · assembly · WW2 033 P-40: first cut on the passed narration |  |
+| J7701 | mini | claimed | claudecode | 2027-01-01T13:24Z | 033 edit · for claudecode · assembly · WW2 033 P-40: first cut on the passed narration |  |
 | J7702 | mini | open (after J7701) | – | – | 033 edit · qa · WW2 033 P-40: independent check and film score of the first cut |  |
 | J7703 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7705 | mini | blocked | codex | – | review · J7692 private follow-up: reconcile | J7692 |
