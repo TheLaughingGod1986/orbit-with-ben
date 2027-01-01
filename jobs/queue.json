@@ -343474,24 +343474,28 @@
           "at": "2027-01-01T21:50Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T21:51Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Await Gemini findings, validate coverage and publish review",
+      "remaining_action": "Verify the Avenger script against its linked sources",
       "due": "2027-01-04T12:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks every fact in the script about the Midway torpedo plane",
       "progress": {
-        "step": 1,
+        "step": 0,
         "of": 3,
-        "at": "2027-01-01T21:05Z",
+        "at": "2027-01-01T21:51Z",
         "by": "codex",
         "plan": [
-          "Read inputs",
-          "Gemini source check",
+          "Inspect script and ruling",
+          "Gemini source verification",
           "Review and publish findings"
-        ],
-        "note": "Existing isolated draft recovered. Gemini retry running in tmux J7749-retry with named-input read permissions; log /User"
+        ]
       },
       "taskKeys": [
         "WW2:034"
