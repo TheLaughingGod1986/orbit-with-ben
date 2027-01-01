@@ -1,5 +1,5 @@
 {
-  "next_id": 7657,
+  "next_id": 7658,
   "jobs": [
     {
       "id": "J0886",
@@ -334890,6 +334890,11 @@
           "at": "2027-01-01T03:00Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-01T09:00:00Z"
+        },
+        {
+          "at": "2027-01-01T03:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J7657"
         }
       ],
       "remaining_action": "Wait for J7656 sentence repairs, then independently review the new narration",
@@ -334917,7 +334922,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief FIX 1 Jan: v01 not approved; concordant You-to-I and and-to-in errors plus five unresolved wording/date flags. J7656 must deliver seven exact sentence pickups and repaired v02 with independent review; PR832 stays unapproved. Recheck delivery and assign non-producer review by 09:00Z.",
-        "check_at": "2027-01-01T09:00:00Z"
+        "check_at": "2027-01-01T04:02:53+00:00",
+        "recheck_task": "J7657"
       }
     },
     {
@@ -335062,6 +335068,38 @@
       "kind": "vo",
       "plain": "Repairs seven flagged sentences while preserving the rest of the narration",
       "mini_only": true
+    },
+    {
+      "id": "J7657",
+      "title": "Verify condition for J7653",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7653: Chief FIX 1 Jan: v01 not approved; concordant You-to-I and and-to-in errors plus five unresolved wording/date flags. J7656 must deliver seven exact sentence pickups and repaired v02 with independent review; PR832 stays unapproved. Recheck delivery and assign non-producer review by 09:00Z.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7653 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-01T03:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T03:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J7656 sentence repairs, then independently review the new narration",
+      "kind": "review",
+      "recheck_of": "J7653",
+      "mini_only": true,
+      "due": "2027-01-01T04:02:53+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
