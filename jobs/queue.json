@@ -345588,9 +345588,19 @@
           "at": "2027-01-01T22:02Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T22:02Z",
+          "by": "codex",
+          "what": "remaining action: Write v04; reserve Mini Claude Code as independent reviewer. No lock or recording."
+        },
+        {
+          "at": "2027-01-01T22:02Z",
+          "by": "codex",
+          "what": "excluded agents: claude, claudecode"
         }
       ],
-      "remaining_action": "Write v04 from the approved bounded edits, align sources and picture cues, publish exact candidate",
+      "remaining_action": "Write v04; reserve Mini Claude Code as independent reviewer. No lock or recording.",
       "kind": "script",
       "plain": "Removes the slow introductions and repeated explanations from the USS Texas script",
       "progress": {
@@ -345600,7 +345610,11 @@
         "by": "macbook-2",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "excluded_agents": [
+        "claude",
+        "claudecode"
+      ]
     },
     {
       "id": "J7777",
