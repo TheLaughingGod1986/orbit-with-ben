@@ -343598,9 +343598,14 @@
           "at": "2027-01-01T20:17Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T20:17Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Claimed as codex; Gemini CLI is installed and will perform the factual review."
         }
       ],
-      "remaining_action": "Check every spoken number, date, name and quote against its source",
+      "remaining_action": "Locate the completed script and run the independent Gemini facts check",
       "due": "2027-01-05T12:00:00Z",
       "for": "codex",
       "kind": "facts",
@@ -343610,9 +343615,16 @@
         "of": 3,
         "at": "2027-01-01T20:17Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read script and source rulings",
+          "Gemini checks claims and exact corrections",
+          "Verify findings and submit review"
+        ],
+        "note": "Claimed as codex; Gemini CLI is installed and will perform the factual review."
+      },
+      "taskKeys": [
+        "WW2:035"
+      ]
     },
     {
       "id": "J7753",
